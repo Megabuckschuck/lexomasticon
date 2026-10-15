@@ -29,6 +29,12 @@ Welcome to the **Lexomasticon** central control hub. This repository houses a co
 | [test-file-18.md](./test-file-18.md) | Mixed Inline Emphasis Text Stress-Testing | ✅ Online |
 | [test-file-19.md](./test-file-19.md) | Footnote Index References & Citation Anchors | ✅ Online |
 | [test-file-20.md](./test-file-20.md) | Complete 20-Vector Final Archive Log | ✅ Online |
+markdown
+
+| [test-file-20.md](./test-file-20.md) | Complete 20-Vector Final Archive Log | ✅ Online |
+| [test-file-21.md](./test-file-21.md) | Full-Works Blueprint Master Lexical Seed | ✅ Online |
+| [test-file-22.md](./test-file-22.md) | Tonal Abundance Matrix & Volumetric Comparative Scale | ✅ Online |
+Use code with caution.
 
 ---
 
