@@ -1,4 +1,4 @@
-markdown
+
 # 🏛️ Lexomasticon Master Test Suite
 
 Welcome to the **Lexomasticon** central control hub. This repository houses a comprehensive, 20-file markdown stress-test architecture engineered completely via mobile interface configurations.
