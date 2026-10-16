@@ -1,0 +1,18 @@
+# Interim ignore list. Replaced by the `flutter create` scaffold's .gitignore
+# during the Mac setup (docs/DEVELOPMENT.md, step 2).
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+ios/Flutter/.last_build_id
+ios/Flutter/Flutter.podspec
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
