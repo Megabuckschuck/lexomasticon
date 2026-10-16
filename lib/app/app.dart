@@ -1,0 +1,58 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+import 'package:lexomasticon/core/design/app_theme.dart';
+import 'package:lexomasticon/core/design/design_config.dart';
+import 'package:lexomasticon/core/design/design_config_cubit.dart';
+import 'package:lexomasticon/features/entries/entry_count_repository.dart';
+import 'package:lexomasticon/features/entries/entry_counter_cubit.dart';
+import 'package:lexomasticon/features/home/presentation/home_page.dart';
+import 'package:lexomasticon/features/search/search_cubit.dart';
+
+/// Root widget: provides the cubits and rebuilds [MaterialApp] (and its
+/// theme) whenever the design config is replaced.
+class LexomasticonApp extends StatelessWidget {
+  const LexomasticonApp({
+    super.key,
+    required this.config,
+    required this.entryCountRepository,
+  });
+
+  final DesignConfig config;
+  final EntryCountRepository entryCountRepository;
+
+  @override
+  Widget build(BuildContext context) {
+    return MultiBlocProvider(
+      providers: [
+        BlocProvider<DesignConfigCubit>(
+          create: (_) => DesignConfigCubit(config),
+        ),
+        BlocProvider<SearchCubit>(create: (_) => SearchCubit()),
+        BlocProvider<EntryCounterCubit>(
+          create: (_) {
+            final cubit = EntryCounterCubit(entryCountRepository);
+            unawaited(cubit.load());
+            return cubit;
+          },
+        ),
+      ],
+      child: BlocBuilder<DesignConfigCubit, DesignConfig>(
+        builder: (context, design) {
+          return MaterialApp(
+            title: design.copy.appTitle,
+            debugShowCheckedModeBanner: false,
+            theme: AppTheme.from(design),
+            builder: (context, child) => MediaQuery.withClampedTextScaling(
+              maxScaleFactor: design.layout.maxTextScale,
+              child: child ?? const SizedBox.shrink(),
+            ),
+            home: const HomePage(),
+          );
+        },
+      ),
+    );
+  }
+}
