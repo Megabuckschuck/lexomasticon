@@ -123,4 +123,20 @@ void main() {
       });
     }
   }
+
+  testWidgets('a title narrower than its box stays flush with the tagline', (
+    tester,
+  ) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadLandscape,
+      config: config.copyWith(copy: config.copy.copyWith(title: 'Ab')),
+    );
+
+    final title = tester.getRect(find.byKey(UiKeys.title));
+    final tagline = tester.getRect(find.byKey(UiKeys.tagline));
+    expect(title.height, closeTo(config.typography.titleFontSize, 1));
+    expect(tagline.top - title.bottom, lessThanOrEqualTo(2));
+    expect(title.center.dx, closeTo(kIpadLandscape.width / 2, 2));
+  });
 }

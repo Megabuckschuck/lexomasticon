@@ -66,8 +66,8 @@ Setting names are written as `group.name` (for example `copy.tagline`).
 | Selection highlight strength | `colors.selectionOpacity` | `0.35` | |
 | Button press shade | `colors.pressedOverlayOpacity` | `0.08` | |
 
-The accent colours only the tagline, the search bubble outline while typing, the
-text cursor and the text selection. To compare crimson and purple, flip `accent`
+The accent colours only the tagline, the search bubble outline while the bubble
+is selected, the text cursor and the text selection. To compare crimson and purple, flip `accent`
 between `crimson` and `purple`. That one value is all it takes.
 
 ### B. Canopy links

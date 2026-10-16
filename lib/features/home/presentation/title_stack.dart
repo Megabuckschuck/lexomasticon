@@ -40,14 +40,22 @@ class TitleStack extends StatelessWidget {
           child: SizedBox(
             key: UiKeys.title,
             width: design.titleBoxWidthFor(stageWidth),
-            child: FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Padding(
-                padding: EdgeInsets.only(left: design.titleTrackingPx),
-                child: Text(
-                  title,
-                  style: styles.title,
-                  textHeightBehavior: _flush,
+            // Center(heightFactor: 1) hands the FittedBox loose constraints.
+            // Directly under the fixed-width SizedBox, a title narrower than
+            // its box would be stretched to the box width with its aspect
+            // ratio kept, inflating the height and opening a gap above the
+            // tagline.
+            child: Center(
+              heightFactor: 1,
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Padding(
+                  padding: EdgeInsets.only(left: design.titleTrackingPx),
+                  child: Text(
+                    title,
+                    style: styles.title,
+                    textHeightBehavior: _flush,
+                  ),
                 ),
               ),
             ),
