@@ -13,9 +13,8 @@ enum AccentChoice { crimson, purple }
 /// The root of the central design configuration.
 ///
 /// An immutable value object: defaults live in `design_defaults.dart`, a
-/// partial JSON override is applied with [DesignConfig.fromJson], and a
-/// future Design Panel would emit `copyWith` results through
-/// `DesignConfigCubit.replace`. Identity equality is intentional (no
+/// partial JSON override is applied with [DesignConfig.fromJson] (the bundled
+/// file, then the Design Panel's saved edits via `DesignConfigCubit.edit`). Identity equality is intentional (no
 /// Equatable): the config is always replaced wholesale.
 @immutable
 class DesignConfig {

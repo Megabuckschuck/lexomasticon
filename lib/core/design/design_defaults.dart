@@ -6,7 +6,8 @@
 // which element.
 //
 // To change only a few values without editing this file, put them in
-// assets/config/design_overrides.json (for example {"accent": "purple"}).
+// assets/config/design_overrides.json (for example {"accent": "purple"}), or
+// use the in-app Design Panel (long-press the title) on the iPad.
 
 import 'package:flutter/material.dart';
 

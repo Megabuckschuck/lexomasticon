@@ -13,6 +13,13 @@ abstract final class UiKeys {
   static const Key groundLayer = ValueKey<String>('groundLayer');
   static const Key homeAnchor = ValueKey<String>('homeAnchor');
   static const Key entryCounter = ValueKey<String>('entryCounter');
+  static const Key designPanel = ValueKey<String>('designPanel');
+  static const Key designPanelReset = ValueKey<String>('designPanelReset');
+  static const Key designPanelDone = ValueKey<String>('designPanelDone');
 
   static Key canopyLink(String id) => ValueKey<String>('canopyLink:$id');
+
+  /// A Design Panel control, by its override path (e.g. `copy.tagline`).
+  static Key designControl(List<String> path) =>
+      ValueKey<String>('designControl:${path.join('.')}');
 }

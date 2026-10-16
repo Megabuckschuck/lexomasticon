@@ -18,6 +18,8 @@ class LexomasticonApp extends StatelessWidget {
     super.key,
     required this.initialConfig,
     required this.entryCountRepository,
+    this.designEdits = const <String, Object?>{},
+    this.saveDesignEdits,
   });
 
   /// Read once, when the cubit is created; later changes go through
@@ -25,12 +27,20 @@ class LexomasticonApp extends StatelessWidget {
   final DesignConfig initialConfig;
   final EntryCountRepository entryCountRepository;
 
+  /// Design Panel changes saved on the device, applied over [initialConfig].
+  final Map<String, Object?> designEdits;
+  final DesignEditsSaver? saveDesignEdits;
+
   @override
   Widget build(BuildContext context) {
     return MultiBlocProvider(
       providers: [
         BlocProvider<DesignConfigCubit>(
-          create: (_) => DesignConfigCubit(initialConfig),
+          create: (_) => DesignConfigCubit(
+            initialConfig,
+            edits: designEdits,
+            save: saveDesignEdits,
+          ),
         ),
         BlocProvider<SearchCubit>(create: (_) => SearchCubit()),
         BlocProvider<EntryCounterCubit>(

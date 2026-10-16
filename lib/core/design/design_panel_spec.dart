@@ -1,0 +1,508 @@
+// What the hidden Design Panel shows: every control, its label, the setting
+// it writes (the same `group.name` path as design_overrides.json) and its
+// range. Add a row here to expose another setting; the panel needs no change.
+
+import 'package:flutter/painting.dart';
+
+import 'package:lexomasticon/core/design/design_config.dart';
+import 'package:lexomasticon/core/design/design_defaults.dart';
+import 'package:lexomasticon/core/design/tokens_metrics.dart';
+
+sealed class PanelControl {
+  const PanelControl(this.label, this.path);
+
+  final String label;
+
+  /// JSON override path, e.g. `['typography', 'titleFontSize']`.
+  final List<String> path;
+}
+
+class PanelSlider extends PanelControl {
+  const PanelSlider(
+    super.label,
+    super.path, {
+    required this.min,
+    required this.max,
+    required this.read,
+    this.whole = false,
+    double? step,
+  }) : _step = step;
+
+  final double min;
+  final double max;
+
+  /// Whole numbers only (weights, line counts); written as an int.
+  final bool whole;
+  final double Function(DesignConfig config) read;
+  final double? _step;
+
+  /// About 100 steps across the range, or 1 for whole-number sliders.
+  double get step {
+    final double span = max - min;
+    return _step ??
+        (whole
+            ? 1
+            : span <= 2.5
+            ? 0.01
+            : span <= 25
+            ? 0.1
+            : 1);
+  }
+
+  int get divisions => ((max - min) / step).round();
+
+  /// The JSON value written for slider position [value], snapped to [step].
+  num encode(double value) {
+    final double snapped = min + ((value - min) / step).round() * step;
+    return whole
+        ? snapped.round()
+        : double.parse(snapped.toStringAsFixed(_decimals));
+  }
+
+  String format(double value) =>
+      whole ? value.round().toString() : value.toStringAsFixed(_decimals);
+
+  int get _decimals => step < 0.1
+      ? 2
+      : step < 1
+      ? 1
+      : 0;
+}
+
+class PanelSwitch extends PanelControl {
+  const PanelSwitch(super.label, super.path, {required this.read});
+
+  final bool Function(DesignConfig config) read;
+}
+
+class PanelText extends PanelControl {
+  const PanelText(super.label, super.path, {required this.read, this.encode});
+
+  final String Function(DesignConfig config) read;
+
+  /// Builds the JSON value from the typed text (default: the text itself).
+  final Object? Function(DesignConfig config, String text)? encode;
+}
+
+/// A `#RRGGBB` field; only complete, valid codes are written.
+class PanelColor extends PanelControl {
+  const PanelColor(super.label, super.path, {required this.read});
+
+  final Color Function(DesignConfig config) read;
+
+  static String hex(Color color) =>
+      '#${(color.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0').toUpperCase()}';
+}
+
+class PanelChoice extends PanelControl {
+  const PanelChoice(
+    super.label,
+    super.path, {
+    required this.options,
+    required this.read,
+  });
+
+  final List<String> options;
+  final String Function(DesignConfig config) read;
+}
+
+class PanelSection {
+  const PanelSection(this.title, this.controls);
+
+  final String title;
+  final List<PanelControl> controls;
+}
+
+/// The panel's own wording and spacing (it is a tool, not part of the
+/// canvas, so it does not follow the canvas tokens).
+abstract final class DesignPanelChrome {
+  static const String title = 'Design Panel';
+  static const String note =
+      'Changes show instantly and are saved on this iPad.';
+  static const String reset = 'Reset all changes';
+  static const String done = 'Done';
+  static const String hexHint = '#RRGGBB';
+  static const double heightFraction = 0.55;
+  static const double padding = 24;
+  static const double rowGap = 8;
+  static const double sectionGap = 20;
+  static const double valueWidth = 56;
+  static const double swatchSize = 24;
+
+  /// Slider width relative to its label.
+  static const int sliderFlex = 2;
+}
+
+PanelSlider _size(
+  String label,
+  String group,
+  String key,
+  double min,
+  double max,
+  double Function(DesignConfig c) read,
+) => PanelSlider(label, <String>[group, key], min: min, max: max, read: read);
+
+PanelSlider _weight(
+  String label,
+  String key,
+  FontWeight Function(DesignConfig c) read,
+) => PanelSlider(
+  label,
+  <String>['typography', key],
+  min: 100,
+  max: 900,
+  whole: true,
+  read: (DesignConfig c) => read(c).value.toDouble(),
+);
+
+PanelColor _color(
+  String label,
+  String key,
+  Color Function(DesignConfig c) read,
+) => PanelColor(label, <String>['colors', key], read: read);
+
+PanelSwitch _toggle(
+  String label,
+  String group,
+  String key,
+  bool Function(DesignConfig c) read,
+) => PanelSwitch(label, <String>[group, key], read: read);
+
+PanelText _copy(
+  String label,
+  String key,
+  String Function(DesignConfig c) read,
+) => PanelText(label, <String>['copy', key], read: read);
+
+PanelText _linkLabel(int index) => PanelText(
+  'Top link ${index + 1}',
+  const <String>['copy', 'canopyLinks'],
+  read: (DesignConfig c) => c.copy.canopyLinks[index].label,
+  encode: (DesignConfig c, String text) => <Map<String, String>>[
+    for (final (int i, link) in c.copy.canopyLinks.indexed)
+      <String, String>{'id': link.id, 'label': i == index ? text : link.label},
+  ],
+);
+
+final List<PanelSection> kDesignPanelSections = <PanelSection>[
+  PanelSection('Accent and colours', <PanelControl>[
+    PanelChoice(
+      'Accent',
+      const <String>['accent'],
+      options: <String>[for (final a in AccentChoice.values) a.name],
+      read: (c) => c.accent.name,
+    ),
+    _color('Background', 'background', (c) => c.colors.background),
+    _color('Search bubble fill', 'surface', (c) => c.colors.surface),
+    _color('Search bubble outline', 'border', (c) => c.colors.border),
+    _color('Title and typed text', 'textPrimary', (c) => c.colors.textPrimary),
+    _color('Links and Home', 'textSecondary', (c) => c.colors.textSecondary),
+    _color('Flavour text and counter', 'textMuted', (c) => c.colors.textMuted),
+    _color('Crimson accent', 'accentCrimson', (c) => c.colors.accentCrimson),
+    _color('Purple accent', 'accentPurple', (c) => c.colors.accentPurple),
+  ]),
+  PanelSection('Show or hide', <PanelControl>[
+    _toggle(
+      'Flavour text',
+      'toggles',
+      'showFlavourText',
+      (c) => c.toggles.showFlavourText,
+    ),
+    _toggle(
+      'Top links',
+      'toggles',
+      'showCanopyLinks',
+      (c) => c.toggles.showCanopyLinks,
+    ),
+    _toggle(
+      'Search icon',
+      'toggles',
+      'showSearchIcon',
+      (c) => c.toggles.showSearchIcon,
+    ),
+    _toggle(
+      'Word "Home"',
+      'toggles',
+      'showHomeLabel',
+      (c) => c.toggles.showHomeLabel,
+    ),
+    _toggle(
+      'Entry counter',
+      'toggles',
+      'showEntryCounter',
+      (c) => c.toggles.showEntryCounter,
+    ),
+    _toggle(
+      'Title in capitals',
+      'typography',
+      'titleUppercase',
+      (c) => c.typography.titleUppercase,
+    ),
+    _toggle(
+      'Tagline in italics',
+      'typography',
+      'taglineItalic',
+      (c) => c.typography.taglineItalic,
+    ),
+    _toggle(
+      'Flavour text in italics',
+      'typography',
+      'flavourItalic',
+      (c) => c.typography.flavourItalic,
+    ),
+  ]),
+  PanelSection('Wording', <PanelControl>[
+    _copy('Title', 'title', (c) => c.copy.title),
+    _copy('Tagline', 'tagline', (c) => c.copy.tagline),
+    _copy('Flavour text', 'flavourText', (c) => c.copy.flavourText),
+    for (int i = 0; i < kDefaultDesignConfig.copy.canopyLinks.length; i++)
+      _linkLabel(i),
+    _copy('Search hint', 'searchHint', (c) => c.copy.searchHint),
+    _copy('Home label', 'homeLabel', (c) => c.copy.homeLabel),
+    _copy(
+      'Counter, one entry',
+      'entryCounterFormatOne',
+      (c) => c.copy.entryCounterFormatOne,
+    ),
+    _copy(
+      'Counter, many entries',
+      'entryCounterFormatMany',
+      (c) => c.copy.entryCounterFormatMany,
+    ),
+  ]),
+  PanelSection('Text', <PanelControl>[
+    _size(
+      'Title size',
+      'typography',
+      'titleFontSize',
+      24,
+      96,
+      (c) => c.typography.titleFontSize,
+    ),
+    _weight(
+      'Title weight',
+      'titleFontWeight',
+      (c) => c.typography.titleFontWeight,
+    ),
+    _size(
+      'Title letter spacing (em)',
+      'typography',
+      'titleTrackingEm',
+      0,
+      1,
+      (c) => c.typography.titleTrackingEm,
+    ),
+    _size(
+      'Tagline size',
+      'typography',
+      'taglineFontSize',
+      6,
+      48,
+      (c) => c.typography.taglineFontSize,
+    ),
+    _weight(
+      'Tagline weight',
+      'taglineFontWeight',
+      (c) => c.typography.taglineFontWeight,
+    ),
+    _size(
+      'Tagline letter spacing (em)',
+      'typography',
+      'taglineTrackingEm',
+      0,
+      1,
+      (c) => c.typography.taglineTrackingEm,
+    ),
+    _size(
+      'Body size',
+      'typography',
+      'bodyFontSize',
+      12,
+      32,
+      (c) => c.typography.bodyFontSize,
+    ),
+    _size(
+      'Line spacing',
+      'typography',
+      'bodyLineHeight',
+      1,
+      2.5,
+      (c) => c.typography.bodyLineHeight,
+    ),
+    _size(
+      'Top link size',
+      'typography',
+      'canopyLinkFontSize',
+      10,
+      28,
+      (c) => c.typography.canopyLinkFontSize,
+    ),
+    _weight(
+      'Top link weight',
+      'canopyLinkFontWeight',
+      (c) => c.typography.canopyLinkFontWeight,
+    ),
+    _size(
+      'Flavour text size',
+      'typography',
+      'flavourFontSize',
+      10,
+      28,
+      (c) => c.typography.flavourFontSize,
+    ),
+    _size(
+      'Search text size',
+      'typography',
+      'searchFontSize',
+      12,
+      32,
+      (c) => c.typography.searchFontSize,
+    ),
+    _size(
+      'Home label size',
+      'typography',
+      'homeLabelFontSize',
+      10,
+      24,
+      (c) => c.typography.homeLabelFontSize,
+    ),
+    _size(
+      'Counter size',
+      'typography',
+      'counterFontSize',
+      10,
+      24,
+      (c) => c.typography.counterFontSize,
+    ),
+  ]),
+  PanelSection('Spacing', <PanelControl>[
+    _size(
+      'Title to tagline gap',
+      'spacing',
+      'titleTaglineGap',
+      0,
+      40,
+      (c) => c.spacing.titleTaglineGap,
+    ),
+    _size(
+      'Header to search gap (lines)',
+      'spacing',
+      'headerToSearchGapLines',
+      0,
+      6,
+      (c) => c.spacing.headerToSearchGapLines,
+    ),
+    _size(
+      'Top margin',
+      'spacing',
+      'canopyTop',
+      0,
+      80,
+      (c) => c.spacing.canopyTop,
+    ),
+    _size(
+      'Gap between top links',
+      'spacing',
+      'canopyLinkGap',
+      0,
+      80,
+      (c) => c.spacing.canopyLinkGap,
+    ),
+    _size(
+      'Links to flavour text gap',
+      'spacing',
+      'canopyFlavourGap',
+      0,
+      40,
+      (c) => c.spacing.canopyFlavourGap,
+    ),
+    _size(
+      'Side margins',
+      'spacing',
+      'screenHorizontal',
+      0,
+      120,
+      (c) => c.spacing.screenHorizontal,
+    ),
+    _size(
+      'Bottom margin',
+      'spacing',
+      'groundBottom',
+      0,
+      60,
+      (c) => c.spacing.groundBottom,
+    ),
+  ]),
+  PanelSection('Search bubble and layout', <PanelControl>[
+    _size(
+      'Bubble max width',
+      'sizes',
+      'searchMaxWidth',
+      240,
+      900,
+      (c) => c.sizes.searchMaxWidth,
+    ),
+    _size(
+      'Bubble width (share of page)',
+      'layout',
+      'searchWidthFraction',
+      0.3,
+      1,
+      (c) => c.layout.searchWidthFraction,
+    ),
+    _size(
+      'Bubble height',
+      'sizes',
+      'searchHeight',
+      36,
+      96,
+      (c) => c.sizes.searchHeight,
+    ),
+    _size(
+      'Bubble corner radius',
+      'sizes',
+      'searchCornerRadius',
+      0,
+      48,
+      (c) => c.sizes.searchCornerRadius,
+    ),
+    _size(
+      'Home icon size',
+      'sizes',
+      'homeIconSize',
+      12,
+      40,
+      (c) => c.sizes.homeIconSize,
+    ),
+    _size(
+      'Title height, portrait (-1 top, 1 bottom)',
+      'layout',
+      'centerStageBiasPortrait',
+      -1,
+      1,
+      (c) => c.layout.centerStageBiasPortrait,
+    ),
+    _size(
+      'Title height, landscape',
+      'layout',
+      'centerStageBiasLandscape',
+      -1,
+      1,
+      (c) => c.layout.centerStageBiasLandscape,
+    ),
+    PanelSlider(
+      'Flavour text max lines',
+      const <String>['layout', 'flavourMaxLines'],
+      min: 1,
+      max: 4,
+      whole: true,
+      read: (c) => c.layout.flavourMaxLines.toDouble(),
+    ),
+    PanelChoice(
+      'Home position',
+      const <String>['layout', 'homeAnchorAlignment'],
+      options: <String>[for (final a in HomeAnchorAlignment.values) a.name],
+      read: (c) => c.layout.homeAnchorAlignment.name,
+    ),
+  ]),
+];

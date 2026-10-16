@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lexomasticon/app/app.dart';
 import 'package:lexomasticon/core/design/design_config.dart';
+import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 
@@ -31,6 +32,8 @@ Future<void> pumpLexomasticon(
   DesignConfig? config,
   EntryCountRepository? repo,
   double keyboard = 0,
+  Map<String, Object?> designEdits = const <String, Object?>{},
+  DesignEditsSaver? saveDesignEdits,
 }) async {
   tester.view.devicePixelRatio = 2;
   tester.view.physicalSize = size * 2;
@@ -42,6 +45,8 @@ Future<void> pumpLexomasticon(
     LexomasticonApp(
       initialConfig: config ?? kDefaultDesignConfig,
       entryCountRepository: repo ?? const PlaceholderEntryCountRepository(),
+      designEdits: designEdits,
+      saveDesignEdits: saveDesignEdits,
     ),
   );
   await tester.pumpAndSettle();

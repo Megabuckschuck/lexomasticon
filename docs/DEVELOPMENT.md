@@ -91,7 +91,7 @@ in step 2.
 | Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
 | Fonts | system SF Pro (`typography.fontFamily = null`), offline | — |
-| Plugins | none (flutter_bloc is pure Dart) → no CocoaPods/SPM packages | — |
+| Plugins | `shared_preferences` (Design Panel edits) via CocoaPods | `ios/Podfile`: `platform :ios, '17.0'` (CocoaPods can't parse `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`) and a `post_install` that raises pod targets to 17.0 (Xcode 27 rejects the plugin's 13.0) |
 
 `tool/ios_setup.sh` is one-shot: it refuses to run on an already-patched
 project. **To change the bundle id later** (e.g. when transferring to the
@@ -150,9 +150,17 @@ defaults at start-up (never crashes; falls back to defaults).
 `MasterCanvas` is the page shell (Canopy + body + Ground Layer), so Home is
 present on every page by construction. `SearchCubit` holds the query and the M1
 "pending" status; `EntryCounterCubit` reads an `EntryCountRepository` (M1:
-placeholder returning null; M2: the corpus count). A future Design Panel would
-call `DesignConfigCubit.replace(config.copyWith(...))` without touching any
-widget.
+placeholder returning null; M2: the corpus count).
+
+**Design Panel.** Long-press the title to open it
+(`lib/features/design_panel/`). Every row is data in
+`lib/core/design/design_panel_spec.dart` (label, override path, range). A change
+calls `DesignConfigCubit.edit(path, value)`, which re-applies the panel's
+partial override through `DesignConfig.fromJson`, so panel values pass the same
+validating readers as the bundled override. `DesignEditsStore`
+(`shared_preferences`) saves the edits; `bootstrap` loads them at start-up. A
+test round-trips every panel row through its path, so a row pointing at the
+wrong setting fails.
 
 ## 7. Implementation notes
 

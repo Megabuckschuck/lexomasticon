@@ -13,12 +13,33 @@ lib/core/design/design_defaults.dart
 Nothing is typed into the screens themselves. The screens only *read* these
 settings, so changing a value here changes it everywhere it is used.
 
-## 2. How changes reach your iPad
+## 2. Changing the look on your iPad: the Design Panel
 
-Changes take effect in a new build. Send the values you want; a new build is
-produced and sent to your iPad through TestFlight.
+**Press and hold the LEXOMASTICON title** to open the Design Panel. It slides up
+over the lower part of the screen, so you can see each change on the canvas as
+you make it:
 
-*Technical note (for the developer):* edit `design_defaults.dart`, or put only
+- **Accent and colours:** crimson or purple, and every colour as a `#RRGGBB` code
+- **Show or hide:** flavour text (ON/OFF), top links, search icon, the word
+  "Home", the entry counter, capitals and italics
+- **Wording:** title, tagline, flavour text, the three top-link labels, Home
+  label and counter wording
+- **Text:** sizes, weights, letter spacing and line spacing
+- **Spacing** and **search bubble and layout:** gaps, margins, bubble size and
+  how high the title sits
+
+Changes are saved on the iPad and are still there after the app is closed.
+**Reset all changes** returns everything to the values in this guide. Tap
+**Done** to close the panel.
+
+To make a change permanent for every iPad (for example after you settle on
+final values), send the values and they are written into a new build.
+
+*Technical note (for the developer):* the panel's saved edits are a partial
+override stored on the device (`DesignEditsStore`), applied on top of the
+defaults and the bundled override below. The panel's rows are listed in
+`lib/core/design/design_panel_spec.dart`. For a permanent change, edit
+`design_defaults.dart`, or put only edit `design_defaults.dart`, or put only
 the changed values in `assets/config/design_overrides.json`, for example:
 
 ```json
