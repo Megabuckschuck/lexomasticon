@@ -5,9 +5,8 @@ version: 0.1.0+1
 
 environment:
   sdk: ^3.10.0
-  # Tighten this lower bound to the exact `flutter --version` recorded in
-  # docs/DEVELOPMENT.md once the Mac toolchain is confirmed.
-  flutter: ">=3.38.0"
+  # The exact `flutter --version` recorded in docs/DEVELOPMENT.md.
+  flutter: ">=3.41.6"
 
 dependencies:
   flutter:

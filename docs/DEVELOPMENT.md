@@ -8,14 +8,18 @@ The client's files (`README.md`, `test-file-01.md` … `test-file-21.md`,
 
 ## 1. Toolchain record
 
-| Tool | Required | Recorded (fill in on the Mac) |
+| Tool | Required | Recorded (2026-10-16) |
 |---|---|---|
-| Flutter | current stable, **3.38 or newer** (UIScene templates) | `flutter --version` → _TBD_ |
-| Dart | bundled with Flutter (≥ 3.10) | _TBD_ |
-| Xcode | **26.x** (required for App Store Connect uploads) | `xcodebuild -version` → _TBD_ |
+| Flutter | current stable, **3.38 or newer** (UIScene templates) | `3.41.6` • channel stable • framework rev `db50e20168` (2026-03-25) |
+| Dart | bundled with Flutter (≥ 3.10) | `3.11.4` |
+| Xcode | **26 or newer** (required for App Store Connect uploads) | `Xcode 27.0` • build `27A266a` |
 
-After recording, tighten `environment.flutter` in `pubspec.yaml` from
-`">=3.38.0"` to `">=<exact recorded version>"`.
+`environment.flutter` in `pubspec.yaml` is pinned to `">=3.41.6"` (the recorded
+version).
+
+Xcode 27 note: it rejects the template's iOS 13.0 deployment target (supported
+range starts at 15.0); `tool/ios_setup.sh` raises it to 15.0. This Xcode ships
+no Simulator GUI, so simulators run headless (`xcrun simctl boot …`).
 
 ## 2. First-time setup on the Mac (run once, in order)
 
@@ -23,7 +27,7 @@ After recording, tighten `environment.flutter` in `pubspec.yaml` from
 # 0. Toolchain – record both outputs in section 1 above; then tighten the
 #    pubspec environment.flutter lower bound to this version
 flutter --version          # current stable, >= 3.38
-xcodebuild -version        # 26.x
+xcodebuild -version        # 26 or newer
 
 # 1. Branch (already created with the M1 code)
 cd ~/path/to/lexomasticon && git checkout feature/m1-master-canvas
@@ -49,7 +53,7 @@ flutter test               # expect: All tests passed!
 open ios/Runner.xcworkspace
 #   Runner > Signing & Capabilities > Team = your team
 #   Runner > General > Supported Destinations: iPad only (verify)
-#   Runner/LaunchScreen.storyboard > View > Background = custom #1C1F24
+#   (Launch screen background #1C1F24 is already set in LaunchScreen.storyboard)
 
 # 6. Run
 flutter run -d "iPad Pro 11-inch (M5)"       # simulator; rotate Cmd+←/→, toggle software keyboard Cmd+K
@@ -77,12 +81,12 @@ in step 2.
 | Device family | iPad only, `TARGETED_DEVICE_FAMILY = 2` | `tool/ios_setup.sh` |
 | Bundle id | `com.lexomasticon.app` (tests: `com.lexomasticon.app.RunnerTests`) | `tool/ios_setup.sh` |
 | Display name | `Lexomasticon` | template default; verified by the script's printout |
-| Minimum iOS | template default | — |
+| Minimum iOS | `15.0` (lowest Xcode 27 accepts) | `tool/ios_setup.sh` |
 | Orientations | all four on iPad (template default) | verified by the script's printout |
 | Multitasking | `UIRequiresFullScreen` left unset; the layout handles any window size | — |
 | Status bar | `UIStatusBarStyleLightContent` + `AnnotatedRegion` at runtime | `tool/ios_setup.sh` |
 | Export compliance | `ITSAppUsesNonExemptEncryption = false` | `tool/ios_setup.sh` |
-| Launch screen | background `#1C1F24` | Xcode, step 5 (documented exception: the storyboard can't read the Dart config) |
+| Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
 | Fonts | system SF Pro (`typography.fontFamily = null`), offline | — |
 | Plugins | none (flutter_bloc is pure Dart) → no CocoaPods/SPM packages | — |

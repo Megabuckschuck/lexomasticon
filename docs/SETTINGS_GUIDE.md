@@ -15,8 +15,8 @@ settings, so changing a value here changes it everywhere it is used.
 
 ## 2. How changes reach your iPad
 
-Changes take effect in a new build. Send the values you want and a build is
-produced.
+Changes take effect in a new build. Send the values you want; a new build is
+produced and sent to your iPad through TestFlight.
 
 *Technical note (for the developer):* edit `design_defaults.dart`, or put only
 the changed values in `assets/config/design_overrides.json`, for example:
@@ -144,8 +144,10 @@ spacing 1.5 = 54 points.
 | Outline thickness (idle / typing) | `sizes.searchBorderWidth`, `searchFocusedBorderWidth` | `1`, `1.5` |
 | Hint text inside the bubble | `copy.searchHint` | empty |
 | Magnifier icon | `toggles.showSearchIcon` | `true` (`false` = a fully empty bubble) |
+| Magnifier icon size | `sizes.searchIconSize` | `20` |
 | Typed text size | `typography.searchFontSize` | `18` |
 | Note after pressing Search | `copy.searchPendingMessage` | `Word search arrives in Milestone 2.` |
+| Note text size / gap below the bubble | `typography.noticeFontSize`, `spacing.searchToNoticeGap` | `15`, `16` |
 
 The note after pressing Search is **temporary until Milestone 2**, when real
 word search replaces it.
@@ -157,6 +159,8 @@ word search replaces it.
 | Home label | `copy.homeLabel` | `Home` |
 | Home position | `layout.homeAnchorAlignment` | `center` (or `start`) |
 | Show the word "Home" next to the icon | `toggles.showHomeLabel` | `true` (`false` = icon only) |
+| Home text size / weight | `typography.homeLabelFontSize`, `homeLabelFontWeight` | `14`, `500` |
+| Home icon size | `sizes.homeIconSize` | `20` |
 | Counter wording | `copy.entryCounterFormatOne`, `entryCounterFormatMany` | `{count} entry`, `{count} entries` |
 | Counter before the real count exists | `copy.entryCounterPlaceholder` | `— entries` |
 | Counter size | `typography.counterFontSize` | `13` |
