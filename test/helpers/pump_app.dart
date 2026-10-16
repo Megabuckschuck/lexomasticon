@@ -40,7 +40,7 @@ Future<void> pumpLexomasticon(
 
   await tester.pumpWidget(
     LexomasticonApp(
-      config: config ?? kDefaultDesignConfig,
+      initialConfig: config ?? kDefaultDesignConfig,
       entryCountRepository: repo ?? const PlaceholderEntryCountRepository(),
     ),
   );

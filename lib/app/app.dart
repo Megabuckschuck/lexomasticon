@@ -16,11 +16,13 @@ import 'package:lexomasticon/features/search/search_cubit.dart';
 class LexomasticonApp extends StatelessWidget {
   const LexomasticonApp({
     super.key,
-    required this.config,
+    required this.initialConfig,
     required this.entryCountRepository,
   });
 
-  final DesignConfig config;
+  /// Read once, when the cubit is created; later changes go through
+  /// `DesignConfigCubit.replace`.
+  final DesignConfig initialConfig;
   final EntryCountRepository entryCountRepository;
 
   @override
@@ -28,7 +30,7 @@ class LexomasticonApp extends StatelessWidget {
     return MultiBlocProvider(
       providers: [
         BlocProvider<DesignConfigCubit>(
-          create: (_) => DesignConfigCubit(config),
+          create: (_) => DesignConfigCubit(initialConfig),
         ),
         BlocProvider<SearchCubit>(create: (_) => SearchCubit()),
         BlocProvider<EntryCounterCubit>(

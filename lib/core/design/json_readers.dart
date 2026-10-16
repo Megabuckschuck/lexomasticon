@@ -4,9 +4,10 @@ import 'package:lexomasticon/core/design/tokens_copy.dart';
 
 // Typed readers used by every `fromJson(json, fallback:)` factory.
 //
-// Each reader returns `fallback` when the key is missing or the value has the
-// wrong type, so a partial or partly invalid override never crashes the app
-// and never blanks a value.
+// Each reader returns `fallback` when the key is missing, the value has the
+// wrong type or (for numbers) it is outside [min, max], so a partial or partly
+// invalid override never crashes the app and never blanks a value. Numbers
+// default to non-negative: sizes, gaps and durations can't be below zero.
 
 final RegExp _hexColorPattern = RegExp(r'^#[0-9a-fA-F]{6}$');
 
@@ -19,23 +20,34 @@ Map<String, Object?> readGroup(Map<String, Object?> json, String key) {
   return const <String, Object?>{};
 }
 
-double readDouble(Map<String, Object?> json, String key, double fallback) {
+double readDouble(
+  Map<String, Object?> json,
+  String key,
+  double fallback, {
+  double min = 0,
+  double max = double.infinity,
+}) {
   final Object? value = json[key];
-  if (value is num) {
+  if (value is num && value.isFinite && value >= min && value <= max) {
     return value.toDouble();
   }
   return fallback;
 }
 
-int readInt(Map<String, Object?> json, String key, int fallback) {
+int readInt(
+  Map<String, Object?> json,
+  String key,
+  int fallback, {
+  int min = 0,
+}) {
   final Object? value = json[key];
-  if (value is int) {
-    return value;
-  }
-  if (value is double && value == value.roundToDouble()) {
-    return value.toInt();
-  }
-  return fallback;
+  final int? parsed = switch (value) {
+    final int whole => whole,
+    final double real when real.isFinite && real == real.roundToDouble() =>
+      real.toInt(),
+    _ => null,
+  };
+  return parsed != null && parsed >= min ? parsed : fallback;
 }
 
 bool readBool(Map<String, Object?> json, String key, bool fallback) {

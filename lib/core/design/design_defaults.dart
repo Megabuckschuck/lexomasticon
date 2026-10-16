@@ -128,6 +128,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryCounterFormatMany: '{count} entries',
     entryCounterPlaceholder: '— entries', // until M2 wires the real count
     entryCounterSemanticsFormat: '{count} entries in the library',
+    entryCounterSemanticsFormatOne: '{count} entry in the library',
+    entryCounterSemanticsPlaceholder: 'Entry count not available yet',
   ),
 
   // ON/OFF switches. Home has no switch: it is always shown.

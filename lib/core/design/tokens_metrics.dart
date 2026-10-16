@@ -240,21 +240,27 @@ class LayoutTokens {
         json,
         'searchWidthFraction',
         fallback.searchWidthFraction,
+        max: 1,
       ),
       titleMaxWidthFraction: readDouble(
         json,
         'titleMaxWidthFraction',
         fallback.titleMaxWidthFraction,
+        max: 1,
       ),
       centerStageBiasPortrait: readDouble(
         json,
         'centerStageBiasPortrait',
         fallback.centerStageBiasPortrait,
+        min: -1,
+        max: 1,
       ),
       centerStageBiasLandscape: readDouble(
         json,
         'centerStageBiasLandscape',
         fallback.centerStageBiasLandscape,
+        min: -1,
+        max: 1,
       ),
       homeAnchorAlignment: readEnum(
         json,
@@ -266,8 +272,14 @@ class LayoutTokens {
         json,
         'flavourMaxLines',
         fallback.flavourMaxLines,
+        min: 1,
       ),
-      maxTextScale: readDouble(json, 'maxTextScale', fallback.maxTextScale),
+      maxTextScale: readDouble(
+        json,
+        'maxTextScale',
+        fallback.maxTextScale,
+        min: 1,
+      ),
       reserveNoticeSpace: readBool(
         json,
         'reserveNoticeSpace',

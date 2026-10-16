@@ -51,4 +51,28 @@ void main() {
     final config = await _load((_) async => '["purple"]');
     expect(config, same(defaults));
   });
+
+  test('out-of-range numbers fall back to the defaults', () async {
+    final config = await _load(
+      (_) async =>
+          '{"layout":{"flavourMaxLines":0,"maxTextScale":0.5,'
+          '"searchWidthFraction":1.5,"centerStageBiasPortrait":-2},'
+          '"motion":{"noticeFadeMs":-1},'
+          '"spacing":{"canopyTop":-8},'
+          '"typography":{"titleFontSize":-40}}',
+    );
+    expect(config.layout.flavourMaxLines, defaults.layout.flavourMaxLines);
+    expect(config.layout.maxTextScale, defaults.layout.maxTextScale);
+    expect(
+      config.layout.searchWidthFraction,
+      defaults.layout.searchWidthFraction,
+    );
+    expect(
+      config.layout.centerStageBiasPortrait,
+      defaults.layout.centerStageBiasPortrait,
+    );
+    expect(config.motion.noticeFadeMs, defaults.motion.noticeFadeMs);
+    expect(config.spacing.canopyTop, defaults.spacing.canopyTop);
+    expect(config.typography.titleFontSize, defaults.typography.titleFontSize);
+  });
 }

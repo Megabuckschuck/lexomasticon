@@ -163,6 +163,7 @@ word search replaces it.
 | Home icon size | `sizes.homeIconSize` | `20` |
 | Counter wording | `copy.entryCounterFormatOne`, `entryCounterFormatMany` | `{count} entry`, `{count} entries` |
 | Counter before the real count exists | `copy.entryCounterPlaceholder` | `— entries` |
+| Counter as read by VoiceOver | `copy.entryCounterSemanticsFormatOne`, `entryCounterSemanticsFormat`, `entryCounterSemanticsPlaceholder` | `{count} entry in the library`, `{count} entries in the library`, `Entry count not available yet` |
 | Counter size | `typography.counterFontSize` | `13` |
 | Show / hide the counter | `toggles.showEntryCounter` | `true` |
 

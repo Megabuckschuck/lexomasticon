@@ -194,8 +194,9 @@ literally written:
     back. `readInt` accepts integral doubles (`180.0`). `fontFamily` accepts an
     explicit JSON `null` (system font); `TypographyTokens.copyWith` cannot reset
     it to `null`.
-11. **Counter semantics** uses `copy.entryCounterSemanticsFormat` for both
-    singular and plural; with no count it reads the placeholder.
+11. **Counter semantics** has its own singular/plural formats
+    (`entryCounterSemanticsFormatOne` / `entryCounterSemanticsFormat`) and a
+    spoken placeholder, so VoiceOver never reads "1 entries" or a dash.
 12. **`.gitignore`.** An interim Flutter ignore list is committed so nothing
     generated is committed before the Mac setup; step 2 replaces it with the
     scaffold's.

@@ -94,12 +94,13 @@ _ScanResult _scanSource(String file, String source) {
   final List<String> lines = source.split('\n');
   for (int index = 0; index < lines.length; index++) {
     final String raw = lines[index];
+    // Strip first so block-comment state stays in sync on exempted lines.
+    final (String stripped, bool stillInBlock) = _stripComments(raw, inBlock);
+    inBlock = stillInBlock;
     if (raw.contains(_exemptMarker)) {
       exemptions++;
       continue;
     }
-    final (String stripped, bool stillInBlock) = _stripComments(raw, inBlock);
-    inBlock = stillInBlock;
     final String code = stripped.trim();
     if (code.isEmpty ||
         code.startsWith('import ') ||
@@ -202,5 +203,12 @@ void main() {
 
     expect(files.length, greaterThanOrEqualTo(12));
     expect(hits, isEmpty, reason: hits.join('\n'));
+    expect(
+      exemptions,
+      0,
+      reason:
+          'literal-ok exemptions must be documented (docs/DEVELOPMENT.md) '
+          'before this number is raised',
+    );
   });
 }

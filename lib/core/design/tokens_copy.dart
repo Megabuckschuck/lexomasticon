@@ -32,6 +32,8 @@ class CopyStrings {
     required this.entryCounterFormatMany,
     required this.entryCounterPlaceholder,
     required this.entryCounterSemanticsFormat,
+    required this.entryCounterSemanticsFormatOne,
+    required this.entryCounterSemanticsPlaceholder,
   });
 
   factory CopyStrings.fromJson(
@@ -86,6 +88,16 @@ class CopyStrings {
         'entryCounterSemanticsFormat',
         fallback.entryCounterSemanticsFormat,
       ),
+      entryCounterSemanticsFormatOne: readString(
+        json,
+        'entryCounterSemanticsFormatOne',
+        fallback.entryCounterSemanticsFormatOne,
+      ),
+      entryCounterSemanticsPlaceholder: readString(
+        json,
+        'entryCounterSemanticsPlaceholder',
+        fallback.entryCounterSemanticsPlaceholder,
+      ),
     );
   }
 
@@ -104,6 +116,8 @@ class CopyStrings {
   final String entryCounterFormatMany;
   final String entryCounterPlaceholder;
   final String entryCounterSemanticsFormat;
+  final String entryCounterSemanticsFormatOne;
+  final String entryCounterSemanticsPlaceholder;
 
   CopyStrings copyWith({
     String? appTitle,
@@ -121,6 +135,8 @@ class CopyStrings {
     String? entryCounterFormatMany,
     String? entryCounterPlaceholder,
     String? entryCounterSemanticsFormat,
+    String? entryCounterSemanticsFormatOne,
+    String? entryCounterSemanticsPlaceholder,
   }) {
     return CopyStrings(
       appTitle: appTitle ?? this.appTitle,
@@ -142,6 +158,11 @@ class CopyStrings {
           entryCounterPlaceholder ?? this.entryCounterPlaceholder,
       entryCounterSemanticsFormat:
           entryCounterSemanticsFormat ?? this.entryCounterSemanticsFormat,
+      entryCounterSemanticsFormatOne:
+          entryCounterSemanticsFormatOne ?? this.entryCounterSemanticsFormatOne,
+      entryCounterSemanticsPlaceholder:
+          entryCounterSemanticsPlaceholder ??
+          this.entryCounterSemanticsPlaceholder,
     );
   }
 }

@@ -22,4 +22,4 @@ sed -i '' 's/IPHONEOS_DEPLOYMENT_TARGET = 13.0;/IPHONEOS_DEPLOYMENT_TARGET = 15.
 if grep -q 'TARGETED_DEVICE_FAMILY = "1,2";' "$PBX"; then echo "device family not fully patched"; exit 1; fi
 grep -n 'TARGETED_DEVICE_FAMILY\|PRODUCT_BUNDLE_IDENTIFIER\|IPHONEOS_DEPLOYMENT_TARGET' "$PBX"
 /usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" -c "Print :UISupportedInterfaceOrientations~ipad" "$PLIST"
-echo "Verify above: display name = Lexomasticon, 4 iPad orientations, family 2, bundle id com.lexomasticon.app, deployment target 15.0"
+echo "Verify above: display name = Lexomasticon, 4 iPad orientations, family 2, bundle id com.lexomasticon.app, project deployment target 15.0 (targets use Xcode's recommended 17.0)"

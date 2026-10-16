@@ -37,16 +37,19 @@ class ColorTokens {
         json,
         'focusRingOpacity',
         fallback.focusRingOpacity,
+        max: 1,
       ),
       selectionOpacity: readDouble(
         json,
         'selectionOpacity',
         fallback.selectionOpacity,
+        max: 1,
       ),
       pressedOverlayOpacity: readDouble(
         json,
         'pressedOverlayOpacity',
         fallback.pressedOverlayOpacity,
+        max: 1,
       ),
     );
   }
@@ -146,6 +149,7 @@ class TypographyTokens {
         json,
         'titleTrackingEm',
         fallback.titleTrackingEm,
+        min: -1,
       ),
       titleLineHeight: readDouble(
         json,
@@ -173,6 +177,7 @@ class TypographyTokens {
         json,
         'taglineTrackingEm',
         fallback.taglineTrackingEm,
+        min: -1,
       ),
       canopyLinkFontSize: readDouble(
         json,
@@ -188,6 +193,7 @@ class TypographyTokens {
         json,
         'canopyLinkTrackingEm',
         fallback.canopyLinkTrackingEm,
+        min: -1,
       ),
       flavourFontSize: readDouble(
         json,

@@ -25,9 +25,9 @@ class EntryCounterLabel extends StatelessWidget {
         );
         final semanticsLabel = formatCount(
           state.count,
-          one: copy.entryCounterSemanticsFormat,
+          one: copy.entryCounterSemanticsFormatOne,
           many: copy.entryCounterSemanticsFormat,
-          placeholder: copy.entryCounterPlaceholder,
+          placeholder: copy.entryCounterSemanticsPlaceholder,
         );
         return Text(
           text,

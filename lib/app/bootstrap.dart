@@ -14,7 +14,7 @@ Future<void> bootstrap() async {
   ).load();
   runApp(
     LexomasticonApp(
-      config: config,
+      initialConfig: config,
       entryCountRepository: const PlaceholderEntryCountRepository(),
     ),
   );

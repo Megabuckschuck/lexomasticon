@@ -1,10 +1,12 @@
 import 'dart:ui' show SemanticsFlag;
 
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_config.dart';
+import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/core/design/tokens_copy.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
@@ -163,6 +165,59 @@ void main() {
     expect(find.semantics.byFlag(SemanticsFlag.isTextField), findsOne);
 
     handle.dispose();
+  });
+
+  testWidgets('semantics: Home is a tappable "Return home" button', (
+    tester,
+  ) async {
+    final handle = tester.ensureSemantics();
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+
+    expect(
+      tester.getSemantics(find.byKey(UiKeys.homeAnchor)),
+      isSemantics(
+        label: _defaults.copy.homeSemanticsLabel,
+        isButton: true,
+        hasTapAction: true,
+      ),
+    );
+
+    handle.dispose();
+  });
+
+  group('semantics: counter label', () {
+    for (final (int? count, String expected) in <(int?, String)>[
+      (null, _defaults.copy.entryCounterSemanticsPlaceholder),
+      (1, '1 entry in the library'),
+      (2, '2 entries in the library'),
+    ]) {
+      testWidgets('count $count reads "$expected"', (tester) async {
+        final handle = tester.ensureSemantics();
+        await pumpLexomasticon(
+          tester,
+          size: kIpadPortrait,
+          repo: FixedEntryCountRepository(count),
+        );
+        expect(find.bySemanticsLabel(expected), findsOneWidget);
+        handle.dispose();
+      });
+    }
+  });
+
+  testWidgets('replacing the config updates the canvas live', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    final context = tester.element(find.byType(HomePage));
+    context.read<DesignConfigCubit>().replace(
+      _defaults.copyWith(
+        accent: AccentChoice.purple,
+        copy: _defaults.copy.copyWith(tagline: 'Changed tagline'),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    final tagline = tester.widget<Text>(find.byKey(UiKeys.tagline));
+    expect(tagline.data, 'Changed tagline');
+    expect(tagline.style?.color, _defaults.colors.accentPurple);
   });
 
   group('search', () {
