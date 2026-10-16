@@ -18,7 +18,9 @@ The client's files (`README.md`, `test-file-01.md` … `test-file-21.md`,
 version).
 
 Xcode 27 note: it rejects the template's iOS 13.0 deployment target (supported
-range starts at 15.0); `tool/ios_setup.sh` raises it to 15.0. This Xcode ships
+range starts at 15.0); `tool/ios_setup.sh` raises the project level to 15.0.
+Xcode's recommended settings then set the targets to
+`$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)` (17.0 on Xcode 27). This Xcode ships
 no Simulator GUI, so simulators run headless (`xcrun simctl boot …`).
 
 ## 2. First-time setup on the Mac (run once, in order)
@@ -81,7 +83,7 @@ in step 2.
 | Device family | iPad only, `TARGETED_DEVICE_FAMILY = 2` | `tool/ios_setup.sh` |
 | Bundle id | `com.lexomasticon.app` (tests: `com.lexomasticon.app.RunnerTests`) | `tool/ios_setup.sh` |
 | Display name | `Lexomasticon` | template default; verified by the script's printout |
-| Minimum iOS | `15.0` (lowest Xcode 27 accepts) | `tool/ios_setup.sh` |
+| Minimum iOS | `17.0` (Xcode 27's recommended target; project level 15.0) | Xcode recommended settings + `tool/ios_setup.sh` |
 | Orientations | all four on iPad (template default) | verified by the script's printout |
 | Multitasking | `UIRequiresFullScreen` left unset; the layout handles any window size | — |
 | Status bar | `UIStatusBarStyleLightContent` + `AnnotatedRegion` at runtime | `tool/ios_setup.sh` |
