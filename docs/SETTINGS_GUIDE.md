@@ -1,0 +1,202 @@
+# Lexomasticon: Settings Guide (Milestone 1)
+
+This guide shows where each visual setting on the home canvas lives.
+
+## 1. One place controls the look
+
+Every word, size, gap and colour on the home canvas comes from one file:
+
+```
+lib/core/design/design_defaults.dart
+```
+
+Nothing is typed into the screens themselves. The screens only *read* these
+settings, so changing a value here changes it everywhere it is used.
+
+## 2. How changes reach your iPad
+
+Changes take effect in a new build. Send the values you want and a build is
+produced.
+
+*Technical note (for the developer):* edit `design_defaults.dart`, or put only
+the changed values in `assets/config/design_overrides.json`, for example:
+
+```json
+{ "accent": "purple", "typography": { "taglineFontSize": 28 } }
+```
+
+Colours in that file are written as `#RRGGBB` (for example `#1C1F24`). Any
+value that is missing or mistyped is ignored and the default is kept. Then a new
+TestFlight build is uploaded.
+
+## 3. Map of the canvas
+
+```
++--------------------------------------------------------------+
+|              Link 1      Link 2      Link 3            [B]   |  Canopy
+|                [Flavour text placeholder]              [C]   |
+|                                                              |
+|              L E X O M A S T I C O N                   [D]   |  Center Stage
+|              A word engine like no other               [E]   |
+|                                                        [F]   |  (double-space gap)
+|            (                                   )       [G]   |  Search bubble
+|                                                              |
+|                         [H] Home              - entries [H] |  Ground Layer
++--------------------------------------------------------------+
+   Colours and accent: [A] · Typography globals: [I] · Layout: [J]
+```
+
+## 4. Settings by area
+
+Setting names are written as `group.name` (for example `copy.tagline`).
+
+### A. Colours and accent
+
+| Element | Setting | Current value | Effect |
+|---|---|---|---|
+| Background | `colors.background` | `#1C1F24` | Dark slate-charcoal canvas |
+| Search bubble fill | `colors.surface` | `#262A31` | |
+| Search bubble outline | `colors.border` | `#3A3F47` | Outline when not in use |
+| Title, typed text | `colors.textPrimary` | `#E6E4DF` | Off-white |
+| Canopy links, Home | `colors.textSecondary` | `#B4B8BE` | Silver-grey |
+| Flavour text, counter, notes | `colors.textMuted` | `#8C9199` | Quieter grey |
+| Crimson accent | `colors.accentCrimson` | `#C2414B` | Muted crimson |
+| Purple accent | `colors.accentPurple` | `#8B6CEF` | Obsidian-like purple |
+| **Which accent is used** | `accent` | `crimson` | `crimson` or `purple` |
+| Selection highlight strength | `colors.selectionOpacity` | `0.35` | |
+| Button press shade | `colors.pressedOverlayOpacity` | `0.08` | |
+
+The accent colours only the tagline, the search bubble outline while typing, the
+text cursor and the text selection. To compare crimson and purple, flip `accent`
+between `crimson` and `purple`. That one value is all it takes.
+
+### B. Canopy links
+
+| Element | Setting | Current value |
+|---|---|---|
+| Link labels | `copy.canopyLinks` | `Link 1 · Link 2 · Link 3` |
+| Show / hide the links | `toggles.showCanopyLinks` | `true` |
+| Link text size / weight / tracking | `typography.canopyLinkFontSize`, `canopyLinkFontWeight`, `canopyLinkTrackingEm` | `15`, `500`, `0.02` |
+| Gap between links | `spacing.canopyLinkGap` | `28` |
+| Space above the canopy | `spacing.canopyTop` | `16` |
+
+**The labels "Link 1 · Link 2 · Link 3" are placeholders awaiting your labels.**
+The links don't navigate anywhere in this milestone.
+
+### C. Flavour text
+
+| Element | Setting | Current value |
+|---|---|---|
+| The wording | `copy.flavourText` | `[Flavour text placeholder]` |
+| **ON / OFF switch** | `toggles.showFlavourText` | `true` |
+| Size / italic | `typography.flavourFontSize`, `flavourItalic` | `15`, `true` |
+| Gap under the links | `spacing.canopyFlavourGap` | `4` |
+| Maximum lines | `layout.flavourMaxLines` | `2` |
+
+**The current wording is placeholder copy.**
+
+### D. Title
+
+| Element | Setting | Current value |
+|---|---|---|
+| The word | `copy.title` | `Lexomasticon` |
+| Capitals | `typography.titleUppercase` | `true` |
+| Size / weight | `typography.titleFontSize`, `titleFontWeight` | `52`, `700` (bold) |
+| Letter spacing ("double tracking") | `typography.titleTrackingEm` | `0.45` |
+| What VoiceOver reads | `copy.titleSemanticsLabel` | `Lexomasticon` |
+
+Note: in portrait the title's size is limited by the screen width. If a larger
+size is set than fits, the title is shrunk to fit rather than cut off.
+
+### E. Tagline
+
+| Element | Setting | Current value |
+|---|---|---|
+| The wording | `copy.tagline` | `A word engine like no other` |
+| Size | `typography.taglineFontSize` | `24` |
+| Italic / weight | `typography.taglineItalic`, `taglineFontWeight` | `true`, `400` |
+| Space between title and tagline | `spacing.titleTaglineGap` | `0` |
+
+Notes:
+- The job post asks for "Size 6". That is too small to read on an iPad if taken
+  literally, so the tagline starts at a comfortably readable size. It is one
+  setting to adjust after you see it on the iPad.
+- The tagline uses the accent colour; the default crimson is the "red".
+- Below about size 24 the crimson should be lightened (for example `#D4626A`) to
+  stay easy to read.
+
+### F. Double-space gap
+
+| Element | Setting | Current value |
+|---|---|---|
+| Gap between header and search bubble | `spacing.headerToSearchGapLines` | `2` lines |
+
+The gap is measured in lines of body text: 2 lines × body size 18 × line
+spacing 1.5 = 54 points.
+
+### G. Search bubble
+
+| Element | Setting | Current value |
+|---|---|---|
+| Maximum width | `sizes.searchMaxWidth` | `584` |
+| Width as a share of the content area | `layout.searchWidthFraction` | `0.8` |
+| Height / corner roundness | `sizes.searchHeight`, `searchCornerRadius` | `52`, `26` |
+| Outline thickness (idle / typing) | `sizes.searchBorderWidth`, `searchFocusedBorderWidth` | `1`, `1.5` |
+| Hint text inside the bubble | `copy.searchHint` | empty |
+| Magnifier icon | `toggles.showSearchIcon` | `true` (`false` = a fully empty bubble) |
+| Typed text size | `typography.searchFontSize` | `18` |
+| Note after pressing Search | `copy.searchPendingMessage` | `Word search arrives in Milestone 2.` |
+
+The note after pressing Search is **temporary until Milestone 2**, when real
+word search replaces it.
+
+### H. Ground Layer (Home and entry counter)
+
+| Element | Setting | Current value |
+|---|---|---|
+| Home label | `copy.homeLabel` | `Home` |
+| Home position | `layout.homeAnchorAlignment` | `center` (or `start`) |
+| Show the word "Home" next to the icon | `toggles.showHomeLabel` | `true` (`false` = icon only) |
+| Counter wording | `copy.entryCounterFormatOne`, `entryCounterFormatMany` | `{count} entry`, `{count} entries` |
+| Counter before the real count exists | `copy.entryCounterPlaceholder` | `— entries` |
+| Counter size | `typography.counterFontSize` | `13` |
+| Show / hide the counter | `toggles.showEntryCounter` | `true` |
+
+`{count}` is replaced by the number of entries. Home is always visible; there is
+no setting to hide it. The counter shows the total number of entries in the
+library; in this milestone it shows the placeholder until the real count is
+connected in Milestone 2.
+
+### I. Typography globals
+
+| Setting | Current value | Effect |
+|---|---|---|
+| `typography.fontFamily` | system font (SF Pro) | Works offline; nothing to download |
+| `typography.bodyFontSize` | `18` | Base text size |
+| `typography.bodyLineHeight` | `1.5` | Line spacing for all regular text |
+| `layout.maxTextScale` | `1.3` | Upper limit for the iPad's larger-text setting |
+
+### J. Layout and orientation
+
+| Setting | Current value | Effect |
+|---|---|---|
+| `layout.contentMaxWidth` | `760` | Maximum width of the centre column |
+| `spacing.screenHorizontal` | `32` | Side margins |
+| `layout.centerStageBiasPortrait` | `-0.25` | How high the centre block sits in portrait (-1 = top, 0 = middle) |
+| `layout.centerStageBiasLandscape` | `-0.15` | Same, in landscape |
+
+Portrait and landscape both re-lay out live when the iPad is rotated.
+
+## 5. Settings outside this configuration, and why
+
+- **Launch screen background** (the colour shown for a moment while the app
+  opens) is set in the iOS project, because it appears before the app's own
+  settings are loaded.
+- **App name and bundle identifier** live in the iOS project settings.
+- **App icon** is a placeholder in this milestone.
+
+## 6. Later milestones
+
+The configuration is built so that the pages delivered in later milestones of
+the current contract (entry pages, The Works) read their visual settings from
+this same file.
