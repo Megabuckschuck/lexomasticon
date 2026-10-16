@@ -81,7 +81,7 @@ in step 2.
 | Item | Value | Where |
 |---|---|---|
 | Device family | iPad only, `TARGETED_DEVICE_FAMILY = 2` | `tool/ios_setup.sh` |
-| Bundle id | `com.lexomasticon.app` (tests: `com.lexomasticon.app.RunnerTests`) | `tool/ios_setup.sh` |
+| Bundle id | `com.kivaragroup.lexomasticon` (tests: `com.kivaragroup.lexomasticon.RunnerTests`); Phase 1 test builds ship from the Kivara Group team (`5FCK7KFGT9`). `com.lexomasticon.app` was already taken on Apple's side. | `tool/ios_setup.sh` |
 | Display name | `Lexomasticon` | template default; verified by the script's printout |
 | Minimum iOS | `17.0` (Xcode 27's recommended target; project level 15.0) | Xcode recommended settings + `tool/ios_setup.sh` |
 | Orientations | all four on iPad (template default) | verified by the script's printout |
