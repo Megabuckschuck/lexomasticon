@@ -5,10 +5,10 @@ import 'package:lexomasticon/core/design/design_context.dart';
 
 /// L E X O M A S T I C O N, with the tagline directly beneath it.
 ///
-/// Tracking is real letter spacing (not inserted spaces). Letter spacing is
-/// also added after the last glyph, so a matching left padding keeps the
-/// word optically centred. The FittedBox shrinks the title only when it is
-/// wider than its box (portrait / narrow windows).
+/// Tracking is real letter spacing (not inserted spaces). The engine spreads
+/// it half before and half after each glyph, so the word is already centred
+/// with no compensating padding. The FittedBox shrinks the title only when it
+/// is wider than its box (portrait / narrow windows).
 class TitleStack extends StatelessWidget {
   const TitleStack({super.key, required this.stageWidth});
 
@@ -49,13 +49,10 @@ class TitleStack extends StatelessWidget {
               heightFactor: 1,
               child: FittedBox(
                 fit: BoxFit.scaleDown,
-                child: Padding(
-                  padding: EdgeInsets.only(left: design.titleTrackingPx),
-                  child: Text(
-                    title,
-                    style: styles.title,
-                    textHeightBehavior: _flush,
-                  ),
+                child: Text(
+                  title,
+                  style: styles.title,
+                  textHeightBehavior: _flush,
                 ),
               ),
             ),

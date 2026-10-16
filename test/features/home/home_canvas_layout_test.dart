@@ -139,4 +139,18 @@ void main() {
     expect(tagline.top - title.bottom, lessThanOrEqualTo(2));
     expect(title.center.dx, closeTo(kIpadLandscape.width / 2, 2));
   });
+
+  // The engine spreads letter spacing half before and half after each glyph,
+  // so the tracked text is already symmetric; any extra padding shifts the
+  // drawn title off centre (seen on the iPad as half the tracking, ~12 px).
+  testWidgets('the tracked title text itself is centred', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadLandscape);
+    final text = tester.getRect(
+      find.descendant(
+        of: find.byKey(UiKeys.title),
+        matching: find.byType(RichText),
+      ),
+    );
+    expect(text.center.dx, closeTo(kIpadLandscape.width / 2, 1));
+  });
 }
