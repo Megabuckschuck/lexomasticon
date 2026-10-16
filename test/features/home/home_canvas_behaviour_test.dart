@@ -227,17 +227,13 @@ void main() {
   });
 
   group('entry counter', () {
-    testWidgets('placeholder repository shows the placeholder', (
-      tester,
-    ) async {
+    testWidgets('placeholder repository shows the placeholder', (tester) async {
       await pumpLexomasticon(tester, size: kIpadPortrait);
       expect(find.text(_defaults.copy.entryCounterPlaceholder), findsOneWidget);
       expect(find.text('— entries'), findsOneWidget);
     });
 
-    testWidgets('a repository returning 42 shows "42 entries"', (
-      tester,
-    ) async {
+    testWidgets('a repository returning 42 shows "42 entries"', (tester) async {
       await pumpLexomasticon(
         tester,
         size: kIpadPortrait,

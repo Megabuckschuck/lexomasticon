@@ -16,8 +16,14 @@ void main() {
       }, fallback: defaults);
 
       expect(config.typography.taglineFontSize, 28.0);
-      expect(config.typography.titleFontSize, defaults.typography.titleFontSize);
-      expect(config.typography.bodyLineHeight, defaults.typography.bodyLineHeight);
+      expect(
+        config.typography.titleFontSize,
+        defaults.typography.titleFontSize,
+      );
+      expect(
+        config.typography.bodyLineHeight,
+        defaults.typography.bodyLineHeight,
+      );
       expect(config.accent, defaults.accent);
       expect(config.colors.background, defaults.colors.background);
       expect(config.copy.title, defaults.copy.title);
@@ -29,7 +35,10 @@ void main() {
       }, fallback: defaults);
 
       expect(config.accent, AccentChoice.purple);
-      expect(config.typography.taglineFontSize, defaults.typography.taglineFontSize);
+      expect(
+        config.typography.taglineFontSize,
+        defaults.typography.taglineFontSize,
+      );
       expect(config.colors.accentCrimson, defaults.colors.accentCrimson);
       expect(config.searchIcon, defaults.searchIcon);
       expect(config.homeIcon, defaults.homeIcon);
@@ -93,7 +102,10 @@ void main() {
         config.typography.titleFontWeight,
         defaults.typography.titleFontWeight,
       );
-      expect(config.typography.taglineItalic, defaults.typography.taglineItalic);
+      expect(
+        config.typography.taglineItalic,
+        defaults.typography.taglineItalic,
+      );
       expect(config.layout.homeAnchorAlignment, HomeAnchorAlignment.center);
       expect(config.layout.flavourMaxLines, defaults.layout.flavourMaxLines);
       expect(config.motion.noticeFadeMs, defaults.motion.noticeFadeMs);

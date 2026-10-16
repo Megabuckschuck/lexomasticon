@@ -23,9 +23,7 @@ void main() {
         expect(theme.textSelectionTheme.cursorColor, config.accentColor);
         expect(
           theme.textSelectionTheme.selectionColor,
-          config.accentColor.withValues(
-            alpha: config.colors.selectionOpacity,
-          ),
+          config.accentColor.withValues(alpha: config.colors.selectionOpacity),
         );
         expect(theme.colorScheme.primary, config.accentColor);
       });

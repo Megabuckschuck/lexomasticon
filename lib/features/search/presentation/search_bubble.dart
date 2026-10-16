@@ -99,7 +99,8 @@ class _SearchBubbleState extends State<SearchBubble> {
                   key: UiKeys.searchField,
                   controller: _controller,
                   focusNode: _focusNode,
-                  onChanged: (text) => context.read<SearchCubit>().changed(text),
+                  onChanged: (text) =>
+                      context.read<SearchCubit>().changed(text),
                   onSubmitted: (_) => context.read<SearchCubit>().submit(),
                   onTapOutside: (_) => _focusNode.unfocus(),
                   textInputAction: TextInputAction.search,
