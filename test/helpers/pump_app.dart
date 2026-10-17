@@ -6,6 +6,7 @@ import 'package:lexomasticon/core/design/design_config.dart';
 import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
+import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 
 /// iPad Pro 11" logical sizes plus a compact (Split View / resizable) window.
 const Size kIpadPortrait = Size(834, 1194);
@@ -34,6 +35,7 @@ Future<void> pumpLexomasticon(
   double keyboard = 0,
   Map<String, Object?> designEdits = const <String, Object?>{},
   DesignEditsSaver? saveDesignEdits,
+  List<RecentWord> recentWords = const <RecentWord>[],
 }) async {
   tester.view.devicePixelRatio = 2;
   tester.view.physicalSize = size * 2;
@@ -47,6 +49,7 @@ Future<void> pumpLexomasticon(
       entryCountRepository: repo ?? const PlaceholderEntryCountRepository(),
       designEdits: designEdits,
       saveDesignEdits: saveDesignEdits,
+      recentWords: recentWords,
     ),
   );
   await tester.pumpAndSettle();

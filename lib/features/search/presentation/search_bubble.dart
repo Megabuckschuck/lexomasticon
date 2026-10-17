@@ -8,8 +8,8 @@ import 'package:lexomasticon/features/search/search_cubit.dart';
 /// The centred, empty search bubble.
 ///
 /// In M1 pressing Search shows the pending notice (word search arrives in
-/// M2). The Home anchor resets [SearchCubit]; the listener below then clears
-/// the field and dismisses the keyboard.
+/// M2). The Home anchor resets [SearchCubit] and Recent Words reruns a word;
+/// the listener below mirrors either into the field.
 class SearchBubble extends StatefulWidget {
   const SearchBubble({super.key, required this.width});
 
@@ -41,13 +41,15 @@ class _SearchBubbleState extends State<SearchBubble> {
 
   void _onFocusChanged() => setState(() {});
 
-  // Listener callback: reacts to the Home reset (query back to empty).
-  void _onSearchReset(BuildContext context, SearchState state) {
-    if (_controller.text.isEmpty) {
+  // Listener callback: the query changed from outside the field (Home reset
+  // or a Recent Words tap), so mirror it in the text.
+  void _onQueryChanged(BuildContext context, SearchState state) {
+    if (state.query.isEmpty) {
+      _controller.clear();
+      _focusNode.unfocus();
       return;
     }
-    _controller.clear();
-    _focusNode.unfocus();
+    _controller.text = state.query;
   }
 
   @override
@@ -58,8 +60,8 @@ class _SearchBubbleState extends State<SearchBubble> {
     final sizes = design.sizes;
     final focused = _focusNode.hasFocus;
     return BlocListener<SearchCubit, SearchState>(
-      listenWhen: (_, current) => current.query.isEmpty,
-      listener: _onSearchReset,
+      listenWhen: (_, current) => current.query != _controller.text,
+      listener: _onQueryChanged,
       child: Semantics(
         label: design.copy.searchSemanticsLabel,
         child: AnimatedContainer(

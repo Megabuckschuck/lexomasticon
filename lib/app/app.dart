@@ -9,6 +9,7 @@ import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/entries/entry_counter_cubit.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
+import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 import 'package:lexomasticon/features/search/search_cubit.dart';
 
 /// Root widget: provides the cubits and rebuilds [MaterialApp] (and its
@@ -20,6 +21,8 @@ class LexomasticonApp extends StatelessWidget {
     required this.entryCountRepository,
     this.designEdits = const <String, Object?>{},
     this.saveDesignEdits,
+    this.recentWords = const <RecentWord>[],
+    this.saveRecentWords,
   });
 
   /// Read once, when the cubit is created; later changes go through
@@ -30,6 +33,10 @@ class LexomasticonApp extends StatelessWidget {
   /// Design Panel changes saved on the device, applied over [initialConfig].
   final Map<String, Object?> designEdits;
   final DesignEditsSaver? saveDesignEdits;
+
+  /// The saved Recent Words trail, loaded at start-up.
+  final List<RecentWord> recentWords;
+  final RecentWordsSaver? saveRecentWords;
 
   @override
   Widget build(BuildContext context) {
@@ -42,7 +49,14 @@ class LexomasticonApp extends StatelessWidget {
             save: saveDesignEdits,
           ),
         ),
-        BlocProvider<SearchCubit>(create: (_) => SearchCubit()),
+        BlocProvider<RecentWordsCubit>(
+          create: (_) =>
+              RecentWordsCubit(initial: recentWords, save: saveRecentWords),
+        ),
+        BlocProvider<SearchCubit>(
+          create: (context) =>
+              SearchCubit(onSearch: context.read<RecentWordsCubit>().record),
+        ),
         BlocProvider<EntryCounterCubit>(
           create: (_) {
             final cubit = EntryCounterCubit(entryCountRepository);

@@ -125,6 +125,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     searchPendingMessage: 'Word search arrives in Milestone 2.',
     homeLabel: 'Home',
     homeSemanticsLabel: 'Return home',
+    recentWordsLabel: 'Recent words',
+    recentWordsEmpty: 'No recent words yet',
     entryCounterFormatOne: '{count} entry',
     entryCounterFormatMany: '{count} entries',
     entryCounterPlaceholder: '— entries', // until M2 wires the real count
@@ -145,4 +147,5 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
   // Icons (code-only, not JSON-overridable).
   searchIcon: Icons.search,
   homeIcon: Icons.home_outlined,
+  recentWordsIcon: Icons.history,
 );

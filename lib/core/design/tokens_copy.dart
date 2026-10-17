@@ -28,6 +28,8 @@ class CopyStrings {
     required this.searchPendingMessage,
     required this.homeLabel,
     required this.homeSemanticsLabel,
+    required this.recentWordsLabel,
+    required this.recentWordsEmpty,
     required this.entryCounterFormatOne,
     required this.entryCounterFormatMany,
     required this.entryCounterPlaceholder,
@@ -67,6 +69,16 @@ class CopyStrings {
         json,
         'homeSemanticsLabel',
         fallback.homeSemanticsLabel,
+      ),
+      recentWordsLabel: readString(
+        json,
+        'recentWordsLabel',
+        fallback.recentWordsLabel,
+      ),
+      recentWordsEmpty: readString(
+        json,
+        'recentWordsEmpty',
+        fallback.recentWordsEmpty,
       ),
       entryCounterFormatOne: readString(
         json,
@@ -112,6 +124,12 @@ class CopyStrings {
   final String searchPendingMessage;
   final String homeLabel;
   final String homeSemanticsLabel;
+
+  /// The history button's tooltip and VoiceOver label.
+  final String recentWordsLabel;
+
+  /// Shown in the history dropdown when there are no recent words.
+  final String recentWordsEmpty;
   final String entryCounterFormatOne;
   final String entryCounterFormatMany;
   final String entryCounterPlaceholder;
@@ -131,6 +149,8 @@ class CopyStrings {
     String? searchPendingMessage,
     String? homeLabel,
     String? homeSemanticsLabel,
+    String? recentWordsLabel,
+    String? recentWordsEmpty,
     String? entryCounterFormatOne,
     String? entryCounterFormatMany,
     String? entryCounterPlaceholder,
@@ -150,6 +170,8 @@ class CopyStrings {
       searchPendingMessage: searchPendingMessage ?? this.searchPendingMessage,
       homeLabel: homeLabel ?? this.homeLabel,
       homeSemanticsLabel: homeSemanticsLabel ?? this.homeSemanticsLabel,
+      recentWordsLabel: recentWordsLabel ?? this.recentWordsLabel,
+      recentWordsEmpty: recentWordsEmpty ?? this.recentWordsEmpty,
       entryCounterFormatOne:
           entryCounterFormatOne ?? this.entryCounterFormatOne,
       entryCounterFormatMany:

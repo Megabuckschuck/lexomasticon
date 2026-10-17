@@ -5,8 +5,10 @@ import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/core/design/tokens_metrics.dart';
 import 'package:lexomasticon/features/canvas/presentation/ground/entry_counter_label.dart';
 import 'package:lexomasticon/features/canvas/presentation/ground/home_anchor_button.dart';
+import 'package:lexomasticon/features/recent_words/presentation/recent_words_button.dart';
 
-/// The bottom margin: the always-present Home anchor and the entry counter.
+/// The bottom margin: the always-present Home anchor (with Recent Words
+/// beside it) and the entry counter.
 ///
 /// A Row with two flexible sides keeps Home centred (or at the start) and
 /// the counter right-aligned without the two ever overlapping.
@@ -19,7 +21,11 @@ class GroundLayer extends StatelessWidget {
     final spacing = design.spacing;
     final homeAtStart =
         design.layout.homeAnchorAlignment == HomeAnchorAlignment.start;
-    const home = HomeAnchorButton();
+    // Home with the Recent Words button beside it, kept as one unit.
+    const home = Row(
+      mainAxisSize: MainAxisSize.min,
+      children: <Widget>[HomeAnchorButton(), RecentWordsButton()],
+    );
     return SafeArea(
       key: UiKeys.groundLayer,
       top: false,
