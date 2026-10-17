@@ -1,0 +1,148 @@
+// This file is the control panel. Change a value here; a new build shows it.
+//
+// Every word, size, gap and colour on the home canvas comes from
+// `kDefaultDesignConfig` below. The screens themselves contain no visual
+// values. See docs/SETTINGS_GUIDE.md for a map of which setting controls
+// which element.
+//
+// To change only a few values without editing this file, put them in
+// assets/config/design_overrides.json (for example {"accent": "purple"}), or
+// use the in-app Design Panel (long-press the title) on the iPad.
+
+import 'package:flutter/material.dart';
+
+import 'package:lexomasticon/core/design/design_config.dart';
+import 'package:lexomasticon/core/design/tokens_copy.dart';
+import 'package:lexomasticon/core/design/tokens_metrics.dart';
+import 'package:lexomasticon/core/design/tokens_visual.dart';
+
+const DesignConfig kDefaultDesignConfig = DesignConfig(
+  // A. Colours. The accent is ONE switch: crimson (default) or purple.
+  accent: AccentChoice.crimson,
+  colors: ColorTokens(
+    background: Color(0xFF1C1F24), // dark slate-charcoal canvas
+    surface: Color(0xFF262A31), // search bubble fill
+    border: Color(0xFF3A3F47), // idle search bubble border
+    textPrimary: Color(0xFFE6E4DF), // title, search input (off-white)
+    textSecondary: Color(0xFFB4B8BE), // canopy links, Home (silver)
+    textMuted: Color(0xFF8C9199), // flavour text, counter, notice
+    accentCrimson: Color(0xFFC2414B), // muted crimson
+    accentPurple: Color(0xFF8B6CEF), // Obsidian-like purple alternative
+    focusRingOpacity: 1.0,
+    selectionOpacity: 0.35,
+    pressedOverlayOpacity: 0.08,
+  ),
+
+  // B-I. Typography. fontFamily null = system font (SF Pro on iPad).
+  typography: TypographyTokens(
+    fontFamily: null,
+    bodyFontSize: 18.0,
+    bodyLineHeight: 1.5,
+    titleFontSize: 52.0,
+    titleFontWeight: FontWeight.w700,
+    titleTrackingEm: 0.45, // "double character tracking"
+    titleLineHeight: 1.0,
+    titleUppercase: true,
+    taglineFontSize: 24.0, // job post says "Size 6"; 24 is readable
+    taglineFontWeight: FontWeight.w400,
+    taglineItalic: true,
+    taglineLineHeight: 1.2,
+    taglineTrackingEm: 0.0,
+    canopyLinkFontSize: 15.0,
+    canopyLinkFontWeight: FontWeight.w500,
+    canopyLinkTrackingEm: 0.02,
+    flavourFontSize: 15.0,
+    flavourItalic: true,
+    searchFontSize: 18.0,
+    noticeFontSize: 15.0,
+    homeLabelFontSize: 14.0,
+    homeLabelFontWeight: FontWeight.w500,
+    counterFontSize: 13.0,
+    counterTabularFigures: true,
+  ),
+
+  // Spacing, in logical pixels.
+  spacing: SpacingTokens(
+    screenHorizontal: 32.0,
+    canopyTop: 16.0,
+    canopyLinkGap: 28.0,
+    canopyFlavourGap: 4.0,
+    titleTaglineGap: 0.0,
+    headerToSearchGapLines: 2.0, // 2 body lines = 54 px
+    searchToNoticeGap: 16.0,
+    searchInnerHorizontal: 20.0,
+    searchIconGap: 12.0,
+    groundHorizontal: 24.0,
+    groundBottom: 12.0,
+    homeIconLabelGap: 6.0,
+  ),
+
+  // Component sizes, in logical pixels.
+  sizes: SizeTokens(
+    searchMaxWidth: 584.0,
+    searchHeight: 52.0,
+    searchCornerRadius: 26.0,
+    searchBorderWidth: 1.0,
+    searchFocusedBorderWidth: 1.5,
+    searchIconSize: 20.0,
+    minTapTarget: 44.0,
+    homeIconSize: 20.0,
+    groundHeight: 56.0,
+  ),
+
+  // J. Layout and orientation.
+  layout: LayoutTokens(
+    contentMaxWidth: 760.0,
+    searchWidthFraction: 0.8,
+    titleMaxWidthFraction: 0.96,
+    centerStageBiasPortrait: -0.25,
+    centerStageBiasLandscape: -0.15,
+    homeAnchorAlignment: HomeAnchorAlignment.center,
+    flavourMaxLines: 2,
+    maxTextScale: 1.3,
+    reserveNoticeSpace: true,
+  ),
+
+  // Motion, in milliseconds.
+  motion: MotionTokens(noticeFadeMs: 180, focusBorderMs: 150),
+
+  // Every user-visible string.
+  copy: CopyStrings(
+    appTitle: 'Lexomasticon',
+    title: 'Lexomasticon', // rendered uppercase + tracked
+    titleSemanticsLabel: 'Lexomasticon',
+    tagline: 'A word engine like no other',
+    // PLACEHOLDER labels, awaiting the client's own.
+    canopyLinks: <CanopyLinkSpec>[
+      CanopyLinkSpec(id: 'link1', label: 'Link 1'),
+      CanopyLinkSpec(id: 'link2', label: 'Link 2'),
+      CanopyLinkSpec(id: 'link3', label: 'Link 3'),
+    ],
+    flavourText: '[Flavour text placeholder]', // PLACEHOLDER copy
+    searchHint: '', // empty bubble
+    searchSemanticsLabel: 'Search Lexomasticon',
+    // TEMPORARY: removed when word search lands in Milestone 2.
+    searchPendingMessage: 'Word search arrives in Milestone 2.',
+    homeLabel: 'Home',
+    homeSemanticsLabel: 'Return home',
+    entryCounterFormatOne: '{count} entry',
+    entryCounterFormatMany: '{count} entries',
+    entryCounterPlaceholder: '— entries', // until M2 wires the real count
+    entryCounterSemanticsFormat: '{count} entries in the library',
+    entryCounterSemanticsFormatOne: '{count} entry in the library',
+    entryCounterSemanticsPlaceholder: 'Entry count not available yet',
+  ),
+
+  // ON/OFF switches. Home has no switch: it is always shown.
+  toggles: FeatureToggles(
+    showFlavourText: true,
+    showCanopyLinks: true,
+    showSearchIcon: true,
+    showHomeLabel: true,
+    showEntryCounter: true,
+  ),
+
+  // Icons (code-only, not JSON-overridable).
+  searchIcon: Icons.search,
+  homeIcon: Icons.home_outlined,
+);

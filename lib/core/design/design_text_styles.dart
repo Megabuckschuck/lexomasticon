@@ -1,0 +1,108 @@
+import 'package:flutter/widgets.dart';
+
+import 'package:lexomasticon/core/design/design_config.dart';
+
+/// Text styles derived from a [DesignConfig]. No values of its own.
+///
+/// [canopyLink] and [homeLabel] deliberately carry no colour: they sit inside
+/// `TextButton`s, whose foreground colour comes from the theme
+/// (`colors.textSecondary`).
+@immutable
+class DesignTextStyles {
+  const DesignTextStyles(this.config);
+
+  final DesignConfig config;
+
+  TextStyle get title {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.titleFontSize,
+      fontWeight: t.titleFontWeight,
+      letterSpacing: config.titleTrackingPx,
+      height: t.titleLineHeight,
+      color: config.colors.textPrimary,
+    );
+  }
+
+  TextStyle get tagline {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.taglineFontSize,
+      fontWeight: t.taglineFontWeight,
+      fontStyle: t.taglineItalic ? FontStyle.italic : FontStyle.normal,
+      letterSpacing: t.taglineTrackingEm * t.taglineFontSize,
+      height: t.taglineLineHeight,
+      color: config.accentColor,
+    );
+  }
+
+  TextStyle get canopyLink {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.canopyLinkFontSize,
+      fontWeight: t.canopyLinkFontWeight,
+      letterSpacing: t.canopyLinkTrackingEm * t.canopyLinkFontSize,
+      height: t.bodyLineHeight,
+    );
+  }
+
+  TextStyle get flavour {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.flavourFontSize,
+      fontStyle: t.flavourItalic ? FontStyle.italic : FontStyle.normal,
+      height: t.bodyLineHeight,
+      color: config.colors.textMuted,
+    );
+  }
+
+  TextStyle get searchInput {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.searchFontSize,
+      height: t.bodyLineHeight,
+      color: config.colors.textPrimary,
+    );
+  }
+
+  TextStyle get searchHint =>
+      searchInput.copyWith(color: config.colors.textMuted);
+
+  TextStyle get notice {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.noticeFontSize,
+      height: t.bodyLineHeight,
+      color: config.colors.textMuted,
+    );
+  }
+
+  TextStyle get homeLabel {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.homeLabelFontSize,
+      fontWeight: t.homeLabelFontWeight,
+      height: t.bodyLineHeight,
+    );
+  }
+
+  TextStyle get counter {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.counterFontSize,
+      height: t.bodyLineHeight,
+      color: config.colors.textMuted,
+      fontFeatures: t.counterTabularFigures
+          ? const <FontFeature>[FontFeature.tabularFigures()]
+          : null,
+    );
+  }
+}
