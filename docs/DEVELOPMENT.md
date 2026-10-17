@@ -91,7 +91,7 @@ in step 2.
 | Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
 | Fonts | system SF Pro (`typography.fontFamily = null`), offline | — |
-| Plugins | `shared_preferences` (Design Panel edits) via CocoaPods | `ios/Podfile`: `platform :ios, '17.0'` (CocoaPods can't parse `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`) and a `post_install` that raises pod targets to 17.0 (Xcode 27 rejects the plugin's 13.0) |
+| Plugins | `shared_preferences` (Design Panel edits, Recent Words) via CocoaPods | `ios/Podfile`: `platform :ios, '17.0'` (CocoaPods can't parse `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`) and a `post_install` that raises pod targets to 17.0 (Xcode 27 rejects the plugin's 13.0) |
 
 `tool/ios_setup.sh` is one-shot: it refuses to run on an already-patched
 project. **To change the bundle id later** (e.g. when transferring to the
@@ -161,6 +161,14 @@ validating readers as the bundled override. `DesignEditsStore`
 (`shared_preferences`) saves the edits; `bootstrap` loads them at start-up. A
 test round-trips every panel row through its path, so a row pointing at the
 wrong setting fails.
+
+**Recent Words.** The history button beside Home
+(`lib/features/recent_words/`) lists the last 10 searched words, newest first,
+with no repeats (ignoring case); each drops off 24 hours after it was last used.
+`SearchCubit(onSearch:)` records every non-blank submit and
+`SearchCubit.search(word)` reruns one. `RecentWordsStore` (`shared_preferences`)
+saves the trail; `bootstrap` loads it, and expired words are dropped on load and
+whenever the dropdown opens.
 
 ## 7. Implementation notes
 

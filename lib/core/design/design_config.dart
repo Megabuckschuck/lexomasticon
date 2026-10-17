@@ -30,6 +30,7 @@ class DesignConfig {
     required this.toggles,
     required this.searchIcon,
     required this.homeIcon,
+    required this.recentWordsIcon,
   });
 
   /// Applies a partial override on top of [fallback]. Missing or invalid
@@ -75,6 +76,7 @@ class DesignConfig {
       ),
       searchIcon: fallback.searchIcon,
       homeIcon: fallback.homeIcon,
+      recentWordsIcon: fallback.recentWordsIcon,
     );
   }
 
@@ -89,6 +91,7 @@ class DesignConfig {
   final FeatureToggles toggles;
   final IconData searchIcon;
   final IconData homeIcon;
+  final IconData recentWordsIcon;
 
   /// The one accent colour. Consumers: tagline, focused search border,
   /// cursor and text selection. Nothing else.
@@ -143,6 +146,7 @@ class DesignConfig {
     FeatureToggles? toggles,
     IconData? searchIcon,
     IconData? homeIcon,
+    IconData? recentWordsIcon,
   }) {
     return DesignConfig(
       colors: colors ?? this.colors,
@@ -156,6 +160,7 @@ class DesignConfig {
       toggles: toggles ?? this.toggles,
       searchIcon: searchIcon ?? this.searchIcon,
       homeIcon: homeIcon ?? this.homeIcon,
+      recentWordsIcon: recentWordsIcon ?? this.recentWordsIcon,
     );
   }
 }

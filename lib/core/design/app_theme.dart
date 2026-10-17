@@ -39,6 +39,7 @@ abstract final class AppTheme {
           tapTargetSize: MaterialTapTargetSize.padded,
         ),
       ),
+      popupMenuTheme: PopupMenuThemeData(color: colors.surface),
       splashFactory: NoSplash.splashFactory,
       highlightColor: Colors.transparent,
     );

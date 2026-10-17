@@ -57,6 +57,7 @@ void main() {
           UiKeys.searchField,
           UiKeys.groundLayer,
           UiKeys.homeAnchor,
+          UiKeys.recentWordsButton,
           UiKeys.entryCounter,
         ]) {
           expect(find.byKey(key), findsOneWidget, reason: '$key');
@@ -69,6 +70,7 @@ void main() {
         final ground = tester.getRect(find.byKey(UiKeys.groundLayer));
         final home = tester.getRect(find.byKey(UiKeys.homeAnchor));
         final counter = tester.getRect(find.byKey(UiKeys.entryCounter));
+        final history = tester.getRect(find.byKey(UiKeys.recentWordsButton));
         final centreX = size.width / 2;
 
         // Centred stack.
@@ -97,6 +99,8 @@ void main() {
         // Ground Layer: Home and counter never overlap; counter at the
         // right margin.
         expect(home.overlaps(counter), isFalse);
+        expect(history.overlaps(counter), isFalse);
+        expect(history.overlaps(home), isFalse);
         expect(
           size.width - counter.right,
           lessThanOrEqualTo(config.spacing.groundHorizontal + 2),

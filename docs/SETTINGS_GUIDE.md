@@ -173,7 +173,7 @@ spacing 1.5 = 54 points.
 The note after pressing Search is **temporary until Milestone 2**, when real
 word search replaces it.
 
-### H. Ground Layer (Home and entry counter)
+### H. Ground Layer (Home, Recent Words and entry counter)
 
 | Element | Setting | Current value |
 |---|---|---|
@@ -182,6 +182,8 @@ word search replaces it.
 | Show the word "Home" next to the icon | `toggles.showHomeLabel` | `true` (`false` = icon only) |
 | Home text size / weight | `typography.homeLabelFontSize`, `homeLabelFontWeight` | `14`, `500` |
 | Home icon size | `sizes.homeIconSize` | `20` |
+| Recent Words button label (tooltip and VoiceOver) | `copy.recentWordsLabel` | `Recent words` |
+| Recent Words when the list is empty | `copy.recentWordsEmpty` | `No recent words yet` |
 | Counter wording | `copy.entryCounterFormatOne`, `entryCounterFormatMany` | `{count} entry`, `{count} entries` |
 | Counter before the real count exists | `copy.entryCounterPlaceholder` | `— entries` |
 | Counter as read by VoiceOver | `copy.entryCounterSemanticsFormatOne`, `entryCounterSemanticsFormat`, `entryCounterSemanticsPlaceholder` | `{count} entry in the library`, `{count} entries in the library`, `Entry count not available yet` |
@@ -192,6 +194,12 @@ word search replaces it.
 no setting to hide it. The counter shows the total number of entries in the
 library; in this milestone it shows the placeholder until the real count is
 connected in Milestone 2.
+
+The history button beside Home opens **Recent Words**: the last 10 words searched
+(or, from Milestone 3, tapped as links), newest first, with no repeats. Each word
+drops off 24 hours after it was last used. Tapping a word runs it again exactly
+like a typed search. The button uses the Home icon size and colour. The list is
+kept on the iPad only.
 
 ### I. Typography globals
 
