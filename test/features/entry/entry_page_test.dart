@@ -1,0 +1,222 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:lexomasticon/app/ui_keys.dart';
+import 'package:lexomasticon/core/design/design_defaults.dart';
+import 'package:lexomasticon/core/markdown/entry_parser.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
+
+import '../../helpers/pump_app.dart';
+
+final _copy = kDefaultDesignConfig.copy;
+
+Future<void> _search(WidgetTester tester, String word) async {
+  await tester.enterText(
+    find.byKey(UiKeys.searchField, skipOffstage: false),
+    word,
+  );
+  await tester.testTextInput.receiveAction(TextInputAction.search);
+  await tester.pumpAndSettle();
+}
+
+String _textOf(WidgetTester tester, Key key) {
+  final widget = tester.widget<Text>(find.byKey(key));
+  return widget.data ?? widget.textSpan!.toPlainText();
+}
+
+/// Every piece of text on screen.
+Iterable<String> _allText(WidgetTester tester) => tester
+    .widgetList<RichText>(find.byType(RichText))
+    .map((r) => r.text.toPlainText());
+
+Future<void> _openRecent(WidgetTester tester, String word) async {
+  await tester.tap(find.byKey(UiKeys.recentWordsButton));
+  await tester.pumpAndSettle();
+  await tester.tap(find.byKey(UiKeys.recentWord(word)));
+  await tester.pumpAndSettle();
+}
+
+void main() {
+  testWidgets('epicheirema opens a clean Surface page', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+
+    expect(find.byKey(UiKeys.searchBubble), findsNothing);
+    expect(_textOf(tester, UiKeys.entryTitle), 'epicheirema');
+    expect(_textOf(tester, UiKeys.entryPartOfSpeech), 'epicheirema (noun)');
+    expect(
+      _textOf(tester, UiKeys.entryDefinition),
+      startsWith('Elementary Definition: A sophisticated form of syllogism'),
+    );
+    expect(
+      tester
+          .widget<Text>(
+            find.descendant(
+              of: find.byKey(UiKeys.entryRelated),
+              matching: find.byType(Text),
+            ),
+          )
+          .textSpan!
+          .toPlainText(),
+      'Related Entries: dialectic • syllogism • prosyllogism • aristotle',
+    );
+    expect(find.text(_copy.entryWorksButton), findsOneWidget);
+    for (final text in _allText(tester)) {
+      expect(text, isNot(contains('*')), reason: text);
+      expect(text, isNot(contains('[[')), reason: text);
+      expect(text, isNot(contains('#')), reason: text);
+      expect(text, isNot(contains('`')), reason: text);
+    }
+    // Home, history and the counter stay on the entry page.
+    expect(find.byKey(UiKeys.homeAnchor), findsOneWidget);
+    expect(find.byKey(UiKeys.recentWordsButton), findsOneWidget);
+    expect(find.text('${kTestCorpus.entryCount} entries'), findsOneWidget);
+  });
+
+  testWidgets('the title is a header; With The Works is a button', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+    expect(
+      tester.getSemantics(find.byKey(UiKeys.entryTitle)),
+      isSemantics(label: 'epicheirema', isHeader: true),
+    );
+    expect(
+      tester.getSemantics(find.byKey(UiKeys.worksButton)),
+      isSemantics(
+        label: _copy.entryWorksButton,
+        isButton: true,
+        hasTapAction: true,
+      ),
+    );
+  });
+
+  testWidgets('any case finds the same entry', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'Epicheirema');
+    expect(_textOf(tester, UiKeys.entryTitle), 'epicheirema');
+  });
+
+  testWidgets('every bundled entry opens its Surface page', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadLandscape);
+    for (final entry in kTestCorpus.entries) {
+      await _search(tester, entry.title);
+      expect(_textOf(tester, UiKeys.entryTitle), entry.displayTitle);
+      expect(tester.takeException(), isNull, reason: entry.id);
+      await tester.tap(find.byKey(UiKeys.homeAnchor));
+      await tester.pumpAndSettle();
+    }
+  });
+
+  testWidgets('a miss says so; a partial word offers suggestions', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'xyz');
+    expect(find.text(_copy.notFoundLine('xyz')), findsOneWidget);
+    expect(find.byKey(UiKeys.entryTitle), findsNothing);
+
+    await _search(tester, 'epi');
+    expect(find.text(_copy.notFoundLine('epi')), findsOneWidget);
+    await tester.tap(find.byKey(UiKeys.suggestion('epicheirema')));
+    await tester.pumpAndSettle();
+    expect(_textOf(tester, UiKeys.entryTitle), 'epicheirema');
+  });
+
+  testWidgets('a miss is not added to Recent Words', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'xyz');
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    expect(find.text(_copy.recentWordsEmpty), findsOneWidget);
+  });
+
+  testWidgets('Home from an entry page returns to an empty hub', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'deception');
+    await tester.tap(find.byKey(UiKeys.homeAnchor));
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.entryTitle), findsNothing);
+    final field = tester.widget<TextField>(find.byKey(UiKeys.searchField));
+    expect(field.controller!.text, isEmpty);
+  });
+
+  testWidgets('With The Works shows the Milestone 3 note', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+    expect(find.byKey(UiKeys.worksNotice), findsNothing);
+    await tester.tap(find.byKey(UiKeys.worksButton));
+    await tester.pumpAndSettle();
+    expect(find.text(_copy.entryWorksPending), findsOneWidget);
+  });
+
+  testWidgets('Recent Words opens entries from home and from an entry page', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+    await tester.tap(find.byKey(UiKeys.homeAnchor));
+    await tester.pumpAndSettle();
+
+    await _openRecent(tester, 'epicheirema');
+    expect(_textOf(tester, UiKeys.entryTitle), 'epicheirema');
+
+    await tester.tap(find.byKey(UiKeys.homeAnchor));
+    await tester.pumpAndSettle();
+    await _search(tester, 'deception');
+    await _openRecent(tester, 'epicheirema');
+    expect(_textOf(tester, UiKeys.entryTitle), 'epicheirema');
+    // Replaced, not stacked: one entry page, and back leads home.
+    expect(find.byKey(UiKeys.entryTitle, skipOffstage: false), findsOneWidget);
+    final navigator = tester.state<NavigatorState>(find.byType(Navigator));
+    navigator.pop();
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.searchBubble), findsOneWidget);
+  });
+
+  testWidgets('Case Flattening: lowercase unless a proper noun', (
+    tester,
+  ) async {
+    final index = CorpusIndex([
+      parseEntry(
+        '---\ntype: lexical_seed\nis_proper_noun: false\n---\n# Epicheirema\n',
+        fileName: 'epicheirema.md',
+      ),
+      parseEntry(
+        '---\ntype: encyclopedia\nis_proper_noun: true\n---\n# Byzantium\n',
+        fileName: 'byzantium.md',
+      ),
+    ]);
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(index),
+    );
+    await _search(tester, 'epicheirema');
+    expect(_textOf(tester, UiKeys.entryTitle), 'epicheirema');
+    expect(
+      _textOf(tester, UiKeys.entryDefinition),
+      contains(_copy.entryDefinitionMissing),
+    );
+    await tester.tap(find.byKey(UiKeys.homeAnchor));
+    await tester.pumpAndSettle();
+    await _search(tester, 'byzantium');
+    expect(_textOf(tester, UiKeys.entryTitle), 'Byzantium');
+    expect(find.byKey(UiKeys.entryRelated), findsNothing);
+  });
+
+  testWidgets('a library that fails to load says so', (tester) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: const FixedCorpusRepository(null),
+    );
+    expect(find.text(_copy.searchLibraryUnavailable), findsOneWidget);
+    await _search(tester, 'epicheirema');
+    expect(find.byKey(UiKeys.entryTitle), findsNothing);
+    expect(find.text(_copy.entryCounterPlaceholder), findsOneWidget);
+  });
+}

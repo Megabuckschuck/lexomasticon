@@ -13,6 +13,7 @@ class ColorTokens {
     required this.textPrimary,
     required this.textSecondary,
     required this.textMuted,
+    required this.familyBoxBorder,
     required this.accentCrimson,
     required this.accentPurple,
     required this.focusRingOpacity,
@@ -51,6 +52,11 @@ class ColorTokens {
         fallback.pressedOverlayOpacity,
         max: 1,
       ),
+      familyBoxBorder: readColor(
+        json,
+        'familyBoxBorder',
+        fallback.familyBoxBorder,
+      ),
     );
   }
 
@@ -60,6 +66,9 @@ class ColorTokens {
   final Color textPrimary;
   final Color textSecondary;
   final Color textMuted;
+
+  /// The Related Entries box outline.
+  final Color familyBoxBorder;
   final Color accentCrimson;
   final Color accentPurple;
   final double focusRingOpacity;
@@ -73,6 +82,7 @@ class ColorTokens {
     Color? textPrimary,
     Color? textSecondary,
     Color? textMuted,
+    Color? familyBoxBorder,
     Color? accentCrimson,
     Color? accentPurple,
     double? focusRingOpacity,
@@ -92,6 +102,7 @@ class ColorTokens {
       selectionOpacity: selectionOpacity ?? this.selectionOpacity,
       pressedOverlayOpacity:
           pressedOverlayOpacity ?? this.pressedOverlayOpacity,
+      familyBoxBorder: familyBoxBorder ?? this.familyBoxBorder,
     );
   }
 }
@@ -125,6 +136,9 @@ class TypographyTokens {
     required this.homeLabelFontWeight,
     required this.counterFontSize,
     required this.counterTabularFigures,
+    required this.entryTitleFontSize,
+    required this.entryTitleFontWeight,
+    required this.entryBodyFontSize,
   });
 
   factory TypographyTokens.fromJson(
@@ -231,6 +245,21 @@ class TypographyTokens {
         'counterTabularFigures',
         fallback.counterTabularFigures,
       ),
+      entryTitleFontSize: readDouble(
+        json,
+        'entryTitleFontSize',
+        fallback.entryTitleFontSize,
+      ),
+      entryTitleFontWeight: readFontWeight(
+        json,
+        'entryTitleFontWeight',
+        fallback.entryTitleFontWeight,
+      ),
+      entryBodyFontSize: readDouble(
+        json,
+        'entryBodyFontSize',
+        fallback.entryBodyFontSize,
+      ),
     );
   }
 
@@ -260,6 +289,13 @@ class TypographyTokens {
   final double counterFontSize;
   final bool counterTabularFigures;
 
+  /// Entry page: the word title.
+  final double entryTitleFontSize;
+  final FontWeight entryTitleFontWeight;
+
+  /// Entry page: part of speech, definition and Related Entries.
+  final double entryBodyFontSize;
+
   /// Note: `fontFamily` cannot be reset to `null` through `copyWith`; build a
   /// new [TypographyTokens] for that.
   TypographyTokens copyWith({
@@ -287,6 +323,9 @@ class TypographyTokens {
     FontWeight? homeLabelFontWeight,
     double? counterFontSize,
     bool? counterTabularFigures,
+    double? entryTitleFontSize,
+    FontWeight? entryTitleFontWeight,
+    double? entryBodyFontSize,
   }) {
     return TypographyTokens(
       fontFamily: fontFamily ?? this.fontFamily,
@@ -314,6 +353,9 @@ class TypographyTokens {
       counterFontSize: counterFontSize ?? this.counterFontSize,
       counterTabularFigures:
           counterTabularFigures ?? this.counterTabularFigures,
+      entryTitleFontSize: entryTitleFontSize ?? this.entryTitleFontSize,
+      entryTitleFontWeight: entryTitleFontWeight ?? this.entryTitleFontWeight,
+      entryBodyFontSize: entryBodyFontSize ?? this.entryBodyFontSize,
     );
   }
 }

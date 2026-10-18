@@ -1,6 +1,6 @@
 // This file is the control panel. Change a value here; a new build shows it.
 //
-// Every word, size, gap and colour on the home canvas comes from
+// Every word, size, gap and colour on the canvas comes from
 // `kDefaultDesignConfig` below. The screens themselves contain no visual
 // values. See docs/SETTINGS_GUIDE.md for a map of which setting controls
 // which element.
@@ -26,6 +26,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     textPrimary: Color(0xFFE6E4DF), // title, search input (off-white)
     textSecondary: Color(0xFFB4B8BE), // canopy links, Home (silver)
     textMuted: Color(0xFF8C9199), // flavour text, counter, notice
+    familyBoxBorder: Color(0xFF3A3F47), // Related Entries box outline
     accentCrimson: Color(0xFFC2414B), // muted crimson
     accentPurple: Color(0xFF8B6CEF), // Obsidian-like purple alternative
     focusRingOpacity: 1.0,
@@ -59,6 +60,9 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     homeLabelFontWeight: FontWeight.w500,
     counterFontSize: 13.0,
     counterTabularFigures: true,
+    entryTitleFontSize: 40.0,
+    entryTitleFontWeight: FontWeight.w700,
+    entryBodyFontSize: 18.0,
   ),
 
   // Spacing, in logical pixels.
@@ -75,6 +79,11 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     groundHorizontal: 24.0,
     groundBottom: 12.0,
     homeIconLabelGap: 6.0,
+    entryTop: 48.0, // above the entry title
+    entryTitleGap: 4.0, // title to part-of-speech line
+    entryBlockGap: 28.0, // between the entry's blocks
+    familyBoxPadding: 16.0,
+    suggestionGap: 4.0, // between suggested words
   ),
 
   // Component sizes, in logical pixels.
@@ -88,6 +97,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     minTapTarget: 44.0,
     homeIconSize: 20.0,
     groundHeight: 56.0,
+    familyBoxBorderWidth: 1.0,
+    familyBoxCornerRadius: 12.0,
   ),
 
   // J. Layout and orientation.
@@ -101,10 +112,15 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     flavourMaxLines: 2,
     maxTextScale: 1.3,
     reserveNoticeSpace: true,
+    suggestionLimit: 5,
   ),
 
   // Motion, in milliseconds.
-  motion: MotionTokens(noticeFadeMs: 180, focusBorderMs: 150),
+  motion: MotionTokens(
+    noticeFadeMs: 180,
+    focusBorderMs: 150,
+    pageTransitionMs: 300,
+  ),
 
   // Every user-visible string.
   copy: CopyStrings(
@@ -121,15 +137,23 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     flavourText: '[Flavour text placeholder]', // PLACEHOLDER copy
     searchHint: '', // empty bubble
     searchSemanticsLabel: 'Search Lexomasticon',
-    // TEMPORARY: removed when word search lands in Milestone 2.
-    searchPendingMessage: 'Word search arrives in Milestone 2.',
+    searchNotFound: 'No entry for "{query}" yet.',
+    searchLibraryUnavailable: "The library couldn't be loaded.",
+    entryPartOfSpeechFormat: '{word} ({pos})',
+    entryDefinitionLabel: 'Elementary Definition:',
+    entryDefinitionMissing: 'Definition not yet written.',
+    entryRelatedLabel: 'Related Entries:',
+    entryRelatedSeparator: ' • ',
+    entryWorksButton: 'View With The Works',
+    // TEMPORARY: replaced by The Works view in Milestone 3.
+    entryWorksPending: 'The Works arrives in Milestone 3.',
     homeLabel: 'Home',
     homeSemanticsLabel: 'Return home',
     recentWordsLabel: 'Recent words',
     recentWordsEmpty: 'No recent words yet',
     entryCounterFormatOne: '{count} entry',
     entryCounterFormatMany: '{count} entries',
-    entryCounterPlaceholder: '— entries', // until M2 wires the real count
+    entryCounterPlaceholder: '— entries', // until the library has loaded
     entryCounterSemanticsFormat: '{count} entries in the library',
     entryCounterSemanticsFormatOne: '{count} entry in the library',
     entryCounterSemanticsPlaceholder: 'Entry count not available yet',

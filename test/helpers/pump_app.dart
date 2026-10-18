@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -5,6 +7,9 @@ import 'package:lexomasticon/app/app.dart';
 import 'package:lexomasticon/core/design/design_config.dart';
 import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
+import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
+import 'package:lexomasticon/features/corpus/corpus_repository.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 
@@ -23,15 +28,34 @@ class FixedEntryCountRepository implements EntryCountRepository {
   Future<int?> countEntries() async => value;
 }
 
+/// Serves a fixed index, or fails when [index] is null.
+class FixedCorpusRepository implements CorpusRepository {
+  const FixedCorpusRepository(this.index);
+
+  final CorpusIndex? index;
+
+  @override
+  Future<CorpusIndex> load() async => index ?? (throw StateError('no corpus'));
+}
+
+/// The real bundled library, read from assets/corpus/ with dart:io (no
+/// isolate, so it works inside widget tests).
+final CorpusIndex kTestCorpus = buildCorpusIndex(<CorpusFile>[
+  for (final f in Directory('assets/corpus').listSync().whereType<File>())
+    if (f.path.endsWith('.md')) (name: f.path, source: f.readAsStringSync()),
+]);
+
 /// Pumps [LexomasticonApp] in a fake iPad view of logical [size].
 ///
 /// Safe-area insets are 24 top / 20 bottom (logical). [keyboard] is the
-/// software-keyboard height in logical pixels (0 = no keyboard).
+/// software-keyboard height in logical pixels (0 = no keyboard). [corpus]
+/// defaults to the real bundled library.
 Future<void> pumpLexomasticon(
   WidgetTester tester, {
   required Size size,
   DesignConfig? config,
   EntryCountRepository? repo,
+  CorpusRepository? corpus,
   double keyboard = 0,
   Map<String, Object?> designEdits = const <String, Object?>{},
   DesignEditsSaver? saveDesignEdits,
@@ -43,15 +67,19 @@ Future<void> pumpLexomasticon(
   tester.view.viewInsets = FakeViewPadding(bottom: keyboard * 2);
   addTearDown(tester.view.reset);
 
+  final cubit = CorpusCubit(corpus ?? FixedCorpusRepository(kTestCorpus));
+  addTearDown(cubit.close);
   await tester.pumpWidget(
     LexomasticonApp(
       initialConfig: config ?? kDefaultDesignConfig,
-      entryCountRepository: repo ?? const PlaceholderEntryCountRepository(),
+      corpus: cubit,
+      entryCountRepository: repo ?? CorpusEntryCountRepository(cubit),
       designEdits: designEdits,
       saveDesignEdits: saveDesignEdits,
       recentWords: recentWords,
     ),
   );
+  await cubit.load();
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }

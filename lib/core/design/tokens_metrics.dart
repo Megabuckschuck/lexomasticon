@@ -21,6 +21,11 @@ class SpacingTokens {
     required this.groundHorizontal,
     required this.groundBottom,
     required this.homeIconLabelGap,
+    required this.entryTop,
+    required this.entryTitleGap,
+    required this.entryBlockGap,
+    required this.familyBoxPadding,
+    required this.suggestionGap,
   });
 
   factory SpacingTokens.fromJson(
@@ -72,6 +77,15 @@ class SpacingTokens {
         'homeIconLabelGap',
         fallback.homeIconLabelGap,
       ),
+      entryTop: readDouble(json, 'entryTop', fallback.entryTop),
+      entryTitleGap: readDouble(json, 'entryTitleGap', fallback.entryTitleGap),
+      entryBlockGap: readDouble(json, 'entryBlockGap', fallback.entryBlockGap),
+      familyBoxPadding: readDouble(
+        json,
+        'familyBoxPadding',
+        fallback.familyBoxPadding,
+      ),
+      suggestionGap: readDouble(json, 'suggestionGap', fallback.suggestionGap),
     );
   }
 
@@ -89,6 +103,11 @@ class SpacingTokens {
   final double groundHorizontal;
   final double groundBottom;
   final double homeIconLabelGap;
+  final double entryTop;
+  final double entryTitleGap;
+  final double entryBlockGap;
+  final double familyBoxPadding;
+  final double suggestionGap;
 
   SpacingTokens copyWith({
     double? screenHorizontal,
@@ -103,6 +122,11 @@ class SpacingTokens {
     double? groundHorizontal,
     double? groundBottom,
     double? homeIconLabelGap,
+    double? entryTop,
+    double? entryTitleGap,
+    double? entryBlockGap,
+    double? familyBoxPadding,
+    double? suggestionGap,
   }) {
     return SpacingTokens(
       screenHorizontal: screenHorizontal ?? this.screenHorizontal,
@@ -119,6 +143,11 @@ class SpacingTokens {
       groundHorizontal: groundHorizontal ?? this.groundHorizontal,
       groundBottom: groundBottom ?? this.groundBottom,
       homeIconLabelGap: homeIconLabelGap ?? this.homeIconLabelGap,
+      entryTop: entryTop ?? this.entryTop,
+      entryTitleGap: entryTitleGap ?? this.entryTitleGap,
+      entryBlockGap: entryBlockGap ?? this.entryBlockGap,
+      familyBoxPadding: familyBoxPadding ?? this.familyBoxPadding,
+      suggestionGap: suggestionGap ?? this.suggestionGap,
     );
   }
 }
@@ -136,6 +165,8 @@ class SizeTokens {
     required this.minTapTarget,
     required this.homeIconSize,
     required this.groundHeight,
+    required this.familyBoxBorderWidth,
+    required this.familyBoxCornerRadius,
   });
 
   factory SizeTokens.fromJson(
@@ -172,6 +203,16 @@ class SizeTokens {
       minTapTarget: readDouble(json, 'minTapTarget', fallback.minTapTarget),
       homeIconSize: readDouble(json, 'homeIconSize', fallback.homeIconSize),
       groundHeight: readDouble(json, 'groundHeight', fallback.groundHeight),
+      familyBoxBorderWidth: readDouble(
+        json,
+        'familyBoxBorderWidth',
+        fallback.familyBoxBorderWidth,
+      ),
+      familyBoxCornerRadius: readDouble(
+        json,
+        'familyBoxCornerRadius',
+        fallback.familyBoxCornerRadius,
+      ),
     );
   }
 
@@ -184,6 +225,8 @@ class SizeTokens {
   final double minTapTarget;
   final double homeIconSize;
   final double groundHeight;
+  final double familyBoxBorderWidth;
+  final double familyBoxCornerRadius;
 
   SizeTokens copyWith({
     double? searchMaxWidth,
@@ -195,6 +238,8 @@ class SizeTokens {
     double? minTapTarget,
     double? homeIconSize,
     double? groundHeight,
+    double? familyBoxBorderWidth,
+    double? familyBoxCornerRadius,
   }) {
     return SizeTokens(
       searchMaxWidth: searchMaxWidth ?? this.searchMaxWidth,
@@ -207,6 +252,9 @@ class SizeTokens {
       minTapTarget: minTapTarget ?? this.minTapTarget,
       homeIconSize: homeIconSize ?? this.homeIconSize,
       groundHeight: groundHeight ?? this.groundHeight,
+      familyBoxBorderWidth: familyBoxBorderWidth ?? this.familyBoxBorderWidth,
+      familyBoxCornerRadius:
+          familyBoxCornerRadius ?? this.familyBoxCornerRadius,
     );
   }
 }
@@ -224,6 +272,7 @@ class LayoutTokens {
     required this.flavourMaxLines,
     required this.maxTextScale,
     required this.reserveNoticeSpace,
+    required this.suggestionLimit,
   });
 
   factory LayoutTokens.fromJson(
@@ -285,6 +334,12 @@ class LayoutTokens {
         'reserveNoticeSpace',
         fallback.reserveNoticeSpace,
       ),
+      suggestionLimit: readInt(
+        json,
+        'suggestionLimit',
+        fallback.suggestionLimit,
+        min: 0,
+      ),
     );
   }
 
@@ -311,6 +366,9 @@ class LayoutTokens {
   /// Keeps room for the search notice so the stack doesn't jump on submit.
   final bool reserveNoticeSpace;
 
+  /// How many words a missed search suggests (0 = none).
+  final int suggestionLimit;
+
   LayoutTokens copyWith({
     double? contentMaxWidth,
     double? searchWidthFraction,
@@ -321,6 +379,7 @@ class LayoutTokens {
     int? flavourMaxLines,
     double? maxTextScale,
     bool? reserveNoticeSpace,
+    int? suggestionLimit,
   }) {
     return LayoutTokens(
       contentMaxWidth: contentMaxWidth ?? this.contentMaxWidth,
@@ -335,6 +394,7 @@ class LayoutTokens {
       flavourMaxLines: flavourMaxLines ?? this.flavourMaxLines,
       maxTextScale: maxTextScale ?? this.maxTextScale,
       reserveNoticeSpace: reserveNoticeSpace ?? this.reserveNoticeSpace,
+      suggestionLimit: suggestionLimit ?? this.suggestionLimit,
     );
   }
 }
@@ -343,7 +403,11 @@ class LayoutTokens {
 /// widgets as [Duration]s.
 @immutable
 class MotionTokens {
-  const MotionTokens({required this.noticeFadeMs, required this.focusBorderMs});
+  const MotionTokens({
+    required this.noticeFadeMs,
+    required this.focusBorderMs,
+    required this.pageTransitionMs,
+  });
 
   factory MotionTokens.fromJson(
     Map<String, Object?> json, {
@@ -352,19 +416,33 @@ class MotionTokens {
     return MotionTokens(
       noticeFadeMs: readInt(json, 'noticeFadeMs', fallback.noticeFadeMs),
       focusBorderMs: readInt(json, 'focusBorderMs', fallback.focusBorderMs),
+      pageTransitionMs: readInt(
+        json,
+        'pageTransitionMs',
+        fallback.pageTransitionMs,
+      ),
     );
   }
 
   final int noticeFadeMs;
   final int focusBorderMs;
 
+  /// Opening an entry page (and going back).
+  final int pageTransitionMs;
+
   Duration get noticeFade => Duration(milliseconds: noticeFadeMs);
   Duration get focusBorder => Duration(milliseconds: focusBorderMs);
+  Duration get pageTransition => Duration(milliseconds: pageTransitionMs);
 
-  MotionTokens copyWith({int? noticeFadeMs, int? focusBorderMs}) {
+  MotionTokens copyWith({
+    int? noticeFadeMs,
+    int? focusBorderMs,
+    int? pageTransitionMs,
+  }) {
     return MotionTokens(
       noticeFadeMs: noticeFadeMs ?? this.noticeFadeMs,
       focusBorderMs: focusBorderMs ?? this.focusBorderMs,
+      pageTransitionMs: pageTransitionMs ?? this.pageTransitionMs,
     );
   }
 }

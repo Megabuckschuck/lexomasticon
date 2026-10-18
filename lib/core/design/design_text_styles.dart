@@ -105,4 +105,34 @@ class DesignTextStyles {
           : null,
     );
   }
+
+  TextStyle get entryTitle {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.entryTitleFontSize,
+      fontWeight: t.entryTitleFontWeight,
+      height: t.titleLineHeight,
+      color: config.colors.textPrimary,
+    );
+  }
+
+  /// Entry body text: definition and Related Entries words.
+  TextStyle get entryBody {
+    final t = config.typography;
+    return TextStyle(
+      fontFamily: t.fontFamily,
+      fontSize: t.entryBodyFontSize,
+      height: t.bodyLineHeight,
+      color: config.colors.textPrimary,
+    );
+  }
+
+  /// Part-of-speech line and the definition / Related Entries labels.
+  TextStyle get entryMeta =>
+      entryBody.copyWith(color: config.colors.textSecondary);
+
+  /// The "Definition not yet written." placeholder.
+  TextStyle get entryMissing =>
+      entryBody.copyWith(color: config.colors.textMuted);
 }

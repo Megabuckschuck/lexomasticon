@@ -1,54 +1,108 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-/// `pendingFeature`: a word was submitted, but lookup arrives in M2.
-enum SearchStatus { idle, pendingFeature }
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
+import 'package:lexomasticon/features/corpus/domain/entry.dart';
+
+/// `searching`: waiting for the library to finish loading.
+enum SearchStatus { idle, searching, found, notFound }
 
 @immutable
 class SearchState {
-  const SearchState({this.query = '', this.status = SearchStatus.idle});
+  const SearchState({
+    this.query = '',
+    this.status = SearchStatus.idle,
+    this.entry,
+    this.suggestions = const <Entry>[],
+  });
 
   /// The text currently in the search bubble (kept in sync via `changed`).
   final String query;
   final SearchStatus status;
 
+  /// The entry that was found (status `found`).
+  final Entry? entry;
+
+  /// Prefix matches for a missed search (status `notFound`).
+  final List<Entry> suggestions;
+
   @override
   bool operator ==(Object other) =>
-      other is SearchState && other.query == query && other.status == status;
+      other is SearchState &&
+      other.query == query &&
+      other.status == status &&
+      other.entry == entry &&
+      listEquals(other.suggestions, suggestions);
 
   @override
-  int get hashCode => Object.hash(query, status);
+  int get hashCode =>
+      Object.hash(query, status, entry, Object.hashAll(suggestions));
 }
 
+/// Looks words up in the library. It never navigates: the home page listens
+/// for `found` and opens the entry.
 class SearchCubit extends Cubit<SearchState> {
-  SearchCubit({void Function(String word)? onSearch})
-    : _onSearch = onSearch,
-      super(const SearchState());
+  SearchCubit({
+    required Future<CorpusIndex?> corpus,
+    int Function()? suggestionLimit,
+    void Function(String word)? onSearch,
+  }) : _corpus = corpus,
+       _suggestionLimit = suggestionLimit,
+       _onSearch = onSearch,
+       super(const SearchState());
 
-  /// Told about every non-blank search (feeds Recent Words).
+  /// Completes with the index, or null if the library failed to load.
+  final Future<CorpusIndex?> _corpus;
+  final int Function()? _suggestionLimit;
+
+  /// Told the title of every entry found (feeds Recent Words). Misses are
+  /// not reported.
   final void Function(String word)? _onSearch;
 
-  /// Called on every keystroke. Editing clears any pending notice.
+  /// Called on every keystroke. Editing clears any notice.
   void changed(String text) => emit(SearchState(query: text));
 
   /// Called when the keyboard's Search key is pressed.
-  void submit() {
-    final bool isBlank = state.query.trim().isEmpty;
-    if (!isBlank) {
-      _onSearch?.call(state.query);
+  Future<void> submit() async {
+    final String query = state.query;
+    if (query.trim().isEmpty) {
+      emit(SearchState(query: query));
+      return;
     }
-    emit(
-      SearchState(
-        query: state.query,
-        status: isBlank ? SearchStatus.idle : SearchStatus.pendingFeature,
-      ),
+    final SearchState searching = SearchState(
+      query: query,
+      status: SearchStatus.searching,
     );
+    emit(searching);
+    final CorpusIndex? index = await _corpus;
+    // Typing, Home or a newer search while waiting wins.
+    if (isClosed || !identical(state, searching)) {
+      return;
+    }
+    if (index == null) {
+      emit(SearchState(query: query));
+      return;
+    }
+    final Entry? entry = index.lookup(query);
+    if (entry == null) {
+      emit(
+        SearchState(
+          query: query,
+          status: SearchStatus.notFound,
+          suggestions: index.suggest(query, _suggestionLimit?.call() ?? 0),
+        ),
+      );
+      return;
+    }
+    emit(SearchState(query: query, status: SearchStatus.found, entry: entry));
+    _onSearch?.call(entry.title);
   }
 
-  /// Runs [word] as if it had been typed and submitted (Recent Words taps).
-  void search(String word) {
+  /// Runs [word] as if it had been typed and submitted (Recent Words and
+  /// suggestion taps).
+  Future<void> search(String word) {
     changed(word);
-    submit();
+    return submit();
   }
 
   /// Home: back to an empty, idle search. Because the query is real state,
