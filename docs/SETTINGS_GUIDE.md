@@ -1,10 +1,12 @@
-# Lexomasticon: Settings Guide (Milestone 1)
+# Lexomasticon: Settings Guide (Milestones 1 and 2)
 
-This guide shows where each visual setting on the home canvas lives.
+This guide shows where each visual setting on the home canvas and the entry
+page lives.
 
 ## 1. One place controls the look
 
-Every word, size, gap and colour on the home canvas comes from one file:
+Every word, size, gap and colour on the home canvas and the entry page comes
+from one file:
 
 ```
 lib/core/design/design_defaults.dart
@@ -23,8 +25,10 @@ you make it:
 - **Show or hide:** flavour text (ON/OFF), top links, search icon, the word
   "Home", the entry counter, capitals and italics
 - **Wording:** title, tagline, flavour text, the three top-link labels, Home
-  label and counter wording
-- **Text:** sizes, weights, letter spacing and line spacing
+  label, counter wording, the "no entry" message, the entry page labels and the
+  With The Works button
+- **Text:** sizes, weights, letter spacing and line spacing, including the entry
+  title and definition sizes
 - **Spacing** and **search bubble and layout:** gaps, margins, bubble size and
   how high the title sits
 
@@ -39,8 +43,7 @@ final values), send the values and they are written into a new build.
 override stored on the device (`DesignEditsStore`), applied on top of the
 defaults and the bundled override below. The panel's rows are listed in
 `lib/core/design/design_panel_spec.dart`. For a permanent change, edit
-`design_defaults.dart`, or put only edit `design_defaults.dart`, or put only
-the changed values in `assets/config/design_overrides.json`, for example:
+`design_defaults.dart`, or put only the changed values in `assets/config/design_overrides.json`, for example:
 
 ```json
 { "accent": "purple", "typography": { "taglineFontSize": 28 } }
@@ -81,6 +84,7 @@ Setting names are written as `group.name` (for example `copy.tagline`).
 | Title, typed text | `colors.textPrimary` | `#E6E4DF` | Off-white |
 | Canopy links, Home | `colors.textSecondary` | `#B4B8BE` | Silver-grey |
 | Flavour text, counter, notes | `colors.textMuted` | `#8C9199` | Quieter grey |
+| Related Entries box outline | `colors.familyBoxBorder` | `#3A3F47` | Entry page box |
 | Crimson accent | `colors.accentCrimson` | `#C2414B` | Muted crimson |
 | Purple accent | `colors.accentPurple` | `#8B6CEF` | Obsidian-like purple |
 | **Which accent is used** | `accent` | `crimson` | `crimson` or `purple` |
@@ -167,11 +171,16 @@ spacing 1.5 = 54 points.
 | Magnifier icon | `toggles.showSearchIcon` | `true` (`false` = a fully empty bubble) |
 | Magnifier icon size | `sizes.searchIconSize` | `20` |
 | Typed text size | `typography.searchFontSize` | `18` |
-| Note after pressing Search | `copy.searchPendingMessage` | `Word search arrives in Milestone 2.` |
-| Note text size / gap below the bubble | `typography.noticeFontSize`, `spacing.searchToNoticeGap` | `15`, `16` |
+| Message when a word has no entry | `copy.searchNotFound` | `No entry for "{query}" yet.` |
+| How many suggestions a miss offers | `layout.suggestionLimit` | `5` (`0` = none) |
+| Gap between suggested words | `spacing.suggestionGap` | `4` |
+| Message if the library can't be loaded | `copy.searchLibraryUnavailable` | `The library couldn't be loaded.` |
+| Message text size / gap below the bubble | `typography.noticeFontSize`, `spacing.searchToNoticeGap` | `15`, `16` |
 
-The note after pressing Search is **temporary until Milestone 2**, when real
-word search replaces it.
+`{query}` is replaced by the word that was typed. A search ignores capitals,
+and treats spaces and hyphens alike (`bidiurnal seismic pulse` finds
+`bidiurnal-seismic-pulse`). When nothing matches, words that start with what was
+typed are offered below the message; tapping one opens it.
 
 ### H. Ground Layer (Home, Recent Words and entry counter)
 
@@ -192,13 +201,13 @@ word search replaces it.
 
 `{count}` is replaced by the number of entries. Home is always visible; there is
 no setting to hide it. The counter shows the total number of entries in the
-library; in this milestone it shows the placeholder until the real count is
-connected in Milestone 2.
+library, counted once the library has loaded (a moment after the app opens);
+until then it shows the placeholder.
 
-The history button beside Home opens **Recent Words**: the last 10 words searched
-(or, from Milestone 3, tapped as links), newest first, with no repeats. Each word
-drops off 24 hours after it was last used. Tapping a word runs it again exactly
-like a typed search. The button uses the Home icon size and colour. The list is
+The history button beside Home opens **Recent Words**: the last 10 words found
+(or, from Milestone 3, tapped as links), newest first, with no repeats. A word
+with no entry is not added. Each word drops off 24 hours after it was last used.
+Tapping a word opens its entry again, from the home page or from an entry page. The button uses the Home icon size and colour. The list is
 kept on the iPad only.
 
 ### I. Typography globals
@@ -221,16 +230,50 @@ kept on the iPad only.
 
 Portrait and landscape both re-lay out live when the iPad is rotated.
 
+### K. Entry page (The Surface)
+
+Searching a word opens its full-canvas Standard page. The top links, Home,
+Recent Words and the counter stay in place; the entry scrolls between them when
+it is long.
+
+| Element | Setting | Current value |
+|---|---|---|
+| Title size / weight | `typography.entryTitleFontSize`, `entryTitleFontWeight` | `40`, `700` (bold) |
+| Text size (part of speech, definition, Related Entries) | `typography.entryBodyFontSize` | `18` |
+| Part-of-speech line | `copy.entryPartOfSpeechFormat` | `{word} ({pos})` |
+| Definition label | `copy.entryDefinitionLabel` | `Elementary Definition:` |
+| When an entry has no definition | `copy.entryDefinitionMissing` | `Definition not yet written.` |
+| Related Entries label | `copy.entryRelatedLabel` | `Related Entries:` |
+| Between related words | `copy.entryRelatedSeparator` | ` • ` |
+| Related Entries box outline / thickness / roundness | `colors.familyBoxBorder`, `sizes.familyBoxBorderWidth`, `sizes.familyBoxCornerRadius` | `#3A3F47`, `1`, `12` |
+| Space inside the box | `spacing.familyBoxPadding` | `16` |
+| The button | `copy.entryWorksButton` | `View With The Works` |
+| Note after tapping the button | `copy.entryWorksPending` | `The Works arrives in Milestone 3.` |
+| Space above the title | `spacing.entryTop` | `48` |
+| Title to part-of-speech line | `spacing.entryTitleGap` | `4` |
+| Between the page's blocks | `spacing.entryBlockGap` | `28` |
+| Page opening speed (milliseconds) | `motion.pageTransitionMs` | `300` |
+
+**Case Flattening:** the title is shown in lowercase unless the entry's file
+says `is_proper_noun: true`; then it is shown exactly as written in the file.
+The files themselves are never changed.
+
+The labels and text colours follow section A (silver labels, off-white text,
+quieter grey for "Definition not yet written."). The button uses the same style
+as the top links. The note after tapping it is **temporary until Milestone 3**,
+when the button opens The Works. Related words are shown as text; they become
+tappable links in Milestone 3.
+
 ## 5. Settings outside this configuration, and why
 
 - **Launch screen background** (the colour shown for a moment while the app
   opens) is set in the iOS project, because it appears before the app's own
   settings are loaded.
 - **App name and bundle identifier** live in the iOS project settings.
-- **App icon** is a placeholder in this milestone.
+- **App icon** is still a placeholder.
 
 ## 6. Later milestones
 
 The configuration is built so that the pages delivered in later milestones of
-the current contract (entry pages, The Works) read their visual settings from
+the current contract (The Works, the image grid) read their visual settings from
 this same file.
