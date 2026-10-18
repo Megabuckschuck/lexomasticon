@@ -1,0 +1,35 @@
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+
+import '../../tool/sync_corpus.dart';
+
+void main() {
+  test('assets/corpus matches the entry files at the repo root', () {
+    final root = Directory.current;
+    final plan = planCorpus(root);
+    expect(plan.included, isNotEmpty);
+    expect(
+      corpusDrift(plan, root),
+      isEmpty,
+      reason:
+          'assets/corpus is out of date. Run: dart run tool/sync_corpus.dart',
+    );
+  });
+
+  test('only typed root .md files are entries; near-misses are reported', () {
+    final dir = Directory.systemTemp.createTempSync('corpus_sync');
+    addTearDown(() => dir.deleteSync(recursive: true));
+    File(
+      '${dir.path}/Word One.md',
+    ).writeAsStringSync('markdown\n---\ntype: lexical_seed\n---\n# w');
+    File('${dir.path}/notes.md').writeAsStringSync('---\ntitle: x\n---\n');
+    File('${dir.path}/README.md').writeAsStringSync('---\ntype: x\n---\n');
+    File('${dir.path}/typo,md').writeAsStringSync('---\ntype: x\n---\n');
+    final plan = planCorpus(dir);
+    expect(plan.included.keys, <String>['word-one']);
+    expect(plan.skipped, containsAll(<String>['README.md', 'notes.md']));
+    expect(plan.nearMisses, <String>['typo,md']);
+    expect(corpusDrift(plan, dir), <String>['missing: word-one.md']);
+  });
+}
