@@ -78,4 +78,3 @@ Evidence contains multiple deep structural strata that naturally expand into ful
 
 ## Architectural Conclusion
 These crosslinks position Evidence as a central grounding node, binding together the epistemic, interpretive, and existential corridors of the Lexomasticon.
-Use code with caution
