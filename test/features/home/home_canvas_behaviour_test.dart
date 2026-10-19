@@ -9,6 +9,7 @@ import 'package:lexomasticon/core/design/design_config.dart';
 import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/core/design/tokens_copy.dart';
+import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
 
 import '../../helpers/pump_app.dart';
@@ -221,14 +222,14 @@ void main() {
   });
 
   group('search', () {
-    testWidgets('submit shows the pending notice; Home clears it', (
+    testWidgets('a missed search shows the notice; Home clears it', (
       tester,
     ) async {
       await pumpLexomasticon(tester, size: kIpadPortrait);
-      final message = _defaults.copy.searchPendingMessage;
+      final message = _defaults.copy.notFoundLine('xyz');
       expect(find.text(message), findsNothing);
 
-      await tester.enterText(find.byKey(UiKeys.searchField), 'epicheirema');
+      await tester.enterText(find.byKey(UiKeys.searchField), 'xyz');
       await tester.testTextInput.receiveAction(TextInputAction.search);
       await tester.pumpAndSettle();
       expect(find.text(message), findsOneWidget);
@@ -282,8 +283,12 @@ void main() {
   });
 
   group('entry counter', () {
-    testWidgets('placeholder repository shows the placeholder', (tester) async {
-      await pumpLexomasticon(tester, size: kIpadPortrait);
+    testWidgets('an unknown count shows the placeholder', (tester) async {
+      await pumpLexomasticon(
+        tester,
+        size: kIpadPortrait,
+        repo: const PlaceholderEntryCountRepository(),
+      );
       expect(find.text(_defaults.copy.entryCounterPlaceholder), findsOneWidget);
       expect(find.text('— entries'), findsOneWidget);
     });
@@ -295,6 +300,14 @@ void main() {
         repo: const FixedEntryCountRepository(42),
       );
       expect(find.text('42 entries'), findsOneWidget);
+    });
+
+    testWidgets('shows the real library size once it has loaded', (
+      tester,
+    ) async {
+      await pumpLexomasticon(tester, size: kIpadPortrait);
+      expect(kTestCorpus.entryCount, greaterThan(1));
+      expect(find.text('${kTestCorpus.entryCount} entries'), findsOneWidget);
     });
   });
 }

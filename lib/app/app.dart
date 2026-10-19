@@ -6,6 +6,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:lexomasticon/core/design/app_theme.dart';
 import 'package:lexomasticon/core/design/design_config.dart';
 import 'package:lexomasticon/core/design/design_config_cubit.dart';
+import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/entries/entry_counter_cubit.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
@@ -18,6 +19,7 @@ class LexomasticonApp extends StatelessWidget {
   const LexomasticonApp({
     super.key,
     required this.initialConfig,
+    required this.corpus,
     required this.entryCountRepository,
     this.designEdits = const <String, Object?>{},
     this.saveDesignEdits,
@@ -28,6 +30,9 @@ class LexomasticonApp extends StatelessWidget {
   /// Read once, when the cubit is created; later changes go through
   /// `DesignConfigCubit.replace`.
   final DesignConfig initialConfig;
+
+  /// The word library. Its owner starts `load()`; the app only reads it.
+  final CorpusCubit corpus;
   final EntryCountRepository entryCountRepository;
 
   /// Design Panel changes saved on the device, applied over [initialConfig].
@@ -49,13 +54,18 @@ class LexomasticonApp extends StatelessWidget {
             save: saveDesignEdits,
           ),
         ),
+        BlocProvider<CorpusCubit>.value(value: corpus),
         BlocProvider<RecentWordsCubit>(
           create: (_) =>
               RecentWordsCubit(initial: recentWords, save: saveRecentWords),
         ),
         BlocProvider<SearchCubit>(
-          create: (context) =>
-              SearchCubit(onSearch: context.read<RecentWordsCubit>().record),
+          create: (context) => SearchCubit(
+            corpus: corpus.ready,
+            suggestionLimit: () =>
+                context.read<DesignConfigCubit>().state.layout.suggestionLimit,
+            onSearch: context.read<RecentWordsCubit>().record,
+          ),
         ),
         BlocProvider<EntryCounterCubit>(
           create: (_) {

@@ -25,7 +25,15 @@ class CopyStrings {
     required this.flavourText,
     required this.searchHint,
     required this.searchSemanticsLabel,
-    required this.searchPendingMessage,
+    required this.searchNotFound,
+    required this.searchLibraryUnavailable,
+    required this.entryPartOfSpeechFormat,
+    required this.entryDefinitionLabel,
+    required this.entryDefinitionMissing,
+    required this.entryRelatedLabel,
+    required this.entryRelatedSeparator,
+    required this.entryWorksButton,
+    required this.entryWorksPending,
     required this.homeLabel,
     required this.homeSemanticsLabel,
     required this.recentWordsLabel,
@@ -59,10 +67,10 @@ class CopyStrings {
         'searchSemanticsLabel',
         fallback.searchSemanticsLabel,
       ),
-      searchPendingMessage: readString(
+      searchNotFound: readString(
         json,
-        'searchPendingMessage',
-        fallback.searchPendingMessage,
+        'searchNotFound',
+        fallback.searchNotFound,
       ),
       homeLabel: readString(json, 'homeLabel', fallback.homeLabel),
       homeSemanticsLabel: readString(
@@ -110,6 +118,46 @@ class CopyStrings {
         'entryCounterSemanticsPlaceholder',
         fallback.entryCounterSemanticsPlaceholder,
       ),
+      searchLibraryUnavailable: readString(
+        json,
+        'searchLibraryUnavailable',
+        fallback.searchLibraryUnavailable,
+      ),
+      entryPartOfSpeechFormat: readString(
+        json,
+        'entryPartOfSpeechFormat',
+        fallback.entryPartOfSpeechFormat,
+      ),
+      entryDefinitionLabel: readString(
+        json,
+        'entryDefinitionLabel',
+        fallback.entryDefinitionLabel,
+      ),
+      entryDefinitionMissing: readString(
+        json,
+        'entryDefinitionMissing',
+        fallback.entryDefinitionMissing,
+      ),
+      entryRelatedLabel: readString(
+        json,
+        'entryRelatedLabel',
+        fallback.entryRelatedLabel,
+      ),
+      entryRelatedSeparator: readString(
+        json,
+        'entryRelatedSeparator',
+        fallback.entryRelatedSeparator,
+      ),
+      entryWorksButton: readString(
+        json,
+        'entryWorksButton',
+        fallback.entryWorksButton,
+      ),
+      entryWorksPending: readString(
+        json,
+        'entryWorksPending',
+        fallback.entryWorksPending,
+      ),
     );
   }
 
@@ -121,7 +169,36 @@ class CopyStrings {
   final String flavourText;
   final String searchHint;
   final String searchSemanticsLabel;
-  final String searchPendingMessage;
+
+  /// A missed search; `{query}` is replaced by the typed word.
+  final String searchNotFound;
+  final String searchLibraryUnavailable;
+
+  /// The entry's part-of-speech line: `{word}` and `{pos}` are replaced.
+  final String entryPartOfSpeechFormat;
+  final String entryDefinitionLabel;
+  final String entryDefinitionMissing;
+  final String entryRelatedLabel;
+  final String entryRelatedSeparator;
+  final String entryWorksButton;
+
+  /// Shown after the With The Works button is tapped (until Milestone 3).
+  final String entryWorksPending;
+
+  /// The definition label plus the space before the definition.
+  String get definitionLead => _lead(entryDefinitionLabel);
+
+  /// The Related Entries label plus the space before the words.
+  String get relatedLead => _lead(entryRelatedLabel);
+
+  static String _lead(String label) => label.isEmpty ? '' : '$label ';
+
+  String notFoundLine(String query) =>
+      searchNotFound.replaceAll('{query}', query);
+
+  String partOfSpeechLine(String word, String pos) => entryPartOfSpeechFormat
+      .replaceAll('{word}', word)
+      .replaceAll('{pos}', pos);
   final String homeLabel;
   final String homeSemanticsLabel;
 
@@ -146,7 +223,15 @@ class CopyStrings {
     String? flavourText,
     String? searchHint,
     String? searchSemanticsLabel,
-    String? searchPendingMessage,
+    String? searchNotFound,
+    String? searchLibraryUnavailable,
+    String? entryPartOfSpeechFormat,
+    String? entryDefinitionLabel,
+    String? entryDefinitionMissing,
+    String? entryRelatedLabel,
+    String? entryRelatedSeparator,
+    String? entryWorksButton,
+    String? entryWorksPending,
     String? homeLabel,
     String? homeSemanticsLabel,
     String? recentWordsLabel,
@@ -167,7 +252,7 @@ class CopyStrings {
       flavourText: flavourText ?? this.flavourText,
       searchHint: searchHint ?? this.searchHint,
       searchSemanticsLabel: searchSemanticsLabel ?? this.searchSemanticsLabel,
-      searchPendingMessage: searchPendingMessage ?? this.searchPendingMessage,
+      searchNotFound: searchNotFound ?? this.searchNotFound,
       homeLabel: homeLabel ?? this.homeLabel,
       homeSemanticsLabel: homeSemanticsLabel ?? this.homeSemanticsLabel,
       recentWordsLabel: recentWordsLabel ?? this.recentWordsLabel,
@@ -185,6 +270,18 @@ class CopyStrings {
       entryCounterSemanticsPlaceholder:
           entryCounterSemanticsPlaceholder ??
           this.entryCounterSemanticsPlaceholder,
+      searchLibraryUnavailable:
+          searchLibraryUnavailable ?? this.searchLibraryUnavailable,
+      entryPartOfSpeechFormat:
+          entryPartOfSpeechFormat ?? this.entryPartOfSpeechFormat,
+      entryDefinitionLabel: entryDefinitionLabel ?? this.entryDefinitionLabel,
+      entryDefinitionMissing:
+          entryDefinitionMissing ?? this.entryDefinitionMissing,
+      entryRelatedLabel: entryRelatedLabel ?? this.entryRelatedLabel,
+      entryRelatedSeparator:
+          entryRelatedSeparator ?? this.entryRelatedSeparator,
+      entryWorksButton: entryWorksButton ?? this.entryWorksButton,
+      entryWorksPending: entryWorksPending ?? this.entryWorksPending,
     );
   }
 }

@@ -94,6 +94,7 @@ void main() {
     await tester.enterText(find.byKey(UiKeys.searchField), 'epicheirema');
     await tester.testTextInput.receiveAction(TextInputAction.search);
     await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.entryTitle), findsOneWidget);
 
     // Home clears the field; the word stays in Recent Words.
     await tester.tap(find.byKey(UiKeys.homeAnchor));
@@ -105,10 +106,12 @@ void main() {
     await tester.tap(find.byKey(UiKeys.recentWord('epicheirema')));
     await tester.pumpAndSettle();
 
-    final field = tester.widget<TextField>(find.byKey(UiKeys.searchField));
+    // The entry opens over home; the bubble behind it holds the word.
+    expect(find.byKey(UiKeys.entryTitle), findsOneWidget);
+    final field = tester.widget<TextField>(
+      find.byKey(UiKeys.searchField, skipOffstage: false),
+    );
     expect(field.controller!.text, 'epicheirema');
-    expect(find.byKey(UiKeys.searchNotice), findsOneWidget);
-    expect(find.text(copy.searchPendingMessage), findsOneWidget);
   });
 
   testWidgets('the history button reads "Recent words" to VoiceOver', (

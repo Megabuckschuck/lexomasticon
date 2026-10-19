@@ -4,7 +4,7 @@ import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/home/presentation/title_stack.dart';
 import 'package:lexomasticon/features/search/presentation/search_bubble.dart';
-import 'package:lexomasticon/features/search/presentation/search_pending_notice.dart';
+import 'package:lexomasticon/features/search/presentation/search_notice.dart';
 
 /// The centre block: title stack, double-space gap, search bubble, notice.
 ///
@@ -39,7 +39,7 @@ class CenterStage extends StatelessWidget {
                     TitleStack(stageWidth: stageWidth),
                     SizedBox(height: design.headerToSearchGap),
                     SearchBubble(width: design.bubbleWidthFor(stageWidth)),
-                    const SearchPendingNotice(),
+                    const SearchNotice(),
                   ],
                 ),
               ),

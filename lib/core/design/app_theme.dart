@@ -35,7 +35,9 @@ abstract final class AppTheme {
             alpha: colors.pressedOverlayOpacity,
           ),
           minimumSize: Size.square(config.sizes.minTapTarget),
-          padding: EdgeInsets.zero,
+          padding: EdgeInsets.symmetric(
+            horizontal: config.spacing.buttonPaddingH,
+          ),
           tapTargetSize: MaterialTapTargetSize.padded,
         ),
       ),

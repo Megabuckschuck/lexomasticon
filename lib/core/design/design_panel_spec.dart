@@ -200,6 +200,11 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
     _color('Flavour text and counter', 'textMuted', (c) => c.colors.textMuted),
     _color('Crimson accent', 'accentCrimson', (c) => c.colors.accentCrimson),
     _color('Purple accent', 'accentPurple', (c) => c.colors.accentPurple),
+    _color(
+      'Related Entries box outline',
+      'familyBoxBorder',
+      (c) => c.colors.familyBoxBorder,
+    ),
   ]),
   PanelSection('Show or hide', <PanelControl>[
     _toggle(
@@ -259,6 +264,22 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       _linkLabel(i),
     _copy('Search hint', 'searchHint', (c) => c.copy.searchHint),
     _copy('Home label', 'homeLabel', (c) => c.copy.homeLabel),
+    _copy('No entry found', 'searchNotFound', (c) => c.copy.searchNotFound),
+    _copy(
+      'Definition label',
+      'entryDefinitionLabel',
+      (c) => c.copy.entryDefinitionLabel,
+    ),
+    _copy(
+      'Related Entries label',
+      'entryRelatedLabel',
+      (c) => c.copy.entryRelatedLabel,
+    ),
+    _copy(
+      'With The Works button',
+      'entryWorksButton',
+      (c) => c.copy.entryWorksButton,
+    ),
     _copy(
       'Counter, one entry',
       'entryCounterFormatOne',
@@ -271,6 +292,22 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
     ),
   ]),
   PanelSection('Text', <PanelControl>[
+    _size(
+      'Entry title size',
+      'typography',
+      'entryTitleFontSize',
+      20,
+      80,
+      (c) => c.typography.entryTitleFontSize,
+    ),
+    _size(
+      'Entry definition size',
+      'typography',
+      'entryBodyFontSize',
+      12,
+      32,
+      (c) => c.typography.entryBodyFontSize,
+    ),
     _size(
       'Title size',
       'typography',
@@ -407,6 +444,14 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       0,
       80,
       (c) => c.spacing.canopyLinkGap,
+    ),
+    _size(
+      'Button inner padding',
+      'spacing',
+      'buttonPaddingH',
+      0,
+      40,
+      (c) => c.spacing.buttonPaddingH,
     ),
     _size(
       'Links to flavour text gap',

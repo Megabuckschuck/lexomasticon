@@ -1,0 +1,172 @@
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:lexomasticon/core/markdown/entry_parser.dart';
+import 'package:lexomasticon/core/markdown/markdown_text.dart';
+import 'package:lexomasticon/features/corpus/domain/entry.dart';
+
+Entry _fixture(String name) => parseEntry(
+  File('test/fixtures/corpus/$name').readAsStringSync(),
+  fileName: name,
+);
+
+List<ParseWarningKind> _kinds(Entry e) =>
+    e.warnings.map((w) => w.kind).toList();
+
+void main() {
+  test('every bundled corpus file parses with a title and a type', () {
+    final files = Directory('assets/corpus')
+        .listSync()
+        .whereType<File>()
+        .where((f) => f.path.endsWith('.md'))
+        .toList();
+    expect(files, isNotEmpty);
+    for (final f in files) {
+      final e = parseEntry(f.readAsStringSync(), fileName: f.path);
+      expect(e.title, isNotEmpty, reason: f.path);
+      expect(e.type, isNotEmpty, reason: f.path);
+      expect(_kinds(e), isNot(contains(ParseWarningKind.parseError)));
+    }
+  });
+
+  test('epicheirema: title, part of speech, definition, related', () {
+    final e = _fixture('epicheirema.md');
+    expect(e.id, 'epicheirema');
+    expect(e.title, 'epicheirema');
+    expect(e.type, 'lexical_seed');
+    expect(e.partOfSpeech, 'noun');
+    expect(e.definition, startsWith('A sophisticated form of syllogism'));
+    expect(e.related.map((l) => l.label), <String>[
+      'dialectic',
+      'syllogism',
+      'prosyllogism',
+      'aristotle',
+    ]);
+    expect(e.tags, <String>['logic', 'rhetoric', 'argumentation']);
+    expect(e.isSurfaceOnly, isFalse);
+    expect(e.sections.map((s) => s.heading), contains('Continuum Trail'));
+  });
+
+  test('deception: first paragraph only, Crosslinks, mid-body rule', () {
+    final e = _fixture('deception.md');
+    expect(e.definition, startsWith('Deception is the intentional act'));
+    expect(e.definition, endsWith('maintenance of false belief.'));
+    expect(e.definition, contains(' — '));
+    expect(e.related, hasLength(7));
+    expect(e.related.first.target, 'manipulation');
+    // The `---` rule doesn't end the file: the last section is still read.
+    expect(e.sections.last.heading, 'Architectural Conclusion');
+    final silhouette = e.sections.firstWhere(
+      (s) => s.heading == 'Semantic Silhouette',
+    );
+    expect(silhouette.subsections.map((s) => s.heading), <String>[
+      'Deception Includes',
+      'Deception Excludes',
+    ]);
+    expect(e.extra['corridor'], 'shadow-corridor');
+    expect(e.extra['lexeme_number'], 59);
+  });
+
+  test('acumen: the first list item, number stripped', () {
+    final e = _fixture('acumen.md');
+    expect(e.definition, 'Sharpness and accuracy in making decisions.');
+  });
+
+  test('k-g-mountains is a proper noun and keeps its casing', () {
+    final e = _fixture('k-g-mountains.md');
+    expect(e.isProperNoun, isTrue);
+    expect(e.displayTitle, e.title);
+  });
+
+  test('stray first and last lines are removed and warned about', () {
+    final e = _fixture('epicheirema.md');
+    expect(
+      _kinds(e),
+      containsAll(<ParseWarningKind>[
+        ParseWarningKind.strayLeadingLine,
+        ParseWarningKind.strayTrailingLine,
+      ]),
+    );
+    expect(e.sections.last.rawBody, isNot(contains('caution')));
+
+    final clean = parseEntry(
+      '---\ntype: phrase\n---\n# Carpe diem\n\n## Meaning\nSeize the day.\n',
+      fileName: 'carpe-diem.md',
+    );
+    expect(clean.warnings, isEmpty);
+    expect(clean.definition, 'Seize the day.');
+    expect(clean.isSurfaceOnly, isTrue);
+  });
+
+  test('broken input gives warnings, never exceptions', () {
+    final yaml = parseEntry(
+      '---\ntype: [unclosed\n---\n# word\n',
+      fileName: 'w.md',
+    );
+    expect(_kinds(yaml), contains(ParseWarningKind.invalidFrontMatter));
+    expect(yaml.type, 'lexical_seed');
+    expect(yaml.title, 'word');
+
+    final noFront = parseEntry('# word\n\nSome text.', fileName: 'w.md');
+    expect(
+      _kinds(noFront),
+      containsAll(<ParseWarningKind>[
+        ParseWarningKind.missingFrontMatter,
+        ParseWarningKind.missingType,
+      ]),
+    );
+
+    final noTitle = parseEntry(
+      '---\ntype: lexical_seed\n---\n## Definition\nX.',
+      fileName: 'two-words.md',
+    );
+    expect(noTitle.title, 'two words');
+    expect(_kinds(noTitle), contains(ParseWarningKind.missingTitle));
+
+    final empty = parseEntry('', fileName: 'empty.md');
+    expect(empty.title, 'empty');
+    expect(_kinds(empty), contains(ParseWarningKind.missingDefinition));
+
+    final legacy = _fixture('test-file-01.md');
+    expect(legacy.title, isNotEmpty);
+  });
+
+  test('inline markdown is stripped; arrows and dashes are kept', () {
+    expect(
+      MarkdownText.toPlain(
+        '* **bold** *em* `code` [t](u) [[a|b]] [[c#h]] <b>x</b> -> y — z',
+      ),
+      'bold em code t b c x -> y — z',
+    );
+    expect(MarkdownText.toPlain('1. First item'), 'First item');
+  });
+
+  test('tags lose a leading #; "true" counts as a proper noun', () {
+    final e = parseEntry(
+      '---\ntype: Encyclopedia\ntags: "#Geo, #adage"\n'
+      'is_proper_noun: "true"\n---\n# Byzantium\n',
+      fileName: 'Byzantium.md',
+    );
+    expect(e.id, 'byzantium');
+    expect(e.type, 'encyclopedia');
+    expect(e.tags, <String>['geo', 'adage']);
+    expect(e.isProperNoun, isTrue);
+    expect(e.displayTitle, 'Byzantium');
+  });
+
+  test('Case Flattening lowercases a title unless it is a proper noun', () {
+    final e = parseEntry(
+      '---\ntype: lexical_seed\nis_proper_noun: false\n---\n# Epicheirema\n',
+      fileName: 'epicheirema.md',
+    );
+    expect(e.title, 'Epicheirema');
+    expect(e.displayTitle, 'epicheirema');
+  });
+
+  test('a file name with a space becomes a hyphenated id', () {
+    expect(
+      slugForFileName('bidiurnal-seismic pulse.md'),
+      'bidiurnal-seismic-pulse',
+    );
+  });
+}

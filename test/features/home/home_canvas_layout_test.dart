@@ -125,8 +125,57 @@ void main() {
 
         expect(tester.takeException(), isNull);
       });
+
+      testWidgets('entry layout (deception): $label', (tester) async {
+        await pumpLexomasticon(tester, size: size, keyboard: keyboard);
+        await tester.enterText(find.byKey(UiKeys.searchField), 'deception');
+        await tester.testTextInput.receiveAction(TextInputAction.search);
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull, reason: 'no overflow');
+
+        final title = tester.getRect(find.byKey(UiKeys.entryTitle));
+        final ground = tester.getRect(find.byKey(UiKeys.groundLayer));
+        final canopy = tester.getRect(find.byKey(UiKeys.canopy));
+        expect(title.center.dx, closeTo(size.width / 2, 2), reason: 'title');
+        expect(title.top, greaterThanOrEqualTo(canopy.bottom));
+        expect(ground.bottom, lessThanOrEqualTo(size.height - keyboard + 1));
+        expect(find.byKey(UiKeys.homeAnchor), findsOneWidget);
+
+        // The long definition scrolls; the button below it can be reached
+        // above the Ground Layer, which stays pinned.
+        await tester.scrollUntilVisible(
+          find.byKey(UiKeys.worksButton),
+          100,
+          scrollable: find.descendant(
+            of: find.byKey(UiKeys.entryScroll),
+            matching: find.byType(Scrollable),
+          ),
+        );
+        final works = tester.getRect(find.byKey(UiKeys.worksButton));
+        expect(works.bottom, lessThanOrEqualTo(ground.top + 1));
+        expect(tester.getRect(find.byKey(UiKeys.groundLayer)), ground);
+        expect(tester.takeException(), isNull);
+      });
     }
   }
+
+  testWidgets('a long entry is taller than a compact window and scrolls', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kCompactWindow);
+    await tester.enterText(find.byKey(UiKeys.searchField), 'deception');
+    await tester.testTextInput.receiveAction(TextInputAction.search);
+    await tester.pumpAndSettle();
+    final position = tester
+        .state<ScrollableState>(
+          find.descendant(
+            of: find.byKey(UiKeys.entryScroll),
+            matching: find.byType(Scrollable),
+          ),
+        )
+        .position;
+    expect(position.maxScrollExtent, greaterThan(0));
+  });
 
   testWidgets('a title narrower than its box stays flush with the tagline', (
     tester,

@@ -64,7 +64,7 @@ flutter run --release -d <physical-ipad-id>
 # 7. Commit platform files + lockfile
 git add ios .metadata .gitignore pubspec.lock && git commit
 
-# 8. TestFlight (see section 5)
+# 8. TestFlight (see section 6)
 flutter build ipa --release
 open build/ios/ipa                            # upload via Transporter or Xcode Organizer
 ```
@@ -101,15 +101,43 @@ client's Apple account): Xcode → Runner target → General → Bundle Identifi
 To bundle a custom font later: add it under `assets/fonts/`, declare it in
 `pubspec.yaml`, and set `typography.fontFamily`.
 
-## 4. Testing
+## 4. The word library (corpus)
+
+The client's entry files live at the repo root and are never edited. The app
+bundles a copy of them:
+
+```bash
+dart run tool/sync_corpus.dart     # before every build, and whenever the client pushes entries
+dart run tool/corpus_report.dart   # what the engine reads from each entry, and link targets with no entry yet
+```
+
+`sync_corpus` copies every root `*.md` file whose front matter has a `type:`
+key to `assets/corpus/<slug>.md` (slug = the file name lowercased, spaces turned
+into `-`), deletes stale copies, and lists the skipped files and the near-misses
+(for example `icterohematuria,md`, which has a comma instead of a dot).
+`README.md`, `TEMPLATE.md`, `CLAUDE.md`, `PROJECT_CONTEXT.md`, `test-file-*.md`
+and `text-file-*.md` are never included. `assets/corpus/` is committed, and
+`test/corpus/corpus_sync_test.dart` fails when it is out of date. Milestone 5
+(runtime import from the iPad) replaces this step for files the client adds on
+the device.
+
+`yaml` and `markdown` (both pure Dart, no pods) are used by the parser in
+`lib/core/markdown/`.
+
+## 5. Testing
 
 `flutter test` runs:
 
 - unit tests for the config (`test/core/design/`), count formatting, and both
   cubits;
-- widget tests for the home canvas: a layout matrix (834×1194, 1194×834,
-  507×694, each with the software keyboard off and on) and a behaviour file
-  (config-driven content, accent consumers, semantics, search/Home, counter);
+- widget tests for the home canvas and the entry page: a layout matrix
+  (834×1194, 1194×834, 507×694, each with the software keyboard off and on, for
+  home and for the long `deception` entry) and behaviour files (config-driven
+  content, accent consumers, semantics, search, not-found and suggestions,
+  Home, Recent Words navigation, Case Flattening, counter);
+- unit tests for the parser (against copies of real entries in
+  `test/fixtures/corpus/` plus synthetic edge cases), the index, the corpus
+  loading and the sync guard;
 - `test/architecture/no_hardcoded_literals_test.dart`, which fails if a string,
   number (other than 0/1), hex value, `Color(`, `Colors.*` (except
   `Colors.transparent`), `Icons.*`, `Duration(`, `FontWeight.wNNN` or
@@ -119,7 +147,7 @@ To bundle a custom font later: add it under `assets/fonts/`, declare it in
 Not tested in M1: golden images (the test font differs from SF Pro), very
 narrow (320 px) windows, and text-scale stress (the clamp token stays).
 
-## 5. Delivery: TestFlight and the accent comparison
+## 6. Delivery: TestFlight and the accent comparison
 
 - **Preferred:** add the client as an **internal tester** (an App Store Connect
   user on the developer's team). Internal builds need no Beta App Review.
@@ -139,7 +167,7 @@ narrow (320 px) windows, and text-scale stress (the clamp token stays).
 
 There is no in-app accent switch.
 
-## 6. Architecture in one paragraph
+## 7. Architecture in one paragraph
 
 `DesignConfig` (immutable, `copyWith`, partial `fromJson`) is the single design
 root; defaults live in `lib/core/design/design_defaults.dart`.
@@ -148,9 +176,24 @@ defaults at start-up (never crashes; falls back to defaults).
 `DesignConfigCubit` holds the config; widgets read it with `context.design` /
 `context.styles` in `build` and `context.designRead` in callbacks.
 `MasterCanvas` is the page shell (Canopy + body + Ground Layer), so Home is
-present on every page by construction. `SearchCubit` holds the query and the M1
-"pending" status; `EntryCounterCubit` reads an `EntryCountRepository` (M1:
-placeholder returning null; M2: the corpus count).
+present on every page by construction. `EntryCounterCubit` reads an
+`EntryCountRepository`; `bootstrap` passes `CorpusEntryCountRepository`, which
+waits for the library and returns its number of distinct entries.
+
+**Corpus and search.** `parseEntry` (`lib/core/markdown/`, pure Dart, never
+throws) turns a file into an `Entry` (`lib/features/corpus/domain/`): the
+title, type, tags, `is_proper_noun`, part of speech, the Surface definition
+and Related Entries (taken from the sections named in `section_aliases.dart`),
+every section in order for The Works, and warnings. `CorpusIndex` finds an
+entry by title or id after `normalizeKey` and suggests prefix matches.
+`AssetCorpusRepository` lists `assets/corpus/` from the asset manifest and
+parses in `Isolate.run`; `CorpusCubit` (created in `bootstrap`, loaded right
+after `runApp`) exposes `ready`. `SearchCubit.submit` waits for it and emits
+`found(entry)` or `notFound(suggestions)`; only found entries reach
+`onSearch` (Recent Words, by title). `HomePage` listens for `found` and opens
+`EntryRoute` → `EntryPage` (inside `MasterCanvas`): it pushes from home and
+replaces an entry page, so entry pages never stack in M2. Home pops to the
+first route and resets the search.
 
 **Design Panel.** Long-press the title to open it
 (`lib/features/design_panel/`). Every row is data in
@@ -163,14 +206,14 @@ test round-trips every panel row through its path, so a row pointing at the
 wrong setting fails.
 
 **Recent Words.** The history button beside Home
-(`lib/features/recent_words/`) lists the last 10 searched words, newest first,
+(`lib/features/recent_words/`) lists the last 10 found words, newest first,
 with no repeats (ignoring case); each drops off 24 hours after it was last used.
-`SearchCubit(onSearch:)` records every non-blank submit and
+`SearchCubit(onSearch:)` records each found entry's title and
 `SearchCubit.search(word)` reruns one. `RecentWordsStore` (`shared_preferences`)
 saves the trail; `bootstrap` loads it, and expired words are dropped on load and
 whenever the dropdown opens.
 
-## 7. Implementation notes
+## 8. Implementation notes
 
 Choices made where the plan (rev. 2) was ambiguous or would not compile/run as
 literally written:

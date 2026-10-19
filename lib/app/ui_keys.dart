@@ -14,11 +14,20 @@ abstract final class UiKeys {
   static const Key homeAnchor = ValueKey<String>('homeAnchor');
   static const Key entryCounter = ValueKey<String>('entryCounter');
   static const Key recentWordsButton = ValueKey<String>('recentWordsButton');
+  static const Key entryScroll = ValueKey<String>('entryScroll');
+  static const Key entryTitle = ValueKey<String>('entryTitle');
+  static const Key entryPartOfSpeech = ValueKey<String>('entryPartOfSpeech');
+  static const Key entryDefinition = ValueKey<String>('entryDefinition');
+  static const Key entryRelated = ValueKey<String>('entryRelated');
+  static const Key worksButton = ValueKey<String>('worksButton');
+  static const Key worksNotice = ValueKey<String>('worksNotice');
   static const Key designPanel = ValueKey<String>('designPanel');
   static const Key designPanelReset = ValueKey<String>('designPanelReset');
   static const Key designPanelDone = ValueKey<String>('designPanelDone');
 
   static Key canopyLink(String id) => ValueKey<String>('canopyLink:$id');
+
+  static Key suggestion(String id) => ValueKey<String>('suggestion:$id');
 
   static Key recentWord(String word) => ValueKey<String>('recentWord:$word');
 

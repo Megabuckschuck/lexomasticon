@@ -1,0 +1,265 @@
+import 'package:lexomasticon/core/markdown/front_matter.dart';
+import 'package:lexomasticon/core/markdown/markdown_text.dart';
+import 'package:lexomasticon/core/markdown/section_aliases.dart';
+import 'package:lexomasticon/features/corpus/domain/entry.dart';
+
+const String _defaultType = 'lexical_seed';
+const Set<String> _knownKeys = <String>{
+  'type',
+  'tags',
+  'is_proper_noun',
+  'part_of_speech',
+};
+
+final RegExp _heading = RegExp(r'^(#{1,6})[ \t]+(.*?)[ \t#]*$');
+final RegExp _listItem = RegExp(r'^[ \t]*(?:[*+-]|\d+[.)])[ \t]+');
+final RegExp _rule = RegExp(r'^[ \t]*(?:-{3,}|\*{3,}|_{3,})[ \t]*$');
+final RegExp _caution = RegExp(
+  r'^\s*use code with caution\.?\s*$',
+  caseSensitive: false,
+);
+
+/// Reads one corpus file. Never throws: every problem becomes a warning on
+/// the returned [Entry].
+Entry parseEntry(String source, {required String fileName}) {
+  final String id = slugForFileName(fileName);
+  try {
+    return _parse(source, id);
+  } catch (error) {
+    return Entry(
+      id: id,
+      title: _titleFromId(id),
+      type: _defaultType,
+      warnings: <ParseWarning>[
+        ParseWarning(ParseWarningKind.parseError, '$error'),
+      ],
+    );
+  }
+}
+
+/// The file's lines without a BOM, with `\n` endings, and without the stray
+/// `markdown` / code-fence lines before the front matter and the
+/// `Use code with caution.` / fence lines at the end.
+List<String> cleanLines(String source, [List<ParseWarning>? warnings]) {
+  final List<String> lines = source
+      .replaceFirst('﻿', '')
+      .replaceAll('\r\n', '\n')
+      .replaceAll('\r', '\n')
+      .split('\n');
+  int start = 0;
+  bool strayLead = false;
+  while (start < lines.length && _isLeadingStray(lines[start])) {
+    strayLead |= lines[start].trim().isNotEmpty;
+    start++;
+  }
+  int end = lines.length;
+  bool strayTrail = false;
+  while (end > start && _isTrailingStray(lines[end - 1])) {
+    strayTrail |= lines[end - 1].trim().isNotEmpty;
+    end--;
+  }
+  if (strayLead) {
+    warnings?.add(const ParseWarning(ParseWarningKind.strayLeadingLine));
+  }
+  if (strayTrail) {
+    warnings?.add(const ParseWarning(ParseWarningKind.strayTrailingLine));
+  }
+  return lines.sublist(start, end);
+}
+
+bool _isLeadingStray(String line) {
+  final String t = line.trim().toLowerCase();
+  return t.isEmpty ||
+      t == 'markdown' ||
+      t == '```' ||
+      t == '```markdown' ||
+      t == '```md';
+}
+
+bool _isTrailingStray(String line) =>
+    line.trim().isEmpty || line.trim() == '```' || _caution.hasMatch(line);
+
+Entry _parse(String source, String id) {
+  final List<ParseWarning> warnings = <ParseWarning>[];
+  final FrontMatter fm = splitFrontMatter(cleanLines(source, warnings));
+  if (fm.error != null) {
+    warnings.add(ParseWarning(ParseWarningKind.invalidFrontMatter, fm.error));
+  } else if (!fm.isPresent) {
+    warnings.add(const ParseWarning(ParseWarningKind.missingFrontMatter));
+  }
+  final Map<String, Object?> data = fm.data ?? const <String, Object?>{};
+
+  String type = '${data['type'] ?? ''}'.trim().toLowerCase();
+  if (type.isEmpty) {
+    type = _defaultType;
+    warnings.add(const ParseWarning(ParseWarningKind.missingType));
+  }
+  final String pos = '${data['part_of_speech'] ?? ''}'.trim();
+
+  final (String? h1, List<Section> sections) = _body(fm.body);
+  String title = h1 ?? '';
+  if (title.isEmpty) {
+    title = _titleFromId(id);
+    warnings.add(const ParseWarning(ParseWarningKind.missingTitle));
+  }
+
+  final String? definition = _leadText(
+    _firstSection(sections, definitionAliases)?.rawBody,
+  );
+  if (definition == null) {
+    warnings.add(const ParseWarning(ParseWarningKind.missingDefinition));
+  }
+
+  return Entry(
+    id: id,
+    title: title,
+    type: type,
+    tags: _tags(data['tags']),
+    isProperNoun: _bool(data['is_proper_noun']),
+    partOfSpeech: pos.isEmpty ? null : pos,
+    definition: definition,
+    related:
+        _firstSection(sections, relatedAliases)?.allLinks ?? const <LinkRef>[],
+    sections: sections,
+    extra: <String, Object?>{
+      for (final e in data.entries)
+        if (!_knownKeys.contains(e.key)) e.key: e.value,
+    },
+    warnings: warnings,
+  );
+}
+
+String _titleFromId(String id) => id.replaceAll('-', ' ');
+
+/// The H1 (plain text) and the sections, in order. Headings inside code
+/// fences are content.
+(String?, List<Section>) _body(List<String> lines) {
+  String? title;
+  final List<Section> sections = <Section>[];
+  _SectionBuilder top = _SectionBuilder('', 2);
+  _SectionBuilder? sub;
+  bool inFence = false;
+
+  void closeSub() {
+    if (sub != null) {
+      top.subsections.add(sub!.build());
+      sub = null;
+    }
+  }
+
+  void closeTop() {
+    closeSub();
+    if (top.heading.isNotEmpty || !top.isBlank) {
+      sections.add(top.build());
+    }
+  }
+
+  for (final String line in lines) {
+    final String trimmed = line.trimLeft();
+    if (trimmed.startsWith('```') || trimmed.startsWith('~~~')) {
+      inFence = !inFence;
+    } else if (!inFence) {
+      final RegExpMatch? m = _heading.firstMatch(line);
+      if (m != null) {
+        final int level = m.group(1)!.length;
+        final String text = MarkdownText.toPlain(m.group(2)!);
+        if (level == 1 && title == null) {
+          title = text;
+          continue;
+        }
+        if (level <= 2) {
+          closeTop();
+          top = _SectionBuilder(text, 2);
+          continue;
+        }
+        closeSub();
+        sub = _SectionBuilder(text, level);
+        continue;
+      }
+    }
+    (sub ?? top).lines.add(line);
+  }
+  closeTop();
+  return (title, sections);
+}
+
+class _SectionBuilder {
+  _SectionBuilder(this.heading, this.level);
+
+  final String heading;
+  final int level;
+  final List<String> lines = <String>[];
+  final List<Section> subsections = <Section>[];
+
+  bool get isBlank =>
+      subsections.isEmpty && lines.every((l) => l.trim().isEmpty);
+
+  Section build() {
+    final String body = lines.join('\n').trim();
+    return Section(
+      heading: heading,
+      level: level,
+      rawBody: body,
+      subsections: List<Section>.unmodifiable(subsections),
+      links: MarkdownText.links(body),
+    );
+  }
+}
+
+Section? _firstSection(List<Section> sections, Set<String> aliases) {
+  for (final Section s in sections) {
+    if (aliases.contains(normalizeHeading(s.heading))) {
+      return s;
+    }
+  }
+  return null;
+}
+
+/// The first paragraph, or the first item when the body opens with a list,
+/// as plain text. Null when there is none.
+String? _leadText(String? body) {
+  if (body == null) {
+    return null;
+  }
+  final List<String> lead = <String>[];
+  for (final String line in body.split('\n')) {
+    final bool blank = line.trim().isEmpty || _rule.hasMatch(line);
+    if (lead.isEmpty) {
+      if (blank) {
+        continue;
+      }
+      lead.add(line);
+      if (_listItem.hasMatch(line)) {
+        break;
+      }
+      continue;
+    }
+    if (blank || _listItem.hasMatch(line) || _heading.hasMatch(line)) {
+      break;
+    }
+    lead.add(line);
+  }
+  final String plain = MarkdownText.toPlain(lead.join('\n'));
+  return plain.isEmpty ? null : plain;
+}
+
+List<String> _tags(Object? raw) {
+  final Iterable<Object?> items = switch (raw) {
+    final List<Object?> list => list,
+    final String s => s.split(RegExp(r'[,\s]+')),
+    null => const <Object?>[],
+    final other => <Object?>[other],
+  };
+  return <String>{
+    for (final item in items)
+      if ('${item ?? ''}'.trim().replaceFirst(RegExp('^#+'), '')
+          case final String tag when tag.isNotEmpty)
+        tag.toLowerCase(),
+  }.toList(growable: false);
+}
+
+bool _bool(Object? raw) => switch (raw) {
+  final bool b => b,
+  final String s => s.trim().toLowerCase() == 'true',
+  _ => false,
+};
