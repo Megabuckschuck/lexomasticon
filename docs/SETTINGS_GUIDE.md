@@ -102,8 +102,9 @@ between `crimson` and `purple`. That one value is all it takes.
 | Link labels | `copy.canopyLinks` | `Link 1 · Link 2 · Link 3` |
 | Show / hide the links | `toggles.showCanopyLinks` | `true` |
 | Link text size / weight / tracking | `typography.canopyLinkFontSize`, `canopyLinkFontWeight`, `canopyLinkTrackingEm` | `15`, `500`, `0.02` |
-| Gap between links | `spacing.canopyLinkGap` | `28` |
+| Gap between links (the button padding adds 12 on each side, so labels sit 28 apart) | `spacing.canopyLinkGap` | `4` |
 | Space above the canopy | `spacing.canopyTop` | `16` |
+| Padding inside buttons (left/right; sets the size of the tap highlight on every button) | `spacing.buttonPaddingH` | `12` |
 
 **The labels "Link 1 · Link 2 · Link 3" are placeholders awaiting your labels.**
 The links don't navigate anywhere in this milestone.

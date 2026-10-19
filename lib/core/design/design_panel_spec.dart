@@ -446,6 +446,14 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       (c) => c.spacing.canopyLinkGap,
     ),
     _size(
+      'Button inner padding',
+      'spacing',
+      'buttonPaddingH',
+      0,
+      40,
+      (c) => c.spacing.buttonPaddingH,
+    ),
+    _size(
       'Links to flavour text gap',
       'spacing',
       'canopyFlavourGap',

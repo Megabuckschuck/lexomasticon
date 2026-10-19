@@ -69,7 +69,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
   spacing: SpacingTokens(
     screenHorizontal: 32.0,
     canopyTop: 16.0,
-    canopyLinkGap: 28.0,
+    canopyLinkGap: 4.0, // plus buttonPaddingH on each side = 28 between labels
     canopyFlavourGap: 4.0,
     titleTaglineGap: 0.0,
     headerToSearchGapLines: 2.0, // 2 body lines = 54 px
@@ -84,6 +84,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryBlockGap: 28.0, // between the entry's blocks
     familyBoxPadding: 16.0,
     suggestionGap: 4.0, // between suggested words
+    buttonPaddingH: 12.0, // inside text buttons, left and right
   ),
 
   // Component sizes, in logical pixels.

@@ -26,6 +26,7 @@ class SpacingTokens {
     required this.entryBlockGap,
     required this.familyBoxPadding,
     required this.suggestionGap,
+    required this.buttonPaddingH,
   });
 
   factory SpacingTokens.fromJson(
@@ -86,6 +87,11 @@ class SpacingTokens {
         fallback.familyBoxPadding,
       ),
       suggestionGap: readDouble(json, 'suggestionGap', fallback.suggestionGap),
+      buttonPaddingH: readDouble(
+        json,
+        'buttonPaddingH',
+        fallback.buttonPaddingH,
+      ),
     );
   }
 
@@ -109,6 +115,9 @@ class SpacingTokens {
   final double familyBoxPadding;
   final double suggestionGap;
 
+  /// Left/right padding inside text buttons (sets the pressed highlight).
+  final double buttonPaddingH;
+
   SpacingTokens copyWith({
     double? screenHorizontal,
     double? canopyTop,
@@ -127,6 +136,7 @@ class SpacingTokens {
     double? entryBlockGap,
     double? familyBoxPadding,
     double? suggestionGap,
+    double? buttonPaddingH,
   }) {
     return SpacingTokens(
       screenHorizontal: screenHorizontal ?? this.screenHorizontal,
@@ -148,6 +158,7 @@ class SpacingTokens {
       entryBlockGap: entryBlockGap ?? this.entryBlockGap,
       familyBoxPadding: familyBoxPadding ?? this.familyBoxPadding,
       suggestionGap: suggestionGap ?? this.suggestionGap,
+      buttonPaddingH: buttonPaddingH ?? this.buttonPaddingH,
     );
   }
 }
