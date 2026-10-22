@@ -8,6 +8,28 @@ const Set<String> kSurfaceOnlyMarkers = <String>{
   'phrase',
 };
 
+/// Words that always keep this exact casing on screen, wherever they appear
+/// and however they were typed or written in a file.
+const List<String> kFixedCaseWords = <String>['Lexomasticon'];
+
+final List<RegExp> _fixedCasePatterns = <RegExp>[
+  for (final w in kFixedCaseWords)
+    RegExp(
+      r'(?<![\p{L}\p{N}_])' + RegExp.escape(w) + r'(?![\p{L}\p{N}_])',
+      caseSensitive: false,
+      unicode: true,
+    ),
+];
+
+/// Applies [kFixedCaseWords] to [text].
+String fixCase(String text) {
+  var out = text;
+  for (var i = 0; i < kFixedCaseWords.length; i++) {
+    out = out.replaceAll(_fixedCasePatterns[i], kFixedCaseWords[i]);
+  }
+  return out;
+}
+
 enum ParseWarningKind {
   strayLeadingLine,
   strayTrailingLine,
@@ -127,8 +149,10 @@ class Entry {
   final Map<String, Object?> extra;
   final List<ParseWarning> warnings;
 
-  /// Case Flattening: lowercase unless flagged as a proper noun.
-  String get displayTitle => isProperNoun ? title : title.toLowerCase();
+  /// Case Flattening: lowercase unless flagged as a proper noun; the
+  /// [kFixedCaseWords] keep their casing either way.
+  String get displayTitle =>
+      fixCase(isProperNoun ? title : title.toLowerCase());
 
   /// Structural Bypass marker (used from M3): no With The Works view.
   bool get isSurfaceOnly =>

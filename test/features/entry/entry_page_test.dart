@@ -5,6 +5,7 @@ import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
+import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 
 import '../../helpers/pump_app.dart';
 
@@ -46,8 +47,16 @@ void main() {
     expect(_textOf(tester, UiKeys.entryPartOfSpeech), 'epicheirema (noun)');
     expect(
       _textOf(tester, UiKeys.entryDefinition),
-      startsWith('Elementary Definition: A sophisticated form of syllogism'),
+      startsWith('epicheirema — A sophisticated form of syllogism'),
     );
+    expect(find.textContaining('Elementary Definition'), findsNothing);
+    // The word opens the body, in the crimson accent.
+    final span =
+        tester.widget<Text>(find.byKey(UiKeys.entryDefinition)).textSpan!
+            as TextSpan;
+    final body = span.children!.first as TextSpan;
+    expect(body.text, 'epicheirema');
+    expect(body.style!.color, kDefaultDesignConfig.accentColor);
     expect(
       tester
           .widget<Text>(
@@ -206,6 +215,56 @@ void main() {
     await _search(tester, 'byzantium');
     expect(_textOf(tester, UiKeys.entryTitle), 'Byzantium');
     expect(find.byKey(UiKeys.entryRelated), findsNothing);
+  });
+
+  testWidgets('Lexomasticon is always capitalised', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'LEXOMASTICON');
+    expect(_textOf(tester, UiKeys.entryTitle), 'Lexomasticon');
+    for (final text in _allText(tester)) {
+      expect(text, isNot(contains('lexomasticon')), reason: text);
+    }
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    expect(
+      find.descendant(
+        of: find.byKey(UiKeys.recentWord('Lexomasticon')),
+        matching: find.text('Lexomasticon'),
+      ),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('the search field and a miss show Lexomasticon too', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'lexomasticon engine');
+    expect(
+      find.text(_copy.notFoundLine('Lexomasticon engine')),
+      findsOneWidget,
+    );
+    final field = tester.widget<TextField>(find.byKey(UiKeys.searchField));
+    expect(field.controller!.text, 'Lexomasticon engine');
+  });
+
+  testWidgets('a word saved in lowercase earlier shows as Lexomasticon', (
+    tester,
+  ) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      recentWords: <RecentWord>[RecentWord('lexomasticon', DateTime.now())],
+    );
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    expect(
+      find.descendant(
+        of: find.byKey(UiKeys.recentWord('lexomasticon')),
+        matching: find.text('Lexomasticon'),
+      ),
+      findsOneWidget,
+    );
   });
 
   testWidgets('a library that fails to load says so', (tester) async {

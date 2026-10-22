@@ -132,6 +132,15 @@ class DesignTextStyles {
   TextStyle get entryMeta =>
       entryBody.copyWith(color: config.colors.textSecondary);
 
+  /// The entry word that opens the definition: crimson (the accent), with
+  /// the tagline's italic setting.
+  TextStyle get entryHeadword => entryBody.copyWith(
+    color: config.accentColor,
+    fontStyle: config.typography.taglineItalic
+        ? FontStyle.italic
+        : FontStyle.normal,
+  );
+
   /// The "Definition not yet written." placeholder.
   TextStyle get entryMissing =>
       entryBody.copyWith(color: config.colors.textMuted);

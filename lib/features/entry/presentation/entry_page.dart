@@ -56,6 +56,11 @@ class EntryPage extends StatelessWidget {
                   key: UiKeys.entryDefinition,
                   TextSpan(
                     children: <InlineSpan>[
+                      TextSpan(text: title, style: styles.entryHeadword),
+                      TextSpan(
+                        text: copy.entryHeadwordSeparator,
+                        style: styles.entryBody,
+                      ),
                       TextSpan(
                         text: copy.definitionLead,
                         style: styles.entryMeta,

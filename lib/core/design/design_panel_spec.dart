@@ -271,6 +271,11 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       (c) => c.copy.entryDefinitionLabel,
     ),
     _copy(
+      'After the crimson word',
+      'entryHeadwordSeparator',
+      (c) => c.copy.entryHeadwordSeparator,
+    ),
+    _copy(
       'Related Entries label',
       'entryRelatedLabel',
       (c) => c.copy.entryRelatedLabel,
