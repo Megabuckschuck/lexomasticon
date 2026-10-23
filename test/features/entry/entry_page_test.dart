@@ -306,6 +306,18 @@ void main() {
     expect(field.focusNode!.hasFocus, isTrue);
   });
 
+  testWidgets('the Recent Words menu has a heading above the words', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    final heading = tester.getRect(find.text(_copy.recentWordsLabel));
+    final word = tester.getRect(find.byKey(UiKeys.recentWord('epicheirema')));
+    expect(heading.bottom, lessThanOrEqualTo(word.top));
+  });
+
   testWidgets('placeholder links and flavour text are off by default', (
     tester,
   ) async {

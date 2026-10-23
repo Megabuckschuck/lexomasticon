@@ -15,6 +15,7 @@ class ColorTokens {
     required this.textMuted,
     required this.familyBoxBorder,
     required this.entryHeadword,
+    required this.menuBorder,
     required this.accentCrimson,
     required this.accentPurple,
     required this.focusRingOpacity,
@@ -59,6 +60,7 @@ class ColorTokens {
         fallback.familyBoxBorder,
       ),
       entryHeadword: readColor(json, 'entryHeadword', fallback.entryHeadword),
+      menuBorder: readColor(json, 'menuBorder', fallback.menuBorder),
     );
   }
 
@@ -75,6 +77,9 @@ class ColorTokens {
   /// The crimson word that opens each entry's definition (brighter than the
   /// accent, for contrast on the dark background).
   final Color entryHeadword;
+
+  /// Outline of dropdown menus (Recent Words), so they stand off the page.
+  final Color menuBorder;
   final Color accentCrimson;
   final Color accentPurple;
   final double focusRingOpacity;
@@ -90,6 +95,7 @@ class ColorTokens {
     Color? textMuted,
     Color? familyBoxBorder,
     Color? entryHeadword,
+    Color? menuBorder,
     Color? accentCrimson,
     Color? accentPurple,
     double? focusRingOpacity,
@@ -111,6 +117,7 @@ class ColorTokens {
           pressedOverlayOpacity ?? this.pressedOverlayOpacity,
       familyBoxBorder: familyBoxBorder ?? this.familyBoxBorder,
       entryHeadword: entryHeadword ?? this.entryHeadword,
+      menuBorder: menuBorder ?? this.menuBorder,
     );
   }
 }

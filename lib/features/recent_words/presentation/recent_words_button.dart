@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
+import 'package:lexomasticon/core/design/design_text_styles.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 import 'package:lexomasticon/features/search/search_cubit.dart';
@@ -24,12 +25,23 @@ class RecentWordsButton extends StatelessWidget {
         ),
       ];
     }
+    final styles = DesignTextStyles(design);
     return <PopupMenuEntry<String>>[
+      PopupMenuItem<String>(
+        enabled: false,
+        child: Text(
+          design.copy.recentWordsLabel,
+          style: styles.entryMeta.copyWith(
+            fontWeight: design.typography.entryHeadwordFontWeight,
+          ),
+        ),
+      ),
+      const PopupMenuDivider(),
       for (final recent in cubit.state)
         PopupMenuItem<String>(
           key: UiKeys.recentWord(recent.word),
           value: recent.word,
-          child: Text(fixCase(recent.word)),
+          child: Text(fixCase(recent.word), style: styles.entryBody),
         ),
     ];
   }

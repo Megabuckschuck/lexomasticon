@@ -206,6 +206,11 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       (c) => c.colors.entryHeadword,
     ),
     _color(
+      'Recent Words menu outline',
+      'menuBorder',
+      (c) => c.colors.menuBorder,
+    ),
+    _color(
       'Related Entries box outline',
       'familyBoxBorder',
       (c) => c.colors.familyBoxBorder,

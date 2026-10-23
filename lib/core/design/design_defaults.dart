@@ -28,6 +28,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     textMuted: Color(0xFF8C9199), // flavour text, counter, notice
     familyBoxBorder: Color(0xFF3A3F47), // Related Entries box outline
     entryHeadword: Color(0xFFEF5A5F), // brighter crimson, 4.96:1 on background
+    menuBorder: Color(0xFF6B717C), // Recent Words menu outline
     accentCrimson: Color(0xFFC2414B), // muted crimson
     accentPurple: Color(0xFF8B6CEF), // Obsidian-like purple alternative
     focusRingOpacity: 1.0,
