@@ -7,14 +7,13 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_config.dart';
 import 'package:lexomasticon/core/design/design_config_cubit.dart';
-import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/core/design/tokens_copy.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
 
 import '../../helpers/pump_app.dart';
 
-const DesignConfig _defaults = kDefaultDesignConfig;
+final DesignConfig _defaults = kCanopyOnConfig;
 
 /// The colour a Text inside [ancestor] is actually rendered with.
 Color? _renderedColor(WidgetTester tester, Finder ancestor, String text) {
@@ -141,7 +140,7 @@ void main() {
     });
 
     testWidgets('title letter spacing equals titleTrackingPx', (tester) async {
-      await pumpLexomasticon(tester, size: kIpadPortrait);
+      await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
       final title = tester.widget<Text>(
         find.descendant(
           of: find.byKey(UiKeys.title),
@@ -157,7 +156,7 @@ void main() {
     tester,
   ) async {
     final handle = tester.ensureSemantics();
-    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
 
     expect(
       find.bySemanticsLabel(_defaults.copy.titleSemanticsLabel),
@@ -172,7 +171,7 @@ void main() {
     tester,
   ) async {
     final handle = tester.ensureSemantics();
-    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
 
     expect(
       tester.getSemantics(find.byKey(UiKeys.homeAnchor)),
@@ -196,6 +195,7 @@ void main() {
         final handle = tester.ensureSemantics();
         await pumpLexomasticon(
           tester,
+          config: _defaults,
           size: kIpadPortrait,
           repo: FixedEntryCountRepository(count),
         );
@@ -206,7 +206,7 @@ void main() {
   });
 
   testWidgets('replacing the config updates the canvas live', (tester) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
     final context = tester.element(find.byType(HomePage));
     context.read<DesignConfigCubit>().replace(
       _defaults.copyWith(
@@ -225,7 +225,7 @@ void main() {
     testWidgets('a missed search shows the notice; Home clears it', (
       tester,
     ) async {
-      await pumpLexomasticon(tester, size: kIpadPortrait);
+      await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
       final message = _defaults.copy.notFoundLine('xyz');
       expect(find.text(message), findsNothing);
 
@@ -246,7 +246,7 @@ void main() {
     });
 
     testWidgets('Home clears unsubmitted text', (tester) async {
-      await pumpLexomasticon(tester, size: kIpadPortrait);
+      await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
 
       await tester.enterText(find.byKey(UiKeys.searchField), 'abc');
       await tester.pumpAndSettle();
@@ -261,7 +261,7 @@ void main() {
     });
 
     testWidgets('autocorrect and suggestions are off', (tester) async {
-      await pumpLexomasticon(tester, size: kIpadPortrait);
+      await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
       final field = _searchField(tester);
       expect(field.autocorrect, isFalse);
       expect(field.enableSuggestions, isFalse);
@@ -271,7 +271,7 @@ void main() {
   testWidgets('canopy link is inert: no SnackBar, no route change', (
     tester,
   ) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
 
     await tester.tap(find.byKey(UiKeys.canopyLink('link1')));
     await tester.pumpAndSettle();
@@ -286,6 +286,7 @@ void main() {
     testWidgets('an unknown count shows the placeholder', (tester) async {
       await pumpLexomasticon(
         tester,
+        config: _defaults,
         size: kIpadPortrait,
         repo: const PlaceholderEntryCountRepository(),
       );
@@ -296,6 +297,7 @@ void main() {
     testWidgets('a repository returning 42 shows "42 entries"', (tester) async {
       await pumpLexomasticon(
         tester,
+        config: _defaults,
         size: kIpadPortrait,
         repo: const FixedEntryCountRepository(42),
       );
@@ -305,7 +307,7 @@ void main() {
     testWidgets('shows the real library size once it has loaded', (
       tester,
     ) async {
-      await pumpLexomasticon(tester, size: kIpadPortrait);
+      await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
       expect(kTestCorpus.entryCount, greaterThan(1));
       expect(find.text('${kTestCorpus.entryCount} entries'), findsOneWidget);
     });

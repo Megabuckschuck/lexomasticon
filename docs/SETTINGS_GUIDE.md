@@ -100,7 +100,7 @@ between `crimson` and `purple`. That one value is all it takes.
 | Element | Setting | Current value |
 |---|---|---|
 | Link labels | `copy.canopyLinks` | `Link 1 · Link 2 · Link 3` |
-| Show / hide the links | `toggles.showCanopyLinks` | `true` |
+| Show / hide the links | `toggles.showCanopyLinks` | `false` (hidden until you supply the links) |
 | Link text size / weight / tracking | `typography.canopyLinkFontSize`, `canopyLinkFontWeight`, `canopyLinkTrackingEm` | `15`, `500`, `0.02` |
 | Gap between links (the button padding adds 12 on each side, so labels sit 28 apart) | `spacing.canopyLinkGap` | `4` |
 | Space above the canopy | `spacing.canopyTop` | `16` |
@@ -114,7 +114,7 @@ The links don't navigate anywhere in this milestone.
 | Element | Setting | Current value |
 |---|---|---|
 | The wording | `copy.flavourText` | `[Flavour text placeholder]` |
-| **ON / OFF switch** | `toggles.showFlavourText` | `true` |
+| **ON / OFF switch** | `toggles.showFlavourText` | `false` (hidden until you supply the text) |
 | Size / italic | `typography.flavourFontSize`, `flavourItalic` | `15`, `true` |
 | Gap under the links | `spacing.canopyFlavourGap` | `4` |
 | Maximum lines | `layout.flavourMaxLines` | `2` |
@@ -192,6 +192,7 @@ typed are offered below the message; tapping one opens it.
 | Show the word "Home" next to the icon | `toggles.showHomeLabel` | `true` (`false` = icon only) |
 | Home text size / weight | `typography.homeLabelFontSize`, `homeLabelFontWeight` | `14`, `500` |
 | Home icon size | `sizes.homeIconSize` | `20` |
+| Exit (X) button, top-right of every page above home: size / VoiceOver label | `sizes.exitIconSize`, `copy.exitSemanticsLabel` | `32`, `Close and return home` |
 | Recent Words button label (tooltip and VoiceOver) | `copy.recentWordsLabel` | `Recent words` |
 | Recent Words when the list is empty | `copy.recentWordsEmpty` | `No recent words yet` |
 | Counter wording | `copy.entryCounterFormatOne`, `entryCounterFormatMany` | `{count} entry`, `{count} entries` |

@@ -175,6 +175,7 @@ class SizeTokens {
     required this.searchIconSize,
     required this.minTapTarget,
     required this.homeIconSize,
+    required this.exitIconSize,
     required this.groundHeight,
     required this.familyBoxBorderWidth,
     required this.familyBoxCornerRadius,
@@ -213,6 +214,7 @@ class SizeTokens {
       ),
       minTapTarget: readDouble(json, 'minTapTarget', fallback.minTapTarget),
       homeIconSize: readDouble(json, 'homeIconSize', fallback.homeIconSize),
+      exitIconSize: readDouble(json, 'exitIconSize', fallback.exitIconSize),
       groundHeight: readDouble(json, 'groundHeight', fallback.groundHeight),
       familyBoxBorderWidth: readDouble(
         json,
@@ -235,6 +237,9 @@ class SizeTokens {
   final double searchIconSize;
   final double minTapTarget;
   final double homeIconSize;
+
+  /// The X exit button on pages above home.
+  final double exitIconSize;
   final double groundHeight;
   final double familyBoxBorderWidth;
   final double familyBoxCornerRadius;
@@ -248,6 +253,7 @@ class SizeTokens {
     double? searchIconSize,
     double? minTapTarget,
     double? homeIconSize,
+    double? exitIconSize,
     double? groundHeight,
     double? familyBoxBorderWidth,
     double? familyBoxCornerRadius,
@@ -262,6 +268,7 @@ class SizeTokens {
       searchIconSize: searchIconSize ?? this.searchIconSize,
       minTapTarget: minTapTarget ?? this.minTapTarget,
       homeIconSize: homeIconSize ?? this.homeIconSize,
+      exitIconSize: exitIconSize ?? this.exitIconSize,
       groundHeight: groundHeight ?? this.groundHeight,
       familyBoxBorderWidth: familyBoxBorderWidth ?? this.familyBoxBorderWidth,
       familyBoxCornerRadius:

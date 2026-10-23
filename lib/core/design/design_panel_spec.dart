@@ -517,6 +517,14 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       (c) => c.sizes.searchCornerRadius,
     ),
     _size(
+      'Exit (X) icon size',
+      'sizes',
+      'exitIconSize',
+      16,
+      56,
+      (c) => c.sizes.exitIconSize,
+    ),
+    _size(
       'Home icon size',
       'sizes',
       'homeIconSize',

@@ -37,6 +37,7 @@ class CopyStrings {
     required this.entryWorksPending,
     required this.homeLabel,
     required this.homeSemanticsLabel,
+    required this.exitSemanticsLabel,
     required this.recentWordsLabel,
     required this.recentWordsEmpty,
     required this.entryCounterFormatOne,
@@ -78,6 +79,11 @@ class CopyStrings {
         json,
         'homeSemanticsLabel',
         fallback.homeSemanticsLabel,
+      ),
+      exitSemanticsLabel: readString(
+        json,
+        'exitSemanticsLabel',
+        fallback.exitSemanticsLabel,
       ),
       recentWordsLabel: readString(
         json,
@@ -211,6 +217,9 @@ class CopyStrings {
   final String homeLabel;
   final String homeSemanticsLabel;
 
+  /// VoiceOver label of the X exit button.
+  final String exitSemanticsLabel;
+
   /// The history button's tooltip and VoiceOver label.
   final String recentWordsLabel;
 
@@ -244,6 +253,7 @@ class CopyStrings {
     String? entryWorksPending,
     String? homeLabel,
     String? homeSemanticsLabel,
+    String? exitSemanticsLabel,
     String? recentWordsLabel,
     String? recentWordsEmpty,
     String? entryCounterFormatOne,
@@ -265,6 +275,7 @@ class CopyStrings {
       searchNotFound: searchNotFound ?? this.searchNotFound,
       homeLabel: homeLabel ?? this.homeLabel,
       homeSemanticsLabel: homeSemanticsLabel ?? this.homeSemanticsLabel,
+      exitSemanticsLabel: exitSemanticsLabel ?? this.exitSemanticsLabel,
       recentWordsLabel: recentWordsLabel ?? this.recentWordsLabel,
       recentWordsEmpty: recentWordsEmpty ?? this.recentWordsEmpty,
       entryCounterFormatOne:

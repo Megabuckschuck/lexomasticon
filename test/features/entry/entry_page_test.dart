@@ -267,6 +267,31 @@ void main() {
     );
   });
 
+  testWidgets('the X exits an entry page; home has no X', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    expect(find.byKey(UiKeys.exitButton), findsNothing);
+    await _search(tester, 'deception');
+    expect(find.byKey(UiKeys.exitButton), findsOneWidget);
+    expect(
+      tester.getSemantics(find.byKey(UiKeys.exitButton)),
+      isSemantics(label: _copy.exitSemanticsLabel, isButton: true),
+    );
+    await tester.tap(find.byKey(UiKeys.exitButton));
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.entryTitle), findsNothing);
+    expect(find.byKey(UiKeys.searchBubble), findsOneWidget);
+    final field = tester.widget<TextField>(find.byKey(UiKeys.searchField));
+    expect(field.controller!.text, isEmpty);
+  });
+
+  testWidgets('placeholder links and flavour text are off by default', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    expect(find.byKey(UiKeys.flavourText), findsNothing);
+    expect(find.text('Link 1'), findsNothing);
+  });
+
   testWidgets('a library that fails to load says so', (tester) async {
     await pumpLexomasticon(
       tester,

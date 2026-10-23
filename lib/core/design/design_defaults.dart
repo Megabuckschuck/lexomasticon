@@ -97,6 +97,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     searchIconSize: 20.0,
     minTapTarget: 44.0,
     homeIconSize: 20.0,
+    exitIconSize: 32.0,
     groundHeight: 56.0,
     familyBoxBorderWidth: 1.0,
     familyBoxCornerRadius: 12.0,
@@ -151,6 +152,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryWorksPending: 'The Works arrives in Milestone 3.',
     homeLabel: 'Home',
     homeSemanticsLabel: 'Return home',
+    exitSemanticsLabel: 'Close and return home',
     recentWordsLabel: 'Recent words',
     recentWordsEmpty: 'No recent words yet',
     entryCounterFormatOne: '{count} entry',
@@ -163,8 +165,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
 
   // ON/OFF switches. Home has no switch: it is always shown.
   toggles: FeatureToggles(
-    showFlavourText: true,
-    showCanopyLinks: true,
+    showFlavourText: false, // off until the client supplies the text
+    showCanopyLinks: false, // off until the client supplies the links
     showSearchIcon: true,
     showHomeLabel: true,
     showEntryCounter: true,
@@ -173,5 +175,6 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
   // Icons (code-only, not JSON-overridable).
   searchIcon: Icons.search,
   homeIcon: Icons.home_outlined,
+  exitIcon: Icons.close,
   recentWordsIcon: Icons.history,
 );

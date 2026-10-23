@@ -12,6 +12,7 @@ abstract final class UiKeys {
   static const Key searchNotice = ValueKey<String>('searchNotice');
   static const Key groundLayer = ValueKey<String>('groundLayer');
   static const Key homeAnchor = ValueKey<String>('homeAnchor');
+  static const Key exitButton = ValueKey<String>('exitButton');
   static const Key entryCounter = ValueKey<String>('entryCounter');
   static const Key recentWordsButton = ValueKey<String>('recentWordsButton');
   static const Key entryScroll = ValueKey<String>('entryScroll');

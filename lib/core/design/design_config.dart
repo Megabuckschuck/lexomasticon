@@ -30,6 +30,7 @@ class DesignConfig {
     required this.toggles,
     required this.searchIcon,
     required this.homeIcon,
+    required this.exitIcon,
     required this.recentWordsIcon,
   });
 
@@ -76,6 +77,7 @@ class DesignConfig {
       ),
       searchIcon: fallback.searchIcon,
       homeIcon: fallback.homeIcon,
+      exitIcon: fallback.exitIcon,
       recentWordsIcon: fallback.recentWordsIcon,
     );
   }
@@ -91,6 +93,9 @@ class DesignConfig {
   final FeatureToggles toggles;
   final IconData searchIcon;
   final IconData homeIcon;
+
+  /// The X that closes any page above home.
+  final IconData exitIcon;
   final IconData recentWordsIcon;
 
   /// The one accent colour. Consumers: tagline, focused search border,
@@ -146,6 +151,7 @@ class DesignConfig {
     FeatureToggles? toggles,
     IconData? searchIcon,
     IconData? homeIcon,
+    IconData? exitIcon,
     IconData? recentWordsIcon,
   }) {
     return DesignConfig(
@@ -160,6 +166,7 @@ class DesignConfig {
       toggles: toggles ?? this.toggles,
       searchIcon: searchIcon ?? this.searchIcon,
       homeIcon: homeIcon ?? this.homeIcon,
+      exitIcon: exitIcon ?? this.exitIcon,
       recentWordsIcon: recentWordsIcon ?? this.recentWordsIcon,
     );
   }

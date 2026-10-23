@@ -83,3 +83,12 @@ Future<void> pumpLexomasticon(
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }
+
+/// The defaults with the top links and flavour text switched on, for tests of
+/// those features (both are off by default until the client supplies them).
+final DesignConfig kCanopyOnConfig = kDefaultDesignConfig.copyWith(
+  toggles: kDefaultDesignConfig.toggles.copyWith(
+    showFlavourText: true,
+    showCanopyLinks: true,
+  ),
+);
