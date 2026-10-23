@@ -6,7 +6,7 @@ is_proper_noun: true
 part_of_speech: noun
 ---
 
-# k-g-mountains
+# K-G-mountains
 
 ## Etymology
 A specialized regional geographical designation shorthand, utilizing localized alpha-character abbreviations to denote a specific topological ridge system.
