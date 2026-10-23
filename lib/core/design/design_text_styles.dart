@@ -132,10 +132,11 @@ class DesignTextStyles {
   TextStyle get entryMeta =>
       entryBody.copyWith(color: config.colors.textSecondary);
 
-  /// The entry word that opens the definition: crimson (the accent), with
+  /// The entry word that opens the definition: bold, brighter crimson, with
   /// the tagline's italic setting.
   TextStyle get entryHeadword => entryBody.copyWith(
-    color: config.accentColor,
+    color: config.colors.entryHeadword,
+    fontWeight: config.typography.entryHeadwordFontWeight,
     fontStyle: config.typography.taglineItalic
         ? FontStyle.italic
         : FontStyle.normal,

@@ -14,6 +14,7 @@ class ColorTokens {
     required this.textSecondary,
     required this.textMuted,
     required this.familyBoxBorder,
+    required this.entryHeadword,
     required this.accentCrimson,
     required this.accentPurple,
     required this.focusRingOpacity,
@@ -57,6 +58,7 @@ class ColorTokens {
         'familyBoxBorder',
         fallback.familyBoxBorder,
       ),
+      entryHeadword: readColor(json, 'entryHeadword', fallback.entryHeadword),
     );
   }
 
@@ -69,6 +71,10 @@ class ColorTokens {
 
   /// The Related Entries box outline.
   final Color familyBoxBorder;
+
+  /// The crimson word that opens each entry's definition (brighter than the
+  /// accent, for contrast on the dark background).
+  final Color entryHeadword;
   final Color accentCrimson;
   final Color accentPurple;
   final double focusRingOpacity;
@@ -83,6 +89,7 @@ class ColorTokens {
     Color? textSecondary,
     Color? textMuted,
     Color? familyBoxBorder,
+    Color? entryHeadword,
     Color? accentCrimson,
     Color? accentPurple,
     double? focusRingOpacity,
@@ -103,6 +110,7 @@ class ColorTokens {
       pressedOverlayOpacity:
           pressedOverlayOpacity ?? this.pressedOverlayOpacity,
       familyBoxBorder: familyBoxBorder ?? this.familyBoxBorder,
+      entryHeadword: entryHeadword ?? this.entryHeadword,
     );
   }
 }
@@ -138,6 +146,7 @@ class TypographyTokens {
     required this.counterTabularFigures,
     required this.entryTitleFontSize,
     required this.entryTitleFontWeight,
+    required this.entryHeadwordFontWeight,
     required this.entryBodyFontSize,
   });
 
@@ -255,6 +264,11 @@ class TypographyTokens {
         'entryTitleFontWeight',
         fallback.entryTitleFontWeight,
       ),
+      entryHeadwordFontWeight: readFontWeight(
+        json,
+        'entryHeadwordFontWeight',
+        fallback.entryHeadwordFontWeight,
+      ),
       entryBodyFontSize: readDouble(
         json,
         'entryBodyFontSize',
@@ -292,6 +306,7 @@ class TypographyTokens {
   /// Entry page: the word title.
   final double entryTitleFontSize;
   final FontWeight entryTitleFontWeight;
+  final FontWeight entryHeadwordFontWeight;
 
   /// Entry page: part of speech, definition and Related Entries.
   final double entryBodyFontSize;
@@ -325,6 +340,7 @@ class TypographyTokens {
     bool? counterTabularFigures,
     double? entryTitleFontSize,
     FontWeight? entryTitleFontWeight,
+    FontWeight? entryHeadwordFontWeight,
     double? entryBodyFontSize,
   }) {
     return TypographyTokens(
@@ -355,6 +371,8 @@ class TypographyTokens {
           counterTabularFigures ?? this.counterTabularFigures,
       entryTitleFontSize: entryTitleFontSize ?? this.entryTitleFontSize,
       entryTitleFontWeight: entryTitleFontWeight ?? this.entryTitleFontWeight,
+      entryHeadwordFontWeight:
+          entryHeadwordFontWeight ?? this.entryHeadwordFontWeight,
       entryBodyFontSize: entryBodyFontSize ?? this.entryBodyFontSize,
     );
   }

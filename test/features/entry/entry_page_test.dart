@@ -56,7 +56,11 @@ void main() {
             as TextSpan;
     final body = span.children!.first as TextSpan;
     expect(body.text, 'epicheirema');
-    expect(body.style!.color, kDefaultDesignConfig.accentColor);
+    expect(body.style!.color, kDefaultDesignConfig.colors.entryHeadword);
+    expect(
+      body.style!.fontWeight,
+      kDefaultDesignConfig.typography.entryHeadwordFontWeight,
+    );
     expect(
       tester
           .widget<Text>(

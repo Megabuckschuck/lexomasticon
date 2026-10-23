@@ -201,6 +201,11 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
     _color('Crimson accent', 'accentCrimson', (c) => c.colors.accentCrimson),
     _color('Purple accent', 'accentPurple', (c) => c.colors.accentPurple),
     _color(
+      'Entry word (crimson, opens the definition)',
+      'entryHeadword',
+      (c) => c.colors.entryHeadword,
+    ),
+    _color(
       'Related Entries box outline',
       'familyBoxBorder',
       (c) => c.colors.familyBoxBorder,
@@ -304,6 +309,11 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       20,
       80,
       (c) => c.typography.entryTitleFontSize,
+    ),
+    _weight(
+      'Entry word weight',
+      'entryHeadwordFontWeight',
+      (c) => c.typography.entryHeadwordFontWeight,
     ),
     _size(
       'Entry definition size',

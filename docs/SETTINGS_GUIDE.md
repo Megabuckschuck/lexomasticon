@@ -85,6 +85,7 @@ Setting names are written as `group.name` (for example `copy.tagline`).
 | Canopy links, Home | `colors.textSecondary` | `#B4B8BE` | Silver-grey |
 | Flavour text, counter, notes | `colors.textMuted` | `#8C9199` | Quieter grey |
 | Related Entries box outline | `colors.familyBoxBorder` | `#3A3F47` | Entry page box |
+| Entry word (opens the definition) | `colors.entryHeadword` | `#EF5A5F` | Entry page |
 | Crimson accent | `colors.accentCrimson` | `#C2414B` | Muted crimson |
 | Purple accent | `colors.accentPurple` | `#8B6CEF` | Obsidian-like purple |
 | **Which accent is used** | `accent` | `crimson` | `crimson` or `purple` |
@@ -244,7 +245,7 @@ it is long.
 | Text size (part of speech, definition, Related Entries) | `typography.entryBodyFontSize` | `18` |
 | Part-of-speech line | `copy.entryPartOfSpeechFormat` | `{word} ({pos})` |
 | Definition label | `copy.entryDefinitionLabel` | empty (no label) |
-| The word that opens the definition | the accent colour (crimson), italic when the tagline is | — |
+| The word that opens the definition: colour / weight | `colors.entryHeadword`, `typography.entryHeadwordFontWeight` | `#EF5A5F` (brighter crimson, 4.96:1 on the background), `700` (bold); italic when the tagline is |
 | Between that word and the definition | `copy.entryHeadwordSeparator` | ` — ` |
 | When an entry has no definition | `copy.entryDefinitionMissing` | `Definition not yet written.` |
 | Related Entries label | `copy.entryRelatedLabel` | `Related Entries:` |
