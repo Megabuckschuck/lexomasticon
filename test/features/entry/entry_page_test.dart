@@ -284,6 +284,24 @@ void main() {
     expect(field.controller!.text, isEmpty);
   });
 
+  testWidgets('the X stays clear of a long title', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'behavioural-continuum-map-1-to-15');
+    final x = tester.getRect(find.byKey(UiKeys.exitButton));
+    final title = tester.getRect(find.byKey(UiKeys.entryTitle));
+    expect(x.overlaps(title), isFalse, reason: '$x vs $title');
+  });
+
+  testWidgets('after a miss the keyboard stays up to fix the word', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await tester.showKeyboard(find.byKey(UiKeys.searchField));
+    await _search(tester, 'xyz');
+    final field = tester.widget<TextField>(find.byKey(UiKeys.searchField));
+    expect(field.focusNode!.hasFocus, isTrue);
+  });
+
   testWidgets('placeholder links and flavour text are off by default', (
     tester,
   ) async {

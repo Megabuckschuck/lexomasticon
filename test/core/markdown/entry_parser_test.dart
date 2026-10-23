@@ -43,6 +43,27 @@ void main() {
     expect(h.type, isNot('x'));
   });
 
+  test(
+    'no Definition section: the heading gloss, else the first paragraph',
+    () {
+      final framework = parseEntry(
+        '---\ntype: system_framework\n---\n'
+        '# stress-suite — the diagnostic validation framework\n\n'
+        '## Purpose\nIt exposes weaknesses.\n',
+        fileName: 'stress-suite.md',
+      );
+      expect(framework.title, 'stress-suite');
+      expect(framework.definition, 'the diagnostic validation framework');
+      expect(_kinds(framework), contains(ParseWarningKind.missingDefinition));
+      final collection = parseEntry(
+        '---\ntype: vocabulary_collection\n---\n'
+        '## 1. Chambers\nWords about knowing.\n',
+        fileName: 'simple-layer-tier.md',
+      );
+      expect(collection.definition, 'Words about knowing.');
+    },
+  );
+
   test('a dash after the word in the heading is a gloss, not the title', () {
     final e = parseEntry(
       '---\ntype: lexical_seed\n---\n'

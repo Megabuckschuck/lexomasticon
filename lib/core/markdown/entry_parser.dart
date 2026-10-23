@@ -124,18 +124,27 @@ Entry _parse(String source, String id) {
   final String pos = '${data['part_of_speech'] ?? ''}'.trim();
 
   final (String? h1, List<Section> sections) = _body(fm.body);
-  String title = h1 ?? '';
+  // `# abuse — the repeated violation…`: the word, then a one-line gloss.
+  final List<String> h1Parts = (h1 ?? '').split(_titleGloss);
+  String title = h1Parts.first.trim();
+  final String? gloss = h1Parts.length > 1
+      ? h1Parts.sublist(1).join(' — ').trim()
+      : null;
   if (title.isEmpty) {
     title = _titleFromId(id);
     warnings.add(const ParseWarning(ParseWarningKind.missingTitle));
   }
 
-  final String? definition = _leadText(
-    _firstSection(sections, definitionAliases)?.rawBody,
-  );
-  if (definition == null) {
+  final Section? defSection = _firstSection(sections, definitionAliases);
+  if (defSection == null) {
     warnings.add(const ParseWarning(ParseWarningKind.missingDefinition));
   }
+  // No Definition section (framework and collection files): the heading's
+  // gloss, else the file's first paragraph, so the page shows its own text.
+  final String? definition =
+      _leadText(defSection?.rawBody) ??
+      (gloss == null || gloss.isEmpty ? null : gloss) ??
+      _leadText(sections.isEmpty ? null : sections.first.rawBody);
 
   return Entry(
     id: id,
@@ -194,8 +203,7 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
         final int level = m.group(1)!.length;
         final String text = MarkdownText.toPlain(m.group(2)!);
         if (level == 1 && title == null) {
-          // `# abuse — the repeated violation…`: the word is before the dash.
-          title = text.split(_titleGloss).first;
+          title = text;
           continue;
         }
         if (level <= 2) {
