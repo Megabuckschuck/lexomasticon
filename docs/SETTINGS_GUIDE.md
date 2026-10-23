@@ -87,6 +87,7 @@ Setting names are written as `group.name` (for example `copy.tagline`).
 | Related Entries box outline | `colors.familyBoxBorder` | `#3A3F47` | Entry page box |
 | Entry word (opens the definition) | `colors.entryHeadword` | `#EF5A5F` | Entry page |
 | Recent Words menu outline | `colors.menuBorder` | `#6B717C` | History menu |
+| Recent Words menu position: shift right / gap above the button | `sizes.recentMenuShiftX`, `sizes.recentMenuLift` | `24`, `8` | History menu |
 | Crimson accent | `colors.accentCrimson` | `#C2414B` | Muted crimson |
 | Purple accent | `colors.accentPurple` | `#8B6CEF` | Obsidian-like purple |
 | **Which accent is used** | `accent` | `crimson` | `crimson` or `purple` |

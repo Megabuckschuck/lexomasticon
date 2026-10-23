@@ -176,6 +176,8 @@ class SizeTokens {
     required this.minTapTarget,
     required this.homeIconSize,
     required this.exitIconSize,
+    required this.recentMenuShiftX,
+    required this.recentMenuLift,
     required this.groundHeight,
     required this.familyBoxBorderWidth,
     required this.familyBoxCornerRadius,
@@ -215,6 +217,16 @@ class SizeTokens {
       minTapTarget: readDouble(json, 'minTapTarget', fallback.minTapTarget),
       homeIconSize: readDouble(json, 'homeIconSize', fallback.homeIconSize),
       exitIconSize: readDouble(json, 'exitIconSize', fallback.exitIconSize),
+      recentMenuShiftX: readDouble(
+        json,
+        'recentMenuShiftX',
+        fallback.recentMenuShiftX,
+      ),
+      recentMenuLift: readDouble(
+        json,
+        'recentMenuLift',
+        fallback.recentMenuLift,
+      ),
       groundHeight: readDouble(json, 'groundHeight', fallback.groundHeight),
       familyBoxBorderWidth: readDouble(
         json,
@@ -240,6 +252,11 @@ class SizeTokens {
 
   /// The X exit button on pages above home.
   final double exitIconSize;
+
+  /// Recent Words menu: how far right of the history button it opens, and
+  /// the gap between it and the button below it.
+  final double recentMenuShiftX;
+  final double recentMenuLift;
   final double groundHeight;
   final double familyBoxBorderWidth;
   final double familyBoxCornerRadius;
@@ -254,6 +271,8 @@ class SizeTokens {
     double? minTapTarget,
     double? homeIconSize,
     double? exitIconSize,
+    double? recentMenuShiftX,
+    double? recentMenuLift,
     double? groundHeight,
     double? familyBoxBorderWidth,
     double? familyBoxCornerRadius,
@@ -269,6 +288,8 @@ class SizeTokens {
       minTapTarget: minTapTarget ?? this.minTapTarget,
       homeIconSize: homeIconSize ?? this.homeIconSize,
       exitIconSize: exitIconSize ?? this.exitIconSize,
+      recentMenuShiftX: recentMenuShiftX ?? this.recentMenuShiftX,
+      recentMenuLift: recentMenuLift ?? this.recentMenuLift,
       groundHeight: groundHeight ?? this.groundHeight,
       familyBoxBorderWidth: familyBoxBorderWidth ?? this.familyBoxBorderWidth,
       familyBoxCornerRadius:

@@ -101,6 +101,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     minTapTarget: 44.0,
     homeIconSize: 20.0,
     exitIconSize: 32.0,
+    recentMenuShiftX: 24.0, // Recent Words menu opens right of the button
+    recentMenuLift: 8.0, // and this far above it
     groundHeight: 56.0,
     familyBoxBorderWidth: 1.0,
     familyBoxCornerRadius: 12.0,

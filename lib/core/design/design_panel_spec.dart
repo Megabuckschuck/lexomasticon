@@ -540,6 +540,22 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       (c) => c.sizes.exitIconSize,
     ),
     _size(
+      'Recent Words menu: shift right',
+      'sizes',
+      'recentMenuShiftX',
+      0,
+      120,
+      (c) => c.sizes.recentMenuShiftX,
+    ),
+    _size(
+      'Recent Words menu: gap above the button',
+      'sizes',
+      'recentMenuLift',
+      0,
+      60,
+      (c) => c.sizes.recentMenuLift,
+    ),
+    _size(
       'Home icon size',
       'sizes',
       'homeIconSize',

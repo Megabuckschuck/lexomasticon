@@ -318,6 +318,31 @@ void main() {
     expect(heading.bottom, lessThanOrEqualTo(word.top));
   });
 
+  testWidgets('the Recent Words menu opens above, clear of Home', (
+    tester,
+  ) async {
+    for (final size in <Size>[kIpadPortrait, kIpadLandscape]) {
+      await pumpLexomasticon(tester, size: size);
+      await _search(tester, 'epicheirema');
+      await tester.tap(find.byKey(UiKeys.exitButton));
+      await tester.pumpAndSettle();
+      await _search(tester, 'deception');
+      await tester.tap(find.byKey(UiKeys.recentWordsButton));
+      await tester.pumpAndSettle();
+      final home = tester.getRect(find.byKey(UiKeys.homeAnchor));
+      final button = tester.getRect(find.byKey(UiKeys.recentWordsButton));
+      for (final finder in <Finder>[
+        find.text(_copy.recentWordsLabel),
+        find.byKey(UiKeys.recentWord('epicheirema')),
+        find.byKey(UiKeys.recentWord('deception')),
+      ]) {
+        final r = tester.getRect(finder);
+        expect(r.overlaps(home), isFalse, reason: '$size $r vs Home $home');
+        expect(r.bottom, lessThanOrEqualTo(button.top), reason: '$size');
+      }
+    }
+  });
+
   testWidgets('placeholder links and flavour text are off by default', (
     tester,
   ) async {
