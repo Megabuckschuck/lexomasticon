@@ -29,6 +29,7 @@ class CopyStrings {
     required this.searchLibraryUnavailable,
     required this.entryPartOfSpeechFormat,
     required this.entryDefinitionLabel,
+    required this.entryHeadwordSeparator,
     required this.entryDefinitionMissing,
     required this.entryRelatedLabel,
     required this.entryRelatedSeparator,
@@ -133,6 +134,11 @@ class CopyStrings {
         'entryDefinitionLabel',
         fallback.entryDefinitionLabel,
       ),
+      entryHeadwordSeparator: readString(
+        json,
+        'entryHeadwordSeparator',
+        fallback.entryHeadwordSeparator,
+      ),
       entryDefinitionMissing: readString(
         json,
         'entryDefinitionMissing',
@@ -177,6 +183,9 @@ class CopyStrings {
   /// The entry's part-of-speech line: `{word}` and `{pos}` are replaced.
   final String entryPartOfSpeechFormat;
   final String entryDefinitionLabel;
+
+  /// Between the crimson headword and the definition text.
+  final String entryHeadwordSeparator;
   final String entryDefinitionMissing;
   final String entryRelatedLabel;
   final String entryRelatedSeparator;
@@ -227,6 +236,7 @@ class CopyStrings {
     String? searchLibraryUnavailable,
     String? entryPartOfSpeechFormat,
     String? entryDefinitionLabel,
+    String? entryHeadwordSeparator,
     String? entryDefinitionMissing,
     String? entryRelatedLabel,
     String? entryRelatedSeparator,
@@ -275,6 +285,8 @@ class CopyStrings {
       entryPartOfSpeechFormat:
           entryPartOfSpeechFormat ?? this.entryPartOfSpeechFormat,
       entryDefinitionLabel: entryDefinitionLabel ?? this.entryDefinitionLabel,
+      entryHeadwordSeparator:
+          entryHeadwordSeparator ?? this.entryHeadwordSeparator,
       entryDefinitionMissing:
           entryDefinitionMissing ?? this.entryDefinitionMissing,
       entryRelatedLabel: entryRelatedLabel ?? this.entryRelatedLabel,

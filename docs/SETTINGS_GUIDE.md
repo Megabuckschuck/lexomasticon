@@ -242,7 +242,9 @@ it is long.
 | Title size / weight | `typography.entryTitleFontSize`, `entryTitleFontWeight` | `40`, `700` (bold) |
 | Text size (part of speech, definition, Related Entries) | `typography.entryBodyFontSize` | `18` |
 | Part-of-speech line | `copy.entryPartOfSpeechFormat` | `{word} ({pos})` |
-| Definition label | `copy.entryDefinitionLabel` | `Elementary Definition:` |
+| Definition label | `copy.entryDefinitionLabel` | empty (no label) |
+| The word that opens the definition | the accent colour (crimson), italic when the tagline is | — |
+| Between that word and the definition | `copy.entryHeadwordSeparator` | ` — ` |
 | When an entry has no definition | `copy.entryDefinitionMissing` | `Definition not yet written.` |
 | Related Entries label | `copy.entryRelatedLabel` | `Related Entries:` |
 | Between related words | `copy.entryRelatedSeparator` | ` • ` |
@@ -258,6 +260,12 @@ it is long.
 **Case Flattening:** the title is shown in lowercase unless the entry's file
 says `is_proper_noun: true`; then it is shown exactly as written in the file.
 The files themselves are never changed.
+
+**Always capitalised:** "Lexomasticon" is shown with a capital L everywhere
+(titles, definitions, related words, suggestions, Recent Words, the "No entry"
+message, and the search box once Search is pressed), however it was typed or
+written. The list of such words is `kFixedCaseWords` in
+`lib/features/corpus/domain/entry.dart`; adding a word there is a code change.
 
 The labels and text colours follow section A (silver labels, off-white text,
 quieter grey for "Definition not yet written."). The button uses the same style

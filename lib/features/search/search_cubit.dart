@@ -55,16 +55,18 @@ class SearchCubit extends Cubit<SearchState> {
   final Future<CorpusIndex?> _corpus;
   final int Function()? _suggestionLimit;
 
-  /// Told the title of every entry found (feeds Recent Words). Misses are
-  /// not reported.
+  /// Told the display title of every entry found (feeds Recent Words).
+  /// Misses are not reported.
   final void Function(String word)? _onSearch;
 
   /// Called on every keystroke. Editing clears any notice.
   void changed(String text) => emit(SearchState(query: text));
 
   /// Called when the keyboard's Search key is pressed.
+  /// The query gets [fixCase] first, so the field and the "No entry" line
+  /// show "Lexomasticon" however it was typed.
   Future<void> submit() async {
-    final String query = state.query;
+    final String query = fixCase(state.query);
     if (query.trim().isEmpty) {
       emit(SearchState(query: query));
       return;
@@ -95,7 +97,7 @@ class SearchCubit extends Cubit<SearchState> {
       return;
     }
     emit(SearchState(query: query, status: SearchStatus.found, entry: entry));
-    _onSearch?.call(entry.title);
+    _onSearch?.call(entry.displayTitle);
   }
 
   /// Runs [word] as if it had been typed and submitted (Recent Words and

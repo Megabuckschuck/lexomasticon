@@ -141,7 +141,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     searchNotFound: 'No entry for "{query}" yet.',
     searchLibraryUnavailable: "The library couldn't be loaded.",
     entryPartOfSpeechFormat: '{word} ({pos})',
-    entryDefinitionLabel: 'Elementary Definition:',
+    entryDefinitionLabel: '', // empty = the definition starts with the word
+    entryHeadwordSeparator: ' — ',
     entryDefinitionMissing: 'Definition not yet written.',
     entryRelatedLabel: 'Related Entries:',
     entryRelatedSeparator: ' • ',

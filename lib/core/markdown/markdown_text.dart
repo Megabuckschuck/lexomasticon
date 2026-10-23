@@ -18,12 +18,13 @@ abstract final class MarkdownText {
   /// The links in [text], in order, de-duplicated.
   static List<LinkRef> links(String text) => <LinkRef>{
     for (final m in wikiLink.allMatches(text))
-      LinkRef(m.group(1)!.trim(), (m.group(3) ?? m.group(1)!).trim()),
+      LinkRef(m.group(1)!.trim(), fixCase((m.group(3) ?? m.group(1)!).trim())),
   }.toList(growable: false);
 
   /// Plain text: wiki-links become their label, inline markdown, list and
   /// heading markers and HTML tags are removed, whitespace is collapsed.
-  /// Arrows and dashes the author typed (`->`, `—`) are kept.
+  /// Arrows and dashes the author typed (`->`, `—`) are kept, and
+  /// [kFixedCaseWords] get their fixed casing.
   static String toPlain(String text) {
     final String linked = text.replaceAllMapped(
       wikiLink,
@@ -34,6 +35,8 @@ abstract final class MarkdownText {
       encodeHtml: false,
     ).parseInline(unmarked);
     final String plain = nodes.map((n) => n.textContent).join();
-    return plain.replaceAll(_htmlTag, '').replaceAll(_space, ' ').trim();
+    return fixCase(
+      plain.replaceAll(_htmlTag, '').replaceAll(_space, ' ').trim(),
+    );
   }
 }
