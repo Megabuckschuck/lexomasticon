@@ -29,6 +29,38 @@ void main() {
     }
   });
 
+  test('a short note above the front matter is ignored', () {
+    final e = parseEntry(
+      'The Pristine Code Structure: infinity.md\n\nmarkdown\n'
+      '---\ntype: lexical_seed\npart_of_speech: noun\n---\n# infinity\n',
+      fileName: 'infinity.md',
+    );
+    expect(e.type, 'lexical_seed');
+    expect(e.partOfSpeech, 'noun');
+    expect(e.title, 'infinity');
+    // A heading above a later `---` is content, not a note.
+    final h = parseEntry('# heading\n---\ntype: x\n---\n', fileName: 'h.md');
+    expect(h.type, isNot('x'));
+  });
+
+  test('a dash after the word in the heading is a gloss, not the title', () {
+    final e = parseEntry(
+      '---\ntype: lexical_seed\n---\n'
+      "# abuse — the repeated violation of another's dignity\n\n"
+      '## Definition\nAbuse is deliberate harm.\n',
+      fileName: 'abuse.md',
+    );
+    expect(e.title, 'abuse');
+    expect(e.definition, 'Abuse is deliberate harm.');
+    expect(
+      parseEntry(
+        '---\ntype: lexical_seed\n---\n# half-truths\n',
+        fileName: 'half-truths.md',
+      ).title,
+      'half-truths',
+    );
+  });
+
   test('epicheirema: title, part of speech, definition, related', () {
     final e = _fixture('epicheirema.md');
     expect(e.id, 'epicheirema');

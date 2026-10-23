@@ -180,7 +180,12 @@ class Entry {
 /// `Bidiurnal-Seismic Pulse.md` → `bidiurnal-seismic-pulse`.
 String slugForFileName(String fileName) {
   final String base = fileName.split('/').last;
-  final int dot = base.lastIndexOf('.');
-  final String stem = dot > 0 ? base.substring(0, dot) : base;
+  final String stem = base.replaceFirst(kMarkdownExtension, '');
   return stem.trim().toLowerCase().replaceAll(RegExp(r'\s+'), '-');
 }
+
+/// `.md`, and the slips seen in client files: `,md`, `.MD`, `.markdown`.
+final RegExp kMarkdownExtension = RegExp(
+  r'[.,](md|markdown)$',
+  caseSensitive: false,
+);

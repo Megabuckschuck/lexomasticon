@@ -17,7 +17,7 @@ void main() {
     );
   });
 
-  test('only typed root .md files are entries; near-misses are reported', () {
+  test('typed root files are entries, misnamed ones too (and reported)', () {
     final dir = Directory.systemTemp.createTempSync('corpus_sync');
     addTearDown(() => dir.deleteSync(recursive: true));
     File(
@@ -26,10 +26,20 @@ void main() {
     File('${dir.path}/notes.md').writeAsStringSync('---\ntitle: x\n---\n');
     File('${dir.path}/README.md').writeAsStringSync('---\ntype: x\n---\n');
     File('${dir.path}/typo,md').writeAsStringSync('---\ntype: x\n---\n');
+    File(
+      '${dir.path}/noted.md',
+    ).writeAsStringSync('A note: noted.md\n\nmarkdown\n---\ntype: x\n---\n# n');
+    File('${dir.path}/photo.png').writeAsStringSync('');
     final plan = planCorpus(dir);
-    expect(plan.included.keys, <String>['word-one']);
+    expect(
+      plan.included.keys,
+      unorderedEquals(<String>['noted', 'typo', 'word-one']),
+    );
     expect(plan.skipped, containsAll(<String>['README.md', 'notes.md']));
     expect(plan.nearMisses, <String>['typo,md']);
-    expect(corpusDrift(plan, dir), <String>['missing: word-one.md']);
+    expect(
+      corpusDrift(plan, dir),
+      containsAll(<String>['missing: word-one.md', 'missing: typo.md']),
+    );
   });
 }

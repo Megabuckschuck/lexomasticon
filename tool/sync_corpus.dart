@@ -16,9 +16,12 @@ import 'package:lexomasticon/features/corpus/domain/entry.dart';
 const String corpusDir = 'assets/corpus';
 
 final List<RegExp> _denied = <RegExp>[
-  RegExp(r'^(README|TEMPLATE|CLAUDE|PROJECT_CONTEXT)\.md$'),
-  RegExp(r'^test-file-.*\.md$'),
-  RegExp(r'^text-file-.*\.md$'),
+  RegExp(
+    r'^(README|TEMPLATE|CLAUDE|PROJECT_CONTEXT)\.md$',
+    caseSensitive: false,
+  ),
+  RegExp(r'^test-file-.*\.md$', caseSensitive: false),
+  RegExp(r'^text-file-.*\.md$', caseSensitive: false),
 ];
 
 class CorpusPlan {
@@ -26,15 +29,13 @@ class CorpusPlan {
   final Map<String, File> included = <String, File>{};
   final List<String> skipped = <String>[];
 
-  /// Root files that look like entries but aren't named `*.md`.
+  /// Typed root files included despite a misspelt extension (`,md`, none);
+  /// listed so the client can rename them.
   final List<String> nearMisses = <String>[];
 }
 
 bool _hasType(String source) =>
     splitFrontMatter(cleanLines(source)).data?.containsKey('type') ?? false;
-
-bool _hasFrontMatter(String source) =>
-    splitFrontMatter(cleanLines(source)).isPresent;
 
 /// Decides which root files belong in the corpus. Reads, never writes.
 CorpusPlan planCorpus(Directory root) {
@@ -46,18 +47,20 @@ CorpusPlan planCorpus(Directory root) {
     if (name.startsWith('.')) {
       continue;
     }
-    if (!name.endsWith('.md')) {
-      final bool looksLikeEntry =
-          RegExp(r'(,md|\.MD|\.markdown)$').hasMatch(name) ||
-          !name.contains('.');
-      if (looksLikeEntry && _hasFrontMatter(_read(file))) {
-        plan.nearMisses.add(name);
-      }
+    // `.md`, its common slips (`,md`, `.MD`, `.markdown`) or no extension.
+    final bool candidate =
+        kMarkdownExtension.hasMatch(name) || !name.contains('.');
+    if (!candidate) {
       continue;
     }
     if (_denied.any((r) => r.hasMatch(name)) || !_hasType(_read(file))) {
-      plan.skipped.add(name);
+      if (name.endsWith('.md')) {
+        plan.skipped.add(name);
+      }
       continue;
+    }
+    if (!name.endsWith('.md')) {
+      plan.nearMisses.add(name);
     }
     plan.included[slugForFileName(name)] = file;
   }
@@ -138,7 +141,7 @@ void main() {
   );
   if (plan.nearMisses.isNotEmpty) {
     stdout.writeln(
-      'Near-misses, not included (rename to .md): '
+      'Included, but please rename to .md: '
       '${plan.nearMisses.join(', ')}',
     );
   }
