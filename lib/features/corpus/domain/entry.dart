@@ -1,6 +1,8 @@
 // The parsed form of one corpus file. Pure Dart (no Flutter imports), so the
 // parser, the index and the tool/ scripts can use it, including in isolates.
 
+import 'package:lexomasticon/features/corpus/domain/blocks.dart';
+
 /// Types and tags that make an entry Surface-only (no With The Works view).
 const Set<String> kSurfaceOnlyMarkers = <String>{
   'encyclopedia',
@@ -89,6 +91,7 @@ class Section {
     required this.rawBody,
     this.subsections = const <Section>[],
     this.links = const <LinkRef>[],
+    this.blocks = const <MdBlock>[],
   });
 
   /// Plain-text heading; '' for the text before the first `##`.
@@ -101,6 +104,9 @@ class Section {
 
   /// Links in [rawBody] only, in order, de-duplicated.
   final List<LinkRef> links;
+
+  /// [rawBody] as display blocks (paragraphs and list items).
+  final List<MdBlock> blocks;
 
   /// Links in this section and its subsections, in order, de-duplicated.
   List<LinkRef> get allLinks => <LinkRef>{

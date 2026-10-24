@@ -1,4 +1,5 @@
 import 'package:lexomasticon/core/markdown/front_matter.dart';
+import 'package:lexomasticon/core/markdown/markdown_blocks.dart';
 import 'package:lexomasticon/core/markdown/markdown_text.dart';
 import 'package:lexomasticon/core/markdown/section_aliases.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
@@ -241,6 +242,7 @@ class _SectionBuilder {
       rawBody: body,
       subsections: List<Section>.unmodifiable(subsections),
       links: MarkdownText.links(body),
+      blocks: MarkdownBlocks.parse(body),
     );
   }
 }

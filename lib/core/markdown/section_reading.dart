@@ -1,0 +1,254 @@
+// How With The Works reads each section: its role, labelled rows, link rows,
+// definition levels and the Continuum Trail. Pure Dart; never throws.
+
+import 'package:lexomasticon/core/markdown/section_aliases.dart';
+import 'package:lexomasticon/features/corpus/domain/blocks.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
+import 'package:lexomasticon/features/corpus/domain/entry.dart';
+
+enum SectionRole {
+  etymology,
+  definitions,
+  usage,
+  morse,
+  translations,
+  continuumTrail,
+  generic,
+}
+
+/// Headings per role, matched after [normalizeHeading]. Anything else is
+/// [SectionRole.generic] and is shown as written.
+const Map<SectionRole, Set<String>> roleAliases = <SectionRole, Set<String>>{
+  SectionRole.etymology: <String>{'etymology'},
+  SectionRole.definitions: <String>{
+    ...definitionAliases,
+    'the four core definitions',
+    'core definitions',
+    'four definitions',
+  },
+  SectionRole.usage: <String>{
+    'usage',
+    'usage contexts',
+    'usage and contextual application',
+    'usage sentences',
+    'examples',
+  },
+  SectionRole.morse: <String>{'morse code', 'morse'},
+  SectionRole.translations: <String>{
+    'translations',
+    'global translations',
+    'universal translations',
+  },
+  SectionRole.continuumTrail: <String>{
+    'continuum trail',
+    'the continuum trail',
+  },
+};
+
+SectionRole roleOf(Section section) {
+  final String h = normalizeHeading(section.heading);
+  for (final MapEntry<SectionRole, Set<String>> e in roleAliases.entries) {
+    if (e.value.contains(h)) {
+      return e.key;
+    }
+  }
+  return SectionRole.generic;
+}
+
+/// The heading as written, minus a leading `1.` / `1)` and a trailing `:`.
+String displayHeading(String heading) => heading
+    .trim()
+    .replaceFirst(RegExp(r'^\d+[.)]\s*'), '')
+    .replaceFirst(RegExp(r'\s*:$'), '');
+
+/// The four definition levels, in matrix order.
+enum DefinitionLevel { elementary, standard, advanced, lexomasticon }
+
+final RegExp _levelHeading = RegExp(
+  r'^(elementary|simple|standard|advanced|lexomasticon)(?: definition)?$',
+);
+
+/// The level a section heading names (`## Advanced Definition`), or null.
+DefinitionLevel? levelOf(Section section) {
+  final RegExpMatch? m = _levelHeading.firstMatch(
+    normalizeHeading(section.heading),
+  );
+  return switch (m?.group(1)) {
+    'elementary' || 'simple' => DefinitionLevel.elementary,
+    'standard' => DefinitionLevel.standard,
+    'advanced' => DefinitionLevel.advanced,
+    'lexomasticon' => DefinitionLevel.lexomasticon,
+    _ => null,
+  };
+}
+
+/// A `Label: text` row (definitions, usage, translations).
+class LabelledRow {
+  const LabelledRow(this.label, this.runs);
+
+  final String label;
+  final List<MdRun> runs;
+
+  String get text => runs.map((r) => r.text).join();
+}
+
+final RegExp _plainLabel = RegExp(r'^([^:]{1,40}):\s+');
+
+/// [block] as a labelled row when it opens with a bold label
+/// (`**Latin:** x`, `**Latin**: x`) or a short `Label: ` prefix; else null.
+LabelledRow? labelledRow(MdBlock block) {
+  final List<MdRun> runs = block.runs;
+  if (runs.isEmpty || runs.first.link != null) {
+    return null;
+  }
+  final MdRun first = runs.first;
+  if (first.bold) {
+    String label = first.text.trim();
+    List<MdRun> rest = runs.sublist(1);
+    if (label.endsWith(':')) {
+      label = label.substring(0, label.length - 1).trim();
+    } else if (rest.isNotEmpty &&
+        rest.first.link == null &&
+        rest.first.text.trimLeft().startsWith(':')) {
+      rest = <MdRun>[
+        _retext(rest.first, rest.first.text.trimLeft().substring(1)),
+        ...rest.skip(1),
+      ];
+    } else {
+      return null;
+    }
+    return label.isEmpty ? null : LabelledRow(label, _trimStart(rest));
+  }
+  final RegExpMatch? m = _plainLabel.firstMatch(first.text);
+  if (m == null) {
+    return null;
+  }
+  return LabelledRow(m.group(1)!.trim(), <MdRun>[
+    ..._trimStart(<MdRun>[_retext(first, first.text.substring(m.end))]),
+    ...runs.skip(1),
+  ]);
+}
+
+/// Every block as a labelled row, or null when any block isn't one.
+List<LabelledRow>? labelledRows(List<MdBlock> blocks) {
+  if (blocks.isEmpty) {
+    return null;
+  }
+  final List<LabelledRow> rows = <LabelledRow>[];
+  for (final MdBlock b in blocks) {
+    final LabelledRow? row = labelledRow(b);
+    if (row == null) {
+      return null;
+    }
+    rows.add(row);
+  }
+  return rows;
+}
+
+final RegExp _separator = RegExp(r'^[\s,;•·|/→>\-–—]*$');
+
+/// The links when [blocks] hold nothing but links and separators
+/// (`* [[a]]` lists, `[[a]], [[b]]`, `[[a]] • [[b]]`); else null.
+List<LinkRef>? linkRow(List<MdBlock> blocks) {
+  final List<LinkRef> links = <LinkRef>[];
+  for (final MdBlock b in blocks) {
+    for (final MdRun r in b.runs) {
+      if (r.link != null) {
+        links.add(r.link!);
+      } else if (!_separator.hasMatch(r.text)) {
+        return null;
+      }
+    }
+  }
+  return links.isEmpty ? null : links;
+}
+
+/// One stop of the Continuum Trail.
+class TrailToken {
+  const TrailToken(this.label, this.link, {this.active = false});
+
+  final String label;
+
+  /// What a tap looks up. Plain-text trails use the label.
+  final LinkRef link;
+
+  /// The entry's own word (the active seed): shown bold, not tappable.
+  final bool active;
+
+  @override
+  bool operator ==(Object other) =>
+      other is TrailToken &&
+      other.label == label &&
+      other.link == link &&
+      other.active == active;
+
+  @override
+  int get hashCode => Object.hash(label, link, active);
+
+  @override
+  String toString() => active ? '*$label*' : label;
+}
+
+final RegExp _arrows = RegExp(r'\s*(?:─+►|►|-+>|=>|→)\s*');
+final RegExp _seedNote = RegExp(r'\(\s*active seed\s*\)', caseSensitive: false);
+final RegExp _tokenTrim = RegExp(r'^[\s\[\]*_]+|[\s\[\]*_]+$');
+
+/// The trail's stops in order. Links when the trail uses `[[links]]`;
+/// otherwise the text split on its arrows (`->`, `→`, `──►`, `=>`).
+List<TrailToken> continuumTokens(Section section, Entry current) {
+  final Set<String> self = <String>{
+    normalizeKey(current.id),
+    normalizeKey(current.title),
+  };
+  final List<MdRun> runs = <MdRun>[for (final b in section.blocks) ...b.runs];
+  final List<TrailToken> tokens = <TrailToken>[];
+  if (runs.any((r) => r.link != null)) {
+    for (final MdRun r in runs) {
+      if (r.link case final LinkRef link) {
+        tokens.add(
+          TrailToken(
+            r.text,
+            link,
+            active: self.contains(normalizeKey(link.target)),
+          ),
+        );
+      }
+    }
+    return tokens;
+  }
+  final String text = runs.map((r) => r.text).join();
+  for (final String part in text.split(_arrows)) {
+    final bool marked = _seedNote.hasMatch(part);
+    final String label = part
+        .replaceAll(_seedNote, '')
+        .replaceAll(_tokenTrim, '')
+        .trim();
+    if (label.isEmpty) {
+      continue;
+    }
+    tokens.add(
+      TrailToken(
+        label,
+        LinkRef(label, label),
+        active: marked || self.contains(normalizeKey(label)),
+      ),
+    );
+  }
+  return tokens;
+}
+
+MdRun _retext(MdRun r, String text) =>
+    MdRun(text, bold: r.bold, italic: r.italic, link: r.link);
+
+List<MdRun> _trimStart(List<MdRun> runs) {
+  final List<MdRun> out = List<MdRun>.of(runs);
+  while (out.isNotEmpty && out.first.link == null) {
+    final String t = out.first.text.trimLeft();
+    if (t.isNotEmpty) {
+      out[0] = _retext(out.first, t);
+      break;
+    }
+    out.removeAt(0);
+  }
+  return out;
+}
