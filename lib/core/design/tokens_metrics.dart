@@ -373,7 +373,6 @@ class LayoutTokens {
     required this.maxTextScale,
     required this.reserveNoticeSpace,
     required this.suggestionLimit,
-    required this.rootLabelMinWidth,
   });
 
   factory LayoutTokens.fromJson(
@@ -441,11 +440,6 @@ class LayoutTokens {
         fallback.suggestionLimit,
         min: 0,
       ),
-      rootLabelMinWidth: readDouble(
-        json,
-        'rootLabelMinWidth',
-        fallback.rootLabelMinWidth,
-      ),
     );
   }
 
@@ -475,9 +469,6 @@ class LayoutTokens {
   /// How many words a missed search suggests (0 = none).
   final int suggestionLimit;
 
-  /// Return to Root shows its label only with at least this much room; less, just the icon.
-  final double rootLabelMinWidth;
-
   LayoutTokens copyWith({
     double? contentMaxWidth,
     double? searchWidthFraction,
@@ -489,7 +480,6 @@ class LayoutTokens {
     double? maxTextScale,
     bool? reserveNoticeSpace,
     int? suggestionLimit,
-    double? rootLabelMinWidth,
   }) {
     return LayoutTokens(
       contentMaxWidth: contentMaxWidth ?? this.contentMaxWidth,
@@ -505,7 +495,6 @@ class LayoutTokens {
       maxTextScale: maxTextScale ?? this.maxTextScale,
       reserveNoticeSpace: reserveNoticeSpace ?? this.reserveNoticeSpace,
       suggestionLimit: suggestionLimit ?? this.suggestionLimit,
-      rootLabelMinWidth: rootLabelMinWidth ?? this.rootLabelMinWidth,
     );
   }
 }

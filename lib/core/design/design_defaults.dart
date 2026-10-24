@@ -134,7 +134,6 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     maxTextScale: 1.3,
     reserveNoticeSpace: true,
     suggestionLimit: 5,
-    rootLabelMinWidth: 200.0, // narrower: Return to Root is icon-only
   ),
 
   // Motion, in milliseconds.
@@ -187,8 +186,6 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     exitSemanticsLabel: 'Close and return home',
     navBackSemanticsLabel: 'Previous word',
     navForwardSemanticsLabel: 'Next word',
-    rootLabel: 'Return to Root',
-    rootSemanticsLabel: 'Return to the first word, {word}',
     recentWordsLabel: 'Recent History',
     recentWordsEmpty: 'No recent history yet',
     entryCounterFormatOne: '{count} entry',
@@ -215,5 +212,4 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
   recentWordsIcon: Icons.history,
   backIcon: Icons.chevron_left, // the < of the < X > bar
   forwardIcon: Icons.chevron_right, // the >
-  rootIcon: Icons.first_page, // Return to Root
 );

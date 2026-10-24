@@ -105,43 +105,6 @@ void main() {
     );
   });
 
-  testWidgets('Return to Root jumps to the first word', (tester) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
-    expect(find.byKey(UiKeys.rootButton), findsNothing);
-    await _search(tester, 'deception');
-    expect(_enabled(tester, UiKeys.rootButton), isFalse);
-
-    await pumpLexomasticon(tester, size: kIpadPortrait);
-    await _twoWordTrail(tester);
-    expect(_enabled(tester, UiKeys.rootButton), isTrue);
-    expect(
-      tester.getSemantics(find.byKey(UiKeys.rootButton)),
-      isSemantics(label: _copy.rootSemanticsLine('deception'), isButton: true),
-    );
-    await _tap(tester, UiKeys.rootButton);
-    expect(_title(tester), 'deception');
-    expect(_enabled(tester, UiKeys.rootButton), isFalse);
-    // The words after the root stay reachable.
-    expect(_enabled(tester, UiKeys.navForward), isTrue);
-  });
-
-  testWidgets('Home stays centred with Return to Root beside it', (
-    tester,
-  ) async {
-    for (final size in <Size>[kIpadPortrait, kIpadLandscape, kCompactWindow]) {
-      await pumpLexomasticon(tester, size: size);
-      final homeOnHub = tester.getRect(find.byKey(UiKeys.homeAnchor));
-      await _search(tester, 'deception');
-      final home = tester.getRect(find.byKey(UiKeys.homeAnchor));
-      final root = tester.getRect(find.byKey(UiKeys.rootButton));
-      final counter = tester.getRect(find.byKey(UiKeys.entryCounter));
-      expect(home, homeOnHub, reason: '$size');
-      expect(root.right, lessThanOrEqualTo(home.left), reason: '$size');
-      expect(root.overlaps(counter), isFalse, reason: '$size');
-      expect(tester.takeException(), isNull, reason: '$size');
-    }
-  });
-
   testWidgets('the bar stays clear of a long title', (tester) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await _search(tester, 'behavioural-continuum-map-1-to-15');

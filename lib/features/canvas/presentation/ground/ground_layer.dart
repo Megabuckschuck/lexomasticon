@@ -5,11 +5,10 @@ import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/core/design/tokens_metrics.dart';
 import 'package:lexomasticon/features/canvas/presentation/ground/entry_counter_label.dart';
 import 'package:lexomasticon/features/canvas/presentation/ground/home_anchor_button.dart';
-import 'package:lexomasticon/features/canvas/presentation/ground/root_button.dart';
 import 'package:lexomasticon/features/recent_words/presentation/recent_words_button.dart';
 
 /// The bottom margin: the always-present Home anchor (with Recent Words
-/// beside it), Return to Root on entry pages, and the entry counter.
+/// beside it) and the entry counter.
 ///
 /// A Row with two flexible sides keeps Home centred (or at the start) and
 /// the counter right-aligned without the two ever overlapping.
@@ -22,17 +21,10 @@ class GroundLayer extends StatelessWidget {
     final spacing = design.spacing;
     final homeAtStart =
         design.layout.homeAnchorAlignment == HomeAnchorAlignment.start;
-    final onEntryPage = ModalRoute.of(context)?.canPop ?? false;
-    // Home with the Recent Words button beside it, kept as one unit. With
-    // Home at the start, Return to Root follows it; centred, Root sits just
-    // left of it so Home stays in the middle.
-    final home = Row(
+    // Home with the Recent Words button beside it, kept as one unit.
+    const home = Row(
       mainAxisSize: MainAxisSize.min,
-      children: <Widget>[
-        const HomeAnchorButton(),
-        const RecentWordsButton(),
-        if (onEntryPage && homeAtStart) const RootButton(),
-      ],
+      children: <Widget>[HomeAnchorButton(), RecentWordsButton()],
     );
     return SafeArea(
       key: UiKeys.groundLayer,
@@ -49,14 +41,8 @@ class GroundLayer extends StatelessWidget {
             children: <Widget>[
               Expanded(
                 child: Align(
-                  alignment: homeAtStart
-                      ? Alignment.centerLeft
-                      : Alignment.centerRight,
-                  child: homeAtStart
-                      ? home
-                      : onEntryPage
-                      ? const RootButton()
-                      : null,
+                  alignment: Alignment.centerLeft,
+                  child: homeAtStart ? home : null,
                 ),
               ),
               if (!homeAtStart) home,

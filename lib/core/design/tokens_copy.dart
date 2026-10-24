@@ -48,8 +48,6 @@ class CopyStrings {
     required this.entryCounterSemanticsPlaceholder,
     required this.navBackSemanticsLabel,
     required this.navForwardSemanticsLabel,
-    required this.rootLabel,
-    required this.rootSemanticsLabel,
     required this.entryListBullet,
     required this.entryLinkMissingFormat,
     required this.entryWorksReturn,
@@ -196,12 +194,6 @@ class CopyStrings {
         'navForwardSemanticsLabel',
         fallback.navForwardSemanticsLabel,
       ),
-      rootLabel: readString(json, 'rootLabel', fallback.rootLabel),
-      rootSemanticsLabel: readString(
-        json,
-        'rootSemanticsLabel',
-        fallback.rootSemanticsLabel,
-      ),
       entryListBullet: readString(
         json,
         'entryListBullet',
@@ -295,10 +287,6 @@ class CopyStrings {
 
   String lineageOpenLine(String word) =>
       lineageOpenFormat.replaceAll('{word}', word);
-
-  /// Return to Root's VoiceOver label; `{word}` is the first word.
-  String rootSemanticsLine(String word) =>
-      rootSemanticsLabel.replaceAll('{word}', word);
   final String homeLabel;
   final String homeSemanticsLabel;
 
@@ -320,10 +308,6 @@ class CopyStrings {
   final String navBackSemanticsLabel;
 
   final String navForwardSemanticsLabel;
-
-  final String rootLabel;
-
-  final String rootSemanticsLabel;
 
   /// Shown before each list item.
   final String entryListBullet;
@@ -389,8 +373,6 @@ class CopyStrings {
     String? entryCounterSemanticsPlaceholder,
     String? navBackSemanticsLabel,
     String? navForwardSemanticsLabel,
-    String? rootLabel,
-    String? rootSemanticsLabel,
     String? entryListBullet,
     String? entryLinkMissingFormat,
     String? entryWorksReturn,
@@ -450,8 +432,6 @@ class CopyStrings {
           navBackSemanticsLabel ?? this.navBackSemanticsLabel,
       navForwardSemanticsLabel:
           navForwardSemanticsLabel ?? this.navForwardSemanticsLabel,
-      rootLabel: rootLabel ?? this.rootLabel,
-      rootSemanticsLabel: rootSemanticsLabel ?? this.rootSemanticsLabel,
       entryListBullet: entryListBullet ?? this.entryListBullet,
       entryLinkMissingFormat:
           entryLinkMissingFormat ?? this.entryLinkMissingFormat,

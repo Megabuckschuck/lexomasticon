@@ -34,7 +34,6 @@ class DesignConfig {
     required this.recentWordsIcon,
     required this.backIcon,
     required this.forwardIcon,
-    required this.rootIcon,
   });
 
   /// Applies a partial override on top of [fallback]. Missing or invalid
@@ -84,7 +83,6 @@ class DesignConfig {
       recentWordsIcon: fallback.recentWordsIcon,
       backIcon: fallback.backIcon,
       forwardIcon: fallback.forwardIcon,
-      rootIcon: fallback.rootIcon,
     );
   }
 
@@ -103,6 +101,10 @@ class DesignConfig {
   /// The X that closes any page above home.
   final IconData exitIcon;
   final IconData recentWordsIcon;
+
+  /// The `<` and `>` of the entry page's `< X >` bar.
+  final IconData backIcon;
+  final IconData forwardIcon;
 
   /// The one accent colour. Consumers: tagline, focused search border,
   /// cursor and text selection. Nothing else.
@@ -145,12 +147,6 @@ class DesignConfig {
       ? layout.centerStageBiasLandscape
       : layout.centerStageBiasPortrait;
 
-  final IconData backIcon;
-
-  final IconData forwardIcon;
-
-  final IconData rootIcon;
-
   DesignConfig copyWith({
     ColorTokens? colors,
     AccentChoice? accent,
@@ -167,7 +163,6 @@ class DesignConfig {
     IconData? recentWordsIcon,
     IconData? backIcon,
     IconData? forwardIcon,
-    IconData? rootIcon,
   }) {
     return DesignConfig(
       colors: colors ?? this.colors,
@@ -185,7 +180,6 @@ class DesignConfig {
       recentWordsIcon: recentWordsIcon ?? this.recentWordsIcon,
       backIcon: backIcon ?? this.backIcon,
       forwardIcon: forwardIcon ?? this.forwardIcon,
-      rootIcon: rootIcon ?? this.rootIcon,
     );
   }
 }

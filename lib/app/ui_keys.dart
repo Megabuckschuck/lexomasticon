@@ -15,7 +15,6 @@ abstract final class UiKeys {
   static const Key exitButton = ValueKey<String>('exitButton');
   static const Key navBack = ValueKey<String>('navBack');
   static const Key navForward = ValueKey<String>('navForward');
-  static const Key rootButton = ValueKey<String>('rootButton');
   static const Key entryCounter = ValueKey<String>('entryCounter');
   static const Key recentWordsButton = ValueKey<String>('recentWordsButton');
   static const Key entryScroll = ValueKey<String>('entryScroll');
