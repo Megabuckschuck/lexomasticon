@@ -199,10 +199,32 @@ entry by title or id after `normalizeKey` and suggests prefix matches.
 parses in `Isolate.run`; `CorpusCubit` (created in `bootstrap`, loaded right
 after `runApp`) exposes `ready`. `SearchCubit.submit` waits for it and emits
 `found(entry)` or `notFound(suggestions)`; only found entries reach
-`onSearch` (Recent Words, by title). `HomePage` listens for `found` and opens
-`EntryRoute` → `EntryPage` (inside `MasterCanvas`): it pushes from home and
-replaces an entry page, so entry pages never stack in M2. Home pops to the
-first route and resets the search.
+`onSearch` (Recent Words, by title). `HomePage` listens for `found`: from
+home it calls `TrailCubit.start` and pushes the one `EntryRoute` → `EntryPage`
+(inside `MasterCanvas`); from an entry page (Recent History) it calls
+`TrailCubit.visit`, and the open page shows the new word. Home, X and the iOS
+edge swipe pop to the first route and end the trail.
+
+**Trail and links (M3).** `TrailCubit` (`lib/features/trail/`) holds the stops
+since Home, each `(entry, works)`, and the index on screen. `EntryPage` renders
+`trail.current`, keyed by `(id, works)` so every change starts at the top; the
+toggle calls `toggleWorks()` (no new step). The Canopy's `EntryNavBar` is the
+`< X >` bar. `open_entry.dart`: `watchLinkTarget` resolves a `LinkRef` through
+`CorpusIndex.lookup`; `openLinked` records Recent History and visits in The
+Works (`isSurfaceOnly` → Surface); `showLinkUnavailable` shows the transient
+notice for links with no file.
+
+**Blocks and The Works (M3).** `parseEntry` fills `Section.blocks` with
+`MarkdownBlocks.parse` (paragraphs and list items of plain / bold / italic /
+link runs; `[image_…]` paste artifacts stripped, as in `MarkdownText.toPlain`),
+in the isolate. `section_reading.dart` (pure) gives `roleOf`, `displayHeading`,
+`labelledRows`, `linkRow`, `levelOf` and `continuumTokens`. `WorksView` renders
+by role: Definitions Matrix / Usage / Translations as labelled rows, level
+sections grouped into one matrix, link-only lists as `LinkWord` rows, Morse and
+Translations in a folded accordion, the trail as words and arrows with the
+active seed in crimson. `LinkedText` owns and disposes its
+`TapGestureRecognizer`s. `EditorialFlag` is the Drought Flag for an empty
+definition, level or section.
 
 **Design Panel.** Long-press the title to open it
 (`lib/features/design_panel/`). Every row is data in
@@ -215,7 +237,8 @@ test round-trips every panel row through its path, so a row pointing at the
 wrong setting fails.
 
 **Recent Words.** The history button beside Home
-(`lib/features/recent_words/`) lists the last 10 found words, newest first,
+(`lib/features/recent_words/`) lists the last 10 words found by search or
+opened from a link, newest first,
 with no repeats (ignoring case); each drops off 24 hours after it was last used.
 `SearchCubit(onSearch:)` records each found entry's title and
 `SearchCubit.search(word)` reruns one. `RecentWordsStore` (`shared_preferences`)

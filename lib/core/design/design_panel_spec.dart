@@ -215,6 +215,8 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       'familyBoxBorder',
       (c) => c.colors.familyBoxBorder,
     ),
+    _color('Links to other words', 'entryLink', (c) => c.colors.entryLink),
+    _color('Greyed-out < and >', 'navDisabled', (c) => c.colors.navDisabled),
   ]),
   PanelSection('Show or hide', <PanelControl>[
     _toggle(
@@ -294,6 +296,43 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       'With The Works button',
       'entryWorksButton',
       (c) => c.copy.entryWorksButton,
+    ),
+    _copy(
+      'With The Works button, once open',
+      'entryWorksReturn',
+      (c) => c.copy.entryWorksReturn,
+    ),
+    _copy(
+      'Link with no entry, when tapped',
+      'linkUnavailableNotice',
+      (c) => c.copy.linkUnavailableNotice,
+    ),
+    _copy(
+      'Editorial Flag badge',
+      'editorialFlagLabel',
+      (c) => c.copy.editorialFlagLabel,
+    ),
+    _copy(
+      'No definition (under the flag)',
+      'entryDefinitionMissing',
+      (c) => c.copy.entryDefinitionMissing,
+    ),
+    _copy(
+      'Empty section (under the flag)',
+      'sectionAwaitingEditorial',
+      (c) => c.copy.sectionAwaitingEditorial,
+    ),
+    _copy(
+      'Definition level 1',
+      'levelElementary',
+      (c) => c.copy.levelElementary,
+    ),
+    _copy('Definition level 2', 'levelStandard', (c) => c.copy.levelStandard),
+    _copy('Definition level 3', 'levelAdvanced', (c) => c.copy.levelAdvanced),
+    _copy(
+      'Definition level 4',
+      'levelLexomasticon',
+      (c) => c.copy.levelLexomasticon,
     ),
     _copy(
       'Counter, one entry',
