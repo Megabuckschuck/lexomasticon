@@ -11,7 +11,7 @@ class HomeAnchorButton extends StatelessWidget {
   const HomeAnchorButton({super.key});
 
   // Callback: uses context.read only (never context.design).
-  static void _goHome(BuildContext context) {
+  static void goHome(BuildContext context) {
     FocusManager.instance.primaryFocus?.unfocus();
     context.read<SearchCubit>().reset();
     Navigator.of(context).popUntil((route) => route.isFirst);
@@ -23,7 +23,7 @@ class HomeAnchorButton extends StatelessWidget {
     final styles = context.styles;
     return TextButton(
       key: UiKeys.homeAnchor,
-      onPressed: () => _goHome(context),
+      onPressed: () => goHome(context),
       // The button node carries the tap action; this label replaces the
       // icon + text so VoiceOver reads "Return home, button".
       child: Semantics(

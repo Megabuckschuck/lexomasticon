@@ -65,7 +65,14 @@ class _DesignPanelState extends State<DesignPanel> {
               TextButton(
                 key: UiKeys.designPanelDone,
                 onPressed: () => Navigator.of(context).pop(),
-                child: const Text(DesignPanelChrome.done),
+                child: Semantics(
+                  label: DesignPanelChrome.done,
+                  excludeSemantics: true,
+                  child: Icon(
+                    context.design.exitIcon,
+                    size: context.design.sizes.exitIconSize,
+                  ),
+                ),
               ),
             ],
           ),

@@ -201,6 +201,16 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
     _color('Crimson accent', 'accentCrimson', (c) => c.colors.accentCrimson),
     _color('Purple accent', 'accentPurple', (c) => c.colors.accentPurple),
     _color(
+      'Entry word (crimson, opens the definition)',
+      'entryHeadword',
+      (c) => c.colors.entryHeadword,
+    ),
+    _color(
+      'Recent Words menu outline',
+      'menuBorder',
+      (c) => c.colors.menuBorder,
+    ),
+    _color(
       'Related Entries box outline',
       'familyBoxBorder',
       (c) => c.colors.familyBoxBorder,
@@ -271,6 +281,11 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       (c) => c.copy.entryDefinitionLabel,
     ),
     _copy(
+      'After the crimson word',
+      'entryHeadwordSeparator',
+      (c) => c.copy.entryHeadwordSeparator,
+    ),
+    _copy(
       'Related Entries label',
       'entryRelatedLabel',
       (c) => c.copy.entryRelatedLabel,
@@ -299,6 +314,11 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       20,
       80,
       (c) => c.typography.entryTitleFontSize,
+    ),
+    _weight(
+      'Entry word weight',
+      'entryHeadwordFontWeight',
+      (c) => c.typography.entryHeadwordFontWeight,
     ),
     _size(
       'Entry definition size',
@@ -510,6 +530,30 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       0,
       48,
       (c) => c.sizes.searchCornerRadius,
+    ),
+    _size(
+      'Exit (X) icon size',
+      'sizes',
+      'exitIconSize',
+      16,
+      56,
+      (c) => c.sizes.exitIconSize,
+    ),
+    _size(
+      'Recent Words menu: shift right',
+      'sizes',
+      'recentMenuShiftX',
+      0,
+      120,
+      (c) => c.sizes.recentMenuShiftX,
+    ),
+    _size(
+      'Recent Words menu: gap above the button',
+      'sizes',
+      'recentMenuLift',
+      0,
+      60,
+      (c) => c.sizes.recentMenuLift,
     ),
     _size(
       'Home icon size',

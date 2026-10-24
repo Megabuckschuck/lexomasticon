@@ -44,13 +44,16 @@ void main() {
     expect(searched, isEmpty);
   });
 
-  test('a known word is found, in any case, and reported by title', () async {
-    await cubit.search('EPICHEIREMA ');
-    expect(cubit.state.status, SearchStatus.found);
-    expect(cubit.state.entry?.id, 'epicheirema');
-    expect(cubit.state.query, 'EPICHEIREMA ');
-    expect(searched, <String>['Epicheirema']);
-  });
+  test(
+    'a known word is found, in any case, and reported by display title',
+    () async {
+      await cubit.search('EPICHEIREMA ');
+      expect(cubit.state.status, SearchStatus.found);
+      expect(cubit.state.entry?.id, 'epicheirema');
+      expect(cubit.state.query, 'EPICHEIREMA ');
+      expect(searched, <String>['epicheirema']);
+    },
+  );
 
   test('a miss suggests prefix matches and is not reported', () async {
     await cubit.search('epi');
@@ -75,7 +78,7 @@ void main() {
     corpus.complete(_index);
     await Future.wait(<Future<void>>[pending, second]);
     expect(waiting.state.entry?.id, 'epicheirema');
-    expect(searched, <String>['Epicheirema']);
+    expect(searched, <String>['epicheirema']);
   });
 
   test('a failed library leaves the search idle', () async {

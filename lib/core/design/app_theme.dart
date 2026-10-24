@@ -41,7 +41,25 @@ abstract final class AppTheme {
           tapTargetSize: MaterialTapTargetSize.padded,
         ),
       ),
-      popupMenuTheme: PopupMenuThemeData(color: colors.surface),
+      menuTheme: MenuThemeData(
+        style: MenuStyle(
+          backgroundColor: WidgetStatePropertyAll<Color>(colors.surface),
+          side: WidgetStatePropertyAll<BorderSide>(
+            BorderSide(
+              color: colors.menuBorder,
+              width: config.sizes.familyBoxBorderWidth,
+            ),
+          ),
+          shape: WidgetStatePropertyAll<OutlinedBorder>(
+            RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(
+                config.sizes.familyBoxCornerRadius,
+              ),
+            ),
+          ),
+        ),
+      ),
+      dividerTheme: DividerThemeData(color: colors.menuBorder),
       splashFactory: NoSplash.splashFactory,
       highlightColor: Colors.transparent,
     );

@@ -52,6 +52,13 @@ List<String> cleanLines(String source, [List<ParseWarning>? warnings]) {
     strayLead |= lines[start].trim().isNotEmpty;
     start++;
   }
+  // A short note pasted above the front matter, e.g.
+  // `The Pristine Code Structure: infinity.md` then `markdown` then `---`.
+  final int fence = _frontMatterBelowNote(lines, start);
+  if (fence > start) {
+    start = fence;
+    strayLead = true;
+  }
   int end = lines.length;
   bool strayTrail = false;
   while (end > start && _isTrailingStray(lines[end - 1])) {
@@ -65,6 +72,26 @@ List<String> cleanLines(String source, [List<ParseWarning>? warnings]) {
     warnings?.add(const ParseWarning(ParseWarningKind.strayTrailingLine));
   }
   return lines.sublist(start, end);
+}
+
+/// How many lines may sit above the front matter and still be a note.
+const int _maxNoteLines = 4;
+final RegExp _yamlKey = RegExp(r'^[A-Za-z_][\w-]*\s*:');
+
+/// The index of a `---` that opens front matter within [_maxNoteLines] of
+/// [start], with no heading above it and a `key:` line below; else [start].
+int _frontMatterBelowNote(List<String> lines, int start) {
+  final int last = start + _maxNoteLines;
+  for (int i = start; i <= last && i < lines.length - 1; i++) {
+    final String t = lines[i].trim();
+    if (t.startsWith('#')) {
+      return start;
+    }
+    if (t == '---' && i > start) {
+      return _yamlKey.hasMatch(lines[i + 1].trim()) ? i : start;
+    }
+  }
+  return start;
 }
 
 bool _isLeadingStray(String line) {
@@ -97,18 +124,27 @@ Entry _parse(String source, String id) {
   final String pos = '${data['part_of_speech'] ?? ''}'.trim();
 
   final (String? h1, List<Section> sections) = _body(fm.body);
-  String title = h1 ?? '';
+  // `# abuse — the repeated violation…`: the word, then a one-line gloss.
+  final List<String> h1Parts = (h1 ?? '').split(_titleGloss);
+  String title = h1Parts.first.trim();
+  final String? gloss = h1Parts.length > 1
+      ? h1Parts.sublist(1).join(' — ').trim()
+      : null;
   if (title.isEmpty) {
     title = _titleFromId(id);
     warnings.add(const ParseWarning(ParseWarningKind.missingTitle));
   }
 
-  final String? definition = _leadText(
-    _firstSection(sections, definitionAliases)?.rawBody,
-  );
-  if (definition == null) {
+  final Section? defSection = _firstSection(sections, definitionAliases);
+  if (defSection == null) {
     warnings.add(const ParseWarning(ParseWarningKind.missingDefinition));
   }
+  // No Definition section (framework and collection files): the heading's
+  // gloss, else the file's first paragraph, so the page shows its own text.
+  final String? definition =
+      _leadText(defSection?.rawBody) ??
+      (gloss == null || gloss.isEmpty ? null : gloss) ??
+      _leadText(sections.isEmpty ? null : sections.first.rawBody);
 
   return Entry(
     id: id,
@@ -128,6 +164,9 @@ Entry _parse(String source, String id) {
     warnings: warnings,
   );
 }
+
+/// A spaced em or en dash after the word starts a gloss, not the title.
+final RegExp _titleGloss = RegExp(r'\s+[—–]\s+');
 
 String _titleFromId(String id) => id.replaceAll('-', ' ');
 

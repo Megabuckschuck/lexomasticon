@@ -103,23 +103,32 @@ To bundle a custom font later: add it under `assets/fonts/`, declare it in
 
 ## 4. The word library (corpus)
 
-The client's entry files live at the repo root and are never edited. The app
-bundles a copy of them:
+The client's entry files live at the repo root and are never edited. Every iOS
+build bundles a fresh copy of them automatically: the Runner target's
+**Sync Corpus** build phase (before Flutter's own Run Script) runs
+`tool/sync_corpus.dart`, so `flutter run`, `flutter build ios`,
+`flutter build ipa` and Xcode archives always contain the client's current
+files, with no manual step. You can still run it by hand:
 
 ```bash
-dart run tool/sync_corpus.dart     # before every build, and whenever the client pushes entries
+dart run tool/sync_corpus.dart     # same as the build phase; run it before `flutter test` after new entries arrive
 dart run tool/corpus_report.dart   # what the engine reads from each entry, and link targets with no entry yet
 ```
 
-`sync_corpus` copies every root `*.md` file whose front matter has a `type:`
-key to `assets/corpus/<slug>.md` (slug = the file name lowercased, spaces turned
-into `-`), deletes stale copies, and lists the skipped files and the near-misses
-(for example `icterohematuria,md`, which has a comma instead of a dot).
-`README.md`, `TEMPLATE.md`, `CLAUDE.md`, `PROJECT_CONTEXT.md`, `test-file-*.md`
-and `text-file-*.md` are never included. `assets/corpus/` is committed, and
-`test/corpus/corpus_sync_test.dart` fails when it is out of date. Milestone 5
-(runtime import from the iPad) replaces this step for files the client adds on
-the device.
+`sync_corpus` copies every root file whose front matter has a `type:` key to
+`assets/corpus/<slug>.md` (slug = the file name lowercased, spaces turned into
+`-`, extension removed) and deletes stale copies. It accepts the client's
+common slips: a misspelt extension (`,md`, `.MD`, `.markdown`, none; these are
+included and listed so they can be renamed), and a short note pasted above the
+front matter (`The Pristine Code Structure: infinity.md`). `README.md`,
+`TEMPLATE.md`, `CLAUDE.md`, `PROJECT_CONTEXT.md`, `test-file-*.md` and
+`text-file-*.md` are never included. `assets/corpus/` is committed, and
+`test/corpus/corpus_sync_test.dart` fails when it is out of date. If
+`flutter test` still sees the old file count after a sync, delete
+`build/unit_test_assets` (Flutter caches folder assets there).
+
+A build only contains the files that existed when it was made. Milestone 5
+(runtime import from the iPad) adds files on the device without a new build.
 
 `yaml` and `markdown` (both pure Dart, no pods) are used by the parser in
 `lib/core/markdown/`.

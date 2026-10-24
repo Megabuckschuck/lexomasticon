@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lexomasticon/app/ui_keys.dart';
-import 'package:lexomasticon/core/design/design_defaults.dart';
 
 import '../../helpers/pump_app.dart';
 
@@ -27,7 +26,7 @@ const List<_Scenario> _scenarios = <_Scenario>[
 // Geometry is asserted relative to measured rects only: the test font is not
 // SF Pro, so absolute glyph widths would be meaningless.
 void main() {
-  const config = kDefaultDesignConfig;
+  final config = kCanopyOnConfig;
 
   for (final scenario in _scenarios) {
     for (final keyboard in <double>[0, scenario.keyboard]) {
@@ -37,7 +36,12 @@ void main() {
           'keyboard ${keyboard.toInt()}';
 
       testWidgets('layout: $label', (tester) async {
-        await pumpLexomasticon(tester, size: size, keyboard: keyboard);
+        await pumpLexomasticon(
+          tester,
+          config: config,
+          size: size,
+          keyboard: keyboard,
+        );
 
         if (keyboard > 0) {
           await tester.tap(find.byKey(UiKeys.searchField));
@@ -127,7 +131,12 @@ void main() {
       });
 
       testWidgets('entry layout (deception): $label', (tester) async {
-        await pumpLexomasticon(tester, size: size, keyboard: keyboard);
+        await pumpLexomasticon(
+          tester,
+          config: config,
+          size: size,
+          keyboard: keyboard,
+        );
         await tester.enterText(find.byKey(UiKeys.searchField), 'deception');
         await tester.testTextInput.receiveAction(TextInputAction.search);
         await tester.pumpAndSettle();
@@ -162,7 +171,7 @@ void main() {
   testWidgets('a long entry is taller than a compact window and scrolls', (
     tester,
   ) async {
-    await pumpLexomasticon(tester, size: kCompactWindow);
+    await pumpLexomasticon(tester, config: config, size: kCompactWindow);
     await tester.enterText(find.byKey(UiKeys.searchField), 'deception');
     await tester.testTextInput.receiveAction(TextInputAction.search);
     await tester.pumpAndSettle();
@@ -197,7 +206,7 @@ void main() {
   // so the tracked text is already symmetric; any extra padding shifts the
   // drawn title off centre (seen on the iPad as half the tracking, ~12 px).
   testWidgets('the tracked title text itself is centred', (tester) async {
-    await pumpLexomasticon(tester, size: kIpadLandscape);
+    await pumpLexomasticon(tester, config: config, size: kIpadLandscape);
     final text = tester.getRect(
       find.descendant(
         of: find.byKey(UiKeys.title),

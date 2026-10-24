@@ -195,6 +195,7 @@
 			buildConfigurationList = 97C147051CF9000F007C117D /* Build configuration list for PBXNativeTarget "Runner" */;
 			buildPhases = (
 				4CE125AB14D0171A9CCF04A1 /* [CP] Check Pods Manifest.lock */,
+				5C0A7E1F2B3C4D5E6F708192 /* Sync Corpus */,
 				9740EEB61CF901F6004384FC /* Run Script */,
 				97C146EA1CF9000F007C117D /* Sources */,
 				97C146EB1CF9000F007C117D /* Frameworks */,
@@ -273,6 +274,21 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
+		5C0A7E1F2B3C4D5E6F708192 /* Sync Corpus */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Sync Corpus";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Copies every typed entry .md at the repo root into assets/corpus/\n# before Flutter bundles the assets, so each build has the client's\n# current files. See tool/sync_corpus.dart.\ncd \"$SRCROOT/..\" && \"$FLUTTER_ROOT/bin/dart\" run tool/sync_corpus.dart\n";
+		};
 		2115BFD0A4AF515C2BD6E50C /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;

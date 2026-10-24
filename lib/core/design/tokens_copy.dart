@@ -29,6 +29,7 @@ class CopyStrings {
     required this.searchLibraryUnavailable,
     required this.entryPartOfSpeechFormat,
     required this.entryDefinitionLabel,
+    required this.entryHeadwordSeparator,
     required this.entryDefinitionMissing,
     required this.entryRelatedLabel,
     required this.entryRelatedSeparator,
@@ -36,6 +37,7 @@ class CopyStrings {
     required this.entryWorksPending,
     required this.homeLabel,
     required this.homeSemanticsLabel,
+    required this.exitSemanticsLabel,
     required this.recentWordsLabel,
     required this.recentWordsEmpty,
     required this.entryCounterFormatOne,
@@ -77,6 +79,11 @@ class CopyStrings {
         json,
         'homeSemanticsLabel',
         fallback.homeSemanticsLabel,
+      ),
+      exitSemanticsLabel: readString(
+        json,
+        'exitSemanticsLabel',
+        fallback.exitSemanticsLabel,
       ),
       recentWordsLabel: readString(
         json,
@@ -133,6 +140,11 @@ class CopyStrings {
         'entryDefinitionLabel',
         fallback.entryDefinitionLabel,
       ),
+      entryHeadwordSeparator: readString(
+        json,
+        'entryHeadwordSeparator',
+        fallback.entryHeadwordSeparator,
+      ),
       entryDefinitionMissing: readString(
         json,
         'entryDefinitionMissing',
@@ -177,6 +189,9 @@ class CopyStrings {
   /// The entry's part-of-speech line: `{word}` and `{pos}` are replaced.
   final String entryPartOfSpeechFormat;
   final String entryDefinitionLabel;
+
+  /// Between the crimson headword and the definition text.
+  final String entryHeadwordSeparator;
   final String entryDefinitionMissing;
   final String entryRelatedLabel;
   final String entryRelatedSeparator;
@@ -201,6 +216,9 @@ class CopyStrings {
       .replaceAll('{pos}', pos);
   final String homeLabel;
   final String homeSemanticsLabel;
+
+  /// VoiceOver label of the X exit button.
+  final String exitSemanticsLabel;
 
   /// The history button's tooltip and VoiceOver label.
   final String recentWordsLabel;
@@ -227,6 +245,7 @@ class CopyStrings {
     String? searchLibraryUnavailable,
     String? entryPartOfSpeechFormat,
     String? entryDefinitionLabel,
+    String? entryHeadwordSeparator,
     String? entryDefinitionMissing,
     String? entryRelatedLabel,
     String? entryRelatedSeparator,
@@ -234,6 +253,7 @@ class CopyStrings {
     String? entryWorksPending,
     String? homeLabel,
     String? homeSemanticsLabel,
+    String? exitSemanticsLabel,
     String? recentWordsLabel,
     String? recentWordsEmpty,
     String? entryCounterFormatOne,
@@ -255,6 +275,7 @@ class CopyStrings {
       searchNotFound: searchNotFound ?? this.searchNotFound,
       homeLabel: homeLabel ?? this.homeLabel,
       homeSemanticsLabel: homeSemanticsLabel ?? this.homeSemanticsLabel,
+      exitSemanticsLabel: exitSemanticsLabel ?? this.exitSemanticsLabel,
       recentWordsLabel: recentWordsLabel ?? this.recentWordsLabel,
       recentWordsEmpty: recentWordsEmpty ?? this.recentWordsEmpty,
       entryCounterFormatOne:
@@ -275,6 +296,8 @@ class CopyStrings {
       entryPartOfSpeechFormat:
           entryPartOfSpeechFormat ?? this.entryPartOfSpeechFormat,
       entryDefinitionLabel: entryDefinitionLabel ?? this.entryDefinitionLabel,
+      entryHeadwordSeparator:
+          entryHeadwordSeparator ?? this.entryHeadwordSeparator,
       entryDefinitionMissing:
           entryDefinitionMissing ?? this.entryDefinitionMissing,
       entryRelatedLabel: entryRelatedLabel ?? this.entryRelatedLabel,

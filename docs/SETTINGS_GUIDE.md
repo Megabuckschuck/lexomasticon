@@ -85,6 +85,9 @@ Setting names are written as `group.name` (for example `copy.tagline`).
 | Canopy links, Home | `colors.textSecondary` | `#B4B8BE` | Silver-grey |
 | Flavour text, counter, notes | `colors.textMuted` | `#8C9199` | Quieter grey |
 | Related Entries box outline | `colors.familyBoxBorder` | `#3A3F47` | Entry page box |
+| Entry word (opens the definition) | `colors.entryHeadword` | `#EF5A5F` | Entry page |
+| Recent Words menu outline | `colors.menuBorder` | `#6B717C` | History menu |
+| Recent Words menu position: shift right / gap above the button | `sizes.recentMenuShiftX`, `sizes.recentMenuLift` | `24`, `8` | History menu |
 | Crimson accent | `colors.accentCrimson` | `#C2414B` | Muted crimson |
 | Purple accent | `colors.accentPurple` | `#8B6CEF` | Obsidian-like purple |
 | **Which accent is used** | `accent` | `crimson` | `crimson` or `purple` |
@@ -100,7 +103,7 @@ between `crimson` and `purple`. That one value is all it takes.
 | Element | Setting | Current value |
 |---|---|---|
 | Link labels | `copy.canopyLinks` | `Link 1 · Link 2 · Link 3` |
-| Show / hide the links | `toggles.showCanopyLinks` | `true` |
+| Show / hide the links | `toggles.showCanopyLinks` | `false` (hidden until you supply the links) |
 | Link text size / weight / tracking | `typography.canopyLinkFontSize`, `canopyLinkFontWeight`, `canopyLinkTrackingEm` | `15`, `500`, `0.02` |
 | Gap between links (the button padding adds 12 on each side, so labels sit 28 apart) | `spacing.canopyLinkGap` | `4` |
 | Space above the canopy | `spacing.canopyTop` | `16` |
@@ -114,7 +117,7 @@ The links don't navigate anywhere in this milestone.
 | Element | Setting | Current value |
 |---|---|---|
 | The wording | `copy.flavourText` | `[Flavour text placeholder]` |
-| **ON / OFF switch** | `toggles.showFlavourText` | `true` |
+| **ON / OFF switch** | `toggles.showFlavourText` | `false` (hidden until you supply the text) |
 | Size / italic | `typography.flavourFontSize`, `flavourItalic` | `15`, `true` |
 | Gap under the links | `spacing.canopyFlavourGap` | `4` |
 | Maximum lines | `layout.flavourMaxLines` | `2` |
@@ -192,8 +195,9 @@ typed are offered below the message; tapping one opens it.
 | Show the word "Home" next to the icon | `toggles.showHomeLabel` | `true` (`false` = icon only) |
 | Home text size / weight | `typography.homeLabelFontSize`, `homeLabelFontWeight` | `14`, `500` |
 | Home icon size | `sizes.homeIconSize` | `20` |
-| Recent Words button label (tooltip and VoiceOver) | `copy.recentWordsLabel` | `Recent words` |
-| Recent Words when the list is empty | `copy.recentWordsEmpty` | `No recent words yet` |
+| Exit (X) button, top-right of every page above home: size / VoiceOver label | `sizes.exitIconSize`, `copy.exitSemanticsLabel` | `32`, `Close and return home` |
+| Recent Words button label (tooltip and VoiceOver) | `copy.recentWordsLabel` | `Recent History` |
+| Recent Words when the list is empty | `copy.recentWordsEmpty` | `No recent history yet` |
 | Counter wording | `copy.entryCounterFormatOne`, `entryCounterFormatMany` | `{count} entry`, `{count} entries` |
 | Counter before the real count exists | `copy.entryCounterPlaceholder` | `— entries` |
 | Counter as read by VoiceOver | `copy.entryCounterSemanticsFormatOne`, `entryCounterSemanticsFormat`, `entryCounterSemanticsPlaceholder` | `{count} entry in the library`, `{count} entries in the library`, `Entry count not available yet` |
@@ -242,7 +246,9 @@ it is long.
 | Title size / weight | `typography.entryTitleFontSize`, `entryTitleFontWeight` | `40`, `700` (bold) |
 | Text size (part of speech, definition, Related Entries) | `typography.entryBodyFontSize` | `18` |
 | Part-of-speech line | `copy.entryPartOfSpeechFormat` | `{word} ({pos})` |
-| Definition label | `copy.entryDefinitionLabel` | `Elementary Definition:` |
+| Definition label | `copy.entryDefinitionLabel` | empty (no label) |
+| The word that opens the definition: colour / weight | `colors.entryHeadword`, `typography.entryHeadwordFontWeight` | `#EF5A5F` (brighter crimson, 4.96:1 on the background), `700` (bold); italic when the tagline is |
+| Between that word and the definition | `copy.entryHeadwordSeparator` | ` — ` |
 | When an entry has no definition | `copy.entryDefinitionMissing` | `Definition not yet written.` |
 | Related Entries label | `copy.entryRelatedLabel` | `Related Entries:` |
 | Between related words | `copy.entryRelatedSeparator` | ` • ` |
@@ -258,6 +264,12 @@ it is long.
 **Case Flattening:** the title is shown in lowercase unless the entry's file
 says `is_proper_noun: true`; then it is shown exactly as written in the file.
 The files themselves are never changed.
+
+**Always capitalised:** "Lexomasticon" is shown with a capital L everywhere
+(titles, definitions, related words, suggestions, Recent Words, the "No entry"
+message, and the search box once Search is pressed), however it was typed or
+written. The list of such words is `kFixedCaseWords` in
+`lib/features/corpus/domain/entry.dart`; adding a word there is a code change.
 
 The labels and text colours follow section A (silver labels, off-white text,
 quieter grey for "Definition not yet written."). The button uses the same style

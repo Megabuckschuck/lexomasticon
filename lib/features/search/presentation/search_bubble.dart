@@ -104,6 +104,9 @@ class _SearchBubbleState extends State<SearchBubble> {
                   onChanged: (text) =>
                       context.read<SearchCubit>().changed(text),
                   onSubmitted: (_) => context.read<SearchCubit>().submit(),
+                  // Keep the keyboard up after a miss so a typo can be fixed;
+                  // opening an entry unfocuses (HomePage).
+                  onEditingComplete: () {},
                   onTapOutside: (_) => _focusNode.unfocus(),
                   textInputAction: TextInputAction.search,
                   // Autocorrect would "fix" rare headwords (e.g. epicheirema).

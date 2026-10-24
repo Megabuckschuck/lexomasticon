@@ -27,6 +27,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     textSecondary: Color(0xFFB4B8BE), // canopy links, Home (silver)
     textMuted: Color(0xFF8C9199), // flavour text, counter, notice
     familyBoxBorder: Color(0xFF3A3F47), // Related Entries box outline
+    entryHeadword: Color(0xFFEF5A5F), // brighter crimson, 4.96:1 on background
+    menuBorder: Color(0xFF6B717C), // Recent Words menu outline
     accentCrimson: Color(0xFFC2414B), // muted crimson
     accentPurple: Color(0xFF8B6CEF), // Obsidian-like purple alternative
     focusRingOpacity: 1.0,
@@ -62,6 +64,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     counterTabularFigures: true,
     entryTitleFontSize: 40.0,
     entryTitleFontWeight: FontWeight.w700,
+    entryHeadwordFontWeight: FontWeight.w700,
     entryBodyFontSize: 18.0,
   ),
 
@@ -97,6 +100,9 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     searchIconSize: 20.0,
     minTapTarget: 44.0,
     homeIconSize: 20.0,
+    exitIconSize: 32.0,
+    recentMenuShiftX: 24.0, // Recent Words menu opens right of the button
+    recentMenuLift: 8.0, // and this far above it
     groundHeight: 56.0,
     familyBoxBorderWidth: 1.0,
     familyBoxCornerRadius: 12.0,
@@ -141,7 +147,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     searchNotFound: 'No entry for "{query}" yet.',
     searchLibraryUnavailable: "The library couldn't be loaded.",
     entryPartOfSpeechFormat: '{word} ({pos})',
-    entryDefinitionLabel: 'Elementary Definition:',
+    entryDefinitionLabel: '', // empty = the definition starts with the word
+    entryHeadwordSeparator: ' — ',
     entryDefinitionMissing: 'Definition not yet written.',
     entryRelatedLabel: 'Related Entries:',
     entryRelatedSeparator: ' • ',
@@ -150,8 +157,9 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryWorksPending: 'The Works arrives in Milestone 3.',
     homeLabel: 'Home',
     homeSemanticsLabel: 'Return home',
-    recentWordsLabel: 'Recent words',
-    recentWordsEmpty: 'No recent words yet',
+    exitSemanticsLabel: 'Close and return home',
+    recentWordsLabel: 'Recent History',
+    recentWordsEmpty: 'No recent history yet',
     entryCounterFormatOne: '{count} entry',
     entryCounterFormatMany: '{count} entries',
     entryCounterPlaceholder: '— entries', // until the library has loaded
@@ -162,8 +170,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
 
   // ON/OFF switches. Home has no switch: it is always shown.
   toggles: FeatureToggles(
-    showFlavourText: true,
-    showCanopyLinks: true,
+    showFlavourText: false, // off until the client supplies the text
+    showCanopyLinks: false, // off until the client supplies the links
     showSearchIcon: true,
     showHomeLabel: true,
     showEntryCounter: true,
@@ -172,5 +180,6 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
   // Icons (code-only, not JSON-overridable).
   searchIcon: Icons.search,
   homeIcon: Icons.home_outlined,
+  exitIcon: Icons.close,
   recentWordsIcon: Icons.history,
 );

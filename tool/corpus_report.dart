@@ -56,7 +56,7 @@ void main() {
   final CorpusPlan plan = planCorpus(Directory.current);
   if (plan.nearMisses.isNotEmpty) {
     stdout.writeln(
-      '\nNot loaded, rename to .md: ${plan.nearMisses.join(', ')}',
+      '\nLoaded, but please rename to .md: ${plan.nearMisses.join(', ')}',
     );
   }
 }

@@ -3,12 +3,11 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_config.dart';
-import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/core/design/design_panel_spec.dart';
 
 import '../../helpers/pump_app.dart';
 
-const DesignConfig _defaults = kDefaultDesignConfig;
+final DesignConfig _defaults = kCanopyOnConfig;
 
 Future<void> _openPanel(WidgetTester tester) async {
   await tester.longPress(find.byKey(UiKeys.title));
@@ -81,7 +80,7 @@ void main() {
   testWidgets('long-press on the title opens the panel; Done closes it', (
     tester,
   ) async {
-    await pumpLexomasticon(tester, size: kIpadLandscape);
+    await pumpLexomasticon(tester, config: _defaults, size: kIpadLandscape);
     await _openPanel(tester);
     await tester.tap(find.byKey(UiKeys.designPanelDone));
     await tester.pumpAndSettle();
@@ -94,6 +93,7 @@ void main() {
     final saved = <Map<String, Object?>>[];
     await pumpLexomasticon(
       tester,
+      config: _defaults,
       size: kIpadLandscape,
       saveDesignEdits: (edits) async => saved.add(edits),
     );
@@ -114,7 +114,7 @@ void main() {
   testWidgets('typing a tagline updates the canvas; reset restores it', (
     tester,
   ) async {
-    await pumpLexomasticon(tester, size: kIpadLandscape);
+    await pumpLexomasticon(tester, config: _defaults, size: kIpadLandscape);
     await _openPanel(tester);
 
     const path = <String>['copy', 'tagline'];
@@ -137,6 +137,7 @@ void main() {
   testWidgets('saved edits are applied when the app starts', (tester) async {
     await pumpLexomasticon(
       tester,
+      config: _defaults,
       size: kIpadPortrait,
       designEdits: const <String, Object?>{
         'copy': <String, Object?>{'tagline': 'Saved tagline'},

@@ -5,6 +5,7 @@ import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
+import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 
 import '../../helpers/pump_app.dart';
 
@@ -46,7 +47,19 @@ void main() {
     expect(_textOf(tester, UiKeys.entryPartOfSpeech), 'epicheirema (noun)');
     expect(
       _textOf(tester, UiKeys.entryDefinition),
-      startsWith('Elementary Definition: A sophisticated form of syllogism'),
+      startsWith('epicheirema — A sophisticated form of syllogism'),
+    );
+    expect(find.textContaining('Elementary Definition'), findsNothing);
+    // The word opens the body, in the crimson accent.
+    final span =
+        tester.widget<Text>(find.byKey(UiKeys.entryDefinition)).textSpan!
+            as TextSpan;
+    final body = span.children!.first as TextSpan;
+    expect(body.text, 'epicheirema');
+    expect(body.style!.color, kDefaultDesignConfig.colors.entryHeadword);
+    expect(
+      body.style!.fontWeight,
+      kDefaultDesignConfig.typography.entryHeadwordFontWeight,
     );
     expect(
       tester
@@ -206,6 +219,136 @@ void main() {
     await _search(tester, 'byzantium');
     expect(_textOf(tester, UiKeys.entryTitle), 'Byzantium');
     expect(find.byKey(UiKeys.entryRelated), findsNothing);
+  });
+
+  testWidgets('Lexomasticon is always capitalised', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'LEXOMASTICON');
+    expect(_textOf(tester, UiKeys.entryTitle), 'Lexomasticon');
+    for (final text in _allText(tester)) {
+      expect(text, isNot(contains('lexomasticon')), reason: text);
+    }
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    expect(
+      find.descendant(
+        of: find.byKey(UiKeys.recentWord('Lexomasticon')),
+        matching: find.text('Lexomasticon'),
+      ),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('the search field and a miss show Lexomasticon too', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'lexomasticon engine');
+    expect(
+      find.text(_copy.notFoundLine('Lexomasticon engine')),
+      findsOneWidget,
+    );
+    final field = tester.widget<TextField>(find.byKey(UiKeys.searchField));
+    expect(field.controller!.text, 'Lexomasticon engine');
+  });
+
+  testWidgets('a word saved in lowercase earlier shows as Lexomasticon', (
+    tester,
+  ) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      recentWords: <RecentWord>[RecentWord('lexomasticon', DateTime.now())],
+    );
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    expect(
+      find.descendant(
+        of: find.byKey(UiKeys.recentWord('lexomasticon')),
+        matching: find.text('Lexomasticon'),
+      ),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('the X exits an entry page; home has no X', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    expect(find.byKey(UiKeys.exitButton), findsNothing);
+    await _search(tester, 'deception');
+    expect(find.byKey(UiKeys.exitButton), findsOneWidget);
+    expect(
+      tester.getSemantics(find.byKey(UiKeys.exitButton)),
+      isSemantics(label: _copy.exitSemanticsLabel, isButton: true),
+    );
+    await tester.tap(find.byKey(UiKeys.exitButton));
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.entryTitle), findsNothing);
+    expect(find.byKey(UiKeys.searchBubble), findsOneWidget);
+    final field = tester.widget<TextField>(find.byKey(UiKeys.searchField));
+    expect(field.controller!.text, isEmpty);
+  });
+
+  testWidgets('the X stays clear of a long title', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'behavioural-continuum-map-1-to-15');
+    final x = tester.getRect(find.byKey(UiKeys.exitButton));
+    final title = tester.getRect(find.byKey(UiKeys.entryTitle));
+    expect(x.overlaps(title), isFalse, reason: '$x vs $title');
+  });
+
+  testWidgets('after a miss the keyboard stays up to fix the word', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await tester.showKeyboard(find.byKey(UiKeys.searchField));
+    await _search(tester, 'xyz');
+    final field = tester.widget<TextField>(find.byKey(UiKeys.searchField));
+    expect(field.focusNode!.hasFocus, isTrue);
+  });
+
+  testWidgets('the Recent Words menu has a heading above the words', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    final heading = tester.getRect(find.text(_copy.recentWordsLabel));
+    final word = tester.getRect(find.byKey(UiKeys.recentWord('epicheirema')));
+    expect(heading.bottom, lessThanOrEqualTo(word.top));
+  });
+
+  testWidgets('the Recent Words menu opens above, clear of Home', (
+    tester,
+  ) async {
+    for (final size in <Size>[kIpadPortrait, kIpadLandscape]) {
+      await pumpLexomasticon(tester, size: size);
+      await _search(tester, 'epicheirema');
+      await tester.tap(find.byKey(UiKeys.exitButton));
+      await tester.pumpAndSettle();
+      await _search(tester, 'deception');
+      await tester.tap(find.byKey(UiKeys.recentWordsButton));
+      await tester.pumpAndSettle();
+      final home = tester.getRect(find.byKey(UiKeys.homeAnchor));
+      final button = tester.getRect(find.byKey(UiKeys.recentWordsButton));
+      for (final finder in <Finder>[
+        find.text(_copy.recentWordsLabel),
+        find.byKey(UiKeys.recentWord('epicheirema')),
+        find.byKey(UiKeys.recentWord('deception')),
+      ]) {
+        final r = tester.getRect(finder);
+        expect(r.overlaps(home), isFalse, reason: '$size $r vs Home $home');
+        expect(r.bottom, lessThanOrEqualTo(button.top), reason: '$size');
+      }
+    }
+  });
+
+  testWidgets('placeholder links and flavour text are off by default', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    expect(find.byKey(UiKeys.flavourText), findsNothing);
+    expect(find.text('Link 1'), findsNothing);
   });
 
   testWidgets('a library that fails to load says so', (tester) async {
