@@ -121,6 +121,7 @@ abstract final class MarkdownBlocks {
   /// Inline markdown to runs. Wiki-links become link runs labelled like
   /// [MarkdownText.links]; `->` arrows become `→`; whitespace collapses.
   static List<MdRun> inline(String text) {
+    text = MarkdownText.stripArtifacts(text);
     final List<MdRun> runs = <MdRun>[];
     int at = 0;
     for (final RegExpMatch m in MarkdownText.wikiLink.allMatches(text)) {

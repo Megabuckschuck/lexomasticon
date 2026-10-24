@@ -47,6 +47,33 @@ void main() {
     );
   });
 
+  test('image placeholders from chat pastes are removed', () {
+    expect(
+      _shapes(
+        'Truth is clear [image_aJCidX.png]. Next [image__yoNf9.png] line',
+      ),
+      <String>['Truth is clear. Next line'],
+    );
+  });
+
+  test('no image placeholder survives in any bundled entry', () {
+    for (final f in Directory('assets/corpus').listSync().whereType<File>()) {
+      final entry = parseEntry(f.readAsStringSync(), fileName: f.path);
+      expect(
+        entry.definition ?? '',
+        isNot(contains('[image_')),
+        reason: entry.id,
+      );
+      for (final s in entry.sections) {
+        for (final sec in <Section>[s, ...s.subsections]) {
+          for (final b in MarkdownBlocks.parse(sec.rawBody)) {
+            expect(b.plainText, isNot(contains('[image_')), reason: entry.id);
+          }
+        }
+      }
+    }
+  });
+
   test('Lexomasticon keeps its casing', () {
     expect(_shapes('the lexomasticon way'), <String>['the Lexomasticon way']);
   });
