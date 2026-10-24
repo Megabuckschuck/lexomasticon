@@ -27,3 +27,13 @@ String normalizeHeading(String heading) => heading
     .trim()
     .replaceFirst(RegExp(r'^\d+[.)]\s*'), '')
     .replaceFirst(RegExp(r'\s*:$'), '');
+
+/// With The Works shows these sections folded (tap to open): long blocks
+/// such as Morse code and the translations.
+const Set<String> accordionAliases = <String>{
+  'morse code',
+  'morse',
+  'global translations',
+  'translations',
+  'translation',
+};

@@ -27,6 +27,11 @@ class SpacingTokens {
     required this.familyBoxPadding,
     required this.suggestionGap,
     required this.buttonPaddingH,
+    required this.paragraphGap,
+    required this.listIndent,
+    required this.sectionGap,
+    required this.sectionHeadingGap,
+    required this.chipGap,
   });
 
   factory SpacingTokens.fromJson(
@@ -92,6 +97,15 @@ class SpacingTokens {
         'buttonPaddingH',
         fallback.buttonPaddingH,
       ),
+      paragraphGap: readDouble(json, 'paragraphGap', fallback.paragraphGap),
+      listIndent: readDouble(json, 'listIndent', fallback.listIndent),
+      sectionGap: readDouble(json, 'sectionGap', fallback.sectionGap),
+      sectionHeadingGap: readDouble(
+        json,
+        'sectionHeadingGap',
+        fallback.sectionHeadingGap,
+      ),
+      chipGap: readDouble(json, 'chipGap', fallback.chipGap),
     );
   }
 
@@ -118,6 +132,21 @@ class SpacingTokens {
   /// Left/right padding inside text buttons (sets the pressed highlight).
   final double buttonPaddingH;
 
+  /// Between paragraphs and list items in an entry section.
+  final double paragraphGap;
+
+  /// Indent per list level, bullet included.
+  final double listIndent;
+
+  /// Between With The Works sections.
+  final double sectionGap;
+
+  /// Section heading to its text.
+  final double sectionHeadingGap;
+
+  /// Between lineage words, across and down.
+  final double chipGap;
+
   SpacingTokens copyWith({
     double? screenHorizontal,
     double? canopyTop,
@@ -137,6 +166,11 @@ class SpacingTokens {
     double? familyBoxPadding,
     double? suggestionGap,
     double? buttonPaddingH,
+    double? paragraphGap,
+    double? listIndent,
+    double? sectionGap,
+    double? sectionHeadingGap,
+    double? chipGap,
   }) {
     return SpacingTokens(
       screenHorizontal: screenHorizontal ?? this.screenHorizontal,
@@ -159,6 +193,11 @@ class SpacingTokens {
       familyBoxPadding: familyBoxPadding ?? this.familyBoxPadding,
       suggestionGap: suggestionGap ?? this.suggestionGap,
       buttonPaddingH: buttonPaddingH ?? this.buttonPaddingH,
+      paragraphGap: paragraphGap ?? this.paragraphGap,
+      listIndent: listIndent ?? this.listIndent,
+      sectionGap: sectionGap ?? this.sectionGap,
+      sectionHeadingGap: sectionHeadingGap ?? this.sectionHeadingGap,
+      chipGap: chipGap ?? this.chipGap,
     );
   }
 }
@@ -181,6 +220,8 @@ class SizeTokens {
     required this.groundHeight,
     required this.familyBoxBorderWidth,
     required this.familyBoxCornerRadius,
+    required this.chipCornerRadius,
+    required this.levelCornerRadius,
   });
 
   factory SizeTokens.fromJson(
@@ -238,6 +279,16 @@ class SizeTokens {
         'familyBoxCornerRadius',
         fallback.familyBoxCornerRadius,
       ),
+      chipCornerRadius: readDouble(
+        json,
+        'chipCornerRadius',
+        fallback.chipCornerRadius,
+      ),
+      levelCornerRadius: readDouble(
+        json,
+        'levelCornerRadius',
+        fallback.levelCornerRadius,
+      ),
     );
   }
 
@@ -261,6 +312,12 @@ class SizeTokens {
   final double familyBoxBorderWidth;
   final double familyBoxCornerRadius;
 
+  /// Lineage word chips.
+  final double chipCornerRadius;
+
+  /// The four-level selector.
+  final double levelCornerRadius;
+
   SizeTokens copyWith({
     double? searchMaxWidth,
     double? searchHeight,
@@ -276,6 +333,8 @@ class SizeTokens {
     double? groundHeight,
     double? familyBoxBorderWidth,
     double? familyBoxCornerRadius,
+    double? chipCornerRadius,
+    double? levelCornerRadius,
   }) {
     return SizeTokens(
       searchMaxWidth: searchMaxWidth ?? this.searchMaxWidth,
@@ -294,6 +353,8 @@ class SizeTokens {
       familyBoxBorderWidth: familyBoxBorderWidth ?? this.familyBoxBorderWidth,
       familyBoxCornerRadius:
           familyBoxCornerRadius ?? this.familyBoxCornerRadius,
+      chipCornerRadius: chipCornerRadius ?? this.chipCornerRadius,
+      levelCornerRadius: levelCornerRadius ?? this.levelCornerRadius,
     );
   }
 }

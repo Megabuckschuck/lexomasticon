@@ -24,7 +24,7 @@ abstract final class UiKeys {
   static const Key entryDefinition = ValueKey<String>('entryDefinition');
   static const Key entryRelated = ValueKey<String>('entryRelated');
   static const Key worksButton = ValueKey<String>('worksButton');
-  static const Key worksNotice = ValueKey<String>('worksNotice');
+  static const Key worksView = ValueKey<String>('worksView');
   static const Key designPanel = ValueKey<String>('designPanel');
   static const Key designPanelReset = ValueKey<String>('designPanelReset');
   static const Key designPanelDone = ValueKey<String>('designPanelDone');
@@ -34,6 +34,11 @@ abstract final class UiKeys {
   static Key suggestion(String id) => ValueKey<String>('suggestion:$id');
 
   static Key recentWord(String word) => ValueKey<String>('recentWord:$word');
+
+  /// The i-th With The Works section (an open one, or a folded accordion).
+  static Key worksSection(int i) => ValueKey<String>('worksSection:$i');
+
+  static Key worksAccordion(int i) => ValueKey<String>('worksAccordion:$i');
 
   /// A Design Panel control, by its override path (e.g. `copy.tagline`).
   static Key designControl(List<String> path) =>

@@ -30,6 +30,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryHeadword: Color(0xFFEF5A5F), // brighter crimson, 4.96:1 on background
     menuBorder: Color(0xFF6B717C), // Recent Words menu outline
     navDisabled: Color(0xFF4A4F57), // greyed-out < or >
+    entryLink: Color(0xFFFF7A73), // a word in the library (soft crimson)
+    levelSelectedFill: Color(0xFF3A1F22), // selected definition level
     accentCrimson: Color(0xFFC2414B), // muted crimson
     accentPurple: Color(0xFF8B6CEF), // Obsidian-like purple alternative
     focusRingOpacity: 1.0,
@@ -67,6 +69,10 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryTitleFontWeight: FontWeight.w700,
     entryHeadwordFontWeight: FontWeight.w700,
     entryBodyFontSize: 18.0,
+    entryStrongFontWeight: FontWeight.w600, // bold words in sections
+    sectionHeadingFontSize: 20.0, // With The Works headings
+    sectionHeadingFontWeight: FontWeight.w600,
+    levelFontSize: 15.0, // Simple / Standard / Advanced / LEXOMASTICON
   ),
 
   // Spacing, in logical pixels.
@@ -89,6 +95,11 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     familyBoxPadding: 16.0,
     suggestionGap: 4.0, // between suggested words
     buttonPaddingH: 12.0, // inside text buttons, left and right
+    paragraphGap: 10.0, // between paragraphs and list items
+    listIndent: 22.0, // per list level, bullet included
+    sectionGap: 28.0, // between With The Works sections
+    sectionHeadingGap: 8.0, // section heading to its text
+    chipGap: 8.0, // between lineage words
   ),
 
   // Component sizes, in logical pixels.
@@ -107,6 +118,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     groundHeight: 56.0,
     familyBoxBorderWidth: 1.0,
     familyBoxCornerRadius: 12.0,
+    chipCornerRadius: 18.0, // lineage word chips
+    levelCornerRadius: 10.0, // four-level selector
   ),
 
   // J. Layout and orientation.
@@ -157,6 +170,18 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryWorksButton: 'View With The Works',
     // TEMPORARY: replaced by The Works view in Milestone 3.
     entryWorksPending: 'The Works arrives in Milestone 3.',
+    entryWorksReturn: 'Return to The Surface',
+    entryListBullet: '•',
+    entryLinkMissingFormat: '{word}, not in the library yet',
+    levelSimple: 'Simple',
+    levelStandard: 'Standard',
+    levelAdvanced: 'Advanced',
+    levelLexomasticon: 'LEXOMASTICON',
+    entryLevelMissing: 'Not yet written at this level.',
+    lineageLabel: 'Lexical Family',
+    lineageExtendedFormat: 'Related to {word}',
+    lineageOpenFormat: 'Open {word}',
+    lineageEmpty: 'No relatives in the library yet.',
     homeLabel: 'Home',
     homeSemanticsLabel: 'Return home',
     exitSemanticsLabel: 'Close and return home',

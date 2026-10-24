@@ -50,6 +50,18 @@ class CopyStrings {
     required this.navForwardSemanticsLabel,
     required this.rootLabel,
     required this.rootSemanticsLabel,
+    required this.entryListBullet,
+    required this.entryLinkMissingFormat,
+    required this.entryWorksReturn,
+    required this.levelSimple,
+    required this.levelStandard,
+    required this.levelAdvanced,
+    required this.levelLexomasticon,
+    required this.entryLevelMissing,
+    required this.lineageLabel,
+    required this.lineageExtendedFormat,
+    required this.lineageOpenFormat,
+    required this.lineageEmpty,
   });
 
   factory CopyStrings.fromJson(
@@ -190,6 +202,46 @@ class CopyStrings {
         'rootSemanticsLabel',
         fallback.rootSemanticsLabel,
       ),
+      entryListBullet: readString(
+        json,
+        'entryListBullet',
+        fallback.entryListBullet,
+      ),
+      entryLinkMissingFormat: readString(
+        json,
+        'entryLinkMissingFormat',
+        fallback.entryLinkMissingFormat,
+      ),
+      entryWorksReturn: readString(
+        json,
+        'entryWorksReturn',
+        fallback.entryWorksReturn,
+      ),
+      levelSimple: readString(json, 'levelSimple', fallback.levelSimple),
+      levelStandard: readString(json, 'levelStandard', fallback.levelStandard),
+      levelAdvanced: readString(json, 'levelAdvanced', fallback.levelAdvanced),
+      levelLexomasticon: readString(
+        json,
+        'levelLexomasticon',
+        fallback.levelLexomasticon,
+      ),
+      entryLevelMissing: readString(
+        json,
+        'entryLevelMissing',
+        fallback.entryLevelMissing,
+      ),
+      lineageLabel: readString(json, 'lineageLabel', fallback.lineageLabel),
+      lineageExtendedFormat: readString(
+        json,
+        'lineageExtendedFormat',
+        fallback.lineageExtendedFormat,
+      ),
+      lineageOpenFormat: readString(
+        json,
+        'lineageOpenFormat',
+        fallback.lineageOpenFormat,
+      ),
+      lineageEmpty: readString(json, 'lineageEmpty', fallback.lineageEmpty),
     );
   }
 
@@ -235,6 +287,15 @@ class CopyStrings {
       .replaceAll('{word}', word)
       .replaceAll('{pos}', pos);
 
+  String linkMissingLine(String word) =>
+      entryLinkMissingFormat.replaceAll('{word}', word);
+
+  String lineageExtendedLine(String word) =>
+      lineageExtendedFormat.replaceAll('{word}', word);
+
+  String lineageOpenLine(String word) =>
+      lineageOpenFormat.replaceAll('{word}', word);
+
   /// Return to Root's VoiceOver label; `{word}` is the first word.
   String rootSemanticsLine(String word) =>
       rootSemanticsLabel.replaceAll('{word}', word);
@@ -263,6 +324,38 @@ class CopyStrings {
   final String rootLabel;
 
   final String rootSemanticsLabel;
+
+  /// Shown before each list item.
+  final String entryListBullet;
+
+  /// VoiceOver for a link to a word with no file yet; {word} is replaced.
+  final String entryLinkMissingFormat;
+
+  /// The With The Works button once The Works is open.
+  final String entryWorksReturn;
+
+  final String levelSimple;
+
+  final String levelStandard;
+
+  final String levelAdvanced;
+
+  final String levelLexomasticon;
+
+  /// Editorial Flag text when a level has no definition yet.
+  final String entryLevelMissing;
+
+  /// Heading over the lineage web.
+  final String lineageLabel;
+
+  /// Heading over a word's own relatives; {word} is replaced.
+  final String lineageExtendedFormat;
+
+  /// The action that opens an expanded relative; {word} is replaced.
+  final String lineageOpenFormat;
+
+  /// Shown in an expanded relative that has no relatives of its own.
+  final String lineageEmpty;
 
   CopyStrings copyWith({
     String? appTitle,
@@ -298,6 +391,18 @@ class CopyStrings {
     String? navForwardSemanticsLabel,
     String? rootLabel,
     String? rootSemanticsLabel,
+    String? entryListBullet,
+    String? entryLinkMissingFormat,
+    String? entryWorksReturn,
+    String? levelSimple,
+    String? levelStandard,
+    String? levelAdvanced,
+    String? levelLexomasticon,
+    String? entryLevelMissing,
+    String? lineageLabel,
+    String? lineageExtendedFormat,
+    String? lineageOpenFormat,
+    String? lineageEmpty,
   }) {
     return CopyStrings(
       appTitle: appTitle ?? this.appTitle,
@@ -347,6 +452,20 @@ class CopyStrings {
           navForwardSemanticsLabel ?? this.navForwardSemanticsLabel,
       rootLabel: rootLabel ?? this.rootLabel,
       rootSemanticsLabel: rootSemanticsLabel ?? this.rootSemanticsLabel,
+      entryListBullet: entryListBullet ?? this.entryListBullet,
+      entryLinkMissingFormat:
+          entryLinkMissingFormat ?? this.entryLinkMissingFormat,
+      entryWorksReturn: entryWorksReturn ?? this.entryWorksReturn,
+      levelSimple: levelSimple ?? this.levelSimple,
+      levelStandard: levelStandard ?? this.levelStandard,
+      levelAdvanced: levelAdvanced ?? this.levelAdvanced,
+      levelLexomasticon: levelLexomasticon ?? this.levelLexomasticon,
+      entryLevelMissing: entryLevelMissing ?? this.entryLevelMissing,
+      lineageLabel: lineageLabel ?? this.lineageLabel,
+      lineageExtendedFormat:
+          lineageExtendedFormat ?? this.lineageExtendedFormat,
+      lineageOpenFormat: lineageOpenFormat ?? this.lineageOpenFormat,
+      lineageEmpty: lineageEmpty ?? this.lineageEmpty,
     );
   }
 }

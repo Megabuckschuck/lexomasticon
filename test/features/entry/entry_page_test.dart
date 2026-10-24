@@ -157,15 +157,6 @@ void main() {
     expect(field.controller!.text, isEmpty);
   });
 
-  testWidgets('With The Works shows the Milestone 3 note', (tester) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
-    await _search(tester, 'epicheirema');
-    expect(find.byKey(UiKeys.worksNotice), findsNothing);
-    await tester.tap(find.byKey(UiKeys.worksButton));
-    await tester.pumpAndSettle();
-    expect(find.text(_copy.entryWorksPending), findsOneWidget);
-  });
-
   testWidgets('Recent Words opens entries from home and from an entry page', (
     tester,
   ) async {

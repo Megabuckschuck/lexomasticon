@@ -145,4 +145,35 @@ class DesignTextStyles {
   /// The "Definition not yet written." placeholder.
   TextStyle get entryMissing =>
       entryBody.copyWith(color: config.colors.textMuted);
+
+  /// Bold words inside an entry section.
+  TextStyle get entryStrong =>
+      entryBody.copyWith(fontWeight: config.typography.entryStrongFontWeight);
+
+  /// A wiki-link to a word in the library: tappable, underlined.
+  TextStyle get entryLink => entryBody.copyWith(
+    color: config.colors.entryLink,
+    decoration: TextDecoration.underline,
+    decorationColor: config.colors.entryLink,
+  );
+
+  /// A wiki-link to a word with no file yet: dimmed, not tappable.
+  TextStyle get entryLinkMissing =>
+      entryBody.copyWith(color: config.colors.textMuted);
+
+  /// With The Works section headings.
+  TextStyle get sectionHeading {
+    final t = config.typography;
+    return entryBody.copyWith(
+      fontSize: t.sectionHeadingFontSize,
+      fontWeight: t.sectionHeadingFontWeight,
+      color: config.colors.textSecondary,
+    );
+  }
+
+  /// The four definition-level labels.
+  TextStyle get level => entryBody.copyWith(
+    fontSize: config.typography.levelFontSize,
+    fontWeight: config.typography.entryStrongFontWeight,
+  );
 }

@@ -22,6 +22,8 @@ class ColorTokens {
     required this.selectionOpacity,
     required this.pressedOverlayOpacity,
     required this.navDisabled,
+    required this.entryLink,
+    required this.levelSelectedFill,
   });
 
   factory ColorTokens.fromJson(
@@ -63,6 +65,12 @@ class ColorTokens {
       entryHeadword: readColor(json, 'entryHeadword', fallback.entryHeadword),
       menuBorder: readColor(json, 'menuBorder', fallback.menuBorder),
       navDisabled: readColor(json, 'navDisabled', fallback.navDisabled),
+      entryLink: readColor(json, 'entryLink', fallback.entryLink),
+      levelSelectedFill: readColor(
+        json,
+        'levelSelectedFill',
+        fallback.levelSelectedFill,
+      ),
     );
   }
 
@@ -91,6 +99,12 @@ class ColorTokens {
   /// A greyed-out < or > (nothing to go back or forward to).
   final Color navDisabled;
 
+  /// A wiki-link to a word in the library.
+  final Color entryLink;
+
+  /// The selected definition level's fill.
+  final Color levelSelectedFill;
+
   ColorTokens copyWith({
     Color? background,
     Color? surface,
@@ -107,6 +121,8 @@ class ColorTokens {
     double? selectionOpacity,
     double? pressedOverlayOpacity,
     Color? navDisabled,
+    Color? entryLink,
+    Color? levelSelectedFill,
   }) {
     return ColorTokens(
       background: background ?? this.background,
@@ -125,6 +141,8 @@ class ColorTokens {
       entryHeadword: entryHeadword ?? this.entryHeadword,
       menuBorder: menuBorder ?? this.menuBorder,
       navDisabled: navDisabled ?? this.navDisabled,
+      entryLink: entryLink ?? this.entryLink,
+      levelSelectedFill: levelSelectedFill ?? this.levelSelectedFill,
     );
   }
 }
@@ -162,6 +180,10 @@ class TypographyTokens {
     required this.entryTitleFontWeight,
     required this.entryHeadwordFontWeight,
     required this.entryBodyFontSize,
+    required this.entryStrongFontWeight,
+    required this.sectionHeadingFontSize,
+    required this.sectionHeadingFontWeight,
+    required this.levelFontSize,
   });
 
   factory TypographyTokens.fromJson(
@@ -288,6 +310,22 @@ class TypographyTokens {
         'entryBodyFontSize',
         fallback.entryBodyFontSize,
       ),
+      entryStrongFontWeight: readFontWeight(
+        json,
+        'entryStrongFontWeight',
+        fallback.entryStrongFontWeight,
+      ),
+      sectionHeadingFontSize: readDouble(
+        json,
+        'sectionHeadingFontSize',
+        fallback.sectionHeadingFontSize,
+      ),
+      sectionHeadingFontWeight: readFontWeight(
+        json,
+        'sectionHeadingFontWeight',
+        fallback.sectionHeadingFontWeight,
+      ),
+      levelFontSize: readDouble(json, 'levelFontSize', fallback.levelFontSize),
     );
   }
 
@@ -327,6 +365,17 @@ class TypographyTokens {
 
   /// Note: `fontFamily` cannot be reset to `null` through `copyWith`; build a
   /// new [TypographyTokens] for that.
+  /// Bold text inside entry sections.
+  final FontWeight entryStrongFontWeight;
+
+  /// With The Works section headings.
+  final double sectionHeadingFontSize;
+
+  final FontWeight sectionHeadingFontWeight;
+
+  /// The four definition-level labels.
+  final double levelFontSize;
+
   TypographyTokens copyWith({
     String? fontFamily,
     double? bodyFontSize,
@@ -356,6 +405,10 @@ class TypographyTokens {
     FontWeight? entryTitleFontWeight,
     FontWeight? entryHeadwordFontWeight,
     double? entryBodyFontSize,
+    FontWeight? entryStrongFontWeight,
+    double? sectionHeadingFontSize,
+    FontWeight? sectionHeadingFontWeight,
+    double? levelFontSize,
   }) {
     return TypographyTokens(
       fontFamily: fontFamily ?? this.fontFamily,
@@ -388,6 +441,13 @@ class TypographyTokens {
       entryHeadwordFontWeight:
           entryHeadwordFontWeight ?? this.entryHeadwordFontWeight,
       entryBodyFontSize: entryBodyFontSize ?? this.entryBodyFontSize,
+      entryStrongFontWeight:
+          entryStrongFontWeight ?? this.entryStrongFontWeight,
+      sectionHeadingFontSize:
+          sectionHeadingFontSize ?? this.sectionHeadingFontSize,
+      sectionHeadingFontWeight:
+          sectionHeadingFontWeight ?? this.sectionHeadingFontWeight,
+      levelFontSize: levelFontSize ?? this.levelFontSize,
     );
   }
 }

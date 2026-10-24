@@ -5,6 +5,7 @@ import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/canvas/presentation/master_canvas.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/entry/presentation/works_view.dart';
 import 'package:lexomasticon/features/trail/trail_cubit.dart';
 
 /// The entry page: shows the viewing trail's current word. Back, forward,
@@ -35,15 +36,24 @@ class EntryPage extends StatelessWidget {
 }
 
 /// The Standard page (The Surface) for one word: title, part of speech,
-/// definition line, Related Entries box and the With The Works button. The
-/// body scrolls, from the top for each new word.
-class _EntryView extends StatelessWidget {
+/// definition line, Related Entries box and the With The Works button, which
+/// opens the whole file below it. The body scrolls, from the top for each
+/// new word.
+class _EntryView extends StatefulWidget {
   const _EntryView({super.key, required this.entry});
 
   final Entry entry;
 
   @override
+  State<_EntryView> createState() => _EntryViewState();
+}
+
+class _EntryViewState extends State<_EntryView> {
+  bool _works = false;
+
+  @override
   Widget build(BuildContext context) {
+    final entry = widget.entry;
     final design = context.design;
     final styles = context.styles;
     final spacing = design.spacing;
@@ -106,8 +116,29 @@ class _EntryView extends StatelessWidget {
                 blockGap,
                 _FamilyBox(entry: entry),
               ],
-              blockGap,
-              const _WorksButton(),
+              // Structural Bypass: encyclopedia, adage and phrase entries
+              // are Surface-only.
+              if (!entry.isSurfaceOnly) ...<Widget>[
+                blockGap,
+                TextButton(
+                  key: UiKeys.worksButton,
+                  onPressed: () => setState(() => _works = !_works),
+                  child: Text(
+                    _works ? copy.entryWorksReturn : copy.entryWorksButton,
+                    style: styles.canopyLink,
+                  ),
+                ),
+                AnimatedSize(
+                  duration: design.motion.noticeFade,
+                  alignment: Alignment.topCenter,
+                  child: _works
+                      ? Padding(
+                          padding: EdgeInsets.only(top: spacing.entryBlockGap),
+                          child: WorksView(entry: entry),
+                        )
+                      : const SizedBox(width: double.infinity),
+                ),
+              ],
             ],
           ),
         ),
@@ -153,45 +184,6 @@ class _FamilyBox extends StatelessWidget {
           ),
         ),
       ),
-    );
-  }
-}
-
-/// "View With The Works". Until Milestone 3 a tap shows a short note.
-class _WorksButton extends StatefulWidget {
-  const _WorksButton();
-
-  @override
-  State<_WorksButton> createState() => _WorksButtonState();
-}
-
-class _WorksButtonState extends State<_WorksButton> {
-  bool _pending = false;
-
-  @override
-  Widget build(BuildContext context) {
-    final design = context.design;
-    final styles = context.styles;
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: <Widget>[
-        TextButton(
-          key: UiKeys.worksButton,
-          onPressed: () => setState(() => _pending = true),
-          child: Text(design.copy.entryWorksButton, style: styles.canopyLink),
-        ),
-        AnimatedSwitcher(
-          duration: design.motion.noticeFade,
-          child: _pending
-              ? Text(
-                  design.copy.entryWorksPending,
-                  key: UiKeys.worksNotice,
-                  textAlign: TextAlign.center,
-                  style: styles.notice,
-                )
-              : const SizedBox.shrink(),
-        ),
-      ],
     );
   }
 }
