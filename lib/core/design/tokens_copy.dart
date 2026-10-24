@@ -46,6 +46,10 @@ class CopyStrings {
     required this.entryCounterSemanticsFormat,
     required this.entryCounterSemanticsFormatOne,
     required this.entryCounterSemanticsPlaceholder,
+    required this.navBackSemanticsLabel,
+    required this.navForwardSemanticsLabel,
+    required this.rootLabel,
+    required this.rootSemanticsLabel,
   });
 
   factory CopyStrings.fromJson(
@@ -170,6 +174,22 @@ class CopyStrings {
         'entryWorksPending',
         fallback.entryWorksPending,
       ),
+      navBackSemanticsLabel: readString(
+        json,
+        'navBackSemanticsLabel',
+        fallback.navBackSemanticsLabel,
+      ),
+      navForwardSemanticsLabel: readString(
+        json,
+        'navForwardSemanticsLabel',
+        fallback.navForwardSemanticsLabel,
+      ),
+      rootLabel: readString(json, 'rootLabel', fallback.rootLabel),
+      rootSemanticsLabel: readString(
+        json,
+        'rootSemanticsLabel',
+        fallback.rootSemanticsLabel,
+      ),
     );
   }
 
@@ -214,6 +234,10 @@ class CopyStrings {
   String partOfSpeechLine(String word, String pos) => entryPartOfSpeechFormat
       .replaceAll('{word}', word)
       .replaceAll('{pos}', pos);
+
+  /// Return to Root's VoiceOver label; `{word}` is the first word.
+  String rootSemanticsLine(String word) =>
+      rootSemanticsLabel.replaceAll('{word}', word);
   final String homeLabel;
   final String homeSemanticsLabel;
 
@@ -231,6 +255,14 @@ class CopyStrings {
   final String entryCounterSemanticsFormat;
   final String entryCounterSemanticsFormatOne;
   final String entryCounterSemanticsPlaceholder;
+
+  final String navBackSemanticsLabel;
+
+  final String navForwardSemanticsLabel;
+
+  final String rootLabel;
+
+  final String rootSemanticsLabel;
 
   CopyStrings copyWith({
     String? appTitle,
@@ -262,6 +294,10 @@ class CopyStrings {
     String? entryCounterSemanticsFormat,
     String? entryCounterSemanticsFormatOne,
     String? entryCounterSemanticsPlaceholder,
+    String? navBackSemanticsLabel,
+    String? navForwardSemanticsLabel,
+    String? rootLabel,
+    String? rootSemanticsLabel,
   }) {
     return CopyStrings(
       appTitle: appTitle ?? this.appTitle,
@@ -305,6 +341,12 @@ class CopyStrings {
           entryRelatedSeparator ?? this.entryRelatedSeparator,
       entryWorksButton: entryWorksButton ?? this.entryWorksButton,
       entryWorksPending: entryWorksPending ?? this.entryWorksPending,
+      navBackSemanticsLabel:
+          navBackSemanticsLabel ?? this.navBackSemanticsLabel,
+      navForwardSemanticsLabel:
+          navForwardSemanticsLabel ?? this.navForwardSemanticsLabel,
+      rootLabel: rootLabel ?? this.rootLabel,
+      rootSemanticsLabel: rootSemanticsLabel ?? this.rootSemanticsLabel,
     );
   }
 }

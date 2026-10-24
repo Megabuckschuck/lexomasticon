@@ -1,15 +1,44 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/canvas/presentation/master_canvas.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/trail/trail_cubit.dart';
 
-/// The Standard page (The Surface): title, part of speech, definition line,
-/// Related Entries box and the With The Works button. The body scrolls; the
-/// Canopy and Ground Layer stay put.
+/// The entry page: shows the viewing trail's current word. Back, forward,
+/// links and Recent History swap the word in place; the Canopy and Ground
+/// Layer stay put.
 class EntryPage extends StatelessWidget {
-  const EntryPage({super.key, required this.entry});
+  const EntryPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MasterCanvas(
+      // Home empties the trail while this page is still sliding away, so it
+      // keeps showing the last word.
+      body: BlocBuilder<TrailCubit, TrailState>(
+        buildWhen: (_, next) => next.current != null,
+        builder: (context, trail) {
+          final entry = trail.current;
+          return AnimatedSwitcher(
+            duration: context.design.motion.noticeFade,
+            child: entry == null
+                ? const SizedBox.shrink()
+                : _EntryView(key: ValueKey<String>(entry.id), entry: entry),
+          );
+        },
+      ),
+    );
+  }
+}
+
+/// The Standard page (The Surface) for one word: title, part of speech,
+/// definition line, Related Entries box and the With The Works button. The
+/// body scrolls, from the top for each new word.
+class _EntryView extends StatelessWidget {
+  const _EntryView({super.key, required this.entry});
 
   final Entry entry;
 
@@ -23,65 +52,63 @@ class EntryPage extends StatelessWidget {
     final pos = entry.partOfSpeech;
     final definition = entry.definition;
     final blockGap = SizedBox(height: spacing.entryBlockGap);
-    return MasterCanvas(
-      body: SingleChildScrollView(
-        key: UiKeys.entryScroll,
-        padding: EdgeInsets.symmetric(vertical: spacing.entryTop),
-        child: Center(
-          child: SizedBox(
-            width: design.stageWidthFor(MediaQuery.sizeOf(context).width),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: <Widget>[
-                Semantics(
-                  header: true,
-                  child: Text(
-                    title,
-                    key: UiKeys.entryTitle,
-                    textAlign: TextAlign.center,
-                    style: styles.entryTitle,
-                  ),
+    return SingleChildScrollView(
+      key: UiKeys.entryScroll,
+      padding: EdgeInsets.symmetric(vertical: spacing.entryTop),
+      child: Center(
+        child: SizedBox(
+          width: design.stageWidthFor(MediaQuery.sizeOf(context).width),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: <Widget>[
+              Semantics(
+                header: true,
+                child: Text(
+                  title,
+                  key: UiKeys.entryTitle,
+                  textAlign: TextAlign.center,
+                  style: styles.entryTitle,
                 ),
-                if (pos != null) ...<Widget>[
-                  SizedBox(height: spacing.entryTitleGap),
-                  Text(
-                    copy.partOfSpeechLine(title, pos),
-                    key: UiKeys.entryPartOfSpeech,
-                    textAlign: TextAlign.center,
-                    style: styles.entryMeta,
-                  ),
-                ],
-                blockGap,
-                Text.rich(
-                  key: UiKeys.entryDefinition,
-                  TextSpan(
-                    children: <InlineSpan>[
-                      TextSpan(text: title, style: styles.entryHeadword),
-                      TextSpan(
-                        text: copy.entryHeadwordSeparator,
-                        style: styles.entryBody,
-                      ),
-                      TextSpan(
-                        text: copy.definitionLead,
-                        style: styles.entryMeta,
-                      ),
-                      definition == null
-                          ? TextSpan(
-                              text: copy.entryDefinitionMissing,
-                              style: styles.entryMissing,
-                            )
-                          : TextSpan(text: definition, style: styles.entryBody),
-                    ],
-                  ),
+              ),
+              if (pos != null) ...<Widget>[
+                SizedBox(height: spacing.entryTitleGap),
+                Text(
+                  copy.partOfSpeechLine(title, pos),
+                  key: UiKeys.entryPartOfSpeech,
+                  textAlign: TextAlign.center,
+                  style: styles.entryMeta,
                 ),
-                if (entry.related.isNotEmpty) ...<Widget>[
-                  blockGap,
-                  _FamilyBox(entry: entry),
-                ],
-                blockGap,
-                const _WorksButton(),
               ],
-            ),
+              blockGap,
+              Text.rich(
+                key: UiKeys.entryDefinition,
+                TextSpan(
+                  children: <InlineSpan>[
+                    TextSpan(text: title, style: styles.entryHeadword),
+                    TextSpan(
+                      text: copy.entryHeadwordSeparator,
+                      style: styles.entryBody,
+                    ),
+                    TextSpan(
+                      text: copy.definitionLead,
+                      style: styles.entryMeta,
+                    ),
+                    definition == null
+                        ? TextSpan(
+                            text: copy.entryDefinitionMissing,
+                            style: styles.entryMissing,
+                          )
+                        : TextSpan(text: definition, style: styles.entryBody),
+                  ],
+                ),
+              ),
+              if (entry.related.isNotEmpty) ...<Widget>[
+                blockGap,
+                _FamilyBox(entry: entry),
+              ],
+              blockGap,
+              const _WorksButton(),
+            ],
           ),
         ),
       ),

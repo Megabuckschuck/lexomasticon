@@ -4,9 +4,10 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/search/search_cubit.dart';
+import 'package:lexomasticon/features/trail/trail_cubit.dart';
 
-/// The global Home anchor. Clears the search, dismisses the keyboard and
-/// returns to the first route. Always visible.
+/// The global Home anchor. Clears the search and the viewing trail,
+/// dismisses the keyboard and returns to the first route. Always visible.
 class HomeAnchorButton extends StatelessWidget {
   const HomeAnchorButton({super.key});
 
@@ -14,6 +15,7 @@ class HomeAnchorButton extends StatelessWidget {
   static void goHome(BuildContext context) {
     FocusManager.instance.primaryFocus?.unfocus();
     context.read<SearchCubit>().reset();
+    context.read<TrailCubit>().clear();
     Navigator.of(context).popUntil((route) => route.isFirst);
   }
 

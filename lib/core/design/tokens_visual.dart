@@ -21,6 +21,7 @@ class ColorTokens {
     required this.focusRingOpacity,
     required this.selectionOpacity,
     required this.pressedOverlayOpacity,
+    required this.navDisabled,
   });
 
   factory ColorTokens.fromJson(
@@ -61,6 +62,7 @@ class ColorTokens {
       ),
       entryHeadword: readColor(json, 'entryHeadword', fallback.entryHeadword),
       menuBorder: readColor(json, 'menuBorder', fallback.menuBorder),
+      navDisabled: readColor(json, 'navDisabled', fallback.navDisabled),
     );
   }
 
@@ -86,6 +88,9 @@ class ColorTokens {
   final double selectionOpacity;
   final double pressedOverlayOpacity;
 
+  /// A greyed-out < or > (nothing to go back or forward to).
+  final Color navDisabled;
+
   ColorTokens copyWith({
     Color? background,
     Color? surface,
@@ -101,6 +106,7 @@ class ColorTokens {
     double? focusRingOpacity,
     double? selectionOpacity,
     double? pressedOverlayOpacity,
+    Color? navDisabled,
   }) {
     return ColorTokens(
       background: background ?? this.background,
@@ -118,6 +124,7 @@ class ColorTokens {
       familyBoxBorder: familyBoxBorder ?? this.familyBoxBorder,
       entryHeadword: entryHeadword ?? this.entryHeadword,
       menuBorder: menuBorder ?? this.menuBorder,
+      navDisabled: navDisabled ?? this.navDisabled,
     );
   }
 }

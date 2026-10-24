@@ -32,6 +32,9 @@ class DesignConfig {
     required this.homeIcon,
     required this.exitIcon,
     required this.recentWordsIcon,
+    required this.backIcon,
+    required this.forwardIcon,
+    required this.rootIcon,
   });
 
   /// Applies a partial override on top of [fallback]. Missing or invalid
@@ -79,6 +82,9 @@ class DesignConfig {
       homeIcon: fallback.homeIcon,
       exitIcon: fallback.exitIcon,
       recentWordsIcon: fallback.recentWordsIcon,
+      backIcon: fallback.backIcon,
+      forwardIcon: fallback.forwardIcon,
+      rootIcon: fallback.rootIcon,
     );
   }
 
@@ -139,6 +145,12 @@ class DesignConfig {
       ? layout.centerStageBiasLandscape
       : layout.centerStageBiasPortrait;
 
+  final IconData backIcon;
+
+  final IconData forwardIcon;
+
+  final IconData rootIcon;
+
   DesignConfig copyWith({
     ColorTokens? colors,
     AccentChoice? accent,
@@ -153,6 +165,9 @@ class DesignConfig {
     IconData? homeIcon,
     IconData? exitIcon,
     IconData? recentWordsIcon,
+    IconData? backIcon,
+    IconData? forwardIcon,
+    IconData? rootIcon,
   }) {
     return DesignConfig(
       colors: colors ?? this.colors,
@@ -168,6 +183,9 @@ class DesignConfig {
       homeIcon: homeIcon ?? this.homeIcon,
       exitIcon: exitIcon ?? this.exitIcon,
       recentWordsIcon: recentWordsIcon ?? this.recentWordsIcon,
+      backIcon: backIcon ?? this.backIcon,
+      forwardIcon: forwardIcon ?? this.forwardIcon,
+      rootIcon: rootIcon ?? this.rootIcon,
     );
   }
 }

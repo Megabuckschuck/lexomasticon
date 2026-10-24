@@ -3,11 +3,11 @@ import 'package:flutter/material.dart';
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/canvas/presentation/canopy/canopy_link_row.dart';
-import 'package:lexomasticon/features/canvas/presentation/canopy/exit_button.dart';
+import 'package:lexomasticon/features/canvas/presentation/canopy/entry_nav_bar.dart';
 import 'package:lexomasticon/features/canvas/presentation/canopy/flavour_text.dart';
 
 /// The top margin: centred link buttons, the switchable flavour text and,
-/// on every page above home, the X exit button in the corner.
+/// on every page above home, the `< X >` bar in the corner.
 class Canopy extends StatelessWidget {
   const Canopy({super.key});
 
@@ -40,7 +40,7 @@ class Canopy extends StatelessWidget {
               ],
             ),
             if (canExit)
-              const Align(alignment: Alignment.topRight, child: ExitButton()),
+              const Align(alignment: Alignment.topRight, child: EntryNavBar()),
           ],
         ),
       ),

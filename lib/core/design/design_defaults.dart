@@ -29,6 +29,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     familyBoxBorder: Color(0xFF3A3F47), // Related Entries box outline
     entryHeadword: Color(0xFFEF5A5F), // brighter crimson, 4.96:1 on background
     menuBorder: Color(0xFF6B717C), // Recent Words menu outline
+    navDisabled: Color(0xFF4A4F57), // greyed-out < or >
     accentCrimson: Color(0xFFC2414B), // muted crimson
     accentPurple: Color(0xFF8B6CEF), // Obsidian-like purple alternative
     focusRingOpacity: 1.0,
@@ -120,6 +121,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     maxTextScale: 1.3,
     reserveNoticeSpace: true,
     suggestionLimit: 5,
+    rootLabelMinWidth: 200.0, // narrower: Return to Root is icon-only
   ),
 
   // Motion, in milliseconds.
@@ -158,6 +160,10 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     homeLabel: 'Home',
     homeSemanticsLabel: 'Return home',
     exitSemanticsLabel: 'Close and return home',
+    navBackSemanticsLabel: 'Previous word',
+    navForwardSemanticsLabel: 'Next word',
+    rootLabel: 'Return to Root',
+    rootSemanticsLabel: 'Return to the first word, {word}',
     recentWordsLabel: 'Recent History',
     recentWordsEmpty: 'No recent history yet',
     entryCounterFormatOne: '{count} entry',
@@ -182,4 +188,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
   homeIcon: Icons.home_outlined,
   exitIcon: Icons.close,
   recentWordsIcon: Icons.history,
+  backIcon: Icons.chevron_left, // the < of the < X > bar
+  forwardIcon: Icons.chevron_right, // the >
+  rootIcon: Icons.first_page, // Return to Root
 );
