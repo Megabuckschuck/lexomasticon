@@ -114,7 +114,7 @@ void main() {
     expect(field.controller!.text, 'epicheirema');
   });
 
-  testWidgets('the history button reads "Recent words" to VoiceOver', (
+  testWidgets('the history button reads "Recent History" to VoiceOver', (
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);

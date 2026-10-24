@@ -158,8 +158,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     homeLabel: 'Home',
     homeSemanticsLabel: 'Return home',
     exitSemanticsLabel: 'Close and return home',
-    recentWordsLabel: 'Recent words',
-    recentWordsEmpty: 'No recent words yet',
+    recentWordsLabel: 'Recent History',
+    recentWordsEmpty: 'No recent history yet',
     entryCounterFormatOne: '{count} entry',
     entryCounterFormatMany: '{count} entries',
     entryCounterPlaceholder: '— entries', // until the library has loaded

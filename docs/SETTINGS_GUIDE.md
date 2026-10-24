@@ -196,8 +196,8 @@ typed are offered below the message; tapping one opens it.
 | Home text size / weight | `typography.homeLabelFontSize`, `homeLabelFontWeight` | `14`, `500` |
 | Home icon size | `sizes.homeIconSize` | `20` |
 | Exit (X) button, top-right of every page above home: size / VoiceOver label | `sizes.exitIconSize`, `copy.exitSemanticsLabel` | `32`, `Close and return home` |
-| Recent Words button label (tooltip and VoiceOver) | `copy.recentWordsLabel` | `Recent words` |
-| Recent Words when the list is empty | `copy.recentWordsEmpty` | `No recent words yet` |
+| Recent Words button label (tooltip and VoiceOver) | `copy.recentWordsLabel` | `Recent History` |
+| Recent Words when the list is empty | `copy.recentWordsEmpty` | `No recent history yet` |
 | Counter wording | `copy.entryCounterFormatOne`, `entryCounterFormatMany` | `{count} entry`, `{count} entries` |
 | Counter before the real count exists | `copy.entryCounterPlaceholder` | `— entries` |
 | Counter as read by VoiceOver | `copy.entryCounterSemanticsFormatOne`, `entryCounterSemanticsFormat`, `entryCounterSemanticsPlaceholder` | `{count} entry in the library`, `{count} entries in the library`, `Entry count not available yet` |
