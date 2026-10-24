@@ -3,80 +3,119 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 
+/// One word in the trail and whether it is showing The Works.
+@immutable
+class TrailStop {
+  const TrailStop(this.entry, {this.works = false});
+
+  final Entry entry;
+  final bool works;
+
+  @override
+  bool operator ==(Object other) =>
+      other is TrailStop && other.entry == entry && other.works == works;
+
+  @override
+  int get hashCode => Object.hash(entry, works);
+}
+
 /// The words opened since leaving Home, oldest first, and which one is on
 /// screen. Back and forward move [index]; opening a new word drops anything
-/// ahead of it, like a browser.
+/// ahead of it, like a browser. Each stop remembers its view.
 @immutable
 class TrailState {
-  const TrailState({this.entries = const <Entry>[], this.index = -1});
+  const TrailState({this.stops = const <TrailStop>[], this.index = -1});
 
-  final List<Entry> entries;
+  final List<TrailStop> stops;
 
-  /// The entry on screen; -1 when the trail is empty (on Home).
+  /// The stop on screen; -1 when the trail is empty (on Home).
   final int index;
 
-  Entry? get current => index < 0 ? null : entries[index];
+  TrailStop? get current => index < 0 ? null : stops[index];
 
-  /// The word the trail started from (Return to Root).
-  Entry? get root => entries.isEmpty ? null : entries.first;
+  /// The word the trail started from.
+  Entry? get root => stops.isEmpty ? null : stops.first.entry;
 
   bool get canGoBack => index > 0;
-  bool get canGoForward => index >= 0 && index < entries.length - 1;
-  bool get isAtRoot => index == 0;
+  bool get canGoForward => index >= 0 && index < stops.length - 1;
 
   @override
   bool operator ==(Object other) =>
       other is TrailState &&
       other.index == index &&
-      listEquals(other.entries, entries);
+      listEquals(other.stops, stops);
 
   @override
-  int get hashCode => Object.hash(index, Object.hashAll(entries));
+  int get hashCode => Object.hash(index, Object.hashAll(stops));
 }
 
-/// Holds the viewing trail behind the `< X >` bar and Return to Root.
+/// Holds the viewing trail behind the `< X >` bar.
 class TrailCubit extends Cubit<TrailState> {
   TrailCubit() : super(const TrailState());
 
   /// A fresh trail starting at [entry] (a word opened from Home).
-  void start(Entry entry) =>
-      emit(TrailState(entries: <Entry>[entry], index: 0));
+  void start(Entry entry, {bool works = false}) => emit(
+    TrailState(stops: <TrailStop>[TrailStop(entry, works: works)], index: 0),
+  );
 
-  /// Opens [entry] after the current one. Re-opening the current entry
+  /// Opens [entry] after the current stop. Re-opening the entry on screen
   /// changes nothing.
-  void visit(Entry entry) {
-    if (state.current?.id == entry.id) {
+  void visit(Entry entry, {bool works = false}) {
+    if (state.current?.entry.id == entry.id) {
       return;
     }
     if (state.index < 0) {
-      start(entry);
+      start(entry, works: works);
       return;
     }
     emit(
       TrailState(
-        entries: <Entry>[...state.entries.take(state.index + 1), entry],
+        stops: <TrailStop>[
+          ...state.stops.take(state.index + 1),
+          TrailStop(entry, works: works),
+        ],
         index: state.index + 1,
+      ),
+    );
+  }
+
+  /// Flips the current stop between The Surface and The Works (not a new
+  /// step).
+  void toggleWorks() {
+    final TrailStop? stop = state.current;
+    if (stop == null) {
+      return;
+    }
+    emit(
+      TrailState(
+        stops: <TrailStop>[
+          for (var i = 0; i < state.stops.length; i++)
+            i == state.index
+                ? TrailStop(stop.entry, works: !stop.works)
+                : state.stops[i],
+        ],
+        index: state.index,
       ),
     );
   }
 
   void back() {
     if (state.canGoBack) {
-      emit(TrailState(entries: state.entries, index: state.index - 1));
+      emit(TrailState(stops: state.stops, index: state.index - 1));
     }
   }
 
   void forward() {
     if (state.canGoForward) {
-      emit(TrailState(entries: state.entries, index: state.index + 1));
+      emit(TrailState(stops: state.stops, index: state.index + 1));
     }
   }
 
-  /// Jumps back to the first word. The words after it stay reachable with
+  /// Jumps back to the first word; the words after it stay reachable with
   /// forward.
   void root() {
     if (state.index > 0) {
-      emit(TrailState(entries: state.entries, index: 0));
+      emit(TrailState(stops: state.stops, index: 0));
     }
   }
 

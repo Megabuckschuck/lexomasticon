@@ -34,7 +34,6 @@ class CopyStrings {
     required this.entryRelatedLabel,
     required this.entryRelatedSeparator,
     required this.entryWorksButton,
-    required this.entryWorksPending,
     required this.homeLabel,
     required this.homeSemanticsLabel,
     required this.exitSemanticsLabel,
@@ -51,15 +50,15 @@ class CopyStrings {
     required this.entryListBullet,
     required this.entryLinkMissingFormat,
     required this.entryWorksReturn,
-    required this.levelSimple,
     required this.levelStandard,
     required this.levelAdvanced,
     required this.levelLexomasticon,
-    required this.entryLevelMissing,
-    required this.lineageLabel,
-    required this.lineageExtendedFormat,
-    required this.lineageOpenFormat,
-    required this.lineageEmpty,
+    required this.levelElementary,
+    required this.editorialFlagLabel,
+    required this.sectionAwaitingEditorial,
+    required this.linkUnavailableNotice,
+    required this.trailArrow,
+    required this.accordionSemanticsHint,
   });
 
   factory CopyStrings.fromJson(
@@ -179,11 +178,6 @@ class CopyStrings {
         'entryWorksButton',
         fallback.entryWorksButton,
       ),
-      entryWorksPending: readString(
-        json,
-        'entryWorksPending',
-        fallback.entryWorksPending,
-      ),
       navBackSemanticsLabel: readString(
         json,
         'navBackSemanticsLabel',
@@ -209,7 +203,6 @@ class CopyStrings {
         'entryWorksReturn',
         fallback.entryWorksReturn,
       ),
-      levelSimple: readString(json, 'levelSimple', fallback.levelSimple),
       levelStandard: readString(json, 'levelStandard', fallback.levelStandard),
       levelAdvanced: readString(json, 'levelAdvanced', fallback.levelAdvanced),
       levelLexomasticon: readString(
@@ -217,23 +210,32 @@ class CopyStrings {
         'levelLexomasticon',
         fallback.levelLexomasticon,
       ),
-      entryLevelMissing: readString(
+      levelElementary: readString(
         json,
-        'entryLevelMissing',
-        fallback.entryLevelMissing,
+        'levelElementary',
+        fallback.levelElementary,
       ),
-      lineageLabel: readString(json, 'lineageLabel', fallback.lineageLabel),
-      lineageExtendedFormat: readString(
+      editorialFlagLabel: readString(
         json,
-        'lineageExtendedFormat',
-        fallback.lineageExtendedFormat,
+        'editorialFlagLabel',
+        fallback.editorialFlagLabel,
       ),
-      lineageOpenFormat: readString(
+      sectionAwaitingEditorial: readString(
         json,
-        'lineageOpenFormat',
-        fallback.lineageOpenFormat,
+        'sectionAwaitingEditorial',
+        fallback.sectionAwaitingEditorial,
       ),
-      lineageEmpty: readString(json, 'lineageEmpty', fallback.lineageEmpty),
+      linkUnavailableNotice: readString(
+        json,
+        'linkUnavailableNotice',
+        fallback.linkUnavailableNotice,
+      ),
+      trailArrow: readString(json, 'trailArrow', fallback.trailArrow),
+      accordionSemanticsHint: readString(
+        json,
+        'accordionSemanticsHint',
+        fallback.accordionSemanticsHint,
+      ),
     );
   }
 
@@ -261,9 +263,6 @@ class CopyStrings {
   final String entryRelatedSeparator;
   final String entryWorksButton;
 
-  /// Shown after the With The Works button is tapped (until Milestone 3).
-  final String entryWorksPending;
-
   /// The definition label plus the space before the definition.
   String get definitionLead => _lead(entryDefinitionLabel);
 
@@ -279,14 +278,12 @@ class CopyStrings {
       .replaceAll('{word}', word)
       .replaceAll('{pos}', pos);
 
+  String linkUnavailableLine(String word) =>
+      linkUnavailableNotice.replaceAll('{word}', word);
+
   String linkMissingLine(String word) =>
       entryLinkMissingFormat.replaceAll('{word}', word);
 
-  String lineageExtendedLine(String word) =>
-      lineageExtendedFormat.replaceAll('{word}', word);
-
-  String lineageOpenLine(String word) =>
-      lineageOpenFormat.replaceAll('{word}', word);
   final String homeLabel;
   final String homeSemanticsLabel;
 
@@ -318,28 +315,29 @@ class CopyStrings {
   /// The With The Works button once The Works is open.
   final String entryWorksReturn;
 
-  final String levelSimple;
-
   final String levelStandard;
 
   final String levelAdvanced;
 
   final String levelLexomasticon;
 
-  /// Editorial Flag text when a level has no definition yet.
-  final String entryLevelMissing;
+  /// Definitions Matrix labels for files that use level headings.
+  final String levelElementary;
 
-  /// Heading over the lineage web.
-  final String lineageLabel;
+  /// The Drought Flag badge over a missing definition or section.
+  final String editorialFlagLabel;
 
-  /// Heading over a word's own relatives; {word} is replaced.
-  final String lineageExtendedFormat;
+  /// Placeholder in an empty section or definition level.
+  final String sectionAwaitingEditorial;
 
-  /// The action that opens an expanded relative; {word} is replaced.
-  final String lineageOpenFormat;
+  /// Shown briefly when a link to a word with no file is tapped; {word} is replaced.
+  final String linkUnavailableNotice;
 
-  /// Shown in an expanded relative that has no relatives of its own.
-  final String lineageEmpty;
+  /// Between Continuum Trail words.
+  final String trailArrow;
+
+  /// VoiceOver hint on a folded section.
+  final String accordionSemanticsHint;
 
   CopyStrings copyWith({
     String? appTitle,
@@ -359,7 +357,6 @@ class CopyStrings {
     String? entryRelatedLabel,
     String? entryRelatedSeparator,
     String? entryWorksButton,
-    String? entryWorksPending,
     String? homeLabel,
     String? homeSemanticsLabel,
     String? exitSemanticsLabel,
@@ -376,15 +373,15 @@ class CopyStrings {
     String? entryListBullet,
     String? entryLinkMissingFormat,
     String? entryWorksReturn,
-    String? levelSimple,
     String? levelStandard,
     String? levelAdvanced,
     String? levelLexomasticon,
-    String? entryLevelMissing,
-    String? lineageLabel,
-    String? lineageExtendedFormat,
-    String? lineageOpenFormat,
-    String? lineageEmpty,
+    String? levelElementary,
+    String? editorialFlagLabel,
+    String? sectionAwaitingEditorial,
+    String? linkUnavailableNotice,
+    String? trailArrow,
+    String? accordionSemanticsHint,
   }) {
     return CopyStrings(
       appTitle: appTitle ?? this.appTitle,
@@ -427,7 +424,6 @@ class CopyStrings {
       entryRelatedSeparator:
           entryRelatedSeparator ?? this.entryRelatedSeparator,
       entryWorksButton: entryWorksButton ?? this.entryWorksButton,
-      entryWorksPending: entryWorksPending ?? this.entryWorksPending,
       navBackSemanticsLabel:
           navBackSemanticsLabel ?? this.navBackSemanticsLabel,
       navForwardSemanticsLabel:
@@ -436,16 +432,18 @@ class CopyStrings {
       entryLinkMissingFormat:
           entryLinkMissingFormat ?? this.entryLinkMissingFormat,
       entryWorksReturn: entryWorksReturn ?? this.entryWorksReturn,
-      levelSimple: levelSimple ?? this.levelSimple,
       levelStandard: levelStandard ?? this.levelStandard,
       levelAdvanced: levelAdvanced ?? this.levelAdvanced,
       levelLexomasticon: levelLexomasticon ?? this.levelLexomasticon,
-      entryLevelMissing: entryLevelMissing ?? this.entryLevelMissing,
-      lineageLabel: lineageLabel ?? this.lineageLabel,
-      lineageExtendedFormat:
-          lineageExtendedFormat ?? this.lineageExtendedFormat,
-      lineageOpenFormat: lineageOpenFormat ?? this.lineageOpenFormat,
-      lineageEmpty: lineageEmpty ?? this.lineageEmpty,
+      levelElementary: levelElementary ?? this.levelElementary,
+      editorialFlagLabel: editorialFlagLabel ?? this.editorialFlagLabel,
+      sectionAwaitingEditorial:
+          sectionAwaitingEditorial ?? this.sectionAwaitingEditorial,
+      linkUnavailableNotice:
+          linkUnavailableNotice ?? this.linkUnavailableNotice,
+      trailArrow: trailArrow ?? this.trailArrow,
+      accordionSemanticsHint:
+          accordionSemanticsHint ?? this.accordionSemanticsHint,
     );
   }
 }

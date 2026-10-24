@@ -1,27 +1,25 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 
+import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
-import 'package:lexomasticon/core/markdown/markdown_blocks.dart';
-import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
+import 'package:lexomasticon/features/corpus/domain/blocks.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/trail/open_entry.dart';
 
-/// A section body as clean text: paragraphs and bulleted items, bold and
-/// italic kept, `[[links]]` to words in the library tappable (they open
-/// the word in place), links to words with no file yet dimmed.
+/// Section blocks as clean text: paragraphs and bulleted items, bold and
+/// italic as styles, `[[links]]` live (see [LinkedText]).
 class MarkdownBody extends StatelessWidget {
-  const MarkdownBody(this.markdown, {super.key});
+  const MarkdownBody(this.blocks, {super.key, this.leading});
 
-  final String markdown;
+  final List<MdBlock> blocks;
+
+  /// Put before the first block's text (the crimson headword run-in).
+  final List<InlineSpan>? leading;
 
   @override
   Widget build(BuildContext context) {
     final spacing = context.design.spacing;
-    // Rebuild when the library finishes loading, so links light up.
-    context.watch<CorpusCubit>();
-    final blocks = MarkdownBlocks.parse(markdown);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
@@ -29,7 +27,7 @@ class MarkdownBody extends StatelessWidget {
         for (var i = 0; i < blocks.length; i++)
           Padding(
             padding: EdgeInsets.only(top: i == 0 ? 0 : spacing.paragraphGap),
-            child: _Block(blocks[i]),
+            child: _Block(blocks[i], leading: i == 0 ? leading : null),
           ),
       ],
     );
@@ -37,14 +35,15 @@ class MarkdownBody extends StatelessWidget {
 }
 
 class _Block extends StatelessWidget {
-  const _Block(this.block);
+  const _Block(this.block, {this.leading});
 
   final MdBlock block;
+  final List<InlineSpan>? leading;
 
   @override
   Widget build(BuildContext context) {
     final design = context.design;
-    final text = LinkedText(runs: block.runs);
+    final text = LinkedText(runs: block.runs, leading: leading);
     if (block.kind != MdBlockKind.bullet) {
       return text;
     }
@@ -68,11 +67,19 @@ class _Block extends StatelessWidget {
   }
 }
 
-/// Inline runs as one rich text with tappable links.
+/// Inline runs as one rich text. A link to a word in the library is
+/// underlined and opens it in The Works; a link to a word with no file is
+/// dimmed and a tap only shows a short notice.
 class LinkedText extends StatefulWidget {
-  const LinkedText({super.key, required this.runs, this.textAlign});
+  const LinkedText({
+    super.key,
+    required this.runs,
+    this.leading,
+    this.textAlign,
+  });
 
   final List<MdRun> runs;
+  final List<InlineSpan>? leading;
   final TextAlign? textAlign;
 
   @override
@@ -95,50 +102,85 @@ class _LinkedTextState extends State<LinkedText> {
     super.dispose();
   }
 
+  TapGestureRecognizer _tap(VoidCallback onTap) {
+    final tap = TapGestureRecognizer()..onTap = onTap;
+    _taps.add(tap);
+    return tap;
+  }
+
   @override
   Widget build(BuildContext context) {
     final styles = context.styles;
     final copy = context.design.copy;
     _clearTaps();
-    final spans = <InlineSpan>[];
+    final spans = <InlineSpan>[...?widget.leading];
     for (final run in widget.runs) {
       final link = run.link;
       if (link == null) {
+        final base = run.bold ? styles.entryStrong : styles.entryBody;
         spans.add(
           TextSpan(
             text: run.text,
-            style: run.bold ? styles.entryStrong : styles.entryBody,
-          ).withItalic(run.italic),
-        );
-        continue;
-      }
-      final Entry? target = context.watchLinkTarget(link);
-      if (target == null) {
-        spans.add(
-          TextSpan(
-            text: run.text,
-            style: styles.entryLinkMissing,
-            semanticsLabel: copy.linkMissingLine(run.text),
+            style: run.italic
+                ? base.copyWith(fontStyle: FontStyle.italic)
+                : base,
           ),
         );
         continue;
       }
-      final tap = TapGestureRecognizer()
-        ..onTap = () => context.openEntry(target);
-      _taps.add(tap);
+      final Entry? target = context.watchLinkTarget(link);
       spans.add(
-        TextSpan(text: run.text, style: styles.entryLink, recognizer: tap),
+        target == null
+            ? TextSpan(
+                text: run.text,
+                style: styles.entryLinkMissing,
+                semanticsLabel: copy.linkMissingLine(run.text),
+                recognizer: _tap(() => context.showLinkUnavailable(run.text)),
+              )
+            : TextSpan(
+                text: run.text,
+                style: styles.entryLink,
+                recognizer: _tap(() => context.openLinked(target)),
+              ),
       );
     }
     return Text.rich(TextSpan(children: spans), textAlign: widget.textAlign);
   }
 }
 
-extension on TextSpan {
-  TextSpan withItalic(bool italic) => italic
-      ? TextSpan(
-          text: text,
-          style: style?.copyWith(fontStyle: FontStyle.italic),
-        )
-      : this;
+/// One linked word as a button (link rows and the Continuum Trail): at
+/// least the minimum tap size, underlined when it opens a word, dimmed when
+/// the word has no file (a tap then shows the notice).
+class LinkWord extends StatelessWidget {
+  const LinkWord({super.key, required this.label, required this.link});
+
+  final String label;
+  final LinkRef link;
+
+  @override
+  Widget build(BuildContext context) {
+    final design = context.design;
+    final styles = context.styles;
+    final target = context.watchLinkTarget(link);
+    final missing = target == null;
+    return Semantics(
+      link: !missing,
+      button: missing,
+      label: missing ? design.copy.linkMissingLine(label) : label,
+      excludeSemantics: true,
+      child: TextButton(
+        key: UiKeys.link(link.target),
+        onPressed: missing
+            ? () => context.showLinkUnavailable(label)
+            : () => context.openLinked(target),
+        style: TextButton.styleFrom(
+          minimumSize: Size.square(design.sizes.minTapTarget),
+        ),
+        child: Text(
+          label,
+          style: missing ? styles.entryLinkMissing : styles.entryLink,
+        ),
+      ),
+    );
+  }
 }

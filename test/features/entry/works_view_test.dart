@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -6,6 +8,7 @@ import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
+import 'package:lexomasticon/features/corpus/domain/entry.dart';
 
 import '../../helpers/pump_app.dart';
 
@@ -21,24 +24,25 @@ Future<void> _search(WidgetTester tester, String word) async {
   await tester.pumpAndSettle();
 }
 
-Future<void> _openWorks(WidgetTester tester) async {
-  await tester.ensureVisible(find.byKey(UiKeys.worksButton));
-  await tester.tap(find.byKey(UiKeys.worksButton));
+Future<void> _tap(WidgetTester tester, Finder finder) async {
+  await tester.ensureVisible(finder);
+  await tester.pumpAndSettle();
+  await tester.tap(finder);
   await tester.pumpAndSettle();
 }
+
+Future<void> _openWorks(WidgetTester tester) =>
+    _tap(tester, find.byKey(UiKeys.worksButton));
 
 String _title(WidgetTester tester) {
   final widget = tester.widget<Text>(find.byKey(UiKeys.entryTitle));
   return widget.data ?? widget.textSpan!.toPlainText();
 }
 
-/// The text span holding [word] in the Works view.
-TextSpan _span(WidgetTester tester, String word) {
+/// The text span labelled [word] inside [within].
+TextSpan _span(WidgetTester tester, String word, Finder within) {
   for (final rich in tester.widgetList<RichText>(
-    find.descendant(
-      of: find.byKey(UiKeys.worksView),
-      matching: find.byType(RichText),
-    ),
+    find.descendant(of: within, matching: find.byType(RichText)),
   )) {
     TextSpan? hit;
     rich.text.visitChildren((span) {
@@ -55,163 +59,205 @@ TextSpan _span(WidgetTester tester, String word) {
   throw StateError('no span "$word"');
 }
 
-/// Taps the link [word] in the Works view (calls its tap handler; the
-/// hit-testing itself is Flutter's).
-Future<void> _tapWord(WidgetTester tester, String word) async {
-  (_span(tester, word).recognizer! as TapGestureRecognizer).onTap!();
+/// Calls an inline link's tap handler (hit-testing itself is Flutter's).
+Future<void> _tapSpan(WidgetTester tester, String word, Finder within) async {
+  (_span(tester, word, within).recognizer! as TapGestureRecognizer).onTap!();
   await tester.pumpAndSettle();
 }
 
-/// The Works view's texts as shown (VoiceOver labels left out).
-List<String> _worksTexts(WidgetTester tester) => tester
-    .widgetList<RichText>(
+List<String> _headings(WidgetTester tester) => tester
+    .widgetList<Text>(
       find.descendant(
         of: find.byKey(UiKeys.worksView),
-        matching: find.byType(RichText),
+        matching: find.byWidgetPredicate(
+          (w) =>
+              w is Text &&
+              w.style?.fontSize ==
+                  kDefaultDesignConfig.typography.sectionHeadingFontSize,
+        ),
       ),
     )
-    .map((r) => r.text.toPlainText(includeSemanticsLabels: false))
+    .map((t) => t.data!)
     .toList();
 
-CorpusIndex _fixture() => CorpusIndex([
-  parseEntry(
-    '---\ntype: encyclopedia\n---\n# Byzantium\n\n## Definition\nA city.\n',
-    fileName: 'byzantium.md',
-  ),
-  parseEntry(
-    '---\ntype: lexical_seed\ntags: [adage]\n---\n# haste\n\n## Definition\nMore haste, less speed.\n',
-    fileName: 'haste.md',
-  ),
-  parseEntry(
-    '---\ntype: lexical_seed\n---\n# signal\n\n## Definition\nA sign.\n\n'
-    '## Morse Code\n... .. --. -. .- .-..\n\n## Global Translations\n* French: signal\n',
-    fileName: 'signal.md',
-  ),
+Future<List<String>> _history(WidgetTester tester) async {
+  await tester.tap(find.byKey(UiKeys.recentWordsButton));
+  await tester.pumpAndSettle();
+  final words = tester
+      .widgetList<Widget>(
+        find.byWidgetPredicate(
+          (w) =>
+              w.key is ValueKey<String> &&
+              (w.key! as ValueKey<String>).value.startsWith('recentWord:'),
+        ),
+      )
+      .map((w) => (w.key! as ValueKey<String>).value.split(':').last)
+      .toList();
+  await tester.tapAt(Offset.zero);
+  await tester.pumpAndSettle();
+  return words;
+}
+
+/// The real library plus the Works fixtures.
+CorpusIndex _withFixtures() => CorpusIndex(<Entry>[
+  ...kTestCorpus.entries,
+  for (final name in <String>[
+    'specimen',
+    'bypass-encyclopedia',
+    'bypass-adage',
+    'level-sections',
+  ])
+    parseEntry(
+      File('test/fixtures/corpus/$name.md').readAsStringSync(),
+      fileName: '$name.md',
+    ),
 ]);
 
 void main() {
-  testWidgets('With The Works opens the whole file and closes again', (
+  testWidgets('A1: The Works replaces the Surface body with every section', (
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await _search(tester, 'epicheirema');
     expect(find.byKey(UiKeys.worksView), findsNothing);
-
     await _openWorks(tester);
-    expect(find.byKey(UiKeys.worksView), findsOneWidget);
-    expect(find.text(_copy.entryWorksReturn), findsOneWidget);
-    for (final heading in <String>[
+
+    expect(_headings(tester), <String>[
       'Etymology',
+      'Definition',
       'The Works',
       'Synonyms',
+      'Antonyms',
+      'References Related Words',
       'Continuum Trail',
-    ]) {
-      expect(
-        find.descendant(
-          of: find.byKey(UiKeys.worksView),
-          matching: find.text(heading),
-        ),
-        findsOneWidget,
-        reason: heading,
-      );
-    }
-    expect(
-      find.textContaining('From the Ancient Greek', findRichText: true),
-      findsOneWidget,
-    );
+    ]);
+    // The header stays; the Surface's definition line and box don't repeat.
+    expect(_title(tester), 'epicheirema');
+    expect(find.byKey(UiKeys.entryDefinition), findsNothing);
+    expect(find.byKey(UiKeys.entryRelated), findsNothing);
+    // The toggle sits under the header and at the end.
+    expect(find.text(_copy.entryWorksReturn), findsNWidgets(2));
+    final top = tester.getRect(find.byKey(UiKeys.worksButtonTop));
+    final first = tester.getRect(find.byKey(UiKeys.worksSection(0)));
+    expect(top.bottom, lessThanOrEqualTo(first.top));
 
-    await _openWorks(tester);
+    await _tap(tester, find.byKey(UiKeys.worksButtonTop));
     expect(find.byKey(UiKeys.worksView), findsNothing);
+    expect(find.byKey(UiKeys.entryDefinition), findsOneWidget);
     expect(find.text(_copy.entryWorksButton), findsOneWidget);
   });
 
-  testWidgets('no markdown symbols in any entry with The Works open', (
-    tester,
-  ) async {
-    await pumpLexomasticon(tester, size: kIpadLandscape);
-    for (final entry in kTestCorpus.entries) {
-      await _search(tester, entry.title);
-      if (!entry.isSurfaceOnly) {
-        await _openWorks(tester);
-        for (final rich in tester.widgetList<RichText>(
-          find.descendant(
-            of: find.byKey(UiKeys.worksView),
-            matching: find.byType(RichText),
-          ),
-        )) {
-          final text = rich.text.toPlainText();
-          expect(text, isNot(contains('**')), reason: '${entry.id}: $text');
-          expect(text, isNot(contains('[[')), reason: '${entry.id}: $text');
-          expect(text, isNot(startsWith('#')), reason: '${entry.id}: $text');
-          expect(text, isNot(contains('`')), reason: '${entry.id}: $text');
-        }
-      }
-      expect(tester.takeException(), isNull, reason: entry.id);
-      await tester.tap(find.byKey(UiKeys.homeAnchor));
-      await tester.pumpAndSettle();
-    }
-  });
-
-  testWidgets('a link to a word in the library opens it in place', (
+  testWidgets('A2: a tapped link opens its word straight into The Works', (
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
-    await _search(tester, 'deception');
+    await _search(tester, 'lexomasticon');
     await _openWorks(tester);
-    final lying = _span(tester, 'lying');
-    expect(lying.style!.color, _colors.entryLink);
-    expect(lying.recognizer, isNotNull);
+    await _tap(tester, find.byKey(UiKeys.link('epicheirema')));
+    expect(_title(tester), 'epicheirema');
+    expect(find.byKey(UiKeys.worksView), findsOneWidget);
 
-    await _tapWord(tester, 'lying');
-    expect(_title(tester), 'lying');
-    // A fresh page: The Works closed, scrolled to the top.
-    expect(find.byKey(UiKeys.worksView), findsNothing);
-    expect(find.byKey(UiKeys.entryTitle), findsOneWidget);
-
-    await tester.tap(find.byKey(UiKeys.navBack));
-    await tester.pumpAndSettle();
-    expect(_title(tester), 'deception');
-
-    await tester.tap(find.byKey(UiKeys.recentWordsButton));
-    await tester.pumpAndSettle();
-    expect(find.byKey(UiKeys.recentWord('lying')), findsOneWidget);
-  });
-
-  testWidgets('a link to a word with no file is dimmed and inert', (
-    tester,
-  ) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
-    await _search(tester, 'deception');
-    await _openWorks(tester);
-    final omission = _span(tester, 'omission');
-    expect(omission.style!.color, _colors.textMuted);
-    expect(omission.recognizer, isNull);
-    expect(omission.semanticsLabel, _copy.linkMissingLine('omission'));
-  });
-
-  testWidgets('the Continuum Trail words are links', (tester) async {
-    final index = CorpusIndex([...kTestCorpus.entries]);
-    await pumpLexomasticon(
-      tester,
-      size: kIpadPortrait,
-      corpus: FixedCorpusRepository(index),
-    );
-    await _search(tester, 'epicheirema');
-    await _openWorks(tester);
-    final trail = _span(tester, 'epicheirema');
-    expect(trail.recognizer, isNotNull);
+    // A5: < returns to lexomasticon, still in The Works; > comes back.
+    final back = tester.widget<TextButton>(find.byKey(UiKeys.navBack));
+    expect(back.onPressed, isNotNull);
     expect(
-      _worksTexts(tester),
-      contains('rhetoric-core → syllogistic-matrix → epicheirema'),
+      tester.widget<TextButton>(find.byKey(UiKeys.navForward)).onPressed,
+      isNull,
     );
+    await _tap(tester, find.byKey(UiKeys.navBack));
+    expect(_title(tester), 'Lexomasticon');
+    expect(find.byKey(UiKeys.worksView), findsOneWidget);
+    await _tap(tester, find.byKey(UiKeys.navForward));
+    expect(_title(tester), 'epicheirema');
+
+    // A6: Recent History has the tapped word as well as the searched one.
+    expect(await _history(tester), <String>['epicheirema', 'Lexomasticon']);
   });
 
-  testWidgets('Structural Bypass: encyclopedia and adage entries have no '
-      'With The Works', (tester) async {
+  testWidgets('A3: a link with no file is dimmed; a tap only explains', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'lexomasticon');
+    await _openWorks(tester);
+    final word = find.byKey(UiKeys.link('word-engine'));
+    final label = tester.widget<Text>(
+      find.descendant(of: word, matching: find.byType(Text)),
+    );
+    expect(label.style!.color, _colors.textMuted);
+    expect(
+      tester.getSemantics(word),
+      isSemantics(label: _copy.linkMissingLine('word-engine')),
+    );
+
+    await _tap(tester, word);
+    expect(find.text(_copy.linkUnavailableLine('word-engine')), findsOneWidget);
+    expect(_title(tester), 'Lexomasticon');
+    expect(
+      tester.widget<TextButton>(find.byKey(UiKeys.navBack)).onPressed,
+      isNull,
+    );
+    expect(await _history(tester), <String>['Lexomasticon']);
+  });
+
+  testWidgets('A4: the trail: own word bold crimson and inert, rest linked', (
+    tester,
+  ) async {
     await pumpLexomasticon(
       tester,
       size: kIpadPortrait,
-      corpus: FixedCorpusRepository(_fixture()),
+      corpus: FixedCorpusRepository(_withFixtures()),
+    );
+    await _search(tester, 'specimen');
+    await _openWorks(tester);
+    final trail = find.byKey(UiKeys.continuumTrail);
+    final seed = tester.widget<Text>(
+      find.descendant(of: trail, matching: find.text('specimen')),
+    );
+    expect(seed.style!.color, _colors.entryHeadword);
+    expect(
+      find.descendant(of: trail, matching: find.byKey(UiKeys.link('specimen'))),
+      findsNothing,
+    );
+    expect(
+      find.descendant(of: trail, matching: find.text(_copy.trailArrow)),
+      findsNWidgets(3),
+    );
+    final thought = tester.widget<Text>(
+      find.descendant(
+        of: find.byKey(UiKeys.link('thought')),
+        matching: find.byType(Text),
+      ),
+    );
+    expect(thought.style!.color, _colors.textMuted);
+    await _tap(
+      tester,
+      find.descendant(of: trail, matching: find.byKey(UiKeys.link('lying'))),
+    );
+    expect(_title(tester), 'lying');
+  });
+
+  testWidgets('the Surface family box links open their word in The Works', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'deception');
+    final box = find.byKey(UiKeys.entryRelated);
+    final missing = _span(tester, 'harm', box);
+    expect(missing.style!.color, _colors.textMuted);
+    expect(_span(tester, 'manipulation', box).style!.color, _colors.entryLink);
+    await _tapSpan(tester, 'manipulation', box);
+    expect(_title(tester), 'manipulation');
+    expect(find.byKey(UiKeys.worksView), findsOneWidget);
+  });
+
+  testWidgets('A7: Surface-only entries: no button; a link opens the Surface', (
+    tester,
+  ) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withFixtures()),
     );
     for (final word in <String>['byzantium', 'haste']) {
       await _search(tester, word);
@@ -220,26 +266,156 @@ void main() {
       await tester.tap(find.byKey(UiKeys.homeAnchor));
       await tester.pumpAndSettle();
     }
-    await _search(tester, 'signal');
-    expect(find.byKey(UiKeys.worksButton), findsOneWidget);
+    // From deception (in byzantium's box) back to byzantium by its link.
+    await _search(tester, 'byzantium');
+    await _tapSpan(tester, 'deception', find.byKey(UiKeys.entryRelated));
+    expect(_title(tester), 'deception');
+    expect(find.byKey(UiKeys.worksView), findsOneWidget);
   });
 
-  testWidgets('Morse code and translations open from folded accordions', (
+  testWidgets('A8: a corridor entry shows its sub-lists and links', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'deception');
+    await _openWorks(tester);
+    expect(find.text('Deception Includes'), findsOneWidget);
+    expect(find.text('Emotional Expressions'), findsOneWidget);
+    expect(
+      _span(tester, 'lying', find.byKey(UiKeys.worksView)).style!.color,
+      _colors.entryLink,
+    );
+  });
+
+  testWidgets('A9: matrix, usage rows and folded Morse / translations', (
     tester,
   ) async {
     await pumpLexomasticon(
       tester,
       size: kIpadPortrait,
-      corpus: FixedCorpusRepository(_fixture()),
+      corpus: FixedCorpusRepository(_withFixtures()),
     );
-    await _search(tester, 'signal');
+    await _search(tester, 'specimen');
     await _openWorks(tester);
-    expect(find.text('Morse Code'), findsOneWidget);
-    expect(find.text('Global Translations'), findsOneWidget);
-    expect(find.textContaining('... ..', findRichText: true), findsNothing);
-    await tester.tap(find.text('Morse Code'));
+    final matrix = find.byKey(UiKeys.definitionsMatrix);
+    for (final label in <String>[
+      'Elementary',
+      'Standard',
+      'Advanced',
+      'Lexomasticon',
+    ]) {
+      expect(
+        find.descendant(of: matrix, matching: find.text(label)),
+        findsOneWidget,
+        reason: label,
+      );
+    }
+    expect(find.text('Historical'), findsOneWidget);
+    expect(find.text('Commercial'), findsOneWidget);
+
+    // Folded until tapped; then all 21 translations, nothing clipped.
+    expect(find.textContaining('... .--.', findRichText: true), findsNothing);
+    expect(find.text('Mandarin'), findsNothing);
+    await _tap(tester, find.text('Morse Code'));
+    expect(find.textContaining('... .--.', findRichText: true), findsOneWidget);
+    await _tap(tester, find.text('Translations'));
+    expect(find.text('Mandarin'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    expect(
+      tester.getSemantics(find.text('Translations')),
+      isSemantics(isButton: true, hasExpandedState: true, isExpanded: true),
+    );
+
+    // Drought Flag on the empty Notes section.
+    expect(find.byKey(UiKeys.editorialFlag), findsOneWidget);
+    expect(find.text(_copy.sectionAwaitingEditorial), findsOneWidget);
+  });
+
+  testWidgets('level sections group into one matrix; an empty level is '
+      'flagged', (tester) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withFixtures()),
+    );
+    await _search(tester, 'gradient');
+    await _openWorks(tester);
+    final matrix = find.byKey(UiKeys.definitionsMatrix);
+    expect(
+      find.descendant(of: matrix, matching: find.text(_copy.levelAdvanced)),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(of: matrix, matching: find.byKey(UiKeys.editorialFlag)),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('Recent History from an entry page opens the Surface', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'justice');
+    await tester.tap(find.byKey(UiKeys.homeAnchor));
     await tester.pumpAndSettle();
-    expect(find.textContaining('... ..', findRichText: true), findsOneWidget);
-    expect(find.textContaining('French', findRichText: true), findsNothing);
+    await _search(tester, 'deception');
+    await _openWorks(tester);
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(UiKeys.recentWord('justice')));
+    await tester.pumpAndSettle();
+    expect(_title(tester), 'justice');
+    expect(find.byKey(UiKeys.worksView), findsNothing);
+  });
+
+  testWidgets('the edge swipe back goes Home and ends the trail', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'lexomasticon');
+    await _openWorks(tester);
+    await _tap(tester, find.byKey(UiKeys.link('epicheirema')));
+    tester.state<NavigatorState>(find.byType(Navigator)).pop();
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.searchBubble), findsOneWidget);
+    await _search(tester, 'justice');
+    expect(
+      tester.widget<TextButton>(find.byKey(UiKeys.navBack)).onPressed,
+      isNull,
+    );
+  });
+
+  testWidgets('A1/A11: no markdown symbols or image text in any entry', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadLandscape);
+    for (final entry in kTestCorpus.entries) {
+      await _search(tester, entry.title);
+      for (final view in <bool>[false, true]) {
+        if (view) {
+          if (entry.isSurfaceOnly) {
+            continue;
+          }
+          await _openWorks(tester);
+        }
+        for (final rich in tester.widgetList<RichText>(
+          find.descendant(
+            of: find.byKey(UiKeys.entryScroll),
+            matching: find.byType(RichText),
+          ),
+        )) {
+          final text = rich.text.toPlainText(includeSemanticsLabels: false);
+          final why = '${entry.id}: $text';
+          expect(text, isNot(contains('**')), reason: why);
+          expect(text, isNot(contains('[[')), reason: why);
+          expect(text, isNot(startsWith('#')), reason: why);
+          expect(text, isNot(contains('`')), reason: why);
+          expect(text, isNot(contains('[image_')), reason: why);
+        }
+      }
+      expect(tester.takeException(), isNull, reason: entry.id);
+      await tester.tap(find.byKey(UiKeys.homeAnchor));
+      await tester.pumpAndSettle();
+    }
   });
 }

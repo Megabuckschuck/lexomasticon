@@ -24,6 +24,10 @@ abstract final class UiKeys {
   static const Key entryRelated = ValueKey<String>('entryRelated');
   static const Key worksButton = ValueKey<String>('worksButton');
   static const Key worksView = ValueKey<String>('worksView');
+  static const Key worksButtonTop = ValueKey<String>('worksButtonTop');
+  static const Key editorialFlag = ValueKey<String>('editorialFlag');
+  static const Key definitionsMatrix = ValueKey<String>('definitionsMatrix');
+  static const Key continuumTrail = ValueKey<String>('continuumTrail');
   static const Key designPanel = ValueKey<String>('designPanel');
   static const Key designPanelReset = ValueKey<String>('designPanelReset');
   static const Key designPanelDone = ValueKey<String>('designPanelDone');
@@ -33,6 +37,9 @@ abstract final class UiKeys {
   static Key suggestion(String id) => ValueKey<String>('suggestion:$id');
 
   static Key recentWord(String word) => ValueKey<String>('recentWord:$word');
+
+  /// A link word button (link rows, Continuum Trail), by link target.
+  static Key link(String target) => ValueKey<String>('link:$target');
 
   /// The i-th With The Works section (an open one, or a folded accordion).
   static Key worksSection(int i) => ValueKey<String>('worksSection:$i');

@@ -70,7 +70,7 @@ void main() {
             ),
           )
           .textSpan!
-          .toPlainText(),
+          .toPlainText(includeSemanticsLabels: false),
       'Related Entries: dialectic • syllogism • prosyllogism • aristotle',
     );
     expect(find.text(_copy.entryWorksButton), findsOneWidget);
@@ -201,10 +201,11 @@ void main() {
     );
     await _search(tester, 'epicheirema');
     expect(_textOf(tester, UiKeys.entryTitle), 'epicheirema');
-    expect(
-      _textOf(tester, UiKeys.entryDefinition),
-      contains(_copy.entryDefinitionMissing),
-    );
+    // Drought Flag: the headword over the Editorial Flag and placeholder.
+    expect(_textOf(tester, UiKeys.entryDefinition), 'epicheirema');
+    expect(find.byKey(UiKeys.editorialFlag), findsOneWidget);
+    expect(find.text(_copy.editorialFlagLabel), findsOneWidget);
+    expect(find.text(_copy.entryDefinitionMissing), findsOneWidget);
     await tester.tap(find.byKey(UiKeys.homeAnchor));
     await tester.pumpAndSettle();
     await _search(tester, 'byzantium');

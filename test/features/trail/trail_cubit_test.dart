@@ -12,7 +12,8 @@ void main() {
   setUp(() => trail = TrailCubit());
   tearDown(() => trail.close());
 
-  List<String> ids() => trail.state.entries.map((e) => e.id).toList();
+  List<String> ids() => trail.state.stops.map((s) => s.entry.id).toList();
+  Entry? current() => trail.state.current?.entry;
 
   test('starts empty: nothing on screen, nowhere to go', () {
     expect(trail.state.current, isNull);
@@ -26,7 +27,7 @@ void main() {
       ..visit(b)
       ..visit(c);
     expect(ids(), <String>['a', 'b', 'c']);
-    expect(trail.state.current, c);
+    expect(current(), c);
     expect(trail.state.canGoBack, isTrue);
     expect(trail.state.canGoForward, isFalse);
   });
@@ -36,15 +37,15 @@ void main() {
       ..start(a)
       ..visit(b)
       ..back();
-    expect(trail.state.current, a);
+    expect(current(), a);
     expect(trail.state.canGoBack, isFalse);
     expect(trail.state.canGoForward, isTrue);
     trail.back();
-    expect(trail.state.current, a);
+    expect(current(), a);
     trail
       ..forward()
       ..forward();
-    expect(trail.state.current, b);
+    expect(current(), b);
   });
 
   test('a visit after going back drops the words ahead', () {
@@ -62,23 +63,37 @@ void main() {
   test('visiting the word on screen changes nothing', () {
     trail
       ..start(a)
-      ..visit(a);
+      ..visit(a, works: true);
     expect(ids(), <String>['a']);
+    expect(trail.state.current!.works, isFalse);
   });
 
   test('a visit with no trail starts one', () {
     trail.visit(b);
     expect(ids(), <String>['b']);
-    expect(trail.state.isAtRoot, isTrue);
+  });
+
+  test('each stop remembers its view; toggling is not a new step', () {
+    trail
+      ..start(a)
+      ..toggleWorks()
+      ..visit(b, works: true);
+    expect(ids(), <String>['a', 'b']);
+    expect(trail.state.current!.works, isTrue);
+    trail.toggleWorks();
+    expect(trail.state.current!.works, isFalse);
+    trail.back();
+    expect(trail.state.current!.works, isTrue);
+    trail.forward();
+    expect(trail.state.current!.works, isFalse);
   });
 
   test('root jumps to the first word and keeps the rest ahead', () {
     trail
       ..start(a)
       ..visit(b)
-      ..visit(c)
       ..root();
-    expect(trail.state.current, a);
+    expect(current(), a);
     expect(trail.state.root, a);
     expect(trail.state.canGoForward, isTrue);
   });

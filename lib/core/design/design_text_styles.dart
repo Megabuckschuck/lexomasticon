@@ -157,7 +157,7 @@ class DesignTextStyles {
     decorationColor: config.colors.entryLink,
   );
 
-  /// A wiki-link to a word with no file yet: dimmed, not tappable.
+  /// A wiki-link to a word with no file yet: dimmed; a tap only explains.
   TextStyle get entryLinkMissing =>
       entryBody.copyWith(color: config.colors.textMuted);
 
@@ -171,9 +171,13 @@ class DesignTextStyles {
     );
   }
 
-  /// The four definition-level labels.
-  TextStyle get level => entryBody.copyWith(
-    fontSize: config.typography.levelFontSize,
+  /// A labelled row's label (Definitions Matrix, Usage, Translations).
+  TextStyle get rowLabel =>
+      entryMeta.copyWith(fontWeight: config.typography.entryStrongFontWeight);
+
+  /// The Editorial Flag badge text.
+  TextStyle get editorialFlag => notice.copyWith(
+    color: config.accentColor,
     fontWeight: config.typography.entryStrongFontWeight,
   );
 }

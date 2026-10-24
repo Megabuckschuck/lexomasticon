@@ -29,7 +29,6 @@ class SpacingTokens {
     required this.buttonPaddingH,
     required this.paragraphGap,
     required this.listIndent,
-    required this.sectionGap,
     required this.sectionHeadingGap,
     required this.chipGap,
   });
@@ -99,7 +98,6 @@ class SpacingTokens {
       ),
       paragraphGap: readDouble(json, 'paragraphGap', fallback.paragraphGap),
       listIndent: readDouble(json, 'listIndent', fallback.listIndent),
-      sectionGap: readDouble(json, 'sectionGap', fallback.sectionGap),
       sectionHeadingGap: readDouble(
         json,
         'sectionHeadingGap',
@@ -138,13 +136,10 @@ class SpacingTokens {
   /// Indent per list level, bullet included.
   final double listIndent;
 
-  /// Between With The Works sections.
-  final double sectionGap;
-
   /// Section heading to its text.
   final double sectionHeadingGap;
 
-  /// Between lineage words, across and down.
+  /// Between words in link rows and the Continuum Trail, across and down.
   final double chipGap;
 
   SpacingTokens copyWith({
@@ -168,7 +163,6 @@ class SpacingTokens {
     double? buttonPaddingH,
     double? paragraphGap,
     double? listIndent,
-    double? sectionGap,
     double? sectionHeadingGap,
     double? chipGap,
   }) {
@@ -195,7 +189,6 @@ class SpacingTokens {
       buttonPaddingH: buttonPaddingH ?? this.buttonPaddingH,
       paragraphGap: paragraphGap ?? this.paragraphGap,
       listIndent: listIndent ?? this.listIndent,
-      sectionGap: sectionGap ?? this.sectionGap,
       sectionHeadingGap: sectionHeadingGap ?? this.sectionHeadingGap,
       chipGap: chipGap ?? this.chipGap,
     );
@@ -220,8 +213,7 @@ class SizeTokens {
     required this.groundHeight,
     required this.familyBoxBorderWidth,
     required this.familyBoxCornerRadius,
-    required this.chipCornerRadius,
-    required this.levelCornerRadius,
+    required this.accordionIconSize,
   });
 
   factory SizeTokens.fromJson(
@@ -279,15 +271,10 @@ class SizeTokens {
         'familyBoxCornerRadius',
         fallback.familyBoxCornerRadius,
       ),
-      chipCornerRadius: readDouble(
+      accordionIconSize: readDouble(
         json,
-        'chipCornerRadius',
-        fallback.chipCornerRadius,
-      ),
-      levelCornerRadius: readDouble(
-        json,
-        'levelCornerRadius',
-        fallback.levelCornerRadius,
+        'accordionIconSize',
+        fallback.accordionIconSize,
       ),
     );
   }
@@ -312,11 +299,8 @@ class SizeTokens {
   final double familyBoxBorderWidth;
   final double familyBoxCornerRadius;
 
-  /// Lineage word chips.
-  final double chipCornerRadius;
-
-  /// The four-level selector.
-  final double levelCornerRadius;
+  /// The chevron on a folded section.
+  final double accordionIconSize;
 
   SizeTokens copyWith({
     double? searchMaxWidth,
@@ -333,8 +317,7 @@ class SizeTokens {
     double? groundHeight,
     double? familyBoxBorderWidth,
     double? familyBoxCornerRadius,
-    double? chipCornerRadius,
-    double? levelCornerRadius,
+    double? accordionIconSize,
   }) {
     return SizeTokens(
       searchMaxWidth: searchMaxWidth ?? this.searchMaxWidth,
@@ -353,8 +336,7 @@ class SizeTokens {
       familyBoxBorderWidth: familyBoxBorderWidth ?? this.familyBoxBorderWidth,
       familyBoxCornerRadius:
           familyBoxCornerRadius ?? this.familyBoxCornerRadius,
-      chipCornerRadius: chipCornerRadius ?? this.chipCornerRadius,
-      levelCornerRadius: levelCornerRadius ?? this.levelCornerRadius,
+      accordionIconSize: accordionIconSize ?? this.accordionIconSize,
     );
   }
 }
@@ -507,6 +489,7 @@ class MotionTokens {
     required this.noticeFadeMs,
     required this.focusBorderMs,
     required this.pageTransitionMs,
+    required this.linkNoticeMs,
   });
 
   factory MotionTokens.fromJson(
@@ -521,6 +504,7 @@ class MotionTokens {
         'pageTransitionMs',
         fallback.pageTransitionMs,
       ),
+      linkNoticeMs: readInt(json, 'linkNoticeMs', fallback.linkNoticeMs),
     );
   }
 
@@ -534,15 +518,22 @@ class MotionTokens {
   Duration get focusBorder => Duration(milliseconds: focusBorderMs);
   Duration get pageTransition => Duration(milliseconds: pageTransitionMs);
 
+  /// How long the 'No entry for …' notice stays, in milliseconds.
+  final int linkNoticeMs;
+
+  Duration get linkNotice => Duration(milliseconds: linkNoticeMs);
+
   MotionTokens copyWith({
     int? noticeFadeMs,
     int? focusBorderMs,
     int? pageTransitionMs,
+    int? linkNoticeMs,
   }) {
     return MotionTokens(
       noticeFadeMs: noticeFadeMs ?? this.noticeFadeMs,
       focusBorderMs: focusBorderMs ?? this.focusBorderMs,
       pageTransitionMs: pageTransitionMs ?? this.pageTransitionMs,
+      linkNoticeMs: linkNoticeMs ?? this.linkNoticeMs,
     );
   }
 }

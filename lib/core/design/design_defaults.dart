@@ -31,7 +31,6 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     menuBorder: Color(0xFF6B717C), // Recent Words menu outline
     navDisabled: Color(0xFF4A4F57), // greyed-out < or >
     entryLink: Color(0xFFFF7A73), // a word in the library (soft crimson)
-    levelSelectedFill: Color(0xFF3A1F22), // selected definition level
     accentCrimson: Color(0xFFC2414B), // muted crimson
     accentPurple: Color(0xFF8B6CEF), // Obsidian-like purple alternative
     focusRingOpacity: 1.0,
@@ -72,7 +71,6 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryStrongFontWeight: FontWeight.w600, // bold words in sections
     sectionHeadingFontSize: 20.0, // With The Works headings
     sectionHeadingFontWeight: FontWeight.w600,
-    levelFontSize: 15.0, // Simple / Standard / Advanced / LEXOMASTICON
   ),
 
   // Spacing, in logical pixels.
@@ -97,9 +95,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     buttonPaddingH: 12.0, // inside text buttons, left and right
     paragraphGap: 10.0, // between paragraphs and list items
     listIndent: 22.0, // per list level, bullet included
-    sectionGap: 28.0, // between With The Works sections
     sectionHeadingGap: 8.0, // section heading to its text
-    chipGap: 8.0, // between lineage words
+    chipGap: 8.0, // between words in link rows and the trail
   ),
 
   // Component sizes, in logical pixels.
@@ -113,13 +110,12 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     minTapTarget: 44.0,
     homeIconSize: 20.0,
     exitIconSize: 32.0,
+    accordionIconSize: 24.0, // chevron on Morse / Translations
     recentMenuShiftX: 24.0, // Recent Words menu opens right of the button
     recentMenuLift: 8.0, // and this far above it
     groundHeight: 56.0,
     familyBoxBorderWidth: 1.0,
     familyBoxCornerRadius: 12.0,
-    chipCornerRadius: 18.0, // lineage word chips
-    levelCornerRadius: 10.0, // four-level selector
   ),
 
   // J. Layout and orientation.
@@ -141,6 +137,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     noticeFadeMs: 180,
     focusBorderMs: 150,
     pageTransitionMs: 300,
+    linkNoticeMs: 2500, // 'No entry for …' notice
   ),
 
   // Every user-visible string.
@@ -163,24 +160,24 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryPartOfSpeechFormat: '{word} ({pos})',
     entryDefinitionLabel: '', // empty = the definition starts with the word
     entryHeadwordSeparator: ' — ',
-    entryDefinitionMissing: 'Definition not yet written.',
+    // Drought Flag: shown under the Editorial Flag badge.
+    entryDefinitionMissing:
+        'Unmapped rare word: definition awaiting editorial input.',
     entryRelatedLabel: 'Related Entries:',
     entryRelatedSeparator: ' • ',
     entryWorksButton: 'View With The Works',
-    // TEMPORARY: replaced by The Works view in Milestone 3.
-    entryWorksPending: 'The Works arrives in Milestone 3.',
     entryWorksReturn: 'Return to The Surface',
     entryListBullet: '•',
-    entryLinkMissingFormat: '{word}, not in the library yet',
-    levelSimple: 'Simple',
+    entryLinkMissingFormat: '{word}, no entry yet',
+    linkUnavailableNotice: 'No entry for “{word}” yet.',
+    editorialFlagLabel: 'Editorial Flag',
+    sectionAwaitingEditorial: 'Awaiting editorial input.',
+    trailArrow: '→',
+    accordionSemanticsHint: 'Double-tap to open or close',
+    levelElementary: 'Elementary',
     levelStandard: 'Standard',
     levelAdvanced: 'Advanced',
-    levelLexomasticon: 'LEXOMASTICON',
-    entryLevelMissing: 'Not yet written at this level.',
-    lineageLabel: 'Lexical Family',
-    lineageExtendedFormat: 'Related to {word}',
-    lineageOpenFormat: 'Open {word}',
-    lineageEmpty: 'No relatives in the library yet.',
+    levelLexomasticon: 'Lexomasticon',
     homeLabel: 'Home',
     homeSemanticsLabel: 'Return home',
     exitSemanticsLabel: 'Close and return home',
@@ -212,4 +209,6 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
   recentWordsIcon: Icons.history,
   backIcon: Icons.chevron_left, // the < of the < X > bar
   forwardIcon: Icons.chevron_right, // the >
+  expandIcon: Icons.expand_more, // folded Morse / Translations
+  collapseIcon: Icons.expand_less, // and once open
 );

@@ -23,7 +23,6 @@ class ColorTokens {
     required this.pressedOverlayOpacity,
     required this.navDisabled,
     required this.entryLink,
-    required this.levelSelectedFill,
   });
 
   factory ColorTokens.fromJson(
@@ -66,11 +65,6 @@ class ColorTokens {
       menuBorder: readColor(json, 'menuBorder', fallback.menuBorder),
       navDisabled: readColor(json, 'navDisabled', fallback.navDisabled),
       entryLink: readColor(json, 'entryLink', fallback.entryLink),
-      levelSelectedFill: readColor(
-        json,
-        'levelSelectedFill',
-        fallback.levelSelectedFill,
-      ),
     );
   }
 
@@ -102,9 +96,6 @@ class ColorTokens {
   /// A wiki-link to a word in the library.
   final Color entryLink;
 
-  /// The selected definition level's fill.
-  final Color levelSelectedFill;
-
   ColorTokens copyWith({
     Color? background,
     Color? surface,
@@ -122,7 +113,6 @@ class ColorTokens {
     double? pressedOverlayOpacity,
     Color? navDisabled,
     Color? entryLink,
-    Color? levelSelectedFill,
   }) {
     return ColorTokens(
       background: background ?? this.background,
@@ -142,7 +132,6 @@ class ColorTokens {
       menuBorder: menuBorder ?? this.menuBorder,
       navDisabled: navDisabled ?? this.navDisabled,
       entryLink: entryLink ?? this.entryLink,
-      levelSelectedFill: levelSelectedFill ?? this.levelSelectedFill,
     );
   }
 }
@@ -183,7 +172,6 @@ class TypographyTokens {
     required this.entryStrongFontWeight,
     required this.sectionHeadingFontSize,
     required this.sectionHeadingFontWeight,
-    required this.levelFontSize,
   });
 
   factory TypographyTokens.fromJson(
@@ -325,7 +313,6 @@ class TypographyTokens {
         'sectionHeadingFontWeight',
         fallback.sectionHeadingFontWeight,
       ),
-      levelFontSize: readDouble(json, 'levelFontSize', fallback.levelFontSize),
     );
   }
 
@@ -373,9 +360,6 @@ class TypographyTokens {
 
   final FontWeight sectionHeadingFontWeight;
 
-  /// The four definition-level labels.
-  final double levelFontSize;
-
   TypographyTokens copyWith({
     String? fontFamily,
     double? bodyFontSize,
@@ -408,7 +392,6 @@ class TypographyTokens {
     FontWeight? entryStrongFontWeight,
     double? sectionHeadingFontSize,
     FontWeight? sectionHeadingFontWeight,
-    double? levelFontSize,
   }) {
     return TypographyTokens(
       fontFamily: fontFamily ?? this.fontFamily,
@@ -447,7 +430,6 @@ class TypographyTokens {
           sectionHeadingFontSize ?? this.sectionHeadingFontSize,
       sectionHeadingFontWeight:
           sectionHeadingFontWeight ?? this.sectionHeadingFontWeight,
-      levelFontSize: levelFontSize ?? this.levelFontSize,
     );
   }
 }
