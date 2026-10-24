@@ -187,7 +187,11 @@ void main() {
     expect(label.style!.color, _colors.textMuted);
     expect(
       tester.getSemantics(word),
-      isSemantics(label: _copy.linkMissingLine('word-engine')),
+      isSemantics(
+        label: _copy.linkMissingLine('word-engine'),
+        isButton: true,
+        hasTapAction: true,
+      ),
     );
 
     await _tap(tester, word);
@@ -349,6 +353,54 @@ void main() {
       find.descendant(of: matrix, matching: find.byKey(UiKeys.editorialFlag)),
       findsOneWidget,
     );
+  });
+
+  testWidgets('a resolved link word keeps its tap action for VoiceOver', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'lexomasticon');
+    await _openWorks(tester);
+    await tester.ensureVisible(find.byKey(UiKeys.link('epicheirema')));
+    await tester.pumpAndSettle();
+    expect(
+      tester.getSemantics(find.byKey(UiKeys.link('epicheirema'))),
+      isSemantics(
+        label: 'epicheirema',
+        isLink: true,
+        isButton: true,
+        hasTapAction: true,
+      ),
+    );
+  });
+
+  testWidgets('Recent History on the word on screen shows its Surface', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'deception');
+    await _openWorks(tester);
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(UiKeys.recentWord('deception')));
+    await tester.pumpAndSettle();
+    expect(_title(tester), 'deception');
+    expect(find.byKey(UiKeys.worksView), findsNothing);
+    expect(
+      tester.widget<TextButton>(find.byKey(UiKeys.navBack)).onPressed,
+      isNull,
+    );
+  });
+
+  testWidgets('the link notice does not follow you Home', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'lexomasticon');
+    await _openWorks(tester);
+    await _tap(tester, find.byKey(UiKeys.link('word-engine')));
+    expect(find.text(_copy.linkUnavailableLine('word-engine')), findsOneWidget);
+    await tester.tap(find.byKey(UiKeys.exitButton));
+    await tester.pumpAndSettle();
+    expect(find.text(_copy.linkUnavailableLine('word-engine')), findsNothing);
   });
 
   testWidgets('Recent History from an entry page opens the Surface', (

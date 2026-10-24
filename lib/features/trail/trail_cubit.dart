@@ -59,9 +59,13 @@ class TrailCubit extends Cubit<TrailState> {
   );
 
   /// Opens [entry] after the current stop. Re-opening the entry on screen
-  /// changes nothing.
+  /// is not a new step; it only shows the asked-for view.
   void visit(Entry entry, {bool works = false}) {
-    if (state.current?.entry.id == entry.id) {
+    final TrailStop? current = state.current;
+    if (current?.entry.id == entry.id) {
+      if (current!.works != works) {
+        toggleWorks();
+      }
       return;
     }
     if (state.index < 0) {

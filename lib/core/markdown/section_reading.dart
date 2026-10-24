@@ -216,7 +216,10 @@ List<TrailToken> continuumTokens(Section section, Entry current) {
     }
     return tokens;
   }
-  final String text = runs.map((r) => r.text).join();
+  // One line per block; a line break continues the trail.
+  final String text = <String>[
+    for (final b in section.blocks) b.runs.map((r) => r.text).join(),
+  ].join(' → ');
   for (final String part in text.split(_arrows)) {
     final bool marked = _seedNote.hasMatch(part);
     final String label = part

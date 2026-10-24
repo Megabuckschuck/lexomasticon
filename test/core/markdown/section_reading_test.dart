@@ -123,6 +123,16 @@ void main() {
     },
   );
 
+  test('a plain trail over several lines keeps its words apart', () {
+    final e = _entry('## Continuum Trail\n* Alpha → Beta\n* Gamma → Delta');
+    expect(continuumTokens(e.sections.single, e).map((t) => '$t'), <String>[
+      'Alpha',
+      'Beta',
+      'Gamma',
+      'Delta',
+    ]);
+  });
+
   test('every bundled section reads without throwing', () {
     for (final f in Directory('assets/corpus').listSync().whereType<File>()) {
       final e = parseEntry(f.readAsStringSync(), fileName: f.path);

@@ -169,10 +169,19 @@ class _SectionView extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
       children: <Widget>[
-        if (blocks.isNotEmpty) main,
+        if (blocks.isNotEmpty)
+          main
+        else if (leading != null)
+          Text.rich(TextSpan(children: leading)),
         for (final sub in section.subsections) ...<Widget>[
           SizedBox(height: spacing.paragraphGap),
-          Text(displayHeading(sub.heading), style: context.styles.rowLabel),
+          Semantics(
+            header: true,
+            child: Text(
+              displayHeading(sub.heading),
+              style: context.styles.rowLabel,
+            ),
+          ),
           SizedBox(height: spacing.entryTitleGap),
           _isEmpty(sub)
               ? EditorialFlag(

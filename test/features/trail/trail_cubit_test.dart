@@ -60,10 +60,18 @@ void main() {
     expect(trail.state.canGoForward, isFalse);
   });
 
-  test('visiting the word on screen changes nothing', () {
+  test('visiting the word on screen adds no step', () {
     trail
       ..start(a)
-      ..visit(a, works: true);
+      ..visit(a);
+    expect(ids(), <String>['a']);
+    expect(trail.state.canGoBack, isFalse);
+  });
+
+  test('re-opening the word on screen only switches its view', () {
+    trail
+      ..start(a, works: true)
+      ..visit(a);
     expect(ids(), <String>['a']);
     expect(trail.state.current!.works, isFalse);
   });

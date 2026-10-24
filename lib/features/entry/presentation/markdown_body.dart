@@ -163,19 +163,20 @@ class LinkWord extends StatelessWidget {
     final styles = context.styles;
     final target = context.watchLinkTarget(link);
     final missing = target == null;
-    return Semantics(
-      link: !missing,
-      button: missing,
-      label: missing ? design.copy.linkMissingLine(label) : label,
-      excludeSemantics: true,
-      child: TextButton(
-        key: UiKeys.link(link.target),
-        onPressed: missing
-            ? () => context.showLinkUnavailable(label)
-            : () => context.openLinked(target),
-        style: TextButton.styleFrom(
-          minimumSize: Size.square(design.sizes.minTapTarget),
-        ),
+    // The button node keeps the tap action; the label inside says what
+    // the word is (and when it has no entry yet).
+    return TextButton(
+      key: UiKeys.link(link.target),
+      onPressed: missing
+          ? () => context.showLinkUnavailable(label)
+          : () => context.openLinked(target),
+      style: TextButton.styleFrom(
+        minimumSize: Size.square(design.sizes.minTapTarget),
+      ),
+      child: Semantics(
+        link: !missing,
+        label: missing ? design.copy.linkMissingLine(label) : label,
+        excludeSemantics: true,
         child: Text(
           label,
           style: missing ? styles.entryLinkMissing : styles.entryLink,

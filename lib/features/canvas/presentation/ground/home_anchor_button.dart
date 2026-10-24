@@ -14,6 +14,7 @@ class HomeAnchorButton extends StatelessWidget {
   // Callback: uses context.read only (never context.design).
   static void goHome(BuildContext context) {
     FocusManager.instance.primaryFocus?.unfocus();
+    ScaffoldMessenger.of(context).hideCurrentSnackBar();
     context.read<SearchCubit>().reset();
     context.read<TrailCubit>().clear();
     Navigator.of(context).popUntil((route) => route.isFirst);
