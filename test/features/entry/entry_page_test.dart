@@ -279,6 +279,32 @@ void main() {
     expect(field.controller!.text, isEmpty);
   });
 
+  testWidgets('the searched word sits at the top, even on a short entry', (
+    tester,
+  ) async {
+    final short = CorpusIndex([
+      parseEntry(
+        '---\ntype: lexical_seed\n---\n# brief\n\n## Definition\nShort.\n',
+        fileName: 'brief.md',
+      ),
+    ]);
+    for (final size in <Size>[kIpadPortrait, kIpadLandscape]) {
+      await pumpLexomasticon(
+        tester,
+        size: size,
+        corpus: FixedCorpusRepository(short),
+      );
+      await _search(tester, 'brief');
+      final canopy = tester.getRect(find.byKey(UiKeys.canopy));
+      final title = tester.getRect(find.byKey(UiKeys.entryTitle));
+      expect(
+        title.top - canopy.bottom,
+        lessThanOrEqualTo(kDefaultDesignConfig.spacing.entryTop + 1),
+        reason: '$size: $title under $canopy',
+      );
+    }
+  });
+
   testWidgets('the X stays clear of a long title', (tester) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await _search(tester, 'behavioural-continuum-map-1-to-15');

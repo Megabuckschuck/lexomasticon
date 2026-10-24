@@ -25,6 +25,13 @@ class EntryPage extends StatelessWidget {
           final entry = trail.current;
           return AnimatedSwitcher(
             duration: context.design.motion.noticeFade,
+            // Fill the body and pin to the top, so a short entry still
+            // starts at the top of the page (the default centres it).
+            layoutBuilder: (current, previous) => Stack(
+              fit: StackFit.expand,
+              alignment: Alignment.topCenter,
+              children: <Widget>[...previous, ?current],
+            ),
             child: entry == null
                 ? const SizedBox.shrink()
                 : _EntryView(key: ValueKey<String>(entry.id), entry: entry),
