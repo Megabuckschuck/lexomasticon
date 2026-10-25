@@ -199,17 +199,19 @@ entry by title or id after `normalizeKey` and suggests prefix matches.
 parses in `Isolate.run`; `CorpusCubit` (created in `bootstrap`, loaded right
 after `runApp`) exposes `ready`. `SearchCubit.submit` waits for it and emits
 `found(entry)` or `notFound(suggestions)`; only found entries reach
-`onSearch` (Recent Words, by title). `HomePage` listens for `found`: from
-home it calls `TrailCubit.start` and pushes the one `EntryRoute` → `EntryPage`
-(inside `MasterCanvas`); from an entry page (Recent History) it calls
-`TrailCubit.visit`, and the open page shows the new word. Home, X and the iOS
-edge swipe pop to the first route and end the trail.
+`onSearch` (Recent Words, by title). `HomePage` listens for `found` and calls
+`TrailCubit.visit`; from home it also pushes the one `EntryRoute` →
+`EntryPage` (inside `MasterCanvas`), and from an entry page (Recent History)
+the open page shows the new word. Home, X and the iOS edge swipe pop to the
+first route and keep the trail.
 
 **Trail and links (M3).** `TrailCubit` (`lib/features/trail/`) holds the stops
 since Home, each `(entry, works)`, and the index on screen. `EntryPage` renders
 `trail.current`, keyed by `(id, works)` so every change starts at the top; the
 toggle calls `toggleWorks()` (no new step). The Canopy's `EntryNavBar` is the
-`< X >` bar. `open_entry.dart`: `watchLinkTarget` resolves a `LinkRef` through
+`< X >` bar; on Home (`onHome`) `<` pushes `EntryRoute` back onto the trail's
+current word, `>` is greyed out and X is hidden. An invisible key-less twin
+(`ghost`) on the left keeps the Canopy's links centred and clear of it. `open_entry.dart`: `watchLinkTarget` resolves a `LinkRef` through
 `CorpusIndex.lookup`; `openLinked` records Recent History and visits in The
 Works (`isSurfaceOnly` → Surface); `showLinkUnavailable` shows the transient
 notice for links with no file.

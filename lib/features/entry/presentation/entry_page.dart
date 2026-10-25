@@ -19,43 +19,30 @@ class EntryPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return PopScope(
-      // The iOS edge swipe leaves for Home: the trail ends, as with X.
-      onPopInvokedWithResult: (didPop, _) {
-        if (didPop) {
-          context.read<TrailCubit>().clear();
-        }
-      },
-      child: MasterCanvas(
-        // Home empties the trail while this page is still sliding away, so
-        // it keeps showing the last stop.
-        body: BlocBuilder<TrailCubit, TrailState>(
-          buildWhen: (_, next) => next.current != null,
-          builder: (context, trail) {
-            final stop = trail.current;
-            return AnimatedSwitcher(
-              duration: context.design.motion.pageTransition,
-              // Fill the body and pin to the top, so a short entry still
-              // starts at the top of the page (the default centres it).
-              layoutBuilder: (current, previous) => Stack(
-                fit: StackFit.expand,
-                alignment: Alignment.topCenter,
-                children: <Widget>[...previous, ?current],
-              ),
-              child: stop == null
-                  ? const SizedBox.shrink()
-                  // A new key per word and view: each starts at the top.
-                  : _EntryView(
-                      key: ValueKey<(String, bool)>((
-                        stop.entry.id,
-                        stop.works,
-                      )),
-                      entry: stop.entry,
-                      works: stop.works && !stop.entry.isSurfaceOnly,
-                    ),
-            );
-          },
-        ),
+    return MasterCanvas(
+      body: BlocBuilder<TrailCubit, TrailState>(
+        buildWhen: (_, next) => next.current != null,
+        builder: (context, trail) {
+          final stop = trail.current;
+          return AnimatedSwitcher(
+            duration: context.design.motion.pageTransition,
+            // Fill the body and pin to the top, so a short entry still
+            // starts at the top of the page (the default centres it).
+            layoutBuilder: (current, previous) => Stack(
+              fit: StackFit.expand,
+              alignment: Alignment.topCenter,
+              children: <Widget>[...previous, ?current],
+            ),
+            child: stop == null
+                ? const SizedBox.shrink()
+                // A new key per word and view: each starts at the top.
+                : _EntryView(
+                    key: ValueKey<(String, bool)>((stop.entry.id, stop.works)),
+                    entry: stop.entry,
+                    works: stop.works && !stop.entry.isSurfaceOnly,
+                  ),
+          );
+        },
       ),
     );
   }

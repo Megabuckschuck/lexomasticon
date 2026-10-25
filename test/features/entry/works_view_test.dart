@@ -420,7 +420,7 @@ void main() {
     expect(find.byKey(UiKeys.worksView), findsNothing);
   });
 
-  testWidgets('the edge swipe back goes Home and ends the trail', (
+  testWidgets('the edge swipe back goes Home and keeps the trail', (
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
@@ -431,10 +431,9 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(UiKeys.searchBubble), findsOneWidget);
     await _search(tester, 'justice');
-    expect(
-      tester.widget<TextButton>(find.byKey(UiKeys.navBack)).onPressed,
-      isNull,
-    );
+    await _tap(tester, find.byKey(UiKeys.navBack));
+    expect(_title(tester), 'epicheirema');
+    expect(find.byKey(UiKeys.worksView), findsOneWidget);
   });
 
   testWidgets('A1/A11: no markdown symbols or image text in any entry', (

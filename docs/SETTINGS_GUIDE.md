@@ -197,7 +197,7 @@ typed are offered below the message; tapping one opens it.
 | Show the word "Home" next to the icon | `toggles.showHomeLabel` | `true` (`false` = icon only) |
 | Home text size / weight | `typography.homeLabelFontSize`, `homeLabelFontWeight` | `14`, `500` |
 | Home icon size | `sizes.homeIconSize` | `20` |
-| The `< X >` bar, top-right of every entry page: icon size / VoiceOver labels | `sizes.exitIconSize`, `copy.navBackSemanticsLabel`, `copy.exitSemanticsLabel`, `copy.navForwardSemanticsLabel` | `32`, `Previous word`, `Close and return home`, `Next word` |
+| The `< X >` bar, top-right of every page (no X on the search page): icon size / VoiceOver labels | `sizes.exitIconSize`, `copy.navBackSemanticsLabel`, `copy.exitSemanticsLabel`, `copy.navForwardSemanticsLabel` | `32`, `Previous word`, `Close and return home`, `Next word` |
 | Recent Words button label (tooltip and VoiceOver) | `copy.recentWordsLabel` | `Recent History` |
 | Recent Words when the list is empty | `copy.recentWordsEmpty` | `No recent history yet` |
 | Counter wording | `copy.entryCounterFormatOne`, `entryCounterFormatMany` | `{count} entry`, `{count} entries` |
@@ -220,9 +220,12 @@ kept on the iPad only.
 **`< X >`.** On an entry page, `<` steps back through the words opened since
 leaving Home and `>` steps forward again; each is greyed out when there is
 nowhere to go. Each word comes back the way it was left (on The Surface or in
-The Works). X, Home and the iPad's swipe-back all return to the search page and
-start afresh. Opening a new word after going back drops the words that were
-ahead, as in a web browser.
+The Works). X, Home and the iPad's swipe-back all return to the search page;
+the trail is kept. On the search page the bar shows `<` and `>` without the X
+(there is nothing to close): `<` reopens the last word viewed and `>` stays
+greyed out. A word searched from there is added to the trail. Opening a new
+word after going back drops the words that were ahead, as in a web browser.
+iPadOS doesn't let an app close itself; people leave by swiping up.
 
 ### I. Typography globals
 

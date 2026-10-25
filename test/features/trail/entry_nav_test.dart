@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
+import 'package:lexomasticon/features/canvas/presentation/canopy/canopy_link_row.dart';
 
 import '../../helpers/pump_app.dart';
 
@@ -37,7 +38,7 @@ Color? _iconColor(WidgetTester tester, Key key) => tester
     )
     .color;
 
-/// deception, then epicheirema opened from Recent History on its page.
+/// epicheirema, deception, then epicheirema again from Recent History.
 Future<void> _twoWordTrail(WidgetTester tester) async {
   await _search(tester, 'epicheirema');
   await _tap(tester, UiKeys.homeAnchor);
@@ -51,7 +52,10 @@ void main() {
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
-    expect(find.byKey(UiKeys.navBack), findsNothing);
+    // Home before any word: the bar is there, greyed out, with no X.
+    expect(_enabled(tester, UiKeys.navBack), isFalse);
+    expect(_enabled(tester, UiKeys.navForward), isFalse);
+    expect(find.byKey(UiKeys.exitButton), findsNothing);
     await _search(tester, 'deception');
     expect(_enabled(tester, UiKeys.navBack), isFalse);
     expect(_enabled(tester, UiKeys.navForward), isFalse);
@@ -72,8 +76,13 @@ void main() {
 
     await _tap(tester, UiKeys.navBack);
     expect(_title(tester), 'deception');
-    expect(_enabled(tester, UiKeys.navBack), isFalse);
     expect(_enabled(tester, UiKeys.navForward), isTrue);
+    await _tap(tester, UiKeys.navBack);
+    expect(_title(tester), 'epicheirema');
+    expect(_enabled(tester, UiKeys.navBack), isFalse);
+
+    await _tap(tester, UiKeys.navForward);
+    expect(_title(tester), 'deception');
 
     await _tap(tester, UiKeys.navForward);
     expect(_title(tester), 'epicheirema');
@@ -82,14 +91,52 @@ void main() {
     expect(find.byKey(UiKeys.entryTitle, skipOffstage: false), findsOneWidget);
   });
 
-  testWidgets('X goes home and ends the trail', (tester) async {
+  testWidgets('X goes home and keeps the trail; < on Home reopens it', (
+    tester,
+  ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await _twoWordTrail(tester);
     await _tap(tester, UiKeys.exitButton);
     expect(find.byKey(UiKeys.searchBubble), findsOneWidget);
+    expect(find.byKey(UiKeys.exitButton), findsNothing);
+    expect(_enabled(tester, UiKeys.navForward), isFalse);
+
+    await _tap(tester, UiKeys.navBack);
+    expect(_title(tester), 'epicheirema');
+    expect(_enabled(tester, UiKeys.navForward), isFalse);
+
+    // A new search from Home adds to the trail.
+    await _tap(tester, UiKeys.homeAnchor);
     await _search(tester, 'justice');
     expect(_title(tester), 'justice');
-    expect(_enabled(tester, UiKeys.navBack), isFalse);
+    await _tap(tester, UiKeys.navBack);
+    expect(_title(tester), 'epicheirema');
+  });
+
+  testWidgets('the bar on Home stays clear of the links and title', (
+    tester,
+  ) async {
+    for (final size in <Size>[kIpadPortrait, kIpadLandscape, kCompactWindow]) {
+      // Canopy links and flavour text on: the busiest top margin.
+      await pumpLexomasticon(tester, size: size, config: kCanopyOnConfig);
+      final bar = tester
+          .getRect(find.byKey(UiKeys.navBack))
+          .expandToInclude(tester.getRect(find.byKey(UiKeys.navForward)));
+      for (final key in <Key>[UiKeys.flavourText, UiKeys.title]) {
+        final r = tester.getRect(find.byKey(key));
+        expect(bar.overlaps(r), isFalse, reason: '$size: $key $r vs $bar');
+      }
+      for (final link in tester.widgetList(
+        find.descendant(
+          of: find.byType(CanopyLinkRow),
+          matching: find.byType(TextButton),
+        ),
+      )) {
+        final r = tester.getRect(find.byWidget(link));
+        expect(bar.overlaps(r), isFalse, reason: '$size: link $r vs $bar');
+      }
+      expect(tester.takeException(), isNull);
+    }
   });
 
   testWidgets('the bar reads well to VoiceOver', (tester) async {

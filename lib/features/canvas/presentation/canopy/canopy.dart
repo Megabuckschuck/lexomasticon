@@ -6,8 +6,8 @@ import 'package:lexomasticon/features/canvas/presentation/canopy/canopy_link_row
 import 'package:lexomasticon/features/canvas/presentation/canopy/entry_nav_bar.dart';
 import 'package:lexomasticon/features/canvas/presentation/canopy/flavour_text.dart';
 
-/// The top margin: centred link buttons, the switchable flavour text and,
-/// on every page above home, the `< X >` bar in the corner.
+/// The top margin: centred link buttons, the switchable flavour text and
+/// the `< X >` bar in the corner (on Home without the X).
 class Canopy extends StatelessWidget {
   const Canopy({super.key});
 
@@ -16,7 +16,7 @@ class Canopy extends StatelessWidget {
     final design = context.design;
     final spacing = design.spacing;
     final toggles = design.toggles;
-    final canExit = ModalRoute.of(context)?.canPop ?? false;
+    final onHome = !(ModalRoute.of(context)?.canPop ?? false);
     return SafeArea(
       key: UiKeys.canopy,
       bottom: false,
@@ -26,21 +26,31 @@ class Canopy extends StatelessWidget {
           left: spacing.screenHorizontal,
           right: spacing.screenHorizontal,
         ),
-        child: Stack(
-          alignment: Alignment.topCenter,
+        // The bar sits on the right and an invisible twin on the left, so
+        // the links and flavour text stay centred and never run under it.
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
-            Column(
-              mainAxisSize: MainAxisSize.min,
-              children: <Widget>[
-                if (toggles.showCanopyLinks) const CanopyLinkRow(),
-                if (toggles.showFlavourText) ...<Widget>[
-                  SizedBox(height: spacing.canopyFlavourGap),
-                  const FlavourText(),
-                ],
-              ],
+            Visibility(
+              visible: false,
+              maintainSize: true,
+              maintainAnimation: true,
+              maintainState: true,
+              child: EntryNavBar(onHome: onHome, ghost: true),
             ),
-            if (canExit)
-              const Align(alignment: Alignment.topRight, child: EntryNavBar()),
+            Expanded(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: <Widget>[
+                  if (toggles.showCanopyLinks) const CanopyLinkRow(),
+                  if (toggles.showFlavourText) ...<Widget>[
+                    SizedBox(height: spacing.canopyFlavourGap),
+                    const FlavourText(),
+                  ],
+                ],
+              ),
+            ),
+            EntryNavBar(onHome: onHome),
           ],
         ),
       ),
