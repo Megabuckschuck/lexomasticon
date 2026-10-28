@@ -27,6 +27,10 @@ class SpacingTokens {
     required this.familyBoxPadding,
     required this.suggestionGap,
     required this.buttonPaddingH,
+    required this.paragraphGap,
+    required this.listIndent,
+    required this.sectionHeadingGap,
+    required this.chipGap,
   });
 
   factory SpacingTokens.fromJson(
@@ -92,6 +96,14 @@ class SpacingTokens {
         'buttonPaddingH',
         fallback.buttonPaddingH,
       ),
+      paragraphGap: readDouble(json, 'paragraphGap', fallback.paragraphGap),
+      listIndent: readDouble(json, 'listIndent', fallback.listIndent),
+      sectionHeadingGap: readDouble(
+        json,
+        'sectionHeadingGap',
+        fallback.sectionHeadingGap,
+      ),
+      chipGap: readDouble(json, 'chipGap', fallback.chipGap),
     );
   }
 
@@ -118,6 +130,18 @@ class SpacingTokens {
   /// Left/right padding inside text buttons (sets the pressed highlight).
   final double buttonPaddingH;
 
+  /// Between paragraphs and list items in an entry section.
+  final double paragraphGap;
+
+  /// Indent per list level, bullet included.
+  final double listIndent;
+
+  /// Section heading to its text.
+  final double sectionHeadingGap;
+
+  /// Between words in link rows and the Continuum Trail, across and down.
+  final double chipGap;
+
   SpacingTokens copyWith({
     double? screenHorizontal,
     double? canopyTop,
@@ -137,6 +161,10 @@ class SpacingTokens {
     double? familyBoxPadding,
     double? suggestionGap,
     double? buttonPaddingH,
+    double? paragraphGap,
+    double? listIndent,
+    double? sectionHeadingGap,
+    double? chipGap,
   }) {
     return SpacingTokens(
       screenHorizontal: screenHorizontal ?? this.screenHorizontal,
@@ -159,6 +187,10 @@ class SpacingTokens {
       familyBoxPadding: familyBoxPadding ?? this.familyBoxPadding,
       suggestionGap: suggestionGap ?? this.suggestionGap,
       buttonPaddingH: buttonPaddingH ?? this.buttonPaddingH,
+      paragraphGap: paragraphGap ?? this.paragraphGap,
+      listIndent: listIndent ?? this.listIndent,
+      sectionHeadingGap: sectionHeadingGap ?? this.sectionHeadingGap,
+      chipGap: chipGap ?? this.chipGap,
     );
   }
 }
@@ -181,6 +213,7 @@ class SizeTokens {
     required this.groundHeight,
     required this.familyBoxBorderWidth,
     required this.familyBoxCornerRadius,
+    required this.accordionIconSize,
   });
 
   factory SizeTokens.fromJson(
@@ -238,6 +271,11 @@ class SizeTokens {
         'familyBoxCornerRadius',
         fallback.familyBoxCornerRadius,
       ),
+      accordionIconSize: readDouble(
+        json,
+        'accordionIconSize',
+        fallback.accordionIconSize,
+      ),
     );
   }
 
@@ -261,6 +299,9 @@ class SizeTokens {
   final double familyBoxBorderWidth;
   final double familyBoxCornerRadius;
 
+  /// The chevron on a folded section.
+  final double accordionIconSize;
+
   SizeTokens copyWith({
     double? searchMaxWidth,
     double? searchHeight,
@@ -276,6 +317,7 @@ class SizeTokens {
     double? groundHeight,
     double? familyBoxBorderWidth,
     double? familyBoxCornerRadius,
+    double? accordionIconSize,
   }) {
     return SizeTokens(
       searchMaxWidth: searchMaxWidth ?? this.searchMaxWidth,
@@ -294,6 +336,7 @@ class SizeTokens {
       familyBoxBorderWidth: familyBoxBorderWidth ?? this.familyBoxBorderWidth,
       familyBoxCornerRadius:
           familyBoxCornerRadius ?? this.familyBoxCornerRadius,
+      accordionIconSize: accordionIconSize ?? this.accordionIconSize,
     );
   }
 }
@@ -446,6 +489,7 @@ class MotionTokens {
     required this.noticeFadeMs,
     required this.focusBorderMs,
     required this.pageTransitionMs,
+    required this.linkNoticeMs,
   });
 
   factory MotionTokens.fromJson(
@@ -460,6 +504,7 @@ class MotionTokens {
         'pageTransitionMs',
         fallback.pageTransitionMs,
       ),
+      linkNoticeMs: readInt(json, 'linkNoticeMs', fallback.linkNoticeMs),
     );
   }
 
@@ -473,15 +518,22 @@ class MotionTokens {
   Duration get focusBorder => Duration(milliseconds: focusBorderMs);
   Duration get pageTransition => Duration(milliseconds: pageTransitionMs);
 
+  /// How long the 'No entry for …' notice stays, in milliseconds.
+  final int linkNoticeMs;
+
+  Duration get linkNotice => Duration(milliseconds: linkNoticeMs);
+
   MotionTokens copyWith({
     int? noticeFadeMs,
     int? focusBorderMs,
     int? pageTransitionMs,
+    int? linkNoticeMs,
   }) {
     return MotionTokens(
       noticeFadeMs: noticeFadeMs ?? this.noticeFadeMs,
       focusBorderMs: focusBorderMs ?? this.focusBorderMs,
       pageTransitionMs: pageTransitionMs ?? this.pageTransitionMs,
+      linkNoticeMs: linkNoticeMs ?? this.linkNoticeMs,
     );
   }
 }

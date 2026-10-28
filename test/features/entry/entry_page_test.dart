@@ -47,7 +47,7 @@ void main() {
     expect(_textOf(tester, UiKeys.entryPartOfSpeech), 'epicheirema (noun)');
     expect(
       _textOf(tester, UiKeys.entryDefinition),
-      startsWith('epicheirema — A sophisticated form of syllogism'),
+      'epicheirema — A reasoned argument used to support a conclusion.',
     );
     expect(find.textContaining('Elementary Definition'), findsNothing);
     // The word opens the body, in the crimson accent.
@@ -70,8 +70,9 @@ void main() {
             ),
           )
           .textSpan!
-          .toPlainText(),
-      'Related Entries: dialectic • syllogism • prosyllogism • aristotle',
+          .toPlainText(includeSemanticsLabels: false),
+      'Related Entries: Enthymeme • Syllogism • Dialectic • Ratiocination • '
+      'Sophism • Logomachy • Epicheirema',
     );
     expect(find.text(_copy.entryWorksButton), findsOneWidget);
     for (final text in _allText(tester)) {
@@ -157,15 +158,6 @@ void main() {
     expect(field.controller!.text, isEmpty);
   });
 
-  testWidgets('With The Works shows the Milestone 3 note', (tester) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
-    await _search(tester, 'epicheirema');
-    expect(find.byKey(UiKeys.worksNotice), findsNothing);
-    await tester.tap(find.byKey(UiKeys.worksButton));
-    await tester.pumpAndSettle();
-    expect(find.text(_copy.entryWorksPending), findsOneWidget);
-  });
-
   testWidgets('Recent Words opens entries from home and from an entry page', (
     tester,
   ) async {
@@ -210,10 +202,11 @@ void main() {
     );
     await _search(tester, 'epicheirema');
     expect(_textOf(tester, UiKeys.entryTitle), 'epicheirema');
-    expect(
-      _textOf(tester, UiKeys.entryDefinition),
-      contains(_copy.entryDefinitionMissing),
-    );
+    // Drought Flag: the headword over the Editorial Flag and placeholder.
+    expect(_textOf(tester, UiKeys.entryDefinition), 'epicheirema');
+    expect(find.byKey(UiKeys.editorialFlag), findsOneWidget);
+    expect(find.text(_copy.editorialFlagLabel), findsOneWidget);
+    expect(find.text(_copy.entryDefinitionMissing), findsOneWidget);
     await tester.tap(find.byKey(UiKeys.homeAnchor));
     await tester.pumpAndSettle();
     await _search(tester, 'byzantium');
@@ -286,6 +279,32 @@ void main() {
     expect(find.byKey(UiKeys.searchBubble), findsOneWidget);
     final field = tester.widget<TextField>(find.byKey(UiKeys.searchField));
     expect(field.controller!.text, isEmpty);
+  });
+
+  testWidgets('the searched word sits at the top, even on a short entry', (
+    tester,
+  ) async {
+    final short = CorpusIndex([
+      parseEntry(
+        '---\ntype: lexical_seed\n---\n# brief\n\n## Definition\nShort.\n',
+        fileName: 'brief.md',
+      ),
+    ]);
+    for (final size in <Size>[kIpadPortrait, kIpadLandscape]) {
+      await pumpLexomasticon(
+        tester,
+        size: size,
+        corpus: FixedCorpusRepository(short),
+      );
+      await _search(tester, 'brief');
+      final canopy = tester.getRect(find.byKey(UiKeys.canopy));
+      final title = tester.getRect(find.byKey(UiKeys.entryTitle));
+      expect(
+        title.top - canopy.bottom,
+        lessThanOrEqualTo(kDefaultDesignConfig.spacing.entryTop + 1),
+        reason: '$size: $title under $canopy',
+      );
+    }
   });
 
   testWidgets('the X stays clear of a long title', (tester) async {

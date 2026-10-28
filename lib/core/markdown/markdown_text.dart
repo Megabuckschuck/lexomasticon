@@ -13,6 +13,14 @@ abstract final class MarkdownText {
     multiLine: true,
   );
   static final RegExp _htmlTag = RegExp(r'</?[a-zA-Z][^>]*>');
+
+  /// `[image_aJCidX.png]` (or `[image_a.png, image_b.png]`) placeholders
+  /// left by pasting from an AI chat.
+  static final RegExp imageArtifact = RegExp(r'\s?\[image_[^\[\]]*\]');
+
+  /// [text] without [imageArtifact]s.
+  static String stripArtifacts(String text) =>
+      text.replaceAll(imageArtifact, '');
   static final RegExp _space = RegExp(r'\s+');
 
   /// The links in [text], in order, de-duplicated.
@@ -22,14 +30,14 @@ abstract final class MarkdownText {
   }.toList(growable: false);
 
   /// Plain text: wiki-links become their label, inline markdown, list and
-  /// heading markers and HTML tags are removed, whitespace is collapsed.
+  /// heading markers, HTML tags and image placeholders are removed,
+  /// whitespace is collapsed.
   /// Arrows and dashes the author typed (`->`, `—`) are kept, and
   /// [kFixedCaseWords] get their fixed casing.
   static String toPlain(String text) {
-    final String linked = text.replaceAllMapped(
-      wikiLink,
-      (m) => (m.group(3) ?? m.group(1)!).trim(),
-    );
+    final String linked = stripArtifacts(
+      text,
+    ).replaceAllMapped(wikiLink, (m) => (m.group(3) ?? m.group(1)!).trim());
     final String unmarked = linked.replaceAll(_lineMarker, '');
     final List<md.Node> nodes = md.Document(
       encodeHtml: false,

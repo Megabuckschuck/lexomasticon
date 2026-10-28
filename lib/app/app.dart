@@ -12,6 +12,7 @@ import 'package:lexomasticon/features/entries/entry_counter_cubit.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 import 'package:lexomasticon/features/search/search_cubit.dart';
+import 'package:lexomasticon/features/trail/trail_cubit.dart';
 
 /// Root widget: provides the cubits and rebuilds [MaterialApp] (and its
 /// theme) whenever the design config is replaced.
@@ -67,6 +68,7 @@ class LexomasticonApp extends StatelessWidget {
             onSearch: context.read<RecentWordsCubit>().record,
           ),
         ),
+        BlocProvider<TrailCubit>(create: (_) => TrailCubit()),
         BlocProvider<EntryCounterCubit>(
           create: (_) {
             final cubit = EntryCounterCubit(entryCountRepository);

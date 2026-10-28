@@ -8,6 +8,7 @@ import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_config.dart';
 import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/tokens_copy.dart';
+import 'package:lexomasticon/features/canvas/presentation/canopy/canopy_link_row.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
 
@@ -59,7 +60,7 @@ void main() {
       expect(find.byKey(UiKeys.canopyLink('link1')), findsNothing);
       expect(
         find.descendant(
-          of: find.byKey(UiKeys.canopy),
+          of: find.byType(CanopyLinkRow),
           matching: find.byType(TextButton),
         ),
         findsNWidgets(2),

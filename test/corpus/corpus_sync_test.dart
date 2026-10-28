@@ -30,12 +30,23 @@ void main() {
       '${dir.path}/noted.md',
     ).writeAsStringSync('A note: noted.md\n\nmarkdown\n---\ntype: x\n---\n# n');
     File('${dir.path}/photo.png').writeAsStringSync('');
+    // Pasted straight from Obsidian: no front matter, Dense Obsidian labels.
+    File(
+      '${dir.path}/dense.md',
+    ).writeAsStringSync('# DENSE\n\n**Etymology** From Latin.\n');
+    File(
+      '${dir.path}/headed.md',
+    ).writeAsStringSync('markdown\n## headed\n\n### etymology\nFrom Greek.\n');
+    File('${dir.path}/plain.md').writeAsStringSync('# plain\n\nJust notes.\n');
     final plan = planCorpus(dir);
     expect(
       plan.included.keys,
-      unorderedEquals(<String>['noted', 'typo', 'word-one']),
+      unorderedEquals(<String>['dense', 'headed', 'noted', 'typo', 'word-one']),
     );
-    expect(plan.skipped, containsAll(<String>['README.md', 'notes.md']));
+    expect(
+      plan.skipped,
+      containsAll(<String>['README.md', 'notes.md', 'plain.md']),
+    );
     expect(plan.nearMisses, <String>['typo,md']);
     expect(
       corpusDrift(plan, dir),

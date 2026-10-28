@@ -32,6 +32,10 @@ class DesignConfig {
     required this.homeIcon,
     required this.exitIcon,
     required this.recentWordsIcon,
+    required this.backIcon,
+    required this.forwardIcon,
+    required this.expandIcon,
+    required this.collapseIcon,
   });
 
   /// Applies a partial override on top of [fallback]. Missing or invalid
@@ -79,6 +83,10 @@ class DesignConfig {
       homeIcon: fallback.homeIcon,
       exitIcon: fallback.exitIcon,
       recentWordsIcon: fallback.recentWordsIcon,
+      backIcon: fallback.backIcon,
+      forwardIcon: fallback.forwardIcon,
+      expandIcon: fallback.expandIcon,
+      collapseIcon: fallback.collapseIcon,
     );
   }
 
@@ -97,6 +105,10 @@ class DesignConfig {
   /// The X that closes any page above home.
   final IconData exitIcon;
   final IconData recentWordsIcon;
+
+  /// The `<` and `>` of the entry page's `< X >` bar.
+  final IconData backIcon;
+  final IconData forwardIcon;
 
   /// The one accent colour. Consumers: tagline, focused search border,
   /// cursor and text selection. Nothing else.
@@ -139,6 +151,10 @@ class DesignConfig {
       ? layout.centerStageBiasLandscape
       : layout.centerStageBiasPortrait;
 
+  final IconData expandIcon;
+
+  final IconData collapseIcon;
+
   DesignConfig copyWith({
     ColorTokens? colors,
     AccentChoice? accent,
@@ -153,6 +169,10 @@ class DesignConfig {
     IconData? homeIcon,
     IconData? exitIcon,
     IconData? recentWordsIcon,
+    IconData? backIcon,
+    IconData? forwardIcon,
+    IconData? expandIcon,
+    IconData? collapseIcon,
   }) {
     return DesignConfig(
       colors: colors ?? this.colors,
@@ -168,6 +188,10 @@ class DesignConfig {
       homeIcon: homeIcon ?? this.homeIcon,
       exitIcon: exitIcon ?? this.exitIcon,
       recentWordsIcon: recentWordsIcon ?? this.recentWordsIcon,
+      backIcon: backIcon ?? this.backIcon,
+      forwardIcon: forwardIcon ?? this.forwardIcon,
+      expandIcon: expandIcon ?? this.expandIcon,
+      collapseIcon: collapseIcon ?? this.collapseIcon,
     );
   }
 }

@@ -1,6 +1,8 @@
 import 'package:lexomasticon/core/markdown/front_matter.dart';
+import 'package:lexomasticon/core/markdown/markdown_blocks.dart';
 import 'package:lexomasticon/core/markdown/markdown_text.dart';
 import 'package:lexomasticon/core/markdown/section_aliases.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 
 const String _defaultType = 'lexical_seed';
@@ -123,7 +125,7 @@ Entry _parse(String source, String id) {
   }
   final String pos = '${data['part_of_speech'] ?? ''}'.trim();
 
-  final (String? h1, List<Section> sections) = _body(fm.body);
+  final (String? h1, List<Section> sections) = _body(fm.body, id);
   // `# abuse — the repeated violation…`: the word, then a one-line gloss.
   final List<String> h1Parts = (h1 ?? '').split(_titleGloss);
   String title = h1Parts.first.trim();
@@ -142,7 +144,7 @@ Entry _parse(String source, String id) {
   // No Definition section (framework and collection files): the heading's
   // gloss, else the file's first paragraph, so the page shows its own text.
   final String? definition =
-      _leadText(defSection?.rawBody) ??
+      _leadText(defSection?.rawBody)?.replaceFirst(_levelLabel, '') ??
       (gloss == null || gloss.isEmpty ? null : gloss) ??
       _leadText(sections.isEmpty ? null : sections.first.rawBody);
 
@@ -152,7 +154,7 @@ Entry _parse(String source, String id) {
     type: type,
     tags: _tags(data['tags']),
     isProperNoun: _bool(data['is_proper_noun']),
-    partOfSpeech: pos.isEmpty ? null : pos,
+    partOfSpeech: pos.isNotEmpty ? pos : _posFromLead(sections, title),
     definition: definition,
     related:
         _firstSection(sections, relatedAliases)?.allLinks ?? const <LinkRef>[],
@@ -165,6 +167,25 @@ Entry _parse(String source, String id) {
   );
 }
 
+/// No `part_of_speech:`: the `*epicheirema (noun), plural: …*` line under
+/// the title.
+String? _posFromLead(List<Section> sections, String title) {
+  if (sections.isEmpty || sections.first.heading.isNotEmpty) {
+    return null;
+  }
+  final RegExpMatch? m = RegExp(
+    '^[*_\\s]*${RegExp.escape(title)}[*_\\s]*\\(([^)]{1,30})\\)',
+    caseSensitive: false,
+  ).firstMatch(sections.first.rawBody.trim());
+  return m?.group(1)!.trim();
+}
+
+/// `Elementary Definition: ` before the first of four numbered definitions.
+final RegExp _levelLabel = RegExp(
+  r'^(?:elementary|simple)(?: definition)?:\s*',
+  caseSensitive: false,
+);
+
 /// A spaced em or en dash after the word starts a gloss, not the title.
 final RegExp _titleGloss = RegExp(r'\s+[—–]\s+');
 
@@ -172,8 +193,11 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
 
 /// The H1 (plain text) and the sections, in order. Headings inside code
 /// fences are content.
-(String?, List<Section>) _body(List<String> lines) {
+(String?, List<Section>) _body(List<String> lines, String id) {
   String? title;
+  // No `#` title but `## epicheirema` names the file: that is the title and
+  // its `###` headings are the sections, one level up.
+  int shift = 0;
   final List<Section> sections = <Section>[];
   _SectionBuilder top = _SectionBuilder('', 2);
   _SectionBuilder? sub;
@@ -193,15 +217,26 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
     }
   }
 
-  for (final String line in lines) {
+  for (final String line in <String>[
+    for (final String l in lines) ..._obsidianLines(l),
+  ]) {
     final String trimmed = line.trimLeft();
     if (trimmed.startsWith('```') || trimmed.startsWith('~~~')) {
       inFence = !inFence;
     } else if (!inFence) {
       final RegExpMatch? m = _heading.firstMatch(line);
       if (m != null) {
-        final int level = m.group(1)!.length;
         final String text = MarkdownText.toPlain(m.group(2)!);
+        if (title == null &&
+            sections.isEmpty &&
+            top.heading.isEmpty &&
+            m.group(1)!.length == 2 &&
+            normalizeKey(text) == normalizeKey(id)) {
+          title = text;
+          shift = 1;
+          continue;
+        }
+        final int level = m.group(1)!.length - shift;
         if (level == 1 && title == null) {
           title = text;
           continue;
@@ -220,6 +255,34 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
   }
   closeTop();
   return (title, sections);
+}
+
+final RegExp _boldLabel = RegExp(r'^\*\*([^*]+?)\*\*:?[ \t]*(.*)$');
+final RegExp _summary = RegExp(
+  r'^\s*<summary>(.*?)</summary>\s*$',
+  caseSensitive: false,
+);
+final RegExp _details = RegExp(r'^\s*</?details>\s*$', caseSensitive: false);
+final RegExp _callout = RegExp(r'^\s*>\s*\[![\w-]+\][-+]?\s*(.+)$');
+
+/// The client's Obsidian markup as plain sections: a paragraph opening with
+/// a bold [inlineSectionLabels] label, a `<details><summary>` dropdown and a
+/// `> [!info]- Title` callout each start a `##` section.
+List<String> _obsidianLines(String line) {
+  if (_details.hasMatch(line)) {
+    return const <String>[''];
+  }
+  final RegExpMatch? m = _summary.firstMatch(line) ?? _callout.firstMatch(line);
+  if (m != null) {
+    return <String>['## ${MarkdownText.toPlain(m.group(1)!)}'];
+  }
+  final RegExpMatch? b = _boldLabel.firstMatch(line.trim());
+  if (b != null &&
+      inlineSectionLabels.contains(normalizeHeading(b.group(1)!))) {
+    final String rest = b.group(2)!.trim();
+    return <String>['## ${b.group(1)!.trim()}', if (rest.isNotEmpty) rest];
+  }
+  return <String>[line];
 }
 
 class _SectionBuilder {
@@ -241,6 +304,7 @@ class _SectionBuilder {
       rawBody: body,
       subsections: List<Section>.unmodifiable(subsections),
       links: MarkdownText.links(body),
+      blocks: MarkdownBlocks.parse(body),
     );
   }
 }

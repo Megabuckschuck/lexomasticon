@@ -145,4 +145,39 @@ class DesignTextStyles {
   /// The "Definition not yet written." placeholder.
   TextStyle get entryMissing =>
       entryBody.copyWith(color: config.colors.textMuted);
+
+  /// Bold words inside an entry section.
+  TextStyle get entryStrong =>
+      entryBody.copyWith(fontWeight: config.typography.entryStrongFontWeight);
+
+  /// A wiki-link to a word in the library: tappable, underlined.
+  TextStyle get entryLink => entryBody.copyWith(
+    color: config.colors.entryLink,
+    decoration: TextDecoration.underline,
+    decorationColor: config.colors.entryLink,
+  );
+
+  /// A wiki-link to a word with no file yet: dimmed; a tap only explains.
+  TextStyle get entryLinkMissing =>
+      entryBody.copyWith(color: config.colors.textMuted);
+
+  /// With The Works section headings.
+  TextStyle get sectionHeading {
+    final t = config.typography;
+    return entryBody.copyWith(
+      fontSize: t.sectionHeadingFontSize,
+      fontWeight: t.sectionHeadingFontWeight,
+      color: config.colors.textSecondary,
+    );
+  }
+
+  /// A labelled row's label (Definitions Matrix, Usage, Translations).
+  TextStyle get rowLabel =>
+      entryMeta.copyWith(fontWeight: config.typography.entryStrongFontWeight);
+
+  /// The Editorial Flag badge text.
+  TextStyle get editorialFlag => notice.copyWith(
+    color: config.accentColor,
+    fontWeight: config.typography.entryStrongFontWeight,
+  );
 }

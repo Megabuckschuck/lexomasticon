@@ -1,16 +1,15 @@
 import 'package:flutter/material.dart';
 
-import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/entry/presentation/entry_page.dart';
 
-/// Opens an entry's Standard page. A platform page route, so the iOS back
-/// swipe returns home; the timing comes from the motion tokens.
+/// The one entry page above home; it shows the trail's current word. A
+/// platform page route, so the iOS back swipe returns home; the timing comes
+/// from the motion tokens.
 class EntryRoute extends MaterialPageRoute<void> {
-  EntryRoute({required this.entry, required Duration duration})
+  EntryRoute({required Duration duration})
     : _duration = duration,
-      super(builder: (_) => EntryPage(entry: entry));
+      super(builder: (_) => const EntryPage());
 
-  final Entry entry;
   final Duration _duration;
 
   @override

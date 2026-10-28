@@ -21,6 +21,8 @@ class ColorTokens {
     required this.focusRingOpacity,
     required this.selectionOpacity,
     required this.pressedOverlayOpacity,
+    required this.navDisabled,
+    required this.entryLink,
   });
 
   factory ColorTokens.fromJson(
@@ -61,6 +63,8 @@ class ColorTokens {
       ),
       entryHeadword: readColor(json, 'entryHeadword', fallback.entryHeadword),
       menuBorder: readColor(json, 'menuBorder', fallback.menuBorder),
+      navDisabled: readColor(json, 'navDisabled', fallback.navDisabled),
+      entryLink: readColor(json, 'entryLink', fallback.entryLink),
     );
   }
 
@@ -86,6 +90,12 @@ class ColorTokens {
   final double selectionOpacity;
   final double pressedOverlayOpacity;
 
+  /// A greyed-out < or > (nothing to go back or forward to).
+  final Color navDisabled;
+
+  /// A wiki-link to a word in the library.
+  final Color entryLink;
+
   ColorTokens copyWith({
     Color? background,
     Color? surface,
@@ -101,6 +111,8 @@ class ColorTokens {
     double? focusRingOpacity,
     double? selectionOpacity,
     double? pressedOverlayOpacity,
+    Color? navDisabled,
+    Color? entryLink,
   }) {
     return ColorTokens(
       background: background ?? this.background,
@@ -118,6 +130,8 @@ class ColorTokens {
       familyBoxBorder: familyBoxBorder ?? this.familyBoxBorder,
       entryHeadword: entryHeadword ?? this.entryHeadword,
       menuBorder: menuBorder ?? this.menuBorder,
+      navDisabled: navDisabled ?? this.navDisabled,
+      entryLink: entryLink ?? this.entryLink,
     );
   }
 }
@@ -155,6 +169,9 @@ class TypographyTokens {
     required this.entryTitleFontWeight,
     required this.entryHeadwordFontWeight,
     required this.entryBodyFontSize,
+    required this.entryStrongFontWeight,
+    required this.sectionHeadingFontSize,
+    required this.sectionHeadingFontWeight,
   });
 
   factory TypographyTokens.fromJson(
@@ -281,6 +298,21 @@ class TypographyTokens {
         'entryBodyFontSize',
         fallback.entryBodyFontSize,
       ),
+      entryStrongFontWeight: readFontWeight(
+        json,
+        'entryStrongFontWeight',
+        fallback.entryStrongFontWeight,
+      ),
+      sectionHeadingFontSize: readDouble(
+        json,
+        'sectionHeadingFontSize',
+        fallback.sectionHeadingFontSize,
+      ),
+      sectionHeadingFontWeight: readFontWeight(
+        json,
+        'sectionHeadingFontWeight',
+        fallback.sectionHeadingFontWeight,
+      ),
     );
   }
 
@@ -320,6 +352,14 @@ class TypographyTokens {
 
   /// Note: `fontFamily` cannot be reset to `null` through `copyWith`; build a
   /// new [TypographyTokens] for that.
+  /// Bold text inside entry sections.
+  final FontWeight entryStrongFontWeight;
+
+  /// With The Works section headings.
+  final double sectionHeadingFontSize;
+
+  final FontWeight sectionHeadingFontWeight;
+
   TypographyTokens copyWith({
     String? fontFamily,
     double? bodyFontSize,
@@ -349,6 +389,9 @@ class TypographyTokens {
     FontWeight? entryTitleFontWeight,
     FontWeight? entryHeadwordFontWeight,
     double? entryBodyFontSize,
+    FontWeight? entryStrongFontWeight,
+    double? sectionHeadingFontSize,
+    FontWeight? sectionHeadingFontWeight,
   }) {
     return TypographyTokens(
       fontFamily: fontFamily ?? this.fontFamily,
@@ -381,6 +424,12 @@ class TypographyTokens {
       entryHeadwordFontWeight:
           entryHeadwordFontWeight ?? this.entryHeadwordFontWeight,
       entryBodyFontSize: entryBodyFontSize ?? this.entryBodyFontSize,
+      entryStrongFontWeight:
+          entryStrongFontWeight ?? this.entryStrongFontWeight,
+      sectionHeadingFontSize:
+          sectionHeadingFontSize ?? this.sectionHeadingFontSize,
+      sectionHeadingFontWeight:
+          sectionHeadingFontWeight ?? this.sectionHeadingFontWeight,
     );
   }
 }

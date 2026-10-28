@@ -115,7 +115,10 @@ dart run tool/sync_corpus.dart     # same as the build phase; run it before `flu
 dart run tool/corpus_report.dart   # what the engine reads from each entry, and link targets with no entry yet
 ```
 
-`sync_corpus` copies every root file whose front matter has a `type:` key to
+`sync_corpus` copies every root file whose front matter has a `type:` key, or
+that has no front matter and a `**Definitions**` / `**Etymology**` line or a
+`### definitions` / `### etymology` heading (the client's "Dense Obsidian"
+layouts, pasted straight from Obsidian), to
 `assets/corpus/<slug>.md` (slug = the file name lowercased, spaces turned into
 `-`, extension removed) and deletes stale copies. It accepts the client's
 common slips: a misspelt extension (`,md`, `.MD`, `.markdown`, none; these are
@@ -132,6 +135,23 @@ A build only contains the files that existed when it was made. Milestone 5
 
 `yaml` and `markdown` (both pure Dart, no pods) are used by the parser in
 `lib/core/markdown/`.
+
+The parser also reads the Dense Obsidian layout
+(`test/fixtures/corpus/dense-obsidian.md`): a paragraph opening with a bold
+label from `inlineSectionLabels` (`**Etymology** From Greek…`), a
+`<details><summary>` dropdown and a `> [!info]- Title` callout each start a
+section. In The Works, Morse code written as a line of letters over a line of
+codes shows as a grid with each code under its letter, and plain `a • b • c`
+synonyms, antonyms and rhyming words open like links. A `Seed Continuum`
+section of `* 13. ultimatum (baseline anchor: …)` lines shows as a 1–15
+ladder (`test/fixtures/corpus/seed-continuum.md`): missing ranks stay out, the
+entry's own word or the `baseline anchor` is the highlighted seed.
+
+With no `#` title, a first `## word` heading that matches the file name is
+the title and its `###` headings are the sections
+(`test/fixtures/corpus/headed-obsidian.md`). Morse letters and codes may sit
+on adjacent lines, and translations written as `Mandarin • 论证结构` lines show
+as one row per language.
 
 ## 5. Testing
 
@@ -199,10 +219,34 @@ entry by title or id after `normalizeKey` and suggests prefix matches.
 parses in `Isolate.run`; `CorpusCubit` (created in `bootstrap`, loaded right
 after `runApp`) exposes `ready`. `SearchCubit.submit` waits for it and emits
 `found(entry)` or `notFound(suggestions)`; only found entries reach
-`onSearch` (Recent Words, by title). `HomePage` listens for `found` and opens
-`EntryRoute` → `EntryPage` (inside `MasterCanvas`): it pushes from home and
-replaces an entry page, so entry pages never stack in M2. Home pops to the
-first route and resets the search.
+`onSearch` (Recent Words, by title). `HomePage` listens for `found` and calls
+`TrailCubit.visit`; from home it also pushes the one `EntryRoute` →
+`EntryPage` (inside `MasterCanvas`), and from an entry page (Recent History)
+the open page shows the new word. Home, X and the iOS edge swipe pop to the
+first route and keep the trail.
+
+**Trail and links (M3).** `TrailCubit` (`lib/features/trail/`) holds the stops
+since Home, each `(entry, works)`, and the index on screen. `EntryPage` renders
+`trail.current`, keyed by `(id, works)` so every change starts at the top; the
+toggle calls `toggleWorks()` (no new step). The Canopy's `EntryNavBar` is the
+`< X >` bar; on Home (`onHome`) `<` pushes `EntryRoute` back onto the trail's
+current word, `>` is greyed out and X is hidden. An invisible key-less twin
+(`ghost`) on the left keeps the Canopy's links centred and clear of it. `open_entry.dart`: `watchLinkTarget` resolves a `LinkRef` through
+`CorpusIndex.lookup`; `openLinked` records Recent History and visits in The
+Works (`isSurfaceOnly` → Surface); `showLinkUnavailable` shows the transient
+notice for links with no file.
+
+**Blocks and The Works (M3).** `parseEntry` fills `Section.blocks` with
+`MarkdownBlocks.parse` (paragraphs and list items of plain / bold / italic /
+link runs; `[image_…]` paste artifacts stripped, as in `MarkdownText.toPlain`),
+in the isolate. `section_reading.dart` (pure) gives `roleOf`, `displayHeading`,
+`labelledRows`, `linkRow`, `levelOf` and `continuumTokens`. `WorksView` renders
+by role: Definitions Matrix / Usage / Translations as labelled rows, level
+sections grouped into one matrix, link-only lists as `LinkWord` rows, Morse and
+Translations in a folded accordion, the trail as words and arrows with the
+active seed in crimson. `LinkedText` owns and disposes its
+`TapGestureRecognizer`s. `EditorialFlag` is the Drought Flag for an empty
+definition, level or section.
 
 **Design Panel.** Long-press the title to open it
 (`lib/features/design_panel/`). Every row is data in
@@ -215,8 +259,9 @@ test round-trips every panel row through its path, so a row pointing at the
 wrong setting fails.
 
 **Recent Words.** The history button beside Home
-(`lib/features/recent_words/`) lists the last 10 found words, newest first,
-with no repeats (ignoring case); each drops off 24 hours after it was last used.
+(`lib/features/recent_words/`) lists the last 10 words found by search or
+opened from a link, newest first,
+with no repeats (ignoring case); each drops off a week after it was last used.
 `SearchCubit(onSearch:)` records each found entry's title and
 `SearchCubit.search(word)` reruns one. `RecentWordsStore` (`shared_preferences`)
 saves the trail; `bootstrap` loads it, and expired words are dropped on load and

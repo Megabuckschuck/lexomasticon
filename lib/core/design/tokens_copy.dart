@@ -34,7 +34,6 @@ class CopyStrings {
     required this.entryRelatedLabel,
     required this.entryRelatedSeparator,
     required this.entryWorksButton,
-    required this.entryWorksPending,
     required this.homeLabel,
     required this.homeSemanticsLabel,
     required this.exitSemanticsLabel,
@@ -46,6 +45,20 @@ class CopyStrings {
     required this.entryCounterSemanticsFormat,
     required this.entryCounterSemanticsFormatOne,
     required this.entryCounterSemanticsPlaceholder,
+    required this.navBackSemanticsLabel,
+    required this.navForwardSemanticsLabel,
+    required this.entryListBullet,
+    required this.entryLinkMissingFormat,
+    required this.entryWorksReturn,
+    required this.levelStandard,
+    required this.levelAdvanced,
+    required this.levelLexomasticon,
+    required this.levelElementary,
+    required this.editorialFlagLabel,
+    required this.sectionAwaitingEditorial,
+    required this.linkUnavailableNotice,
+    required this.trailArrow,
+    required this.accordionSemanticsHint,
   });
 
   factory CopyStrings.fromJson(
@@ -165,10 +178,63 @@ class CopyStrings {
         'entryWorksButton',
         fallback.entryWorksButton,
       ),
-      entryWorksPending: readString(
+      navBackSemanticsLabel: readString(
         json,
-        'entryWorksPending',
-        fallback.entryWorksPending,
+        'navBackSemanticsLabel',
+        fallback.navBackSemanticsLabel,
+      ),
+      navForwardSemanticsLabel: readString(
+        json,
+        'navForwardSemanticsLabel',
+        fallback.navForwardSemanticsLabel,
+      ),
+      entryListBullet: readString(
+        json,
+        'entryListBullet',
+        fallback.entryListBullet,
+      ),
+      entryLinkMissingFormat: readString(
+        json,
+        'entryLinkMissingFormat',
+        fallback.entryLinkMissingFormat,
+      ),
+      entryWorksReturn: readString(
+        json,
+        'entryWorksReturn',
+        fallback.entryWorksReturn,
+      ),
+      levelStandard: readString(json, 'levelStandard', fallback.levelStandard),
+      levelAdvanced: readString(json, 'levelAdvanced', fallback.levelAdvanced),
+      levelLexomasticon: readString(
+        json,
+        'levelLexomasticon',
+        fallback.levelLexomasticon,
+      ),
+      levelElementary: readString(
+        json,
+        'levelElementary',
+        fallback.levelElementary,
+      ),
+      editorialFlagLabel: readString(
+        json,
+        'editorialFlagLabel',
+        fallback.editorialFlagLabel,
+      ),
+      sectionAwaitingEditorial: readString(
+        json,
+        'sectionAwaitingEditorial',
+        fallback.sectionAwaitingEditorial,
+      ),
+      linkUnavailableNotice: readString(
+        json,
+        'linkUnavailableNotice',
+        fallback.linkUnavailableNotice,
+      ),
+      trailArrow: readString(json, 'trailArrow', fallback.trailArrow),
+      accordionSemanticsHint: readString(
+        json,
+        'accordionSemanticsHint',
+        fallback.accordionSemanticsHint,
       ),
     );
   }
@@ -197,9 +263,6 @@ class CopyStrings {
   final String entryRelatedSeparator;
   final String entryWorksButton;
 
-  /// Shown after the With The Works button is tapped (until Milestone 3).
-  final String entryWorksPending;
-
   /// The definition label plus the space before the definition.
   String get definitionLead => _lead(entryDefinitionLabel);
 
@@ -214,6 +277,13 @@ class CopyStrings {
   String partOfSpeechLine(String word, String pos) => entryPartOfSpeechFormat
       .replaceAll('{word}', word)
       .replaceAll('{pos}', pos);
+
+  String linkUnavailableLine(String word) =>
+      linkUnavailableNotice.replaceAll('{word}', word);
+
+  String linkMissingLine(String word) =>
+      entryLinkMissingFormat.replaceAll('{word}', word);
+
   final String homeLabel;
   final String homeSemanticsLabel;
 
@@ -231,6 +301,43 @@ class CopyStrings {
   final String entryCounterSemanticsFormat;
   final String entryCounterSemanticsFormatOne;
   final String entryCounterSemanticsPlaceholder;
+
+  final String navBackSemanticsLabel;
+
+  final String navForwardSemanticsLabel;
+
+  /// Shown before each list item.
+  final String entryListBullet;
+
+  /// VoiceOver for a link to a word with no file yet; {word} is replaced.
+  final String entryLinkMissingFormat;
+
+  /// The With The Works button once The Works is open.
+  final String entryWorksReturn;
+
+  final String levelStandard;
+
+  final String levelAdvanced;
+
+  final String levelLexomasticon;
+
+  /// Definitions Matrix labels for files that use level headings.
+  final String levelElementary;
+
+  /// The Drought Flag badge over a missing definition or section.
+  final String editorialFlagLabel;
+
+  /// Placeholder in an empty section or definition level.
+  final String sectionAwaitingEditorial;
+
+  /// Shown briefly when a link to a word with no file is tapped; {word} is replaced.
+  final String linkUnavailableNotice;
+
+  /// Between Continuum Trail words.
+  final String trailArrow;
+
+  /// VoiceOver hint on a folded section.
+  final String accordionSemanticsHint;
 
   CopyStrings copyWith({
     String? appTitle,
@@ -250,7 +357,6 @@ class CopyStrings {
     String? entryRelatedLabel,
     String? entryRelatedSeparator,
     String? entryWorksButton,
-    String? entryWorksPending,
     String? homeLabel,
     String? homeSemanticsLabel,
     String? exitSemanticsLabel,
@@ -262,6 +368,20 @@ class CopyStrings {
     String? entryCounterSemanticsFormat,
     String? entryCounterSemanticsFormatOne,
     String? entryCounterSemanticsPlaceholder,
+    String? navBackSemanticsLabel,
+    String? navForwardSemanticsLabel,
+    String? entryListBullet,
+    String? entryLinkMissingFormat,
+    String? entryWorksReturn,
+    String? levelStandard,
+    String? levelAdvanced,
+    String? levelLexomasticon,
+    String? levelElementary,
+    String? editorialFlagLabel,
+    String? sectionAwaitingEditorial,
+    String? linkUnavailableNotice,
+    String? trailArrow,
+    String? accordionSemanticsHint,
   }) {
     return CopyStrings(
       appTitle: appTitle ?? this.appTitle,
@@ -304,7 +424,26 @@ class CopyStrings {
       entryRelatedSeparator:
           entryRelatedSeparator ?? this.entryRelatedSeparator,
       entryWorksButton: entryWorksButton ?? this.entryWorksButton,
-      entryWorksPending: entryWorksPending ?? this.entryWorksPending,
+      navBackSemanticsLabel:
+          navBackSemanticsLabel ?? this.navBackSemanticsLabel,
+      navForwardSemanticsLabel:
+          navForwardSemanticsLabel ?? this.navForwardSemanticsLabel,
+      entryListBullet: entryListBullet ?? this.entryListBullet,
+      entryLinkMissingFormat:
+          entryLinkMissingFormat ?? this.entryLinkMissingFormat,
+      entryWorksReturn: entryWorksReturn ?? this.entryWorksReturn,
+      levelStandard: levelStandard ?? this.levelStandard,
+      levelAdvanced: levelAdvanced ?? this.levelAdvanced,
+      levelLexomasticon: levelLexomasticon ?? this.levelLexomasticon,
+      levelElementary: levelElementary ?? this.levelElementary,
+      editorialFlagLabel: editorialFlagLabel ?? this.editorialFlagLabel,
+      sectionAwaitingEditorial:
+          sectionAwaitingEditorial ?? this.sectionAwaitingEditorial,
+      linkUnavailableNotice:
+          linkUnavailableNotice ?? this.linkUnavailableNotice,
+      trailArrow: trailArrow ?? this.trailArrow,
+      accordionSemanticsHint:
+          accordionSemanticsHint ?? this.accordionSemanticsHint,
     );
   }
 }

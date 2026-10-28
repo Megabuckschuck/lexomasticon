@@ -33,7 +33,7 @@ void main() {
       expect(cubit.state.first.word, 'WORD5');
     });
 
-    test('a word drops off 24 hours after it was last used', () {
+    test('a word drops off a week after it was last used', () {
       var now = start;
       final saved = <List<RecentWord>>[];
       final cubit = RecentWordsCubit(
@@ -41,14 +41,14 @@ void main() {
         save: (w) async => saved.add(w),
       );
       cubit.record('oodle');
-      now = start.add(const Duration(hours: 12));
+      now = start.add(const Duration(days: 3));
       cubit.record('boatful');
 
-      now = start.add(const Duration(hours: 23, minutes: 59));
+      now = start.add(const Duration(days: 6, hours: 23, minutes: 59));
       cubit.refresh();
       expect(cubit.state.map((w) => w.word), <String>['boatful', 'oodle']);
 
-      now = start.add(const Duration(hours: 24));
+      now = start.add(const Duration(days: 7));
       cubit.refresh();
       expect(cubit.state.map((w) => w.word), <String>['boatful']);
       expect(saved.last.map((w) => w.word), <String>['boatful']);
@@ -58,7 +58,7 @@ void main() {
       final cubit = RecentWordsCubit(
         initial: <RecentWord>[
           RecentWord('fresh', start),
-          RecentWord('stale', start.subtract(const Duration(days: 2))),
+          RecentWord('stale', start.subtract(const Duration(days: 8))),
         ],
         clock: () => start.add(const Duration(hours: 1)),
       );

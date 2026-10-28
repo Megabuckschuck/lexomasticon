@@ -165,6 +165,57 @@ void main() {
         expect(tester.getRect(find.byKey(UiKeys.groundLayer)), ground);
         expect(tester.takeException(), isNull);
       });
+
+      for (final word in <String>['epicheirema', 'deception']) {
+        testWidgets('works layout ($word): $label', (tester) async {
+          await pumpLexomasticon(
+            tester,
+            config: config,
+            size: size,
+            keyboard: keyboard,
+          );
+          await tester.enterText(find.byKey(UiKeys.searchField), word);
+          await tester.testTextInput.receiveAction(TextInputAction.search);
+          await tester.pumpAndSettle();
+          await tester.ensureVisible(find.byKey(UiKeys.worksButton));
+          await tester.pumpAndSettle();
+          await tester.tap(find.byKey(UiKeys.worksButton));
+          await tester.pumpAndSettle();
+          expect(find.byKey(UiKeys.worksView), findsOneWidget);
+          expect(tester.takeException(), isNull, reason: 'no overflow');
+
+          final title = tester.getRect(find.byKey(UiKeys.entryTitle));
+          final flavour = tester.getRect(find.byKey(UiKeys.flavourText));
+          final ground = tester.getRect(find.byKey(UiKeys.groundLayer));
+          for (final key in <Key>[
+            UiKeys.navBack,
+            UiKeys.exitButton,
+            UiKeys.navForward,
+          ]) {
+            final r = tester.getRect(find.byKey(key));
+            expect(r.overlaps(title), isFalse, reason: '$key vs title');
+            expect(r.overlaps(flavour), isFalse, reason: '$key vs flavour');
+          }
+          final home = tester.getRect(find.byKey(UiKeys.homeAnchor));
+          final counter = tester.getRect(find.byKey(UiKeys.entryCounter));
+          expect(home.overlaps(counter), isFalse);
+          expect(ground.bottom, lessThanOrEqualTo(size.height - keyboard + 1));
+
+          // The closing button at the end is reachable above the Ground
+          // Layer.
+          await tester.scrollUntilVisible(
+            find.byKey(UiKeys.worksButton),
+            200,
+            scrollable: find.descendant(
+              of: find.byKey(UiKeys.entryScroll),
+              matching: find.byType(Scrollable),
+            ),
+          );
+          final end = tester.getRect(find.byKey(UiKeys.worksButton));
+          expect(end.bottom, lessThanOrEqualTo(ground.top + 1));
+          expect(tester.takeException(), isNull);
+        });
+      }
     }
   }
 

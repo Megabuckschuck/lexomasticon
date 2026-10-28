@@ -85,7 +85,9 @@ Setting names are written as `group.name` (for example `copy.tagline`).
 | Canopy links, Home | `colors.textSecondary` | `#B4B8BE` | Silver-grey |
 | Flavour text, counter, notes | `colors.textMuted` | `#8C9199` | Quieter grey |
 | Related Entries box outline | `colors.familyBoxBorder` | `#3A3F47` | Entry page box |
-| Entry word (opens the definition) | `colors.entryHeadword` | `#EF5A5F` | Entry page |
+| Entry word (opens the definition) | `colors.entryHeadword` | `#EF5A5F` | Entry page; also the entry's own word in the Continuum Trail |
+| Links to other words | `colors.entryLink` | `#FF7A73` | Underlined; words with no entry use `colors.textMuted` |
+| Greyed-out `<` and `>` | `colors.navDisabled` | `#4A4F57` | Nothing to go back or forward to |
 | Recent Words menu outline | `colors.menuBorder` | `#6B717C` | History menu |
 | Recent Words menu position: shift right / gap above the button | `sizes.recentMenuShiftX`, `sizes.recentMenuLift` | `24`, `8` | History menu |
 | Crimson accent | `colors.accentCrimson` | `#C2414B` | Muted crimson |
@@ -195,7 +197,7 @@ typed are offered below the message; tapping one opens it.
 | Show the word "Home" next to the icon | `toggles.showHomeLabel` | `true` (`false` = icon only) |
 | Home text size / weight | `typography.homeLabelFontSize`, `homeLabelFontWeight` | `14`, `500` |
 | Home icon size | `sizes.homeIconSize` | `20` |
-| Exit (X) button, top-right of every page above home: size / VoiceOver label | `sizes.exitIconSize`, `copy.exitSemanticsLabel` | `32`, `Close and return home` |
+| The `< X >` bar, top-right of every page (no X on the search page): icon size / VoiceOver labels | `sizes.exitIconSize`, `copy.navBackSemanticsLabel`, `copy.exitSemanticsLabel`, `copy.navForwardSemanticsLabel` | `32`, `Previous word`, `Close and return home`, `Next word` |
 | Recent Words button label (tooltip and VoiceOver) | `copy.recentWordsLabel` | `Recent History` |
 | Recent Words when the list is empty | `copy.recentWordsEmpty` | `No recent history yet` |
 | Counter wording | `copy.entryCounterFormatOne`, `entryCounterFormatMany` | `{count} entry`, `{count} entries` |
@@ -209,11 +211,21 @@ no setting to hide it. The counter shows the total number of entries in the
 library, counted once the library has loaded (a moment after the app opens);
 until then it shows the placeholder.
 
-The history button beside Home opens **Recent Words**: the last 10 words found
-(or, from Milestone 3, tapped as links), newest first, with no repeats. A word
-with no entry is not added. Each word drops off 24 hours after it was last used.
+The history button beside Home opens **Recent History**: the last 10 words
+searched or tapped as links, newest first, with no repeats. A word with no entry
+is not added. Each word drops off a week after it was last used.
 Tapping a word opens its entry again, from the home page or from an entry page. The button uses the Home icon size and colour. The list is
 kept on the iPad only.
+
+**`< X >`.** On an entry page, `<` steps back through the words opened since
+leaving Home and `>` steps forward again; each is greyed out when there is
+nowhere to go. Each word comes back the way it was left (on The Surface or in
+The Works). X, Home and the iPad's swipe-back all return to the search page;
+the trail is kept. On the search page the bar shows `<` and `>` without the X
+(there is nothing to close): `<` reopens the last word viewed and `>` stays
+greyed out. A word searched from there is added to the trail. Opening a new
+word after going back drops the words that were ahead, as in a web browser.
+iPadOS doesn't let an app close itself; people leave by swiping up.
 
 ### I. Typography globals
 
@@ -249,13 +261,13 @@ it is long.
 | Definition label | `copy.entryDefinitionLabel` | empty (no label) |
 | The word that opens the definition: colour / weight | `colors.entryHeadword`, `typography.entryHeadwordFontWeight` | `#EF5A5F` (brighter crimson, 4.96:1 on the background), `700` (bold); italic when the tagline is |
 | Between that word and the definition | `copy.entryHeadwordSeparator` | ` — ` |
-| When an entry has no definition | `copy.entryDefinitionMissing` | `Definition not yet written.` |
+| When an entry has no definition (Drought Flag) | `copy.editorialFlagLabel`, `copy.entryDefinitionMissing` | `Editorial Flag`, `Unmapped rare word: definition awaiting editorial input.` |
 | Related Entries label | `copy.entryRelatedLabel` | `Related Entries:` |
 | Between related words | `copy.entryRelatedSeparator` | ` • ` |
 | Related Entries box outline / thickness / roundness | `colors.familyBoxBorder`, `sizes.familyBoxBorderWidth`, `sizes.familyBoxCornerRadius` | `#3A3F47`, `1`, `12` |
 | Space inside the box | `spacing.familyBoxPadding` | `16` |
 | The button | `copy.entryWorksButton` | `View With The Works` |
-| Note after tapping the button | `copy.entryWorksPending` | `The Works arrives in Milestone 3.` |
+| The button once The Works is open | `copy.entryWorksReturn` | `Return to The Surface` |
 | Space above the title | `spacing.entryTop` | `48` |
 | Title to part-of-speech line | `spacing.entryTitleGap` | `4` |
 | Between the page's blocks | `spacing.entryBlockGap` | `28` |
@@ -272,10 +284,59 @@ written. The list of such words is `kFixedCaseWords` in
 `lib/features/corpus/domain/entry.dart`; adding a word there is a code change.
 
 The labels and text colours follow section A (silver labels, off-white text,
-quieter grey for "Definition not yet written."). The button uses the same style
-as the top links. The note after tapping it is **temporary until Milestone 3**,
-when the button opens The Works. Related words are shown as text; they become
-tappable links in Milestone 3.
+quieter grey for placeholders). The button uses the same style as the top links.
+
+**Related Entries** are links: a word with its own entry is underlined and
+opens that word straight into The Works; a word with no entry yet is dimmed, and
+tapping it shows "No entry for “word” yet." for a moment without leaving the page.
+
+**Drought Flag:** when an entry has no definition, the page shows an
+**Editorial Flag** badge with the placeholder above instead of failing. Empty
+sections and empty definition levels in The Works get the same badge.
+
+**Structural Bypass:** entries whose `type` or `tags` include `encyclopedia`,
+`adage` or `phrase` have no With The Works button, and a link to them opens
+their Standard page.
+
+### L. With The Works
+
+The button swaps The Surface for the full entry: the title and part of speech
+stay, then every section of the file in the order written, with all markdown
+symbols removed. The button appears under the title and again at the end, both
+reading "Return to The Surface".
+
+- **Definitions** written as `Label: text` items (for example
+  `- **Standard:** …`) show as a Definitions Matrix, each label above its text.
+  Separate `## Elementary Definition` … `## Lexomasticon Definition` sections
+  are grouped into one matrix, labelled with the four level names below. The
+  first definition opens with the crimson word.
+- **Usage** and **Translations** written as `Label: text` items show as
+  labelled rows.
+- **Morse Code** and **Translations** start folded; tap the heading to open or
+  close them.
+- **Synonyms, Antonyms, References** and other lists of links show as a row of
+  words.
+- **Continuum Trail**: the words joined by arrows. The entry's own word is bold
+  crimson; words with an entry open it; the rest are dimmed.
+- Any other section (for example the corridor entries' Semantic Silhouette)
+  shows as written, with bold and italic kept as styles.
+- Text such as `[image_aJCidX.png]` left over from copying out of an AI chat is
+  hidden everywhere.
+
+| Element | Setting | Current value |
+|---|---|---|
+| Definition level names | `copy.levelElementary`, `levelStandard`, `levelAdvanced`, `levelLexomasticon` | `Elementary`, `Standard`, `Advanced`, `Lexomasticon` |
+| Section heading size / weight | `typography.sectionHeadingFontSize`, `sectionHeadingFontWeight` | `20`, `600` |
+| Bold words and row labels | `typography.entryStrongFontWeight` | `600` |
+| Space between sections / heading to text / between paragraphs | `spacing.entryBlockGap`, `sectionHeadingGap`, `paragraphGap` | `28`, `8`, `10` |
+| List bullet / indent | `copy.entryListBullet`, `spacing.listIndent` | `•`, `22` |
+| Between words in link rows and the trail / the trail arrow | `spacing.chipGap`, `copy.trailArrow` | `8`, `→` |
+| Folded-section chevron size / VoiceOver hint | `sizes.accordionIconSize`, `copy.accordionSemanticsHint` | `24`, `Double-tap to open or close` |
+| Link to a word with no entry: VoiceOver / message on tap / how long it shows (ms) | `copy.entryLinkMissingFormat`, `copy.linkUnavailableNotice`, `motion.linkNoticeMs` | `{word}, no entry yet`, `No entry for “{word}” yet.`, `2500` |
+| Empty section or level (under the Editorial Flag) | `copy.sectionAwaitingEditorial` | `Awaiting editorial input.` |
+
+Changes made in `design_defaults.dart` need a new TestFlight build; changes made
+in the Design Panel apply at once on that iPad.
 
 ## 5. Settings outside this configuration, and why
 

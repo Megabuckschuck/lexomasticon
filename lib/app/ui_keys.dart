@@ -13,6 +13,8 @@ abstract final class UiKeys {
   static const Key groundLayer = ValueKey<String>('groundLayer');
   static const Key homeAnchor = ValueKey<String>('homeAnchor');
   static const Key exitButton = ValueKey<String>('exitButton');
+  static const Key navBack = ValueKey<String>('navBack');
+  static const Key navForward = ValueKey<String>('navForward');
   static const Key entryCounter = ValueKey<String>('entryCounter');
   static const Key recentWordsButton = ValueKey<String>('recentWordsButton');
   static const Key entryScroll = ValueKey<String>('entryScroll');
@@ -21,7 +23,13 @@ abstract final class UiKeys {
   static const Key entryDefinition = ValueKey<String>('entryDefinition');
   static const Key entryRelated = ValueKey<String>('entryRelated');
   static const Key worksButton = ValueKey<String>('worksButton');
-  static const Key worksNotice = ValueKey<String>('worksNotice');
+  static const Key worksView = ValueKey<String>('worksView');
+  static const Key worksButtonTop = ValueKey<String>('worksButtonTop');
+  static const Key editorialFlag = ValueKey<String>('editorialFlag');
+  static const Key definitionsMatrix = ValueKey<String>('definitionsMatrix');
+  static const Key continuumTrail = ValueKey<String>('continuumTrail');
+  static const Key morseGrid = ValueKey<String>('morseGrid');
+  static const Key seedContinuum = ValueKey<String>('seedContinuum');
   static const Key designPanel = ValueKey<String>('designPanel');
   static const Key designPanelReset = ValueKey<String>('designPanelReset');
   static const Key designPanelDone = ValueKey<String>('designPanelDone');
@@ -31,6 +39,14 @@ abstract final class UiKeys {
   static Key suggestion(String id) => ValueKey<String>('suggestion:$id');
 
   static Key recentWord(String word) => ValueKey<String>('recentWord:$word');
+
+  /// A link word button (link rows, Continuum Trail), by link target.
+  static Key link(String target) => ValueKey<String>('link:$target');
+
+  /// The i-th With The Works section (an open one, or a folded accordion).
+  static Key worksSection(int i) => ValueKey<String>('worksSection:$i');
+
+  static Key worksAccordion(int i) => ValueKey<String>('worksAccordion:$i');
 
   /// A Design Panel control, by its override path (e.g. `copy.tagline`).
   static Key designControl(List<String> path) =>

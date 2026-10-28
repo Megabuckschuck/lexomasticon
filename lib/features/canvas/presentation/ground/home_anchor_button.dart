@@ -6,13 +6,15 @@ import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/search/search_cubit.dart';
 
 /// The global Home anchor. Clears the search, dismisses the keyboard and
-/// returns to the first route. Always visible.
+/// returns to the first route. The viewing trail is kept, so `<` on Home
+/// reopens the last word. Always visible.
 class HomeAnchorButton extends StatelessWidget {
   const HomeAnchorButton({super.key});
 
   // Callback: uses context.read only (never context.design).
   static void goHome(BuildContext context) {
     FocusManager.instance.primaryFocus?.unfocus();
+    ScaffoldMessenger.of(context).hideCurrentSnackBar();
     context.read<SearchCubit>().reset();
     Navigator.of(context).popUntil((route) => route.isFirst);
   }

@@ -4,7 +4,9 @@
 //
 //   dart run tool/sync_corpus.dart
 //
-// A root `.md` file is an entry when its front matter has a `type:` key.
+// A root `.md` file is an entry when its front matter has a `type:` key, or
+// when it is pasted straight from Obsidian in the Dense Obsidian layout
+// (a `**Definitions**` or `**Etymology**` line, no front matter).
 // The root files are never changed.
 
 import 'dart:io';
@@ -34,8 +36,18 @@ class CorpusPlan {
   final List<String> nearMisses = <String>[];
 }
 
-bool _hasType(String source) =>
-    splitFrontMatter(cleanLines(source)).data?.containsKey('type') ?? false;
+// `**Etymology**` labels, or `### etymology` headings as in Epicheirema.md.
+final RegExp _denseLabel = RegExp(
+  r'^(?:\*\*(?:definitions?|etymology)\*\*|#{2,6}\s*(?:definitions?|etymology)\s*$)',
+  caseSensitive: false,
+  multiLine: true,
+);
+
+bool _hasType(String source) {
+  final FrontMatter fm = splitFrontMatter(cleanLines(source));
+  return fm.data?.containsKey('type') ??
+      (!fm.isPresent && _denseLabel.hasMatch(source));
+}
 
 /// Decides which root files belong in the corpus. Reads, never writes.
 CorpusPlan planCorpus(Directory root) {
