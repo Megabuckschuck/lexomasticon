@@ -146,6 +146,12 @@ synonyms, antonyms and rhyming words open like links. A `Seed Continuum`
 section of `* 13. ultimatum (baseline anchor: …)` lines shows as a 1–15
 ladder (`test/fixtures/corpus/seed-continuum.md`): missing ranks stay out, the
 entry's own word or the `baseline anchor` is the highlighted seed.
+The client's tiered layout (`test/fixtures/corpus/tiered-continuum.md`) works
+too: a `## I. The Continuum Matrix` heading (a leading roman numeral is
+ignored), rungs as `**1. peckish**` under `###` tier headings that show as
+group labels, the line under a rung as its note, `[UNPOPULATED]` rungs left
+out. A `word:` front-matter key names the entry when the `#` heading is a
+page title (`# THE HUNGRY CONTINUUM`).
 
 With no `#` title, a first `## word` heading that matches the file name is
 the title and its `###` headings are the sections

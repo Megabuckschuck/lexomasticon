@@ -181,7 +181,8 @@ class _SectionView extends StatelessWidget {
       },
       _ => _blocks(blocks),
     };
-    if (section.subsections.isEmpty) {
+    // A ladder already holds its tier subsections.
+    if (section.subsections.isEmpty || main is _SeedLadder) {
       return main;
     }
     return Column(
@@ -393,7 +394,23 @@ class _SeedLadder extends StatelessWidget {
       defaultVerticalAlignment: TableCellVerticalAlignment.baseline,
       textBaseline: TextBaseline.alphabetic,
       children: <TableRow>[
-        for (final step in steps)
+        for (final step in steps) ...<TableRow>[
+          if (step.tier case final String tier)
+            TableRow(
+              children: <Widget>[
+                const SizedBox.shrink(),
+                Padding(
+                  padding: EdgeInsets.only(
+                    top: step == steps.first ? 0 : spacing.paragraphGap,
+                    bottom: spacing.entryTitleGap,
+                  ),
+                  child: Semantics(
+                    header: true,
+                    child: Text(displayHeading(tier), style: styles.rowLabel),
+                  ),
+                ),
+              ],
+            ),
           TableRow(
             children: <Widget>[
               Padding(
@@ -425,6 +442,7 @@ class _SeedLadder extends StatelessWidget {
               ),
             ],
           ),
+        ],
       ],
     );
   }

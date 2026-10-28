@@ -11,6 +11,7 @@ const Set<String> _knownKeys = <String>{
   'tags',
   'is_proper_noun',
   'part_of_speech',
+  'word',
 };
 
 final RegExp _heading = RegExp(r'^(#{1,6})[ \t]+(.*?)[ \t#]*$');
@@ -132,7 +133,12 @@ Entry _parse(String source, String id) {
   final String? gloss = h1Parts.length > 1
       ? h1Parts.sublist(1).join(' — ').trim()
       : null;
-  if (title.isEmpty) {
+  // `word: hungry` names the entry when the heading is a page title
+  // (`# THE HUNGRY CONTINUUM`).
+  final String word = '${data['word'] ?? ''}'.trim();
+  if (word.isNotEmpty) {
+    title = word;
+  } else if (title.isEmpty) {
     title = _titleFromId(id);
     warnings.add(const ParseWarning(ParseWarningKind.missingTitle));
   }

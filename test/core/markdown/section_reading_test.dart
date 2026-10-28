@@ -168,6 +168,23 @@ void main() {
     expect((rows.first.label, rows.first.text), ('Mandarin', '论证结构'));
   });
 
+  test('a tiered Continuum Matrix reads as rungs, named by `word:`', () {
+    final Entry e = parseEntry(
+      File('test/fixtures/corpus/tiered-continuum.md').readAsStringSync(),
+      fileName: 'hungry-continuum-seed.md',
+    );
+    expect(e.title, 'hungry');
+    final Section matrix = e.sections.firstWhere(
+      (s) => roleOf(s) == SectionRole.seedContinuum,
+    );
+    final List<ContinuumStep> steps = continuumSteps(matrix, e)!;
+    expect(steps.map((s) => s.rank), <int>[1, 2, 4, 5, 7, 9, 11, 12, 14, 15]);
+    expect(steps.where((s) => s.seed).map((s) => s.word), <String>['hungry']);
+    expect(steps.first.note, startsWith('Very mild, transient'));
+    expect(steps.where((s) => s.tier != null), hasLength(5));
+    expect(steps.first.tier, startsWith('LOW TIER'));
+  });
+
   test("the client's Dense Obsidian exemplar reads as dictionary sections", () {
     final Entry e = parseEntry(
       File('test/fixtures/corpus/dense-obsidian.md').readAsStringSync(),

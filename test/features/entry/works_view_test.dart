@@ -521,6 +521,28 @@ void main() {
     expect(code.center.dx, moreOrLessEquals(p.center.dx, epsilon: 1));
   });
 
+  testWidgets('searching hungry opens its tiered continuum ladder', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'hungry');
+    expect(_title(tester), 'hungry');
+    await _openWorks(tester);
+    final ladder = find.byKey(UiKeys.seedContinuum);
+    await tester.ensureVisible(ladder);
+    await tester.pumpAndSettle();
+    expect(ladder, findsOneWidget);
+    expect(
+      find.descendant(of: ladder, matching: find.textContaining('LOW TIER')),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(of: ladder, matching: find.text('UNPOPULATED')),
+      findsNothing,
+    );
+    expect(find.byKey(UiKeys.link('ravenous')), findsOneWidget);
+  });
+
   testWidgets('translations sit one language per line', (tester) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await _search(tester, 'epicheirema');
