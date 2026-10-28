@@ -29,10 +29,10 @@ Within the evolution of modern information layout, the Lexomasticon stands as a 
 * [[claustrophobic-archive]]
 
 ## References Related Words
-* [[epicheirema]]
-* [[umbilical-cord]]
-* [[eudiaphoresis]]
-* [[quingentumvirate]]
+* [dictionary-on-steroids]]
+* [word-search]]
+* [[lexical deep dive]]
+* [[word homage]]
 
 ## Continuum Trail
 * [[architectural-core]] -> [[lexical-matrix]] -> [[lexomasticon]]
