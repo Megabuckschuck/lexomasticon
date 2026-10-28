@@ -154,7 +154,7 @@ Entry _parse(String source, String id) {
     type: type,
     tags: _tags(data['tags']),
     isProperNoun: _bool(data['is_proper_noun']),
-    partOfSpeech: pos.isEmpty ? null : pos,
+    partOfSpeech: pos.isNotEmpty ? pos : _posFromLead(sections, title),
     definition: definition,
     related:
         _firstSection(sections, relatedAliases)?.allLinks ?? const <LinkRef>[],
@@ -165,6 +165,19 @@ Entry _parse(String source, String id) {
     },
     warnings: warnings,
   );
+}
+
+/// No `part_of_speech:`: the `*epicheirema (noun), plural: …*` line under
+/// the title.
+String? _posFromLead(List<Section> sections, String title) {
+  if (sections.isEmpty || sections.first.heading.isNotEmpty) {
+    return null;
+  }
+  final RegExpMatch? m = RegExp(
+    '^[*_\\s]*${RegExp.escape(title)}[*_\\s]*\\(([^)]{1,30})\\)',
+    caseSensitive: false,
+  ).firstMatch(sections.first.rawBody.trim());
+  return m?.group(1)!.trim();
 }
 
 /// `Elementary Definition: ` before the first of four numbered definitions.

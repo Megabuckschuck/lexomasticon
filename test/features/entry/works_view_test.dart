@@ -125,13 +125,23 @@ void main() {
     await _openWorks(tester);
 
     expect(_headings(tester), <String>[
-      'Etymology',
-      'Definition',
-      'The Works',
-      'Synonyms',
-      'Antonyms',
-      'References Related Words',
-      'Continuum Trail',
+      'etymology',
+      'definitions',
+      'usage examples',
+      'pronunciation',
+      'lexical family',
+      'rhyming words',
+      'synonyms',
+      'antonyms',
+      'homophones / homonyms',
+      'human quality mapping',
+      'search matches',
+      'word-game metadata',
+      'Morse Code',
+      'Global Translations',
+      'Lexomasticon continuum',
+      'discovery value',
+      'versioning',
     ]);
     // The header stays; the Surface's definition line and box don't repeat.
     expect(_title(tester), 'epicheirema');
@@ -409,16 +419,16 @@ void main() {
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
-    await _search(tester, 'justice');
+    await _search(tester, 'liberty');
     await tester.tap(find.byKey(UiKeys.homeAnchor));
     await tester.pumpAndSettle();
     await _search(tester, 'deception');
     await _openWorks(tester);
     await tester.tap(find.byKey(UiKeys.recentWordsButton));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(UiKeys.recentWord('justice')));
+    await tester.tap(find.byKey(UiKeys.recentWord('liberty')));
     await tester.pumpAndSettle();
-    expect(_title(tester), 'justice');
+    expect(_title(tester), 'liberty');
     expect(find.byKey(UiKeys.worksView), findsNothing);
   });
 
@@ -432,7 +442,7 @@ void main() {
     tester.state<NavigatorState>(find.byType(Navigator)).pop();
     await tester.pumpAndSettle();
     expect(find.byKey(UiKeys.searchBubble), findsOneWidget);
-    await _search(tester, 'justice');
+    await _search(tester, 'liberty');
     await _tap(tester, find.byKey(UiKeys.navBack));
     expect(_title(tester), 'epicheirema');
     expect(find.byKey(UiKeys.worksView), findsOneWidget);

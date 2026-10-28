@@ -107,8 +107,8 @@ void main() {
 
     // A new search from Home adds to the trail.
     await _tap(tester, UiKeys.homeAnchor);
-    await _search(tester, 'justice');
-    expect(_title(tester), 'justice');
+    await _search(tester, 'liberty');
+    expect(_title(tester), 'liberty');
     await _tap(tester, UiKeys.navBack);
     expect(_title(tester), 'epicheirema');
   });

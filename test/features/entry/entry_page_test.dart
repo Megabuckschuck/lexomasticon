@@ -47,7 +47,7 @@ void main() {
     expect(_textOf(tester, UiKeys.entryPartOfSpeech), 'epicheirema (noun)');
     expect(
       _textOf(tester, UiKeys.entryDefinition),
-      startsWith('epicheirema — A sophisticated form of syllogism'),
+      'epicheirema — A reasoned argument used to support a conclusion.',
     );
     expect(find.textContaining('Elementary Definition'), findsNothing);
     // The word opens the body, in the crimson accent.
@@ -71,7 +71,8 @@ void main() {
           )
           .textSpan!
           .toPlainText(includeSemanticsLabels: false),
-      'Related Entries: dialectic • syllogism • prosyllogism • aristotle',
+      'Related Entries: Enthymeme • Syllogism • Dialectic • Ratiocination • '
+      'Sophism • Logomachy • Epicheirema',
     );
     expect(find.text(_copy.entryWorksButton), findsOneWidget);
     for (final text in _allText(tester)) {
