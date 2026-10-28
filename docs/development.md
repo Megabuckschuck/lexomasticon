@@ -116,8 +116,9 @@ dart run tool/corpus_report.dart   # what the engine reads from each entry, and 
 ```
 
 `sync_corpus` copies every root file whose front matter has a `type:` key, or
-that has no front matter and a `**Definitions**` / `**Etymology**` line (the
-client's "Dense Obsidian" layout, pasted straight from Obsidian), to
+that has no front matter and a `**Definitions**` / `**Etymology**` line or a
+`### definitions` / `### etymology` heading (the client's "Dense Obsidian"
+layouts, pasted straight from Obsidian), to
 `assets/corpus/<slug>.md` (slug = the file name lowercased, spaces turned into
 `-`, extension removed) and deletes stale copies. It accepts the client's
 common slips: a misspelt extension (`,md`, `.MD`, `.markdown`, none; these are
@@ -145,6 +146,12 @@ synonyms, antonyms and rhyming words open like links. A `Seed Continuum`
 section of `* 13. ultimatum (baseline anchor: …)` lines shows as a 1–15
 ladder (`test/fixtures/corpus/seed-continuum.md`): missing ranks stay out, the
 entry's own word or the `baseline anchor` is the highlighted seed.
+
+With no `#` title, a first `## word` heading that matches the file name is
+the title and its `###` headings are the sections
+(`test/fixtures/corpus/headed-obsidian.md`). Morse letters and codes may sit
+on adjacent lines, and translations written as `Mandarin • 论证结构` lines show
+as one row per language.
 
 ## 5. Testing
 

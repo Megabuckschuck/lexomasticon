@@ -2,6 +2,7 @@ import 'package:lexomasticon/core/markdown/front_matter.dart';
 import 'package:lexomasticon/core/markdown/markdown_blocks.dart';
 import 'package:lexomasticon/core/markdown/markdown_text.dart';
 import 'package:lexomasticon/core/markdown/section_aliases.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 
 const String _defaultType = 'lexical_seed';
@@ -124,7 +125,7 @@ Entry _parse(String source, String id) {
   }
   final String pos = '${data['part_of_speech'] ?? ''}'.trim();
 
-  final (String? h1, List<Section> sections) = _body(fm.body);
+  final (String? h1, List<Section> sections) = _body(fm.body, id);
   // `# abuse — the repeated violation…`: the word, then a one-line gloss.
   final List<String> h1Parts = (h1 ?? '').split(_titleGloss);
   String title = h1Parts.first.trim();
@@ -179,8 +180,11 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
 
 /// The H1 (plain text) and the sections, in order. Headings inside code
 /// fences are content.
-(String?, List<Section>) _body(List<String> lines) {
+(String?, List<Section>) _body(List<String> lines, String id) {
   String? title;
+  // No `#` title but `## epicheirema` names the file: that is the title and
+  // its `###` headings are the sections, one level up.
+  int shift = 0;
   final List<Section> sections = <Section>[];
   _SectionBuilder top = _SectionBuilder('', 2);
   _SectionBuilder? sub;
@@ -209,8 +213,17 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
     } else if (!inFence) {
       final RegExpMatch? m = _heading.firstMatch(line);
       if (m != null) {
-        final int level = m.group(1)!.length;
         final String text = MarkdownText.toPlain(m.group(2)!);
+        if (title == null &&
+            sections.isEmpty &&
+            top.heading.isEmpty &&
+            m.group(1)!.length == 2 &&
+            normalizeKey(text) == normalizeKey(id)) {
+          title = text;
+          shift = 1;
+          continue;
+        }
+        final int level = m.group(1)!.length - shift;
         if (level == 1 && title == null) {
           title = text;
           continue;

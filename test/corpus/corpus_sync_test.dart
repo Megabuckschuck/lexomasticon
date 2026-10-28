@@ -34,11 +34,14 @@ void main() {
     File(
       '${dir.path}/dense.md',
     ).writeAsStringSync('# DENSE\n\n**Etymology** From Latin.\n');
+    File(
+      '${dir.path}/headed.md',
+    ).writeAsStringSync('markdown\n## headed\n\n### etymology\nFrom Greek.\n');
     File('${dir.path}/plain.md').writeAsStringSync('# plain\n\nJust notes.\n');
     final plan = planCorpus(dir);
     expect(
       plan.included.keys,
-      unorderedEquals(<String>['dense', 'noted', 'typo', 'word-one']),
+      unorderedEquals(<String>['dense', 'headed', 'noted', 'typo', 'word-one']),
     );
     expect(
       plan.skipped,

@@ -164,7 +164,8 @@ class _SectionView extends StatelessWidget {
       },
       SectionRole.definitions ||
       SectionRole.usage ||
-      SectionRole.translations => switch (labelledRows(blocks)) {
+      SectionRole.translations => switch (labelledRows(blocks) ??
+          (role == SectionRole.translations ? dotRows(section) : null)) {
         final List<LabelledRow> rows => _LabelledRows(
           rows,
           key: role == SectionRole.definitions

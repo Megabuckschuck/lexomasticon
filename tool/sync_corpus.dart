@@ -36,8 +36,9 @@ class CorpusPlan {
   final List<String> nearMisses = <String>[];
 }
 
+// `**Etymology**` labels, or `### etymology` headings as in Epicheirema.md.
 final RegExp _denseLabel = RegExp(
-  r'^\*\*(?:definitions?|etymology)\*\*',
+  r'^(?:\*\*(?:definitions?|etymology)\*\*|#{2,6}\s*(?:definitions?|etymology)\s*$)',
   caseSensitive: false,
   multiLine: true,
 );

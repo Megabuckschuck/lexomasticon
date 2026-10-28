@@ -197,8 +197,9 @@ final RegExp _morseCode = RegExp(r'^[.·\-−–—_]+$');
 /// Morse as (letter, code) pairs when the section holds a line of letters
 /// and a line of as many codes (`E P I C …` over `. .--. .. -.-. …`).
 List<(String, String)>? morsePairs(Section section) {
+  // By line, not block: the letters and codes may sit on adjacent lines.
   final List<List<String>> rows = <List<String>>[
-    for (final b in section.blocks) b.plainText.trim().split(RegExp(r'\s+')),
+    for (final String l in _lines(section)) l.split(RegExp(r'\s+')),
   ];
   for (int i = 0; i + 1 < rows.length; i++) {
     final List<String> letters = rows[i];
@@ -213,6 +214,27 @@ List<(String, String)>? morsePairs(Section section) {
   }
   return null;
 }
+
+final RegExp _dotRow = RegExp(r'^([^•·:]{1,40}?)\s*[•·]\s*(.+)$');
+
+/// `Mandarin • 论证结构` lines as labelled rows, one per line; null unless
+/// every line is one.
+List<LabelledRow>? dotRows(Section section) {
+  final List<LabelledRow> rows = <LabelledRow>[];
+  for (final String l in _lines(section)) {
+    final RegExpMatch? m = _dotRow.firstMatch(l);
+    if (m == null) {
+      return null;
+    }
+    rows.add(LabelledRow(m.group(1)!, <MdRun>[MdRun(m.group(2)!.trim())]));
+  }
+  return rows.isEmpty ? null : rows;
+}
+
+List<String> _lines(Section section) => <String>[
+  for (final String l in section.rawBody.split('\n'))
+    if (l.trim().isNotEmpty) l.trim(),
+];
 
 /// One rung of a 1–15 Seed Continuum: `* 13. ultimatum (baseline anchor: …)`.
 class ContinuumStep {

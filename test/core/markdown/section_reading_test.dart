@@ -145,6 +145,29 @@ void main() {
     }
   });
 
+  test('a file titled by `## word` reads its `###` headings as sections', () {
+    final Entry e = parseEntry(
+      File('test/fixtures/corpus/headed-obsidian.md').readAsStringSync(),
+      fileName: 'Epicheirema.md',
+    );
+    expect(e.title, 'epicheirema');
+    expect(e.definition, 'A reasoned argument used to support a conclusion.');
+    expect(e.related, hasLength(7));
+    final Map<String, Section> byHeading = <String, Section>{
+      for (final s in e.sections) s.heading.toLowerCase(): s,
+    };
+    expect(roleOf(byHeading['definitions']!), SectionRole.definitions);
+    expect(labelledRows(byHeading['definitions']!.blocks), hasLength(4));
+    expect(
+      roleOf(byHeading['lexomasticon continuum']!),
+      SectionRole.continuumTrail,
+    );
+    expect(morsePairs(byHeading['morse code']!), hasLength(11));
+    final List<LabelledRow> rows = dotRows(byHeading['global translations']!)!;
+    expect(rows, hasLength(21));
+    expect((rows.first.label, rows.first.text), ('Mandarin', '论证结构'));
+  });
+
   test("the client's Dense Obsidian exemplar reads as dictionary sections", () {
     final Entry e = parseEntry(
       File('test/fixtures/corpus/dense-obsidian.md').readAsStringSync(),
