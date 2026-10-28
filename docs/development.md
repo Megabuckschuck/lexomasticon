@@ -141,7 +141,10 @@ label from `inlineSectionLabels` (`**Etymology** From Greek…`), a
 `<details><summary>` dropdown and a `> [!info]- Title` callout each start a
 section. In The Works, Morse code written as a line of letters over a line of
 codes shows as a grid with each code under its letter, and plain `a • b • c`
-synonyms, antonyms and rhyming words open like links.
+synonyms, antonyms and rhyming words open like links. A `Seed Continuum`
+section of `* 13. ultimatum (baseline anchor: …)` lines shows as a 1–15
+ladder (`test/fixtures/corpus/seed-continuum.md`): missing ranks stay out, the
+entry's own word or the `baseline anchor` is the highlighted seed.
 
 ## 5. Testing
 

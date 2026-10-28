@@ -152,6 +152,10 @@ class _SectionView extends StatelessWidget {
         final List<(String, String)> pairs => _MorseGrid(pairs),
         null => _blocks(blocks),
       },
+      SectionRole.seedContinuum => switch (continuumSteps(section, entry)) {
+        final List<ContinuumStep> steps => _SeedLadder(steps),
+        null => _blocks(blocks),
+      },
       SectionRole.wordList => switch (wordLinks(blocks)) {
         final List<LinkRef> links => _LinkWrap(<Widget>[
           for (final l in links) LinkWord(label: l.label, link: l),
@@ -319,6 +323,63 @@ class _TrailRow extends StatelessWidget {
                 )
               : LinkWord(label: tokens[i].label, link: tokens[i].link),
         ],
+      ],
+    );
+  }
+}
+
+/// A Seed Continuum as a ladder: rank, then the word (a link, or bold
+/// crimson for the seed) over its tier note. Ranks the author left out stay out.
+class _SeedLadder extends StatelessWidget {
+  const _SeedLadder(this.steps);
+
+  final List<ContinuumStep> steps;
+
+  @override
+  Widget build(BuildContext context) {
+    final spacing = context.design.spacing;
+    final styles = context.styles;
+    return Table(
+      key: UiKeys.seedContinuum,
+      columnWidths: const <int, TableColumnWidth>{
+        0: IntrinsicColumnWidth(),
+        1: FlexColumnWidth(),
+      },
+      defaultVerticalAlignment: TableCellVerticalAlignment.baseline,
+      textBaseline: TextBaseline.alphabetic,
+      children: <TableRow>[
+        for (final step in steps)
+          TableRow(
+            children: <Widget>[
+              Padding(
+                padding: EdgeInsets.only(
+                  right: spacing.chipGap,
+                  bottom: spacing.entryTitleGap,
+                ),
+                child: Text(step.rank.toString(), style: styles.rowLabel),
+              ),
+              Padding(
+                padding: EdgeInsets.only(bottom: spacing.entryTitleGap),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisSize: MainAxisSize.min,
+                  children: <Widget>[
+                    step.seed
+                        ? Semantics(
+                            selected: true,
+                            child: Text(step.word, style: styles.entryHeadword),
+                          )
+                        : LinkWord(
+                            label: step.word,
+                            link: LinkRef(step.word, step.word),
+                          ),
+                    if (step.note case final String note)
+                      Text(note, style: styles.entryMeta),
+                  ],
+                ),
+              ),
+            ],
+          ),
       ],
     );
   }

@@ -62,6 +62,7 @@ const Set<String> inlineSectionLabels = <String>{
   'translations',
   'lexomasticon continuum',
   'continuum trail',
+  'seed continuum',
   'discovery value',
   'versioning',
 };

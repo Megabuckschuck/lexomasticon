@@ -219,4 +219,43 @@ void main() {
     expect(e.sections.single.heading, 'Morse Code');
     expect(roleOf(e.sections.single), SectionRole.morse);
   });
+
+  test('a written Seed Continuum reads as ranked rungs, gaps kept', () {
+    final Entry e = parseEntry(
+      File('test/fixtures/corpus/seed-continuum.md').readAsStringSync(),
+      fileName: 'ultimatum.md',
+    );
+    final Section s = e.sections.firstWhere(
+      (s) => roleOf(s) == SectionRole.seedContinuum,
+    );
+    final List<ContinuumStep> steps = continuumSteps(s, e)!;
+    expect(steps.map((s) => s.rank), <int>[
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+    ]);
+    expect(steps.first.word, 'plea');
+    expect(steps.first.note, startsWith('low tier: a humble'));
+    expect(steps.where((s) => s.seed).map((s) => s.word), <String>[
+      'ultimatum',
+    ]);
+    // The eager example's bold rungs read the same.
+    final Entry eager = _entry(
+      '## Seed Continuum\n* ** 7. eager** (baseline anchor: x)\n* ** 8. earnest** (high-middle tier: y)\n',
+      id: 'eager',
+    );
+    expect(
+      continuumSteps(eager.sections.single, eager).toString(),
+      '[7 *eager*, 8 earnest]',
+    );
+  });
 }

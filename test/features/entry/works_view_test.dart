@@ -107,6 +107,7 @@ CorpusIndex _withFixtures() => CorpusIndex(<Entry>[
     'bypass-adage',
     'level-sections',
     'dense-obsidian',
+    'seed-continuum',
   ])
     parseEntry(
       File('test/fixtures/corpus/$name.md').readAsStringSync(),
@@ -508,5 +509,30 @@ void main() {
     );
     expect(code.top, greaterThanOrEqualTo(p.bottom));
     expect(code.center.dx, moreOrLessEquals(p.center.dx, epsilon: 1));
+  });
+
+  testWidgets('a Seed Continuum shows as a 1–15 ladder, seed highlighted', (
+    tester,
+  ) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withFixtures()),
+    );
+    await _search(tester, 'seed continuum');
+    await _openWorks(tester);
+    final ladder = find.byKey(UiKeys.seedContinuum);
+    expect(ladder, findsOneWidget);
+    expect(
+      find.descendant(of: ladder, matching: find.text('13')),
+      findsOneWidget,
+    );
+    expect(find.descendant(of: ladder, matching: find.text('4')), findsNothing);
+    expect(find.byKey(UiKeys.link('plea')), findsOneWidget);
+    expect(find.byKey(UiKeys.link('ultimatum')), findsNothing);
+    final plea = tester.getRect(find.byKey(UiKeys.link('plea')));
+    final coercion = tester.getRect(find.byKey(UiKeys.link('coercion')));
+    expect(coercion.left, moreOrLessEquals(plea.left, epsilon: 1));
+    expect(coercion.top, greaterThan(plea.top));
   });
 }

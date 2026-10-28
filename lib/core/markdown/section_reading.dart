@@ -14,6 +14,7 @@ enum SectionRole {
   translations,
   continuumTrail,
   wordList,
+  seedContinuum,
   generic,
 }
 
@@ -47,6 +48,11 @@ const Map<SectionRole, Set<String>> roleAliases = <SectionRole, Set<String>>{
     'lexomasticon continuum',
   },
   SectionRole.wordList: <String>{'synonyms', 'antonyms', 'rhyming words'},
+  SectionRole.seedContinuum: <String>{
+    'seed continuum',
+    'the seed continuum',
+    'continuum',
+  },
 };
 
 SectionRole roleOf(Section section) {
@@ -206,6 +212,45 @@ List<(String, String)>? morsePairs(Section section) {
     }
   }
   return null;
+}
+
+/// One rung of a 1–15 Seed Continuum: `* 13. ultimatum (baseline anchor: …)`.
+class ContinuumStep {
+  const ContinuumStep(this.rank, this.word, this.note, {this.seed = false});
+
+  final int rank;
+  final String word;
+  final String? note;
+
+  /// The calibration anchor: the entry's own word or a `baseline anchor`.
+  final bool seed;
+
+  @override
+  String toString() => '$rank ${seed ? '*$word*' : word}';
+}
+
+final RegExp _step = RegExp(r'^(\d{1,2})[.)]\s*([^()]+?)\s*(?:\((.*)\))?\s*$');
+final RegExp _anchorNote = RegExp(r'^\s*baseline anchor', caseSensitive: false);
+
+/// The rungs written in [section], in file order; null when there are none.
+List<ContinuumStep>? continuumSteps(Section section, Entry current) {
+  final Set<String> self = <String>{
+    normalizeKey(current.id),
+    normalizeKey(current.title),
+  };
+  final List<ContinuumStep> steps = <ContinuumStep>[
+    for (final b in section.blocks)
+      if (_step.firstMatch(b.plainText.trim()) case final RegExpMatch m)
+        ContinuumStep(
+          int.parse(m.group(1)!),
+          m.group(2)!.trim(),
+          m.group(3)?.trim(),
+          seed:
+              _anchorNote.hasMatch(m.group(3) ?? '') ||
+              self.contains(normalizeKey(m.group(2)!)),
+        ),
+  ];
+  return steps.isEmpty ? null : steps;
 }
 
 /// One stop of the Continuum Trail.

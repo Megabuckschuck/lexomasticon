@@ -29,6 +29,7 @@ abstract final class UiKeys {
   static const Key definitionsMatrix = ValueKey<String>('definitionsMatrix');
   static const Key continuumTrail = ValueKey<String>('continuumTrail');
   static const Key morseGrid = ValueKey<String>('morseGrid');
+  static const Key seedContinuum = ValueKey<String>('seedContinuum');
   static const Key designPanel = ValueKey<String>('designPanel');
   static const Key designPanelReset = ValueKey<String>('designPanelReset');
   static const Key designPanelDone = ValueKey<String>('designPanelDone');
