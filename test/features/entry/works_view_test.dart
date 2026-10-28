@@ -521,6 +521,37 @@ void main() {
     expect(code.center.dx, moreOrLessEquals(p.center.dx, epsilon: 1));
   });
 
+  testWidgets('translations sit one language per line', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+    await _openWorks(tester);
+    await _tap(tester, find.text('Global Translations'));
+    final rows = find.byKey(UiKeys.translationRows);
+    expect(rows, findsOneWidget);
+    final lang = tester.getRect(
+      find.descendant(of: rows, matching: find.text('Mandarin')),
+    );
+    final word = tester.getRect(
+      find.descendant(of: rows, matching: find.textContaining('论证结构')),
+    );
+    expect(word.left, greaterThan(lang.right));
+    expect(word.center.dy, moreOrLessEquals(lang.center.dy, epsilon: 4));
+  });
+
+  testWidgets('Recent History rows use the row height setting', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+    await _search(tester, 'liberty');
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    final a = tester.getRect(find.byKey(UiKeys.recentWord('liberty')));
+    final b = tester.getRect(find.byKey(UiKeys.recentWord('epicheirema')));
+    expect(
+      b.top - a.top,
+      moreOrLessEquals(kDefaultDesignConfig.sizes.recentItemHeight, epsilon: 1),
+    );
+  });
+
   testWidgets('a Seed Continuum shows as a 1–15 ladder, seed highlighted', (
     tester,
   ) async {

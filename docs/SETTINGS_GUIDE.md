@@ -90,6 +90,7 @@ Setting names are written as `group.name` (for example `copy.tagline`).
 | Greyed-out `<` and `>` | `colors.navDisabled` | `#4A4F57` | Nothing to go back or forward to |
 | Recent Words menu outline | `colors.menuBorder` | `#6B717C` | History menu |
 | Recent Words menu position: shift right / gap above the button | `sizes.recentMenuShiftX`, `sizes.recentMenuLift` | `24`, `8` | History menu |
+| Recent History: height of each word row | `sizes.recentItemHeight` | `36` | History menu |
 | Crimson accent | `colors.accentCrimson` | `#C2414B` | Muted crimson |
 | Purple accent | `colors.accentPurple` | `#8B6CEF` | Obsidian-like purple |
 | **Which accent is used** | `accent` | `crimson` | `crimson` or `purple` |

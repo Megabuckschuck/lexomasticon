@@ -151,7 +151,8 @@ With no `#` title, a first `## word` heading that matches the file name is
 the title and its `###` headings are the sections
 (`test/fixtures/corpus/headed-obsidian.md`). Morse letters and codes may sit
 on adjacent lines, and translations written as `Mandarin • 论证结构` lines show
-as one row per language.
+as one row per language. Translations always show one line per language,
+the words lined up after the longest language name.
 
 ## 5. Testing
 

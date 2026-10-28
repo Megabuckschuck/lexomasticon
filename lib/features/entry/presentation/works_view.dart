@@ -162,10 +162,14 @@ class _SectionView extends StatelessWidget {
         ]),
         null => _blocks(blocks),
       },
-      SectionRole.definitions ||
-      SectionRole.usage ||
       SectionRole.translations => switch (labelledRows(blocks) ??
-          (role == SectionRole.translations ? dotRows(section) : null)) {
+          dotRows(section)) {
+        final List<LabelledRow> rows => _InlineRows(rows),
+        null => MarkdownBody(blocks, leading: leading),
+      },
+      SectionRole.definitions || SectionRole.usage => switch (labelledRows(
+        blocks,
+      )) {
         final List<LabelledRow> rows => _LabelledRows(
           rows,
           key: role == SectionRole.definitions
@@ -252,6 +256,46 @@ class _LabelledRows extends StatelessWidget {
           SizedBox(height: spacing.entryTitleGap),
           LinkedText(runs: rows[i].runs, leading: i == 0 ? leading : null),
         ],
+      ],
+    );
+  }
+}
+
+/// Translations: one line per language, the words lined up after the
+/// longest language name.
+class _InlineRows extends StatelessWidget {
+  const _InlineRows(this.rows);
+
+  final List<LabelledRow> rows;
+
+  @override
+  Widget build(BuildContext context) {
+    final spacing = context.design.spacing;
+    return Table(
+      key: UiKeys.translationRows,
+      columnWidths: const <int, TableColumnWidth>{
+        0: IntrinsicColumnWidth(),
+        1: FlexColumnWidth(),
+      },
+      defaultVerticalAlignment: TableCellVerticalAlignment.baseline,
+      textBaseline: TextBaseline.alphabetic,
+      children: <TableRow>[
+        for (final row in rows)
+          TableRow(
+            children: <Widget>[
+              Padding(
+                padding: EdgeInsets.only(
+                  right: spacing.chipGap,
+                  bottom: spacing.entryTitleGap,
+                ),
+                child: Text(row.label, style: context.styles.rowLabel),
+              ),
+              Padding(
+                padding: EdgeInsets.only(bottom: spacing.entryTitleGap),
+                child: LinkedText(runs: row.runs),
+              ),
+            ],
+          ),
       ],
     );
   }

@@ -41,6 +41,10 @@ class RecentWordsButton extends StatelessWidget {
           MenuItemButton(
             key: UiKeys.recentWord(recent.word),
             onPressed: () => context.read<SearchCubit>().search(recent.word),
+            style: MenuItemButton.styleFrom(
+              minimumSize: Size(0, design.sizes.recentItemHeight),
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+            ),
             child: Text(fixCase(recent.word), style: styles.entryBody),
           ),
       ],
