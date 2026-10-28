@@ -213,7 +213,7 @@ until then it shows the placeholder.
 
 The history button beside Home opens **Recent History**: the last 10 words
 searched or tapped as links, newest first, with no repeats. A word with no entry
-is not added. Each word drops off 24 hours after it was last used.
+is not added. Each word drops off a week after it was last used.
 Tapping a word opens its entry again, from the home page or from an entry page. The button uses the Home icon size and colour. The list is
 kept on the iPad only.
 

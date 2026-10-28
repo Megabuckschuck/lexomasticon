@@ -31,7 +31,7 @@ class RecentWordsCubit extends Cubit<List<RecentWord>> {
        super(_live(initial, (clock ?? DateTime.now)()));
 
   static const int maxWords = 10;
-  static const Duration lifetime = Duration(hours: 24);
+  static const Duration lifetime = Duration(days: 7);
 
   final RecentWordsSaver? _save;
   final DateTime Function() _now;

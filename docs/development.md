@@ -261,7 +261,7 @@ wrong setting fails.
 **Recent Words.** The history button beside Home
 (`lib/features/recent_words/`) lists the last 10 words found by search or
 opened from a link, newest first,
-with no repeats (ignoring case); each drops off 24 hours after it was last used.
+with no repeats (ignoring case); each drops off a week after it was last used.
 `SearchCubit(onSearch:)` records each found entry's title and
 `SearchCubit.search(word)` reruns one. `RecentWordsStore` (`shared_preferences`)
 saves the trail; `bootstrap` loads it, and expired words are dropped on load and
