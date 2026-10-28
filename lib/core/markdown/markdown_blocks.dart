@@ -18,6 +18,13 @@ abstract final class MarkdownBlocks {
   static final RegExp _arrow = RegExp(r'\s*-+>\s*');
   static final RegExp _space = RegExp(r'\s+');
 
+  /// An italic `*…*` cut in two by a wiki-link leaves its `*` as text.
+  static final RegExp _strayStar = RegExp(r'\*');
+
+  /// `**Historical Usage**: …` / `**Latin:** …`: a new row even without a
+  /// blank line above, as Obsidian shows it.
+  static final RegExp _labelLine = RegExp(r'^\*\*[^*]+(?:\*\*\s*:|:\*\*)');
+
   static List<MdBlock> parse(String body) {
     try {
       return _parse(body);
@@ -64,6 +71,9 @@ abstract final class MarkdownBlocks {
         depth = item.group(1)!.replaceAll('\t', '  ').length ~/ 2;
         para.add(line.substring(item.end));
         continue;
+      }
+      if (_labelLine.hasMatch(line.trim())) {
+        flush();
       }
       para.add(line.trim());
     }
@@ -124,7 +134,10 @@ abstract final class MarkdownBlocks {
       final String t = fixCase(
         r.link != null
             ? r.text
-            : r.text.replaceAll(_arrow, ' → ').replaceAll(_space, ' '),
+            : r.text
+                  .replaceAll(_arrow, ' → ')
+                  .replaceAll(_strayStar, '')
+                  .replaceAll(_space, ' '),
       );
       if (t.isEmpty) {
         continue;

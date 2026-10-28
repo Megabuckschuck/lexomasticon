@@ -13,6 +13,7 @@ enum SectionRole {
   morse,
   translations,
   continuumTrail,
+  wordList,
   generic,
 }
 
@@ -31,6 +32,7 @@ const Map<SectionRole, Set<String>> roleAliases = <SectionRole, Set<String>>{
     'usage contexts',
     'usage and contextual application',
     'usage sentences',
+    'usage examples',
     'examples',
   },
   SectionRole.morse: <String>{'morse code', 'morse'},
@@ -42,7 +44,9 @@ const Map<SectionRole, Set<String>> roleAliases = <SectionRole, Set<String>>{
   SectionRole.continuumTrail: <String>{
     'continuum trail',
     'the continuum trail',
+    'lexomasticon continuum',
   },
+  SectionRole.wordList: <String>{'synonyms', 'antonyms', 'rhyming words'},
 };
 
 SectionRole roleOf(Section section) {
@@ -161,6 +165,47 @@ List<LinkRef>? linkRow(List<MdBlock> blocks) {
     }
   }
   return links.isEmpty ? null : links;
+}
+
+final RegExp _dot = RegExp(r'\s*[•·]\s*');
+
+/// A word list's words: its links, or a plain `a • b • c` line split into
+/// words that open like links.
+List<LinkRef>? wordLinks(List<MdBlock> blocks) {
+  final List<LinkRef>? links = linkRow(blocks);
+  if (links != null || blocks.length != 1) {
+    return links;
+  }
+  final MdBlock b = blocks.single;
+  if (b.runs.any((r) => r.link != null) || !_dot.hasMatch(b.plainText)) {
+    return null;
+  }
+  return <LinkRef>[
+    for (final String w in b.plainText.split(_dot))
+      if (w.trim().isNotEmpty) LinkRef(w.trim(), w.trim()),
+  ];
+}
+
+final RegExp _morseCode = RegExp(r'^[.·\-−–—_]+$');
+
+/// Morse as (letter, code) pairs when the section holds a line of letters
+/// and a line of as many codes (`E P I C …` over `. .--. .. -.-. …`).
+List<(String, String)>? morsePairs(Section section) {
+  final List<List<String>> rows = <List<String>>[
+    for (final b in section.blocks) b.plainText.trim().split(RegExp(r'\s+')),
+  ];
+  for (int i = 0; i + 1 < rows.length; i++) {
+    final List<String> letters = rows[i];
+    final List<String> codes = rows[i + 1];
+    if (letters.length == codes.length &&
+        letters.every((l) => l.runes.length == 1) &&
+        codes.every(_morseCode.hasMatch)) {
+      return <(String, String)>[
+        for (int j = 0; j < letters.length; j++) (letters[j], codes[j]),
+      ];
+    }
+  }
+  return null;
 }
 
 /// One stop of the Continuum Trail.

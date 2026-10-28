@@ -106,6 +106,7 @@ CorpusIndex _withFixtures() => CorpusIndex(<Entry>[
     'bypass-encyclopedia',
     'bypass-adage',
     'level-sections',
+    'dense-obsidian',
   ])
     parseEntry(
       File('test/fixtures/corpus/$name.md').readAsStringSync(),
@@ -468,5 +469,44 @@ void main() {
       await tester.tap(find.byKey(UiKeys.homeAnchor));
       await tester.pumpAndSettle();
     }
+  });
+
+  testWidgets("the client's Dense Obsidian exemplar shows as dictionary "
+      'sections, Morse letters over their codes', (tester) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withFixtures()),
+    );
+    await _search(tester, 'dense obsidian');
+    await _openWorks(tester);
+    expect(
+      _headings(tester),
+      containsAllInOrder(<String>[
+        'Etymology',
+        'Definitions',
+        'Usage Examples',
+        'Synonyms',
+        'Morse Code',
+        'Global Translations',
+        'Lexomasticon Continuum',
+      ]),
+    );
+    expect(find.byKey(UiKeys.definitionsMatrix), findsOneWidget);
+    expect(find.byKey(UiKeys.continuumTrail), findsOneWidget);
+    expect(find.byKey(UiKeys.link('argument')), findsOneWidget);
+
+    final morse = find.byKey(UiKeys.morseGrid);
+    expect(morse, findsNothing);
+    await _tap(tester, find.text('Morse Code'));
+    expect(morse, findsOneWidget);
+    final p = tester.getRect(
+      find.descendant(of: morse, matching: find.text('P')),
+    );
+    final code = tester.getRect(
+      find.descendant(of: morse, matching: find.text('.--.')),
+    );
+    expect(code.top, greaterThanOrEqualTo(p.bottom));
+    expect(code.center.dx, moreOrLessEquals(p.center.dx, epsilon: 1));
   });
 }

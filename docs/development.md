@@ -115,7 +115,9 @@ dart run tool/sync_corpus.dart     # same as the build phase; run it before `flu
 dart run tool/corpus_report.dart   # what the engine reads from each entry, and link targets with no entry yet
 ```
 
-`sync_corpus` copies every root file whose front matter has a `type:` key to
+`sync_corpus` copies every root file whose front matter has a `type:` key, or
+that has no front matter and a `**Definitions**` / `**Etymology**` line (the
+client's "Dense Obsidian" layout, pasted straight from Obsidian), to
 `assets/corpus/<slug>.md` (slug = the file name lowercased, spaces turned into
 `-`, extension removed) and deletes stale copies. It accepts the client's
 common slips: a misspelt extension (`,md`, `.MD`, `.markdown`, none; these are
@@ -132,6 +134,14 @@ A build only contains the files that existed when it was made. Milestone 5
 
 `yaml` and `markdown` (both pure Dart, no pods) are used by the parser in
 `lib/core/markdown/`.
+
+The parser also reads the Dense Obsidian layout
+(`test/fixtures/corpus/dense-obsidian.md`): a paragraph opening with a bold
+label from `inlineSectionLabels` (`**Etymology** From Greek…`), a
+`<details><summary>` dropdown and a `> [!info]- Title` callout each start a
+section. In The Works, Morse code written as a line of letters over a line of
+codes shows as a grid with each code under its letter, and plain `a • b • c`
+synonyms, antonyms and rhyming words open like links.
 
 ## 5. Testing
 

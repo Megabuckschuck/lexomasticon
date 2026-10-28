@@ -148,6 +148,16 @@ class _SectionView extends StatelessWidget {
     final leading = lead ? _runIn(context, entry) : null;
     final Widget main = switch (role) {
       SectionRole.continuumTrail => _TrailRow(continuumTokens(section, entry)),
+      SectionRole.morse => switch (morsePairs(section)) {
+        final List<(String, String)> pairs => _MorseGrid(pairs),
+        null => _blocks(blocks),
+      },
+      SectionRole.wordList => switch (wordLinks(blocks)) {
+        final List<LinkRef> links => _LinkWrap(<Widget>[
+          for (final l in links) LinkWord(label: l.label, link: l),
+        ]),
+        null => _blocks(blocks),
+      },
       SectionRole.definitions ||
       SectionRole.usage ||
       SectionRole.translations => switch (labelledRows(blocks)) {
@@ -309,6 +319,35 @@ class _TrailRow extends StatelessWidget {
                 )
               : LinkWord(label: tokens[i].label, link: tokens[i].link),
         ],
+      ],
+    );
+  }
+}
+
+/// Morse code as cells: each code centred under its own letter, wrapping
+/// as whole letter/code pairs.
+class _MorseGrid extends StatelessWidget {
+  const _MorseGrid(this.pairs);
+
+  final List<(String, String)> pairs;
+
+  @override
+  Widget build(BuildContext context) {
+    final spacing = context.design.spacing;
+    final styles = context.styles;
+    return Wrap(
+      key: UiKeys.morseGrid,
+      spacing: spacing.chipGap,
+      runSpacing: spacing.paragraphGap,
+      children: <Widget>[
+        for (final (letter, code) in pairs)
+          Column(
+            mainAxisSize: MainAxisSize.min,
+            children: <Widget>[
+              Text(letter, style: styles.rowLabel),
+              Text(code, style: styles.entryBody),
+            ],
+          ),
       ],
     );
   }

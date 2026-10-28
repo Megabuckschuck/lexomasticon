@@ -144,4 +144,79 @@ void main() {
       }
     }
   });
+
+  test("the client's Dense Obsidian exemplar reads as dictionary sections", () {
+    final Entry e = parseEntry(
+      File('test/fixtures/corpus/dense-obsidian.md').readAsStringSync(),
+      fileName: 'epicheirema.md',
+    );
+    expect(e.definition, 'A reasoned argument used to support a conclusion.');
+    expect(e.related.map((l) => l.label), contains('Syllogism'));
+    expect(e.related, hasLength(7));
+    final Map<String, Section> byHeading = <String, Section>{
+      for (final s in e.sections) s.heading: s,
+    };
+    expect(
+      byHeading.keys,
+      containsAll(<String>[
+        'Etymology',
+        'Definitions',
+        'Usage Examples',
+        'Pronunciation',
+        'Lexical Family',
+        'Synonyms',
+        'Word-Game Metadata',
+        'Morse Code',
+        'Global Translations',
+        'Lexomasticon Continuum',
+        'Versioning',
+      ]),
+    );
+    expect(
+      labelledRows(byHeading['Definitions']!.blocks)!.map((r) => r.label),
+      <String>[
+        'Elementary Definition',
+        'Standard Definition',
+        'Advanced Definition',
+        'Lexomasticon Definition',
+      ],
+    );
+    expect(roleOf(byHeading['Usage Examples']!), SectionRole.usage);
+    expect(labelledRows(byHeading['Usage Examples']!.blocks), hasLength(4));
+    expect(roleOf(byHeading['Morse Code']!), SectionRole.morse);
+    expect(roleOf(byHeading['Global Translations']!), SectionRole.translations);
+    expect(morsePairs(byHeading['Morse Code']!)!.take(3), <(String, String)>[
+      ('E', '.'),
+      ('P', '.--.'),
+      ('I', '..'),
+    ]);
+    expect(morsePairs(byHeading['Morse Code']!), hasLength(11));
+    expect(
+      wordLinks(byHeading['Synonyms']!.blocks)!.map((l) => l.label),
+      <String>[
+        'argument',
+        'proposition',
+        'demonstration',
+        'proof',
+        'syllogistic argument',
+      ],
+    );
+    expect(
+      continuumTokens(byHeading['Lexomasticon Continuum']!, e).join(' '),
+      'Thought Reason Argument Structured Argument *Epicheirema* '
+      'Formal Logic Persuasion',
+    );
+    // No markup survives as text.
+    for (final s in e.sections) {
+      for (final b in s.blocks) {
+        expect(b.plainText, isNot(matches(RegExp(r'</?\w+>|\*'))));
+      }
+    }
+  });
+
+  test('callout dropdowns open sections too', () {
+    final Entry e = _entry('> [!info]- Morse Code\n> - Letters: U L\n');
+    expect(e.sections.single.heading, 'Morse Code');
+    expect(roleOf(e.sections.single), SectionRole.morse);
+  });
 }

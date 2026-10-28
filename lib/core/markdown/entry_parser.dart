@@ -143,7 +143,7 @@ Entry _parse(String source, String id) {
   // No Definition section (framework and collection files): the heading's
   // gloss, else the file's first paragraph, so the page shows its own text.
   final String? definition =
-      _leadText(defSection?.rawBody) ??
+      _leadText(defSection?.rawBody)?.replaceFirst(_levelLabel, '') ??
       (gloss == null || gloss.isEmpty ? null : gloss) ??
       _leadText(sections.isEmpty ? null : sections.first.rawBody);
 
@@ -165,6 +165,12 @@ Entry _parse(String source, String id) {
     warnings: warnings,
   );
 }
+
+/// `Elementary Definition: ` before the first of four numbered definitions.
+final RegExp _levelLabel = RegExp(
+  r'^(?:elementary|simple)(?: definition)?:\s*',
+  caseSensitive: false,
+);
 
 /// A spaced em or en dash after the word starts a gloss, not the title.
 final RegExp _titleGloss = RegExp(r'\s+[—–]\s+');
@@ -194,7 +200,9 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
     }
   }
 
-  for (final String line in lines) {
+  for (final String line in <String>[
+    for (final String l in lines) ..._obsidianLines(l),
+  ]) {
     final String trimmed = line.trimLeft();
     if (trimmed.startsWith('```') || trimmed.startsWith('~~~')) {
       inFence = !inFence;
@@ -221,6 +229,34 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
   }
   closeTop();
   return (title, sections);
+}
+
+final RegExp _boldLabel = RegExp(r'^\*\*([^*]+?)\*\*:?[ \t]*(.*)$');
+final RegExp _summary = RegExp(
+  r'^\s*<summary>(.*?)</summary>\s*$',
+  caseSensitive: false,
+);
+final RegExp _details = RegExp(r'^\s*</?details>\s*$', caseSensitive: false);
+final RegExp _callout = RegExp(r'^\s*>\s*\[![\w-]+\][-+]?\s*(.+)$');
+
+/// The client's Obsidian markup as plain sections: a paragraph opening with
+/// a bold [inlineSectionLabels] label, a `<details><summary>` dropdown and a
+/// `> [!info]- Title` callout each start a `##` section.
+List<String> _obsidianLines(String line) {
+  if (_details.hasMatch(line)) {
+    return const <String>[''];
+  }
+  final RegExpMatch? m = _summary.firstMatch(line) ?? _callout.firstMatch(line);
+  if (m != null) {
+    return <String>['## ${MarkdownText.toPlain(m.group(1)!)}'];
+  }
+  final RegExpMatch? b = _boldLabel.firstMatch(line.trim());
+  if (b != null &&
+      inlineSectionLabels.contains(normalizeHeading(b.group(1)!))) {
+    final String rest = b.group(2)!.trim();
+    return <String>['## ${b.group(1)!.trim()}', if (rest.isNotEmpty) rest];
+  }
+  return <String>[line];
 }
 
 class _SectionBuilder {
