@@ -68,7 +68,7 @@ Bengali • ভালোবাসা
 Portuguese • amor  
 Russian • любовь  
 Japanese • 愛  
-Punjabi • ਪਿਆਰ  
+Punjabi •  ਪਿਆਰ  
 German • Liebe  
 Indonesian • cinta  
 Vietnamese • tình yêu  
