@@ -225,7 +225,11 @@ throws) turns a file into an `Entry` (`lib/features/corpus/domain/`): the
 title, type, tags, `is_proper_noun`, part of speech, the Surface definition
 and Related Entries (taken from the sections named in `section_aliases.dart`),
 every section in order for The Works, and warnings. `CorpusIndex` finds an
-entry by title or id after `normalizeKey` and suggests prefix matches.
+entry by title or id after `normalizeKey` (`lookup`, used by links) and
+suggests prefix matches; typed searches use `find`, which also forgives edge
+punctuation (`deception.`) and a plural `s`/`es` (`aspersions`). The "No
+entry" line is one ellipsised line, so a pasted wall of text can't fill the
+page.
 `AssetCorpusRepository` lists `assets/corpus/` from the asset manifest and
 parses in `Isolate.run`; `CorpusCubit` (created in `bootstrap`, loaded right
 after `runApp`) exposes `ready`. `SearchCubit.submit` waits for it and emits

@@ -30,6 +30,17 @@ void main() {
     _e('epic'),
   ]);
 
+  test('find forgives edge punctuation and a plural ending', () {
+    expect(index.find('epigram.')?.id, 'epigram');
+    expect(index.find('"Epic?"')?.id, 'epic');
+    expect(index.find('epigrams')?.id, 'epigram');
+    expect(index.find('epics!')?.id, 'epic');
+    expect(index.find('epicheiremas')?.id, 'epicheirema');
+    expect(index.find('epi'), isNull);
+    expect(index.find('...'), isNull);
+    expect(index.lookup('epigrams'), isNull);
+  });
+
   test('lookup ignores case and treats spaces and hyphens alike', () {
     expect(index.lookup('Seismic Pulse'), isNull);
     expect(

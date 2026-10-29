@@ -10,6 +10,7 @@ import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/tokens_copy.dart';
 import 'package:lexomasticon/features/canvas/presentation/canopy/canopy_link_row.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
+import 'package:lexomasticon/features/entry/presentation/entry_page.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
 
 import '../../helpers/pump_app.dart';
@@ -244,6 +245,27 @@ void main() {
       expect(field.focusNode!.hasFocus, isFalse);
       expect(find.text(message), findsNothing);
       expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('a pasted wall of text echoes as one line', (tester) async {
+      await pumpLexomasticon(tester, config: _defaults, size: kIpadLandscape);
+      await tester.enterText(find.byKey(UiKeys.searchField), 'zq ' * 1000);
+      await tester.testTextInput.receiveAction(TextInputAction.search);
+      await tester.pumpAndSettle();
+
+      final notice = tester.getRect(find.byKey(UiKeys.searchNotice));
+      final style = tester.widget<Text>(find.byKey(UiKeys.searchNotice)).style!;
+      expect(notice.height, lessThan(style.fontSize! * 2));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('a plural or a full stop still opens the word', (tester) async {
+      await pumpLexomasticon(tester, config: _defaults, size: kIpadPortrait);
+      await tester.enterText(find.byKey(UiKeys.searchField), 'deceptions.');
+      await tester.testTextInput.receiveAction(TextInputAction.search);
+      await tester.pumpAndSettle();
+      expect(find.byKey(UiKeys.searchNotice), findsNothing);
+      expect(find.byType(EntryPage), findsOneWidget);
     });
 
     testWidgets('Home clears unsubmitted text', (tester) async {

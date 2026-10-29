@@ -40,9 +40,12 @@ class SearchNotice extends StatelessWidget {
 }
 
 class _NoticeText extends StatelessWidget {
-  const _NoticeText(this.text);
+  const _NoticeText(this.text, {this.oneLine = false});
 
   final String text;
+
+  /// A pasted wall of text echoes as one ellipsised line.
+  final bool oneLine;
 
   @override
   Widget build(BuildContext context) {
@@ -51,6 +54,8 @@ class _NoticeText extends StatelessWidget {
       key: UiKeys.searchNotice,
       textAlign: TextAlign.center,
       style: context.styles.notice,
+      maxLines: oneLine ? 1 : null,
+      overflow: oneLine ? TextOverflow.ellipsis : null,
     );
   }
 }
@@ -67,7 +72,10 @@ class _NotFound extends StatelessWidget {
       key: ValueKey<SearchState>(state),
       mainAxisSize: MainAxisSize.min,
       children: <Widget>[
-        _NoticeText(design.copy.notFoundLine(state.query.trim())),
+        _NoticeText(
+          design.copy.notFoundLine(state.query.trim()),
+          oneLine: true,
+        ),
         if (state.suggestions.isNotEmpty)
           Wrap(
             alignment: WrapAlignment.center,
