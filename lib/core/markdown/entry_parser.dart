@@ -127,16 +127,16 @@ Entry _parse(String source, String id) {
   }
   final String pos = '${data['part_of_speech'] ?? ''}'.trim();
 
-  final (String? h1, List<Section> sections) = _body(fm.body, id);
+  // `word: hungry` names the entry when the heading is a page title
+  // (`# THE HUNGRY CONTINUUM`).
+  final String word = '${data['word'] ?? data['word_core'] ?? ''}'.trim();
+  final (String? h1, List<Section> sections) = _body(fm.body, id, word);
   // `# abuse — the repeated violation…`: the word, then a one-line gloss.
   final List<String> h1Parts = (h1 ?? '').split(_titleGloss);
   String title = h1Parts.first.trim();
   final String? gloss = h1Parts.length > 1
       ? h1Parts.sublist(1).join(' — ').trim()
       : null;
-  // `word: hungry` names the entry when the heading is a page title
-  // (`# THE HUNGRY CONTINUUM`).
-  final String word = '${data['word'] ?? data['word_core'] ?? ''}'.trim();
   if (word.isNotEmpty) {
     title = word;
   } else if (title.isEmpty) {
@@ -200,7 +200,7 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
 
 /// The H1 (plain text) and the sections, in order. Headings inside code
 /// fences are content.
-(String?, List<Section>) _body(List<String> lines, String id) {
+(String?, List<Section>) _body(List<String> lines, String id, String word) {
   String? title;
   // No `#` title but `## epicheirema` names the file: that is the title and
   // its `###` headings are the sections, one level up.
@@ -224,9 +224,29 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
     }
   }
 
-  for (final String line in <String>[
+  final List<String> all = <String>[
     for (final String l in lines) ..._obsidianLines(l),
-  ]) {
+  ];
+  // One `##` above `###` sections is the title even when its spelling
+  // differs from the file name (`## aspersion` in `aspersions.md`). Raw
+  // lines: the Morse / translations dropdowns become `##` headings above.
+  final List<int> levels = <int>[];
+  bool fenced = false;
+  for (final String line in lines) {
+    final String t = line.trimLeft();
+    if (t.startsWith('```') || t.startsWith('~~~')) {
+      fenced = !fenced;
+    } else if (!fenced) {
+      final RegExpMatch? h = _heading.firstMatch(line);
+      if (h != null) levels.add(h.group(1)!.length);
+    }
+  }
+  final bool soleH2 =
+      !levels.contains(1) &&
+      levels.where((int l) => l == 2).length == 1 &&
+      levels.contains(3);
+
+  for (final String line in all) {
     final String trimmed = line.trimLeft();
     if (trimmed.startsWith('```') || trimmed.startsWith('~~~')) {
       inFence = !inFence;
@@ -238,7 +258,11 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
             sections.isEmpty &&
             top.heading.isEmpty &&
             m.group(1)!.length == 2 &&
-            normalizeKey(text) == normalizeKey(id)) {
+            // `## ARFARFAN'ARF` in `arfarfan-arf.md`: the front-matter word.
+            (soleH2 ||
+                normalizeKey(text) == normalizeKey(id) ||
+                (word.isNotEmpty &&
+                    normalizeKey(text) == normalizeKey(word)))) {
           title = text;
           shift = 1;
           continue;
