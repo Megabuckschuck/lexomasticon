@@ -1,78 +1,106 @@
 markdown
 ---
-type: lexical_seed
-tags: [cognition, awareness, focus, epistemic-layer]
-is_proper_noun: false
-part_of_speech: noun
-status: fully-formed
-corridor: epistemic-corridor
-emotional_archetype: directed-presence
+type: dictionary-seed
+word_core: attention
+axis_anchor: null
+status: compiled-milestone-3
+target-platform: iPadOS
+version: 40.0
+date: 2026-10-29
 ---
 
-# attention — the selective focus of consciousness
+## ATTENTION
 
-ATTENTION
-Lexeme Sixty-Five
-Status: Fully-Formed
+*attention (noun), plural: attentions* • **9 Letters • Cognitive / Mental Noun • Lexomasticon Continuum Seed: Focus**
 
-## Definition
-Attention is the cognitive mechanism that prioritises specific internal or external inputs while filtering out competing stimuli, governing what enters active consciousness.
+### etymology
+From Old French *attencion*, from Latin *attentio*, a noun of action from the past-participle stem of *attendere*. A compound of *ad-* (to, toward) and *tendere* (to stretch, reach out, or strain). The classical term originally tracked a physical act—stretching or bending the body toward something—before evolving into a mental blueprint for directing cognitive energy, locking the eyes or mind onto a specific focal coordinate [2026-10-29].
 
-## Irreplaceability Test
-Attention cannot be replaced by:
-Awareness — awareness is the broad field of perception; attention is the sharp focus within it.
-Consciousness — consciousness is the state of being awake; attention is the selective tool of that state.
-Concentration — concentration is sustained attention; attention is the immediate act of selection.
+### definitions
+1. Elementary Definition: Looking, listening, or thinking about someone or something very carefully.
+2. Standard Definition: The mental faculty of considerately taking notice of someone or something, or allocating processing resources to a single stimulus.
+3. Advanced Definition: The selective cognitive mechanism of focusing sensory or intellectual energy on specific aspects of the environment while actively filtering out competing noise.
+4. Lexomasticon Definition: The deliberate structural tension of the conscious matrix, whereby cognitive vectors are narrowed, stabilized, and sustained upon a selected operational coordinate.
 
-Conclusion: Attention is irreplaceable because it names the selective gateway of processing.
+### usage examples
+* **Historical Usage**: Early educational academies structured their environments specifically to cultivate deep, long-form attention away from public distractions.
+* **Commercial Usage**: The digital platform adjusted its algorithmic feed to maximize user attention metrics within high-density advertising windows.
+* **Academic Usage**: Neurological scans trace how specific neurotransmitters regulate the stability and duration of visual attention during complex spatial sorting.
+* **Lexomasticon Usage**: Attention serves as the primary currency of thought, proving that systems dissolve into chaos when tracking energy is scattered or unanchored.
 
-## Semantic Silhouette
-Attention includes:
-* [[diffuse-awareness]] — broad, non-selective consciousness
-* [[automatic-processing]] — cognition without deliberate focus
-* [[distraction]] — involuntary shifts of focus
-* [[mind-wandering]] — unguided drift of thoughts
-* [[overload]] — inability to prioritise among competing inputs
+### pronunciation
+*Phonetic: uh-TEN-shun • IPA: /əˈten.ʃən/ • Syllables: at • ten • tion • Primary Stress: ten*
 
-Motion: input → selection → focus → processing
+### lexical family
+* **Root**: Latin tendere ("to stretch, strain, reach out")
+* **Related Entries**: [[Focus]] • [[Concentration]] • [[Vigilance]] • [[Intentness]] • [[Awareness]] • [[Hyperfocus]] • [[Attention]]
+* **Family Theme**: Consciousness • Cognitive Resource • Precision • Energy Allocation
 
-Boundary: Attention sits between perception (input) and cognition (processing), forming the selective gateway of consciousness.
+### rhyming words
+* intention • prevention • invention • convention • retention
 
-## 4. Emotional Archetype
-Attention carries the archetype of Directed Presence — the felt sense of being intentionally engaged with a specific aspect of experience.
+### synonyms
+* concentration • focus • vigilance • heed • observation
 
-Emotional expressions:
-* [[absorption]] — the feeling of being fully engaged
-* [[clarity]] — the sense of sharpening one's mental field
-* [[control]] — the feeling of guiding one's own focus
-* [[immersion]] — being drawn deeply into a task or perception
-* [[precision]] — the emotional tone of targeted awareness
+### antonyms
+* distraction [[Inattention]] • oblivion • negligence • scatter
 
-Core movement: from openness to focus.
+### homophones / homonyms
+* No common English homophones identified • No direct homonyms identified
 
-## 5. Chamber Potential
-Attention contains chambers that expand into full conceptual structures:
-* [[selective-attention]] — choosing among competing stimuli
-* [[sustained-attention]] — maintaining focus over time
-* [[divided-attention]] — managing multiple targets
-* [[executive-control]] — directing attention intentionally
-* [[salience]] — what naturally attracts attention
-* [[distraction]] — forces that pull attention away
-* [[flow]] — total absorption in a task
+### human quality mapping
+* **Associated Traits**: Presence • Alertness • Intentionality • Discipline • Curiosity • Perceptiveness
+* **Associated Archetypes**: Guardian • Observer • Scholar • Sentinel
 
-Each chamber can become a full corridor node.
+### search matches
+* selective cognitive focus • mental resource allocation • sensory processing noise filter • dynamic alertness tracking • intentional situational awareness • neural concentration metrics
 
-## 6. Crosslinks
-Attention links across the Lexomasticon:
-* [[perception]] — attention selects which perceptual inputs are prioritised
-* [[experience]] — attention shapes the felt field of experience
-* [[interpretation]] — attention determines which elements receive meaning
-* [[knowledge]] — attention influences what is learned and remembered
-* [[consciousness]] — attention is the selective function within consciousness
-* [[emotion]] — emotions bias what attention is drawn to
-* [[identity]] — long-term patterns of attention shape selfhood
+### word-game metadata
+* Scrabble Score: 9 • Letter Count: 9 • Unique Letters: 6 • Letter Breakdown: A×1 • T×2 • E×1 • N×2 • I×1 • O×1 • Anagrams: None identified
 
----
+<details>
+<summary><strong>Morse Code</strong></summary>
 
-## Architectural Conclusion
-Attention is the selective gateway of the epistemic corridor — the mechanism that determines what consciousness engages with, what becomes meaningful, and what enters understanding.
+A T T E N T I O N
+.- - - . -. - .. --- -.
+
+</details>
+
+<details>
+<summary><strong>Global Translations</strong></summary>
+
+Mandarin • 注意 / 关注  
+Spanish • atención  
+Hindi • ध्यान  
+Arabic • انتباه / اهتمام  
+French • attention  
+Bengali • মনোযোগ  
+Portuguese • atenção  
+Russian • внимание  
+Japanese • 注意 / 注目  
+Punjabi • ਧਿਆਨ  
+German • Aufmerksamkeit  
+Indonesian • perhatian  
+Vietnamese • sự chú ý  
+Filipino • atensyon  
+Farsi • توجه  
+Tamil • கவனம்  
+Māori • aroha / aro  
+Dutch • aandacht  
+Swedish • uppmärksamhet  
+Norwegian • oppmerksomhet  
+Finnish • tarkkaavaisuus / huomio
+
+</details>
+
+### lexomasticon continuum
+Stimulus → Perception → Selection → Awareness → Focus → Attention → Absorption
+
+### discovery value
+Attention is the active structural frame that determines the quality of human reality. By pinning its etymological lineage directly to "stretching the mind toward an object," the vocabulary framework strips away passive observation and treats focus as an intentional act of mental posture. Beneath information architectures, complex user experiences, high-performance training, and artistic absorption lies the core metric of attention: what you stretch your mind to resolve becomes the master code of your experience.
+
+### versioning
+* **Lexomasticon Edition**: 0.9
+* **Entry Status**: Continuum Seed Established
+* **Corpus Location**: A-Series
+* **Revision State**: Dense Obsidian Format

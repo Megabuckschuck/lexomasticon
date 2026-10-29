@@ -1,81 +1,86 @@
 markdown
----
-type: lexical_seed
-tags: [psychology, behavior, shadow-corridor, ethics]
-is_proper_noun: false
-part_of_speech: noun
-lexeme_number: 59
-status: "fully-formed"
-corridor: "shadow-corridor"
-emotional_archetype: "false-light"
----
+## deception
 
-# deception
+*deception (noun), plural: deceptions* • **9 Letters • Abstract Noun • Lexomasticon Continuum Seed: Stratagem**
 
-## Definition
-Deception is the intentional act of causing another person to hold a false belief by presenting false information, withholding relevant truth, or creating misleading impressions. It is the deliberate construction of a false reality in the mind of another. Deception is not error, not misunderstanding, not ignorance — it is the purposeful creation or maintenance of false belief.
+### etymology
+From Old French *deception*, from Late Latin *deceptionem*, a noun of action from the past-participle stem of *decipere* ("to ensnare, cheat, deceive"), composed of *de-* ("down, away") and *capere* ("to take"). It reflects the tactical manipulation of an observer's cognitive parameters to catch them off guard.
 
-## Irreplaceability Test
-If "deception" were removed from the lexicon, the vault would lose the ability to describe the intentional act of causing another to believe what is false. It cannot be replaced by adjacent concepts:
-* **Lying:** Lying is stating falsehoods; deception includes lies, omissions, and misleading truths.
-* **Manipulation:** Manipulation shapes decisions; deception shapes beliefs.
-* **Gaslighting:** Gaslighting destabilises reality; deception simply alters it.
-* **Coercion:** Coercion forces behaviour; deception misguides cognition.
-* **Misinformation:** Misinformation is false; deception is intentional.
+### definitions
+1. Elementary Definition: Tricking someone or hiding the truth to make them believe something false.
+2. Standard Definition: The act of deceiving, misleading, or misrepresenting the truth to induce a false belief or mistaken judgment.
+3. Advanced Definition: The systematic deployment of asymmetric, distorted, or omitted information to construct an artificial reality for a target agent.
+4. Lexomasticon Definition: A deliberate camouflage of real conditions, manipulating cognitive signals to misdirect an observer's predictive processing and compromise their strategic integrity.
 
-## Semantic Silhouette
-Deception has the silhouette of false construction — the form of shaping another’s beliefs through intentional distortion.
+### usage examples
+* **Historical Usage**: Military history demonstrates that tactical deception remains a foundational principle for overcoming superior forces.
+* **Commercial Usage**: Regulators investigated the corporation's marketing campaign for consumer deception regarding product performance.
+* **Academic Usage**: Behavioral economists examine how cognitive biases make human populations vulnerable to systemic deception.
+* **Lexomasticon Usage**: Deception thrives in environments characterized by noise and complexity, where an illusion can easily mimic genuine data.
 
-### Deception Includes
-* [[lying]] — stating falsehoods as truth
-* [[omission]] — withholding key information to mislead
-* [[misdirection]] — diverting attention from relevant truth
-* [[half-truths]] — mixing truth and falsehood to create a misleading impression
-* [[false-framing]] — structuring context to produce a false conclusion
+### pronunciation
+*Phonetic: dih-SEP-shun • IPA: /dɪˈsɛp.ʃən/ • Syllables: de • cep • tion • Primary Stress: sep*
 
-### Deception Excludes
-* [[honest-error]] — unintentionally holding or sharing false beliefs
-* [[persuasion]] — influencing through transparent appeals
-* [[interpretation]] — differing understandings without intent to mislead
-* [[privacy]] — withholding information without intent to deceive
-* [[ambiguity]] — unclear communication without manipulative intent
+### lexical family
+* **Root**: Latin capere ("to take, catch, hold")
+* **Related Entries**: [[Stratagem]] • [[Duplicity]] • [[Artifice]] • [[Asymmetry]] • [[Malignancy]] • [[Simulacrum]]
+* **Family Theme**: Manipulation • Illusions • Strategy
 
-## Operational Dynamics
-* **Motion Matrix:** concealment or fabrication -> belief formation -> false internal model
-* **Boundary Anchor:** Deception sits between misinformation (false content) and manipulation (behavioural steering), forming the cognitive distortion of belief.
+### rhyming words
+* conception • perception • reception • exception • inception
 
-## Emotional Archetype
-Deception carries the archetype of False Light — the felt sense of being guided by something that appears true but is intentionally constructed to mislead.
-* **Core Movement:** from belief to disillusionment.
+### synonyms
+* duplicity • artifice • deceit • misdirection • simulation • subterfuge
 
-### Emotional Expressions
-* [[trust-violation]] — the emotional rupture when deception is revealed
-* [[confusion]] — uncertainty caused by conflicting signals
-* [[embarrassment]] — emotional response to realising one was misled
-* [[anger]] — reaction to intentional falsehood
-* [[vulnerability]] — awareness of susceptibility to being misled
+### antonyms
+* honesty • transparency • veracity • candor • truthfulness
 
-## Chamber Potential
-Deception contains chambers that expand into full conceptual structures:
-* [[lying]] — direct falsehoods
-* [[omission]] — misleading through withheld truth
-* [[false-framing]] — structuring context to mislead
-* [[fabrication]] — creating entirely false narratives
-* [[disguise]] — concealing identity or intent
-* [[strategic-ambiguity]] — using vagueness to mislead
-* [[propaganda]] — systematic deception at scale
+### homophones / homonyms
+* No common English homophones identified • No direct homonyms identified
 
-## Crosslinks
-* [[manipulation]] — deception is a primary tool of manipulation
-* [[gaslighting]] — gaslighting uses deception to destabilise reality
-* [[harm]] — deception can cause psychological, moral, or social harm
-* [[autonomy]] — deception undermines autonomy by corrupting information
-* [[power]] — deception is a covert mode of power
-* [[responsibility]] — deception obscures responsibility by hiding truth
-* [[morality]] — morality evaluates the ethics of truth and falsehood
+### human quality mapping
+* **Associated Traits**: Cunning • Calculation • Strategic Asymmetry • Secrecy • Subtlety • Evasiveness
+* **Associated Archetypes**: Trickster • Infiltrator • Illusionist • Spy
 
----
+### search matches
+* tactical misdirection • fraudulent misrepresentation • artificial reality • asymmetric information • perceptual manipulation • cognitive trickery
 
-## Architectural Conclusion
-Deception is the cognitive axis of the shadow corridor — the intentional construction of false belief that distorts perception, undermines autonomy, and enables manipulation.
-Use code with caution
+### word-game metadata
+* Scrabble Score: 15 • Letter Count: 9 • Unique Letters: 7 • Letter Breakdown: D×1 • E×2 • C×1 • P×1 • T×1 • I×1 • O×1 • N×1 • Anagrams: None identified
+
+<details>
+<summary><strong>Morse Code</strong></summary>
+
+D E C E P T I O N
+-.. . -.-. . .--. - .. --- -.
+
+</details>
+
+<details>
+<summary><strong>Global Translations</strong></summary>
+
+Mandarin • 欺骗 / 诡计  
+Spanish • engaño  
+Hindi • धोखा  
+Arabic • خداع  
+French • déception / tromperie  
+Bengali • প্রতারণা  
+Portuguese • engano / decepção  
+Russian • обман / иллюзия  
+Japanese • 欺瞞 / 騙し  
+Punjabi • ਧੋਖਾ  
+German • Täuschung / Betrug  
+Indonesian • penipuan  
+Vietnamese • sự lừa dối  
+Filipino • panloloko  
+Farsi • فریب  
+Tamil • ஏமாற்றுதல்  
+Māori • tinihanga  
+Dutch • misleiding  
+Swedish • bedrägeri  
+Norwegian • bedrag  
+Finnish • petos
+
+</details>
+
+### lexomasti
