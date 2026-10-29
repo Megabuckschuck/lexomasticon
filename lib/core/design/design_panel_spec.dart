@@ -595,6 +595,14 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       (c) => c.sizes.recentMenuLift,
     ),
     _size(
+      'Recent History: word row height',
+      'sizes',
+      'recentItemHeight',
+      24,
+      64,
+      (c) => c.sizes.recentItemHeight,
+    ),
+    _size(
       'Home icon size',
       'sizes',
       'homeIconSize',

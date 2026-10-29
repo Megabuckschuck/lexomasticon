@@ -52,6 +52,10 @@ const Map<SectionRole, Set<String>> roleAliases = <SectionRole, Set<String>>{
     'seed continuum',
     'the seed continuum',
     'continuum',
+    'continuum matrix',
+    'the continuum matrix',
+    'active continuum matrix',
+    'the active continuum matrix',
   },
 };
 
@@ -238,7 +242,13 @@ List<String> _lines(Section section) => <String>[
 
 /// One rung of a 1–15 Seed Continuum: `* 13. ultimatum (baseline anchor: …)`.
 class ContinuumStep {
-  const ContinuumStep(this.rank, this.word, this.note, {this.seed = false});
+  const ContinuumStep(
+    this.rank,
+    this.word,
+    this.note, {
+    this.seed = false,
+    this.tier,
+  });
 
   final int rank;
   final String word;
@@ -247,33 +257,90 @@ class ContinuumStep {
   /// The calibration anchor: the entry's own word or a `baseline anchor`.
   final bool seed;
 
+  /// The tier heading this rung opens (`LOW TIER: …`), on its first rung.
+  final String? tier;
+
   @override
   String toString() => '$rank ${seed ? '*$word*' : word}';
 }
 
-final RegExp _step = RegExp(r'^(\d{1,2})[.)]\s*([^()]+?)\s*(?:\((.*)\))?\s*$');
+final RegExp _step = RegExp(
+  r'^\(?(\d{1,2})[.)]\s*([^()]+?)\s*(?:\((.*)\))?\s*$',
+);
+final RegExp _hoverTag = RegExp(r'\^hover-\d+');
+final RegExp _mathText = RegExp(r'\$\$\{?\\text\{(.*?)\}\}?\$\$', dotAll: true);
+final RegExp _wrapped = RegExp(r'^\((.*)\)$');
 final RegExp _anchorNote = RegExp(r'^\s*baseline anchor', caseSensitive: false);
+final RegExp _unpopulated = RegExp(r'unpopulated', caseSensitive: false);
 
-/// The rungs written in [section], in file order; null when there are none.
+/// The rungs written in [section] and its tier subsections, in file order;
+/// null when there are none. A rung with no `(note)` takes the line under
+/// it (`Somatic Weight: …`), label dropped; `[UNPOPULATED]` rungs stay out.
+/// Also reads `(1) peckish` / `^hover-1` / `$$\text{Label: note}$$` rungs.
 List<ContinuumStep>? continuumSteps(Section section, Entry current) {
   final Set<String> self = <String>{
     normalizeKey(current.id),
     normalizeKey(current.title),
   };
-  final List<ContinuumStep> steps = <ContinuumStep>[
-    for (final b in section.blocks)
-      if (_step.firstMatch(b.plainText.trim()) case final RegExpMatch m)
+  final List<ContinuumStep> steps = <ContinuumStep>[];
+  for (final (String? tier, List<MdBlock> blocks) in <(String?, List<MdBlock>)>[
+    (null, section.blocks),
+    for (final sub in section.subsections) (sub.heading, sub.blocks),
+  ]) {
+    String? pendingTier = tier;
+    final List<String> texts = <String>[
+      for (final MdBlock b in blocks) _rungText(b),
+    ];
+    for (int i = 0; i < texts.length; i++) {
+      final RegExpMatch? m = _step.firstMatch(texts[i]);
+      if (m == null) {
+        continue;
+      }
+      final String word = m.group(2)!.trim();
+      if (_unpopulated.hasMatch(word)) {
+        continue;
+      }
+      String? note = m.group(3)?.trim();
+      int next = i + 1;
+      while (next < texts.length && texts[next].isEmpty) {
+        next++;
+      }
+      if (note == null &&
+          next < texts.length &&
+          _step.firstMatch(texts[next]) == null) {
+        final String t = texts[next];
+        note = (_wrapped.firstMatch(t)?.group(1) ?? t).replaceFirst(
+          _plainLabel,
+          '',
+        );
+      }
+      steps.add(
         ContinuumStep(
           int.parse(m.group(1)!),
-          m.group(2)!.trim(),
-          m.group(3)?.trim(),
+          word,
+          note,
           seed:
-              _anchorNote.hasMatch(m.group(3) ?? '') ||
-              self.contains(normalizeKey(m.group(2)!)),
+              _anchorNote.hasMatch(note ?? '') ||
+              self.contains(normalizeKey(word)),
+          tier: pendingTier,
         ),
-  ];
+      );
+      pendingTier = null;
+    }
+  }
   return steps.isEmpty ? null : steps;
 }
+
+/// [b]'s text with `^hover-n` tags dropped and `$$\text{Label: note}$$`
+/// turned into `(note)`.
+String _rungText(MdBlock b) => b.plainText
+    .replaceAll(_hoverTag, '')
+    .replaceAllMapped(
+      _mathText,
+      (Match m) => '(${m[1]!.trim().replaceFirst(_plainLabel, '')})',
+    )
+    .replaceAll(RegExp(r'\s+'), ' ')
+    .trim();
 
 /// One stop of the Continuum Trail.
 class TrailToken {

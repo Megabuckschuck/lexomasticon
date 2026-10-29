@@ -162,10 +162,14 @@ class _SectionView extends StatelessWidget {
         ]),
         null => _blocks(blocks),
       },
-      SectionRole.definitions ||
-      SectionRole.usage ||
       SectionRole.translations => switch (labelledRows(blocks) ??
-          (role == SectionRole.translations ? dotRows(section) : null)) {
+          dotRows(section)) {
+        final List<LabelledRow> rows => _InlineRows(rows),
+        null => MarkdownBody(blocks, leading: leading),
+      },
+      SectionRole.definitions || SectionRole.usage => switch (labelledRows(
+        blocks,
+      )) {
         final List<LabelledRow> rows => _LabelledRows(
           rows,
           key: role == SectionRole.definitions
@@ -177,7 +181,8 @@ class _SectionView extends StatelessWidget {
       },
       _ => _blocks(blocks),
     };
-    if (section.subsections.isEmpty) {
+    // A ladder already holds its tier subsections.
+    if (section.subsections.isEmpty || main is _SeedLadder) {
       return main;
     }
     return Column(
@@ -257,6 +262,46 @@ class _LabelledRows extends StatelessWidget {
   }
 }
 
+/// Translations: one line per language, the words lined up after the
+/// longest language name.
+class _InlineRows extends StatelessWidget {
+  const _InlineRows(this.rows);
+
+  final List<LabelledRow> rows;
+
+  @override
+  Widget build(BuildContext context) {
+    final spacing = context.design.spacing;
+    return Table(
+      key: UiKeys.translationRows,
+      columnWidths: const <int, TableColumnWidth>{
+        0: IntrinsicColumnWidth(),
+        1: FlexColumnWidth(),
+      },
+      defaultVerticalAlignment: TableCellVerticalAlignment.baseline,
+      textBaseline: TextBaseline.alphabetic,
+      children: <TableRow>[
+        for (final row in rows)
+          TableRow(
+            children: <Widget>[
+              Padding(
+                padding: EdgeInsets.only(
+                  right: spacing.chipGap,
+                  bottom: spacing.entryTitleGap,
+                ),
+                child: Text(row.label, style: context.styles.rowLabel),
+              ),
+              Padding(
+                padding: EdgeInsets.only(bottom: spacing.entryTitleGap),
+                child: LinkedText(runs: row.runs),
+              ),
+            ],
+          ),
+      ],
+    );
+  }
+}
+
 /// Separate `## Elementary Definition` … `## Lexomasticon Definition`
 /// sections as one Definitions Matrix, labelled from the copy tokens.
 class _LevelMatrix extends StatelessWidget {
@@ -330,14 +375,26 @@ class _TrailRow extends StatelessWidget {
 }
 
 /// A Seed Continuum as a ladder: rank, then the word (a link, or bold
-/// crimson for the seed) over its tier note. Ranks the author left out stay out.
-class _SeedLadder extends StatelessWidget {
+/// crimson for the seed). A rung's note shows only while its rank is held.
+/// Ranks the author left out stay out.
+class _SeedLadder extends StatefulWidget {
   const _SeedLadder(this.steps);
 
   final List<ContinuumStep> steps;
 
   @override
+  State<_SeedLadder> createState() => _SeedLadderState();
+}
+
+class _SeedLadderState extends State<_SeedLadder> {
+  ContinuumStep? _held;
+
+  void _hold(ContinuumStep? step) => setState(() => _held = step);
+
+  @override
   Widget build(BuildContext context) {
+    final List<ContinuumStep> steps = widget.steps;
+    final double tap = context.design.sizes.minTapTarget;
     final spacing = context.design.spacing;
     final styles = context.styles;
     return Table(
@@ -349,38 +406,82 @@ class _SeedLadder extends StatelessWidget {
       defaultVerticalAlignment: TableCellVerticalAlignment.baseline,
       textBaseline: TextBaseline.alphabetic,
       children: <TableRow>[
-        for (final step in steps)
+        for (final step in steps) ...<TableRow>[
+          if (step.tier case final String tier)
+            TableRow(
+              children: <Widget>[
+                const SizedBox.shrink(),
+                Padding(
+                  padding: EdgeInsets.only(
+                    top: step == steps.first ? 0 : spacing.paragraphGap,
+                    bottom: spacing.entryTitleGap,
+                  ),
+                  child: Semantics(
+                    header: true,
+                    child: Text(displayHeading(tier), style: styles.rowLabel),
+                  ),
+                ),
+              ],
+            ),
           TableRow(
             children: <Widget>[
-              Padding(
-                padding: EdgeInsets.only(
-                  right: spacing.chipGap,
-                  bottom: spacing.entryTitleGap,
+              Listener(
+                key: UiKeys.continuumRank(step.rank),
+                behavior: HitTestBehavior.opaque,
+                onPointerDown: (_) => _hold(step),
+                onPointerUp: (_) => _hold(null),
+                onPointerCancel: (_) => _hold(null),
+                child: Semantics(
+                  value: step.note,
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(minWidth: tap, minHeight: tap),
+                    child: Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      widthFactor: 1,
+                      child: Padding(
+                        padding: EdgeInsetsDirectional.only(
+                          end: spacing.chipGap,
+                        ),
+                        child: Text(
+                          step.rank.toString(),
+                          style: styles.rowLabel,
+                        ),
+                      ),
+                    ),
+                  ),
                 ),
-                child: Text(step.rank.toString(), style: styles.rowLabel),
               ),
-              Padding(
-                padding: EdgeInsets.only(bottom: spacing.entryTitleGap),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisSize: MainAxisSize.min,
-                  children: <Widget>[
-                    step.seed
-                        ? Semantics(
-                            selected: true,
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: <Widget>[
+                  // The seed sits in the same button shell as the link
+                  // words so every rung has the same height and indent.
+                  step.seed
+                      ? Semantics(
+                          selected: true,
+                          label: step.word,
+                          excludeSemantics: true,
+                          child: TextButton(
+                            onPressed: null,
+                            style: TextButton.styleFrom(
+                              minimumSize: Size.square(tap),
+                            ),
                             child: Text(step.word, style: styles.entryHeadword),
-                          )
-                        : LinkWord(
-                            label: step.word,
-                            link: LinkRef(step.word, step.word),
                           ),
-                    if (step.note case final String note)
-                      Text(note, style: styles.entryMeta),
-                  ],
-                ),
+                        )
+                      : LinkWord(
+                          label: step.word,
+                          link: LinkRef(step.word, step.word),
+                        ),
+                  if (step.note case final String note
+                      when identical(step, _held))
+                    Text(note, style: styles.entryMeta),
+                ],
               ),
             ],
           ),
+        ],
       ],
     );
   }

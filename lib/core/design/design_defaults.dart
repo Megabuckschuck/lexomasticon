@@ -113,6 +113,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     accordionIconSize: 24.0, // chevron on Morse / Translations
     recentMenuShiftX: 24.0, // Recent Words menu opens right of the button
     recentMenuLift: 8.0, // and this far above it
+    recentItemHeight: 36.0, // half the gap of the 48 pt menu default
     groundHeight: 56.0,
     familyBoxBorderWidth: 1.0,
     familyBoxCornerRadius: 12.0,

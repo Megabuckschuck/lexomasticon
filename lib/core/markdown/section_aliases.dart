@@ -27,6 +27,7 @@ String normalizeHeading(String heading) => heading
     .replaceAll(RegExp(r'\s+'), ' ')
     .trim()
     .replaceFirst(RegExp(r'^\d+[.)]\s*'), '')
+    .replaceFirst(RegExp(r'^[ivx]+\.\s+'), '')
     .replaceFirst(RegExp(r'\s*:$'), '');
 
 /// With The Works shows these sections folded (tap to open): long blocks

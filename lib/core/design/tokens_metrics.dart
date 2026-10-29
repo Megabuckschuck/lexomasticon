@@ -210,6 +210,7 @@ class SizeTokens {
     required this.exitIconSize,
     required this.recentMenuShiftX,
     required this.recentMenuLift,
+    required this.recentItemHeight,
     required this.groundHeight,
     required this.familyBoxBorderWidth,
     required this.familyBoxCornerRadius,
@@ -260,6 +261,11 @@ class SizeTokens {
         'recentMenuLift',
         fallback.recentMenuLift,
       ),
+      recentItemHeight: readDouble(
+        json,
+        'recentItemHeight',
+        fallback.recentItemHeight,
+      ),
       groundHeight: readDouble(json, 'groundHeight', fallback.groundHeight),
       familyBoxBorderWidth: readDouble(
         json,
@@ -295,6 +301,9 @@ class SizeTokens {
   /// the gap between it and the button below it.
   final double recentMenuShiftX;
   final double recentMenuLift;
+
+  /// Height of each word row in the Recent History menu.
+  final double recentItemHeight;
   final double groundHeight;
   final double familyBoxBorderWidth;
   final double familyBoxCornerRadius;
@@ -314,6 +323,7 @@ class SizeTokens {
     double? exitIconSize,
     double? recentMenuShiftX,
     double? recentMenuLift,
+    double? recentItemHeight,
     double? groundHeight,
     double? familyBoxBorderWidth,
     double? familyBoxCornerRadius,
@@ -332,6 +342,7 @@ class SizeTokens {
       exitIconSize: exitIconSize ?? this.exitIconSize,
       recentMenuShiftX: recentMenuShiftX ?? this.recentMenuShiftX,
       recentMenuLift: recentMenuLift ?? this.recentMenuLift,
+      recentItemHeight: recentItemHeight ?? this.recentItemHeight,
       groundHeight: groundHeight ?? this.groundHeight,
       familyBoxBorderWidth: familyBoxBorderWidth ?? this.familyBoxBorderWidth,
       familyBoxCornerRadius:

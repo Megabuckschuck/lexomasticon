@@ -163,13 +163,13 @@ void main() {
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
-    await _search(tester, 'lexomasticon');
+    await _search(tester, 'coercion');
     await _openWorks(tester);
-    await _tap(tester, find.byKey(UiKeys.link('epicheirema')));
-    expect(_title(tester), 'epicheirema');
+    await _tap(tester, find.byKey(UiKeys.link('manipulation')));
+    expect(_title(tester), 'manipulation');
     expect(find.byKey(UiKeys.worksView), findsOneWidget);
 
-    // A5: < returns to lexomasticon, still in The Works; > comes back.
+    // A5: < returns to coercion, still in The Works; > comes back.
     final back = tester.widget<TextButton>(find.byKey(UiKeys.navBack));
     expect(back.onPressed, isNotNull);
     expect(
@@ -177,13 +177,13 @@ void main() {
       isNull,
     );
     await _tap(tester, find.byKey(UiKeys.navBack));
-    expect(_title(tester), 'Lexomasticon');
+    expect(_title(tester), 'coercion');
     expect(find.byKey(UiKeys.worksView), findsOneWidget);
     await _tap(tester, find.byKey(UiKeys.navForward));
-    expect(_title(tester), 'epicheirema');
+    expect(_title(tester), 'manipulation');
 
     // A6: Recent History has the tapped word as well as the searched one.
-    expect(await _history(tester), <String>['epicheirema', 'Lexomasticon']);
+    expect(await _history(tester), <String>['manipulation', 'coercion']);
   });
 
   testWidgets('A3: a link with no file is dimmed; a tap only explains', (
@@ -371,14 +371,14 @@ void main() {
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
-    await _search(tester, 'lexomasticon');
+    await _search(tester, 'coercion');
     await _openWorks(tester);
-    await tester.ensureVisible(find.byKey(UiKeys.link('epicheirema')));
+    await tester.ensureVisible(find.byKey(UiKeys.link('manipulation')));
     await tester.pumpAndSettle();
     expect(
-      tester.getSemantics(find.byKey(UiKeys.link('epicheirema'))),
+      tester.getSemantics(find.byKey(UiKeys.link('manipulation'))),
       isSemantics(
-        label: 'epicheirema',
+        label: 'manipulation',
         isLink: true,
         isButton: true,
         hasTapAction: true,
@@ -436,15 +436,15 @@ void main() {
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
-    await _search(tester, 'lexomasticon');
+    await _search(tester, 'coercion');
     await _openWorks(tester);
-    await _tap(tester, find.byKey(UiKeys.link('epicheirema')));
+    await _tap(tester, find.byKey(UiKeys.link('manipulation')));
     tester.state<NavigatorState>(find.byType(Navigator)).pop();
     await tester.pumpAndSettle();
     expect(find.byKey(UiKeys.searchBubble), findsOneWidget);
     await _search(tester, 'liberty');
     await _tap(tester, find.byKey(UiKeys.navBack));
-    expect(_title(tester), 'epicheirema');
+    expect(_title(tester), 'manipulation');
     expect(find.byKey(UiKeys.worksView), findsOneWidget);
   });
 
@@ -519,6 +519,76 @@ void main() {
     );
     expect(code.top, greaterThanOrEqualTo(p.bottom));
     expect(code.center.dx, moreOrLessEquals(p.center.dx, epsilon: 1));
+  });
+
+  testWidgets('searching hungry opens its tiered continuum ladder', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'hungry');
+    expect(_title(tester), 'hungry');
+    await _openWorks(tester);
+    final ladder = find.byKey(UiKeys.seedContinuum);
+    await tester.ensureVisible(ladder);
+    await tester.pumpAndSettle();
+    expect(ladder, findsOneWidget);
+    expect(
+      find.descendant(of: ladder, matching: find.textContaining('LOW TIER')),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(of: ladder, matching: find.text('UNPOPULATED')),
+      findsNothing,
+    );
+    expect(find.byKey(UiKeys.link('ravenous')), findsOneWidget);
+
+    // Every rung has the same height, the seed (7) included.
+    final seedRow = tester.getSize(find.byKey(UiKeys.continuumRank(7)));
+    final linkRow = tester.getSize(find.byKey(UiKeys.continuumRank(9)));
+    expect(seedRow.height, moreOrLessEquals(linkRow.height, epsilon: 0.5));
+
+    // A rung's note shows only while its rank is held.
+    final note = find.textContaining('Very mild, transient');
+    expect(note, findsNothing);
+    final hold = await tester.startGesture(
+      tester.getCenter(find.byKey(UiKeys.continuumRank(1))),
+    );
+    await tester.pump();
+    expect(note, findsOneWidget);
+    await hold.up();
+    await tester.pump();
+    expect(note, findsNothing);
+  });
+
+  testWidgets('translations sit one language per line', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+    await _openWorks(tester);
+    await _tap(tester, find.text('Global Translations'));
+    final rows = find.byKey(UiKeys.translationRows);
+    expect(rows, findsOneWidget);
+    final lang = tester.getRect(
+      find.descendant(of: rows, matching: find.text('Mandarin')),
+    );
+    final word = tester.getRect(
+      find.descendant(of: rows, matching: find.textContaining('论证结构')),
+    );
+    expect(word.left, greaterThan(lang.right));
+    expect(word.center.dy, moreOrLessEquals(lang.center.dy, epsilon: 4));
+  });
+
+  testWidgets('Recent History rows use the row height setting', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await _search(tester, 'epicheirema');
+    await _search(tester, 'liberty');
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    final a = tester.getRect(find.byKey(UiKeys.recentWord('liberty')));
+    final b = tester.getRect(find.byKey(UiKeys.recentWord('epicheirema')));
+    expect(
+      b.top - a.top,
+      moreOrLessEquals(kDefaultDesignConfig.sizes.recentItemHeight, epsilon: 1),
+    );
   });
 
   testWidgets('a Seed Continuum shows as a 1–15 ladder, seed highlighted', (
