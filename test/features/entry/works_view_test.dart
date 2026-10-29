@@ -115,6 +115,18 @@ CorpusIndex _withFixtures() => CorpusIndex(<Entry>[
     ),
 ]);
 
+/// The real corpus with the old corridor-style `deception` and `coercion`
+/// (the client rewrites his files, so link tests pin these snapshots).
+CorpusIndex _withOldEntries() => CorpusIndex(<Entry>[
+  for (final e in kTestCorpus.entries)
+    if (e.id != 'deception' && e.id != 'coercion') e,
+  for (final name in <String>['deception', 'coercion'])
+    parseEntry(
+      File('test/fixtures/corpus/$name.md').readAsStringSync(),
+      fileName: '$name.md',
+    ),
+]);
+
 void main() {
   testWidgets('A1: The Works replaces the Surface body with every section', (
     tester,
@@ -162,7 +174,11 @@ void main() {
   testWidgets('A2: a tapped link opens its word straight into The Works', (
     tester,
   ) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withOldEntries()),
+    );
     await _search(tester, 'coercion');
     await _openWorks(tester);
     await _tap(tester, find.byKey(UiKeys.link('manipulation')));
@@ -256,7 +272,11 @@ void main() {
   testWidgets('the Surface family box links open their word in The Works', (
     tester,
   ) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withOldEntries()),
+    );
     await _search(tester, 'deception');
     final box = find.byKey(UiKeys.entryRelated);
     final missing = _span(tester, 'harm', box);
@@ -292,7 +312,11 @@ void main() {
   testWidgets('A8: a corridor entry shows its sub-lists and links', (
     tester,
   ) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withOldEntries()),
+    );
     await _search(tester, 'deception');
     await _openWorks(tester);
     expect(find.text('Deception Includes'), findsOneWidget);
@@ -370,7 +394,11 @@ void main() {
   testWidgets('a resolved link word keeps its tap action for VoiceOver', (
     tester,
   ) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withOldEntries()),
+    );
     await _search(tester, 'coercion');
     await _openWorks(tester);
     await tester.ensureVisible(find.byKey(UiKeys.link('manipulation')));
@@ -435,7 +463,11 @@ void main() {
   testWidgets('the edge swipe back goes Home and keeps the trail', (
     tester,
   ) async {
-    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withOldEntries()),
+    );
     await _search(tester, 'coercion');
     await _openWorks(tester);
     await _tap(tester, find.byKey(UiKeys.link('manipulation')));
