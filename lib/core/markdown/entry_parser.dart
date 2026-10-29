@@ -137,7 +137,8 @@ Entry _parse(String source, String id) {
   final String? gloss = h1Parts.length > 1
       ? h1Parts.sublist(1).join(' — ').trim()
       : null;
-  if (word.isNotEmpty) {
+  // `word_core: arfarfanarf` under `## ARFARFAN'ARF` keeps the heading.
+  if (word.isNotEmpty && normalizeKey(title) != normalizeKey(word)) {
     title = word;
   } else if (title.isEmpty) {
     title = _titleFromId(id);

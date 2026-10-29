@@ -32,10 +32,15 @@ void main() {
   test('a ## title that matches the front-matter word, not the id', () {
     final e = parseEntry(
       '---\ntype: dictionary-seed\nword_core: arfarfanarf\n---\n'
-      "## ARFARFAN'ARF\n### definitions\n1. Elementary Definition: A drinker.\n"
+      "## ARFARFAN'ARF\n*arfarfan'arf (noun/phrase)*\n"
+      '### definitions\n1. Elementary Definition: A drinker.\n'
       '### lexical family\n* **Related Entries**: [[Slang]] • [[Idiom]]\n',
       fileName: 'arfarfan-arf.md',
     );
+    // The heading keeps its spelling when the front-matter word only drops
+    // the apostrophe.
+    expect(e.title, "ARFARFAN'ARF");
+    expect(e.partOfSpeech, 'noun/phrase');
     expect(_kinds(e), isNot(contains(ParseWarningKind.missingDefinition)));
     expect(e.definition, 'A drinker.');
     expect(e.related, hasLength(2));

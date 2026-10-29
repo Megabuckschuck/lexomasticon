@@ -153,8 +153,12 @@ group labels, the line under a rung as its note, `[UNPOPULATED]` rungs left
 out. A `word:` front-matter key names the entry when the `#` heading is a
 page title (`# THE HUNGRY CONTINUUM`).
 
-With no `#` title, a first `## word` heading that matches the file name is
-the title and its `###` headings are the sections
+With no `#` title, a first `## word` heading is the title and its `###`
+headings are the sections when it matches the file name or the front-matter
+`word`/`word_core`, or when it is the file's only `##` heading above `###`
+sections (so `## aspersions` in `aspersion.md` still works). A heading that
+differs from `word_core` only by an apostrophe keeps its own spelling
+(`## ARFARFAN'ARF` with `word_core: arfarfanarf`)
 (`test/fixtures/corpus/headed-obsidian.md`). Morse letters and codes may sit
 on adjacent lines, and translations written as `Mandarin • 论证结构` lines show
 as one row per language. Translations always show one line per language,
