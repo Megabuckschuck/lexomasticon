@@ -260,6 +260,28 @@ void main() {
     expect(roleOf(e.sections.single), SectionRole.morse);
   });
 
+  test('a (n) word / ^hover / \$\$\\text{} continuum reads as rungs', () {
+    final Entry e = parseEntry(
+      File('test/fixtures/corpus/hover-continuum.md').readAsStringSync(),
+      fileName: 'hungry-continuum-seed.md',
+    );
+    expect(e.title, 'hungry');
+    final Section s = e.sections.firstWhere(
+      (s) => roleOf(s) == SectionRole.seedContinuum,
+    );
+    final List<ContinuumStep> steps = continuumSteps(s, e)!;
+    expect(
+      steps.toString(),
+      '[1 peckish, 4 sharp-set, 7 *hungry*, 14 starving]',
+    );
+    expect(
+      steps.first.note,
+      'A very mild, passing awareness of appetite; easily ignored.',
+    );
+    expect(steps[2].note, startsWith('The universal'));
+    expect(steps.last.note, startsWith('A critical'));
+  });
+
   test('a written Seed Continuum reads as ranked rungs, gaps kept', () {
     final Entry e = parseEntry(
       File('test/fixtures/corpus/seed-continuum.md').readAsStringSync(),

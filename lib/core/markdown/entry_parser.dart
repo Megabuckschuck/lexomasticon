@@ -12,6 +12,7 @@ const Set<String> _knownKeys = <String>{
   'is_proper_noun',
   'part_of_speech',
   'word',
+  'word_core',
 };
 
 final RegExp _heading = RegExp(r'^(#{1,6})[ \t]+(.*?)[ \t#]*$');
@@ -135,7 +136,7 @@ Entry _parse(String source, String id) {
       : null;
   // `word: hungry` names the entry when the heading is a page title
   // (`# THE HUNGRY CONTINUUM`).
-  final String word = '${data['word'] ?? ''}'.trim();
+  final String word = '${data['word'] ?? data['word_core'] ?? ''}'.trim();
   if (word.isNotEmpty) {
     title = word;
   } else if (title.isEmpty) {

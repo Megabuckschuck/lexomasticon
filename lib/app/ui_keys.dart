@@ -44,6 +44,9 @@ abstract final class UiKeys {
   /// A link word button (link rows, Continuum Trail), by link target.
   static Key link(String target) => ValueKey<String>('link:$target');
 
+  /// The rank of a Seed Continuum rung; hold it to show the rung's note.
+  static Key continuumRank(int rank) => ValueKey<String>('continuumRank:$rank');
+
   /// The i-th With The Works section (an open one, or a folded accordion).
   static Key worksSection(int i) => ValueKey<String>('worksSection:$i');
 

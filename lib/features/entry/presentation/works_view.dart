@@ -375,14 +375,25 @@ class _TrailRow extends StatelessWidget {
 }
 
 /// A Seed Continuum as a ladder: rank, then the word (a link, or bold
-/// crimson for the seed) over its tier note. Ranks the author left out stay out.
-class _SeedLadder extends StatelessWidget {
+/// crimson for the seed). A rung's note shows only while its rank is held.
+/// Ranks the author left out stay out.
+class _SeedLadder extends StatefulWidget {
   const _SeedLadder(this.steps);
 
   final List<ContinuumStep> steps;
 
   @override
+  State<_SeedLadder> createState() => _SeedLadderState();
+}
+
+class _SeedLadderState extends State<_SeedLadder> {
+  ContinuumStep? _held;
+
+  void _hold(ContinuumStep? step) => setState(() => _held = step);
+
+  @override
   Widget build(BuildContext context) {
+    final List<ContinuumStep> steps = widget.steps;
     final spacing = context.design.spacing;
     final styles = context.styles;
     return Table(
@@ -413,12 +424,27 @@ class _SeedLadder extends StatelessWidget {
             ),
           TableRow(
             children: <Widget>[
-              Padding(
-                padding: EdgeInsets.only(
-                  right: spacing.chipGap,
-                  bottom: spacing.entryTitleGap,
+              Listener(
+                key: UiKeys.continuumRank(step.rank),
+                behavior: HitTestBehavior.opaque,
+                onPointerDown: (_) => _hold(step),
+                onPointerUp: (_) => _hold(null),
+                onPointerCancel: (_) => _hold(null),
+                child: Semantics(
+                  value: step.note,
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(
+                      minWidth: context.design.sizes.minTapTarget,
+                    ),
+                    child: Padding(
+                      padding: EdgeInsets.only(
+                        right: spacing.chipGap,
+                        bottom: spacing.entryTitleGap,
+                      ),
+                      child: Text(step.rank.toString(), style: styles.rowLabel),
+                    ),
+                  ),
                 ),
-                child: Text(step.rank.toString(), style: styles.rowLabel),
               ),
               Padding(
                 padding: EdgeInsets.only(bottom: spacing.entryTitleGap),
@@ -435,7 +461,8 @@ class _SeedLadder extends StatelessWidget {
                             label: step.word,
                             link: LinkRef(step.word, step.word),
                           ),
-                    if (step.note case final String note)
+                    if (step.note case final String note
+                        when identical(step, _held))
                       Text(note, style: styles.entryMeta),
                   ],
                 ),

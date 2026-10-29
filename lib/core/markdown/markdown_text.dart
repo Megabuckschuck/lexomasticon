@@ -4,8 +4,9 @@ import 'package:markdown/markdown.dart' as md;
 /// Turns markdown snippets into the plain text shown on the canvas.
 abstract final class MarkdownText {
   /// `[[target#heading|label]]`: group 1 target, 2 heading, 3 alias.
+  /// A slip with one opening bracket (`[target]]`) reads as a link too.
   static final RegExp wikiLink = RegExp(
-    r'\[\[([^\]|#]+)(#[^\]|]*)?(?:\|([^\]]+))?\]\]',
+    r'\[\[?([^\[\]|#]+)(#[^\]|]*)?(?:\|([^\]]+))?\]\]',
   );
 
   static final RegExp _lineMarker = RegExp(
