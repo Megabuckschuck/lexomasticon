@@ -1,73 +1,86 @@
 markdown
----
-type: lexical_seed
-tags: [time, phenomenology, metaphysics, philosophy]
-is_proper_noun: false
-part_of_speech: noun
-corridor: "corridor-time"
-anchor_threads: [meaning, structure, duality, transformation, continuity]
----
+## duration
 
-# duration
+*duration (noun), plural: durations* • **8 Letters • Abstract Noun • Lexomasticon Continuum Seed: Temporality**
 
-## Silhouette
-The lived interval of time — the measurable, experiential stretch between moments that gives events shape, rhythm, and temporal weight.
+### etymology
+From Old French *duracion*, from Late Latin *durationem*, a noun of action from the past-participle stem of *durare* ("to harden, endure, last"), from *durus* ("hard"). It anchors the conceptualization of time within structural resistance, tracking how long an entity withstands dissolution.
 
-## Definition
-Duration is the finite, experiential span through which time is felt, measured, and understood. It is the interval between beginnings and endings, the stretch that allows change to unfold and continuity to be perceived. Duration is how time becomes experience rather than abstraction.
+### definitions
+1. Elementary Definition: The length of time that something lasts or continues.
+2. Standard Definition: The period of time during which something continues, exists, or persists.
+3. Advanced Definition: The continuous, quantifiable interval of temporal progression across which a specific state, entity, or process maintains structural continuity.
+4. Lexomasticon Definition: The chronological expanse over which a systemic pattern, entity, or resonance sustains its integrity against environmental entropy.
 
-## Irreplaceability Test
-If "duration" were removed from the lexicon, the vault would lose the ability to describe:
-* The *felt* passage of time
-* The *interval* between events
-* The *tempo* of experience
-* The *measure* of change
+### usage examples
+* **Historical Usage**: The unprecedented duration of the siege tested the resilience and logistical architecture of the ancient citadel.
+* **Commercial Usage**: Portfolio managers calculate the duration of fixed-income assets to measure their sensitivity to changing interest rates.
+* **Academic Usage**: Chronobiologists analyzed the duration of specific sleep phases to determine their role in long-term memory consolidation.
+* **Lexomasticon Usage**: Duration reveals the intrinsic stability of a design, demonstrating whether its structural equilibrium can survive time.
 
-Time would become purely structural, and Infinity purely conceptual — with no bridge between them.
+### pronunciation
+*Phonetic: doo-RAY-shun • IPA: /djʊˈreɪ.ʃən/ • Syllables: du • ra • tion • Primary Stress: ray*
 
-## Lineage
-Rooted in phenomenology, physics, metaphysics, and narrative theory. Historically tied to "interval," "span," "stretch," and Bergson’s *durée*.
+### lexical family
+* **Root**: Latin durus ("hard, lasting, enduring")
+* **Related Entries**: [[Temporality]] • [[Continuity]] • [[Persistence]] • [[Entropy]] • [[Chronometry]] • [[Interval]]
+* **Family Theme**: Time • Continuity • Endurance
 
-## Emotional Archetype
-The tension between fleetingness and endurance — the sense that moments both pass and accumulate.
+### rhyming words
+* location • vacation • vibration • migration • fixation
 
-## Chamber Potential
-* Temporal intervals
-* Lived time
-* Event structure
-* Rhythm and pacing
-* Duration vs instant
-* Duration vs eternity
-* Temporal density
-* Experience of waiting
+### synonyms
+* span • interval • term • period • continuum • persistence
 
-## Weave-Lines
-* [[duration]] <-> [[time]] — the experiential form of temporal structure
-* [[duration]] <-> [[continuity]] — persistence across intervals
-* [[duration]] <-> [[transformation]] — change unfolding through spans
-* [[duration]] <-> [[infinity]] — finite interval vs unbounded extension
-* [[duration]] <-> [[consciousness]] — awareness of temporal flow
-* [[duration]] <-> [[meaning]] — significance shaped by temporal length
+### antonyms
+* instantaneousness • transience • ephemerality • briefness
 
-## Tension Markers
-* Instant vs interval
-* Fleeting vs enduring
-* Measured vs immeasurable
-* Experience vs abstraction
-* Change vs persistence
+### homophones / homonyms
+* No common English homophones identified • No direct homonyms identified
 
-## Resonance Arcs
-* Duration gives Time its **texture**
-* Duration gives Continuity its **shape**
-* Duration gives Transformation its **tempo**
-* Duration gives Infinity its **contrast**
-* Duration gives Consciousness its **temporal awareness**
+### human quality mapping
+* **Associated Traits**: Endurance • Consistency • Patience • Steadfastness • Resilience • Long-Term Focus
+* **Associated Archetypes**: Guardian • Anchor • Chronicler • Monument
 
-## Crosslinks
-* [[time]]
-* [[continuity]]
-* [[transformation]]
-* [[infinity]]
-* [[consciousness]]
-* [[meaning]]
-Use code with caution
+### search matches
+* length of time • temporal interval • structural continuity • persistence of state • chronological span • measured baseline
+
+### word-game metadata
+* Scrabble Score: 9 • Letter Count: 8 • Unique Letters: 7 • Letter Breakdown: D×1 • U×1 • R×1 • A×1 • T×1 • I×1 • O×1 • N×1 • Anagrams: None identified
+
+<details>
+<summary><strong>Morse Code</strong></summary>
+
+D U R A T I O N
+-.. ..- .-. .- - .. --- -.
+
+</details>
+
+<details>
+<summary><strong>Global Translations</strong></summary>
+
+Mandarin • 持续时间  
+Spanish • duración  
+Hindi • अवधि  
+Arabic • مدة  
+French • durée  
+Bengali • সময়কাল  
+Portuguese • duração  
+Russian • продолжительность  
+Japanese • 期間 / 持続時間  
+Punjabi • ਮਿਆਦ  
+German • Dauer  
+Indonesian • durasi  
+Vietnamese • thời lượng  
+Filipino • tagal  
+Farsi • مدت زمان  
+Tamil • கால அளவு  
+Māori • roanga  
+Dutch • duur  
+Swedish • varaktighet  
+Norwegian • varighet  
+Finnish • kesto
+
+</details>
+
+### lexomasti
