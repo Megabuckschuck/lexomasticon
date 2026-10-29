@@ -394,6 +394,7 @@ class _SeedLadderState extends State<_SeedLadder> {
   @override
   Widget build(BuildContext context) {
     final List<ContinuumStep> steps = widget.steps;
+    final double tap = context.design.sizes.minTapTarget;
     final spacing = context.design.spacing;
     final styles = context.styles;
     return Table(
@@ -433,39 +434,50 @@ class _SeedLadderState extends State<_SeedLadder> {
                 child: Semantics(
                   value: step.note,
                   child: ConstrainedBox(
-                    constraints: BoxConstraints(
-                      minWidth: context.design.sizes.minTapTarget,
-                    ),
-                    child: Padding(
-                      padding: EdgeInsets.only(
-                        right: spacing.chipGap,
-                        bottom: spacing.entryTitleGap,
+                    constraints: BoxConstraints(minWidth: tap, minHeight: tap),
+                    child: Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      widthFactor: 1,
+                      child: Padding(
+                        padding: EdgeInsetsDirectional.only(
+                          end: spacing.chipGap,
+                        ),
+                        child: Text(
+                          step.rank.toString(),
+                          style: styles.rowLabel,
+                        ),
                       ),
-                      child: Text(step.rank.toString(), style: styles.rowLabel),
                     ),
                   ),
                 ),
               ),
-              Padding(
-                padding: EdgeInsets.only(bottom: spacing.entryTitleGap),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisSize: MainAxisSize.min,
-                  children: <Widget>[
-                    step.seed
-                        ? Semantics(
-                            selected: true,
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: <Widget>[
+                  // The seed sits in the same button shell as the link
+                  // words so every rung has the same height and indent.
+                  step.seed
+                      ? Semantics(
+                          selected: true,
+                          label: step.word,
+                          excludeSemantics: true,
+                          child: TextButton(
+                            onPressed: null,
+                            style: TextButton.styleFrom(
+                              minimumSize: Size.square(tap),
+                            ),
                             child: Text(step.word, style: styles.entryHeadword),
-                          )
-                        : LinkWord(
-                            label: step.word,
-                            link: LinkRef(step.word, step.word),
                           ),
-                    if (step.note case final String note
-                        when identical(step, _held))
-                      Text(note, style: styles.entryMeta),
-                  ],
-                ),
+                        )
+                      : LinkWord(
+                          label: step.word,
+                          link: LinkRef(step.word, step.word),
+                        ),
+                  if (step.note case final String note
+                      when identical(step, _held))
+                    Text(note, style: styles.entryMeta),
+                ],
               ),
             ],
           ),

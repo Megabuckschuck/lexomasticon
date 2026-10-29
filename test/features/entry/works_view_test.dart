@@ -542,6 +542,11 @@ void main() {
     );
     expect(find.byKey(UiKeys.link('ravenous')), findsOneWidget);
 
+    // Every rung has the same height, the seed (7) included.
+    final seedRow = tester.getSize(find.byKey(UiKeys.continuumRank(7)));
+    final linkRow = tester.getSize(find.byKey(UiKeys.continuumRank(9)));
+    expect(seedRow.height, moreOrLessEquals(linkRow.height, epsilon: 0.5));
+
     // A rung's note shows only while its rank is held.
     final note = find.textContaining('Very mild, transient');
     expect(note, findsNothing);
