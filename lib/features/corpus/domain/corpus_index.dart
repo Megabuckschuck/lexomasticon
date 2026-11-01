@@ -63,6 +63,25 @@ class CorpusIndex {
   /// Exact match after [normalizeKey].
   Entry? lookup(String query) => _byKey[normalizeKey(query)];
 
+  /// A typed search: [lookup], then without edge punctuation
+  /// (`deception.`), then without a plural `s`/`es` (`aspersions`).
+  Entry? find(String query) {
+    final String bare = query.trim().replaceAll(_edgePunctuation, '');
+    return lookup(query) ??
+        lookup(bare) ??
+        (bare.endsWith('s')
+            ? lookup(bare.substring(0, bare.length - 1)) ??
+                  (bare.endsWith('es')
+                      ? lookup(bare.substring(0, bare.length - 2))
+                      : null)
+            : null);
+  }
+
+  static final RegExp _edgePunctuation = RegExp(
+    r'^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$',
+    unicode: true,
+  );
+
   /// Entries with a key starting with [query], alphabetical by key, each
   /// entry once, at most [limit].
   List<Entry> suggest(String query, int limit) {

@@ -1,47 +1,86 @@
 markdown
----
-type: lexical_seed
-tags: [psychology, behavior, shadow-corridor, ethics]
-is_proper_noun: false
-part_of_speech: noun
-corridor: "shadow-corridor"
-emotional_archetype: "the-broken-mirror"
----
+## lying
 
-# lying
+*lying (noun)* • **5 Letters • Abstract Noun • Lexomasticon Continuum Seed: Stratagem**
 
-## Definition
-Lying is the deliberate assertion of something one knows to be false, with the intention that another person believe it to be true.
+### etymology
+From Middle English *lyinge*, from Old English *lyge* ("a falsehood, lie"), which traces back to the Proto-Germanic root *leugan* ("to tell a falsehood"). Historically configured as a deliberate verbal breach of the moral and communal covenant of truthfulness, separating external utterance from internal knowledge.
 
-## Irreplaceability Test
-Lying passes the Irreplaceability Test because it is the foundational act of direct falsehood — the simplest, clearest, and most explicit form of intentional deception. It cannot be replaced by euphemisms like "misleading," "spin," or "omission," because those lack the essential element of knowingly stating what is untrue.
+### definitions
+1. Elementary Definition: Telling something that is not true on purpose to deceive someone.
+2. Standard Definition: The act of deliberately making a false statement or misrepresenting the facts with the intention to deceive an observer.
+3. Advanced Definition: The intentional semantic distortion of an agent's communicative output, engineered to inject a fraudulent premise into an interlocutor's epistemic framework.
+4. Lexomasticon Definition: A disruptive informational vector that intentionally corrupts data streams within a communicative network, manipulating the receiver's predictive processing through falsified signals.
 
-## Semantic Silhouette
-The silhouette is sharp, direct, and unambiguous: falsehood delivered as truth.
+### usage examples
+* **Historical Usage**: Renaissance political treatises analyzed whether systematic lying by a sovereign was justifiable to preserve civil peace.
+* **Commercial Usage**: Regulatory agencies audited the corporate marketing documentation to ensure no active lying had occurred regarding chemical emissions.
+* **Academic Usage**: Developmental psychologists study the precise cognitive milestones where a child develops the theory of mind required for successful lying.
+* **Lexomasticon Usage**: Lying relies on the general assumption of truth, exploiting systemic trust to run an asymmetric informational advantage.
 
-### Lying Includes
-* [[intentionality]] — the speaker knows the statement is false
-* [[assertion]] — the falsehood is presented as truth
-* [[directionality]] — aimed at shaping another's belief
-* [[concealment]] — hides the speaker's true knowledge
-* [[outcome]] — produces a distorted mental model in the listener
+### pronunciation
+*Phonetic: LY-ing • IPA: /ˈlaɪ.ɪŋ/ • Syllables: ly • ing • Primary Stress: ly*
 
-## Emotional Archetype
-The emotional core of lying is the rupture of relational integrity. Its archetype is the Broken Mirror — the moment when shared reality fractures, and the listener's trust is quietly but fundamentally damaged. Lying carries the emotional weight of betrayal, even when the stakes are small.
+### lexical family
+* **Root**: Proto-Germanic *leugan* ("to lie, deceive")
+* **Related Entries**: [[Deception]] • [[Artifice]] • [[Prevarication]] • [[Duplicity]] • [[Mendacity]] • [[Stratagem]]
+* **Family Theme**: Manipulation • Semiotics • Illusion
 
-## Chamber Potential
-Lying expresses itself through five operational chambers that form the operational anatomy of direct falsehood:
-* [[fabrication-chamber]] — inventing details that never occurred
-* [[omission-chamber]] — leaving out critical truths to create a false impression
-* [[denial-chamber]] — rejecting truths that threaten one's position
-* [[minimisation-chamber]] — reducing the perceived severity of a truth
-* [[projection-chamber]] — attributing one's own falsehoods to others
+### rhyming words
+* flying • crying • buying • tying • dying • trying
 
-## Crosslinks
-* [[deception]] — lying is the most explicit form of deception
-* [[manipulation]] — lies shape another's will through false premises
-* [[gaslighting]] — lies used systematically to destabilise another's reality
-* [[responsibility]] — lying violates moral responsibility for truth
-* [[morality]] — lying is evaluated through ethical frameworks of honesty and harm
-* [[propaganda]] — lies scaled to collective perception
-* [[power]] — lies can reinforce or subvert power structures
+### synonyms
+* falsehood • mendacity • prevarication • deceit • fabrication • dishonesty • untruth
+
+### antonyms
+* truthfulness • veracity • candor • honesty • frankness • transparency
+
+### homophones / homonyms
+* lying (present participle of the verb "lie" meaning to recline)
+
+### human quality mapping
+* **Associated Traits**: Deceitfulness • Calculation • Cunning • Strategic Asymmetry • Defense • Evasiveness
+* **Associated Archetypes**: Trickster • Informant • Actor • Illusionist
+
+### search matches
+* intentional deception • deceptive communication • psychology of dishonesty • tracking verbal fabrications • false testimony • cognitive load of deceit
+
+### word-game metadata
+* Scrabble Score: 9 • Letter Count: 5 • Unique Letters: 5 • Letter Breakdown: G×1 • I×1 • L×1 • N×1 • Y×1 • Anagrams: None identified
+
+<details>
+<summary><strong>Morse Code</strong></summary>
+
+L Y I N G
+.-.. -.-- .. -. --.
+
+</details>
+
+<details>
+<summary><strong>Global Translations</strong></summary>
+
+Mandarin • 说谎  
+Spanish • mentira  
+Hindi • झूठ बोलना  
+Arabic • كذب  
+French • mensonge  
+Bengali • মিথ্যা বলা  
+Portuguese • mentira  
+Russian • ложь / враньё  
+Japanese • 嘘 / 虚偽  
+Punjabi • ਝੂਠ  
+German • Lügen  
+Indonesian • berbohong  
+Vietnamese • sự nói dối  
+Filipino • pagsisinungaling  
+Farsi • دروغگویی  
+Tamil • பொய் கூறுதல்  
+Māori • teka / parau  
+Dutch • liegen  
+Swedish • lögn  
+Norwegian • løgn  
+Finnish • valehtelu
+
+</details>
+
+### lexomasti

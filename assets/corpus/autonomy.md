@@ -1,81 +1,106 @@
 markdown
 ---
-type: lexical_seed
-tags: [ethics, psychology, autonomy, philosophy]
-is_proper_noun: false
-part_of_speech: noun
-corridor: "ethical-existential-tier"
-emotional_archetype: "inner-authorship"
+type: dictionary-seed
+word_core: autonomy
+axis_anchor: null
+status: compiled-milestone-3
+target-platform: iPadOS
+version: 40.0
+date: 2026-10-29
 ---
 
-# autonomy
+## AUTONOMY
 
-## Definition
-Autonomy is the internal architecture of self-governance — the capacity of a rational individual to form intentions, make choices, and direct their actions according to values, principles, and reasons they endorse as their own.
+*autonomy (noun), plural: autonomies* • **8 Letters • Philosophical / Sovereignty Noun • Lexomasticon Continuum Seed: Independence**
 
-## Irreplaceability Test
-Autonomy passes the Irreplaceability Test because no adjacent concept captures the internal capacity for self-governance — the ability to form intentions, make decisions, and direct one's actions according to one's own values and reasons:
-* [[liberty]] — liberty is external freedom from interference; autonomy is the internal capacity to govern oneself.
-* [[agency]] — agency is the ability to act; autonomy is the reflective governance that shapes those actions.
-* [[independence]] — independence is freedom from reliance; autonomy is self-direction even when interdependent.
-* [[self-sufficiency]] — self-sufficiency concerns meeting one's own needs; autonomy concerns authorship of one's choices.
-* [[will]] — will is the faculty of choosing; autonomy is the structured, reflective governance of those choices.
+### etymology
+From Greek *autonomia*, meaning freedom to use one's own laws, independence, or self-governance. A compound of *auto-* (self) and *nomos* (law, custom, or system). The classical term originally applied to independent Greek city-states that possessed the absolute sovereign right to write their own internal legal codes and structural statutes, completely free from external imperial dictation, before expanding into a core psychological and ethical metric defining individual self-determination.
 
-## Semantic Silhouette
-Autonomy has the silhouette of self-governance — the internal architecture through which a person forms intentions, evaluates reasons, and directs action according to values they endorse as their own.
+### definitions
+1. Elementary Definition: The freedom to make your own choices, govern yourself, and control your own life.
+2. Standard Definition: The right or condition of self-government, independence, and operational freedom from external control or dictation.
+3. Advanced Definition: The capacity of a rational agent or localized entity to choose and execute a self-determined course of action, guided by internally generated principles and structural laws.
+4. Lexomasticon Definition: The absolute condition of operational self-authorship, whereby an entity possesses the uncompromised internal authority to execute its own rule loops, free from external intercept or parasitic drift.
 
-### Autonomy Includes
-* [[reflective_self_direction]] — choosing actions through deliberation rather than impulse or coercion
-* [[value_authorship]] — shaping one's choices according to personally endorsed principles
-* [[reason_responsiveness]] — the ability to act in light of reasons one recognises as valid
-* [[volitional_control]] — governing impulses, desires, and motivations through reflective choice
-* [[identity_alignment]] — acting in ways that cohere with one's sense of self
+### usage examples
+* **Historical Usage**: The treaty granted administrative autonomy to the border provinces, allowing them to retain their local legislative assemblies.
+* **Commercial Usage**: The decentralized restructuring gave the regional software engineering divisions total operational autonomy over their specific branch assets.
+* **Academic Usage**: Bioethicists analyze individual client autonomy when evaluating frameworks for informed consent in clinical environments.
+* **Lexomasticon Usage**: Autonomy represents the ultimate state of systemic insulation, proving that a processing node fractures when its internal laws are written by an outside entity.
 
-### Autonomy Excludes
-* [[heteronomy]] — being governed by external will, pressure, or authority
-* [[compulsion]] — actions driven by force, threat, or overpowering internal constraint
-* [[manipulation]] — choices shaped by covert influence rather than one's own reasoning
-* [[mere_independence]] — acting alone without necessarily acting from one's own reasons
-* [[impulsivity]] — action without reflective endorsement
+### pronunciation
+*Phonetic: aw-TON-uh-mee • IPA: /ɔːˈtɒn.ə.mi/ • Syllables: au • ton • o • my • Primary Stress: ton*
 
-## Operational Dynamics
-* **Motion Matrix:** self-authorship -> internal process of shaping one's life -> reasons, values, and commitments endorsed as one's own
-* **Boundary Anchor:** Autonomy's boundary lies between liberty and agency; it is the internal structure that makes liberty meaningful and agency intentional.
+### lexical family
+* **Root**: Greek auto- ("self") + nomos ("law, custom")
+* **Related Entries**: [[Sovereignty]] • [[Independence]] • [[Agency]] • [[Volition]] • [[Self-Determination]] • [[Insulation]] • [[Autonomy]]
+* **Family Theme**: Self-Authorship • Law • Freedom • Structural Boundaries
 
-## Emotional Archetype
-Autonomy carries the emotional archetype of Inner Authorship — the felt sense of directing one's own life from within, guided by values, reasons, and commitments one recognises as genuinely one's own.
-* **Core Movement:** self-authorship — the inward expansion of agency that arises when one's choices, values, and actions feel genuinely one's own.
+### rhyming words
+* economy • astronomy • taxonomy • gastronomy • Deuteronomy
 
-### Emotional Expressions
-* [[self_possession]] — the grounded feeling of being inwardly held and self-directed
-* [[inner_clarity]] — the calm recognition of one's own reasons and values
-* [[volitional_strength]] — the emotional force behind choosing and acting from one's own will
-* [[authentic_alignment]] — the resonance of acting in ways that match one's identity
-* [[resistance_to_control]] — the instinctive pushback against manipulation, coercion, or heteronomy
+### synonyms
+* independence • self-government • sovereignty • agency • self-determination
 
-## Chamber Potential
-Autonomy contains a network of self-governance architectures that naturally expand into full chambers:
-* [[reflective-agency]] — the capacity to act from deliberation rather than impulse or external pressure
-* [[value-authorship]] — the process of shaping one's choices according to personally endorsed principles
-* [[volitional-control]] — the internal governance of desires, impulses, and motivations
-* [[identity-coherence]] — the alignment between one's actions and one's sense of self
-* [[reason-responsiveness]] — the ability to recognise, evaluate, and act upon reasons one accepts as valid
-* [[self-regulation]] — the capacity to manage internal states in service of chosen commitments
-* [[authentic-choice]] — decision-making grounded in values and identity rather than conformity or coercion
-* [[internal-freedom]] — freedom from internal domination — compulsions, addictions, distortions, or imposed identities
-* [[autonomy-conditions]] — the psychological, social, and structural prerequisites that make self-governance possible
+### antonyms
+* heteronomy • dependence • subjection • subjugation • reliance
 
-## Crosslinks
-* [[liberty]] — liberty provides external freedom; autonomy provides the internal capacity to use that freedom meaningfully
-* [[agency]] — agency is the ability to act; autonomy is the reflective governance that shapes those actions
-* [[identity]] — identity grounds the values and commitments from which autonomous action arises
-* [[responsibility]] — responsibility presupposes autonomy, since one can only be accountable for actions one governs
-* [[consent]] — consent requires autonomy to be meaningful; only self-directed agents can give or withhold valid consent
-* [[reasoning]] — reasoning provides the evaluative structure through which autonomous decisions are formed
-* [[non-domination]] — autonomy requires protection from arbitrary power; non-domination defines that protection
-* [[justice]] — justice ensures that the conditions for autonomy are distributed fairly and protected institutionally
+### homophones / homonyms
+* No common English homophones identified • No direct homonyms identified
 
----
+### human quality mapping
+* **Associated Traits**: Self-Reliance • Individual Agency • Responsibility • Internal Locus of Control • Boundaries
+* **Associated Archetypes**: Sovereign Individual • Pioneer • Free Agent • Constitutional Architect
 
-## Architectural Conclusion
-These crosslinks position Autonomy as the internal core of the ethical–existential tier — the
+### search matches
+* personal self-governance • operational independence metrics • philosophical agency models • localized system sovereignty • decentralised network loops • ethical self-determination frameworks
+
+### word-game metadata
+* Scrabble Score: 13 • Letter Count: 8 • Unique Letters: 6 • Letter Breakdown: A×1 • U×1 • T×1 • O×2 • N×1 • M×1 • Y×1 • Anagrams: None identified
+
+<details>
+<summary><strong>Morse Code</strong></summary>
+
+A U T O N O M Y
+.- ..- - --- -. --- -- -.--
+
+</details>
+
+<details>
+<summary><strong>Global Translations</strong></summary>
+
+Mandarin • 自治 / 自主  
+Spanish • autonomía  
+Hindi • स्वायत्तता  
+Arabic • استقلالية / حكم ذاتي  
+French • autonomie  
+Bengali • স্বায়ত্তশাসন  
+Portuguese • autonomia  
+Russian • автономия  
+Japanese • 自治 / 自主性  
+Punjabi • ਖ਼ੁਦਮੁਖਤਿਆਰੀ  
+German • Autonomie / Selbstständigkeit  
+Indonesian • otonomi / kemandirian  
+Vietnamese • quyền tự quyết / tự trị  
+Filipino • awtonomiya  
+Farsi • خودمختاری  
+Tamil • தன்னாட்சி  
+Māori • motuhaketanga  
+Dutch • autonomie / zelfbestuur  
+Swedish • autonomi / självständighet  
+Norwegian • autonomi / selvstendighet  
+Finnish • autonomia / itsemääräämisoikeus
+
+</details>
+
+### lexomasticon continuum
+Existence → Agency → Volition → Self-Determination → Independence → Autonomy → Absolute Sovereignty
+
+### discovery value
+Autonomy is the vital protective barrier that preserves the integrity of an agent or system. By anchoring its meaning directly to "being a law unto oneself," the vocabulary framework strips away passive definitions of freedom and forces a deep recognition of active responsibility. Beneath state treaties, blockchain networks, personal psychology, and operational frameworks lies the invariant truth of autonomy: you are only truly free when you command, verify, and execute your own internal architecture.
+
+### versioning
+* **Lexomasticon Edition**: 0.9
+* **Entry Status**: Continuum Seed Established
+* **Corpus Location**: A-Series
+* **Revision State**: Dense Obsidian Format

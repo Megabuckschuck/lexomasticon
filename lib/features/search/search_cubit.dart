@@ -85,7 +85,7 @@ class SearchCubit extends Cubit<SearchState> {
       emit(SearchState(query: query));
       return;
     }
-    final Entry? entry = index.lookup(query);
+    final Entry? entry = index.find(query);
     if (entry == null) {
       emit(
         SearchState(
