@@ -1,5 +1,4 @@
 markdown
-
 ---
 type: dictionary-seed
 word_core: mantology
