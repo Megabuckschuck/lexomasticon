@@ -7,6 +7,21 @@ tags: [space, science, lexomasticon, s-corpus, data-train]
 
 # Solar System Data Matrix
 
+markdown
+### Earths Moon
+- **Light Travel Time**: 1.3 sec (from Earth)
+- **Orbit Duration**: 27.3 Earth days (sidereal orbit)
+- **Surface Temperature**: -130°C to 120°C (extreme day-to-night shifts)
+- **Radius & Circumference**: Radius: 1,737 km | Circumference: 10,921 km
+- **Speed of Rotation**: 16.7 km/h (tidally locked: rotation perfectly matches its orbit)
+- **Axial Tilt Angle**: 1.54 degrees (Virtually no seasonal variation)
+- **Moons**: 0
+- **Distance to Earth**: 384,400 km
+- **Gravitational Pull**: 1.62 m/s² (Roughly 1/6th of Earth's gravity)
+- **Discovery**: Known since deep prehistory across all human civilizations.
+- **Flybys**: Luna 1 (1959 first flyby) | Apollo 11 (1969 first manned landing) | Artemis I (2022)
+- **Factoid**: Because the Moon is tidally locked to Earth, it spins on its axis at the exact same rate it circles our planet, meaning humans have only ever seen one side of it from earth's surface.
+
 ### Mercury
 - **Light Travel Time**: 3.2 min
 - **Orbit Duration**: 88 Earth days
