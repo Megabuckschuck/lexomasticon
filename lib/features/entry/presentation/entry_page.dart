@@ -9,6 +9,7 @@ import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/entry/presentation/editorial_flag.dart';
 import 'package:lexomasticon/features/entry/presentation/markdown_body.dart';
 import 'package:lexomasticon/features/entry/presentation/works_view.dart';
+import 'package:lexomasticon/features/images/presentation/see_images.dart';
 import 'package:lexomasticon/features/trail/trail_cubit.dart';
 
 /// The entry page: shows the viewing trail's current stop, on The Surface
@@ -119,6 +120,7 @@ class _EntryView extends StatelessWidget {
                     buttonKey: UiKeys.worksButton,
                   ),
                 ],
+                SeeImages(key: ValueKey<String>(entry.id), word: title),
               ],
             ],
           ),

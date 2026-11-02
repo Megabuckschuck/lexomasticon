@@ -13,6 +13,7 @@ import 'dart:io';
 
 import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/core/markdown/front_matter.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_import.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 
 const String corpusDir = 'assets/corpus';
@@ -36,17 +37,10 @@ class CorpusPlan {
   final List<String> nearMisses = <String>[];
 }
 
-// `**Etymology**` labels, or `### etymology` headings as in Epicheirema.md.
-final RegExp _denseLabel = RegExp(
-  r'^(?:\*\*(?:definitions?|etymology)\*\*|#{2,6}\s*(?:definitions?|etymology)\s*$)',
-  caseSensitive: false,
-  multiLine: true,
-);
-
 bool _hasType(String source) {
   final FrontMatter fm = splitFrontMatter(cleanLines(source));
   return fm.data?.containsKey('type') ??
-      (!fm.isPresent && _denseLabel.hasMatch(source));
+      (!fm.isPresent && kEntryLabel.hasMatch(source));
 }
 
 /// Decides which root files belong in the corpus. Reads, never writes.

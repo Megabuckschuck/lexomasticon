@@ -269,6 +269,9 @@ it is long.
 | Space inside the box | `spacing.familyBoxPadding` | `16` |
 | The button | `copy.entryWorksButton` | `View With The Works` |
 | The button once The Works is open | `copy.entryWorksReturn` | `Return to The Surface` |
+| See Images button / once open | `copy.entryImagesButton`, `copy.entryImagesHide` | `See Images`, `Hide Images` |
+| How many pictures See Images shows | `layout.imageCount` | `5` (1–10 in the Design Panel) |
+| See Images in a build without the key / no connection / nothing found | `copy.imagesNeedKey`, `copy.imagesFailed`, `copy.imagesNone` | `Images aren't available in this version of the app.`, `Images couldn't load. Check the internet connection and try again.`, `No images found for this word.` |
 | Space above the title | `spacing.entryTop` | `48` |
 | Title to part-of-speech line | `spacing.entryTitleGap` | `4` |
 | Between the page's blocks | `spacing.entryBlockGap` | `28` |
@@ -294,6 +297,12 @@ tapping it shows "No entry for “word” yet." for a moment without leaving the
 **Drought Flag:** when an entry has no definition, the page shows an
 **Editorial Flag** badge with the placeholder above instead of failing. Empty
 sections and empty definition levels in The Works get the same badge.
+
+**See Images:** the pictures come from the web (Brave Search) each time and are
+never saved. The Brave key is built into the app, so pictures work on every
+iPad with no setup. Design Panel → Words → *Add words from Files…*
+adds new word files (one or many, or one file holding many words) and lists what
+it added and anything it couldn't read.
 
 **Structural Bypass:** entries whose `type` or `tags` include `encyclopedia`,
 `adage` or `phrase` have no With The Works button, and a link to them opens

@@ -18,7 +18,7 @@ void main() {
   setUp(() {
     searched = <String>[];
     cubit = SearchCubit(
-      corpus: Future<CorpusIndex?>.value(_index),
+      corpus: () => Future<CorpusIndex?>.value(_index),
       suggestionLimit: () => 5,
       onSearch: searched.add,
     );
@@ -70,7 +70,10 @@ void main() {
 
   test('waits for the library, and typing meanwhile wins', () async {
     final corpus = Completer<CorpusIndex?>();
-    final waiting = SearchCubit(corpus: corpus.future, onSearch: searched.add);
+    final waiting = SearchCubit(
+      corpus: () => corpus.future,
+      onSearch: searched.add,
+    );
     addTearDown(waiting.close);
     final pending = waiting.search('epigram');
     expect(waiting.state.status, SearchStatus.searching);
@@ -82,7 +85,7 @@ void main() {
   });
 
   test('a failed library leaves the search idle', () async {
-    final failed = SearchCubit(corpus: Future<CorpusIndex?>.value());
+    final failed = SearchCubit(corpus: Future<CorpusIndex?>.value);
     addTearDown(failed.close);
     await failed.search('epigram');
     expect(failed.state, const SearchState(query: 'epigram'));

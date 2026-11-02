@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
@@ -7,6 +9,9 @@ import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/core/design/design_panel_spec.dart';
 import 'package:lexomasticon/core/design/json_readers.dart';
+import 'package:lexomasticon/features/corpus/corpus_importer.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_import.dart';
+import 'package:lexomasticon/features/entries/entry_counter_cubit.dart';
 
 /// Opens the hidden Design Panel (long-press the title). It covers only the
 /// lower part of the screen and dims nothing, so each change can be judged
@@ -94,8 +99,134 @@ class _DesignPanelState extends State<DesignPanel> {
                     child: _ControlRow(control: control, design: design),
                   ),
               ],
+              const SizedBox(height: DesignPanelChrome.sectionGap),
+              const _LibrarySection(),
             ],
           ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Adding word files from the iPad, and the See Images key. Not design
+/// values, so "Reset all changes" leaves them alone.
+class _LibrarySection extends StatefulWidget {
+  const _LibrarySection();
+
+  @override
+  State<_LibrarySection> createState() => _LibrarySectionState();
+}
+
+class _LibrarySectionState extends State<_LibrarySection> {
+  bool _busy = false;
+
+  Future<void> _addWords(CorpusImporter importer) async {
+    setState(() => _busy = true);
+    ImportPlan? plan;
+    bool failed = false;
+    try {
+      plan = await importer.run();
+    } catch (_) {
+      failed = true; // Logged by the importer.
+    }
+    if (!mounted) {
+      return;
+    }
+    setState(() => _busy = false);
+    if (plan != null && plan.writes.isNotEmpty) {
+      unawaited(context.read<EntryCounterCubit>().load());
+    }
+    if (failed || plan != null) {
+      await showDialog<void>(
+        context: context,
+        builder: (_) => _ImportReport(plan: failed ? null : plan),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final TextTheme text = Theme.of(context).textTheme;
+    final CorpusImporter? importer = context.read<CorpusImporter?>();
+    if (importer == null) {
+      return const SizedBox.shrink();
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        Text(DesignPanelChrome.library, style: text.titleMedium),
+        Padding(
+          padding: const EdgeInsets.only(top: DesignPanelChrome.rowGap),
+          child: Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: OutlinedButton(
+              key: UiKeys.addWords,
+              onPressed: _busy ? null : () => _addWords(importer),
+              child: Text(
+                _busy
+                    ? DesignPanelChrome.addWordsBusy
+                    : DesignPanelChrome.addWords,
+              ),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// What "Add words" did, one line per word or per file it couldn't use.
+class _ImportReport extends StatelessWidget {
+  const _ImportReport({required this.plan});
+
+  /// Null when saving failed.
+  final ImportPlan? plan;
+
+  static String _line(ImportItem item) {
+    final String what = switch (item.outcome) {
+      ImportOutcome.added => DesignPanelChrome.outcomeAdded,
+      ImportOutcome.updated => DesignPanelChrome.outcomeUpdated,
+      ImportOutcome.unchanged => DesignPanelChrome.outcomeUnchanged,
+      ImportOutcome.rejected => switch (item.problem) {
+        ImportProblem.notMarkdown => DesignPanelChrome.problemNotMarkdown,
+        ImportProblem.notAnEntry => DesignPanelChrome.problemNotAnEntry,
+        ImportProblem.unreadable || null => DesignPanelChrome.problemUnreadable,
+      },
+    };
+    return DesignPanelChrome.reportLine(item.title ?? item.name, what);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final ImportPlan? report = plan;
+    return AlertDialog(
+      key: UiKeys.importReport,
+      title: const Text(DesignPanelChrome.reportTitle),
+      content: report == null
+          ? const Text(DesignPanelChrome.reportFailed)
+          : SingleChildScrollView(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Text(
+                    DesignPanelChrome.reportSummary(
+                      report.count(ImportOutcome.added),
+                      report.count(ImportOutcome.updated),
+                      report.count(ImportOutcome.unchanged),
+                      report.count(ImportOutcome.rejected),
+                    ),
+                  ),
+                  const SizedBox(height: DesignPanelChrome.rowGap),
+                  for (final ImportItem item in report.items) Text(_line(item)),
+                ],
+              ),
+            ),
+      actions: <Widget>[
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(),
+          child: const Text(DesignPanelChrome.done),
         ),
       ],
     );

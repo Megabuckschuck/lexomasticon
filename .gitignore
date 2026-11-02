@@ -50,3 +50,7 @@ app.*.map.json
 # Local agent context files, not committed.
 /CLAUDE.md
 /PROJECT_CONTEXT.md
+
+# Brave key: .env is read by the Xcode build into assets/env/; never commit.
+/.env
+/assets/env/brave_key

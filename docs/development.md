@@ -91,7 +91,7 @@ in step 2.
 | Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
 | Fonts | system SF Pro (`typography.fontFamily = null`), offline | — |
-| Plugins | `shared_preferences` (Design Panel edits, Recent Words) via CocoaPods | `ios/Podfile`: `platform :ios, '17.0'` (CocoaPods can't parse `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`) and a `post_install` that raises pod targets to 17.0 (Xcode 27 rejects the plugin's 13.0) |
+| Plugins | `shared_preferences` (Design Panel edits, Recent Words), `file_picker` (Add words; Files picker, no permission string needed) and `path_provider` (added words in Documents) via CocoaPods | `ios/Podfile`: `platform :ios, '17.0'` (CocoaPods can't parse `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`) and a `post_install` that raises pod targets to 17.0 (Xcode 27 rejects the plugin's 13.0) |
 
 `tool/ios_setup.sh` is one-shot: it refuses to run on an already-patched
 project. **To change the bundle id later** (e.g. when transferring to the
@@ -281,6 +281,40 @@ with no repeats (ignoring case); each drops off a week after it was last used.
 `SearchCubit.search(word)` reruns one. `RecentWordsStore` (`shared_preferences`)
 saves the trail; `bootstrap` loads it, and expired words are dropped on load and
 whenever the dropdown opens.
+
+**Add words and See Images (Milestone 5).** Long-press the title → Design
+Panel → "Words". *Add words from Files…* opens the iOS Files picker
+(several files at once). Each file is checked by `planImport`
+(`lib/features/corpus/domain/corpus_import.dart`): not a `.md`, unreadable, or
+neither front matter nor a definition → listed as not read; otherwise added,
+updated (same id as a bundled or earlier word: the new file wins) or already up
+to date. One file holding many entries is split by `splitBulkFile`: at the
+file's title-level heading (`## deception`) when every piece has its own
+definitions or etymology, or at each `---`/`type:` front-matter block. Good
+entries are saved as `Documents/imported/<id>.md` (`ImportedCorpusStore`), the
+library reloads, and a report lists every file. They stay on that iPad only;
+other users get new words through the bundled corpus in an app update.
+
+*See Images* sits on every Standard page. It sends the word to the Brave Search
+image API and shows `layout.imageCount` Brave-hosted thumbnails in one row.
+Nothing is saved; no key, no connection and no results each show a short
+message.
+
+The key is built into the app, so every iPad gets pictures with no setup, and
+it is never committed. Put it in a git-ignored `.env` at the repo root:
+`BRAVE_KEY=…`. The Runner target's **Sync Corpus** build phase copies that one
+line into `assets/env/brave_key` (also git-ignored) on every Xcode build
+(simulator, `flutter run`, Archive), and `bootstrap` reads it with
+`loadBuiltInImageKey`. No `.env` means no key and the "Images aren't
+available…" message, so check `.env` exists on the machine that archives. There
+is no key field in the app. The key ships
+inside the app, so keep Brave's monthly spending limit set, and swap the key in
+`.env` if it is ever misused.
+
+Simulator check: `flutter test integration_test -d "iPad Pro 11-inch (M5)"`.
+With `.env` present the live checks run (5 real pictures, also through the
+whole app); without it they skip and the app test expects the "not available"
+notice.
 
 ## 8. Implementation notes
 
