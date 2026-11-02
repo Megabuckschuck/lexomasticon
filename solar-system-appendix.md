@@ -1,13 +1,10 @@
-markdown
 
-```
 ---
 tags: [space, science, lexomasticon, s-corpus, data-train]
 ---
 
 # Solar System Data Matrix
 
-markdown
 ### Earths Moon
 - **Light Travel Time**: 1.3 sec (from Earth)
 - **Orbit Duration**: 27.3 Earth days (sidereal orbit)
