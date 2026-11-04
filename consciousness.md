@@ -10,85 +10,85 @@ date: 2026-11-05
 
 ## consciousness
 
-*epicheirema (noun), plural: epicheiremata* • **10 Letters • Rhetorical Noun • Lexomasticon Continuum Seed: Argumentation & Proof Construction**
+*consciousness (noun) • /ˈkɒn.ʃəs.nəs/* • **13 Letters • Neurological & Metaphysical Noun • Lexomasticon Continuum Seed: Sentience & Perceptual Awareness**
 
 ### etymology
-From Greek *epicheirēma*, meaning an attempt, attack, undertaking, or argumentative proposition. The term entered classical rhetoric and logic as a form of structured reasoning in which a conclusion is supported by explicit premises. Within the Lexomasticon framework, it serves as the ultimate archetype for structural progression, detailing how raw thoughts transform into formal proofs.
+From the Latin *conscientia* ("a joint knowledge, awareness, internal witness"), derived from *conscire* ("to be mutually aware"), compounding *com-* ("together") and *scire* ("to know"). Historically codified across speculative philosophy, clinical neurology, and cognitive science to represent the active, self-reflexive baseline state of tracking internal variables and external environmental data layers simultaneously. Within the Lexomasticon framework, it serves as the ultimate archetype for structural progression, detailing how raw thoughts transform into formal proofs.
 
 ### definitions
-1. Elementary Definition: A reasoned argument used to support a conclusion. 
-2. Standard Definition: A rhetorical argument consisting of a proposition supported by one or more stated reasons. 
-3. Advanced Definition: A formal logical structure employed in classical rhetoric whereby premises are articulated to reinforce the validity of a conclusion. 
+1. Elementary Definition: The state of being awake, aware, and able to understand what is happening around you.
+2. Standard Definition: Internal cognitive sentience; the baseline physiological condition under which an agent processes data fields with active self-awareness.
+3. Advanced Definition: A highly integrated neurological metadata system that unifies separate sensory tracking coordinates into a singular, continuous temporal display canvas.
 4. Lexomasticon Definition: A disciplined framework of reasoning in which thought is constructed through deliberate evidentiary progression toward demonstrable inference.
 
 ### usage examples
-* **Historical Usage**: Classical rhetoricians employed the epicheirema to strengthen persuasive discourse. 
-* **Commercial Usage**: The proposal was built around an epicheirema that linked evidence directly to recommendation. 
-* **Academic Usage**: The essay's reasoning followed the structure of an epicheirema rather than simple assertion. 
+* **Historical Usage**: Classical dualist philosophers debated whether human consciousness operates entirely independent of local physical organ mechanics.
+* **Commercial Usage**: The artificial intelligence laboratory designed advanced neural nets to mimic the multi-threaded attention tracking observed in organic consciousness.
+* **Academic Usage**: Cognitive psychologists monitor baseline EEG fluctuations during deep rest to map how consciousness fragments when connection tokens drop.
 * **Lexomasticon Usage**: Epicheirema demonstrates that persuasive power increases when argument is visibly supported by reason.
 
 ### pronunciation
-*Phonetic: EP-ih-kye-REE-muh • IPA: /ˌɛp.ɪ.kaɪˈriː.mə/ • Syllables: ep • i • chei • re • ma • Primary Stress: ree*
+*Phonetic: KON-shuhs-nes • IPA: /ˈkɒn.ʃəs.nəs/ • Syllables: con • scious • ness • Primary Stress: kon*
 
 ### lexical family
-* **Root**: Greek epicheirein ("to undertake, attempt, attack")
-* **Related Entries**: [[Enthymeme]] • [[Syllogism]] • [[Dialectic]] • [[Ratiocination]] • [[Sophism]] • [[Logomachy]] • [[Epicheirema]]
-* **Family Theme**: Logic • Reasoning • Persuasion
+* **Root**: Latin *scire* (to know, separate, discern, discriminate)
+* [[Stupor]] • [[Comatose]] • [[Lethargy]] • [[Consciousness]] • [[Sentience]] • [[Vigilance]] • [[Hyper-Awareness]]
+* **Family Theme**: Informational Integration • Reflexive Signal Processing • Perceptual Presence • Real-Time Data Parsing
 
 ### rhyming words
-* schema • lemma • edema • cinema
+* preciousness (approximate pairing)
 
 ### synonyms
-* argument • proposition • demonstration • proof • syllogistic argument
+* awareness • sentience • alertness • cognizance • responsiveness • vitality
 
 ### antonyms
-* assertion • guesswork • irrationality • non sequitur
+* unconsciousness • coma • insensibility • oblivion • anesthesia • stasis
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* No direct English homophones identified • No direct homonyms identified
 
 ### human quality mapping
 * **Associated Traits**: Reason • Logic • Analysis • Evidence-Based Thinking • Persuasion • Intellectual Discipline
 * **Associated Archetypes**: Scholar • Advocate • Philosopher • Jurist
 
 ### search matches
-* classical rhetoric • formal argument • logical proposition • persuasive reasoning • structured inference • syllogistic method
+* neurobiology of consciousness • cognitive awareness tracking models • integrated information theory scales • sentience threshold metrics • continuous perception data architectures • biological self awareness indices
 
 ### word-game metadata
-* Scrabble Score: 19 • Letter Count: 10 • Unique Letters: 9 • Letter Breakdown: E×3 • P×1 • I×2 • C×1 • H×1 • R×1 • M×1 • A×1 • Anagrams: None identified
+* Scrabble Score: 20 • Letter Count: 13 • Unique Letters: 7 • Letter Breakdown: C×2 • O×1 • N×2 • S×4 • I×1 • U×1 • E×1 • Anagrams: None identified
 
 <details>
 <summary><strong>Morse Code</strong></summary>
 
-E P I C H E I R E M A
-. .--. .. -.-. .... . .. .-. . -- .-
+C O N S C I O U S N E S S
+-.-. --- -. ... -.-. .. --- ..- ... -. . ... ...
 
 </details>
 
 <details>
 <summary><strong>Global Translations</strong></summary>
 
-Mandarin • 论证结构  
-Spanish • epiquerema  
-Hindi • तर्कात्मक प्रतिपादन  
-Arabic • حجة منطقية  
-French • épichérème  
-Bengali • যুক্তিনিર્ভর উপস্থাপন  
-Portuguese • epiquerema  
-Russian • эпихерема  
-Japanese • エピケイレーマ  
-Punjabi • ਤਰਕਾਤਮਕ ਦਲੀਲ  
-German • Epichirema  
-Indonesian • epikirema  
-Vietnamese • lập luận logic  
-Filipino • lohikal na pangangatwiran  
-Farsi • استدلال منطقی  
-Tamil • தர்க்கக் கட்டமைப்பு  
-Māori • whakapae arorau  
-Dutch • epicheirema  
-Swedish • epikirem  
-Norwegian • epikirem  
-Finnish • epikeireema
+Mandarin • 意识 / 自觉  
+Spanish • conciencia  
+Hindi • चेतना  
+Arabic • وعي / شعور  
+French • conscience  
+Bengali • চেতনা  
+Portuguese • consciência  
+Russian • сознание  
+Japanese • 意識  
+Punjabi • ਚੇਤਨਾ  
+German • Bewusstsein  
+Indonesian • kesadaran  
+Vietnamese • ý thức  
+Filipino • kamalayan  
+Farsi • هوشیاری  
+Tamil • விழிப்புணர்வு  
+Māori • mahara / ngākau  
+Dutch • bewustzijn  
+Swedish • medvetande  
+Norwegian • bevissthet  
+Finnish • tietoisuus
 
 </details>
 
@@ -100,57 +100,57 @@ Epicheirema is one of the hidden architectural words of civilisation. While rare
 
 ---
 
-## III. THE EPICHEIREMA CONTINUUM (1 – 15 MATRIX)
+## III. THE CONSCIOUSNESS CONTINUUM (1 – 15 MATRIX)
 
-This section maps the strict 15-point progressive cognitive and structural persuasion gradient for the word **epicheirema**, tracking logic mapping from unstructured internal concepts up to absolute, unassailable baseline proof. The axis splits cleanly at value 7, using **epicheirema** as the un-aggravated, controlled midpoint.
+This section maps the strict 15-point progressive cognitive and structural persuasion gradient for the word **consciousness**, tracking logic mapping from unstructured internal concepts up to absolute, unassailable baseline proof. The axis splits cleanly at value 7, using **epicheirema** as the un-aggravated, controlled midpoint.
 
 ### LOW TIER: UNSTRUCTURED INTERNAL CONCEPTS (VALUES 1 – 3)
-*   **(1) thought**
+*   **(1) stupor**
     *   *Somatic Weight:* A raw, ephemeral cognitive spark passing through the internal mental space.
     *   *System State:* Completely unformed; lacks syntax, external validation, or formal systemic utility.
-*   **(2) reason**
+*   **(2) comatose**
     *   *Somatic Weight:* The deliberate, cognitive application of intelligence to sort, analyze, and catalog thoughts.
     *   *System State:* Internal baseline framework; maps out the initial connections preceding communicative output.
 *   **(3) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
 ### LOW-MIDDLE TIER: COMMUNICATIVE DISCOURSE (VALUES 4 – 6)
-*   **(4) argument**
+*   **(4) lethargy**
     *   *Somatic Weight:* Expressing a distinct point of view or claim to an external listening environment.
     *   *System State:* Active verbalisation; introduces a perspective but lacks formalized layering or robust structural backing.
-*   **(5) structured argument**
+*   **(5) wakefulness**
     *   *Somatic Weight:* An advanced communicative state organizing claims into sequential points or topical categories.
     *   *System State:* Heightened rhetorical clarity; prepares premises for critical analysis but remains vulnerable to logical counters.
 *   **(6) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
 ### BASELINE ANCHOR: THE RHETORICAL HORIZON (VALUE 7)
-*   **(7) epicheirema**
+*   **(7) consciousness**
     *   *Somatic Weight:* A structured, self-contained classical argument delivering explicit built-in proofs for every single premise.
     *   *System State:* The absolute center-weight anchor of the matrix; represents the structural standard where assertion is completely backed by demonstrable evidence.
 
 ### HIGH-MIDDLE TIER: FORMALIZED SYSTEMS (VALUES 8 – 11)
 *   **(8) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(9) formal logic**
+*   **(9) sentience**
     *   *Somatic Weight:* Stripping language down to objective symbolic equations, syntax algorithms, and unyielding truths.
     *   *System State:* Pure structural calculation; independent of human emotional bias; values mathematical and symbolic verification.
 *   **(10) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(11) persuasion**
+*   **(11) vigilance**
     *   *Somatic Weight:* Executing targeted rhetorical delivery that successfully alters an external subject's belief framework.
     *   *System State:* High-impact outcome layer; converts structural logic back into dynamic, human-centric cognitive changes.
 
 ### HIGH TIER: MAXIMUM ASSERTIORIC VALIDITY (VALUES 12 – 15)
-*   **(12) proof**
+*   **(12) hyper-awareness**
     *   *Somatic Weight:* Establishing undeniable validation via factual or mathematical absolute truth.
     *   *System State:* Resists all forms of dialectic or skeptical deconstruction; sets an active permanent baseline fact.
 *   **(13) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(14) axiom**
+*   **(14) cosmic sentience**
     *   *Somatic Weight:* An elemental truth so self-evident that it requires no external validation to serve as a foundation.
     *   *System State:* Foundational bedrock; cannot be reduced further; forms the ultimate premise for all subsequent structures.
-*   **(15) tautology**
+*   **(15) omniscience**
     *   *Somatic Weight:* The absolute maximum limit of the argumentation axis; a statement that is unconditionally true by its own internal definition.
     *   *System State:* Total structural closure; logically circular and flawless; absolute zero room for external deviation or system drift.
 
