@@ -95,17 +95,19 @@ Norwegian • hvisketolking
 Finnish • kuiskaustulkkaus
 </details>
 
+tage*
+
 ### lexomasticon continuum
-(1) Silence → (2) Breathe → (4) Susurrus → **(7) Chuchogate** → (9) Murmur → (11) Vocalize → (12) Declaim
+(1) Silence → (2) Breathe → (4) Susurrus → **(7) Chuchotage** → (9) Murmur → (11) Vocalize → (12) Declaim
 
 ### discovery value
-Chuchogate anchors the delicate, micro-acoustic balance of high-stakes human interaction. While crude communication shouts across vast distances to capture masses, the act of chuchogating respects spatial limitations to securely pass high-fidelity knowledge between tight-knit units. It remains the classic defensive linguistic tool against panoptic, environmental surveillance.
+Chuchotage anchors the delicate, micro-acoustic balance of high-stakes human interaction. While crude communication shouts across vast distances to capture masses, the act of chuchotage respects spatial limitations to securely pass high-fidelity knowledge between tight-knit units. It remains the classic defensive linguistic tool against panoptic, environmental surveillance.
 
 ---
 
-## III. THE CHUCHOGATE CONTINUUM (1 – 15 MATRIX)
+## III. THE CHUCHOTAGE CONTINUUM (1 – 15 MATRIX)
 
-This section maps the strict 15-point progressive amplitude and intentional gradient for the word **chuchogate**, charting structural vocal emissions from absolute zero acoustic presence up to maximum public projection. The axis splits cleanly at value 7, using **chuchogate** as the un-aggravated, controlled midpoint.
+This section maps the strict 15-point progressive amplitude and intentional gradient for the word **chuchotage**, charting structural vocal emissions from absolute zero acoustic presence up to maximum public projection. The axis splits cleanly at value 7, using **chuchotage** as the un-aggravated, controlled midpoint.
 
 ### LOW TIER: INAUDIBLE SUB-EMISSION (VALUES 1 – 3)
 *   **(1) sub-vocalizing**
@@ -128,7 +130,7 @@ This section maps the strict 15-point progressive amplitude and intentional grad
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
 ### BASELINE ANCHOR: THE ACOUSTIC HORIZON (VALUE 7)
-*   **(7) chuchogate**
+*   **(7) chuchotage**
     *   *Somatic Weight:* Highly focused, un-voiced target-locked near-ear transmission.
     *   *System State:* The absolute center-weight anchor of the matrix; structurally combines the privacy of a whisper with the high-fidelity clarity of directed translation. Non-disruptive to the room, but perfectly readable by the user.
 
@@ -162,7 +164,11 @@ This section maps the strict 15-point progressive amplitude and intentional grad
 ### ARCHITECTURAL CONTINUUM REASONING
 
 1. **Bi-Level Layout Application (iPad Viewport Optimization)**
-   * *Standard View:* Renders all 15 points explicitly, highlighting the seed word (**chuchogate**) in signature crimson syntax inside the display viewport to contrast it against common speech terms.
+   * *Standard View:* Renders all 15 points explicitly, highlighting the seed word (**chuchotage**) in signature crimson syntax inside the display viewport to contrast it against common speech terms.
+   * *Elementary View:* Compresses the touch surface into three tactile sectors: *Sub-Vocal/Soft* (1-5), *Chuchotage Anchor* (7), and *Projected/Loud* (9-15) for easy thumb navigation on the device glass.
+
+2. **The 5-Slot Expansion Padding**
+   In line with structural standards, values 3, 6, 8, 10, and 13 are intentionally left unpopulated. This leaves clean, non-cluttered breathing space on the mobile canvas layout while ensuring you can inject specific colloquial slurs or niche audio tech parameters later without breaking the index numbering of your core markdown files.
    * *Elementary View:* Compresses the touch surface into three tactile sectors: *Sub-Vocal/Soft* (1-5), *Chuchogate Anchor* (7), and *Projected/Loud* (9-15) for easy thumb navigation on the device glass.
 
 2. **The 5-Slot Expansion Padding**
