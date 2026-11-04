@@ -152,6 +152,11 @@ ignored), rungs as `**1. peckish**` under `###` tier headings that show as
 group labels, the line under a rung as its note, `[UNPOPULATED]` rungs left
 out. A `word:` front-matter key names the entry when the `#` heading is a
 page title (`# THE HUNGRY CONTINUUM`).
+The Epicheirema template (`test/fixtures/corpus/epicheirema-continuum.md`,
+the client's `hungry.md`) puts the same ladder after the dictionary sections
+under `## III. THE HUNGRY CONTINUUM (1 – 15 MATRIX)`. With a `## word` title its
+`###` tiers would parse as sections of their own, so the parser folds the
+sections holding rungs back under that heading: one ladder, tier labels kept.
 
 With no `#` title, a first `## word` heading is the title and its `###`
 headings are the sections when it matches the file name or the front-matter

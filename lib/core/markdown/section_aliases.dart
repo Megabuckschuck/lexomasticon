@@ -21,6 +21,10 @@ const Set<String> relatedAliases = <String>{
 
 /// Lowercase, trimmed, no leading `1.` / `1)`, no trailing `:`, single
 /// spaces, `&` read as `and`.
+/// A word's own 1–15 ladder heading, after [normalizeHeading]:
+/// `III. THE HUNGRY CONTINUUM (1 – 15 MATRIX)` in the Epicheirema template.
+final RegExp kContinuumMatrixHeading = RegExp(r'\bcontinuum\b.*\bmatrix\b');
+
 String normalizeHeading(String heading) => heading
     .toLowerCase()
     .replaceAll('&', ' and ')
