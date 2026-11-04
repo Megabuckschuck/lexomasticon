@@ -155,11 +155,8 @@ This section maps the strict 15-point progressive material penetration and struc
     *   *System State:* Complete physical erasure; structural mass collapses into its own hollow center, converting mineral architecture into uncompressed debris.
 
 ---
-
-### ARCHITECTURAL CONTINUUM REASONING
-
-1. **Bi-Level Layout Application (iPad Viewport Optimization)**
-   * *Standard View:* Renders all 15 points explicitly, highlighting the seed word (**saxicavous**) in signature crimson syntax inside the display viewport to contrast it against common mechanical words.
-   * *Elementary View:* Compresses the touch surface into three tactile sectors: *Surface/Light* (1-5), *Saxicavous Anchor* (7), and *Deep Core/Macro* (9-15) for easy thumb navigation on the device glass.
-
-2. **The 5-Slot Expansion Padding**
+### versioning
+* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
+* **Entry Status**: Unified Blueprint Seed Operational
+* **Corpus Location**: S-Series
+* **Revision State**: Dense Obsidian Unified Format
