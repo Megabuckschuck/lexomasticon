@@ -1,19 +1,19 @@
 markdown
 ---
 type: dictionary-seed
-word: chuchogate
+word: chuchotage
 matrix: 15-seed-continuum
 baseline_weight: 7
 status: verified-lexomasticon-core
 date: 2026-11-04
 ---
 
-## chuchogate
+## chuchotage
 
-*chuchogate (verb) • /ʃuːˈʃoʊˌɡeɪt/* • **10 Letters • Rhetorical & Linguistic Verb • Lexomasticon Continuum Seed: Auditory Proximity & Sub-Vocal Transmission**
+*chuchotage (verb) • /ʃuːˈʃoʊˌɡeɪt/* • **10 Letters • Rhetorical & Linguistic Verb • Lexomasticon Continuum Seed: Auditory Proximity & Sub-Vocal Transmission**
 
 ### etymology
-Derived from the French *chuchotage* ("whispering"), which traces roots to the Old French onomatopoeia *chuchoter* (mimicking the soft, rushing air sound of a murmur). Historically codified in international diplomacy, the term evolved within the Lexomasticon engine into an active verb form (*chuchogate*) to describe the mechanical act of delivering low-amplitude, high-fidelity communication directly to an immediate listener's ear without using external amplification apparatus.
+Derived from the French *chuchotage* ("whispering"), which traces roots to the Old French onomatopoeia *chuchoter* (mimicking the soft, rushing air sound of a murmur). Historically codified in international diplomacy, the term evolved within the Lexomasticon engine into an active verb form (*chuchotage*) to describe the mechanical act of delivering low-amplitude, high-fidelity communication directly to an immediate listener's ear without using external amplification apparatus.
 
 ### definitions
 1. Elementary Definition: To whisper directly into someone's ear so others nearby cannot hear.
@@ -22,10 +22,10 @@ Derived from the French *chuchotage* ("whispering"), which traces roots to the O
 4. Lexomasticon Definition: An intentional system of acoustic dampening where vocal frequencies are restricted entirely to breathy, non-voiced sound propagation, ensuring total message isolation within a strict physical radius of less than 0.5 metres.
 
 ### usage examples
-* **Historical Usage**: Diplomatic attachés would routinely chuchogate structural updates to their prime ministers during noisy multinational assemblies to bypass translating bottlenecks.
-* **Commercial Usage**: The legal counsel leaned forward to chuchogate a critical settlement revision to the executive director right at the cross-examination boundary.
-* **Academic Usage**: Linguistics professors note that to chuchogate effectively requires a precise modulation of unvoiced friction to keep consonants distinct without raising volume thresholds.
-* **Lexomasticon Usage**: The interface engine allows users to chuchogate input prompts via local device microphones to preserve privacy in dense open offices.
+* **Historical Usage**: Diplomatic attachés would routinely chuchotage structural updates to their prime ministers during noisy multinational assemblies to bypass translating bottlenecks.
+* **Commercial Usage**: The legal counsel leaned forward to chuchotage a critical settlement revision to the executive director right at the cross-examination boundary.
+* **Academic Usage**: Linguistics professors note that to chuchotage effectively requires a precise modulation of unvoiced friction to keep consonants distinct without raising volume thresholds.
+* **Lexomasticon Usage**: The interface engine allows users to chuchotage input prompts via local device microphones to preserve privacy in dense open offices.
 
 ### pronunciation
 *Phonetic: shoo-shoh-GEYT • IPA: /ʃuːˈʃoʊˌɡeɪt/ • Syllables: chu • cho • gate • Primary Stress: gate*
@@ -60,8 +60,11 @@ Derived from the French *chuchotage* ("whispering"), which traces roots to the O
 <details>
 <summary><strong>Morse Code</strong></summary>
 
-C H U C H O G A T E
--.-. .... ..- -.-. .... --- --. .- - .
+C H U C H O T A G E
+-.-. .... ..- -.-. .... --- - .- --. .
+
+</details>
+
 
 </details>
 
@@ -69,27 +72,26 @@ C H U C H O G A T E
 <summary><strong>Global Translations</strong></summary>
 
 Mandarin • 耳语传译  
-Spanish • chuchotear  
+Spanish • chuchotaje  
 Hindi • कानाफूसी अनुवाद  
 Arabic • الترجمة الفورية الهامسة  
-French • chuchoter  
+French • chuchotage  
 Bengali • কানের কাছে ফিসফিস করা  
-Portuguese • segredar ao ouvido  
-Russian • нашептывать  
+Portuguese • chuchotagem  
+Russian • шушотаж  
 Japanese • ウィスパリング通訳  
-Punjabi • ਕੰน ਵਿੱਚ ਹੌਲੀ ਬੋਲਣਾ  
-German • flüsternd dolmetschen  
-Indonesian • membisikkan  
+Punjabi • ਕੰਨ ਵਿੱਚ ਹੌਲੀ ਬੋਲਣਾ  
+German • Chuchotage  
+Indonesian • bisikan  
 Vietnamese • dịch thầm  
 Filipino • ibulong nang diretso  
 Farsi • نجوا کردن تیکتیکی  
 Tamil • காதுக்குள் ரகசியம் பேசுதல்  
 Māori • kōhumuhumu  
 Dutch • fluistertolken  
-Swedish • viska i örat  
+Swedish • visktolkning  
 Norwegian • hvisketolking  
 Finnish • kuiskaustulkkaus
-
 </details>
 
 ### lexomasticon continuum
