@@ -10,26 +10,25 @@ date: 2026-11-04
 
 ## chuchotage
 
-*chuchotage (verb) • /ʃuːˈʃoʊˌɡeɪt/* • **10 Letters • Rhetorical & Linguistic Verb • Lexomasticon Continuum Seed: Auditory Proximity & Sub-Vocal Transmission**
+*chuchotage (noun) • /ʃuːʃəˈtɑːʒ/* • **10 Letters • Rhetorical & Linguistic Noun • Lexomasticon Continuum Seed: Auditory Proximity & Sub-Vocal Transmission**
 
 ### etymology
-Derived from the French *chuchotage* ("whispering"), which traces roots to the Old French onomatopoeia *chuchoter* (mimicking the soft, rushing air sound of a murmur). Historically codified in international diplomacy, the term evolved within the Lexomasticon engine into an active verb form (*chuchotage*) to describe the mechanical act of delivering low-amplitude, high-fidelity communication directly to an immediate listener's ear without using external amplification apparatus.
+From the French *chuchotage* ("whispering"), which traces roots to the Old French onomatopoeia *chuchoter* (mimicking the soft, rushing air sound of a murmur). Historically codified in international diplomacy, the term serves within the Lexomasticon engine to describe the mechanical act of delivering low-amplitude, high-fidelity communication directly to an immediate listener's ear without using external amplification apparatus.
 
 ### definitions
-1. Elementary Definition: To whisper directly into someone's ear so others nearby cannot hear.
-2. Standard Definition: To transmit voice data at a low, sub-vocal amplitude directly to an adjacent recipient, masking the message from general environmental detection.
+1. Elementary Definition: Whispering directly into someone's ear so others nearby cannot hear.
+2. Standard Definition: Transmitting voice data at a low, sub-vocal amplitude directly to an adjacent recipient, masking the message from general environmental detection.
 3. Advanced Definition: The tactical execution of simultaneous, real-time whispering or low-vibrational proximity speech used to provide private, contextual interpretation or critical continuous updates without disrupting immediate acoustic spaces.
 4. Lexomasticon Definition: An intentional system of acoustic dampening where vocal frequencies are restricted entirely to breathy, non-voiced sound propagation, ensuring total message isolation within a strict physical radius of less than 0.5 metres.
 
 ### usage examples
-* **Historical Usage**: Diplomatic attachés would routinely chuchotage structural updates to their prime ministers during noisy multinational assemblies to bypass translating bottlenecks.
-* **Commercial Usage**: The legal counsel leaned forward to chuchotage a critical settlement revision to the executive director right at the cross-examination boundary.
-* **Academic Usage**: Linguistics professors note that to chuchotage effectively requires a precise modulation of unvoiced friction to keep consonants distinct without raising volume thresholds.
-* **Lexomasticon Usage**: The interface engine allows users to chuchotage input prompts via local device microphones to preserve privacy in dense open offices.
+* **Historical Usage**: Diplomatic attachés would routinely employ chuchotage to provide structural updates to their prime ministers during noisy multinational assemblies to bypass translating bottlenecks.
+* **Commercial Usage**: The legal counsel leaned forward to offer a quick chuchotage regarding a critical settlement revision to the executive director right at the cross-examination boundary.
+* **Academic Usage**: Linguistics professors note that effective chuchotage requires a precise modulation of unvoiced friction to keep consonants distinct without raising volume thresholds.
+* **Lexomasticon Usage**: The interface engine allows users to trigger chuchotage input prompts via local device microphones to preserve privacy in dense open offices.
 
 ### pronunciation
-Phonetic: shoo-shoh-TAHZH • IPA: /ʃuːʃəˈtɑːʒ/ • Syllables: chu • cho • tage • Primary Stress: tage*
-
+*Phonetic: shoo-shoh-TAHZH • IPA: /ʃuːʃəˈtɑːʒ/ • Syllables: chu • cho • tage • Primary Stress: tage*
 
 ### lexical family
 * **Root**: French *chuchoter* (to whisper, murmur)
@@ -37,13 +36,13 @@ Phonetic: shoo-shoh-TAHZH • IPA: /ʃuːʃəˈtɑːʒ/ • Syllables: chu • c
 * **Family Theme**: Auditory Isolation • Secretion • Proximity Speech • Discretion
 
 ### rhyming words
-* interrogate • delegate • segregate • advocate
+* sabotage • garage • mirage • barrage
 
 ### synonyms
-* whisper • susurrate • murmur • breathe into • confide privately
+* whisper • susurration • murmuring • whispered interpreting • close briefing
 
 ### antonyms
-* declaim • bellow • broadcast • vociferate • trumpet
+* declamation • bellowing • broadcast • vociferation • public address
 
 ### homophones / homonyms
 * No direct English homophones identified • No direct homonyms identified
@@ -56,16 +55,13 @@ Phonetic: shoo-shoh-TAHZH • IPA: /ʃuːʃəˈtɑːʒ/ • Syllables: chu • c
 * whispered interpretation • sub-vocal translation • private briefing • acoustic dampening • near-ear communication • covert verbal transmission
 
 ### word-game metadata
-* Scrabble Score: 21 • Letter Count: 10 • Unique Letters: 8 • Letter Breakdown: C×2 • H×2 • U×1 • O×1 • T×1 • A×1 • G×1 • E×1 • Anagrams: None identified
+* Scrabble Score: 21 • Letter Count: 10 • Unique Letters: 7 • Letter Breakdown: C×2 • H×2 • U×1 • O×1 • T×1 • A×1 • G×1 • E×1 • Anagrams: None identified
 
 <details>
 <summary><strong>Morse Code</strong></summary>
 
 C H U C H O T A G E
 -.-. .... ..- -.-. .... --- - .- --. .
-
-</details>
-
 
 </details>
 
@@ -77,7 +73,7 @@ Spanish • chuchotaje
 Hindi • कानाफूसी अनुवाद  
 Arabic • الترجمة الفورية الهامسة  
 French • chuchotage  
-Bengali • কানের কাছে ফিসফিস করা  
+Bengali • কানের কাছে ফিসफিস করা  
 Portuguese • chuchotagem  
 Russian • шушотаж  
 Japanese • ウィスパリング通訳  
@@ -93,9 +89,8 @@ Dutch • fluistertolken
 Swedish • visktolkning  
 Norwegian • hvisketolking  
 Finnish • kuiskaustulkkaus
-</details>
 
-tage*
+</details>
 
 ### lexomasticon continuum
 (1) Silence → (2) Breathe → (4) Susurrus → **(7) Chuchotage** → (9) Murmur → (11) Vocalize → (12) Declaim
@@ -160,15 +155,8 @@ This section maps the strict 15-point progressive amplitude and intentional grad
     *   *System State:* Total biological acoustic output prior to dynamic vocal cord strain or permanent system exhaustion.
 
 ---
-
-### ARCHITECTURAL CONTINUUM REASONING
-
-1. **Bi-Level Layout Application (iPad Viewport Optimization)**
-   * *Standard View:* Renders all 15 points explicitly, highlighting the seed word (**chuchotage**) in signature crimson syntax inside the display viewport to contrast it against common speech terms.
-   * *Elementary View:* Compresses the touch surface into three tactile sectors: *Sub-Vocal/Soft* (1-5), *Chuchotage Anchor* (7), and *Projected/Loud* (9-15) for easy thumb navigation on the device glass.
-
-2. **The 5-Slot Expansion Padding**
-   In line with structural standards, values 3, 6, 8, 10, and 13 are intentionally left unpopulated. This leaves clean, non-cluttered breathing space on the mobile canvas layout while ensuring you can inject specific colloquial slurs or niche audio tech parameters later without breaking the index numbering of your core markdown files.
-   * *Elementary View:* Compresses the touch surface into three tactile sectors: *Sub-Vocal/Soft* (1-5), *Chuchogate Anchor* (7), and *Projected/Loud* (9-15) for easy thumb navigation on the device glass.
-
-2. **The 5-Slot Expansion Padding**
+### versioning
+* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
+* **Entry Status**: Unified Blueprint Seed Operational
+* **Corpus Location**: C-Series
+* **Revision State**: Dense Obsidian Unified Format
