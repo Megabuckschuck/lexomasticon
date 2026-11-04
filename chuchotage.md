@@ -28,7 +28,8 @@ Derived from the French *chuchotage* ("whispering"), which traces roots to the O
 * **Lexomasticon Usage**: The interface engine allows users to chuchotage input prompts via local device microphones to preserve privacy in dense open offices.
 
 ### pronunciation
-*Phonetic: shoo-shoh-GEYT • IPA: /ʃuːˈʃoʊˌɡeɪt/ • Syllables: chu • cho • gate • Primary Stress: gate*
+Phonetic: shoo-shoh-TAHZH • IPA: /ʃuːʃəˈtɑːʒ/ • Syllables: chu • cho • tage • Primary Stress: tage*
+
 
 ### lexical family
 * **Root**: French *chuchoter* (to whisper, murmur)
