@@ -10,153 +10,153 @@ date: 2026-11-05
 
 ## authority
 
-*authority (noun), plural: authorities • /ɔːˈθɒr.ə.ti/* • **9 Letters • Political & Legal Noun • Lexomasticon Continuum Seed: Institutional Power & Legitimate Command**
+*epicheirema (noun), plural: epicheiremata* • **10 Letters • Rhetorical Noun • Lexomasticon Continuum Seed: Argumentation & Proof Construction**
 
 ### etymology
-From the Old French *auctorité*, tracing back to the Latin *auctoritas* ("influence, command, prestige, legal power"), derived from *auctor* ("author, originator, promoter, instigator"). Historically codified within classical governance, Roman law, and institutional theory to characterize an agent, office, or text whose pronouncements command binding compliance without relying on pure physical coercion. Within the Lexomasticon framework, it functions as the stable midpoint of the systemic power and enforcement axis.
+From Greek *epicheirēma*, meaning an attempt, attack, undertaking, or argumentative proposition. The term entered classical rhetoric and logic as a form of structured reasoning in which a conclusion is supported by explicit premises. Within the Lexomasticon framework, it serves as the ultimate archetype for structural progression, detailing how raw thoughts transform into formal proofs.
 
 ### definitions
-1. Elementary Definition: The right or power to give orders, make decisions, and enforce obedience from others.
-2. Standard Definition: Legitimate or institutional power vested in an office, individual, or framework, authorizing the enforcement of rules, commands, and structural parameters.
-3. Advanced Definition: A structurally validated right to command compliance, derived from an established systemic hierarchy, legal code, or recognized expertise vector.
-4. Lexomasticon Definition: The exact systemic tracking threshold where raw, coercive force transitions into legitimate, self-executing institutional power, locking subordinate nodes into predictable compliance routines.
+1. Elementary Definition: A reasoned argument used to support a conclusion. 
+2. Standard Definition: A rhetorical argument consisting of a proposition supported by one or more stated reasons. 
+3. Advanced Definition: A formal logical structure employed in classical rhetoric whereby premises are articulated to reinforce the validity of a conclusion. 
+4. Lexomasticon Definition: A disciplined framework of reasoning in which thought is constructed through deliberate evidentiary progression toward demonstrable inference.
 
 ### usage examples
-* **Historical Usage**: Republican Roman magistrates exercised vested authority to manage provincial assets while remaining bounded by constitutional assembly vetoes.
-* **Commercial Usage**: The network security protocols grant administrative authority to the primary infrastructure node, permitting dynamic traffic overrides.
-* **Academic Usage**: Jurisprudential theorists isolate the structural coordinates of institutional authority to understand how legal systems secure compliance without constant force projection.
-* **Lexomasticon Usage**: The software engine applies authority tag configurations to establish which core schema rules dictate layout rendering behavior across the iPad canvas viewports.
+* **Historical Usage**: Classical rhetoricians employed the epicheirema to strengthen persuasive discourse. 
+* **Commercial Usage**: The proposal was built around an epicheirema that linked evidence directly to recommendation. 
+* **Academic Usage**: The essay's reasoning followed the structure of an epicheirema rather than simple assertion. 
+* **Lexomasticon Usage**: Epicheirema demonstrates that persuasive power increases when argument is visibly supported by reason.
 
 ### pronunciation
-*Phonetic: aw-THOR-uh-tee • IPA: /ɔːˈθɒr.ə.ti/ • Syllables: au • thor • i • ty • Primary Stress: thor*
+*Phonetic: EP-ih-kye-REE-muh • IPA: /ˌɛp.ɪ.kaɪˈriː.mə/ • Syllables: ep • i • chei • re • ma • Primary Stress: ree*
 
 ### lexical family
-* **Root**: Latin *auctor* (originator, creator, binding promoter)
-* **Related Entries**: [[Subservience]] • [[Deference]] • [[Influence]] • [[Dominance]] • [[Tyranny]] • [[Sovereignty]] • [[Absolutism]]
-* **Family Theme**: Power Legitimization • Hierarchy Architecture • Institutional Command • Compliance Enforcement
+* **Root**: Greek epicheirein ("to undertake, attempt, attack")
+* **Related Entries**: [[Enthymeme]] • [[Syllogism]] • [[Dialectic]] • [[Ratiocination]] • [[Sophism]] • [[Logomachy]] • [[Epicheirema]]
+* **Family Theme**: Logic • Reasoning • Persuasion
 
 ### rhyming words
-* priority • seniority • minority • majority • superiority
+* schema • lemma • edema • cinema
 
 ### synonyms
-* command • power • jurisdiction • hegemony • supremacy • authorization
+* argument • proposition • demonstration • proof • syllogistic argument
 
 ### antonyms
-* powerlessness • subordination • anarchy • impotence • illegitimacy
+* assertion • guesswork • irrationality • non sequitur
 
 ### homophones / homonyms
-* No direct English homophones identified • No direct homonyms identified
+* No common English homophones identified • No direct homonyms identified
 
 ### human quality mapping
-* **Associated Traits**: Institutional Command • Decisiveness • Strategic Presence • Gravitas • Accountability • Legal Discipline
-* **Associated Archetypes**: The Sovereign • The Judge • The Commander • The Magistrate • The System Architect
+* **Associated Traits**: Reason • Logic • Analysis • Evidence-Based Thinking • Persuasion • Intellectual Discipline
+* **Associated Archetypes**: Scholar • Advocate • Philosopher • Jurist
 
 ### search matches
-* institutional power frameworks • administrative authority scales • compliance enforcement variables • legitimate command metrics • constitutional legal hierarchies • systemic power tracking models
+* classical rhetoric • formal argument • logical proposition • persuasive reasoning • structured inference • syllogistic method
 
 ### word-game metadata
-* Scrabble Score: 15 • Letter Count: 9 • Unique Letters: 8 • Letter Breakdown: A×1 • U×1 • T×2 • H×1 • O×1 • R×1 • I×1 • Y×1 • Anagrams: None identified
+* Scrabble Score: 19 • Letter Count: 10 • Unique Letters: 9 • Letter Breakdown: E×3 • P×1 • I×2 • C×1 • H×1 • R×1 • M×1 • A×1 • Anagrams: None identified
 
 <details>
 <summary><strong>Morse Code</strong></summary>
 
-A U T H O R I T Y
-.- ..- - .... --- .-. .. - -.--
+E P I C H E I R E M A
+. .--. .. -.-. .... . .. .-. . -- .-
 
 </details>
 
 <details>
 <summary><strong>Global Translations</strong></summary>
 
-Mandarin • 权威 / 权力  
-Spanish • autoridad  
-Hindi • प्राधिकार (अथॉरिटी)  
-Arabic • سلطة / نفوذ  
-French • autorité  
-Bengali • কর্তৃপক্ষ  
-Portuguese • autoridade  
-Russian • авторитет / власть  
-Japanese • 権威 (けんい) / 権限 (けんげん)  
-Punjabi • ਅਧਿਕਾਰ  
-German • Autorität / Befugnis  
-Indonesian • wewenang / otoritas  
-Vietnamese • thẩm quyền  
-Filipino • kapangyarihan / awtoridad  
-Farsi • اقتدار  
-Tamil • அதிகாரம்  
-Māori • mana / rangatiratanga  
-Dutch • gezag / autoriteit  
-Swedish • auktoritet / myndighet  
-Norwegian • autoritet / myndighet  
-Finnish • auktoriteetti / valtuus
+Mandarin • 论证结构  
+Spanish • epiquerema  
+Hindi • तर्कात्मक प्रतिपादन  
+Arabic • حجة منطقية  
+French • épichérème  
+Bengali • যুক্তিনিર્ভর উপস্থাপন  
+Portuguese • epiquerema  
+Russian • эпихерема  
+Japanese • エピケイレーマ  
+Punjabi • ਤਰਕਾਤਮਕ דਲੀਲ  
+German • Epichirema  
+Indonesian • epikirema  
+Vietnamese • lập luận logic  
+Filipino • lohikal na pangangatwiran  
+Farsi • استدلال منطقی  
+Tamil • தர்க்கக் கட்டமைப்பு  
+Māori • whakapae arorau  
+Dutch • epicheirema  
+Swedish • epikirem  
+Norwegian • epikirem  
+Finnish • epikeireema
 
 </details>
 
 ### lexomasticon continuum
-(1) Subservience → (2) Deference → (4) Influence → **(7) Authority** → (9) Dominance → (11) Tyranny → (12) Sovereignty
+(1) Thought → (2) Reason → (4) Argument → **(7) Epicheirema** → (9) Formal Logic → (11) Persuasion → (12) Proof
 
 ### discovery value
-Authority tracks the metabolic economy of macro systems optimization. While crude tyranny wastes massive kinetic energy resources maintaining direct physical coercion loops to force obedience across an ecosystem—eventually fracturing under structural attrition—an authority architecture relies on vested legitimacy, achieving smooth, self-executing rule compliance via silent structural trust.
+Epicheirema is one of the hidden architectural words of civilisation. While rarely encountered outside rhetoric and philosophy, it describes the very structure that separates assertion from reasoned argument. Beneath debates, legal reasoning, scientific papers, and philosophical inquiry lies the epicheirematic instinct: support conclusions with demonstrable evidence.
 
 ---
 
-## III. THE AUTHORITY CONTINUUM (1 – 15 MATRIX)
+## III. THE EPICHEIREMA CONTINUUM (1 – 15 MATRIX)
 
-This section maps the strict 15-point progressive institutional power, systemic command, and compliance-enforcement gradient for the word **authority**, charting power states from absolute, unconditioned structural subjugation up to complete, unlimited existential rule determination. The axis splits cleanly at value 7, using **authority** as the un-aggravated, controlled midpoint.
+This section maps the strict 15-point progressive cognitive and structural persuasion gradient for the word **epicheirema**, tracking logic mapping from unstructured internal concepts up to absolute, unassailable baseline proof. The axis splits cleanly at value 7, using **epicheirema** as the un-aggravated, controlled midpoint.
 
-### LOW TIER: SYSTEMIC SUBORDINATION (VALUES 1 – 3)
-*   **(1) subservience**
-    *   *Somatic Weight:* Total behavioral surrender and passive compliance execution driven by absolute asymmetry.
-    *   *System State:* Complete slave configuration; individual processing nodes run exclusively to serve external host queries, holding zero local priority.
-*   **(2) deference**
-    *   *Somatic Weight:* A voluntary, respectful yield of operational tracking choices to a recognized higher-tier office node.
-    *   *System State:* Protocol alignment shift; local system parameters pause execution arrays to clear a corridor for superior incoming vectors.
+### LOW TIER: UNSTRUCTURED INTERNAL CONCEPTS (VALUES 1 – 3)
+*   **(1) thought**
+    *   *Somatic Weight:* A raw, ephemeral cognitive spark passing through the internal mental space.
+    *   *System State:* Completely unformed; lacks syntax, external validation, or formal systemic utility.
+*   **(2) reason**
+    *   *Somatic Weight:* The deliberate, cognitive application of intelligence to sort, analyze, and catalog thoughts.
+    *   *System State:* Internal baseline framework; maps out the initial connections preceding communicative output.
 *   **(3) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
-### LOW-MIDDLE TIER: RESTRAINED INFLUENCE (VALUES 4 – 6)
-*   **(4) influence**
-    *   *Somatic Weight:* An indirect, non-binding capacity to sway or subtly alter adjacent operational path selections without formal rule enforcement.
-    *   *System State:* Soft network routing; suggests processing configurations via persistent contextual advice fields without forcing execution locks.
-*   **(5) jurisdiction**
-    *   *Somatic Weight:* A formal, hard-coded spatial or thematic boundary defining where an office has the strict legal right to rule.
-    *   *System State:* Perimeter validation layer; defines structural rule execution zone boundaries across local workspace data tables.
+### LOW-MIDDLE TIER: COMMUNICATIVE DISCOURSE (VALUES 4 – 6)
+*   **(4) argument**
+    *   *Somatic Weight:* Expressing a distinct point of view or claim to an external listening environment.
+    *   *System State:* Active verbalisation; introduces a perspective but lacks formalized layering or robust structural backing.
+*   **(5) structured argument**
+    *   *Somatic Weight:* An advanced communicative state organizing claims into sequential points or topical categories.
+    *   *System State:* Heightened rhetorical clarity; prepares premises for critical analysis but remains vulnerable to logical counters.
 *   **(6) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
-### BASELINE ANCHOR: THE POWER HORIZON (VALUE 7)
-*   **(7) authority**
-    *   *Somatic Weight:* The universal, standard baseline configuration for legitimate institutional command and validated rule enforcement.
-    *   *System State:* The absolute center-weight anchor of the matrix; state where command execution tracks perfectly with system laws without prompting environmental revolt loops.
+### BASELINE ANCHOR: THE RHETORICAL HORIZON (VALUE 7)
+*   **(7) epicheirema**
+    *   *Somatic Weight:* A structured, self-contained classical argument delivering explicit built-in proofs for every single premise.
+    *   *System State:* The absolute center-weight anchor of the matrix; represents the structural standard where assertion is completely backed by demonstrable evidence.
 
-### HIGH-MIDDLE TIER: AGGRESSIVE ENFORCEMENT (VALUES 8 – 11)
+### HIGH-MIDDLE TIER: FORMALIZED SYSTEMS (VALUES 8 – 11)
 *   **(8) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(9) dominance**
-    *   *Somatic Weight:* Persistent, heavy leverage projection ensuring continuous execution priority by actively suppressing competing nodes.
-    *   *System State:* Asymmetric lane throttling; network infrastructure forces secondary data arrays into background tasks to maintain focal speed.
+*   **(9) formal logic**
+    *   *Somatic Weight:* Stripping language down to objective symbolic equations, syntax algorithms, and unyielding truths.
+    *   *System State:* Pure structural calculation; independent of human emotional bias; values mathematical and symbolic verification.
 *   **(10) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(11) tyranny**
-    *   *Somatic Weight:* High-amplitude, unconstrained deployment of coercive power running outside structural legal validation loops.
-    *   *System State:* Systemic rule fracturing; administrative override tokens are deployed aggressively, triggering localized telemetry panic alerts.
+*   **(11) persuasion**
+    *   *Somatic Weight:* Executing targeted rhetorical delivery that successfully alters an external subject's belief framework.
+    *   *System State:* High-impact outcome layer; converts structural logic back into dynamic, human-centric cognitive changes.
 
-### HIGH TIER: MAXIMUM SOVEREIGN VALUE (VALUES 12 – 15)
-*   **(12) sovereignty**
-    *   *Somatic Weight:* Absolute, independent, and unconditioned supreme power holding ultimate foundational clearance across an entire state matrix.
-    *   *System State:* Top-level root directory status; requires zero external credential checks to alter or terminate structural system processes.
+### HIGH TIER: MAXIMUM ASSERTIORIC VALIDITY (VALUES 12 – 15)
+*   **(12) proof**
+    *   *Somatic Weight:* Establishing undeniable validation via factual or mathematical absolute truth.
+    *   *System State:* Resists all forms of dialectic or skeptical deconstruction; sets an active permanent baseline fact.
 *   **(13) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(14) absolutism**
-    *   *Somatic Weight:* A centralized structural configuration where all executive, legislative, and diagnostic power vectors lock into a singular node.
-    *   *System State:* Total platform centralization; validation checking processes close down completely, rendering individual node appeal vectors impossible.
-*   **(15) fiat**
-    *   *Somatic Weight:* The absolute maximum limit of the power axis; an unalterable, unconditioned sovereign declaration transforming pure command into instant reality.
-    *   *System State:* Definitive matrix closure; command processing times compress down to zero, freezing regional properties into an absolute, uncompressed system state.
+*   **(14) axiom**
+    *   *Somatic Weight:* An elemental truth so self-evident that it requires no external validation to serve as a foundation.
+    *   *System State:* Foundational bedrock; cannot be reduced further; forms the ultimate premise for all subsequent structures.
+*   **(15) tautology**
+    *   *Somatic Weight:* The absolute maximum limit of the argumentation axis; a statement that is unconditionally true by its own internal definition.
+    *   *System State:* Total structural closure; logically circular and flawless; absolute zero room for external deviation or system drift.
 
 ---
 ### versioning
 * **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
 * **Entry Status**: Unified Blueprint Seed Operational
-* **Corpus Location**: A-Series
+* **Corpus Location**: E-Series
 * **Revision State**: Dense Obsidian Unified Format
