@@ -155,19 +155,8 @@ This section maps the strict 15-point progressive amplitude and metabolic gradie
     *   *System State:* Total biological failure resulting from a complete lack of nourishment, preceding terminal system shutdown.
 
 ---
-
-### ARCHITECTURAL CONTINUUM REASONING
-
-1. **Bi-Level Layout Application (iPad Viewport Optimization)**
-   * *Standard View:* Renders all 15 points explicitly, highlighting the seed word (**hungry**) in signature crimson syntax inside the display viewport to contrast it against common mechanical words.
-   * *Elementary View:* Compresses the touch surface into three tactile sectors: *Slightly Hungry* (1-5), *Hungry Anchor* (7), and *Very Hungry* (9-15) for easy thumb navigation on the device glass.
-
-2. **The 5-Slot Expansion Padding**
-   In line with structural standards, values 3, 6, 8, 10, and 13 are intentionally left unpopulated. This leaves clean, non-cluttered breathing space on the mobile canvas layout while ensuring you can inject specific colloquial slurs, dietetic terms, or niche survival words later without breaking the index numbering of your core markdown files.
-
----
 ### versioning
-* **Lexomasticon Edition**: 1.2 (Strict Ordered Matrix Architecture)
+* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: H-Series
 * **Revision State**: Dense Obsidian Unified Format
