@@ -82,7 +82,7 @@ German • Epichirema
 Indonesian • epikirema  
 Vietnamese • lập luận logic  
 Filipino • lohikal na pangangatwiran  
-Farsi • استදلال منطقی  
+Farsi • استدلال منطقی  
 Tamil • தர்க்கக் கட்டமைப்பு  
 Māori • whakapae arorau  
 Dutch • epicheirema  
