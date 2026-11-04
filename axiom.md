@@ -32,11 +32,12 @@ From the ancient Greek *axíōma* ("that which is thought worthy, a self-evident
 
 ### lexical family
 * **Root**: Greek *áxios* (worthy, holding absolute weight)
+* **Family Group**: [[Axiom]] • [[Axiomatic]] • [[Axiomatically]]
 * **Related Entries**: [[Thought]] • [[Reason]] • [[Argument]] • [[Epicheirema]] • [[Formal Logic]] • [[Proof]] • [[Tautology]]
 * **Family Theme**: Structural Irreducibility • Foundational Bedrock • Assertoric Finality • Systemic Prerequisites
 
 ### rhyming words
-* maxium (approximate) • fax-them (approximate)
+* maxium • fax-them
 
 ### synonyms
 * postulate • maxim • truism • self-evident truth • foundational principle
@@ -49,7 +50,7 @@ From the ancient Greek *axíōma* ("that which is thought worthy, a self-evident
 
 ### human quality mapping
 * **Associated Traits**: Intellectual Rigour • Foundational Thinking • Uncompromising Integrity • Certainty • Clarity • Stability
-* **Associated Archetypes**: The Geometrician • The Logician • The Sovereign Architect • The Lawgiver
+* **Associated Archetypes**: Scholar • Advocate • Philosopher • Jurist
 
 ### search matches
 * logical axiom properties • self-evident truth definitions • structural mathematical postulates • foundational epistemic bedrocks • systemic reasoning preconditions • mathematical deduction axioms
@@ -70,18 +71,18 @@ A X I O M
 
 Mandarin • 公理  
 Spanish • axioma  
-Hindi • स्वयंसिद्ध (अक्शम)  
+Hindi • स्वयंसिद्ध  
 Arabic • بديهية  
 French • axiome  
 Bengali • স্বতঃসিদ্ধ  
 Portuguese • axioma  
 Russian • аксиома  
-Japanese • 公理 (こうり)  
+Japanese • 公理  
 Punjabi • ਸਵੈ-ਸਿੱਧ ਤੱਥ  
 German • Axiom  
 Indonesian • aksioma  
 Vietnamese • tiên đề  
-Filipino • palagay (aksioma)  
+Filipino • palagay  
 Farsi • اصل موضوعه  
 Tamil • சுயதரிசனம்  
 Māori • matapono  
@@ -102,7 +103,7 @@ Axiom highlights the terminal architecture of certainty. While superficial logic
 
 ## III. THE AXIOM CONTINUUM (1 – 15 MATRIX)
 
-This section maps the strict 15-point progressive cognitive and structural persuasion gradient for the word **axiom**, tracking logic mapping from unstructured internal concepts up to absolute, unassailable structural definition. The axis splits cleanly at value 7, using **epicheirema** as the default baseline anchor, meaning **axiom** occupies a high-tier status of absolute validation.
+This section maps the strict 15-point progressive cognitive and structural persuasion gradient for the word **axiom**, tracking logic mapping from unstructured internal concepts up to absolute, unassailable structural definition. The axis splits cleanly at value 7, using **epicheirema** as the un-aggravated, controlled midpoint.
 
 ### LOW TIER: UNSTRUCTURED INTERNAL CONCEPTS (VALUES 1 – 3)
 *   **(1) thought**
@@ -158,5 +159,5 @@ This section maps the strict 15-point progressive cognitive and structural persu
 ### versioning
 * **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
 * **Entry Status**: Unified Blueprint Seed Operational
-* **Corpus Location**: A-Series
+* **Corpus Location**: E-Series
 * **Revision State**: Dense Obsidian Unified Format
