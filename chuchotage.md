@@ -55,7 +55,7 @@ Derived from the French *chuchotage* ("whispering"), which traces roots to the O
 * whispered interpretation • sub-vocal translation • private briefing • acoustic dampening • near-ear communication • covert verbal transmission
 
 ### word-game metadata
-* Scrabble Score: 21 • Letter Count: 10 • Unique Letters: 8 • Letter Breakdown: C×2 • H×2 • U×1 • O×1 • G×1 • A×1 • T×1 • E×1 • Anagrams: None identified
+* Scrabble Score: 21 • Letter Count: 10 • Unique Letters: 8 • Letter Breakdown: C×2 • H×2 • U×1 • O×1 • T×1 • A×1 • G×1 • E×1 • Anagrams: None identified
 
 <details>
 <summary><strong>Morse Code</strong></summary>
