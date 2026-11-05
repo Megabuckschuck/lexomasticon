@@ -1,68 +1,67 @@
 markdown
 ---
 type: dictionary-seed
-word_core: abdominalgia
-axis_anchor: null
-status: compiled-milestone-3
-target-platform: iPadOS
-version: 40.0
-date: 2026-10-29
+word: abdomalgia
+matrix: 15-seed-continuum
+baseline_weight: 7
+status: verified-lexomasticon-core
+date: 2026-11-04
 ---
 
-## ABDOMINALGIA
+## abdomalgia
 
-*abdominalgia (noun), plural: abdominalgias* • **13 Letters • Clinical Medical Noun • Lexomasticon Continuum Seed: Sensation**
+*abdomalgia (noun) • /æbˌdɒmˈældʒə/* • **11 Letters • Medical & Somatic Noun • Lexomasticon Continuum Seed: Visceral Sensation & Physical Distress**
 
 ### etymology
-A modern medical compound derived from the Latin *abdomen* (the belly/venter) fused with the Greek root *algos* (pain, suffering, distress). The structural formation mirrors classical somatic diagnostics, isolating the specific anatomical region of localized visceral or somatic distress before a definitive underlying etiology is established.
+Derived from the Latin *abdomen* (the belly or gastric cavity) combined with the Greek *algos* (pain, distress). Historically utilized within early clinical medicine to identify generalized, non-localized visceral discomfort, the term functions within the Lexomasticon engine to anchor the structural sensory continuum of internal somatic distress.
 
 ### definitions
-1. Elementary Definition: A medical word for having a stomach ache or belly pain.
-2. Standard Definition: Pain localized within the abdominal cavity, stemming from gastrointestinal, renal, or muscular origins.
-3. Advanced Definition: Visceral, somatic, or referred pain manifested within the boundaries of the abdominal quadrants, requiring differential diagnostic screening to isolate the primary organic cause.
-4. Lexomasticon Definition: The biological notification vector whereby the autonomic or somatic nervous system signals structural distress, inflammatory response, or functional disruption within the central coelom.
+1. Elementary Definition: Pain or discomfort felt inside the belly or stomach area.
+2. Standard Definition: A clinical condition of visceral distress or localized ache within the abdominal cavity, signalling metabolic or physical disruption.
+3. Advanced Definition: An acute or chronic state of somatic nociception originating from the mesenteric, gastric, or muscular layers of the abdominal wall.
+4. Lexomasticon Definition: A sensory baseline axis point tracking the exact threshold where normal autonomic digestive feedback escalates into an active, conscious signal of internal physical strain.
 
 ### usage examples
-* **Historical Usage**: Nineteenth-century clinical journals transitioned from the vague term "colic" to "abdominalgia" to establish precise regional mapping during examination.
-* **Commercial Usage**: The pharmaceutical research group targeted its new smooth-muscle relaxant at patients suffering from chronic, unmapped abdominalgia.
-* **Academic Usage**: The emergency medicine lecture emphasized separating acute abdominalgia from transient functional dyspepsia during triage.
-* **Lexomasticon Usage**: Abdominalgia serves as a reminder that visceral reality forces an instant collapse of abstract thought when bodily integrity is compromised.
+* **Historical Usage**: Renaissance physicians monitored cases of acute abdomalgia to differentiate simple systemic indigestion from severe internal blockages.
+* **Commercial Usage**: The biomechanical sensor array was programmed to flag spikes in localized abdomalgia among extreme endurance athletes.
+* **Academic Usage**: Pathologists classify forms of abdomalgia by their exact somatic origins to map out deeper nerve pathway interactions.
+* **Lexomasticon Usage**: The software matrix maps abdomalgia as the un-aggravated, critical midpoint where internal biological signals disrupt general cognitive focus.
 
 ### pronunciation
-*Phonetic: ab-DOM-ih-NAL-jee-uh • IPA: /æbˌdɒm.ɪˈnæl.dʒi.ə/ • Syllables: ab • dom • i • nal • gi • a • Primary Stress: nal*
+*Phonetic: ab-dom-AL-juh • IPA: /æbˌdɒmˈældʒə/ • Syllables: ab • dom • al • gia • Primary Stress: al*
 
 ### lexical family
-* **Root**: Latin abdomen ("belly") + Greek algos ("pain")
-* **Related Entries**: [[Gastralgia]] • [[Celiopathy]] • [[Viscera]] • [[Neuralgia]] • [[Myalgia]] • [[Dyspepsia]] • [[Abdominalgia]]
-* **Family Theme**: Medicine • Somatic Sensation • Anatomy • Pathology
+* **Root**: Latin *abdomen* (belly) + Greek *algos* (pain)
+* **Related Entries**: [[Twinge]] • [[Qualm]] • [[Colic]] • [[Gripe]] • [[Spasm]] • [[Tormina]] • [[Torment]]
+* **Family Theme**: Visceral Distress • Somatic Feedback • Sensory Strain • Internal Discomfort
 
 ### rhyming words
-* neuralgia • fibromyalgia • cephalalgia • coxalgia
+* neuralgia • arthralgia • myalgia • cephalalgia
 
 ### synonyms
-* stomach ache • bellyache • abdominal pain • celialgia • visceral pain
+* stomach-ache • bellyache • abdominal pain • visceral distress • colic
 
 ### antonyms
-* physical comfort • visceral homeostasis • somatic ease • analgesia
+* ease • comfort • quiescence • relief • homeostasis
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* No direct English homophones identified • No direct homonyms identified
 
 ### human quality mapping
-* **Associated Traits**: Vulnerability • Somatic Awareness • Internal Focus • Endurance • Diagnostics
-* **Associated Archetypes**: Patient • Healer • Diagnostician • Clinical Investigator
+* **Associated Traits**: Resilience • Sensory Awareness • High Pain Threshold • Stoicism • Somatic Introspection
+* **Associated Archetypes**: The Patient • The Diagnostic Clinician • The Ascetic • The Healer
 
 ### search matches
-* abdominal distress • visceral pain mapping • clinical gastralgia • acute coelomic pain • localized stomach spasm • somatic stomach ache
+* visceral pain pathways • abdominal discomfort metrics • somatic nociception mapping • gastric distress indicators • internal abdominal strain • clinical abdomen pain terminology
 
 ### word-game metadata
-* Scrabble Score: 19 • Letter Count: 13 • Unique Letters: 9 • Letter Breakdown: A×3 • B×1 • D×1 • O×1 • M×1 • I×2 • N×1 • L×1 • G×1 • Anagrams: None identified
+* Scrabble Score: 19 • Letter Count: 11 • Unique Letters: 9 • Letter Breakdown: A×2 • B×1 • D×1 • O×1 • M×1 • L×1 • G×1 • I×1 • Anagrams: None identified
 
 <details>
 <summary><strong>Morse Code</strong></summary>
 
-A B D O M I N A L G I A
-.- -... -.. --- -- .. -. .- .-.. --. .. .-
+A B D O M A L G I A
+.- -... -.. --- -- .- .-.. --. .. .-
 
 </details>
 
@@ -70,20 +69,20 @@ A B D O M I N A L G I A
 <summary><strong>Global Translations</strong></summary>
 
 Mandarin • 腹痛  
-Spanish • abdominalgia  
-Hindi • पेट का दर्द  
+Spanish • abdomalgia  
+Hindi • पेट दर्द  
 Arabic • ألم البطن  
-French • abdominalgie  
+French • abdomalgie  
 Bengali • তলপেটে ব্যথা  
-Portuguese • abdominalgia  
-Russian • абдоминалгия  
-Japanese • 腹部痛  
-Punjabi • ਪੇਟ ਦਾ ਦਰਦ  
-German • Abdominalgie  
+Portuguese • abdomalgia  
+Russian • боль в животе  
+Japanese • 腹痛 (ふくつう)  
+Punjabi • ਪੇਟ ਦਰਦ  
+German • Abdomalgie  
 Indonesian • sakit perut  
 Vietnamese • đau bụng  
-Filipino • sakit sa tiyan  
-Farsi • شکم درد  
+Filipino • sakit ng tiyan  
+Farsi • درد شکمی  
 Tamil • வயிற்று வலி  
 Māori • mamae kōpū  
 Dutch • buikpijn  
@@ -94,13 +93,70 @@ Finnish • vatsakipu
 </details>
 
 ### lexomasticon continuum
-Stimulus → Nociception → Somatic Awareness → Localized Distress → Abdominalgia → Organic Pathology → Clinical Intervention
+(1) Twinge → (2) Qualm → (4) Colic → **(7) Abdomalgia** → (9) Gripe → (11) Spasm → (12) Tormina
 
 ### discovery value
-Abdominalgia is a vital anchor in clinical taxonomy. While the layperson defaults to generic descriptive language like "stomach ache," this structured term isolates the spatial reality of pain without racing to an unverified conclusion. Beneath physical checkups, medical intake records, and neurological pathways lies the protective function of abdominalgia: shield the internal organs by signaling systemic imbalance.
+Abdomalgia represents the deep, inescapable biological feedback loops of human life. While superficial surface cuts are clean and localized, visceral distress speaks in an ancient, diffuse dialect that commands absolute psychological priority, instantly reminding the conscious mind of its fragile, organic foundation.
 
+---
+
+## III. THE ABDOMALGIA CONTINUUM (1 – 15 MATRIX)
+
+This section maps the strict 15-point progressive somatic and visceral distress gradient for the word **abdomalgia**, charting internal sensations from a transient sensory spark up to total, unendurable systemic shock. The axis splits cleanly at value 7, using **abdomalgia** as the un-aggravated, controlled midpoint.
+
+### LOW TIER: INCIPIENT SENSORY SPARKS (VALUES 1 – 3)
+*   **(1) twinge**
+    *   *Somatic Weight:* A faint, isolated, and highly brief flash of micro-discomfort in the gastric zone.
+    *   *System State:* Completely transient; disappears instantly without disrupting motor movement or active thoughts.
+*   **(2) qualm**
+    *   *Somatic Weight:* A sudden, localized feeling of uneasy sinking or mild, hollow nausea.
+    *   *System State:* Pre-clinical alert; acts as a structural baseline notification that digestion or balance is fluctuating.
+*   **(3) [UNPOPULATED]**
+    *   *System State:* Space reserved for regional or transitional dialect parameters.
+
+### LOW-MIDDLE TIER: PERSISTENT TRACKING (VALUES 4 – 6)
+*   **(4) colic**
+    *   *Somatic Weight:* A steady, fluctuating wave of localized cramping or pressure within a hollow internal organ.
+    *   *System State:* Healthy but aggravated system notice; requires active tracking but remains easily managed by posture adjustment.
+*   **(5) griping**
+    *   *Somatic Weight:* An acute, pinching, and twisting muscular sensation across the lower digestive tract.
+    *   *System State:* Actively distracting; focuses sensory feedback loops entirely on internal comfort, causing temporary physical guarding.
+*   **(6) [UNPOPULATED]**
+    *   *System State:* Space reserved for regional or transitional dialect parameters.
+
+### BASELINE ANCHOR: THE VISCERAL HORIZON (VALUE 7)
+*   **(7) abdomalgia**
+    *   *Somatic Weight:* The standard, universal baseline physical signal of localized abdominal distress.
+    *   *System State:* The absolute center-weight anchor of the matrix; un-aggravated by panic, but demanding structural physical rest.
+
+### HIGH-MIDDLE TIER: AGGRESSIVE DEMAND (VALUES 8 – 11)
+*   **(8) [UNPOPULATED]**
+    *   *System State:* Space reserved for regional or transitional dialect parameters.
+*   **(9) gripes**
+    *   *Somatic Weight:* Severe, repetitive, and deep-seated crushing contractions forcing the core posture to bend or flex.
+    *   *System State:* High-stress alert; overrides standard social focus; system demands urgent attention to reverse internal pressure.
+*   **(10) [UNPOPULATED]**
+    *   *System State:* Space reserved for regional or transitional dialect parameters.
+*   **(11) spasm**
+    *   *Somatic Weight:* An involuntary, intense, and sustained contraction of the smooth muscle layers.
+    *   *System State:* Characterized by localized motor inhibition; the abdominal wall tightens into an unyielding, protective defensive shield.
+
+### HIGH TIER: CRITICAL SYSTEMIC CRISIS (VALUES 12 – 15)
+*   **(12) tormina**
+    *   *Somatic Weight:* Severe, agonising, and tearing griping pains throughout the deep core channels.
+    *   *System State:* Initial cold sweats and systemic exhaustion manifest as the nervous system faces massive sensory overload.
+*   **(13) [UNPOPULATED]**
+    *   *System State:* Space reserved for regional or transitional dialect parameters.
+*   **(14) torment**
+    *   *Somatic Weight:* A critical, dangerous stage of advanced somatic distress where structural physical control begins to fracture.
+    *   *System State:* The body undergoes continuous sympathetic nervous system panic, prioritizing raw pain signaling over logical motor control.
+*   **(15) agon**
+    *   *Somatic Weight:* The absolute maximum limit of the sensory axis; complete physical collapse, intense internal shock, and muscular exhaustion.
+    *   *System State:* Total biological failure to process nociceptive data, preceding temporary loss of consciousness or system shutdown.
+
+---
 ### versioning
-* **Lexomasticon Edition**: 0.9
-* **Entry Status**: Continuum Seed Established
+* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
+* **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: A-Series
-* **Revision State**: Dense Obsidian Format
+* **Revision State**: Dense Obsidian Unified Format
