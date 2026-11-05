@@ -153,6 +153,7 @@ void main() {
       'Global Translations',
       'Lexomasticon continuum',
       'discovery value',
+      'III. THE EPICHEIREMA CONTINUUM (1 – 15 MATRIX)',
       'versioning',
     ]);
     // The header stays; the Surface's definition line and box don't repeat.
@@ -572,7 +573,14 @@ void main() {
       find.descendant(of: ladder, matching: find.text('UNPOPULATED')),
       findsNothing,
     );
-    expect(find.byKey(UiKeys.link('ravenous')), findsOneWidget);
+    // ravenous is also a synonym, so look inside the ladder only.
+    expect(
+      find.descendant(
+        of: ladder,
+        matching: find.byKey(UiKeys.link('ravenous')),
+      ),
+      findsOneWidget,
+    );
 
     // Every rung has the same height, the seed (7) included.
     final seedRow = tester.getSize(find.byKey(UiKeys.continuumRank(7)));
