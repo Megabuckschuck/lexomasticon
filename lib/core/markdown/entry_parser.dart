@@ -130,7 +130,8 @@ Entry _parse(String source, String id) {
   // `word: hungry` names the entry when the heading is a page title
   // (`# THE HUNGRY CONTINUUM`).
   final String word = '${data['word'] ?? data['word_core'] ?? ''}'.trim();
-  final (String? h1, List<Section> sections) = _body(fm.body, id, word);
+  final (String? h1, List<Section> body) = _body(fm.body, id, word);
+  final List<Section> sections = _foldContinuumTiers(body);
   // `# abuse — the repeated violation…`: the word, then a one-line gloss.
   final List<String> h1Parts = (h1 ?? '').split(_titleGloss);
   String title = h1Parts.first.trim();
@@ -287,6 +288,42 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
   }
   closeTop();
   return (title, sections);
+}
+
+final RegExp _rung = RegExp(r'^\(?\d{1,2}[.)]\s*\S');
+
+/// Under a `## word` title the ladder's tiers are `###` headings, so they
+/// parse as sections after an empty `## … Continuum (1 – 15 Matrix)` one.
+/// Puts them back under it as subsections: the sections right after it
+/// that hold rungs (`**1. peckish**`), the same shape as a seed file.
+List<Section> _foldContinuumTiers(List<Section> sections) {
+  final List<Section> out = <Section>[];
+  for (int i = 0; i < sections.length; i++) {
+    final Section s = sections[i];
+    if (s.subsections.isNotEmpty ||
+        !kContinuumMatrixHeading.hasMatch(normalizeHeading(s.heading))) {
+      out.add(s);
+      continue;
+    }
+    final List<Section> tiers = <Section>[];
+    while (i + 1 < sections.length &&
+        sections[i + 1].blocks.any((b) => _rung.hasMatch(b.plainText))) {
+      tiers.add(sections[++i]);
+    }
+    out.add(
+      tiers.isEmpty
+          ? s
+          : Section(
+              heading: s.heading,
+              level: s.level,
+              rawBody: s.rawBody,
+              subsections: List<Section>.unmodifiable(tiers),
+              links: s.links,
+              blocks: s.blocks,
+            ),
+    );
+  }
+  return out;
 }
 
 final RegExp _boldLabel = RegExp(r'^\*\*([^*]+?)\*\*:?[ \t]*(.*)$');

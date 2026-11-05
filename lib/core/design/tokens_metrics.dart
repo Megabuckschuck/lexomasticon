@@ -366,6 +366,7 @@ class LayoutTokens {
     required this.maxTextScale,
     required this.reserveNoticeSpace,
     required this.suggestionLimit,
+    required this.imageCount,
   });
 
   factory LayoutTokens.fromJson(
@@ -433,6 +434,7 @@ class LayoutTokens {
         fallback.suggestionLimit,
         min: 0,
       ),
+      imageCount: readInt(json, 'imageCount', fallback.imageCount, min: 1),
     );
   }
 
@@ -462,6 +464,9 @@ class LayoutTokens {
   /// How many words a missed search suggests (0 = none).
   final int suggestionLimit;
 
+  /// How many pictures See Images shows (Brave returns at most 100).
+  final int imageCount;
+
   LayoutTokens copyWith({
     double? contentMaxWidth,
     double? searchWidthFraction,
@@ -473,6 +478,7 @@ class LayoutTokens {
     double? maxTextScale,
     bool? reserveNoticeSpace,
     int? suggestionLimit,
+    int? imageCount,
   }) {
     return LayoutTokens(
       contentMaxWidth: contentMaxWidth ?? this.contentMaxWidth,
@@ -488,6 +494,7 @@ class LayoutTokens {
       maxTextScale: maxTextScale ?? this.maxTextScale,
       reserveNoticeSpace: reserveNoticeSpace ?? this.reserveNoticeSpace,
       suggestionLimit: suggestionLimit ?? this.suggestionLimit,
+      imageCount: imageCount ?? this.imageCount,
     );
   }
 }

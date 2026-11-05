@@ -32,10 +32,28 @@ class CorpusCubit extends Cubit<CorpusState> {
 
   final CorpusRepository _repository;
   final Completer<CorpusIndex?> _ready = Completer<CorpusIndex?>();
+  Future<CorpusIndex?>? _latest;
   bool _started = false;
 
-  /// Completes with the index, or null if loading failed.
-  Future<CorpusIndex?> get ready => _ready.future;
+  /// Completes with the newest index, or null if loading failed.
+  Future<CorpusIndex?> get ready => _latest ?? _ready.future;
+
+  /// The index now, or null while loading or after a failure.
+  CorpusIndex? get current => switch (state) {
+    CorpusReady(:final index) => index,
+    _ => null,
+  };
+
+  /// Reads the library again (after an import). On failure the old index
+  /// stays and the error is rethrown.
+  Future<void> reload() async {
+    await load();
+    final CorpusIndex index = await _repository.load();
+    _latest = Future<CorpusIndex?>.value(index);
+    if (!isClosed) {
+      emit(CorpusReady(index));
+    }
+  }
 
   Future<void> load() async {
     if (_started) {

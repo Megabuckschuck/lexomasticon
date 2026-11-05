@@ -287,7 +287,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "# Copies every typed entry .md at the repo root into assets/corpus/\n# before Flutter bundles the assets, so each build has the client's\n# current files. See tool/sync_corpus.dart.\ncd \"$SRCROOT/..\" && \"$FLUTTER_ROOT/bin/dart\" run tool/sync_corpus.dart\n";
+			shellScript = "# Copies every typed entry .md at the repo root into assets/corpus/\n# before Flutter bundles the assets, so each build has the client's\n# current files. See tool/sync_corpus.dart.\ncd \"$SRCROOT/..\" && \"$FLUTTER_ROOT/bin/dart\" run tool/sync_corpus.dart\n# Bundles the Brave key line from the git-ignored .env (empty without it).\nmkdir -p assets/env && { grep '^BRAVE_KEY=' .env 2>/dev/null || true; } > assets/env/brave_key\n";
 		};
 		2115BFD0A4AF515C2BD6E50C /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;

@@ -66,7 +66,9 @@ SectionRole roleOf(Section section) {
       return e.key;
     }
   }
-  return SectionRole.generic;
+  return kContinuumMatrixHeading.hasMatch(h)
+      ? SectionRole.seedContinuum
+      : SectionRole.generic;
 }
 
 /// The heading as written, minus a leading `1.` / `1)` and a trailing `:`.

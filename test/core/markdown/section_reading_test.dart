@@ -185,6 +185,27 @@ void main() {
     expect(steps.first.tier, startsWith('LOW TIER'));
   });
 
+  test('the Epicheirema template keeps its tiers in one 1–15 ladder', () {
+    final Entry e = parseEntry(
+      File('test/fixtures/corpus/epicheirema-continuum.md').readAsStringSync(),
+      fileName: 'hungry.md',
+    );
+    expect(e.title, 'hungry');
+    final List<Section> ladders = e.sections
+        .where((s) => roleOf(s) == SectionRole.seedContinuum)
+        .toList();
+    expect(ladders, hasLength(1));
+    final List<ContinuumStep> steps = continuumSteps(ladders.single, e)!;
+    expect(steps.map((s) => s.rank), <int>[1, 2, 4, 5, 7, 9, 11, 12, 14, 15]);
+    expect(steps.where((s) => s.seed).map((s) => s.word), <String>['hungry']);
+    expect(steps.where((s) => s.tier != null), hasLength(5));
+    // The tiers left the top level; the notes after the ladder stay.
+    final List<String> headings = e.sections.map((s) => s.heading).toList();
+    expect(headings.where((h) => h.contains('TIER')), isEmpty);
+    expect(headings, contains('ARCHITECTURAL CONTINUUM REASONING'));
+    expect(headings.last, 'versioning');
+  });
+
   test("the client's Dense Obsidian exemplar reads as dictionary sections", () {
     final Entry e = parseEntry(
       File('test/fixtures/corpus/dense-obsidian.md').readAsStringSync(),

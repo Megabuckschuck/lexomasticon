@@ -50,6 +50,11 @@ class CopyStrings {
     required this.entryListBullet,
     required this.entryLinkMissingFormat,
     required this.entryWorksReturn,
+    required this.entryImagesButton,
+    required this.entryImagesHide,
+    required this.imagesNeedKey,
+    required this.imagesFailed,
+    required this.imagesNone,
     required this.levelStandard,
     required this.levelAdvanced,
     required this.levelLexomasticon,
@@ -203,6 +208,19 @@ class CopyStrings {
         'entryWorksReturn',
         fallback.entryWorksReturn,
       ),
+      entryImagesButton: readString(
+        json,
+        'entryImagesButton',
+        fallback.entryImagesButton,
+      ),
+      entryImagesHide: readString(
+        json,
+        'entryImagesHide',
+        fallback.entryImagesHide,
+      ),
+      imagesNeedKey: readString(json, 'imagesNeedKey', fallback.imagesNeedKey),
+      imagesFailed: readString(json, 'imagesFailed', fallback.imagesFailed),
+      imagesNone: readString(json, 'imagesNone', fallback.imagesNone),
       levelStandard: readString(json, 'levelStandard', fallback.levelStandard),
       levelAdvanced: readString(json, 'levelAdvanced', fallback.levelAdvanced),
       levelLexomasticon: readString(
@@ -315,6 +333,21 @@ class CopyStrings {
   /// The With The Works button once The Works is open.
   final String entryWorksReturn;
 
+  /// The See Images button on the Standard page.
+  final String entryImagesButton;
+
+  /// The See Images button once the pictures are showing.
+  final String entryImagesHide;
+
+  /// Shown instead of pictures when no image search key is set.
+  final String imagesNeedKey;
+
+  /// Shown when the pictures can't be fetched (offline, bad key).
+  final String imagesFailed;
+
+  /// Shown when the search finds no pictures.
+  final String imagesNone;
+
   final String levelStandard;
 
   final String levelAdvanced;
@@ -373,6 +406,11 @@ class CopyStrings {
     String? entryListBullet,
     String? entryLinkMissingFormat,
     String? entryWorksReturn,
+    String? entryImagesButton,
+    String? entryImagesHide,
+    String? imagesNeedKey,
+    String? imagesFailed,
+    String? imagesNone,
     String? levelStandard,
     String? levelAdvanced,
     String? levelLexomasticon,
@@ -432,6 +470,11 @@ class CopyStrings {
       entryLinkMissingFormat:
           entryLinkMissingFormat ?? this.entryLinkMissingFormat,
       entryWorksReturn: entryWorksReturn ?? this.entryWorksReturn,
+      entryImagesButton: entryImagesButton ?? this.entryImagesButton,
+      entryImagesHide: entryImagesHide ?? this.entryImagesHide,
+      imagesNeedKey: imagesNeedKey ?? this.imagesNeedKey,
+      imagesFailed: imagesFailed ?? this.imagesFailed,
+      imagesNone: imagesNone ?? this.imagesNone,
       levelStandard: levelStandard ?? this.levelStandard,
       levelAdvanced: levelAdvanced ?? this.levelAdvanced,
       levelLexomasticon: levelLexomasticon ?? this.levelLexomasticon,

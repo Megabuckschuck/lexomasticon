@@ -122,6 +122,22 @@ abstract final class DesignPanelChrome {
   static const String reset = 'Reset all changes';
   static const String done = 'Done';
   static const String hexHint = '#RRGGBB';
+  static const String library = 'Words';
+  static const String addWords = 'Add words from Files…';
+  static const String addWordsBusy = 'Adding words…';
+  static const String reportTitle = 'Words added';
+  static const String reportFailed =
+      "The words couldn't be saved. Nothing was changed. Please try again.";
+  static String reportSummary(int added, int updated, int unchanged, int bad) =>
+      '$added added · $updated updated · $unchanged unchanged · $bad not read';
+  static String reportLine(String word, String what) => '$word: $what';
+  static const String outcomeAdded = 'added';
+  static const String outcomeUpdated = 'updated';
+  static const String outcomeUnchanged = 'already up to date';
+  static const String problemUnreadable = "couldn't be read as text";
+  static const String problemNotMarkdown = 'not a .md file';
+  static const String problemNotAnEntry =
+      'no front matter and no definition, so not a word entry';
   static const double heightFraction = 0.55;
   static const double padding = 24;
   static const double rowGap = 8;
@@ -301,6 +317,16 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       'With The Works button, once open',
       'entryWorksReturn',
       (c) => c.copy.entryWorksReturn,
+    ),
+    _copy(
+      'See Images button',
+      'entryImagesButton',
+      (c) => c.copy.entryImagesButton,
+    ),
+    _copy(
+      'See Images button, once open',
+      'entryImagesHide',
+      (c) => c.copy.entryImagesHide,
     ),
     _copy(
       'Link with no entry, when tapped',
@@ -633,6 +659,14 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       max: 4,
       whole: true,
       read: (c) => c.layout.flavourMaxLines.toDouble(),
+    ),
+    PanelSlider(
+      'See Images: number of pictures',
+      const <String>['layout', 'imageCount'],
+      min: 1,
+      max: 10,
+      whole: true,
+      read: (c) => c.layout.imageCount.toDouble(),
     ),
     PanelChoice(
       'Home position',

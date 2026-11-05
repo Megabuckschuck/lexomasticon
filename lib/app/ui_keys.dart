@@ -34,6 +34,11 @@ abstract final class UiKeys {
   static const Key designPanel = ValueKey<String>('designPanel');
   static const Key designPanelReset = ValueKey<String>('designPanelReset');
   static const Key designPanelDone = ValueKey<String>('designPanelDone');
+  static const Key addWords = ValueKey<String>('addWords');
+  static const Key importReport = ValueKey<String>('importReport');
+  static const Key imagesButton = ValueKey<String>('imagesButton');
+  static const Key imagesGrid = ValueKey<String>('imagesGrid');
+  static const Key imagesNotice = ValueKey<String>('imagesNotice');
 
   static Key canopyLink(String id) => ValueKey<String>('canopyLink:$id');
 

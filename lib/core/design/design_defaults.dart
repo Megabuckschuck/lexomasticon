@@ -131,6 +131,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     maxTextScale: 1.3,
     reserveNoticeSpace: true,
     suggestionLimit: 5,
+    imageCount: 5,
   ),
 
   // Motion, in milliseconds.
@@ -168,6 +169,12 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     entryRelatedSeparator: ' • ',
     entryWorksButton: 'View With The Works',
     entryWorksReturn: 'Return to The Surface',
+    entryImagesButton: 'See Images',
+    entryImagesHide: 'Hide Images',
+    imagesNeedKey: "Images aren't available in this version of the app.",
+    imagesFailed:
+        "Images couldn't load. Check the internet connection and try again.",
+    imagesNone: 'No images found for this word.',
     entryListBullet: '•',
     entryLinkMissingFormat: '{word}, no entry yet',
     linkUnavailableNotice: 'No entry for “{word}” yet.',

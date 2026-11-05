@@ -8,9 +8,11 @@ import 'package:lexomasticon/core/design/design_config.dart';
 import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
+import 'package:lexomasticon/features/corpus/corpus_importer.dart';
 import 'package:lexomasticon/features/corpus/corpus_repository.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
+import 'package:lexomasticon/features/images/image_search.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 
 /// iPad Pro 11" logical sizes plus a compact (Split View / resizable) window.
@@ -60,6 +62,9 @@ Future<void> pumpLexomasticon(
   Map<String, Object?> designEdits = const <String, Object?>{},
   DesignEditsSaver? saveDesignEdits,
   List<RecentWord> recentWords = const <RecentWord>[],
+  CorpusImporter Function(CorpusCubit corpus)? importer,
+  String imageKey = '',
+  ImageSearch Function(String key)? imageSearch,
 }) async {
   tester.view.devicePixelRatio = 2;
   tester.view.physicalSize = size * 2;
@@ -77,6 +82,9 @@ Future<void> pumpLexomasticon(
       designEdits: designEdits,
       saveDesignEdits: saveDesignEdits,
       recentWords: recentWords,
+      importer: importer?.call(cubit),
+      imageKey: imageKey,
+      imageSearch: imageSearch ?? (_) => const NoImageSearch(),
     ),
   );
   await cubit.load();
@@ -92,3 +100,12 @@ final DesignConfig kCanopyOnConfig = kDefaultDesignConfig.copyWith(
     showCanopyLinks: true,
   ),
 );
+
+/// Never reaches the network: widget tests must not.
+class NoImageSearch implements ImageSearch {
+  const NoImageSearch();
+
+  @override
+  Future<List<Uri>> search(String query, {required int count}) async =>
+      const <Uri>[];
+}

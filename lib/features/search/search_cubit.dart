@@ -43,7 +43,7 @@ class SearchState {
 /// for `found` and opens the entry.
 class SearchCubit extends Cubit<SearchState> {
   SearchCubit({
-    required Future<CorpusIndex?> corpus,
+    required Future<CorpusIndex?> Function() corpus,
     int Function()? suggestionLimit,
     void Function(String word)? onSearch,
   }) : _corpus = corpus,
@@ -52,7 +52,7 @@ class SearchCubit extends Cubit<SearchState> {
        super(const SearchState());
 
   /// Completes with the index, or null if the library failed to load.
-  final Future<CorpusIndex?> _corpus;
+  final Future<CorpusIndex?> Function() _corpus;
   final int Function()? _suggestionLimit;
 
   /// Told the display title of every entry found (feeds Recent Words).
@@ -76,7 +76,7 @@ class SearchCubit extends Cubit<SearchState> {
       status: SearchStatus.searching,
     );
     emit(searching);
-    final CorpusIndex? index = await _corpus;
+    final CorpusIndex? index = await _corpus();
     // Typing, Home or a newer search while waiting wins.
     if (isClosed || !identical(state, searching)) {
       return;
