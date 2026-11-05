@@ -8,155 +8,157 @@ status: verified-lexomasticon-core
 date: 2026-11-05
 ---
 
-## autonomy
+## ## autonomy
+h
+*autonomy (noun) • /ɔːˈtɒnəmi/ • 8 Letters • Sovereignty Anchor • Lexomasticon Continuum Seed
 
-*epicheirema (noun), plural: epicheiremata* • **10 Letters • Rhetorical Noun • Lexomasticon Continuum Seed: Argumentation & Proof Construction**
+### ### etymology
+Derived via French *autonomie* from Ancient Greek *autonomia*, from *autonomos* (self-governing), from *auto-* (self) + *nomos* (law or custom), signifying the absolute structural generation of one's own operational laws.
 
-### etymology
-From Greek *epicheirēma*, meaning an attempt, attack, undertaking, or argumentative proposition. The term entered classical rhetoric and logic as a form of structured reasoning in which a conclusion is supported by explicit premises. Within the Lexomasticon framework, it serves as the ultimate archetype for structural progression, detailing how raw thoughts transform into formal proofs.
+### ### definitions
+1. Elementary Definition: The right or condition of self-government; independence from outside control or external influence.
+2. Standard Definition: The capacity of an entity or system module to operate independently, execute self-directed processes, and govern its own internal logic vectors.
+3. Advanced Definition: Characterised by an insulated execution runtime containing complete self-contained directive loops, immune to background environmental drift.
+4. Lexomasticon Definition: The exact systemic tracking threshold where a processing framework isolates its compute threads to run independent of remote execution triggers.
 
-### definitions
-1. Elementary Definition: A reasoned argument used to support a conclusion. 
-2. Standard Definition: A rhetorical argument consisting of a proposition supported by one or more stated reasons. 
-3. Advanced Definition: A formal logical structure employed in classical rhetoric whereby premises are articulated to reinforce the validity of a conclusion. 
-4. Lexomasticon Definition: A disciplined framework of reasoning in which thought is constructed through deliberate evidentiary progression toward demonstrable inference.
+### ### usage examples
+* **Historical Usage**: Autonomous city-states minted their own currency networks to protect their economic sovereignty from external empires.
+* **Commercial Usage**: The network administrator granted complete autonomy to the edge processing nodes to reduce cloud transmission dependency.
+* **Academic Usage**: Roboticists analyze the precise computational parameters required to secure machine autonomy during unstructured space operations.
+* **Lexomasticon Usage**: The software engine applies autonomy syntax styling to isolate self-directed threads running within closed sandbox perimeters.
 
-### usage examples
-* **Historical Usage**: Classical rhetoricians employed the epicheirema to strengthen persuasive discourse. 
-* **Commercial Usage**: The proposal was built around an epicheirema that linked evidence directly to recommendation. 
-* **Academic Usage**: The essay's reasoning followed the structure of an epicheirema rather than simple assertion. 
-* **Lexomasticon Usage**: Epicheirema demonstrates that persuasive power increases when argument is visibly supported by reason.
+### ### pronunciation
+*Phonetic: aw-TON-uh-mee • IPA: /ɔːˈtɒnəmi/ • Syllables: au • ton • o • my • Primary Stress: ton
 
-### pronunciation
-*Phonetic: EP-ih-kye-REE-muh • IPA: /ˌɛp.ɪ.kaɪˈriː.mə/ • Syllables: ep • i • chei • re • ma • Primary Stress: ree*
+### ### lexical family
+* **Root**: Ancient Greek *autonomos* (independent execution, self-contained rule generation)
+* **Related Entries**: [[Sovereignty]] • [[Independence]] • [[Isolation]] • [[Freedom]] • [[Agency]] • [[Self-Determination]]
+* **Family Theme**: Independent Execution • Internal Governance • Sandbox Isolation • Absolute Domain Sovereignty
 
-### lexical family
-* **Root**: Greek epicheirein ("to undertake, attempt, attack")
-* **Related Entries**: [[Enthymeme]] • [[Syllogism]] • [[Dialectic]] • [[Ratiocination]] • [[Sophism]] • [[Logomachy]] • [[Epicheirema]]
-* **Family Theme**: Logic • Reasoning • Persuasion
+### ### rhyming words
+* economy • astronomy • gastronomy • monotony (approximate)
 
-### rhyming words
-* schema • lemma • edema • cinema
+### ### synonyms
+* independence • sovereignty • self-government • freedom • self-rule • agency • isolation
 
-### synonyms
-* argument • proposition • demonstration • proof • syllogistic argument
+### ### antonyms
+* dependency • subjugation • reliance • alignment • compliance • integration
 
-### antonyms
-* assertion • guesswork • irrationality • non sequitur
+### ### homophones / homonyms
+* No direct English homophones identified • No direct homonyms identified
 
-### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+### ### human quality mapping
+* **Associated Traits**: Self-Reliance • Internal Fortitude • Boundary Mastery • Clear Vision • Individual Integrity
+* **Associated Archetypes**: The Sovereign • The Independent Operator • The Lone Pioneer • The Insulated Fortress
 
-### human quality mapping
-* **Associated Traits**: Reason • Logic • Analysis • Evidence-Based Thinking • Persuasion • Intellectual Discipline
-* **Associated Archetypes**: Scholar • Advocate • Philosopher • Jurist
+### ### search matches
+* autonomy execution boundaries • independent processing frameworks • sandbox isolation history • internal governance parameters
 
-### search matches
-* classical rhetoric • formal argument • logical proposition • persuasive reasoning • structured inference • syllogistic method
-
-### word-game metadata
-* Scrabble Score: 19 • Letter Count: 10 • Unique Letters: 9 • Letter Breakdown: E×3 • P×1 • I×2 • C×1 • H×1 • R×1 • M×1 • A×1 • Anagrams: None identified
+### ### word-game metadata
+* Scrabble Score: 13 • Letter Count: 8 • Unique Letters: 6 • Letter Breakdown: Ax1 • Ux1 • Tx1 • Ox2 • Nx1 • My1
 
 <details>
 <summary><strong>Morse Code</strong></summary>
 
-E P I C H E I R E M A
-. .--. .. -.-. .... . .. .-. . -- .-
+A U T O N O M Y
+.- ..- - --- -. --- -- -.--
 
 </details>
 
 <details>
 <summary><strong>Global Translations</strong></summary>
 
-Mandarin • 论证结构  
-Spanish • epiquerema  
-Hindi • तर्कात्मक प्रतिपादन  
-Arabic • حجة منطقية  
-French • épichérème  
-Bengali • যুক্তিনিર્ভর উপস্থাপন  
-Portuguese • epiquerema  
-Russian • эпихерема  
-Japanese • エピケイレーマ  
-Punjabi • ਤਰਕਾਤਮਕ ਦਲੀਲ  
-German • Epichirema  
-Indonesian • epikirema  
-Vietnamese • lập luận logic  
-Filipino • lohikal na pangangatwiran  
-Farsi • استدلال منطقی  
-Tamil • தர்க்கக் கட்டமைப்பு  
-Māori • whakapae arorau  
-Dutch • epicheirema  
-Swedish • epikirem  
-Norwegian • epikirem  
-Finnish • epikeireema
+Mandarin • 自主权
+Spanish • autonomía
+Hindi • स्वायत्तता
+Arabic • استقلالية
+French • autonomie
+Bengali • স্বায়ত্তশাসন
+Portuguese • autonomia
+Russian • автономия
+Japanese • 自主性 (じしゅせい / ジシュセイ)
+Punjabi • ਖੁਦਮੁਖਤਿਆਰੀ
+German • Autonomie
+Indonesian • otonomi
+Vietnamese • quyền tự trị
+Filipino • kasarinlan
+Farsi • خودمختاری
+Tamil • தன்னாட்சி
+Māori • motuhaketanga
+Dutch • autonomie
+Swedish • autonomi
+Norwegian • autonomi
+Finnish • autonomia
 
 </details>
 
-### lexomasticon continuum
-(1) Thought → (2) Reason → (4) Argument → **(7) Epicheirema** → (9) Formal Logic → (11) Persuasion → (12) Proof
+### ### lexomasticon continuum
+(1) Subjugation → (2) Dependency → (4) Alignment → **(7) Autonomy** → (9) Independence → (11) Sovereignty → (15) Absolutism
 
-### discovery value
-Epicheirema is one of the hidden architectural words of civilisation. While rarely encountered outside rhetoric and philosophy, it describes the very structure that separates assertion from reasoned argument. Beneath debates, legal reasoning, scientific papers, and philosophical inquiry lies the epicheirematic instinct: support conclusions with demonstrable evidence.
+### ### discovery value
+Autonomy captures the evolutionary triumph of self-contained runtime architecture. While dependent, deeply integrated systems collapse under cascading remote failures, decoupled sovereign components maintain operational stability automatically.
+
+---
+
+## ## III. THE AUTONOMY CONTINUUM (1 - 15 MATRIX)
+
+This section maps the strict 15-point progressive operational independence and framework isolation gradient.
+
+### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
+* **(1) subjugation**
+    * *Somatic Weight*: A flat, heavily bound register tracking total dependency on external control parameters.
+    * *System State*: External control layer; internal logic vectors are entirely overwritten by master processes.
+* **(2) dependency**
+    * *Somatic Weight*: A faint, trailing sync line tracking continuous reliance on upstream network nodes.
+    * *System State*: Vulnerable configuration profile; execution stalls immediately if remote connections drop out.
+* **(3) [UNPOPULATED]**
+    * *System State*: Space reserved for regional or transitional dialect parameters.
+
+### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
+* **(4) alignment**
+    * *Somatic Weight*: A light, responsive blue track demonstrating coordinated processing with adjacent modules.
+    * *System State*: Co-processing validation layer; internal variables match shared environmental trends safely.
+* **(5) latitude**
+    * *Somatic Weight*: A moderately weighted, flexible layout tracking defined variations within specific boundary parameters.
+    * *System State*: Safe execution buffer; allocates bounded operational leeway to secondary processing threads.
+* **(6) [UNPOPULATED]**
+    * *System State*: Space reserved for regional or transitional dialect parameters.
+
+### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
+* **(7) autonomy**
+    * *Somatic Weight*: The universal, standard baseline configuration for self-contained, self-governing runtime loops.
+    * *System State*: The absolute center-weight anchor; processes execute native instructions with zero external reliance.
+
+### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
+* **(8) insulation**
+    * *Somatic Weight*: A crisp, hard-edged register marking active network isolation from external parameters.
+    * *System State*: Hardening sandbox anchor; verification modules block unexpected interactive input streams.
+* **(9) independence**
+    * *Somatic Weight*: A dense, self-sustaining purplish-blue register processing completely decoupled workflows.
+    * *System State*: Core architecture shift; runtime loops break external sync ties to preserve total local control.
+* **(10) [UNPOPULATED]**
+    * *System State*: Space reserved for regional or transitional dialect parameters.
+* **(11) sovereignty**
+    * *Somatic Weight*: A heavy, sunless deep register where internal law-generation logic suppresses all remote overrides.
+    * *System State*: Maximum security ring; the execution plane blocks non-local authority variables unconditionally.
+
+### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
+* **(12) autarky**
+    * *Somatic Weight*: An ultra-saturated, completely self-sufficient register holding zero external transaction lines.
+    * *System State*: Extreme near-space boundaries; processing environments run entirely on pre-allocated local assets.
+* **(13) [UNPOPULATED]**
+    * *System State*: Space reserved for regional or transitional dialect parameters.
+* **(14) absolute-isolation**
+    * *Somatic Weight*: An intensely dark mass of decoupled compute completely disconnected from the broader matrix.
+    * *System State*: Advanced containment architecture; communications channels seal completely to preserve local state parity.
+* **(15) absolutism**
+    * *Somatic Weight*: The absolute peak limit of the sovereignty axis; total systemic self-encapsulation.
+    * *System State*: Total matrix capture; the internal execution model dominates the active space without alternative pathing.
 
 ---
 
-## III. THE EPICHEIREMA CONTINUUM (1 – 15 MATRIX)
-
-This section maps the strict 15-point progressive cognitive and structural persuasion gradient for the word **epicheirema**, tracking logic mapping from unstructured internal concepts up to absolute, unassailable baseline proof. The axis splits cleanly at value 7, using **epicheirema** as the un-aggravated, controlled midpoint.
-
-### LOW TIER: UNSTRUCTURED INTERNAL CONCEPTS (VALUES 1 – 3)
-*   **(1) thought**
-    *   *Somatic Weight:* A raw, ephemeral cognitive spark passing through the internal mental space.
-    *   *System State:* Completely unformed; lacks syntax, external validation, or formal systemic utility.
-*   **(2) reason**
-    *   *Somatic Weight:* The deliberate, cognitive application of intelligence to sort, analyze, and catalog thoughts.
-    *   *System State:* Internal baseline framework; maps out the initial connections preceding communicative output.
-*   **(3) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-
-### LOW-MIDDLE TIER: COMMUNICATIVE DISCOURSE (VALUES 4 – 6)
-*   **(4) argument**
-    *   *Somatic Weight:* Expressing a distinct point of view or claim to an external listening environment.
-    *   *System State:* Active verbalisation; introduces a perspective but lacks formalized layering or robust structural backing.
-*   **(5) structured argument**
-    *   *Somatic Weight:* An advanced communicative state organizing claims into sequential points or topical categories.
-    *   *System State:* Heightened rhetorical clarity; prepares premises for critical analysis but remains vulnerable to logical counters.
-*   **(6) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-
-### BASELINE ANCHOR: THE RHETORICAL HORIZON (VALUE 7)
-*   **(7) epicheirema**
-    *   *Somatic Weight:* A structured, self-contained classical argument delivering explicit built-in proofs for every single premise.
-    *   *System State:* The absolute center-weight anchor of the matrix; represents the structural standard where assertion is completely backed by demonstrable evidence.
-
-### HIGH-MIDDLE TIER: FORMALIZED SYSTEMS (VALUES 8 – 11)
-*   **(8) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(9) formal logic**
-    *   *Somatic Weight:* Stripping language down to objective symbolic equations, syntax algorithms, and unyielding truths.
-    *   *System State:* Pure structural calculation; independent of human emotional bias; values mathematical and symbolic verification.
-*   **(10) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(11) persuasion**
-    *   *Somatic Weight:* Executing targeted rhetorical delivery that successfully alters an external subject's belief framework.
-    *   *System State:* High-impact outcome layer; converts structural logic back into dynamic, human-centric cognitive changes.
-
-### HIGH TIER: MAXIMUM ASSERTIORIC VALIDITY (VALUES 12 – 15)
-*   **(12) proof**
-    *   *Somatic Weight:* Establishing undeniable validation via factual or mathematical absolute truth.
-    *   *System State:* Resists all forms of dialectic or skeptical deconstruction; sets an active permanent baseline fact.
-*   **(13) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(14) axiom**
-    *   *Somatic Weight:* An elemental truth so self-evident that it requires no external validation to serve as a foundation.
-    *   *System State:* Foundational bedrock; cannot be reduced further; forms the ultimate premise for all subsequent structures.
-*   **(15) tautology**
-    *   *Somatic Weight:* The absolute maximum limit of the argumentation axis; a statement that is unconditionally true by its own internal definition.
-    *   *System State:* Total structural closure; logically circular and flawless; absolute zero room for external deviation or system drift.
-
----
-### versioning
+### ### versioning
 * **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
 * **Entry Status**: Unified Blueprint Seed Operational
-* **Corpus Location**: E-Series
+* **Corpus Location**: A-Series
 * **Revision State**: Dense Obsidian Unified Format
