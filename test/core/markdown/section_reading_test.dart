@@ -206,6 +206,27 @@ void main() {
     expect(headings.last, 'versioning');
   });
 
+  test(
+    'the template continuum line: (7) word is the seed, ranks not looked up',
+    () {
+      final Entry e = parseEntry(
+        File(
+          'test/fixtures/corpus/epicheirema-continuum.md',
+        ).readAsStringSync(),
+        fileName: 'hungry.md',
+      );
+      final Section line = e.sections.firstWhere(
+        (s) => roleOf(s) == SectionRole.continuumTrail,
+      );
+      final List<TrailToken> tokens = continuumTokens(line, e);
+      expect(tokens.where((t) => t.active).map((t) => t.label), <String>[
+        '(7) Hungry',
+      ]);
+      expect(tokens.first.label, '(1) Peckish');
+      expect(tokens.first.link.target, 'Peckish');
+    },
+  );
+
   test("the client's Dense Obsidian exemplar reads as dictionary sections", () {
     final Entry e = parseEntry(
       File('test/fixtures/corpus/dense-obsidian.md').readAsStringSync(),
