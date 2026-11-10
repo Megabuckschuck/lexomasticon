@@ -23,6 +23,8 @@ final List<RegExp> _denied = <RegExp>[
     r'^(README|TEMPLATE|CLAUDE|PROJECT_CONTEXT)\.md$',
     caseSensitive: false,
   ),
+  // The client's template doc, under any name (e.g. Lexomasticon-entry-template.md).
+  RegExp(r'template\.md$', caseSensitive: false),
   RegExp(r'^test-file-.*\.md$', caseSensitive: false),
   RegExp(r'^text-file-.*\.md$', caseSensitive: false),
 ];

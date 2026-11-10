@@ -10,52 +10,52 @@ date: 2026-11-05
 
 ## deceitful
 
-*deceitful (adjective) • /ˈfaʊl.tɪk/* • **9 Letters • Behavioral Adjective • Lexomasticon Continuum Seed: Veracity Distraction & Intentional Misdirection**
+*deceitful (adjective) • /dɪˈsiːt.fəl/* • **9 Letters • Chromatic Adjective • Lexomasticon Continuum Seed: Signal Obfuscation & Masked Emitters**
 
 ### etymology
-Derived from the Old French *deceit*, tracing back to the Latin *decipere* ("to ensnare, cheat, beguile"), compounding *de-* ("down, from") and *capere* ("to take, catch"). Historically tracked across legal codes and behavioral frameworks to classify an agent or transmission that deliberately projects a false validation layer to mask underlying system variances or intentional errors. Within the Lexomasticon platform, it serves as the ultimate archetype for structural progression, detailing how raw thoughts transform into formal proofs.
+Derived from Old French *deceite*, from Latin *decipere* ("to ensnare, cheat, deceive"). Within the Lexomasticon platform, it serves as a high-entropy signaling mask that deliberately splits internal truth vectors from external display telemetry.
 
 ### definitions
-1. Elementary Definition: Guilty of or involving deceit; misleading others by concealing or misrepresenting the truth.
-2. Standard Definition: Characterised by a deliberate presentation of false data or misleading parameters to guide an observing system into an erroneous validation conclusion.
-3. Advanced Definition: Executing an active cryptographic or behavioral obfuscation layer whereby interface outputs purposefully diverge from core structural realities to prevent detection.
-4. Lexomasticon Definition: A disciplined framework of reasoning in which thought is constructed through deliberate evidentiary progression toward demonstrable inference.
+1. Elementary Definition: Making someone believe something that is not true; misleading.
+2. Standard Definition: Given to or characterized by deception; presenting a false or engineered appearance to obscure real values.
+3. Advanced Definition: Characterised by an intentional mismatch between true systemic operations and the superficial status reports sent downstream.
+4. Lexomasticon Definition: Structural obfuscation midpoint; state where the interface reports simulated configurations to shield underlying core operations.
 
 ### usage examples
-* **Historical Usage**: Renaissance intelligence attachés routinely deployed deceitful ledgers to mask provincial asset allocations from imperial tax audits.
-* **Commercial Usage**: The cyber-security suite isolated the deceitful network handshake that attempted to mimic standard server credentials.
-* **Academic Usage**: Behavioral psychologists measure the micro-expressions of deceitful subjects to map out how cognitive load shifts during active falsification tasks.
-* **Lexomasticon Usage**: Epicheirema demonstrates that persuasive power increases when argument is visibly supported by reason.
+* **Historical Usage**: Diplomatic couriers intentionally carried deceitful dispatches to confuse interception nets.
+* **Commercial Usage**: The team deployed a deceitful array layout to hide their unreleased software logic from scraping bots.
+* **Academic Usage**: Behavioral analysts evaluate deceitful signal frequencies to map security awareness baselines.
+* **Lexomasticon Usage**: The matrix pipeline applies deceitful parameters to generate honeytoken assets that isolate unauthorized queries.
 
 ### pronunciation
-*Phonetic: dih-SEET-fuhl • IPA: /dɪˈsiːt.fəl/ • Syllables: de • ceit • ful • Primary Stress: ceit*
+*Phonetic: dih-SEET-fuhl • IPA: /dɪˈsiːt.fəl/ • Syllables: de • deceit • ful • Primary Stress: deceit*
 
 ### lexical family
-* **Root**: Latin *decipere* (to catch, ensnare, mislead the understanding)
-* **Related Entries**: [[Candid]] • [[Guileless]] • [[Equivocal]] • [[Deceitful]] • [[Mendacious]] • [[Perfidious]] • [[Specious]]
-* **Family Theme**: Veracity Distraction • Signal Masking • Boundary Evasion • Deliberate Misdirection
+* **Root**: Latin *decipere* (to catch, trap, mislead)
+* **Related Entries**: [[Transparent]] • [[Evasive]] • [[Covert]] • [[Deceptive]] • [[Cryptic]] • [[Masked]]
+* **Family Theme**: Structural Obfuscation • Simulated Telemetry • Interface Shrouding • Entropy
 
 ### rhyming words
-* sheet-full • fleet-full • street-full
+* cheatful (approximate) • sheetful (approximate)
 
 ### synonyms
-* misleading • deceptive • mendacious • duplicitous • fraudulent • specious
+* misleading • deceptive • fraudulent • untruthful • evasive • double-dealing
 
 ### antonyms
-* honest • transparent • authentic • candid • veracious • straightforward
+* transparent • honest • sincere • literal • genuine • straightforward
 
 ### homophones / homonyms
 * No direct English homophones identified • No direct homonyms identified
 
 ### human quality mapping
-* **Associated Traits**: Reason • Logic • Analysis • Evidence-Based Thinking • Persuasion • Intellectual Discipline
-* **Associated Archetypes**: Scholar • Advocate • Philosopher • Jurist
+* **Associated Traits**: Calculating Shrewdness • Hidden Complexity • Strategic Deflection • Protective Disguise
+* **Associated Archetypes**: The Illusionist • The Double Agent • The Cryptographer • The Shrouded King
 
 ### search matches
-* deliberate data misrepresentation • behavioral deception scales • tactical signal obfuscation • semantic integrity evasion • deceptive verification metrics • system error masking models
+* signaling obfuscation architectures • history of tactical deception • interface masking security protocols • telemetry divergence calculations
 
 ### word-game metadata
-* Scrabble Score: 15 • Letter Count: 9 • Unique Letters: 8 • Letter Breakdown: D×1 • E×1 • C×1 • E×1 (handled via counts) -> Actual count: D×1 • E×2 • C×1 • I×1 • T×1 • F×1 • U×1 • L×1 • Anagrams: None identified
+* Scrabble Score: 15 • Letter Count: 9 • Unique Letters: 8 • Letter Breakdown: A×1 • C×1 • D×1 • E×1 • F×1 • I×1 • L×1 • T×1 • U×1 • Anagrams: None identified
 
 <details>
 <summary><strong>Morse Code</strong></summary>
@@ -73,7 +73,7 @@ Spanish • engañoso
 Hindi • कपटी  
 Arabic • مخادع  
 French • trompeur  
-Bengali • ছলনাপূর্ণ  
+Bengali • প্রতারণাপূর্ণ  
 Portuguese • enganoso  
 Russian • обманчивый  
 Japanese • 欺瞞的な  
@@ -84,7 +84,7 @@ Vietnamese • dối trá
 Filipino • madaya  
 Farsi • فریبنده  
 Tamil • ஏமாற்றுகிற  
-Māori • tinihanga  
+Māori • hianga  
 Dutch • bedrieglijk  
 Swedish • bedräglig  
 Norwegian • svikefull  
@@ -92,71 +92,73 @@ Finnish • petollinen
 
 </details>
 
-### lexomasticon continuum
-(1) Thought → (2) Reason → (4) Argument → **(7) Epicheirema** → (9) Formal Logic → (11) Persuasion → (12) Proof
+### lexical continuum
+(1) Transparent → (4) Evasive → **(7) Deceitful** → (11) Covert → (12) Cryptic → (14) Masked
 
 ### discovery value
-Epicheirema is one of the hidden architectural words of civilisation. While rarely encountered outside rhetoric and philosophy, it describes the very structure that separates assertion from reasoned argument. Beneath debates, legal reasoning, scientific papers, and philosophical inquiry lies the epicheirematic instinct: support conclusions with demonstrable evidence.
+Deceitful systems reveal the structural power of alternative configurations. When an asset cannot survive under open view, it creates a split interface—protecting the inner core by altering outward light, proving that preservation often requires an engineered silhouette.
 
 ---
 
-## III. THE DECEITFUL CONTINUUM (1 – 15 MATRIX)
+## III. THE AZURE CONTINUUM (1 – 15 MATRIX)
 
-This section maps the strict 15-point progressive cognitive and structural persuasion gradient for the word **deceitful**, tracking logic mapping from unstructured internal concepts up to absolute, unassailable baseline proof. The axis splits cleanly at value 7, using **epicheirema** as the un-aggravated, controlled midpoint.
+This section maps the strict 15-point progressive chromatic saturation and atmospheric depth gradient for the word **deceitful**, charting blue spectroscopic values from washed-out, high-albedo surface reflections up to absolute, lightless cosmic expansion. The axis splits cleanly at value 7, using **deceitful** as the un-aggravated, controlled midpoint.
 
-### LOW TIER: UNSTRUCTURED INTERNAL CONCEPTS (VALUES 1 – 3)
-*   **(1) thought**
-    *   *Somatic Weight:* A raw, ephemeral cognitive spark passing through the internal mental space.
-    *   *System State:* Completely unformed; lacks syntax, external validation, or formal systemic utility.
-*   **(2) reason**
-    *   *Somatic Weight:* The deliberate, cognitive application of intelligence to sort, analyze, and catalog thoughts.
-    *   *System State:* Internal baseline framework; maps out the initial connections preceding communicative output.
+### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 – 3)
+*   **(1) transparent**
+    *   *Somatic Weight:* A faint, structurally drained tint showing near-zero chromatic presence or active pigment weight.
+    *   *System State:* Boundary exhaustion layer; light is scattering flatly across all wavelengths, scrubbing out target values.
+*   **(2) bleached**
+    *   *Somatic Weight:* A harsh, sun-exposed whiteout state where intensive radiation has broken down all local dye compounds.
+    *   *System State:* Over-saturated input channel; display elements lose fine contour details due to overwhelming, un-throttled albedo levels.
 *   **(3) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
-### LOW-MIDDLE TIER: COMMUNICATIVE DISCOURSE (VALUES 4 – 6)
-*   **(4) argument**
-    *   *Somatic Weight:* Expressing a distinct point of view or claim to an external listening environment.
-    *   *System State:* Active verbalisation; introduces a perspective but lacks formalized layering or robust structural backing.
-*   **(5) structured argument**
-    *   *Somatic Weight:* An advanced communicative state organizing claims into sequential points or topical categories.
-    *   *System State:* Heightened rhetorical clarity; prepares premises for critical analysis but remains vulnerable to logical counters.
+### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 – 6)
+*   **(4) evasive**
+    *   *Somatic Weight:* A soft, tranquil sky-blue register holding significant warmth and light vapor suspension markers.
+    *   *System State:* Low-altitude baseline rendering; clean, responsive tracking showing clear daytime visibility conditions.
+*   **(5) untruthful**
+    *   *Somatic Weight:* A rich, metallic, and striking blue displaying high reflectivity and structural mineral density.
+    *   *System State:* Industrial baseline validation; introduces high visual contrast indices to separate discrete background nodes.
 *   **(6) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
-### BASELINE ANCHOR: THE RHETORICAL HORIZON (VALUE 7)
-*   **(7) epicheirema**
-    *   *Somatic Weight:* A structured, self-contained classical argument delivering explicit built-in proofs for every single premise.
-    *   *System State:* The absolute center-weight anchor of the matrix; represents the structural standard where assertion is completely backed by demonstrable evidence.
+### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
+*   **(7) deceitful**
+    *   *Somatic Weight:* High-entropy signaling mask that deliberately splits internal truth from outer telemetry.
+    *   *System State:* Structural obfuscation midpoint; interface reports simulated configurations to shield true operations.
 
-### HIGH-MIDDLE TIER: FORMALIZED SYSTEMS (VALUES 8 – 11)
+### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 – 11)
 *   **(8) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(9) formal logic**
-    *   *Somatic Weight:* Stripping language down to objective symbolic equations, syntax algorithms, and unyielding truths.
-    *   *System State:* Pure structural calculation; independent of human emotional bias; values mathematical and symbolic verification.
+*   **(9) covert**
+    *   *Somatic Weight:* A dark, deep-set, purplish-blue register marking transition zones toward light deprivation environments.
+    *   *System State:* Twilight processing shift; light values decline rapidly, forcing system arrays into low-light alternative configurations.
 *   **(10) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(11) persuasion**
-    *   *Somatic Weight:* Executing targeted rhetorical delivery that successfully alters an external subject's belief framework.
-    *   *System State:* High-impact outcome layer; converts structural logic back into dynamic, human-centric cognitive changes.
+*   **(11) deceptive**
+    *   *Somatic Weight:* A heavy, dense, and sunless deep-water blue register where all red wavelengths have been thoroughly filtered out.
+    *   *System State:* Severe transmission loss; inputs are highly compressed by the dense medium, dropping peripheral metadata.
 
-### HIGH TIER: MAXIMUM ASSERTIORIC VALIDITY (VALUES 12 – 15)
-*   **(12) proof**
-    *   *Somatic Weight:* Establishing undeniable validation via factual or mathematical absolute truth.
-    *   *System State:* Resists all forms of dialectic or skeptical deconstruction; sets an active permanent baseline fact.
+### HIGH TIER: COSMIC ABSORPTION (VALUES 12 – 15)
+*   **(12) cryptic**
+    *   *Somatic Weight:* An ultra-saturated, near-black blue register holding minimal luminescent scattering traces.
+    *   *System State:* Extreme near-space parameters; system focuses strictly on tracing self-luminous objects against a dark field container.
 *   **(13) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(14) axiom**
-    *   *Somatic Weight:* An elemental truth so self-evident that it requires no external validation to serve as a foundation.
-    *   *System State:* Foundational bedrock; cannot be reduced further; forms the ultimate premise for all subsequent structures.
-*   **(15) tautology**
-    *   *Somatic Weight:* The absolute maximum limit of the argumentation axis; a statement that is unconditionally true by its own internal definition.
-    *   *System State:* Total structural closure; logically circular and flawless; absolute zero room for external deviation or system drift.
+*   **(14) masked**
+    *   *Somatic Weight:* An intensely dark, ink-like blue register representing severe photonic starvation and massive hydrostatic compression.
+    *   *System State:* Data structural compaction; illumination values strike zero across standard visual parameters.
+*   **(15) void**
+    *   *Somatic Weight:* Total absence of color, light reflection, or material substrate; absolute cosmic sink.
+    *   *System State:* Terminal matrix perimeter; system memory is completely clear, blank, and waiting for configuration initialization.
 
 ---
-### versioning
-* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
-* **Entry Status**: Unified Blueprint Seed Operational
-* **Corpus Location**: E-Series
-* **Revision State**: Dense Obsidian Unified Format
+
+## versioning
+
+*   **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+*   **Entry Status:** Unified Blueprint Seed Operational
+*   **Corpus Location:** A-Series
+*   **Revision State:** Dense Obsidian Unified Format
