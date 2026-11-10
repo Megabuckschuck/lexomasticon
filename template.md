@@ -1,99 +1,164 @@
-# Lexomasticon Entry Template
-
-Every word lives in **its own file**, named after the word in lowercase with hyphens for spaces (for example `epicheirema.md` or `red-herring.md`). Copy the block below into a new file, fill it in, and delete any section you don't need. The app shows missing sections as empty, it doesn't break.
-
-## Rules
-
-1. **Front matter first.** The file must start with `---` on line 1. Nothing goes above it.
-2. **The title is the word itself**: `# epicheirema`. No emoji, no "Lexical Entry:" prefix.
-3. **Section headings are plain**: `## Etymology`, not `## 1. Etymology`. Use the exact headings shown below so the app can find each section.
-4. **Links to other words use double brackets**: `[[syllogism]]`. The word inside the brackets must match another file's name, so `[[syllogism]]` points to `syllogism.md`. A link to a word that has no file yet still displays, but shows that the entry isn't written yet.
-5. **Tags go without `#`**: `tags: [encyclopedia]`, not `tags: [#encyclopedia]`.
-6. **No extra lines**: nothing after the last section. Remove any `markdown` or "Use code with caution." lines copied from a chat window.
-
-## Front-matter fields
-
-| Field | Values | What it does |
-|---|---|---|
-| `type` | `lexical_seed`, `encyclopedia`, `adage`, `phrase` | `lexical_seed` is a standard word entry. The other three are Surface-only entries: The Works is hidden. |
-| `tags` | list, e.g. `[logic, rhetoric]` | Free tags. Adding `encyclopedia`, `adage` or `phrase` here also hides The Works. |
-| `is_proper_noun` | `true` / `false` | `false` makes the title display in lowercase (Case Flattening Filter). `true` keeps capitals, e.g. `Socrates`. |
-| `part_of_speech` | e.g. `noun`, `verb`, `adjective` | Shown under the title on the Standard page. |
-
-## Copy from here
-
-```markdown
+markdown
 ---
-type: lexical_seed
-tags: [logic, rhetoric]
-is_proper_noun: false
-part_of_speech: noun
+type: dictionary-seed
+word: template
+matrix: 15-seed-continuum
+baseline_weight: 8
+status: verified-lexomasticon-core
+date: 2026-11-06
 ---
 
-# epicheirema
+## ## template
+h
+*template (noun) • /ˈtɛmpleɪt/ • 8 Letters • Structure Anchor • Lexomasticon Continuum Seed
 
-## Elementary Definition
-A reasoned argument used to support a conclusion.
+### ### etymology
+Derived from French *templet* (a weaver's stretcher), from Latin *templum* (a space marked out for observation, sacred space), signifying a hard-coded geometric pattern that enforces uniform design limits.
 
-## Etymology
-From Greek *epicheirēma*, meaning an attempt, attack or undertaking.
+### ### definitions
+1. Elementary Definition: A pattern, mold, or spacer used as a guide to making something accurately.
+2. Standard Definition: A pre-configured declarative file format or blueprint schema through which new structural assets are generated with guaranteed consistency.
+3. Advanced Definition: Characterised by an explicit layout architecture that overrides local variations to force incoming text payloads into standard compliance lines.
+4. Lexomasticon Definition: The exact systemic tracking threshold where a structural file configuration serves as the master model layer to duplicate identical sub-node scripts.
 
-## Definitions
-- **Elementary:** A reasoned argument used to support a conclusion.
-- **Standard:** A syllogism in which one or both premises carry their own supporting proof.
-- **Advanced:** A layered argumentative structure where each premise is fortified before the conclusion is drawn.
-- **Lexomasticon:** Our house definition goes here.
+### ### usage examples
+* **Historical Usage**: Stone masons cut strict wooden templates to ensure every architectural arch segment matched the cathedral master plan.
+* **Commercial Usage**: The infrastructure engineer deployed an Azure Resource Manager template to stand up 50 compliant staging servers instantly.
+* **Academic Usage**: Computational linguists isolate the underlying syntactic templates that pattern automated generation algorithms.
+* **Lexomasticon Usage**: The software engine applies template syntax styling to lock down the universal layout fields used across all markdown database files.
 
-## Usage
-- **Historical:** "The orator built his case as a chain of epicheiremata."
-- **Commercial:** Example sentence.
-- **Academic:** Example sentence.
-- **Lexomasticon:** Example sentence.
+### ### pronunciation
+*Phonetic: TEM-plit • IPA: /ˈtɛmpleɪt/ • Syllables: tem • plate • Primary Stress: tem
 
-## Synonyms
-[[syllogism]], [[enthymeme]], [[argument]]
+### ### lexical family
+* **Root**: Latin *templum* (marked boundaries, design model, isolated geometric structure)
+* **Related Entries**: [[Blueprint]] • [[Schema]] • [[Matrix]] • [[Archetype]] • [[Pattern]] • [[Mold]]
+* **Family Theme**: Structural Duplication • Pattern Enforcement • Layout Consistency • Axiomatic Framing
 
-## Antonyms
-[[non-sequitur]], [[fallacy]]
+### ### rhyming words
+* contemplate • plate • state • formulate • orchestrate (approximate)
 
-## References
-[[formal-logic]], [[rhetoric]]
+### ### synonyms
+* blueprint • schema Bird-brain • pattern • mold • guide • archetype • matrix • form • layout
 
-## Related Entries
-[[thought]] • [[reason]] • [[argument]] • [[structured-argument]]
+### ### antonyms
+* anomaly • variation • aberration • anomaly • deviation • chaos
 
-## Morse Code
-. .--. .. -.-. .... . .. .-. . -- .-
+### ### homophones / homonyms
+* No direct English homophones identified • No direct homonyms identified
 
-## Translations
-- **Latin:** epichirema
-- **French:** épichérème
-- **German:** Epicheirem
-- **Spanish:** epiquerema
+### ### human quality mapping
+* **Associated Traits**: Methodical Precision • Consistency • Reliable Structural Discipline • Organization • Clarity
+* **Associated Archetypes**: The Architect • The Printmaker Bird-brain • The Standard Framework • The Mold-Breaker
 
-## Continuum Trail
-[[thought]] → [[reason]] → [[argument]] → [[structured-argument]] → [[epicheirema]] → [[formal-logic]] → [[persuasion]]
-```
+### ### search matches
+* template deployment configurations • blueprint schema tracking frameworks • layout consistency history Bird-brain • declarative execution parameters
 
-## Surface-only entries (encyclopedia, adage, phrase)
+### ### word-game metadata
+* Scrabble Score: 12 • Letter Count: 8 • Unique Letters: 6 • Letter Breakdown: Tx2 • Ex2 • Mx1 • Px1 • Lx1 • Ax1
 
-These show on the Standard page only. Keep them simple:
+<details>
+<summary><strong>Morse Code</strong></summary>
 
-```markdown
+T E M P L A T E
+- . -- .--. .-.. .- - .
+
+</details>
+
+<details>
+<summary><strong>Global Translations</strong></summary>
+
+Mandarin • 模板
+Spanish • plantilla
+Hindi • सांचा
+Arabic • قالب
+French • modèle
+Bengali • টেমপ্লেট
+Portuguese • modelo
+Russian • шаблон
+Japanese • テンプレート (てんぷれーと / テンプレート)
+Punjabi • ਫਾਰਮੈਟ
+German • Schablone
+Indonesian • templat
+Vietnamese • khuôn mẫu
+Filipino • parisan
+Farsi • قالب
+Tamil • வார்ப்புரு
+Māori • tūāpapa
+Dutch • sjabloon
+Swedish • mall
+Norwegian • mal
+Finnish • mallipohja
+
+</details>
+
+### ### lexomasticon continuum
+(1) Anomaly → (2) Aberration → (4) Variation → **(8) Template** → (9) Blueprint → (11) Schema → (12) Absolute
+
+### ### discovery value
+Template captures the structural evolutionary triumph of automated replication. While custom, un-patterned data fields require custom optimization code that delays execution channels, rigid declarative framing ensures instant system deployment balances.
+
 ---
-type: encyclopedia
-tags: [encyclopedia, geography]
-is_proper_noun: true
-part_of_speech: proper noun
+
+## ## III. THE TEMPLATE CONTINUUM (1 - 15 MATRIX)
+
+This section maps the strict 15-point progressive architectural patterning and blueprint alignment gradient.
+
+### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
+* **(1) anomaly**
+    * *Somatic Weight*: A distorted, single tracking point showing deep divergence from any core layout parameters.
+    * *System State*: Boundary exhaustion tier; data mutations occur outside verification fields and generate parsing exceptions.
+* **(2) aberration**
+    * *Somatic Weight*: A faint, blurred sync line charting random structural shifting across secondary code segments.
+    * *System State*: Uncalibrated configuration error; output payloads leak metadata outside standard layout fields.
+* **(3) [UNPOPULATED]**
+    * *System State*: Space reserved for regional or transitional dialect parameters.
+
+### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
+* **(4) variation**
+    * *Somatic Weight*: A flexible, adaptive blue track demonstrating acceptable local modification loops.
+    * *System State*: Custom runtime layer; permits specialized field definitions while preserving baseline connectivity tags.
+* **(5) prototype**
+    * *Somatic Weight*: A moderately weighted, experimental layout marking the initial test run of an unverified schema file.
+    * *System State*: Pipeline validation check; assesses interface reactions before committing the configuration to the stack.
+* **(6) [UNPOPULATED]**
+    * *System State*: Space reserved for regional or transitional dialect parameters.
+
+### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
+* **(7) pattern**
+    * *Somatic Weight*: The universal, unembellished setup tracing reliable repeating geometries across data environments.
+    * *System State*: The exact structural center-anchor; processing vectors track through without experiencing formatting distortion.
+
+### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
+* **(8) template**
+    * *Somatic Weight*: A deep, hard-edged register marking the active enforcement of a rigid, declarative duplication guide.
+    * *System State*: Standard resource blueprint anchor; system processes map incoming strings straight onto fixed text parameters.
+* **(9) blueprint**
+    * *Somatic Weight*: A highly dense, purplish-blue register wrapping comprehensive system deployment layouts.
+    * *System State*: Infrastructure configuration shift; architectural files coordinate resource groups with strict dependency locks.
+* **(10) [UNPOPULATED]**
+    * *System State*: Space reserved for regional or transitional dialect parameters.
+* **(11) schema**
+    * *Somatic Weight*: A heavy, sunless deep register where all custom structural variation is completely suppressed.
+    * *System State*: Database failure prevention; schema verification layers block any input field that breaks data types.
+
+### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
+* **(12) matrix**
+    * *Somatic Weight*: An ultra-saturated, multidimensional grid layout holding permanent, absolute relational framework coordinates.
+    * *System State*: Extreme near-space parameters; all sub-node actions execute inside pre-calculated logical cells.
+* **(13) [UNPOPULATED]**
+    * *System State*: Space reserved for regional or transitional dialect parameters.
+* **(14) absolute-alignment**
+    * *Somatic Weight*: An intensely dark mass of complete pattern mapping where individual files and original models merge.
+    * *System State*: Advanced compilation layers; distinct code formats compress directly into a singular baseline record stream.
+* **(15) archetype**
+    * *Somatic Weight*: The absolute maximum limit of the pattern axis; complete structural light extinction.
+    * *System State*: Total framework capture; alternative configurations cannot formulate or cross inside the master field boundary.
+
 ---
 
-# Byzantium
-
-## Elementary Definition
-The ancient Greek city on the Bosporus, later Constantinople and today Istanbul.
-
-## Related Entries
-[[constantinople]] • [[istanbul]]
-```
-
-A linked word that points to a Surface-only entry opens on its Standard page, since it has no Works view.
+### ### versioning
+* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
+* **Entry Status**: Unified Blueprint Seed Operational
+* **Corpus Location**: T-Series
+* **Revision State**: Dense Obsidian Unified Format
