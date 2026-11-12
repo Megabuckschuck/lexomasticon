@@ -44,8 +44,8 @@ result. Each of these is a real failure:
   list every picked file.
 
 **Navigation**
-- A link that should open a word (Related Entries, synonyms, Continuum Trail,
-  ladder rungs) does nothing, opens the wrong word, or crashes.
+- A link that should open a word (Related Entries, synonyms, Continuum Trail)
+  does nothing, opens the wrong word, or crashes.
 - `< X >` is wrong: back/forward don't follow the trail, forward isn't greyed
   out at the newest page, or X doesn't return Home.
 - Recent History is wrong: it repeats a word (ignoring case), shows more than
@@ -137,7 +137,7 @@ and `m5_app_test.dart`.
 2. Search a word that exists (`deception`, `acumen`): Surface opens; View With
    The Works / Return to The Surface toggle at top and bottom.
 3. Search a word that doesn't exist: not-found message and suggestions.
-4. Tap links in The Works (Related Entries, synonyms, a ladder rung): the
+4. Tap links in The Works (Related Entries, synonyms, a Continuum Trail word): the
    trail grows; `<` and `>` walk it; X goes Home; forward greys out at the end.
 5. Recent History: order, no repeats, max 10.
 6. Long-press the title: Design Panel opens; change a colour and a size, check
@@ -148,8 +148,8 @@ and `m5_app_test.dart`.
 9. Add words (Design Panel → Words): good file added, non-Markdown rejected,
    bulk file split; report lists every file; count goes up; new word opens.
    Remove any test words you imported from the simulator afterwards.
-10. A seed file with a 1–15 ladder (`hungry`): `[UNPOPULATED]` rungs hidden,
-    seed word in crimson.
+10. `hungry` in The Works: no 1–15 continuum section (section III is left
+    out for every word); the Lexomasticon continuum line stays, seed in crimson.
 
 The simulator can't check the native Files picker UI, real-device offline
 behaviour, or how things look on Gerard's physical screen. Report these as

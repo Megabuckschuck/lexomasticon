@@ -29,7 +29,6 @@ abstract final class UiKeys {
   static const Key definitionsMatrix = ValueKey<String>('definitionsMatrix');
   static const Key continuumTrail = ValueKey<String>('continuumTrail');
   static const Key morseGrid = ValueKey<String>('morseGrid');
-  static const Key seedContinuum = ValueKey<String>('seedContinuum');
   static const Key translationRows = ValueKey<String>('translationRows');
   static const Key designPanel = ValueKey<String>('designPanel');
   static const Key designPanelReset = ValueKey<String>('designPanelReset');
@@ -39,6 +38,9 @@ abstract final class UiKeys {
   static const Key imagesButton = ValueKey<String>('imagesButton');
   static const Key imagesGrid = ValueKey<String>('imagesGrid');
   static const Key imagesNotice = ValueKey<String>('imagesNotice');
+  static const Key imageDetail = ValueKey<String>('imageDetail');
+  static const Key imageOpenSource = ValueKey<String>('imageOpenSource');
+  static Key imageTile(int i) => ValueKey<String>('imageTile:$i');
 
   static Key canopyLink(String id) => ValueKey<String>('canopyLink:$id');
 
@@ -48,9 +50,6 @@ abstract final class UiKeys {
 
   /// A link word button (link rows, Continuum Trail), by link target.
   static Key link(String target) => ValueKey<String>('link:$target');
-
-  /// The rank of a Seed Continuum rung; hold it to show the rung's note.
-  static Key continuumRank(int rank) => ValueKey<String>('continuumRank:$rank');
 
   /// The i-th With The Works section (an open one, or a folded accordion).
   static Key worksSection(int i) => ValueKey<String>('worksSection:$i');

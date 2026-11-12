@@ -1,10 +1,15 @@
 import 'dart:convert';
 import 'dart:io';
 
+/// One picture for a word: Brave's thumbnail and the page it comes from,
+/// so the reader sees the tie-in and can visit the source. [title] may be
+/// empty; [page] is null when Brave gives no usable link.
+typedef FoundImage = ({Uri thumbnail, String title, String site, Uri? page});
+
 /// Finds pictures for a word on the web. Nothing is stored on the device.
 abstract interface class ImageSearch {
-  /// Image URLs, best first. Throws when the search can't be made.
-  Future<List<Uri>> search(String query, {required int count});
+  /// Pictures, best first. Throws when the search can't be made.
+  Future<List<FoundImage>> search(String query, {required int count});
 }
 
 /// Brave Search API image search. [apiKey] is the client's own key, saved
@@ -22,7 +27,7 @@ class BraveImageSearch implements ImageSearch {
   final HttpClient Function() _client;
 
   @override
-  Future<List<Uri>> search(String query, {required int count}) async {
+  Future<List<FoundImage>> search(String query, {required int count}) async {
     final HttpClient client = _client()..connectionTimeout = timeout;
     try {
       final HttpClientRequest request = await client.getUrl(
@@ -54,28 +59,47 @@ class BraveImageSearch implements ImageSearch {
   }
 }
 
-/// The thumbnail URLs in a Brave image-search response (Brave serves them
-/// itself, so they load even when the original site blocks hot-linking).
-/// Bad or missing items are skipped; a malformed body gives an empty list.
-List<Uri> parseBraveImages(String body) {
+/// The pictures in a Brave image-search response: the thumbnail (Brave
+/// serves it itself, so it loads even when the original site blocks
+/// hot-linking), the page title, the site name and the page link.
+/// Items without an https thumbnail are skipped; a malformed body gives an
+/// empty list.
+List<FoundImage> parseBraveImages(String body) {
   final Object? json;
   try {
     json = jsonDecode(body);
   } on FormatException {
-    return const <Uri>[];
+    return const <FoundImage>[];
   }
   final Object? results = json is Map<String, Object?> ? json['results'] : null;
   if (results is! List<Object?>) {
-    return const <Uri>[];
+    return const <FoundImage>[];
   }
-  final List<Uri> out = <Uri>[];
+  final List<FoundImage> out = <FoundImage>[];
   for (final Object? r in results) {
-    final Object? thumb = r is Map<String, Object?> ? r['thumbnail'] : null;
+    if (r is! Map<String, Object?>) {
+      continue;
+    }
+    final Object? thumb = r['thumbnail'];
     final Object? src = thumb is Map<String, Object?> ? thumb['src'] : null;
     final Uri? uri = src is String ? Uri.tryParse(src) : null;
-    if (uri != null && uri.scheme == 'https') {
-      out.add(uri);
+    if (uri == null || uri.scheme != 'https') {
+      continue;
     }
+    final Object? url = r['url'];
+    final Uri? page = url is String ? Uri.tryParse(url) : null;
+    final Uri? link = page != null && page.isScheme('https') ? page : null;
+    final Object? source = r['source'];
+    final String site = source is String && source.trim().isNotEmpty
+        ? source.trim()
+        : link?.host ?? '';
+    final Object? title = r['title'];
+    out.add((
+      thumbnail: uri,
+      title: title is String ? title.trim() : '',
+      site: site,
+      page: link,
+    ));
   }
   return out;
 }

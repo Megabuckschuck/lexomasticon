@@ -12,11 +12,11 @@ final _copy = kDefaultDesignConfig.copy;
 class _FakeSearch implements ImageSearch {
   _FakeSearch(this.result);
 
-  final Future<List<Uri>> Function() result;
+  final Future<List<FoundImage>> Function() result;
   final List<(String, int)> calls = <(String, int)>[];
 
   @override
-  Future<List<Uri>> search(String query, {required int count}) {
+  Future<List<FoundImage>> search(String query, {required int count}) {
     calls.add((query, count));
     return result();
   }
@@ -57,8 +57,14 @@ void main() {
   testWidgets('with a key it shows one tile per picture; a second tap hides '
       'them', (tester) async {
     final search = _FakeSearch(
-      () async => <Uri>[
-        for (int i = 0; i < 5; i++) Uri.parse('https://example.test/$i.jpg'),
+      () async => <FoundImage>[
+        for (int i = 0; i < 5; i++)
+          (
+            thumbnail: Uri.parse('https://example.test/$i.jpg'),
+            title: 'Picture $i',
+            site: 'site$i.test',
+            page: Uri.parse('https://site$i.test/page'),
+          ),
       ],
     );
     String? usedKey;
@@ -77,6 +83,31 @@ void main() {
     expect(search.calls, <(String, int)>[('deception', 5)]);
     expect(find.byKey(UiKeys.imagesGrid), findsOneWidget);
     expect(find.byType(Image), findsNWidgets(5));
+    // Each picture has its page title and site under it.
+    expect(find.text('Picture 0'), findsOneWidget);
+    expect(find.text('site4.test'), findsOneWidget);
+    final pic = tester.getRect(
+      find.descendant(
+        of: find.byKey(UiKeys.imageTile(0)),
+        matching: find.byType(Image),
+      ),
+    );
+    expect(tester.getRect(find.text('Picture 0')).top, greaterThan(pic.bottom));
+
+    // A tap shows it larger with a link to its page; Close returns.
+    await tester.tap(find.byKey(UiKeys.imageTile(2)));
+    await tester.pumpAndSettle();
+    final detail = find.byKey(UiKeys.imageDetail);
+    expect(detail, findsOneWidget);
+    expect(
+      find.descendant(of: detail, matching: find.text('Picture 2')),
+      findsOneWidget,
+    );
+    expect(find.byKey(UiKeys.imageOpenSource), findsOneWidget);
+    await tester.tap(find.text(_copy.imagesClose));
+    await tester.pumpAndSettle();
+    expect(detail, findsNothing);
+
     await _tapImages(tester);
     expect(find.byKey(UiKeys.imagesGrid), findsNothing);
   });
@@ -84,7 +115,7 @@ void main() {
   testWidgets('a failed search and an empty one each say so', (tester) async {
     bool fail = true;
     final search = _FakeSearch(
-      () async => fail ? throw Exception('offline') : <Uri>[],
+      () async => fail ? throw Exception('offline') : <FoundImage>[],
     );
     await pumpLexomasticon(
       tester,

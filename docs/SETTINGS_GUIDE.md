@@ -271,6 +271,8 @@ it is long.
 | The button once The Works is open | `copy.entryWorksReturn` | `Return to The Surface` |
 | See Images button / once open | `copy.entryImagesButton`, `copy.entryImagesHide` | `See Images`, `Hide Images` |
 | How many pictures See Images shows | `layout.imageCount` | `5` (1–10 in the Design Panel) |
+| Lines of page title under each picture | `layout.imageTitleMaxLines` | `2` |
+| Buttons in a tapped picture | `copy.imagesOpenSource`, `copy.imagesClose` | `Open source page`, `Close` |
 | See Images in a build without the key / no connection / nothing found | `copy.imagesNeedKey`, `copy.imagesFailed`, `copy.imagesNone` | `Images aren't available in this version of the app.`, `Images couldn't load. Check the internet connection and try again.`, `No images found for this word.` |
 | Space above the title | `spacing.entryTop` | `48` |
 | Title to part-of-speech line | `spacing.entryTitleGap` | `4` |
@@ -340,6 +342,7 @@ reading "Return to The Surface".
 | Bold words and row labels | `typography.entryStrongFontWeight` | `600` |
 | Space between sections / heading to text / between paragraphs | `spacing.entryBlockGap`, `sectionHeadingGap`, `paragraphGap` | `28`, `8`, `10` |
 | List bullet / indent | `copy.entryListBullet`, `spacing.listIndent` | `•`, `22` |
+| Between a bold row label and its text (definitions, usage) | `copy.entryLabelSeparator` | `: ` |
 | Between words in link rows and the trail / the trail arrow | `spacing.chipGap`, `copy.trailArrow` | `8`, `→` |
 | Folded-section chevron size / VoiceOver hint | `sizes.accordionIconSize`, `copy.accordionSemanticsHint` | `24`, `Double-tap to open or close` |
 | Link to a word with no entry: VoiceOver / message on tap / how long it shows (ms) | `copy.entryLinkMissingFormat`, `copy.linkUnavailableNotice`, `motion.linkNoticeMs` | `{word}, no entry yet`, `No entry for “{word}” yet.`, `2500` |

@@ -12,7 +12,9 @@ import 'package:lexomasticon/features/entry/presentation/markdown_body.dart';
 /// clean text with live links. Definitions and Usage read as labelled
 /// rows, separate level sections as one Definitions Matrix, Morse code and
 /// translations as folded accordions, the Continuum Trail as a row of
-/// words. An empty section shows the Editorial Flag.
+/// words. An empty section shows the Editorial Flag. A word's own 1–15
+/// continuum section is left out: the Continuum Trail already covers it
+/// (client, 12 Nov).
 class WorksView extends StatelessWidget {
   const WorksView({super.key, required this.entry});
 
@@ -21,7 +23,10 @@ class WorksView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final spacing = context.design.spacing;
-    final items = _group(entry.sections);
+    final items = _group(<Section>[
+      for (final s in entry.sections)
+        if (roleOf(s) != SectionRole.seedContinuum) s,
+    ]);
     final lead = items.indexWhere(
       (i) => i.levels != null || roleOf(i.section!) == SectionRole.definitions,
     );
@@ -152,10 +157,6 @@ class _SectionView extends StatelessWidget {
         final List<(String, String)> pairs => _MorseGrid(pairs),
         null => _blocks(blocks),
       },
-      SectionRole.seedContinuum => switch (continuumSteps(section, entry)) {
-        final List<ContinuumStep> steps => _SeedLadder(steps),
-        null => _blocks(blocks),
-      },
       SectionRole.wordList => switch (wordLinks(blocks)) {
         final List<LinkRef> links => _LinkWrap(<Widget>[
           for (final l in links) LinkWord(label: l.label, link: l),
@@ -181,8 +182,7 @@ class _SectionView extends StatelessWidget {
       },
       _ => _blocks(blocks),
     };
-    // A ladder already holds its tier subsections.
-    if (section.subsections.isEmpty || main is _SeedLadder) {
+    if (section.subsections.isEmpty) {
       return main;
     }
     return Column(
@@ -237,7 +237,9 @@ class _LinkWrap extends StatelessWidget {
   }
 }
 
-/// `Label` above its text, row after row.
+/// `• Label: text`, row after row: the same dot, indent and bold label as
+/// the file's own bold-label lists (client, 12 Nov). The lead row keeps the
+/// crimson headword right after its label.
 class _LabelledRows extends StatelessWidget {
   const _LabelledRows(this.rows, {super.key, this.leading});
 
@@ -246,17 +248,21 @@ class _LabelledRows extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final spacing = context.design.spacing;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      mainAxisSize: MainAxisSize.min,
-      children: <Widget>[
-        for (var i = 0; i < rows.length; i++) ...<Widget>[
-          if (i > 0) SizedBox(height: spacing.paragraphGap),
-          Text(rows[i].label, style: context.styles.rowLabel),
-          SizedBox(height: spacing.entryTitleGap),
-          LinkedText(runs: rows[i].runs, leading: i == 0 ? leading : null),
-        ],
+    final separator = context.design.copy.entryLabelSeparator;
+    return MarkdownBody(
+      <MdBlock>[
+        MdBlock(MdBlockKind.bullet, rows.first.runs),
+        for (final row in rows.skip(1))
+          MdBlock(MdBlockKind.bullet, <MdRun>[
+            MdRun(row.label, bold: true),
+            MdRun(separator),
+            ...row.runs,
+          ]),
+      ],
+      leading: <InlineSpan>[
+        TextSpan(text: rows.first.label, style: context.styles.entryStrong),
+        TextSpan(text: separator, style: context.styles.entryBody),
+        ...?leading,
       ],
     );
   }
@@ -368,119 +374,6 @@ class _TrailRow extends StatelessWidget {
                   child: Text(tokens[i].label, style: styles.entryHeadword),
                 )
               : LinkWord(label: tokens[i].label, link: tokens[i].link),
-        ],
-      ],
-    );
-  }
-}
-
-/// A Seed Continuum as a ladder: rank, then the word (a link, or bold
-/// crimson for the seed). A rung's note shows only while its rank is held.
-/// Ranks the author left out stay out.
-class _SeedLadder extends StatefulWidget {
-  const _SeedLadder(this.steps);
-
-  final List<ContinuumStep> steps;
-
-  @override
-  State<_SeedLadder> createState() => _SeedLadderState();
-}
-
-class _SeedLadderState extends State<_SeedLadder> {
-  ContinuumStep? _held;
-
-  void _hold(ContinuumStep? step) => setState(() => _held = step);
-
-  @override
-  Widget build(BuildContext context) {
-    final List<ContinuumStep> steps = widget.steps;
-    final double tap = context.design.sizes.minTapTarget;
-    final spacing = context.design.spacing;
-    final styles = context.styles;
-    return Table(
-      key: UiKeys.seedContinuum,
-      columnWidths: const <int, TableColumnWidth>{
-        0: IntrinsicColumnWidth(),
-        1: FlexColumnWidth(),
-      },
-      defaultVerticalAlignment: TableCellVerticalAlignment.baseline,
-      textBaseline: TextBaseline.alphabetic,
-      children: <TableRow>[
-        for (final step in steps) ...<TableRow>[
-          if (step.tier case final String tier)
-            TableRow(
-              children: <Widget>[
-                const SizedBox.shrink(),
-                Padding(
-                  padding: EdgeInsets.only(
-                    top: step == steps.first ? 0 : spacing.paragraphGap,
-                    bottom: spacing.entryTitleGap,
-                  ),
-                  child: Semantics(
-                    header: true,
-                    child: Text(displayHeading(tier), style: styles.rowLabel),
-                  ),
-                ),
-              ],
-            ),
-          TableRow(
-            children: <Widget>[
-              Listener(
-                key: UiKeys.continuumRank(step.rank),
-                behavior: HitTestBehavior.opaque,
-                onPointerDown: (_) => _hold(step),
-                onPointerUp: (_) => _hold(null),
-                onPointerCancel: (_) => _hold(null),
-                child: Semantics(
-                  value: step.note,
-                  child: ConstrainedBox(
-                    constraints: BoxConstraints(minWidth: tap, minHeight: tap),
-                    child: Align(
-                      alignment: AlignmentDirectional.centerStart,
-                      widthFactor: 1,
-                      child: Padding(
-                        padding: EdgeInsetsDirectional.only(
-                          end: spacing.chipGap,
-                        ),
-                        child: Text(
-                          step.rank.toString(),
-                          style: styles.rowLabel,
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisSize: MainAxisSize.min,
-                children: <Widget>[
-                  // The seed sits in the same button shell as the link
-                  // words so every rung has the same height and indent.
-                  step.seed
-                      ? Semantics(
-                          selected: true,
-                          label: step.word,
-                          excludeSemantics: true,
-                          child: TextButton(
-                            onPressed: null,
-                            style: TextButton.styleFrom(
-                              minimumSize: Size.square(tap),
-                            ),
-                            child: Text(step.word, style: styles.entryHeadword),
-                          ),
-                        )
-                      : LinkWord(
-                          label: step.word,
-                          link: LinkRef(step.word, step.word),
-                        ),
-                  if (step.note case final String note
-                      when identical(step, _held))
-                    Text(note, style: styles.entryMeta),
-                ],
-              ),
-            ],
-          ),
         ],
       ],
     );

@@ -132,6 +132,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     reserveNoticeSpace: true,
     suggestionLimit: 5,
     imageCount: 5,
+    imageTitleMaxLines: 2,
   ),
 
   // Motion, in milliseconds.
@@ -175,7 +176,10 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     imagesFailed:
         "Images couldn't load. Check the internet connection and try again.",
     imagesNone: 'No images found for this word.',
+    imagesOpenSource: 'Open source page',
+    imagesClose: 'Close',
     entryListBullet: '•',
+    entryLabelSeparator: ': ',
     entryLinkMissingFormat: '{word}, no entry yet',
     linkUnavailableNotice: 'No entry for “{word}” yet.',
     editorialFlagLabel: 'Editorial Flag',

@@ -367,6 +367,7 @@ class LayoutTokens {
     required this.reserveNoticeSpace,
     required this.suggestionLimit,
     required this.imageCount,
+    required this.imageTitleMaxLines,
   });
 
   factory LayoutTokens.fromJson(
@@ -435,6 +436,12 @@ class LayoutTokens {
         min: 0,
       ),
       imageCount: readInt(json, 'imageCount', fallback.imageCount, min: 1),
+      imageTitleMaxLines: readInt(
+        json,
+        'imageTitleMaxLines',
+        fallback.imageTitleMaxLines,
+        min: 1,
+      ),
     );
   }
 
@@ -467,6 +474,9 @@ class LayoutTokens {
   /// How many pictures See Images shows (Brave returns at most 100).
   final int imageCount;
 
+  /// Lines of page title under each See Images picture.
+  final int imageTitleMaxLines;
+
   LayoutTokens copyWith({
     double? contentMaxWidth,
     double? searchWidthFraction,
@@ -479,6 +489,7 @@ class LayoutTokens {
     bool? reserveNoticeSpace,
     int? suggestionLimit,
     int? imageCount,
+    int? imageTitleMaxLines,
   }) {
     return LayoutTokens(
       contentMaxWidth: contentMaxWidth ?? this.contentMaxWidth,
@@ -495,6 +506,7 @@ class LayoutTokens {
       reserveNoticeSpace: reserveNoticeSpace ?? this.reserveNoticeSpace,
       suggestionLimit: suggestionLimit ?? this.suggestionLimit,
       imageCount: imageCount ?? this.imageCount,
+      imageTitleMaxLines: imageTitleMaxLines ?? this.imageTitleMaxLines,
     );
   }
 }

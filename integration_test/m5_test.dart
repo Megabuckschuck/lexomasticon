@@ -67,16 +67,19 @@ void main() {
   });
 
   // Uses the key the build bundled from .env; skips itself without one.
-  testWidgets('with the real key Brave returns 5 https pictures', (
-    tester,
-  ) async {
-    final String key = await loadBuiltInImageKey(rootBundle);
-    if (key.isEmpty) {
-      markTestSkipped('no BRAVE_KEY in .env');
-      return;
-    }
-    final images = await BraveImageSearch(key).search('zebra', count: 5);
-    expect(images, hasLength(5));
-    expect(images.every((u) => u.scheme == 'https'), isTrue);
-  });
+  testWidgets(
+    'with the real key Brave returns 5 https pictures with their site',
+    (tester) async {
+      final String key = await loadBuiltInImageKey(rootBundle);
+      if (key.isEmpty) {
+        markTestSkipped('no BRAVE_KEY in .env');
+        return;
+      }
+      final images = await BraveImageSearch(key).search('zebra', count: 5);
+      expect(images, hasLength(5));
+      expect(images.every((i) => i.thumbnail.scheme == 'https'), isTrue);
+      // Every picture says where it comes from.
+      expect(images.every((i) => i.site.isNotEmpty), isTrue);
+    },
+  );
 }

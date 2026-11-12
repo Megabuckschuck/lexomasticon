@@ -48,6 +48,7 @@ class CopyStrings {
     required this.navBackSemanticsLabel,
     required this.navForwardSemanticsLabel,
     required this.entryListBullet,
+    required this.entryLabelSeparator,
     required this.entryLinkMissingFormat,
     required this.entryWorksReturn,
     required this.entryImagesButton,
@@ -55,6 +56,8 @@ class CopyStrings {
     required this.imagesNeedKey,
     required this.imagesFailed,
     required this.imagesNone,
+    required this.imagesOpenSource,
+    required this.imagesClose,
     required this.levelStandard,
     required this.levelAdvanced,
     required this.levelLexomasticon,
@@ -198,6 +201,11 @@ class CopyStrings {
         'entryListBullet',
         fallback.entryListBullet,
       ),
+      entryLabelSeparator: readString(
+        json,
+        'entryLabelSeparator',
+        fallback.entryLabelSeparator,
+      ),
       entryLinkMissingFormat: readString(
         json,
         'entryLinkMissingFormat',
@@ -220,6 +228,12 @@ class CopyStrings {
       ),
       imagesNeedKey: readString(json, 'imagesNeedKey', fallback.imagesNeedKey),
       imagesFailed: readString(json, 'imagesFailed', fallback.imagesFailed),
+      imagesOpenSource: readString(
+        json,
+        'imagesOpenSource',
+        fallback.imagesOpenSource,
+      ),
+      imagesClose: readString(json, 'imagesClose', fallback.imagesClose),
       imagesNone: readString(json, 'imagesNone', fallback.imagesNone),
       levelStandard: readString(json, 'levelStandard', fallback.levelStandard),
       levelAdvanced: readString(json, 'levelAdvanced', fallback.levelAdvanced),
@@ -327,6 +341,9 @@ class CopyStrings {
   /// Shown before each list item.
   final String entryListBullet;
 
+  /// Between a bold row label and its text (`Elementary Definition: …`).
+  final String entryLabelSeparator;
+
   /// VoiceOver for a link to a word with no file yet; {word} is replaced.
   final String entryLinkMissingFormat;
 
@@ -347,6 +364,12 @@ class CopyStrings {
 
   /// Shown when the search finds no pictures.
   final String imagesNone;
+
+  /// The button in a tapped picture that opens the page it came from.
+  final String imagesOpenSource;
+
+  /// Closes a tapped picture.
+  final String imagesClose;
 
   final String levelStandard;
 
@@ -404,6 +427,7 @@ class CopyStrings {
     String? navBackSemanticsLabel,
     String? navForwardSemanticsLabel,
     String? entryListBullet,
+    String? entryLabelSeparator,
     String? entryLinkMissingFormat,
     String? entryWorksReturn,
     String? entryImagesButton,
@@ -411,6 +435,8 @@ class CopyStrings {
     String? imagesNeedKey,
     String? imagesFailed,
     String? imagesNone,
+    String? imagesOpenSource,
+    String? imagesClose,
     String? levelStandard,
     String? levelAdvanced,
     String? levelLexomasticon,
@@ -467,6 +493,7 @@ class CopyStrings {
       navForwardSemanticsLabel:
           navForwardSemanticsLabel ?? this.navForwardSemanticsLabel,
       entryListBullet: entryListBullet ?? this.entryListBullet,
+      entryLabelSeparator: entryLabelSeparator ?? this.entryLabelSeparator,
       entryLinkMissingFormat:
           entryLinkMissingFormat ?? this.entryLinkMissingFormat,
       entryWorksReturn: entryWorksReturn ?? this.entryWorksReturn,
@@ -475,6 +502,8 @@ class CopyStrings {
       imagesNeedKey: imagesNeedKey ?? this.imagesNeedKey,
       imagesFailed: imagesFailed ?? this.imagesFailed,
       imagesNone: imagesNone ?? this.imagesNone,
+      imagesOpenSource: imagesOpenSource ?? this.imagesOpenSource,
+      imagesClose: imagesClose ?? this.imagesClose,
       levelStandard: levelStandard ?? this.levelStandard,
       levelAdvanced: levelAdvanced ?? this.levelAdvanced,
       levelLexomasticon: levelLexomasticon ?? this.levelLexomasticon,
