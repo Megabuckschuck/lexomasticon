@@ -153,7 +153,6 @@ void main() {
       'Global Translations',
       'Lexomasticon continuum',
       'discovery value',
-      'III. THE EPICHEIREMA CONTINUUM (1 – 15 MATRIX)',
       'versioning',
     ]);
     // The header stays; the Surface's definition line and box don't repeat.
@@ -345,14 +344,28 @@ void main() {
       'Advanced',
       'Lexomasticon',
     ]) {
+      // `• Label: text` on one line, like the bold-label lists.
       expect(
-        find.descendant(of: matrix, matching: find.text(label)),
+        find.descendant(
+          of: matrix,
+          matching: find.textContaining('$label: ', findRichText: true),
+        ),
         findsOneWidget,
         reason: label,
       );
     }
-    expect(find.text('Historical'), findsOneWidget);
-    expect(find.text('Commercial'), findsOneWidget);
+    expect(
+      find.descendant(of: matrix, matching: find.text(_copy.entryListBullet)),
+      findsNWidgets(4),
+    );
+    expect(
+      find.textContaining('Historical: ', findRichText: true),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining('Commercial: ', findRichText: true),
+      findsOneWidget,
+    );
 
     // Folded until tapped; then all 21 translations, nothing clipped.
     expect(find.textContaining('... .--.', findRichText: true), findsNothing);
@@ -554,50 +567,43 @@ void main() {
     expect(code.center.dx, moreOrLessEquals(p.center.dx, epsilon: 1));
   });
 
-  testWidgets('searching hungry opens its tiered continuum ladder', (
+  testWidgets('The Works leaves out the 1–15 continuum section', (
     tester,
   ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await _search(tester, 'hungry');
     expect(_title(tester), 'hungry');
     await _openWorks(tester);
-    final ladder = find.byKey(UiKeys.seedContinuum);
-    await tester.ensureVisible(ladder);
-    await tester.pumpAndSettle();
-    expect(ladder, findsOneWidget);
-    expect(
-      find.descendant(of: ladder, matching: find.textContaining('LOW TIER')),
-      findsOneWidget,
+    // The Continuum Trail line stays; section III and its tiers go.
+    expect(find.byKey(UiKeys.link('ravenous')), findsWidgets);
+    expect(find.textContaining('MATRIX'), findsNothing);
+    expect(find.textContaining('LOW TIER'), findsNothing);
+    expect(find.textContaining('Very mild, transient'), findsNothing);
+  });
+
+  testWidgets('a prose Continuum section still shows in The Works', (
+    tester,
+  ) async {
+    // Only a real 1–15 ladder is hidden; prose under the same heading stays.
+    final prose = parseEntry(
+      '---\ntitle: prosaic\ntype: lexical_seed\n---\n\n'
+      '## Etymology\nFrom Latin prosa.\n\n'
+      '## Continuum\nIt sits between plain and dull.\n',
+      fileName: 'prosaic.md',
     );
-    expect(
-      find.descendant(of: ladder, matching: find.text('UNPOPULATED')),
-      findsNothing,
-    );
-    // ravenous is also a synonym, so look inside the ladder only.
-    expect(
-      find.descendant(
-        of: ladder,
-        matching: find.byKey(UiKeys.link('ravenous')),
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(
+        CorpusIndex(<Entry>[...kTestCorpus.entries, prose]),
       ),
+    );
+    await _search(tester, 'prosaic');
+    await _openWorks(tester);
+    expect(
+      find.textContaining('between plain and dull', findRichText: true),
       findsOneWidget,
     );
-
-    // Every rung has the same height, the seed (7) included.
-    final seedRow = tester.getSize(find.byKey(UiKeys.continuumRank(7)));
-    final linkRow = tester.getSize(find.byKey(UiKeys.continuumRank(9)));
-    expect(seedRow.height, moreOrLessEquals(linkRow.height, epsilon: 0.5));
-
-    // A rung's note shows only while its rank is held.
-    final note = find.textContaining('Very mild, transient');
-    expect(note, findsNothing);
-    final hold = await tester.startGesture(
-      tester.getCenter(find.byKey(UiKeys.continuumRank(1))),
-    );
-    await tester.pump();
-    expect(note, findsOneWidget);
-    await hold.up();
-    await tester.pump();
-    expect(note, findsNothing);
   });
 
   testWidgets('translations sit one language per line', (tester) async {
@@ -629,30 +635,5 @@ void main() {
       b.top - a.top,
       moreOrLessEquals(kDefaultDesignConfig.sizes.recentItemHeight, epsilon: 1),
     );
-  });
-
-  testWidgets('a Seed Continuum shows as a 1–15 ladder, seed highlighted', (
-    tester,
-  ) async {
-    await pumpLexomasticon(
-      tester,
-      size: kIpadPortrait,
-      corpus: FixedCorpusRepository(_withFixtures()),
-    );
-    await _search(tester, 'seed continuum');
-    await _openWorks(tester);
-    final ladder = find.byKey(UiKeys.seedContinuum);
-    expect(ladder, findsOneWidget);
-    expect(
-      find.descendant(of: ladder, matching: find.text('13')),
-      findsOneWidget,
-    );
-    expect(find.descendant(of: ladder, matching: find.text('4')), findsNothing);
-    expect(find.byKey(UiKeys.link('plea')), findsOneWidget);
-    expect(find.byKey(UiKeys.link('ultimatum')), findsNothing);
-    final plea = tester.getRect(find.byKey(UiKeys.link('plea')));
-    final coercion = tester.getRect(find.byKey(UiKeys.link('coercion')));
-    expect(coercion.left, moreOrLessEquals(plea.left, epsilon: 1));
-    expect(coercion.top, greaterThan(plea.top));
   });
 }

@@ -38,6 +38,10 @@ void main() {
       '${dir.path}/headed.md',
     ).writeAsStringSync('markdown\n## headed\n\n### etymology\nFrom Greek.\n');
     File('${dir.path}/plain.md').writeAsStringSync('# plain\n\nJust notes.\n');
+    // The client's template doc, renamed from template.md.
+    File(
+      '${dir.path}/Lexomasticon-entry-template.md',
+    ).writeAsStringSync('# Template\n\n**Etymology** From Latin.\n');
     final plan = planCorpus(dir);
     expect(
       plan.included.keys,
@@ -45,7 +49,12 @@ void main() {
     );
     expect(
       plan.skipped,
-      containsAll(<String>['README.md', 'notes.md', 'plain.md']),
+      containsAll(<String>[
+        'README.md',
+        'notes.md',
+        'plain.md',
+        'Lexomasticon-entry-template.md',
+      ]),
     );
     expect(plan.nearMisses, <String>['typo,md']);
     expect(

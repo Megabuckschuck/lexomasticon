@@ -374,6 +374,9 @@ final RegExp _arrows = RegExp(r'\s*(?:─+►|►|-+>|=>|→)\s*');
 final RegExp _seedNote = RegExp(r'\(\s*active seed\s*\)', caseSensitive: false);
 final RegExp _tokenTrim = RegExp(r'^[\s\[\]*_]+|[\s\[\]*_]+$');
 
+/// `(7) Hungry` in the Epicheirema template: the rank is shown, not looked up.
+final RegExp _rankPrefix = RegExp(r'^\(\d{1,2}\)\s*');
+
 /// The trail's stops in order. Links when the trail uses `[[links]]`;
 /// otherwise the text split on its arrows (`->`, `→`, `──►`, `=>`).
 List<TrailToken> continuumTokens(Section section, Entry current) {
@@ -410,11 +413,12 @@ List<TrailToken> continuumTokens(Section section, Entry current) {
     if (label.isEmpty) {
       continue;
     }
+    final String word = label.replaceFirst(_rankPrefix, '');
     tokens.add(
       TrailToken(
         label,
-        LinkRef(label, label),
-        active: marked || self.contains(normalizeKey(label)),
+        LinkRef(word, label),
+        active: marked || self.contains(normalizeKey(word)),
       ),
     );
   }

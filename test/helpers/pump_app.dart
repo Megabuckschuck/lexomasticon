@@ -106,6 +106,6 @@ class NoImageSearch implements ImageSearch {
   const NoImageSearch();
 
   @override
-  Future<List<Uri>> search(String query, {required int count}) async =>
-      const <Uri>[];
+  Future<List<FoundImage>> search(String query, {required int count}) async =>
+      const <FoundImage>[];
 }
