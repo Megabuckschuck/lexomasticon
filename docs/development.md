@@ -91,7 +91,7 @@ in step 2.
 | Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
 | Fonts | system SF Pro (`typography.fontFamily = null`), offline | — |
-| Plugins | `shared_preferences` (Design Panel edits, Recent Words), `file_picker` (Add words; Files picker, no permission string needed) and `path_provider` (added words in Documents) via CocoaPods | `ios/Podfile`: `platform :ios, '17.0'` (CocoaPods can't parse `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`) and a `post_install` that raises pod targets to 17.0 (Xcode 27 rejects the plugin's 13.0) |
+| Plugins | `shared_preferences` (Design Panel edits, Recent Words), `file_picker` (Add words; Files picker, no permission string needed) `path_provider` (added words in Documents) and `url_launcher` (See Images' source-page link, opens Safari; https only) via CocoaPods | `ios/Podfile`: `platform :ios, '17.0'` (CocoaPods can't parse `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`) and a `post_install` that raises pod targets to 17.0 (Xcode 27 rejects the plugin's 13.0) |
 
 `tool/ios_setup.sh` is one-shot: it refuses to run on an already-patched
 project. **To change the bundle id later** (e.g. when transferring to the
@@ -157,6 +157,10 @@ the client's `hungry.md`) puts the same ladder after the dictionary sections
 under `## III. THE HUNGRY CONTINUUM (1 – 15 MATRIX)`. With a `## word` title its
 `###` tiers would parse as sections of their own, so the parser folds the
 sections holding rungs back under that heading: one ladder, tier labels kept.
+The Works doesn't show any of these 1–15 sections (client's call, 12 Nov
+2026: the Lexomasticon continuum line covers it). The parser still reads them
+(`continuumSteps` in `section_reading.dart`), so bringing the ladder back is a
+change in `WorksView` only.
 
 With no `#` title, a first `## word` heading is the title and its `###`
 headings are the sections when it matches the file name or the front-matter
@@ -301,7 +305,11 @@ library reloads, and a report lists every file. They stay on that iPad only;
 other users get new words through the bundled corpus in an app update.
 
 *See Images* sits on every Standard page. It sends the word to the Brave Search
-image API and shows `layout.imageCount` Brave-hosted thumbnails in one row.
+image API and shows `layout.imageCount` Brave-hosted thumbnails in one row,
+each with its page title (`layout.imageTitleMaxLines` lines) and site name
+under it. Tapping a picture opens it larger with the full title, the site and
+an Open source page button (Safari, https links only). Brave gives no
+description of why a picture matches the word; the page title is the tie-in.
 Nothing is saved; no key, no connection and no results each show a short
 message.
 
