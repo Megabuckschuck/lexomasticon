@@ -16,6 +16,11 @@ class SeeImages extends StatefulWidget {
 
   final String word;
 
+  /// Opens a picture's page in Safari; true when it opened. Tests swap it.
+  @visibleForTesting
+  static Future<bool> Function(Uri page) openPage = (page) =>
+      launchUrl(page, mode: LaunchMode.externalApplication);
+
   @override
   State<SeeImages> createState() => _SeeImagesState();
 }
@@ -101,8 +106,9 @@ class _Notice extends StatelessWidget {
   );
 }
 
-/// One row of square tiles across the page width, each with its page
-/// title and site under it.
+/// Rows of square tiles across the page width, each with its page title
+/// and site under it. As many tiles share a row as fit at the minimum tap
+/// size; the rest wrap onto the next row.
 class _Grid extends StatelessWidget {
   const _Grid(this.images);
 
@@ -111,15 +117,34 @@ class _Grid extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final double gap = context.design.spacing.chipGap;
-    return Row(
+    final double minTile = context.design.sizes.minTapTarget;
+    return LayoutBuilder(
       key: UiKeys.imagesGrid,
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        for (int i = 0; i < images.length; i++) ...<Widget>[
-          if (i > 0) SizedBox(width: gap),
-          Expanded(child: _Tile(images[i], key: UiKeys.imageTile(i))),
-        ],
-      ],
+      builder: (context, constraints) {
+        final int perRow = ((constraints.maxWidth + gap) ~/ (minTile + gap))
+            .clamp(1, images.length);
+        return Column(
+          mainAxisSize: MainAxisSize.min,
+          children: <Widget>[
+            for (int start = 0; start < images.length; start += perRow) ...[
+              if (start > 0) SizedBox(height: gap),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  for (int i = start; i < start + perRow; i++) ...<Widget>[
+                    if (i > start) SizedBox(width: gap),
+                    Expanded(
+                      child: i < images.length
+                          ? _Tile(images[i], key: UiKeys.imageTile(i))
+                          : const SizedBox.shrink(),
+                    ),
+                  ],
+                ],
+              ),
+            ],
+          ],
+        );
+      },
     );
   }
 }
@@ -195,13 +220,33 @@ class _Picture extends StatelessWidget {
 }
 
 /// A tapped picture: larger, with its title, site and a link to its page.
-class _Detail extends StatelessWidget {
+class _Detail extends StatefulWidget {
   const _Detail(this.image);
 
   final FoundImage image;
 
   @override
+  State<_Detail> createState() => _DetailState();
+}
+
+class _DetailState extends State<_Detail> {
+  bool _openFailed = false;
+
+  Future<void> _open(Uri page) async {
+    bool opened;
+    try {
+      opened = await SeeImages.openPage(page);
+    } on Exception {
+      opened = false;
+    }
+    if (mounted) {
+      setState(() => _openFailed = !opened);
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final FoundImage image = widget.image;
     final design = context.design;
     final copy = design.copy;
     final Uri? page = image.page;
@@ -219,6 +264,12 @@ class _Detail extends StatelessWidget {
               Text(image.title, style: context.styles.entryBody),
             if (image.site.isNotEmpty)
               Text(image.site, style: context.styles.entryMeta),
+            if (_openFailed)
+              Text(
+                copy.imagesOpenFailed,
+                key: UiKeys.imageOpenFailed,
+                style: context.styles.notice,
+              ),
           ],
         ),
       ),
@@ -226,8 +277,7 @@ class _Detail extends StatelessWidget {
         if (page != null)
           TextButton(
             key: UiKeys.imageOpenSource,
-            onPressed: () =>
-                launchUrl(page, mode: LaunchMode.externalApplication),
+            onPressed: () => _open(page),
             child: Text(
               copy.imagesOpenSource,
               style: context.styles.canopyLink.copyWith(

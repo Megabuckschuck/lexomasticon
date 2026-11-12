@@ -178,6 +178,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     imagesNone: 'No images found for this word.',
     imagesOpenSource: 'Open source page',
     imagesClose: 'Close',
+    imagesOpenFailed: "Couldn't open the page.",
     entryListBullet: '•',
     entryLabelSeparator: ': ',
     entryLinkMissingFormat: '{word}, no entry yet',

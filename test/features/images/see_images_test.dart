@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/features/images/image_search.dart';
+import 'package:lexomasticon/features/images/presentation/see_images.dart';
 
 import '../../helpers/pump_app.dart';
 
@@ -103,7 +104,27 @@ void main() {
       find.descendant(of: detail, matching: find.text('Picture 2')),
       findsOneWidget,
     );
-    expect(find.byKey(UiKeys.imageOpenSource), findsOneWidget);
+    // Open source page opens that picture's page; a failure says so.
+    final opened = <Uri>[];
+    var result = true;
+    final realOpen = SeeImages.openPage;
+    addTearDown(() => SeeImages.openPage = realOpen);
+    SeeImages.openPage = (page) async {
+      opened.add(page);
+      return result;
+    };
+    await tester.tap(find.byKey(UiKeys.imageOpenSource));
+    await tester.pumpAndSettle();
+    expect(opened, <Uri>[Uri.parse('https://site2.test/page')]);
+    expect(find.byKey(UiKeys.imageOpenFailed), findsNothing);
+    result = false;
+    await tester.tap(find.byKey(UiKeys.imageOpenSource));
+    await tester.pumpAndSettle();
+    expect(find.text(_copy.imagesOpenFailed), findsOneWidget);
+    SeeImages.openPage = (_) async => throw Exception('no Safari');
+    await tester.tap(find.byKey(UiKeys.imageOpenSource));
+    await tester.pumpAndSettle();
+    expect(find.text(_copy.imagesOpenFailed), findsOneWidget);
     await tester.tap(find.text(_copy.imagesClose));
     await tester.pumpAndSettle();
     expect(detail, findsNothing);
@@ -130,5 +151,42 @@ void main() {
     await _tapImages(tester);
     await _tapImages(tester);
     expect(_notice(tester), _copy.imagesNone);
+  });
+  testWidgets('in a compact window with 10 pictures each tile stays '
+      'tappable', (tester) async {
+    final config = kDefaultDesignConfig.copyWith(
+      layout: kDefaultDesignConfig.layout.copyWith(imageCount: 10),
+    );
+    final search = _FakeSearch(
+      () async => <FoundImage>[
+        for (int i = 0; i < 10; i++)
+          (
+            thumbnail: Uri.parse('https://example.test/$i.jpg'),
+            title: 'Picture $i',
+            site: 'site$i.test',
+            page: null,
+          ),
+      ],
+    );
+    await pumpLexomasticon(
+      tester,
+      size: kCompactWindow,
+      config: config,
+      imageKey: 'k',
+      imageSearch: (_) => search,
+    );
+    await _openDeception(tester);
+    await _tapImages(tester);
+    final tiles = find.descendant(
+      of: find.byKey(UiKeys.imagesGrid),
+      matching: find.byType(AspectRatio),
+    );
+    expect(tiles, findsWidgets);
+    for (final e in tiles.evaluate()) {
+      expect(
+        tester.getSize(find.byWidget(e.widget)).width,
+        greaterThanOrEqualTo(config.sizes.minTapTarget),
+      );
+    }
   });
 }

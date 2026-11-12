@@ -58,6 +58,7 @@ class CopyStrings {
     required this.imagesNone,
     required this.imagesOpenSource,
     required this.imagesClose,
+    required this.imagesOpenFailed,
     required this.levelStandard,
     required this.levelAdvanced,
     required this.levelLexomasticon,
@@ -234,6 +235,11 @@ class CopyStrings {
         fallback.imagesOpenSource,
       ),
       imagesClose: readString(json, 'imagesClose', fallback.imagesClose),
+      imagesOpenFailed: readString(
+        json,
+        'imagesOpenFailed',
+        fallback.imagesOpenFailed,
+      ),
       imagesNone: readString(json, 'imagesNone', fallback.imagesNone),
       levelStandard: readString(json, 'levelStandard', fallback.levelStandard),
       levelAdvanced: readString(json, 'levelAdvanced', fallback.levelAdvanced),
@@ -371,6 +377,9 @@ class CopyStrings {
   /// Closes a tapped picture.
   final String imagesClose;
 
+  /// Shown in a tapped picture when its page could not be opened.
+  final String imagesOpenFailed;
+
   final String levelStandard;
 
   final String levelAdvanced;
@@ -437,6 +446,7 @@ class CopyStrings {
     String? imagesNone,
     String? imagesOpenSource,
     String? imagesClose,
+    String? imagesOpenFailed,
     String? levelStandard,
     String? levelAdvanced,
     String? levelLexomasticon,
@@ -504,6 +514,7 @@ class CopyStrings {
       imagesNone: imagesNone ?? this.imagesNone,
       imagesOpenSource: imagesOpenSource ?? this.imagesOpenSource,
       imagesClose: imagesClose ?? this.imagesClose,
+      imagesOpenFailed: imagesOpenFailed ?? this.imagesOpenFailed,
       levelStandard: levelStandard ?? this.levelStandard,
       levelAdvanced: levelAdvanced ?? this.levelAdvanced,
       levelLexomasticon: levelLexomasticon ?? this.levelLexomasticon,

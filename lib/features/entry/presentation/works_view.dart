@@ -13,8 +13,8 @@ import 'package:lexomasticon/features/entry/presentation/markdown_body.dart';
 /// rows, separate level sections as one Definitions Matrix, Morse code and
 /// translations as folded accordions, the Continuum Trail as a row of
 /// words. An empty section shows the Editorial Flag. A word's own 1–15
-/// continuum section is left out: the Continuum Trail already covers it
-/// (client, 12 Nov).
+/// continuum ladder is left out: the Continuum Trail already covers it
+/// (client, 12 Nov). A Continuum section with no rungs still shows.
 class WorksView extends StatelessWidget {
   const WorksView({super.key, required this.entry});
 
@@ -25,7 +25,9 @@ class WorksView extends StatelessWidget {
     final spacing = context.design.spacing;
     final items = _group(<Section>[
       for (final s in entry.sections)
-        if (roleOf(s) != SectionRole.seedContinuum) s,
+        if (roleOf(s) != SectionRole.seedContinuum ||
+            continuumSteps(s, entry) == null)
+          s,
     ]);
     final lead = items.indexWhere(
       (i) => i.levels != null || roleOf(i.section!) == SectionRole.definitions,

@@ -40,6 +40,7 @@ abstract final class UiKeys {
   static const Key imagesNotice = ValueKey<String>('imagesNotice');
   static const Key imageDetail = ValueKey<String>('imageDetail');
   static const Key imageOpenSource = ValueKey<String>('imageOpenSource');
+  static const Key imageOpenFailed = ValueKey<String>('imageOpenFailed');
   static Key imageTile(int i) => ValueKey<String>('imageTile:$i');
 
   static Key canopyLink(String id) => ValueKey<String>('canopyLink:$id');

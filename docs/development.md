@@ -17,6 +17,12 @@ The client's files (`README.md`, `test-file-01.md` … `test-file-21.md`,
 `environment.flutter` in `pubspec.yaml` is pinned to `">=3.41.6"` (the recorded
 version).
 
+Two pubspec settings keep a newer local Flutter (e.g. 3.47) on that baseline:
+`dependency_overrides` holds `url_launcher_android` at 6.3.30 (6.3.31+ needs
+Flutter 3.44; Android isn't shipped), and `flutter: config:
+enable-swift-package-manager: false` keeps the plugins on CocoaPods, so a build
+doesn't migrate the Xcode project to Swift Package Manager.
+
 Xcode 27 note: it rejects the template's iOS 13.0 deployment target (supported
 range starts at 15.0); `tool/ios_setup.sh` raises the project level to 15.0.
 Xcode's recommended settings then set the targets to

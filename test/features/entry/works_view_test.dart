@@ -581,6 +581,31 @@ void main() {
     expect(find.textContaining('Very mild, transient'), findsNothing);
   });
 
+  testWidgets('a prose Continuum section still shows in The Works', (
+    tester,
+  ) async {
+    // Only a real 1–15 ladder is hidden; prose under the same heading stays.
+    final prose = parseEntry(
+      '---\ntitle: prosaic\ntype: lexical_seed\n---\n\n'
+      '## Etymology\nFrom Latin prosa.\n\n'
+      '## Continuum\nIt sits between plain and dull.\n',
+      fileName: 'prosaic.md',
+    );
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(
+        CorpusIndex(<Entry>[...kTestCorpus.entries, prose]),
+      ),
+    );
+    await _search(tester, 'prosaic');
+    await _openWorks(tester);
+    expect(
+      find.textContaining('between plain and dull', findRichText: true),
+      findsOneWidget,
+    );
+  });
+
   testWidgets('translations sit one language per line', (tester) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await _search(tester, 'epicheirema');

@@ -668,6 +668,14 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       whole: true,
       read: (c) => c.layout.imageCount.toDouble(),
     ),
+    PanelSlider(
+      'See Images: title lines',
+      const <String>['layout', 'imageTitleMaxLines'],
+      min: 1,
+      max: 4,
+      whole: true,
+      read: (c) => c.layout.imageTitleMaxLines.toDouble(),
+    ),
     PanelChoice(
       'Home position',
       const <String>['layout', 'homeAnchorAlignment'],

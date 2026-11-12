@@ -19,6 +19,11 @@ dependencies:
   url_launcher: ^6.3.3
   yaml: ^3.1.4
 
+# url_launcher_android 6.3.31+ needs Flutter 3.44; held back so the lock
+# keeps the documented Flutter 3.41.6. The app is iPad-only.
+dependency_overrides:
+  url_launcher_android: 6.3.30
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -27,6 +32,10 @@ dev_dependencies:
     sdk: flutter
 
 flutter:
+  # Plugins stay on CocoaPods (the Xcode project and archives use it); newer
+  # Flutter would move them to Swift Package Manager and rewrite the project.
+  config:
+    enable-swift-package-manager: false
   uses-material-design: true
   assets:
     - assets/config/design_overrides.json

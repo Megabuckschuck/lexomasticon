@@ -270,9 +270,10 @@ it is long.
 | The button | `copy.entryWorksButton` | `View With The Works` |
 | The button once The Works is open | `copy.entryWorksReturn` | `Return to The Surface` |
 | See Images button / once open | `copy.entryImagesButton`, `copy.entryImagesHide` | `See Images`, `Hide Images` |
-| How many pictures See Images shows | `layout.imageCount` | `5` (1–10 in the Design Panel) |
-| Lines of page title under each picture | `layout.imageTitleMaxLines` | `2` |
+| How many pictures See Images shows | `layout.imageCount` | `5` (1–10 in the Design Panel; extra pictures wrap to a second row when a row gets too narrow to tap) |
+| Lines of page title under each picture | `layout.imageTitleMaxLines` | `2` (1–4 in the Design Panel) |
 | Buttons in a tapped picture | `copy.imagesOpenSource`, `copy.imagesClose` | `Open source page`, `Close` |
+| When a picture's page can't be opened | `copy.imagesOpenFailed` | `Couldn't open the page.` |
 | See Images in a build without the key / no connection / nothing found | `copy.imagesNeedKey`, `copy.imagesFailed`, `copy.imagesNone` | `Images aren't available in this version of the app.`, `Images couldn't load. Check the internet connection and try again.`, `No images found for this word.` |
 | Space above the title | `spacing.entryTop` | `48` |
 | Title to part-of-speech line | `spacing.entryTitleGap` | `4` |
