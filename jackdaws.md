@@ -11,7 +11,7 @@ date: 2026-11-06
 ---
 
 ## jackdaws
-h
+
 *jackdaws (noun • plural) • /ˈdʒæk.dɔːz/* • **8 Letters • Corvid Collective • Lexomasticon Continuum Seed: Corvid Cleverness & Curio Hoarding**
 
 ### etymology
