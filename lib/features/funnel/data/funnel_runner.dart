@@ -259,7 +259,8 @@ class FunnelRunner {
     }
     if (!dryRun) {
       dest.createSync(exclusive: true);
-      dest.writeAsStringSync(item.text);
+      // The checked text: anything after versioning never reaches the library.
+      dest.writeAsStringSync(check.text);
       item.dir.deleteSync(recursive: true);
     }
     library.add(check.entry);
@@ -361,8 +362,9 @@ class FunnelRunner {
   void _recheck(List<Entry> library, Map<String, _Item> review) {
     for (final _Item item in review.values.toList()) {
       final ReviewMeta old = item.meta;
+      // Named as approval names it (by its slug), so bulk pieces keep theirs.
       final CheckedPiece p = checkBatch(
-        <Submission>[Submission(old.source, old.piece, item.text)],
+        <Submission>[Submission('funnel/review/${old.slug}.md', 0, item.text)],
         FunnelKeys(
           library: library,
           names: _names,
@@ -379,12 +381,12 @@ class FunnelRunner {
         source: old.source,
         piece: old.piece,
         problems: <FunnelProblem>[
-          ...old.problems.where(
-            (x) => x.code == ProblemCode.trimmedAfterVersioning,
-          ),
-          ...p.problems.where(
-            (x) => x.code != ProblemCode.trimmedAfterVersioning,
-          ),
+          // The upload's trim note stays unless this check found new text.
+          if (p.removed.isEmpty)
+            ...old.problems.where(
+              (x) => x.code == ProblemCode.trimmedAfterVersioning,
+            ),
+          ...p.problems,
         ],
       );
       final String json = const JsonEncoder.withIndent(

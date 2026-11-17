@@ -380,6 +380,64 @@ void main() {
     });
   });
 
+  test('words from one bulk file keep their names and both approve', () {
+    inbox('batch.md', '${_entry('alpha')}\n\n${_entry('beta')}');
+    FunnelRunner(root).run();
+    final FunnelReport second = FunnelRunner(root).run(); // re-check pass
+    expect(reviewDirs().map(metaOf).map((m) => m.slug).toSet(), <String>{
+      'alpha',
+      'beta',
+    });
+    final String body = tickBody(second, <String>[
+      idFor('alpha'),
+      idFor('beta'),
+    ]);
+    final FunnelReport r = FunnelRunner(
+      root,
+    ).run(issues: <IssueSnapshot>[IssueSnapshot(1, body, ownerEdited: true)]);
+    expect(r.approved.toSet(), <String>{'alpha', 'beta'});
+    expect(File('${root.path}/alpha.md').existsSync(), isTrue);
+    expect(File('${root.path}/beta.md').existsSync(), isTrue);
+  });
+
+  test(
+    'chatter added to entry.md after versioning never reaches the library',
+    () {
+      inbox('alpha.md', _entry('alpha'));
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('alpha');
+      final File entry = File('${root.path}/funnel/review/$id/entry.md');
+      entry.writeAsStringSync(
+        '${entry.readAsStringSync()}\nShall I write more?\n',
+      );
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[
+          IssueSnapshot(1, tickBody(first, <String>[id]), ownerEdited: true),
+        ],
+      );
+      expect(r.approved, <String>['alpha']);
+      expect(
+        File('${root.path}/alpha.md').readAsStringSync(),
+        isNot(contains('Shall I')),
+      );
+    },
+  );
+
+  test('chatter added in review is reported on the list', () {
+    inbox('alpha.md', _entry('alpha'));
+    FunnelRunner(root).run();
+    final String id = idFor('alpha');
+    final File entry = File('${root.path}/funnel/review/$id/entry.md');
+    entry.writeAsStringSync(
+      '${entry.readAsStringSync()}\nShall I write more?\n',
+    );
+    FunnelRunner(root).run();
+    expect(
+      reviewDirs().map(metaOf).single.problems.map((p) => p.code.name),
+      contains('trimmedAfterVersioning'),
+    );
+  });
+
   group('links are never followed', () {
     late Directory outside;
     setUp(() {
