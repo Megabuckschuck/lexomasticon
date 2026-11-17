@@ -357,6 +357,36 @@ void main() {
       );
     });
 
+    test('edit order from GitHub does not matter; a cut-off history fails '
+        'closed', () {
+      final Map<String, Object?> oldestFirst = issue(1, <(String, bool)>[
+        ('gerard', false),
+        ('mallory', false),
+        ('github-actions', true),
+      ]);
+      oldestFirst['edits'] = (oldestFirst['edits']! as List<Object?>).reversed
+          .toList();
+      expect(
+        issuesFromJson(
+          <Object?>[oldestFirst],
+          bot: 'app/github-actions',
+          owner: 'gerard',
+        ).single.ownerEdited,
+        isFalse,
+      );
+      final Map<String, Object?> cut = issue(2, <(String, bool)>[
+        ('gerard', false),
+      ])..['editsComplete'] = false;
+      expect(
+        issuesFromJson(
+          <Object?>[cut],
+          bot: 'app/github-actions',
+          owner: 'gerard',
+        ).single.ownerEdited,
+        isFalse,
+      );
+    });
+
     test('only the funnel bot resets the history, not any bot', () {
       final List<IssueSnapshot> issues = issuesFromJson(
         <Object?>[

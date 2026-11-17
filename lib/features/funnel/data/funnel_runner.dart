@@ -24,6 +24,7 @@ class IssueSnapshot {
     this.ownerEdited = false,
     this.open = true,
     this.edits = const <IssueEdit>[],
+    this.editsComplete = true,
   });
 
   final int number;
@@ -39,6 +40,9 @@ class IssueSnapshot {
 
   /// Who changed the body, newest first.
   final List<IssueEdit> edits;
+
+  /// False when GitHub has older edits than [edits] holds.
+  final bool editsComplete;
 }
 
 /// One change to an issue body (GraphQL `userContentEdits`).
@@ -46,10 +50,16 @@ typedef IssueEdit = ({DateTime at, String? login, bool bot});
 
 /// True when every edit after the bot's last write (up to [until]) was made
 /// by [owner], and there was at least one. Fails closed on anything else.
-bool _ownerOnly(List<IssueEdit> edits, String? owner, {DateTime? until}) {
+bool _ownerOnly(
+  List<IssueEdit> edits,
+  String? owner, {
+  DateTime? until,
+  bool complete = true,
+}) {
   if (owner == null) {
     return false;
   }
+  bool boundary = false;
   final List<IssueEdit> since = <IssueEdit>[];
   for (final IssueEdit e in edits) {
     // A few seconds' grace: the event and the edit record are stamped apart.
@@ -57,11 +67,15 @@ bool _ownerOnly(List<IssueEdit> edits, String? owner, {DateTime? until}) {
       continue;
     }
     if (e.bot) {
+      boundary = true;
       break;
     }
     since.add(e);
   }
-  return since.isNotEmpty && since.every((e) => e.login == owner);
+  // The bot's last write must be in view unless the history is all here.
+  return (boundary || complete) &&
+      since.isNotEmpty &&
+      since.every((e) => e.login == owner);
 }
 
 /// [botLogin]: only this bot's edits count as the funnel's own writes; any
@@ -84,7 +98,8 @@ List<IssueEdit> _edits(Object? json, String botLogin) {
       }
     }
   }
-  return out;
+  // Newest first, whatever order GitHub sent them in.
+  return out..sort((a, b) => b.at.compareTo(a.at));
 }
 
 /// Review issues from the workflow's JSON (`number`, `body`, `state`,
@@ -106,9 +121,11 @@ List<IssueSnapshot> issuesFromJson(
           b,
           open: o['state'] != 'CLOSED',
           edits: _edits(o['edits'], bot.replaceFirst('app/', '')),
+          editsComplete: o['editsComplete'] != false,
           ownerEdited: _ownerOnly(
             _edits(o['edits'], bot.replaceFirst('app/', '')),
             owner,
+            complete: o['editsComplete'] != false,
           ),
         ),
 ];
@@ -137,7 +154,13 @@ IssueSnapshot? eventFromJson(
           b,
           open: i.open,
           ownerEdited:
-              stamp != null && _ownerOnly(i.edits, owner, until: stamp),
+              stamp != null &&
+              _ownerOnly(
+                i.edits,
+                owner,
+                until: stamp,
+                complete: i.editsComplete,
+              ),
         );
       }
     }

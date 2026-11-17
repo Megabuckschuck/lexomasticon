@@ -69,9 +69,10 @@ jobs:
           # issues too, so a queued owner edit to one still counts.
           gh api graphql \
             -f owner="${GITHUB_REPOSITORY%/*}" -f name="${GITHUB_REPOSITORY#*/}" \
-            -f query='query($owner:String!,$name:String!){repository(owner:$owner,name:$name){issues(first:100,states:[OPEN,CLOSED],labels:["funnel-review"],orderBy:{field:UPDATED_AT,direction:DESC}){nodes{number body state author{__typename login} userContentEdits(first:50){nodes{editedAt editor{__typename login}}}}}}}' \
+            -f query='query($owner:String!,$name:String!){repository(owner:$owner,name:$name){issues(first:100,states:[OPEN,CLOSED],labels:["funnel-review"],orderBy:{field:UPDATED_AT,direction:DESC}){nodes{number body state author{__typename login} userContentEdits(last:50){totalCount nodes{editedAt editor{__typename login}}}}}}}' \
             --jq '[.data.repository.issues.nodes[] | {number, body, state,
               author: {login: (if .author.__typename == "Bot" then "app/" + .author.login else .author.login end)},
+              editsComplete: (.userContentEdits.totalCount <= (.userContentEdits.nodes | length)),
               edits: [.userContentEdits.nodes[] | {at: .editedAt, login: .editor.login, bot: (.editor.__typename == "Bot")}]}]' \
             > "$RUNNER_TEMP/issues.json"
           auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
