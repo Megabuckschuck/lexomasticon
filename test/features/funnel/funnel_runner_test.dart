@@ -387,6 +387,40 @@ void main() {
       );
     });
 
+    test('a gap in a long history never hides a non-owner edit', () {
+      // 50 newest by the owner, then (gap) an older end that starts with a
+      // bot write: the bot is not proof that nobody else edited.
+      final List<(String, bool)> edits = <(String, bool)>[
+        for (int i = 0; i < 50; i++) ('gerard', false),
+        ('github-actions', true),
+        for (int i = 0; i < 49; i++) ('gerard', false),
+      ];
+      final Map<String, Object?> cut = issue(1, edits)
+        ..['editsComplete'] = false;
+      expect(
+        issuesFromJson(
+          <Object?>[cut],
+          bot: 'app/github-actions',
+          owner: 'gerard',
+        ).single.ownerEdited,
+        isFalse,
+      );
+      // The same bot write inside the newest 50 is a real boundary.
+      final Map<String, Object?> near = issue(2, <(String, bool)>[
+        ('gerard', false),
+        ('github-actions', true),
+        for (int i = 0; i < 98; i++) ('mallory', false),
+      ])..['editsComplete'] = false;
+      expect(
+        issuesFromJson(
+          <Object?>[near],
+          bot: 'app/github-actions',
+          owner: 'gerard',
+        ).single.ownerEdited,
+        isTrue,
+      );
+    });
+
     test('only the funnel bot resets the history, not any bot', () {
       final List<IssueSnapshot> issues = issuesFromJson(
         <Object?>[

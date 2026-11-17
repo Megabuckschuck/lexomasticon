@@ -45,6 +45,10 @@ class IssueSnapshot {
   final bool editsComplete;
 }
 
+/// How many edits the workflow fetches from each end of an issue's history
+/// (`userContentEdits(first:50)` and `(last:50)` in funnel.yml).
+const int kEditWindow = 50;
+
 /// One change to an issue body (GraphQL `userContentEdits`).
 typedef IssueEdit = ({DateTime at, String? login, bool bot});
 
@@ -61,7 +65,9 @@ bool _ownerOnly(
   }
   bool boundary = false;
   final List<IssueEdit> since = <IssueEdit>[];
-  for (final IssueEdit e in edits) {
+  // A cut history has a gap: only the newest window is one unbroken run,
+  // so a bot write further back proves nothing.
+  for (final IssueEdit e in complete ? edits : edits.take(kEditWindow)) {
     // A few seconds' grace: the event and the edit record are stamped apart.
     if (until != null && e.at.isAfter(until.add(const Duration(seconds: 5)))) {
       continue;
