@@ -357,6 +357,22 @@ void main() {
       );
     });
 
+    test('only the funnel bot resets the history, not any bot', () {
+      final List<IssueSnapshot> issues = issuesFromJson(
+        <Object?>[
+          issue(1, <(String, bool)>[
+            ('gerard', false),
+            ('other-app', true), // another bot: not the funnel
+            ('mallory', false),
+            ('github-actions', true),
+          ]),
+        ],
+        bot: 'app/github-actions',
+        owner: 'gerard',
+      );
+      expect(issues.single.ownerEdited, isFalse);
+    });
+
     test('the owner ticking B never approves A ticked by someone else', () {
       inbox('alpha.md', _entry('alpha'));
       inbox('beta.md', _entry('beta'));

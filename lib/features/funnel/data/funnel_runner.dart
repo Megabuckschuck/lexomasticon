@@ -64,7 +64,9 @@ bool _ownerOnly(List<IssueEdit> edits, String? owner, {DateTime? until}) {
   return since.isNotEmpty && since.every((e) => e.login == owner);
 }
 
-List<IssueEdit> _edits(Object? json) {
+/// [botLogin]: only this bot's edits count as the funnel's own writes; any
+/// other bot is treated like any other non-owner editor.
+List<IssueEdit> _edits(Object? json, String botLogin) {
   final List<IssueEdit> out = <IssueEdit>[];
   if (json is! List<Object?>) {
     return out;
@@ -74,7 +76,11 @@ List<IssueEdit> _edits(Object? json) {
       final DateTime? stamp = DateTime.tryParse(at);
       final Object? login = e['login'];
       if (stamp != null) {
-        out.add((at: stamp, login: login is String ? login : null, bot: bot));
+        out.add((
+          at: stamp,
+          login: login is String ? login : null,
+          bot: bot && login == botLogin,
+        ));
       }
     }
   }
@@ -99,8 +105,11 @@ List<IssueSnapshot> issuesFromJson(
           n,
           b,
           open: o['state'] != 'CLOSED',
-          edits: _edits(o['edits']),
-          ownerEdited: _ownerOnly(_edits(o['edits']), owner),
+          edits: _edits(o['edits'], bot.replaceFirst('app/', '')),
+          ownerEdited: _ownerOnly(
+            _edits(o['edits'], bot.replaceFirst('app/', '')),
+            owner,
+          ),
         ),
 ];
 
