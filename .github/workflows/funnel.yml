@@ -64,16 +64,17 @@ jobs:
           set -euo pipefail
           gh label create funnel-review --color 5319e7 \
             --description 'Word funnel review list' --force > /dev/null
-          # Each issue with its edit history (newest first): ticks count only
+          # Each issue with its edit history (both ends of GitHub's list, so the
+          # newest edits are in view whatever its order): ticks count only
           # when the owner alone edited since the bot last wrote it. Closed
           # issues too, so a queued owner edit to one still counts.
           gh api graphql \
             -f owner="${GITHUB_REPOSITORY%/*}" -f name="${GITHUB_REPOSITORY#*/}" \
-            -f query='query($owner:String!,$name:String!){repository(owner:$owner,name:$name){issues(first:100,states:[OPEN,CLOSED],labels:["funnel-review"],orderBy:{field:UPDATED_AT,direction:DESC}){nodes{number body state author{__typename login} userContentEdits(last:50){totalCount nodes{editedAt editor{__typename login}}}}}}}' \
+            -f query='query($owner:String!,$name:String!){repository(owner:$owner,name:$name){issues(first:100,states:[OPEN,CLOSED],labels:["funnel-review"],orderBy:{field:UPDATED_AT,direction:DESC}){nodes{number body state author{__typename login} head:userContentEdits(first:50){totalCount nodes{editedAt editor{__typename login}}} tail:userContentEdits(last:50){nodes{editedAt editor{__typename login}}}}}}}' \
             --jq '[.data.repository.issues.nodes[] | {number, body, state,
               author: {login: (if .author.__typename == "Bot" then "app/" + .author.login else .author.login end)},
-              editsComplete: (.userContentEdits.totalCount <= (.userContentEdits.nodes | length)),
-              edits: [.userContentEdits.nodes[] | {at: .editedAt, login: .editor.login, bot: (.editor.__typename == "Bot")}]}]' \
+              editsComplete: (.head.totalCount <= ((.head.nodes + .tail.nodes) | unique_by([.editedAt, .editor.login]) | length)),
+              edits: [(.head.nodes + .tail.nodes) | unique_by([.editedAt, .editor.login])[] | {at: .editedAt, login: .editor.login, bot: (.editor.__typename == "Bot")}]}]' \
             > "$RUNNER_TEMP/issues.json"
           auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           git config user.name 'github-actions[bot]'
