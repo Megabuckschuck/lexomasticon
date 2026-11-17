@@ -77,6 +77,11 @@ VersioningTrim trimAfterVersioning(String entry) {
       }
     }
   }
+  // A "versioning" heading without any version field is a real section:
+  // nothing after it is chatter, so nothing is trimmed.
+  if (!inline && !kept.skip(start + 1).any(_field.hasMatch)) {
+    return VersioningTrim(entry, '');
+  }
   removed.addAll(lines.sublist(i).where((l) => l.trim().isNotEmpty));
   if (removed.isEmpty) {
     return VersioningTrim(entry, '');

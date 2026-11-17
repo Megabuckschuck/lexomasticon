@@ -293,58 +293,173 @@ void main() {
       expect(r.issues.single.body, contains('- [ ] ${idFor('alpha')}'));
     });
 
-    test(
-      'issue JSON: bot issues only; ticks trusted when the owner edited',
-      () {
-        final List<IssueSnapshot> issues = issuesFromJson(
+    Map<String, Object?> issue(
+      int n,
+      List<(String, bool)> editsNewestFirst, {
+      String author = 'app/github-actions',
+      String state = 'OPEN',
+      String body = '',
+    }) => <String, Object?>{
+      'number': n,
+      'body': body,
+      'state': state,
+      'author': <String, Object?>{'login': author},
+      'edits': <Object?>[
+        for (int i = 0; i < editsNewestFirst.length; i++)
+          <String, Object?>{
+            'at': DateTime.utc(2026, 11, 17, 10, 59 - i).toIso8601String(),
+            'login': editsNewestFirst[i].$1,
+            'bot': editsNewestFirst[i].$2,
+          },
+      ],
+    };
+
+    test('issue JSON: bot issues only; trusted when only the owner edited '
+        'since the bot last wrote it', () {
+      final List<IssueSnapshot> issues = issuesFromJson(
+        <Object?>[
+          issue(1, <(String, bool)>[
+            ('gerard', false),
+            ('github-actions', true),
+          ]),
+          issue(2, <(String, bool)>[
+            ('gerard', false),
+            ('mallory', false),
+            ('github-actions', true),
+          ]),
+          issue(3, <(String, bool)>[('github-actions', true)]),
+          issue(4, <(String, bool)>[('gerard', false)], author: 'mallory'),
+          issue(5, <(String, bool)>[
+            ('gerard', false),
+            ('github-actions', true),
+          ], state: 'CLOSED'),
+        ],
+        bot: 'app/github-actions',
+        owner: 'gerard',
+      );
+      expect(issues.map((i) => i.number), <int>[1, 2, 3, 5]);
+      expect(issues.map((i) => i.ownerEdited), <bool>[
+        true,
+        false,
+        false,
+        true,
+      ]);
+      expect(issues.map((i) => i.open), <bool>[true, true, true, false]);
+      expect(
+        issuesFromJson(
           <Object?>[
-            <String, Object?>{
-              'number': 1,
-              'body': 'a',
-              'author': <String, Object?>{'login': 'app/github-actions'},
-              'editor': <String, Object?>{'login': 'gerard'},
-            },
-            <String, Object?>{
-              'number': 2,
-              'body': 'b',
-              'author': <String, Object?>{'login': 'app/github-actions'},
-              'editor': <String, Object?>{'login': 'mallory'},
-            },
-            <String, Object?>{
-              'number': 3,
-              'body': 'c',
-              'author': <String, Object?>{'login': 'app/github-actions'},
-              'editor': null,
-            },
-            <String, Object?>{
-              'number': 4,
-              'body': 'd',
-              'author': <String, Object?>{'login': 'mallory'},
-              'editor': <String, Object?>{'login': 'gerard'},
-            },
+            issue(1, <(String, bool)>[('gerard', false)]),
           ],
           bot: 'app/github-actions',
+          owner: null,
+        ).single.ownerEdited,
+        isFalse,
+      );
+    });
+
+    test('the owner ticking B never approves A ticked by someone else', () {
+      inbox('alpha.md', _entry('alpha'));
+      inbox('beta.md', _entry('beta'));
+      final FunnelReport first = FunnelRunner(root).run();
+      final String body = tickBody(first, <String>[
+        idFor('alpha'),
+        idFor('beta'),
+      ]);
+      final List<IssueSnapshot> issues = issuesFromJson(
+        <Object?>[
+          issue(1, <(String, bool)>[
+            ('gerard', false), // ticks beta
+            ('mallory', false), // ticked alpha
+            ('github-actions', true),
+          ], body: body),
+        ],
+        bot: 'app/github-actions',
+        owner: 'gerard',
+      );
+      final IssueSnapshot? event = eventFromJson(
+        <String, Object?>{
+          'sender': <String, Object?>{'login': 'gerard'},
+          'issue': <String, Object?>{
+            'number': 1,
+            'body': body,
+            'updated_at': '2026-11-17T10:59:00Z',
+          },
+        },
+        issues,
+        owner: 'gerard',
+      );
+      final FunnelReport r = FunnelRunner(
+        root,
+      ).run(issues: issues, event: event);
+      expect(r.approved, isEmpty);
+    });
+
+    test('a queued owner tick still counts after its issue was closed', () {
+      inbox('alpha.md', _entry('alpha'));
+      final FunnelReport first = FunnelRunner(root).run();
+      final String body = tickBody(first, <String>[idFor('alpha')]);
+      final List<IssueSnapshot> issues = issuesFromJson(
+        <Object?>[
+          issue(2, <(String, bool)>[
+            ('github-actions', true), // closed by a later run
+            ('gerard', false),
+            ('github-actions', true),
+          ], state: 'CLOSED'),
+        ],
+        bot: 'app/github-actions',
+        owner: 'gerard',
+      );
+      final IssueSnapshot? event = eventFromJson(
+        <String, Object?>{
+          'sender': <String, Object?>{'login': 'gerard'},
+          'issue': <String, Object?>{
+            'number': 2,
+            'body': body,
+            'updated_at': '2026-11-17T10:58:00Z',
+          },
+        },
+        issues,
+        owner: 'gerard',
+      );
+      expect(event?.ownerEdited, isTrue);
+      FunnelRunner(root).run(issues: issues, event: event);
+      expect(File('${root.path}/alpha.md').existsSync(), isTrue);
+    });
+
+    test('an event from someone else is not trusted', () {
+      final List<IssueSnapshot> issues = issuesFromJson(
+        <Object?>[
+          issue(1, <(String, bool)>[('mallory', false)]),
+        ],
+        bot: 'app/github-actions',
+        owner: 'gerard',
+      );
+      expect(
+        eventFromJson(
+          <String, Object?>{
+            'sender': <String, Object?>{'login': 'mallory'},
+            'issue': <String, Object?>{
+              'number': 1,
+              'body': '',
+              'updated_at': '2026-11-17T10:59:00Z',
+            },
+          },
+          issues,
           owner: 'gerard',
-        );
-        expect(issues.map((i) => i.number), <int>[1, 2, 3]);
-        expect(issues.map((i) => i.ownerEdited), <bool>[true, false, false]);
-        expect(
-          issuesFromJson(
-            <Object?>[
-              <String, Object?>{
-                'number': 1,
-                'body': 'a',
-                'author': <String, Object?>{'login': 'app/github-actions'},
-                'editor': <String, Object?>{'login': 'gerard'},
-              },
-            ],
-            bot: 'app/github-actions',
-            owner: null,
-          ).single.ownerEdited,
-          isFalse,
-        );
-      },
-    );
+        ),
+        isNull,
+      );
+    });
+  });
+
+  test('a file that is not text is skipped; the rest still runs', () {
+    inbox('alpha.md', _entry('alpha'));
+    File(
+      '${root.path}/funnel/inbox/bad.md',
+    ).writeAsBytesSync(<int>[0xff, 0xfe, 0x00, 0xc3]);
+    final FunnelReport r = FunnelRunner(root).run();
+    expect(r.processed, <String>['alpha']);
+    expect(r.ignored.single, contains('bad.md'));
   });
 
   group('fixing a word in funnel/review', () {

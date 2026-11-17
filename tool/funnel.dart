@@ -9,10 +9,10 @@
 //
 // Options:
 //   --dry-run          print what would happen, write nothing
-//   --issues <file>    open review issues: number, body, author, editor
+//   --issues <file>    review issues: number, body, state, author, edits
 //   --bot <login>      only issues by this author count (default app/github-actions)
 //   --event <file>     the issues event payload ($GITHUB_EVENT_PATH)
-//   --owner <login>    ticks count only from this login (event / last edit)
+//   --owner <login>    ticks count only when this login alone edited
 //   --out <file>       write the issue plan as JSON (for the workflow)
 
 import 'dart:convert';
@@ -46,7 +46,14 @@ void main(List<String> args) {
             );
       final FunnelReport r = FunnelRunner(root, dryRun: dryRun).run(
         issues: issues,
-        event: _event(opt('--event'), opt('--owner')),
+        event: switch (opt('--event')) {
+          final String path => eventFromJson(
+            jsonDecode(File(path).readAsStringSync()),
+            issues,
+            owner: opt('--owner'),
+          ),
+          null => null,
+        },
         approve: command == 'run' || command == 'approve',
         process: command == 'run' || command == 'process',
       );
@@ -96,21 +103,6 @@ void main(List<String> args) {
       stderr.writeln('Unknown command: $command');
       exitCode = 64;
   }
-}
-
-/// The edited issue from the event payload, when [owner] sent it.
-IssueSnapshot? _event(String? path, String? owner) {
-  if (path == null || owner == null) {
-    return null;
-  }
-  final Object? json = jsonDecode(File(path).readAsStringSync());
-  if (json case {
-    'sender': {'login': final String who},
-    'issue': {'number': final int n, 'body': final String b},
-  } when who == owner) {
-    return IssueSnapshot(n, b);
-  }
-  return null;
 }
 
 void _out(String path, String text, bool dryRun) {

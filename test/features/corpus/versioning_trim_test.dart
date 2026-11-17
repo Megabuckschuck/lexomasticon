@@ -103,4 +103,13 @@ void main() {
     ];
     expect(trimmed, <String>[one, two]);
   });
+
+  test('a versioning heading with no version fields trims nothing', () {
+    const String entry =
+        '## word\n\n### versioning\nRelease history: drafted twice.\n\n'
+        '### synonyms\n* alike\n';
+    final VersioningTrim t = trimAfterVersioning(entry);
+    expect(t.text, entry);
+    expect(t.removed, isEmpty);
+  });
 }

@@ -16,21 +16,73 @@ import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
 import 'package:lexomasticon/features/funnel/domain/next_words.dart';
 import 'package:lexomasticon/features/funnel/domain/review_list.dart';
 
-/// One open review issue as GitHub has it now.
+/// One review issue as GitHub has it now.
 class IssueSnapshot {
-  const IssueSnapshot(this.number, this.body, {this.ownerEdited = false});
+  const IssueSnapshot(
+    this.number,
+    this.body, {
+    this.ownerEdited = false,
+    this.open = true,
+    this.edits = const <IssueEdit>[],
+  });
 
   final int number;
   final String body;
 
-  /// The owner made the last edit to [body], so its ticks are the owner's.
-  /// Otherwise the body only says which issues are ours.
+  /// Only the owner has edited [body] since the bot last wrote it, so its
+  /// ticks are the owner's. Otherwise the body only says which issues are
+  /// ours, and its ticks are dropped.
   final bool ownerEdited;
+
+  /// Closed issues are kept only so a queued owner edit to one still counts.
+  final bool open;
+
+  /// Who changed the body, newest first.
+  final List<IssueEdit> edits;
 }
 
-/// Open review issues from the workflow's JSON (`number`, `body`,
-/// `author.login`, `editor.login`): only those [bot] created count, and their
-/// ticks only when [owner] made the last edit.
+/// One change to an issue body (GraphQL `userContentEdits`).
+typedef IssueEdit = ({DateTime at, String? login, bool bot});
+
+/// True when every edit after the bot's last write (up to [until]) was made
+/// by [owner], and there was at least one. Fails closed on anything else.
+bool _ownerOnly(List<IssueEdit> edits, String? owner, {DateTime? until}) {
+  if (owner == null) {
+    return false;
+  }
+  final List<IssueEdit> since = <IssueEdit>[];
+  for (final IssueEdit e in edits) {
+    // A few seconds' grace: the event and the edit record are stamped apart.
+    if (until != null && e.at.isAfter(until.add(const Duration(seconds: 5)))) {
+      continue;
+    }
+    if (e.bot) {
+      break;
+    }
+    since.add(e);
+  }
+  return since.isNotEmpty && since.every((e) => e.login == owner);
+}
+
+List<IssueEdit> _edits(Object? json) {
+  final List<IssueEdit> out = <IssueEdit>[];
+  if (json is! List<Object?>) {
+    return out;
+  }
+  for (final Object? e in json) {
+    if (e case {'at': final String at, 'bot': final bool bot}) {
+      final DateTime? stamp = DateTime.tryParse(at);
+      final Object? login = e['login'];
+      if (stamp != null) {
+        out.add((at: stamp, login: login is String ? login : null, bot: bot));
+      }
+    }
+  }
+  return out;
+}
+
+/// Review issues from the workflow's JSON (`number`, `body`, `state`,
+/// `author.login`, `edits` newest first): only those [bot] created count.
 List<IssueSnapshot> issuesFromJson(
   Object? json, {
   required String bot,
@@ -46,12 +98,43 @@ List<IssueSnapshot> issuesFromJson(
         IssueSnapshot(
           n,
           b,
-          ownerEdited:
-              owner != null &&
-              o['editor'] is Map<Object?, Object?> &&
-              (o['editor']! as Map<Object?, Object?>)['login'] == owner,
+          open: o['state'] != 'CLOSED',
+          edits: _edits(o['edits']),
+          ownerEdited: _ownerOnly(_edits(o['edits']), owner),
         ),
 ];
+
+/// The edited issue from an `issues` event payload, when [owner] sent it and
+/// the issue is one of [issues] (open or closed). Its ticks count only if
+/// the owner was the only editor since the bot last wrote the issue.
+IssueSnapshot? eventFromJson(
+  Object? payload,
+  List<IssueSnapshot> issues, {
+  required String? owner,
+}) {
+  if (payload case {
+    'sender': {'login': final String who},
+    'issue': {
+      'number': final int n,
+      'body': final String b,
+      'updated_at': final String at,
+    },
+  } when owner != null && who == owner) {
+    final DateTime? stamp = DateTime.tryParse(at);
+    for (final IssueSnapshot i in issues) {
+      if (i.number == n) {
+        return IssueSnapshot(
+          n,
+          b,
+          open: i.open,
+          ownerEdited:
+              stamp != null && _ownerOnly(i.edits, owner, until: stamp),
+        );
+      }
+    }
+  }
+  return null;
+}
 
 /// What one review issue should become. [number] null = create it.
 class IssuePlan {
@@ -117,14 +200,18 @@ class FunnelRunner {
     final List<Entry> library = _library();
     final Map<String, _Item> review = _loadReview();
 
-    final Set<int> ours = <int>{for (final i in issues) i.number};
+    final Set<int> ours = <int>{
+      for (final i in issues)
+        if (i.open) i.number,
+    };
+    final bool eventIsOurs =
+        event != null && issues.any((i) => i.number == event.number);
     final Set<String> ticked = !approve
         ? const <String>{}
         : <String>{
             for (final IssueSnapshot i in issues)
-              if (i.ownerEdited) ...tickedIds(i.body),
-            if (event != null && ours.contains(event.number))
-              ...tickedIds(event.body),
+              if (i.open && i.ownerEdited) ...tickedIds(i.body),
+            if (eventIsOurs && event.ownerEdited) ...tickedIds(event.body),
           };
     for (final String id in ticked) {
       final _Item? item = review[id];
@@ -302,7 +389,8 @@ class FunnelRunner {
       final String content;
       try {
         content = f.readAsStringSync();
-      } on FileSystemException {
+      } on Exception {
+        // Unreadable or not UTF-8 (a FormatException): skip it, keep going.
         report.ignored.add('$rel (could not be read as text)');
         continue;
       }
