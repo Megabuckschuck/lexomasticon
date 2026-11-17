@@ -21,8 +21,10 @@ class CorpusPlan {
 /// read.
 CorpusPlan discoverCorpus(Directory root) {
   final CorpusPlan plan = CorpusPlan();
-  final List<File> files = root.listSync().whereType<File>().toList()
-    ..sort((a, b) => a.path.compareTo(b.path));
+  // Links are never followed: a linked file could point anywhere.
+  final List<File> files =
+      root.listSync(followLinks: false).whereType<File>().toList()
+        ..sort((a, b) => a.path.compareTo(b.path));
   for (final File file in files) {
     final String name = file.uri.pathSegments.last;
     if (name.startsWith('.') ||

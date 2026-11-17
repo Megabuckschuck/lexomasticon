@@ -96,10 +96,11 @@ void main() {
     final List<ReviewMeta> metas = reviewDirs().map(metaOf).toList();
     expect(metas, hasLength(2));
     expect(metas.map((m) => m.id).toSet(), hasLength(2));
-    expect(
-      metas.expand((m) => m.problems).map((p) => p.code.name),
-      contains('duplicateInBatch'),
-    );
+    // Re-checked against each other: each points at the other's id.
+    for (final ReviewMeta m in metas) {
+      final ReviewMeta other = metas.firstWhere((o) => o.id != m.id);
+      expect(m.problems.map((p) => p.detail), contains(other.id));
+    }
   });
 
   test('approve: a ticked word moves to the root, byte for byte', () {
@@ -112,7 +113,7 @@ void main() {
     ).readAsStringSync();
     final FunnelReport second = FunnelRunner(root).run(
       issues: <IssueSnapshot>[
-        IssueSnapshot(1, tickBody(first, <String>[alpha])),
+        IssueSnapshot(1, tickBody(first, <String>[alpha]), ownerEdited: true),
       ],
     );
     expect(File('${root.path}/alpha.md').readAsStringSync(), entryText);
@@ -132,7 +133,11 @@ void main() {
     final String alpha = idFor('alpha');
     FunnelRunner(root).run(
       issues: <IssueSnapshot>[IssueSnapshot(1, first.issues.single.body)],
-      event: IssueSnapshot(1, tickBody(first, <String>[alpha])),
+      event: IssueSnapshot(
+        1,
+        tickBody(first, <String>[alpha]),
+        ownerEdited: true,
+      ),
     );
     expect(File('${root.path}/alpha.md').existsSync(), isTrue);
   });
@@ -157,7 +162,7 @@ void main() {
     );
     final FunnelReport r = FunnelRunner(
       root,
-    ).run(issues: <IssueSnapshot>[IssueSnapshot(1, body)]);
+    ).run(issues: <IssueSnapshot>[IssueSnapshot(1, body, ownerEdited: true)]);
     expect(r.refused.single, contains('needs fixing'));
     expect(
       root.listSync().whereType<File>().map((f) => f.uri.pathSegments.last),
@@ -171,7 +176,11 @@ void main() {
     File('${root.path}/alpha.md').writeAsStringSync('mine');
     final FunnelReport r = FunnelRunner(root).run(
       issues: <IssueSnapshot>[
-        IssueSnapshot(1, tickBody(first, <String>[idFor('alpha')])),
+        IssueSnapshot(
+          1,
+          tickBody(first, <String>[idFor('alpha')]),
+          ownerEdited: true,
+        ),
       ],
     );
     expect(File('${root.path}/alpha.md').readAsStringSync(), 'mine');
@@ -190,7 +199,7 @@ void main() {
     );
     final FunnelReport r = FunnelRunner(root).run(
       issues: <IssueSnapshot>[
-        IssueSnapshot(1, tickBody(first, <String>[id])),
+        IssueSnapshot(1, tickBody(first, <String>[id]), ownerEdited: true),
       ],
     );
     expect(File('${root.parent.path}/evil.md').existsSync(), isFalse);
@@ -224,7 +233,11 @@ void main() {
     final FunnelReport first = FunnelRunner(root).run();
     final FunnelReport r = FunnelRunner(root).run(
       issues: <IssueSnapshot>[
-        IssueSnapshot(1, tickBody(first, <String>[idFor('alpha')])),
+        IssueSnapshot(
+          1,
+          tickBody(first, <String>[idFor('alpha')]),
+          ownerEdited: true,
+        ),
         const IssueSnapshot(2, 'old'),
       ],
     );
@@ -264,5 +277,151 @@ void main() {
         if (p.code.name == 'capitalNotName') p.detail ?? '',
     ];
     expect(caps, <String>['Peckish']);
+  });
+
+  group('approval comes only from the owner', () {
+    test('a tick in an issue last edited by someone else is not approved', () {
+      inbox('alpha.md', _entry('alpha'));
+      final FunnelReport first = FunnelRunner(root).run();
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[
+          IssueSnapshot(1, tickBody(first, <String>[idFor('alpha')])),
+        ],
+      );
+      expect(r.approved, isEmpty);
+      expect(File('${root.path}/alpha.md').existsSync(), isFalse);
+      expect(r.issues.single.body, contains('- [ ] ${idFor('alpha')}'));
+    });
+
+    test(
+      'issue JSON: bot issues only; ticks trusted when the owner edited',
+      () {
+        final List<IssueSnapshot> issues = issuesFromJson(
+          <Object?>[
+            <String, Object?>{
+              'number': 1,
+              'body': 'a',
+              'author': <String, Object?>{'login': 'app/github-actions'},
+              'editor': <String, Object?>{'login': 'gerard'},
+            },
+            <String, Object?>{
+              'number': 2,
+              'body': 'b',
+              'author': <String, Object?>{'login': 'app/github-actions'},
+              'editor': <String, Object?>{'login': 'mallory'},
+            },
+            <String, Object?>{
+              'number': 3,
+              'body': 'c',
+              'author': <String, Object?>{'login': 'app/github-actions'},
+              'editor': null,
+            },
+            <String, Object?>{
+              'number': 4,
+              'body': 'd',
+              'author': <String, Object?>{'login': 'mallory'},
+              'editor': <String, Object?>{'login': 'gerard'},
+            },
+          ],
+          bot: 'app/github-actions',
+          owner: 'gerard',
+        );
+        expect(issues.map((i) => i.number), <int>[1, 2, 3]);
+        expect(issues.map((i) => i.ownerEdited), <bool>[true, false, false]);
+        expect(
+          issuesFromJson(
+            <Object?>[
+              <String, Object?>{
+                'number': 1,
+                'body': 'a',
+                'author': <String, Object?>{'login': 'app/github-actions'},
+                'editor': <String, Object?>{'login': 'gerard'},
+              },
+            ],
+            bot: 'app/github-actions',
+            owner: null,
+          ).single.ownerEdited,
+          isFalse,
+        );
+      },
+    );
+  });
+
+  group('fixing a word in funnel/review', () {
+    String blockedAlpha() =>
+        _entry('alpha').replaceFirst(RegExp(r'### definitions\n[^\n]*\n'), '');
+
+    test('a blocked word fixed in entry.md becomes tickable', () {
+      inbox('alpha.md', blockedAlpha());
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('alpha');
+      expect(first.issues.single.body, contains('needs fixing'));
+      File(
+        '${root.path}/funnel/review/$id/entry.md',
+      ).writeAsStringSync(_entry('alpha'));
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[IssueSnapshot(1, first.issues.single.body)],
+      );
+      expect(r.issues.single.body, contains('- [ ] $id · alpha'));
+      expect(reviewDirs().map(metaOf).single.blocking, isFalse);
+    });
+
+    test('a good word broken in entry.md loses its box', () {
+      inbox('alpha.md', _entry('alpha'));
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('alpha');
+      File(
+        '${root.path}/funnel/review/$id/entry.md',
+      ).writeAsStringSync(blockedAlpha());
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[IssueSnapshot(1, first.issues.single.body)],
+      );
+      expect(r.issues.single.body, contains('- $id · alpha · needs fixing'));
+    });
+  });
+
+  group('links are never followed', () {
+    late Directory outside;
+    setUp(() {
+      outside = Directory.systemTemp.createTempSync('outside');
+      File('${outside.path}/secret').writeAsStringSync('TOKEN=abc123');
+    });
+    tearDown(() => outside.deleteSync(recursive: true));
+
+    bool leaked() =>
+        Directory('${root.path}/funnel').existsSync() &&
+        Directory('${root.path}/funnel')
+            .listSync(recursive: true, followLinks: false)
+            .whereType<File>()
+            .any((f) => f.readAsStringSync().contains('abc123'));
+
+    test('a file or folder link in the inbox is ignored, not read', () {
+      Directory('${root.path}/funnel/inbox').createSync(recursive: true);
+      Link(
+        '${root.path}/funnel/inbox/leak',
+      ).createSync('${outside.path}/secret');
+      Link('${root.path}/funnel/inbox/dir').createSync(outside.path);
+      final FunnelReport r = FunnelRunner(root).run();
+      expect(r.processed, isEmpty);
+      expect(r.ignored.join(' '), allOf(contains('leak'), contains('dir')));
+      expect(leaked(), isFalse);
+    });
+
+    test('a review entry.md that is a link is skipped', () {
+      inbox('alpha.md', _entry('alpha'));
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('alpha');
+      final File entry = File('${root.path}/funnel/review/$id/entry.md');
+      entry.deleteSync();
+      Link(entry.path).createSync('${outside.path}/secret');
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[
+          IssueSnapshot(1, tickBody(first, <String>[id]), ownerEdited: true),
+        ],
+      );
+      expect(r.approved, isEmpty);
+      expect(File('${root.path}/alpha.md').existsSync(), isFalse);
+      expect(r.issues, isEmpty);
+    });
   });
 }

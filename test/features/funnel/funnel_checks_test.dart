@@ -72,6 +72,16 @@ void main() {
   });
 
   group('blocking (never approvable)', () {
+    test('a mistyped or unknown type is checked as a word', () {
+      final CheckedPiece p = _check(<String, String>{
+        'funnel/inbox/alpha.md': _entry('alpha')
+            .replaceFirst('dictionary-seed', 'dictionary-seeed')
+            .replaceFirst(RegExp(r'### definitions\n[^\n]*\n'), ''),
+      }, library: library).single;
+      expect(_codes(p), contains(ProblemCode.missingDefinitions));
+      expect(p.blocking, isTrue);
+    });
+
     test('a typed, titled cheat sheet without definitions is blocked', () {
       final CheckedPiece p = _check(<String, String>{
         'funnel/inbox/emoji-&-symbol-alt-x-insert-sheet.md':

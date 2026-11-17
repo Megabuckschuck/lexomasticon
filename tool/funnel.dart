@@ -9,10 +9,10 @@
 //
 // Options:
 //   --dry-run          print what would happen, write nothing
-//   --issues <file>    `gh issue list --json number,body,author` output
+//   --issues <file>    open review issues: number, body, author, editor
 //   --bot <login>      only issues by this author count (default app/github-actions)
 //   --event <file>     the issues event payload ($GITHUB_EVENT_PATH)
-//   --owner <login>    the event counts only when sent by this login
+//   --owner <login>    ticks count only from this login (event / last edit)
 //   --out <file>       write the issue plan as JSON (for the workflow)
 
 import 'dart:convert';
@@ -36,10 +36,14 @@ void main(List<String> args) {
   final Directory root = Directory.current;
   switch (command) {
     case 'run' || 'process' || 'approve' || 'reconcile':
-      final List<IssueSnapshot> issues = _issues(
-        opt('--issues'),
-        opt('--bot') ?? 'app/github-actions',
-      );
+      final String? issuesPath = opt('--issues');
+      final List<IssueSnapshot> issues = issuesPath == null
+          ? const <IssueSnapshot>[]
+          : issuesFromJson(
+              jsonDecode(File(issuesPath).readAsStringSync()),
+              bot: opt('--bot') ?? 'app/github-actions',
+              owner: opt('--owner'),
+            );
       final FunnelReport r = FunnelRunner(root, dryRun: dryRun).run(
         issues: issues,
         event: _event(opt('--event'), opt('--owner')),
@@ -92,25 +96,6 @@ void main(List<String> args) {
       stderr.writeln('Unknown command: $command');
       exitCode = 64;
   }
-}
-
-/// Open review issues, only those the bot created (anyone can open an issue
-/// with the label; only the bot's count).
-List<IssueSnapshot> _issues(String? path, String bot) {
-  if (path == null) {
-    return const <IssueSnapshot>[];
-  }
-  final List<Object?> list =
-      jsonDecode(File(path).readAsStringSync()) as List<Object?>;
-  return <IssueSnapshot>[
-    for (final Object? o in list)
-      if (o case {
-        'number': final int n,
-        'body': final String b,
-        'author': {'login': final String who},
-      } when who == bot)
-        IssueSnapshot(n, b),
-  ];
 }
 
 /// The edited issue from the event payload, when [owner] sent it.

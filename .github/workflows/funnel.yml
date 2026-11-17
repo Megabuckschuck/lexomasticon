@@ -13,6 +13,8 @@ on:
       - 'funnel/settings.md'
   issues:
     types: [edited]
+  # Re-run by hand (Actions › funnel › Run workflow) if an issue update failed.
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -28,12 +30,13 @@ jobs:
     # Ticks count only from the repo owner, on the funnel's own issues.
     if: >-
       github.event_name == 'push' ||
+      github.event_name == 'workflow_dispatch' ||
       (contains(github.event.issue.labels.*.name, 'funnel-review') &&
        github.event.sender.login == github.repository_owner)
     runs-on: ubuntu-latest
     steps:
       - name: Library branch only
-        if: github.event_name == 'push'
+        if: github.event_name != 'issues'
         run: test "$GITHUB_REF" = "refs/heads/main"
 
       # actions/checkout v7.0.1
@@ -59,9 +62,17 @@ jobs:
           set -euo pipefail
           gh label create funnel-review --color 5319e7 \
             --description 'Word funnel review list' --force > /dev/null
-          gh issue list --label funnel-review --state open --limit 200 \
-            --json number,body,author > "$RUNNER_TEMP/issues.json"
-          dart run tool/funnel.dart run \
+          # editor = who last changed each body: its ticks count only when
+          # that is the owner (tool/funnel.dart issuesFromJson).
+          gh api graphql \
+            -f owner="${GITHUB_REPOSITORY%/*}" -f name="${GITHUB_REPOSITORY#*/}" \
+            -f query='query($owner:String!,$name:String!){repository(owner:$owner,name:$name){issues(first:100,states:OPEN,labels:["funnel-review"]){nodes{number body author{__typename login} editor{__typename login}}}}}' \
+            --jq '[.data.repository.issues.nodes[] | {number, body,
+              author: {login: (if .author.__typename == "Bot" then "app/" + .author.login else .author.login end)},
+              editor: (if .editor then {login: .editor.login} else null end)}]' \
+            > "$RUNNER_TEMP/issues.json"
+          # The funnel reads uploaded files: it never sees the token.
+          env -u GH_TOKEN dart run tool/funnel.dart run \
             --issues "$RUNNER_TEMP/issues.json" \
             --event "$GITHUB_EVENT_PATH" --owner "$OWNER" \
             --out "$RUNNER_TEMP/plan.json" | tee -a "$GITHUB_STEP_SUMMARY"

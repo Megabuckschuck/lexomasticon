@@ -62,14 +62,15 @@ class FunnelProblem {
   String toString() => detail == null ? code.name : '${code.name}: $detail';
 }
 
-/// Types that are word entries: they need definitions and the full template.
-/// Frameworks and collections (`system_framework`, `vocabulary_collection`,
-/// `encyclopedia`, …) may be prose without definitions.
-const Set<String> kLexicalTypes = <String>{
-  'lexical_seed',
-  'dictionary-seed',
-  'dictionary_seed',
-  'dictionary',
+/// Types that may be prose without definitions (frameworks, collections and
+/// the Surface-only kinds). Every other type, a typo included, is checked as
+/// a word entry: definitions and the full template.
+const Set<String> kProseTypes = <String>{
+  ...kSurfaceOnlyMarkers,
+  'system_framework',
+  'vocabulary_collection',
+  'vocabulary_experience_layer',
+  'lexomasticon-reference',
 };
 
 /// One required part of the Epicheirema template.
@@ -247,7 +248,7 @@ CheckedPiece _check(
   if (!isCorpusFileName(dest) || !isCorpusSource(t.text)) {
     problems.add(FunnelProblem(ProblemCode.notDiscoverable, dest));
   }
-  final bool lexical = kLexicalTypes.contains(e.type);
+  final bool lexical = !kProseTypes.contains(e.type);
   if (has(ParseWarningKind.parseError) ||
       has(ParseWarningKind.invalidFrontMatter) ||
       (has(ParseWarningKind.missingDefinition) &&

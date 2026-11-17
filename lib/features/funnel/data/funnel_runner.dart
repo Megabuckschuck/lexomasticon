@@ -18,11 +18,40 @@ import 'package:lexomasticon/features/funnel/domain/review_list.dart';
 
 /// One open review issue as GitHub has it now.
 class IssueSnapshot {
-  const IssueSnapshot(this.number, this.body);
+  const IssueSnapshot(this.number, this.body, {this.ownerEdited = false});
 
   final int number;
   final String body;
+
+  /// The owner made the last edit to [body], so its ticks are the owner's.
+  /// Otherwise the body only says which issues are ours.
+  final bool ownerEdited;
 }
+
+/// Open review issues from the workflow's JSON (`number`, `body`,
+/// `author.login`, `editor.login`): only those [bot] created count, and their
+/// ticks only when [owner] made the last edit.
+List<IssueSnapshot> issuesFromJson(
+  Object? json, {
+  required String bot,
+  required String? owner,
+}) => <IssueSnapshot>[
+  if (json is List<Object?>)
+    for (final Object? o in json)
+      if (o case {
+        'number': final int n,
+        'body': final String b,
+        'author': {'login': final String who},
+      } when who == bot)
+        IssueSnapshot(
+          n,
+          b,
+          ownerEdited:
+              owner != null &&
+              o['editor'] is Map<Object?, Object?> &&
+              (o['editor']! as Map<Object?, Object?>)['login'] == owner,
+        ),
+];
 
 /// What one review issue should become. [number] null = create it.
 class IssuePlan {
@@ -92,7 +121,8 @@ class FunnelRunner {
     final Set<String> ticked = !approve
         ? const <String>{}
         : <String>{
-            for (final IssueSnapshot i in issues) ...tickedIds(i.body),
+            for (final IssueSnapshot i in issues)
+              if (i.ownerEdited) ...tickedIds(i.body),
             if (event != null && ours.contains(event.number))
               ...tickedIds(event.body),
           };
@@ -113,6 +143,8 @@ class FunnelRunner {
     if (process) {
       _process(library, review, report);
     }
+
+    _recheck(library, review);
 
     final List<ReviewMeta> waiting = <ReviewMeta>[
       for (final _Item i in review.values) i.meta,
@@ -171,12 +203,17 @@ class FunnelRunner {
     if (!dir.existsSync()) {
       return out;
     }
-    for (final Directory d in dir.listSync().whereType<Directory>()) {
+    for (final Directory d
+        in dir.listSync(followLinks: false).whereType<Directory>()) {
       final String id = d.uri.pathSegments.where((s) => s.isNotEmpty).last;
       final File meta = File('${d.path}/meta.json');
       final File entry = File('${d.path}/entry.md');
-      if (!isReviewId(id) || !meta.existsSync() || !entry.existsSync()) {
-        continue;
+      if (!isReviewId(id) ||
+          !meta.existsSync() ||
+          !entry.existsSync() ||
+          FileSystemEntity.isLinkSync(meta.path) ||
+          FileSystemEntity.isLinkSync(entry.path)) {
+        continue; // Links are never followed: they could point anywhere.
       }
       try {
         final ReviewMeta m = ReviewMeta.fromJson(
@@ -238,9 +275,16 @@ class FunnelRunner {
     if (!inbox.existsSync()) {
       return;
     }
+    final List<FileSystemEntity> all = inbox.listSync(
+      recursive: true,
+      followLinks: false,
+    );
+    // Links are never read: one could point at the runner's secrets.
+    for (final Link l in all.whereType<Link>()) {
+      report.ignored.add('${l.path.substring(root.path.length + 1)} (a link)');
+    }
     final List<File> files =
-        inbox
-            .listSync(recursive: true)
+        all
             .whereType<File>()
             .where((f) => !f.uri.pathSegments.last.startsWith('.'))
             .toList()
@@ -308,6 +352,49 @@ class FunnelRunner {
       for (final File f in taken) {
         f.deleteSync();
       }
+    }
+  }
+
+  /// Re-checks every waiting word from its entry.md, so a fix (or a slip)
+  /// made in funnel/review shows on the list. The id, source and piece stay;
+  /// the versioning-trim note from the first check is kept.
+  void _recheck(List<Entry> library, Map<String, _Item> review) {
+    for (final _Item item in review.values.toList()) {
+      final ReviewMeta old = item.meta;
+      final CheckedPiece p = checkBatch(
+        <Submission>[Submission(old.source, old.piece, item.text)],
+        FunnelKeys(
+          library: library,
+          names: _names,
+          review: <String, String>{
+            for (final _Item i in review.values)
+              if (i.meta.id != old.id) i.meta.slug: i.meta.id,
+          },
+        ),
+      ).single;
+      final ReviewMeta meta = ReviewMeta(
+        id: old.id,
+        slug: p.slug,
+        title: p.entry.title,
+        source: old.source,
+        piece: old.piece,
+        problems: <FunnelProblem>[
+          ...old.problems.where(
+            (x) => x.code == ProblemCode.trimmedAfterVersioning,
+          ),
+          ...p.problems.where(
+            (x) => x.code != ProblemCode.trimmedAfterVersioning,
+          ),
+        ],
+      );
+      final String json = const JsonEncoder.withIndent(
+        '  ',
+      ).convert(meta.toJson());
+      if (!dryRun &&
+          json != const JsonEncoder.withIndent('  ').convert(old.toJson())) {
+        File('${item.dir.path}/meta.json').writeAsStringSync(json);
+      }
+      review[old.id] = _Item(meta, item.dir, item.text);
     }
   }
 
