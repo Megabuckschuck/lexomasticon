@@ -177,17 +177,27 @@ Entry _parse(String source, String id) {
 }
 
 /// No `part_of_speech:`: the `*epicheirema (noun), plural: …*` line under
-/// the title.
+/// the title, or the G-series `*noun* · /ipa/ · …` line.
 String? _posFromLead(List<Section> sections, String title) {
   if (sections.isEmpty || sections.first.heading.isNotEmpty) {
     return null;
   }
-  final RegExpMatch? m = RegExp(
-    '^[*_\\s]*${RegExp.escape(title)}[*_\\s]*\\(([^)]{1,30})\\)',
-    caseSensitive: false,
-  ).firstMatch(sections.first.rawBody.trim());
+  final String lead = sections.first.rawBody.trim();
+  final RegExpMatch? m =
+      RegExp(
+        '^[*_\\s]*${RegExp.escape(title)}[*_\\s]*\\(([^)]{1,30})\\)',
+        caseSensitive: false,
+      ).firstMatch(lead) ??
+      _posBeforeSeparator.firstMatch(lead);
   return m?.group(1)!.trim();
 }
+
+/// `*noun* · …`, `*noun, verb* · …`, `*noun phrase (Spanish)* · …`: a short
+/// italic word group, then a `·`/`•`/`|` separator.
+final RegExp _posBeforeSeparator = RegExp(
+  r'^[*_]+([a-z][a-z ,./()-]{0,39}?)[*_]+[ \t]*[·•|]',
+  caseSensitive: false,
+);
 
 /// `Elementary Definition: ` before the first of four numbered definitions.
 final RegExp _levelLabel = RegExp(

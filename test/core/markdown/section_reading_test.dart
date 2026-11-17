@@ -362,4 +362,79 @@ void main() {
       '[7 *eager*, 8 earnest]',
     );
   });
+
+  group('continuumLine', () {
+    test('plain ranked trail (Epicheirema template): rank, word, seed', () {
+      final Entry e = _entry(
+        '## Lexomasticon continuum\n(1) Peckish → (4) Appetitive → **(7) Hungry** → (9) Ravenous',
+        id: 'hungry',
+      );
+      final List<ContinuumStop> stops = continuumLine(e.sections.single, e);
+      expect(stops.map((s) => s.rank), <int?>[1, 4, 7, 9]);
+      expect(stops.map((s) => s.link.target), <String>[
+        'Peckish',
+        'Appetitive',
+        'Hungry',
+        'Ravenous',
+      ]);
+      expect(stops.where((s) => s.seed).single.rank, 7);
+    });
+
+    test('linked ranked trail keeps the rank before each link', () {
+      final Entry e = _entry(
+        '## Lexomasticon continuum\n(1) [[peckish]] → **(7) [[hungry]]** → (12) [[famished|Famished]]',
+        id: 'hungry',
+      );
+      final List<ContinuumStop> stops = continuumLine(e.sections.single, e);
+      expect(stops.map((s) => s.rank), <int?>[1, 7, 12]);
+      expect(stops.map((s) => s.label), <String>[
+        'peckish',
+        'hungry',
+        'Famished',
+      ]);
+      expect(stops.map((s) => s.seed), <bool>[false, true, false]);
+    });
+
+    test(
+      'bulleted 1–15 trail (G-series): one stop per bullet, seed at (7)',
+      () {
+        final Entry e = parseEntry(
+          File('test/fixtures/corpus/g-series-gamut.md').readAsStringSync(),
+          fileName: 'g-series-gamut.md',
+        );
+        final Section line = e.sections.firstWhere(
+          (s) => roleOf(s) == SectionRole.continuumTrail,
+        );
+        final List<ContinuumStop> stops = continuumLine(line, e);
+        expect(stops.map((s) => s.rank), <int?>[
+          for (int i = 1; i <= 15; i++) i,
+        ]);
+        expect(stops.map((s) => s.label).take(8), <String>[
+          'speck',
+          'fragment',
+          'sliver',
+          'subset',
+          'band',
+          'register',
+          'gamut',
+          'range',
+        ]);
+        expect(stops.where((s) => s.seed).single.rank, 7);
+        expect(
+          continuumTokens(line, e).where((t) => t.active).single.label,
+          'gamut',
+        );
+      },
+    );
+
+    test('unranked linked trail: ranks are null', () {
+      final Entry e = _entry(
+        '## Continuum Trail\n* [[rhetoric-core]] -> [[epicheirema]]',
+      );
+      expect(continuumLine(e.sections.single, e).map((s) => s.rank), <int?>[
+        null,
+        null,
+      ]);
+    });
+  });
 }

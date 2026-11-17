@@ -375,30 +375,73 @@ final RegExp _seedNote = RegExp(r'\(\s*active seed\s*\)', caseSensitive: false);
 final RegExp _tokenTrim = RegExp(r'^[\s\[\]*_]+|[\s\[\]*_]+$');
 
 /// `(7) Hungry` in the Epicheirema template: the rank is shown, not looked up.
-final RegExp _rankPrefix = RegExp(r'^\(\d{1,2}\)\s*');
+final RegExp _rankPrefix = RegExp(r'^\((\d{1,2})\)\s*');
 
-/// The trail's stops in order. Links when the trail uses `[[links]]`;
-/// otherwise the text split on its arrows (`->`, `→`, `──►`, `=>`).
-List<TrailToken> continuumTokens(Section section, Entry current) {
+/// One stop of a continuum line, with the rank the template gives it.
+class ContinuumStop {
+  const ContinuumStop(this.rank, this.link, this.label, {this.seed = false});
+
+  /// `7` for `(7) Hungry`; null when the line has no ranks.
+  final int? rank;
+  final LinkRef link;
+  final String label;
+
+  /// The entry's own word.
+  final bool seed;
+}
+
+/// A rank right before a link: `(7) ` or `**(7) ` at the end of the text.
+final RegExp _rankBefore = RegExp(r'\((\d{1,2})\)[\s*_]*$');
+
+/// The trail's stops in order, each with its rank. Links when the trail uses
+/// `[[links]]`; otherwise the text split on its arrows (`->`, `→`, `──►`,
+/// `=>`). Shared by The Works (tokens) and the word funnel (seed rank).
+List<ContinuumStop> continuumLine(Section section, Entry current) {
   final Set<String> self = <String>{
     normalizeKey(current.id),
     normalizeKey(current.title),
   };
   final List<MdRun> runs = <MdRun>[for (final b in section.blocks) ...b.runs];
-  final List<TrailToken> tokens = <TrailToken>[];
+  final List<ContinuumStop> stops = <ContinuumStop>[];
   if (runs.any((r) => r.link != null)) {
-    for (final MdRun r in runs) {
-      if (r.link case final LinkRef link) {
-        tokens.add(
-          TrailToken(
-            r.text,
-            link,
-            active: self.contains(normalizeKey(link.target)),
-          ),
-        );
+    for (final MdBlock b in section.blocks) {
+      final StringBuffer before = StringBuffer();
+      bool linked = false;
+      for (final MdRun r in b.runs) {
+        if (r.link case final LinkRef link) {
+          final String? rank = _rankBefore.firstMatch('$before')?.group(1);
+          stops.add(
+            ContinuumStop(
+              rank == null ? null : int.parse(rank),
+              link,
+              r.text,
+              seed: self.contains(normalizeKey(link.target)),
+            ),
+          );
+          before.clear();
+          linked = true;
+        } else {
+          before.write(r.text);
+        }
+      }
+      // A bullet with no link (`* **(7) gamut**`): the seed, as plain text.
+      final String text = '$before'.replaceAll(_tokenTrim, '');
+      final RegExpMatch? m = linked ? null : _rankPrefix.firstMatch(text);
+      if (m != null) {
+        final String word = text.substring(m.end).trim();
+        if (word.isNotEmpty) {
+          stops.add(
+            ContinuumStop(
+              int.parse(m[1]!),
+              LinkRef(word, word),
+              word,
+              seed: self.contains(normalizeKey(word)),
+            ),
+          );
+        }
       }
     }
-    return tokens;
+    return stops;
   }
   // One line per block; a line break continues the trail.
   final String text = <String>[
@@ -413,17 +456,26 @@ List<TrailToken> continuumTokens(Section section, Entry current) {
     if (label.isEmpty) {
       continue;
     }
+    final String? rank = _rankPrefix.firstMatch(label)?.group(1);
     final String word = label.replaceFirst(_rankPrefix, '');
-    tokens.add(
-      TrailToken(
-        label,
+    stops.add(
+      ContinuumStop(
+        rank == null ? null : int.parse(rank),
         LinkRef(word, label),
-        active: marked || self.contains(normalizeKey(word)),
+        label,
+        seed: marked || self.contains(normalizeKey(word)),
       ),
     );
   }
-  return tokens;
+  return stops;
 }
+
+/// The trail's stops for display: see [continuumLine].
+List<TrailToken> continuumTokens(Section section, Entry current) =>
+    <TrailToken>[
+      for (final ContinuumStop s in continuumLine(section, current))
+        TrailToken(s.label, s.link, active: s.seed),
+    ];
 
 MdRun _retext(MdRun r, String text) =>
     MdRun(text, bold: r.bold, italic: r.italic, link: r.link);

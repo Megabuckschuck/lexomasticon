@@ -11,77 +11,15 @@
 
 import 'dart:io';
 
-import 'package:lexomasticon/core/markdown/entry_parser.dart';
-import 'package:lexomasticon/core/markdown/front_matter.dart';
-import 'package:lexomasticon/features/corpus/domain/corpus_import.dart';
-import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/corpus/data/corpus_discovery.dart';
+
+export 'package:lexomasticon/features/corpus/data/corpus_discovery.dart'
+    show CorpusPlan;
 
 const String corpusDir = 'assets/corpus';
 
-final List<RegExp> _denied = <RegExp>[
-  RegExp(
-    r'^(README|TEMPLATE|CLAUDE|PROJECT_CONTEXT)\.md$',
-    caseSensitive: false,
-  ),
-  // The client's template doc, under any name (e.g. Lexomasticon-entry-template.md).
-  RegExp(r'template\.md$', caseSensitive: false),
-  RegExp(r'^test-file-.*\.md$', caseSensitive: false),
-  RegExp(r'^text-file-.*\.md$', caseSensitive: false),
-];
-
-class CorpusPlan {
-  /// Asset slug → root source file.
-  final Map<String, File> included = <String, File>{};
-  final List<String> skipped = <String>[];
-
-  /// Typed root files included despite a misspelt extension (`,md`, none);
-  /// listed so the client can rename them.
-  final List<String> nearMisses = <String>[];
-}
-
-bool _hasType(String source) {
-  final FrontMatter fm = splitFrontMatter(cleanLines(source));
-  return fm.data?.containsKey('type') ??
-      (!fm.isPresent && kEntryLabel.hasMatch(source));
-}
-
 /// Decides which root files belong in the corpus. Reads, never writes.
-CorpusPlan planCorpus(Directory root) {
-  final CorpusPlan plan = CorpusPlan();
-  final List<File> files = root.listSync().whereType<File>().toList()
-    ..sort((a, b) => a.path.compareTo(b.path));
-  for (final File file in files) {
-    final String name = file.uri.pathSegments.last;
-    if (name.startsWith('.')) {
-      continue;
-    }
-    // `.md`, its common slips (`,md`, `.MD`, `.markdown`) or no extension.
-    final bool candidate =
-        kMarkdownExtension.hasMatch(name) || !name.contains('.');
-    if (!candidate) {
-      continue;
-    }
-    if (_denied.any((r) => r.hasMatch(name)) || !_hasType(_read(file))) {
-      if (name.endsWith('.md')) {
-        plan.skipped.add(name);
-      }
-      continue;
-    }
-    if (!name.endsWith('.md')) {
-      plan.nearMisses.add(name);
-    }
-    plan.included[slugForFileName(name)] = file;
-  }
-  return plan;
-}
-
-String _read(File file) {
-  try {
-    return file.readAsStringSync();
-  } on FileSystemException {
-    return '';
-  }
-}
+CorpusPlan planCorpus(Directory root) => discoverCorpus(root);
 
 /// Paths in [corpusDir] that differ from [plan]: missing, changed or stale.
 List<String> corpusDrift(CorpusPlan plan, Directory root) {

@@ -3,6 +3,7 @@
 
 import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/corpus/domain/versioning_trim.dart';
 
 /// A file the user picked. [source] is null when it couldn't be read as text.
 typedef PickedFile = ({String name, String? source});
@@ -160,7 +161,9 @@ ImportPlan planImport(
       continue;
     }
     final List<String> parts = splitBulkFile(source);
-    for (final String part in parts) {
+    for (final String raw in parts) {
+      // Nothing after the versioning block (AI chatter), per entry.
+      final String part = trimAfterVersioning(raw).text;
       Entry entry = parseEntry(part, fileName: base);
       if (parts.length > 1) {
         // Bulk file: each entry is named by its own title.

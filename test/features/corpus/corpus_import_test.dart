@@ -75,6 +75,34 @@ void main() {
   });
 
   group('planImport', () {
+    test('keeps nothing after the versioning block, per entry', () {
+      const String versioning =
+          '\n### versioning\n* **Lexomasticon Edition**: 1.4\n';
+      final ImportPlan plan = planImport(
+        <PickedFile>[
+          (
+            name: 'one.md',
+            source: '${_entry('one')}$versioning\nWant another word?\n',
+          ),
+          (
+            name: 'bulk.md',
+            source:
+                '${_entry('alpha')}$versioning\nShall I go on?\n\n'
+                '${_entry('beta')}$versioning\nDone!\n',
+          ),
+        ],
+        saved: const <String, String>{},
+        existingIds: const <String>{},
+      );
+      expect(
+        plan.writes.keys,
+        unorderedEquals(<String>['one', 'alpha', 'beta']),
+      );
+      for (final String text in plan.writes.values) {
+        expect(text.trimRight(), endsWith('**Lexomasticon Edition**: 1.4'));
+      }
+    });
+
     test('reports added, updated, unchanged and rejected files', () {
       final ImportPlan plan = planImport(
         <PickedFile>[

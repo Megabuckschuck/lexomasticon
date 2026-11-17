@@ -62,4 +62,16 @@ void main() {
       containsAll(<String>['missing: word-one.md', 'missing: typo.md']),
     );
   });
+
+  test('entries under funnel/ are never synced (inbox and review)', () {
+    final dir = Directory.systemTemp.createTempSync('corpus_sync_funnel');
+    addTearDown(() => dir.deleteSync(recursive: true));
+    const typed = '---\ntype: lexical_seed\n---\n# w\n';
+    File('${dir.path}/word.md').writeAsStringSync(typed);
+    for (final sub in <String>['funnel', 'funnel/inbox', 'funnel/review/r1']) {
+      Directory('${dir.path}/$sub').createSync(recursive: true);
+      File('${dir.path}/$sub/waiting.md').writeAsStringSync(typed);
+    }
+    expect(planCorpus(dir).included.keys, <String>['word']);
+  });
 }

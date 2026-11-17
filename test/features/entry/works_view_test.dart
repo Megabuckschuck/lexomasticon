@@ -108,6 +108,7 @@ CorpusIndex _withFixtures() => CorpusIndex(<Entry>[
     'level-sections',
     'dense-obsidian',
     'seed-continuum',
+    'g-series-gamut',
   ])
     parseEntry(
       File('test/fixtures/corpus/$name.md').readAsStringSync(),
@@ -267,6 +268,50 @@ void main() {
       find.descendant(of: trail, matching: find.byKey(UiKeys.link('lying'))),
     );
     expect(_title(tester), 'lying');
+  });
+
+  testWidgets('G-series: Surface part of speech; bulleted trail in order', (
+    tester,
+  ) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(_withFixtures()),
+    );
+    await _search(tester, 'gamut');
+    expect(
+      tester.widget<Text>(find.byKey(UiKeys.entryPartOfSpeech)).data,
+      _copy.partOfSpeechLine('gamut', 'noun'),
+    );
+    await _openWorks(tester);
+    final trail = find.byKey(UiKeys.continuumTrail);
+    expect(
+      find.descendant(of: trail, matching: find.text(_copy.trailArrow)),
+      findsNWidgets(14),
+    );
+    final seed = tester.widget<Text>(
+      find.descendant(of: trail, matching: find.text('gamut')),
+    );
+    expect(seed.style!.color, _colors.entryHeadword);
+    for (final String w in <String>['speck', 'range', 'totality']) {
+      expect(
+        find.descendant(of: trail, matching: find.byKey(UiKeys.link(w))),
+        findsOneWidget,
+        reason: w,
+      );
+    }
+    final double speck = tester
+        .getTopLeft(find.descendant(of: trail, matching: find.text('speck')))
+        .dx;
+    final double range = tester
+        .getTopLeft(find.descendant(of: trail, matching: find.text('range')))
+        .dy;
+    final double seedY = tester
+        .getTopLeft(find.descendant(of: trail, matching: find.text('gamut')))
+        .dy;
+    // Reading order: speck first; range on the seed's line or after it.
+    expect(speck, isNonNegative);
+    expect(range, greaterThanOrEqualTo(seedY));
   });
 
   testWidgets('the Surface family box links open their word in The Works', (
