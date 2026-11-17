@@ -1,9 +1,7 @@
-markdown
 
-```
 ---
 type: dictionary-seed
-word: ~~jack~~
+word: jack
 matrix: 15-seed-continuum
 baseline_weight: 7
 status: verified-lexomasticon-core
