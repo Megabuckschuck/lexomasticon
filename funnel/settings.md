@@ -1,0 +1,12 @@
+# Funnel settings
+
+Change the number below to set how many new words each run adds to
+funnel/next-words.md.
+
+Next list limit: 50
+
+Names keep their capital letter. Words that have their own entry marked
+`is_proper_noun: true` count already; add other names below, separated by
+commas (for example: Names: Gambrinus, Guido of Arezzo).
+
+Names:

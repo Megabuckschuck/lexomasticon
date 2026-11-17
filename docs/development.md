@@ -179,6 +179,45 @@ on adjacent lines, and translations written as `Mandarin • 论证结构` lines
 as one row per language. Translations always show one line per language,
 the words lined up after the longest language name.
 
+### Word funnel (M6)
+
+The client adds words without hand-checking each file. Everything runs in his
+GitHub repo through `.github/workflows/funnel.yml`; there is no server and no
+AI account.
+
+| Step | What happens | Code |
+|---|---|---|
+| Upload | `.md` files (one word or many) go into `funnel/inbox/`, from Safari (Add file › Upload files) or Working Copy | |
+| Process | Bulk files are split into one entry each, then each entry loses anything after its versioning block (`trimAfterVersioning`, also used by Add words). Each entry gets `funnel/review/<id>/` with `entry.md` (what joins the library), `source.md` (as uploaded) and `meta.json` (problems). `<id>` is `r` + 32 random hex. Inbox files are removed only after their review copies are written | `FunnelRunner`, `checkBatch` |
+| Review list | One "Funnel review" issue (split by size under 60,000 bytes): `- [ ] r<id> · <title>`; blocked words have no box and say "needs fixing". Full problems: `funnel/review/SUMMARY.md` | `review_list.dart` |
+| Approve | The owner ticks a box. Only exact canonical lines with one known id count; the move re-checks every blocking rule, never overwrites a root file and keeps `entry.md` byte for byte | `FunnelRunner._approve` |
+| Reject | Delete the word's `funnel/review/<id>/` folder; the next run drops it from the list | reconcile |
+| Next words | `funnel/next-words.md`: synonyms, antonyms, continuum and related words with no entry yet, capped by `Next list limit:` in `funnel/settings.md` (default 50) | `next_words.dart` |
+
+Blocking (can't be ticked): not a word entry, front matter without `type:` or a
+denied name (the build would skip it, `isCorpusFileName`/`isCorpusSource`, the
+same rules as `tool/sync_corpus.dart`), a word type without definitions, a
+title that isn't a safe file name, a word already in the library. Warnings:
+missing template sections (`kEpicheiremaRequired`, v1.4), seed not at (7) on
+its continuum line (`continuumLine`, one-line or one bullet per stop), links
+to words with no entry, American spelling (`british_spelling.dart`; Australian
+exceptions are a marked empty set until the client confirms), capitals in the
+lexical family links or continuum that aren't names (`capitalsNotNames`; names =
+`is_proper_noun: true` entries plus `Names:` in `funnel/settings.md`), already
+on review, twice in one upload.
+
+The workflow runs on pushes to `main` under `funnel/` and on edits to the
+funnel's own issues by the repo owner. Actions are pinned by commit SHA, one
+run at a time (`concurrency: funnel`), each from a fresh `main`, with a
+rebase-and-retry push. Commits made with the workflow token don't trigger it
+again. By hand:
+
+```bash
+dart run tool/funnel.dart run --dry-run   # what the next run would do
+dart run tool/funnel.dart scan            # funnel/library-scan.md (US spellings, capitals)
+dart run tool/funnel.dart prompt          # funnel/COPILOT-PROMPT.md from hungry.md
+```
+
 ## 5. Testing
 
 `flutter test` runs:

@@ -1,0 +1,24 @@
+# The word funnel
+
+New words come in here, get checked, and wait for your tick before they join the library.
+
+## On the iPad
+
+1. **Add words.** Put one or more `.md` files in `funnel/inbox/`: in Safari, open the folder on
+   GitHub and choose Add file → Upload files, or push them from Working Copy. A file can hold one
+   word or many.
+2. **Wait a minute or two.** Each word is split into its own entry, checked, and listed on the
+   **Funnel review** issue (Issues tab). Words with a problem show what to fix.
+3. **Tick to approve.** Tick a word on the Funnel review issue. It moves to the library and appears
+   in the next build.
+4. **Fix before ticking.** Each waiting word is in `funnel/review/<id>/entry.md`. Edit it in Working
+   Copy and push; it is checked again when you tick it.
+5. **Reject.** Delete the word's `funnel/review/<id>` folder.
+
+## Files here
+
+- `COPILOT-PROMPT.md`: the prompt to give Copilot, with the template and an example entry.
+- `next-words.md`: words your entries mention that have no entry yet. Use it as the next batch.
+- `settings.md`: `Next list limit: 50` sets how many words `next-words.md` lists.
+- `library-scan.md`: one-off list of American spellings in the current library. Nothing is changed
+  automatically.

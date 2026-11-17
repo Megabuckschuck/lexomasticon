@@ -1,0 +1,110 @@
+# The word funnel. Upload entries to funnel/inbox (Safari or Working Copy);
+# tick words on the "Funnel review" issue; ticked words move to the repo root
+# (the library) and appear in the next build. Delete a funnel/review/<id>
+# folder to reject a word. See docs/development.md › Word funnel.
+name: funnel
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'funnel/inbox/**'
+      - 'funnel/review/**'
+      - 'funnel/settings.md'
+  issues:
+    types: [edited]
+
+permissions:
+  contents: write
+  issues: write
+
+# One run at a time, none cancelled: each starts from the newest main.
+concurrency:
+  group: funnel
+  cancel-in-progress: false
+
+jobs:
+  funnel:
+    # Ticks count only from the repo owner, on the funnel's own issues.
+    if: >-
+      github.event_name == 'push' ||
+      (contains(github.event.issue.labels.*.name, 'funnel-review') &&
+       github.event.sender.login == github.repository_owner)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Library branch only
+        if: github.event_name == 'push'
+        run: test "$GITHUB_REF" = "refs/heads/main"
+
+      # actions/checkout v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 0
+
+      # subosito/flutter-action v2.23.0
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2
+        with:
+          flutter-version: '3.41.6'
+          channel: stable
+          cache: true
+
+      - run: flutter pub get
+
+      - name: Run the funnel
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -euo pipefail
+          gh label create funnel-review --color 5319e7 \
+            --description 'Word funnel review list' --force > /dev/null
+          gh issue list --label funnel-review --state open --limit 200 \
+            --json number,body,author > "$RUNNER_TEMP/issues.json"
+          dart run tool/funnel.dart run \
+            --issues "$RUNNER_TEMP/issues.json" \
+            --event "$GITHUB_EVENT_PATH" --owner "$OWNER" \
+            --out "$RUNNER_TEMP/plan.json" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # The funnel folder, and approved words at the root only.
+          git add -A -- funnel ':(glob)*.md'
+          if git diff --cached --quiet; then
+            echo 'Nothing to commit.'
+            exit 0
+          fi
+          git commit -q -m 'funnel: process inbox and ticked words'
+          for attempt in 1 2 3; do
+            if git push -q origin HEAD:main; then exit 0; fi
+            # Files the job didn't stage (e.g. pubspec.lock after pub get)
+            # must not block the rebase.
+            git status --short
+            git pull -q --rebase --autostash origin main
+          done
+          echo 'Push failed three times; the next run will redo this.' >&2
+          exit 1
+
+      - name: Update the review issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          plan="$RUNNER_TEMP/plan.json"
+          count=$(jq '.issues | length' "$plan")
+          for ((i = 0; i < count; i++)); do
+            jq -r ".issues[$i].body" "$plan" > "$RUNNER_TEMP/body.md"
+            title=$(jq -r ".issues[$i].title" "$plan")
+            number=$(jq -r ".issues[$i].number // empty" "$plan")
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --title "$title" --body-file "$RUNNER_TEMP/body.md" > /dev/null
+            else
+              gh issue create --title "$title" --label funnel-review --body-file "$RUNNER_TEMP/body.md" > /dev/null
+            fi
+          done
+          for number in $(jq -r '.close[]' "$plan"); do
+            gh issue close "$number" --comment 'Nothing left on this list.' > /dev/null
+          done
