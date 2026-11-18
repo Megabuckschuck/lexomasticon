@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jabberwock
-h
+
 *jabberwock (noun) • /ˈdʒæb.ə.wɒk/* • **10 Letters • Literary Teratoid • Lexomasticon Continuum Seed: Nonsense Manifestation & Mythic Menace**
 
 ### etymology
