@@ -1,4 +1,4 @@
-`
+
 ---
 type: dictionary-seed
 word: gambroon
