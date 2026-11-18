@@ -9,7 +9,6 @@ date: 2026-11-06
 ---
 
 ## jabberwocky
-h
 *jabberwocky (noun) • /ˈdʒæb.ə.wɒk.i/* • **11 Letters • Abstract Glossolalia • Lexomasticon Continuum Seed: Structural Incoherence & Portmanteau Density**
 
 ### etymology
