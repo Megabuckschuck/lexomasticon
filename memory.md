@@ -1,4 +1,4 @@
-markdown
+
 ## memory
 
 *memory (noun), plural: memories* • **6 Letters • Abstract Noun • Lexomasticon Continuum Seed: Cognition**
