@@ -1,4 +1,4 @@
-markdown
+
 ## non-domination
 
 *non-domination (noun)* • **13 Letters • Abstract Noun • Lexomasticon Continuum Seed: Justice**
