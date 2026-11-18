@@ -170,7 +170,6 @@
 - **Keywords**: St Moritz 1928, Edition ii, Winter Olympics
 - **Data**: ii St. Moritz, Switzerland, February 11-19
 ```
-markdown
 ### 1932a
 - Keywords: Los Angeles 1932, Edition x, Summer Olympics
 - Data: x Los Angeles, California, USA, July 30–August 14
