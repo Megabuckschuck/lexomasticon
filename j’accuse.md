@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: j'accuse
@@ -11,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## j'accuse
-h
+
 *j'accuse (expression / noun) • /ʒæˈkjuːz/* • **8 Letters • Forensic Interpellation • Lexomasticon Continuum Seed: Uncompromising Indictment & Moral Rupture**
 
 ### etymology
