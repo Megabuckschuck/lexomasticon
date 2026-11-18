@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jabot
-h
+
 *jabot (noun) • /ˈʒæb.oʊ/* • **5 Letters • Vestimentary Accoutrement • Lexomasticon Continuum Seed: Ornamental Cascades & Sartorial Preening**
 
 ### etymology
