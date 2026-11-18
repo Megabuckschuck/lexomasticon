@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: jackals
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jackals
-h
+
 *jackals (noun • plural) • /ˈdʒæk.əlz/* • **7 Letters • Canid Pack • Lexomasticon Continuum Seed: Scavenging Pack-Vectors & Opportunistic Harrying**
 
 ### etymology
