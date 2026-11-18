@@ -1,7 +1,4 @@
 
-markdown
-
-```
 ---
 type: dictionary-seed
 word: jackaroo
@@ -12,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jackaroo
-h
+
 *jackaroo (noun / verb) • /ˌdʒæk.ə.ˈruː/* • **8 Letters • Outback Agrarian • Lexomasticon Continuum Seed: Frontier Apprenticeship & Outback Toughening**
 
 ### etymology
