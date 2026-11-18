@@ -1,7 +1,4 @@
 
-markdown
-
-```
 ---
 type: dictionary-seed
 word: jabalí
