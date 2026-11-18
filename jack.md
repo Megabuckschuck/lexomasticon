@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jack
-h
+
 *jack (noun / verb) • /ˈdʒæk/* • **4 Letters • Mechanical Utility • Lexomasticon Continuum Seed: Leveraged Force & Everyman Ubiquity**
 
 ### etymology
