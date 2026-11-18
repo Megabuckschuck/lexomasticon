@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: jacking
@@ -11,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jacking
-h
+
 *jacking (verb / present participle) • /ˈdʒæk.ɪŋ/* • **7 Letters • Dynamic Elevation • Lexomasticon Continuum Seed: Incremental Hoisting & Real-Time Escalation**
 
 ### etymology
