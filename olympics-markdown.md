@@ -1,9 +1,5 @@
 
-```
 ---
-tags: [olympics, history, lexomasticon, o-corpus]
----
-
 # Olympic Corpus Appendix
 
 ### -776
