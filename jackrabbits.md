@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: jackrabbits
@@ -11,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jackrabbits
-h
+
 *jackrabbits (noun • plural) • /ˈdʒæk.ræb.ɪts/* • **11 Letters • Leporid Plurality • Lexomasticon Continuum Seed: Distributed Scattering & Multi-Directional Flight**
 
 ### etymology
