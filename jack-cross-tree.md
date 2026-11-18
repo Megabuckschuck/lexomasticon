@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: jack cross tree
@@ -11,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jack cross tree
-h
+
 *jack cross tree (noun) • /ˈdʒæk ˌkrɒs triː/* • **13 Letters • Naval Framework • Lexomasticon Continuum Seed: Lateral Spreading & Masthead Extension**
 
 ### etymology
