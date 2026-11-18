@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jacent
-h
+
 *jacent (adjective) • /ˈdʒeɪ.sənt/* • **6 Letters • Positional Stasis • Lexomasticon Continuum Seed: Recumbent Inertia & Horizontal Alignment**
 
 ### etymology
