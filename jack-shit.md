@@ -1,7 +1,4 @@
 
-markdown
-
-```
 ---
 type: dictionary-seed
 word: jack shit
@@ -12,7 +9,7 @@ date: 2026-11-05
 ---
 
 ## jack shit
-h
+
 *jack shit (noun / idiom) • /ˈdʒæk ˌʃɪt/* • **8 Letters • Vulgar Vacuum • Lexomasticon Continuum Seed: Absolute Naught & Null Return**
 
 ### etymology
