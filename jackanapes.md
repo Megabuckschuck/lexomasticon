@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: jackanapes
@@ -11,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jackanapes
-h
+
 *jackanapes (noun) • /ˈdʒæk.ə.neɪps/* • **10 Letters • Impertinent Persona • Lexomasticon Continuum Seed: Fop Insolence & Simian Mimicry**
 
 ### etymology
