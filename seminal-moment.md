@@ -116,7 +116,7 @@ Compound formed from **seminal** (15th-century borrowing via Old French *seminal
 * **(15)** [[epoch]]
 
 ### discovery value
-**Latin `Sēmen` ("Seed") & Historical Catalyst Anchor** — Literally means a "seed-bearing moment," making it an apt thematic keystone for your entire Lexomasticon project.
+**Latin `Sēmen` ("Seed") & Historical Catalyst Anchor** — Literally means a "seed-bearing moment," making it an apt thematic keystone for this Lexomasticon project.
 
 ---
 
