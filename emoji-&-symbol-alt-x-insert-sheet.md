@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: lexomasticon-reference
 title: Emoji & Symbol Alt+X Insert Sheet
