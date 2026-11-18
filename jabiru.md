@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jabiru
-h
+
 *jabiru (noun) • /ˌdʒæb.ɪ.ˈruː/* • **6 Letters • Avian Stork • Lexomasticon Continuum Seed: Volumetric Stature & Wetland Vigilance**
 
 ### etymology
