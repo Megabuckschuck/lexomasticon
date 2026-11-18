@@ -1,5 +1,4 @@
 
-```
 ---
 type: dictionary-seed
 word: filiopietistic
