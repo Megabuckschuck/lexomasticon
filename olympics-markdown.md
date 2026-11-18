@@ -170,3 +170,211 @@
 - **Keywords**: St Moritz 1928, Edition ii, Winter Olympics
 - **Data**: ii St. Moritz, Switzerland, February 11-19
 ```
+markdown
+### 1932a
+- Keywords: Los Angeles 1932, Edition x, Summer Olympics
+- Data: x Los Angeles, California, USA, July 30–August 14
+
+### 1932b
+- Keywords: Lake Placid 1932, Edition iii, Winter Olympics
+- Data: iii Lake Placid, New York, USA, February 4–15
+
+### 1936a
+- Keywords: Berlin 1936, Edition xi, Summer Olympics
+- Data: xi Berlin, Germany, August 1–16
+
+### 1936b
+- Keywords: Garmisch-Partenkirchen 1936, Edition iv, Winter Olympics
+- Data: iv Garmisch-Partenkirchen, Germany, February 6–16
+
+### 1940a
+- Keywords: Tokyo Helsinki 1940, Edition xii, Cancelled Olympics, WW2
+- Data: xii Tokyo, Japan / Helsinki, Finland, CANCELLED (WW2)
+
+### 1940b
+- Keywords: Sapporo St Moritz Garmisch 1940, Edition v, Cancelled Winter Olympics, WW2
+- Data: v Sapporo, Japan / St. Moritz, Switzerland / Garmisch-Partenkirchen, Germany, CANCELLED (WW2)
+
+### 1944a
+- Keywords: London 1944, Edition xiii, Cancelled Olympics, WW2
+- Data: xiii London, England, CANCELLED (WW2)
+
+### 1944b
+- Keywords: Cortina d'Ampezzo 1944, Edition vi, Cancelled Winter Olympics, WW2
+- Data: vi Cortina d'Ampezzo, Italy, CANCELLED (WW2)
+
+### 1948a
+- Keywords: London 1948, Edition xiv, Summer Olympics
+- Data: xiv London, England, July 29–August 14
+
+### 1948b
+- Keywords: St Moritz 1948, Edition v, Winter Olympics
+- Data: v St. Moritz, Switzerland, January 30–February 8
+
+### 1952a
+- Keywords: Helsinki 1952, Edition xv, Summer Olympics
+- Data: xv Helsinki, Finland, July 19–August 3
+
+### 1952b
+- Keywords: Oslo 1952, Edition vi, Winter Olympics
+- Data: vi Oslo, Norway, February 14–25
+
+### 1956a
+- Keywords: Melbourne Stockholm 1956, Edition xvi, Summer Olympics
+- Data: xvi Melbourne, Australia, November 22–December 8 (Equestrian events in Stockholm, Sweden, June 10–17)
+
+### 1956b
+- Keywords: Cortina d'Ampezzo 1956, Edition vii, Winter Olympics
+- Data: vii Cortina d'Ampezzo, Italy, January 26–February 5
+
+### 1960a
+- Keywords: Rome 1960, Edition xvii, Summer Olympics
+- Data: xvii Rome, Italy, August 25–September 11
+
+### 1960b
+- Keywords: Squaw Valley 1960, Edition viii, Winter Olympics
+- Data: viii Squaw Valley, California, USA, February 18–28
+
+### 1964a
+- Keywords: Tokyo 1964, Edition xviii, Summer Olympics
+- Data: xviii Tokyo, Japan, October 10–24
+
+### 1964b
+- Keywords: Innsbruck 1964, Edition ix, Winter Olympics
+- Data: ix Innsbruck, Austria, January 29–February 9
+
+### 1968a
+- Keywords: Mexico City 1968, Edition xix, Summer Olympics
+- Data: xix Mexico City, Mexico, October 12–27
+
+### 1968b
+- Keywords: Grenoble 1968, Edition x, Winter Olympics
+- Data: x Grenoble, France, February 6–18
+
+### 1972a
+- Keywords: Munich 1972, Edition xx, Summer Olympics
+- Data: xx Munich, West Germany, August 26–September 11
+
+### 1972b
+- Keywords: Sapporo 1972, Edition xi, Winter Olympics
+- Data: xi Sapporo, Japan, February 3–13
+
+### 1976a
+- Keywords: Montreal 1976, Edition xxi, Summer Olympics
+- Data: xxi Montreal, Quebec, Canada, July 17–August 1
+
+### 1976b
+- Keywords: Innsbruck 1976, Edition xii, Winter Olympics
+- Data: xii Innsbruck, Austria, February 4–15
+
+### 1980a
+- Keywords: Moscow 1980, Edition xxii, Summer Olympics
+- Data: xxii Moscow, Soviet Union, July 19–August 3
+
+### 1980b
+- Keywords: Lake Placid 1980, Edition xiii, Winter Olympics
+- Data: xiii Lake Placid, New York, USA, February 13–24
+
+### 1984a
+- Keywords: Los Angeles 1984, Edition xxiii, Summer Olympics
+- Data: xxiii Los Angeles, California, USA, July 28–August 12
+
+### 1984b
+- Keywords: Sarajevo 1984, Edition xiv, Winter Olympics
+- Data: xiv Sarajevo, Yugoslavia, February 8–19
+
+### 1988a
+- Keywords: Seoul 1988, Edition xxiv, Summer Olympics
+- Data: xxiv Seoul, South Korea, September 17–October 2
+
+### 1988b
+- Keywords: Calgary 1988, Edition xv, Winter Olympics
+- Data: xv Calgary, Alberta, Canada, February 13–28
+
+### 1992a
+- Keywords: Barcelona 1992, Edition xxv, Summer Olympics
+- Data: xxv Barcelona, Spain, July 25–August 9
+
+### 1992b
+- Keywords: Albertville 1992, Edition xvi, Winter Olympics
+- Data: xvi Albertville, France, February 8–23
+
+### 1994
+- Keywords: Lillehammer 1994, Edition xvii, Winter Olympics, Schedule Shift
+- Data: xvii Lillehammer, Norway, February 12–27
+
+### 1996
+- Keywords: Atlanta 1996, Edition xxvi, Summer Olympics, Centennial Games
+- Data: xxvi Atlanta, Georgia, USA, July 19–August 4
+
+### 1998
+- Keywords: Nagano 1998, Edition xviii, Winter Olympics
+- Data: xviii Nagano, Japan, February 7–22
+
+### 2000
+- Keywords: Sydney 2000, Edition xxvii, Summer Olympics
+- Data: xxvii Sydney, Australia, September 15–October 1
+
+### 2002
+- Keywords: Salt Lake City 2002, Edition xix, Winter Olympics
+- Data: xix Salt Lake City, Utah, USA, February 8–24
+
+### 2004
+- Keywords: Athens 2004, Edition xxviii, Summer Olympics
+- Data: xxviii Athens, Greece, August 13–29
+
+### 2006
+- Keywords: Turin 2006, Edition xx, Winter Olympics
+- Data: xx Turin, Italy, February 10–26
+
+### 2008
+- Keywords: Beijing 2008, Edition xxix, Summer Olympics
+- Data: xxix Beijing, China, August 8–24
+
+### 2010
+- Keywords: Vancouver 2010, Edition xxi, Winter Olympics
+- Data: xxi Vancouver, British Columbia, Canada, February 12–28
+
+### 2012
+- Keywords: London 2012, Edition xxx, Summer Olympics
+- Data: xxx London, England, July 27–August 12
+
+### 2014
+- Keywords: Sochi 2014, Edition xxii, Winter Olympics
+- Data: xxii Sochi, Russia, February 7–23
+
+### 2016
+- Keywords: Rio de Janeiro 2016, Edition xxxi, Summer Olympics
+- Data: xxxi Rio de Janeiro, Brazil, August 5–21
+
+### 2018
+- Keywords: PyeongChang 2018, Edition xxiii, Winter Olympics
+- Data: xxiii PyeongChang, South Korea, February 9–25
+
+### 2020
+- Keywords: Tokyo 2020, Edition xxxii, Summer Olympics, Postponed 2021
+- Data: xxxii Tokyo, Japan, July 23–August 8, 2021 (Postponed from 2020 due to COVID-19)
+
+### 2022
+- Keywords: Beijing 2022, Edition xxiv, Winter Olympics
+- Data: xxiv Beijing, China, February 4–20
+
+### 2024
+- Keywords: Paris 2024, Edition xxxiii, Summer Olympics
+- Data: xxxiii Paris, France, July 26–August 11
+
+### 2026
+- Keywords: Milano Cortina 2026, Edition xxv, Winter Olympics
+- Data: xxv Milan and Cortina d'Ampezzo, Italy, February 6–22
+
+### 2028
+- Keywords: Los Angeles 2028, Edition xxxiv, Summer Olympics
+- Data: xxxiv Los Angeles, California, USA, July 14–30
+
+### 2030
+- Keywords: French Alps 2030, Edition xxvi, Winter Olympics
+- Data: xxvi French Alps, France, February 1–17
+
+### 2032
+- Keywords: Brisbane 2032, Edition xxxv, Summer Olympics
+- Data: xxxv Brisbane, Queensland, Australia, July 23–August 8
