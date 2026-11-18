@@ -1,4 +1,4 @@
-markdown
+
 ## legitimacy
 
 *legitimacy (noun)* • **10 Letters • Abstract Noun • Lexomasticon Continuum Seed: Authority**
