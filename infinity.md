@@ -1,4 +1,4 @@
-markdown
+
 ## infinity
 
 *infinity (noun), plural: infinities* • **8 Letters • Abstract Noun • Lexomasticon Continuum Seed: Temporality**
