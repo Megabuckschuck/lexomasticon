@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: excitable
