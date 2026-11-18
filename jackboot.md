@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: jackboot
@@ -11,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jackboot
-h
+
 *jackboot (noun / adjective) • /ˈdʒæk.buːt/* • **8 Letters • Autocratic Instrument • Lexomasticon Continuum Seed: Totalitarian Coercion & Heavy Stomp**
 
 ### etymology
