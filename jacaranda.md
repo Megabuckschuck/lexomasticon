@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: jacaranda
@@ -11,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jacaranda
-h
+
 *jacaranda (noun) • /ˌdʒæk.ə.ˈræn.də/* • **9 Letters • Botanical Splendour • Lexomasticon Continuum Seed: Violet Efflorescence & Canopy Saturation**
 
 ### etymology
