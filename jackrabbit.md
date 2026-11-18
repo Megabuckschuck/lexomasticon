@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: jackrabbit
@@ -11,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jackrabbit
-h
+
 *jackrabbit (noun) • /ˈdʒæk.ræb.ɪt/* • **10 Letters • Leporid Vector • Lexomasticon Continuum Seed: Arid Haste & Elastic Leaping**
 
 ### etymology
