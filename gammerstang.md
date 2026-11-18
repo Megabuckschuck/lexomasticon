@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: gammerstang
