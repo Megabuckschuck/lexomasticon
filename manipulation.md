@@ -1,4 +1,4 @@
-markdown
+
 ## manipulation
 
 *manipulation (noun), plural: manipulations* • **12 Letters • Abstract Noun • Lexomasticon Continuum Seed: Stratagem**
