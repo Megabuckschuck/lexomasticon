@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jabalí
-h
+
 *jabalí (noun) • /xæ.βæ.ˈli/* • **6 Letters • Zoological Substantive • Lexomasticon Continuum Seed: Feral Density & Territorial Rupture**
 
 ### etymology
