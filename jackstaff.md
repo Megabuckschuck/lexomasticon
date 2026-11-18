@@ -1,7 +1,4 @@
 
-markdown
-
-```
 ---
 type: dictionary-seed
 word: jackstaff
@@ -12,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jackstaff
-h
+
 *jackstaff (noun) • /ˈdʒæk.stæf/* • **9 Letters • Nautical Semiotics • Lexomasticon Continuum Seed: Bowsprit Indicator & Identity Proclamation**
 
 ### etymology
