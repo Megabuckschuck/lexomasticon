@@ -1,4 +1,4 @@
-markdown
+
 ## facetious
 
 *facetious (adjective)* • **9 Letters • Qualitative Adjective • Lexomasticon Continuum Seed: Irony**
