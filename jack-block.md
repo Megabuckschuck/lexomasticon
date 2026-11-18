@@ -1,6 +1,4 @@
-markdown
 
-```
 ---
 type: dictionary-seed
 word: jack block
@@ -11,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## jack block
-h
+
 *jack block (noun) • /ˈdʒæk ˌblɒk/* • **10 Letters • Nautical Rigging • Lexomasticon Continuum Seed: Pulley Transit & Topmast Security**
 
 ### etymology
