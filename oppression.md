@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: oppression
@@ -9,7 +9,6 @@ date: 2026-11-06
 ---
 
 ## ## oppression
-h
 *oppression (noun) • /əˈprɛʃən/ • 10 Letters • Restraint Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
