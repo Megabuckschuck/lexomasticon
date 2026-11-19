@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: otrovert
@@ -9,7 +9,7 @@ date: 2026-11-05
 ---
 
 ## otrovert
-h
+
 *otrovert (noun) • /ˈɒt.rəʊ.vɜːt/* • **8 Letters • Rhetorical Noun • Lexomasticon Continuum Seed: Identity, Deliberate Variance & Expression**
 
 ### etymology
