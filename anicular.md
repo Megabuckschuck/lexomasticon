@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## anicular
-h
 *anicular (adjective) • /əˈnɪk.jə.lər/* • **8 Letters • Somatic Adjective • Lexomasticon Continuum Seed: Behavioral Patterns & Chronological Maturity**
 
 ### etymology
