@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## ubermensch
-h
+
 *ubermensch (noun) • /ˈuːbərmɛntʃ/ • 10 Letters • Transcendence Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
