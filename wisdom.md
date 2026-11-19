@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## wisdom
-h
+
 *wisdom (noun) • /ˈwɪzdəm/ • 6 Letters • Synthesis Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
