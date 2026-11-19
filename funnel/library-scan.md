@@ -1,6 +1,6 @@
 # Library scan: American spellings and capitals
 
-A list to fix by hand in each word file; nothing has been changed. 103 of 108 words have American spellings; 101 of 108 words have capitals that are not names (in the lexical family links or the continuum line). If one of those is a name, add it to the Names line in funnel/settings.md.
+A list to fix by hand in each word file; nothing has been changed. 188 of 204 words have American spellings; 143 of 204 words have capitals that are not names (in the lexical family links or the continuum line). If one of those is a name, add it to the Names line in funnel/settings.md.
 
 ## k-g-mountains
 - specialized → specialised
@@ -68,13 +68,6 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 ## advanced-continuum-frameworks
 - behavior → behaviour
 - realized → realised
-
-## agorasia
-- localized → localised
-- regularizing → regularising
-- behavioral → behavioural
-- organization → organisation
-- capitals: Somnolence, Torpor, Latent, Hibernal, Comatose, Soporific, Vigilant, Aroused, Aware, Abdormition, Somnolent, Torpid
 
 ## aieu
 - idealized → idealised
@@ -285,6 +278,11 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - stabilization → stabilisation
 - capitals: Tremor, Microseism, Resonance, Harmonic, Oscillation, Paroxysm, Cataclysm, Bidiurnal-Seismic-Pulse
 
+## borderline
+- gray → grey
+- neighbor → neighbour
+- center → centre
+
 ## brevity
 - optimization → optimisation
 - minimizing → minimising
@@ -309,6 +307,14 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - rigor → rigour
 - center → centre
 - capitals: Determinism, Sequence, Dependency, Impact, Origin, Consequence, Chaos, Coincidence, Correlation, Causality, Inevitability, Absolute
+
+## chortle
+- vocalization → vocalisation
+- characterized → characterised
+- signaling → signalling
+- humor → humour
+- recognized → recognised
+- capitals: Chortle, Chortled, Chortling, Chortler, Snicker, Titter, Chuckle, Giggle, Cackle, Guffaw, Smirk, Simper, Snigger, Tee-Hee, Belly-Laugh, Howl, Roar, Convulse
 
 ## chuchotage
 - vocalize → vocalise
@@ -379,6 +385,14 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - initialization → initialisation
 - capitals: Literal, Distorted, Phantom, Simulation, Illusion
 
+## droll
+- humor → humour
+- theater → theatre
+- center → centre
+- humorless → humourless
+- honors → honours
+- capitals: Droll, Drolly, Drollness, Drollery, Grave, Deadpan, Wry, Whimsical, Farcical, Absurd, Solemn, Matter-Of-Fact, Dry, Quizzical, Quirky, Comical, Zany, Burlesque, Slapstick, Absurdist-Bedlam
+
 ## duration
 - analyze → analyse
 - center → centre
@@ -392,6 +406,12 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - center → centre
 - behavioral → behavioural
 - capitals: Obligation, Responsibility, Liability, Mandate, Accountability, Allegiance, Volatility, Option, Preference, Duties, Absolute
+
+## endonymic
+- standardized → standardised
+- analyze → analyse
+- prioritizes → prioritises
+- capitals: Endonym, Endonymic, Endonymically, Endonymy, Exonym, Toponym, Demonym, Autonym, Vernacular, Sovereignty, Colonial-Imposition, Exonymic, Transliterated, Autonymic, Vernacular-Standard, Sovereign-Gazetteer
 
 ## epicheirema
 - edema → oedema
@@ -426,6 +446,11 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - skepticism → scepticism
 - capitals: Verification, Empiricism, Testimony, Fact, Epistemology, Corroboration, Manifestation
 
+## excitable
+- behavioral → behavioural
+- fibers → fibres
+- capitals: Excite, Excitable, Excitably, Excitability, Excitement, Placid, Alert, Lively, Volatile, Frenzied, Manic, Phlegmatic, High-Strung
+
 ## exploitation
 - utilization → utilisation
 - maximize → maximise
@@ -448,9 +473,242 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - analyze → analyse
 - capitals: Irony, Subversion, Parody, Satire, Logomachy, Sophism
 
+## filiopietistic
+- specialized → specialised
+- characterized → characterised
+- favor → favour
+
+## filipendulous
+- specialized → specialised
+- favor → favour
+
 ## full-experience-aet1
 - generalized → generalised
 - color → colour
+
+## gambrinous
+- specialized → specialised
+- characterized → characterised
+- centered → centred
+- humor → humour
+- capitals: Gambrinus
+
+## gambroon
+- specialized → specialised
+- fibers → fibres
+- traveler → traveller
+- artifact → artefact
+
+## game
+- formalized → formalised
+- labor → labour
+
+## games-history
+- specialized → specialised
+- civilizations → civilisations
+- analyze → analyse
+- artifacts → artefacts
+- civilization → civilisation
+- artifact → artefact
+
+## gamesmanship
+- popularized → popularised
+- gray → grey
+- strategizing → strategising
+- candor → candour
+
+## gametangium
+- specialized → specialised
+
+## gamete
+- specialized → specialised
+- fertilization → fertilisation
+
+## gametogenesis
+- specialized → specialised
+- fertilization → fertilisation
+
+## gamic
+- specialized → specialised
+- fertilization → fertilisation
+- unfertilized → unfertilised
+- hybridizing → hybridising
+- fertilized → fertilised
+
+## gamidolatory
+- specialized → specialised
+- idealized → idealised
+- idolization → idolisation
+- sacralization → sacralisation
+- fulfillment → fulfilment
+- idealization → idealisation
+- skepticism → scepticism
+
+## gamification
+- behavioral → behavioural
+- incentivization → incentivisation
+- bureaucratization → bureaucratisation
+
+## gamin
+- popularized → popularised
+
+## gamine
+- epitomized → epitomised
+- demeanor → demeanour
+- characterized → characterised
+- analyze → analyse
+
+## gaminesque
+- specialized → specialised
+- characterized → characterised
+- behavioral → behavioural
+
+## gammadion
+- specialized → specialised
+- center → centre
+
+## gammer
+- specialized → specialised
+- centered → centred
+- clamor → clamour
+
+## gammerstang
+- specialized → specialised
+- colorful → colourful
+- humor → humour
+
+## gammicism
+- specialized → specialised
+- modeled → modelled
+- colors → colours
+- skepticism → scepticism
+
+## gammon
+- parlor → parlour
+- candor → candour
+- humor → humour
+
+## gamogenesis
+- specialized → specialised
+- synchronized → synchronised
+- fertilization → fertilisation
+- hybridization → hybridisation
+
+## gamomania
+- specialized → specialised
+- idealization → idealisation
+- satirized → satirised
+
+## gamone
+- specialized → specialised
+- modeled → modelled
+- signaling → signalling
+- fertilization → fertilisation
+
+## gamopetalous
+- specialized → specialised
+- characterized → characterised
+
+## gamophagia
+- specialized → specialised
+- fertilization → fertilisation
+
+## gamophobia
+- characterized → characterised
+- behaviors → behaviours
+- skeptic → sceptic
+
+## gamophyllous
+- specialized → specialised
+- characterized → characterised
+
+## gamp
+- specialized → specialised
+- characterization → characterisation
+- humor → humour
+- capitals: Dickensian
+
+## gamut
+- colors → colours
+- recognized → recognised
+- memorized → memorised
+- color → colour
+
+## ganache
+- crystallization → crystallisation
+- center → centre
+
+## ganbas-al-ajillo
+- specialized → specialised
+- appetizer → appetiser
+- theater → theatre
+- popularized → popularised
+- traveler → traveller
+
+## gancho-de-carnicero
+- specialized → specialised
+- aging → ageing
+- artifact → artefact
+
+## gandermooner
+- specialized → specialised
+- humor → humour
+
+## ganef
+- humor → humour
+
+## gang-busters
+- organized → organised
+- vigor → vigour
+- vapor → vapour
+
+## gangrel
+- specialized → specialised
+- traveler → traveller
+- immortalized → immortalised
+
+## gangsters
+- traveling → travelling
+- organized → organised
+- industrialized → industrialised
+- immortalized → immortalised
+- neighborhood → neighbourhood
+
+## gangue
+- specialized → specialised
+- analyze → analyse
+
+## gangway
+- theater → theatre
+- travelers → travellers
+- traveler → traveller
+
+## ganister
+- specialized → specialised
+- mold → mould
+
+## ganoid
+- specialized → specialised
+- luster → lustre
+- armor → armour
+
+## ganosis
+- specialized → specialised
+- luster → lustre
+- capitals: Vitruvian
+
+## gantline
+- specialized → specialised
+
+## gantry
+- traveling → travelling
+
+## gap
+- traveler → traveller
+
+## gapeseed
+- specialized → specialised
+- theaters → theatres
 
 ## gaslighting
 - destabilizing → destabilising
@@ -458,6 +716,18 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - destabilization → destabilisation
 - candor → candour
 - capitals: Deception, Manipulation, Asymmetry, Artifice, Coercion, Subversion
+
+## guffaw
+- vocalization → vocalisation
+- characterized → characterised
+- signaling → signalling
+- analyze → analyse
+- humor → humour
+- capitals: Guffaw, Guffawed, Guffawing, Guffaws, Snicker, Chuckle, Chortle, Cackle, Howl, Roar, Smirk, Titter, Snigger, Hoot, Belly-Laugh, Bellow, Shriek-With-Laughter, Convulsive-Paroxysm
+
+## hilarious
+- humorless → humourless
+- capitals: Hilarious, Hilariously, Hilariousness, Hilarity, Exhilarate, Stoic, Wry, Amusing, Comical, Uproarious, Sidesplitting, Hysterical, Deadpan, Dry, Droll, Riotous, Knee-Slapping, Convulsive-Mirth, Rapturous-Euphoria
 
 ## hungry
 - behavioral → behavioural
@@ -475,7 +745,7 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 
 ## ideabexus
 - catalyze → catalyse
-- capitals: Nexus, Ideation, Synthesis, Convergence, Cognition, Paradigm
+- capitals: Nexus, Ideation, Synthesis, Convergence, Cognition, Paradigm, Isolated-Spark, Loose-Association, Conceptual-Crossroads, Ideabexus, Synthesis-Crucible, Unified-Paradigm, Epistemic-Singularity
 
 ## inanition
 - stabilize → stabilise
@@ -483,6 +753,11 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - optimization → optimisation
 - center → centre
 - capitals: Starvation, Atrophy, Exhaustion, Famine, Vacuity, Emptiness, Satiety, Hunger, Inanition, Cachexia
+
+## incandescent
+- carbonized → carbonised
+- analyze → analyse
+- capitals: Incandescent, Incandescently, Incandescence, Candle, Candid, Warm-Ember, Smoldering, Glowing, Blazing, Solar-Flare, Supernova, Latent-Heat, Red-Hot-Glow, Blazing-Arc, Solar-Photosphere
 
 ## infinity
 - characterized → characterised
@@ -499,12 +774,145 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - visualization → visualisation
 - capitals: Hermeneutics, Cognition, Perception, Semiotics, Translation, Analysis
 
+## jabali
+- optimized → optimised
+- behavioral → behavioural
+- stylized → stylised
+- center → centre
+- capitals: Feral, Bristled, Tusked, Swine, Upland, Domesticated, Jabalí, Charger, Behemoth
+
+## jabberwock
+- center → centre
+- capitals: Bandersnatch, Slithy, Vorpal, Frabjous, Chortle, Whisper, Jabber, Jabberwock, Pandemonium, Cacophony
+
+## jabberwocky
+- centers → centres
+- capitals: Glossolalia, Gibberish, Double-talk, Syntax, Galimatias, Math-Prose, Dialectic, Jabberwocky, White-Noise
+
+## jabiru
+- characterized → characterised
+- signaling → signalling
+- optimized → optimised
+- optimizes → optimises
+- capitals: Stork, Heron, Saddlebill, Delta, Wader, Egret, Jabiru, Crane-Tower, Goliath-Mast
+
+## jabot
+- initialized → initialised
+- capitals: Ruffle, Frill, Cravat, Flounce, Furbelow, Naked-Seam, Pleat, Jabot, Baroque-Ruff, Fabric-Avalanche
+
+## jacana
+- optimized → optimised
+- capitals: Lily-trotter, Wader, Lotus-bird, Surface-tension, Float, Anchor-Plunge, Mud-Sinker, Jacana, Surface-Skater, Air-Hover
+
+## jacaranda
+- characterized → characterised
+- synchronized → synchronised
+- color → colour
+- capitals: Canopy, Efflorescence, Violet, Lavender, Bipinnate, Drab-Bark, Budding-Green, Ultra-Violet, Neon-Shed
+
+## jacent
+- characterized → characterised
+- analyze → analyse
+- capitals: Adjacent, Recumbent, Prone, Supine, Dormant, Hyper-Vertical, Leaning, Prostrate, Subterranean-Sink
+
+## jacinthe
+- color → colour
+- characterized → characterised
+- colors → colours
+- capitals: Amber, Hyacinth, Zircon, Russet, Ochre, Bleached-Sand, Tawny, Burnt-Sienna, Obsidian-Core
+
+## jack-block
+- specialized → specialised
+- analyze → analyse
+- stabilized → stabilised
+- capitals: Pulley, Spar, Topmast, Rigging, Sheave, Loose-Rope, Cleat, Winch-Gear, Gantry-Hoist
+
+## jack-cross-tree
+- capitals: Crosstree, Masthead, Shroud, Spreader, Outrigger, Naked-Pole, Mast-Cap, Outrigger-Spreader, Wide-Truss-Gantry
+
+## jack-shit
+- sanitized → sanitised
+- candor → candour
+- capitals: Null, Void, Naught, Zilch, Nothingness, Overflow, Scraps, Deep-Vacuum, Absolute-Cosmic-Null
+
+## jack
+- labor → labour
+- capitals: Lever, Hoist, Fulcrum, Lifting, Utility, Deadweight, Wedge, Hydraulic-Ram, Tectonic-Lift
+
+## jackals
+- characterized → characterised
+- utilization → utilisation
+- optimized → optimised
+- travelers → travellers
+- labeled → labelled
+- analyze → analyse
+- vocalizations → vocalisations
+- vocalization → vocalisation
+- capitals: Coyote, Scavenger, Canid, Pack, Opportunist, Solitary-Stalker, Pair-Trackers, Wolf-Pack, Devouring-Swarm
+
+## jackanapes
+- behavioral → behavioural
+- characterized → characterised
+- behavior → behaviour
+- capitals: Upstart, Fop, Coxcomb, Mimic, Insolent, Solemn-Courtier, Eccentric, Harlequin, Anarchic-Mocker
+
+## jackaroo
+- capitals: Jillaroo, Station, Outback, Apprentice, Stockman, Urban-Tenderfoot, Field-Novice, Veteran-Stockman, Station-Master
+
+## jackboot
+- symbolize → symbolise
+- armor → armour
+- mechanization → mechanisation
+- decentralized → decentralised
+- capitals: Authoritarian, Totalitarian, Stomp, Martial, Tyranny, Barefoot-Plea, Soft-Slipper-Rule, Iron-Heel-Dictate, Absolute-Totalitarian-Crush
+
+## jackdaws
+- categorize → categorise
+- characterized → characterised
+- vocalization → vocalisation
+- authorization → authorisation
+- stylized → stylised
+- capitals: Crow, Raven, Chough, Curio, Hoarding, Blind-Forager, Pigeon-Sweep, Raven-Council, Omniscient-Swarm
+
+## jacking
+- labor → labour
+- localized → localised
+- capitals: Elevating, Hoisting, Pumping, Escalating, Leveraging, Dropping, Static-Support, Sky-Rocketing, Celestial-Launch
+
+## jackleg
+- characterized → characterised
+- unauthorized → unauthorised
+- labor → labour
+- organization → organisation
+- capitals: Blackleg, Scab, Improvised, Unlicensed, Amateur, Certified-Master, Apprentice, Rogue-Tinkerer, System-Saboteur
+
+## jackrabbit
+- characterized → characterised
+- gray → grey
+- maximizing → maximising
+- capitals: Hare, Leporid, Sagebrush, Bounding, Evasive, Inert-Snail, Steady-Plod, Cheetah-Dash, Tachyonic-Flash
+
+## jackrabbits
+- pluralized → pluralised
+- behaviors → behaviours
+- capitals: Jackrabbit, Scattering, Fragmentation, Evasion, Multi-thread, Stone-Monolith, Single-Runner, Shrapnel-Burst, Tachyonic-Dissipation
+
+## jackstaff
+- signaling → signalling
+- analyze → analyse
+- center → centre
+- capitals: Bowsprit, Ensign, Prow, Flagpole, Vanguard, Hidden-Keel, Center-Deck-Log, Prow-Beacon, Guiding-Star-Array
+
 ## justice
 - behavior → behaviour
 - harmonization → harmonisation
 - analyze → analyse
 - civilization → civilisation
 - capitals: Equity, Jurisprudence, Rectitude, Retribution, Arbitration, Impartiality, Justice, Morality, Fairness, Systemic Proportion, Absolute Order
+
+## j’accuse
+- analyze → analyse
+- capitals: Indictment, Whistleblower, Dreyfusard, Denunciation, Expose, Complicit-Silence, Murmured-Dissent, Formal-Arraignment, Guillotine-Verdict
 
 ## knowledge
 - recognize → recognise
@@ -553,6 +961,21 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - defense → defence
 - capitals: Deception, Artifice, Prevarication, Duplicity, Mendacity, Stratagem
 
+## macroscopic
+- behavior → behaviour
+- capitals: Macroscopic, Macroscopically, Macroscopy, Macrocosm, Subatomic, Molecular, Microscopic, Architectural, Planetary, Cosmic, Quantum-Subatomic, Landscape-Scale, Galactic
+
+## malaise
+- generalized → generalised
+- characterized → characterised
+- localized → localised
+- recognized → recognised
+- analyze → analyse
+- center → centre
+- vigor → vigour
+- civilization → civilisation
+- capitals: Malaise, Malady, Ease, Unease, Vitality, Vigor, Fatigue, Listlessness, Languor, Ennui, Prostration, Radiant-Vitality, Briskness, Mild-Fatigue, Weariness, Torpor, Exhaustion, Debility, Collapse, Terminal-Exhaustion
+
 ## manipulation
 - skillful → skilful
 - behavioral → behavioural
@@ -563,39 +986,66 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - capitals: Stratagem, Coercion, Artifice, Influence, Hegemony, Subversion
 
 ## mantology
-- categorize → categorise
 - civilizations → civilisations
 - analyzing → analysing
+- categorization → categorisation
+- analyze → analyse
 - specialized → specialised
-- capitals: Divination, Augury, Auspice, Vaticination, Clairvoyance, Haruspicy, Mantology, Pattern, Intercept, Interpretation, Strategic Projections
+- skepticism → scepticism
+- center → centre
+- ritualized → ritualised
+- capitals: Divination, Augury, Vaticination, Oneiromancy, Chiromancy, Prognostication, Empirical, Retroactive, Conjectural, Mantology, Augural, Oracular, Vatic
 
 ## memory
-- utilizing → utilising
-- capitals: Cognition, Temporality, Retention, Identity, Archive, Continuity
+- centers → centres
+- center → centre
+- capitals: Anamnesis, Eidetic, Recollection, Mnemonic, Oblivion, Retrospection, Amnesia, Fleeting, Memory, Retentive
+
+## mirth
+- center → centre
+- humor → humour
+- capitals: Mirth, Mirthful, Mirthfully, Mirthfulness, Mirthless, Merry, Gloom, Contentment, Cheer, Glee, Jubilation, Euphoria, Despondency, Melancholy, Serenity, Good-Humor, Merriment, Jollity, Exuberance, Elation, Rapture, Bliss
+
+## misanthrope
+- immortalized → immortalised
+- skepticism → scepticism
+- centered → centred
+- center → centre
+- skeptic → sceptic
+- armor → armour
+- capitals: Misanthrope, Misanthropic, Misanthropical, Misanthropy, Misanthropist, Philanthropist, Humanitarian, Sociable, Skeptic, Cynic, Recluse, Nihilist, Altruist, Gregarious, Guarded, Curmudgeon, Isolationist, Anchorite, Timonist, Antihumanist, Cosmic-Exile
 
 ## molendinaceous
-- utilized → utilised
-- maximize → maximise
-- optimized → optimised
-- capitals: Morphology, Vane, Geometry, Aerodynamics, Symmetry, Rotation
+- center → centre
+- synchronized → synchronised
+- capitals: Cruciform, Verticillate, Radial, Anemochory, Foliaceous, Stellate, Amorphous, Asymmetrical, Cruciate, Molendinaceous, Pinwheel, Kaleidoscopic
 
 ## morality
 - behavior → behaviour
-- institutionalization → institutionalisation
-- behavioral → behavioural
-- analyze → analyse
-- honor → honour
-- capitals: Deontology, Obligation, Justice, Altruism, Conscience, Ethos
+- willful → wilful
+- recognized → recognised
+- optimization → optimisation
+- center → centre
+- internalized → internalised
+- capitals: Ethics, Virtue, Conscience, Rectitude, Deontology, Integrity, Depravity, Immorality, Amorality, Morality, Sanctity
 
 ## nehrung
-- analyzed → analysed
-- localized → localised
-- capitals: Haff, Lagoon, Spit, Tombolo, Estuary, Barrier, Nehrung, Sediment, Deposition, Longshore Drift, Barrier Spit, Haff Isolation, Protected Ecosystem
+- stabilization → stabilisation
+- analyze → analyse
+- center → centre
+- capitals: Isthmus, Peninsula, Lagoon, Littoral, Tombolo, Threshold, Open-Sea, Shoal, Sandbar, Nehrung, Mainland
+
+## non-denominational
+- travelers → travellers
+- center → centre
+- synchronize → synchronise
+- capitals: Ecumenical, Secular, Interfaith, Pluralistic, Universal, Nomatophobia, Factional, Sectarian, Denominational, Non-Denominational
 
 ## non-domination
-- neutralizes → neutralises
-- organization → organisation
-- capitals: Autonomy, Egalitarianism, Liberty, Justice, Sovereignty, Emancipation
+- formalized → formalised
+- center → centre
+- neutralize → neutralise
+- capitals: Liberty, Autonomy, Sovereignty, Reciprocity, Tyranny, Emancipation, Enslavement, Subjugation, Paternalism, Non-Domination, Co-Sovereignty
 
 ## oppression
 - centralized → centralised
@@ -641,6 +1091,13 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - optimization → optimisation
 - center → centre
 - capitals: Rhetoric, Guidance, Influence, Alignment, Conviction, Eloquence, Coercion, Compulsion, Suggestion, Persuasion, Absolute-Sync
+
+## poignant
+- flavors → flavours
+- theater → theatre
+- analyze → analyse
+- traveler → traveller
+- capitals: Poignant, Poignantly, Poignancy, Pungent, Wistful, Nostalgic, Melancholy, Heartrending, Harrowing, Desolation, Fleeting-Wistfulness, Fond-Nostalgia, Tender-Pathos, Bereavement
 
 ## power
 - behavior → behaviour
@@ -722,6 +1179,12 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - center → centre
 - capitals: Function, Identity, Capacity, Office, Assignment, Task, Amorphous-State, Disorganization, Role, Absolute
 
+## sanctify
+- canonize → canonise
+- legitimization → legitimisation
+- secularize → secularise
+- capitals: Sanctify, Sanctified, Sanctifying, Sanctification, Sanctity, Sanctuary, Purify, Dedicate, Bless, Consecrate, Hallow, Canonize, Cleanse, Apotheosize
+
 ## saxicavous
 - specialized → specialised
 - localized → localised
@@ -747,6 +1210,11 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 
 ## simple-layer-tier
 - color → colour
+
+## stoic
+- behavioral → behavioural
+- stabilizes → stabilises
+- capitals: Stoic, Stoical, Stoically, Stoicism, Hysteria, Panic, Agitation, Equanimity, Imperturbable, Ataraxia, Histrionic, Frantic, Volatile, Anxious, Restless, Composed, Steely, Equanimous, Unflappable, Phlegmatic, Impassive, Detached, Ataraxic-Void
 
 ## strategic-ambiguity
 - maneuver → manoeuvre
@@ -802,6 +1270,15 @@ A list to fix by hand in each word file; nothing has been changed. 103 of 108 wo
 - realization → realisation
 - catalog → catalogue
 - capitals: Comprehension, Perception, Cognition, Grasp, Insight, Assimilation, Confusion, Ignorance, Understanding, Absolute
+
+## uproarious
+- clamor → clamour
+- characterize → characterise
+- synchronizes → synchronises
+- theaters → theatres
+- center → centre
+- humor → humour
+- capitals: Uproar, Uproarious, Uproariously, Uproariousness, Hushed, Chuckling, Boisterous, Riotous, Tumultuous, Pandemonium, Murmuring, Lively, Animated, Rollicking, Thunderous, Deafening, Raucous-Frenzy, Bedlam
 
 ## virtue
 - behavior → behaviour
