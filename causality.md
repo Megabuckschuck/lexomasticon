@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## causality
-h
 *causality (noun) • /kɔːˈzælɪti/ • 9 Letters • Relational Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
