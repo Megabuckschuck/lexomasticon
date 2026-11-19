@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: suppression
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## suppression
-h
+
 *suppression (noun) • /səˈprɛʃən/ • 11 Letters • Containment Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
