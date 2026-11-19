@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: role
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## role
-h
+
 *role (noun) • /rəʊl/ • 4 Letters • Function Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
