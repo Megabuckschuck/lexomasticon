@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: virtue
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## virtue
-h
+
 *virtue (noun) • /ˈvɜːtʃuː/ • 6 Letters • Rectitude Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology

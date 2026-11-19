@@ -1,4 +1,4 @@
-markdown
+
 ## interpretation
 
 *interpretation (noun), plural: interpretations* • **14 Letters • Abstract Noun • Lexomasticon Continuum Seed: Cognition**

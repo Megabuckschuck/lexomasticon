@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: vocabulary_collection
 corridor: "simple-layer-tier"

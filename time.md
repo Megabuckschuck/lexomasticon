@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: time
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## time
-h
+
 *time (noun) • /taɪm/ • 4 Letters • Chronological Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology

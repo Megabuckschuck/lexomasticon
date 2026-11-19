@@ -1,4 +1,4 @@
-markdown
+
 ## lamyridine
 
 *lamyridine (noun)* • **10 Letters • Technical Noun • Lexomasticon Continuum Seed: Pharmacognosy**

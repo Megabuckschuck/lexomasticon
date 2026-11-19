@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: lexical_seed
 tags: [linguistics, technology, software, architecture]

@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: persuasion
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## persuasion
-h
+
 *persuasion (noun) • /pəˈsweɪʒən/ • 10 Letters • Guidance Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology

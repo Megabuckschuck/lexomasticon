@@ -1,4 +1,4 @@
-markdown
+
 ## logic
 
 *logic (noun)* • **5 Letters • Abstract Noun • Lexomasticon Continuum Seed: Logic**

@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: recurrence
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## recurrence
-h
+
 *recurrence (noun) • /rɪˈkʌrəns/ • 10 Letters • Iteration Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
