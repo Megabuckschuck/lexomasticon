@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## inanition
-h
 *inanition (noun) • /ˌɪnæˈnɪʃən/ • 9 Letters • Depletion Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
