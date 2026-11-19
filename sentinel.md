@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: sentinel
@@ -9,7 +9,7 @@ date: 2026-11-05
 ---
 
 ## ## sentinel
-h
+
 *sentinel (noun) • /ˈsɛntɪnəl/ • 8 Letters • Monitoring Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
