@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: quingentumvirate
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## quingentumvirate
-h
+
 *quingentumvirate (noun) • /ˌkwɪndʒɛnˈtʌmvɪrət/ • 17 Letters • Governance Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
