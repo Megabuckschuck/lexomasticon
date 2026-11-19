@@ -9,7 +9,6 @@ date: 2026-11-06
 ---
 
 ## jackleg
-h
 *jackleg (adjective / noun) • /ˈdʒæk.lɛɡ/* • **7 Letters • Unprofessional Entity • Lexomasticon Continuum Seed: Unlicensed Fabrication & Scab Operations**
 
 ### etymology
