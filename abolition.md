@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## abolition
-h
 *abolition (noun) • /ˌæbəˈlɪʃən/ • 9 Letters • Termination Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
