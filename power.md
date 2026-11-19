@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: power
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## power
-h
+
 *power (noun) • /ˈpaʊər/ • 5 Letters • Potency Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
