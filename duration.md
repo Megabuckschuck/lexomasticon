@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## duration
-h
 *duration (noun) • /djʊəˈreɪʃən/ • 8 Letters • Temporal Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
