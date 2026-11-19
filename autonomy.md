@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## autonomy
-h
 *autonomy (noun) • /ɔːˈtɒnəmi/ • 8 Letters • Sovereignty Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
