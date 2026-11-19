@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## cachexia
-h
 *cachexia (noun) • /kəˈkɛksiə/ • 8 Letters • Metabolic Collapse Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
