@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## agersia
-h
 *agersia (noun) • /əˈdʒɜːr.ʒə/* • **7 Letters • Somatic Noun • Lexomasticon Continuum Seed: Physiological Efficiency & Thermal Output**
 
 ### etymology
