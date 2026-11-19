@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## belief
-h
 *belief (noun) • /bɪˈliːf/ • 6 Letters • Cognitive Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
