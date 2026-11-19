@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: strategic-ambiguity
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## strategic-ambiguity
-h
+
 *strategic-ambiguity (noun) • /strəˈtiːdʒɪk ˌæmbɪˈɡjuːɪti/ • 18 Letters • Maneuver Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
