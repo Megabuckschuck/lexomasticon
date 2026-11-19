@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## brevity
-h
 *brevity (noun) • /ˈbrɛvɪti/ • 7 Letters • Compression Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
