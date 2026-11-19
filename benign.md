@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## benign
-h
 *benign (adjective) • /bɪˈnaɪn/ • 6 Letters • Harm-Mitigation Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
