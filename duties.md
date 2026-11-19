@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## duties
-h
 *duties (noun) • /ˈdjuːtiz/ • 6 Letters • Obligation Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
