@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: rights
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## rights
-h
+
 *rights (noun) • /raɪts/ • 6 Letters • Permission Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
