@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## assertoric
-h
 *assertoric (adjective) • /ˌæsəˈtɒrɪk/ • 10 Letters • Modality Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
