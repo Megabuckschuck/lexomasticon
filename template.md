@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: template
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## template
-h
+
 *template (noun) • /ˈtɛmpleɪt/ • 8 Letters • Structure Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
