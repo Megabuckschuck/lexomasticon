@@ -1,114 +1,162 @@
-markdown
+
 ---
 type: dictionary-seed
-word_core: mantology
-axis_anchor: null
-status: compiled-milestone-3
-target-platform: iPadOS
-version: 4.1
-date: 2026-11-01
-widgets:
-  - scale_15
-  - logical_split
+word: mantology
+matrix: 15-seed-continuum
+baseline_weight: 7
+status: verified-lexomasticon-core
+date: 2026-11-19
 ---
 
-## MANTOLOGY
+## mantology
 
-*mantology (noun), plural: mantologies* • **9 Letters • Conceptual Abstract Noun • Lexomasticon Continuum Seed: Divination**
+*mantology (noun) • /mænˈtɒlədʒi/ • **9 Letters • Conceptual & Taxonomic Noun • Lexomasticon Continuum Seed***
 
 ### etymology
-From the Greek root *manteia* (prophecy, divination, or power of vaticination) fused with the classical suffix *-logia* (the systematic study, discourse, or science of a subject). It entered the English language as a formal overarching taxonomic classification designed to categorize the myriad historical systems of fortune-telling, augury, and portended interpretation under a single structural field of analysis.
+Derived from Ancient Greek *manteia* (prophecy, divination, oracular power, from *mantis*, "seer, prophet, diviner") fused with the classical suffix *-logia* (the systematic study, discourse, or science of a subject).
 
 ### definitions
-1. Elementary Definition: The formal study or practice of fortune-telling and predicting the future.
-2. Standard Definition: The systematic study of divination, prophecy, and the varied methodologies used to forecast hidden or future events.
-3. Advanced Definition: The taxonomic classification of mantic practices across civilizations, analyzing the anthropological and psychological frameworks behind predictive sign interpretation.
-4. Lexomasticon Definition: The analytical categorisation of human attempts to project intent across time, parsing symbolic or natural patterns to claim early access to future informational states.
-
-### trivia anchor seeds
-*   **The Suffix Matrix:** Forms the absolute systemic umbrella for over 50 specific sub-disciplines, including *chiromancy* (palm reading), *oneiromancy* (dream analysis), and *aleuromancy* (fortune-telling via flour).
-*   **Historical Academic Clout:** Used in Victorian-era anthropological journals to transition the academic study of tribal practices away from basic folklore into a formal scientific classification.
-*   **The Delphi Anchor:** Classical Greek *manteis* were official state-sanctioned seers who operated completely independent of direct temple oracles, interpreting physical signs on battlefields before tactical military execution.
+1. Elementary Definition: The formal study, collection, or classification of fortune-telling and methods of predicting the future.
+2. Standard Definition: The systematic study of divination, prophecy, and the varied historical methodologies used to forecast hidden or future events.
+3. Advanced Definition: The taxonomic classification of mantic practices across civilizations, analyzing the anthropological, symbolic, and psychological frameworks behind predictive sign interpretation.
+4. Lexomasticon Definition: The analytical categorization threshold where human attempts to project intent across time parse symbolic or natural patterns to claim early access to future informational states.
 
 ### usage examples
-* **Historical Usage**: Victorian ethnologists compiled comparative texts on global mantology to document predictive tribal patterns.
-* **Commercial Usage**: The interactive software design leveraged historical mantology structures to build a highly engaging random-number simulation layout.
-* **Academic Usage**: The anthropology department offered a specialized seminar investigating classical mantology and structural divination rituals.
-* **Lexomasticon Usage**: Mantology exposes humanity's deep, invariant anxiety regarding the future, demonstrating that minds will invent elaborate sign systems just to escape chronological blindness.
+* **Historical Usage**: Victorian-era anthropologists adopted the term mantology to transition the comparative study of tribal and classical divination away from folklore into formal classification.
+* **Commercial Usage**: Cultural historians and game designers consult works of mantology when constructing authentic oracle and tarot mechanics.
+* **Academic Usage**: Comparative religion scholars analyze mantology as the umbrella discipline encompassing over fifty specialized sub-practices, including oneiromancy and chiromancy.
+* **Lexomasticon Usage**: Mantology serves as the taxonomic parent node linking specialized divinatory and prognostic concepts across the corpus.
 
 ### pronunciation
-*Phonetic: man-TOL-uh-jee • IPA: /mænˈtɒl.ə.dʒi/ • Syllables: man • tol • o • gy • Primary Stress: tol*
+*Phonetic: man-TOL-uh-jee • IPA: /mænˈtɒlədʒi/ • Syllables: man • tol • o • gy • Primary Stress: tol*
 
 ### lexical family
-* **Root**: Greek manteia ("divination, prophecy") + -logia ("study of")
-* **Related Entries**: [[Divination]] • [[Augury]] • [[Auspice]] • [[Vaticination]] • [[Clairvoyance]] • [[Haruspicy]] • [[Mantology]]
-* **Family Theme**: Prediction • Future States • Symbolism • Pattern Ingestion
+* **Root**: Greek *manteia* (divination, prophecy) + *-logia* (systematic study)
+* **Related Entries**: [[Divination]] • [[Augury]] • [[Vaticination]] • [[Oneiromancy]] • [[Chiromancy]] • [[Prognostication]]
+* **Family Theme**: Divinatory Taxonomy • Predictive Sign Reading • Oracular Systems • Symbolic Forecasting
 
 ### rhyming words
-* anthology • scientology • chronology • tautology • phrenology
+* ontology (exact) • anthology (exact) • tautology (exact) • methodology (exact)
 
 ### synonyms
-* divination • fortune-telling • prophecy • augury • vaticination
+* divination • augury • manticism • soothsaying • vaticination
 
 ### antonyms
-* retrospective tracking • historical analysis • empirical verification • blind randomness
+* empiricism • retrospection • materialism • skepticism • historiography
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* No direct English homophones identified • No direct homonyms identified
 
 ### human quality mapping
-* **Associated Traits**: Pattern Recognition • Intuition • Insight • Mysticism • Anticipation • Curiosity
-* **Associated Archetypes**: Seer • Augur • Ethnologist • High Priest
+* **Associated Traits**: Pattern-Seeking • Intuition • Foresight • Symbolic Literacy • Curiosity
+* **Associated Archetypes**: The Seer • The Taxonomist • The Augur • The Oracle
 
 ### search matches
-* systematic divination history • comparative fortune telling systems • mantic practices anthropology • signs of prophecy science • classical historical augury • predictive pattern analysis
+* mantology definition and etymology • study of divination mantic arts • Greek root manteia logia • list of -mancy divination types
 
 ### word-game metadata
-* Scrabble Score: 15 • Letter Count: 9 • Unique Letters: 7 • Letter Breakdown: M×1 • A×1 • N×1 • T×1 • O×2 • L×1 • G×1 • Y×1 • Anagrams: None identified
+* Scrabble Score: 15 • Letter Count: 9 • Unique Letters: 7 • Letter Breakdown: O×2 • L×2 • M×1 • A×1 • N×1 • T×1 • G×1 • Y×1
 
 <details>
 <summary><strong>Morse Code</strong></summary>
 
-M A N T O L O G Y
--- .- -. - --- .-.. --- --. -.--
+M A N T O L O G Y
+-- .- -. - --- .-.. --- --. -.--
 
 </details>
 
 <details>
 <summary><strong>Global Translations</strong></summary>
 
-Mandarin • 占卜学  
-Spanish • mantología  
-Hindi • भविष्यवाणी विद्या  
-Arabic • علم العرافة  
-French • mantologie  
-Bengali • ভাগ্যগণনা বিদ্যা  
-Portuguese • mantologia  
-Russian • мантология  
-Japanese • 占術学  
-Punjabi • bhawishatbani  
-German • Mantologie  
-Indonesian • ilmu ramal  
-Vietnamese • thuật bói toán  
-Filipino • agham ng panghuhula  
-Farsi • طالع‌بینی شناسی  
-Tamil • குறிசொல்லும் கலை  
-Māori • tatai arorangi  
-Dutch • mantologie  
-Swedish • spådomskonst  
-Norwegian • spådomskunst  
-Finnish • ennustustaito
+Mandarin • 占卜学
+Spanish • mantología
+Hindi • शकुन-विद्या
+Arabic • علم العرافة
+French • mantologie
+Bengali • ভবিষ্যদ্বাণী-বিদ্যা
+Portuguese • mantologia
+Russian • мантология
+Japanese • 占卜学
+Punjabi • ਭਵਿੱਖਬਾਣੀ ਵਿੱਦਿਆ
+German • Mantologie
+Indonesian • mantologi
+Vietnamese • bói toán học
+Filipino • mantolohiya
+Farsi • پیش‌گویی‌شناسی
+Tamil • குறிசொல்லியல்
+Māori • mātai matakite
+Dutch • mantologie
+Swedish • mantologi
+Norwegian • mantologi
+Finnish • ennustustiede
 
 </details>
 
 ### lexomasticon continuum
-Pattern → Intercept → Interpretation → Augury → Divination → Mantology → Strategic Projections
+(1) Empirical → (2) Retroactive → (4) Conjectural → **(7) Mantology** → (9) Augural → (11) Oracular → (12) Vatic
 
 ### discovery value
-Mantology is the master structural grid that brings intellectual order to the chaotic world of human superstition. By tracking its lineage to systematic study, the vocabulary framework removes the concept from unguided magic and treats it as an anthropological mapping of cognitive pattern recognition. Beneath crystal balls, tarot layouts, ancient bone castings, and strategic forecasts lies the invariant truth of mantology: the human mind cannot tolerate a blank canvas of time and will force meaning onto random noise to carve out a path.
+Mantology gathers humanity's oldest hunger—to read tomorrow inside today's signs—under one rigorous roof. Uniting Greek *manteia* (prophecy) with *-logia* (reasoned study), it turns scattered superstitions into a mirror of how minds search for pattern in the unknown.
 
+---
+
+## III. THE MANTOLOGY CONTINUUM (1 – 15 MATRIX)
+
+This section maps the strict 15-point progressive predictive sign-interpretation and mantic forecasting gradient anchored by mantology.
+
+### LOW TIER: RETROSPECTIVE OBSERVATION (VALUES 1 – 3)
+* **(1) empirical**
+  * *Somatic Weight*: A grounded, present-tense reliance strictly on verified sensory measurement and past data.
+  * *System State*: Historical log readout; predictive extrapolation flags remain disabled.
+* **(2) retroactive**
+  * *Somatic Weight*: A backward-looking focus dedicated solely to cataloging events already completed.
+  * *System State*: Read-only archive mode; processing is restricted to committed state history.
+* **(3) [UNPOPULATED]**
+  * *System State*: Space reserved for regional or transitional dialect parameters.
+
+### LOW-MIDDLE TIER: PROBABILISTIC INFERENCE (VALUES 4 – 6)
+* **(4) conjectural**
+  * *Somatic Weight*: A cautious, reasoned hypothesis about upcoming outcomes based on partial clues.
+  * *System State*: Heuristic estimation pass; low-confidence forecast vectors generated from incomplete inputs.
+* **(5) prognostic**
+  * *Somatic Weight*: A disciplined, diagnostic reading of early symptoms to anticipate likely trajectories.
+  * *System State*: Trend-projection engine; linear extrapolation models evaluate near-term states.
+* **(6) [UNPOPULATED]**
+  * *System State*: Space reserved for regional or transitional dialect parameters.
+
+### BASELINE ANCHOR: DIVINATORY TAXONOMY (VALUE 7)
+* **(7) mantology**
+  * *Somatic Weight*: The universal, standard baseline configuration for the systematic study and classification of divinatory signs.
+  * *System State*: The absolute center-weight anchor of the matrix; state where symbolic patterns are indexed to forecast future states.
+
+### HIGH-MIDDLE TIER: SYMBOLIC AUGURY (VALUES 8 – 11)
+* **(8) [UNPOPULATED]**
+  * *System State*: Space reserved for regional or transitional dialect parameters.
+* **(9) augural**
+  * *Somatic Weight*: An attentive, ritualized reading of natural omens, flights, and subtle environmental shifts.
+  * *System State*: Anomaly-pattern decoder; ambient noise streams are parsed for high-signal portents.
+* **(10) [UNPOPULATED]**
+  * *System State*: Space reserved for regional or transitional dialect parameters.
+* **(11) oracular**
+  * *Somatic Weight*: An inspired, enigmatic utterance speaking directly from threshold consciousness into future time.
+  * *System State*: High-compression symbolic output; multi-layered declarations encode future branch states.
+
+### HIGH TIER: TRANSCENDENT FORESIGHT (VALUES 12 – 15)
+* **(12) vatic**
+  * *Somatic Weight*: A rapt, poetic possession in which prophet and prophecy merge into a single voice.
+  * *System State*: Direct temporal channel; linear time boundaries dissolve during prophetic synthesis.
+* **(13) [UNPOPULATED]**
+  * *System State*: Space reserved for regional or transitional dialect parameters.
+* **(14) prescient**
+  * *Somatic Weight*: A clear, unmistakable foreknowledge of events before their physical causes unfold.
+  * *System State*: Pre-execution state lookup; future state registers resolve prior to runtime trigger.
+* **(15) omnitemporal**
+  * *Somatic Weight*: The absolute maximum limit of the forecasting axis; simultaneous vision across past, present, and future as one unbroken whole.
+  * *System State*: Total matrix temporal unity; all time-indexed nodes are simultaneously present in active memory.
+
+---
 ### versioning
-* **Lexomasticon Edition**: 0.9
-* **Entry Status**: Continuum Seed Established
-* **Corpus Location**: M-Series
-* **Revision State**: Dense Obsidian Format
+* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
+* **Entry Status**: Unified Blueprint Seed Operational
+* **Corpus Location**: A-Series
+* **Revision State**: Dense Obsidian Unified

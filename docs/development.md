@@ -94,6 +94,7 @@ in step 2.
 | Multitasking | `UIRequiresFullScreen` left unset; the layout handles any window size | — |
 | Status bar | `UIStatusBarStyleLightContent` + `AnnotatedRegion` at runtime | `tool/ios_setup.sh` |
 | Export compliance | `ITSAppUsesNonExemptEncryption = false` | `tool/ios_setup.sh` |
+| Files app access | `UIFileSharingEnabled` + `LSSupportsOpeningDocumentsInPlace` = true: Files shows On My iPad › Lexomasticon › imported (one `<id>.md` per added word) so the client can upload them to GitHub; edits/deletes there apply on next launch | `ios/Runner/Info.plist` |
 | Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
 | Fonts | system SF Pro (`typography.fontFamily = null`), offline | — |

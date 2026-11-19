@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: persona
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## persona
-h
+
 *persona (noun) • /pəˈsoʊnə/ • 7 Letters • Interface Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology

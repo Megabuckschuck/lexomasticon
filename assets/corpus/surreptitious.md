@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: surreptitious
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## surreptitious
-h
+
 *surreptitious (adjective) • /ˌsʌrəpˈtɪʃəs/ • 13 Letters • Concealment Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology

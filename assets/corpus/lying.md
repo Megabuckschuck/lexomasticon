@@ -1,4 +1,4 @@
-markdown
+
 ## lying
 
 *lying (noun)* • **5 Letters • Abstract Noun • Lexomasticon Continuum Seed: Stratagem**

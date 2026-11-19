@@ -1,4 +1,4 @@
-markdown
+
 ## knowledge
 
 *knowledge (noun)* • **9 Letters • Abstract Noun • Lexomasticon Continuum Seed: Cognition**

@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: self
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## self
-h
+
 *self (noun) • /sɛlf/ • 4 Letters • Reflexive Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology

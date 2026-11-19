@@ -1,4 +1,4 @@
-markdown
+
 ## gaslighting
 
 *gaslighting (noun)* • **11 Letters • Abstract Noun • Lexomasticon Continuum Seed: Stratagem**

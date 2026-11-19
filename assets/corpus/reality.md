@@ -1,4 +1,4 @@
-markdown
+
 ## reality
 
 *reality (noun), plural: realities* • **7 Letters • Abstract Noun • Lexomasticon Continuum Seed: Logic**
