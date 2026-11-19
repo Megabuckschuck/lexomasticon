@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## benevolence
-h
 *benevolence (noun) • /bəˈnɛvələns/ • 11 Letters • Prosocial Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
