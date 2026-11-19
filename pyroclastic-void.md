@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: pyroclastic-void
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## pyroclastic-void
-h
+
 *pyroclastic-void (noun) • /ˌpaɪroʊˈklæstɪk vɔɪd/ • 16 Letters • Destruction Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
