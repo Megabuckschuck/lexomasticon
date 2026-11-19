@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## azure
-h
 *azure (adjective) • /ˈæʒ.ər/* • **5 Letters • Chromatic Adjective • Lexomasticon Continuum Seed: Atmospheric Scatter & High-Altitude Luminosity**
 
 ### etymology
