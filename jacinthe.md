@@ -11,7 +11,6 @@ date: 2026-11-06
 ---
 
 ## jacinthe
-h
 *jacinthe (noun / adjective) • /ʒæˈsæŋθ/* • **8 Letters • Chromatic Olfaction • Lexomasticon Continuum Seed: Orange-Amber Depth & Earthy Effluence**
 
 ### etymology
