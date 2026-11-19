@@ -9,7 +9,6 @@ date: 2026-11-06
 ---
 
 ## ## equality
-h
 *equality (noun) • /iˈkwɒlɪti/ • 8 Letters • Parity Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
