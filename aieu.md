@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## aiué
-h
 *aiué (noun) • /aɪˈuːeɪ/* • **4 Letters • Vocalic Noun • Lexomasticon Continuum Seed: Primordial Resonance & Acoustic Vowel Purity**
 
 ### etymology
