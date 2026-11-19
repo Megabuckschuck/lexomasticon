@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## understanding
-h
+
 *understanding (noun) • /ˌʌndəˈstændɪŋ/ • 13 Letters • Comprehension Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
