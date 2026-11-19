@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## abdormition
-h
 *abdormition (noun) • /ˌæb.dɔːrˈmɪʃ.ən/* • **12 Letters • Somatic Noun • Lexomasticon Continuum Seed: Sleep States & Consciousness Transit**
 
 ### etymology
