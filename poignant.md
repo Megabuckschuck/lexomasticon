@@ -1,7 +1,4 @@
 
-poignant.md
-
-markdown
 ---
 type: dictionary-seed
 word: poignant
