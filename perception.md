@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: perception
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## perception
-h
+
 *perception (noun) • /pəˈsɛpʃən/ • 10 Letters • Extraction Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
