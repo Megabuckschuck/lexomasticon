@@ -94,6 +94,7 @@ in step 2.
 | Multitasking | `UIRequiresFullScreen` left unset; the layout handles any window size | — |
 | Status bar | `UIStatusBarStyleLightContent` + `AnnotatedRegion` at runtime | `tool/ios_setup.sh` |
 | Export compliance | `ITSAppUsesNonExemptEncryption = false` | `tool/ios_setup.sh` |
+| Files app access | `UIFileSharingEnabled` + `LSSupportsOpeningDocumentsInPlace` = true: Files shows On My iPad › Lexomasticon › imported (one `<id>.md` per added word) so the client can upload them to GitHub; edits/deletes there apply on next launch | `ios/Runner/Info.plist` |
 | Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
 | Fonts | system SF Pro (`typography.fontFamily = null`), offline | — |
@@ -178,6 +179,49 @@ differs from `word_core` only by an apostrophe keeps its own spelling
 on adjacent lines, and translations written as `Mandarin • 论证结构` lines show
 as one row per language. Translations always show one line per language,
 the words lined up after the longest language name.
+
+### Word funnel (M6)
+
+The client adds words without hand-checking each file. Everything runs in his
+GitHub repo through `.github/workflows/funnel.yml`; there is no server and no
+AI account.
+
+| Step | What happens | Code |
+|---|---|---|
+| Upload | `.md` files (one word or many) go into `funnel/inbox/`, from Safari (Add file › Upload files) or Working Copy | |
+| Process | Bulk files are split into one entry each, then each entry loses anything after its versioning block (`trimAfterVersioning`, also used by Add words). Each entry gets `funnel/review/<id>/` with `entry.md` (what joins the library), `source.md` (as uploaded) and `meta.json` (problems). `<id>` is `r` + 32 random hex. Inbox files are removed only after their review copies are written | `FunnelRunner`, `checkBatch` |
+| Review list | One "Funnel review" issue (split by size under 60,000 bytes): `- [ ] r<id> · <title>`; blocked words have no box and say "needs fixing". Full problems: `funnel/review/SUMMARY.md` | `review_list.dart` |
+| Approve | The owner ticks a box. Ticks count only when the owner alone has edited the issue since the bot last wrote it (GraphQL `userContentEdits`), from the owner's own event or a later run; otherwise they are dropped and the owner re-ticks; only exact canonical lines with one known id count; the move re-checks every blocking rule, never overwrites a root file and keeps `entry.md` byte for byte | `FunnelRunner._approve` |
+| Reject | Delete the word's `funnel/review/<id>/` folder; the next run drops it from the list | reconcile |
+| Fix | Edit `funnel/review/<id>/entry.md`; every run re-checks each waiting word and redraws its line | `FunnelRunner._recheck` |
+| Next words | `funnel/next-words.md`: synonyms, antonyms, continuum and related words with no entry yet, capped by `Next list limit:` in `funnel/settings.md` (default 50) | `next_words.dart` |
+
+Blocking (can't be ticked): not a word entry, front matter without `type:` or a
+denied name (the build would skip it, `isCorpusFileName`/`isCorpusSource`, the
+same rules as `tool/sync_corpus.dart`), a word type without definitions, a
+title that isn't a safe file name, a word already in the library. Warnings:
+missing template sections (`kEpicheiremaRequired`, v1.4), seed not at (7) on
+its continuum line (`continuumLine`, one-line or one bullet per stop), links
+to words with no entry, American spelling (`british_spelling.dart`; Australian
+exceptions are a marked empty set until the client confirms), capitals in the
+lexical family links or continuum that aren't names (`capitalsNotNames`; names =
+`is_proper_noun: true` entries plus `Names:` in `funnel/settings.md`), already
+on review, twice in one upload.
+
+The workflow runs on pushes to `main` under `funnel/`, on edits to the
+funnel's own issues by the repo owner, and by hand (Actions › funnel › Run
+workflow, e.g. after a failed issue update). Actions are pinned by commit SHA, one
+run at a time (`concurrency: funnel`), each from a fresh `main`; if `main`
+moved meanwhile, the run resets to it and runs the funnel again before
+pushing (up to 3 tries). Commits made with the workflow token don't trigger it
+again. Links in `funnel/` are never followed; checkout stores no credentials
+and only the `git push`/`fetch` get the token, never the funnel itself. From a checkout:
+
+```bash
+dart run tool/funnel.dart run --dry-run   # what the next run would do
+dart run tool/funnel.dart scan            # funnel/library-scan.md (US spellings, capitals)
+dart run tool/funnel.dart prompt          # funnel/COPILOT-PROMPT.md from hungry.md
+```
 
 ## 5. Testing
 

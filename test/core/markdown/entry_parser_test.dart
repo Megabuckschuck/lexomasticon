@@ -254,4 +254,32 @@ void main() {
       'bidiurnal-seismic-pulse',
     );
   });
+
+  test('G-series lead line `*noun* · /ipa/ · …` gives the part of speech', () {
+    expect(_fixture('g-series-gamut.md').partOfSpeech, 'noun');
+    final e = parseEntry(
+      '---\ntype: dictionary-seed\n---\n## gamut\n'
+      '*adjective* • `/x/` • **5 letters**\n\n### etymology\nx\n',
+      fileName: 'gamut.md',
+    );
+    expect(e.partOfSpeech, 'adjective');
+    for (final String pos in <String>[
+      'noun, adjective, verb',
+      'noun phrase (Spanish loan-phrase)',
+      'noun (plural)',
+    ]) {
+      final m = parseEntry(
+        '---\ntype: dictionary-seed\n---\n## gap\n*$pos* · `/x/`\n',
+        fileName: 'gap.md',
+      );
+      expect(m.partOfSpeech, pos);
+    }
+    // Ordinary italic prose under the title is not a part of speech.
+    final prose = parseEntry(
+      '---\ntype: dictionary-seed\n---\n## gamut\n'
+      '*a word for the whole range of things*\n',
+      fileName: 'gamut.md',
+    );
+    expect(prose.partOfSpeech, isNull);
+  });
 }

@@ -3,6 +3,7 @@
 
 import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/corpus/domain/versioning_trim.dart';
 
 /// A file the user picked. [source] is null when it couldn't be read as text.
 typedef PickedFile = ({String name, String? source});
@@ -50,19 +51,24 @@ final RegExp _heading = RegExp(r'^(#{1,6})\s+\S');
 
 /// Splits a file holding several entries into one source per entry. Two
 /// layouts are recognised:
+/// - entries each opened by front matter with a `type:` key (checked first:
+///   it still holds when an entry lost its heading marks);
 /// - entries without front matter, each opened by a heading at the file's
 ///   title level (`## deception`), but only when every piece has its own
-///   definitions or etymology, so word lists with `## 1. …` groups stay whole;
-/// - entries each opened by front matter with a `type:` key.
+///   definitions or etymology, so word lists with `## 1. …` groups stay whole.
 /// Text before the first entry stays with it (the parser treats it as a stray
 /// note). Anything else → `[source]`.
 List<String> splitBulkFile(String source) {
   final List<String> lines = source.split('\n');
+  final List<int> frontMatter = _frontMatterStarts(lines);
+  if (frontMatter.length > 1) {
+    return _chunks(lines, frontMatter);
+  }
   final List<String> byHeading = _chunks(lines, _headingStarts(lines));
   if (byHeading.length > 1 && byHeading.every(kEntryLabel.hasMatch)) {
     return byHeading;
   }
-  return _chunks(lines, _frontMatterStarts(lines));
+  return <String>[source];
 }
 
 List<int> _headingStarts(List<String> lines) {
@@ -160,7 +166,9 @@ ImportPlan planImport(
       continue;
     }
     final List<String> parts = splitBulkFile(source);
-    for (final String part in parts) {
+    for (final String raw in parts) {
+      // Nothing after the versioning block (AI chatter), per entry.
+      final String part = trimAfterVersioning(raw).text;
       Entry entry = parseEntry(part, fileName: base);
       if (parts.length > 1) {
         // Bulk file: each entry is named by its own title.

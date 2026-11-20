@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: propaganda
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## propaganda
-h
+
 *propaganda (noun) • /ˌprɒpəˈɡændə/ • 10 Letters • Manipulation Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology

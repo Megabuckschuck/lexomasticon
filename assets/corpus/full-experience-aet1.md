@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: vocabulary_experience_layer
 corridor: "lexical-experience-tier"

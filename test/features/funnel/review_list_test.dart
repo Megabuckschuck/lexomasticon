@@ -1,0 +1,140 @@
+import 'dart:convert';
+import 'dart:math';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
+import 'package:lexomasticon/features/funnel/domain/review_list.dart';
+
+ReviewMeta _meta(String id, String title, {bool blocked = false}) => ReviewMeta(
+  id: id,
+  slug: title.toLowerCase(),
+  title: title,
+  source: 'funnel/inbox/$title.md',
+  piece: 0,
+  problems: <FunnelProblem>[
+    if (blocked) const FunnelProblem(ProblemCode.notAnEntry),
+    const FunnelProblem(ProblemCode.linkWithoutEntry, 'peckish'),
+  ],
+);
+
+String _id(int n) => 'r${n.toRadixString(16).padLeft(32, '0')}';
+
+void main() {
+  group('ReviewId', () {
+    test('generates r + 32 lowercase hex, all different', () {
+      final Random rng = Random(1);
+      final Set<String> ids = <String>{
+        for (int i = 0; i < 1000; i++) generateReviewId(rng),
+      };
+      expect(ids, hasLength(1000));
+      expect(ids.every(isReviewId), isTrue);
+    });
+
+    test('only the exact format is valid', () {
+      expect(isReviewId(_id(1)), isTrue);
+      expect(isReviewId('r0123abcd'), isFalse, reason: 'old 8-hex');
+      expect(isReviewId(_id(1).substring(0, 20)), isFalse);
+      expect(isReviewId(_id(1).toUpperCase()), isFalse);
+      expect(isReviewId('${_id(1)}x'), isFalse);
+      expect(isReviewId('../${_id(1)}'), isFalse);
+    });
+  });
+
+  group('issue lines', () {
+    test('a tickable line: id right after the box, then the title', () {
+      expect(issueLine(_meta(_id(1), 'hungry')), '- [ ] ${_id(1)} · hungry');
+      expect(
+        issueLine(_meta(_id(1), 'hungry'), ticked: true),
+        '- [x] ${_id(1)} · hungry',
+      );
+    });
+
+    test('a blocked word has no box and says it needs fixing', () {
+      final String line = issueLine(_meta(_id(2), 'junk', blocked: true));
+      expect(line, '- ${_id(2)} · junk · needs fixing');
+      // Nothing to tick. (A box typed in by hand is refused at approval,
+      // which re-checks the blocking rules: see funnel_runner_test.)
+      expect(tickedIds(line), isEmpty);
+    });
+
+    test('titles become one safe, short line', () {
+      expect(displayTitle('two\r\nlines\nhere'), 'two lines here');
+      expect(
+        displayTitle('[x](y) *b* _i_ `c` #h @gerard <t> a|b'),
+        r'\[x\]\(y\) \*b\* \_i\_ \`c\` \#h \@gerard \<t\> a\|b',
+      );
+      final String long = displayTitle('a' * 70000);
+      expect(long.length, lessThanOrEqualTo(81));
+      expect(long.endsWith('…'), isTrue);
+    });
+
+    test('a title holding another id or a task line cannot add a tick', () {
+      final String sneaky = '- [x] ${_id(9)} · x\n- [x] ${_id(8)}';
+      final String body =
+          '${issueLine(_meta(_id(1), sneaky), ticked: true)}\n'
+          '${issueLine(_meta(_id(2), 'word'))}';
+      expect(body.split('\n'), hasLength(2));
+      expect(tickedIds(body), isEmpty, reason: 'two ids on one line');
+    });
+  });
+
+  group('tickedIds', () {
+    test('reads only exact canonical ticked lines', () {
+      final String body = <String>[
+        '- [x] ${_id(1)} · alpha',
+        '- [X] ${_id(2)} · beta',
+        '- [ ] ${_id(3)} · gamma',
+        '* [x] ${_id(4)} · bullet star',
+        '- [x] r0123abcd · old id',
+        '  - [x] ${_id(5)} · indented',
+        '- [x] ${_id(6)}x · glued',
+      ].join('\r\n');
+      expect(tickedIds(body), <String>{_id(1), _id(2)});
+    });
+  });
+
+  group('packing', () {
+    test(
+      '720 long words fit in bodies under 60,000 UTF-8 bytes, each id once',
+      () {
+        final List<ReviewMeta> items = <ReviewMeta>[
+          for (int i = 0; i < 720; i++)
+            _meta(_id(i), 'ü' * 200, blocked: i.isEven),
+        ];
+        final List<String> bodies = packIssueBodies(items, const <String>{});
+        expect(bodies.length, greaterThan(1));
+        for (final String b in bodies) {
+          expect(utf8.encode(b).length, lessThan(kIssueBodyCap));
+        }
+        final String all = bodies.join('\n');
+        for (int i = 0; i < 720; i++) {
+          expect(RegExp(_id(i)).allMatches(all), hasLength(1));
+        }
+      },
+    );
+
+    test('ticks already made are kept when the list is redrawn', () {
+      final List<ReviewMeta> items = <ReviewMeta>[
+        _meta(_id(1), 'alpha'),
+        _meta(_id(2), 'beta'),
+      ];
+      final List<String> bodies = packIssueBodies(items, <String>{_id(2)});
+      expect(tickedIds(bodies.single), <String>{_id(2)});
+    });
+
+    test('no items, no bodies', () {
+      expect(packIssueBodies(const <ReviewMeta>[], const <String>{}), isEmpty);
+    });
+  });
+
+  test('meta.json round-trips', () {
+    final ReviewMeta m = _meta(_id(7), 'hungry', blocked: true);
+    final ReviewMeta back = ReviewMeta.fromJson(
+      jsonDecode(jsonEncode(m.toJson())) as Map<String, Object?>,
+    );
+    expect(back.id, m.id);
+    expect(back.slug, 'hungry');
+    expect(back.blocking, isTrue);
+    expect(back.problems.map((p) => '$p'), m.problems.map((p) => '$p'));
+  });
+}

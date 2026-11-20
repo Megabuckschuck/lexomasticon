@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: tepefaction
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## tepefaction
-h
+
 *tepefaction (noun) • /ˌtɛpɪˈfækʃən/ • 11 Letters • Mitigation Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology

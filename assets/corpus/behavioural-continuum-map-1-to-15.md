@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: system_framework
 tags: [continuum, mapping, behavior, calibration]

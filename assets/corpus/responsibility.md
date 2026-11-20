@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: responsibility
@@ -9,7 +9,7 @@ date: 2026-11-06
 ---
 
 ## ## responsibility
-h
+
 *responsibility (noun) • /rɪˌspɒnsəˈbɪlɪti/ • 14 Letters • Ownership Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology

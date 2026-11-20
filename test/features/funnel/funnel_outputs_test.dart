@@ -1,0 +1,115 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:lexomasticon/core/markdown/entry_parser.dart';
+import 'package:lexomasticon/features/corpus/domain/versioning_trim.dart';
+import 'package:lexomasticon/features/funnel/domain/copilot_prompt.dart';
+import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
+import 'package:lexomasticon/features/funnel/domain/library_scan.dart';
+
+void main() {
+  group('library scan', () {
+    test('lists each word with its American spellings, nothing changed', () {
+      final String md = libraryScanMarkdown(<ScanSubject>[
+        (
+          slug: 'hungry',
+          entry: parseEntry(
+            '## hungry\n\n### etymology\nIts color.\n\n### definitions\nThe center.\n',
+            fileName: 'hungry.md',
+          ),
+        ),
+        (
+          slug: 'wisdom',
+          entry: parseEntry(
+            '## wisdom\n\n### definitions\nColour.\n',
+            fileName: 'wisdom.md',
+          ),
+        ),
+      ]);
+      expect(md, contains('nothing has been changed'));
+      expect(md, contains('## hungry'));
+      expect(md, contains('color → colour'));
+      expect(md, contains('center → centre'));
+      expect(md, isNot(contains('## wisdom')));
+      expect(md, contains('1 of 2 words have American spellings'));
+    });
+
+    test('lists capitals that are not names, per word', () {
+      final String md = libraryScanMarkdown(<ScanSubject>[
+        (
+          slug: 'hungry',
+          entry: parseEntry(
+            '---\ntype: dictionary-seed\n---\n## hungry\n\n'
+            '### lexical family\n* **Related Entries**: [[Peckish]] • [[Everest]]\n'
+            '* **Family Theme**: Metabolic Deprivation\n\n'
+            '### lexomasticon continuum\n(1) peckish → **(7) Hungry**\n',
+            fileName: 'hungry.md',
+          ),
+        ),
+        (
+          slug: 'everest',
+          entry: parseEntry(
+            '---\ntype: dictionary-seed\nis_proper_noun: true\n---\n## Everest\n',
+            fileName: 'everest.md',
+          ),
+        ),
+      ]);
+      expect(md, contains('## hungry'));
+      expect(md, contains('- capitals: Peckish, Hungry'));
+      expect(md, isNot(contains('Everest,')));
+      expect(md, isNot(contains('Metabolic')));
+      expect(md, contains('1 of 2 words have capitals'));
+    });
+  });
+
+  group('Copilot prompt', () {
+    final String prompt = copilotPrompt(
+      example: '## hungry\n\n### etymology\nx',
+    );
+
+    test('names every required template section, in order', () {
+      int at = -1;
+      for (final TemplateSection s in kEpicheiremaRequired) {
+        final int i = prompt.indexOf(s.name);
+        expect(i, greaterThan(at), reason: s.name);
+        at = i;
+      }
+      expect(prompt, contains(kTemplateVersion));
+    });
+
+    test('ends with the four version fields and nothing after', () {
+      for (final String f in kVersionFields) {
+        expect(prompt, contains(f));
+      }
+      expect(prompt.toLowerCase(), contains('nothing after the versioning'));
+      expect(prompt, contains('British'));
+    });
+
+    test('the example loses paste leftovers', () {
+      final String p = copilotPrompt(example: 'markdown\n```\n## w\n```');
+      expect(p, isNot(contains('markdown\n')));
+      expect(p, contains('## w'));
+    });
+
+    test('carries the example entry as given', () {
+      expect(prompt, contains('## hungry\n\n### etymology\nx'));
+    });
+    test(
+      'lowercase rule; the example family links and continuum lowercased',
+      () {
+        final String p = copilotPrompt(
+          example:
+              '## hungry\n\n### lexical family\n'
+              '* **Related Entries**: [[Peckish]] • [[Famished]]\n'
+              '* **Family Theme**: Metabolic Deprivation\n\n'
+              '### lexomasticon continuum\n'
+              '(1) Peckish → **(7) Hungry** → (12) Famished\n\n'
+              '### discovery value\nHungry anchors it.\n',
+        );
+        expect(p, contains('lowercase'));
+        expect(p, contains('[[peckish]] • [[famished]]'));
+        expect(p, contains('(1) peckish → **(7) hungry** → (12) famished'));
+        expect(p, contains('Metabolic Deprivation'));
+        expect(p, contains('Hungry anchors it.'));
+      },
+    );
+  });
+}

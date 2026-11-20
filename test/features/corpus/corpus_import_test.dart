@@ -63,6 +63,22 @@ void main() {
       expect(splitBulkFile(bulk), hasLength(2));
     });
 
+    test('front matter wins when some entries lost their heading marks', () {
+      // Client's W dump (19 Nov): pasted as rendered text, so some entries
+      // have `wack` / `definitions` as plain lines instead of headings.
+      String fm(String w) => '---\ntype: dictionary-seed\nword: $w\n---\n';
+      final String bulk =
+          '${fm('alpha')}${_entry('alpha')}\n'
+          '${fm('beta')}beta\n\ndefinitions\n\n1. Plain meaning.\n\n'
+          '${fm('gamma')}${_entry('gamma')}\n'
+          '${fm('delta')}delta\n\netymology\n\nFrom test.\n';
+      final List<String> parts = splitBulkFile(bulk);
+      expect(parts, hasLength(4));
+      expect(parts[1], contains('word: beta'));
+      expect(parts[1], isNot(contains('gamma')));
+      expect(parts[3], contains('word: delta'));
+    });
+
     test('no bundled corpus file is split', () {
       for (final f in Directory('assets/corpus').listSync().whereType<File>()) {
         expect(
@@ -75,6 +91,34 @@ void main() {
   });
 
   group('planImport', () {
+    test('keeps nothing after the versioning block, per entry', () {
+      const String versioning =
+          '\n### versioning\n* **Lexomasticon Edition**: 1.4\n';
+      final ImportPlan plan = planImport(
+        <PickedFile>[
+          (
+            name: 'one.md',
+            source: '${_entry('one')}$versioning\nWant another word?\n',
+          ),
+          (
+            name: 'bulk.md',
+            source:
+                '${_entry('alpha')}$versioning\nShall I go on?\n\n'
+                '${_entry('beta')}$versioning\nDone!\n',
+          ),
+        ],
+        saved: const <String, String>{},
+        existingIds: const <String>{},
+      );
+      expect(
+        plan.writes.keys,
+        unorderedEquals(<String>['one', 'alpha', 'beta']),
+      );
+      for (final String text in plan.writes.values) {
+        expect(text.trimRight(), endsWith('**Lexomasticon Edition**: 1.4'));
+      }
+    });
+
     test('reports added, updated, unchanged and rejected files', () {
       final ImportPlan plan = planImport(
         <PickedFile>[
