@@ -1,0 +1,20 @@
+{
+  "id": "r23f0867f4e55dcb65b63590e9155f1d1",
+  "slug": "wanigan",
+  "title": "wanigan",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 82,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wannigan, cache, commissary, scow, portage, cookhouse, haversack, grub-box, chuckwagon, barge, depot"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "artifact → artefact"
+    }
+  ]
+}

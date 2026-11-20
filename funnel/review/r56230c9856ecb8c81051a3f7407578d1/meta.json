@@ -1,0 +1,20 @@
+{
+  "id": "r56230c9856ecb8c81051a3f7407578d1",
+  "slug": "warden",
+  "title": "warden",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 64,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "lexomasticon continuum, versioning"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ward, wardenship, churchwarden, game-warden, guardian, custodian, keeper, ranger, steward, watchman, wardmote, inmate, attendant, patrolman, caretaker, overseer, governor, chancellor"
+    }
+  ]
+}

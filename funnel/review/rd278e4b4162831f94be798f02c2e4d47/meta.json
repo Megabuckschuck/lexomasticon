@@ -1,0 +1,20 @@
+{
+  "id": "rd278e4b4162831f94be798f02c2e4d47",
+  "slug": "war-hawk",
+  "title": "war hawk",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "war, hawk, hawkish, chicken-hawk, dove, jingoist, militarist, bellicose, interventionist, deterrence, pacifist, conciliator, diplomat, realist, patriot, hardliner, sabre-rattler, belligerent, warmonger, zealot"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "popularized → popularised"
+    }
+  ]
+}

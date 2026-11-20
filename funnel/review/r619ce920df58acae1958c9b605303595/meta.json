@@ -1,0 +1,15 @@
+{
+  "id": "r619ce920df58acae1958c9b605303595",
+  "slug": "walruses",
+  "title": "walruses",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 74,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "walrus, pinniped, seal, sea-lion, narwhal, blubber, tusk, otter, harbour-seal, fur-seal, elephant-seal, bowhead-whale"
+    }
+  ]
+}

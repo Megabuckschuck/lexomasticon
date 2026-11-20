@@ -1,0 +1,29 @@
+{
+  "id": "r1b74182d357a4de1dfca331b39ca2d05",
+  "slug": "w-word-dump-x-100",
+  "title": "w word dump x 100",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 21,
+  "blocking": true,
+  "problems": [
+    {
+      "code": "notDiscoverable",
+      "blocking": true,
+      "detail": "w-word-dump-x-100.md"
+    },
+    {
+      "code": "notAnEntry",
+      "blocking": true
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r634db78c74a5ccdc1b413f912e6a5c4c"
+    }
+  ]
+}

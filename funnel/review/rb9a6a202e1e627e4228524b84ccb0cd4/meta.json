@@ -1,0 +1,20 @@
+{
+  "id": "rb9a6a202e1e627e4228524b84ccb0cd4",
+  "slug": "wank",
+  "title": "wank",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 56,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "lexomasticon continuum, versioning"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wanker, wanked, wanking, wanky, pretension, drivel, self-indulgence, tosser, slang, substance, authenticity, craft, utility, fluff, posturing, twaddle, vanity, narcissism, charlatanry, claptrap, balderdash"
+    }
+  ]
+}

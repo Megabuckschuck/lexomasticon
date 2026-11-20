@@ -1,0 +1,20 @@
+{
+  "id": "r55073624f23e93bc73a3dbd24b8f72db",
+  "slug": "wanion",
+  "title": "wanion",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 83,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "lexomasticon continuum, versioning"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wane, waning, curse, imprecation, misfortune, vengeance, hex, malison, benediction, benison, wish, jinx, anathema"
+    }
+  ]
+}

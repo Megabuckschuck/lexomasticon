@@ -1,0 +1,15 @@
+{
+  "id": "r4faea029e248e82bd7923eea4f7e757c",
+  "slug": "waif",
+  "title": "waif",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 24,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "waifish, waiflike, stray, urchin, orphan, foundling, castaway, patrician, heir, citizen, ward, pilgrim, vagrant, outcast, pariah"
+    }
+  ]
+}

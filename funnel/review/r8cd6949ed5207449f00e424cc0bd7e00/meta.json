@@ -1,0 +1,15 @@
+{
+  "id": "r8cd6949ed5207449f00e424cc0bd7e00",
+  "slug": "wabbit",
+  "title": "wabbit",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wappit, exhausted, forfoughten, fatigued, spent, weary, jaded, invigorated, spry, alert, knackered"
+    }
+  ]
+}

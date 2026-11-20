@@ -1,0 +1,20 @@
+{
+  "id": "r5bc8df99f0cda776e714392dc0ae5323",
+  "slug": "quaich",
+  "title": "quaich",
+  "source": "funnel/inbox/quaich.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cuach, chalice, goblet, tankard, mazer, hospitality, whisky, thimble, dram-glass, tumbler, amphora"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "specialized → specialised, anglicized → anglicised"
+    }
+  ]
+}

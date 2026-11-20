@@ -1,0 +1,25 @@
+{
+  "id": "r658c4d6db8b471d2dd27a795c7590043",
+  "slug": "waitangi-day-(treaty)",
+  "title": "Waitangi Day (Treaty)",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 29,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "Waitangi, Te-Tiriti-o-Waitangi, treaty, rangatira, kawanatanga, waka-taua, wahine, covenant, Aotearoa, conquest, annexation, proclamation, accord, charter, constitution"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Waitangi, Te-Tiriti-o-Waitangi, Aotearoa, Waitangi Day (Treaty)"
+    }
+  ]
+}

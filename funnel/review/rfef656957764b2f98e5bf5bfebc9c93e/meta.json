@@ -1,0 +1,15 @@
+{
+  "id": "rfef656957764b2f98e5bf5bfebc9c93e",
+  "slug": "wardcorn",
+  "title": "wardcorn",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 63,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ward, wardmote, ward-off, cornage, watchman, serjeanty, beacon, clarion, tenure, dereliction, freehold, socage, castle-guard, fealty"
+    }
+  ]
+}

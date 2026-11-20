@@ -1,0 +1,15 @@
+{
+  "id": "r2f8af49f7f01bd694801f392af2a94fc",
+  "slug": "wanderer",
+  "title": "wanderer",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 51,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wander, wandered, wandering, wind, wayfarer, nomad, vagabond, pilgrim, rover, itinerant, homesteader, settler, townsman, commuter, stroller, rambler, globetrotter, drifter, exile"
+    }
+  ]
+}

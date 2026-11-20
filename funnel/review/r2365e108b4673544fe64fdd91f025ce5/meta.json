@@ -1,0 +1,25 @@
+{
+  "id": "r2365e108b4673544fe64fdd91f025ce5",
+  "slug": "walleteer",
+  "title": "walleteer",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 67,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "lexomasticon continuum, versioning"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wallet, wayfarer, pedlar, pilgrim, knapsack, scrip, homesteader, villager, tinker, nomad"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "modeled → modelled"
+    }
+  ]
+}

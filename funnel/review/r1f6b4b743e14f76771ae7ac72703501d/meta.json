@@ -1,0 +1,15 @@
+{
+  "id": "r1f6b4b743e14f76771ae7ac72703501d",
+  "slug": "wanchancy",
+  "title": "wanchancy",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "chancy, wanhope, ill-fated, uncanny, ominous, hapless, jinxed, canny, auspicious, propitious, fortuitous, untoward, doomed"
+    }
+  ]
+}

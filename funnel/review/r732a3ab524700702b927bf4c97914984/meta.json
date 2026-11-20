@@ -1,0 +1,25 @@
+{
+  "id": "r732a3ab524700702b927bf4c97914984",
+  "slug": "walty",
+  "title": "walty",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 75,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "lexomasticon continuum, versioning"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "walt, waltness, tender, top-heavy, ballast, list, heel, keel, rock-steady, stiff, ballasted, crank, capsizing"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "capsizing → capsising"
+    }
+  ]
+}

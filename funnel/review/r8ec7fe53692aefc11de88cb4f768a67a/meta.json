@@ -1,0 +1,15 @@
+{
+  "id": "r8ec7fe53692aefc11de88cb4f768a67a",
+  "slug": "wakefulness",
+  "title": "wakefulness",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 34,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wake, wakeful, awake, awaken, alertness, vigilance, insomnia, circadian, arousal, coma, slumber, somnolence, drowsiness, grogginess, lucidity, mindfulness, hypervigilance, illumination"
+    }
+  ]
+}

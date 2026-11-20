@@ -1,0 +1,15 @@
+{
+  "id": "r0a1b0e70536e5cb9cb77eb44a0322242",
+  "slug": "wally",
+  "title": "wally",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 70,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wallies, wally-dug, twit, nincompoop, berk, plonker, porcelain, china, prodigy, mastermind, sage, scholar, everyman, novice, bungler, dunderhead, simpleton, nitwit, imbecile"
+    }
+  ]
+}

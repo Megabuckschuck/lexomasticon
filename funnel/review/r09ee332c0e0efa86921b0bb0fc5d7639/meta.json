@@ -1,0 +1,25 @@
+{
+  "id": "r09ee332c0e0efa86921b0bb0fc5d7639",
+  "slug": "wandjina",
+  "title": "wandjina",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "lexomasticon continuum, versioning"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "Dreamtime, rock-art, Kimberley, monsoon, ancestor-spirit, custodianship, dust, vapour, cloud, lightning, totem, creation"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Dreamtime, Kimberley"
+    }
+  ]
+}

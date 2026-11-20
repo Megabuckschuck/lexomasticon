@@ -1,0 +1,20 @@
+{
+  "id": "r8dba33057ccbc60c6b978a39f7707e7d",
+  "slug": "wantonness",
+  "title": "wantonness",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 60,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "lexomasticon continuum, versioning"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wantonly, recklessness, abandon, excess, caprice, licence, gratuitousness, temperance, restraint, moderation, anarchy"
+    }
+  ]
+}

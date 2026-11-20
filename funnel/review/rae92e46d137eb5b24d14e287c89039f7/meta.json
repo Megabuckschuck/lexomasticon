@@ -1,0 +1,20 @@
+{
+  "id": "rae92e46d137eb5b24d14e287c89039f7",
+  "slug": "quaguaversal",
+  "title": "quaquaversal",
+  "source": "funnel/inbox/quaguaversal.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "universal, transversal, periclinal, dome, strata, anticline, radial, geology, dip, centroclinal, basin, monoclinal, domal, omnidirectional"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "specialized → specialised, center → centre"
+    }
+  ]
+}

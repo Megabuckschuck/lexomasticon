@@ -1,0 +1,20 @@
+{
+  "id": "rc7db2e602c794b92a63af4170e9c67ca",
+  "slug": "waffle",
+  "title": "waffle",
+  "source": "funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md",
+  "piece": 19,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "lexomasticon continuum, versioning"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "waffler, waffling, wafer, pancake, crumpet, blather, circumlocution, equivocate, verbiage, epigram, conciseness, candour, plain-speech, banter, digression, padding, equivocation, palaver, rigmarole"
+    }
+  ]
+}

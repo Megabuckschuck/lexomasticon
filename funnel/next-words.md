@@ -1,0 +1,54 @@
+# Next words
+
+Words your entries mention that have no entry yet. Write them in Copilot with funnel/COPILOT-PROMPT.md and upload them to funnel/inbox.
+
+- basaltic-ridge
+- the-shorthand-peaks
+- stomach-ache
+- bellyache
+- abdominal pain
+- visceral distress
+- colic
+- ease
+- comfort
+- quiescence
+- relief
+- homeostasis
+- Twinge
+- Qualm
+- Gripe
+- Spasm
+- Tormina
+- Torment
+- numbness
+- falling asleep
+- somnolence
+- dormancy
+- sleep-onset
+- awakening
+- vigilance
+- arousal
+- excitation
+- hyper-activity
+- Vigilant
+- Aroused
+- Aware
+- Somnolent
+- Torpid
+- Comatose
+- Torpor
+- Latent
+- Hibernal
+- Soporific
+- termination
+- destruction
+- abrogation
+- cancellation
+- erasure
+- dissolution
+- nullification
+- instantiation
+- establishment
+- preservation
+- retention
+- foundation
