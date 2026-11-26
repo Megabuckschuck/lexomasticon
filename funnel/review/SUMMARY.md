@@ -248,11 +248,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 51.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wanderer (r2f8af49f7f01bd694801f392af2a94fc)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 52.
-- Links to words with no entry yet: wander, wandered, wandering, wind, wayfarer, nomad, vagabond, pilgrim, rover, itinerant, homesteader, settler, townsman, commuter, stroller, rambler, globetrotter, drifter, exile.
-
 ## w word dump x 100 (rd121cb13510dc27dc997037ab3ef0380)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 54.
@@ -301,17 +296,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 63.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wardcorn (rfef656957764b2f98e5bf5bfebc9c93e)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 64.
-- Links to words with no entry yet: ward, wardmote, ward-off, cornage, watchman, serjeanty, beacon, clarion, tenure, dereliction, freehold, socage, castle-guard, fealty.
-
-## warden (r56230c9856ecb8c81051a3f7407578d1)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 65.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: ward, wardenship, churchwarden, game-warden, guardian, custodian, keeper, ranger, steward, watchman, wardmote, inmate, attendant, patrolman, caretaker, overseer, governor, chancellor.
-
 ## w word dump x 100 (r25b6e81505dbcb5cc174de3c986e993b)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 66.
@@ -319,18 +303,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 66.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## wallawani (r1e8b9be07d8f6c604cfbbd1dcdf6773c)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 67.
-- Links to words with no entry yet: farewell, valediction, godspeed, cooee, waratah, salutation, welcome, sojourn, parting, benediction.
-
-## walleteer (r2365e108b4673544fe64fdd91f025ce5)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 68.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wallet, wayfarer, pedlar, pilgrim, knapsack, scrip, homesteader, villager, tinker, nomad.
-- American spelling: modeled → modelled.
 
 ## w word dump x 100 (rc224b0a857dbcead942a22011b6a902a)
 **Needs fixing before it can be ticked.**
@@ -348,17 +320,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 70.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wally (r0a1b0e70536e5cb9cb77eb44a0322242)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 71.
-- Links to words with no entry yet: wallies, wally-dug, twit, nincompoop, berk, plonker, porcelain, china, prodigy, mastermind, sage, scholar, everyman, novice, bungler, dunderhead, simpleton, nitwit, imbecile.
-
-## wallydrag (r1a59330d657674870b06817b5aa7eb09)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 72.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wallydraggle, drag, runt, fledgling, weakling, sloven, straggler, laggard, paragon, stalwart.
-
 ## w word dump x 100 (rded29ac34929ffdc8fea17524a49997f)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 73.
@@ -374,18 +335,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 74.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## walruses (r619ce920df58acae1958c9b605303595)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 75.
-- Links to words with no entry yet: walrus, pinniped, seal, sea-lion, narwhal, blubber, tusk, otter, harbour-seal, fur-seal, elephant-seal, bowhead-whale.
-
-## walty (r732a3ab524700702b927bf4c97914984)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 76.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: walt, waltness, tender, top-heavy, ballast, list, heel, keel, rock-steady, stiff, ballasted, crank, capsizing.
-- American spelling: capsizing → capsising.
 
 ## w word dump x 100 (r24188794bbdd4ae5a960329fbc922ec9)
 **Needs fixing before it can be ticked.**
