@@ -1,0 +1,29 @@
+{
+  "id": "r2326ed9d7d4d5c614678a01377b4deec",
+  "slug": "renascent",
+  "title": "renascent",
+  "source": "funnel/inbox/funnel-words-2.md",
+  "piece": 1,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "renascence, renaissance, nascent, natal, native, innate, cognate, reborn, resurgent, revitalised, regenerative, rekindled, extinct, moribund, dormant, flourishing, exuberant, transfigured"
+    }
+  ]
+}

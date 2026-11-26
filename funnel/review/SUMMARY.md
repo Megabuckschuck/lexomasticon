@@ -402,3 +402,44 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 89.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
+## autarky (r85657496f2ec90f58b510c139580f155)
+Ready to tick.
+From `funnel/inbox/funnel-words-2.md`, entry 1.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: autarkic, autarkical, autarkist, autarchy, autonomous, self-sufficiency, sovereignty, independence, isolationism, self-reliance, dependent, interdependent, self-contained, isolationist, hermetic, solipsistic.
+
+## renascent (r2326ed9d7d4d5c614678a01377b4deec)
+Ready to tick.
+From `funnel/inbox/funnel-words-2.md`, entry 2.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: renascence, renaissance, nascent, natal, native, innate, cognate, reborn, resurgent, revitalised, regenerative, rekindled, extinct, moribund, dormant, flourishing, exuberant, transfigured.
+
+## earache (rc5daaea5f117ca228753c405593d6059)
+Ready to tick.
+From `funnel/inbox/funnel-words-2.md`, entry 3.
+- Text after the versioning section was removed: "```Y"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: ear, ache, aching, earful, earsplitting, chatterbox, garrulous, loquacious, gasbag, windbag, prattler, mute, taciturn, conversational, logorrhoeic, deafening, insufferable.
+
+## scatty (r8a46b51807f3eedb54a3d0631a8a0a2b)
+Ready to tick.
+From `funnel/inbox/funnel-words-2.md`, entry 4.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: scattily, scattiness, scatter, scatterbrained, scattered, absent-minded, disorganised, forgetful, erratic, flighty, harebrained, meticulous, methodical, casual, chaotic, bewildered.
+- American spelling: disorganized → disorganised.
+
+## piacular (r57e05cc00e1da514d29c455772aa8f46)
+Ready to tick.
+From `funnel/inbox/funnel-words-2.md`, entry 5.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: piaculum, expiate, expiation, expiatory, pious, piety, propitiate, atoning, reparatory, penitential, redemptive, restorative, lustral, transgressive, impenitent, contrite, absolved, purified.
+

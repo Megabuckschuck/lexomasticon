@@ -1,0 +1,29 @@
+{
+  "id": "r85657496f2ec90f58b510c139580f155",
+  "slug": "autarky",
+  "title": "autarky",
+  "source": "funnel/inbox/funnel-words-2.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "autarkic, autarkical, autarkist, autarchy, autonomous, self-sufficiency, sovereignty, independence, isolationism, self-reliance, dependent, interdependent, self-contained, isolationist, hermetic, solipsistic"
+    }
+  ]
+}
