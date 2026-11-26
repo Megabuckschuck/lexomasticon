@@ -1,16 +1,5 @@
 # Funnel review: full problem list
 
-## kielbasa (r3e03a62633e180db02fca7b9f7b2aaa0)
-Ready to tick.
-From `funnel/inbox/19-word-copilot.md`, entry 1.
-- Links to words with no entry yet: kolbasa, kovbasa, klobasa, kielbasy, sausage, charcuterie, bratwurst, smokehouse, broth, mince, fresh-link, chorizo, salami, jerky.
-
-## imprecate (r4f60db88941af29f93a95ab441717a7e)
-Ready to tick.
-From `funnel/inbox/19-word-copilot.md`, entry 2.
-- Text after the versioning section was removed: "Use code with caution."
-- Links to words with no entry yet: imprecation, imprecatory, precarious, pray, prayer, deprecate, curse, malediction, anathema, execrate, commination, benedict, bless, rebuke, anathematise, damn, doom.
-
 ## Quai d'Orsay (r1a30448682289669eb1f2438102d47d2)
 Ready to tick.
 From `funnel/inbox/Quai d’orsay.md`, entry 1.
@@ -61,11 +50,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 6.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## wapenshaw (r2abfd87fafaf8121f7265b1171d68150)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 7.
-- Links to words with no entry yet: wappenschaw, weapon, show, muster, array, militia, tournament, armament, burgh, disarmament, truce, drill, review, manoeuvre, campaign.
 
 ## wapentake (rfc8b474659d1c81cf2780945c8cef29a)
 Ready to tick.
