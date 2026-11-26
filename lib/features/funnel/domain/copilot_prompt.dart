@@ -7,7 +7,9 @@ import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/domain/versioning_trim.dart';
 import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
 
-/// [example] is one full entry in the house style (e.g. hungry.md).
+/// [example] is one full entry in the house style (funnel/prompt-example.md:
+/// the client's filiopietistic.md, his preferred layout since 26 Nov, with
+/// its American spellings and broken rhyme lines fixed).
 String copilotPrompt({required String example}) {
   final StringBuffer b = StringBuffer()
     ..writeln('# Copilot prompt for Lexomasticon entries')
@@ -71,7 +73,7 @@ final RegExp _wikiLink = RegExp(r'\[\[([^\]]+)\]\]');
 /// The example's lexical family links and continuum line in lowercase, so
 /// Copilot copies the house rule. Family Theme labels keep their case.
 /// shortcut: lowercases every word there, names included; the example
-/// (hungry) has none, add a names check if a future example does.
+/// (filiopietistic) has none, add a names check if a future example does.
 List<String> _lowercaseLinks(List<String> lines) {
   final List<String> out = <String>[];
   String section = '';

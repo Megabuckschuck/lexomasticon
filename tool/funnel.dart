@@ -96,7 +96,7 @@ void main(List<String> args) {
       );
     case 'prompt':
       final String example = File(
-        opt('--example') ?? 'hungry.md',
+        opt('--example') ?? 'funnel/prompt-example.md',
       ).readAsStringSync();
       _out('funnel/COPILOT-PROMPT.md', copilotPrompt(example: example), dryRun);
     default:

@@ -18,6 +18,8 @@ New words come in here, get checked, and wait for your tick before they join the
 ## Files here
 
 - `COPILOT-PROMPT.md`: the prompt to give Copilot, with the template and an example entry.
+- `prompt-example.md`: that example entry (your filiopietistic layout). Edit it to change what
+  Copilot copies.
 - `next-words.md`: words your entries mention that have no entry yet. Use it as the next batch.
 - `settings.md`: `Next list limit: 50` sets how many words `next-words.md` lists.
 - `library-scan.md`: one-off list of American spellings in the current library. Nothing is changed
