@@ -234,6 +234,29 @@ void main() {
       expect(p.blocking, isFalse);
     });
 
+    test('words cut after versioning are named', () {
+      // Client 26 Nov: the AI's code box ended after 2 of 19 words; the rest
+      // came as plain text after the 2nd word's versioning and were cut.
+      const String rest =
+          'Use code with caution.\n\nandouille\n\nnoun · /x/ · 9 letters\n\n'
+          'etymology\n\nFrom French.\n\ndefinitions\n\n1. A sausage.\n\n'
+          'kvell\n\nverb · /x/\n\netymology\n\nFrom Yiddish.\n';
+      final CheckedPiece p = _check(<String, String>{
+        'funnel/inbox/hungry.md': '${_entry('hungry')}\n$rest',
+      }, library: library).single;
+      final FunnelProblem cut = p.problems.singleWhere(
+        (x) => x.code == ProblemCode.wordsCutAfterVersioning,
+      );
+      expect(cut.detail, 'andouille, kvell');
+      // A comma in a cut title must not count as a second word.
+      expect(cutEntryTitles('bread, butter\npos\netymology\n'), <String>[
+        'bread butter',
+      ]);
+      expect(_codes(p), isNot(contains(ProblemCode.trimmedAfterVersioning)));
+      expect(p.blocking, isFalse);
+      expect(p.text, isNot(contains('andouille')));
+    });
+
     test('chatter after versioning is trimmed and reported', () {
       final CheckedPiece p = _check(<String, String>{
         'funnel/inbox/hungry.md': '${_entry('hungry')}\nWant the next one?\n',

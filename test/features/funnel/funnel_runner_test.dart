@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lexomasticon/features/funnel/data/funnel_runner.dart';
+import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
 import 'package:lexomasticon/features/funnel/domain/review_list.dart';
 
 String _entry(String word, {String related = ''}) =>
@@ -530,6 +531,33 @@ void main() {
         isNull,
       );
     });
+  });
+
+  test('words cut after versioning stay reported across runs', () {
+    // Client 26 Nov layout: plain-text entries after the last entry's
+    // versioning, outside the AI's code box.
+    inbox(
+      'batch.md',
+      '${_entry('alpha')}Use code with caution.\n\nandouille\n\n'
+          'noun · /x/\n\netymology\n\nFrom French.\n\nkvell\n\nverb · /x/\n\n'
+          'etymology\n\nFrom Yiddish.\n',
+    );
+    for (int run = 0; run < 2; run++) {
+      final FunnelReport r = FunnelRunner(root).run();
+      final ReviewMeta m = metaOf(reviewDirs().single);
+      expect(
+        m.problems
+            .singleWhere((p) => p.code == ProblemCode.wordsCutAfterVersioning)
+            .detail,
+        'andouille, kvell',
+        reason: 'run $run',
+      );
+      expect(
+        r.issues.single.body,
+        contains('· alpha · 2 more words after it were cut'),
+        reason: 'run $run',
+      );
+    }
   });
 
   test('the inbox placeholder stays, so the folder never disappears', () {

@@ -21,6 +21,7 @@ enum ProblemCode {
   duplicateOfLibrary,
   // Warnings.
   trimmedAfterVersioning,
+  wordsCutAfterVersioning,
   missingSection,
   seedMissing,
   seedNotAtSeven,
@@ -269,11 +270,14 @@ CheckedPiece _check(
 
   // Warnings.
   if (t.removed.isNotEmpty) {
+    final List<String> cut = cutEntryTitles(t.removed);
     problems.add(
-      FunnelProblem(
-        ProblemCode.trimmedAfterVersioning,
-        t.removed.split('\n').first,
-      ),
+      cut.isEmpty
+          ? FunnelProblem(
+              ProblemCode.trimmedAfterVersioning,
+              t.removed.split('\n').first,
+            )
+          : FunnelProblem(ProblemCode.wordsCutAfterVersioning, cut.join(', ')),
     );
   }
   if (lexical) {
@@ -454,3 +458,27 @@ String proseOf(Entry e) => <String>[
     if (roleOf(s) != SectionRole.translations && roleOf(s) != SectionRole.morse)
       s.rawBody,
 ].join('\n');
+
+final RegExp _etymologyLine = RegExp(
+  r'^[#*\s]*etymology[*:\s]*$',
+  caseSensitive: false,
+);
+final RegExp _titleMarks = RegExp(r'^[#*\s]+|[*\s]+$');
+
+/// Titles of whole entries in text cut after a versioning block, e.g. words
+/// an AI wrote outside its code box (headings lost). Each entry's title is
+/// the second non-blank line above its etymology label (title, part of
+/// speech, etymology).
+List<String> cutEntryTitles(String removed) {
+  final List<String> lines = removed
+      .split('\n')
+      .map((String l) => l.trim())
+      .where((String l) => l.isNotEmpty)
+      .toList();
+  return <String>[
+    for (int i = 2; i < lines.length; i++)
+      if (_etymologyLine.hasMatch(lines[i]))
+        // No commas: the titles are stored comma-joined and counted back.
+        lines[i - 2].replaceAll(_titleMarks, '').replaceAll(',', ''),
+  ];
+}
