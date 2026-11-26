@@ -24,9 +24,9 @@ String copilotPrompt({required String example}) {
     ..writeln('---')
     ..writeln()
     ..writeln(
-      'Write a Lexomasticon Epicheirema entry (template $kTemplateVersion) '
-      'for each word I list. Follow the example exactly. Each entry has '
-      'these sections, in this order:',
+      'Write a Lexomasticon entry (template $kTemplateVersion) for each '
+      'word I list, in the same layout as the example below, with every '
+      'section it has. These sections must be there, in this order:',
     )
     ..writeln();
   for (final TemplateSection s in kEpicheiremaRequired) {
