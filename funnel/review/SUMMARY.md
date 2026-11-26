@@ -392,47 +392,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 89.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## equiparent (r5aab41b0f14e499789fbb6afb9baffd2)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 39.
-- Links to words with no entry yet: equiparation, disquiparant, parity, peer, reciprocal, symmetrical, correlative, mutual, twin, unilateral-dominance, complementary, isomorphic, undifferentiated-oneness.
-
-## equipluve (rb3379f1647da22b97cecf0ef1019c6f1)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 40.
-- Links to words with no entry yet: pluvial, pluviometer, pluvious, isohyet, isoline, precipitation, isotherm, isobar, hydrology, watershed, arid-isopleth, semi-arid-contour, temperate-isohyet, monsoon-band, pluvial-belt, cloudburst-zone, deluge-epicentre.
-
-## equipoise (re1f5087af6b41cfc67396dd7813ba230)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 41.
-- Links to words with no entry yet: poise, counterpoise, avoirdupois, pendulum, ponder, balance, symmetry, harmony, fulcrum, lopsided-collapse, tilt, counterweight, cantilevered-grace, harmonic-stillness, cosmic-symmetry.
-
-## equipollent (rb22eb5ef58dfcdf6f5c433fcbea7bea6)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 42.
-- Links to words with no entry yet: equipollence, equipollency, prepollent, equate, equivalent, tantamount, synonymous, valid, null-and-void, subordinate-clause, analogous, logically-isomorphic, bijective, tautological-identity.
-- American spelling: valor → valour.
-
-## equiponderate (rabe3e02103267f145f62d7d96f466e7b)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 43.
-- Links to words with no entry yet: equiponderant, equiponderance, ponder, ponderous, preponderate, imponderable, counterbalance, fulcrum, featherweight-drift, underweighted, counterweight, overbalance, heavy-preponderance, crushing-overload.
-
-## equison (rce369ff92648729ada2e03788e295a86)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 44.
-- Links to words with no entry yet: equisonance, equisonant, unison, consonance, resonance, sonorous, octave, harmony, overtone, timbre, diapason, cacophonous-clash, dissonant-tritone, imperfect-third, perfect-fifth, pure-octave, overtone-series, music-of-the-spheres.
-
-## equitant (r7d145181d8088c0ea77442485e88fa5b)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 45.
-- Links to words with no entry yet: equestrian, equites, phyllotaxis, vernation, conduplicate, sheathing, iridaceae, distant-alternate, spiralling-phyllotaxis, opposite-decussate, imbricate-rosette, tubular-sheath, perfoliate-collar, fused-bulb-tunic.
-
-## equitation (re223e8152f03c643f7fc3d433db14f0f)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 46.
-- Links to words with no entry yet: equestrian, equites, horsemanship, dressage, haute-ecole, seat, bridle, unseated-fall, clinging-trot, trail-riding, show-jumping, classical-dressage, centaurian-unity.
-
 ## equity (r18cb0f2f6dae9504597f25e0aff59bc4)
 Ready to tick.
 From `funnel/inbox/batch-2-funnel.md`, entry 47.
