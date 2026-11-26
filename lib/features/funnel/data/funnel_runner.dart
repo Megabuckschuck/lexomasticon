@@ -510,7 +510,9 @@ class FunnelRunner {
           // The upload's trim note stays unless this check found new text.
           if (p.removed.isEmpty)
             ...old.problems.where(
-              (x) => x.code == ProblemCode.trimmedAfterVersioning,
+              (x) =>
+                  x.code == ProblemCode.trimmedAfterVersioning ||
+                  x.code == ProblemCode.wordsCutAfterVersioning,
             ),
           ...p.problems,
         ],

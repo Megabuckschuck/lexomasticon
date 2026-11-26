@@ -85,9 +85,22 @@ String displayTitle(String title) {
 
 /// `- [ ] r<id> · <title>`, or `- r<id> · <title> · needs fixing` for a word
 /// that can't be approved (no box to tick).
-String issueLine(ReviewMeta m, {bool ticked = false}) => m.blocking
-    ? '- ${m.id} · ${displayTitle(m.title)} · needs fixing'
-    : '- [${ticked ? 'x' : ' '}] ${m.id} · ${displayTitle(m.title)}';
+/// A word followed by cut words gets a count (no untrusted text) after it.
+String issueLine(ReviewMeta m, {bool ticked = false}) {
+  final String line = m.blocking
+      ? '- ${m.id} · ${displayTitle(m.title)} · needs fixing'
+      : '- [${ticked ? 'x' : ' '}] ${m.id} · ${displayTitle(m.title)}';
+  final int cut = m.problems
+      .where((FunnelProblem p) => p.code == ProblemCode.wordsCutAfterVersioning)
+      .fold(
+        0,
+        (int n, FunnelProblem p) => n + '${p.detail}'.split(', ').length,
+      );
+  return cut == 0
+      ? line
+      : '$line · $cut more word${cut == 1 ? '' : 's'} after it '
+            '${cut == 1 ? 'was' : 'were'} cut: upload them again';
+}
 
 final RegExp _tickedLine = RegExp(r'^- \[[xX]\] (r[0-9a-f]{32}) · ');
 final RegExp _anyId = RegExp(r'r[0-9a-f]{32}');
@@ -174,6 +187,9 @@ String problemText(FunnelProblem p) {
     ProblemCode.duplicateOfLibrary => 'Already in the library as "$d".',
     ProblemCode.trimmedAfterVersioning =>
       'Text after the versioning section was removed: "$d"',
+    ProblemCode.wordsCutAfterVersioning =>
+      'These words came after the versioning section with their headings '
+          'lost, so they were cut: $d. Upload them again in a new file.',
     ProblemCode.missingSection => 'Missing sections: $d.',
     ProblemCode.seedMissing => 'The word is not in its own continuum line.',
     ProblemCode.seedNotAtSeven =>
