@@ -96,18 +96,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 18.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wadmal (r6f1c3ff96d0ec43bdad379605b5f896f)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 19.
-- Links to words with no entry yet: wadmel, homespun, tweed, felt, frieze, serge, textile, gossamer, chiffon, linen, canvas.
-- American spelling: artifact → artefact.
-
-## waffle (rc7db2e602c794b92a63af4170e9c67ca)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 20.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: waffler, waffling, wafer, pancake, crumpet, blather, circumlocution, verbiage, epigram, conciseness, candour, plain-speech, banter, digression, padding, equivocation, palaver, rigmarole.
-
 ## w word dump x 100 (rfa4be8c9171010fbf89d49b592d78ff9)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 21.
@@ -140,13 +128,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 24.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wain (rc8cf42fc45e3ad7c855a8981a08bd3ba)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 26.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wainage, wainscot, wainwright, wagon, waggoner, wagonette, cart, dray, chariot, plough, Ursa-Major, harvest, handcart, barrow, tumbrel, waggon, locomotive.
-- Capitals that are not names (make them lowercase): Ursa-Major.
-
 ## w word dump x 100 (ra72fa4ef229e0e6121e1cdb866577995)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 27.
@@ -170,19 +151,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 29.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## Waitangi Day \(Treaty\) (r658c4d6db8b471d2dd27a795c7590043)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 30.
-- Missing sections: part of speech.
-- Links to words with no entry yet: Waitangi, Te-Tiriti-o-Waitangi, treaty, rangatira, kawanatanga, waka-taua, wahine, covenant, Aotearoa, conquest, annexation, proclamation, accord, charter, constitution.
-- Capitals that are not names (make them lowercase): Waitangi, Te-Tiriti-o-Waitangi, Aotearoa, Waitangi Day (Treaty).
-
-## waive (rbf9a00b47ea5e00e073a950b0065e560)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 31.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: waiver, waived, waiving, relinquish, forgo, renounce, dispense, remit, forfeit, exact, enforce, invoke, assert, claim, retain, defer, exempt, surrender, abdicate.
 
 ## w word dump x 100 (r2e02f1fee6c79e741b0ed6956cabd263)
 **Needs fixing before it can be ticked.**
@@ -208,17 +176,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 34.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wakefulness (r8ec7fe53692aefc11de88cb4f768a67a)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 35.
-- Links to words with no entry yet: wake, wakeful, awake, awaken, alertness, vigilance, circadian, arousal, coma, slumber, somnolence, drowsiness, grogginess, lucidity, mindfulness, hypervigilance, illumination.
-
-## waken (r0f403f5707a7fb1a9ac1462c104fde44)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 36.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wake, awaken, wakened, wakening, rouse, stir, kindle, revive, arouse, dawn, sedate, lull, hush, soothe, nudge, invigorate, galvanise, electrify, enlighten.
-
 ## w word dump x 100 (rf1977a88e7d1dd5e3cb1bea713efaa0c)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 37.
@@ -243,17 +200,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 39.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## walking on air (r074a8544182732d334df6c6f2e648ca4)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 40.
-- Links to words with no entry yet: walk, walk-on, treading-on-air, on-cloud-nine, elation, euphoria, bliss, buoyancy, jubilation, ecstasy, despair, despondency, melancholy, gloom, contentment, cheerfulness, exhilaration, rapture.
-
-## wallaby (re9f184d92b8821449413d334fa5b9008)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 41.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wallaroo, pademelon, quokka, kangaroo, macropod, marsupial, joey, bandicoot, swagman, potoroos, bettong, rock-wallaby, tree-kangaroo, swamp-wallaby, euro, eastern-grey-kangaroo, western-grey-kangaroo, antilopine-kangaroo, red-kangaroo, procoptodon.
-
 ## w word dump x 100 (raad9f50d556db02c3963fa535867b2d0)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 42.
@@ -269,17 +215,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 43.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## wallop (r17a00586baec673a5d06cdb205bacf16)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 44.
-- Links to words with no entry yet: walloped, walloping, pot-walloper, gallop, clout, thump, blow, trounce, ale, impact, brush, touch, tap, pat, slap, smack, bash, slug, pound, batter, hammer, pulverise.
-
-## wallow (r9a4ddfef3fda9f079a991854fbe4e8bb)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 45.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wallowed, wallowing, wallower, immerse, bask, luxuriate, indulge, welter, waltz, abstain, detach, skim, dip, soak, steep, revel, submerge, drown.
 
 ## w word dump x 100 (r5f2692ab9cf085269289f6fe76866e64)
 **Needs fixing before it can be ticked.**
