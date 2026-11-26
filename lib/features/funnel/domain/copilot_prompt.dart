@@ -59,6 +59,10 @@ String copilotPrompt({required String example}) {
       '- Write nothing after the versioning section: no questions, offers or '
       'notes.',
     )
+    ..writeln(
+      '- Put all the entries together in one markdown code block, so the # '
+      'headings are kept when I copy it.',
+    )
     ..writeln()
     ..writeln('Example entry:')
     ..writeln()
