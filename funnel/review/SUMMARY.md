@@ -352,18 +352,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 78.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wanchancy (r1f6b4b743e14f76771ae7ac72703501d)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 79.
-- Links to words with no entry yet: chancy, wanhope, ill-fated, uncanny, ominous, hapless, jinxed, canny, auspicious, propitious, fortuitous, untoward, doomed.
-
-## wandjina (r09ee332c0e0efa86921b0bb0fc5d7639)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 80.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: Dreamtime, rock-art, Kimberley, monsoon, ancestor-spirit, custodianship, dust, vapour, cloud, lightning, totem, creation.
-- Capitals that are not names (make them lowercase): Dreamtime, Kimberley.
-
 ## w word dump x 100 (re34ea060244e375f1f559b519d6c5d6b)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 81.
@@ -380,18 +368,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 82.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wanigan (r23f0867f4e55dcb65b63590e9155f1d1)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 83.
-- Links to words with no entry yet: wannigan, cache, commissary, scow, portage, cookhouse, haversack, grub-box, chuckwagon, barge, depot.
-- American spelling: artifact → artefact.
-
-## wanion (r55073624f23e93bc73a3dbd24b8f72db)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 84.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wane, waning, curse, imprecation, misfortune, vengeance, hex, malison, benediction, benison, wish, jinx, anathema.
-
 ## w word dump x 100 (re3508832b15db8d2b7468947d6926ae3)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 85.
@@ -407,17 +383,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 86.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## wantwit (r989f7371acb553c6b33a64a4515c2c44)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 87.
-- Links to words with no entry yet: want, wit, nitwit, dimwit, halfwit, simpleton, dunce, scatterbrain, folly, wanhope, savant, genius, imbecile.
-
-## wanweird (rbaa27460731c30b8edfed8a356167ea4)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 88.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: weird, weird-sisters, wanhope, fate, destiny, doom, fortune, nemesis, wyrd, providence, serendipity, windfall, adversity, misfortune.
 
 ## w word dump x 100 (r634db78c74a5ccdc1b413f912e6a5c4c)
 **Needs fixing before it can be ticked.**
