@@ -1,0 +1,15 @@
+{
+  "id": "r3e03a62633e180db02fca7b9f7b2aaa0",
+  "slug": "kielbasa",
+  "title": "kielbasa",
+  "source": "funnel/inbox/19-word-copilot.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "kolbasa, kovbasa, klobasa, kielbasy, andouille, sausage, charcuterie, bratwurst, smokehouse, broth, mince, fresh-link, chorizo, salami, jerky"
+    }
+  ]
+}

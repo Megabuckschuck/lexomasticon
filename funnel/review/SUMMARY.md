@@ -1,5 +1,16 @@
 # Funnel review: full problem list
 
+## kielbasa (r3e03a62633e180db02fca7b9f7b2aaa0)
+Ready to tick.
+From `funnel/inbox/19-word-copilot.md`, entry 1.
+- Links to words with no entry yet: kolbasa, kovbasa, klobasa, kielbasy, andouille, sausage, charcuterie, bratwurst, smokehouse, broth, mince, fresh-link, chorizo, salami, jerky.
+
+## imprecate (r4f60db88941af29f93a95ab441717a7e)
+Ready to tick.
+From `funnel/inbox/19-word-copilot.md`, entry 2.
+- Text after the versioning section was removed: "Use code with caution."
+- Links to words with no entry yet: imprecation, imprecatory, precarious, pray, prayer, deprecate, curse, malediction, anathema, execrate, commination, benedict, bless, rebuke, anathematise, damn, doom.
+
 ## Quai d'Orsay (r1a30448682289669eb1f2438102d47d2)
 Ready to tick.
 From `funnel/inbox/Quai d’orsay.md`, entry 1.
