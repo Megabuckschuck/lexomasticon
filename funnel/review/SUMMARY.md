@@ -1,24 +1,5 @@
 # Funnel review: full problem list
 
-## Quai d'Orsay (r1a30448682289669eb1f2438102d47d2)
-Ready to tick.
-From `funnel/inbox/Quai d’orsay.md`, entry 1.
-- Links to words with no entry yet: quay, diplomacy, metonymy, Whitehall, embassy, chancellery, statecraft, envoy, Seine, consulate, legation, summit, sovereignty.
-- American spelling: specialized → specialised.
-- Capitals that are not names (make them lowercase): Whitehall, Seine, Quai d'Orsay.
-
-## wabbit (r8cd6949ed5207449f00e424cc0bd7e00)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 1.
-- Links to words with no entry yet: wappit, exhausted, forfoughten, fatigued, spent, weary, jaded, invigorated, spry, alert, knackered.
-
-## wabi sabi (r977112628a23e7eba58490ac337c25cd)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 2.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wabi, sabi, patina, impermanence, kintsugi, asymmetry, aesthetics, Zen, artifice, sterility, perfectionism, polish, symmetry, simplicity, imperfection, weathering, transience, serenity.
-- Capitals that are not names (make them lowercase): Zen.
-
 ## w word dump x 100 (rdcb1d05d8328aa62e9dd3c76f58da556)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 3.
@@ -51,13 +32,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 6.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wapentake (rfc8b474659d1c81cf2780945c8cef29a)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 8.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: weapon, take, hundred, shire, Danelaw, riding, thing, wardmote, hamlet, parish, borough, kingdom.
-- Capitals that are not names (make them lowercase): Danelaw.
-
 ## w word dump x 100 (r3e8fc1df75b3e36a6d9e88989190dcdf)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 9.
@@ -89,18 +63,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 12.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## war hawk (rd278e4b4162831f94be798f02c2e4d47)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 13.
-- Links to words with no entry yet: war, hawk, hawkish, chicken-hawk, dove, jingoist, militarist, bellicose, interventionist, deterrence, pacifist, conciliator, diplomat, realist, patriot, hardliner, sabre-rattler, belligerent, warmonger, zealot.
-- American spelling: popularized → popularised.
-
-## warb (re98f339e035fb2059b20e924e551c7ae)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 14.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: warble, warble-fly, warbled, botfly, nodule, hide, farrier, livestock, parasite, blemish, welt, pustule, cyst, abscess, tumour.
 
 ## w word dump x 100 (r4eb4cf299f67fc6b90dfd3b92245b440)
 **Needs fixing before it can be ticked.**
@@ -177,11 +139,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 24.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## waif (r4faea029e248e82bd7923eea4f7e757c)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 25.
-- Links to words with no entry yet: waifish, waiflike, stray, urchin, orphan, foundling, castaway, patrician, heir, citizen, ward, pilgrim, vagrant, outcast, pariah.
 
 ## wain (rc8cf42fc45e3ad7c855a8981a08bd3ba)
 Ready to tick.
