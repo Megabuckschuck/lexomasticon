@@ -478,6 +478,7 @@ List<String> cutEntryTitles(String removed) {
   return <String>[
     for (int i = 2; i < lines.length; i++)
       if (_etymologyLine.hasMatch(lines[i]))
-        lines[i - 2].replaceAll(_titleMarks, ''),
+        // No commas: the titles are stored comma-joined and counted back.
+        lines[i - 2].replaceAll(_titleMarks, '').replaceAll(',', ''),
   ];
 }

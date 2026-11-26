@@ -37,6 +37,20 @@ void main() {
       'upload them again',
     );
     expect(tickedIds(issueLine(m, ticked: true)), <String>{_id(3)});
+    final ReviewMeta one = ReviewMeta(
+      id: _id(4),
+      slug: 'alpha',
+      title: 'alpha',
+      source: 'funnel/inbox/a.md',
+      piece: 0,
+      problems: const <FunnelProblem>[
+        FunnelProblem(ProblemCode.wordsCutAfterVersioning, 'kvell'),
+      ],
+    );
+    expect(
+      issueLine(one),
+      endsWith('1 more word after it was cut: upload them again'),
+    );
     expect(problemText(m.problems.single), contains('andouille, kvell'));
   });
 

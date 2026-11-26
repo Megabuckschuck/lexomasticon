@@ -248,6 +248,10 @@ void main() {
         (x) => x.code == ProblemCode.wordsCutAfterVersioning,
       );
       expect(cut.detail, 'andouille, kvell');
+      // A comma in a cut title must not count as a second word.
+      expect(cutEntryTitles('bread, butter\npos\netymology\n'), <String>[
+        'bread butter',
+      ]);
       expect(_codes(p), isNot(contains(ProblemCode.trimmedAfterVersioning)));
       expect(p.blocking, isFalse);
       expect(p.text, isNot(contains('andouille')));
