@@ -125,5 +125,6 @@ void main() {
     expect(prompt, isNot(contains('type: dictionary-seed')));
     expect(prompt, isNot(contains('Epicheirema entry')));
     expect(prompt, contains('same layout as the example below'));
+    expect(prompt, contains('one markdown code block'));
   });
 }

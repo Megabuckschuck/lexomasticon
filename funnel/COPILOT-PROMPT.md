@@ -23,6 +23,7 @@ Rules:
 - In the lexomasticon continuum line, the word itself is (7), in bold.
 - The versioning section has exactly these four lines: Lexomasticon Edition, Entry Status, Corpus Location, Revision State.
 - Write nothing after the versioning section: no questions, offers or notes.
+- Put all the entries together in one markdown code block, so the # headings are kept when I copy it.
 
 Example entry:
 

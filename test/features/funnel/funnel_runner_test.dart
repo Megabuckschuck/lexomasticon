@@ -532,6 +532,17 @@ void main() {
     });
   });
 
+  test('the inbox placeholder stays, so the folder never disappears', () {
+    // Git drops empty folders: without it the client finds no funnel/inbox.
+    inbox('.gitkeep', '');
+    inbox('alpha.md', _entry('alpha'));
+    final FunnelReport r = FunnelRunner(root).run();
+    expect(r.processed, <String>['alpha']);
+    expect(r.ignored, isEmpty);
+    expect(File('${root.path}/funnel/inbox/.gitkeep').existsSync(), isTrue);
+    expect(File('${root.path}/funnel/inbox/alpha.md').existsSync(), isFalse);
+  });
+
   test('a file that is not text is skipped; the rest still runs', () {
     inbox('alpha.md', _entry('alpha'));
     File(
