@@ -1,0 +1,15 @@
+{
+  "id": "raa75438b1eabf83901be248f267e0370",
+  "slug": "andouille",
+  "title": "andouille",
+  "source": "funnel/inbox/unclaimed-funnel-files.md",
+  "piece": 1,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "andouillette, induce, duct, conduit, reduce, chorizo, sausage, charcuterie, gumbo, broth, fresh-link, pepperoni, salami, biltong"
+    }
+  ]
+}

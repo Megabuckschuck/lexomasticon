@@ -3,7 +3,7 @@
 ## kielbasa (r3e03a62633e180db02fca7b9f7b2aaa0)
 Ready to tick.
 From `funnel/inbox/19-word-copilot.md`, entry 1.
-- Links to words with no entry yet: kolbasa, kovbasa, klobasa, kielbasy, andouille, sausage, charcuterie, bratwurst, smokehouse, broth, mince, fresh-link, chorizo, salami, jerky.
+- Links to words with no entry yet: kolbasa, kovbasa, klobasa, kielbasy, sausage, charcuterie, bratwurst, smokehouse, broth, mince, fresh-link, chorizo, salami, jerky.
 
 ## imprecate (r4f60db88941af29f93a95ab441717a7e)
 Ready to tick.
@@ -960,4 +960,19 @@ Ready to tick.
 From `funnel/inbox/quakebuttock.md`, entry 1.
 - Links to words with no entry yet: quake, quaker, quaking, buttock, coward, craven, poltroon, milksop, dastard, recreant, paladin, lionheart, stalwart.
 - American spelling: specialized → specialised, humor → humour.
+
+## cespitate (r9fbecb5069f32cdee9ac507cfadbf263)
+Ready to tick.
+From `funnel/inbox/unclaimed-funnel-files.md`, entry 1.
+- Links to words with no entry yet: cespitose, caespitose, cespititious, cespitulose, tufted, matted, turf, sward, tussock, lichen-film, solitary-shoot, clump, thicket, copse, canopy-forest.
+
+## andouille (raa75438b1eabf83901be248f267e0370)
+Ready to tick.
+From `funnel/inbox/unclaimed-funnel-files.md`, entry 2.
+- Links to words with no entry yet: andouillette, induce, duct, conduit, reduce, chorizo, sausage, charcuterie, gumbo, broth, fresh-link, pepperoni, salami, biltong.
+
+## aretaloger (rf7b73ec9263a32a59e1a372d219c1816)
+Ready to tick.
+From `funnel/inbox/unclaimed-funnel-files.md`, entry 3.
+- Links to words with no entry yet: aretalogy, aretalogical, aretaic, aristeia, chronicler, panegyrist, hagiographer, raconteur, bard, gossip, annalist, biographer, myth-maker, prophet.
 

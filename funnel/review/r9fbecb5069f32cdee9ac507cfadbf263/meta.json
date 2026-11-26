@@ -1,0 +1,15 @@
+{
+  "id": "r9fbecb5069f32cdee9ac507cfadbf263",
+  "slug": "cespitate",
+  "title": "cespitate",
+  "source": "funnel/inbox/unclaimed-funnel-files.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cespitose, caespitose, cespititious, cespitulose, tufted, matted, turf, sward, tussock, lichen-film, solitary-shoot, clump, thicket, copse, canopy-forest"
+    }
+  ]
+}
