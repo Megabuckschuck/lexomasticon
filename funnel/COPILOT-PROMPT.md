@@ -4,7 +4,7 @@ Copy everything below the line into Copilot, then add your word list at the end.
 
 ---
 
-Write a Lexomasticon Epicheirema entry (template 1.4) for each word I list. Follow the example exactly. Each entry has these sections, in this order:
+Write a Lexomasticon entry (template 1.4) for each word I list, in the same layout as the example below, with every section it has. These sections must be there, in this order:
 
 - the part of speech line under the title, e.g. *word (noun)*
 - ### etymology

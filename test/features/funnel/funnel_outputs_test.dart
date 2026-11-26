@@ -123,5 +123,7 @@ void main() {
     expect(File('funnel/COPILOT-PROMPT.md').readAsStringSync(), prompt);
     expect(prompt, contains('No front matter'));
     expect(prompt, isNot(contains('type: dictionary-seed')));
+    expect(prompt, isNot(contains('Epicheirema entry')));
+    expect(prompt, contains('same layout as the example below'));
   });
 }
