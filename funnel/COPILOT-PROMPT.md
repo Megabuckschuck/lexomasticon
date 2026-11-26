@@ -1,6 +1,6 @@
 # Copilot prompt for Lexomasticon entries
 
-Copy everything below the line into Copilot, then add your word list at the end. Save each answer as a .md file and upload it to funnel/inbox (one word or many per file).
+Copy everything below the line into Copilot, then add your word list at the end. Copy the answer with the copy button on its code block (so the # headings are kept), save it as a .md file and upload it to funnel/inbox (one word or many per file).
 
 ---
 
@@ -17,7 +17,7 @@ Write a Lexomasticon Epicheirema entry (template 1.4) for each word I list. Foll
 - ### versioning
 
 Rules:
-- Start each entry with front matter holding `type: dictionary-seed`.
+- Start each entry with its name as a heading (## word). No front matter: no --- block above it.
 - Use British spelling (colour, centre, organise, analyse).
 - Write the lexical family links and the continuum words in lowercase; only names (people, places) keep a capital letter.
 - In the lexomasticon continuum line, the word itself is (7), in bold.
@@ -25,15 +25,6 @@ Rules:
 - Write nothing after the versioning section: no questions, offers or notes.
 
 Example entry:
-
----
-type: dictionary-seed
-word: filiopietistic
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
 
 ## filiopietistic
 *adjective* · `/ˌfɪl.i.oʊˌpaɪ.əˈtɪs.tɪk/` · **14 letters** · Specialised / Literary · Continuum Seed
@@ -90,7 +81,7 @@ Coined in the late 19th century (circa 1880s) from Latin *filius* ("son") + *pie
 * **Scrabble Score:** 21 points
 * **Letter Count:** 14
 * **Unique Letters:** 9 (`c, e, f, i, l, o, p, s, t`)
-* **Letter Breakdown:** F(1), I(4), L(1), O(1), P(1), E(1), T(2), S(1), C(1)
+* **Letter Breakdown:** F(1), I(5), L(1), O(1), P(1), E(1), T(2), S(1), C(1)
 * **Anagrams:** None (exact 14-letter)
 
 <details>

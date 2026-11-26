@@ -16,7 +16,8 @@ String copilotPrompt({required String example}) {
     ..writeln()
     ..writeln(
       'Copy everything below the line into Copilot, then add your word list '
-      'at the end. Save each answer as a .md file and upload it to '
+      'at the end. Copy the answer with the copy button on its code block (so '
+      'the # headings are kept), save it as a .md file and upload it to '
       'funnel/inbox (one word or many per file).',
     )
     ..writeln()
@@ -39,7 +40,8 @@ String copilotPrompt({required String example}) {
     ..writeln()
     ..writeln('Rules:')
     ..writeln(
-      '- Start each entry with front matter holding `type: dictionary-seed`.',
+      '- Start each entry with its name as a heading (## word). No front matter: '
+      'no --- block above it.',
     )
     ..writeln('- Use British spelling (colour, centre, organise, analyse).')
     ..writeln(

@@ -1,12 +1,3 @@
----
-type: dictionary-seed
-word: filiopietistic
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## filiopietistic
 *adjective* · `/ˌfɪl.i.oʊˌpaɪ.əˈtɪs.tɪk/` · **14 letters** · Specialised / Literary · Continuum Seed
 
@@ -62,7 +53,7 @@ Coined in the late 19th century (circa 1880s) from Latin *filius* ("son") + *pie
 * **Scrabble Score:** 21 points
 * **Letter Count:** 14
 * **Unique Letters:** 9 (`c, e, f, i, l, o, p, s, t`)
-* **Letter Breakdown:** F(1), I(4), L(1), O(1), P(1), E(1), T(2), S(1), C(1)
+* **Letter Breakdown:** F(1), I(5), L(1), O(1), P(1), E(1), T(2), S(1), C(1)
 * **Anagrams:** None (exact 14-letter)
 
 <details>
