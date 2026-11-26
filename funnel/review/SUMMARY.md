@@ -232,17 +232,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 47.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wamble (r2304bd528135c103dfb7086cf68e8fdc)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 48.
-- Links to words with no entry yet: wambled, wambling, wambly, wobble, totter, churn, queasy, stagger, borborygmus, glide, stride, march, amble, saunter, shamble, lurch, flounder, stumble, topple, collapse.
-
-## wampum (r4611cf325ce87717561bba8ddbdaa11f)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 49.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wampum-belt, currency, treaty, covenant, shell-money, barter, mnemonic, cowrie, tally-stick, token, coinage, specie, archive, banknote, bullion, treasury, sovereign-bond, digital-ledger.
-
 ## w word dump x 100 (rdff14fd0b62e64bc7b3b2833d718ed40)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 50.
@@ -264,12 +253,6 @@ Ready to tick.
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 52.
 - Links to words with no entry yet: wander, wandered, wandering, wind, wayfarer, nomad, vagabond, pilgrim, rover, itinerant, homesteader, settler, townsman, commuter, stroller, rambler, globetrotter, drifter, exile.
 
-## wanderlust (r1ee9bc6a3d70fe2217abb18dd2873835)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 53.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wander, lust, fernweh, itchy-feet, exploration, curiosity, odyssey, expedition, agoraphobia, homesickness, domesticity, contentment, restlessness, pilgrimage, nomadism, dromomania.
-
 ## w word dump x 100 (rd121cb13510dc27dc997037ab3ef0380)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 54.
@@ -286,17 +269,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 55.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## wangle (r072202c5240cc3f0c770c7551db32223)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 56.
-- Links to words with no entry yet: wangled, wangling, wangler, finagle, contrive, manoeuvre, scrounge, wheedle, improvisation, bungle, botch, forfeit, request, negotiate, coax, engineer, mastermind, outwit, circumvent, coup.
-
-## wank (rb9a6a202e1e627e4228524b84ccb0cd4)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 57.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wanker, wanked, wanking, wanky, pretension, drivel, self-indulgence, tosser, slang, substance, authenticity, craft, utility, fluff, posturing, twaddle, vanity, narcissism, charlatanry, claptrap, balderdash.
-
 ## w word dump x 100 (rb4a6aeba39fb1f503d49107622e1e6bb)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 58.
@@ -312,17 +284,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 59.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## wanton (rb3344e9edc241994f159da589b315639)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 60.
-- Links to words with no entry yet: wantonly, untrained, reckless, unprovoked, unbridled, licentious, gratuitous, frolicsome, disciplined, temperate, prudent, justified, spirited, wayward, dissolute, malicious, vandalistic, anarchic.
-
-## wantonness (r8dba33057ccbc60c6b978a39f7707e7d)
-Ready to tick.
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 61.
-- Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: wantonly, recklessness, abandon, excess, caprice, licence, gratuitousness, temperance, restraint, moderation, anarchy.
 
 ## w word dump x 100 (ra8cf11af788d87a2dfed263496a5c09a)
 **Needs fixing before it can be ticked.**
