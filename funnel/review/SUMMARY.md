@@ -392,64 +392,10 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 89.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## quaddle (r761d514688fd05b2c57d6d9ccbf5ec44)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 12.
-- Text after the versioning section was removed: "Use code with caution."
-- Links to words with no entry yet: coddle, waddle, quag, quaver, simmer, poach, stew, wobble, ebullition, ice-cold, lukewarm, warm, boil, scorch.
-
-## ombrielle (r24f11f43e8c1cc5526a7462d3e93b77a)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 13.
-- Links to words with no entry yet: ombrelle, umbrella, umbra, penumbra, umbrage, adumbrate, parasol, canopy, sunshade, awning, shade, unshielded-glare, brim, veil, pavilion, vaulted-sanctuary.
-- American spelling: artifact → artefact.
-
-## decafhect (r917344c5527b44ba396444e1a2e0dfd7)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 14.
-- Links to words with no entry yet: decade, decagon, hectare, hecto, decaf, defect, distilled, calibrated, decaffeinated, tenfold, jittery-overload, hyper-stimulated, brisk, serene, absolute-stillness.
-
-## hoyden (r0b7c1d81b73113b5d81985311728a4f7)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 15.
-- Links to words with no entry yet: hoydenish, hoydenism, hoydenhood, heathen, tomboy, romp, madcap, gambol, blithe, wallflower, demure, lively, wildcat, untamed-tempest.
-
-## dandiprat (r92a05e91308a35c0a9ba2b7398ea578e)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 16.
-- Links to words with no entry yet: dandy, prat, dandiprats, whippersnapper, urchin, manikin, farthing, halfpence, mote, crumb, stripling, yeoman, champion, colossus.
-
-## jobation (rfcab1df8ccf4bee19d2406d510b50e01)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 17.
-- Text after the versioning section was removed: "Use code with caution."
-- Links to words with no entry yet: Job, Job's-comforter, jeremiad, harangue, tirade, rebuke, scolding, encomium, gentle-hint, commination, anathema.
-- Capitals that are not names (make them lowercase): Job, Job's-comforter.
-
-## epistaxis (r47ce36ec5e2b79c973de574c04bb9c2c)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 20.
-- Links to words with no entry yet: epistactic, stalactite, stalagmite, nosebleed, haemorrhage, styptic, cautery, mucosa, intact-endothelium, petechia, oozing, trickle, epistaxis-posterior, exsanguination.
-
-## pneumonia (r88abf67f378c187d754e017616d7ddc1)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 21.
-- Links to words with no entry yet: pneumonic, pneumatic, pneumothorax, dyspnoea, pulmonology, bronchitis, alveoli, consolidation, pleurisy, respiration, clear-alveoli, mild-coryza, lobar-consolidation, pleural-effusion, respiratory-failure, acute-asphyxia.
-
-## hepatitis (r031832e9de88c8d2bbd83c3705291cad)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 22.
-- Links to words with no entry yet: hepatic, hepatology, hepatocyte, hepatomegaly, cirrhosis, jaundice, steatosis, inflammation, fibrosis, healthy-parenchyma, mild-steatosis, elevated-transaminases, icteric-flare, bridging-fibrosis, fulminant-hepatic-failure.
-
 ## dermatitis (rc862496c71b89b16894085ef039ef7d1)
 Ready to tick.
 From `funnel/inbox/batch-2-funnel.md`, entry 23.
 - Links to words with no entry yet: dermatology, epidermis, dermis, hypodermic, pachyderm, taxidermy, eczema, erythema, pruritus, inflammation, intact-stratum-corneum, mild-xerosis, weeping-eczema, lichenification, exfoliative-erythroderma, toxic-epidermal-necrolysis.
-
-## nocturia (r0b86b8d3b1eade37fb250b9275046067)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 27.
-- Links to words with no entry yet: nocturic, nocturnal, polyuria, enuresis, circadian, vasopressin, micturition, pernoctation, unbroken-slumber, dawn-voiding, single-nocturnal-rise, frequent-nocturnal-waking, nocturnal-polyuria, severe-sleep-fragmentation.
 
 ## nausea (r4dbb68b4132c70e046398d14d258502a)
 Ready to tick.
