@@ -392,18 +392,6 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 89.
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
 
-## venetus (re8c62e10fa8237e72bfb4da6d276d6d8)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 10.
-- Links to words with no entry yet: Venetian, Veneto, Venetic, cerulean, cyan, glaucous, thalassic, aqua, turquoise, cobalt, ultramarine, indigo, abyssal-blue.
-- American spelling: fetus → foetus.
-- Capitals that are not names (make them lowercase): Venetian, Veneto, Venetic.
-
-## immerensis (r610d576c8addf26299ac1578ba1eea0b)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 11.
-- Links to words with no entry yet: merit, meritorious, demerit, emeritus, mercenary, innocent, guiltless, unmerited, gratuitous, blameless, culpable, blameworthy, accountable, spotless, immaculate.
-
 ## quaddle (r761d514688fd05b2c57d6d9ccbf5ec44)
 Ready to tick.
 From `funnel/inbox/batch-2-funnel.md`, entry 12.
@@ -438,16 +426,6 @@ From `funnel/inbox/batch-2-funnel.md`, entry 17.
 - Links to words with no entry yet: Job, Job's-comforter, jeremiad, harangue, tirade, rebuke, scolding, encomium, gentle-hint, commination, anathema.
 - Capitals that are not names (make them lowercase): Job, Job's-comforter.
 
-## dysuria (r7aa1c24c19824199a0e72fb4e385e416)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 18.
-- Links to words with no entry yet: polyuria, haematuria, urology, diuretic, cystitis, urethritis, strangury, micturition, inflammation, effortless-diuresis, normal-voiding, mild-hesitancy, scalding-urgency, acute-retention, complete-anuria.
-
-## apnea (re8f27220cf81b108bb6046cc851dd29a)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 19.
-- Links to words with no entry yet: apnoeic, dyspnoea, pneumatic, tachypnoea, bradypnoea, breath-holding, asphyxia, hypoxia, respiration, hyperventilation, panting, eupnoea, hypoventilation.
-
 ## epistaxis (r47ce36ec5e2b79c973de574c04bb9c2c)
 Ready to tick.
 From `funnel/inbox/batch-2-funnel.md`, entry 20.
@@ -467,21 +445,6 @@ From `funnel/inbox/batch-2-funnel.md`, entry 22.
 Ready to tick.
 From `funnel/inbox/batch-2-funnel.md`, entry 23.
 - Links to words with no entry yet: dermatology, epidermis, dermis, hypodermic, pachyderm, taxidermy, eczema, erythema, pruritus, inflammation, intact-stratum-corneum, mild-xerosis, weeping-eczema, lichenification, exfoliative-erythroderma, toxic-epidermal-necrolysis.
-
-## insomnia (r9c28b8811be1ca3a74f1d165f71920c8)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 24.
-- Links to words with no entry yet: insomniac, somnolent, somnambulism, somniferous, hypnosis, sleeplessness, vigil, pernoctation, abbiocco, comatose-slumber, deep-rem-rest, restless-tossing, hyperarousal, fatal-familial-agrypnia.
-
-## otoscopy (rfd8d50d1a12b753864fa6f245b20600c)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 25.
-- Links to words with no entry yet: otoscope, otoscopic, otology, otitis, otolith, parotid, tympanum, speculum, auscultation, endoscopy, cerumen, external-glance, pinna-palpation, tuning-fork-test, pneumatic-otoscopy, tympanometry, micro-endoscopy, temporal-ct-imaging.
-
-## anuria (ree9ae6dd120c0d3abd4cdaf2bef0b41d)
-Ready to tick.
-From `funnel/inbox/batch-2-funnel.md`, entry 26.
-- Links to words with no entry yet: anuric, polyuria, oliguria, uraemia, nephrology, renal-failure, obstruction, diuresis, filtration, euvolemic-voiding, prerenal-shutdown, bilateral-obstruction, acute-uraemia, terminal-renal-collapse.
 
 ## nocturia (r0b86b8d3b1eade37fb250b9275046067)
 Ready to tick.
