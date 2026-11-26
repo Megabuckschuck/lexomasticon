@@ -1,0 +1,15 @@
+{
+  "id": "r610d576c8addf26299ac1578ba1eea0b",
+  "slug": "immerensis",
+  "title": "immerensis",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 10,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "merit, meritorious, demerit, emeritus, mercenary, innocent, guiltless, unmerited, gratuitous, blameless, culpable, blameworthy, accountable, spotless, immaculate"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rabe3e02103267f145f62d7d96f466e7b",
+  "slug": "equiponderate",
+  "title": "equiponderate",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 42,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equiponderant, equiponderance, ponder, ponderous, preponderate, imponderable, counterbalance, fulcrum, featherweight-drift, underweighted, counterweight, overbalance, heavy-preponderance, crushing-overload"
+    }
+  ]
+}

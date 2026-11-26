@@ -1,0 +1,20 @@
+{
+  "id": "r3cb9bd0b21ef616e985fc5c8508e81a5",
+  "slug": "argentanginy",
+  "title": "argentanginy",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "Use code with caution."
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "argent, argentum, argyria, angina, quinsy, pharyngitis, constriction, silver-nitrate, cautery, hoarseness, vocal-clarity, dry-throat, tickle, strangulation, aphonia"
+    }
+  ]
+}

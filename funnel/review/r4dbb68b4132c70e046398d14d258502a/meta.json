@@ -1,0 +1,15 @@
+{
+  "id": "r4dbb68b4132c70e046398d14d258502a",
+  "slug": "nausea",
+  "title": "nausea",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 27,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nauseous, nauseate, nautical, navigate, astronaut, argonaut, emesis, vertigo, queasiness, revulsion, keen-appetite, gastric-calm, mild-qualm, retching, hyperemesis, profound-visceral-collapse"
+    }
+  ]
+}

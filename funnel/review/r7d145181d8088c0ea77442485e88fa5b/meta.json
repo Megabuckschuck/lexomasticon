@@ -1,0 +1,15 @@
+{
+  "id": "r7d145181d8088c0ea77442485e88fa5b",
+  "slug": "equitant",
+  "title": "equitant",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 44,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equestrian, equites, phyllotaxis, vernation, conduplicate, sheathing, iridaceae, distant-alternate, spiralling-phyllotaxis, opposite-decussate, imbricate-rosette, tubular-sheath, perfoliate-collar, fused-bulb-tunic"
+    }
+  ]
+}

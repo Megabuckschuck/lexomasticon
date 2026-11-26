@@ -1,0 +1,20 @@
+{
+  "id": "rd37d9d0d6b868a95afe9a0c7e1aa5c88",
+  "slug": "infelicific",
+  "title": "infelicific",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 1,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "Use code with caution."
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "felicific, felicity, infelicity, infelicitous, confelicity, noxious, detrimental, woeful, misery-inducing, utilitarian, beatific, salubrious, baneful, pernicious, catastrophic"
+    }
+  ]
+}

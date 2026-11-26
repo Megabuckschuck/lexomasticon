@@ -1,0 +1,15 @@
+{
+  "id": "rc862496c71b89b16894085ef039ef7d1",
+  "slug": "dermatitis",
+  "title": "dermatitis",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 22,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dermatology, epidermis, dermis, hypodermic, pachyderm, taxidermy, eczema, erythema, pruritus, inflammation, intact-stratum-corneum, mild-xerosis, weeping-eczema, lichenification, exfoliative-erythroderma, toxic-epidermal-necrolysis"
+    }
+  ]
+}

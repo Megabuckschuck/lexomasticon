@@ -160,7 +160,7 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 19.
 Ready to tick.
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 20.
 - Missing sections: lexomasticon continuum, versioning.
-- Links to words with no entry yet: waffler, waffling, wafer, pancake, crumpet, blather, circumlocution, equivocate, verbiage, epigram, conciseness, candour, plain-speech, banter, digression, padding, equivocation, palaver, rigmarole.
+- Links to words with no entry yet: waffler, waffling, wafer, pancake, crumpet, blather, circumlocution, verbiage, epigram, conciseness, candour, plain-speech, banter, digression, padding, equivocation, palaver, rigmarole.
 
 ## w word dump x 100 (rfa4be8c9171010fbf89d49b592d78ff9)
 **Needs fixing before it can be ticked.**
@@ -270,7 +270,7 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 34.
 ## wakefulness (r8ec7fe53692aefc11de88cb4f768a67a)
 Ready to tick.
 From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 35.
-- Links to words with no entry yet: wake, wakeful, awake, awaken, alertness, vigilance, insomnia, circadian, arousal, coma, slumber, somnolence, drowsiness, grogginess, lucidity, mindfulness, hypervigilance, illumination.
+- Links to words with no entry yet: wake, wakeful, awake, awaken, alertness, vigilance, circadian, arousal, coma, slumber, somnolence, drowsiness, grogginess, lucidity, mindfulness, hypervigilance, illumination.
 
 ## waken (r0f403f5707a7fb1a9ac1462c104fde44)
 Ready to tick.
@@ -640,6 +640,272 @@ From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 89.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
 - This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
+
+## argentanginy (r3cb9bd0b21ef616e985fc5c8508e81a5)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 1.
+- Text after the versioning section was removed: "Use code with caution."
+- Links to words with no entry yet: argent, argentum, argyria, angina, quinsy, pharyngitis, constriction, silver-nitrate, cautery, hoarseness, vocal-clarity, dry-throat, tickle, strangulation, aphonia.
+
+## infelicific (rd37d9d0d6b868a95afe9a0c7e1aa5c88)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 2.
+- Text after the versioning section was removed: "Use code with caution."
+- Links to words with no entry yet: felicific, felicity, infelicity, infelicitous, confelicity, noxious, detrimental, woeful, misery-inducing, utilitarian, beatific, salubrious, baneful, pernicious, catastrophic.
+
+## ingeminate (r9e362435a99b341269058b620bbcaa7f)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 3.
+- Text after the versioning section was removed: "Use code with caution."
+- Links to words with no entry yet: geminate, gemination, Gemini, gemel, bigeminal, reiterate, repeat, harp-on, echo, epizeuxis, silence, hint, state, hammer-home, chant, incant.
+- Capitals that are not names (make them lowercase): Gemini.
+
+## kvell (re030ba7426c554a56757fbd9eb55ad12)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 4.
+- Links to words with no entry yet: kveller, kvelling, kvelled, confelicity, beam, rejoice, pride, mudita, begrudge, nod, smile, exult, rapture.
+
+## ophidian (rb84dab29f0488fdcb4e34fafe7e15dad)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 5.
+- Text after the versioning section was removed: "Use code with caution."
+- Links to words with no entry yet: ophiology, ophiophagous, ophite, Ophiuchus, serpentine, reptilian, sinuous, viperine, colubrine, sessile, pedestrian, quadrupedal, coiling, aligerous, ouroboric.
+- Capitals that are not names (make them lowercase): Ophiuchus.
+
+## suspiration (rd9471e044e98be4ba698a9c1507a0a20)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 6.
+- Links to words with no entry yet: suspire, respiration, inspiration, expiration, aspiration, perspiration, sigh, exhalation, susurrus, lament, breath, breath-holding, whisper, groan, sob, wail, keening.
+
+## puffery (rf2ad6796ee676f2aa9e66dd69734c193)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 7.
+- Text after the versioning section was removed: "Use code with caution."
+- Links to words with no entry yet: puff, puffer, puffed, puffy, up-puff, hyperbole, flattery, panegyric, ballyhoo, encomium, candour, understatement, commendation, sycophancy.
+
+## feuillemort (ra00624c6d4da846c570b94b737c84fb1)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 8.
+- Links to words with no entry yet: foliage, folio, foliate, exfoliate, mortal, mortify, russet, ochre, umber, sepia, senescence, verdant, olive, ash.
+
+## camhansich (re098642fa17a45ef8abf62ea3b0e9747)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 9.
+- Links to words with no entry yet: cam, camshoch, camsteerie, cammock, askew, awry, crooked, gnarled, oblique, perverse, plumb, rectilinear, warped, contorted, mangled.
+
+## venetus (re8c62e10fa8237e72bfb4da6d276d6d8)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 10.
+- Links to words with no entry yet: Venetian, Veneto, Venetic, cerulean, cyan, glaucous, thalassic, aqua, turquoise, cobalt, ultramarine, indigo, abyssal-blue.
+- American spelling: fetus → foetus.
+- Capitals that are not names (make them lowercase): Venetian, Veneto, Venetic.
+
+## immerensis (r610d576c8addf26299ac1578ba1eea0b)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 11.
+- Links to words with no entry yet: merit, meritorious, demerit, emeritus, mercenary, innocent, guiltless, unmerited, gratuitous, blameless, culpable, blameworthy, accountable, spotless, immaculate.
+
+## quaddle (r761d514688fd05b2c57d6d9ccbf5ec44)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 12.
+- Text after the versioning section was removed: "Use code with caution."
+- Links to words with no entry yet: coddle, waddle, quag, quaver, simmer, poach, stew, wobble, ebullition, ice-cold, lukewarm, warm, boil, scorch.
+
+## ombrielle (r24f11f43e8c1cc5526a7462d3e93b77a)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 13.
+- Links to words with no entry yet: ombrelle, umbrella, umbra, penumbra, umbrage, adumbrate, parasol, canopy, sunshade, awning, shade, unshielded-glare, brim, veil, pavilion, vaulted-sanctuary.
+- American spelling: artifact → artefact.
+
+## decafhect (r917344c5527b44ba396444e1a2e0dfd7)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 14.
+- Links to words with no entry yet: decade, decagon, hectare, hecto, decaf, defect, distilled, calibrated, decaffeinated, tenfold, jittery-overload, hyper-stimulated, brisk, serene, absolute-stillness.
+
+## hoyden (r0b7c1d81b73113b5d81985311728a4f7)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 15.
+- Links to words with no entry yet: hoydenish, hoydenism, hoydenhood, heathen, tomboy, romp, madcap, gambol, blithe, wallflower, demure, lively, wildcat, untamed-tempest.
+
+## dandiprat (r92a05e91308a35c0a9ba2b7398ea578e)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 16.
+- Links to words with no entry yet: dandy, prat, dandiprats, whippersnapper, urchin, manikin, farthing, halfpence, mote, crumb, stripling, yeoman, champion, colossus.
+
+## jobation (rfcab1df8ccf4bee19d2406d510b50e01)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 17.
+- Text after the versioning section was removed: "Use code with caution."
+- Links to words with no entry yet: Job, Job's-comforter, jeremiad, harangue, tirade, rebuke, scolding, encomium, gentle-hint, commination, anathema.
+- Capitals that are not names (make them lowercase): Job, Job's-comforter.
+
+## dysuria (r7aa1c24c19824199a0e72fb4e385e416)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 18.
+- Links to words with no entry yet: polyuria, haematuria, urology, diuretic, cystitis, urethritis, strangury, micturition, inflammation, effortless-diuresis, normal-voiding, mild-hesitancy, scalding-urgency, acute-retention, complete-anuria.
+
+## apnea (re8f27220cf81b108bb6046cc851dd29a)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 19.
+- Links to words with no entry yet: apnoeic, dyspnoea, pneumatic, tachypnoea, bradypnoea, breath-holding, asphyxia, hypoxia, respiration, hyperventilation, panting, eupnoea, hypoventilation.
+
+## epistaxis (r47ce36ec5e2b79c973de574c04bb9c2c)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 20.
+- Links to words with no entry yet: epistactic, stalactite, stalagmite, nosebleed, haemorrhage, styptic, cautery, mucosa, intact-endothelium, petechia, oozing, trickle, epistaxis-posterior, exsanguination.
+
+## pneumonia (r88abf67f378c187d754e017616d7ddc1)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 21.
+- Links to words with no entry yet: pneumonic, pneumatic, pneumothorax, dyspnoea, pulmonology, bronchitis, alveoli, consolidation, pleurisy, respiration, clear-alveoli, mild-coryza, lobar-consolidation, pleural-effusion, respiratory-failure, acute-asphyxia.
+
+## hepatitis (r031832e9de88c8d2bbd83c3705291cad)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 22.
+- Links to words with no entry yet: hepatic, hepatology, hepatocyte, hepatomegaly, cirrhosis, jaundice, steatosis, inflammation, fibrosis, healthy-parenchyma, mild-steatosis, elevated-transaminases, icteric-flare, bridging-fibrosis, fulminant-hepatic-failure.
+
+## dermatitis (rc862496c71b89b16894085ef039ef7d1)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 23.
+- Links to words with no entry yet: dermatology, epidermis, dermis, hypodermic, pachyderm, taxidermy, eczema, erythema, pruritus, inflammation, intact-stratum-corneum, mild-xerosis, weeping-eczema, lichenification, exfoliative-erythroderma, toxic-epidermal-necrolysis.
+
+## insomnia (r9c28b8811be1ca3a74f1d165f71920c8)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 24.
+- Links to words with no entry yet: insomniac, somnolent, somnambulism, somniferous, hypnosis, sleeplessness, vigil, pernoctation, abbiocco, comatose-slumber, deep-rem-rest, restless-tossing, hyperarousal, fatal-familial-agrypnia.
+
+## otoscopy (rfd8d50d1a12b753864fa6f245b20600c)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 25.
+- Links to words with no entry yet: otoscope, otoscopic, otology, otitis, otolith, parotid, tympanum, speculum, auscultation, endoscopy, cerumen, external-glance, pinna-palpation, tuning-fork-test, pneumatic-otoscopy, tympanometry, micro-endoscopy, temporal-ct-imaging.
+
+## anuria (ree9ae6dd120c0d3abd4cdaf2bef0b41d)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 26.
+- Links to words with no entry yet: anuric, polyuria, oliguria, uraemia, nephrology, renal-failure, obstruction, diuresis, filtration, euvolemic-voiding, prerenal-shutdown, bilateral-obstruction, acute-uraemia, terminal-renal-collapse.
+
+## nocturia (r0b86b8d3b1eade37fb250b9275046067)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 27.
+- Links to words with no entry yet: nocturic, nocturnal, polyuria, enuresis, circadian, vasopressin, micturition, pernoctation, unbroken-slumber, dawn-voiding, single-nocturnal-rise, frequent-nocturnal-waking, nocturnal-polyuria, severe-sleep-fragmentation.
+
+## nausea (r4dbb68b4132c70e046398d14d258502a)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 28.
+- Links to words with no entry yet: nauseous, nauseate, nautical, navigate, astronaut, argonaut, emesis, vertigo, queasiness, revulsion, keen-appetite, gastric-calm, mild-qualm, retching, hyperemesis, profound-visceral-collapse.
+
+## dyspepsia (rcef0a8130d47168565c948775917dda9)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 29.
+- Links to words with no entry yet: dyspeptic, peptic, pepsin, eupepsia, apepsia, indigestion, abbiocco, gastritis, assimilation, effortless-eupepsia, mild-bloating, epigastric-burning, peptic-ulceration, acute-gastric-obstruction.
+
+## amenorrhea (r865c4da5cf6696c86cca00393de1cbf7)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 30.
+- Text after the versioning section was removed: "Use code with caution."
+- Links to words with no entry yet: amenorrhoeic, menstruation, menorrhagia, dysmenorrhoea, menopause, menarche, endocrinology, ovulation, lunar-cycle, gestation, stasis, polymenorrhoea, eumenorrhoea, oligomenorrhoea, hypothalamic-suppression, physiological-gestation, postmenopausal-stillness.
+
+## equatorium (ra7253a5463ffdc322904bf61fe60f6c2)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 31.
+- Links to words with no entry yet: equator, equatorial, equate, equation, equal, equable, astrolabe, armillary-sphere, planisphere, orrery, epicycle, sighting-rod, quadrant, antikythera-mechanism, celestial-ephemeris-engine.
+- American spelling: specialized → specialised.
+
+## equerry (r81f776254dc90fe0c48ec46651f6c689)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 32.
+- Links to words with no entry yet: equerries, esquire, squire, scutage, chamberlain, master-of-the-horse, attendant, aide-de-camp, steward, stable-boy, groom, out-rider, lord-chamberlain, sovereign.
+
+## equestrians (r33af1a9ce625f53a0e2607fa9aeef4ec)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 33.
+- Links to words with no entry yet: equestrian, equestrianism, equites, cavalry, dressage, horsemanship, chevalier, centaur, pedestrians, novice-riders, outriders, cavalrymen, dressage-masters, chevaliers, centaurs.
+
+## equicaloric (r81ed2b9834de17b0317678d5d3225b23)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 34.
+- Links to words with no entry yet: isocaloric, calorie, caloric, calorimetry, equate, equal, metabolism, bioenergetics, parity, kilojoule, nutrition, starvation-fast, hypocaloric, maintenance-ration, hypercaloric, surplus-feast, metabolic-overload, supernova-combustion.
+
+## equilibrist (ra607214108973f3f9e044e2685cc146e)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 35.
+- Links to words with no entry yet: equilibrate, equilibration, libra, librate, funambulist, acrobat, tightrope-walker, poise, vertiginous-fall, stumble, steady-stance, slack-wire-virtuoso, sky-walker, weightless-suspension.
+
+## equilibrium (r9910584e2905d6c6aab82d9e85c7462b)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 36.
+- Links to words with no entry yet: equilibrate, equilibration, disequilibrium, libra, balance, homeostasis, symmetry, parity, chaotic-turbulence, oscillation, harmonic-resonance, absolute-symmetry.
+
+## equine (r4cbf34f00800e18ecb790a85f6dd0a37)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 37.
+- Links to words with no entry yet: equid, equestrian, equites, steed, courser, centaur, hippology, ungulate, eohippus-browser, donkey, palfrey, thoroughbred, pegasus.
+
+## equiparate (r09f10c37d94a6160c2d7244719327fc3)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 38.
+- Links to words with no entry yet: equiparation, equate, parity, compare, peer, equalise, liken, level, benchmark, subordinate, rank-hierarchically, homologate, isomorphise, unify, fuse-into-identity.
+
+## equiparent (r5aab41b0f14e499789fbb6afb9baffd2)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 39.
+- Links to words with no entry yet: equiparation, disquiparant, parity, peer, reciprocal, symmetrical, correlative, mutual, twin, unilateral-dominance, complementary, isomorphic, undifferentiated-oneness.
+
+## equipluve (rb3379f1647da22b97cecf0ef1019c6f1)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 40.
+- Links to words with no entry yet: pluvial, pluviometer, pluvious, isohyet, isoline, precipitation, isotherm, isobar, hydrology, watershed, arid-isopleth, semi-arid-contour, temperate-isohyet, monsoon-band, pluvial-belt, cloudburst-zone, deluge-epicentre.
+
+## equipoise (re1f5087af6b41cfc67396dd7813ba230)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 41.
+- Links to words with no entry yet: poise, counterpoise, avoirdupois, pendulum, ponder, balance, symmetry, harmony, fulcrum, lopsided-collapse, tilt, counterweight, cantilevered-grace, harmonic-stillness, cosmic-symmetry.
+
+## equipollent (rb22eb5ef58dfcdf6f5c433fcbea7bea6)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 42.
+- Links to words with no entry yet: equipollence, equipollency, prepollent, equate, equivalent, tantamount, synonymous, valid, null-and-void, subordinate-clause, analogous, logically-isomorphic, bijective, tautological-identity.
+- American spelling: valor → valour.
+
+## equiponderate (rabe3e02103267f145f62d7d96f466e7b)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 43.
+- Links to words with no entry yet: equiponderant, equiponderance, ponder, ponderous, preponderate, imponderable, counterbalance, fulcrum, featherweight-drift, underweighted, counterweight, overbalance, heavy-preponderance, crushing-overload.
+
+## equison (rce369ff92648729ada2e03788e295a86)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 44.
+- Links to words with no entry yet: equisonance, equisonant, unison, consonance, resonance, sonorous, octave, harmony, overtone, timbre, diapason, cacophonous-clash, dissonant-tritone, imperfect-third, perfect-fifth, pure-octave, overtone-series, music-of-the-spheres.
+
+## equitant (r7d145181d8088c0ea77442485e88fa5b)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 45.
+- Links to words with no entry yet: equestrian, equites, phyllotaxis, vernation, conduplicate, sheathing, iridaceae, distant-alternate, spiralling-phyllotaxis, opposite-decussate, imbricate-rosette, tubular-sheath, perfoliate-collar, fused-bulb-tunic.
+
+## equitation (re223e8152f03c643f7fc3d433db14f0f)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 46.
+- Links to words with no entry yet: equestrian, equites, horsemanship, dressage, haute-ecole, seat, bridle, unseated-fall, clinging-trot, trail-riding, show-jumping, classical-dressage, centaurian-unity.
+
+## equity (r18cb0f2f6dae9504597f25e0aff59bc4)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 47.
+- Links to words with no entry yet: equitable, iniquity, inequity, equal, equate, equanimity, fairness, chancery, trust, proprietorship, tyrannical-arbitrariness, rigid-legalism, restorative-fairness, chancery-conscience, distributive-harmony, transcendent-justice.
+
+## equivocate (ra82121f2f00aad69ee183a69bf4a866b)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 48.
+- Links to words with no entry yet: equivocation, equivocal, equivocator, unequivocal, vocal, prevaricate, hedge, ambiguity, palter, doublespeak, unequivocal-candour, plain-speech, diplomatic-tact, brazen-perjury.
+
+## equivoque (r4e3742c5852d0c0981772337986bce9c)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 49.
+- Links to words with no entry yet: equivocation, equivocal, unequivocal, vocal, voice, pun, double-entendre, ambiguity, wordplay, amphibology, univocal-literalism, plain-denotation, nuanced-allusion, delphic-riddle, babel-polysemy.
+
+## equivorous (r8ce5ee493834109ede72c1cca564decb)
+Ready to tick.
+From `funnel/inbox/batch-2-funnel.md`, entry 50.
+- Links to words with no entry yet: carnivorous, herbivorous, omnivorous, voracious, devour, hippophagous, hippophagy, trophic, sustenance, predation, nectarivorous, frugivorous, apex-predatory, pantophagous.
 
 ## quadrivoltine (rf004bf12d036e334af806f080056c53c)
 Ready to tick.

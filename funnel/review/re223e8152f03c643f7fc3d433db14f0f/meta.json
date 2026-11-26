@@ -1,0 +1,15 @@
+{
+  "id": "re223e8152f03c643f7fc3d433db14f0f",
+  "slug": "equitation",
+  "title": "equitation",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 45,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equestrian, equites, horsemanship, dressage, haute-ecole, seat, bridle, unseated-fall, clinging-trot, trail-riding, show-jumping, classical-dressage, centaurian-unity"
+    }
+  ]
+}

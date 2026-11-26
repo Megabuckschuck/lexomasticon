@@ -1,0 +1,15 @@
+{
+  "id": "rcef0a8130d47168565c948775917dda9",
+  "slug": "dyspepsia",
+  "title": "dyspepsia",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 28,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dyspeptic, peptic, pepsin, eupepsia, apepsia, indigestion, abbiocco, gastritis, assimilation, effortless-eupepsia, mild-bloating, epigastric-burning, peptic-ulceration, acute-gastric-obstruction"
+    }
+  ]
+}

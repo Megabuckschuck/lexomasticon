@@ -1,0 +1,20 @@
+{
+  "id": "r24f11f43e8c1cc5526a7462d3e93b77a",
+  "slug": "ombrielle",
+  "title": "ombrielle",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ombrelle, umbrella, umbra, penumbra, umbrage, adumbrate, parasol, canopy, sunshade, awning, shade, unshielded-glare, brim, veil, pavilion, vaulted-sanctuary"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "artifact → artefact"
+    }
+  ]
+}

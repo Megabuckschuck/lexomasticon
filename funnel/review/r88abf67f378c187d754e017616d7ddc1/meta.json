@@ -1,0 +1,15 @@
+{
+  "id": "r88abf67f378c187d754e017616d7ddc1",
+  "slug": "pneumonia",
+  "title": "pneumonia",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pneumonic, pneumatic, pneumothorax, dyspnoea, pulmonology, bronchitis, alveoli, consolidation, pleurisy, respiration, clear-alveoli, mild-coryza, lobar-consolidation, pleural-effusion, respiratory-failure, acute-asphyxia"
+    }
+  ]
+}

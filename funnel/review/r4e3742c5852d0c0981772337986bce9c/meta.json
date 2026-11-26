@@ -1,0 +1,15 @@
+{
+  "id": "r4e3742c5852d0c0981772337986bce9c",
+  "slug": "equivoque",
+  "title": "equivoque",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 48,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equivocation, equivocal, unequivocal, vocal, voice, pun, double-entendre, ambiguity, wordplay, amphibology, univocal-literalism, plain-denotation, nuanced-allusion, delphic-riddle, babel-polysemy"
+    }
+  ]
+}

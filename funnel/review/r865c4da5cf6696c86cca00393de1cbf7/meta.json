@@ -1,0 +1,20 @@
+{
+  "id": "r865c4da5cf6696c86cca00393de1cbf7",
+  "slug": "amenorrhea",
+  "title": "amenorrhea",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 29,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "Use code with caution."
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "amenorrhoeic, menstruation, menorrhagia, dysmenorrhoea, menopause, menarche, endocrinology, ovulation, lunar-cycle, gestation, stasis, polymenorrhoea, eumenorrhoea, oligomenorrhoea, hypothalamic-suppression, physiological-gestation, postmenopausal-stillness"
+    }
+  ]
+}

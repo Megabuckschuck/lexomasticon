@@ -1,0 +1,15 @@
+{
+  "id": "r917344c5527b44ba396444e1a2e0dfd7",
+  "slug": "decafhect",
+  "title": "decafhect",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 13,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "decade, decagon, hectare, hecto, decaf, defect, distilled, calibrated, decaffeinated, tenfold, jittery-overload, hyper-stimulated, brisk, serene, absolute-stillness"
+    }
+  ]
+}

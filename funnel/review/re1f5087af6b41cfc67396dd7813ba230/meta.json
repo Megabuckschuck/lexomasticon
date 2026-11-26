@@ -1,0 +1,15 @@
+{
+  "id": "re1f5087af6b41cfc67396dd7813ba230",
+  "slug": "equipoise",
+  "title": "equipoise",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 40,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "poise, counterpoise, avoirdupois, pendulum, ponder, balance, symmetry, harmony, fulcrum, lopsided-collapse, tilt, counterweight, cantilevered-grace, harmonic-stillness, cosmic-symmetry"
+    }
+  ]
+}

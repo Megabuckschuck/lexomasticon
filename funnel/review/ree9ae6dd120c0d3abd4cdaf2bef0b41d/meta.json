@@ -1,0 +1,15 @@
+{
+  "id": "ree9ae6dd120c0d3abd4cdaf2bef0b41d",
+  "slug": "anuria",
+  "title": "anuria",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 25,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anuric, polyuria, oliguria, uraemia, nephrology, renal-failure, obstruction, diuresis, filtration, euvolemic-voiding, prerenal-shutdown, bilateral-obstruction, acute-uraemia, terminal-renal-collapse"
+    }
+  ]
+}

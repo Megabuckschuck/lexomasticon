@@ -1,0 +1,20 @@
+{
+  "id": "ra7253a5463ffdc322904bf61fe60f6c2",
+  "slug": "equatorium",
+  "title": "equatorium",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 30,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equator, equatorial, equate, equation, equal, equable, astrolabe, armillary-sphere, planisphere, orrery, epicycle, sighting-rod, quadrant, antikythera-mechanism, celestial-ephemeris-engine"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "specialized → specialised"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rb3379f1647da22b97cecf0ef1019c6f1",
+  "slug": "equipluve",
+  "title": "equipluve",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pluvial, pluviometer, pluvious, isohyet, isoline, precipitation, isotherm, isobar, hydrology, watershed, arid-isopleth, semi-arid-contour, temperate-isohyet, monsoon-band, pluvial-belt, cloudburst-zone, deluge-epicentre"
+    }
+  ]
+}

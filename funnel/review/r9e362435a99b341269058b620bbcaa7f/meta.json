@@ -1,0 +1,25 @@
+{
+  "id": "r9e362435a99b341269058b620bbcaa7f",
+  "slug": "ingeminate",
+  "title": "ingeminate",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 2,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "Use code with caution."
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "geminate, gemination, Gemini, gemel, bigeminal, reiterate, repeat, harp-on, echo, epizeuxis, silence, hint, state, hammer-home, chant, incant"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Gemini"
+    }
+  ]
+}

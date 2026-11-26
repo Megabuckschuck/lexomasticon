@@ -1,0 +1,15 @@
+{
+  "id": "rce369ff92648729ada2e03788e295a86",
+  "slug": "equison",
+  "title": "equison",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 43,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equisonance, equisonant, unison, consonance, resonance, sonorous, octave, harmony, overtone, timbre, diapason, cacophonous-clash, dissonant-tritone, imperfect-third, perfect-fifth, pure-octave, overtone-series, music-of-the-spheres"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "r9c28b8811be1ca3a74f1d165f71920c8",
+  "slug": "insomnia",
+  "title": "insomnia",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 23,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "insomniac, somnolent, somnambulism, somniferous, hypnosis, sleeplessness, vigil, pernoctation, abbiocco, comatose-slumber, deep-rem-rest, restless-tossing, hyperarousal, fatal-familial-agrypnia"
+    }
+  ]
+}

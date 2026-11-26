@@ -1,0 +1,15 @@
+{
+  "id": "ra00624c6d4da846c570b94b737c84fb1",
+  "slug": "feuillemort",
+  "title": "feuillemort",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 7,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "foliage, folio, foliate, exfoliate, mortal, mortify, russet, ochre, umber, sepia, senescence, verdant, olive, ash"
+    }
+  ]
+}

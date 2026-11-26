@@ -1,0 +1,15 @@
+{
+  "id": "r09f10c37d94a6160c2d7244719327fc3",
+  "slug": "equiparate",
+  "title": "equiparate",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 37,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equiparation, equate, parity, compare, peer, equalise, liken, level, benchmark, subordinate, rank-hierarchically, homologate, isomorphise, unify, fuse-into-identity"
+    }
+  ]
+}

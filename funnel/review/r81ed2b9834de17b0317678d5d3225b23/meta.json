@@ -1,0 +1,15 @@
+{
+  "id": "r81ed2b9834de17b0317678d5d3225b23",
+  "slug": "equicaloric",
+  "title": "equicaloric",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 33,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "isocaloric, calorie, caloric, calorimetry, equate, equal, metabolism, bioenergetics, parity, kilojoule, nutrition, starvation-fast, hypocaloric, maintenance-ration, hypercaloric, surplus-feast, metabolic-overload, supernova-combustion"
+    }
+  ]
+}

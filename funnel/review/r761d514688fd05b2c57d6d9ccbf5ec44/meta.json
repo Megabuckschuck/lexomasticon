@@ -1,0 +1,20 @@
+{
+  "id": "r761d514688fd05b2c57d6d9ccbf5ec44",
+  "slug": "quaddle",
+  "title": "quaddle",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 11,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "Use code with caution."
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "coddle, waddle, quag, quaver, simmer, poach, stew, wobble, ebullition, ice-cold, lukewarm, warm, boil, scorch"
+    }
+  ]
+}

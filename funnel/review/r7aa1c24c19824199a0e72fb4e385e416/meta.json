@@ -1,0 +1,15 @@
+{
+  "id": "r7aa1c24c19824199a0e72fb4e385e416",
+  "slug": "dysuria",
+  "title": "dysuria",
+  "source": "funnel/inbox/batch-2-funnel.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "polyuria, haematuria, urology, diuretic, cystitis, urethritis, strangury, micturition, inflammation, effortless-diuresis, normal-voiding, mild-hesitancy, scalding-urgency, acute-retention, complete-anuria"
+    }
+  ]
+}
