@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/domain/versioning_trim.dart';
@@ -111,5 +113,15 @@ void main() {
         expect(p, contains('Hungry anchors it.'));
       },
     );
+  });
+
+  test('funnel/COPILOT-PROMPT.md is up to date with prompt-example.md', () {
+    // Regenerate with: dart run tool/funnel.dart prompt
+    final String prompt = copilotPrompt(
+      example: File('funnel/prompt-example.md').readAsStringSync(),
+    );
+    expect(File('funnel/COPILOT-PROMPT.md').readAsStringSync(), prompt);
+    expect(prompt, contains('No front matter'));
+    expect(prompt, isNot(contains('type: dictionary-seed')));
   });
 }

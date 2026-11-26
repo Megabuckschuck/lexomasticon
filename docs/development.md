@@ -220,7 +220,7 @@ and only the `git push`/`fetch` get the token, never the funnel itself. From a c
 ```bash
 dart run tool/funnel.dart run --dry-run   # what the next run would do
 dart run tool/funnel.dart scan            # funnel/library-scan.md (US spellings, capitals)
-dart run tool/funnel.dart prompt          # funnel/COPILOT-PROMPT.md from hungry.md
+dart run tool/funnel.dart prompt          # funnel/COPILOT-PROMPT.md from funnel/prompt-example.md
 ```
 
 ## 5. Testing
