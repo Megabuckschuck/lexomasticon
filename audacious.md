@@ -1,4 +1,4 @@
-Format
+
 ## audacious
 
 adjective · /ɔːˈdeɪ.ʃəs/ · 9 letters · Formal / Literary · Continuum Seed
