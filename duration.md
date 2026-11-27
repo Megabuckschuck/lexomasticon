@@ -1,163 +1,109 @@
+## duration
 
----
-type: dictionary-seed
-word: duration
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-05
----
+noun · /djʊəˈreɪ.ʃən/ · 8 letters · Standard / Temporal-Philosophical · Continuum Seed
 
-## ## duration
-*duration (noun) • /djʊəˈreɪʃən/ • 8 Letters • Temporal Anchor • Lexomasticon Continuum Seed
+### etymology
+Entered Middle English in the late 14th century via Old French *duracion* from Medieval Latin *dūrātiō* ("continuance, lastingness, endurance"), derived from Latin *dūrāre* ("to last, endure, harden, hold out", from *dūrus* "hard, firm, lasting", root *deru-* "to be firm, solid, steadfast", cognate with *endure*, *durable*, *duress*, and *tree*). Elevated by French philosopher Henri Bergson (*la durée*) to distinguish lived, qualitative inner time from mechanical clock measurement.
 
-### ### etymology
-Derived via Old French from Late Latin *duratio*, from Latin *durare* (to harden, harden in nerve, last), tracing back to Proto-Indo-European *deru-* (to be firm, solid, steadfast), signifying the literal measurement of persistence through structural resistance over a linear axis.
+### definitions
+* **Elementary Definition:** The length of time that something lasts or continues from beginning to end.
+* **Standard Definition:** The time during which something continues; the span or persistence of an event, state, or process.
+* **Advanced Definition:** Temporal extension measured either quantitatively as an objective interval between onset and termination or qualitatively (in Bergsonian metaphysics) as continuous, indivisible lived flow.
+* **Lexomasticon Definition:** The taut span stretched between genesis and close—measuring how long presence endures against the current of change.
 
-### ### definitions
-1. Elementary Definition: The length of time that something continues, lasts, or remains in an active state.
-2. Standard Definition: The measurable span or period during which an event, process, or condition persists from its initial state to its conclusion.
-3. Advanced Definition: Characterised by an explicit temporal bounding framework that measures interval metrics to track continuous systemic persistence.
-4. Lexomasticon Definition: The exact systemic tracking threshold where internal processing loops hold variable allocation blocks active before automated session teardowns occur.
+### usage examples
+* **Historical Usage:** Medieval monastic chroniclers measured the duration of royal reigns by regnal years anchored to coronation dates.
+* **Commercial Usage:** Bond portfolio managers calculate modified duration to gauge a debt security's price sensitivity to interest-rate shifts.
+* **Academic Usage:** Henri Bergson argued in *Time and Free Will* that pure inner duration cannot be sliced into static spatial clock ticks without distorting consciousness.
+* **Lexomasticon Usage:** Within the continuum of time, duration captures sustained persistence rather than an instantaneous flash.
 
-### ### usage examples
-* **Historical Usage**: Medieval astronomers calculated the exact duration of solar eclipses to align early calendar metrics with planetary movements.
-* **Commercial Usage**: The infrastructure team calibrated the connection duration parameters across edge gateways to prevent thread starvation.
-* **Academic Usage**: Chronobiologists analyze the precise chronological duration of metabolic cycles during deep hibernation tests.
-* **Lexomasticon Usage**: The software engine applies duration syntax styling to track the active, unexpired lifetime parameters of operational states.
+### pronunciation
+* **Phonetic:** dyoor-AY-shuhn
+* **IPA:** /djʊəˈreɪ.ʃən/
+* **Syllables:** du-ra-tion (3 syllables)
+* **Primary Stress:** Second syllable (RAY)
 
-### ### pronunciation
-*Phonetic: dyoo-RAY-shun • IPA: /djʊəˈreɪʃən/ • Syllables: du • ra • tion • Primary Stress: ra
+### lexical family
+* **Root:** Latin *dūrus* (hard, firm, lasting) + *-ātiō*
+* **Family Group:** [[durative]], [[durable]], [[endure]], [[endurance]], [[during]], [[obdurate]], [[duress]]
+* **Related Entries:** [[span]], [[continuance]], [[persistence]], [[interval]], [[longevity]], [[temporality]]
+* **Family Theme:** Lastingness, temporal span, and enduring through time.
 
-### ### lexical family
-* **Root**: Latin *durare* (to last, endure, remain firm or structurally constant)
-* **Related Entries**: [[Persistence]] • [[Interval]] • [[Span]] • [[Continuum]] • [[Permanence]] • [[Tenure]]
-* **Family Theme**: Temporal Persistence • Structural Bounding • Continuous Tracking • Chronological Stability
+### rhyming words
+* **Exact Rhymes:** curation, nation, station, creation, relation, sensation, foundation, vibration
+* **Near Rhymes:** equation, invasion, persuasion, occasion
 
-### ### rhyming words
-* maturation • configuration • validation • orchestration (approximate)
+### synonyms
+span, continuance, persistence, term, period, length, stretch, longevity
 
-### ### synonyms
-* span • period • interval • term • length • continuance • persistence • tenure
+### antonyms
+instant, transience, ephemerality, cessation, brevity, flash, impermanence
 
-### ### antonyms
-* instant • flash • transience • moment • ephemeral • cessation
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
-### ### homophones / homonyms
-* No direct English homophones identified • No direct homonyms identified
+### human quality mapping
+* **Associated Traits:** Persistence, Endurance, Continuity, Steadfastness, Temporal Weight
+* **Associated Archetypes:** The Chronicler, The Timekeeper, The Stoic Endurer
 
-### ### human quality mapping
-* **Associated Traits**: Resilience • Endurance • Consistency • Patient Fortitude • Reliable Permanence
-* **Associated Archetypes**: The Keeper of Time • The Long Distance Runner • The Core Framework • The Granite Obelisk
+### search matches
+duration, time during which something continues, Latin durare last hard etymology, Bergson la duree philosophy
 
-### ### search matches
-* duration lifecycle configurations • temporal interval tracking frameworks • session persistence history • active runtime timeout parameters
-
-### ### word-game metadata
-* Scrabble Score: 9 • Letter Count: 8 • Unique Letters: 7 • Letter Breakdown: Dx1 • Ux1 • Rx1 • Ax1 • Tx1 • Ix1 • Ox1 • Nx1
+### word-game metadata
+* **Scrabble Score:** 9 points
+* **Letter Count:** 8
+* **Unique Letters:** 8 (a, d, i, n, o, r, t, u)
+* **Letter Breakdown:** D(1), U(1), R(1), A(1), T(1), I(1), O(1), N(1)
+* **Anagrams:** None (exact 8-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-D U R A T I O N
 -.. ..- .-. .- - .. --- -.
-
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 持续时间
-Spanish • duración
-Hindi • अवधि
-Arabic • مدة
-French • durée
-Bengali • স্থায়িত্বকাল
-Portuguese • duração
-Russian • продолжительность
-Japanese • 期間 (きかん / キカン)
-Punjabi • ਮਿਆਦ
-German • Dauer
-Indonesian • durasi
-Vietnamese • thời lượng
-Filipino • tagal
-Farsi • مدت
-Tamil • கால அளவு
-Māori • roanga
-Dutch • duur
-Swedish • varaktigkeit
-Norwegian • varighet
-Finnish • kesto
-
+* **Spanish:** duración
+* **French:** durée
+* **German:** Dauer
+* **Italian:** durata
+* **Portuguese:** duração
+* **Dutch:** duur
+* **Russian:** продолжительность (prodolzhitelnost)
+* **Japanese:** 持続時間 (jizoku jikan)
+* **Mandarin Chinese:** 持续时间 (chíxù shíjiān)
+* **Korean:** 지속 기간 (jisok gigan)
+* **Arabic:** مدة (muddah)
+* **Hindi:** अवधि (avadhi)
+* **Swedish:** varaktighet
+* **Norwegian:** varighet
+* **Danish:** varighed
+* **Polish:** czas trwania
+* **Turkish:** süre
+* **Greek:** διάρκεια (diárkeia)
+* **Hebrew:** משך (meshekh)
+* **Latin:** duratio
+* **Esperanto:** daŭro
 </details>
 
-### ### lexomasticon continuum
-(1) Flash → (2) Instant → (4) Moment → **(8) Duration** → (9) Persistence → (11) Permanence → (12) Absolute
+### lexomasticon continuum
+(1) [[infinitesimal-instant]]
+(2) [[flash]]
+(4) [[interval]]
+(7) **duration**
+(9) [[epoch]]
+(11) [[longevity]]
+(12) [[perpetuity]]
+(15) [[eternity]]
 
-### ### discovery value
-Duration captures the structural evolutionary triumph of interval persistence. While transient, un-timed processes flash and vanish haphazardly across the environment, strict chronological boundaries guarantee systematic state tracking from creation to completion.
+### discovery value
+High Philosophical & Etymological Precision — Connects time's passage directly to Latin *dūrus* ("hard, firm, solid"), revealing that *duration* literally means the hardness and resilience required for anything to last.
 
----
-
-## ## III. THE DURATION CONTINUUM (1 - 15 MATRIX)
-
-This section maps the strict 15-point progressive temporal saturation and framework persistence gradient.
-
-### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
-* **(1) flash**
-    * *Somatic Weight*: A sharp, hyper-accelerated spark register showing near-zero persistence properties.
-    * *System State*: Outermost temporary boundary layer; data elements vanish before validation routines can execute.
-* **(2) instant**
-    * *Somatic Weight*: A faint, singular chronological pinpoint that resolves within a microscopic timeframe block.
-    * *System State*: Micro-interval allocation; processes register transient actions without locking runtime resources.
-* **(3) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-
-### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
-* **(4) moment**
-    * *Somatic Weight*: A light, variable blue register mapping a small but distinct block of active processing existence.
-    * *System State*: Low-density configuration layer; holds transient session markers long enough for basic interface capture.
-* **(5) interval**
-    * *Somatic Weight*: A moderately weighted, clear layout tracking defined operational spaces between two temporal points.
-    * *System State*: Standard tracking verification; introduces reliable performance pacing routines down-pipe.
-* **(6) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-
-### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
-* **(7) span**
-    * *Somatic Weight*: The universal, standard baseline configuration for a clear, uncluttered block of time-based allocation.
-    * *System State*: The exact structural center-anchor; linear processes trace through without tracking distortion or compression.
-
-### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
-* **(8) duration**
-    * *Somatic Weight*: A deep, hard-edged register marking the definitive transition into structured chronological persistence.
-    * *System State*: Standard resource longevity anchor; validation schemas maintain data availability across the interaction lifecycle.
-* **(9) persistence**
-    * *Somatic Weight*: A highly dense, resistant purplish-blue register tracking prolonged resistance against systemic erasure.
-    * *System State*: Operational hardening shift; variable configurations lock state settings to survive recurring connection teardowns.
-* **(10) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-* **(11) permanence**
-    * *Somatic Weight*: A heavy, sunless deep register where temporal decay and state modifications are entirely suppressed.
-    * *System State*: Structural bypass prevention; information tables solidify parameters to establish enduring operational memory.
-
-### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
-* **(12) perpetuity**
-    * *Somatic Weight*: An ultra-saturated, luminescent register holding infinite, self-sustaining temporal mapping.
-    * *System State*: Extreme near-space parameters; system loops operate inside an endless, cycle-invariant tracking circuit.
-* **(13) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-* **(14) absolute-tenure**
-    * *Somatic Weight*: An intensely concentrated mass of time integration bordering on complete timeless containment.
-    * *System State*: Advanced processing layers; creation and termination horizons collapse directly into an unalterable operational baseline.
-* **(15) eternity**
-    * *Somatic Weight*: The absolute maximum limit of the temporal axis; complete chronological light extinction.
-    * *System State*: Total processing encapsulation; the runtime operates behind an unbreakable, timeless field boundary.
-
----
-
-### ### versioning
-* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
-* **Entry Status**: Unified Blueprint Seed Operational
-* **Corpus Location**: D-Series
-* **Revision State**: Dense Obsidian Unified Format
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** D-Series
+* **Revision State:** Dense Obsidian Unified Format
