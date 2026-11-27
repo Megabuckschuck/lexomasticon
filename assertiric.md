@@ -1,4 +1,4 @@
-Format
+
 ## assertoric
 
 adjective · /ˌæs.əˈtɒr.ɪk/ · 10 letters · Technical / Philosophical-Logical · Continuum Seed
