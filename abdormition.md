@@ -12,7 +12,7 @@ date: 2026-11-05
 *abdormition (noun) • /ˌæb.dɔːrˈmɪʃ.ən/* • **12 Letters • Somatic Noun • Lexomasticon Continuum Seed: Sleep States & Consciousness Transit**
 
 ### etymology
-Derived from the Latin *abdormire* ("to fall completely asleep"), combining the intensive prefix *ab-* with *dormire* ("to sleep"). Historically used in early medical literature to describe the precise, localized numbness or "falling asleep" of a limb (parasthesia), it was absorbed into classical psychological lexicons to define the slipping away of active consciousness. Within the Lexomasticon platform, it serves as the tracking anchor for transitional neurological decay states, mapping the boundary where sensory input fades into absolute baseline rest.
+Derived from the Latin *abdormire* ("to fall completely asleep"), combining the intensive prefix *ab-* with *dormire* ("to sleep"). Historically used in early medical literature to describe the precise, localised numbness or "falling asleep" of a limb (parasthesia), it was absorbed into classical psychological lexicons to define the slipping away of active consciousness. Within the Lexomasticon platform, it serves as the tracking anchor for transitional neurological decay states, mapping the boundary where sensory input fades into absolute baseline rest.
 
 ### definitions
 1. Elementary Definition: The act of falling asleep or a limb falling asleep with a numb sensation.
@@ -47,7 +47,7 @@ Derived from the Latin *abdormire* ("to fall completely asleep"), combining the 
 * No direct English homophones identified • No direct homonyms identified
 
 ### human quality mapping
-* **Associated Traits**: Quietude • Relinquishment • Subconscious Drift • Transition • Deep Recovery
+* **Associated Traits**: quietude • relinquishment • subconscious drift • transition • deep Recovery
 * **Associated Archetypes**: The Dreamer • The Night Watchman • The Hypnotist • The Convalescent
 
 ### search matches
@@ -92,10 +92,10 @@ Finnish • puutuminen
 </details>
 
 ### lexomasticon continuum
-(1) Vigilant → (2) Aroused → (3) Aware → **(4) Abdormition** → (8) Somnolent → (12) Torpid → (15) Comatose
+(1) vigilant → (2) aroused → (3) aware → **(4) abdormition** → (8) somnolent → (12) torpid → (15) comatose
 
 ### discovery value
-Abdormition captures the necessary vulnerability of recovery. Without the systemic capacity to suppress incoming signals and force local networks into a temporary state of numbness, an organism or system burns through its functional resources. It represents the vital gatekeeper that protects structural endurance by regularizing the descent into absolute rest.
+Abdormition captures the necessary vulnerability of recovery. Without the systemic capacity to suppress incoming signals and force local networks into a temporary state of numbness, an organism or system burns through its functional resources. It represents the vital gatekeeper that protects structural endurance by regularising the descent into absolute rest.
 
 ---
 
@@ -109,13 +109,13 @@ This section maps the strict 15-point progressive consciousness degradation and 
     *   *System State:* Peak transmission bandwidth; all incoming data channels are open, active, and un-throttled.
 *   **(2) aroused**
     *   *Somatic Weight:* Elevated neurological responsiveness to localized environmental inputs.
-    *   *System State:* High-alert array tracking; system isolates localized anomalies with heightened processing weight.
+    *   *System State:* High-alert array tracking; system isolates localised anomalies with heightened processing weight.
 *   **(3) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
 ### LOW-MIDDLE TIER: RESPONSIVE LATENCY (VALUES 4 – 6)
 *   **(4) abdormition**
-    *   *Somatic Weight:* The initial onset of localized sensory numbness or the initial transit into light sleep.
+    *   *Somatic Weight:* The initial onset of localised sensory numbness or the initial transit into light sleep.
     *   *System State:* The active anchor point for early data damping; local nodes systematically down-regulate peripheral tracking arrays.
 *   **(5) somnolence**
     *   *Somatic Weight:* Heavy, progressive drowsiness marking the systematic decoupling of conscious motor control.
@@ -149,7 +149,7 @@ This section maps the strict 15-point progressive consciousness degradation and 
 *   **(14) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 *   **(15) terminal**
-    *   *Somatic Weight:* Absolute, permanent expiration of all systemic organization and structural biological identity.
+    *   *Somatic Weight:* Absolute, permanent expiration of all systemic organisation and structural biological identity.
     *   *System State:* Permanent data erasure tier; container structures break down completely, returning elements to the global resource field.
 
 ---
