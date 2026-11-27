@@ -31,7 +31,7 @@ Derived from the Latin *abdormire* ("to fall completely asleep"), combining the 
 
 ### lexical family
 * **Root**: Latin *dormire* (to sleep, to remain inactive)
-* **Related Entries**: [[Somnolence]] • [[Torpor]] • [[Latent]] • [[Hibernal]] • [[Comatose]] • [[Soporific]] • [[Vigilant]]
+* **Related Entries**: [[somnolence]] • [[torpor]] • [[latent]] • [[hibernal]] • [[comatose]] • [[Soporific]] • [[Vigilant]]
 * **Family Theme**: Consciousness Decay • Neural Latency • Sensory Suspension • Systemic Rest Cycles
 
 ### rhyming words
@@ -137,7 +137,7 @@ This section maps the strict 15-point progressive consciousness degradation and 
 *   **(10) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 *   **(11) catatonic**
-    *   *Somatic Weight:* A complete behavioral freeze where muscular rigidity locks out all response capabilities despite active inner states.
+    *   *Somatic Weight:* A complete behavioural freeze where muscular rigidity locks out all response capabilities despite active inner states.
     *   *System State:* Deadlock parameter check; system interfaces freeze entirely, refusing external interrupts while isolating core memory.
 
 ### HIGH TIER: TERMINAL VOID (VALUES 12 – 15)
