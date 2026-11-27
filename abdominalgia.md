@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: abdomalgia
@@ -13,17 +13,17 @@ date: 2026-11-04
 *abdomalgia (noun) • /æbˌdɒmˈældʒə/* • **11 Letters • Medical & Somatic Noun • Lexomasticon Continuum Seed: Visceral Sensation & Physical Distress**
 
 ### etymology
-Derived from the Latin *abdomen* (the belly or gastric cavity) combined with the Greek *algos* (pain, distress). Historically utilized within early clinical medicine to identify generalized, non-localized visceral discomfort, the term functions within the Lexomasticon engine to anchor the structural sensory continuum of internal somatic distress.
+Derived from the Latin *abdomen* (the belly or gastric cavity) combined with the Greek *algos* (pain, distress). Historically utilised within early clinical medicine to identify generalised, non-localised visceral discomfort, the term functions within the Lexomasticon engine to anchor the structural sensory continuum of internal somatic distress.
 
 ### definitions
 1. Elementary Definition: Pain or discomfort felt inside the belly or stomach area.
-2. Standard Definition: A clinical condition of visceral distress or localized ache within the abdominal cavity, signalling metabolic or physical disruption.
+2. Standard Definition: A clinical condition of visceral distress or localised ache within the abdominal cavity, signalling metabolic or physical disruption.
 3. Advanced Definition: An acute or chronic state of somatic nociception originating from the mesenteric, gastric, or muscular layers of the abdominal wall.
 4. Lexomasticon Definition: A sensory baseline axis point tracking the exact threshold where normal autonomic digestive feedback escalates into an active, conscious signal of internal physical strain.
 
 ### usage examples
 * **Historical Usage**: Renaissance physicians monitored cases of acute abdomalgia to differentiate simple systemic indigestion from severe internal blockages.
-* **Commercial Usage**: The biomechanical sensor array was programmed to flag spikes in localized abdomalgia among extreme endurance athletes.
+* **Commercial Usage**: The biomechanical sensor array was programmed to flag spikes in localised abdomalgia among extreme endurance athletes.
 * **Academic Usage**: Pathologists classify forms of abdomalgia by their exact somatic origins to map out deeper nerve pathway interactions.
 * **Lexomasticon Usage**: The software matrix maps abdomalgia as the un-aggravated, critical midpoint where internal biological signals disrupt general cognitive focus.
 
@@ -32,7 +32,7 @@ Derived from the Latin *abdomen* (the belly or gastric cavity) combined with the
 
 ### lexical family
 * **Root**: Latin *abdomen* (belly) + Greek *algos* (pain)
-* **Related Entries**: [[Twinge]] • [[Qualm]] • [[Colic]] • [[Gripe]] • [[Spasm]] • [[Tormina]] • [[Torment]]
+* **Related Entries**: [[twinge]] • [[qualm]] • [[colic]] • [[gripe]] • [[spasm]] • [[tormina]] • [[Torment]]
 * **Family Theme**: Visceral Distress • Somatic Feedback • Sensory Strain • Internal Discomfort
 
 ### rhyming words
@@ -93,10 +93,10 @@ Finnish • vatsakipu
 </details>
 
 ### lexomasticon continuum
-(1) Twinge → (2) Qualm → (4) Colic → **(7) Abdomalgia** → (9) Gripe → (11) Spasm → (12) Tormina
+(1) twinge → (2) qualm → (4) colic → **(7) Abdomalgia** → (9) gripe → (11) spasm → (12) tormina
 
 ### discovery value
-Abdomalgia represents the deep, inescapable biological feedback loops of human life. While superficial surface cuts are clean and localized, visceral distress speaks in an ancient, diffuse dialect that commands absolute psychological priority, instantly reminding the conscious mind of its fragile, organic foundation.
+Abdomalgia represents the deep, inescapable biological feedback loops of human life. While superficial surface cuts are clean and localised, visceral distress speaks in an ancient, diffuse dialect that commands absolute psychological priority, instantly reminding the conscious mind of its fragile, organic foundation.
 
 ---
 
@@ -109,14 +109,14 @@ This section maps the strict 15-point progressive somatic and visceral distress 
     *   *Somatic Weight:* A faint, isolated, and highly brief flash of micro-discomfort in the gastric zone.
     *   *System State:* Completely transient; disappears instantly without disrupting motor movement or active thoughts.
 *   **(2) qualm**
-    *   *Somatic Weight:* A sudden, localized feeling of uneasy sinking or mild, hollow nausea.
+    *   *Somatic Weight:* A sudden, localised feeling of uneasy sinking or mild, hollow nausea.
     *   *System State:* Pre-clinical alert; acts as a structural baseline notification that digestion or balance is fluctuating.
 *   **(3) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
 ### LOW-MIDDLE TIER: PERSISTENT TRACKING (VALUES 4 – 6)
 *   **(4) colic**
-    *   *Somatic Weight:* A steady, fluctuating wave of localized cramping or pressure within a hollow internal organ.
+    *   *Somatic Weight:* A steady, fluctuating wave of localised cramping or pressure within a hollow internal organ.
     *   *System State:* Healthy but aggravated system notice; requires active tracking but remains easily managed by posture adjustment.
 *   **(5) griping**
     *   *Somatic Weight:* An acute, pinching, and twisting muscular sensation across the lower digestive tract.
@@ -126,7 +126,7 @@ This section maps the strict 15-point progressive somatic and visceral distress 
 
 ### BASELINE ANCHOR: THE VISCERAL HORIZON (VALUE 7)
 *   **(7) abdomalgia**
-    *   *Somatic Weight:* The standard, universal baseline physical signal of localized abdominal distress.
+    *   *Somatic Weight:* The standard, universal baseline physical signal of localised abdominal distress.
     *   *System State:* The absolute center-weight anchor of the matrix; un-aggravated by panic, but demanding structural physical rest.
 
 ### HIGH-MIDDLE TIER: AGGRESSIVE DEMAND (VALUES 8 – 11)
@@ -139,7 +139,7 @@ This section maps the strict 15-point progressive somatic and visceral distress 
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 *   **(11) spasm**
     *   *Somatic Weight:* An involuntary, intense, and sustained contraction of the smooth muscle layers.
-    *   *System State:* Characterized by localized motor inhibition; the abdominal wall tightens into an unyielding, protective defensive shield.
+    *   *System State:* Characterised by localised motor inhibition; the abdominal wall tightens into an unyielding, protective defensive shield.
 
 ### HIGH TIER: CRITICAL SYSTEMIC CRISIS (VALUES 12 – 15)
 *   **(12) tormina**
@@ -149,7 +149,7 @@ This section maps the strict 15-point progressive somatic and visceral distress 
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 *   **(14) torment**
     *   *Somatic Weight:* A critical, dangerous stage of advanced somatic distress where structural physical control begins to fracture.
-    *   *System State:* The body undergoes continuous sympathetic nervous system panic, prioritizing raw pain signaling over logical motor control.
+    *   *System State:* The body undergoes continuous sympathetic nervous system panic, prioritizing raw pain signalling over logical motor control.
 *   **(15) agon**
     *   *Somatic Weight:* The absolute maximum limit of the sensory axis; complete physical collapse, intense internal shock, and muscular exhaustion.
     *   *System State:* Total biological failure to process nociceptive data, preceding temporary loss of consciousness or system shutdown.
