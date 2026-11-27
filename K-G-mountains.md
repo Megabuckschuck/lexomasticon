@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: lexical_seed
 tags: [geography, topography, regional]
