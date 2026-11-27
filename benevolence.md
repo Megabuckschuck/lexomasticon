@@ -1,5 +1,3 @@
-
----
 type: dictionary-seed
 word: benevolence
 matrix: 15-seed-continuum
