@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive somatic and visceral distress 
 ### BASELINE ANCHOR: THE VISCERAL HORIZON (VALUE 7)
 *   **(7) abdomalgia**
     *   *Somatic Weight:* The standard, universal baseline physical signal of localised abdominal distress.
-    *   *System State:* The absolute center-weight anchor of the matrix; un-aggravated by panic, but demanding structural physical rest.
+    *   *System State:* The absolute centre-weight anchor of the matrix; un-aggravated by panic, but demanding structural physical rest.
 
 ### HIGH-MIDDLE TIER: AGGRESSIVE DEMAND (VALUES 8 – 11)
 *   **(8) [UNPOPULATED]**
