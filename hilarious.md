@@ -1,107 +1,109 @@
-
----
-type: dictionary-seed
-word: hilarious
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## hilarious
 
-*hilarious (adjective) • /hɪˈlɛər.i.əs/* • **9 Letters • Affective & Comedic Adjective • Lexomasticon Continuum Seed: Boisterous Mirth & Uncontrollable Laughter**
+adjective · /hɪˈleə.ri.əs/ · 9 letters · Standard / Comedic · Continuum Seed
 
 ### etymology
-Derived in the early nineteenth century from Latin *hilaris* ("cheerful, merry, joyful, gay"), tracing back to the Greek adjective *hilaros* ("cheerful, merry, propitious," related to *hilaos*, "gracious, kindly"). Originally meaning simply cheerful, festive, or convivial (as in a merry gathering), it rapidly intensified in modern English to describe something extraordinarily funny, uproarious, and provoking boisterous, unrestrained laughter. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive comedic intensity, social mirth, and joyous acoustic release.
+Borrowed in the early 19th century from Latin *hilaris* ("cheerful, merry, joyous, lively, lighthearted", itself borrowed from Ancient Greek *hilarós* "cheerful, merry, propitious, gracious", cognate with *exhilarate* and *hilarity*) + *-ous*. Shifted in modern English from describing gentle, festive cheerfulness to denoting anything wildly funny, uproarious, and provoking intense, irresistible laughter.
 
 ### definitions
-1. Elementary Definition: *hilarious* — Extremely funny and causing loud, happy laughter.
-2. Standard Definition: Marked by or causing boisterous merriment, uproarious amusement, and uncontrollable laughter.
-3. Advanced Definition: Characterised by high-amplitude comedic incongruity or festive conviviality that triggers involuntary diaphragmatic laughter and collective social euphoria.
-4. Lexomasticon Definition: The exact affective tracking threshold where quiet amusement bursts outward into loud, infectious, full-bodied laughter without tipping into hysteria.
+* **Elementary Definition:** Extremely funny—making people laugh loudly and uncontrollably.
+* **Standard Definition:** Extremely amusing; provoking loud, boisterous, or uncontrollable laughter; (dated) boisterously merry or cheerful.
+* **Advanced Definition:** Characterised by high comedic potency capable of triggering immediate, contagious mirth and sustained *guffaws* across an audience.
+* **Lexomasticon Definition:** The bright spark that ignites the whole hall—where wit, timing, or absurdity sweeps gravity away in contagious laughter.
 
 ### usage examples
-* **Historical Usage**: Nineteenth-century banquet chroniclers described *hilarious* tavern evenings filled with convivial toasts, songs, and storytelling.
-* **Commercial Usage**: The stand-up special earned rave reviews for its *hilarious* observations on everyday family travel mishaps.
-* **Academic Usage**: Evolutionary psychologists study *hilarious* group laughter to measure how shared mirth releases endorphins and strengthens social bonding.
-* **Lexomasticon Usage**: The affective index positions *hilarious* as the central anchor across the full 15-point comedic mirth continuum.
+* **Historical Usage:** Early nineteenth-century essayists used hilarious to describe festive banquet cheer before Victorian and twentieth-century usage sharpened it to mean uproariously funny.
+* **Commercial Usage:** Theatre marquees and streaming comedy specials highlight critical praise for hilarious ensemble timing to draw audiences.
+* **Academic Usage:** Cognitive psychologists studying humour note that hilarious incongruity resolution triggers rapid endorphin release and social bonding.
+* **Lexomasticon Usage:** Within the continuum of amusement, hilarious represents high-voltage comedic impact far above mild *droll* understatement.
 
 ### pronunciation
-*Phonetic: hih-LAIR-ee-uhs • IPA: /hɪˈlɛər.i.əs/ • Syllables: hi • lar • i • ous • Primary Stress: lar*
+* **Phonetic:** hi-LAIR-ee-uhs
+* **IPA:** /hɪˈleə.ri.əs/
+* **Syllables:** hi-lar-i-ous (4 syllables)
+* **Primary Stress:** Second syllable (LAR)
 
 ### lexical family
-* **Root**: Greek *hilaros* ("cheerful, merry") → Latin *hilaris*
-* **Family Group**: [[Hilarious]] • [[Hilariously]] • [[Hilariousness]] • [[Hilarity]] • [[Exhilarate]]
-* **Related Entries**: [[Stoic]] • [[Wry]] • [[Amusing]] • [[Comical]] • [[Hilarious]] • [[Uproarious]] • [[Sidesplitting]] • [[Hysterical]]
-* **Family Theme**: Boisterous Mirth • Uncontrollable Laughter • Convivial Joy • Comedic Release
+* **Root:** Ancient Greek *hilarós* (cheerful, merry) → Latin *hilaris* + *-ous*
+* **Family Group:** [[hilariously]], [[hilariousness]], [[hilarity]], [[exhilarate]], [[exhilaration]]
+* **Related Entries:** [[uproarious]], [[sidesplitting]], [[comical]], [[droll]], [[guffaw]], [[mirthful]]
+* **Family Theme:** Uproarious comedy, festive cheer, and contagious laughter.
 
 ### rhyming words
-* gregarious • precarious • nefarious • multifarious • vicarious
+* **Exact Rhymes:** precarious, nefarious, gregarious, multifarious, vicarious, contrarious, Aquarius
+* **Near Rhymes:** serious, mysterious, delirious, imperious
 
 ### synonyms
-* uproarious • sidesplitting • hysterical • riotous • comical • knee-slapping • mirthful
+uproarious, sidesplitting, hysterical, hysterical-funny, comical, riotous, priceless, mirthful
 
 ### antonyms
-* solemn • dismal • lugubrious • tragic • dreary • humorless
+lugubrious, dreary, tragic, sombre, humourless, tedious, dismal, dour
 
 ### homophones / homonyms
-* No direct English homophones identified • No direct homonyms identified
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Infectious Mirth • Uninhibited Joy • Comedic Timing • Convivial Warmth • Playful Spirit
-* **Associated Archetypes**: The Comedian • The Jester • The Raconteur • The Life of the Party
+* **Associated Traits:** Exuberant Mirth, Comedic Brilliance, Contagious Joy, Liveliness, Wit
+* **Associated Archetypes:** The Master Comedian, The Lord of Misrule, The Festive Host
 
 ### search matches
-* hilarious definition and examples • etymology of hilarious greek hilaros • synonyms for hilarious • hilarious vs amusing vs comical • meaning of hilarious in english • hilarity word origin
+hilarious, extremely amusing provoking laughter, Greek hilaros cheerful etymology, hilarious vs droll
 
 ### word-game metadata
-* Scrabble Score: 12 • Letter Count: 9 • Unique Letters: 8 • Letter Breakdown: H×1 • I×2 • L×1 • A×1 • R×1 • O×1 • U×1 • S×1 • Anagrams: None identified
+* **Scrabble Score:** 12 points
+* **Letter Count:** 9
+* **Unique Letters:** 8 (a, h, i, l, o, r, s, u)
+* **Letter Breakdown:** I(2), H(1), L(1), A(1), R(1), O(1), U(1), S(1)
+* **Anagrams:** None (exact 9-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-H I L A R I O U S
-.... .. .-.. .- .-. .. --- ..- ...
-
+.... .. .-.. .- .-. .. --- ..- ...
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 极其滑稽的 / 捧腹大笑的  
-Spanish • divertidísimo / hilarante  
-Hindi • बेहद मज़ेदार / हँसाने वाला  
-Arabic • مضحك للغاية / مبهج  
-French • hilarant  
-Bengali • হাস্যকর / অত্যন্ত মজার  
-Portuguese • hilário / engraçadíssimo  
-Russian • уморительный / гомерически смешной  
-Japanese • 爆笑ものの / とてもおかしい  
-Punjabi • ਬਹੁਤ ਹਸਾਉਣਾ / ਮਜ਼ੇਦਾਰ  
-German • urkomisch / zum Brüllen komisch  
-Indonesian • sangat lucu / menggelikan  
-Vietnamese • cực kỳ hài hước / buồn cười  
-Filipino • nakakatawa nang sobra  
-Farsi • بسیار خنده‌دار / مفرح  
-Tamil • மிகவும் நகைச்சுவையான  
-Māori • tino katakata  
-Dutch • hilarisch / dolkomisch  
-Swedish • jätterolig / dråplig  
-Norwegian • hysterisk morsom / kjempegøy  
-Finnish • hilpeä / hulvattoman hauska
-
+* **Spanish:** hilarante
+* **French:** hilarant
+* **German:** zum Brüllen komisch
+* **Italian:** esilarante
+* **Portuguese:** hilariante
+* **Dutch:** hilarisch
+* **Russian:** уморительный (umoritelnyy)
+* **Japanese:** 抱腹絶倒の (hōfuku zettō no)
+* **Mandarin Chinese:** 捧腹大笑的 (pěngfù dàxiào de)
+* **Korean:** 배꼽 빠지게 웃기는 (baekkop ppajige utgineun)
+* **Arabic:** مضحك للغاية (muḍḥik li-al-ghāyah)
+* **Hindi:** अत्यंत हास्यप्रद (atyaṃta hāsyaprada)
+* **Swedish:** hysteriskt rolig
+* **Norwegian:** hysterisk morsom
+* **Danish:** hylende morsom
+* **Polish:** przekomiczny
+* **Turkish:** çok komik
+* **Greek:** ξεκαρδιστικός (xekardistikós)
+* **Hebrew:** קורע מצחוק (korea mi-tzḥok)
+* **Latin:** hilaris
+* **Esperanto:** ridiga
 </details>
 
 ### lexomasticon continuum
-(1) Stoic → (2) Deadpan → (3) Dry → (4) Wry → (5) Amusing → (6) Comical → **(7) Hilarious** → (8) Droll → (9) Uproarious → (10) Riotous → (11) Sidesplitting → (12) Knee-Slapping → (13) Hysterical → (14) Convulsive-Mirth → (15) Rapturous-Euphoria
+(1) [[lugubrious]]
+(2) [[humourless]]
+(4) [[mildly-amusing]]
+(7) **hilarious**
+(9) [[uproarious]]
+(11) [[sidesplitting]]
+(12) [[riotous]]
+(15) [[convulsively-farcical]]
 
 ### discovery value
-Hilarious is the acoustic pressure valve of human happiness. Tracing back to the ancient Greek word for "cheerful and gracious," *hilarious* marks that golden moment when wit shatters tension completely—sweeping an entire room into helpless, shared laughter that leaves everyone lighter than before.
+High Classical & Semantic Precision — Traces modern uproarious comedy back to Greek *hilarós* ("gracious, cheerful"), linking festive joy with the physical uplift of *exhilaration*.
 
----
 ### versioning
-* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
-* **Entry Status**: Unified Blueprint Seed Operational
-* **Corpus Location**: H-Series
-* **Revision State**: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** H-Series
+* **Revision State:** Dense Obsidian Unified Format
