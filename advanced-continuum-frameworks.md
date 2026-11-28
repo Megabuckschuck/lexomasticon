@@ -16,7 +16,7 @@ System Framework Document
 Status: Fully-Formed
 
 ## Definition
-Advanced continuum frameworks chart the relational trajectories and sequential transitions that link individual semantic nodes into a living, interconnected map of human knowledge and behavior.
+Advanced continuum frameworks chart the relational trajectories and sequential transitions that link individual semantic nodes into a living, interconnected map of human knowledge and behaviour.
 
 ## Trajectory Mapping
 Thought progression operates as an unbroken linear vector through the lexicon:
