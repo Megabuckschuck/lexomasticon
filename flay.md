@@ -48,7 +48,7 @@ extol, eulogise, laud, praise, shield, shelter, acclaim, commend
 * **Associated Archetypes:** The Unforgiving Critic, The Polemicist, The Executioner
 
 ### search matches
-flay, strip skin off, criticize severely verb, Old English flean etymology, excoriate synonym
+flay, strip skin off, criticise severely verb, Old English flean etymology, excoriate synonym
 
 ### word-game metadata
 * **Scrabble Score:** 10 points
