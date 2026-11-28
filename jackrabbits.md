@@ -10,7 +10,7 @@ date: 2026-11-06
 
 ## jackrabbits
 
-*jackrabbits (noun • plural) • /ˈdʒæk.ræb.ɪts/* • **11 Letters • Leporid Plurality • Lexomasticon Continuum Seed: Distributed Scattering & Multi-Directional Flight**
+*jackrabbits (noun • plural) • /ˈdʒæk.ræb.ɪts/* • **11 Letters • leporid plurality • Lexomasticon Continuum Seed: Distributed Scattering & Multi-Directional Flight**
 
 ### etymology
 Plural configuration of *jackrabbit*. Within the Lexomasticon platform, it represents pluralised vector scattering—where an established group of parallel high-speed nodes breaks apart simultaneously, fleeing outward in multiple independent directions across the matrix canvas to prevent packet intercept.
