@@ -32,7 +32,7 @@ Plural configuration of *jackrabbit*. Within the Lexomasticon platform, it repre
 
 ### lexical family
 * **Root**: Western American Pioneer Idiom (Plural)
-* **Related Entries**: [[Jackrabbit]] • [[Scattering]] • [[Fragmentation]] • [[Evasion]] • [[Multi-thread]]
+* **Related Entries**: [[jackrabbit]] • [[scattering]] • [[fragmentation]] • [[evasion]] • [[multi-thread]]
 * **Family Theme**: Distributed High Velocity • Multi-Directional Evasion • Fragmented Group Flight
 
 ### rhyming words
@@ -63,7 +63,7 @@ J A C K R A B B I T S
 </details>
 
 ### lexomasticon continuum
-(1) Stone-Monolith → (4) Single-Runner → **(7) jackrabbits** → (11) Shrapnel-Burst → (15) Tachyonic-Dissipation
+(1) stone-monolith → (4) single-runner → **(7) jackrabbits** → (11) shrapnel-burst → (15) tachyonic-dissipation
 
 ---
 
