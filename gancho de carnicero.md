@@ -1,121 +1,109 @@
-
----
-type: dictionary-seed
-word: gancho de carnicero
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## gancho de carnicero
-*noun phrase (Spanish)* · `/ˈɡɑːn.tʃoʊ deɪ ˌkɑːr.nɪˈsɛr.oʊ/` · **17 letters** · Specialized / Craft & Trade · Continuum Seed
+
+noun · /ˈɡɑːn.tʃəʊ deɪ ˌkɑː.nɪˈθeə.rəʊ/ · 17 letters (compound) · Loanword / Technical-Botanical · Continuum Seed
 
 ### etymology
-Spanish compound noun phrase composed of **gancho** ("hook," from Celtic *\*ganskio-* or Pre-Roman Iberian root for a crooked branch) + **de** ("of") + **carnicero** ("butcher," from Latin *carnarius*, "pertaining to flesh/meat," from *caro, carnis*, "flesh"). Literally translates to "butcher's hook."
+Borrowed directly from Spanish *gancho de carnicero* ("butcher's hook"), compounded from *gancho* ("hook, crook, shepherd's staff", of pre-Roman Iberian or Celtic origin *ganskio-* "branch, hook") + *de* ("of, from", from Latin *dē*) + *carnicero* ("butcher", derived from *carne* "meat, flesh", from Latin *carō*, genitive *carnis*, cognate with *carnivore* and *carnal*). Serves both literally for the heavy S-shaped iron meat hook used in butchery and botanically/vernacularly as the vivid Spanish common name for thorny, hooked shrubs—most notably butcher's broom (*Ruscus aculeatus*) and certain spiny cacti or *Acacia*/*Senegalia* species whose recurved thorns snag clothing and flesh like iron meat hooks.
 
 ### definitions
-1. **Elementary Definition:** The Spanish phrase for a heavy metal S-shaped hook used by a butcher to hang cuts of meat.
-2. **Standard Definition:** Literally "butcher's hook" in Spanish; a curved, double-ended steel hook suspended from a rail or beam to hold carcasses or prime cuts in a meat market or smokehouse.
-3. **Advanced Definition:** An essential culinary and artisanal suspension implement forged from stainless or tinned steel, used in Iberian *carnicerías* and *secaderos* for aging, curing, and dressing meats.
-4. **Lexomasticon Definition:** The iron curve of traditional craft—an uncompromising S-shaped tool forged to bear heavy weight in smokehouses, markets, and curing cellars.
+* **Elementary Definition:** Literally Spanish for "butcher's hook"—referring either to an iron hook used for hanging meat or to prickly plants armed with sharp, curved thorns that snag like hooks.
+* **Standard Definition:** (Spanish) A butcher's hook; (botany / regional vernacular) a descriptive name applied to thorny plants and shrubs bearing sharp, recurved hook-like spines (such as *Ruscus aculeatus* or hook-thorned *Senegalia* species).
+* **Advanced Definition:** An Iberian compound uniting utilitarian ironmongery (*gancho*, "recurved hook") with ethnobotanical morphology, naming sclerophyllous or xerophytic flora whose recurved prickles arrest passage like forged butchery hooks.
+* **Lexomasticon Definition:** The forged iron curve—and the recurved desert thorn—whose sharp, unyielding bend catches and holds fast whatever brushes past.
 
 ### usage examples
-* **Historical Usage:** In traditional Spanish *carnicerías*, rows of iron **ganchos de carnicero** suspended cured jamón legs from oak rafters.
-* **Commercial Usage:** Commercial charcuterie rooms outfit overhead stainless tracks with heavy-duty **gancho de carnicero** hooks for air-drying sausages.
-* **Academic Usage:** Ethnolinguists trace the Spanish word *gancho* to pre-Roman Iberian roots denoting a forked or crooked wooden bough repurposed as a hanging tool.
-* **Lexomasticon Usage:** Paired beside *gammon*, **gancho de carnicero** brings the tangible vocabulary of traditional European butchery and charcuterie into your G-Series.
+* **Historical Usage:** Traditional Spanish *carnicerías* suspended cured hams and dressed sides of beef from wrought-iron *ganchos de carnicero* hung along tiled rails.
+* **Commercial Usage:** Arid-land botanical guides and ethnobotanists record *gancho de carnicero* as a vivid local descriptor for hook-spined scrub plants across Hispanic landscapes.
+* **Academic Usage:** Comparative linguists trace Spanish *gancho* to pre-Roman Celtiberian *ganskio-* ("forked branch"), illustrating ancient substrate survival in everyday craft vocabulary.
+* **Lexomasticon Usage:** Within the continuum of form and fastening, *gancho de carnicero* represents sharp, recurved snagging strength.
 
 ### pronunciation
-* **Phonetic:** GAHN-choh day kar-nee-SEH-roh
-* **IPA:** `/ˈɡɑːn.tʃoʊ deɪ ˌkɑːr.nɪˈsɛr.oʊ/`
+* **Phonetic:** GAHN-choh day kar-nee-THAIR-oh (or -SAIR-oh)
+* **IPA:** /ˈɡɑːn.tʃəʊ deɪ ˌkɑː.nɪˈθeə.rəʊ/
 * **Syllables:** gan-cho de car-ni-ce-ro (7 syllables)
-* **Primary Stress:** Third syllable of *carnicero* (**CE**)
+* **Primary Stress:** First syllable (GAN) and sixth syllable (CE)
 
 ### lexical family
-* **Root:** Spanish *gancho* (hook) + Latin *caro, carnis* (flesh, meat)
-* **Family Group:** [[gancho]], [[carnicero]], [[carniceria]], [[carnivore]], [[carnal]]
-* **Related Entries:** [[hook]], [[butcher]], [[charcuterie]], [[gammon]], [[cleaver]], [[smokehouse]]
-* **Family Theme:** Butchery tools, curing trades, and traditional Spanish craft terms.
+* **Root:** Celtiberian *ganskio-* (hook, branch) → Spanish *gancho* + Latin *carō* (flesh, meat) → *carnicero*
+* **Family Group:** [[gancho]], [[enganche]], [[carniceria]], [[carnivore]], [[incarnate]], [[charnel]]
+* **Related Entries:** [[meat-hook]], [[butchers-broom]], [[recurved-thorn]], [[barb]], [[crochet]], [[grapnel]]
+* **Family Theme:** Butcher's hooks, recurved thorns, and Celtiberian-Spanish vocabulary.
 
 ### rhyming words
-* **Exact Rhymes:** caballero, sombrero, ranchero, vaquero, bolero, compañero
-* **Near Rhymes:** hero, zero, arrow, narrow, sparrow
+* **Exact Rhymes:** (carnicero) bolero, sombrero, torero, ranchero, vaquero, caballero, dinero
+* **Near Rhymes:** (carnicero) hero, zero, Pharaoh, arrow
 
 ### synonyms
-* butcher's hook, meat hook, S-hook, gambrel, hanging iron
+butcher's hook, meat hook, recurved spine, wait-a-bit thorn, grapnel hook
 
 ### antonyms
-* pedestal, platter, carving board, cutting block
+blunt peg, smooth wand, straight rod, unbarbed stem
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Utility, Strength, Pragmatism, Durability, Craft
-* **Associated Archetypes:** The Butcher, The Blacksmith, The Artisan, The Provider
+* **Associated Traits:** Tenacity, Sharp Grip, Utilitarian Strength, Guardedness, Catching-Hold
+* **Associated Archetypes:** The Master Butcher, The Thorn-Shrub, The Ironmonger
 
 ### search matches
-* butcher's hook in Spanish, meat hook, carniceria tools, Spanish trade vocabulary, jamon curing hook
+gancho de carnicero, Spanish butcher's hook, thorny plant gancho de carnicero, Spanish gancho etymology
 
 ### word-game metadata
 * **Scrabble Score:** 28 points
-* **Letter Count:** 17 (excluding spaces)
-* **Unique Letters:** 11 (`a, c, d, e, g, h, i, n, o, r`)
-* **Letter Breakdown:** G(1), A(2), N(2), C(3), H(1), O(2), D(1), E(2), R(2), I(1)
-* **Anagrams:** None (three-word phrase)
+* **Letter Count:** 17 (letters; 19 characters with spaces/hyphens)
+* **Unique Letters:** 11 (a, c, d, e, g, h, i, n, o, r)
+* **Letter Breakdown:** C(3), N(2), O(2), E(2), R(2), A(2), G(1), H(1), D(1), I(1)
+* **Anagrams:** None (exact 17-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -. -.-. .... --- / -.. . / -.-. .- .-. -. .. -.-. . .-. ---`
+--. .- -. -.-. .... --- / -.. . / -.-. .- .-. -. .. -.-. . .-. ---
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 肉钩 / 屠夫钩 (ròugōu)
-* **Spanish (Español):** gancho de carnicero
-* **Hindi (हिन्दी):** कसाई का हुक (kasāī kā huk)
-* **Arabic (العربية):** خطاف الجزار (khuṭṭāf al-jazzār)
-* **French (Français):** crochet de boucher
-* **Bengali (বাংলা):** কসাইয়ের হুক (kasā'iẏēra huka)
-* **Portuguese (Português):** gancho de açougueiro
-* **Russian (Русский):** мясницкий крюк (myasnitskiy kryuk)
-* **Japanese (日本語):** 肉屋のフック / ミートフック (nikuya no fukku)
-* **Punjabi (ਪੰਜਾਬੀ):** ਕਸਾਈ ਦਾ ਹੁੱਕ (kasā'ī dā hukka)
-* **German (Deutsch):** Fleischerhaken / Metzgerhaken
-* **Indonesian (Bahasa Indonesia):** kait tukang daging
-* **Vietnamese (Tiếng Việt):** móc treo thịt của người bán thịt
-* **Filipino (Tagalog):** kawit ng matadero
-* **Farsi (فارسی):** قلاب قصابی (qollāb-e qaṣṣābī)
-* **Tamil (தமிழ்):** இறைச்சிக் கொக்கி (iṟaiccik kokki)
-* **Māori (Te Reo Māori):** matau kaipatu mīti
-* **Dutch (Nederlands):** slagershaak
-* **Swedish (Svenska):** slaktarkrok
-* **Norwegian (Norsk):** slakterkrok
-* **Finnish (Suomi):** teurastajan koukku
+* **Spanish:** gancho de carnicero
+* **French:** croc de boucher
+* **German:** Fleischerhaken
+* **Italian:** gancio da macellaio
+* **Portuguese:** gancho de açougueiro
+* **Dutch:** vleeshaak
+* **Russian:** мясницкий крюк (myasnitskiy kryuk)
+* **Japanese:** 肉屋の鉤 (nikuya no kagi)
+* **Mandarin Chinese:** 屠夫肉钩 (túfū ròugōu)
+* **Korean:** 푸줏간 갈고리 (pujutgan galgori)
+* **Arabic:** خطاف الجزار (khuṭṭāf al-jazzār)
+* **Hindi:** कसाई का हुक (kasāī kā huka)
+* **Swedish:** slaktarkrok
+* **Norwegian:** slakterkrok
+* **Danish:** slagterkrog
+* **Polish:** hak rzeźniczy
+* **Turkish:** kasap çengeli
+* **Greek:** τσιγκέλι χασάπη (tsinkéli chasápi)
+* **Hebrew:** וו קצבים (vav katzavim)
+* **Latin:** uncus lanionis
+* **Esperanto:** buĉista hoko
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[pin]]
-* **(2)** [[clasp]]
-* **(4)** [[peg]]
-* **(7) gancho de carnicero**
-* **(9)** [[gambrel]]
-* **(11)** [[winch]]
-* **(12)** [[hoist]]
-* **(15)** [[crane]]
+(1) [[smooth-peg]]
+(2) [[blunt-crook]]
+(4) [[bent-clasp]]
+(7) **gancho de carnicero**
+(9) [[barbed-grapnel]]
+(11) [[forged-harpoon]]
+(12) [[iron-anchor]]
+(15) [[inescapable-snare]]
 
 ### discovery value
-**Artisanal Trade Artifact** — Bridges Spanish artisanal vocabulary with traditional charcuterie and metalwork in your G-Series.
-
----
+High Cross-Linguistic & Ethnobotanical Precision — Preserves a pre-Roman Celtiberian root (*ganskio-*) inside a vivid Spanish term bridging traditional butchery ironwork and thorn-armed desert flora.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
