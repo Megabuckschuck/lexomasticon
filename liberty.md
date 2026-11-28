@@ -1,7 +1,7 @@
 
 ## liberty
 
-*liberty (noun), plural: liberties* • **7 Letters • Abstract Noun • Lexomasticon Continuum Seed: Volition**
+*liberty (noun), plural: liberties* • **7 Letters • Abstract Noun • Lexomasticon Continuum Seed: volition**
 
 ### etymology
 From Old French *liberte*, from Latin *libertatem* ("freedom, condition of a freeman"), from *liber* ("free, unrestricted"). Historically rooted in ancient civic cultures where it designated a specific legal status—the opposite of slavery—rather than an abstract psychological capacity.
@@ -23,7 +23,7 @@ From Old French *liberte*, from Latin *libertatem* ("freedom, condition of a fre
 
 ### lexical family
 * **Root**: Latin liber ("free")
-* **Related Entries**: [[Autonomy]] • [[Volition]] • [[Agency]] • [[Sovereignty]] • [[Emancipation]] • [[Disruption]]
+* **Related Entries**: [[autonomy]] • [[volition]] • [[agency]] • [[sovereignty]] • [[emancipation]] • [[disruption]]
 * **Family Theme**: Volition • Freedom • Self-Determination
 
 ### rhyming words
