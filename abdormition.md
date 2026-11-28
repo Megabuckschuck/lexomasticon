@@ -108,7 +108,7 @@ This section maps the strict 15-point progressive consciousness degradation and 
     *   *Somatic Weight:* Total sensory engagement with maximum external scanning frequency.
     *   *System State:* Peak transmission bandwidth; all incoming data channels are open, active, and un-throttled.
 *   **(2) aroused**
-    *   *Somatic Weight:* Elevated neurological responsiveness to localized environmental inputs.
+    *   *Somatic Weight:* Elevated neurological responsiveness to localised environmental inputs.
     *   *System State:* High-alert array tracking; system isolates localised anomalies with heightened processing weight.
 *   **(3) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
