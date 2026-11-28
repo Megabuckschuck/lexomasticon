@@ -1,121 +1,109 @@
+## games-history
 
----
-type: dictionary-seed
-word: games history
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
-## games history
-*noun phrase* · `/ɡeɪmz ˈhɪs.tər.i/` · **12 letters** · Specialized / Cultural · Continuum Seed
+noun · /ˈɡeɪmz ˌhɪs.tər.i/ · 12 letters (compound) · Academic / Cultural-Historical · Continuum Seed
 
 ### etymology
-Compound of **games** (Old English *gamen*, "joy, sport, structured play") + **history** (Greek *historia*, "inquiry, recorded knowledge"). Emerged as a dedicated field of cultural anthropology, archaeology, and ludology tracing human play from ancient bone dice and senet boards to digital worlds.
+Compounded from *games* (plural of Old English *gamen* "joy, fun, sport, pastime", from Proto-Germanic *gamanan* "people together in joy") + *history* (borrowed via Old French *estoire* from Latin *historia* "narrative, account, inquiry", from Ancient Greek *historía* "inquiry, knowledge acquired by investigation", from *hístōr* "wise, learned, eyewitness"). Established in cultural anthropology, ludology, and archaeology as the interdisciplinary study of the origins, diffusion, and social evolution of human play, tabletop board games, athletic contests, and digital gaming across civilisations.
 
 ### definitions
-1. **Elementary Definition:** The story of how people have invented and played games from ancient times to today.
-2. **Standard Definition:** The chronological study of the origins, evolution, cultural meanings, and technological transformations of games and play across human civilizations.
-3. **Advanced Definition:** An interdisciplinary domain combining archaeology, ludology, sociology, and media studies to analyze how rulesets and play artifacts reflect societal values.
-4. **Lexomasticon Definition:** The archaeological record of human imagination at play—revealing that every civilization teaches its deepest logic through the games it leaves behind.
+* **Elementary Definition:** The study of how games, sports, and playful pastimes were invented, played, and passed down through human history.
+* **Standard Definition:** The historical study and chronological record of human games, board games, athletic contests, and recreational play across cultures and eras.
+* **Advanced Definition:** An interdisciplinary branch of cultural history, archaeology, and ludology tracing the material artefacts, rule evolution, mathematical probability origins, and social rituals of games from ancient Mesopotamia to modern computational simulations.
+* **Lexomasticon Definition:** The archaeological stratigraphy of human joy—where carved knucklebones, ivory boards, and tournament rules preserve how past civilisations played.
 
 ### usage examples
-* **Historical Usage:** Excavations of the Royal Game of Ur and ancient Egyptian senet boards anchor the earliest chapters of **games history**.
-* **Commercial Usage:** Museums and digital archives curate exhibits on **games history** to show how arcade cabinets evolved into modern interactive cinema.
-* **Academic Usage:** Scholars of **games history** examine how medieval chess variants adapted to reflect shifting court hierarchies across Persia and Europe.
-* **Lexomasticon Usage:** Tracing **games history** demonstrates that before humanity built written laws, it practiced cooperation and strategy across carved wooden boards.
+* **Historical Usage:** Excavations of the Royal Tombs of Ur uncovered inlaid lapis-lazuli game boards dating back over four millennia, reshaping early games-history scholarship.
+* **Commercial Usage:** Heritage tabletop publishers consult games-history archives to reconstruct authentic medieval rulesets for museum gift editions.
+* **Academic Usage:** Seventeenth-century correspondence between Pascal and Fermat on dice problems marks a pivotal intersection of games-history and modern probability theory.
+* **Lexomasticon Usage:** Within the continuum of cultural memory, games-history illuminates how human societies encode strategy, chance, and fellowship into enduring artefacts.
 
 ### pronunciation
-* **Phonetic:** GAYMZ HIS-tuh-ree
-* **IPA:** `/ɡeɪmz ˈhɪs.tər.i/`
-* **Syllables:** games his-to-ry (4 syllables)
-* **Primary Stress:** First syllable of *history* (**HIS**)
+* **Phonetic:** gaymz HIS-tuh-ree
+* **IPA:** /ˈɡeɪmz ˌhɪs.tər.i/
+* **Syllables:** games-his-to-ry (4 syllables)
+* **Primary Stress:** First syllable (GAMES)
 
 ### lexical family
-* **Root:** Old English *gamen* (play) + Greek *historia* (inquiry)
-* **Family Group:** [[game]], [[games]], [[history]], [[ludology]], [[gamification]]
-* **Related Entries:** [[senet]], [[chess]], [[archaeology]], [[pastime]], [[folklore]]
-* **Family Theme:** Cultural evolution of play, ludology, and historical human recreation.
+* **Root:** Old English *gamen* (joy, sport) + Ancient Greek *historía* (inquiry, record)
+* **Family Group:** [[game]], [[gamesmanship]], [[gamification]], [[history]], [[historiography]]
+* **Related Entries:** [[ludology]], [[pastime]], [[archaeology]], [[board-game]], [[chronicle]], [[homo-ludens]]
+* **Family Theme:** History of play, ancient board games, and cultural evolution of sport.
 
 ### rhyming words
-* **Exact Rhymes:** mystery, artistry, sophistry, registry
-* **Near Rhymes:** consistency, ancestry, ministry, industry
+* **Exact Rhymes:** (history) mystery, consistory
+* **Near Rhymes:** (history) blistery, slippery, wizardry, artistry
 
 ### synonyms
-* ludic history, history of play, ludology, sport history, pastime chronicles, gaming heritage
+ludic history, history of play, history of sport, board-game archaeology, chronicle of games
 
 ### antonyms
-* ahistorical play, futurism, speculative design, presentism
+ahistorical play, pure improvisation, unrecorded pastime, oblivion
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Curiosity, Cultural Memory, Playfulness, Scholarship, Continuity
-* **Associated Archetypes:** The Historian, The Archaeologist, The Ludologist, The Curator
+* **Associated Traits:** Curiosity, Cultural Memory, Archival Rigour, Playful Scholarship, Continuity
+* **Associated Archetypes:** The Ludic Historian, The Archaeologist of Play, The Game Archivist
 
 ### search matches
-* history of games, Royal Game of Ur, senet, ludology, evolution of play, ancient board games
+games history, history of board games and play, Royal Game of Ur ludology, Johan Huizinga Homo Ludens
 
 ### word-game metadata
 * **Scrabble Score:** 21 points
-* **Letter Count:** 12 (excluding space)
-* **Unique Letters:** 10 (`a, e, g, h, i, m, o, r, s, t, y` — 11 unique letters)
-* **Letter Breakdown:** G(1), A(1), M(1), E(1), S(2), H(1), I(1), T(1), O(1), R(1), Y(1)
-* **Anagrams:** None (two-word phrase)
+* **Letter Count:** 12 (letters; 13 characters with hyphen)
+* **Unique Letters:** 10 (a, e, g, h, i, m, o, r, s, t, y)
+* **Letter Breakdown:** S(2), G(1), A(1), M(1), E(1), H(1), I(1), T(1), O(1), R(1), Y(1)
+* **Anagrams:** None (exact 12-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -- . ... / .... .. ... - --- .-. -.--`
+--. .- -- . ... -....- .... .. ... - --- .-. -.--
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 游戏史 (yóuxì shǐ)
-* **Spanish (Español):** historia de los juegos
-* **Hindi (हिन्दी):** खेलों का इतिहास (kheloṁ kā itihās)
-* **Arabic (العربية):** تاريخ الألعاب (tārīkh al-alʿāb)
-* **French (Français):** histoire des jeux
-* **Bengali (বাংলা):** খেলার ইতিহাস (khēlāra itihāsa)
-* **Portuguese (Português):** história dos jogos
-* **Russian (Русский):** история игр (istoriya igr)
-* **Japanese (日本語):** ゲームの歴史 (gēmu no rekishi)
-* **Punjabi (ਪੰਜਾਬੀ):** ਖੇਡਾਂ ਦਾ ਇਤਿਹਾਸ (khēḍāṁ dā itihāsa)
-* **German (Deutsch):** Spielegeschichte
-* **Indonesian (Bahasa Indonesia):** sejarah permainan
-* **Vietnamese (Tiếng Việt):** lịch sử trò chơi
-* **Filipino (Tagalog):** kasaysayan ng mga laro
-* **Farsi (فارسی):** تاریخ بازی‌ها (tārīkh-e bāzī-hā)
-* **Tamil (தமிழ்):** விளையாட்டுகளின் வரலாறு (viḷaiyāṭṭukaḷiṉ varalāṟu)
-* **Māori (Te Reo Māori):** hītori o ngā kēmu
-* **Dutch (Nederlands):** spelgeschiedenis
-* **Swedish (Svenska):** spelhistoria
-* **Norwegian (Norsk):** spillhistorie
-* **Finnish (Suomi):** pelien historia
+* **Spanish:** historia de los juegos
+* **French:** histoire des jeux
+* **German:** Spielgeschichte
+* **Italian:** storia dei giochi
+* **Portuguese:** história dos jogos
+* **Dutch:** spelgeschiedenis
+* **Russian:** история игр (istoriya igr)
+* **Japanese:** 遊戯史 (yūgishi)
+* **Mandarin Chinese:** 游戏史 (yóuxìshǐ)
+* **Korean:** 게임사 (geimsa)
+* **Arabic:** تاريخ الألعاب (tārīkh al-alʿāb)
+* **Hindi:** खेलों का इतिहास (kheloṃ kā itihāsa)
+* **Swedish:** spelhistoria
+* **Norwegian:** spillhistorie
+* **Danish:** spilhistorie
+* **Polish:** historia gier
+* **Turkish:** oyun tarihi
+* **Greek:** ιστορία των παιχνιδιών (istoría ton paichnidión)
+* **Hebrew:** היסטוריית המשחקים (historyat ha-misḥakim)
+* **Latin:** historia ludorum
+* **Esperanto:** ludhistorio
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[prehistory]]
-* **(2)** [[artifact]]
-* **(4)** [[folklore]]
-* **(7) games history**
-* **(9)** [[ludology]]
-* **(11)** [[chronicle]]
-* **(12)** [[archive]]
-* **(15)** [[civilization]]
+(1) [[ephemeral-improvisation]]
+(2) [[oral-folklore]]
+(4) [[rulebook-archive]]
+(7) **games-history**
+(9) [[ludological-canon]]
+(11) [[cultural-anthropology]]
+(12) [[civilisational-memory]]
+(15) [[immemorial-tradition]]
 
 ### discovery value
-**Interdisciplinary Bridge** — Links archaeology, anthropology, and interactive design through the universal human impulse to play.
-
----
+High Cultural & Interdisciplinary Precision — Connects the oldest carved game boards of Ur and Senet to modern mathematics and digital culture, showing that how a civilisation plays reveals how it thinks.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
