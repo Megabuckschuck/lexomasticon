@@ -455,9 +455,36 @@ List<String> linksWithoutEntry(Entry e, bool Function(String key) known) {
 String proseOf(Entry e) => <String>[
   e.title,
   for (final Section s in allSections(e))
-    if (roleOf(s) != SectionRole.translations && roleOf(s) != SectionRole.morse)
-      s.rawBody,
+    if (!_foreign(s)) s.rawBody,
 ].join('\n');
+
+/// Translations or Morse: other languages, not English prose. Matched by
+/// name too, as headings vary ("Global Translations (21 Languages)").
+bool _foreign(Section s) =>
+    roleOf(s) == SectionRole.translations ||
+    roleOf(s) == SectionRole.morse ||
+    _foreignHeading.hasMatch(s.heading);
+
+final RegExp _foreignHeading = RegExp(
+  r'translation|morse',
+  caseSensitive: false,
+);
+
+/// A `<details>` block of translations or Morse code (other languages, or
+/// not words at all), as the client's files write them.
+final RegExp _foreignDetails = RegExp(
+  r'<details>\s*<summary>(?:(?!</summary>).)*(?:translation|morse)'
+  r'(?:(?!</summary>).)*</summary>.*?</details>',
+  caseSensitive: false,
+  dotAll: true,
+);
+
+/// [text] with each translations / Morse `<details>` block blanked; its
+/// line breaks stay, so line numbers still match the file.
+String withoutForeignBlocks(String text) => text.replaceAllMapped(
+  _foreignDetails,
+  (Match m) => '\n' * '\n'.allMatches(m[0]!).length,
+);
 
 final RegExp _etymologyLine = RegExp(
   r'^[#*\s]*etymology[*:\s]*$',

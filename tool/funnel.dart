@@ -77,12 +77,11 @@ void main(List<String> args) {
     case 'scan':
       final List<ScanSubject> words = <ScanSubject>[];
       discoverCorpus(root).included.forEach((String slug, File f) {
+        final String source = f.readAsStringSync();
         words.add((
           slug: slug,
-          entry: parseEntry(
-            f.readAsStringSync(),
-            fileName: f.uri.pathSegments.last,
-          ),
+          source: source,
+          entry: parseEntry(source, fileName: f.uri.pathSegments.last),
         ));
       });
       final File settings = File('funnel/settings.md');

@@ -13,6 +13,7 @@ void main() {
       final String md = libraryScanMarkdown(<ScanSubject>[
         (
           slug: 'hungry',
+          source: '',
           entry: parseEntry(
             '## hungry\n\n### etymology\nIts color.\n\n### definitions\nThe center.\n',
             fileName: 'hungry.md',
@@ -20,6 +21,7 @@ void main() {
         ),
         (
           slug: 'wisdom',
+          source: '',
           entry: parseEntry(
             '## wisdom\n\n### definitions\nColour.\n',
             fileName: 'wisdom.md',
@@ -38,6 +40,7 @@ void main() {
       final String md = libraryScanMarkdown(<ScanSubject>[
         (
           slug: 'hungry',
+          source: '',
           entry: parseEntry(
             '---\ntype: dictionary-seed\n---\n## hungry\n\n'
             '### lexical family\n* **Related Entries**: [[Peckish]] • [[Everest]]\n'
@@ -48,6 +51,7 @@ void main() {
         ),
         (
           slug: 'everest',
+          source: '',
           entry: parseEntry(
             '---\ntype: dictionary-seed\nis_proper_noun: true\n---\n## Everest\n',
             fileName: 'everest.md',
@@ -59,6 +63,42 @@ void main() {
       expect(md, isNot(contains('Everest,')));
       expect(md, isNot(contains('Metabolic')));
       expect(md, contains('1 of 2 words have capitals'));
+    });
+
+    test('gives the line of each problem in the word file', () {
+      const String source =
+          '---\ntype: dictionary-seed\n---\n## hungry\n\n'
+          '### etymology\nA long line, then its color.\n\n'
+          '### lexical family\n* **Related Entries**: [[Peckish]]\n';
+      final String md = libraryScanMarkdown(<ScanSubject>[
+        (
+          slug: 'hungry',
+          source: source,
+          entry: parseEntry(source, fileName: 'hungry.md'),
+        ),
+      ]);
+      expect(md, contains('- line 7: color → colour'));
+      expect(md, contains('- capitals: Peckish (line 10)'));
+    });
+
+    test('words in the translations and Morse blocks are not flagged', () {
+      // Client 28 Nov: Spanish "valor" (equipollent) and "vapor"
+      // (gangbusters) were flagged as American.
+      const String source =
+          '## equipollent\n\n### definitions\nEqual in force.\n\n'
+          '<details>\n<summary>Global Translations (21 Languages)</summary>\n\n'
+          '* **Spanish (Español):** equivalente en fuerza o valor\n'
+          '</details>\n\n'
+          '<details>\n<summary><strong>Morse Code</strong></summary>\n'
+          'vapor\n</details>\n';
+      final String md = libraryScanMarkdown(<ScanSubject>[
+        (
+          slug: 'equipollent',
+          source: source,
+          entry: parseEntry(source, fileName: 'equipollent.md'),
+        ),
+      ]);
+      expect(md, isNot(contains('## equipollent')));
     });
   });
 
