@@ -48,7 +48,7 @@ earnest, solemn, grave, serious, sombre, sincere, sober-minded
 * **Associated Archetypes:** The Untimely Jester, The Deflecting Wit, The Flippant Cynic
 
 ### search matches
-facetious, treating serious issues with deliberately inappropriate humor, all vowels in alphabetical order, Latin facetus etymology
+facetious, treating serious issues with deliberately inappropriate humoor, all vowels in alphabetical order, Latin facetus etymology
 
 ### word-game metadata
 * **Scrabble Score:** 14 points
