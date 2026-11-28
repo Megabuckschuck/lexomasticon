@@ -56,6 +56,54 @@ void main() {
       expect(splitBulkFile(list), <String>[list]);
     });
 
+    test('an intro word list above the entries is dropped', () {
+      // Client's 80+ upload (27 Nov): a grouped word list (### headings)
+      // above the ## entries kept the whole file as one item.
+      const String intro =
+          '```\n### 1. People\n* **Acarologist:** studies mites.\n'
+          '### 2. Phobias\n* **Hodophobia:** fear of travel.\n\n---\n';
+      final List<String> parts = splitBulkFile(
+        '$intro${_entry('alpha')}\n${_entry('beta')}',
+      );
+      expect(parts, hasLength(2));
+      expect(parts[0], startsWith('## alpha'));
+      expect(parts.join(), isNot(contains('Phobias')));
+    });
+
+    test('the client\'s intro word list is dropped, both entries kept', () {
+      final List<String> parts = splitBulkFile(
+        File('test/fixtures/corpus/intro-word-list-bulk.md').readAsStringSync(),
+      );
+      expect(parts, hasLength(2));
+      expect(parts[0], startsWith('## scurryfunge'));
+      expect(parts[1], startsWith('## respair'));
+      expect(parts.join(), isNot(contains('Specialists, Collectors')));
+    });
+
+    test('a lead-in that is itself an entry is never dropped', () {
+      // List-shaped lead-in (so only the entry check can keep it) above
+      // entries with bold labels (so no ### level splits first).
+      String bold(String w) => '## $w\n**Etymology**\nFrom test.\n';
+      final String bulk =
+          '### zeta\n#### etymology\n- From test.\n${bold('alpha')}'
+          '${bold('beta')}';
+      expect(splitBulkFile(bulk), <String>[bulk]);
+    });
+
+    test('a headed intro with bulleted provenance keeps the file whole', () {
+      final String bulk =
+          '### Import notes\n- Source: OED\n- Licence: client supplied\n'
+          '${_entry('alpha')}\n${_entry('beta')}';
+      expect(splitBulkFile(bulk), <String>[bulk]);
+    });
+
+    test('a headed intro holding notes keeps the file whole', () {
+      final String bulk =
+          '### Import notes\nimportant provenance\n'
+          '${_entry('alpha')}\n${_entry('beta')}';
+      expect(splitBulkFile(bulk), <String>[bulk]);
+    });
+
     test('entries opened by front matter with a type split there', () {
       const String bulk =
           '---\ntype: lexical_seed\ntitle: alpha\n---\nbody a\n---\n'
