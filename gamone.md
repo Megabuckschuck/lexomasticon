@@ -48,7 +48,7 @@ anti-fertilisin, spermicide, chemical repellent, contraceptive barrier, inhibito
 * **Associated Archetypes:** The Chemical Beacon, The Molecular Navigator, The Biochemist
 
 ### search matches
-gamone, chemical substance secreted by gametes fertilization, androgamone gynogamone, Max Hartmann Richard Kuhn 1940
+gamone, chemical substance secreted by gametes fertilisation, androgamone gynogamone, Max Hartmann Richard Kuhn 1940
 
 ### word-game metadata
 * **Scrabble Score:** 9 points
