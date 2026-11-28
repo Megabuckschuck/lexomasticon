@@ -90,6 +90,13 @@ void main() {
       expect(splitBulkFile(bulk), <String>[bulk]);
     });
 
+    test('a headed intro with bulleted provenance keeps the file whole', () {
+      final String bulk =
+          '### Import notes\n- Source: OED\n- Licence: client supplied\n'
+          '${_entry('alpha')}\n${_entry('beta')}';
+      expect(splitBulkFile(bulk), <String>[bulk]);
+    });
+
     test('a headed intro holding notes keeps the file whole', () {
       final String bulk =
           '### Import notes\nimportant provenance\n'

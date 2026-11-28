@@ -49,10 +49,11 @@ final RegExp kEntryLabel = RegExp(
 
 final RegExp _heading = RegExp(r'^(#{1,6})\s+\S');
 
-/// A line of a grouped word list: heading, bullet, numbered item, rule, code
-/// fence or blank.
+/// A line of a grouped word list (fails closed: anything else keeps the file
+/// whole): a numbered group heading (`### 1. People`), a term bullet
+/// (`* **Acarologist:** …`), a rule, a code fence or blank.
 final RegExp _listLine = RegExp(
-  r'^\s*(?:#{1,6}\s|[*+-]\s|\d+\.\s|```|---\s*$|$)',
+  r'^\s*(?:#{1,6}\s+\d+\.\s|[*+-]\s+\*\*[^*]+:\*\*\s|```\s*$|---\s*$|$)',
 );
 
 /// Splits a file holding several entries into one source per entry. Two
