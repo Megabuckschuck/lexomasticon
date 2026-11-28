@@ -48,7 +48,7 @@ lawmen, magistrates, gangbusters, constables, upright citizens, jurists
 * **Associated Archetypes:** The Syndicate Boss, The Prohibition Mobster, The Underworld Enforcer
 
 ### search matches
-gangsters, members of gang of violent criminals, 1896 New York gangster coinage, Prohibition organized crime
+gangsters, members of gang of violent criminals, 1896 New York gangster coinage, Prohibition organised crime
 
 ### word-game metadata
 * **Scrabble Score:** 11 points
