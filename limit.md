@@ -23,7 +23,7 @@ From Old French *limite*, from Latin *limitem* ("a boundary, frontier, path betw
 
 ### lexical family
 * **Root**: Latin limes ("boundary, cross-path")
-* **Related Entries**: [[Boundary]] • [[Restraint]] • [[Parameter]] • [[Finitude]] • [[Constraint]] • [[Definition]]
+* **Related Entries**: [[boundary]] • [[restraint]] • [[parameter]] • [[finitude]] • [[ ronstraint]] • [[Dsourcedefinition]]
 * **Family Theme**: Structure • Geometry • Boundaries
 
 ### rhyming words
