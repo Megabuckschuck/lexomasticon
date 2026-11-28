@@ -8,7 +8,7 @@ Derived directly from Old English *hungrig* ("feeling hunger, famished, greedy, 
 ### definitions
 * **Elementary Definition:** Feeling or displaying the physical need and desire to eat food, or having a strong, eager craving for something such as knowledge, success, or adventure.
 * **Standard Definition:** Feeling or displaying the need for food; having a strong desire or craving for something (such as affection, knowledge, or achievement); (of soil or crops) poor, unproductive, requiring much fertiliser.
-* **Advanced Definition:** Experiencing hypothalamic-ghrelin mediated metabolic appetite signaling energy deficit, or exhibiting intense motivational drive and unquenched ambition toward a goal.
+* **Advanced Definition:** Experiencing hypothalamic-ghrelin mediated metabolic appetite signalling energy deficit, or exhibiting intense motivational drive and unquenched ambition toward a goal.
 * **Lexomasticon Definition:** The hollow drum of primal appetite—calling body or mind outward in urgent search of sustenance, truth, or fulfilment.
 
 ### usage examples
