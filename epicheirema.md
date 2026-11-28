@@ -84,7 +84,7 @@ Finnish • epikeireema
 </details>
 
 ### lexomasticon continuum
-(1) Thought → (2) Reason → (4) Argument → **(7) Epicheirema** → (9) Formal Logic → (11) Persuasion → (12) Proof
+(1) thought → (2) reason → (4) argument → **(7) epicheirema** → (9) formal logic → (11) persuasion → (12) proof
 
 ### discovery value
 Epicheirema is one of the hidden architectural words of civilisation. While rarely encountered outside rhetoric and philosophy, it describes the very structure that separates assertion from reasoned argument. Beneath debates, legal reasoning, scientific papers, and philosophical inquiry lies the epicheirematic instinct: support conclusions with demonstrable evidence.
