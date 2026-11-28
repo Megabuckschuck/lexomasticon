@@ -8,7 +8,7 @@ Formed in 19th-century learned humorous English from *Gambrinus* (the legendary 
 ### definitions
 * **Elementary Definition:** Full of beer, or cheerfully merry from drinking plenty of ale.
 * **Standard Definition:** (Rare / Humorous) Full of beer; pertaining to or inspired by Gambrinus, the legendary patron of brewing; beer-sodden or jovially tipsy.
-* **Advanced Definition:** Characterised by convivial, tankard-fueled joviality or prodigious capacity for brewed malt liquor, evoking Northern European tavern folklore.
+* **Advanced Definition:** Characterised by convivial, tankard-fuelled joviality or prodigious capacity for brewed malt liquor, evoking Northern European tavern folklore.
 * **Lexomasticon Definition:** The foaming brim of the legendary king's tankard—where barley, hops, and tavern fellowship overflow in cheerful abundance.
 
 ### usage examples
