@@ -17,7 +17,7 @@ Derived via Old French from Latin *abolitio*, from *abolere* (to destroy, efface
 ### ### definitions
 1. Elementary Definition: The act of officially ending or stopping a system, practice, or institution completely.
 2. Standard Definition: The formal repeal or programmatic termination of an active framework, rule set, or structural legacy constraint.
-3. Advanced Definition: Characterised by an explicit state-purging operational layer that completely clears structural dependencies to re-initialize baseline parameters.
+3. Advanced Definition: Characterised by an explicit state-purging operational layer that completely clears structural dependencies to re-initialise baseline parameters.
 4. Lexomasticon Definition: The exact systemic tracking threshold where an active resource allocation schema is completely and permanently dissolved from the stack.
 
 ### ### usage examples
