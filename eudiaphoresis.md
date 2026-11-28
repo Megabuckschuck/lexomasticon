@@ -1,86 +1,109 @@
-
 ## eudiaphoresis
 
-*eudiaphoresis (noun)* • **14 Letters • Technical Noun • Lexomasticon Continuum Seed: Physiology**
+noun · /ˌjuː.daɪ.ə.fəˈriː.sɪs/ · 13 letters · Technical / Medical-Historical · Continuum Seed
 
 ### etymology
-From the Greek prefix *eu-* ("well, good, healthy") combined with *diaphoresis* ("perspiration, sweating"), which derives from *diaphorein* ("to carry through, disperse, sweat"). Coined within medical and physiological lexicon to denote optimal, naturally efficient sudorific regulation.
+Formed in early modern medical Latin from Ancient Greek *eu-* ("well, easily, good, healthy") + *diaphórēsis* ("perspiration, sweating through the pores", derived from *diaphoreîn* "to carry across, disperse, carry off through pores", formed from *diá* "through, across" + *phoreîn* "to carry, bear", frequentative of *phérein* "to carry"). Rendered in your note as *eudiaphoresus* (an orthographic variant of *eudiaphoresis*), designating healthy, free, salutary perspiration that gently cools the body and relieves mild fever in Hippocratic and Galenic medicine.
 
 ### definitions
-1. Elementary Definition: A healthy, normal, and efficient way that the body sweats.
-2. Standard Definition: A physiological state characterized by normal, healthy, and perfectly balanced perspiration, free from pathological excess or inhibition.
-3. Advanced Definition: The optimal homeostatic state of the human sudorific system, representing a highly efficient thermoregulatory secretion process that balances fluid volume, thermal energy, and electrolyte concentrations.
-4. Lexomasticon Definition: The biological baseline of frictionless thermal equilibrium, where micro-excretory systems seamlessly vent toxic or thermal energy vectors without straining systemic reserves.
+* **Elementary Definition:** Healthy, natural, and easy sweating that cools the body and helps relieve a mild fever.
+* **Standard Definition:** (Medicine / Historical) Free, easy, and salutary perspiration; healthy sweating conducive to recovery or thermoregulation.
+* **Advanced Definition:** Unobstructed eccrine sudomotor secretion maintaining thermal homeostasis and humoral resolution without profuse pathological hyperhidrosis or febrile drenching.
+* **Lexomasticon Definition:** The gentle dew upon cooling skin—where pores open in easy, restorative rhythm to release inward heat.
 
 ### usage examples
-* **Historical Usage**: Early physiological treatises contrasted the erratic sweats of acute fever with the cleansing state of eudiaphoresis.
-* **Commercial Usage**: The bio-textile firm calibrated its smart fabric layers to promote and augment natural eudiaphoresis during intense physical exertion.
-* **Academic Usage**: Researchers tracked the athletes' metabolic recovery windows to observe the exact point where hyperhidrosis stabilized into eudiaphoresis.
-* **Lexomasticon Usage**: Eudiaphoresis serves as a biological analog for operational efficiency, venting excess internal pressure quietly to preserve structural stability.
+* **Historical Usage:** Eighteenth-century humoral physicians prescribed warm herbal infusions to induce gentle eudiaphoresis during the resolution phase of seasonal fevers.
+* **Commercial Usage:** Thermal spa hydrotherapists and sauna wellness guides reference balanced diaphoresis as a natural marker of healthy circulatory heat dissipation.
+* **Academic Usage:** Historians of medicine contrast restorative eudiaphoresis with colliquative sweating in classical Galenic semiology.
+* **Lexomasticon Usage:** Within the continuum of bodily thermoregulation, eudiaphoresis marks harmonious, moderate cooling between dry anhidrosis and drenching hyperhidrosis.
 
 ### pronunciation
-*Phonetic: yoo-dy-af-uh-REE-sis • IPA: /ˌjuː.daɪ.æf.əˈriː.sɪs/ • Syllables: eu • di • a • pho • re • sis • Primary Stress: ree*
+* **Phonetic:** yoo-dy-uh-fuh-REE-sis
+* **IPA:** /ˌjuː.daɪ.ə.fəˈriː.sɪs/
+* **Syllables:** eu-di-a-pho-re-sis (6 syllables)
+* **Primary Stress:** Fifth syllable (REE)
 
 ### lexical family
-* **Root**: Greek eu ("well") + diaphorein ("to carry through, sweat")
-* **Related Entries**: [[Homeostasis]] • [[Excretion]] • [[Thermoregulation]] • [[Perspiration]] • [[Equilibrium]] • [[Salubrity]]
-* **Family Theme**: Physiology • Health • Balance
+* **Root:** Ancient Greek *eu-* (well, healthy) + *diá* (through) + *phérein* (to carry)
+* **Family Group:** [[eudiaphoresus]], [[diaphoresis]], [[diaphoretic]], [[anhidrosis]], [[hyperhidrosis]], [[euphoria]]
+* **Related Entries:** [[perspiration]], [[thermoregulation]], [[sweating]], [[convalescence]], [[sudorific]], [[homeostasis]]
+* **Family Theme:** Healthy perspiration, thermal balance, and Galenic humoral resolution.
 
 ### rhyming words
-* diaphoresis • amaurosis • sclerosis • anamorphosis
+* **Exact Rhymes:** diaphoresis, electrophoresis, cataphoresis, anaphoresis
+* **Near Rhymes:** thesis, genesis, synthesis, nemesis, mimesis
 
 ### synonyms
-* normal sweating • healthy perspiration • homeostatic sweating • efficient sudorific regulation
+healthy perspiration, free sweating, salutary diaphoresis, easy sweating, sudation
 
 ### antonyms
-* hyperhidrosis • anhidrosis • hypohidrosis • dyshidrosis
+anhidrosis, hyperhidrosis, colliquative sweating, dry fever, sudomotor blockage
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* **Homophones:** eudiaphoresus (variant spelling)
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Physiological Balance • Vitality • Efficiency • Self-Regulation • Cleanliness • Adaptability
-* **Associated Archetypes**: Athlete • Healer • Alchemist • Purifier
+* **Associated Traits:** Thermal Balance, Natural Release, Homeostasis, Salutariness, Ease
+* **Associated Archetypes:** The Galenic Physician, The Bather, The Recovering Patient
 
 ### search matches
-* healthy sweating • physiological thermoregulation • sweat gland optimization • normal perspiration • homeostatic excretion • sudorific efficiency
+eudiaphoresis, eudiaphoresus spelling, free easy healthy perspiration, Greek eu diaphoresis sweating
 
 ### word-game metadata
-* Scrabble Score: 23 • Letter Count: 14 • Unique Letters: 10 • Letter Breakdown: A×1 • D×1 • E×2 • H×1 • I×2 • O×1 • P×1 • R×1 • S×2 • U×1 • Anagrams: None identified
+* **Scrabble Score:** 19 points
+* **Letter Count:** 13
+* **Unique Letters:** 10 (a, d, e, h, i, o, p, r, s, u)
+* **Letter Breakdown:** E(2), I(2), S(2), U(1), D(1), A(1), P(1), H(1), O(1), R(1)
+* **Anagrams:** None (exact 13-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-E U D I A P H O R E S I S
-. ..- -.. .. .- .--. .... --- .-. . ... .. ...
-
+. ..- -.. .. .- .--. .... --- .-. . ... .. ...
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 正常排汗  
-Spanish • eudiaforesis  
-Hindi • सामान्य स्वेदन  
-Arabic • تعرق طبيعي صحي  
-French • eudiaphorèse  
-Bengali • স্বাভাবিক ঘাম নিঃসরণ  
-Portuguese • eudiaforese  
-Russian • нормальное потоотделение  
-Japanese • 正常発汗  
-Punjabi • ਸੁਭਾਵਿਕ ਮੁੜ੍ਹਕਾ  
-German • Eudiaphorese  
-Indonesian • perspirasi normal  
-Vietnamese • sự bài tiết mồ hôi bình thường  
-Filipino • normal na pagpapawis  
-Farsi • تعریق طبیعی  
-Tamil • சீரான வேர்வை  
-Māori • werawera tōtika  
-Dutch • eudiaphorese  
-Swedish • eudiafores  
-Norwegian • eudiaforese  
-Finnish • eudiaforeesi
-
+* **Spanish:** eudiaforesis
+* **French:** eudiaphorèse
+* **German:** Eudiaphorese
+* **Italian:** eudiaforesi
+* **Portuguese:** eudiaforese
+* **Dutch:** gezonde transpiratie
+* **Russian:** здоровое потоотделение (zdorovoye potootdeleniye)
+* **Japanese:** 健全発汗 (kenzen hakkan)
+* **Mandarin Chinese:** 正常发汗 (zhèngcháng fāhàn)
+* **Korean:** 정상 발한 (jeongsang balhan)
+* **Arabic:** تعرق صحي طبيعي (taʿarruq ṣiḥḥī ṭabīʿī)
+* **Hindi:** स्वस्थ स्वेदन (svastha svedana)
+* **Swedish:** sund svettning
+* **Norwegian:** sunn svette
+* **Danish:** sund svedafsondring
+* **Polish:** prawidłowe pocenie się
+* **Turkish:** sağlıklı terleme
+* **Greek:** ευδιαφόρηση (evdiafórisi)
+* **Hebrew:** הזעה בריאה (haza'ah bri'ah)
+* **Latin:** eudiaphoresis
+* **Esperanto:** sana ŝvitado
 </details>
 
-### lexomasti
+### lexomasticon continuum
+(1) [[anhidrosis]]
+(2) [[parched-fever]]
+(4) [[clammy-chill]]
+(7) **eudiaphoresis**
+(9) [[brisk-perspiration]]
+(11) [[diaphoresis]]
+(12) [[hyperhidrosis]]
+(15) [[colliquative-drenching]]
+
+### discovery value
+High Historical & Medical Precision — Preserves a specialised Galenic term combining *eu-* ("well, harmonious") with *diaphoresis* ("carrying through the skin"), honouring perspiration as a sign of natural healing.
+
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** E-Series
+* **Revision State:** Dense Obsidian Unified Format
