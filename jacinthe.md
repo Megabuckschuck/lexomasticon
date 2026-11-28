@@ -1,85 +1,109 @@
-
-```
----
-type: dictionary-seed
-word: jacinthe
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## jacinthe
-*jacinthe (noun / adjective) • /ʒæˈsæŋθ/* • **8 Letters • Chromatic Olfaction • Lexomasticon Continuum Seed: Orange-Amber Depth & Earthy Effluence**
+
+noun (and adjective) · /ˈdʒæs.ɪnθ/ (or /ʒæˈsæ̃t/) · 8 letters · Archaic / Chromatic-Gemmological · Continuum Seed
 
 ### etymology
-The traditional French variant of *hyacinth*, tracing back to the Greek *hyakinthos*. Historically, it labels a specific translucent, orange-brown gemstone variant of zircon, alongside the vibrant, deep orange-amber hue of the autumn blossom. In the Lexomasticon, it acts as an anchor for rich warm gemstone tones and heavy, spice-scented color scales.
+Entered Middle English via Old French *jacinthe* ("hyacinth flower; reddish-orange zircon gemstone") from Latin *hyacinthus* ("hyacinth flower; blue-violet or reddish-orange precious stone"), borrowed from Ancient Greek *hyákinthos* (a Mediterranean bulbous flower and mythic youth beloved by Apollo, of pre-Greek Mediterranean substrate origin). Preserved in archaic English, heraldry, and French-influenced colour nomenclature to denote a rich reddish-orange or deep golden-orange hue (like the gemstone *jacinth* / orange zircon).
 
 ### definitions
-1. Elementary Definition: A rich, warm orange-amber color like old gemstones or French autumn lilies.
-2. Standard Definition: A moderate orange-brown to amber hue matching the crystalline refraction of precious zircon minerals.
-3. Advanced Definition: A highly specific spectroscopic block characterized by deep yellow-red wavelength dominance mixed with organic shadow filters.
-4. Lexomasticon Definition: The color value vector defining highly stable, mature archival files that hold premium ancestral metadata.
+* **Elementary Definition:** An old-fashioned literary word for a rich, glowing reddish-orange colour (named after the jacinth gemstone), or a variant spelling of the hyacinth flower.
+* **Standard Definition:** (Archaic / Chromatic & Gemmology) A deep reddish-orange or golden-orange colour; the orange-red gemstone *jacinth* (a variety of zircon); (French/archaic) the hyacinth flower.
+* **Advanced Definition:** A high-warmth chromatic descriptor bridging mineralogical zircon lustre (*jacinth*) and classical floral nomenclature (*hyacinth*), historically used in tapestry dyeing, heraldry, and Renaissance lapidary treatises.
+* **Lexomasticon Definition:** The ember-orange glow trapped inside carved zircon—where sunset warmth and mineral brilliance meet in a single jewel-toned hue.
 
 ### usage examples
-* **Historical Usage**: Renaissance jewellers mounted raw jacinthe stones into heavy gold rings to channel protective earth energies.
-* **Commercial Usage**: The artisanal perfume house packaged its deep, amber musk line under a textured jacinthe label.
-* **Academic Usage**: Mineralogists measure the exact iron inclusions that give raw jacinthe crystals their rich fiery core.
-* **Lexomasticon Usage**: The software engine colors core code blocks jacinthe when they hit a threshold of complete stability over long histories.
+* **Historical Usage:** Renaissance lapidaries prized jacinthe stones for their fiery reddish-orange brilliance, believing the gem warded off plague and fostered serene sleep.
+* **Commercial Usage:** Heritage silk weavers and luxury perfumeries occasionally invoke *jacinthe* to evoke rich amber-orange hues or sweet hyacinth floral notes.
+* **Academic Usage:** Historical colour lexicographers trace how Greek *hyákinthos* split in English into cool floral *hyacinth* and warm mineral *jacinth* / *jacinthe*.
+* **Lexomasticon Usage:** Within the continuum of colour and light, jacinthe occupies the glowing reddish-orange gemstone register between *amber* and *vermilion*.
 
 ### pronunciation
-*Phonetic: zhah-SANTH • IPA: /ʒa.sɛ̃t/ • Syllables: ja • cinthe • Primary Stress: cinthe*
+* **Phonetic:** JAS-inth (or zhah-SANT)
+* **IPA:** /ˈdʒæs.ɪnθ/
+* **Syllables:** ja-cinthe (2 syllables)
+* **Primary Stress:** First syllable (JA)
 
 ### lexical family
-* **Root**: Greek *hyakinthos* (gemstone / blossom)
-* **Related Entries**: [[Amber]] • [[Hyacinth]] • [[Zircon]] • [[Russet]] • [[Ochre]]
-* **Family Theme**: Warm Gemstone Refraction • Earthy Orange Scales • Archival Maturity
+* **Root:** Pre-Greek *hyákinthos* (hyacinth, gemstone) → Latin *hyacinthus* → Old French *jacinthe*
+* **Family Group:** [[jacinth]], [[hyacinth]], [[hyacinthine]]
+* **Related Entries:** [[zircon]], [[vermilion]], [[amber]], [[saffron]], [[tangerine]], [[azure]]
+* **Family Theme:** Reddish-orange gemstone colour, zircon lapidary, and hyacinth flower.
 
 ### rhyming words
-* plinth (approximate) • labyrinth (approximate)
+* **Exact Rhymes:** hyacinth, labyrinth, absinthe (in first-syllable stress patterns)
+* **Near Rhymes:** plinth, tenth, seventh, strength
 
 ### synonyms
-* orange-amber • zircon-brown • russet • deep-topaz • tawny
+jacinth, reddish-orange, flame-orange, orange-zircon, hyacinth, cinnabar-orange
 
 ### antonyms
-* cyan • neon-pink • bleached-white • industrial-grey
+azure, cerulean, cobalt, viridian, slate-grey, monochrome
+
+### homophones / homonyms
+* **Homophones:** jacinth (identical English pronunciation /ˈdʒæs.ɪnθ/)
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Weathered Sophistication • Organic Warmth • Rooted Wisdom • Crystalline Permanence
-* **Associated Archetypes**: The Lapidary • The Spice Merchant • The Archival Gatekeeper
+* **Associated Traits:** Warmth, Mineral Brilliance, Antiquity, Richness, Radiant Depth
+* **Associated Archetypes:** The Renaissance Lapidary, The Tapestry Dyer, The Jeweller
 
 ### search matches
-* jacinthe zircon gemstone values • French autumn color palettes • non-destructive mineral spectroscopy • historical amber dye tracking
+jacinthe, reddish orange color jacinth gemstone, French hyacinth etymology, zircon jacinth color
 
 ### word-game metadata
-* Letter Count: 8 • Unique Letters: 7 • Letter Breakdown: J×1 • A×1 • C×1 • I×1 • N×1 • T×1 • H×1 • E×1 • Anagrams: None
+* **Scrabble Score:** 20 points
+* **Letter Count:** 8
+* **Unique Letters:** 8 (a, c, e, h, i, j, n, t)
+* **Letter Breakdown:** J(1), A(1), C(1), I(1), N(1), T(1), H(1), E(1)
+* **Anagrams:** None (exact 8-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-J A C I N T H E
-.--- .- -.-. .. -. - .... .
+.--- .- -.-. .. -. - .... .
+</details>
 
+<details>
+<summary>Global Translations (21 Languages)</summary>
+
+* **Spanish:** jacinto (color naranja rojizo)
+* **French:** jacinthe
+* **German:** Hyazinthrot / Zirkonorange
+* **Italian:** giacinto (colore arancio-rosso)
+* **Portuguese:** jacinto (cor laranja-avermelhada)
+* **Dutch:** hyacintoranje
+* **Russian:** гиацинтовый (giatsintovyy)
+* **Japanese:** 紅ジルコン色 (beni-jirukon iro)
+* **Mandarin Chinese:** 红风信子色 / 橙红色 (hóng fēngxìnzǐ sè)
+* **Korean:** 자슨스 빛 (jaseunseu bit)
+* **Arabic:** برتقالي محمر ياقوتي (burtuqālī muḥmarr yāqūtī)
+* **Hindi:** रक्ताभ नारंगी (raktābha nāraṃgī)
+* **Swedish:** hyacintröd
+* **Norwegian:** hyasintoransje
+* **Danish:** hyacintorange
+* **Polish:** hiacyntowy (pomarańczowoczerwony)
+* **Turkish:** yakut turuncusu
+* **Greek:** υακίνθινος (yakínthinos)
+* **Hebrew:** כתום-אדמדם (katom-adamdam)
+* **Latin:** hyacinthinus
+* **Esperanto:** jacinta
 </details>
 
 ### lexomasticon continuum
-(1) Bleached-Sand → (4) Tawny → **(7) jacinthe** → (11) Burnt-Sienna → (15) Obsidian-Core
+(1) [[ice-blue]]
+(2) [[azure]]
+(4) [[pale-amber]]
+(7) **jacinthe**
+(9) [[vermilion]]
+(11) [[crimson]]
+(12) [[incandescent-scarlet]]
+(15) [[blinding-white-heat]]
 
----
+### discovery value
+High Chromatic & Lapidary Precision — Preserves a fascinating linguistic split where a single pre-Greek flower name (*hyákinthos*) gave English both cool blue *hyacinth* and warm, fiery orange *jacinthe*.
 
-## III. THE JACINTHE CONTINUUM (1 – 15 MATRIX)
-
-### BASELINE ANCHOR: THE STABLE GEMSTONE AXIS (VALUE 7)
-*   **(7) jacinthe**
-    *   *Somatic Weight:* Heavy, dense mineral crystal framework transmitting warm, deep-spectrum amber luminescence.
-    *   *System State:* Structural archiving complete; files under this node are locked against light environmental decay.
-
----
-
-### IV. SYSTEM MATRIX LOGS
-*   `Log-ID: 2026-11-06-JAC-05` • Chromatic gemstone baseline registered successfully.
-```
-
-Use code with caution.
-
----
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format
