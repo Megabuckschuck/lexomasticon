@@ -18,15 +18,6 @@ From `funnel/inbox/80-+-word-dump.md`, entry 11.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: psithurisma, psithuristic, rustling, murmuration, aeolian, sylvan, dead-calm, still-air, breeze, canopy-rustle, wind-roar, gale, tempest.
 
-## lexom (r8b94e376177e4d46ff6f7cc4fdb56b7c)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 1.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: lexoms, lexeme, lexicon, lexical, morphology, seed, monograph, node, etymology, continuum, phoneme, morpheme, bare-lexeme, semantic-cluster, thematic-series, lexomasticon-corpus, universal-lexicon.
-- Capitals that are not names (make them lowercase): Lexomasticon, Lexomasticon-corpus.
-
 ## liberty (r49e0539e480d560ece974607d16ac262)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/Funnel-Inbox 1.md`, entry 2.
