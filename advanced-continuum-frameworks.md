@@ -22,7 +22,7 @@ Advanced continuum frameworks chart the relational trajectories and sequential t
 Thought progression operates as an unbroken linear vector through the lexicon:
 Origin — the raw conceptual spark or foundational entry seed.
 Transition — the logical bridge stepping from base concept to structural application.
-Destination — the fully realized architectural conclusion or systemic node.
+Destination — the fully realised architectural conclusion or systemic node.
 
 ## Integration Rules
 To maintain unpolluted data paths across the repository layout:
