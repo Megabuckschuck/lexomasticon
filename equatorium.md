@@ -14,7 +14,7 @@ Derived from Medieval Latin *aequatorium* ("equaliser, planetary calculating ins
 * **Historical Usage:** In 1392, Geoffrey Chaucer composed *The Equatorie of the Planetis*, providing detailed workshop instructions for constructing a large brass **equatorium** to compute planetary positions.
 * **Commercial Usage:** Horological artisans and museum replica makers craft working brass **equatorium** instruments to demonstrate pre-telescopic astronomical calculation.
 * **Academic Usage:** Historians of science study the **equatorium** alongside the astrolabe as an early precursor to specialised analogue computing hardware.
-* **Lexomasticon Usage:** Along the continuum of calculating instruments, the **equatorium** sits at the specialized planetary-modelling threshold between simple sighting rods and programmable mechanical computers.
+* **Lexomasticon Usage:** Along the continuum of calculating instruments, the **equatorium** sits at the specialised planetary-modelling threshold between simple sighting rods and programmable mechanical computers.
 
 ### pronunciation
 * **Phonetic:** ee-kwuh-TOR-ee-uhm
