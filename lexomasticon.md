@@ -15,7 +15,7 @@ A custom-engineered compound neo-classical expression combining the Greek λέξ
 A sophisticated, multi-layered digital reference environment and word engine designed to liberate complex terminology from standard linear layouts; specifically denoting a fluid workspace where lexical vectors interact via self-propagating hyperlink webs.
 
 ## The Works
-Within the evolution of modern information layout, the Lexomasticon stands as a profound rejection of static, alphabetical boundaries. It treats language as a multi-dimensional terrain. By anchoring its core navigation to a rolling twenty-four-hour history breadcrumb matrix and a responsive slate-slate interface, it creates a calm, unhurried harbour for active thinkers to trace unrestricted cascades of interconnected thought.
+Within the evolution of modern information layout, the lexomasticon stands as a profound rejection of static, alphabetical boundaries. It treats language as a multi-dimensional terrain. By anchoring its core navigation to a rolling twenty-four-hour history breadcrumb matrix and a responsive slate-slate interface, it creates a calm, unhurried harbour for active thinkers to trace unrestricted cascades of interconnected thought.
 
 ## Synonyms
 * [[word-engine]]
