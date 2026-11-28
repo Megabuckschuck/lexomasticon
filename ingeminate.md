@@ -24,7 +24,7 @@ Derived in the mid-16th century from Latin *ingeminatus*, past participle of *in
 
 ### lexical family
 * **Root:** Latin *in-* (intensifier) + *geminus* (twin, double) → *ingeminare*
-* **Family Group:** [[geminate]], [[gemination]], [[Gemini]], [[gemel]], [[bigeminal]]
+* **Family Group:** [[geminate]], [[gemination]], [[gemini]], [[gemel]], [[bigeminal]]
 * **Related Entries:** [[reiterate]], [[repeat]], [[harp-on]], [[echo]], [[epizeuxis]]
 * **Family Theme:** Verbal doubling, insistent repetition, and rhetorical echo.
 
