@@ -1,106 +1,109 @@
+## justice
 
----
-type: dictionary-seed
-word_core: justice
-axis_anchor: null
-status: compiled-milestone-3
-target-platform: iPadOS
-version: 40.0
-date: 2026-10-29
----
-
-## JUSTICE
-
-*justice (noun), plural: justices* • **7 Letters • Abstract Ethical Noun • Lexomasticon Continuum Seed: Equity**
+noun · /ˈdʒʌs.tɪs/ · 7 letters · Standard / Ethical-Jurisprudential · Continuum Seed
 
 ### etymology
-From Old French *justise*, from Latin *iustitia*, meaning righteousness, equity, or fairness. Derived from *iustus* (just, righteous), which stems from *ius* (law, right). The term entered Middle English as both a moral virtue and a structural legal concept defining the impartial administration of law.
+Entered Middle English in the mid-12th century via Old French *justice* ("uprightness, equity, vindication of right, court of law") from Latin *iūstitia* ("righteousness, equity, uprightness, impartial administration of law"), derived from *iūstus* ("just, upright, equitable, lawful", from *iūs* "right, law, legal authority, oath", root *yewes-* "law, ritual purity", cognate with *jury*, *jurist*, *perjury*, and *abjure*). Anchors classical philosophy (Plato's *Republic*, Aristotle's *Nicomachean Ethics*) and modern constitutional jurisprudence as the supreme cardinal virtue of rendering to each person what is rightfully due (*suum cuique tribuere*).
 
 ### definitions
-1. Elementary Definition: Being fair and treating people right according to what is good and true.
-2. Standard Definition: The fair, impartial, and moral treatment of all individuals under a unified code of behavior or law.
-3. Advanced Definition: The constant and perpetual disposition to render to every individual their due, balancing retributive corrective measures with distributive equity.
-4. Lexomasticon Definition: The absolute structural harmonization of human action with systemic proportion, ensuring objective consequence intersects precisely with moral desert.
+* **Elementary Definition:** Fair treatment, moral rightness, and the upholding of what is fair and lawful for everyone.
+* **Standard Definition:** Just behaviour or treatment; the quality of being fair and reasonable; the administration of the law or authority in maintaining this; a judge or magistrate.
+* **Advanced Definition:** The foundational moral and political virtue governing fair distribution of burdens and benefits (*distributive justice*), rectification of wrongs (*corrective justice*), and impartial due process (*procedural justice*).
+* **Lexomasticon Definition:** The poised bronze balance held in clear daylight—where every claim, right, and accountability is weighed without fear or favour.
 
 ### usage examples
-* **Historical Usage**: Code architectures from Hammurabi to Magna Carta sought to anchor justice beyond the whims of absolute rulers.
-* **Commercial Usage**: The corporate arbitration panel delivered a swift measure of justice regarding the intellectual property dispute.
-* **Academic Usage**: Political philosophers analyze whether justice is an inherent metaphysical reality or a socially constructed contract.
-* **Lexomasticon Usage**: Justice functions as the ultimate alignment vector, proving that societies fracture when consequence is decoupled from truth.
+* **Historical Usage:** Roman jurist Ulpian enshrined the classical definition of justice in Justinian's *Institutes* as the constant and perpetual will to render to each person their due.
+* **Commercial Usage:** Commercial arbitration clauses and appellate courts strive to deliver timely, impartial justice without procedural delay.
+* **Academic Usage:** Twentieth-century political philosopher John Rawls theorised justice as fairness—asking what rules rational citizens would choose behind a veil of ignorance.
+* **Lexomasticon Usage:** Within the continuum of civic virtue and law, justice stands as the architectural keystone uniting *equality*, *evidence*, and *legitimacy*.
 
 ### pronunciation
-*Phonetic: JUSS-tiss • IPA: /ˈdʒʌs.tɪs/ • Syllables: jus • tice • Primary Stress: jus*
+* **Phonetic:** JUS-tis
+* **IPA:** /ˈdʒʌs.tɪs/
+* **Syllables:** jus-tice (2 syllables)
+* **Primary Stress:** First syllable (JUS)
 
 ### lexical family
-* **Root**: Latin ius ("law, right, authority")
-* **Related Entries**: [[Equity]] • [[Jurisprudence]] • [[Rectitude]] • [[Retribution]] • [[Arbitration]] • [[Impartiality]] • [[Justice]]
-* **Family Theme**: Law • Ethics • Balance • Authority
+* **Root:** Latin *iūs* (law, right) → *iūstus* (just, upright) + *-itia*
+* **Family Group:** [[just]], [[justly]], [[justify]], [[justification]], [[injustice]], [[justiciable]], [[jurist]], [[jury]]
+* **Related Entries:** [[equity]], [[fairness]], [[law]], [[legitimacy]], [[rectitude]], [[due-process]]
+* **Family Theme:** Fairness, moral rightness, impartial law, and rendering each their due.
 
 ### rhyming words
-* practice • malpractice
+* **Exact Rhymes:** injustice
+* **Near Rhymes:** service, lattice, practice, notice, apprentice
 
 ### synonyms
-* equity • fairness • rectitude • righteousness • impartiality
+fairness, equity, impartiality, rectitude, rightfulness, due process, integrity, judge (title)
 
 ### antonyms
-* injustice • inequity bias • unfairness • tyranny
+injustice, inequity, partiality, tyranny, corruption, bias, oppression, lawlessness
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* **Homophones:** None
+* **Homonyms:** justice (title/noun: a judge or magistrate, such as a High Court Justice)
 
 ### human quality mapping
-* **Associated Traits**: Integrity • Objectivity • Balance • Moral Courage • Fairness • Decisiveness
-* **Associated Archetypes**: Jurist • Arbiter • Ruler • Sovereign Protector
+* **Associated Traits:** Impartiality, Moral Rectitude, Fairness, Accountability, Equanimity
+* **Associated Archetypes:** The Impartial Judge, The Guardian of Equity, Lady Justice
 
 ### search matches
-* moral equity • restorative process • objective law • systemic fairness • ethical proportion • legal rectitude
+justice, just behaviour or treatment fairness, Latin iustitia ius law etymology, distributive corrective procedural justice
 
 ### word-game metadata
-* Scrabble Score: 17 • Letter Count: 7 • Unique Letters: 6 • Letter Breakdown: J×1 • U×1 • S×1 • T×1 • I×1 • C×1 • E×1 • Anagrams: None identified
+* **Scrabble Score:** 16 points
+* **Letter Count:** 7
+* **Unique Letters:** 7 (c, e, i, j, s, t, u)
+* **Letter Breakdown:** J(1), U(1), S(1), T(1), I(1), C(1), E(1)
+* **Anagrams:** None (exact 7-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-J U S T I C E
-.--- ..- ... - .. -.-. .
-
+.--- ..- ... - .. -.-. .
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 正义  
-Spanish • justicia  
-Hindi • न्याय  
-Arabic • عدالة  
-French • justice  
-Bengali • ন্যায়বিচার  
-Portuguese • justiça  
-Russian • справедливость  
-Japanese • 正義  
-Punjabi • ਇਨਸਾਫ਼  
-German • Gerechtigkeit  
-Indonesian • keadilan  
-Vietnamese • công lý  
-Filipino • katarungan  
-Farsi • عدالت  
-Tamil • நீதி  
-Māori • tika  
-Dutch • gerechtigheid  
-Swedish • rättvisa  
-Norwegian • rettferdighet  
-Finnish • oikeudenmukaisuus
-
+* **Spanish:** justicia
+* **French:** justice
+* **German:** Gerechtigkeit
+* **Italian:** giustizia
+* **Portuguese:** justiça
+* **Dutch:** rechtvaardigheid
+* **Russian:** справедливость (spravedlivost)
+* **Japanese:** 正義 (seigi)
+* **Mandarin Chinese:** 正义 / 公正 (zhèngyì / gōngzhèng)
+* **Korean:** 정의 (jeongui)
+* **Arabic:** العدالة (al-ʿadālah)
+* **Hindi:** न्याय (nyāya)
+* **Swedish:** rättvisa
+* **Norwegian:** rettferdighet
+* **Danish:** retfærdighed
+* **Polish:** sprawiedliwość
+* **Turkish:** adalet
+* **Greek:** δικαιοσύνη (dikaiosýni)
+* **Hebrew:** צדק (tzedek)
+* **Latin:** iustitia
+* **Esperanto:** justeco
 </details>
 
 ### lexomasticon continuum
-Morality → Fairness → Equity → Systemic Proportion → Justice → Jurisprudence → Absolute Order
+(1) [[lawless-tyranny]]
+(2) [[corrupt-partiality]]
+(4) [[bare-legality]]
+(7) **justice**
+(9) [[substantive-equity]]
+(11) [[restorative-rectitude]]
+(12) [[constitutional-harmony]]
+(15) [[transcendent-righteousness]]
 
 ### discovery value
-Justice is the structural foundation of stable civilization. While frequently debated as an emotional concept or standard legal process, it represents the exact mathematical balance that prevents human society from descending into chaos. Beneath courtrooms, ethical codes, civil movements, and institutional systems lies the deeper instinct of justice: consequence must always track truth.
+High Philosophical & Jurisprudential Precision — Connects modern constitutional courts directly back to the ancient Indo-European ritual-law root *yewes-* (*iūs*), naming the cardinal virtue that holds human society together.
 
 ### versioning
-* **Lexomasticon Edition**: 0.9
-* **Entry Status**: Continuum Seed Established
-* **Corpus Location**: J-Series
-* **Revision State**: Dense Obsidian Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format
