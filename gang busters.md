@@ -1,128 +1,109 @@
+## gangbusters
 
----
-type: dictionary-seed
-word: gang busters
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
-## gang busters
-*noun / adverbial idiom* · `/ˈɡæŋ ˌbʌs.tərz/` · **11 letters** · Everyday / Idiomatic Core · Continuum Seed
+noun (and adverbial phrase: like gangbusters) · /ˈɡæŋˌbʌs.tərz/ · 11 letters · Informal / Historical-Idiomatic · Continuum Seed
 
 ### etymology
-Originated from **Gang Busters**, the hugely popular American dramatic radio series created by Phillips H. Lord that premiered in January 1936, famous for opening every broadcast with screaming sirens, machine-gun fire, and screeching tires. From that thunderous opening, the idiom **"like gang busters"** entered English by the 1940s to mean "with tremendous energy, speed, and roaring success."
+Originates in mid-1930s American popular culture—specifically the hit radio drama series *Gang Busters* (created by Phillips H. Lord in 1935 in cooperation with the FBI), which opened every broadcast with screaming police sirens, screeching tyres, and blazing machine-gun sound effects. Compresses *gang* (from Old English *gang* "a going, journey, company, band") + *buster* (agent noun from *bust* "to break, smash, arrest", expressive variant of *burst*). Rapidly entered global English via the vibrant idiom *like gangbusters* ("with tremendous energy, speed, enthusiasm, and overwhelming success").
 
 ### definitions
-1. **Elementary Definition:** Something happening with huge energy, speed, and roaring success (especially in the phrase *like gang busters*).
-2. **Standard Definition:** Crime fighters or police task forces dedicated to dismantling organized criminal gangs; idiomatically (in *like gang busters*), with great vigor, force, or phenomenal success.
-3. **Advanced Definition:** A compound noun and idiomatic intensifier rooted in 1930s broadcast culture, denoting both anti-racketeering law enforcement units and explosive commercial or creative momentum.
-4. **Lexomasticon Definition:** The roar of unstoppable momentum—where sirens, urgency, and decisive action burst through resistance at full throttle.
+* **Elementary Definition:** (Informal) With huge energy, speed, excitement, and roaring success (usually in the phrase *like gangbusters*); historically, police officers who broke up criminal gangs.
+* **Standard Definition:** (Informal) Used in the phrase *like gangbusters* to mean with great energy, enthusiasm, vigour, or immediate success; (historical) law-enforcement agents dedicated to breaking up organised crime syndicates.
+* **Advanced Definition:** An idiomatic noun and adverbial intensifier born from 1930s radio sound-effect melodrama, denoting explosive momentum, rapid commercial traction, or unstoppable operational force.
+* **Lexomasticon Definition:** The roaring siren and blazing momentum of an unstoppable charge—where an enterprise bursts out of the gate with overwhelming vigour.
 
 ### usage examples
-* **Historical Usage:** Millions of 1930s radio listeners tuned in weekly to *Gang Busters*, whose loud sound effects inspired the phrase "coming on **like gang busters**."
-* **Commercial Usage:** After the new edition launched on Friday morning, early orders came in **like gang busters**.
-* **Academic Usage:** Idiom lexicographers point to **gang busters** as a prime example of radio-era pop culture permanently reshaping American and Commonwealth metaphors for success.
-* **Lexomasticon Usage:** Positioned just ahead of *gangsters* in your G-Series, **gang busters** captures the energetic clash between law enforcement and organized crime.
+* **Historical Usage:** During the late 1930s, millions of radio listeners tuned in weekly to *Gang Busters*, whose explosive opening soundscape birthed the enduring idiom *like gangbusters*.
+* **Commercial Usage:** Retail analysts reported that the new regional hardware flagship opened like gangbusters over its launch weekend.
+* **Academic Usage:** Historical phraseologists cite *like gangbusters* as a prime example of broadcast radio sound design crystallising into permanent English idiom.
+* **Lexomasticon Usage:** Within the continuum of momentum and impact, gangbusters represents explosive, high-energy surge rather than quiet, gradual growth.
 
 ### pronunciation
-* **Phonetic:** GANG BUS-terz
-* **IPA:** `/ˈɡæŋ ˌbʌs.tərz/`
-* **Syllables:** gang bus-ters (3 syllables)
-* **Primary Stress:** First syllable (**GANG**)
+* **Phonetic:** GANG-bus-tuhz
+* **IPA:** /ˈɡæŋˌbʌs.tərz/
+* **Syllables:** gang-bust-ers (3 syllables)
+* **Primary Stress:** First syllable (GANG)
 
 ### lexical family
-* **Root:** Old English *gang* (a going, company) + American slang *buster* (one who breaks/subdues)
-* **Family Group:** [[gang]], [[gangbuster]], [[gangsters]], [[blockbuster]], [[filibuster]]
-* **Related Entries:** [[momentum]], [[success]], [[vigor]], [[juggernaut]], [[task-force]]
-* **Family Theme:** Explosive momentum, pop-culture idioms, and crime-fighting action.
+* **Root:** Old English *gang* (band, company) + expressive *bust* (break, smash, from *burst*) + *-er* + *-s*
+* **Family Group:** [[gangbuster]], [[gang]], [[bust]], [[buster]], [[blockbuster]]
+* **Related Entries:** [[blockbuster]], [[juggernaut]], [[whirlwind]], [[momentum]], [[smash-hit]], [[vigour]]
+* **Family Theme:** Explosive energy, roaring success, and 1930s radio crime drama.
 
 ### rhyming words
-* **Exact Rhymes:** dusters, thrusters, clusters, musters, flusters, adjusters
-* **Near Rhymes:** masters, casters, disasters, plasters
+* **Exact Rhymes:** blockbusters, dusters, thrusters, filibusters, clusters, musters
+* **Near Rhymes:** masters, disasters, casters, plasters
 
 ### synonyms
-* crime fighters, racket busters, like wildfire, full throttle, roaring success, vigorously, explosively
+blockbusters, juggernaut, whirlwind, smashingly, vigorously, at full tilt, roaringly
 
 ### antonyms
-* sluggishly, faltering, at a snail's pace, flop, stagnation, gangsters (literal counterpart)
+sluggishly, fizzle, flop, dud, lacklustre, lethargically, crawl
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Vigor, Momentum, Boldness, Intensity, Decisiveness
-* **Associated Archetypes:** The Crusader, The Dynamo, The Enforcer, The Trailblazer
+* **Associated Traits:** Explosive Energy, Momentum, Vigour, Fearlessness, Drive
+* **Associated Archetypes:** The Crime-Fighter, The Trailblazing Launcher, The Dynamo
 
 ### search matches
-* like gang busters meaning, 1936 radio show, roaring success idiom, crime fighters, gangbuster spelling
+gangbusters, like gangbusters meaning, Gang Busters 1935 radio show origin, vigorous success idiom
 
 ### word-game metadata
-* **Scrabble Score:** 18 points
-* **Letter Count:** 11 (excluding space)
-* **Unique Letters:** 9 (`a, b, e, g, n, r, s, t, u`)
-* **Letter Breakdown:** G(2), A(1), N(1), B(1), U(1), S(2), T(1), E(1), R(1)
-* **Anagrams:** None (two-word phrase)
+* **Scrabble Score:** 15 points
+* **Letter Count:** 11
+* **Unique Letters:** 9 (a, b, e, g, n, r, s, t, u)
+* **Letter Breakdown:** G(2), S(2), A(1), N(1), B(1), U(1), T(1), E(1), R(1)
+* **Anagrams:** None (exact 11-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -. --. / -... ..- ... - . .-. ...`
+--. .- -. --. -... ..- ... - . .-. ...
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 扫黑先锋 / 势如破竹 (sǎohēi xiānfēng / shì rú pòzhú)
-* **Spanish (Español):** cazapandillas / a todo vapor (como un éxito rotundo)
-* **Hindi (हिन्दी):** गिरोह-भंजक / ज़बरदस्त सफलता के साथ (giroh-bhañjak)
-* **Arabic (العربية):** مكافحو العصابات / بقوة ونجاح ساحق (mukāfiḥū al-ʿiṣābāt)
-* **French (Français):** chasseurs de gangsters / à toute allure
-* **Bengali (বাংলা):** গ্যাং-দমনকারী / দুর্দান্ত গতিতে (gyāṁ-damanakārī)
-* **Portuguese (Português):** caça-gângsteres / a todo vapor
-* **Russian (Русский):** борцы с бандами / с оглушительным успехом (bortsy s bandami)
-* **Japanese (日本語):** ギャングバスターズ / 猛烈な勢いで (gyangu basutāzu)
-* **Punjabi (ਪੰਜਾਬੀ):** ਗੈਂਗ-ਤੋੜਨ ਵਾਲੇ / ਜ਼ਬਰਦਸਤ ਤੇਜ਼ੀ ਨਾਲ (gaiṅga-tōṛana vālē)
-* **German (Deutsch):** Gangsterjäger / mit Volldampf und großem Erfolg
-* **Indonesian (Bahasa Indonesia):** pembasmi geng / dengan sukses luar biasa
-* **Vietnamese (Tiếng Việt):** đội trấn áp băng đảng / thành công vang dội
-* **Filipino (Tagalog):** tagapuksa ng gang / napakabilis at matagumpay
-* **Farsi (فارسی):** شکارچیان گنگسترها / با سرعت و موفقیت خیره‌کننده (shekārchiyān-e gangester-hā)
-* **Tamil (தமிழ்):** கும்பல் ஒழிப்பாளர்கள் / அசுர வேகத்தில் (kumpal oḻippāḷarkaḷ)
-* **Māori (Te Reo Māori):** kaiwhakakore kēnge / tere rawa atu
-* **Dutch (Nederlands):** bendebestrijders / als een speer
-* **Swedish (Svenska):** gangsterjägare / med dunder och brak
-* **Norwegian (Norsk):** gangsterjegere / med brakende suksess
-* **Finnish (Suomi):** jengintorjujat / vauhdilla ja menestyksellä
+* **Spanish:** a todo vapor / con un éxito arrollador
+* **French:** du tonnerre / à toute allure
+* **German:** mit voller Wucht / bombastisch
+* **Italian:** a gonfie vele / con grande slancio
+* **Portuguese:** com todo o gás / com estrondo
+* **Dutch:** als een speer / daverend
+* **Russian:** с оглушительным успехом (s oglushitelnym uspekhom)
+* **Japanese:** 猛烈な勢いで (mōretsu na ikioi de)
+* **Mandarin Chinese:** 势如破竹 (shìrúpòzhú)
+* **Korean:** 엄청난 기세로 (eomcheongnan gisero)
+* **Arabic:** بقوة ونجاح ساحق (bi-quwwah wa-najāḥ sāḥiq)
+* **Hindi:** ज़बरदस्त रफ़्तार और सफलता से (zabaradasta raftāra aura saphalatā se)
+* **Swedish:** med dunder och brak
+* **Norwegian:** med brask og bram
+* **Danish:** med bragende succes
+* **Polish:** z hukiem i wielkim sukcesem
+* **Turkish:** büyük bir hız ve başarıyla
+* **Greek:** με ορμή και τεράστια επιτυχία (me ormí kai terástia epitychía)
+* **Hebrew:** בסערה ובהצלחה מסחררת (be-se'arah)
+* **Latin:** magno impetu
+* **Esperanto:** impetege
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[stagnation]]
-* **(2)** [[crawl]]
-* **(3)** [[trickle]]
-* **(4)** [[stride]]
-* **(5)** [[briskness]]
-* **(6)** [[surge]]
-* **(7) gang busters**
-* **(8)** [[blitz]]
-* **(9)** [[juggernaut]]
-* **(10)** [[tidal-wave]]
-* **(11)** [[explosion]]
-* **(12)** [[blockbuster]]
-* **(13)** [[phenomenon]]
-* **(14)** [[triumph]]
-* **(15)** [[unstoppable]]
+(1) [[dead-stop]]
+(2) [[sluggish-crawl]]
+(4) [[steady-pace]]
+(7) **gangbusters**
+(9) [[juggernaut-surge]]
+(11) [[blockbuster-impact]]
+(12) [[meteoric-explosion]]
+(15) [[cataclysmic-force]]
 
 ### discovery value
-**Pop-Culture Idiom Landmark** — Captures how a 1936 radio sound effect became an enduring English metaphor for unstoppable momentum.
-
----
+High Cultural & Idiomatic Precision — Preserves the acoustic thrill of a 1935 radio broadcast opening in an enduring idiom for roaring, unstoppable energy and launch momentum.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
