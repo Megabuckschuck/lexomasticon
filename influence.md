@@ -48,7 +48,7 @@ impotence, powerlessness, irrelevance, isolation, coercion (forceful contrast)
 * **Associated Archetypes:** The Mentor, The Grey Eminence, The Cultural Current
 
 ### search matches
-influence, capacity to have effect on character development behavior, Latin influere flow into astrological etymology, influence vs coercion
+influence, capacity to have effect on character development behaviour, Latin influere flow into astrological etymology, influence vs coercion
 
 ### word-game metadata
 * **Scrabble Score:** 13 points
