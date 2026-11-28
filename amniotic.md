@@ -48,7 +48,7 @@ exposed, terrestrial, post-natal, vulnerable, arid, unshielded
 * **Associated Archetypes:** The Unborn Seed, The Sheltered Sleeper, The Primal Sanctuary
 
 ### search matches
-amniotic, relating to amnion fluid surrounding fetus, Greek amnion lamb bowl etymology, amniote vertebrates
+amniotic, relating to amnion fluid surrounding foetus, Greek amnion lamb bowl etymology, amniote vertebrates
 
 ### word-game metadata
 * **Scrabble Score:** 12 points
