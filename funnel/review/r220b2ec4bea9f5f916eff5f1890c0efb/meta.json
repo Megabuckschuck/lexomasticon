@@ -1,0 +1,29 @@
+{
+  "id": "r220b2ec4bea9f5f916eff5f1890c0efb",
+  "slug": "clinquant",
+  "title": "clinquant",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 13,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "clinquants, clink, clinker, tinsel, glittering, meretricious, gilded, flashy, pinchbeck, dull-lead, matte-pewter, burnished-brass, gilded-vermeil, sterling-silver, hallmarked-bullion, pure-24-karat-gold"
+    }
+  ]
+}

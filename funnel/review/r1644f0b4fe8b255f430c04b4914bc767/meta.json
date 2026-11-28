@@ -1,0 +1,29 @@
+{
+  "id": "r1644f0b4fe8b255f430c04b4914bc767",
+  "slug": "flingee",
+  "title": "flingee",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 16,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "flingees, fling, flinger, flinging, casual-dater, tryst, paramour, gallivant, fleeting-glance, one-night-tryst, seasonal-romance, serial-monogamist, long-term-partner, betrothed-spouse, eternal-covenant"
+    }
+  ]
+}

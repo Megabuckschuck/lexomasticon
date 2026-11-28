@@ -1,0 +1,34 @@
+{
+  "id": "r9dee39946e068fb815e3d9a36d79af48",
+  "slug": "aporetic",
+  "title": "aporetic",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "aporetically, pore, porosity, perplexed, sceptical, dialectical, paradoxical, elenctic, dilemma, dogmatic-assertive, doctrinal, tentatively-inquiring, dialectically-suspended, radically-sceptical, paradox-bound, nihilistically-paralysed"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "skeptic → sceptic, characterized → characterised"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rfcc5fd3e7edfd7367bdc63bf8809d9ca",
+  "slug": "limit",
+  "title": "limit",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 2,
+  "blocking": true,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": true,
+      "detail": "limit"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "limits, limited, limiting, limitation, limitless, delimit, eliminate, subliminal, boundary, threshold, constraint, ceiling, perimeter, formless-boundlessness, open-horizon, soft-margin, hard-ceiling, asymptotic-barrier, inviolable-threshold, absolute-terminus"
+    }
+  ]
+}

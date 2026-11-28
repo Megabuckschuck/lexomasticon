@@ -1,0 +1,34 @@
+{
+  "id": "r46358cecd2ad58eb5de9d84f60c70f0e",
+  "slug": "logic",
+  "title": "logic",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 3,
+  "blocking": true,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": true,
+      "detail": "logic"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "logical, logically, logician, illogical, analogous, syllogism, lexicon, reason, deduction, inference, validity, incoherent-delirium, sophistical-fallacy, loose-intuition, syllogistic-deduction, predicate-calculus, formal-proof, apodictic-necessity"
+    }
+  ]
+}

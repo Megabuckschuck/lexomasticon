@@ -1,0 +1,29 @@
+{
+  "id": "rea0aed450af6a7c6488143cecbd15c97",
+  "slug": "stridulation",
+  "title": "stridulation",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 9,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "stridulate, stridulatory, stridulant, strident, stridence, chirping, bioacoustics, cicada, cricket, plectrum, resonance, dead-stillness, faint-rustle, single-chirp, rhythmic-trill, cicada-chorus, deafening-stridor, cacophonous-roar"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "r8b94e376177e4d46ff6f7cc4fdb56b7c",
+  "slug": "lexom",
+  "title": "lexom",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lexoms, lexeme, lexicon, lexical, morphology, seed, monograph, node, etymology, continuum, phoneme, morpheme, bare-lexeme, semantic-cluster, thematic-series, lexomasticon-corpus, universal-lexicon"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Lexomasticon, Lexomasticon-corpus"
+    }
+  ]
+}
