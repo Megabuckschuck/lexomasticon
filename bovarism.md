@@ -48,7 +48,7 @@ realism, self-knowledge, humility, groundedness, sobriety, candour, pragmatism
 * **Associated Archetypes:** The Romantic Daydreamer, The Provincial Fantasist, The Tragic Escapist
 
 ### search matches
-bovarism, exaggerated glamorized estimate of oneself, Madame Bovary Jules de Gaultier, literary eponym psychology
+bovarism, exaggerated glamorised estimate of oneself, Madame Bovary Jules de Gaultier, literary eponym psychology
 
 ### word-game metadata
 * **Scrabble Score:** 15 points
