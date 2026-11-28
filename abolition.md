@@ -126,7 +126,7 @@ This section maps the strict 15-point progressive structural dissolution and sta
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) abolition**
     * *Somatic Weight*: The universal, unembellished baseline format for a system structure executing clean, permanent institutional teardowns.
-    * *System State*: The absolute center-weight anchor; processes dismantle foundational blocks to leave a pristine environment.
+    * *System State*: The absolute centre-weight anchor; processes dismantle foundational blocks to leave a pristine environment.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) purgation**
