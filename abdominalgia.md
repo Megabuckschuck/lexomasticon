@@ -32,7 +32,7 @@ Derived from the Latin *abdomen* (the belly or gastric cavity) combined with the
 
 ### lexical family
 * **Root**: Latin *abdomen* (belly) + Greek *algos* (pain)
-* **Related Entries**: [[twinge]] • [[qualm]] • [[colic]] • [[gripe]] • [[spasm]] • [[tormina]] • [[Torment]]
+* **Related Entries**: [[twinge]] • [[qualm]] • [[colic]] • [[gripe]] • [[spasm]] • [[tormina]] • [[torment]]
 * **Family Theme**: Visceral Distress • Somatic Feedback • Sensory Strain • Internal Discomfort
 
 ### rhyming words
@@ -93,7 +93,7 @@ Finnish • vatsakipu
 </details>
 
 ### lexomasticon continuum
-(1) twinge → (2) qualm → (4) colic → **(7) Abdomalgia** → (9) gripe → (11) spasm → (12) tormina
+(1) twinge → (2) qualm → (4) colic → **(7) abdomalgia** → (9) gripe → (11) spasm → (12) tormina
 
 ### discovery value
 Abdomalgia represents the deep, inescapable biological feedback loops of human life. While superficial surface cuts are clean and localised, visceral distress speaks in an ancient, diffuse dialect that commands absolute psychological priority, instantly reminding the conscious mind of its fragile, organic foundation.
