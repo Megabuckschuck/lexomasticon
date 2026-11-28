@@ -31,7 +31,7 @@ Derived from the Latin *abdormire* ("to fall completely asleep"), combining the 
 
 ### lexical family
 * **Root**: Latin *dormire* (to sleep, to remain inactive)
-* **Related Entries**: [[somnolence]] • [[torpor]] • [[latent]] • [[hibernal]] • [[comatose]] • [[Soporific]] • [[Vigilant]]
+* **Related Entries**: [[somnolence]] • [[torpor]] • [[latent]] • [[hibernal]] • [[comatose]] • [[soporific]] • [[vigilant]]
 * **Family Theme**: Consciousness Decay • Neural Latency • Sensory Suspension • Systemic Rest Cycles
 
 ### rhyming words
