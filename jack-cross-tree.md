@@ -1,4 +1,4 @@
-## jack-crosstrees
+## jack-cross-trees
 
 noun (plural) · /ˈdʒæk ˌkrɒs.triːz/ · 14 letters (compound) · Technical / Nautical · Continuum Seed
 
