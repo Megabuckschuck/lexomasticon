@@ -48,7 +48,7 @@ malignant, malign, virulent, noxious, harmful, hostile, pernicious, lethal
 * **Associated Archetypes:** The Gentle Elder, The Mild Climate, The Safe Haven
 
 ### search matches
-benign, gentle kindly not harmful medical, benign vs malignant tumor, Latin benignus well-born etymology
+benign, gentle kindly not harmful medical, benign vs malignant tumour, Latin benignus well-born etymology
 
 ### word-game metadata
 * **Scrabble Score:** 9 points
