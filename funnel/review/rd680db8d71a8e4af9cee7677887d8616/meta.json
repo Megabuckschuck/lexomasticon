@@ -1,0 +1,29 @@
+{
+  "id": "rd680db8d71a8e4af9cee7677887d8616",
+  "slug": "protodaw",
+  "title": "protodaw",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 51,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "daw, jackdaw, prototype, protocol, protoplasm, nincompoop, simpleton, dunce, buffoon, zany, polymath, sage, shrewd, dolt, imbecile"
+    }
+  ]
+}

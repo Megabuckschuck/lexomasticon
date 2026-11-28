@@ -1,0 +1,29 @@
+{
+  "id": "r0a7db7fbdc7ba057881297087711e4b1",
+  "slug": "hiraeth",
+  "title": "hiraeth",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 9,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hiraethus, hir, homesickness, nostalgia, desiderium, heimweh, indifferent, settled, wistful, homesick, inconsolable, exiled-in-spirit"
+    }
+  ]
+}

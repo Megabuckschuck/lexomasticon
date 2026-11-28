@@ -1,0 +1,34 @@
+{
+  "id": "r99232d59338ae94a1bde87cc407a0acb",
+  "slug": "apricate",
+  "title": "apricate",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 3,
+  "blocking": true,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": true,
+      "detail": "apricate"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "aprication, apricus, april, bask, sunbathe, heliophile, warmth, lounge, shiver, chill, warm-up, sun-soak, swelter, scorch"
+    }
+  ]
+}

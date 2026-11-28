@@ -1,0 +1,29 @@
+{
+  "id": "r788dcfcb554014698cf08b79fd6ff651",
+  "slug": "numismatist",
+  "title": "numismatist",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 62,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "numismatics, numismatic, numismatology, nomos, autonomous, economy, notaphilist, exonumia, philatelist, antiquarian, hoarder, coin-sorter, collector, epigrapher, archaeometrist"
+    }
+  ]
+}

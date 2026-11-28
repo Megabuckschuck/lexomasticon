@@ -1,0 +1,29 @@
+{
+  "id": "rf75acf1ad528028d3afb1648e6ee7b0c",
+  "slug": "recrudesce",
+  "title": "recrudesce",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 48,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "recrudescence, recrudescent, crude, cruel, raw, relapse, recur, resurge, flare-up, rekindle, dormant, extinguished, healed, erupt, rage"
+    }
+  ]
+}

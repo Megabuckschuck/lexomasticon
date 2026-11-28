@@ -1,0 +1,29 @@
+{
+  "id": "r82ef1a853e11683a7ca05a3cb3df912e",
+  "slug": "solitude",
+  "title": "solitude",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "solitary, solitarily, solitariness, sole, solo, soliloquy, desolate, isolate, seclusion, privacy, eremitism, aloneness, loneliness, thronged, companioned, private, secluded, isolated, eremitic"
+    }
+  ]
+}

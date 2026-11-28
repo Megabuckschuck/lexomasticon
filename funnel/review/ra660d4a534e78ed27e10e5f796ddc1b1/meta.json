@@ -1,0 +1,29 @@
+{
+  "id": "ra660d4a534e78ed27e10e5f796ddc1b1",
+  "slug": "obliviality",
+  "title": "obliviality",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 63,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "oblivion, oblivious, obliviousness, oblivial, obliviate, ephemerality, obscurity, amnesia, evanescence, transience, immortal, celebrated, memorable, fading, obscure, forgotten, obliviated"
+    }
+  ]
+}

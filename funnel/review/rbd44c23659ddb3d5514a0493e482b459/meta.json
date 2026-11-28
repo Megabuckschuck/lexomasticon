@@ -1,0 +1,29 @@
+{
+  "id": "rbd44c23659ddb3d5514a0493e482b459",
+  "slug": "yonderly",
+  "title": "yonderly",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "yonder, yon, beyond, absent-minded, abstracted, faraway, aloof, wistful, hyper-present, engaged, pensive, dissociated, oblivious"
+    }
+  ]
+}

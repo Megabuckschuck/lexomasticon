@@ -1,0 +1,29 @@
+{
+  "id": "r3595adb81b2a05098dbf8aa2deb5535d",
+  "slug": "saudade",
+  "title": "saudade",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 6,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "saudoso, solitary, nostalgia, longing, desiderium, melancholy, apathetic, content, wistful, nostalgic, heart-aching, inconsolable"
+    }
+  ]
+}

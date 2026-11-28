@@ -1,0 +1,29 @@
+{
+  "id": "r17cdabd1ad996f07cb636d3deb9c211b",
+  "slug": "treppenwitz",
+  "title": "treppenwitz",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 25,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "treppenwitze, witz, wit, witty, outwit, esprit-de-lescalier, repartee, retort, riposte, hindsight, afterthought, tongue-tied, slow-witted, reflective, clever, quick-witted, incisive, scintillating"
+    }
+  ]
+}

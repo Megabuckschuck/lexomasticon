@@ -1,0 +1,34 @@
+{
+  "id": "r1af4eeedc5b33663e3f515f2cca5ae04",
+  "slug": "obnubilate",
+  "title": "obnubilate",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 61,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "obnubilation, nubilous, nuance, obscure, becloud, obfuscate, murky, overcast, illuminate, clarify, shade, eclipse, blackout"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r5e76402ed373d94e65adb9929eb38b06"
+    }
+  ]
+}

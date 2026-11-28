@@ -1,0 +1,29 @@
+{
+  "id": "rf8c97bb99df1fed8fc5e85bba6574368",
+  "slug": "tingo",
+  "title": "tingo",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 27,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tingoing, borrow, cadge, scrounge, pilfer, reciprocity, attrition, bestow, lend, strip-bare, plunder"
+    }
+  ]
+}

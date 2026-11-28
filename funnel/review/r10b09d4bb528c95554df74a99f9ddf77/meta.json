@@ -1,0 +1,29 @@
+{
+  "id": "r10b09d4bb528c95554df74a99f9ddf77",
+  "slug": "abnegate",
+  "title": "abnegate",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 102,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abnegation, abnegator, negate, negation, negative, renegade, renounce, relinquish, forswear, abdicate, asceticism, indulge, claim, moderate, mortify, annihilate"
+    }
+  ]
+}

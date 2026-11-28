@@ -1,0 +1,29 @@
+{
+  "id": "rd9d68f3533fadd4f34749ed3740538e5",
+  "slug": "siderodromophobe",
+  "title": "siderodromophobe",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 38,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "siderodromophobia, siderodromophobic, siderite, sidereal, hippodrome, velodrome, claustrophobe, railfan, ferroequinologist, phobia, rail-traveller, cautious-commuter, train-averse, hodophobic, claustrophobic, paralysed"
+    }
+  ]
+}

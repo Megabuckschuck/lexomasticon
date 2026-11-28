@@ -1,0 +1,29 @@
+{
+  "id": "r1675a76cddc3058e98cbfc096218c440",
+  "slug": "deltiologist",
+  "title": "deltiologist",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 87,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "deltiology, deltiological, delta, deltoid, philatelist, ephemerist, archivist, antiquarian, hoarder, souvenir-hunter, collector, curator"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r476e721bb91514a239aa7d90f4502641",
+  "slug": "adumbrate",
+  "title": "adumbrate",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 99,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "adumbration, adumbrative, penumbra, antumbra, umbrella, umbrage, foreshadow, prefigure, outline, intimate, conceal, hint, explicate, illuminate"
+    }
+  ]
+}

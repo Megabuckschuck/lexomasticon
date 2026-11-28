@@ -1,0 +1,29 @@
+{
+  "id": "r8941e4899740d77a2fadf06a1223d39d",
+  "slug": "importunate",
+  "title": "importunate",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 71,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "importune, importunity, importunately, opportune, opportunity, port, insistent, relentless, pertinacious, clamorous, solicitous, diffident, patient, earnest, badgering, extortionate, coercive"
+    }
+  ]
+}

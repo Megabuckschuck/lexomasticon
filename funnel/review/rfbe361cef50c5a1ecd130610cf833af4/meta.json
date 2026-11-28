@@ -1,0 +1,29 @@
+{
+  "id": "rfbe361cef50c5a1ecd130610cf833af4",
+  "slug": "respair",
+  "title": "respair",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 1,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "``````"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "despair, desperate, prosper, esperanto, hope, renewal, resilience, rally, rekindle, optimism, despondent, wistful, hopeful, buoyant, confident, triumphant"
+    }
+  ]
+}

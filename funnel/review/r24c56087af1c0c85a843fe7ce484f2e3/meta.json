@@ -1,0 +1,29 @@
+{
+  "id": "r24c56087af1c0c85a843fe7ce484f2e3",
+  "slug": "rufflesome",
+  "title": "rufflesome",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 43,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ruffle, ruffled, unruffled, ruffler, dishevelled, rumpled, tousled, disordered, frowzy, immaculate, sleek, neat, chaotic, shattered"
+    }
+  ]
+}

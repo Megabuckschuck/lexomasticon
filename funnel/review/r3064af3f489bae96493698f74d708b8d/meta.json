@@ -1,0 +1,29 @@
+{
+  "id": "r3064af3f489bae96493698f74d708b8d",
+  "slug": "padge",
+  "title": "padge",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 58,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "padge-owl, madge, barn-owl, owlet, nocturnal, raptor, strigine, skylark, sparrow, kestrel, eagle-owl, nightjar, strigiform"
+    }
+  ]
+}

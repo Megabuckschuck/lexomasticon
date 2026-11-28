@@ -1,0 +1,34 @@
+{
+  "id": "r7fc43ac2550cd7da472ad001e853866c",
+  "slug": "apanthropy",
+  "title": "apanthropy",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 104,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "apanthropic, anthropology, philanthropy, misanthropy, anthropomorphic, reclusiveness, eremitism, seclusion, aloofness, gregarious, sociable, reserved, reclusive, eremitic, misanthropic, hermetic"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r5b4155e6f0049e53b5b7e8501ae2bbb5"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r34fd7f3dc1802d8044ec0b17ae792a4c",
+  "slug": "vagary",
+  "title": "vagary",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 24,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vagaries, vague, vagrant, vagrancy, extravagant, divagate, caprice, whim, fluctuation, quirk, vicissitude, eccentricity, clockwork, predictable, variable, capricious, erratic, chaotic, anarchic"
+    }
+  ]
+}

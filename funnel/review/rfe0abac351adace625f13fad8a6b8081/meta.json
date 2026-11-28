@@ -1,0 +1,29 @@
+{
+  "id": "rfe0abac351adace625f13fad8a6b8081",
+  "slug": "neomenia",
+  "title": "neomenia",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 64,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "neomenial, meniscus, menses, menstrual, semester, novilunar, new-moon, syzygy, lunation, crescent, plenilune, gibbous, dark-moon, eclipse, void"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r2f4100d08c1d9757e027b5a8b15430ff",
+  "slug": "calliopean",
+  "title": "calliopean",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 13,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "calliope, calligraphy, epic, voice, eloquent, melodious, homeric, oratorical, muse, sonorous, inarticulate, prosaic, lyrical, oracular, sublime"
+    }
+  ]
+}

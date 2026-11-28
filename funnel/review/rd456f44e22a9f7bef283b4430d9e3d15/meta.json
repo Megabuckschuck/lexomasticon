@@ -1,0 +1,34 @@
+{
+  "id": "rd456f44e22a9f7bef283b4430d9e3d15",
+  "slug": "netherward",
+  "title": "netherward",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 65,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nether, nethermost, netherworld, beneath, underneath, Netherlands, downward, earthward, abyssal, subterranean, katabasis, zenithward, skyward, level, infernal"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Netherlands"
+    }
+  ]
+}

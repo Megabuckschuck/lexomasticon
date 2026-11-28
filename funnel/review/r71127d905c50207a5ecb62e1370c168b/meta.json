@@ -1,0 +1,29 @@
+{
+  "id": "r71127d905c50207a5ecb62e1370c168b",
+  "slug": "remeant",
+  "title": "remeant",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 45,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "meatus, permeate, impermeable, irremeable, returning, recurrent, refluent, retrograde, homing, departing, advancing, lingering, reversible"
+    }
+  ]
+}

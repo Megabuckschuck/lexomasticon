@@ -1,0 +1,29 @@
+{
+  "id": "rd1533b5c4c916e951cb8361585f966da",
+  "slug": "encomiast",
+  "title": "encomiast",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "encomium, encomiastic, encomiastically, comedy, comedic, eulogist, panegyrist, laudator, extoller, chronicler, calumniator, detractor, reviewer, idolater, deifier"
+    }
+  ]
+}

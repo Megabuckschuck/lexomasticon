@@ -1,0 +1,29 @@
+{
+  "id": "r050e6020e4c603fd84a3e8941f435580",
+  "slug": "weltschmerz",
+  "title": "weltschmerz",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 19,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "weltschmerzlich, zeitgeist, weltanschauung, world-weariness, melancholy, ennui, disillusionment, angst, pessimism, complacent, optimistic, reflective, disillusioned, world-weary, despairing, nihilistic"
+    }
+  ]
+}

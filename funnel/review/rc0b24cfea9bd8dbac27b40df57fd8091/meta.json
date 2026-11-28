@@ -1,0 +1,29 @@
+{
+  "id": "rc0b24cfea9bd8dbac27b40df57fd8091",
+  "slug": "cenobitarch",
+  "title": "cenobitarch",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 90,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cenobite, cenobitic, cenobitism, coenobium, archon, monarch, patriarch, abbot, prior, archimandrite, hegumen, anchorite, hermit, metropolitan"
+    }
+  ]
+}

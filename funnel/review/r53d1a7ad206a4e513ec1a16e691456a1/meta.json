@@ -1,0 +1,29 @@
+{
+  "id": "r53d1a7ad206a4e513ec1a16e691456a1",
+  "slug": "benighted",
+  "title": "benighted",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 94,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "benightedly, benightedness, night, nightly, nightfall, overnight, unenlightened, ignorant, obscurantist, nescient, unlettered, illuminated, enlightened, uninformed, barbarous, abyssal"
+    }
+  ]
+}

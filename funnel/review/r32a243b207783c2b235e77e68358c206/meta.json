@@ -1,0 +1,34 @@
+{
+  "id": "r32a243b207783c2b235e77e68358c206",
+  "slug": "thewless",
+  "title": "thewless",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 30,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "thew, thews, thewlessness, thewy, enervated, pusillanimous, spineless, languid, timorous, feckless, stalwart, sinewy, mild, prostrate"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "vigor → vigour"
+    }
+  ]
+}

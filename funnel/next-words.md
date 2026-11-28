@@ -4,6 +4,30 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 
 - basaltic-ridge
 - the-shorthand-peaks
+- edge of space
+- boundary of space
+- 100-kilometre altitude
+- space-atmosphere boundary
+- aerospace threshold
+- sea level
+- ground zero
+- terrestrial surface
+- lithosphere
+- abyssal plain
+- troposphere
+- stratosphere
+- low-earth-orbit
+- exosphere
+- cislunar-space
+- deep-space
+- karman-vortex-street
+- aerospace
+- astronautics
+- mesopause
+- thermosphere
+- outer-space
+- suborbital
+- armstrong-limit
 - stomach-ache
 - bellyache
 - abdominal pain
@@ -14,11 +38,11 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - quiescence
 - relief
 - homeostasis
-- Twinge
-- Qualm
-- Gripe
-- Spasm
-- Tormina
+- twinge
+- qualm
+- gripe
+- spasm
+- tormina
 - Torment
 - numbness
 - falling asleep
@@ -28,27 +52,3 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - awakening
 - vigilance
 - arousal
-- excitation
-- hyper-activity
-- Vigilant
-- Aroused
-- Aware
-- Somnolent
-- Torpid
-- Comatose
-- Torpor
-- Latent
-- Hibernal
-- Soporific
-- termination
-- destruction
-- abrogation
-- cancellation
-- erasure
-- dissolution
-- nullification
-- instantiation
-- establishment
-- preservation
-- retention
-- foundation

@@ -1,0 +1,29 @@
+{
+  "id": "r44390d68779183c331af11a9e325e893",
+  "slug": "scurryfunge",
+  "title": "scurryfunge",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "scurryfunging, scurryfunged, scurry, tidy, declutter, bustle, whirlwind, frenetic, neglect, procrastinate, straighten-up, deep-clean, sterilise, immaculate"
+    }
+  ]
+}

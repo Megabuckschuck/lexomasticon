@@ -1,0 +1,29 @@
+{
+  "id": "rd8abee5ce1536eb534db4a809e6b1b0d",
+  "slug": "forwallowed",
+  "title": "forwallowed",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 76,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wallowing, forlorn, forspent, forwearied, exhausted, overwhelmed, spent, enervated, jaded, invigorated, rested, weary, prostrate, collapsed, extinguished"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rbff35c61a45ec395cf208b1135ab32b8",
+  "slug": "hypengyophobe",
+  "title": "hypengyophobe",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 70,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hypengyophobia, hypengyophobic, obligation, shirker, decidophobe, phobia, guarantor, steward, cautious-delegate, obligation-averse, decidophobic, abdicating, paralysed"
+    }
+  ]
+}

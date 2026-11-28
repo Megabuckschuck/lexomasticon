@@ -1,0 +1,29 @@
+{
+  "id": "rbbd8a9f4ab4e153fc2f120c13bd849d0",
+  "slug": "opsimath",
+  "title": "opsimath",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "opsimathy, polymath, philomath, mathematics, chrestomathy, late-bloomer, autodidact, lifelong-learner, neophyte, scholar, prodigy, precocious, traditional-student, mature-scholar, sage"
+    }
+  ]
+}

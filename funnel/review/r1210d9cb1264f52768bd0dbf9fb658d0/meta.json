@@ -1,0 +1,29 @@
+{
+  "id": "r1210d9cb1264f52768bd0dbf9fb658d0",
+  "slug": "thanatologist",
+  "title": "thanatologist",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 29,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "thanatology, thanatological, thanatophobia, thanatopsis, euthanasia, thanatos, palliative, bereavement, forensic-pathologist, hospice, mortality, thanatophobic, grief-stricken, mortal-observer, palliative-clinician, psychopomp, stoic-sage"
+    }
+  ]
+}

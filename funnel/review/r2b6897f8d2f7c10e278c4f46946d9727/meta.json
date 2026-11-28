@@ -1,0 +1,29 @@
+{
+  "id": "r2b6897f8d2f7c10e278c4f46946d9727",
+  "slug": "disquiet",
+  "title": "disquiet",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 83,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "disquietude, disquieting, disquieted, quiet, quietude, inquietude, acquiesce, requiem, unease, apprehension, trepidation, restlessness, angst, serene, tranquil, wary, anxious, perturbed, agitated, panicked"
+    }
+  ]
+}

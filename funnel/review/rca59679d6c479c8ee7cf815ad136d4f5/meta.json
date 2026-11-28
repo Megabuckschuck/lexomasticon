@@ -1,0 +1,29 @@
+{
+  "id": "rca59679d6c479c8ee7cf815ad136d4f5",
+  "slug": "fulminate",
+  "title": "fulminate",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 77,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fulmination, fulminant, fulminatory, fulgent, refulgent, effulgence, denounce, inveigh, declaim, thunder, detonate, murmur, object, remonstrate, anathematise"
+    }
+  ]
+}

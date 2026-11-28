@@ -1,0 +1,34 @@
+{
+  "id": "r26650d2fbc03392a9cb4038593380816",
+  "slug": "sabaism",
+  "title": "sabaism",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 105,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sabaist, sabian, sabianism, astrolatry, heliolatry, selenolatry, cosmology, astrotheology, secular, astronomical, contemplative, astrolatrous, theurgic, idolatrous, pantheistic"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r2e278ee3d6ad479c9fdab9cd151acf8d"
+    }
+  ]
+}

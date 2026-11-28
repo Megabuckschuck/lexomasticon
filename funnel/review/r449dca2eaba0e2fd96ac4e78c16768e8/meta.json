@@ -1,0 +1,29 @@
+{
+  "id": "r449dca2eaba0e2fd96ac4e78c16768e8",
+  "slug": "lassitude",
+  "title": "lassitude",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 68,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lassitudinous, alas, lax, relax, languor, torpor, lethargy, listlessness, ennui, asthenia, ebullient, vigorous, relaxed, lethargic, torpid, enervated, catatonic"
+    }
+  ]
+}

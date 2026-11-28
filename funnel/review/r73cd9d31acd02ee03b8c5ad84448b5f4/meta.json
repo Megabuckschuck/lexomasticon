@@ -1,0 +1,29 @@
+{
+  "id": "r73cd9d31acd02ee03b8c5ad84448b5f4",
+  "slug": "ombrophobe",
+  "title": "ombrophobe",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 60,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ombrophobia, ombrophobic, ombrophile, ombrometer, ombrotrophic, pluviophile, pluviophobe, astraphobe, phobia, storm-chaser, weather-indifferent, rain-averse, astraphobic, housebound, hydrophobic"
+    }
+  ]
+}

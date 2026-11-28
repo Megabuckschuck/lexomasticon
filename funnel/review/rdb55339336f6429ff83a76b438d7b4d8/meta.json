@@ -1,0 +1,29 @@
+{
+  "id": "rdb55339336f6429ff83a76b438d7b4d8",
+  "slug": "abjection",
+  "title": "abjection",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 103,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abject, abjectly, abjectness, eject, inject, project, reject, subject, humiliation, degradation, ignominy, desolation, wretchedness, exalted, dignified, humbled, debased, ignominious, desolate, annihilated"
+    }
+  ]
+}

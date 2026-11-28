@@ -1,0 +1,29 @@
+{
+  "id": "r129030d9174c0611875b252c3f252880",
+  "slug": "controvert",
+  "title": "controvert",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 86,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "controversy, controversial, controvertible, incontrovertible, convert, invert, revert, refute, dispute, rebut, impugn, gainsay, confute, corroborate, concede, question, demolish, annul"
+    }
+  ]
+}

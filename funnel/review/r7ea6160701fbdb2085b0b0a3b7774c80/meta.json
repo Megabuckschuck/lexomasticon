@@ -1,0 +1,34 @@
+{
+  "id": "r7ea6160701fbdb2085b0b0a3b7774c80",
+  "slug": "petrichor",
+  "title": "petrichor",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 54,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ichor, petrify, petroleum, petrology, petroglyph, geosmin, ombrophile, pluviophile, earthy, aroma, parched, dusty, dewy, loamy, rain-drenched, verdant, primordial"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "odor → odour"
+    }
+  ]
+}

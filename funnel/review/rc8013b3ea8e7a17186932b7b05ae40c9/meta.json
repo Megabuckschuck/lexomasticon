@@ -1,0 +1,29 @@
+{
+  "id": "rc8013b3ea8e7a17186932b7b05ae40c9",
+  "slug": "acarologist",
+  "title": "acarologist",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 100,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "acarology, acarological, acari, acarid, acaricide, acariasis, arachnologist, entomologist, parasitologist, zoologist, taxonomist, naturalist, biologist, oribatologist, ixodologist, microtaxonomist"
+    }
+  ]
+}

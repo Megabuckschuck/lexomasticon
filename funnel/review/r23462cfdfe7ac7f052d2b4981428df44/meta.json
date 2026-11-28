@@ -1,0 +1,29 @@
+{
+  "id": "r23462cfdfe7ac7f052d2b4981428df44",
+  "slug": "speleologist",
+  "title": "speleologist",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 36,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "speleology, speleological, speleothem, spelunker, spelean, geologist, hydrologist, karst, troglobite, subterranean, surface-dweller, caver, karstologist, speleothem-chemist, geomorphologist, subterranean-cartographer"
+    }
+  ]
+}

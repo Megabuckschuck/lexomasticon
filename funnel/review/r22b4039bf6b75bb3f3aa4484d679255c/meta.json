@@ -1,0 +1,29 @@
+{
+  "id": "r22b4039bf6b75bb3f3aa4484d679255c",
+  "slug": "raiker",
+  "title": "raiker",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 49,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "raik, raiking, rake, wayfarer, vagabond, rover, peregrinator, nomad, hodophile, housebound, homebody, stroller, rootless"
+    }
+  ]
+}

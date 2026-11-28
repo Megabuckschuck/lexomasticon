@@ -1,0 +1,29 @@
+{
+  "id": "rcabd245f0ecad4699e6d1f6fa12280f2",
+  "slug": "seren",
+  "title": "seren",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 37,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sêr, serennu, star, stellar, astronomy, serein, twilight, drizzle, crepuscular, starlight, drought, arid, dewy, misty, drizzling, rain-swept, tempestuous"
+    }
+  ]
+}

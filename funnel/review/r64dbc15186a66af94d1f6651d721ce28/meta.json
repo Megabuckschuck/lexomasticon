@@ -1,0 +1,29 @@
+{
+  "id": "r64dbc15186a66af94d1f6651d721ce28",
+  "slug": "pullulate",
+  "title": "pullulate",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 52,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pullulation, pullulative, pullet, foal, poultry, proliferate, teem, germinate, swarm, burgeon, fecund, sterile, barren, sprouting, burgeoning, proliferating, teeming, overrunning"
+    }
+  ]
+}

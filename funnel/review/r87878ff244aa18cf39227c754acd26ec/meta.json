@@ -1,0 +1,29 @@
+{
+  "id": "r87878ff244aa18cf39227c754acd26ec",
+  "slug": "penetralia",
+  "title": "penetralia",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 56,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "penetral, penetrate, penetration, penetrative, impenetrable, penates, sanctum, adyton, arcana, recesses, inner-sanctum, facade, threshold, vestibule, sanctum-sanctorum, ineffable"
+    }
+  ]
+}

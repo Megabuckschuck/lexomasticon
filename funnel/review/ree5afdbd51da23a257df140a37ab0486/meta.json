@@ -1,0 +1,29 @@
+{
+  "id": "ree5afdbd51da23a257df140a37ab0486",
+  "slug": "hexacontakaitetragon",
+  "title": "hexacontakaitetragon",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 72,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tetragon, octagon, hexadecagon, triacontadigon, polygon, diagonal, constructible-polygon, tessellation, symmetry, circumcircle, apothem, trigon, hectogon, chiliagon, myriagon, apeirogon"
+    }
+  ]
+}

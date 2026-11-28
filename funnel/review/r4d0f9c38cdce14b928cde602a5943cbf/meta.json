@@ -1,0 +1,29 @@
+{
+  "id": "r4d0f9c38cdce14b928cde602a5943cbf",
+  "slug": "komorebi",
+  "title": "komorebi",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 2,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hidamari, shinrin-yoku, dappled, sunbeams, crepuscular-rays, canopy, chiaroscuro, pitch-dark, deep-shade, penumbral, sun-dappled, sunlit, radiant, blinding-glare"
+    }
+  ]
+}

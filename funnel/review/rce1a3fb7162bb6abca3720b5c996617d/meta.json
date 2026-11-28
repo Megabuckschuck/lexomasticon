@@ -1,0 +1,29 @@
+{
+  "id": "rce1a3fb7162bb6abca3720b5c996617d",
+  "slug": "tessitura",
+  "title": "tessitura",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 32,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "texture, text, textile, context, pretext, register, range, timbre, fach, falsetto, coloratura, sub-bass-extreme, low-register, comfortable-compass, passaggio, high-register, altissimo"
+    }
+  ]
+}

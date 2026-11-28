@@ -1,0 +1,29 @@
+{
+  "id": "r9bb173409de1338b4345cabb921c772a",
+  "slug": "achrous",
+  "title": "achrous",
+  "source": "funnel/inbox/80-+-word-dump.md",
+  "piece": 98,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "achromatic, achromatism, chroma, chromatic, monochrome, polychrome, colourless, hyaline, pellucid, etioled, bleached, iridescent, polychromatic, tinted, pale, invisible"
+    }
+  ]
+}
