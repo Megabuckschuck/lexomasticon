@@ -18,103 +18,6 @@ From `funnel/inbox/80-+-word-dump.md`, entry 11.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: psithurisma, psithuristic, rustling, murmuration, aeolian, sylvan, dead-calm, still-air, breeze, canopy-rustle, wind-roar, gale, tempest.
 
-## selenophobe (r2c491dba1cdcf1072957ac5318fc00b9)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 41.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: selenophobia, selenophobic, selenophile, selenolatry, nyctophobe, astrophobe, lunacy, nocturnal, phobia, sabaist, night-walker, moon-averse, nyctophobic, astrophobic, claustrated.
-
-## sammy-foozle (r36560cdf54cb5940fa0daa2d11294b81)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 42.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: foozle, bamboozle, hoodwink, gull, dupe, cozen, swindle, beguile, disabuse, enlighten, tease, defraud.
-
-## sehnsucht (re0169f799debfb2066900a8dab97d34d)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 43.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: sehnsüchtig, heimweh, yearning, longing, nostalgia, desiderium, apathetic, content, wistful, nostalgic, pining, inconsolable, transcendent.
-
-## rufflesome (r24c56087af1c0c85a843fe7ce484f2e3)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 44.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: ruffle, ruffled, unruffled, ruffler, dishevelled, rumpled, tousled, disordered, frowzy, immaculate, sleek, neat, chaotic, shattered.
-
-## sabaism (r2e278ee3d6ad479c9fdab9cd151acf8d)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 45.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: sabaist, sabian, sabianism, astrolatry, heliolatry, selenolatry, cosmology, astrotheology, secular, astronomical, contemplative, astrolatrous, theurgic, idolatrous, pantheistic.
-- This word is already waiting for review (r26650d2fbc03392a9cb4038593380816).
-
-## remeant (r71127d905c50207a5ecb62e1370c168b)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 46.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: meatus, permeate, impermeable, irremeable, returning, recurrent, refluent, retrograde, homing, departing, advancing, lingering, reversible.
-
-## retrocognition (rb9f7bde92df2c0ab7448ddd45905fd88)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 47.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: retrocognitive, cognition, cognitive, recognition, precognition, metacognition, clairvoyance, anamnesis, cryptomnesia, psychometry, postcognition, amnesic, forgetful, recollective, anamnesic, psychometric, clairvoyant, omniscient.
-
-## rancour (r159d7830a380fd50352c9f3c6abc4057)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 48.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: rancorous, rancorously, rancid, rancidity, rankle, resentment, bitterness, animosity, acrimony, spite, venenum, forgiving, annoyed, acrimonious, vindictive, venomous, implacable.
-
-## recrudesce (rf75acf1ad528028d3afb1648e6ee7b0c)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 49.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: recrudescence, recrudescent, crude, cruel, raw, relapse, recur, resurge, flare-up, rekindle, dormant, extinguished, healed, erupt, rage.
-
-## raiker (r22b4039bf6b75bb3f3aa4484d679255c)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 50.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: raik, raiking, rake, wayfarer, vagabond, rover, peregrinator, nomad, hodophile, housebound, homebody, stroller, rootless.
-
-## raise-velvet (r1b67653026eef2c83a0b0b2fa2d597ab)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 51.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: velvet, velvety, velveteen, raise, affected, precious, foppish, ostentatious, grandiose, genteel, rustic, unpretentious, poised, caricatured.
-
-## protodaw (rd680db8d71a8e4af9cee7677887d8616)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 52.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: daw, jackdaw, prototype, protocol, protoplasm, nincompoop, simpleton, dunce, buffoon, zany, polymath, sage, shrewd, dolt, imbecile.
-
 ## pullulate (r64dbc15186a66af94d1f6651d721ce28)
 Ready to tick.
 From `funnel/inbox/80-+-word-dump.md`, entry 53.
@@ -473,13 +376,13 @@ From `funnel/inbox/80-+-word-dump.md`, entry 105.
 - This word is already waiting for review (r5b4155e6f0049e53b5b7e8501ae2bbb5).
 
 ## sabaism (r26650d2fbc03392a9cb4038593380816)
-Ready to tick.
+**Needs fixing before it can be ticked.**
 From `funnel/inbox/80-+-word-dump.md`, entry 106.
 - Text after the versioning section was removed: "```"
+- **blocking** Already in the library as "sabaism".
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: sabaist, sabian, sabianism, astrolatry, heliolatry, selenolatry, cosmology, astrotheology, secular, astronomical, contemplative, astrolatrous, theurgic, idolatrous, pantheistic.
-- This word is already waiting for review (r2e278ee3d6ad479c9fdab9cd151acf8d).
 
 ## w word dump x 100 (rdcb1d05d8328aa62e9dd3c76f58da556)
 **Needs fixing before it can be ticked.**
