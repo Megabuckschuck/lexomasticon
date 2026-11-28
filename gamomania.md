@@ -1,121 +1,109 @@
-
----
-type: dictionary-seed
-word: gamomania
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## gamomania
-*noun* · `/ˌɡæm.oʊˈmeɪ.ni.ə/` · **9 letters** · Specialized / Psychological · Continuum Seed
+
+noun · /ˌɡæm.əˈmeɪ.ni.ə/ · 9 letters · Rare / Psychological-Historical · Continuum Seed
 
 ### etymology
-19th-century medical and literary formation from Ancient Greek *gamos* ("marriage") + combining vowel *-o-* + *mania* ("madness, obsessive enthusiasm, frenzy"). Coined in 19th-century psychiatric and satirical writing to describe an obsessive preoccupation with marrying or proposing marriage.
+Formed in the 19th century from Ancient Greek *gámos* ("marriage, wedding", derived from *gameîn* "to marry") + *-mania* ("madness, frenzy, obsessive craving", from Ancient Greek *manía* "madness, frenzy, enthusiasm", derived from *maínesthai* "to rage, be mad", root *men-* "to think, have roused mind"). Coined in nineteenth-century psychiatry and social satire to denote an obsessive desire to marry or an uncontrollable urge to make extravagant proposals of marriage.
 
 ### definitions
-1. **Elementary Definition:** An intense, obsessive desire or craze to get married.
-2. **Standard Definition:** An obsessive preoccupation with marriage or an abnormal compulsion to make marriage proposals.
-3. **Advanced Definition:** A 19th-century psychiatric and literary designation for monomaniacal fixation on matrimony, often manifesting in impulsive serial proposals or romantic idealization.
-4. **Lexomasticon Definition:** The feverish compulsion of the altar—where longing for partnership accelerates past prudence into relentless matrimonial pursuit.
+* **Elementary Definition:** An obsessive, overwhelming compulsion or craze for getting married or proposing marriage.
+* **Standard Definition:** (Rare / Historical Psychiatry) An obsessive desire or mania for marriage; an irrational compulsion to propose marriage.
+* **Advanced Definition:** A monomaniacal affective fixation centred on matrimony as an urgent compulsion, historically catalogued alongside nineteenth-century taxonomic manias and satirised in Victorian drawing-room literature.
+* **Lexomasticon Definition:** The fevered haste toward the wedding altar—where longing for union accelerates into an unbridled, obsessive compulsion.
 
 ### usage examples
-* **Historical Usage:** Victorian alienists listed **gamomania** among the social monomanias in 1850s treatises on nervous excitability.
-* **Commercial Usage:** Romantic comedies frequently mine **gamomania** for farce, following characters determined to wed before a family deadline.
-* **Academic Usage:** Literary scholars note how 19th-century comic novelists satirized **gamomania** in fortune-hunters and impulsive suitors alike.
-* **Lexomasticon Usage:** Positioned directly opposite **gamophobia**, **gamomania** anchors the ardent extreme of your G-Series matrimonial spectrum.
+* **Historical Usage:** Nineteenth-century alienists and satirical essayists listed gamomania among whimsical social manias alongside *bibliomania* and *dromomania*.
+* **Commercial Usage:** Cultural historians examining Victorian courtship novels occasionally cite gamomania to describe characters driven by frantic matchmaking impulses.
+* **Academic Usage:** Historians of psychiatry study nineteenth-century "-mania" coinages to trace how cultural anxieties around marriage and social status were medicalised.
+* **Lexomasticon Usage:** Within the continuum of matrimonial attitudes, gamomania marks frantic, compulsive pursuit adjacent to reverential *gamidolatry* and opposite *gamophobia*.
 
 ### pronunciation
-* **Phonetic:** gam-oh-MAY-nee-uh
-* **IPA:** `/ˌɡæm.oʊˈmeɪ.ni.ə/`
+* **Phonetic:** gam-uh-MAY-nee-uh
+* **IPA:** /ˌɡæm.əˈmeɪ.ni.ə/
 * **Syllables:** ga-mo-ma-ni-a (5 syllables)
-* **Primary Stress:** Third syllable (**MA**)
+* **Primary Stress:** Third syllable (MA)
 
 ### lexical family
-* **Root:** Greek *gamos* (marriage) + *mania* (obsession, frenzy)
-* **Family Group:** [[gamidolatry]], [[gamophobia]], [[monogamy]], [[bigamy]], [[mania]], [[monomania]]
-* **Related Entries:** [[matrimony]], [[betrothal]], [[infatuation]], [[obsession]], [[nuptial]]
-* **Family Theme:** Matrimonial obsession, psychological extremes, and Greek *-mania* formations.
+* **Root:** Ancient Greek *gámos* (marriage) + *manía* (madness, obsession)
+* **Family Group:** [[gamomaniac]], [[gamomaniacal]], [[gamidolatry]], [[gamophobia]], [[monogamy]], [[monomania]], [[bibliomania]]
+* **Related Entries:** [[marriage-craze]], [[compulsion]], [[matrimony]], [[obsession]], [[matchmaking]], [[gamidolatry]]
+* **Family Theme:** Obsessive desire for marriage, nineteenth-century manias, and matrimonial compulsion.
 
 ### rhyming words
-* **Exact Rhymes:** mania, monomania, kleptomania, megalomania, pyromania, Transylvania
-* **Near Rhymes:**ania, gardenia, insomnia, pneumonia
+* **Exact Rhymes:** monomania, kleptomania, megalomania, pyromania, dromomania, bibliomania, nymphomania
+* **Near Rhymes:** Romania, Tasmania, Pennsylvania, miscellanea
 
 ### synonyms
-* marriage mania, matrimonial obsession, nuptial fever, gamidolatry, spousal fixation
+marriage mania, matrimonial compulsion, wedding obsession, gamidolatry (related)
 
 ### antonyms
-* gamophobia, misogamy, celibacy, bachelorhood, aversion to marriage
+gamophobia, misogamy, anuptaphobia-antithesis, celibacy, aversion to marriage
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Ardency, Impulsiveness, Obsession, Romanticism, Zealousness
-* **Associated Archetypes:** The Suitor, The Romantic, The Zealot, The Matchmaker
+* **Associated Traits:** Obsessiveness, Compulsion, Impulsivity, Matrimonial Fixation, Fervour
+* **Associated Archetypes:** The Serial Suitor, The Frantic Matchmaker, The Wedding-Struck Romantic
 
 ### search matches
-* obsession with marriage, gamophobia opposite, rare -mania words, Victorian psychology, gamidolatry
+gamomania, obsessive desire to marry, Greek gamos mania, 19th century mania words, opposite of gamophobia
 
 ### word-game metadata
 * **Scrabble Score:** 14 points
 * **Letter Count:** 9
-* **Unique Letters:** 6 (`a, g, i, m, n, o`)
-* **Letter Breakdown:** G(1), A(2), M(2), O(1), N(1), I(1)
+* **Unique Letters:** 6 (a, g, i, m, n, o)
+* **Letter Breakdown:** A(3), M(2), G(1), O(1), N(1), I(1)
 * **Anagrams:** None (exact 9-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -- --- -- .- -. .. .-`
+--. .- -- --- -- .- -. .. .-
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 结婚狂 / 婚姻癖 (jiéhūn kuáng)
-* **Spanish (Español):** gamomanía (obsesión por el matrimonio)
-* **Hindi (हिन्दी):** विवाह-उन्माद (vivāh-unmād)
-* **Arabic (العربية):** هوس الزواج (hawas al-zawāj)
-* **French (Français):** gamomanie (manie du mariage)
-* **Bengali (বাংলা):** বিবাহ-উন্মাদনা (bibāha-unmādanā)
-* **Portuguese (Português):** gamomania (obsessão pelo casamento)
-* **Russian (Русский):** гамомания / мания женитьбы (gamomaniya)
-* **Japanese (日本語):** 結婚狂 / 結婚妄執 (kekkon-kyō)
-* **Punjabi (ਪੰਜਾਬੀ):** ਵਿਆਹ ਦਾ ਜਨੂੰਨ (vi'āha dā janūna)
-* **German (Deutsch):** Heiratswahn / Gamomanie
-* **Indonesian (Bahasa Indonesia):** gamomania (obsesi menikah)
-* **Vietnamese (Tiếng Việt):** chứng cuồng kết hôn
-* **Filipino (Tagalog):** gamomania (labis na pagkahumaling sa kasal)
-* **Farsi (فارسی):** ازدواج‌زدگی / جنون ازدواج (ezdevāj-zadegī)
-* **Tamil (தமிழ்):** திருமண வெறி (tirumaṇa veṟi)
-* **Māori (Te Reo Māori):** porangi mārena
-* **Dutch (Nederlands):** trouwlust / gamomanie
-* **Swedish (Svenska):** giftasmani / gamomani
-* **Norwegian (Norsk):** giftemani / gamomani
-* **Finnish (Suomi):** naimamania / gamomania
+* **Spanish:** gamomanía
+* **French:** gamomanie
+* **German:** Heiratsmanie
+* **Italian:** gamomania
+* **Portuguese:** gamomania
+* **Dutch:** trouwmanie
+* **Russian:** гамомания (gamomaniya)
+* **Japanese:** 結婚狂 (kekkonkyō)
+* **Mandarin Chinese:** 结婚狂 (jiéhūnkuáng)
+* **Korean:** 결혼광 (gyeolhongwang)
+* **Arabic:** هوس الزواج (hawas az-zawāj)
+* **Hindi:** विवाह-उन्माद (vivāha-unmāda)
+* **Swedish:** giftasmani
+* **Norwegian:** giftemani
+* **Danish:** giftemani
+* **Polish:** gamomania
+* **Turkish:** evlilik manisi
+* **Greek:** γαμομανία (gamomanía)
+* **Hebrew:** גמומניה (gamomanyah)
+* **Latin:** gamomania
+* **Esperanto:** geedzeco-manio
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[gamophobia]]
-* **(2)** [[misogamy]]
-* **(4)** [[ambivalence]]
-* **(7) gamomania**
-* **(9)** [[gamidolatry]]
-* **(11)** [[infatuation]]
-* **(12)** [[compulsion]]
-* **(15)** [[monomania]]
+(1) [[misogamy]]
+(2) [[gamophobia]]
+(4) [[sober-courtship]]
+(7) **gamomania**
+(9) [[compulsive-betrothal]]
+(11) [[serial-matrimony]]
+(12) [[monomaniacal-frenzy]]
+(15) [[delirious-fixation]]
 
 ### discovery value
-**Exact Psychological Polarity** — Pairs directly with **gamophobia** and **gamidolatry** in your G-Series to map the full emotional spectrum of matrimony.
-
----
+High Historical & Psychological Precision — Preserves a vivid nineteenth-century Greek compound (*gámos + manía*), completing a neat psychological triad alongside *gamidolatry* (worship of marriage) and *gamophobia* (fear of marriage).
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
