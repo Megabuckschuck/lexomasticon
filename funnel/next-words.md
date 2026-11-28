@@ -43,7 +43,7 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - gripe
 - spasm
 - tormina
-- Torment
+- torment
 - numbness
 - falling asleep
 - somnolence

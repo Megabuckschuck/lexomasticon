@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "ichor, petrify, petroleum, petrology, petroglyph, geosmin, ombrophile, pluviophile, earthy, aroma, parched, dusty, dewy, loamy, rain-drenched, verdant, primordial"
-    },
-    {
-      "code": "americanSpelling",
-      "blocking": false,
-      "detail": "odor → odour"
     }
   ]
 }

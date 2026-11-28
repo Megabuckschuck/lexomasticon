@@ -1,29 +1,5 @@
 # Funnel review: full problem list
 
-## scurryfunge (r44390d68779183c331af11a9e325e893)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 1.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: scurryfunging, scurryfunged, scurry, tidy, declutter, bustle, whirlwind, frenetic, neglect, procrastinate, straighten-up, deep-clean, sterilise, immaculate.
-
-## respair (rfbe361cef50c5a1ecd130610cf833af4)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 2.
-- Text after the versioning section was removed: "``````"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: despair, desperate, prosper, esperanto, hope, renewal, resilience, rally, rekindle, optimism, despondent, wistful, hopeful, buoyant, confident, triumphant.
-
-## komorebi (r4d0f9c38cdce14b928cde602a5943cbf)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 3.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: hidamari, shinrin-yoku, dappled, sunbeams, crepuscular-rays, canopy, chiaroscuro, pitch-dark, deep-shade, penumbral, sun-dappled, sunlit, radiant, blinding-glare.
-
 ## apricate (r99232d59338ae94a1bde87cc407a0acb)
 **Needs fixing before it can be ticked.**
 From `funnel/inbox/80-+-word-dump.md`, entry 4.
@@ -32,54 +8,6 @@ From `funnel/inbox/80-+-word-dump.md`, entry 4.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: aprication, apricus, april, bask, sunbathe, heliophile, warmth, lounge, shiver, chill, warm-up, sun-soak, swelter, scorch.
-
-## fernweh (r33a6327eb0a0d05b89a42986abcbe201)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 5.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: heimweh, hodophile, dromomania, peregrination, hodophobic, homesick, curious, wanderlust-driven, nomadic, peregrine, unmoored.
-
-## vorfreude (r56c2f5c84553dc2227457680bfe86ff0)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 6.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: freude, schadenfreude, anticipation, savouring, expectancy, eagerness, hope, dread, foreboding, expectant, buoyant, exhilarated, jubilant, ecstatic.
-
-## saudade (r3595adb81b2a05098dbf8aa2deb5535d)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 7.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: saudoso, solitary, nostalgia, longing, desiderium, melancholy, apathetic, content, wistful, nostalgic, heart-aching, inconsolable.
-
-## querencia (r2b855dd4559badc1641182f848fdd04a)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 8.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: querent, query, quest, acquire, require, sanctuary, haven, rootedness, topophilia, homing, asylum, exiled, uprooted, sheltered, rooted, fortified, sovereign, unassailable.
-
-## meraki (r3f2f537a25a1e98834d401a72371d364)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 9.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: meraklis, meraklidiko, craftsmanship, devotion, con-amore, soulfulness, artistry, care, negligent, perfunctory, conscientious, devoted, inspired, virtuosic, transcendent.
-
-## hiraeth (r0a7db7fbdc7ba057881297087711e4b1)
-Ready to tick.
-From `funnel/inbox/80-+-word-dump.md`, entry 10.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: hiraethus, hir, homesickness, nostalgia, desiderium, heimweh, indifferent, settled, wistful, homesick, inconsolable, exiled-in-spirit.
 
 ## psithurism (r1bdba515f339a49ada54bf9fde17e3e9)
 **Needs fixing before it can be ticked.**
@@ -444,7 +372,6 @@ From `funnel/inbox/80-+-word-dump.md`, entry 55.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: ichor, petrify, petroleum, petrology, petroglyph, geosmin, ombrophile, pluviophile, earthy, aroma, parched, dusty, dewy, loamy, rain-drenched, verdant, primordial.
-- American spelling: odor → odour.
 
 ## pantisocrat (rbe1bfd4d5e697a5c64596e1c106fa10a)
 Ready to tick.
