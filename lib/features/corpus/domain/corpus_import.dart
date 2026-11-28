@@ -49,6 +49,12 @@ final RegExp kEntryLabel = RegExp(
 
 final RegExp _heading = RegExp(r'^(#{1,6})\s+\S');
 
+/// A line of a grouped word list: heading, bullet, numbered item, rule, code
+/// fence or blank.
+final RegExp _listLine = RegExp(
+  r'^\s*(?:#{1,6}\s|[*+-]\s|\d+\.\s|```|---\s*$|$)',
+);
+
 /// Splits a file holding several entries into one source per entry. Two
 /// layouts are recognised:
 /// - entries each opened by front matter with a `type:` key (checked first:
@@ -86,11 +92,16 @@ List<String> splitBulkFile(String source) {
     if (starts.length < 2) {
       continue;
     }
-    final String leadIn = lines.sublist(0, starts.first).join('\n');
-    if (kEntryLabel.hasMatch(leadIn)) {
+    final List<String> lead = lines.sublist(0, starts.first);
+    if (kEntryLabel.hasMatch(lead.join('\n'))) {
       continue;
     }
-    final bool intro = lines.sublist(0, starts.first).any(_heading.hasMatch);
+    final bool intro = lead.any(_heading.hasMatch);
+    // Only a word list is dropped; a headed intro holding prose (notes,
+    // provenance) keeps the file whole rather than lose it.
+    if (intro && !lead.every(_listLine.hasMatch)) {
+      continue;
+    }
     final List<String> pieces = _chunks(
       intro ? lines.sublist(starts.first) : lines,
       <int>[for (final int s in starts) intro ? s - starts.first : s],

@@ -70,9 +70,29 @@ void main() {
       expect(parts.join(), isNot(contains('Phobias')));
     });
 
+    test('the client\'s intro word list is dropped, both entries kept', () {
+      final List<String> parts = splitBulkFile(
+        File('test/fixtures/corpus/intro-word-list-bulk.md').readAsStringSync(),
+      );
+      expect(parts, hasLength(2));
+      expect(parts[0], startsWith('## scurryfunge'));
+      expect(parts[1], startsWith('## respair'));
+      expect(parts.join(), isNot(contains('Specialists, Collectors')));
+    });
+
     test('a lead-in that is itself an entry is never dropped', () {
+      // List-shaped lead-in (so only the entry check can keep it) above
+      // entries with bold labels (so no ### level splits first).
+      String bold(String w) => '## $w\n**Etymology**\nFrom test.\n';
       final String bulk =
-          '# zeta\n### etymology\nFrom test.\n'
+          '### zeta\n#### etymology\n- From test.\n${bold('alpha')}'
+          '${bold('beta')}';
+      expect(splitBulkFile(bulk), <String>[bulk]);
+    });
+
+    test('a headed intro holding notes keeps the file whole', () {
+      final String bulk =
+          '### Import notes\nimportant provenance\n'
           '${_entry('alpha')}\n${_entry('beta')}';
       expect(splitBulkFile(bulk), <String>[bulk]);
     });
