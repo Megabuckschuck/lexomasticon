@@ -1,86 +1,109 @@
-
 ## interpretation
 
-*interpretation (noun), plural: interpretations* • **14 Letters • Abstract Noun • Lexomasticon Continuum Seed: Cognition**
+noun · /ɪnˌtɜː.prɪˈteɪ.ʃən/ · 14 letters · Formal / Hermeneutic-Legal · Continuum Seed
 
 ### etymology
-From Old French *interpretation*, from Latin *interpretationem* ("explanation, exposition"), a noun of action from the past-participle stem of *interpretari* ("to explain, expound, understand"), from *interpres* ("an agent, translator, go-between"). It marks the bridge between an encoded transmission and the receiver's conceptual framework.
+Entered Middle English in the late 14th century via Old French *interpretacion* from Latin *interpretātiō* ("explanation, exposition, translation, mediation"), derived from *interpretārī* ("to explain, expound, translate, negotiate", from *interpres* "agent, broker, negotiator, explainer, translator", formed from *inter-* "between" + *-pres*, likely from *pretium* "price, value" or a root meaning "to spread/make known", cognate with *interpret* and *price*). Anchors jurisprudence (statutory interpretation), philosophy (*hermeneutics*), music, and diplomacy as the vital act of bridging sign and meaning.
 
 ### definitions
-1. Elementary Definition: Explaining or understanding the meaning of something in your own way.
-2. Standard Definition: The action of explaining the meaning of something; a stylistic representation or creative rendering of a creative work or dramatic role.
-3. Advanced Definition: The hermeneutic process by which an intelligent agent decodes, contextualizes, and attributes specific meaning to a semiotic construct, text, or dataset.
-4. Lexomasticon Definition: A subjective cognitive matrix applied to objective reality, transforming raw observation into structured significance by filtering signals through past paradigms.
+* **Elementary Definition:** The action of explaining the meaning of something—such as a text, law, dream, work of art, or foreign language—or a performer's personal way of playing music or acting a role.
+* **Standard Definition:** The action of explaining the meaning of something; an explanation or way of explaining; a stylistic representation of a creative work or dramatic role.
+* **Advanced Definition:** The structured cognitive, hermeneutic, or juridical process of assigning coherent semantic significance to ambiguous signs, statutory texts, empirical data, or artistic scores within a contextual framework.
+* **Lexomasticon Definition:** The lantern carried across the bridge between sign and sense—translating silent symbols into living comprehension.
 
 ### usage examples
-* **Historical Usage**: The Protestant Reformation was fundamentally ignited by disputes over the personal interpretation of scriptural texts.
-* **Commercial Usage**: Business intelligence analysts adjusted their data visualization models to avoid an incorrect interpretation of the market crash.
-* **Academic Usage**: Literary scholars employed postmodern critical frameworks to deconstruct the traditional interpretation of the text.
-* **Lexomasticon Usage**: Interpretation reveals that reality is not merely observed, but actively composed by the mind that decodes it.
+* **Historical Usage:** Classical jurists and medieval scriptural scholars developed systematic canons of textual interpretation to reconcile apparent contradictions across authoritative texts.
+* **Commercial Usage:** High Court judges apply strict statutory interpretation principles to determine parliamentary intent behind ambiguous legislative clauses.
+* **Academic Usage:** Philosophical hermeneutics—from Friedrich Schleiermacher to Hans-Georg Gadamer—examines how historical horizon shapes every act of human interpretation.
+* **Lexomasticon Usage:** Within the continuum of meaning and comprehension, interpretation serves as the active mediating craft linking raw *evidence* to settled *knowledge*.
 
 ### pronunciation
-*Phonetic: in-tur-prih-TAY-shun • IPA: /ɪnˌtɜːr.prɪˈteɪ.ʃən/ • Syllables: in • ter • pre • ta • tion • Primary Stress: tay*
+* **Phonetic:** in-tur-pri-TAY-shuhn
+* **IPA:** /ɪnˌtɜː.prɪˈteɪ.ʃən/
+* **Syllables:** in-ter-pre-ta-tion (5 syllables)
+* **Primary Stress:** Fourth syllable (TAY)
 
 ### lexical family
-* **Root**: Latin interpres ("negotiator, translator, go-between")
-* **Related Entries**: [[Hermeneutics]] • [[Cognition]] • [[Perception]] • [[Semiotics]] • [[Translation]] • [[Analysis]]
-* **Family Theme**: Mind • Structure • Meaning
+* **Root:** Latin *inter-* (between) + *pretium* (price, value) → *interpres* (mediator, explainer) + *-ātiō*
+* **Family Group:** [[interpret]], [[interpretative]], [[interpretive]], [[interpreter]], [[misinterpretation]], [[reinterpretation]]
+* **Related Entries:** [[hermeneutics]], [[exegesis]], [[construction]], [[translation]], [[elucidation]], [[chuchotage]]
+* **Family Theme:** Explaining meaning, mediation between signs and understanding, and hermeneutics.
 
 ### rhyming words
-* segmentation • implementation • experimentation • documentation • visualization
+* **Exact Rhymes:** presentation, representation, hesitation, meditation, agitation,itation,itation, reputation
+* **Near Rhymes:** sensation, vibration, translation, elevation
 
 ### synonyms
-* translation • decoding • explanation • exposition • reading • analysis • exegesis
+explanation, elucidation, exegesis, reading, construction, rendering, analysis, translation
 
 ### antonyms
-* literalism • misinterpretation • obfuscation • incomprehension • raw data
+obscuration, obfuscation, literalism (uninterpreted), bewilderment, misreading, distortion
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Analytical Insight • Perspective • Nuance • Critical Thinking • Empathy • Intuition
-* **Associated Archetypes**: Scholar • Translator • Critic • Sage
+* **Associated Traits:** Discernment, Mediation, Hermeneutic Depth, Nuance, Clarity
+* **Associated Archetypes:** The Hermeneut, The Jurist, The Concert Virtuoso, The Translator
 
 ### search matches
-* hermeneutic framework • semantic decoding • qualitative data analysis • literary criticism • perceptual mapping • cognitive bias filter
+interpretation, action of explaining meaning of something, statutory interpretation law, Latin interpres negotiator etymology
 
 ### word-game metadata
-* Scrabble Score: 16 • Letter Count: 14 • Unique Letters: 8 • Letter Breakdown: A×1 • E×2 • I×2 • N×2 • O×1 • P×1 • R×2 • T×3 • Anagrams: None identified
+* **Scrabble Score:** 16 points
+* **Letter Count:** 14
+* **Unique Letters:** 8 (a, e, i, n, o, p, r, t)
+* **Letter Breakdown:** T(3), I(3), N(2), E(2), R(2), P(1), A(1), O(1)
+* **Anagrams:** None (exact 14-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-I N T E R P R E T A T I O N
-.. -. - . .-. .--. .-. . - .- - .. --- -.
-
+.. -. - . .-. .--. .-. . - .- - .. --- -.
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 解释 / 翻译  
-Spanish • interpretación  
-Hindi • व्याख्या / अर्थ  
-Arabic • تفسير / ترجمة  
-French • interprétation  
-Bengali • ব্যাখ্যা  
-Portuguese • interpretação  
-Russian • интерпретация / толкование  
-Japanese • 解釈 / 通訳  
-Punjabi • ਵਿਆਖਿਆ  
-German • Interpretation / Auslegung  
-Indonesian • interpretasi / penafsiran  
-Vietnamese • sự giải thích / sự thông dịch  
-Filipino • interpretasyon / pagpapakahulugan  
-Farsi • تفسیر / تعبیر  
-Tamil • விளக்கம் / வியாக்கியானம்  
-Māori • whakamāoritanga  
-Dutch • interpretatie  
-Swedish • tolkning  
-Norwegian • tolkning  
-Finnish • tulkinta
-
+* **Spanish:** interpretación
+* **French:** interprétation
+* **German:** Interpretation / Auslegung
+* **Italian:** interpretazione
+* **Portuguese:** interpretação
+* **Dutch:** interpretatie
+* **Russian:** интерпретация / толкование (interpretsiya / tolkovaniye)
+* **Japanese:** 解釈 (kaishaku)
+* **Mandarin Chinese:** 解释 / 诠释 (jiěshì / quánshì)
+* **Korean:** 해석 (haeseok)
+* **Arabic:** تفسير (tafsīr)
+* **Hindi:** व्याख्या (vyākhyā)
+* **Swedish:** tolkning
+* **Norwegian:** tolkning
+* **Danish:** fortolkning
+* **Polish:** interpretacja
+* **Turkish:** yorumlama
+* **Greek:** ερμηνεία (ermineía)
+* **Hebrew:** פרשנות (parshanut)
+* **Latin:** interpretatio
+* **Esperanto:** interpretado
 </details>
 
-### lexomasti
+### lexomasticon continuum
+(1) [[inscrutable-cipher]]
+(2) [[literal-transcription]]
+(4) [[paraphrase]]
+(7) **interpretation**
+(9) [[exegesis]]
+(11) [[hermeneutic-synthesis]]
+(12) [[authoritative-construction]]
+(15) [[complete-illumination]]
+
+### discovery value
+High Philosophical & Juridical Precision — Uncovers the marketplace mediator (*inter-pres*, the broker standing between two parties to establish fair value) inside every act of literary, musical, and legal interpretation.
+
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** I-Series
+* **Revision State:** Dense Obsidian Unified Format
