@@ -48,7 +48,7 @@ idle, lounge, loaf, shirk, laze, rest, luxuriate
 * **Associated Archetypes:** The Ploughman, The Craftsman, The Tireless Toiler
 
 ### search matches
-swink, to toil or labor hard, Chaucer swink verb, Old English swincan, archaic synonym for toil
+swink, to toil or labour hard, Chaucer swink verb, Old English swincan, archaic synonym for toil
 
 ### word-game metadata
 * **Scrabble Score:** 12 points

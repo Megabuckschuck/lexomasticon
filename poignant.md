@@ -13,7 +13,7 @@ date: 2026-11-16
 *poignant (adjective) • /ˈpɔɪn.jənt/* • **8 Letters • Affective & Aesthetic Adjective • Lexomasticon Continuum Seed: Keen Emotional Resonance & Bittersweet Acuity**
 
 ### etymology
-Derived via Old French *poignant* ("pricking, stinging, sharp, piercing"), present participle of *poindre* ("to prick, sting, pierce"), tracing back to Latin *pungere* ("to prick, pierce, sting"). Originally describing physically sharp weapons or pungent flavors in the fourteenth century, it evolved to capture an acute, piercing emotional sadness or bittersweet tenderness that strikes straight to the heart without overwhelming the mind. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive affective resonance, bittersweet memory, and emotional poignancy.
+Derived via Old French *poignant* ("pricking, stinging, sharp, piercing"), present participle of *poindre* ("to prick, sting, pierce"), tracing back to Latin *pungere* ("to prick, pierce, sting"). Originally describing physically sharp weapons or pungent flavours in the fourteenth century, it evolved to capture an acute, piercing emotional sadness or bittersweet tenderness that strikes straight to the heart without overwhelming the mind. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive affective resonance, bittersweet memory, and emotional poignancy.
 
 ### definitions
 1. Elementary Definition: *poignant* — Deeply touching or sad in a quiet, bittersweet way that stays in your heart.
@@ -23,8 +23,8 @@ Derived via Old French *poignant* ("pricking, stinging, sharp, piercing"), prese
 
 ### usage examples
 * **Historical Usage**: Wartime letters sent home from distant fronts remain among the most *poignant* firsthand records of ordinary human endurance.
-* **Commercial Usage**: The documentary closed with a *poignant* acoustic piano theme that left the theater audience sitting in quiet reflection.
-* **Academic Usage**: Literary critics analyze *poignant* imagery in elegiac poetry to understand how restraint intensifies emotional impact.
+* **Commercial Usage**: The documentary closed with a *poignant* acoustic piano theme that left the theatre audience sitting in quiet reflection.
+* **Academic Usage**: Literary critics analyse *poignant* imagery in elegiac poetry to understand how restraint intensifies emotional impact.
 * **Lexomasticon Usage**: The affective index positions *poignant* as the central anchor balancing tender nostalgia against acute grief.
 
 ### pronunciation
@@ -50,7 +50,7 @@ Derived via Old French *poignant* ("pricking, stinging, sharp, piercing"), prese
 
 ### human quality mapping
 * **Associated Traits**: Emotional Depth • Quiet Empathy • Bittersweet Reflection • Aesthetic Sensitivity • Tender Grace
-* **Associated Archetypes**: The Elegist • The Chronicler • The Witness • The Reminiscing Traveler
+* **Associated Archetypes**: The Elegist • The Chronicler • The Witness • The Reminiscing Traveller
 
 ### search matches
 * poignant definition and pronunciation • poignant meaning bittersweet • how to use poignant in a sentence • etymology of poignant • synonyms for poignant • poignant vs melancholic

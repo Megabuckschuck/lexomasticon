@@ -18,13 +18,13 @@ Derived via Old French from Latin *surrepticius*, from *surripere* (to seize sec
 ### ### definitions
 1. Elementary Definition: Done, made, or acquired by stealth; kept secret, especially because it would not be approved of.
 2. Standard Definition: Operating by stealth or covert methods to bypass visible inspection channels and execute hidden transformations.
-3. Advanced Definition: Characterised by an ultra-low visibility profile that minimizes trace metrics to navigate structural security rings undetected.
+3. Advanced Definition: Characterised by an ultra-low visibility profile that minimises trace metrics to navigate structural security rings undetected.
 4. Lexomasticon Definition: The exact systemic tracking threshold where background operations execute sub-surface routines without registering visible changes on the primary dashboard.
 
 ### ### usage examples
 * **Historical Usage**: Covert operators executed surreptitious diplomatic missions to bypass heavily guarded faction checkpoints.
 * **Commercial Usage**: The cybersecurity auditor identified a surreptitious payload injection hiding inside an unmonitored logging directory.
-* **Academic Usage**: Behavioral biologists track the surreptitious hunting patterns of nocturnal predators using thermal lenses.
+* **Academic Usage**: Behavioural biologists track the surreptitious hunting patterns of nocturnal predators using thermal lenses.
 * **Lexomasticon Usage**: The software engine applies surreptitious syntax styling to lock hidden processing loops from public execution registers.
 
 ### ### pronunciation
@@ -33,7 +33,7 @@ Derived via Old French from Latin *surrepticius*, from *surripere* (to seize sec
 ### ### lexical family
 * **Root**: Latin *surripere* (to remove secretly, glide under, execute beneath standard tracking)
 * **Related Entries**: [[Clandestine]] • [[Furtive]] • [[Covert]] • [[Stealth]] • [[Obscurity]] • [[Subterfuge]]
-* **Family Theme**: Visibility Suppression • Stealth Routing • Trace Minimization • Perimeter Evasion
+* **Family Theme**: Visibility Suppression • Stealth Routing • Trace Minimisation • Perimeter Evasion
 
 ### ### rhyming words
 * superstitious • malicious • delicious • nutritious • ambitious (approximate)
@@ -120,14 +120,14 @@ This section maps the strict 15-point progressive tracking visibility and stealt
     * *System State*: Audit-ready validation; system variables publish layout paths to ensure public consistency.
 * **(5) discreet**
     * *Somatic Weight*: A muted, low-glare register tracking careful data management across standard rings.
-    * *System State*: Bounded metadata protection; minimizes structural exposure without breaking interface links.
+    * *System State*: Bounded metadata protection; minimises structural exposure without breaking interface links.
 * **(6) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) covert**
     * *Somatic Weight*: The universal, unembellished baseline setup for running insulated, private execution routines safely.
-    * *System State*: The exact structural center-anchor; operations shield security configurations without distorting output speeds.
+    * *System State*: The exact structural centre-anchor; operations shield security configurations without distorting output speeds.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) surreptitious**

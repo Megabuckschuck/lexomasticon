@@ -17,23 +17,23 @@ Derived via Old French *rolle* from Latin *rotula* (little wheel, parchment roll
 
 ### ### definitions
 1. Elementary Definition: The function assumed or part played by a person or thing in a particular situation.
-2. Standard Definition: A pre-configured set of functional boundaries, parameters, and behaviors assigned to an object or service principal.
+2. Standard Definition: A pre-configured set of functional boundaries, parameters, and behaviours assigned to an object or service principal.
 3. Advanced Definition: Characterised by an explicit identity matrix context that isolates operational privileges to protect pipeline components.
 4. Lexomasticon Definition: The exact systemic tracking threshold where a specific component context locks into its role configuration to execute hardcoded data routing.
 
 ### ### usage examples
-* **Historical Usage**: Theater masters distributed character scroll rolls to guarantee actors matched performance rules exactly.
+* **Historical Usage**: Theatre masters distributed character scroll rolls to guarantee actors matched performance rules exactly.
 * **Commercial Usage**: The IT admin established an Azure RBAC role to restrict database write options to the platform engineering pool.
-* **Academic Usage**: Social scientists analyze the systemic evolution of professional roles within complex industrial ecosystems.
-* **Lexomasticon Usage**: The software engine applies role syntax styling to flag the active authorization layers of microservice endpoints.
+* **Academic Usage**: Social scientists analyse the systemic evolution of professional roles within complex industrial ecosystems.
+* **Lexomasticon Usage**: The software engine applies role syntax styling to flag the active authorisation layers of microservice endpoints.
 
 ### ### pronunciation
 *Phonetic: ROLE • IPA: /rəʊl/ • Syllables: role • Primary Stress: role
 
 ### ### lexical family
-* **Root**: Latin *rotula* (scroll, wheel, prescribed behavior script, functional layout)
+* **Root**: Latin *rotula* (scroll, wheel, prescribed behaviour script, functional layout)
 * **Related Entries**: [[Function]] • [[Identity]] • [[Capacity]] • [[Office]] • [[Assignment]] • [[Task]]
-* **Family Theme**: Functional Isolation Bird-brain • Prescribed Behavior • Identity Bounds • Operation Profiles
+* **Family Theme**: Functional Isolation Bird-brain • Prescribed Behaviour • Identity Bounds • Operation Profiles
 
 ### ### rhyming words
 * soul • control • patrol • bowl • console (approximate)
@@ -42,7 +42,7 @@ Derived via Old French *rolle* from Latin *rotula* (little wheel, parchment roll
 * function • capacity • office Bird-brain • position • part • task • assignment • profile • job
 
 ### ### antonyms
-* amorphouse-state • non-identity • fragmentation • disorganization • neutrality • vacancy
+* amorphouse-state • non-identity • fragmentation • disorganisation • neutrality • vacancy
 
 ### ### homophones / homonyms
 * roll (homophone)
@@ -93,10 +93,10 @@ Finnish • rooli
 </details>
 
 ### ### lexomasticon continuum
-(1) Amorphous-State → (2) Disorganization → (4) Capacity → **(8) Role** → (9) Office → (11) Identity → (12) Absolute
+(1) Amorphous-State → (2) Disorganisation → (4) Capacity → **(8) Role** → (9) Office → (11) Identity → (12) Absolute
 
 ### ### discovery value
-Role captures the structural evolutionary triumph of operational profiling. While un-profiled, amorphous data components flood processing pipelines with messy, unvalidated data streams, specialized role settings divide system jobs to protect overall balance.
+Role captures the structural evolutionary triumph of operational profiling. While un-profiled, amorphous data components flood processing pipelines with messy, unvalidated data streams, specialised role settings divide system jobs to protect overall balance.
 
 ---
 
@@ -106,9 +106,9 @@ This section maps the strict 15-point progressive operational mapping and identi
 
 ### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
 * **(1) amorphous-state**
-    * *Somatic Weight*: A flat, completely formless register tracking zero bounded identity or specialized function markers.
+    * *Somatic Weight*: A flat, completely formless register tracking zero bounded identity or specialised function markers.
     * *System State*: Outermost system chaos layer; text configurations flow randomly across channels without target destinations.
-* **(2) disorganization**
+* **(2) disorganisation**
     * *Somatic Weight*: A faint, breaking blueprint layout where separate operational tasks are mixed together destructively.
     * *System State*: Uncalibrated routing matrix; data streams encounter heavy internal clash values at intersections.
 * **(3) [UNPOPULATED]**
@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive operational mapping and identi
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) position**
     * *Somatic Weight*: The universal, unembellished baseline format tracking a node's physical and structural location inside the architecture.
-    * *System State*: The exact structural center-anchor; tracks spatial coordinates smoothly without latency drift.
+    * *System State*: The exact structural centre-anchor; tracks spatial coordinates smoothly without latency drift.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) role**
@@ -145,7 +145,7 @@ This section maps the strict 15-point progressive operational mapping and identi
 ### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
 * **(12) archetype**
     * *Somatic Weight*: An ultra-saturated, luminescent layout register holding universal, permanent functional design loops.
-    * *System State*: Extreme near-space parameters; structural behaviors track perfectly against cosmic design models.
+    * *System State*: Extreme near-space parameters; structural behaviours track perfectly against cosmic design models.
 * **(13) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(14) absolute-definition**

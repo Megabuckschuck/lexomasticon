@@ -18,12 +18,12 @@ Derived from the Latin *saxum* ("rock, stone") combined with *cavus* ("hollow, e
 ### definitions
 1. Elementary Definition: Having the ability to bore into, hollow out, or live inside holes in stone or rock.
 2. Standard Definition: Pertaining to organisms or physical forces that actively excavate, bore through, or perforate solid rock formations.
-3. Advanced Definition: Characterised by a specialized biological or mechanical capacity to compromise and penetrate high-density mineral structures through sustained, localized abrasion or chemical dissolution.
+3. Advanced Definition: Characterised by a specialised biological or mechanical capacity to compromise and penetrate high-density mineral structures through sustained, localised abrasion or chemical dissolution.
 4. Lexomasticon Definition: A state of progressive structural degradation where mineral-dense barriers are systematically hollowed along an internal vector, converting solid structural foundations into porous, honeycombed cavities.
 
 ### usage examples
 * **Historical Usage**: Victorian naturalists documented how saxicavous molluscs could systematically undermine coastal limestone breakwaters over decades.
-* **Commercial Usage**: The drilling engineering team analyzed the saxicavous properties of the new diamond-tipped subterranean tunneling bits.
+* **Commercial Usage**: The drilling engineering team analysed the saxicavous properties of the new diamond-tipped subterranean tunneling bits.
 * **Academic Usage**: Geomorphologists attribute the unique micro-cavern networks along the shoreline to the persistent action of saxicavous organisms.
 * **Lexomasticon Usage**: The software layout maps a user's persistent, deep-dive search queries as a saxicavous process boring directly into the core database index.
 
@@ -96,7 +96,7 @@ Finnish • kivenporaava
 (1) Skimming → (2) Scratching → (4) Boring → **(7) Saxicavous** → (9) Excavating → (11) Tunneling → (12) Coring
 
 ### discovery value
-Saxicavous captures the profound philosophical truth of soft systems overcoming absolute hard limits. While violent energy shatters stone instantaneously with massive kinetic waste, the saxicavous instinct relies on localized, uninterrupted concentration to systematically occupy and reshape hostile, dense, and unyielding material from the inside out.
+Saxicavous captures the profound philosophical truth of soft systems overcoming absolute hard limits. While violent energy shatters stone instantaneously with massive kinetic waste, the saxicavous instinct relies on localised, uninterrupted concentration to systematically occupy and reshape hostile, dense, and unyielding material from the inside out.
 
 ---
 
@@ -114,7 +114,7 @@ This section maps the strict 15-point progressive material penetration and struc
 *   **(3) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 
-### LOW-MIDDLE TIER: LOCALIZED ENGAGEMENT (VALUES 4 – 6)
+### LOW-MIDDLE TIER: LOCALISED ENGAGEMENT (VALUES 4 – 6)
 *   **(4) boring**
     *   *Somatic Weight:* Rotational or mechanical point-pressure driving a narrow shaft vertically into a material.
     *   *System State:* Initial geometric breach; creates clear entry pathways but leaves the broader surrounding volume structurally solid.
@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive material penetration and struc
 ### BASELINE ANCHOR: THE MINERAL HORIZON (VALUE 7)
 *   **(7) saxicavous**
     *   *Somatic Weight:* Relentless, chemical-mechanical biological hollowing targeted exclusively inside high-density mineral structures.
-    *   *System State:* The absolute center-weight anchor of the matrix; represents structural re-purposing of stone to create perfectly fitted, internal shelter matrices without total structural collapse.
+    *   *System State:* The absolute centre-weight anchor of the matrix; represents structural re-purposing of stone to create perfectly fitted, internal shelter matrices without total structural collapse.
 
 ### HIGH-MIDDLE TIER: VOLUMETRIC EXTENSION (VALUES 8 – 11)
 *   **(8) [UNPOPULATED]**
@@ -143,7 +143,7 @@ This section maps the strict 15-point progressive material penetration and struc
 
 ### HIGH TIER: MAXIMUM HOLLOWING & DISINTEGRATION (VALUES 12 – 15)
 *   **(12) coring**
-    *   *Somatic Weight:* Extracting a complete, solid cylinder right from the absolute center-axis of a structural anchor block.
+    *   *Somatic Weight:* Extracting a complete, solid cylinder right from the absolute centre-axis of a structural anchor block.
     *   *System State:* Diagnostic material testing; extracts raw structural data while leaving the source perimeter in a highly vulnerable, open state.
 *   **(13) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
@@ -152,7 +152,7 @@ This section maps the strict 15-point progressive material penetration and struc
     *   *System State:* Critical structural crisis state; material maintains its external outline appearance but possesses near-zero structural load bearing capacity.
 *   **(15) inanitioning**
     *   *Somatic Weight:* The absolute maximum limit of the excavation axis; total internal extraction causing the absolute collapse, implosion, and voiding of the matrix.
-    *   *System State:* Complete physical erasure; structural mass collapses into its own hollow center, converting mineral architecture into uncompressed debris.
+    *   *System State:* Complete physical erasure; structural mass collapses into its own hollow centre, converting mineral architecture into uncompressed debris.
 
 ---
 ### versioning

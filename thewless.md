@@ -48,7 +48,7 @@ sinewy, vigorous, stalwart, doughty, resolute, mettlesome, brawny
 * **Associated Archetypes:** The Faint-Hearted Bystander, The Wilting Spirit, The Spineless Clerk
 
 ### search matches
-thewless, lacking physical mental moral vigor, weak spiritless timid, Old English theaw sinew, Robert Burns Scots adjective
+thewless, lacking physical mental moral vigour, weak spiritless timid, Old English theaw sinew, Robert Burns Scots adjective
 
 ### word-game metadata
 * **Scrabble Score:** 11 points

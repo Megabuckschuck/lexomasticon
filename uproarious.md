@@ -10,10 +10,10 @@ date: 2026-11-16
 
 ## uproarious
 
-*uproarious (adjective) • /ʌpˈrɔːr.i.əs/* • **10 Letters • Comedic & Acoustic Adjective • Lexomasticon Continuum Seed: Boisterous Clamor & Riotous Laughter**
+*uproarious (adjective) • /ʌpˈrɔːr.i.əs/* • **10 Letters • Comedic & Acoustic Adjective • Lexomasticon Continuum Seed: Boisterous Clamour & Riotous Laughter**
 
 ### etymology
-Formed in the early nineteenth century (circa 1819) by attaching the adjectival suffix *-ious* to *uproar* (borrowed in the sixteenth century from Middle Dutch *uproer*, "tumult, insurrection, commotion," compounding *up*, "up" + *roer*, "motion, stirring"—influenced in English spelling by folk association with *roar*). Originally describing noisy public tumult or rowdy confusion, it rapidly expanded to characterize comedy, celebrations, or laughter so wildly funny and boisterous that an entire room erupts in roaring applause and merriment. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive collective clamor, boisterous revelry, and roaring comedic release.
+Formed in the early nineteenth century (circa 1819) by attaching the adjectival suffix *-ious* to *uproar* (borrowed in the sixteenth century from Middle Dutch *uproer*, "tumult, insurrection, commotion," compounding *up*, "up" + *roer*, "motion, stirring"—influenced in English spelling by folk association with *roar*). Originally describing noisy public tumult or rowdy confusion, it rapidly expanded to characterise comedy, celebrations, or laughter so wildly funny and boisterous that an entire room erupts in roaring applause and merriment. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive collective clamour, boisterous revelry, and roaring comedic release.
 
 ### definitions
 1. Elementary Definition: *uproarious* — Very loud, wild, and full of roaring laughter or noisy excitement.
@@ -24,8 +24,8 @@ Formed in the early nineteenth century (circa 1819) by attaching the adjectival 
 ### usage examples
 * **Historical Usage**: Victorian music-hall comedians judged a new routine's success by whether the gallery erupted into *uproarious* cheers and foot-stomping.
 * **Commercial Usage**: The ensemble farce drew *uproarious* laughter from opening night audiences from the first slammed door to the final curtain.
-* **Academic Usage**: Acoustic anthropologists measure *uproarious* crowd responses to study how vocal contagion synchronizes laughter across large theaters.
-* **Lexomasticon Usage**: The affective index positions *uproarious* at the center of the 15-point acoustic revelry and boisterous humor continuum.
+* **Academic Usage**: Acoustic anthropologists measure *uproarious* crowd responses to study how vocal contagion synchronises laughter across large theatres.
+* **Lexomasticon Usage**: The affective index positions *uproarious* at the centre of the 15-point acoustic revelry and boisterous humour continuum.
 
 ### pronunciation
 *Phonetic: up-ROR-ee-uhs • IPA: /ʌpˈrɔːr.i.əs/ • Syllables: up • roar • i • ous • Primary Stress: roar*
@@ -34,7 +34,7 @@ Formed in the early nineteenth century (circa 1819) by attaching the adjectival 
 * **Root**: Middle Dutch *up* ("up") + *roer* ("motion, stirring") → English *uproar*
 * **Family Group**: [[Uproar]] • [[Uproarious]] • [[Uproariously]] • [[Uproariousness]]
 * **Related Entries**: [[Hushed]] • [[Chuckling]] • [[Boisterous]] • [[Uproarious]] • [[Riotous]] • [[Tumultuous]] • [[Pandemonium]]
-* **Family Theme**: Boisterous Clamor • Roaring Laughter • Collective Revelry • Acoustic Effervescence
+* **Family Theme**: Boisterous Clamour • Roaring Laughter • Collective Revelry • Acoustic Effervescence
 
 ### rhyming words
 * glorious • notorious • victorious • censorious • laborious
@@ -49,7 +49,7 @@ Formed in the early nineteenth century (circa 1819) by attaching the adjectival 
 * No direct English homophones identified • No direct homonyms identified
 
 ### human quality mapping
-* **Associated Traits**: Uninhibited Energy • Boisterous Joy • Crowd Magnetism • Roaring Good Humor • Exhilaration
+* **Associated Traits**: Uninhibited Energy • Boisterous Joy • Crowd Magnetism • Roaring Good Humour • Exhilaration
 * **Associated Archetypes**: The Reveler • The Farceur • The Crowd-Pleaser • The Master of Revels
 
 ### search matches

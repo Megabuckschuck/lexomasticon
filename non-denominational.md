@@ -23,7 +23,7 @@ Compounded in modern English (attested mid-19th century) from the negative prefi
 
 ### usage examples
 * **Historical Usage**: Nineteenth-century universities and chapels adopted non-denominational charters to welcome students across rival Protestant and Catholic traditions.
-* **Commercial Usage**: Airport meditation rooms and hospital chapels maintain non-denominational architecture to serve travelers and patients of every faith.
+* **Commercial Usage**: Airport meditation rooms and hospital chapels maintain non-denominational architecture to serve travellers and patients of every faith.
 * **Academic Usage**: Sociologists of religion track the rapid twenty-first-century growth of independent non-denominational congregations alongside declining mainline affiliations.
 * **Lexomasticon Usage**: Non-denominational anchors the trans-sectarian openness and inclusive-commons cluster within the Lexomasticon corpus.
 
@@ -127,14 +127,14 @@ This section maps the strict 15-point progressive trans-sectarian openness and i
 ### BASELINE ANCHOR: UNLABELED HOSPITALITY (VALUE 7)
 * **(7) non-denominational**
   * *Somatic Weight*: The universal, standard baseline configuration for institutional openness free from sectarian label restrictions.
-  * *System State*: The absolute center-weight anchor of the matrix; state where shared space welcomes participants without denominational prerequisites.
+  * *System State*: The absolute centre-weight anchor of the matrix; state where shared space welcomes participants without denominational prerequisites.
 
 ### HIGH-MIDDLE TIER: ACTIVE BRIDGE-BUILDING (VALUES 8 – 11)
 * **(8) [UNPOPULATED]**
   * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(9) ecumenical**
   * *Somatic Weight*: A collaborative, unifying spirit seeking visible fellowship across distinct traditions.
-  * *System State*: Cross-domain bridge protocol; distinct branches synchronize around shared core principles.
+  * *System State*: Cross-domain bridge protocol; distinct branches synchronise around shared core principles.
 * **(10) [UNPOPULATED]**
   * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) interfaith**

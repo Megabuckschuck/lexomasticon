@@ -23,7 +23,7 @@ Derived via Anglo-Norman *memorie* and Old French *memoire* from Latin *memoria*
 
 ### usage examples
 * **Historical Usage**: Classical rhetoricians cultivated the *ars memoriae*—the art of memory—by mapping complex speeches onto imagined architectural memory palaces.
-* **Commercial Usage**: High-bandwidth solid-state memory modules enable data centers to retrieve massive linguistic datasets with sub-millisecond latency.
+* **Commercial Usage**: High-bandwidth solid-state memory modules enable data centres to retrieve massive linguistic datasets with sub-millisecond latency.
 * **Academic Usage**: Cognitive neuroscientists demonstrate that episodic memory is actively reconstructed during recall rather than played back like an unaltered recording.
 * **Lexomasticon Usage**: Every committed seed in the repository functions as durable external memory for the evolving Lexomasticon architecture.
 
@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive cognitive retention and tempor
 ### BASELINE ANCHOR: ACTIVE RETENTION (VALUE 7)
 * **(7) memory**
   * *Somatic Weight*: The universal, standard baseline configuration for encoding, storing, and recalling past experience.
-  * *System State*: The absolute center-weight anchor of the matrix; state where experiential inputs persist reliably across time.
+  * *System State*: The absolute centre-weight anchor of the matrix; state where experiential inputs persist reliably across time.
 
 ### HIGH-MIDDLE TIER: VIVID RECALL (VALUES 8 – 11)
 * **(8) [UNPOPULATED]**

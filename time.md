@@ -24,8 +24,8 @@ Derived via Middle English from Old English *tīma*, tracing back to Proto-Germa
 ### ### usage examples
 * **Historical Usage**: Early civilisations designed astronomical monoliths to chart the precise passage of agricultural time cycles.
 * **Commercial Usage**: The network administrator synchronised server clocks via global NTP networks to eliminate time drift across databases.
-* **Academic Usage**: Theoretical physicists analyze the structural boundaries of spacetime dilation near extreme gravitational fields.
-* **Lexomasticon Usage**: The software engine applies time syntax styling to log the initialization, expiration, and throughput limits of active session keys.
+* **Academic Usage**: Theoretical physicists analyse the structural boundaries of spacetime dilation near extreme gravitational fields.
+* **Lexomasticon Usage**: The software engine applies time syntax styling to log the initialisation, expiration, and throughput limits of active session keys.
 
 ### ### pronunciation
 *Phonetic: TYME • IPA: /taɪm/ • Syllables: time • Primary Stress: time
@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive temporal tracking and sequenti
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) span**
     * *Somatic Weight*: The universal, standard baseline configuration for flat, uncompressed chronological allocation.
-    * *System State*: The exact structural center-anchor; linear event streams cross without experiencing dimensional warping.
+    * *System State*: The exact structural centre-anchor; linear event streams cross without experiencing dimensional warping.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) time**

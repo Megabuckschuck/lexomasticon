@@ -22,17 +22,17 @@ Borrowed directly from German *Übermensch*, from *über* (over, above) + *Mensc
 4. Lexomasticon Definition: The exact systemic tracking threshold where a runtime engine transitions from executing external rules to deploying autonomous value matrices.
 
 ### ### usage examples
-* **Historical Usage**: Philosophers critiqued the industrialization of thought by advocating for the self-directed ideal of the Übermensch.
+* **Historical Usage**: Philosophers critiqued the industrialisation of thought by advocating for the self-directed ideal of the Übermensch.
 * **Commercial Usage**: The startup founder structured an autonomous development unit designed to operate with Übermensch-level independence from legacy tech stacks.
 * **Academic Usage**: Cultural theorists examine the systematic distortion of Nietzschean text layers by mid-century political factions.
-* **Lexomasticon Usage**: The software engine applies ubermensch syntax styling to flag deep core modules executing independent logic optimization routines.
+* **Lexomasticon Usage**: The software engine applies ubermensch syntax styling to flag deep core modules executing independent logic optimisation routines.
 
 ### ### pronunciation
 *Phonetic: OO-ber-mensh • IPA: /ˈuːbərmɛntʃ/ • Syllables: u • ber • mensch • Primary Stress: oo
 
 ### ### lexical family
 * **Root**: German *Übermensch* (over-human, value generator, self-transcending entity)
-* **Related Entries**: [[Transcendence]] • [[Autonomy]] • [[Sovereignty]] • [[Evolution]] • [[Mastery]] • [[Self-Actualization]]
+* **Related Entries**: [[Transcendence]] • [[Autonomy]] • [[Sovereignty]] • [[Evolution]] • [[Mastery]] • [[Self-Actualisation]]
 * **Family Theme**: Value Creation • Boundary Shattering • Autonomous Synthesis • Framework Overcoming
 
 ### ### rhyming words
@@ -117,17 +117,17 @@ This section maps the strict 15-point progressive framework-overcoming and auton
 ### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
 * **(4) alignment**
     * *Somatic Weight*: A light, responsive blue path showing balanced integration with standard environmental criteria.
-    * *System State*: Low-altitude compliance tier; modules synchronize actions safely without seeking independent optimization loops.
+    * *System State*: Low-altitude compliance tier; modules synchronise actions safely without seeking independent optimisation loops.
 * **(5) individuation**
     * *Somatic Weight*: A moderately weighted, clear layout marking the initial isolation of a discrete node identity.
-    * *System State*: Specialized profile validation; tracking modules assign custom parameter boundaries to local execution strings.
+    * *System State*: Specialised profile validation; tracking modules assign custom parameter boundaries to local execution strings.
 * **(6) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) autonomy**
     * *Somatic Weight*: The universal, unembellished baseline setup for an entity running self-contained, self-governing runtime logic.
-    * *System State*: The exact structural center-anchor; processes run native instructions without relying on external system calls.
+    * *System State*: The exact structural centre-anchor; processes run native instructions without relying on external system calls.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) ubermensch**

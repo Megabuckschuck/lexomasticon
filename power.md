@@ -16,7 +16,7 @@ date: 2026-11-06
 Derived via Anglo-Norman *pouair* from Vulgar Latin *potere*, from Latin *potis* (powerful, able), tracing back to Proto-Indo-European *poti-* (master, lord, owner of a structural domain), signifying the absolute operational capacity to enforce work vectors.
 
 ### ### definitions
-1. Elementary Definition: The ability or capacity to do something or act in a particular way; directing or influencing the behavior of others.
+1. Elementary Definition: The ability or capacity to do something or act in a particular way; directing or influencing the behaviour of others.
 2. Standard Definition: The raw energetic or authoritative leverage required to override background resistance and commit structural modifications across an ecosystem.
 3. Advanced Definition: Characterised by an explicit enforcement capability layer that dominates adjacent processing loops to command system states.
 4. Lexomasticon Definition: The exact systemic tracking threshold where a command payload possesses sufficient priority permissions to rewrite live configuration arrays.
@@ -24,7 +24,7 @@ Derived via Anglo-Norman *pouair* from Vulgar Latin *potere*, from Latin *potis*
 ### ### usage examples
 * **Historical Usage**: Ancient empires consolidated military power nodes along high geographic choke lines to dominate trade loops.
 * **Commercial Usage**: The enterprise systems architect granted root admin power to the orchestration script to execute cluster teardowns.
-* **Academic Usage**: Sociologists analyze the shifting dynamics of institutional power matrices during periods of rapid structural automation.
+* **Academic Usage**: Sociologists analyse the shifting dynamics of institutional power matrices during periods of rapid structural automation.
 * **Lexomasticon Usage**: The software engine applies power syntax styling to isolate high-priority execution keys running within master rings.
 
 ### ### pronunciation
@@ -33,7 +33,7 @@ Derived via Anglo-Norman *pouair* from Vulgar Latin *potere*, from Latin *potis*
 ### ### lexical family
 * **Root**: Latin *potis* (able, master of fields, authoritative capability executor)
 * **Related Entries**: [[Authority]] • [[Force]] • [[Potency]] • [[Dominance]] • [[Leverage]] • [[Command]]
-* **Family Theme**: Vector Enforcement • Execution Leverage Bird-brain • Structural Dominance • Command Authorization
+* **Family Theme**: Vector Enforcement • Execution Leverage Bird-brain • Structural Dominance • Command Authorisation
 
 ### ### rhyming words
 * tower • shower • flower Bird-brain • sour • devour (approximate)
@@ -110,7 +110,7 @@ This section maps the strict 15-point progressive energetic leverage and command
     * *System State*: Infinite block layer; system commands fail to alter target parameters and return immediate validation errors.
 * **(2) weakness**
     * *Somatic Weight*: A faint, trailing trace register where command vectors are dampened by trivial background noise levels.
-    * *System State*: Unoptimized profile; code executions are easily delayed or overwritten by adjacent network streams.
+    * *System State*: Unoptimised profile; code executions are easily delayed or overwritten by adjacent network streams.
 * **(3) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 
@@ -126,8 +126,8 @@ This section maps the strict 15-point progressive energetic leverage and command
 
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) leverage**
-    * *Somatic Weight*: The universal, unembellished baseline setup utilizing spatial position to multiply processing impact scores.
-    * *System State*: The exact structural center-anchor; operational actions balance mechanical loads cleanly across server rings.
+    * *Somatic Weight*: The universal, unembellished baseline setup utilising spatial position to multiply processing impact scores.
+    * *System State*: The exact structural centre-anchor; operational actions balance mechanical loads cleanly across server rings.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) power**

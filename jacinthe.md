@@ -48,7 +48,7 @@ azure, cerulean, cobalt, viridian, slate-grey, monochrome
 * **Associated Archetypes:** The Renaissance Lapidary, The Tapestry Dyer, The Jeweller
 
 ### search matches
-jacinthe, reddish orange color jacinth gemstone, French hyacinth etymology, zircon jacinth color
+jacinthe, reddish orange colour jacinth gemstone, French hyacinth etymology, zircon jacinth colour
 
 ### word-game metadata
 * **Scrabble Score:** 20 points

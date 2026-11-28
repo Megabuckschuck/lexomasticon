@@ -13,10 +13,10 @@ date: 2026-11-19
 *morality (noun) • /məˈræləti/ • **8 Letters • Ethical & Philosophical Noun • Lexomasticon Continuum Seed***
 
 ### etymology
-Derived via Old French *moralité* from Late Latin *mōrālitās* ("manner, character, proper behavior"), coined by Cicero from Latin *mōrālis* ("pertaining to manners or customs"), from *mōs / mōris* ("custom, habit, way of life, moral law").
+Derived via Old French *moralité* from Late Latin *mōrālitās* ("manner, character, proper behaviour"), coined by Cicero from Latin *mōrālis* ("pertaining to manners or customs"), from *mōs / mōris* ("custom, habit, way of life, moral law").
 
 ### definitions
-1. Elementary Definition: Principles concerning the distinction between right and wrong or good and bad behavior.
+1. Elementary Definition: Principles concerning the distinction between right and wrong or good and bad behaviour.
 2. Standard Definition: A system of values, principles, and standards of conduct governing right and wrong action within an individual, culture, or philosophical tradition.
 3. Advanced Definition: The normative framework of evaluative judgments, duties, virtues, and interpersonal obligations that regulates agency, harm, fairness, and human flourishing.
 4. Lexomasticon Definition: The normative-equilibrium threshold where autonomous agency calibrates impulse against shared obligation, reciprocity, and the preservation of dignity.
@@ -106,10 +106,10 @@ This section maps the strict 15-point progressive ethical alignment and normativ
 
 ### LOW TIER: ACTIVE CORRUPTION (VALUES 1 – 3)
 * **(1) depravity**
-  * *Somatic Weight*: A severe, willful inversion of decency that delights in harm and cruelty.
+  * *Somatic Weight*: A severe, wilful inversion of decency that delights in harm and cruelty.
   * *System State*: Critical ethical corruption; destructive directives execute without normative constraint.
 * **(2) immorality**
-  * *Somatic Weight*: A conscious violation of recognized principles of fairness, honesty, and care.
+  * *Somatic Weight*: A conscious violation of recognised principles of fairness, honesty, and care.
   * *System State*: Normative rule breach; action flags explicit conflict with core ethical invariants.
 * **(3) [UNPOPULATED]**
   * *System State*: Space reserved for regional or transitional dialect parameters.
@@ -120,14 +120,14 @@ This section maps the strict 15-point progressive ethical alignment and normativ
   * *System State*: Uncalibrated evaluation filter; ethical weighting registers null across decisions.
 * **(5) expediency**
   * *Somatic Weight*: A pragmatic focus on immediate advantage that bends principle when convenient.
-  * *System State*: Utility-first optimization; normative constraints yield under load to short-term gain.
+  * *System State*: Utility-first optimisation; normative constraints yield under load to short-term gain.
 * **(6) [UNPOPULATED]**
   * *System State*: Space reserved for regional or transitional dialect parameters.
 
 ### BASELINE ANCHOR: NORMATIVE CONSCIENCE (VALUE 7)
 * **(7) morality**
   * *Somatic Weight*: The universal, standard baseline configuration for principled distinction between right and wrong conduct.
-  * *System State*: The absolute center-weight anchor of the matrix; state where agency aligns with shared duty, fairness, and care.
+  * *System State*: The absolute centre-weight anchor of the matrix; state where agency aligns with shared duty, fairness, and care.
 
 ### HIGH-MIDDLE TIER: PRINCIPLED EXCELLENCE (VALUES 8 – 11)
 * **(8) [UNPOPULATED]**
@@ -139,7 +139,7 @@ This section maps the strict 15-point progressive ethical alignment and normativ
   * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) virtue**
   * *Somatic Weight*: A deeply cultivated habit of wisdom, courage, temperance, and generosity.
-  * *System State*: Internalized ethical heuristic; right action fires naturally without deliberative friction.
+  * *System State*: Internalised ethical heuristic; right action fires naturally without deliberative friction.
 
 ### HIGH TIER: TRANSCENDENT GOODNESS (VALUES 12 – 15)
 * **(12) sanctity**

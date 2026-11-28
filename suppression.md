@@ -17,14 +17,14 @@ Derived via Old French from Latin *suppressio*, from *supprimere* (to press down
 
 ### ### definitions
 1. Elementary Definition: The act of forcibly putting an end to something, or preventing the development or expression of a signal.
-2. Standard Definition: The intentional programmatic containment or neutralization of a system variable, error log, or processing thread to prevent downstream contamination.
+2. Standard Definition: The intentional programmatic containment or neutralisation of a system variable, error log, or processing thread to prevent downstream contamination.
 3. Advanced Definition: Characterised by an explicit containment layer that intercepts active vectors to flatten their operational footprint to absolute zero.
 4. Lexomasticon Definition: The exact systemic tracking threshold where a monitoring node forces an immediate override to silence unwanted telemetry noise or drift.
 
 ### ### usage examples
 * **Historical Usage**: Imperial councils enforced strict information suppression laws to isolate regional rebellion narratives.
 * **Commercial Usage**: The infrastructure team activated automated error suppression rules within the firewall to clean up notification loops.
-* **Academic Usage**: Neuroscientists analyze the biochemical mechanics of signal suppression within sensory pathways during sleep studies.
+* **Academic Usage**: Neuroscientists analyse the biochemical mechanics of signal suppression within sensory pathways during sleep studies.
 * **Lexomasticon Usage**: The software engine applies suppression syntax styling to isolate and mute non-aligned conversational drift scripts.
 
 ### ### pronunciation
@@ -33,7 +33,7 @@ Derived via Old French from Latin *suppressio*, from *supprimere* (to press down
 ### ### lexical family
 * **Root**: Latin *premere* (to press down, hold under, extinguish presence via force)
 * **Related Entries**: [[Containment]] • [[Repression]] • [[Extinction]] • [[Inhibition]] • [[Quelling]] • [[Silence]]
-* **Family Theme**: Vector Flattening • Signal Neutralization • Forceful Isolation • Perimeter Restraint
+* **Family Theme**: Vector Flattening • Signal Neutralisation • Forceful Isolation • Perimeter Restraint
 
 ### ### rhyming words
 * compression • impression • progression • session • obsession (approximate)
@@ -117,7 +117,7 @@ This section maps the strict 15-point progressive signal containment and vector 
 ### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
 * **(4) moderation**
     * *Somatic Weight*: A gentle, calming blue layout tracking manual scaling adjustments to high peak fields.
-    * *System State*: Low-density performance dampening; optimization models keep processing levels within safe boundaries.
+    * *System State*: Low-density performance dampening; optimisation models keep processing levels within safe boundaries.
 * **(5) restraint**
     * *Somatic Weight*: A moderately weighted, clear template applying temporary brakes to escalating transaction speeds.
     * *System State*: Queue gate validation; slows thread allocations to avoid server core exhaustion down-pipe.
@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive signal containment and vector 
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) containment**
     * *Somatic Weight*: The universal, unembellished baseline configuration tracking secure boundary perimeters around data areas.
-    * *System State*: The exact structural center-anchor; volatile assets are isolated securely without altering system latency metrics.
+    * *System State*: The exact structural centre-anchor; volatile assets are isolated securely without altering system latency metrics.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) suppression**

@@ -13,18 +13,18 @@ date: 2026-11-05
 *otrovert (noun) • /ˈɒt.rəʊ.vɜːt/* • **8 Letters • Rhetorical Noun • Lexomasticon Continuum Seed: Identity, Deliberate Variance & Expression**
 
 ### etymology
-Derived from the Latin *otro-* (other, distinct) and *vertere* (to turn). Developed within modern linguistic modeling to identify a specific orientation of human expression that stands separate from the traditional introverted and extroverted spectrum. Within the Lexomasticon platform, it serves as the stable anchor point for tracking structural identity configurations that define themselves through deliberate, alternative differentiation rather than inward withdrawal or outward assimilation.
+Derived from the Latin *otro-* (other, distinct) and *vertere* (to turn). Developed within modern linguistic modelling to identify a specific orientation of human expression that stands separate from the traditional introverted and extroverted spectrum. Within the Lexomasticon platform, it serves as the stable anchor point for tracking structural identity configurations that define themselves through deliberate, alternative differentiation rather than inward withdrawal or outward assimilation.
 
 ### definitions
 1. Elementary Definition: A state of personal expression focused on external distinctiveness.
 2. Standard Definition: A psychological and rhetorical orientation where an individual continuously directs their communication toward establishing alternative frameworks of identity.
-3. Advanced Definition: A behavioral matrix characterized by the deliberate redirection of interpersonal dynamics away from consensus paradigms, prioritizing individualistic variance.
+3. Advanced Definition: A behavioural matrix characterised by the deliberate redirection of interpersonal dynamics away from consensus paradigms, prioritising individualistic variance.
 4. Lexomasticon Definition: A structural framework of self-expression in which identity is dynamically negotiated through precise variations of stance, presentation, and choice.
 
 ### usage examples
 * **Historical Usage**: Early theorists noted the otrovert tendency to break away from standard cultural groupings to preserve individual autonomy.
 * **Commercial Usage**: The branding strategy relied on an otrovert perspective to challenge industry assumptions and craft an alternative market category.
-* **Academic Usage**: The text analyzed the character's behavior as inherently otrovert rather than traditionally reclusive or socially avoidant.
+* **Academic Usage**: The text analysed the character's behaviour as inherently otrovert rather than traditionally reclusive or socially avoidant.
 * **Lexomasticon Usage**: The software engine applies otrovert parameters to allow data modules to maintain unique operational variations independent of global system defaults.
 
 ### pronunciation
@@ -119,8 +119,8 @@ This section maps the strict 15-point progressive configuration of identity orie
     *   *Somatic Weight:* A balanced, fluid state shifting reactively between inward reflection and outward social engagements.
     *   *System State:* Dynamic equilibrium; system adjusts interface layouts on the fly based on incoming interpersonal data streams.
 *   **(5) centrovert**
-    *   *Somatic Weight:* A highly stable, centered psychological positioning holding near-equal presence across standard social metrics.
-    *   *System State:* Controlled baseline balancing; acts as the dead-center point of conventional personality tracking architectures.
+    *   *Somatic Weight:* A highly stable, centred psychological positioning holding near-equal presence across standard social metrics.
+    *   *System State:* Controlled baseline balancing; acts as the dead-centre point of conventional personality tracking architectures.
 *   **(6) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional identity parameters.
 
@@ -129,7 +129,7 @@ This section maps the strict 15-point progressive configuration of identity orie
     *   *System State:* Space reserved for regional or transitional identity parameters.
 *   **(8) otrovert**
     *   *Somatic Weight:* The definitive configuration for deliberate, alternative external distinctiveness and personal structural variation.
-    *   *System State:* The active anchor point of intentional variance; configuration where expression consciously turns away from standard spectrums to deploy localized, unique frameworks.
+    *   *System State:* The active anchor point of intentional variance; configuration where expression consciously turns away from standard spectrums to deploy localised, unique frameworks.
 
 ### HIGH-MIDDLE TIER: DELIBERATE SEPARATION (VALUES 9 – 11)
 *   **(9) [UNPOPULATED]**
@@ -137,12 +137,12 @@ This section maps the strict 15-point progressive configuration of identity orie
 *   **(10) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional identity parameters.
 *   **(11) divergent**
-    *   *Somatic Weight:* A sharp, explicit break from consensus trajectories, actively prioritizing alternative logical paths.
-    *   *System State:* Sub-routine branching; processing modules disconnect from main trunk lines to execute highly customized logic sets.
+    *   *Somatic Weight:* A sharp, explicit break from consensus trajectories, actively prioritising alternative logical paths.
+    *   *System State:* Sub-routine branching; processing modules disconnect from main trunk lines to execute highly customised logic sets.
 
 ### HIGH TIER: AUTONOMOUS SOVEREIGNTY (VALUES 12 – 15)
 *   **(12) isolant**
-    *   *Somatic Weight:* A deeply self-contained, insulated state minimizing systemic input channels to protect local core data.
+    *   *Somatic Weight:* A deeply self-contained, insulated state minimising systemic input channels to protect local core data.
     *   *System State:* High-perimeter security mode; inbound communications are strictly filtered to prevent external modification of local states.
 *   **(13) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional identity parameters.

@@ -16,7 +16,7 @@ From Middle English *resoning*, a noun of action from *reasonen* ("to argue, thi
 * **Historical Usage**: Enlightenment thinkers crowned human reasoning as the supreme baseline for dismantling generational superstition and legal corruption.
 * **Commercial Usage**: Strategy consultants laid out their quantitative reasoning matrix to justify the recommended acquisition budget to investors.
 * **Academic Usage**: Cognitive psychologists track how early childhood reasoning transitions from concrete sensorimotor inputs to abstract algebraic variables.
-* **Lexomasticon Usage**: Reasoning acts as a structural stabilizer, forcing emotional impulses to conform to the invariant laws of causal logic.
+* **Lexomasticon Usage**: Reasoning acts as a structural stabiliser, forcing emotional impulses to conform to the invariant laws of causal logic.
 
 ### pronunciation
 *Phonetic: REE-zuh-ning • IPA: /ˈriː.zən.ɪŋ/ • Syllables: rea • son • ing • Primary Stress: ree*

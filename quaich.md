@@ -9,7 +9,7 @@ date: 2026-11-17
 ---
 
 ## quaich
-*noun* · `/kweɪx/` · **6 letters** · Specialized / Scots & Cultural · Continuum Seed
+*noun* · `/kweɪx/` · **6 letters** · Specialised / Scots & Cultural · Continuum Seed
 
 ### etymology
 16th-century Scots loanword from Scottish Gaelic *cuach* ("shallow drinking cup, bowl"), derived from Old Irish *cuach* and ultimately Proto-Celtic *\*koukos* ("hollow vessel," cognate with Latin *caucus*, "drinking cup"). Traditionally crafted from wooden staves bound with willow or silver hoops and fitted with two flat handles ("lugs"), serving as Scotland's ceremonial "cup of friendship."
@@ -28,7 +28,7 @@ date: 2026-11-17
 
 ### pronunciation
 * **Phonetic:** KWAYKH (with a soft Scottish *ch* as in *loch*)
-* **IPA:** `/kweɪx/` (anglicized `/kweɪk/`)
+* **IPA:** `/kweɪx/` (anglicised `/kweɪk/`)
 * **Syllables:** quaich (1 syllable)
 * **Primary Stress:** Monosyllabic (**QUAICH**)
 
@@ -39,7 +39,7 @@ date: 2026-11-17
 * **Family Theme:** Scottish hospitality, traditional vessels, and Gaelic loanwords.
 
 ### rhyming words
-* **Exact Rhymes:** (in anglicized pronunciation) ache, bake, break, cake, lake, make, sake, wake
+* **Exact Rhymes:** (in anglicised pronunciation) ache, bake, break, cake, lake, make, sake, wake
 * **Near Rhymes:** loch, broch, pibroch, sassenach
 
 ### synonyms
@@ -49,7 +49,7 @@ date: 2026-11-17
 * stirrup cup (parting drink), solitary flask
 
 ### homophones / homonyms
-* **Homophones:** **quake** (in anglicized `/kweɪk/` pronunciation)
+* **Homophones:** **quake** (in anglicised `/kweɪk/` pronunciation)
 * **Homonyms:** None
 
 ### human quality mapping

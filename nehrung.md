@@ -23,8 +23,8 @@ Borrowed into English geographic terminology from German *Nehrung* ("sand spit, 
 
 ### usage examples
 * **Historical Usage**: For centuries, the Curonian Nehrung served as a vital amber-trade corridor and fragile ecological frontier between the Baltic Sea and the Curonian Lagoon.
-* **Commercial Usage**: Coastal engineers study nehrung dune stabilization techniques to protect low-lying ports from storm surges and shoreline erosion.
-* **Academic Usage**: Geomorphologists analyze sediment budgets along a nehrung to model how sea-level rise reshapes barrier-lagoon systems.
+* **Commercial Usage**: Coastal engineers study nehrung dune stabilisation techniques to protect low-lying ports from storm surges and shoreline erosion.
+* **Academic Usage**: Geomorphologists analyse sediment budgets along a nehrung to model how sea-level rise reshapes barrier-lagoon systems.
 * **Lexomasticon Usage**: Nehrung anchors the liminal-geography and threshold-barrier cluster within the Lexomasticon corpus.
 
 ### pronunciation
@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive littoral accretion and coastal
 ### BASELINE ANCHOR: LIMINAL LAGOON BARRIER (VALUE 7)
 * **(7) nehrung**
   * *Somatic Weight*: The universal, standard baseline configuration for a long, narrow sand spit enclosing a sheltered coastal lagoon.
-  * *System State*: The absolute center-weight anchor of the matrix; state where a continuous slender barrier separates turbulent sea from calm interior waters.
+  * *System State*: The absolute centre-weight anchor of the matrix; state where a continuous slender barrier separates turbulent sea from calm interior waters.
 
 ### HIGH-MIDDLE TIER: CONSOLIDATED LAND BRIDGE (VALUES 8 – 11)
 * **(8) [UNPOPULATED]**

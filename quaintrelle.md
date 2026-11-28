@@ -9,10 +9,10 @@ date: 2026-11-17
 ---
 
 ## quaintrelle
-*noun* · `/kweɪnˈtrɛl/` · **11 letters** · Specialized / Literary & Aesthetic · Continuum Seed
+*noun* · `/kweɪnˈtrɛl/` · **11 letters** · Specialised / Literary & Aesthetic · Continuum Seed
 
 ### etymology
-19th-century literary and social-vocabulary formation modeled on *damoiselle* / *mademoiselle* and **quaint** (in its older, noble Middle English sense of "skilled, clever, elegant, artfully adorned," from Old French *cointe*, from Latin *cognitus*, "known, accomplished"). Celebrated in modern word-lover lexicons as a woman who emphasizes a life of passion, personal style, leisurely pleasures, and cultivation of charm.
+19th-century literary and social-vocabulary formation modelled on *damoiselle* / *mademoiselle* and **quaint** (in its older, noble Middle English sense of "skilled, clever, elegant, artfully adorned," from Old French *cointe*, from Latin *cognitus*, "known, accomplished"). Celebrated in modern word-lover lexicons as a woman who emphasizes a life of passion, personal style, leisurely pleasures, and cultivation of charm.
 
 ### definitions
 1. **Elementary Definition:** A woman who lives with strong passion, personal style, charm, and an appreciation for the finer pleasures of life.

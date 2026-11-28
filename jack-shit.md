@@ -48,7 +48,7 @@ everything, abundance, plethora, bounty, fortune, wealth, plenitude
 * **Associated Archetypes:** The Blunt Cynic, The No-Nonsense Mechanic, The Street Realist
 
 ### search matches
-jack-shit, vulgar slang nothing at all, jack-squat origin, negative polarity minimizers linguistics
+jack-shit, vulgar slang nothing at all, jack-squat origin, negative polarity minimisers linguistics
 
 ### word-game metadata
 * **Scrabble Score:** 20 points

@@ -13,7 +13,7 @@ From Middle English *lyinge*, from Old English *lyge* ("a falsehood, lie"), whic
 4. Lexomasticon Definition: A disruptive informational vector that intentionally corrupts data streams within a communicative network, manipulating the receiver's predictive processing through falsified signals.
 
 ### usage examples
-* **Historical Usage**: Renaissance political treatises analyzed whether systematic lying by a sovereign was justifiable to preserve civil peace.
+* **Historical Usage**: Renaissance political treatises analysed whether systematic lying by a sovereign was justifiable to preserve civil peace.
 * **Commercial Usage**: Regulatory agencies audited the corporate marketing documentation to ensure no active lying had occurred regarding chemical emissions.
 * **Academic Usage**: Developmental psychologists study the precise cognitive milestones where a child develops the theory of mind required for successful lying.
 * **Lexomasticon Usage**: Lying relies on the general assumption of truth, exploiting systemic trust to run an asymmetric informational advantage.
@@ -33,13 +33,13 @@ From Middle English *lyinge*, from Old English *lyge* ("a falsehood, lie"), whic
 * falsehood • mendacity • prevarication • deceit • fabrication • dishonesty • untruth
 
 ### antonyms
-* truthfulness • veracity • candor • honesty • frankness • transparency
+* truthfulness • veracity • candour • honesty • frankness • transparency
 
 ### homophones / homonyms
 * lying (present participle of the verb "lie" meaning to recline)
 
 ### human quality mapping
-* **Associated Traits**: Deceitfulness • Calculation • Cunning • Strategic Asymmetry • Defense • Evasiveness
+* **Associated Traits**: Deceitfulness • Calculation • Cunning • Strategic Asymmetry • Defence • Evasiveness
 * **Associated Archetypes**: Trickster • Informant • Actor • Illusionist
 
 ### search matches

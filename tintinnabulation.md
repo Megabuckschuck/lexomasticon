@@ -14,14 +14,14 @@ Coined in 1848–1849 by American poet Edgar Allan Poe for his poem "The Bells" 
 
 ### definitions
 1. Elementary Definition: The ringing, tinkling, or chiming sound of bells.
-2. Standard Definition: A literary and onomatopoeic noun denoting the resonant ringing, jingling, or harmonic pealing of bells, popularized globally by Edgar Allan Poe's poem "The Bells."
-3. Advanced Definition: A phonosymbolic Latinate nominalization (*tintinnābulum* + *-ation*) whose alternating nasal-stop syllables (*tin-tin-nab-u-la-tion*) rhythmically enact metallic resonance and acoustic overtone decay.
+2. Standard Definition: A literary and onomatopoeic noun denoting the resonant ringing, jingling, or harmonic pealing of bells, popularised globally by Edgar Allan Poe's poem "The Bells."
+3. Advanced Definition: A phonosymbolic Latinate nominalisation (*tintinnābulum* + *-ation*) whose alternating nasal-stop syllables (*tin-tin-nab-u-la-tion*) rhythmically enact metallic resonance and acoustic overtone decay.
 4. Lexomasticon Definition: The exact harmonic-notification threshold where crisp, periodic chime signals propagate cleanly across distributed nodes without jarring alarm distortion.
 
 ### usage examples
-* **Historical Usage**: Edgar Allan Poe immortalized *tintinnabulation* in his 1849 poem "The Bells," using the word's rolling six-syllable cadence to echo silver sleigh bells and golden wedding chimes.
+* **Historical Usage**: Edgar Allan Poe immortalised *tintinnabulation* in his 1849 poem "The Bells," using the word's rolling six-syllable cadence to echo silver sleigh bells and golden wedding chimes.
 * **Commercial Usage**: Acoustic instrument makers and digital sound designers cite *tintinnabulation* when crafting crystalline bell-tone notification alerts and wind-chime harmonics.
-* **Academic Usage**: Poetics and sound-symbolism scholars analyze *tintinnabulation* as a premier nineteenth-century example of deliberate lexical coinage engineered for rhythmic onomatopoeia.
+* **Academic Usage**: Poetics and sound-symbolism scholars analyse *tintinnabulation* as a premier nineteenth-century example of deliberate lexical coinage engineered for rhythmic onomatopoeia.
 * **Lexomasticon Usage**: Upon completing each verification checkpoint, the build pipeline emitted a subtle *tintinnabulation* chime across the developer console.
 
 ### pronunciation
@@ -124,7 +124,7 @@ This section maps the strict 15-point progressive metallic-percussion and bell-r
 ### BASELINE ANCHOR: THE MUSICAL BELL HORIZON (VALUE 7)
 * **(7) tintinnabulation**
   * *Somatic Weight:* The universal, standard baseline configuration for clear, rhythmic, musical ringing and chiming of bells.
-  * *System State:* The absolute center-weight anchor of the matrix; state where harmonic chime signals resonate cleanly with crisp rhythmic clarity.
+  * *System State:* The absolute centre-weight anchor of the matrix; state where harmonic chime signals resonate cleanly with crisp rhythmic clarity.
 
 ### HIGH-MIDDLE TIER: FULL RESONANT CHIME (VALUES 8 - 11)
 * **(8) [UNPOPULATED]**
@@ -136,7 +136,7 @@ This section maps the strict 15-point progressive metallic-percussion and bell-r
   * *System State:* Space reserved for regional or transitional dialect parameters.
 * **(11) peal**
   * *Somatic Weight:* Joyous, cascading sequence of heavy tower bells ringing out in jubilant order.
-  * *System State:* Multi-cluster broadcast cascade; synchronized chimes propagate across all regions.
+  * *System State:* Multi-cluster broadcast cascade; synchronised chimes propagate across all regions.
 
 ### HIGH TIER: MONUMENTAL BRONZE TOLL (VALUES 12 - 15)
 * **(12) carillon**

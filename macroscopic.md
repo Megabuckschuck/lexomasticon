@@ -17,7 +17,7 @@ Formed in the nineteenth century (circa 1860s) on the model of *microscopic*, co
 
 ### definitions
 1. Elementary Definition: *macroscopic* — Large enough to be seen clearly with the naked eye without needing a microscope.
-2. Standard Definition: Visible to the unaided eye; relating to large-scale structures, bodies, or overall system behavior rather than microscopic or atomic components.
+2. Standard Definition: Visible to the unaided eye; relating to large-scale structures, bodies, or overall system behaviour rather than microscopic or atomic components.
 3. Advanced Definition: A physical and analytical scale regime encompassing condensed matter, thermodynamic ensembles, and biological structures exceeding roughly 0.1 millimeters where quantum fluctuations average into classical continuum properties.
 4. Lexomasticon Definition: The exact perceptual tracking threshold where invisible cellular or molecular detail consolidates into tangible, naked-eye physical form and holistic systemic perspective.
 

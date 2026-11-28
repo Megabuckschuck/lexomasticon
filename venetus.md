@@ -29,7 +29,7 @@ Borrowed directly from Latin *venetus* ("sea-blue, bluish-green, Venetian blue")
 * **Family Theme:** Sea-blue hues, Venetian maritime heritage, and classical Roman colour lore.
 
 ### rhyming words
-* **Exact Rhymes:** impetus, quietus, detritus, fetus
+* **Exact Rhymes:** impetus, quietus, detritus, foetus
 * **Near Rhymes:** covetous, courteous
 
 ### synonyms

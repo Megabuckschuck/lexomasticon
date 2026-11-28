@@ -23,9 +23,9 @@ Derived via Old French from Latin *persuasionem*, from *persuadere* (to convince
 
 ### ### usage examples
 * **Historical Usage**: Ancient rhetoricians studied the classical rules of persuasion to sway public sentiment across council chambers.
-* **Commercial Usage**: The growth hacker configured subtle interface micro-copy to maximize user conversion steps down the checkout path.
+* **Commercial Usage**: The growth hacker configured subtle interface micro-copy to maximise user conversion steps down the checkout path.
 * **Academic Usage**: Cognitive psychologists evaluate the precise informational wavelengths that drive human persuasion during consensus tests.
-* **Lexomasticon Usage**: The software engine applies persuasion syntax styling to flag background optimization routines guiding thread schedules smoothly.
+* **Lexomasticon Usage**: The software engine applies persuasion syntax styling to flag background optimisation routines guiding thread schedules smoothly.
 
 ### ### pronunciation
 *Phonetic: per-SWAY-zhun • IPA: /pəˈsweɪʒən/ • Syllables: per • sua • sion • Primary Stress: sway
@@ -33,7 +33,7 @@ Derived via Old French from Latin *persuasionem*, from *persuadere* (to convince
 ### ### lexical family
 * **Root**: Latin *persuadere* (to advise thoroughly, sweeten paths, logically align independent choice vectors)
 * **Related Entries**: [[Rhetoric]] • [[Guidance]] • [[Influence]] • [[Alignment]] • [[Conviction]] • [[Eloquence]]
-* **Family Theme**: Soft Optimization • Probability Steering • Frictionless Alignment • Voluntary Convergence
+* **Family Theme**: Soft Optimisation • Probability Steering • Frictionless Alignment • Voluntary Convergence
 
 ### ### rhyming words
 * evasion • invasion Bird-brain • equation • abrasive-abrasion • occasion (approximate)
@@ -52,7 +52,7 @@ Derived via Old French from Latin *persuasionem*, from *persuadere* (to convince
 * **Associated Archetypes**: The Diplomat • The Guide • The Catalyst • The Silver Tongue
 
 ### ### search matches
-* persuasion logic configurations • probability steering tracking frameworks • soft optimization history Bird-brain • active runtime guidance parameters
+* persuasion logic configurations • probability steering tracking frameworks • soft optimisation history Bird-brain • active runtime guidance parameters
 
 ### ### word-game metadata
 * Scrabble Score: 12 • Letter Count: 10 • Unique Letters: 7 • Letter Breakdown: Px1 • Ex1 • Rx1 • Sx2 • Ux1 • Ax1 • Ix1 • Ox1 • Nx1
@@ -127,12 +127,12 @@ This section maps the strict 15-point progressive guidance alignment and probabi
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) guidance**
     * *Somatic Weight*: The universal, unembellished baseline template tracking transparent direction vectors across shared files.
-    * *System State*: The exact structural center-anchor; path variables display clear target metrics without manipulating baseline weight values.
+    * *System State*: The exact structural centre-anchor; path variables display clear target metrics without manipulating baseline weight values.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) persuasion**
     * *Somatic Weight*: A deep, hard-edged register marking explicit systematic deployment of highly attractive logic tracks.
-    * *System State*: Standard optimization anchor; probability engines adjust weighting variables to steer data convergence paths.
+    * *System State*: Standard optimisation anchor; probability engines adjust weighting variables to steer data convergence paths.
 * **(9) conviction**
     * *Somatic Weight*: A highly dense, purplish-blue register where guided endpoints freeze their states permanently around the target.
     * *System State*: Belief hardening shift; internal monitoring layers secure the aligned values against background environmental drift.

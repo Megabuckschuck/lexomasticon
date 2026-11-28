@@ -13,7 +13,7 @@ date: 2026-11-19
 *non-domination (noun) • /ˌnɒnˌdɒmɪˈneɪʃən/ • **14 Letters (Hyphenated) • Political & Ethical Noun • Lexomasticon Continuum Seed***
 
 ### etymology
-Compounded in modern political philosophy from the negative prefix *non-* (not, absence of, from Latin *nōn*) + *domination* (from Latin *dominātiō*, "rule, lordship, absolute mastery," from *dominus*, "lord, master of a household"), formalized as the core republican definition of liberty by Philip Pettit and Quentin Skinner in the late 20th century.
+Compounded in modern political philosophy from the negative prefix *non-* (not, absence of, from Latin *nōn*) + *domination* (from Latin *dominātiō*, "rule, lordship, absolute mastery," from *dominus*, "lord, master of a household"), formalised as the core republican definition of liberty by Philip Pettit and Quentin Skinner in the late 20th century.
 
 ### definitions
 1. Elementary Definition: A state of freedom in which no person or group holds arbitrary power to control or interfere with another's choices.
@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive structural liberty and anti-ar
 ### BASELINE ANCHOR: STRUCTURAL LIBERTY (VALUE 7)
 * **(7) non-domination**
   * *Somatic Weight*: The universal, standard baseline configuration for structural immunity against arbitrary, unchecked power.
-  * *System State*: The absolute center-weight anchor of the matrix; state where constitutional checks neutralize unilateral coercion.
+  * *System State*: The absolute centre-weight anchor of the matrix; state where constitutional checks neutralise unilateral coercion.
 
 ### HIGH-MIDDLE TIER: MUTUAL EMPOWERMENT (VALUES 8 – 11)
 * **(8) [UNPOPULATED]**

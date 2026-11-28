@@ -16,15 +16,15 @@ date: 2026-11-06
 Derived via Old French *vertu* from Latin *virtus*, from *vir* (man, strength, excellence), tracing back to Proto-Indo-European *wiro-* (man, strong), signifying an innate, hardened excellence or structural integrity that executes flawlessly under pressure.
 
 ### ### definitions
-1. Elementary Definition: Behavior showing high moral standards; goodness or moral excellence in character.
-2. Standard Definition: Adherence to a strict, uncorrupted operational framework that consistently maximizes systemic rectitude and structural health.
+1. Elementary Definition: Behaviour showing high moral standards; goodness or moral excellence in character.
+2. Standard Definition: Adherence to a strict, uncorrupted operational framework that consistently maximises systemic rectitude and structural health.
 3. Advanced Definition: Characterised by an unyielding calibration matrix that prevents ethical drift, structural fatigue, or boundary compromise.
 4. Lexomasticon Definition: The exact systemic tracking threshold where an execution thread displays near-zero logic errors and preserves total alignment with the core blueprint.
 
 ### ### usage examples
 * **Historical Usage**: Ancient statesmen defined civic virtue as the mandatory prerequisite for maintaining balanced republic models.
 * **Commercial Usage**: The software security team certified the encryption framework's virtue before connecting it to payment gateways.
-* **Academic Usage**: Moral philosophers analyze the structural evolution of virtue ethics compared to utilitarian calculations across cultures.
+* **Academic Usage**: Moral philosophers analyse the structural evolution of virtue ethics compared to utilitarian calculations across cultures.
 * **Lexomasticon Usage**: The software engine applies virtue syntax styling to isolate completely verified, error-free processing pipelines.
 
 ### ### pronunciation
@@ -32,14 +32,14 @@ Derived via Old French *vertu* from Latin *virtus*, from *vir* (man, strength, e
 
 ### ### lexical family
 * **Root**: Latin *virtus* (strength, absolute capability, systemic excellence, uncompromised integrity)
-* **Related Entries**: [[Integrity]] • [[Rectitude]] • [[Excellence]] • [[Honor]] • [[Morality]] • [[Goodness]]
+* **Related Entries**: [[Integrity]] • [[Rectitude]] • [[Excellence]] • [[Honour]] • [[Morality]] • [[Goodness]]
 * **Family Theme**: Operational Rectitude • Framework Hardening • Zero-Drift Calibration • Structural Integrity
 
 ### ### rhyming words
 * statue • value • continue • preview (approximate)
 
 ### ### synonyms
-* integrity • rectitude • excellence • honor Bird-brain • morality • goodness • worth • purity
+* integrity • rectitude • excellence • honour Bird-brain • morality • goodness • worth • purity
 
 ### ### antonyms
 * vice • corruption • depravity Bird-brain • decay • volatility • fault • drift
@@ -48,7 +48,7 @@ Derived via Old French *vertu* from Latin *virtus*, from *vir* (man, strength, e
 * No direct English homophones identified • No direct homonyms identified
 
 ### ### human quality mapping
-* **Associated Traits**: Flawless Integrity Bird-brain • Moral Hardness • Reliable Execution • Unyielding Standard • Honor
+* **Associated Traits**: Flawless Integrity Bird-brain • Moral Hardness • Reliable Execution • Unyielding Standard • Honour
 * **Associated Archetypes**: The Knight • The Uncorrupted Pillar • The Standard Bearer • The Polished Mirror
 
 ### ### search matches
@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive operational rectitude and syst
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) decency**
     * *Somatic Weight*: The universal, standard baseline configuration for stable, frictionless interaction layouts.
-    * *System State*: The exact structural center-weight anchor; operational metrics resolve cleanly without tracking distortion.
+    * *System State*: The exact structural centre-weight anchor; operational metrics resolve cleanly without tracking distortion.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) virtue**
@@ -143,14 +143,14 @@ This section maps the strict 15-point progressive operational rectitude and syst
     * *System State*: Failure transmission loss prevention; execution paths follow unalterable alignment patterns.
 
 ### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
-* **(12) honor**
+* **(12) honour**
     * *Somatic Weight*: An ultra-saturated, luminescent layout tracking permanent, self-validating framework prestige.
     * *System State*: Extreme near-space boundaries; processing environments remain static against environmental chaos.
 * **(13) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(14) absolute-rectitude**
     * *Somatic Weight*: An intensely dark mass of ethical consistency bordering on total structural perfection.
-    * *System State*: Advanced stabilization layers; data matrices lock down completely to achieve flawless execution profiles.
+    * *System State*: Advanced stabilisation layers; data matrices lock down completely to achieve flawless execution profiles.
 * **(15) axiom-pure**
     * *Somatic Weight*: The absolute maximum limit of the rectitude axis; final field immunity.
     * *System State*: Total structural preservation; corrupting or unaligned configurations cannot map inside the space field.

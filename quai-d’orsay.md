@@ -9,7 +9,7 @@ date: 2026-11-17
 ---
 
 ## Quai d'Orsay
-*proper noun (metonym)* · `/ˌkeɪ dɔːrˈseɪ/` · **10 letters** · Specialized / Diplomatic & Cultural · Continuum Seed
+*proper noun (metonym)* · `/ˌkeɪ dɔːrˈseɪ/` · **10 letters** · Specialised / Diplomatic & Cultural · Continuum Seed
 
 ### etymology
 French toponym and diplomatic metonym: literally the **Quai d'Orsay**, a riverside quay along the Left Bank of the Seine in the 7th arrondissement of Paris, named after Charles Boucher d'Orsay (Provost of the Merchants of Paris, who began building the embankment in 1708). Because the French Ministry for Europe and Foreign Affairs has occupied its ornate palazzo at 37 Quai d'Orsay since 1853, the name serves globally as a metonym for French diplomacy and foreign policy (akin to *Whitehall* or *Foggy Bottom*).

@@ -8,14 +8,14 @@ From Middle English *luve*, from Old English *lufu*, from a Proto-Germanic root 
 
 ### definitions
 1. Elementary Definition: A very strong feeling of liking and caring for a person or thing.
-2. Standard Definition: An intense feeling of deep affection; a profound psychological and emotional bond characterized by care, intimacy, and commitment.
-3. Advanced Definition: The supreme homeostatic affective matrix, whereby an individual prioritizes the welfare, structural integrity, and flourishing of another conscious node above their own immediate utility.
+2. Standard Definition: An intense feeling of deep affection; a profound psychological and emotional bond characterised by care, intimacy, and commitment.
+3. Advanced Definition: The supreme homeostatic affective matrix, whereby an individual prioritises the welfare, structural integrity, and flourishing of another conscious node above their own immediate utility.
 4. Lexomasticon Definition: A powerful binding force within a network, dissolving personal boundaries to synthesize separate agents into a resilient, collaborative super-structure.
 
 ### usage examples
 * **Historical Usage**: Classical Greek philosophers divided love into distinct vectors, tracking its progression from *eros* to *agape*.
 * **Commercial Usage**: Brand loyalists demonstrate a deep affinity that resembles love, consistently defending the ecosystem against competitors.
-* **Academic Usage**: Evolutionary biologists analyze the neurochemical underpinnings of romantic love as an adaptation to ensure group cohesion.
+* **Academic Usage**: Evolutionary biologists analyse the neurochemical underpinnings of romantic love as an adaptation to ensure group cohesion.
 * **Lexomasticon Usage**: Love operates as the ultimate antientropic force, drawing scattered entities together to repair structural decay.
 
 ### pronunciation

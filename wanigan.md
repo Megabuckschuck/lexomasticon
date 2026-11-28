@@ -108,7 +108,7 @@ Adopted in the mid-19th century from Eastern Algonquian (Ojibwe *waanikaan*, "pi
 * **(15)** [[depot]]
 
 ### discovery value
-**Algonquian & Wilderness Craft Artifact** — Links Ojibwe storage traditions with classic North American canoeing and river-driving lore.
+**Algonquian & Wilderness Craft Artefact** — Links Ojibwe storage traditions with classic North American canoeing and river-driving lore.
 
 ---
 

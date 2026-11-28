@@ -27,7 +27,7 @@ Formed in 19th-century learned humorous English from *Gambrinus* (the legendary 
 * **Root:** Eponymous (*Gambrinus*, corruption of *Jan Primus*, Duke of Brabant) + *-ous*
 * **Family Group:** [[gambrinus]], [[gambrinic]]
 * **Related Entries:** [[bacchanalian]], [[convivial]], [[tipsy]], [[arfarfanarf]], [[ale-soaked]], [[jovial]]
-* **Family Theme:** Brewing folklore, beer-fueled joviality, and tavern eponyms.
+* **Family Theme:** Brewing folklore, beer-fuelled joviality, and tavern eponyms.
 
 ### rhyming words
 * **Exact Rhymes:** minuses, sinuses (in some dialects); otherwise rare

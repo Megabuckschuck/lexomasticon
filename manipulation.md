@@ -8,14 +8,14 @@ From French *manipulation*, from *manipuler* ("to handle, operate with the hands
 
 ### definitions
 1. Elementary Definition: Controlling or influencing someone cleverly or unfairly so they do what you want.
-2. Standard Definition: The action of manipulating something in a skillful manner; the exercise of clever, unscrupulous, or hidden influence over a person or situation.
-3. Advanced Definition: The systematic, obscured calibration of external variables, incentives, or cognitive inputs to direct the behavioral output of an agent without their explicit awareness of the steering vector.
+2. Standard Definition: The action of manipulating something in a skilful manner; the exercise of clever, unscrupulous, or hidden influence over a person or situation.
+3. Advanced Definition: The systematic, obscured calibration of external variables, incentives, or cognitive inputs to direct the behavioural output of an agent without their explicit awareness of the steering vector.
 4. Lexomasticon Definition: A silent operational interface that overrides an agent's sovereign decision matrix, subtly adjusting their environmental topology to make compliance look like free choice.
 
 ### usage examples
-* **Historical Usage**: Propaganda networks historically relied on the careful manipulation of public fear to authorize emergency wartime spending.
-* **Commercial Usage**: UX designers scrutinized the checkout pipeline to strip out dark patterns that relied on user manipulation.
-* **Academic Usage**: Behavioral economists analyze market manipulation to discover how algorithmic traders trigger artificial price surges.
+* **Historical Usage**: Propaganda networks historically relied on the careful manipulation of public fear to authorise emergency wartime spending.
+* **Commercial Usage**: UX designers scrutinised the checkout pipeline to strip out dark patterns that relied on user manipulation.
+* **Academic Usage**: Behavioural economists analyse market manipulation to discover how algorithmic traders trigger artificial price surges.
 * **Lexomasticon Usage**: Manipulation seeks total control while evading the friction of open force, rewriting the rules of engagement behind a screen of normalcy.
 
 ### pronunciation
@@ -33,7 +33,7 @@ From French *manipulation*, from *manipuler* ("to handle, operate with the hands
 * exploitation • engineering • orchestration • steering • calculation • artifice • direction
 
 ### antonyms
-* empowerment • transparency • spontaneity • authenticity • candor
+* empowerment • transparency • spontaneity • authenticity • candour
 
 ### homophones / homonyms
 * No common English homophones identified • No direct homonyms identified
@@ -43,7 +43,7 @@ From French *manipulation*, from *manipuler* ("to handle, operate with the hands
 * **Associated Archetypes**: Puppeteer • Strategist • Illusionist • Director
 
 ### search matches
-* psychological influence • market distortion tactics • covert behavioral control • dark pattern mechanics • semantic reframing • intentional orchestration
+* psychological influence • market distortion tactics • covert behavioural control • dark pattern mechanics • semantic reframing • intentional orchestration
 
 ### word-game metadata
 * Scrabble Score: 18 • Letter Count: 12 • Unique Letters: 9 • Letter Breakdown: A×1 • I×2 • L×1 • M×1 • N×2 • O×1 • P×1 • T×1 • U×2 • Anagrams: None identified

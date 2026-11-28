@@ -9,13 +9,13 @@ date: 2026-11-17
 ---
 
 ## quaquaversal
-*adjective* · `/ˌkweɪ.kwəˈvɜːr.səl/` · **12 letters** · Specialized / Geological · Continuum Seed
+*adjective* · `/ˌkweɪ.kwəˈvɜːr.səl/` · **12 letters** · Specialised / Geological · Continuum Seed
 
 ### etymology
 Early 19th-century geological formation (coined circa 1811) from Latin *quāquā* ("whithersoever, in whatever direction," reduplicated ablative of *quisquis*) + *versus* ("turned," past participle of *vertere*, "to turn") + English *-al*. Created in structural geology to describe rock strata or dome formations that dip outward from a central apex in every compass direction.
 
 ### definitions
-1. **Elementary Definition:** Sloping or pointing outward in every direction from a single center point, like the sides of a dome or inverted bowl.
+1. **Elementary Definition:** Sloping or pointing outward in every direction from a single centre point, like the sides of a dome or inverted bowl.
 2. **Standard Definition:** Dipping or sloping downward and outward in all directions from a central point or summit (used chiefly of geological domes and volcanic strata).
 3. **Advanced Definition:** Exhibiting radial outward inclination (*quaquaversal dip*) around a structural culmination, anticline dome, or salt diapir so that strike lines form closed concentric rings.
 4. **Lexomasticon Definition:** The geometry of radiant outward flow—where every slope descends evenly from a single summit toward all horizons at once.

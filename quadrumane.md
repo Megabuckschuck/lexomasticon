@@ -9,7 +9,7 @@ date: 2026-11-17
 ---
 
 ## quadrumane
-*noun* · `/ˈkwɒd.rʊ.meɪn/` · **10 letters** · Specialized / Zoological · Continuum Seed
+*noun* · `/ˈkwɒd.rʊ.meɪn/` · **10 letters** · Specialised / Zoological · Continuum Seed
 
 ### etymology
 Adopted in the early 19th century (circa 1815) via French *quadrumane*, coined by French anatomist **Georges Cuvier** in New Latin *Quadrumana* from Latin *quadri-* ("four") + *manus* ("hand"). Used in classical taxonomy to designate primates (such as apes, monkeys, and lemurs) whose hind feet possess opposable great toes functioning like hands.
@@ -17,13 +17,13 @@ Adopted in the early 19th century (circa 1815) via French *quadrumane*, coined b
 ### definitions
 1. **Elementary Definition:** A four-handed animal—an older scientific name for primates like monkeys, apes, and lemurs whose feet can grasp like hands.
 2. **Standard Definition:** Any primate mammal of the former taxonomic order *Quadrumana* (including apes, monkeys, and lemurs) having all four extremities adapted for grasping.
-3. **Advanced Definition:** A historical Cuvierian taxonomic noun denoting non-human primates characterized by prehensile halluces on the pes, contrasted with *bimane* (two-handed) humans.
+3. **Advanced Definition:** A historical Cuvierian taxonomic noun denoting non-human primates characterised by prehensile halluces on the pes, contrasted with *bimane* (two-handed) humans.
 4. **Lexomasticon Definition:** The arboreal virtuoso of fourfold grasp—a creature whose feet and hands alike speak the fluent language of branches and vines.
 
 ### usage examples
 * **Historical Usage:** Georges Cuvier divided primates into two orders—*Bimana* for humans and **quadrumane** mammals (*Quadrumana*) for tree-dwelling apes and monkeys.
 * **Commercial Usage:** Natural history museum guides often explain how a **quadrumane** primate uses its opposable big toe to anchor itself high in forest canopies.
-* **Academic Usage:** Nineteenth-century evolutionary debates frequently centered on anatomical comparisons between human limbs and **quadrumane** extremities.
+* **Academic Usage:** Nineteenth-century evolutionary debates frequently centred on anatomical comparisons between human limbs and **quadrumane** extremities.
 * **Lexomasticon Usage:** Paired right ahead of its adjectival twin **quadrumanous**, **quadrumane** anchors classical comparative anatomy in your Q-Series.
 
 ### pronunciation

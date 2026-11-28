@@ -108,7 +108,7 @@ From Old Norse *vaðmál* ("cloth-measure," composed of *vað*, "cloth, woven fa
 * **(15)** [[canvas]]
 
 ### discovery value
-**Viking-Age Material & Economic Artifact** — Connects Old Norse textile craft with medieval commodity currency in six crisp letters.
+**Viking-Age Material & Economic Artefact** — Connects Old Norse textile craft with medieval commodity currency in six crisp letters.
 
 ---
 

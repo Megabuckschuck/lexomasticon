@@ -9,7 +9,7 @@ date: 2026-11-17
 ---
 
 ## quadrobulary
-*noun, adjective* · `/ˌkwɒd.rəˈbjuː.lər.i/` · **12 letters** · Specialized / Historical & Numismatic · Continuum Seed
+*noun, adjective* · `/ˌkwɒd.rəˈbjuː.lər.i/` · **12 letters** · Specialised / Historical & Numismatic · Continuum Seed
 
 ### etymology
 17th-century English adaptation of Late Latin *quadrobolaris* (or *quadrobulum*), formed from Latin *quadri-* ("four") + *obolus* ("obol," an ancient Greek small silver or bronze coin worth one-sixth of a drachma, from Greek *obolos*) + *-ary*. Historically denoted a coin or sum worth four obols (*tetrobol*), or something of trifling, four-obol value.

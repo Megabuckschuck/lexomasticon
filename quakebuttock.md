@@ -9,7 +9,7 @@ date: 2026-11-17
 ---
 
 ## quakebuttock
-*noun* · `/ˈkweɪkˌbʌt.ək/` · **12 letters** · Specialized / Archaic & Earthy Slang · Continuum Seed
+*noun* · `/ˈkweɪkˌbʌt.ək/` · **12 letters** · Specialised / Archaic & Earthy Slang · Continuum Seed
 
 ### etymology
 16th- and 17th-century Early Modern English compound recorded in Tudor and Stuart slang lexicons (including Francis Grose's *Classical Dictionary of the Vulgar Tongue*, 1785), formed from **quake** ("to tremble, shake with fear," from Old English *cwacian*) + **buttock** (Middle English *buttok*, diminutive of *butt*, "thick end, rump"). A wonderfully blunt Elizabethan insult for a trembling coward.
@@ -36,7 +36,7 @@ date: 2026-11-17
 * **Root:** Old English *cwacian* ("to tremble, shake") + Middle English *buttok* ("rump")
 * **Family Group:** [[quake]], [[quaker]], [[quaking]], [[buttock]]
 * **Related Entries:** [[coward]], [[craven]], [[poltroon]], [[milksop]], [[dastard]], [[recreant]]
-* **Family Theme:** Early-modern English slang, cowardice epithets, and vivid bodily humor.
+* **Family Theme:** Early-modern English slang, cowardice epithets, and vivid bodily humour.
 
 ### rhyming words
 * **Exact Rhymes:** (none exact in standard English)

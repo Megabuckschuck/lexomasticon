@@ -11,7 +11,7 @@ date: 2026-11-17
 *noun* · `/ˈwɔː hɔːk/` · **7 letters** · Everyday / Political & Historical Core · Continuum Seed
 
 ### etymology
-Coined in the late 18th century (circa 1792, famously used by Thomas Jefferson) and popularized during the American War of 1812 for young members of Congress led by Henry Clay and John C. Calhoun who agitated aggressively for war against Britain. Combines **war** (Old English *wyrre*, from Old North French *werre*) + **hawk** (Old English *hafoc*, an aggressive bird of prey), establishing the enduring political metaphor contrasting *hawks* with *doves*.
+Coined in the late 18th century (circa 1792, famously used by Thomas Jefferson) and popularised during the American War of 1812 for young members of Congress led by Henry Clay and John C. Calhoun who agitated aggressively for war against Britain. Combines **war** (Old English *wyrre*, from Old North French *werre*) + **hawk** (Old English *hafoc*, an aggressive bird of prey), establishing the enduring political metaphor contrasting *hawks* with *doves*.
 
 ### definitions
 1. **Elementary Definition:** A politician, leader, or commentator who strongly favours military action or going to war rather than peaceful compromise.

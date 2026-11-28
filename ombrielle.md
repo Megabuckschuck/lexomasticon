@@ -99,7 +99,7 @@ Formed in 19th-century French and English fashion terminology from French *ombre
 * **(15)** [[vaulted-sanctuary]]
 
 ### discovery value
-**Nineteenth-Century Millinery Artifact** — Distils Latin *umbra* ("shade") into a specialised sartorial diminutive separating delicate solar filtering from utilitarian rain protection.
+**Nineteenth-Century Millinery Artefact** — Distils Latin *umbra* ("shade") into a specialised sartorial diminutive separating delicate solar filtering from utilitarian rain protection.
 
 ---
 

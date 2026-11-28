@@ -33,8 +33,8 @@ Derived via Old French *saintifier* from Late Latin *sanctificare* ("to make hol
 ### lexical family
 * **Root**: Latin *sanctus* ("holy, sacred") + *facere* ("to make")
 * **Family Group**: [[Sanctify]] • [[Sanctified]] • [[Sanctifying]] • [[Sanctification]] • [[Sanctity]] • [[Sanctuary]]
-* **Related Entries**: [[Purify]] • [[Dedicate]] • [[Bless]] • [[Sanctify]] • [[Consecrate]] • [[Hallow]] • [[Canonize]]
-* **Family Theme**: Consecration • Sacred Elevation • Moral Legitimization • Inviolable Reverence
+* **Related Entries**: [[Purify]] • [[Dedicate]] • [[Bless]] • [[Sanctify]] • [[Consecrate]] • [[Hallow]] • [[Canonise]]
+* **Family Theme**: Consecration • Sacred Elevation • Moral Legitimisation • Inviolable Reverence
 
 ### rhyming words
 * quantify • justify • certify • ratify • fortify • dignify
@@ -43,7 +43,7 @@ Derived via Old French *saintifier* from Late Latin *sanctificare* ("to make hol
 * consecrate • hallow • bless • purify • dedicate • anoint • enshrine
 
 ### antonyms
-* desecrate • profane • defile • taint • secularize • debase
+* desecrate • profane • defile • taint • secularise • debase
 
 ### homophones / homonyms
 * No direct English homophones identified • No direct homonyms identified

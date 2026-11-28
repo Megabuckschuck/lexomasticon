@@ -4,7 +4,7 @@
 *logic (noun)* • **5 Letters • Abstract Noun • Lexomasticon Continuum Seed: Logic**
 
 ### etymology
-From Old French *logique*, from Latin *logica*, from Greek *logikē (technē)*, meaning "the reasoning art," from *logos* ("word, reason, speech, ratio"). It established the formal science of analyzing structural truths independent of empirical content in classical academies.
+From Old French *logique*, from Latin *logica*, from Greek *logikē (technē)*, meaning "the reasoning art," from *logos* ("word, reason, speech, ratio"). It established the formal science of analysing structural truths independent of empirical content in classical academies.
 
 ### definitions
 1. Elementary Definition: A proper, sensible way of thinking about something.
@@ -15,7 +15,7 @@ From Old French *logique*, from Latin *logica*, from Greek *logikē (technē)*, 
 ### usage examples
 * **Historical Usage**: Aristotle's *Organon* laid out the initial rules of formal logic that governed European scholastic debate for two millennia.
 * **Commercial Usage**: Software developers built complex validation checks using boolean logic to prevent dirty data from corrupting the master table.
-* **Academic Usage**: Computational linguists analyze the underlying logic of natural languages to improve machine learning parsing algorithms.
+* **Academic Usage**: Computational linguists analyse the underlying logic of natural languages to improve machine learning parsing algorithms.
 * **Lexomasticon Usage**: Logic demands total obedience to structure, proving that any system built on a flawed premise will eventually tear itself apart.
 
 ### pronunciation

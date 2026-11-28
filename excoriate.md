@@ -6,8 +6,8 @@ verb · /ɪkˈskɔː.ri.eɪt/ · 9 letters · Formal / Literary · Continuum See
 Borrowed in the late 15th century from Late Latin *excoriātus*, past participle of *excoriāre* ("to strip off the hide, flay, peel"), formed from *ex-* ("off, out") + *corium* ("skin, hide, leather"). Initially a surgical and dermatological verb meaning "to abrade or chafe the skin", it expanded metaphorically in the 17th century to signify scathing, skin-stripping verbal condemnation.
 
 ### definitions
-* **Elementary Definition:** To criticize someone or something very harshly and severely, or to scrape off the top layer of skin.
-* **Standard Definition:** To censure or criticize severely and relentlessly; (medically) to tear, wear off, or abrade the skin.
+* **Elementary Definition:** To criticise someone or something very harshly and severely, or to scrape off the top layer of skin.
+* **Standard Definition:** To censure or criticise severely and relentlessly; (medically) to tear, wear off, or abrade the skin.
 * **Advanced Definition:** To subject a person, policy, or work to blistering, uncompromising rhetorical denunciation that strips away all defensive veneer; in medicine, to cause superficial epidermal loss through trauma or scratching.
 * **Lexomasticon Definition:** The rhetorical flaying knife—where critique cuts past surface excuses to expose raw fault beneath.
 
@@ -48,7 +48,7 @@ extol, eulogise, laud, acclaim, commend, applaud, praise
 * **Associated Archetypes:** The Polemicist, The Scathing Critic, The Prosecutor, The Satirist
 
 ### search matches
-excoriate, criticize severely, medical skin abrasion, verbal flaying, castigate harsh critique, excoriation
+excoriate, criticise severely, medical skin abrasion, verbal flaying, castigate harsh critique, excoriation
 
 ### word-game metadata
 * **Scrabble Score:** 18 points

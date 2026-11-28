@@ -18,7 +18,7 @@ Derived from Latin *tepefacere* (to make lukewarm), from *tepere* (to be warm) +
 ### ### definitions
 1. Elementary Definition: The act or process of making something lukewarm, or the state of being lukewarm.
 2. Standard Definition: A transitional thermodynamic or systemic attenuation where intense energy, cooling, or emotional focus is moderated into a balanced, tepid plateau.
-3. Advanced Definition: Characterised by a stabilizing dampening vector that prevents system overload or brittle sub-cooling by converging on a mild baseline.
+3. Advanced Definition: Characterised by a stabilising dampening vector that prevents system overload or brittle sub-cooling by converging on a mild baseline.
 4. Lexomasticon Definition: The exact systemic tracking threshold where high-velocity execution bursts are deliberately throttled to preserve safe, sustained operational latency.
 
 ### ### usage examples
@@ -32,7 +32,7 @@ Derived from Latin *tepefacere* (to make lukewarm), from *tepere* (to be warm) +
 
 ### ### lexical family
 * **Root**: Latin *tepere* (to be lukewarm, mild, structurally tempered)
-* **Related Entries**: [[Attenuation]] • [[Mitigation]] • [[Tempering]] • [[Moderation]] • [[Equilibrium]] • [[Neutralization]]
+* **Related Entries**: [[Attenuation]] • [[Mitigation]] • [[Tempering]] • [[Moderation]] • [[Equilibrium]] • [[Neutralisation]]
 * **Family Theme**: Energy Dampening • Plateau Convergence • Baseline Moderation • Systemic Tempering
 
 ### ### rhyming words
@@ -102,7 +102,7 @@ Tepefaction captures the structural evolutionary triumph of energy dampening. Wh
 
 ## ## III. THE TEPEFACTION CONTINUUM (1 - 15 MATRIX)
 
-This section maps the strict 15-point progressive energetic attenuation and thermal stabilization gradient.
+This section maps the strict 15-point progressive energetic attenuation and thermal stabilisation gradient.
 
 ### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
 * **(1) freezing**
@@ -127,15 +127,15 @@ This section maps the strict 15-point progressive energetic attenuation and ther
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) temperance**
     * *Somatic Weight*: The universal, unembellished baseline setup mapping complete emotional and structural equilibrium.
-    * *System State*: The exact structural center-anchor; operational variables pass clean boundaries without tipping system meters.
+    * *System State*: The exact structural centre-anchor; operational variables pass clean boundaries without tipping system meters.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) tepefaction**
     * *Somatic Weight*: A calm, intermediate tepid register marking direct convergence on a safe, lukewarm plateau.
-    * *System State*: Standard optimization anchor; processing parameters force high-velocity bursts down to nominal execution weights.
+    * *System State*: Standard optimisation anchor; processing parameters force high-velocity bursts down to nominal execution weights.
 * **(9) warming**
     * *Somatic Weight*: A highly dense, glowing register charting progressive structural reactivation and input loading.
-    * *System State*: Activation layer shift; dormant memory sectors re-initialize to prepare for incoming compute requests.
+    * *System State*: Activation layer shift; dormant memory sectors re-initialise to prepare for incoming compute requests.
 * **(10) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) incandescence**

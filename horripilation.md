@@ -12,7 +12,7 @@ Borrowed in the mid-17th century from Late Latin *horripilātiō* ("a bristling 
 * **Lexomasticon Definition:** The sudden shiver across the skin's horizon—where cold, terror, or sublime beauty raises every tiny spire in involuntary witness.
 
 ### usage examples
-* **Historical Usage:** Early modern physicians catalogued horripilation alongside rigor as a cardinal prodromal sign of approaching intermittent fever.
+* **Historical Usage:** Early modern physicians catalogued horripilation alongside rigour as a cardinal prodromal sign of approaching intermittent fever.
 * **Commercial Usage:** Sound designers for psychological thrillers layer sub-audible infrasound frequencies specifically engineered to induce viewer horripilation.
 * **Academic Usage:** Affective neuroscientists study aesthetic horripilation (*frisson*) during peak musical passages as a marker of dopaminergic reward activation.
 * **Lexomasticon Usage:** Within the continuum of somatic response, horripilation bridges primitive mammalian thermoregulation with transcendent aesthetic awe.
@@ -96,7 +96,7 @@ horripilation, erection of hairs on skin due to cold fear excitement, goosebumps
 (7) **horripilation**
 (9) [[frisson]]
 (11) [[shudder]]
-(12) [[rigor]]
+(12) [[rigour]]
 (15) [[convulsion]]
 
 ### discovery value

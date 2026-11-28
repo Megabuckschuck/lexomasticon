@@ -31,7 +31,7 @@ Entered Middle English in the early 14th century via Old French *dolor* / *dolou
 
 ### rhyming words
 * **Exact Rhymes:** collar, dollar, scholar, squalor
-* **Near Rhymes:** colour, valor, pallor, odour
+* **Near Rhymes:** colour, valour, pallor, odour
 
 ### synonyms
 sorrow, grief, anguish, woe, heartache, misery, lamentation, distress

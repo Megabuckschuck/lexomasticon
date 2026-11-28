@@ -11,7 +11,7 @@ date: 2026-11-17
 *noun* · `/ˌwɒl.ɪˈtɪər/` · **9 letters** · Specialised / Historical & Literary · Continuum Seed
 
 ### etymology
-17th-century English formation (attested in early-modern verse and historical glossaries), formed from **wallet** (Middle English *walet*, "knapsack, travelling bag, pilgrim's pouch," probably a metathesis of *watel*, "wattle bag") + agent suffix **-eer** (modeled on *musketeer*, *pioneer*, and *charioteer*). Denotes a traveller, pilgrim, pedlar, or beggar who carries provisions in a shoulder wallet or knapsack.
+17th-century English formation (attested in early-modern verse and historical glossaries), formed from **wallet** (Middle English *walet*, "knapsack, travelling bag, pilgrim's pouch," probably a metathesis of *watel*, "wattle bag") + agent suffix **-eer** (modelled on *musketeer*, *pioneer*, and *charioteer*). Denotes a traveller, pilgrim, pedlar, or beggar who carries provisions in a shoulder wallet or knapsack.
 
 ### definitions
 1. **Elementary Definition:** An old-fashioned word for a traveller, wanderer, or pedlar who carries food and belongings in a shoulder bag or knapsack.

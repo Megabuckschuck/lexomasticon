@@ -3,7 +3,7 @@
 noun · /ˌɡæm.əˈfeɪ.dʒi.ə/ · 10 letters · Technical / Biological-Ecological · Continuum Seed
 
 ### etymology
-Formed in modern biological Latin from Ancient Greek *gámos* ("marriage, sexual union, mate") + *-phagia* ("eating, consuming, feeding upon", derived from *phageîn* "to eat, devour", cognate with *esophagus*, *bacteriophage*, and *anthropophagy*). Established in zoology, entomology, and evolutionary ecology to designate the consumption of one mate by the other before, during, or immediately after copulation (sexual cannibalism, as famously observed in certain mantids, spiders, and scorpions).
+Formed in modern biological Latin from Ancient Greek *gámos* ("marriage, sexual union, mate") + *-phagia* ("eating, consuming, feeding upon", derived from *phageîn* "to eat, devour", cognate with *oesophagus*, *bacteriophage*, and *anthropophagy*). Established in zoology, entomology, and evolutionary ecology to designate the consumption of one mate by the other before, during, or immediately after copulation (sexual cannibalism, as famously observed in certain mantids, spiders, and scorpions).
 
 ### definitions
 * **Elementary Definition:** The biological behaviour in which one animal eats its mate before, during, or right after mating (sexual cannibalism).

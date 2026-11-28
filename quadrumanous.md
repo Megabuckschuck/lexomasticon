@@ -9,21 +9,21 @@ date: 2026-11-17
 ---
 
 ## quadrumanous
-*adjective* · `/kwɒdˈruː.mə.nəs/` · **12 letters** · Specialized / Zoological · Continuum Seed
+*adjective* · `/kwɒdˈruː.mə.nəs/` · **12 letters** · Specialised / Zoological · Continuum Seed
 
 ### etymology
-Early 19th century (circa 1816), formed from New Latin *Quadrumana* (Latin *quadri-*, "four" + *manus*, "hand") + the English adjectival suffix *-ous* ("having, characterized by"). Describes primates or climbing mammals whose hind feet function like hands with opposable digits.
+Early 19th century (circa 1816), formed from New Latin *Quadrumana* (Latin *quadri-*, "four" + *manus*, "hand") + the English adjectival suffix *-ous* ("having, characterised by"). Describes primates or climbing mammals whose hind feet function like hands with opposable digits.
 
 ### definitions
 1. **Elementary Definition:** Having all four feet shaped and usable like hands for grasping branches, like monkeys and apes.
 2. **Standard Definition:** Having all four extremities adapted for grasping as hands; belonging or relating to the former primate group *Quadrumana*.
-3. **Advanced Definition:** Characterized by prehensile pedal morphology with an opposable hallux enabling four-limbed arboreal grasping, as distinguished from bimanous bipedalism.
+3. **Advanced Definition:** Characterised by prehensile pedal morphology with an opposable hallux enabling four-limbed arboreal grasping, as distinguished from bimanous bipedalism.
 4. **Lexomasticon Definition:** The physical grace of fourfold dexterity—where every limb possesses the sensitivity and grip of a skilled hand.
 
 ### usage examples
 * **Historical Usage:** Victorian naturalists marveled at the effortless speed with which **quadrumanous** gibbons swung across high rainforest canopies.
 * **Commercial Usage:** Primatology exhibits use the term **quadrumanous** to illustrate how an opposable big toe aids vertical climbing.
-* **Academic Usage:** Functional morphologists analyze **quadrumanous** grasping mechanics to trace the evolutionary divergence of human bipedalism.
+* **Academic Usage:** Functional morphologists analyse **quadrumanous** grasping mechanics to trace the evolutionary divergence of human bipedalism.
 * **Lexomasticon Usage:** Paired beside **quadrumane**, **quadrumanous** demonstrates how classical Latin roots adapt cleanly across parts of speech.
 
 ### pronunciation

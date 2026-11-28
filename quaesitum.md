@@ -9,7 +9,7 @@ date: 2026-11-17
 ---
 
 ## quaesitum
-*noun* · `/kwiːˈsaɪ.təm/` · **9 letters** · Specialized / Mathematical & Philosophical · Continuum Seed
+*noun* · `/kwiːˈsaɪ.təm/` · **9 letters** · Specialised / Mathematical & Philosophical · Continuum Seed
 
 ### etymology
 Adopted directly from Latin *quaesītum* ("something sought, the thing asked or inquired into"), neuter past participle of *quaerere* ("to seek, ask, inquire"—the same prolific Latin root behind *quest*, *query*, *question*, and *inquisition*). Used in classical mathematics, logic, and astronomy to name the specific unknown quantity or problem solution being sought.
@@ -21,7 +21,7 @@ Adopted directly from Latin *quaesītum* ("something sought, the thing asked or 
 4. **Lexomasticon Definition:** The north star of every inquiry—the precise unknown truth toward which every question, calculation, and hypothesis is aimed.
 
 ### usage examples
-* **Historical Usage:** Isaac Newton and 18th-century mathematicians routinely labeled the given premises *data* and the target solution the **quaesitum** of a theorem.
+* **Historical Usage:** Isaac Newton and 18th-century mathematicians routinely labelled the given premises *data* and the target solution the **quaesitum** of a theorem.
 * **Commercial Usage:** Research teams define their core **quaesitum** before launching costly clinical or market trials so data collection stays tightly focused.
 * **Academic Usage:** In classical logic, clearly distinguishing the *datum* from the **quaesitum** prevents circular reasoning during proof construction.
 * **Lexomasticon Usage:** Paired opposite *datum*, **quaesitum** elevates the humble "unknown variable" into a dignified philosophical concept.
@@ -53,7 +53,7 @@ Adopted directly from Latin *quaesītum* ("something sought, the thing asked or 
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Curiosity, Focus, Rigor, Persistence, Clarity
+* **Associated Traits:** Curiosity, Focus, Rigour, Persistence, Clarity
 * **Associated Archetypes:** The Seeker, The Mathematician, The Philosopher, The Detective
 
 ### search matches

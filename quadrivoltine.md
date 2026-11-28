@@ -9,7 +9,7 @@ date: 2026-11-17
 ---
 
 ## quadrivoltine
-*adjective* · `/ˌkwɒd.rɪˈvɒl.taɪn/` · **13 letters** · Specialized / Entomological · Continuum Seed
+*adjective* · `/ˌkwɒd.rɪˈvɒl.taɪn/` · **13 letters** · Specialised / Entomological · Continuum Seed
 
 ### etymology
 Late 19th-century entomological formation from Latin *quadri-* ("four," from *quattuor*) + Italian *volta* ("turn, time, brood," from Latin *volvere*, "to turn") + English *-ine*. Coined in sericulture and lepidopterology to describe insects—particularly silkworms, moths, and butterflies—that produce four distinct broods or generations within a single year.
@@ -17,7 +17,7 @@ Late 19th-century entomological formation from Latin *quadri-* ("four," from *qu
 ### definitions
 1. **Elementary Definition:** Describing an insect or animal that produces four separate broods or generations of young in a single year.
 2. **Standard Definition:** Having four broods or generations in a single year (used especially of silkworms, butterflies, and agricultural insects).
-3. **Advanced Definition:** Exhibiting a tetravoltine life-history strategy in which four complete reproductive cycles occur annually under favorable thermal and photoperiodic regimes.
+3. **Advanced Definition:** Exhibiting a tetravoltine life-history strategy in which four complete reproductive cycles occur annually under favourable thermal and photoperiodic regimes.
 4. **Lexomasticon Definition:** The fourfold pulse of seasonal renewal—where a single calendar year turns four complete wheels of birth, metamorphosis, and flight.
 
 ### usage examples
@@ -109,7 +109,7 @@ Late 19th-century entomological formation from Latin *quadri-* ("four," from *qu
 * **(15)** [[perpetual]]
 
 ### discovery value
-**High-Scoring Entomological Gem** — A 26-point Scrabble word with 12 unique letters that tests parser handling of specialized biological prefixes.
+**High-Scoring Entomological Gem** — A 26-point Scrabble word with 12 unique letters that tests parser handling of specialised biological prefixes.
 
 ---
 

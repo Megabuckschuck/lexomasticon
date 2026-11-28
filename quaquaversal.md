@@ -48,7 +48,7 @@ centroclinal, basin-shaped, inward-sloping, unidirectional, planar, level
 * **Associated Archetypes:** The Geodesic Dome, The Structural Geologist, The Central Beacon
 
 ### search matches
-quaquaversal, sloping downward from center in all directions, Latin quaquaversus etymology, geological dome dip
+quaquaversal, sloping downward from centre in all directions, Latin quaquaversus etymology, geological dome dip
 
 ### word-game metadata
 * **Scrabble Score:** 27 points

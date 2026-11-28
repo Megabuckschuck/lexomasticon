@@ -10,7 +10,7 @@ date: 2026-11-16
 
 ## stoic
 
-*stoic (adjective, noun), plural: stoics • /ˈstoʊ.ɪk/* • **5 Letters • Philosophical & Behavioral Adjective/Noun • Lexomasticon Continuum Seed: Unflappable Equanimity & Principled Endurance**
+*stoic (adjective, noun), plural: stoics • /ˈstoʊ.ɪk/* • **5 Letters • Philosophical & Behavioural Adjective/Noun • Lexomasticon Continuum Seed: Unflappable Equanimity & Principled Endurance**
 
 ### etymology
 Derived via Latin *Stoicus* from Greek *Stōïkos* ("pertaining to the Stoa"), named after the **Stoa Poikilē** ("Painted Porch"), the colonnade in ancient Athens where philosopher Zeno of Citium began teaching around 300 BCE. Originally denoting an adherent of Stoic philosophy—which taught virtue as the highest good and harmony with rational nature—it entered general English to describe a person who endures pain, hardship, or emotional storms with calm, principled equanimity and without complaint. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive emotional steadiness, disciplined endurance, and inner composure.
@@ -19,12 +19,12 @@ Derived via Latin *Stoicus* from Greek *Stōïkos* ("pertaining to the Stoa"), n
 1. Elementary Definition: *stoic* — Calm and steady during pain, trouble, or hardship without complaining or showing strong emotion.
 2. Standard Definition: Enduring pain and hardship without showing one's feelings or complaining; also, a member or follower of the ancient Greek school of Stoicism.
 3. Advanced Definition: Characterised by disciplined cognitive self-mastery (*apatheia* in its classical sense of freedom from irrational passions) that separates external events from internal moral agency.
-4. Lexomasticon Definition: The exact affective tracking threshold where emotional reactivity stabilizes into unshakeable, principled equanimity under pressure without descending into cold apathy.
+4. Lexomasticon Definition: The exact affective tracking threshold where emotional reactivity stabilises into unshakeable, principled equanimity under pressure without descending into cold apathy.
 
 ### usage examples
 * **Historical Usage**: Roman Emperor Marcus Aurelius recorded private *Stoic* meditations while commanding legions along the freezing Danube frontier.
 * **Commercial Usage**: Emergency flight crews undergo rigorous simulation training to maintain *stoic* focus during sudden mechanical anomalies.
-* **Academic Usage**: Cognitive behavioral psychologists credit ancient *Stoic* philosophy with inspiring modern techniques for reframing destructive emotional reactions.
+* **Academic Usage**: Cognitive behavioural psychologists credit ancient *Stoic* philosophy with inspiring modern techniques for reframing destructive emotional reactions.
 * **Lexomasticon Usage**: The affective index positions *stoic* as the bedrock anchor of the 15-point emotional composure continuum.
 
 ### pronunciation

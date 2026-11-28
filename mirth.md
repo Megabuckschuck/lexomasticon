@@ -25,7 +25,7 @@ From Old English *myrgþ* ("joy, pleasure, delight, sweetness of sound"), formed
 * **Historical Usage**: Medieval winter halls rang with *mirth* as minstrels, jesters, and guests gathered around roaring hearth fires during Yuletide feasts.
 * **Commercial Usage**: The holiday campaign captured the genuine *mirth* of three generations reuniting around a crowded family dinner table.
 * **Academic Usage**: Literary historians trace the Old English root of *mirth* to show how early English speakers linked joy directly with the swift passage of pleasant time.
-* **Lexomasticon Usage**: The affective index positions *mirth* as the golden center of the 15-point joy and merriment continuum.
+* **Lexomasticon Usage**: The affective index positions *mirth* as the golden centre of the 15-point joy and merriment continuum.
 
 ### pronunciation
 *Phonetic: MURTH • IPA: /mɜːθ/ • Syllables: mirth • Primary Stress: mirth*
@@ -94,7 +94,7 @@ Finnish • hilpeys / ilo
 </details>
 
 ### lexomasticon continuum
-(1) Despondency → (2) Melancholy → (3) Serenity → (4) Contentment → (5) Good-Humor → (6) Cheer → **(7) Mirth** → (8) Merriment → (9) Glee → (10) Jollity → (11) Exuberance → (12) Jubilation → (13) Elation → (14) Rapture → (15) Bliss
+(1) Despondency → (2) Melancholy → (3) Serenity → (4) Contentment → (5) Good-Humour → (6) Cheer → **(7) Mirth** → (8) Merriment → (9) Glee → (10) Jollity → (11) Exuberance → (12) Jubilation → (13) Elation → (14) Rapture → (15) Bliss
 
 ### discovery value
 Mirth carries an ancient secret hidden inside its Old English root: joy literally shortens time. When friends share genuine *mirth*, heavy hours vanish in minutes—reminding us that warm, unforced gladness is one of the deepest medicines human beings can share.

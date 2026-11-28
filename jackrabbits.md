@@ -13,11 +13,11 @@ date: 2026-11-06
 *jackrabbits (noun • plural) • /ˈdʒæk.ræb.ɪts/* • **11 Letters • Leporid Plurality • Lexomasticon Continuum Seed: Distributed Scattering & Multi-Directional Flight**
 
 ### etymology
-Plural configuration of *jackrabbit*. Within the Lexomasticon platform, it represents pluralized vector scattering—where an established group of parallel high-speed nodes breaks apart simultaneously, fleeing outward in multiple independent directions across the matrix canvas to prevent packet intercept.
+Plural configuration of *jackrabbit*. Within the Lexomasticon platform, it represents pluralised vector scattering—where an established group of parallel high-speed nodes breaks apart simultaneously, fleeing outward in multiple independent directions across the matrix canvas to prevent packet intercept.
 
 ### definitions
 1. Elementary Definition: More than one jackrabbit; a group of long-eared desert hares leaping quickly.
-2. Standard Definition: Plurality of North American hares executing coordinated or chaotic scattering behaviors to disrupt predator focus fields.
+2. Standard Definition: Plurality of North American hares executing coordinated or chaotic scattering behaviours to disrupt predator focus fields.
 3. Advanced Definition: A multi-threaded scattering technique designed to partition a central file stream into dozen independent, high-speed evasion channels.
 4. Lexomasticon Definition: A system security event where a master process fractures its metadata across distributed memory blocks in response to a network breach detection.
 

@@ -18,13 +18,13 @@ Derived directly from Latin *persona* (mask, character actor, public face), orig
 ### ### definitions
 1. Elementary Definition: The aspect of someone's character that is presented to or perceived by others.
 2. Standard Definition: A pre-configured frontend interface, mask container, or application skin that abstracts underlying data layers into a clean public presentation role.
-3. Advanced Definition: Characterised by an explicit proxy context layer that filters internal system complexities to project customized interactive profiles.
+3. Advanced Definition: Characterised by an explicit proxy context layer that filters internal system complexities to project customised interactive profiles.
 4. Lexomasticon Definition: The exact systemic tracking threshold where an service principal assumes a tailored identity profile to route authenticated user actions.
 
 ### ### usage examples
-* **Historical Usage**: Classical actors mounted stylized clay personas to project specific archetypal characters across wide stone amphitheaters.
+* **Historical Usage**: Classical actors mounted stylised clay personas to project specific archetypal characters across wide stone amphitheaters.
 * **Commercial Usage**: The user experience researcher mapped five distinct customer personas to calibrate the application onboarding layout.
-* **Academic Usage**: Analytical psychologists analyze how individual ego development balances internal shadows with the public persona matrix.
+* **Academic Usage**: Analytical psychologists analyse how individual ego development balances internal shadows with the public persona matrix.
 * **Lexomasticon Usage**: The software engine applies persona syntax styling to isolate public API client profiles from secure database cores.
 
 ### ### pronunciation
@@ -106,7 +106,7 @@ This section maps the strict 15-point progressive complexity abstraction and pub
 
 ### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
 * **(1) raw-data**
-    * *Somatic Weight*: A messy, unformatted text cluster tracking raw machine strings and execution artifacts.
+    * *Somatic Weight*: A messy, unformatted text cluster tracking raw machine strings and execution artefacts.
     * *System State*: Outermost system registry layer; information values cross pipelines without user-facing polish structures.
 * **(2) shadow**
     * *Somatic Weight*: A dark, un-indexed backend memory vault storing hidden algorithmic parameters and private keys.
@@ -117,7 +117,7 @@ This section maps the strict 15-point progressive complexity abstraction and pub
 ### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
 * **(4) facade**
     * *Somatic Weight*: A thin, light-glare surface layout designed to hide backend maintenance operations quickly.
-    * *System State*: Temporary screen block; covers initialization lag periods with a static background pattern canvas.
+    * *System State*: Temporary screen block; covers initialisation lag periods with a static background pattern canvas.
 * **(5) disguise**
     * *Somatic Weight*: A moderately weighted, alternative tracking setup used to mask true application routes during safety checks.
     * *System State*: Security obfuscation ring; prevents automated profiling bots from mapping internal system folders.
@@ -127,7 +127,7 @@ This section maps the strict 15-point progressive complexity abstraction and pub
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) profile**
     * *Somatic Weight*: The universal, unembellished baseline format cataloguing standard user identity tokens and operational metrics.
-    * *System State*: The exact structural center-anchor; database records organize metadata entries neatly without context tracking drift.
+    * *System State*: The exact structural centre-anchor; database records organise metadata entries neatly without context tracking drift.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) persona**
@@ -135,7 +135,7 @@ This section maps the strict 15-point progressive complexity abstraction and pub
     * *System State*: Standard configuration anchor; platform processes abstraction layers to map backend objects to clear public cards.
 * **(9) client-role**
     * *Somatic Weight*: A highly dense, authoritative purplish-blue register locking specific frontend permission clearings.
-    * *System State*: RBAC authorization shift; active access levels adapt automatically to mirror the assigned identity context block.
+    * *System State*: RBAC authorisation shift; active access levels adapt automatically to mirror the assigned identity context block.
 * **(10) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) avatar**
