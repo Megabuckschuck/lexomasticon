@@ -1,0 +1,20 @@
+{
+  "id": "r6ded26e298b4afa7e78c3c6a367a621d",
+  "slug": "wappenschaw",
+  "title": "wappenschaw",
+  "source": "funnel/inbox/w-words/wappenschaw.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "weapon, show, muster, array, militia, burgh, tournament, disarmament, truce, drill, review, manoeuvre, campaign"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r3bf0aecbf354c79bb490e5698479449b",
+  "slug": "wantage",
+  "title": "wantage",
+  "source": "funnel/inbox/w-words/wantage.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "want, wanting, shortage, deficit, ullage, deficiency, shrinkage, shortfall, surfeit, surplus, overage, sufficiency, scarcity, dearth, famine, void, nil"
+    }
+  ]
+}

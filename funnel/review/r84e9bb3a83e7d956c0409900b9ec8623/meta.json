@@ -1,0 +1,20 @@
+{
+  "id": "r84e9bb3a83e7d956c0409900b9ec8623",
+  "slug": "wadis",
+  "title": "wadis",
+  "source": "funnel/inbox/w-words/wadis.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wadi, arroyo, nullah, ravine, canyon, oasis, flash-flood, ridge, mesa, dune, wash, gully, gorge, stream, torrent, river"
+    }
+  ]
+}

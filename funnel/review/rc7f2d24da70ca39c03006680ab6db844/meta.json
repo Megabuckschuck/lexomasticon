@@ -1,0 +1,25 @@
+{
+  "id": "rc7f2d24da70ca39c03006680ab6db844",
+  "slug": "wainage",
+  "title": "wainage",
+  "source": "funnel/inbox/w-words/wainage.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gain, glean, Magna-Carta, tillage, husbandry, livelihood, villein, exemption, confiscation, forfeiture, tithe, sustenance, tenure, immunity, charter"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Magna-Carta"
+    }
+  ]
+}

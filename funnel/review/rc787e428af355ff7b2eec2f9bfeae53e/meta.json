@@ -1,0 +1,20 @@
+{
+  "id": "rc787e428af355ff7b2eec2f9bfeae53e",
+  "slug": "wair",
+  "title": "wair",
+  "source": "funnel/inbox/w-words/wair.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ware, wares, sea-ware, kelp, wrack, seaweed, croft, expend, bestow, sea-foam, driftwood, dulse, mulch, loam"
+    }
+  ]
+}

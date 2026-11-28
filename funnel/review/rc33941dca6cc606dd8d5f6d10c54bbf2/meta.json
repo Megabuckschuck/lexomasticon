@@ -1,0 +1,20 @@
+{
+  "id": "rc33941dca6cc606dd8d5f6d10c54bbf2",
+  "slug": "walnut",
+  "title": "walnut",
+  "source": "funnel/inbox/w-words/walnut.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "walnut-tree, nut, pecan, hazelnut, almond, mahogany, timber, cabinetmaking, pine-nut, pistachio, cashew, chestnut, macadamia, brazil-nut, cherrywood, oak, teak, ebony"
+    }
+  ]
+}

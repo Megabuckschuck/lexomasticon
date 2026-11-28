@@ -1,0 +1,20 @@
+{
+  "id": "r354c0ab47ebb789046ffd22fec3b4a95",
+  "slug": "wamus",
+  "title": "wamus",
+  "source": "funnel/inbox/w-words/wamus.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gambeson, jerkin, doublet, cardigan, mackinaw, pea-jacket, singlet, waistcoat, pea-coat, greatcoat"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "r66c6e891b7da34ec636b8a9e38d03c25",
+  "slug": "wapiti",
+  "title": "wapiti",
+  "source": "funnel/inbox/w-words/wapiti.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "elk, stag, cervid, antler, caribou, red-deer, chevrotain, muntjac, roe-deer, impala, fallow-deer, sambar, reindeer, hart, ibex, bison, moose"
+    }
+  ]
+}

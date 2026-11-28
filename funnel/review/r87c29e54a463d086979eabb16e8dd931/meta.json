@@ -1,0 +1,25 @@
+{
+  "id": "r87c29e54a463d086979eabb16e8dd931",
+  "slug": "wagner-s-law",
+  "title": "Wagner's law",
+  "source": "funnel/inbox/w-words/wagner-s-law.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "Wagnerian, law, public-finance, fiscal-policy, Keynesian, expenditure, GDP, macroeconomics, night-watchman-state, laissez-faire, deregulation, public-goods, welfare-state, social-democracy, statism"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Wagnerian, Keynesian, GDP, Wagner's law"
+    }
+  ]
+}

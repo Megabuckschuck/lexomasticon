@@ -1,0 +1,20 @@
+{
+  "id": "rcc42bb71fe1fd1460ab208a81895ef30",
+  "slug": "wardmote",
+  "title": "wardmote",
+  "source": "funnel/inbox/w-words/wardmote.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ward, moot, folkmoot, witenagemot, alderman, guildhall, borough, assembly, vestry, autocracy, edict, common-council, parliament"
+    }
+  ]
+}

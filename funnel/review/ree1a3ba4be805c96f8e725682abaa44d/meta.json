@@ -1,0 +1,25 @@
+{
+  "id": "ree1a3ba4be805c96f8e725682abaa44d",
+  "slug": "wadgula",
+  "title": "wadgula",
+  "source": "funnel/inbox/w-words/wadgula.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wadjula, balanda, kartiya, Aboriginal-English, loanword, Arnhem-Land, contact-linguistics, kin, clansman, neighbour, visitor, stranger, outsider, foreigner"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Aboriginal-English, Arnhem-Land"
+    }
+  ]
+}

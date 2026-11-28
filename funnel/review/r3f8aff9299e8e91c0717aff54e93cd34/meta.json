@@ -1,0 +1,20 @@
+{
+  "id": "r3f8aff9299e8e91c0717aff54e93cd34",
+  "slug": "walk-on",
+  "title": "walk-on",
+  "source": "funnel/inbox/w-words/walk-on.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "walk, walkabout, walkover, walkway, cameo, extra, supernumerary, bit-part, understudy, debut, spectator, stagehand, supporting-role, ensemble, featured-player, co-star, leading-lady, protagonist, headliner"
+    }
+  ]
+}

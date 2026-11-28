@@ -1,0 +1,20 @@
+{
+  "id": "rc262bc7a84dfab1250e729af479fe0fd",
+  "slug": "wane",
+  "title": "wane",
+  "source": "funnel/inbox/w-words/wane.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "waned, waning, want, wax, ebb, diminish, recede, crescent, subside, burgeon, flourish, swell, plateau, taper, dwindle, fade, wither, vanish, eclipse"
+    }
+  ]
+}

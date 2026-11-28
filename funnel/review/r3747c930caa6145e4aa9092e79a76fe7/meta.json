@@ -1,0 +1,20 @@
+{
+  "id": "r3747c930caa6145e4aa9092e79a76fe7",
+  "slug": "wagtail",
+  "title": "wagtail",
+  "source": "funnel/inbox/w-words/wagtail.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wag, waggle, willie-wagtail, tail, pipit, fantail, passerine, flycatcher, warbler, ornithology, ostrich, emu, penguin, pelican, heron, thrush, wren, swallow, swift, kingfisher, hummingbird"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "r760f654a84b73fda6be667bb907959ba",
+  "slug": "waldgrave",
+  "title": "waldgrave",
+  "source": "funnel/inbox/w-words/waldgrave.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "margrave, landgrave, burgrave, rhinegrave, weald, wold, forester, count, reeve, verderer, woodcutter, palatine, elector"
+    }
+  ]
+}

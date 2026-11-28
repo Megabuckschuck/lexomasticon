@@ -18,425 +18,6 @@ From `funnel/inbox/80-+-word-dump.md`, entry 11.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: psithurisma, psithuristic, rustling, murmuration, aeolian, sylvan, dead-calm, still-air, breeze, canopy-rustle, wind-roar, gale, tempest.
 
-## obnubilate (r1af4eeedc5b33663e3f515f2cca5ae04)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/80-+-word-dump.md`, entry 62.
-- Text after the versioning section was removed: "```"
-- **blocking** Already in the library as "obnubilate".
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: obnubilation, nubilous, nuance, obscure, becloud, obfuscate, murky, overcast, illuminate, clarify, shade, eclipse, blackout.
-
-## apanthropy (r7fc43ac2550cd7da472ad001e853866c)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/80-+-word-dump.md`, entry 105.
-- Text after the versioning section was removed: "```"
-- **blocking** Already in the library as "apanthropy".
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: apanthropic, anthropology, philanthropy, misanthropy, anthropomorphic, reclusiveness, eremitism, seclusion, aloofness, gregarious, sociable, reserved, reclusive, eremitic, misanthropic, hermetic.
-
-## sabaism (r26650d2fbc03392a9cb4038593380816)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/80-+-word-dump.md`, entry 106.
-- Text after the versioning section was removed: "```"
-- **blocking** Already in the library as "sabaism".
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: sabaist, sabian, sabianism, astrolatry, heliolatry, selenolatry, cosmology, astrotheology, secular, astronomical, contemplative, astrolatrous, theurgic, idolatrous, pantheistic.
-
-## w word dump x 100 (rdcb1d05d8328aa62e9dd3c76f58da556)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 3.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r9ebe7d1cf2b66daed3e63b4388c711e4)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 4.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r0930bffa8b349fe8de0c32402d15dbd5)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 5.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (ra8a9f2d48e55eff3b37c023e1dfff714)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 6.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r3e8fc1df75b3e36a6d9e88989190dcdf)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 9.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rf1462e1b0be76aab94998a3ef2112e0d)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 10.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r53743ccd88956cbbbf5648c7d56a232a)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 11.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rb4bdac8e02a99b4b4f46718bc78dd537)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 12.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r4eb4cf299f67fc6b90dfd3b92245b440)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 15.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r85311f0221151c013ad2df0668d6ed39)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 16.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r5219a9c7211df72b541d411d1ae6358f)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 17.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rd5a7ba1de223c181a42d1f4083d3a155)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 18.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rfa4be8c9171010fbf89d49b592d78ff9)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 21.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r1b74182d357a4de1dfca331b39ca2d05)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 22.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r91ba9379fec7f63275ff2330f7822dd9)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 23.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r436f48e3129b131eab8dea995c7b941b).
-
-## w word dump x 100 (rf04cb314b6b58c295e5bae5fe8704385)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 24.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (ra72fa4ef229e0e6121e1cdb866577995)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 27.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rf92b7f8464320dca8475fddc438af218)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 28.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r0d43a4bc1754865a7d3f2a6f5d2b5a64)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 29.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r2e02f1fee6c79e741b0ed6956cabd263)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 32.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r6cca49e4e1255cd5c20ff693517cf187)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 33.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r7e5f5105fe595f05f431ab0d90848c1a)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 34.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rf1977a88e7d1dd5e3cb1bea713efaa0c)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 37.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r02b796751be9427bd12e3a4b4385dd37)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 38.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r23984954020f45890357acec45af8aaf)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 39.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (raad9f50d556db02c3963fa535867b2d0)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 42.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rf11b385e845dfb849cb4b25dfd11be70)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 43.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r5f2692ab9cf085269289f6fe76866e64)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 46.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r7ef498a7f591864da323f53f768fe1fa)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 47.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rdff14fd0b62e64bc7b3b2833d718ed40)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 50.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r010f207f23503bb914f23d08ec8ec497)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 51.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rd121cb13510dc27dc997037ab3ef0380)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 54.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r31d5a92b66d701b4f39c628b2490241d)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 55.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rb4a6aeba39fb1f503d49107622e1e6bb)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 58.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r436f48e3129b131eab8dea995c7b941b)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 59.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (ra8cf11af788d87a2dfed263496a5c09a)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 62.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r0b6c93e181bdd3d2631cb9639c1730fc)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 63.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r25b6e81505dbcb5cc174de3c986e993b)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 66.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rc224b0a857dbcead942a22011b6a902a)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 69.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r13bb5945da5205f8fc0af0db74131db2)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 70.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (rded29ac34929ffdc8fea17524a49997f)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 73.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r697d231e9833f8469c0e304313ea5e90)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 74.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r24188794bbdd4ae5a960329fbc922ec9)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 77.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r0e0c30befa9a82a507b3f2eae63125e2)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 78.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (re34ea060244e375f1f559b519d6c5d6b)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 81.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (ra2dbdd4920e2d13ef587cdd24ec2f6df)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 82.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (re3508832b15db8d2b7468947d6926ae3)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 85.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (ra3ec7dc6f76e59551828a50e1cbadeff)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 86.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
-## w word dump x 100 (r634db78c74a5ccdc1b413f912e6a5c4c)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/W corpus 100 word dump trial/W word dump x 100.md`, entry 89.
-- **blocking** The app would not pick this file up (w-word-dump-x-100.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- This word is already waiting for review (r91ba9379fec7f63275ff2330f7822dd9).
-
 ## autarky (r85657496f2ec90f58b510c139580f155)
 Ready to tick.
 From `funnel/inbox/funnel-words-2.md`, entry 1.
@@ -477,4 +58,306 @@ From `funnel/inbox/funnel-words-2.md`, entry 5.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: piaculum, expiate, expiation, expiatory, pious, piety, propitiate, atoning, reparatory, penitential, redemptive, restorative, lustral, transgressive, impenitent, contrite, absolved, purified.
+
+## wack (r5da7c2ab4a2c9f81d7fd6acb654b80d8)
+Ready to tick.
+From `funnel/inbox/w-words/wack.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: whack, wacky, whacky, out-of-whack, lame, bogus, substandard, eccentric, slang, masterpiece, stellar, authentic, fresh, decent, passable, mediocre, shoddy, rubbish, abysmal, atrocious.
+
+## waders (r66e123db28df64454ecff0cd0f791cd5)
+Ready to tick.
+From `funnel/inbox/w-words/waders.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wade, wader, wading, ford, sandpiper, plover, heron, curlew, angling, estuary, sandals, shoes, brogues, wellingtons, gumboots, hip-boots, drysuit, wetsuit, diving-suit, mudflat, marsh, wetland, pelagic.
+
+## wadgula (ree1a3ba4be805c96f8e725682abaa44d)
+Ready to tick.
+From `funnel/inbox/w-words/wadgula.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wadjula, balanda, kartiya, Aboriginal-English, loanword, Arnhem-Land, contact-linguistics, kin, clansman, neighbour, visitor, stranger, outsider, foreigner.
+- Capitals that are not names (make them lowercase): Aboriginal-English, Arnhem-Land.
+
+## wadis (r84e9bb3a83e7d956c0409900b9ec8623)
+Ready to tick.
+From `funnel/inbox/w-words/wadis.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wadi, arroyo, nullah, ravine, canyon, oasis, flash-flood, ridge, mesa, dune, wash, gully, gorge, stream, torrent, river.
+
+## Wagner's law (r87c29e54a463d086979eabb16e8dd931)
+Ready to tick.
+From `funnel/inbox/w-words/wagner-s-law.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: Wagnerian, law, public-finance, fiscal-policy, Keynesian, expenditure, GDP, macroeconomics, night-watchman-state, laissez-faire, deregulation, public-goods, welfare-state, social-democracy, statism.
+- Capitals that are not names (make them lowercase): Wagnerian, Keynesian, GDP, Wagner's law.
+
+## wagonette (rfc6b714154b39613571ad051938cbd67)
+Ready to tick.
+From `funnel/inbox/w-words/wagonette.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wagon, waggon, waggoner, wainwright, carriage, phaeton, landau, barouche, dogcart, brougham, handcart, gig, charabanc, stagecoach.
+
+## wagtail (r3747c930caa6145e4aa9092e79a76fe7)
+Ready to tick.
+From `funnel/inbox/w-words/wagtail.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wag, waggle, willie-wagtail, tail, pipit, fantail, passerine, flycatcher, warbler, ornithology, ostrich, emu, penguin, pelican, heron, thrush, wren, swallow, swift, kingfisher, hummingbird.
+
+## wahine (r2528b2cbb6de2e1d3862282dc1529c2f)
+Ready to tick.
+From `funnel/inbox/w-words/wahine.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wahine-toa, mana-wahine, tane, mana, whanau, Waitangi-Day, Polynesian, infant, kōtiro, maiden, matriarch, kuia, rangatira, tipuna.
+- Capitals that are not names (make them lowercase): Waitangi-Day, Polynesian.
+
+## wainage (rc7f2d24da70ca39c03006680ab6db844)
+Ready to tick.
+From `funnel/inbox/w-words/wainage.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: gain, glean, Magna-Carta, tillage, husbandry, livelihood, villein, exemption, confiscation, forfeiture, tithe, sustenance, tenure, immunity, charter.
+- Capitals that are not names (make them lowercase): Magna-Carta.
+
+## wainscot (rf80d6307887e66fa5d9b57c77e48df9e)
+Ready to tick.
+From `funnel/inbox/w-words/wainscot.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wainscoting, wainscoted, panelling, dado, joinery, moulding, timber, bulkhead, raw-masonry, plaster, wallpaper, skirting-board, dado-rail, cladding, boiserie, carving, marquetry, parquetry, cabinetwork, architecture.
+
+## wair (rc787e428af355ff7b2eec2f9bfeae53e)
+Ready to tick.
+From `funnel/inbox/w-words/wair.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: ware, wares, sea-ware, kelp, wrack, seaweed, croft, expend, bestow, sea-foam, driftwood, dulse, mulch, loam.
+
+## waiver (r2ffc03a38ffc3fc12b69f15c7132faea)
+Ready to tick.
+From `funnel/inbox/w-words/waiver.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: waived, waiving, disclaimer, release, exemption, indemnity, dispensation, mandate, warranty, claim, condition, deferral, allowance, quitclaim, exoneration, absolution.
+
+## waka taua (r286c4d336e318d240fe754dc4bec9395)
+Ready to tick.
+From `funnel/inbox/w-words/waka-taua.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: waka, waka-hourua, taua, canoe, catamaran, outrigger, Waitangi-Day, mana, coracle, kayak, dugout, trireme, galleon.
+- Capitals that are not names (make them lowercase): Waitangi-Day.
+
+## wake (rab1fd657e20255b3e1c58fc3c7d4349e)
+Ready to tick.
+From `funnel/inbox/w-words/wake.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: awake, awaken, watch, vigil, slumber, requiem, wash, aftermath, coma, doze, drowse, stir, rouse, arise, alertness, reverberation, revelation.
+
+## waldgrave (r760f654a84b73fda6be667bb907959ba)
+Ready to tick.
+From `funnel/inbox/w-words/waldgrave.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: margrave, landgrave, burgrave, rhinegrave, weald, wold, forester, count, reeve, verderer, woodcutter, palatine, elector.
+
+## wale (rc6a67b03e298f178eb9d48b985d361ea)
+Ready to tick.
+From `funnel/inbox/w-words/wale.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: gunwale, weal, waled, waling, corduroy, strake, rib, welt, basketry, planking, satin, broadcloth, twill, piqué, ridge, keel, bulwark, hull.
+
+## walk-on (r3f8aff9299e8e91c0717aff54e93cd34)
+Ready to tick.
+From `funnel/inbox/w-words/walk-on.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: walk, walkabout, walkover, walkway, cameo, extra, supernumerary, bit-part, understudy, debut, spectator, stagehand, supporting-role, ensemble, featured-player, co-star, leading-lady, protagonist, headliner.
+
+## wallaroo (r3b203e1ce874de5586e3ba4d2f66ac1f)
+Ready to tick.
+From `funnel/inbox/w-words/wallaroo.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: euro, kangaroo, macropod, marsupial, escarpment, joey, pademelon, quokka, grey-kangaroo, red-kangaroo, procoptodon.
+
+## walleyed (rd2146d252b61e2102e25217cb8af607c)
+Ready to tick.
+From `funnel/inbox/w-words/walleyed.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wall-eye, walleye, eye, exotropia, strabismus, heterochromia, cross-eyed, gaze, glare, squinting, focused, wide-eyed, glassy-eyed, staring, transfixed.
+
+## wallfish (rd2e707aee50c237ca670e2bb439dc1fa)
+Ready to tick.
+From `funnel/inbox/w-words/wallfish.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wall, fish, snail, gastropod, mollusc, limpet, periwinkle, escargot, slug, garden-snail, whelk, conch, nautilus.
+
+## wallflower (r43a1544d11186bea19ca0f7d18230b8f)
+Ready to tick.
+From `funnel/inbox/w-words/wallflower.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wall, flower, introvert, observer, bystander, sideliner, erysimum, chasmophyte, exhibitionist, showman, social-butterfly, extrovert, mingler, conversationalist, shrinking-violet, loner, recluse, hermit, anchorite.
+
+## walm (re65771dfc01d2e6e333cc22ef950725e)
+Ready to tick.
+From `funnel/inbox/w-words/walm.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: well, welling, upwelling, surge, spring, boil, billow, effervesce, geyser, stagnation, stillness, simmer, eruption.
+
+## walnut (rc33941dca6cc606dd8d5f6d10c54bbf2)
+Ready to tick.
+From `funnel/inbox/w-words/walnut.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: walnut-tree, nut, pecan, hazelnut, almond, mahogany, timber, cabinetmaking, pine-nut, pistachio, cashew, chestnut, macadamia, brazil-nut, cherrywood, oak, teak, ebony.
+
+## Walras's law (rcc00250070d8e38ba6202a916e807710)
+Ready to tick.
+From `funnel/inbox/w-words/walras-s-law.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: Walrasian, Walrasian-auctioneer, law, general-equilibrium, Wagner's-law, excess-demand, budget-constraint, macroeconomics, Say's-law, disequilibrium, surplus, partial-equilibrium, market-clearing, Pareto-efficiency, symmetry.
+- Capitals that are not names (make them lowercase): Walrasian, Walrasian-auctioneer, Wagner's-law, Say's-law, Walras's law, Pareto-efficiency.
+
+## waltz (r146be09e33fa14d24808ea58947f1d06)
+Ready to tick.
+From `funnel/inbox/w-words/waltz.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: waltzed, waltzing, waltzer, ballroom, polka, minuet, mazurka, triple-time, plod, trudge, march, step, two-step, foxtrot, tango, sashay, glide, pirouette, levitate.
+
+## wame (r0c63a331e494d03256fa94f39793f860)
+Ready to tick.
+From `funnel/inbox/w-words/wame.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wameful, womb, belly, stomach, abdomen, paunch, haggis, spine, ribcage, midriff, core.
+
+## wamus (r354c0ab47ebb789046ffd22fec3b4a95)
+Ready to tick.
+From `funnel/inbox/w-words/wamus.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: gambeson, jerkin, doublet, cardigan, mackinaw, pea-jacket, singlet, waistcoat, pea-coat, greatcoat.
+
+## wan (rd8e8ee7e673385d6809e02a9c072d226)
+Ready to tick.
+From `funnel/inbox/w-words/wan.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wanly, wanness, pale, pallid, ashen, sallow, faint, bleak, florid, ruddy, radiant, rosy, healthy, muted, peaky, livid, ghastly, cadaverous.
+
+## wand (r8b07c151a8607f4e89b0efca8a8c6462)
+Ready to tick.
+From `funnel/inbox/w-words/wand.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: magic-wand, divining-wand, rod, staff, baton, sceptre, caduceus, wattle, twig, switch, pointer, divining-rod, stylus, crozier, mace, truncheon, pillar.
+
+## wanderoo (r68068c7362def421de9b5c72090ee997)
+Ready to tick.
+From `funnel/inbox/w-words/wanderoo.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: macaque, langur, primate, simian, arboreal, tarsier, lemur, marmoset, baboon, gibbon, orangutan.
+
+## wane (rc262bc7a84dfab1250e729af479fe0fd)
+Ready to tick.
+From `funnel/inbox/w-words/wane.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: waned, waning, want, wax, ebb, diminish, recede, crescent, subside, burgeon, flourish, swell, plateau, taper, dwindle, fade, wither, vanish, eclipse.
+
+## wang (r7b945b0083adf61d64846ec31ce6a095)
+Ready to tick.
+From `funnel/inbox/w-words/wang.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: whang, chuck, fling, mould, matrix, thong, slang, cradle, hold, poise, release, toss, lob, pitch, cast, sling, heave, hurl, catapult.
+
+## wanhope (ra891fa1801f7fedde34c4bc35e3e89d9)
+Ready to tick.
+From `funnel/inbox/w-words/wanhope.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: hope, hopeless, despair, despondency, forlorn, bleakness, dismay, gloom, bliss, faith, assurance, optimism, doubt, forlornness, abyss, oblivion.
+
+## wanker (ra53f06c99626e2f3882ca3e76e9d413a)
+Ready to tick.
+From `funnel/inbox/w-words/wanker.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wanky, tosser, prat, git, plonker, jerk, narcissist, altruist, gentleman, good-bloke, everyman, show-off, bore, egomaniac, boor, scoundrel, tyrant.
+
+## wankle (r3d28749440892aa564f2b8f44eda41e5)
+Ready to tick.
+From `funnel/inbox/w-words/wankle.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wankleness, wobbly, rickety, unsteady, fickle, tottering, staunch, steadfast, sturdy, collapsing.
+
+## wannabe (rb80199b08059b1c98af3466eafcba9c8)
+Ready to tick.
+From `funnel/inbox/w-words/wannabe.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: want, would-be, aspirant, imitator, emulate, poseur, novice, pretender, pioneer, master, veteran, insider, apprentice, hopeful, striver, emulator, copycat, charlatan, impostor, fraud.
+
+## wantage (r3bf0aecbf354c79bb490e5698479449b)
+Ready to tick.
+From `funnel/inbox/w-words/wantage.md`, entry 1.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- Links to words with no entry yet: want, wanting, shortage, deficit, ullage, deficiency, shrinkage, shortfall, surfeit, surplus, overage, sufficiency, scarcity, dearth, famine, void, nil.
+
+## wanze (r8595821856502d2f2edbdabc53c78912)
+Ready to tick.
+From `funnel/inbox/w-words/wanze.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wanzed, wanzing, want, wither, dwindle, pine, atrophy, fade, ebb, flourish, thrive, wax, languish, vanish.
+
+## wap (rffd9454b9862144bcacdad9f74f9c6f7)
+Ready to tick.
+From `funnel/inbox/w-words/wap.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wapped, wapping, wappit, whap, whop, flap, toss, bundle, stillness, touch, flick, slap, smack, fling, hurl, thwack, clout, bash.
+
+## wapiti (r66c6e891b7da34ec636b8a9e38d03c25)
+Ready to tick.
+From `funnel/inbox/w-words/wapiti.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: elk, stag, cervid, antler, caribou, red-deer, chevrotain, muntjac, roe-deer, impala, fallow-deer, sambar, reindeer, hart, ibex, bison, moose.
+
+## wappenschaw (r6ded26e298b4afa7e78c3c6a367a621d)
+Ready to tick.
+From `funnel/inbox/w-words/wappenschaw.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: weapon, show, muster, array, militia, burgh, tournament, disarmament, truce, drill, review, manoeuvre, campaign.
+
+## wapperjawed (r07eaf3ae175cc9c40b360209b85aa5fb)
+Ready to tick.
+From `funnel/inbox/w-words/wapperjawed.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: wapperjaw, jaw, jawed, askew, awry, lopsided, crooked, catawampus, skewed, plumb, symmetrical, aligned, contorted.
+
+## waqf (r7f3f4f329e4b87b05d43ff2117422ec2)
+Ready to tick.
+From `funnel/inbox/w-words/waqf.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: awqaf, mutawalli, endowment, trust, mortmain, philanthropy, charity, legacy, gift, alms, bequest, foundation, perpetuity.
+
+## waratah (rbb7cd4e4d64f4aab16763a031f16ce36)
+Ready to tick.
+From `funnel/inbox/w-words/waratah.md`, entry 1.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- Links to words with no entry yet: banksia, grevillea, protea, eucalyptus, wattle, telopea, lichen, moss, heath, acacia, bottlebrush, boronia, flannel-flower, flame-tree, baobab.
+
+## warble (r74193a1207482d24998375d4619bdccb)
+Ready to tick.
+From `funnel/inbox/w-words/warble.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: warbler, warbling, warbled, trill, quaver, carol, birdsong, melody, ululate, silence, whisper, murmur, hum, chirp, lilt, serenade, aria, chant, yodel, crescendo.
+
+## warby (r8a6796ff42e3f6d0fc5276a7381e1fe9)
+Ready to tick.
+From `funnel/inbox/w-words/warby.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: crook, shabby, seedy, dodgy, out-of-sorts, dinkum, chipper, passable, decrepit.
+
+## ward heeler (rff7581699df304e5cf3d677614c119e0)
+Ready to tick.
+From `funnel/inbox/w-words/ward-heeler.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: ward, heeler, precinct, patronage, canvasser, bossism, constituency, apparatchik, statesman, reformer, councillor, fixer, crony, demagogue.
+
+## ward off (raf9d9e77979ba4239debeabeab9ec0e1)
+Ready to tick.
+From `funnel/inbox/w-words/ward-off.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: ward, warder, guard, wardrobe, fend-off, avert, parry, deflect, repel, stave-off, invite, welcome, expose, endure, brace, shield, forestall, vanquish.
+
+## wardmote (rcc42bb71fe1fd1460ab208a81895ef30)
+Ready to tick.
+From `funnel/inbox/w-words/wardmote.md`, entry 1.
+- Missing sections: part of speech.
+- Links to words with no entry yet: ward, moot, folkmoot, witenagemot, alderman, guildhall, borough, assembly, vestry, autocracy, edict, common-council, parliament.
 

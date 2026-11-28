@@ -1,0 +1,20 @@
+{
+  "id": "ra891fa1801f7fedde34c4bc35e3e89d9",
+  "slug": "wanhope",
+  "title": "wanhope",
+  "source": "funnel/inbox/w-words/wanhope.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hope, hopeless, despair, despondency, forlorn, bleakness, dismay, gloom, bliss, faith, assurance, optimism, doubt, forlornness, abyss, oblivion"
+    }
+  ]
+}

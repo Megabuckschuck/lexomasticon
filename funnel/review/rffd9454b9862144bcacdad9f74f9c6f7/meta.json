@@ -1,0 +1,20 @@
+{
+  "id": "rffd9454b9862144bcacdad9f74f9c6f7",
+  "slug": "wap",
+  "title": "wap",
+  "source": "funnel/inbox/w-words/wap.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wapped, wapping, wappit, whap, whop, flap, toss, bundle, stillness, touch, flick, slap, smack, fling, hurl, thwack, clout, bash"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rb80199b08059b1c98af3466eafcba9c8",
+  "slug": "wannabe",
+  "title": "wannabe",
+  "source": "funnel/inbox/w-words/wannabe.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "want, would-be, aspirant, imitator, emulate, poseur, novice, pretender, pioneer, master, veteran, insider, apprentice, hopeful, striver, emulator, copycat, charlatan, impostor, fraud"
+    }
+  ]
+}

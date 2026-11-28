@@ -1,0 +1,20 @@
+{
+  "id": "rd2e707aee50c237ca670e2bb439dc1fa",
+  "slug": "wallfish",
+  "title": "wallfish",
+  "source": "funnel/inbox/w-words/wallfish.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wall, fish, snail, gastropod, mollusc, limpet, periwinkle, escargot, slug, garden-snail, whelk, conch, nautilus"
+    }
+  ]
+}
