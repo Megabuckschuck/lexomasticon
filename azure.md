@@ -48,7 +48,7 @@ crimson, vermilion, sable, charcoal, pitch-black, overcast grey
 * **Associated Archetypes:** The Sky-Watcher, The Renaissance Illuminator, The Mariner
 
 ### search matches
-azure, bright blue color cloudless sky, Persian lazhward lapis lazuli etymology, heraldry azure tincture
+azure, bright blue colour cloudless sky, Persian lazhward lapis lazuli etymology, heraldry azure tincture
 
 ### word-game metadata
 * **Scrabble Score:** 14 points
