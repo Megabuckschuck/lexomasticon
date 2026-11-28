@@ -24,7 +24,7 @@ Coined in the late 17th century (circa 1680s, originally in university slang at 
 
 ### lexical family
 * **Root:** Biblical name *Job* (Hebrew *ʾIyyōḇ*) + Latinate suffix *-ation*
-* **Family Group:** [[Job]], [[Job's-comforter]]
+* **Family Group:** [[job]], [[job’s-comforter]]
 * **Related Entries:** [[jeremiad]], [[harangue]], [[tirade]], [[rebuke]], [[scolding]]
 * **Family Theme:** Long-winded scolding, moralising reprimands, and biblical allusions.
 
@@ -47,7 +47,7 @@ Coined in the late 17th century (circa 1680s, originally in university slang at 
 * **Associated Archetypes:** The Moraliser, The Tutor, The Self-Righteous Comforter, The Lecturer
 
 ### search matches
-* long tedious scolding, biblical Job allusion, Oxford slang reprimand, finger-wagging lecture, jeremiad vs jobation, moralising harangue
+* long tedious scolding, biblical job allusion, Oxford slang reprimand, finger-wagging lecture, jeremiad vs jobation, moralising harangue
 
 ### word-game metadata
 * **Scrabble Score:** 17 points
@@ -99,7 +99,7 @@ Coined in the late 17th century (circa 1680s, originally in university slang at 
 * **(15)** [[anathema]]
 
 ### discovery value
-**Oxonian Biblical-Allusive Coinage** — Transforms the exhausting moralising speeches of Job's comforters into seventeenth-century university slang for a tedious scolding.
+**Oxonian Biblical-Allusive Coinage** — Transforms the exhausting moralising speeches of job’s comforters into seventeenth-century university slang for a tedious scolding.
 
 ---
 
