@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: epicheirema
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-04
----
-
 ## epicheirema
 
 *epicheirema (noun), plural: epicheiremata* • **10 Letters • Rhetorical Noun • Lexomasticon Continuum Seed: Argumentation & Proof Construction**
