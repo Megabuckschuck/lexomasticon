@@ -56,6 +56,27 @@ void main() {
       expect(splitBulkFile(list), <String>[list]);
     });
 
+    test('an intro word list above the entries is dropped', () {
+      // Client's 80+ upload (27 Nov): a grouped word list (### headings)
+      // above the ## entries kept the whole file as one item.
+      const String intro =
+          '```\n### 1. People\n* **Acarologist:** studies mites.\n'
+          '### 2. Phobias\n* **Hodophobia:** fear of travel.\n\n---\n';
+      final List<String> parts = splitBulkFile(
+        '$intro${_entry('alpha')}\n${_entry('beta')}',
+      );
+      expect(parts, hasLength(2));
+      expect(parts[0], startsWith('## alpha'));
+      expect(parts.join(), isNot(contains('Phobias')));
+    });
+
+    test('a lead-in that is itself an entry is never dropped', () {
+      final String bulk =
+          '# zeta\n### etymology\nFrom test.\n'
+          '${_entry('alpha')}\n${_entry('beta')}';
+      expect(splitBulkFile(bulk), <String>[bulk]);
+    });
+
     test('entries opened by front matter with a type split there', () {
       const String bulk =
           '---\ntype: lexical_seed\ntitle: alpha\n---\nbody a\n---\n'
