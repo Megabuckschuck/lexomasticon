@@ -149,7 +149,7 @@ This section maps the strict 15-point progressive somatic and visceral distress 
     *   *System State:* Space reserved for regional or transitional dialect parameters.
 *   **(14) torment**
     *   *Somatic Weight:* A critical, dangerous stage of advanced somatic distress where structural physical control begins to fracture.
-    *   *System State:* The body undergoes continuous sympathetic nervous system panic, prioritizing raw pain signalling over logical motor control.
+    *   *System State:* The body undergoes continuous sympathetic nervous system panic, prioritising raw pain signalling over logical motor control.
 *   **(15) agon**
     *   *Somatic Weight:* The absolute maximum limit of the sensory axis; complete physical collapse, intense internal shock, and muscular exhaustion.
     *   *System State:* Total biological failure to process nociceptive data, preceding temporary loss of consciousness or system shutdown.
