@@ -32,11 +32,11 @@ From Greek *epicheirēma*, meaning an attempt, attack, undertaking, or argumenta
 
 ### lexical family
 * **Root**: Greek epicheirein ("to undertake, attempt, attack")
-* **Related Entries**: [[Enthymeme]] • [[Syllogism]] • [[Dialectic]] • [[Ratiocination]] • [[Sophism]] • [[Logomachy]] • [[Epicheirema]]
+* **Related Entries**: [[enthymene]] • [[syllogism]] • [[dialectic]] • [[ratiocination]] • [[sophism]] • [[logomachy]] • [[epicheirema]]
 * **Family Theme**: Logic • Reasoning • Persuasion
 
 ### rhyming words
-* schema • lemma • edema • cinema
+* schema • lemma • oedema • cinema
 
 ### synonyms
 * argument • proposition • demonstration • proof • syllogistic argument
@@ -109,7 +109,7 @@ This section maps the strict 15-point progressive cognitive and structural persu
     *   *Somatic Weight:* A raw, ephemeral cognitive spark passing through the internal mental space.
     *   *System State:* Completely unformed; lacks syntax, external validation, or formal systemic utility.
 *   **(2) reason**
-    *   *Somatic Weight:* The deliberate, cognitive application of intelligence to sort, analyze, and catalog thoughts.
+    *   *Somatic Weight:* The deliberate, cognitive application of intelligence to sort, analyse, and catalog thoughts.
     *   *System State:* Internal baseline framework; maps out the initial connections preceding communicative output.
 *   **(3) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
@@ -117,9 +117,9 @@ This section maps the strict 15-point progressive cognitive and structural persu
 ### LOW-MIDDLE TIER: COMMUNICATIVE DISCOURSE (VALUES 4 – 6)
 *   **(4) argument**
     *   *Somatic Weight:* Expressing a distinct point of view or claim to an external listening environment.
-    *   *System State:* Active verbalisation; introduces a perspective but lacks formalized layering or robust structural backing.
+    *   *System State:* Active verbalisation; introduces a perspective but lacks formalised layering or robust structural backing.
 *   **(5) structured argument**
-    *   *Somatic Weight:* An advanced communicative state organizing claims into sequential points or topical categories.
+    *   *Somatic Weight:* An advanced communicative state organising claims into sequential points or topical categories.
     *   *System State:* Heightened rhetorical clarity; prepares premises for critical analysis but remains vulnerable to logical counters.
 *   **(6) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional dialect parameters.
