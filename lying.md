@@ -1,86 +1,109 @@
-
 ## lying
 
-*lying (noun)* • **5 Letters • Abstract Noun • Lexomasticon Continuum Seed: Stratagem**
+noun (and present participle verb / adjective) · /ˈlaɪ.ɪŋ/ · 5 letters · Standard / Ethical-Spatial · Continuum Seed
 
 ### etymology
-From Middle English *lyinge*, from Old English *lyge* ("a falsehood, lie"), which traces back to the Proto-Germanic root *leugan* ("to tell a falsehood"). Historically configured as a deliberate verbal breach of the moral and communal covenant of truthfulness, separating external utterance from internal knowledge.
+Unites two historically distinct Old English verbs that converged in spelling and pronunciation: first, *lēogan* ("to speak falsely, deceive, utter an untruth", from Proto-Germanic *leuganą*, root *leugh-* "to tell a lie", cognate with *lie* and *belie*); second, *licgan* ("to rest horizontally, recline, be situated", from Proto-Germanic *ligjaną*, root *legh-* "to lie, lay", cognate with *lay*, *ledge*, and *law*). Encapsulates both deliberate verbal falsehood (*telling lies*) and horizontal physical repose (*lying down*).
 
 ### definitions
-1. Elementary Definition: Telling something that is not true on purpose to deceive someone.
-2. Standard Definition: The act of deliberately making a false statement or misrepresenting the facts with the intention to deceive an observer.
-3. Advanced Definition: The intentional semantic distortion of an agent's communicative output, engineered to inject a fraudulent premise into an interlocutor's epistemic framework.
-4. Lexomasticon Definition: A disruptive informational vector that intentionally corrupts data streams within a communicative network, manipulating the receiver's predictive processing through falsified signals.
+* **Elementary Definition:** Intentionally saying something untrue to deceive others—or resting flat and horizontally on a surface.
+* **Standard Definition:** The practice of intentionally making false statements; (adjective) not telling the truth; (present participle of *lie*) being in or assuming a horizontal or resting position on a supporting surface.
+* **Advanced Definition:** Dual-rooted English gerund and participle encompassing both deliberate epistemic misrepresentation (violating conversational veracity) and recumbent spatial posture (*jacent* repose).
+* **Lexomasticon Definition:** The forked path of a single English word—naming both the deliberate shadow cast across spoken truth and the quiet stillness of resting flat upon the earth.
 
 ### usage examples
-* **Historical Usage**: Renaissance political treatises analysed whether systematic lying by a sovereign was justifiable to preserve civil peace.
-* **Commercial Usage**: Regulatory agencies audited the corporate marketing documentation to ensure no active lying had occurred regarding chemical emissions.
-* **Academic Usage**: Developmental psychologists study the precise cognitive milestones where a child develops the theory of mind required for successful lying.
-* **Lexomasticon Usage**: Lying relies on the general assumption of truth, exploiting systemic trust to run an asymmetric informational advantage.
+* **Historical Usage:** Moral philosophers from Augustine to Immanuel Kant debated whether lying could ever be justified under extreme necessity.
+* **Commercial Usage:** Polygraph examiners and forensic linguists analyse cognitive load markers associated with deliberate lying during investigative interviews.
+* **Academic Usage:** Historical linguists cite *lying* as a classic homonymic convergence where two unrelated Old English verbs (*lēogan* "deceive" and *licgan* "recline") merged into identical modern forms.
+* **Lexomasticon Usage:** Within the continuum of truth and falsehood, the deceptive sense of lying stands alongside *deception* and *fabrication* opposite *candour*.
 
 ### pronunciation
-*Phonetic: LY-ing • IPA: /ˈlaɪ.ɪŋ/ • Syllables: ly • ing • Primary Stress: ly*
+* **Phonetic:** LY-ing
+* **IPA:** /ˈlaɪ.ɪŋ/
+* **Syllables:** ly-ing (2 syllables)
+* **Primary Stress:** First syllable (LY)
 
 ### lexical family
-* **Root**: Proto-Germanic *leugan* ("to lie, deceive")
-* **Related Entries**: [[Deception]] • [[Artifice]] • [[Prevarication]] • [[Duplicity]] • [[Mendacity]] • [[Stratagem]]
-* **Family Theme**: Manipulation • Semiotics • Illusion
+* **Root:** Old English *lēogan* (to tell falsehood) & Old English *licgan* (to recline, rest)
+* **Family Group:** [[lie]], [[lies]], [[liar]], [[belie]], [[lay]], [[lain]], [[underlie]]
+* **Related Entries:** [[deception]], [[falsehood]], [[mendacity]], [[fabrication]], [[jacent]], [[recumbent]]
+* **Family Theme:** Intentional untruth, homonymic convergence, and horizontal repose.
 
 ### rhyming words
-* flying • crying • buying • tying • dying • trying
+* **Exact Rhymes:** buying, crying, dying, flying, frying, prying, sighing, spying, trying, vying
+* **Near Rhymes:** eyeing, dyeing, tying, relying
 
 ### synonyms
-* falsehood • mendacity • prevarication • deceit • fabrication • dishonesty • untruth
+falsehood, mendacity, untruthfulness, prevarication, fibbing, reclining (spatial), resting
 
 ### antonyms
-* truthfulness • veracity • candour • honesty • frankness • transparency
+truth-telling, veracity, candour, honesty, standing (spatial), rising
 
 ### homophones / homonyms
-* lying (present participle of the verb "lie" meaning to recline)
+* **Homophones:** None
+* **Homonyms:** lying (gerund/participle 1: telling untruths; gerund/participle 2: reclining horizontally)
 
 ### human quality mapping
-* **Associated Traits**: Deceitfulness • Calculation • Cunning • Strategic Asymmetry • Defence • Evasiveness
-* **Associated Archetypes**: Trickster • Informant • Actor • Illusionist
+* **Associated Traits:** Deceptiveness, Prevarication, Evasion (moral sense); Restfulness, Stillness (spatial sense)
+* **Associated Archetypes:** The Prevaricator, The False Witness, The Reclining Sleeper
 
 ### search matches
-* intentional deception • deceptive communication • psychology of dishonesty • tracking verbal fabrications • false testimony • cognitive load of deceit
+lying, intentionally making false statements, Old English leogan vs licgan etymology, lie vs lay grammar
 
 ### word-game metadata
-* Scrabble Score: 9 • Letter Count: 5 • Unique Letters: 5 • Letter Breakdown: G×1 • I×1 • L×1 • N×1 • Y×1 • Anagrams: None identified
+* **Scrabble Score:** 9 points
+* **Letter Count:** 5
+* **Unique Letters:** 4 (g, i, l, n, y)
+* **Letter Breakdown:** I(2), L(1), Y(1), N(1), G(1)
+* **Anagrams:** None (exact 5-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-L Y I N G
-.-.. -.-- .. -. --.
-
+.-.. -.-- .. -. --.
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 说谎  
-Spanish • mentira  
-Hindi • झूठ बोलना  
-Arabic • كذب  
-French • mensonge  
-Bengali • মিথ্যা বলা  
-Portuguese • mentira  
-Russian • ложь / враньё  
-Japanese • 嘘 / 虚偽  
-Punjabi • ਝੂਠ  
-German • Lügen  
-Indonesian • berbohong  
-Vietnamese • sự nói dối  
-Filipino • pagsisinungaling  
-Farsi • دروغگویی  
-Tamil • பொய் கூறுதல்  
-Māori • teka / parau  
-Dutch • liegen  
-Swedish • lögn  
-Norwegian • løgn  
-Finnish • valehtelu
-
+* **Spanish:** mentir / yacer
+* **French:** mentir / être allongé
+* **German:** Lügen / Liegen
+* **Italian:** mentire / giacere
+* **Portuguese:** mentir / deitar-se
+* **Dutch:** liegen / liggen
+* **Russian:** ложь / лежание (lozh / lezhaniye)
+* **Japanese:** 嘘をつくこと / 横たわること (uso o tsuku koto / yokotawaru koto)
+* **Mandarin Chinese:** 说谎 / 躺卧 (shuōhuǎng / tǎngwò)
+* **Korean:** 거짓말하기 / 눕기 (geojinmalhagi / nupgi)
+* **Arabic:** الكذب / الاستلقاء (al-kadhib / al-istilqāʾ)
+* **Hindi:** झूठ बोलना / लेटना (jhūṭha bolanā / leṭanā)
+* **Swedish:** ljuga / ligga
+* **Norwegian:** lyve / ligge
+* **Danish:** lyve / ligge
+* **Polish:** kłamstwo / leżenie
+* **Turkish:** yalan söyleme / uzanma
+* **Greek:** ψέμα / κατάκλιση (pséma / katáklisi)
+* **Hebrew:** שקר / שכיבה (sheker / shkhivah)
+* **Latin:** mentiri / iacere
+* **Esperanto:** mensogado / kuŝado
 </details>
 
-### lexomasti
+### lexomasticon continuum
+(1) [[transparent-veracity]]
+(2) [[candid-disclosure]]
+(4) [[white-lie-evasion]]
+(7) **lying**
+(9) [[calculated-deception]]
+(11) [[perjury]]
+(12) [[systematic-fabrication]]
+(15) [[total-mendacity]]
+
+### discovery value
+High Linguistic & Moral Precision — Illuminates how two completely separate Old English verbs (*lēogan* "to deceive" and *licgan* "to recline") collided into one identical five-letter English word.
+
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** L-Series
+* **Revision State:** Dense Obsidian Unified Format

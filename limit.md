@@ -1,86 +1,109 @@
-
 ## limit
 
-*limit (noun), plural: limits* • **5 Letters • Abstract Noun • Lexomasticon Continuum Seed: Structure**
+noun (and verb) · /ˈlɪm.ɪt/ · 5 letters · Standard / Mathematical-Philosophical · Continuum Seed
 
 ### etymology
-From Old French *limite*, from Latin *limitem* ("a boundary, frontier, path between fields"), from *limes*. Originally used in geographic surveying to mark the edge of Roman territorial property, it transformed within mathematical and philosophical networks to signify any absolute threshold.
+Entered Middle English in the late 14th century from Latin *līmes* ("boundary, border, balk between fields, path dividing plots, fortified frontier", genitive *līmitis*, probably related to *līmus* "transverse, oblique, sidelong", cognate with *eliminate*, *preliminary*, and *subliminal*). Expanded from Roman land-surveying boundaries into a foundational term across calculus (Cauchy–Weierstrass mathematical limits), ethics, physics (the speed of light), and human finitude.
 
 ### definitions
-1. Elementary Definition: A line or point that you cannot or should not cross.
-2. Standard Definition: A point or level beyond which something does not or may not extend or pass; a restriction on the size or amount of something.
-3. Advanced Definition: The structural or quantitative boundary baseline that defines the maximum operational parameters, capability, or existential margin of an entity or system.
-4. Lexomasticon Definition: A structural horizon that binds an entity, containing its energy waves and defining its geometry against the surrounding chaos of the network.
+* **Elementary Definition:** A point, line, or level beyond which something does not or may not extend, pass, or continue.
+* **Standard Definition:** A point or level beyond which something does not or may not extend or pass; a restriction on the size or amount of something permissible or possible; (mathematics) a value that a function or sequence approaches as the input or index approaches some value.
+* **Advanced Definition:** An asymptotic threshold, boundary condition, or constitutive constraint defining the outer perimeter of a domain, physical law, or rational capacity (as in Kant's *limits of pure reason*).
+* **Lexomasticon Definition:** The carved boundary stone set at the edge of the field—giving shape, measure, and definition to everything held within.
 
 ### usage examples
-* **Historical Usage**: Roman engineers built walls across Britain to establish a permanent limit to the empire's northern expansion.
-* **Commercial Usage**: Database architects set a hard storage limit on individual user accounts to preserve aggregate bandwidth.
-* **Academic Usage**: Calculus tracks what happens to a dynamic function as its variable approaches a specific mathematical limit.
-* **Lexomasticon Usage**: A limit is not merely an obstacle, but the very line that shapes an abstract force into a concrete, visible form.
+* **Historical Usage:** Roman *agrimensores* (land surveyors) laid out orthogonal *limites* to divide agricultural colonies and demarcate imperial frontiers.
+* **Commercial Usage:** Risk-management systems enforce automated position and credit limits to prevent catastrophic capital exposure.
+* **Academic Usage:** Nineteenth-century mathematicians Augustin-Louis Cauchy and Karl Weierstrass formalised the epsilon-delta definition of a limit, placing differential calculus on rigorous foundations.
+* **Lexomasticon Usage:** Within the continuum of measure and scale, limit represents finite, defining boundary directly opposite *infinity*.
 
 ### pronunciation
-*Phonetic: LIM-it • IPA: /ˈlɪm.ɪt/ • Syllables: lim • it • Primary Stress: lim*
+* **Phonetic:** LIM-it
+* **IPA:** /ˈlɪm.ɪt/
+* **Syllables:** lim-it (2 syllables)
+* **Primary Stress:** First syllable (LIM)
 
 ### lexical family
-* **Root**: Latin limes ("boundary, cross-path")
-* **Related Entries**: [[boundary]] • [[restraint]] • [[parameter]] • [[finitude]] • [[ constraint]] • [[definition]]
-* **Family Theme**: Structure • Geometry • Boundaries
+* **Root:** Latin *līmes* (boundary, border path, genitive *līmitis*)
+* **Family Group:** [[limits]], [[limited]], [[limiting]], [[limitation]], [[limitless]], [[delimit]], [[eliminate]], [[subliminal]]
+* **Related Entries:** [[boundary]], [[threshold]], [[constraint]], [[ceiling]], [[perimeter]], [[infinity]]
+* **Family Theme:** Boundaries, mathematical convergence, and defining thresholds.
 
 ### rhyming words
-* dimwit • timwit
+* **Exact Rhymes:** summit (in vowel-matched dialects)
+* **Near Rhymes:** timid, livid, vivid, minute, plummet
 
 ### synonyms
-* boundary • restriction • parameter • threshold • constraint • margin • ceiling
+boundary, threshold, border, ceiling, constraint, cap, frontier, terminus, bound
 
 ### antonyms
-* infinity • boundlessness • expanse • limitlessness • continuum
+infinity, boundlessness, limitlessness, eternity, expanse, vastness, unbridledness
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* **Homophones:** None
+* **Homonyms:** limit (verb: to set or serve as a limit to; restrict)
 
 ### human quality mapping
-* **Associated Traits**: Discipline • Realism • Caution • Analytical Precision • Focus • Self-Restraint
-* **Associated Archetypes**: Guardian • Architect • Analyst • Cartographer
+* **Associated Traits:** Measure, Restraint, Definition, Discernment, Finitude
+* **Associated Archetypes:** The Land Surveyor, The Analyst of Calculus, The Boundary-Keeper
 
 ### search matches
-* boundary threshold • operational constraint • maximum capacity • structural parameters • mathematical limit • regulatory restriction
+limit, point or level beyond which something does not extend, Latin limes boundary etymology, mathematical limit calculus
 
 ### word-game metadata
-* Scrabble Score: 7 • Letter Count: 5 • Unique Letters: 4 • Letter Breakdown: I×1 • L×1 • M×1 • T×2 • Anagrams: None identified
+* **Scrabble Score:** 7 points
+* **Letter Count:** 5
+* **Unique Letters:** 4 (i, l, m, t)
+* **Letter Breakdown:** I(2), L(1), M(1), T(1)
+* **Anagrams:** None (exact 5-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-L I M I T
-.-.. .. -- .. -
-
+.-.. .. -- .. -
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 限制 / 界限  
-Spanish • límite  
-Hindi • सीमा  
-Arabic • حد  
-French • limite  
-Bengali • সীমা  
-Portuguese • limite  
-Russian • предел / граница  
-Japanese • 限界 / 制限  
-Punjabi • ਸੀਮਾ  
-German • Grenze / Limit  
-Indonesian • batas  
-Vietnamese • giới hạn  
-Filipino • hangganan  
-Farsi • مرز / محدودیت  
-Tamil • எல்லை  
-Māori • tepenga / rohe  
-Dutch • limiet  
-Swedish • gräns  
-Norwegian • grense  
-Finnish • raja / rajoitus
-
+* **Spanish:** límite
+* **French:** limite
+* **German:** Grenze / Grenzwert
+* **Italian:** limite
+* **Portuguese:** limite
+* **Dutch:** limiet / grens
+* **Russian:** предел / граница (predel / granitsa)
+* **Japanese:** 限界 / 極限 (genkai / kyokugen)
+* **Mandarin Chinese:** 界限 / 极限 (jièxiàn / jíxiàn)
+* **Korean:** 한계 / 극한 (hangye / geukhan)
+* **Arabic:** حد (ḥadd)
+* **Hindi:** सीमा (sīmā)
+* **Swedish:** gräns
+* **Norwegian:** grense
+* **Danish:** grænse
+* **Polish:** granica / limit
+* **Turkish:** sınır / limit
+* **Greek:** όριο (ório)
+* **Hebrew:** גבול (gvul)
+* **Latin:** limes
+* **Esperanto:** limo
 </details>
 
-### lexomasti
+### lexomasticon continuum
+(1) [[formless-boundlessness]]
+(2) [[open-horizon]]
+(4) [[soft-margin]]
+(7) **limit**
+(9) [[hard-ceiling]]
+(11) [[asymptotic-barrier]]
+(12) [[inviolable-threshold]]
+(15) [[absolute-terminus]]
+
+### discovery value
+High Mathematical & Etymological Precision — Connects modern calculus (*lim x→∞*) and constitutional restraint directly to Roman stone boundary paths (*līmes*), showing that limits do not merely restrict—they give form.
+
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** L-Series
+* **Revision State:** Dense Obsidian Unified Format

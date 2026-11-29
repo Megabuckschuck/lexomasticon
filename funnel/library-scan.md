@@ -1,33 +1,16 @@
 # Library scan: American spellings and capitals
 
-A list to fix by hand in each word file; nothing has been changed. Line numbers are the lines of the word file as shown on GitHub. 0 of 457 words have American spellings; 62 of 457 words have capitals that are not names (in the lexical family links or the continuum line). If one of those is a name, add it to the Names line in funnel/settings.md.
+A list to fix by hand in each word file; nothing has been changed. Line numbers are the lines of the word file as shown on GitHub. 4 of 531 words have American spellings; 61 of 531 words have capitals that are not names (in the lexical family links or the continuum line). If one of those is a name, add it to the Names line in funnel/settings.md.
 
-## ingeminate
-- capitals: Gemini (line 27)
+## aporetic
+- line 34: skeptic → sceptic
+- line 51: characterized → characterised
 
-## jackrabbits
-- capitals: Jackrabbit (line 35), Scattering (lines 13, 35), Fragmentation (lines 35, 48), Evasion (lines 35, 36), Multi-thread (line 35), Stone-Monolith (line 66), Single-Runner (line 66), Shrapnel-Burst (line 66), Tachyonic-Dissipation (line 66)
-
-## jobation
-- capitals: Job (lines 5, 9, 26, 27, 50, 102), Job's-comforter (line 27)
+## lexom
+- capitals: Lexomasticon (lines 6, 9, 10, 12, 15, 18, 30, 37, 51, 106), Lexomasticon-corpus
 
 ## lexomasticon
-- capitals: Lexomasticon (line 18)
-
-## liberty
-- capitals: Autonomy (lines 26, 42), Volition (lines 4, 26, 27), Agency (line 26), Sovereignty (line 26), Emancipation (line 26), Disruption (line 26)
-
-## limit
-- capitals: Boundary (line 26), Restraint (lines 26, 42), Parameter (line 26), Finitude (line 26), Constraint (line 26), Definition (lines 10, 11, 12, 13, 26)
-
-## logic
-- capitals: Syllogism (line 26), Ratiocination (line 26), Dialectic (line 26), Epicheirema (line 26), Determinism (line 26), Validation (line 26)
-
-## love
-- capitals: Benevolence (lines 4, 26), Altruism (lines 26, 42), Empathy (lines 26, 42), Cohesion (lines 26, 27), Symbiosis (line 26), Affinity (line 26)
-
-## lying
-- capitals: Deception (line 26), Artifice (line 26), Prevarication (line 26), Duplicity (line 26), Mendacity (line 26), Stratagem (lines 4, 26)
+- capitals: Lexomasticon
 
 ## macroscopic
 - capitals: Macroscopic (lines 35, 36, 97, 100), Macroscopically (line 35), Macroscopy (line 35), Macrocosm (line 35), Subatomic (lines 36, 97), Molecular (lines 36, 97), Microscopic (lines 36, 97), Architectural (line 36), Planetary (lines 36, 97), Cosmic (line 36), Quantum-Subatomic (line 97), Landscape-Scale (line 97), Galactic (line 97)
@@ -128,11 +111,17 @@ A list to fix by hand in each word file; nothing has been changed. Line numbers 
 ## saxicavous
 - capitals: Bore (line 35), Perforate (line 35), Excavate (line 35), Lithophagous (line 35), Trenchant (line 35), Troglobitic (line 35), Erode (line 35), Skimming (line 96), Scratching (line 96), Boring (lines 13, 96), Saxicavous (lines 96, 99), Excavating (line 96), Tunneling (line 96), Coring (line 96)
 
+## scatty
+- line 51: disorganized → disorganised
+
 ## self
 - capitals: Identity (lines 35, 36), Ego (line 35), Subjectivity (lines 35, 96), Isolation (lines 35, 36), Autonomy (line 35), Individuation (lines 35, 96), Mass (line 96), Exterior (line 96), Other (line 96), Self (lines 51, 96, 99), Absolute (line 96)
 
 ## sentinel
 - capitals: Guardian (line 35), Watcher (line 35), Telemetry (line 35), Alert (lines 35, 52), Perimeter (lines 35, 36), Interceptor (lines 35, 96), Vulnerability (line 96), Leak (line 96), Blindspot (line 96), Sentinel (lines 96, 99), Shield (lines 52, 96), Absolute (line 96)
+
+## sonder
+- line 51: realization → realisation
 
 ## stoic
 - capitals: Stoic (lines 16, 25, 27, 35, 36, 49, 97, 100), Stoical (line 35), Stoically (line 35), Stoicism (lines 20, 35), Hysteria (line 36), Panic (line 36), Agitation (line 36), Equanimity (lines 13, 36, 37), Imperturbable (lines 36, 97), Ataraxia (line 36), Histrionic (line 97), Frantic (line 97), Volatile (line 97), Anxious (line 97), Restless (line 97), Composed (line 97), Steely (line 97), Equanimous (line 97), Unflappable (lines 13, 37, 97), Phlegmatic (line 97), Impassive (line 97), Detached (line 97), Ataraxic-Void (line 97)
@@ -173,11 +162,32 @@ A list to fix by hand in each word file; nothing has been changed. Line numbers 
 ## wabi-sabi
 - capitals: Zen (lines 14, 19, 37, 45, 120)
 
+## wadgula
+- capitals: Aboriginal-English (line 43), Arnhem-Land (line 43)
+
+## wagner-s-law
+- capitals: Wagnerian (line 42), Keynesian (line 43), GDP (lines 22, 29, 43), Wagner's law (lines 3, 10, 27, 28, 29, 30, 115)
+
+## wahine
+- capitals: Waitangi-Day (line 43), Polynesian (lines 12, 16, 20, 21, 22, 23, 41, 43, 53, 71, 100)
+
 ## wain
 - capitals: Ursa-Major (line 37)
 
+## wainage
+- capitals: Magna-Carta (line 43)
+
 ## waitangi-day-(treaty)
 - capitals: Waitangi (lines 3, 10, 14, 17, 18, 23, 24, 25, 26, 32, 36, 59, 104), Te-Tiriti-o-Waitangi (line 36), Aotearoa (lines 14, 18, 20, 24, 37, 111), Waitangi Day (Treaty) (lines 3, 10, 23, 26, 104)
+
+## waka-taua
+- capitals: Waitangi-Day (line 43)
+
+## walima
+- line 33: edema → oedema
+
+## walras-s-law
+- capitals: Walrasian (lines 42, 53), Walrasian-auctioneer (line 42), Wagner's-law (line 43), Say's-law (line 43), Walras's law (lines 3, 10, 16, 27, 28, 29, 30, 71, 115), Pareto-efficiency (line 118)
 
 ## wandjina
 - capitals: Dreamtime (line 37), Kimberley (lines 14, 17, 18, 19, 20, 23, 26, 35, 37, 38, 45, 59, 82, 85, 87, 91, 92, 93, 94, 97, 98)

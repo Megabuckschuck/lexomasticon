@@ -3,19 +3,19 @@
 verb · /ˈæp.rɪ.keɪt/ · 8 letters · Archaic / Literary · Continuum Seed
 
 ### etymology
-Borrowed in the early 17th century (recorded in Henry Cockeram's *English Dictionarie*, 1623, and Thomas Blount's *Glossographia*, 1656) from Latin *aprīcātus*, past participle of *aprīcārī* ("to bask in the sun, warm oneself in the sunshine"), derived from *aprīcus* ("warmed by the sun, sunny, open to the sun", of uncertain origin, possibly from *aperīre* "to open, uncover" or Etruscan/Italic roots). Preserved in literary English as a serene, resonant verb for basking peacefully in warm sunlight.
+Borrowed in the early 17th century from Latin *aprīcātus*, past participle of *aprīcārī* ("to bask in the sun, sun oneself, warm oneself in sunshine"), derived from *aprīcus* ("sunny, open to the sun", likely from *aperīre* "to uncover, open"). Recorded in early English dictionaries (Cockeram 1623, Blount 1656) as the verbal companion to *apricity*.
 
 ### definitions
-* **Elementary Definition:** To bask in the sun; to sit or lie out in warm sunshine to enjoy its pleasant heat.
-* **Standard Definition:** (Archaic / Literary) To bask in the sun; to expose to sunlight.
-* **Advanced Definition:** To deliberately immerse oneself in solar warmth during mild or crisp weather—evoking unhurried physical restoration, contemplative stillness, and sensory attunement to daylight.
-* **Lexomasticon Definition:** The open stone wall turned toward the winter sun—where body and spirit drink unhurried warmth from clear daylight.
+* **Elementary Definition:** To bask or sunbathe happily in the warmth of the sun.
+* **Standard Definition:** (Archaic/Literary) To bask in the sun; to expose to sunlight in order to warm or dry.
+* **Advanced Definition:** To linger deliberately in direct solar warmth for physical restoration, sensory pleasure, or contemplative stillness.
+* **Lexomasticon Definition:** The unhurried surrender to daylight—where body and attention open like leaves to absorb quiet solar heat.
 
 ### usage examples
-* **Historical Usage:** Seventeenth-century English lexicographers catalogued *apricate* as an elegant Latinate verb for basking in sheltered garden sunshine.
-* **Commercial Usage:** Boutique botanical gardens and thermal-spring retreats occasionally revive *apricate* to describe sunlit relaxation terraces.
-* **Academic Usage:** Lexical historians cite *apricate* alongside *insolate* as expressive solar verbs preserved in early modern inkhorn dictionaries.
-* **Lexomasticon Usage:** Within the continuum of warmth and exposure, apricate represents gentle, restorative sun-basking opposite *swelter* or *torrefy*.
+* **Historical Usage:** Seventeenth-century garden manuals advised placing south-facing stone benches where convalescents might comfortably apricate at midday.
+* **Commercial Usage:** Boutique eco-lodges and coastal wellness retreats occasionally revive apricate to evoke unhurried, restorative sunbathing.
+* **Academic Usage:** Lexical historians pair apricate with *apricity* as a complete early modern verb-noun duo devoted to solar warmth.
+* **Lexomasticon Usage:** Within the continuum of thermal rest, apricate names the intentional act of soaking in gentle sunshine rather than enduring harsh heat.
 
 ### pronunciation
 * **Phonetic:** AP-ri-kayt
@@ -24,31 +24,31 @@ Borrowed in the early 17th century (recorded in Henry Cockeram's *English Dictio
 * **Primary Stress:** First syllable (AP)
 
 ### lexical family
-* **Root:** Latin *aprīcus* (sunny, warmed by the sun) + *-ātus*
-* **Family Group:** [[apricated]], [[apricating]], [[aprication]], [[apricity]]
-* **Related Entries:** [[bask]], [[sunbathe]], [[insolate]], [[apricity]], [[warm]], [[helianthus]]
-* **Family Theme:** Basking in sunlight, solar warmth, and gentle daylight.
+* **Root:** Latin *aprīcus* (sunny, warmed by the sun)
+* **Family Group:** [[apricity]], [[aprication]], [[apricus]], [[april]]
+* **Related Entries:** [[bask]], [[sunbathe]], [[heliophile]], [[warmth]], [[lounge]]
+* **Family Theme:** Basking in sunlight, solar restoration, and warmth.
 
 ### rhyming words
-* **Exact Rhymes:** abdicate, dedicate, indicate, medicate, predicate, syndicate, vindicate, fabricate
-* **Near Rhymes:** create, debate, elate, relate, translate
+* **Exact Rhymes:** fabricate, lubricate, implicate, complicate, replicate, syndicate, vindicate
+* **Near Rhymes:** abdicate, dedicate, meditate, hesitate
 
 ### synonyms
-bask, sunbathe, sun oneself, insolate, lounge in the sun, absorb warmth
+bask, sunbathe, sun oneself, warm oneself, lounge in the sun
 
 ### antonyms
-shiver, freeze, shelter in shade, hibernate, chill, retreat indoors
+shiver, shelter from sun, shade oneself, freeze, hibernate
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Serenity, Receptivity, Restorative Stillness, Warmth-Seeking, Unhurriedness
-* **Associated Archetypes:** The Sun-Basker, The Garden Contemplative, The Lizard on Warm Stone
+* **Associated Traits:** Relaxation, Sensory Receptivity, Unhurriedness, Warmth, Restoration
+* **Associated Archetypes:** The Sun-Basker, The Garden Convalescent, The Heliophile
 
 ### search matches
-apricate, to bask in the sun, Latin apricari etymology, apricity winter sun warmth
+apricate, to bask in the sun, Latin apricari sunbathe, verb form of apricity, Cockeram 1623 verb
 
 ### word-game metadata
 * **Scrabble Score:** 12 points
@@ -67,15 +67,15 @@ apricate, to bask in the sun, Latin apricari etymology, apricity winter sun warm
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** tomar el sol
-* **French:** se chauffer au soleil
+* **French:** se prélasser au soleil
 * **German:** sich sonnen
 * **Italian:** crogiolarsi al sole
 * **Portuguese:** apanhar sol
-* **Dutch:** zich koesteren in de zon
+* **Dutch:** zonnebaden
 * **Russian:** греться на солнце (gretsya na solntse)
 * **Japanese:** 日向ぼっこをする (hinatabokko o suru)
 * **Mandarin Chinese:** 晒太阳 (shài tàiyáng)
-* **Korean:** 햇볕을 쬐다 (haetbyeocheul jjoeda)
+* **Korean:** 일광욕하다 (ilgwangyokhada)
 * **Arabic:** يتشمس (yatashammas)
 * **Hindi:** धूप सेंकना (dhūpa seṃkanā)
 * **Swedish:** sola sig
@@ -84,26 +84,26 @@ apricate, to bask in the sun, Latin apricari etymology, apricity winter sun warm
 * **Polish:** wygrzewać się na słońcu
 * **Turkish:** güneşlenmek
 * **Greek:** λιάζομαι (liázomai)
-* **Hebrew:** להתחמם בשמש (lehitḥamem ba-shemesh)
+* **Hebrew:** להתחמם בשמש (le'hit'ḥamem ba-shemesh)
 * **Latin:** apricari
 * **Esperanto:** sunumi
 </details>
 
 ### lexomasticon continuum
-(1) [[perishing-frost]]
-(2) [[shivering-chill]]
-(4) [[dappled-shade]]
+(1) [[shiver]]
+(2) [[chill]]
+(4) [[warm-up]]
 (7) **apricate**
-(9) [[sun-drenched-repose]]
-(11) [[torrid-heat]]
+(9) [[bask]]
+(11) [[sun-soak]]
 (12) [[swelter]]
-(15) [[solar-incineration]]
+(15) [[scorch]]
 
 ### discovery value
-High Poetic & Etymological Precision — Pairs directly with *apricity* ("the warmth of the sun in winter"), giving English a tranquil, three-syllable verb dedicated solely to basking in gentle sunshine.
+High Historical & Lexical Precision — Completes the classical Latinate pair with *apricity*, giving English a crisp, single-word verb for basking in restorative sunshine.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** A-Series
-* **Revision State:** Dense Obsidian Unified Format
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: A-Series
+Revision State: Dense Obsidian Unified Format
