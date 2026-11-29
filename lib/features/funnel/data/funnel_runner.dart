@@ -386,37 +386,55 @@ class FunnelRunner {
     if (dest.parent.absolute.path != root.absolute.path) {
       return 'unsafe file name';
     }
-    // A newer version of a library word replaces it (client 29 Nov): the
-    // old entry's file goes, whatever it is called.
     final Set<String> keys = _keys(check.entry);
-    final List<Entry> replaced = <Entry>[
+    final List<Entry> matches = <Entry>[
       for (final Entry e in library)
         if (_fileOf[e] != null && _keys(e).any(keys.contains)) e,
     ];
-    final Set<String> replacedNames = <String>{
-      for (final Entry e in replaced)
-        _fileOf[e]!.uri.pathSegments.last.toLowerCase(),
-    };
+    if (matches.isNotEmpty) {
+      // A newer version of a library word replaces it (client 29 Nov), but
+      // only when its line said so and exactly one file is that word. The
+      // file keeps its name, so links to it still work.
+      if (!item.meta.problems.any(
+        (FunnelProblem p) => p.code == ProblemCode.duplicateOfLibrary,
+      )) {
+        return 'already in the library; its line now says so, tick it again '
+            'to replace it';
+      }
+      if (matches.length > 1) {
+        return 'more than one library file is this word: '
+            '${matches.map((Entry e) => _fileOf[e]!.uri.pathSegments.last).join(', ')}';
+      }
+      final Entry old = matches.single;
+      final File target = _fileOf[old]!;
+      if (!dryRun) {
+        target.writeAsStringSync(check.text);
+        item.dir.deleteSync(recursive: true);
+      }
+      final Entry now = parseEntry(
+        check.text,
+        fileName: target.uri.pathSegments.last,
+      );
+      library
+        ..remove(old)
+        ..add(now);
+      _fileOf[now] = target;
+      return null;
+    }
     final Set<String> rootNames = <String>{
       for (final File f in root.listSync().whereType<File>())
         f.uri.pathSegments.last.toLowerCase(),
     };
-    final String name = '$slug.md'.toLowerCase();
-    if (rootNames.contains(name) && !replacedNames.contains(name)) {
+    if (rootNames.contains('$slug.md'.toLowerCase())) {
       return 'a file called $slug.md is already in the library';
     }
     if (!dryRun) {
-      for (final Entry e in replaced) {
-        _fileOf[e]!.deleteSync();
-      }
       dest.createSync(exclusive: true);
       // The checked text: anything after versioning never reaches the library.
       dest.writeAsStringSync(check.text);
       item.dir.deleteSync(recursive: true);
     }
-    library
-      ..removeWhere(replaced.contains)
-      ..add(check.entry);
+    library.add(check.entry);
     _fileOf[check.entry] = dest;
     return null;
   }
