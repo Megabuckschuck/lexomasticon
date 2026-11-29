@@ -199,7 +199,8 @@ AI account.
 Blocking (can't be ticked): not a word entry, front matter without `type:` or a
 denied name (the build would skip it, `isCorpusFileName`/`isCorpusSource`, the
 same rules as `tool/sync_corpus.dart`), a word type without definitions, a
-title that isn't a safe file name, a word already in the library. Warnings:
+title that isn't a safe file name. Warnings: a word already in the library
+(its line says so; ticking replaces the old file, whatever its name),
 missing template sections (`kEpicheiremaRequired`, v1.4), seed not at (7) on
 its continuum line (`continuumLine`, one-line or one bullet per stop), links
 to words with no entry, American spelling (`british_spelling.dart`; Australian
