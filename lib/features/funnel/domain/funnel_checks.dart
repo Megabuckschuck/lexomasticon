@@ -37,7 +37,6 @@ const Set<ProblemCode> kBlockingCodes = <ProblemCode>{
   ProblemCode.notDiscoverable,
   ProblemCode.unsafeName,
   ProblemCode.missingDefinitions,
-  ProblemCode.duplicateOfLibrary,
 };
 
 class FunnelProblem {

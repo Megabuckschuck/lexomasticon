@@ -188,6 +188,97 @@ void main() {
     expect(r.refused.single, contains('already'));
   });
 
+  test('a re-uploaded word is flagged on the list; ticking replaces it', () {
+    final String newer = _entry('library').replaceFirst('From Latin.', 'New.');
+    inbox('library.md', newer);
+    final FunnelReport first = FunnelRunner(root).run();
+    final String id = idFor('library');
+    expect(
+      first.issues.single.body,
+      contains('- [ ] $id · library · already in the library'),
+    );
+    final FunnelReport r = FunnelRunner(root).run(
+      issues: <IssueSnapshot>[
+        IssueSnapshot(1, tickBody(first, <String>[id]), ownerEdited: true),
+      ],
+    );
+    expect(r.approved, <String>['library']);
+    expect(
+      File('${root.path}/library.md').readAsStringSync(),
+      contains('New.'),
+    );
+    expect(Directory('${root.path}/funnel/review/$id').existsSync(), isFalse);
+  });
+
+  test('a re-upload replaces the old file in place, keeping its name', () {
+    // Links go by file name (`[[old-alpha]]`), so the name must not change.
+    File('${root.path}/Old-Alpha.md').writeAsStringSync(_entry('alpha'));
+    inbox('alpha.md', _entry('alpha').replaceFirst('From Latin.', 'New.'));
+    final FunnelReport first = FunnelRunner(root).run();
+    final FunnelReport r = FunnelRunner(root).run(
+      issues: <IssueSnapshot>[
+        IssueSnapshot(
+          1,
+          tickBody(first, <String>[idFor('alpha')]),
+          ownerEdited: true,
+        ),
+      ],
+    );
+    expect(r.approved, <String>['alpha']);
+    expect(
+      File('${root.path}/Old-Alpha.md').readAsStringSync(),
+      contains('New.'),
+    );
+    expect(File('${root.path}/alpha.md').existsSync(), isFalse);
+  });
+
+  test('two library files for one word: nothing is replaced', () {
+    File('${root.path}/zeta.md').writeAsStringSync(_entry('library'));
+    inbox('new.md', _entry('library').replaceFirst('From Latin.', 'New.'));
+    final FunnelReport first = FunnelRunner(root).run();
+    final FunnelReport r = FunnelRunner(root).run(
+      issues: <IssueSnapshot>[
+        IssueSnapshot(
+          1,
+          tickBody(first, <String>[metaOf(reviewDirs().single).id]),
+          ownerEdited: true,
+        ),
+      ],
+    );
+    expect(r.refused.single, contains('more than one library file'));
+    expect(
+      File('${root.path}/library.md').readAsStringSync(),
+      isNot(contains('New.')),
+    );
+    expect(
+      File('${root.path}/zeta.md').readAsStringSync(),
+      isNot(contains('New.')),
+    );
+  });
+
+  test('a word that reached the library after its line was drawn is not '
+      'replaced until the line says so', () {
+    inbox('alpha.md', _entry('alpha').replaceFirst('From Latin.', 'New.'));
+    final FunnelReport first = FunnelRunner(root).run();
+    final String id = idFor('alpha');
+    expect(first.issues.single.body, isNot(contains('already in the library')));
+    File('${root.path}/alpha.md').writeAsStringSync(_entry('alpha'));
+    final FunnelReport r = FunnelRunner(root).run(
+      issues: <IssueSnapshot>[
+        IssueSnapshot(1, tickBody(first, <String>[id]), ownerEdited: true),
+      ],
+    );
+    expect(r.refused.single, contains('tick it again'));
+    expect(
+      File('${root.path}/alpha.md').readAsStringSync(),
+      isNot(contains('New.')),
+    );
+    expect(
+      r.issues.single.body,
+      contains('$id · alpha · already in the library'),
+    );
+  });
+
   test('a tampered meta.json cannot write outside the root', () {
     inbox('alpha.md', _entry('alpha'));
     final FunnelReport first = FunnelRunner(root).run();

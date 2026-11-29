@@ -315,12 +315,23 @@ class FunnelRunner {
   List<Entry> _library() {
     final List<Entry> out = <Entry>[];
     discoverCorpus(root).included.forEach((String slug, File f) {
-      out.add(
-        parseEntry(_readOr(f.path, ''), fileName: f.uri.pathSegments.last),
+      final Entry e = parseEntry(
+        _readOr(f.path, ''),
+        fileName: f.uri.pathSegments.last,
       );
+      _fileOf[e] = f;
+      out.add(e);
     });
     return out;
   }
+
+  static Set<String> _keys(Entry e) => <String>{
+    normalizeKey(e.id),
+    normalizeKey(e.title),
+  };
+
+  /// The root file each library entry was read from (by identity).
+  final Map<Entry, File> _fileOf = Map<Entry, File>.identity();
 
   Map<String, _Item> _loadReview() {
     final Directory dir = Directory('$_funnel/review');
@@ -375,6 +386,41 @@ class FunnelRunner {
     if (dest.parent.absolute.path != root.absolute.path) {
       return 'unsafe file name';
     }
+    final Set<String> keys = _keys(check.entry);
+    final List<Entry> matches = <Entry>[
+      for (final Entry e in library)
+        if (_fileOf[e] != null && _keys(e).any(keys.contains)) e,
+    ];
+    if (matches.isNotEmpty) {
+      // A newer version of a library word replaces it (client 29 Nov), but
+      // only when its line said so and exactly one file is that word. The
+      // file keeps its name, so links to it still work.
+      if (!item.meta.problems.any(
+        (FunnelProblem p) => p.code == ProblemCode.duplicateOfLibrary,
+      )) {
+        return 'already in the library; its line now says so, tick it again '
+            'to replace it';
+      }
+      if (matches.length > 1) {
+        return 'more than one library file is this word: '
+            '${matches.map((Entry e) => _fileOf[e]!.uri.pathSegments.last).join(', ')}';
+      }
+      final Entry old = matches.single;
+      final File target = _fileOf[old]!;
+      if (!dryRun) {
+        target.writeAsStringSync(check.text);
+        item.dir.deleteSync(recursive: true);
+      }
+      final Entry now = parseEntry(
+        check.text,
+        fileName: target.uri.pathSegments.last,
+      );
+      library
+        ..remove(old)
+        ..add(now);
+      _fileOf[now] = target;
+      return null;
+    }
     final Set<String> rootNames = <String>{
       for (final File f in root.listSync().whereType<File>())
         f.uri.pathSegments.last.toLowerCase(),
@@ -389,6 +435,7 @@ class FunnelRunner {
       item.dir.deleteSync(recursive: true);
     }
     library.add(check.entry);
+    _fileOf[check.entry] = dest;
     return null;
   }
 

@@ -117,12 +117,13 @@ void main() {
       expect(_codes(p), contains(ProblemCode.notDiscoverable));
     });
 
-    test('a word already in the library is blocked', () {
+    test('a word already in the library is flagged but tickable', () {
+      // Client 29 Nov: a re-upload is a newer version; ticking replaces it.
       final CheckedPiece p = _check(<String, String>{
         'funnel/inbox/Lexicon.md': _entry('Lexicon'),
       }, library: library).single;
       expect(_codes(p), contains(ProblemCode.duplicateOfLibrary));
-      expect(p.blocking, isTrue);
+      expect(p.blocking, isFalse);
     });
 
     test('a framework file without definitions stays approvable', () {

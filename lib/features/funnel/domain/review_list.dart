@@ -84,12 +84,14 @@ String displayTitle(String title) {
 }
 
 /// `- [ ] r<id> · <title>`, or `- r<id> · <title> · needs fixing` for a word
-/// that can't be approved (no box to tick).
+/// that can't be approved (no box to tick). A newer version of a library
+/// word says so, as ticking it replaces the old one.
 /// A word followed by cut words gets a count (no untrusted text) after it.
 String issueLine(ReviewMeta m, {bool ticked = false}) {
   final String line = m.blocking
       ? '- ${m.id} · ${displayTitle(m.title)} · needs fixing'
-      : '- [${ticked ? 'x' : ' '}] ${m.id} · ${displayTitle(m.title)}';
+      : '- [${ticked ? 'x' : ' '}] ${m.id} · ${displayTitle(m.title)}'
+            '${m.problems.any((p) => p.code == ProblemCode.duplicateOfLibrary) ? ' · already in the library (ticking replaces it)' : ''}';
   final int cut = m.problems
       .where((FunnelProblem p) => p.code == ProblemCode.wordsCutAfterVersioning)
       .fold(
@@ -184,7 +186,8 @@ String problemText(FunnelProblem p) {
           'its front matter and a normal file name.',
     ProblemCode.unsafeName => 'The title "$d" can\'t be used as a file name.',
     ProblemCode.missingDefinitions => 'No definitions section.',
-    ProblemCode.duplicateOfLibrary => 'Already in the library as "$d".',
+    ProblemCode.duplicateOfLibrary =>
+      'Already in the library as "$d": ticking replaces it.',
     ProblemCode.trimmedAfterVersioning =>
       'Text after the versioning section was removed: "$d"',
     ProblemCode.wordsCutAfterVersioning =>
