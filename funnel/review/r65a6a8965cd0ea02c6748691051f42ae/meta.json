@@ -1,0 +1,34 @@
+{
+  "id": "r65a6a8965cd0ea02c6748691051f42ae",
+  "slug": "liberty",
+  "title": "liberty",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 1,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "liberty"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "liberties, liberal, liberate, liberation, libertarian, libertine, deliver, freedom, emancipation, sovereignty, agency, chattel-slavery, subjugation, conditional-parole, constitutional-autonomy, self-sovereignty, emancipated-flourishing, unfettered-transcendence"
+    }
+  ]
+}

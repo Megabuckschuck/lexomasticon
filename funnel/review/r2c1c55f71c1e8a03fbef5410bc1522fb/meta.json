@@ -1,0 +1,34 @@
+{
+  "id": "r2c1c55f71c1e8a03fbef5410bc1522fb",
+  "slug": "anemoia",
+  "title": "anemoia",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "anemoia"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anemoic, anemone, anemometer, noetic, paranoia, nostalgia, solastalgia, historical-amnesia, indifferent-presentism, antiquarian-curiosity, obsessive-past-fixation"
+    }
+  ]
+}

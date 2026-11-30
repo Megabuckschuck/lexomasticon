@@ -1,0 +1,34 @@
+{
+  "id": "ra1f649060c619e50803a6e336ddec279",
+  "slug": "gosh-bustified",
+  "title": "gosh-bustified",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gosh-bustified"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bustified, gosh, bust, discombobulate, absquatulate, flabbergasted, gobsmacked, dumbfounded, astounded, bamboozled, imperturbable-stoicism, mild-surprise, raised-eyebrow, thunderstruck, petrified-in-awe, catatonic-astonishment"
+    }
+  ]
+}

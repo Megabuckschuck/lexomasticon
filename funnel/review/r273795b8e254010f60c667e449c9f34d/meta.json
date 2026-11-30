@@ -1,0 +1,34 @@
+{
+  "id": "r273795b8e254010f60c667e449c9f34d",
+  "slug": "nikah",
+  "title": "nikah",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 19,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "nikah"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nikahs, mankuhah, mahr, covenant, matrimony, betrothal, solitary-celibacy, preliminary-courtship, khitbah-betrothal, walima-banquet, conjugal-fellowship, lifelong-devotion, sacred-union"
+    }
+  ]
+}

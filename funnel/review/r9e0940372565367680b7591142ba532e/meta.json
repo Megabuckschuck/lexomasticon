@@ -1,0 +1,39 @@
+{
+  "id": "r9e0940372565367680b7591142ba532e",
+  "slug": "sonder",
+  "title": "sonder",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 22,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sonder"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sondering, sondered, sunder, sound, empathy, interiority, solastalgia, theory-of-mind, solipsism, egocentric-blindness, casual-curiosity, active-empathy, compassionate-solidarity, universal-kinship, unitive-consciousness"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "realization → realisation"
+    }
+  ]
+}

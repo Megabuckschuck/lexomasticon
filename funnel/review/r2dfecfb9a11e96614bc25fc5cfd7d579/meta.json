@@ -1,0 +1,39 @@
+{
+  "id": "r2dfecfb9a11e96614bc25fc5cfd7d579",
+  "slug": "walima",
+  "title": "walima",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 6,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "walima"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "walimas, walimah, banquet, feast, hospitality, conviviality, nuptials, clandestine-elopement, private-vow, civic-festival, harvest-banquet, royal-jubilee, universal-feast"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "edema → oedema"
+    }
+  ]
+}

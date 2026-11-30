@@ -1,0 +1,34 @@
+{
+  "id": "rb85312e38226b5a9cdc0e55579e4b6b9",
+  "slug": "firgun",
+  "title": "firgun",
+  "source": "funnel/inbox/Funnel-Inbox 1.md",
+  "piece": 10,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "firgun"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lefargen, mudita, freudenfreude, sympathetic-joy, magnanimity, schadenfreude, generosity, bitter-schadenfreude, corrosive-envy, polite-indifference, warm-congratulation, active-uplift, mudita-delight, boundless-magnanimity"
+    }
+  ]
+}

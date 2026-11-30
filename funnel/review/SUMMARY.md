@@ -1,5 +1,234 @@
 # Funnel review: full problem list
 
+## lexom (r70460b53d6c64ec8eb6f2204de416810)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 1.
+- Text after the versioning section was removed: "```"
+- Already in the library as "lexom": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: lexoms, lexeme, lexicon, lexical, morphology, seed, monograph, node, etymology, continuum, phoneme, morpheme, bare-lexeme, semantic-cluster, thematic-series, lexomasticon-corpus, universal-lexicon.
+- Capitals that are not names (make them lowercase): Lexomasticon, Lexomasticon-corpus.
+
+## liberty (r65a6a8965cd0ea02c6748691051f42ae)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 2.
+- Text after the versioning section was removed: "```"
+- Already in the library as "liberty": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: liberties, liberal, liberate, liberation, libertarian, libertine, deliver, freedom, emancipation, sovereignty, agency, chattel-slavery, subjugation, conditional-parole, constitutional-autonomy, self-sovereignty, emancipated-flourishing, unfettered-transcendence.
+
+## limit (r033deff460ad434be03e4878ee186e41)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 3.
+- Text after the versioning section was removed: "```"
+- Already in the library as "limit": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: limits, limited, limiting, limitation, limitless, delimit, eliminate, subliminal, boundary, threshold, constraint, ceiling, perimeter, formless-boundlessness, open-horizon, soft-margin, hard-ceiling, asymptotic-barrier, inviolable-threshold, absolute-terminus.
+
+## logic (rbae3ec346264a5f1c1bce0a3772860b7)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 4.
+- Text after the versioning section was removed: "```"
+- Already in the library as "logic": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: logical, logically, logician, illogical, analogous, syllogism, lexicon, reason, deduction, inference, validity, incoherent-delirium, sophistical-fallacy, loose-intuition, syllogistic-deduction, predicate-calculus, formal-proof, apodictic-necessity.
+
+## love (rbc38395732c4475336f6e0d37371035f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 5.
+- Text after the versioning section was removed: "```"
+- Already in the library as "love": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: lovely, lover, loving, beloved, lovelorn, lief, affection, agape, philia, devotion, compassion, tenderness, visceral-hatred, cold-indifference, warm-goodwill, steadfast-devotion, sacrificial-caritas, unconditional-agape, transcendent-grace.
+
+## lying (re941ee63a4cf8deb3281f8fb51545dcf)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 6.
+- Text after the versioning section was removed: "```"
+- Already in the library as "lying": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: lie, lies, liar, belie, lay, lain, underlie, falsehood, mendacity, recumbent, transparent-veracity, candid-disclosure, white-lie-evasion, calculated-deception, perjury, systematic-fabrication, total-mendacity.
+
+## walima (r2dfecfb9a11e96614bc25fc5cfd7d579)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 7.
+- Text after the versioning section was removed: "```"
+- Already in the library as "walima": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: walimas, walimah, banquet, feast, hospitality, conviviality, nuptials, clandestine-elopement, private-vow, civic-festival, harvest-banquet, royal-jubilee, universal-feast.
+- American spelling: edema → oedema.
+
+## empleomania (r949b08c343e0fa5ce9b75f86bf4894df)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 8.
+- Text after the versioning section was removed: "```"
+- Already in the library as "empleomania": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: empleomaniac, employ, employment, megalomania, monomania, place-hunting, sinecure, patronage, careerism, bureaucracy, ambition, cincinnatian-retirement, reluctant-stewardship, civic-candidacy, relentless-place-hunting, sinecure-hoarding, megalomaniacal-statism, autocratic-usurpation.
+
+## doxa (r92f08328720e07a5f77be99b6a895ebb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 9.
+- Text after the versioning section was removed: "```"
+- Already in the library as "doxa": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: doxastic, doxology, orthodox, heterodox, paradox, dogma, episteme, opinion, consensus, orthodoxy, common-sense, solitary-heresy, heterodoxy, private-conjecture, empirical-evidence, apodictic-truth.
+
+## stridulation (r1f1296be2bcdd1221a5500e43744f66e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 10.
+- Text after the versioning section was removed: "```"
+- Already in the library as "stridulation": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: stridulate, stridulatory, stridulant, strident, stridence, chirping, bioacoustics, cicada, cricket, plectrum, resonance, dead-stillness, faint-rustle, single-chirp, rhythmic-trill, cicada-chorus, deafening-stridor, cacophonous-roar.
+
+## firgun (rb85312e38226b5a9cdc0e55579e4b6b9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 11.
+- Text after the versioning section was removed: "```"
+- Already in the library as "firgun": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: lefargen, mudita, freudenfreude, sympathetic-joy, magnanimity, schadenfreude, generosity, bitter-schadenfreude, corrosive-envy, polite-indifference, warm-congratulation, active-uplift, mudita-delight, boundless-magnanimity.
+
+## broligarchy (rd7730611a143325bb312b829cc5afa4d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 12.
+- Text after the versioning section was removed: "```"
+- Already in the library as "broligarchy": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: broligarch, broligarchic, oligarchy, oligarch, plutocracy, tech-bro, cronyism, technocracy, monopoly, elitism, direct-democracy, constitutional-republic, meritocratic-elite, plutocratic-cartel, unchecked-oligarchy, kleptocracy, absolutist-tyranny.
+
+## aporetic (re922002a59f96654d8d04b9c6d87a51b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 13.
+- Text after the versioning section was removed: "```"
+- Already in the library as "aporetic": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: aporetically, pore, porosity, perplexed, sceptical, dialectical, paradoxical, elenctic, dilemma, dogmatic-assertive, doctrinal, tentatively-inquiring, dialectically-suspended, radically-sceptical, paradox-bound, nihilistically-paralysed.
+- American spelling: skeptic → sceptic, characterized → characterised.
+
+## clinquant (ra7aaa0a3057e8bd51015019d6a651580)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 14.
+- Text after the versioning section was removed: "```"
+- Already in the library as "clinquant": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: clinquants, clink, clinker, tinsel, glittering, meretricious, gilded, flashy, pinchbeck, dull-lead, matte-pewter, burnished-brass, gilded-vermeil, sterling-silver, hallmarked-bullion, pure-24-karat-gold.
+
+## akrasia (r81283744781287f68316dc0726758281)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 15.
+- Text after the versioning section was removed: "```"
+- Already in the library as "akrasia": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: akratic, enkrateia, autocracy, democracy, aristocracy, weakness-of-will, procrastination, impulsivity, self-control, continence, dissonance, catatonic-paralysis, compulsive-addiction, habitual-backsliding, hesitant-resolve, stoic-self-command, unshakable-sovereignty.
+
+## Levent Alpöge (reef18014e707d5c295fdcda969e7c271)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 16.
+- Text after the versioning section was removed: "```"
+- Already in the library as "Levent Alpöge": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: number-theory, elliptic-curve, prime-number, millennium-prize, arithmetic-statistics, shors-algorithm, conjecture, prime-factorisation, automorphic-form, bhargava, elementary-arithmetic, sieve-of-eratosthenes, analytic-prime-theorem, elliptic-curve-modularity, millennium-prize-proof, langlands-unification.
+
+## flingee (rb68a4755f61b220ff72706aba280abfe)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 17.
+- Text after the versioning section was removed: "```"
+- Already in the library as "flingee": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: flingees, fling, flinger, flinging, casual-dater, tryst, paramour, gallivant, fleeting-glance, one-night-tryst, seasonal-romance, serial-monogamist, long-term-partner, betrothed-spouse, eternal-covenant.
+
+## gosh-bustified (ra1f649060c619e50803a6e336ddec279)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 18.
+- Text after the versioning section was removed: "```"
+- Already in the library as "gosh-bustified": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: bustified, gosh, bust, discombobulate, absquatulate, flabbergasted, gobsmacked, dumbfounded, astounded, bamboozled, imperturbable-stoicism, mild-surprise, raised-eyebrow, thunderstruck, petrified-in-awe, catatonic-astonishment.
+
+## munkar (rd9f03775f580e51f7e759e144f685671)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 19.
+- Text after the versioning section was removed: "```"
+- Already in the library as "munkar": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: munkarat, nakir, inkar, maruf, haram, halal, ethics, reprehensible, eschatology, supreme-virtue, maruf-good, mubah-permissible, fahisha-indecency, zulm-oppression, fasad-corruption, abyssal-evil.
+
+## nikah (r273795b8e254010f60c667e449c9f34d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 20.
+- Text after the versioning section was removed: "```"
+- Already in the library as "nikah": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: nikahs, mankuhah, mahr, covenant, matrimony, betrothal, solitary-celibacy, preliminary-courtship, khitbah-betrothal, walima-banquet, conjugal-fellowship, lifelong-devotion, sacred-union.
+
+## anemoia (r2c1c55f71c1e8a03fbef5410bc1522fb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 21.
+- Text after the versioning section was removed: "```"
+- Already in the library as "anemoia": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: anemoic, anemone, anemometer, noetic, paranoia, nostalgia, solastalgia, historical-amnesia, indifferent-presentism, antiquarian-curiosity, obsessive-past-fixation.
+
+## aporia (rd53fd64f4787cb3717fc3ac3b3001abd)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 22.
+- Text after the versioning section was removed: "```"
+- Already in the library as "aporia": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: aporias, aporiae, pore, porosity, emporium, impasse, perplexity, paradox, dilemma, quandary, elenchus, blind-dogma, unquestioned-assumption, nagging-doubt, dialectical-synthesis, clarified-insight, demonstrated-proof, apodictic-wisdom.
+
+## sonder (r9e0940372565367680b7591142ba532e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 23.
+- Text after the versioning section was removed: "```"
+- Already in the library as "sonder": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: sondering, sondered, sunder, sound, empathy, interiority, solastalgia, theory-of-mind, solipsism, egocentric-blindness, casual-curiosity, active-empathy, compassionate-solidarity, universal-kinship, unitive-consciousness.
+- American spelling: realization → realisation.
+
+## mimesis (rc63b6cabf2bf7835ab1010bc19be7aa5)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 24.
+- Text after the versioning section was removed: "```"
+- Already in the library as "mimesis": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: mimetic, mimetically, mime, mimic, mimicry, pantomime, biomimicry, imitation, representation, realism, diegesis, catharsis, emulation, pure-abstraction, stylised-allusion, diegetic-narration, photorealism, exact-replica, indistinguishable-mimicry, total-identity.
+
+## qualitative (rb041ec89c5b5312624bdc10c97852529)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 1.md`, entry 25.
+- Text after the versioning section was removed: "```"
+- Already in the library as "qualitative": ticking replaces it.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: qualitatively, quality, qualify, qualification, quantitative, essence, character, texture, phenomenology, descriptive, attribute, pure-numerical-tally, statistical-metric, semi-quantitative-grade, phenomenological-texture, hermeneutic-depth, essential-quiddity, ineffable-essence.
+
 ## respondeat superior (r930e012db3c6ecb516e16030b4a69ecd)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 2.md`, entry 1.
@@ -360,7 +589,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 43.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: ecdyses, ecdysial, ecdysone, ecdysozoa, moulting, sloughing, metamorphosis, exoskeleton, cuticle, renewal, rigid-calcification, tightening-carapace, apolysis-separation, soft-shell-expansion, chitinous-rehardening, winged-imago-emergence, complete-metamorphosis.
-- This word is already waiting for review (r8671d5c42ab83328fa52220266e38089).
+- This word is already waiting for review (r83d02cf206b16d04efa3c2057458a503).
 
 ## Cabinda (rc27fb60a160021090508597b512bd1d7)
 Ready to tick.
@@ -369,7 +598,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 44.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: cabindan, exclave, enclave, corridor, landlocked-heartland, contiguous-coastline, peninsular-salient, maritime-exclave, nested-enclave-baarle, sovereign-archipelago, isolated-oceanic-island.
-- This word is already waiting for review (r62877d8b5ee7a4f2e3a11718d130053e).
+- This word is already waiting for review (r8530c744e12dae6e89bce49ac71c5f76).
 
 ## banalise (rf8ac3ffc859190ed636a7f55e44414af)
 Ready to tick.
@@ -379,7 +608,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 45.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: banalised, banalising, banalisation, banal, ban, trivialise, vulgarise, flatten, cliche, desacralise, cheapen, sublime-consecration, poetic-elevation, faithful-preservation, commercial-dilution, hackneyed-kitsch, desecrating-vulgarisation, total-nihilistic-erasure.
 - American spelling: banalize → banalise, trivialize → trivialise.
-- This word is already waiting for review (rdf9804278edb64815be6b03b33c78e83).
+- This word is already waiting for review (r1932e30bdf3535572578113c48659af9).
 
 ## welkin (r868a7499a795c0e5f47b929dea1ceec2)
 Ready to tick.
@@ -406,7 +635,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 48.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: calumets, chalumeau, calamus, peace-pipe, covenant, treaty, catlinite, diplomacy, council, open-warfare, hostile-standoff, tentative-truce, solemn-treaty, fraternal-alliance, sacred-concord, perpetual-peace.
-- This word is already waiting for review (r1912c727f8bb9f946547125cba5f2879).
+- This word is already waiting for review (r03cc6f837383a33f19d958b857562c46).
 
 ## dislimn (r28f54f6e69282a40ebd27fd07f193386)
 Ready to tick.
@@ -451,7 +680,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 53.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: ecdyses, ecdysial, ecdysone, ecdysozoa, moulting, sloughing, metamorphosis, exoskeleton, cuticle, renewal, rigid-calcification, tightening-carapace, apolysis-separation, soft-shell-expansion, chitinous-rehardening, winged-imago-emergence, complete-metamorphosis.
-- This word is already waiting for review (r8671d5c42ab83328fa52220266e38089).
+- This word is already waiting for review (rc83945d981982123862874d4b82cb95b).
 
 ## Cabinda (r8530c744e12dae6e89bce49ac71c5f76)
 Ready to tick.
@@ -497,7 +726,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 58.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: calumets, chalumeau, calamus, peace-pipe, covenant, treaty, catlinite, diplomacy, council, open-warfare, hostile-standoff, tentative-truce, solemn-treaty, fraternal-alliance, sacred-concord, perpetual-peace.
-- This word is already waiting for review (r1912c727f8bb9f946547125cba5f2879).
+- This word is already waiting for review (re639d0cd7b56c362e4965fd46c3c1a1a).
 
 ## dislimn (r45bf5fdbf82cc21199bae95b1de26b80)
 Ready to tick.
@@ -515,7 +744,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 60.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: quisquiliary, quisquiliae, quisquilious, trivial, trifling, detritus, refuse, nugatory, sacred-essential-canon, weighty-scholarship, minor-footnote, ephemeral-chaff, worthless-detritus, swept-refuse, absolute-dross.
-- This word is already waiting for review (rb2c42fd96ef88037c10c2bdeb85ea3f8).
+- This word is already waiting for review (r2bd7fcc4a818137fc565a46dc3fd7e09).
 
 ## exiguous (r6679ac479ec78d81882c5b78abca33ec)
 Ready to tick.
@@ -533,7 +762,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 62.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: victual, victualled, victualling, victualler, vittles, vital, vivid, provisions, rations, sustenance, fare, comestibles, empty-larder, exiguous-crust, trail-rations, hearty-larder, walima-banquet, harvest-foison, ambrosial-feast.
-- This word is already waiting for review (r01761fa868309ead37effb1ee005374b).
+- This word is already waiting for review (rf1f287ac632fbca06bdea7a8c1758390).
 
 ## ecdysis (r8671d5c42ab83328fa52220266e38089)
 Ready to tick.
@@ -542,7 +771,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 63.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: ecdyses, ecdysial, ecdysone, ecdysozoa, moulting, sloughing, metamorphosis, exoskeleton, cuticle, renewal, rigid-calcification, tightening-carapace, apolysis-separation, soft-shell-expansion, chitinous-rehardening, winged-imago-emergence, complete-metamorphosis.
-- This word is already waiting for review (r83d02cf206b16d04efa3c2057458a503).
+- This word is already waiting for review (rc83945d981982123862874d4b82cb95b).
 
 ## Cabinda (r62877d8b5ee7a4f2e3a11718d130053e)
 Ready to tick.
@@ -570,7 +799,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 66.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: welkins, firmament, heavens, sky, empyrean, ether, subterranean-abyss, terrestrial-ground, low-cloud-canopy, stratospheric-azure, celestial-firmament, sidereal-empyrean, infinite-cosmos.
-- This word is already waiting for review (r8afcf71f2d7bc60849f6905309f47b74).
+- This word is already waiting for review (r868a7499a795c0e5f47b929dea1ceec2).
 
 ## foison (r2e10320ae97a41c4f3a608fe4e714c44)
 Ready to tick.
@@ -579,7 +808,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 67.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: foisons, foisonless, fusion, effusion, profuse, infuse, abundance, plenty, bounty, cornucopia, harvest, famine-dearth, exiguous-pittance, modest-sufficiency, cornucopian-plenty, overflowing-superabundance, golden-age-fecundity, inexhaustible-plenitude.
-- This word is already waiting for review (r44166c8fb914fc2784e8e5c72d319ec7).
+- This word is already waiting for review (rc1379ad8f29c836cc2ff6b0b61e4086c).
 
 ## calumet (r1912c727f8bb9f946547125cba5f2879)
 Ready to tick.
@@ -606,7 +835,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 70.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: quisquiliary, quisquiliae, quisquilious, trivial, trifling, detritus, refuse, nugatory, sacred-essential-canon, weighty-scholarship, minor-footnote, ephemeral-chaff, worthless-detritus, swept-refuse, absolute-dross.
-- This word is already waiting for review (rccbdaf037fdf86d2afec4e3b6d8bb2ca).
+- This word is already waiting for review (r2bd7fcc4a818137fc565a46dc3fd7e09).
 
 ## exiguous (r7e390bfe42f47c1f36346619727394b1)
 Ready to tick.
@@ -615,7 +844,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 71.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: exiguously, exiguousness, exiguity, exact, exigency, agent, meagre, scanty, paltry, sparse, pittance, total-inanition, starvation-pittance, modest-competence, ample-provision, copious-abundance, cornucopian-superfluity.
-- This word is already waiting for review (r6679ac479ec78d81882c5b78abca33ec).
+- This word is already waiting for review (rdd3fb603654c35ec30d531abca1208e3).
 
 ## victuals (r01761fa868309ead37effb1ee005374b)
 Ready to tick.
@@ -624,7 +853,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 72.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: victual, victualled, victualling, victualler, vittles, vital, vivid, provisions, rations, sustenance, fare, comestibles, empty-larder, exiguous-crust, trail-rations, hearty-larder, walima-banquet, harvest-foison, ambrosial-feast.
-- This word is already waiting for review (r344a503ec3ddca23c28d3dccdb38be51).
+- This word is already waiting for review (rf1f287ac632fbca06bdea7a8c1758390).
 
 ## ragout (rb695bf82ecad8cdecf7d57d53515518f)
 Ready to tick.
