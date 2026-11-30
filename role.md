@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: role
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## role
 
 *role (noun) • /rəʊl/ • 4 Letters • Function Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Old French *rolle* from Latin *rotula* (little wheel, parchment roll
 
 ### ### lexical family
 * **Root**: Latin *rotula* (scroll, wheel, prescribed behaviour script, functional layout)
-* **Related Entries**: [[Function]] • [[Identity]] • [[Capacity]] • [[Office]] • [[Assignment]] • [[Task]]
+* **Related Entries**: [[function]] • [[identity]] • [[capacity]] • [[office]] • [[assignment]] • [[task]]
 * **Family Theme**: Functional Isolation Bird-brain • Prescribed Behaviour • Identity Bounds • Operation Profiles
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • rooli
 </details>
 
 ### ### lexomasticon continuum
-(1) Amorphous-State → (2) Disorganisation → (4) Capacity → **(8) Role** → (9) Office → (11) Identity → (12) Absolute
+(1) amorphous-state → (2) disorganisation → (4) capacity → **(8) role** → (9) office → (11) identity → (12) absolute
 
 ### ### discovery value
 Role captures the structural evolutionary triumph of operational profiling. While un-profiled, amorphous data components flood processing pipelines with messy, unvalidated data streams, specialised role settings divide system jobs to protect overall balance.
