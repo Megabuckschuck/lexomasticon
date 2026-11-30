@@ -1,10 +1,3 @@
-type: dictionary-seed
-word: tintinnabulation
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-21
----
 
 ## tintinnabulation
 *tintinnabulation (noun) • /ˌtɪn.tɪˌnæb.jʊˈleɪ.ʃən/ • **16 Letters • Onomatopoeic Literary Noun • Lexomasticon Continuum Seed***
@@ -29,7 +22,7 @@ Coined in 1848–1849 by American poet Edgar Allan Poe for his poem "The Bells" 
 
 ### lexical family
 * **Root**: Latin *tintinnābulum* (little bell), reduplicated from *tinnīre* (to ring, tinkle)
-* **Related Entries**: [[Susurrus]] • [[Tinnitus]] • [[Chime]] • [[Peal]] • [[Carillon]] • [[Silence]]
+* **Related Entries**: [[susurrus]] • [[tinnitus]] • [[chime]] • [[peal]] • [[carillon]] • [[silence]]
 * **Family Theme**: Onomatopoeic Nouns • Bell Acoustics • Poe Coinages • Harmonic Resonance
 
 ### rhyming words
@@ -90,7 +83,7 @@ Finnish • kilinä (kellojen helinä)
 </details>
 
 ### lexomasticon continuum
-(1) Dead-Hush → (2) Whisper → (4) Tinkle → **(7) Tintinnabulation** → (9) Chime → (11) Peal → (12) Carillon → (14) Knell → (15) Deafening-Toll
+(1) dead-hush → (2) whisper → (4) tinkle → **(7) tintinnabulation** → (9) chime → (11) peal → (12) carillon → (14) knell → (15) deafening-toll
 
 ### discovery value
 Tintinnabulation is poetry turned into percussion. Coined by Edgar Allan Poe from the Latin word for a little bell (*tintinnābulum*), its six bouncing syllables ring like silver chimes every time you say it out loud.
