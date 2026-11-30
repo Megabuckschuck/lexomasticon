@@ -37,6 +37,8 @@ void main() {
       // He removed the front matter from words written `### ### definitions`;
       // 23 of them dropped out of the app.
       expect(isCorpusSource('## ## h\n\n### ### definitions\n1. A.\n'), isTrue);
+      // Seven hashes in a row is not a heading (the parser can't read it).
+      expect(isCorpusSource('# h\n\n####### definitions\n1. A.\n'), isFalse);
     });
 
     test('untyped front matter and plain notes are not entries', () {
