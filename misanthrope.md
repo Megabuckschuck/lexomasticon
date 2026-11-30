@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: misanthrope
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## misanthrope
 
 *misanthrope (noun), plural: misanthropes • /ˈmɪs.ən.θroʊp/* • **11 Letters • Psychological & Philosophical Noun • Lexomasticon Continuum Seed: Human Distrust & Social Disillusionment**
@@ -32,8 +23,8 @@ Derived in the sixteenth century from Greek *misánthrōpos* ("hating humankind"
 
 ### lexical family
 * **Root**: Greek *misein* ("to hate") + *ánthrōpos* ("human being")
-* **Family Group**: [[Misanthrope]] • [[Misanthropic]] • [[Misanthropical]] • [[Misanthropy]] • [[Misanthropist]]
-* **Related Entries**: [[Philanthropist]] • [[Humanitarian]] • [[Sociable]] • [[Sceptic]] • [[Cynic]] • [[Misanthrope]] • [[Recluse]] • [[Nihilist]]
+* **Family Group**: [[misanthrope]] • [[misanthropic]] • [[misanthropical]] ] • [[misanthropist]]
+* **Related Entries**: [[philanthropist]] • [[humanitarian]] • [[sociable]] • [[sceptic]] • [[cynic]] • [[misanthrope]] • [[recluse]] • [[nihilist]]
 * **Family Theme**: Human Distrust • Social Alienation • Disillusioned Idealism • Solitary Withdrawal
 
 ### rhyming words
@@ -94,7 +85,7 @@ Finnish • ihmisvihaaja / misantrooppi
 </details>
 
 ### lexomasticon continuum
-(1) Philanthropist → (2) Humanitarian → (3) Altruist → (4) Gregarious → (5) Guarded → (6) Sceptic → **(7) Misanthrope** → (8) Cynic → (9) Curmudgeon → (10) Recluse → (11) Isolationist → (12) Anchorite → (13) Timonist → (14) Antihumanist → (15) Cosmic-Exile
+(1) philanthropist → (2) humanitarian → (3) altruist → (4) gregarious → (5) guarded → (6) sceptic → **(7) misanthrope** → (8) cynic → (9) curmudgeon → (10) recluse → (11) isolationist → (12) anchorite → (13) timonist → (14) antihumanist → (15) cosmic-exile
 
 ### discovery value
 Misanthrope is often the armour worn by a bruised idealist. Tracing back to Greek roots meaning "hatred of humankind," *misanthrope* names that sharp human reflex of pulling up the drawbridge when social hypocrisy grows too loud—reminding us that behind almost every fierce critic of humanity sits someone who once expected people to be better.
