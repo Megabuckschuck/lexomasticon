@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: nehrung
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-19
----
-
 ## nehrung
 
 *nehrung (noun) • /ˈneɪrʊŋ/ • **7 Letters • Geomorphological & Coastal Noun • Lexomasticon Continuum Seed***
@@ -32,7 +23,7 @@ Borrowed into English geographic terminology from German *Nehrung* ("sand spit, 
 
 ### lexical family
 * **Root**: German *Nehrung* / Old Prussian *nēringa* (narrow coastal spit)
-* **Related Entries**: [[Isthmus]] • [[Peninsula]] • [[Lagoon]] • [[Littoral]] • [[Tombolo]] • [[Threshold]]
+* **Related Entries**: [[isthmus]] • [[peninsula]] • [[lagoon]] • [[littoral]] • [[tombolo]] • [[threshold]]
 * **Family Theme**: Coastal Geomorphology • Liminal Barriers • Barrier Spits • Threshold Landforms
 
 ### rhyming words
