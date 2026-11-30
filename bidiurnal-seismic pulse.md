@@ -107,13 +107,3 @@ High Geophysical & Morphological Precision — Unites Latin astronomical timekee
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-type: dictionary-seed
-word: bidiurnal-seismic-pulse
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-05
----
-
-#
-• Revision State: Dense Obsidian Unified Format

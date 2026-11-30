@@ -24,7 +24,7 @@ Derived via Old French *poignant* ("pricking, stinging, sharp, piercing"), prese
 ### lexical family
 * **Root**: Latin *pungere* ("to prick, pierce, sting") → Old French *poindre*
 * **Family Group**: [[poignant]] • [[poignantly]] • [[poignancy]] • [[pungent]]
-* **Related Entries**: [[wistful]i] • [[nostalgic]] • [[melancholy]] • [[poignant]] • [[heartrending]] • [[harrowing]] • [[desolation]]
+* **Related Entries**: [[wistful]] • [[nostalgic]] • [[melancholy]] • [[poignant]] • [[heartrending]] • [[harrowing]] • [[desolation]]
 * **Family Theme**: Affective Resonance • Bittersweet Memory • Emotional Acuity • Tender Sorrow
 
 ### rhyming words
