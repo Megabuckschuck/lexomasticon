@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: power
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## power
 
 *power (noun) • /ˈpaʊər/ • 5 Letters • Potency Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Anglo-Norman *pouair* from Vulgar Latin *potere*, from Latin *potis*
 
 ### ### lexical family
 * **Root**: Latin *potis* (able, master of fields, authoritative capability executor)
-* **Related Entries**: [[Authority]] • [[Force]] • [[Potency]] • [[Dominance]] • [[Leverage]] • [[Command]]
+* **Related Entries**: [[authority]] • [[force]] • [[potency]] • [[dominance]] • [[leverage]] • [[command]]
 * **Family Theme**: Vector Enforcement • Execution Leverage Bird-brain • Structural Dominance • Command Authorisation
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • valta
 </details>
 
 ### ### lexomasticon continuum
-(1) Impotence → (2) Weakness → (4) Influence → **(8) Power** → (9) Authority → (11) Dominance → (15) Omnipotence
+(1) impotence → (2) weakness → (4) influence → **(8) power** → (9) authority → (11) dominance → (15) omnipotence
 
 ### ### discovery value
 Power captures the structural evolutionary triumph of vector enforcement. While low-priority tasks crawl through long verification queues and suffer scheduling delays, high-leverage execution commands cut through background resistance instantly to lock target records.
