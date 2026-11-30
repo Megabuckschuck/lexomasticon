@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: poignant
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## poignant
 
 *poignant (adjective) • /ˈpɔɪn.jənt/* • **8 Letters • Affective & Aesthetic Adjective • Lexomasticon Continuum Seed: Keen Emotional Resonance & Bittersweet Acuity**
@@ -32,8 +23,8 @@ Derived via Old French *poignant* ("pricking, stinging, sharp, piercing"), prese
 
 ### lexical family
 * **Root**: Latin *pungere* ("to prick, pierce, sting") → Old French *poindre*
-* **Family Group**: [[Poignant]] • [[Poignantly]] • [[Poignancy]] • [[Pungent]]
-* **Related Entries**: [[Wistful]] • [[Nostalgic]] • [[Melancholy]] • [[Poignant]] • [[Heartrending]] • [[Harrowing]] • [[Desolation]]
+* **Family Group**: [[poignant]] • [[poignantly]] • [[poignancy]] • [[pungent]]
+* **Related Entries**: [[wistful]i] • [[nostalgic]] • [[melancholy]] • [[poignant]] • [[heartrending]] • [[harrowing]] • [[desolation]]
 * **Family Theme**: Affective Resonance • Bittersweet Memory • Emotional Acuity • Tender Sorrow
 
 ### rhyming words
