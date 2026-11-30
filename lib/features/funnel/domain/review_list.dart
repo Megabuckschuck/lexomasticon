@@ -83,10 +83,10 @@ String displayTitle(String title) {
   return t.replaceAllMapped(_markdownControl, (m) => '\\${m[0]}');
 }
 
-/// A newer version of a library word: ticking replaces the library copy, and
-/// a second line lets the author throw the upload away instead.
+/// A newer version of a library word: a second line lets the author throw
+/// the upload away (also when it needs fixing); ticking the word itself
+/// replaces the library copy only when nothing blocks it.
 bool isLibraryDuplicate(ReviewMeta m) =>
-    !m.blocking &&
     m.problems.any((p) => p.code == ProblemCode.duplicateOfLibrary);
 
 /// `- [ ] r<id> · <title>`, or `- r<id> · <title> · needs fixing` for a word

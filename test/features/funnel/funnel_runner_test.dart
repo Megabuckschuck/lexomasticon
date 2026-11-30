@@ -90,10 +90,13 @@ void main() {
     );
   });
 
-  test('the same word twice in one run: one review item, the last copy', () {
+  test('the same word twice in one file: one review item, the later one', () {
     // Client 30 Nov: double saves get one line, newest kept.
-    inbox('a/same.md', _entry('same'));
-    inbox('b/same.md', _entry('same').replaceFirst('From Latin.', 'Later.'));
+    inbox(
+      'batch.md',
+      '${_entry('same')}\n\n'
+          '${_entry('same').replaceFirst('From Latin.', 'Later.')}',
+    );
     final FunnelReport r = FunnelRunner(root).run();
     final List<Directory> dirs = reviewDirs();
     expect(dirs, hasLength(1));
@@ -101,11 +104,20 @@ void main() {
       File('${dirs.single.path}/entry.md').readAsStringSync(),
       contains('Later.'),
     );
-    expect(
-      metaOf(dirs.single).problems.map((p) => p.code),
-      isNot(contains(ProblemCode.duplicateInBatch)),
-    );
     expect(r.issues.single.body.split('· same'), hasLength(2));
+  });
+
+  test('the same word in two files of one run: both stay for review', () {
+    // File names say nothing about which was saved last (review FUNNEL-002).
+    inbox('z/same.md', _entry('same'));
+    inbox('a/same.md', _entry('same').replaceFirst('From Latin.', 'Other.'));
+    FunnelRunner(root).run();
+    final List<ReviewMeta> metas = reviewDirs().map(metaOf).toList();
+    expect(metas, hasLength(2));
+    for (final ReviewMeta m in metas) {
+      final ReviewMeta other = metas.firstWhere((o) => o.id != m.id);
+      expect(m.problems.map((p) => p.detail), contains(other.id));
+    }
   });
 
   test('approve: a ticked word moves to the root, byte for byte', () {
@@ -381,6 +393,28 @@ void main() {
     );
   });
 
+  test('a copy with chatter after versioning is kept, never dropped', () {
+    // Review FUNNEL-001: the cut text must stay visible in source.md.
+    inbox('library.md', '${_entry('library')}\nWant another word?\n');
+    inbox('alpha.md', _entry('alpha'));
+    FunnelRunner(root).run();
+    inbox('again/alpha.md', '${_entry('alpha')}\nShall I go on?\n');
+    FunnelRunner(root).run();
+    final List<ReviewMeta> metas = reviewDirs().map(metaOf).toList();
+    final ReviewMeta lib = metas.firstWhere((m) => m.slug == 'library');
+    expect(
+      lib.problems.map((p) => p.code),
+      contains(ProblemCode.trimmedAfterVersioning),
+    );
+    final ReviewMeta alpha = metas.lastWhere((m) => m.slug == 'alpha');
+    expect(
+      File(
+        '${root.path}/funnel/review/${alpha.id}/source.md',
+      ).readAsStringSync(),
+      contains('Shall I go on?'),
+    );
+  });
+
   test('an exact copy of a library word is ignored', () {
     inbox('library.md', _entry('library'));
     final FunnelReport r = FunnelRunner(root).run();
@@ -442,6 +476,28 @@ void main() {
       expect(r.discarded, <String>['library']);
       expect(r.approved, isEmpty);
       expect(File('${root.path}/library.md').readAsStringSync(), libraryText);
+    });
+
+    test('a library duplicate that needs fixing can still be discarded', () {
+      // Review FUNNEL-003.
+      final String broken = _entry('library')
+          .replaceFirst('### definitions\n* **Elementary**: a library.\n\n', '')
+          .replaceFirst('From Latin.', 'New.');
+      inbox('library.md', broken);
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('library');
+      expect(
+        first.issues.single.body,
+        contains('- $id · library · needs fixing'),
+      );
+      expect(first.issues.single.body, contains('- [ ] discard $id · library'));
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[
+          IssueSnapshot(1, discardBody(first, id), ownerEdited: true),
+        ],
+      );
+      expect(r.discarded, <String>['library']);
+      expect(reviewDirs(), isEmpty);
     });
 
     test('a discard line typed by hand for a new word does nothing', () {

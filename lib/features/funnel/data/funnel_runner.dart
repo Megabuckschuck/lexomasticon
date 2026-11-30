@@ -551,9 +551,13 @@ class FunnelRunner {
     }
   }
 
-  /// Double saves (client 30 Nov): of the same word in one upload only the
-  /// last copy stays; an exact copy of a waiting or library word is dropped;
-  /// a changed copy of a waiting word takes its place (the old folder goes).
+  /// Double saves (client 30 Nov): of the same word twice in one file only
+  /// the later copy stays (two files in one run both stay: their names say
+  /// nothing about which was saved last); an exact copy of a waiting or
+  /// library word is dropped unless text was cut after its versioning (that
+  /// text must stay visible); a changed copy of a waiting word takes its
+  /// place (the old folder goes). Runs are in upload order, so a later run's
+  /// copy is the newer one.
   List<CheckedPiece> _newest(
     List<CheckedPiece> checked,
     List<Entry> library,
@@ -567,7 +571,10 @@ class FunnelRunner {
     final List<CheckedPiece> last = <CheckedPiece>[];
     final Set<String> seen = <String>{};
     for (final CheckedPiece p in checked.reversed) {
-      final Set<String> keys = keysOf(p);
+      final String file = p.submission.source;
+      final Set<String> keys = <String>{
+        for (final k in keysOf(p)) '$file\u0000$k',
+      };
       if (keys.any(seen.contains)) {
         report.dropped.add(p.slug);
         continue;
@@ -579,6 +586,13 @@ class FunnelRunner {
     for (final CheckedPiece p in last) {
       final Set<String> keys = keysOf(p);
       final String text = p.text.trim();
+      final bool cut =
+          p.removed.isNotEmpty ||
+          p.problems.any(
+            (FunnelProblem x) =>
+                x.code == ProblemCode.trimmedAfterVersioning ||
+                x.code == ProblemCode.wordsCutAfterVersioning,
+          );
       final List<_Item> waiting = <_Item>[
         for (final _Item i in review.values)
           if (<String>{
@@ -593,7 +607,8 @@ class FunnelRunner {
             _keys(e).any(keys.contains) &&
             _readOr(_fileOf[e]!.path, '').trim() == text,
       );
-      if (inLibrary || waiting.any((_Item i) => i.text.trim() == text)) {
+      if (!cut &&
+          (inLibrary || waiting.any((_Item i) => i.text.trim() == text))) {
         report.dropped.add(p.slug);
         continue;
       }
