@@ -24,7 +24,7 @@ Formed in the early nineteenth century (circa 1819) by attaching the adjectival 
 ### lexical family
 * **Root**: Middle Dutch *up* ("up") + *roer* ("motion, stirring") → English *uproar*
 * **Family Group**: [[uproar]] • [[uproarious]] • [[uproariously]] • [[uproariousness]]
-* **Related Entries**: [[hushed]] • [[chuckling]] • [[boisterous]] • [[uproarious]] • [[riotous]] • [[tumultuous]] • [[Pandemonium]p
+* **Related Entries**: [[hushed]] • [[chuckling]] • [[boisterous]] • [[uproarious]] • [[riotous]] • [[tumultuous]] • [[pandemonium]]
 * **Family Theme**: Boisterous Clamour • Roaring Laughter • Collective Revelry • Acoustic Effervescence
 
 ### rhyming words
