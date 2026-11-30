@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: non-domination
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-19
----
-
 ## non-domination
 
 *non-domination (noun) • /ˌnɒnˌdɒmɪˈneɪʃən/ • **14 Letters (Hyphenated) • Political & Ethical Noun • Lexomasticon Continuum Seed***
@@ -32,7 +23,7 @@ Compounded in modern political philosophy from the negative prefix *non-* (not, 
 
 ### lexical family
 * **Root**: Latin *nōn* (not) + *dominus* (master, lord)
-* **Related Entries**: [[Liberty]] • [[Autonomy]] • [[Sovereignty]] • [[Reciprocity]] • [[Tyranny]] • [[Emancipation]]
+* **Related Entries**: [[liberty]] • [[autonomy]] • [[sovereignty]] • [[reciprocity]] • [[tyranny]] • [[emancipation]]
 * **Family Theme**: Neo-Republican Liberty • Anti-Arbitrariness • Symmetrical Agency • Constitutional Safeguards
 
 ### rhyming words
@@ -93,7 +84,7 @@ Finnish • hallitsemattomuus
 </details>
 
 ### lexomasticon continuum
-(1) Enslavement → (2) Subjugation → (4) Paternalism → **(7) Non-Domination** → (9) Reciprocity → (11) Co-Sovereignty → (12) Emancipation
+(1) enslavement → (2) subjugation → (4) paternalism → **(7) non-domination** → (9) reciprocity → (11) co-sovereignty → (12) emancipation
 
 ### discovery value
 Non-domination sharpens our understanding of what it truly means to be free. Even a kind master holds the arbitrary power to interfere at will; non-domination insists that genuine liberty exists only when no one stands above another unchecked.
