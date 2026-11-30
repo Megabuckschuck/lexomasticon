@@ -55,7 +55,7 @@ Derived via Old French *saintifier* from Late Latin *sanctificare* ("to make hol
 S A N C T I F Y
 ... .- -. -.-. - .. ..-. -.--
 
-</details>
+</tails>
 
 <details>
 <summary><strong>Global Translations</strong></summary>
