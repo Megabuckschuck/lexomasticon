@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: virtue
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## virtue
 
 *virtue (noun) • /ˈvɜːtʃuː/ • 6 Letters • Rectitude Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Old French *vertu* from Latin *virtus*, from *vir* (man, strength, e
 
 ### ### lexical family
 * **Root**: Latin *virtus* (strength, absolute capability, systemic excellence, uncompromised integrity)
-* **Related Entries**: [[Integrity]] • [[Rectitude]] • [[Excellence]] • [[Honour]] • [[Morality]] • [[Goodness]]
+* **Related Entries**: [[integrity]] • [[rectitude]] • [[excellence]] • [[honour]] • [[morality]] • [[goodness]]
 * **Family Theme**: Operational Rectitude • Framework Hardening • Zero-Drift Calibration • Structural Integrity
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • hyve
 </details>
 
 ### ### lexomasticon continuum
-(1) Vice → (2) Corruption → (4) Defect → **(8) Virtue** → (9) Integrity → (11) Rectitude → (12) Absolute
+(1) vice → (2) corruption → (4) defect → **(8) virtue** → (9) integrity → (11) rectitude → (12) absolute
 
 ### ### discovery value
 Virtue captures the structural evolutionary triumph of uncorrupted execution. While uncalibrated, volatile nodes introduce cascading exceptions that break surrounding pipelines, hardened, high-integrity modules preserve environmental balance automatically.
