@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: non-denominational
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-19
----
-
 ## non-denominational
 
 *non-denominational (adjective) • /ˌnɒndɪˌnɒmɪˈneɪʃənəl/ • **18 Letters (Hyphenated) • Institutional & Ecumenical Adjective • Lexomasticon Continuum Seed***
@@ -18,7 +9,7 @@ Compounded in modern English (attested mid-19th century) from the negative prefi
 ### definitions
 1. Elementary Definition: Not restricted to or affiliated with any single religious sect, church branch, or institutional label.
 2. Standard Definition: Open or acceptable to people of any Christian denomination or religious tradition; independent of formal denominational hierarchy or creedal affiliation.
-3. Advanced Definition: Characterised by trans-sectarian organizational neutrality and inclusive liturgical or civic hospitality that transcends partisan doctrinal boundaries.
+3. Advanced Definition: Characterised by trans-sectarian organisational neutrality and inclusive liturgical or civic hospitality that transcends partisan doctrinal boundaries.
 4. Lexomasticon Definition: The trans-sectarian hospitality threshold where shared inquiry or devotion operates cleanly without sectarian label lock-in.
 
 ### usage examples
@@ -32,7 +23,7 @@ Compounded in modern English (attested mid-19th century) from the negative prefi
 
 ### lexical family
 * **Root**: Latin *nōn* (not) + *nōmen / nōminis* (name, designation)
-* **Related Entries**: [[Ecumenical]] • [[Secular]] • [[Interfaith]] • [[Pluralistic]] • [[Universal]] • [[Nomatophobia]]
+* **Related Entries**: [[ecumenical]] • [[secular]] • [[interfaith]] • [[pluralistic]] • [[universal]] • [[nomatophobia]]
 * **Family Theme**: Trans-Sectarian Openness • Inclusive Commons • Unlabeled Belonging • Institutional Neutrality
 
 ### rhyming words
@@ -93,7 +84,7 @@ Finnish • tunnustukseton
 </details>
 
 ### lexomasticon continuum
-(1) Factional → (2) Sectarian → (4) Denominational → **(7) Non-Denominational** → (9) Ecumenical → (11) Interfaith → (12) Universal
+(1) factional → (2) sectarian → (4) denominational → **(7) non-denominational** → (9) ecumenical → (11) interfaith → (12) universal
 
 ### discovery value
 Non-denominational points back to the Latin *nōmen* ("name"). By stepping outside institutional labels, it creates a welcoming threshold where shared human reverence matters more than the banner over the door.
