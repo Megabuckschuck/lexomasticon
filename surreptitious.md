@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: surreptitious
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## surreptitious
 
 *surreptitious (adjective) • /ˌsʌrəpˈtɪʃəs/ • 13 Letters • Concealment Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Old French from Latin *surrepticius*, from *surripere* (to seize sec
 
 ### ### lexical family
 * **Root**: Latin *surripere* (to remove secretly, glide under, execute beneath standard tracking)
-* **Related Entries**: [[Clandestine]] • [[Furtive]] • [[Covert]] • [[Stealth]] • [[Obscurity]] • [[Subterfuge]]
+* **Related Entries**: [[clandestine]] • [[furtive]] • [[covert]] • [[stealth]] • [[obscurity]] • [[subterfuge]]
 * **Family Theme**: Visibility Suppression • Stealth Routing • Trace Minimisation • Perimeter Evasion
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • salavihkainen
 </details>
 
 ### ### lexomasticon continuum
-(1) Blatant → (2) Overt → (4) Transparent → **(8) Surreptitious** → (9) Clandestine → (11) Furtive → (15) Imperceptible
+(1) blatant → (2) overt → (4) transparent → **(8) surreptitious** → (9) clandestine → (11) furtive → (15) imperceptible
 
 ### ### discovery value
 Surreptitious captures the structural evolutionary triumph of visibility suppression. While exposed, high-trace processes attract adversarial loops and heavy monitoring friction, quiet, low-profile routing lines clear critical system states without drawing resource drag.
