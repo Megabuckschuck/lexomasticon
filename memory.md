@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: memory
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-19
----
-
 ## memory
 
 *memory (noun) • /ˈmɛməri/ • **6 Letters • Cognitive & Temporal Noun • Lexomasticon Continuum Seed***
