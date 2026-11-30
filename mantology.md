@@ -84,7 +84,7 @@ Finnish • ennustustiede
 </details>
 
 ### lexomasticon continuum
-(1) Empirical → (2) Retroactive → (4) Conjectural → **(7) Mantology** → (9) Augural → (11) Oracular → (12) Vatic
+(1) empirical → (2) retroactive → (4) conjectural → **(7) mantology** → (9) augural → (11) oracular → (12) vatic
 
 ### discovery value
 Mantology gathers humanity's oldest hunger—to read tomorrow inside today's signs—under one rigorous roof. Uniting Greek *manteia* (prophecy) with *-logia* (reasoned study), it turns scattered superstitions into a mirror of how minds search for pattern in the unknown.
