@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: time
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## time
 
 *time (noun) • /taɪm/ • 4 Letters • Chronological Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Middle English from Old English *tīma*, tracing back to Proto-Germa
 
 ### ### lexical family
 * **Root**: Proto-Germanic *tīman-* (division of duration, structured span)
-* **Related Entries**: [[Duration]] • [[Chronology]] • [[Sequence]] • [[Interval]] • [[Epoch]] • [[Instance]]
+* **Related Entries**: [[duration]] • [[chronology]] • [[sequence]] • [[interval]] • [[epoch]] • [[instance]]
 * **Family Theme**: Linear Progression • State Indexing • Temporal Bounding • Structural Sequencing
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • aika
 </details>
 
 ### ### lexomasticon continuum
-(1) Flash → (2) Instant → (4) Moment → **(8) Time** → (9) Duration → (11) Permanence → (15) Eternity
+(1) flash → (2) instant → (4) moment → **(8) time** → (9) duration → (11) permanence → (15) eternity
 
 ### ### discovery value
 Time captures the structural evolutionary triumph of state sorting. While chaotic, non-indexed data fragments collide and corrupt processing pathways, strict chronological layout rules lock events into an orderly, predictable sequence.
