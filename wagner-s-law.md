@@ -1,11 +1,3 @@
----
-type: dictionary-seed
-word: Wagner's law
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
 
 ## Wagner's law
 
