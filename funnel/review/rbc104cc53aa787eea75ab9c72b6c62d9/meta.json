@@ -1,0 +1,29 @@
+{
+  "id": "rbc104cc53aa787eea75ab9c72b6c62d9",
+  "slug": "bummock",
+  "title": "bummock",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bummocks, hummock, tummock, hillock, mound, knoll, tumulus, topography, scots, flat-alluvial-salt-marsh, grassy-meadow-tussock, ancient-earthen-barrow-tumulus, peat-moor-hummock, windswept-heather-knoll, glacial-drumlin-ridge, chalk-downland-tor, granite-highland-ben, towering-alpine-massif"
+    }
+  ]
+}

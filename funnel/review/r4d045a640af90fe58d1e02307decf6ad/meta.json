@@ -1,0 +1,29 @@
+{
+  "id": "r4d045a640af90fe58d1e02307decf6ad",
+  "slug": "erewhile",
+  "title": "erewhile",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 170,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "erewhiles, ere, while, early, previously, formerly, recently, heretofore, mythic-primordial-whilom-long-ago, ancient-chronicle-yesteryear, yesterday-twilight-recollection, fleeting-footprints-in-morning-dew, immediate-kairos-present-moment, unbroken-sithence-continuity, forthcoming-anon-imminent-future, distant-tomorrow-horizon, timeless-eternal-aeon"
+    }
+  ]
+}

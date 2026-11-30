@@ -1,0 +1,29 @@
+{
+  "id": "r18ae8190519c9dac7aa85b0ff7040745",
+  "slug": "meacock",
+  "title": "meacock",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 10,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "meacocks, meek, coward, timid, milksop, poltroon, shakespeare, dauntless-lionhearted-champion, resolute-courageous-defender, cautious-prudent-observer, hesitant-bashful-bystander, faint-hearted-milksop, craven-caitiff-deserter, trembling-poltroon-coward, panicked-flight-recreant, utter-paralytic-pusillanimity"
+    }
+  ]
+}

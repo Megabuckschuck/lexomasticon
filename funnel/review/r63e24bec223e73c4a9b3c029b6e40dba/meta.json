@@ -1,0 +1,29 @@
+{
+  "id": "r63e24bec223e73c4a9b3c029b6e40dba",
+  "slug": "flother",
+  "title": "flother",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 53,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "flothers, flothered, flothering, fluster, flutter, tizzy, commotion, equanimity, dialect, imperturbable-stoic-ataraxia, cool-diplomatic-sangfroid, steady-unhurried-composure, mild-eyebrow-raised-surprise, dadder-rattled-bewilderment, frenzied-hen-coop-commotion, breathless-panic-stricken-flap, corybantic-tumultuous-bedlam, apocalyptic-pandemonium"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r1fa4e56241cc744f5df77e31a702af2f",
+  "slug": "dardledumdue",
+  "title": "dardledumdue",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 110,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dardledumdues, dawdle, daydreamer, reverie, dawdler, woolgatherer, dialect, whimsy, razor-focused-air-traffic-controller, brisk-clock-watching-pragmatist, thoughtful-unhurried-stroller, quiet-window-side-cloud-watcher, woolgathering-poetic-reverie, absorbed-omphaloskepsis-contemplative, lotus-eater-oblivious-dreamer, ripen-van-winkle-twenty-year-sleeper, transcendent-cosmic-dream-weaver"
+    }
+  ]
+}

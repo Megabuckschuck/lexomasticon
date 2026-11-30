@@ -1,0 +1,29 @@
+{
+  "id": "rcfb998b9e9fa6b1f1a1b5c56849ddc80",
+  "slug": "oblatrate",
+  "title": "oblatrate",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 62,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "oblatrated, oblatrating, oblatrates, oblatration, latration, bark, rail, inveigh, cynic, honey-fogle-sugary-flattery, irenic-conciliatory-murmur, firm-measured-reprimand, sharp-indignant-scolding, watchdog-mastiff-baying-at-gate, cynic-philosopher-street-diatribe, thunderous-pulpit-fulmination, blistering-imprecation-curse, deafening-cerberus-infernal-howl"
+    }
+  ]
+}

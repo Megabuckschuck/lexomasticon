@@ -1,0 +1,29 @@
+{
+  "id": "r60c1cb442a508291e9991a4c02d9c33b",
+  "slug": "ginnel",
+  "title": "ginnel",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 119,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ginnels, snicket, jitty, alleyway, passage, wynd, architecture, hermetically-sealed-stone-wall, tight-squeeze-stile-aperture, winding-sussex-twitten-footpath, cobbled-yorkshire-snicket-cut-through, covered-medieval-edinburgh-wynd, lantern-lit-venetian-calle-lane, treelined-neighbourhood-residential-street, grand-haussmannian-paris-boulevard, vast-ceremonial-imperial-avenue"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rcf93cf82b0c6a54354818206f3a58148",
+  "slug": "unsoaped",
+  "title": "unsoaped",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 144,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "soap, soaped, soapy, unsaponified, unwashed, pickwickian, dickensian, crowd, immaculate-snod-groomed-elegance, freshly-laundered-lavender-linen, clean-rain-rinsed-face, dust-speckled-traveller-cloak, dickensian-ipswich-election-crowd, coal-soot-chimney-sweep-grime, slovenly-slubberdegullion-disarray, mud-caked-trench-soldier, abyssal-stygian-filth"
+    }
+  ]
+}

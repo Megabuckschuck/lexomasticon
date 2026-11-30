@@ -1,0 +1,29 @@
+{
+  "id": "rca75be79bd3b40e3b6e7039752b20804",
+  "slug": "unruth",
+  "title": "unruth",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 108,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "unruths, ruthless, rue, pitilessness, cruelty, callousness, mercy, universal-bodhisattva-compassion, tender-ruthful-mercy, natural-human-ruth-pity, cool-detached-neutrality, callous-stony-indifference, merciless-iron-fisted-severity, sadistic-tyrannical-barbarity, monstrous-inhuman-atrocity, abyssal-stygian-cruelty"
+    }
+  ]
+}

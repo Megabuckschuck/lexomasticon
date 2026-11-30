@@ -1,0 +1,29 @@
+{
+  "id": "r028dbd1807fef32326ad885c33832d0a",
+  "slug": "neighborstained",
+  "title": "neighborstained",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 137,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "neighbour-stained, neighbour, stained, fratricidal, civil-strife, shakespeare, verona, blessed-irenic-civic-brotherhood, forbearing-verona-citizen-concord, tense-marketplace-glare-between-rivals, drawn-rapier-at-the-threshold, prince-escalus-stern-edict-of-peace, tragic-montague-and-capulet-vendetta, internecine-civil-war-bloodshed, lament-over-the-verona-tomb, reconciled-golden-statues-in-peace"
+    }
+  ]
+}

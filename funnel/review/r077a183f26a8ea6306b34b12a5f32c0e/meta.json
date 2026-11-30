@@ -1,0 +1,29 @@
+{
+  "id": "r077a183f26a8ea6306b34b12a5f32c0e",
+  "slug": "cockalorum",
+  "title": "cockalorum",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 155,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cockalorums, high-cockalorum, cock, braggart, blowhard, popinjay, quiet-self-effacing-unassertive-listener, humble-abecedarian-apprentice, confident-unassuming-craftsman, spirited-brank-fair-day-strutter, puffed-up-barnyard-bantam-rooster, pompous-podsnappery-parlour-oracle, blustering-cacafuego-fire-eater, megalomaniacal-miles-gloriosus, mythic-hubristic-phaethon-fall"
+    }
+  ]
+}

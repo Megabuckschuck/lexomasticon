@@ -1,0 +1,29 @@
+{
+  "id": "r90bf1868d13dc603ed566c4cc4d448a2",
+  "slug": "machiavel",
+  "title": "machiavel",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 70,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "machiavels, machiavellian, machiavellianism, strategist, schemer, statecraft, principled-socratic-philosopher-king, transparent-constitutional-statesman, pragmatic-bipartisan-diplomat, shrewd-realpolitik-negotiator, calculating-court-machinator, deceptive-dissembler-fox, ruthless-borgia-power-broker, tyrannical-usurper-autocrat, totalitarian-architect-of-manipulation"
+    }
+  ]
+}

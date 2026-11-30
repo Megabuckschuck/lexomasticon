@@ -1,0 +1,29 @@
+{
+  "id": "rb8ba0bdab6b5f7d63c6d9ed26e5293b5",
+  "slug": "typhlology",
+  "title": "typhlology",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "typhlological, typhlologist, typhlopedagogy, typhlon, blindness, braille, ophthalmology, accessibility, htenology, basic-visual-acuity-snellen-chart, clinical-ophthalmological-diagnosis, optical-magnification-low-vision-aid, louis-braille-six-dot-tactile-alphabet, white-cane-echolocation-mobility, digital-screen-reader-accessibility, multimodal-tactile-museum-cartography, universal-inclusive-architectural-design, holistic-human-sensory-flourishing"
+    }
+  ]
+}

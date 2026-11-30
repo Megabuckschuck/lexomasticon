@@ -1,0 +1,29 @@
+{
+  "id": "r8346d88a9b4a73755760975e09cefa46",
+  "slug": "slantindicular",
+  "title": "slantindicular",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 138,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "slantindicularly, slant, slanting, perpendicular, oblique, diagonal, askew, crooked, tilted, geometry, dead-level-spirit-bubble-horizontal, plumb-line-true-perpendicular-vertical, subtle-architectural-entasis-taper, gentle-hillside-slope-gradient, jaunty-pisa-bell-tower-lean, sharp-forty-five-degree-diagonal, wildly-catawampus-crooked-fence, escher-impossible-perspective-staircase, non-euclidean-curved-spacetime"
+    }
+  ]
+}

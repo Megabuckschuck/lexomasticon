@@ -1,0 +1,29 @@
+{
+  "id": "r98b93ce5c51ed13209d521551f08ee8b",
+  "slug": "ramulose",
+  "title": "ramulose",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 139,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ramulous, ramule, ramify, ramification, root, branched, dendritic, twiggy, botany, bonsai, arborescent, single-unbranched-palm-trunk, forked-y-shaped-hazel-divining-twig, sparsely-limbed-young-sapling, structured-espalier-orchard-bough, winter-silver-birch-filigree-crown, century-old-japanese-maple-bonsai, reef-building-staghorn-coral-colony, human-pulmonary-bronchial-tree, infinite-mandelbrot-fractal-dendrite"
+    }
+  ]
+}

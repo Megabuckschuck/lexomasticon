@@ -1,0 +1,29 @@
+{
+  "id": "r286874c07e8e8910dbe89577abb17aae",
+  "slug": "spiflicate",
+  "title": "spiflicate",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 91,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "spiflicated, spiflicating, spiflicates, spiflication, spifflicate, confound, discomfit, flummox, silence, discombobulate, warm-encouraging-affirmation, gentle-clarifying-explanation, playful-teasing-banter, sharp-unexpected-rejoinder, thunderous-johnsonian-squelch, devastating-parliamentary-takedown, total-speechless-petrification, mock-heroic-baron-munchausen-triumph, cosmic-thunderbolt-astonishment"
+    }
+  ]
+}

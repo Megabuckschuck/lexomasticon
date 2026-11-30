@@ -1,0 +1,29 @@
+{
+  "id": "r2bedfa728db48cecdc634655e5dea34c",
+  "slug": "dizzard",
+  "title": "dizzard",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 96,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dizzards, dizzy, daze, fool, buffoon, solemn-erudite-philosopher, sober-measured-counsellor, playful-court-zany-acrobat, whimsical-liripoop-daydreamer, absurd-fopdoodle-coxcomb, thick-headed-jobbernowl-dunce, gullible-mooncalf-simpleton, chaotic-slapstick-buffoon, archetypal-medieval-feast-of-fools"
+    }
+  ]
+}

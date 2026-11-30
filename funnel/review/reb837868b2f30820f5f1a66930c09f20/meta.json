@@ -1,0 +1,34 @@
+{
+  "id": "reb837868b2f30820f5f1a66930c09f20",
+  "slug": "battology",
+  "title": "battology",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 41,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "battologies, battologize, battologist, repetition, tautology, verbosity, rhetoric, diamond-sharp-laconic-epigram, crisp-economical-prose, artful-rhetorical-anaphora, gentle-pedagogical-recapitulation, tedious-circular-digression, bloated-pleonastic-redundancy, incessant-broken-record-drivel, pompous-inaniloquent-monologue, endless-labyrinthine-filibuster"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "battologize → battologise"
+    }
+  ]
+}

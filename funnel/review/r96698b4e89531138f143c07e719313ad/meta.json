@@ -1,0 +1,29 @@
+{
+  "id": "r96698b4e89531138f143c07e719313ad",
+  "slug": "immanent",
+  "title": "immanent",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 30,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "immanently, immanence, immanency, remain, permanent, inherent, indwelling, intrinsic, transcendent, remote-transcendent-beyond, ultraneous-far-horizon-externality, extrinsic-applied-surface-layer, symbiotic-companion-presence, intrinsic-structural-grain, spinozist-natura-naturans-indwelling, innate-constitutional-essence, all-pervading-cosmic-logos, indivisible-non-dual-unity"
+    }
+  ]
+}

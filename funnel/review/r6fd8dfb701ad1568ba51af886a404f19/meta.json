@@ -1,0 +1,29 @@
+{
+  "id": "r6fd8dfb701ad1568ba51af886a404f19",
+  "slug": "ruffian",
+  "title": "ruffian",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 161,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ruffians, ruffianly, ruffianism, thug, bully, outlaw, brawler, blessed-irenic-peacemaker, gentle-forbearing-neighbour, law-abiding-civic-watchman, boisterous-tavern-cacafuego-braggart, cudgel-wielding-alleyway-footpad, ruthless-highway-bandit-outlaw, merciless-warband-marauder, tyrannical-warlord-scourge, abyssal-apocalyptic-destroyer"
+    }
+  ]
+}

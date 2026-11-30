@@ -1,0 +1,29 @@
+{
+  "id": "r6ec0165eff7dff97749feb4d51820da4",
+  "slug": "unassertive",
+  "title": "unassertive",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 148,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "unassertively, unassertiveness, assertive, assert, assertion, modest, reticent, mild-mannered, timid-cowering-meacock-retreat, hesitant-diffident-wallflower, gentle-forbearing-listener, calm-self-respecting-assertiveness, confident-eloquent-advocate, forceful-commanding-orator, blustering-cockalorum-braggart, domineering-tyrannical-autocrat"
+    }
+  ]
+}

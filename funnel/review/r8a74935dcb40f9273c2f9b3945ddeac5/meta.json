@@ -1,0 +1,29 @@
+{
+  "id": "r8a74935dcb40f9273c2f9b3945ddeac5",
+  "slug": "unpensioning",
+  "title": "unpensioning",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 146,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "unpension, unpensioned, pension, pensioner, dispense, depriving, withholding, retirement, dickensian, bureaucracy, generous-lifelong-royal-endowment, honourable-civic-retirement-stipend, modest-bare-subsistence-allowance, delayed-bureaucratic-circumlocution-audit, abrupt-administrative-benefit-revocation, destitute-old-age-workhouse-threshold, heartless-scrooge-ledger-erasure, total-confiscation-of-livelihood, abyssal-institutional-abandonment"
+    }
+  ]
+}

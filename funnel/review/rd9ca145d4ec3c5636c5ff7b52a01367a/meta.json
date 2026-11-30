@@ -1,0 +1,34 @@
+{
+  "id": "rd9ca145d4ec3c5636c5ff7b52a01367a",
+  "slug": "charlatan",
+  "title": "charlatan",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 71,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "charlatans, charlatanry, charlatanism, charlatanic, quack, impostor, mountebank, fraud, humble-abecedarian-learner, accredited-master-physician, playful-stage-illusionist-magician, superficial-coffee-house-sciolist, traveling-piazza-mountebank, snake-oil-patent-medicine-swindler, deceptive-beguiler-con-artist, grand-ponzi-scheme-impostor, mythic-arch-deceiver"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "traveling → travelling"
+    }
+  ]
+}

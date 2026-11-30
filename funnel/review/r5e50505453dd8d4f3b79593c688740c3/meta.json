@@ -1,0 +1,34 @@
+{
+  "id": "r5e50505453dd8d4f3b79593c688740c3",
+  "slug": "filipendulous",
+  "title": "filipendulous",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 133,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "filipendulous"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "filipendula, filament, filigree, pendulum, pendulous, suspend, suspended, dangling, thread, precarious, damocles, botany, deep-granite-bedrock-foundation, heavy-iron-harbour-anchor-chain, taut-braided-hemp-suspension-cable, delicate-silver-filigree-pendant, morning-dewdrop-on-gossamer-strand, sword-of-damocles-single-horsehair, weightless-floating-thistledown-seed, zero-gravity-orbital-freefall, pure-ethereal-unattached-spirit"
+    }
+  ]
+}

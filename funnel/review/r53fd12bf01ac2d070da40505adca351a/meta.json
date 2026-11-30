@@ -1,0 +1,29 @@
+{
+  "id": "r53fd12bf01ac2d070da40505adca351a",
+  "slug": "machinator",
+  "title": "machinator",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 67,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "machinators, machinate, machination, machine, mechanic, plotter, schemer, conspirator, open-transparent-civic-steward, candid-above-board-organiser, tactical-chess-board-planner, discreet-back-channel-diplomat, court-intriguer-influence-peddler, secret-conniver-accomplice, unscrupulous-machiavel-operator, shadowy-coup-conspirator, omniscient-puppet-master-architect"
+    }
+  ]
+}

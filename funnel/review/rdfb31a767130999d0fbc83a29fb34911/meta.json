@@ -1,0 +1,29 @@
+{
+  "id": "rdfb31a767130999d0fbc83a29fb34911",
+  "slug": "bedswerver",
+  "title": "bedswerver",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 158,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bedswervers, bed-swerver, bed, swerve, adulterer, unfaithful, cheater, shakespeare, fidelity, sacred-lifelong-penelope-fidelity, devoted-steadfast-covenant-partner, flirtatious-courtly-gallant, wavering-tempted-suitor, shakespearean-winters-tale-accusation, clandestine-dissembler-liaison, chronic-restoration-rake-philanderer, treacherous-vow-breaking-betrayer, mythic-paris-and-helen-troy-rupture"
+    }
+  ]
+}

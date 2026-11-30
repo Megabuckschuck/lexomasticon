@@ -1,0 +1,29 @@
+{
+  "id": "r71925bd590fef34eb9483bdc20b749f1",
+  "slug": "midden",
+  "title": "midden",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "middens, kitchen-midden, archaeology, refuse, stratigraphy, relic, single-discarded-oyster-shell, overnight-hunter-campfire-ash, farmyard-compost-dunghill, seasonal-riverbank-camp-deposit, danish-mesolithic-kokkenmodding, australian-coastal-aboriginal-shell-mound, stratified-bronze-age-tell-mound, roman-monte-testaccio-amphora-hill, deep-time-geological-fossil-bed"
+    }
+  ]
+}

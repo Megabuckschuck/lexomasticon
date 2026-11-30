@@ -1,0 +1,29 @@
+{
+  "id": "r13e3749ee665510867372c8d2d26d670",
+  "slug": "ruth",
+  "title": "ruth",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 105,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ruths, ruthless, rue, rueful, compassion, pity, mercy, empathy, kindness, abyssal-sadistic-cruelty, cold-unruth-pitilessness, indifferent-impercipient-detachment, polite-passing-sympathy, ruthful-tender-hearted-mercy, forbearing-redemptive-clemency, miltonic-angel-weeping-commiseration, self-sacrificial-agape-devotion, universal-bodhisattva-karuna-compassion"
+    }
+  ]
+}

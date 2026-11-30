@@ -1,0 +1,29 @@
+{
+  "id": "rb5b0adf05bb8750812b8d8bd8c2d1a2b",
+  "slug": "ultraneous",
+  "title": "ultraneous",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 1,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ultra, ulterior, ultimate, extraneous, beyond, horizon, boundary, transcendent, liminal, distant, innermost-core-nucleus, immediate-domestic-hearth, local-parochial-enclosure, near-side-citraneous-borderland, ulterior-distant-hinterland, uncharted-terra-incognita, interstellar-heliopause-frontier, transcendent-metaphysical-realm, infinite-boundless-beyond"
+    }
+  ]
+}

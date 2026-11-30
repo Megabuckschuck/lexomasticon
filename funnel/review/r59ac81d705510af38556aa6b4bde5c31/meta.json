@@ -1,0 +1,29 @@
+{
+  "id": "r59ac81d705510af38556aa6b4bde5c31",
+  "slug": "salmagundi",
+  "title": "salmagundi",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 172,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "salmagundis, salami, condiment, medley, potpourri, miscellany, washington-irving, single-unseasoned-boiled-grain, minimalist-two-ingredient-broth, rustic-frontier-slumgullion-stew, festive-shakespearean-gallimaufry, delftware-baroque-banquet-composed-platter, washington-irving-new-york-satirical-miscellany, juvenalian-farrago-satire-collection, encyclopaedic-cabinet-of-curiosities, universal-kaleidoscope-of-human-culture"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r0ee30c1630fd5e7955248bc315385a32",
+  "slug": "ruthful",
+  "title": "ruthful",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 168,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ruthfully, ruthfulness, ruthless, rueful, compassionate, merciful, pitying, abyssal-sadistic-brutality, cold-unruth-callousness, stony-unsoftening-pride, polite-passing-courtesy, miltonic-ruth-weeping-empathy, forbearing-redemptive-forgiveness, good-samaritan-healing-mercy, franciscan-universal-tenderness, boundless-cosmic-karuna-compassion"
+    }
+  ]
+}

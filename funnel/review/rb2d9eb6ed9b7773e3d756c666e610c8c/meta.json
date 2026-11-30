@@ -1,0 +1,29 @@
+{
+  "id": "rb2d9eb6ed9b7773e3d756c666e610c8c",
+  "slug": "thole",
+  "title": "thole",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 125,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tholed, tholing, tholes, tolerate, atlas, endure, bear, beowulf, fragile-instant-collapse-under-strain, impatient-whining-complaint, grudging-reluctant-compliance, steady-everyday-perseverance, scots-proverb-calm-acceptance, forbearing-grace-under-provocation, stoic-marcus-aurelius-fortitude, atlas-sky-bearing-titan-strength, unbreakable-adamantine-endurance"
+    }
+  ]
+}

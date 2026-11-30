@@ -1,0 +1,29 @@
+{
+  "id": "r9b68dc403adc5aa66fca1e91eae54334",
+  "slug": "apple-catcher",
+  "title": "apple-catcher",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 112,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "apple-catchers, apple, catcher, undergarment, breeches, euphemism, dialect, stark-adam-and-eve-fig-leaf, plain-homespun-linen-shift, humble-herefordshire-apple-catcher-drawers, tailored-wool-country-breeches, heavy-sheepskin-zamarra-coat, flowing-venetian-silk-zendalet, medieval-scholar-hood-with-liripoop, spenserian-gold-bedight-regalia"
+    }
+  ]
+}

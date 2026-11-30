@@ -1,0 +1,29 @@
+{
+  "id": "rfd0342034fdcc00b5d8f4b424b4377a2",
+  "slug": "hest",
+  "title": "hest",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 173,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hests, behest, hight, command, order, bidding, decree, shakespeare, humble-whispered-supplication, courteous-optional-invitation, earnest-friendly-request, formal-judicial-summons, prospero-tempest-solemn-behest, royal-seal-parliamentary-proclamation, unquestioned-military-centurion-order, sinai-tablets-divine-commandment, cosmic-fiat-lux-creation-decree"
+    }
+  ]
+}

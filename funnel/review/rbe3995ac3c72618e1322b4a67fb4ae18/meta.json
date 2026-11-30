@@ -1,0 +1,29 @@
+{
+  "id": "rbe3995ac3c72618e1322b4a67fb4ae18",
+  "slug": "dissembler",
+  "title": "dissembler",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 63,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dissemblers, dissembling, dissimulation, simulate, hypocrite, deceiver, candour, transparent-ingenuous-open-book, blunt-unfiltered-truth-speaker, tactful-diplomatic-reserve, guarded-poker-faced-negotiator, silken-wheedler-flatterer, charming-beguiler-illusionist, cunning-inveigler-trickster, unscrupulous-machiavel-schemer, master-architect-of-deception"
+    }
+  ]
+}

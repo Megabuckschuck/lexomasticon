@@ -1,0 +1,29 @@
+{
+  "id": "rdf5b28594fa71f17cfca2bfd82a0d99b",
+  "slug": "whilom",
+  "title": "whilom",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 128,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "whilome, while, awhile, meanwhile, erstwhile, formerly, once-upon-a-time, quondam, chaucer, primordial-mythic-before-time, ancient-herodotus-chronicle-yore, recent-erewhile-moments-ago, transitional-sithence-watershed, immediate-kairos-present-now, imminent-anon-shortly-ahead, distant-prospective-posterity, timeless-immarcescible-eternity"
+    }
+  ]
+}

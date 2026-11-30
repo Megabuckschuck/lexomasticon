@@ -1,0 +1,29 @@
+{
+  "id": "rd21421501206e00f5ddc90a8f7b5e83d",
+  "slug": "widdershins",
+  "title": "widdershins",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 166,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "withershins, withstand, anticlockwise, counterclockwise, sunwise, folklore, scots, pure-deasil-sunwise-golden-dawn-circle, clockwise-sundial-shadow-progression, north-south-meridian-compass-line, gentle-crossroad-hesitation, standing-stone-ring-anticlockwise-turn, whirling-coriolis-cyclone-spiral, mirror-reversed-looking-glass-labyrinth, retrograde-planetary-orbital-loop, cosmic-inversion-of-time-and-compass"
+    }
+  ]
+}

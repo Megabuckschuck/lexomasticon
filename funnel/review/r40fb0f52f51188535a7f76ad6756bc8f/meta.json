@@ -1,0 +1,29 @@
+{
+  "id": "r40fb0f52f51188535a7f76ad6756bc8f",
+  "slug": "quockerwodger",
+  "title": "quockerwodger",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 154,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "quockerwodgers, puppet, stooge, marionette, politics, fiercely-autonomous-mugwump-reformer, candid-independent-backbencher, disciplined-party-line-loyalist, pliable-patronage-appointee, victorian-string-pulled-jumping-jack, calculating-conniver-front-man, ventriloquist-dummy-mouthpiece, svengali-hypnotised-trilby-performer, total-automaton-without-agency"
+    }
+  ]
+}

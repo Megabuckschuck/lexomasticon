@@ -1,0 +1,29 @@
+{
+  "id": "r9f90d6b34e9beb6134d3249a9f9b143c",
+  "slug": "éclat",
+  "title": "éclat",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 37,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "eclats, eclatant, acclaim, brilliance, panache, triumph, splendour, humiliating-public-fiasco, quiet-unnoticed-departure, respectable-polite-applause, polished-stage-panache, standing-ovation-virtuoso-triumph, royal-gala-splendour, zenith-of-artistic-renown, immortal-historical-apotheosis, transcendent-solar-apogee"
+    }
+  ]
+}

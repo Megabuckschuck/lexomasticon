@@ -1,0 +1,29 @@
+{
+  "id": "re0d59e1637a65985f421e429497017ae",
+  "slug": "fopdoodle",
+  "title": "fopdoodle",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 88,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fopdoodles, fop, foppish, doodle, simpleton, nincompoop, satire, luminous-socratic-philosopher-sage, sober-practical-statesman, playful-court-zany-comedian, harmless-daydreaming-dardledumdue, pompous-cockalorum-braggart, blockheaded-jobbernowl-dunce, absurd-liripoop-simpleton, slovenly-slubberdegullion-lout, archetypal-carnival-king-of-fools"
+    }
+  ]
+}

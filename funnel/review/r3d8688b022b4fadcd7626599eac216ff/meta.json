@@ -1,0 +1,29 @@
+{
+  "id": "r3d8688b022b4fadcd7626599eac216ff",
+  "slug": "froward",
+  "title": "froward",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 171,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "frowardly, frowardness, fro, toward, wayward, contrary, stubborn, recalcitrant, tractable, docile-willing-compliant-student, amiable-toward-approachable-ally, independent-minded-candid-questioner, spirited-wayward-free-thinker, pervicacious-argument-conqueror, recalcitrant-kicking-against-the-pricks, unsoftening-dombeyan-stone-will, obdurate-pharaonic-defiance, mythic-promethean-unyielding-rebellion"
+    }
+  ]
+}

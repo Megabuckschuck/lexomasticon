@@ -1,0 +1,29 @@
+{
+  "id": "rcf612fe2d5a11c4d5b8ae96987e021db",
+  "slug": "dander",
+  "title": "dander",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 98,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "danders, dandered, dandering, daunder, dandruff, anger, temper, indignation, ire, equanimity, imperturbable-stoic-ataraxia, patient-long-suffering-forbearance, mild-eyebrow-raised-annoyance, simmering-under-the-collar-vexation, bristling-righteous-indignation, fiery-choler-and-ire, thunderous-oblatrating-tirade, blinding-achillean-wrath, apocalyptic-berserker-fury"
+    }
+  ]
+}

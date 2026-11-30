@@ -1,0 +1,29 @@
+{
+  "id": "r4f0f89b78822ee4f5d5f52db6576f2b0",
+  "slug": "vaticinate",
+  "title": "vaticinate",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 48,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vaticinated, vaticinating, vaticinates, vaticination, vaticinator, vatic, prophesy, foretell, oracle, augury, vatican, retrospective-historical-chronicle, sober-statistical-trend-extrapolation, cautious-weather-vane-forecast, intuitive-gut-feeling-hunch, solemn-roman-augural-auspice, ancient-pessomancy-pebble-oracle, delphic-tripod-hexameter-prophecy, apocalyptic-sibylline-vision, omniscient-eternal-providence"
+    }
+  ]
+}

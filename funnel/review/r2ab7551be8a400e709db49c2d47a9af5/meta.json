@@ -1,0 +1,29 @@
+{
+  "id": "r2ab7551be8a400e709db49c2d47a9af5",
+  "slug": "wheedler",
+  "title": "wheedler",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 65,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wheedlers, wheedle, wheedled, wheedling, coaxer, flatterer, cajoler, direct-unadorned-petitioner, polite-courteous-requester, playful-honey-fogle-complimenter, affectionate-persistent-persuader, smooth-inveigler-cajoler, fawning-courtier-sycophant, charming-beguiler-deceiver, cunning-confidence-swindler, svengali-mesmeric-controller"
+    }
+  ]
+}

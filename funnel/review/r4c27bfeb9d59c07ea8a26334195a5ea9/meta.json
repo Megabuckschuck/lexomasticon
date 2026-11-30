@@ -1,0 +1,29 @@
+{
+  "id": "r4c27bfeb9d59c07ea8a26334195a5ea9",
+  "slug": "slubberdegullion",
+  "title": "slubberdegullion",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 11,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "slubberdegullions, slubber, slobber, sloven, scullion, immaculate-fastidious-dandy, neat-well-groomed-citizen, tousled-windblown-traveller, mud-booted-country-ditcher, soot-caked-scullion-drudge, ragged-bezonian-vagabond, torpid-unwashed-lurdan, grotesque-rabelaisian-sloven, abyssal-squalor-and-sloth"
+    }
+  ]
+}

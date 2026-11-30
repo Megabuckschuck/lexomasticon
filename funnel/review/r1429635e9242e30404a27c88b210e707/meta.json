@@ -1,0 +1,29 @@
+{
+  "id": "r1429635e9242e30404a27c88b210e707",
+  "slug": "muckworm",
+  "title": "muckworm",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 7,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "muckworms, muckrake, miser, avarice, skinflint, hoarder, greed, selfless-philanthropic-benefactor, faithful-zakat-steward, prudent-thrifty-householder, tight-fisted-penny-pincher, obsessive-gold-hoarding-harpagon, heartless-scrooge-usurer, corrupt-plutocratic-extortionist, mythic-king-midas-curse, abyssal-mammon-idolatry"
+    }
+  ]
+}

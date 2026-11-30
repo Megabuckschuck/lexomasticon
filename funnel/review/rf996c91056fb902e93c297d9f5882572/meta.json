@@ -1,0 +1,29 @@
+{
+  "id": "rf996c91056fb902e93c297d9f5882572",
+  "slug": "abecedarian",
+  "title": "abecedarian",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abecedarians, abecedary, alphabet, beginner, novice, primer, rudimentary, pedagogy, pre-literate-wondering-child, diligent-journeyman-apprentice, competent-independent-practitioner, seasoned-scholarly-specialist, inventive-master-craftsman, revered-guild-doyen, renaissance-polymath-sage, timeless-archetypal-preceptor"
+    }
+  ]
+}

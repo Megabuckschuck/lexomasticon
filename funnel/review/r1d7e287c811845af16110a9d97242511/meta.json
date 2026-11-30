@@ -1,0 +1,29 @@
+{
+  "id": "r1d7e287c811845af16110a9d97242511",
+  "slug": "emunctory",
+  "title": "emunctory",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 52,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "emunctories, mucus, mucous, excretory, anatomy, physiology, kidneys, cleansing, nutrient-absorbing-intestinal-villus, intracellular-metabolic-synthesis, capillary-lymphatic-drainage, nasal-mucociliary-clearance, renal-nephron-filtration, sweat-gland-thermoregulatory-perspiration, pulmonary-alveolar-gas-exchange, hepatic-biotransformation-pathway, complete-homeostatic-bodily-renewal"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r43ca0563bbcbf00ca016f3ef8731126b",
+  "slug": "condign",
+  "title": "condign",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 36,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "condignly, condignity, dignity, deign, indignant, deserved, fitting, proportionate, punishment, retribution, arbitrary-unprovoked-cruelty, excessive-draconian-overreach, harsh-strict-liability-penalty, firm-corrective-reprimand, balanced-restorative-restitution, tempered-judicial-equity, merciful-forbearing-clemency, unconditional-pardon-and-grace, transcendent-redemptive-harmony"
+    }
+  ]
+}

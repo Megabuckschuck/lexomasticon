@@ -1,0 +1,29 @@
+{
+  "id": "rbbb86575f5f912a96bad74c50ece54bf",
+  "slug": "conniver",
+  "title": "conniver",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 69,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "connivers, connive, connived, conniving, connivance, accomplice, colluder, complicity, incorruptible-vigilant-whistleblower, candid-transparent-auditor, inattentive-unwitting-bystander, hesitant-eye-averting-clerk, knowing-backroom-accomplice, calculating-intriguer-colluder, scheming-machinator-conspirator, unscrupulous-machiavel-operator, syndicate-architect-of-corruption"
+    }
+  ]
+}

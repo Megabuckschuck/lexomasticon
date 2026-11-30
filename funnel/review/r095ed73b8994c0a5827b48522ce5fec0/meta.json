@@ -1,0 +1,29 @@
+{
+  "id": "r095ed73b8994c0a5827b48522ce5fec0",
+  "slug": "welaway",
+  "title": "welaway",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 130,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wellaway, well-a-day, woe, lo, alas, lamentation, sorrow, jubilant-huzzah-triumph-cry, warm-gramercy-heartfelt-thanks, quiet-wistful-sigh, gentle-oh-dear-disappointment, chaucerian-alas-and-welaway-lament, keatsian-forlorn-tolling-bell, tragic-sophoclean-chorus-dirge, desolate-jeremiad-of-exile, cosmic-stygian-lamentation"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r8e6606d8d67bce2bf89fe91d6f0ab358",
+  "slug": "haver",
+  "title": "haver",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 15,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "havered, havering, havers, haiver, haverel, babble, chatter, scots, profound-laconic-oracle-silence, crisp-epigrammatic-aphorism, concise-matter-of-fact-report, easy-fireside-storytelling, aimless-table-top-waffling, incessant-clackart-chatter, pompous-inaniloquent-bluster, delirious-fever-babble, cacophonous-tower-of-babel"
+    }
+  ]
+}

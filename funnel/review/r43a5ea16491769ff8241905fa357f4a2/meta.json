@@ -1,0 +1,29 @@
+{
+  "id": "r43a5ea16491769ff8241905fa357f4a2",
+  "slug": "cullion",
+  "title": "cullion",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 6,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cullions, cullionly, rascal, scullion, knave, shakespeare, chivalric-noble-paladin, honourable-upright-citizen, disreputable-bezonian-beggar, cowardly-caitiff-wretch, filthy-slubberdegullion, dissolute-rakehell-libertine, treacherous-cutthroat-villain, infamous-reprobate-miscreant, utter-moral-ignominy"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r1ec97d954e3e1a9f1a00e158d7e7884d",
+  "slug": "soleus",
+  "title": "soleus",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 87,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "solei, soleal, sole, gastrocnemius, achilles-tendon, calf, triceps-surae, anatomy, anterior-shin-tibialis-dorsiflexor, plantaris-vestigial-tendon-strand, popliteal-behind-knee-stabiliser, superficial-twin-bellied-gastrocnemius, triceps-surae-calf-complex, calcaneal-achilles-tendon-spring, skeletal-muscle-venous-second-heart-pump, upright-human-bipedal-posture, endurance-marathon-locomotion"
+    }
+  ]
+}

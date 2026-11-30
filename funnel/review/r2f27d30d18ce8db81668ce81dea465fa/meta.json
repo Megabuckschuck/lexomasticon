@@ -1,0 +1,29 @@
+{
+  "id": "r2f27d30d18ce8db81668ce81dea465fa",
+  "slug": "hamate",
+  "title": "hamate",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 82,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hamates, hamatum, hamulus, hamulose, carpal, wrist, anatomy, pisiform-pea-sized-sesamoid-bone, triquetrum-three-cornered-carpal, lunate-crescent-wrist-bone, capitate-central-keystone-carpal, hook-of-the-hamate-carpal-tunnel-pillar, fourth-and-fifth-metacarpal-palm-rays, opposable-thumb-saddle-trapezium, complete-eight-bone-human-carpus, evolutionary-primate-grasping-hand"
+    }
+  ]
+}

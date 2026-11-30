@@ -1,0 +1,29 @@
+{
+  "id": "r0ed3fe364f17635002592cb8753eda82",
+  "slug": "clish-ma-claver",
+  "title": "clish-ma-claver",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 116,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "clish-ma-clavers, clishmaclaver, claver, clavers, gossip, chatter, scots, solemn-monastic-vow-of-silence, crisp-laconic-spartan-reply, focused-scholarly-seminar, warm-fireside-haver-anecdote, frothy-flummadiddle-banter, nonstop-clackart-mill-chatter, boastful-blatherskite-monologue, tedious-battology-repetition, deafening-marketplace-babel"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r7c5f34f1bd3bce6756fc73e50912b90a",
+  "slug": "temenos",
+  "title": "temenos",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 34,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "temene, temenoi, temple, contemplate, atom, sanctuary, sacred, privacy, individuation, mandala, exposed-hostile-battlefield, noisy-profane-agora-marketplace, unmarked-open-meadow, quiet-walled-courtyard-garden, jungian-therapeutic-safe-circle, delphic-apollo-temple-precinct, silent-monastic-zendo-sanctuary, innermost-eleusinian-adytum, inviolable-eternal-sanctuary"
+    }
+  ]
+}

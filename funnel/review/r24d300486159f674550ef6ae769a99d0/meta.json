@@ -1,0 +1,29 @@
+{
+  "id": "r24d300486159f674550ef6ae769a99d0",
+  "slug": "imprecation",
+  "title": "imprecation",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 32,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "imprecations, imprecatory, pray, precarious, deprecate, curse, malediction, anathema, benediction, oath, rhetoric, radiant-priestly-benediction, warm-farewell-godspeed, mild-grumbling-complaint, sharp-stinging-reproach, solemn-ecclesiastical-anathema, ancient-lead-tablet-defixio, lear-storm-scene-fulmination, irreversible-prophetic-doom, cosmic-apocalyptic-malediction"
+    }
+  ]
+}

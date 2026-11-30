@@ -1,0 +1,29 @@
+{
+  "id": "rf79394da20c992872a6bdebb1d8a1aa2",
+  "slug": "bezonian",
+  "title": "bezonian",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 4,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bezonians, besonio, scoundrel, beggar, rascal, shakespeare, noble-chivalric-patron, honest-yeoman-householder, penniless-wandering-pilgrim, ragged-camp-follower-recruit, slovenly-slubberdegullion, cunning-cutpurse-rogue, dissolute-rakehell-libertine, hardened-highwayman-brigand, infamous-arch-scoundrel"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r169e9f99d773e228514b64edca01d8ea",
+  "slug": "muck-snipe",
+  "title": "muck-snipe",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 9,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "muck-snipes, snipe, gambler, bankrupt, spendthrift, profligate, fortune, prudent-solvent-steward, cautious-penny-ante-player, reckless-high-stakes-punter, mortgaged-estate-gamester, penniless-debtors-prison-inmate, destitute-bezonian-beggar, utter-financial-shipwreck, tragic-timon-of-athens-ruin, total-material-destitution"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r824f73040bf70813f7d6f82276577c41",
+  "slug": "beguiler",
+  "title": "beguiler",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 66,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "beguilers, beguile, beguiling, beguilement, guile, wile, enchanter, deceiver, charmer, artless-candid-truth-teller, innocent-lyrical-storyteller, playful-stage-magician-entertainer, honey-tongued-wheedler-flatterer, smooth-inveigler-enticer, siren-mythic-enchanter, master-confidence-illusionist, unscrupulous-machiavel-manipulator, svengali-mesmeric-mind-controller"
+    }
+  ]
+}

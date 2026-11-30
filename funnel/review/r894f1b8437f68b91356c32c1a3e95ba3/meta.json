@@ -1,0 +1,29 @@
+{
+  "id": "r894f1b8437f68b91356c32c1a3e95ba3",
+  "slug": "farrago",
+  "title": "farrago",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 167,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "farragos, farragoes, farraginous, farina, farinaceous, hodgepodge, jumble, medley, juvenal, single-unmixed-golden-spelt-kernel, structured-aristotelian-syllogism, curated-art-gallery-exhibition, festive-shakespearean-gallimaufry, juvenalian-satire-mixed-verse-medley, tangled-drawer-of-unlabelled-keys, muddled-contradictory-witness-account, blatherskite-stream-of-nonsense, total-entropic-disorder"
+    }
+  ]
+}

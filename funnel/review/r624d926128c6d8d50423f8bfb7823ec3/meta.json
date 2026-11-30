@@ -1,0 +1,34 @@
+{
+  "id": "r624d926128c6d8d50423f8bfb7823ec3",
+  "slug": "podsnappery",
+  "title": "podsnappery",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 142,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "podsnapperies, podsnap, podsnappian, podsnappish, complacency, insularity, denial, dickens, philistinism, fearless-socratic-truth-seeker, open-eyed-empirical-investigator, curious-open-minded-learner, cautious-reluctant-sceptic, mr-podsnap-arm-wave-dismissal, stubborn-misoneism-anti-innovation, willful-conniver-blind-eye, dogmatic-obscurantist-denialism, total-hermetic-delusion"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "willful → wilful"
+    }
+  ]
+}

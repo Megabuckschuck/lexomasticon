@@ -1,0 +1,29 @@
+{
+  "id": "rb5efad080d80416aa748806da9d0945a",
+  "slug": "anopisthograph",
+  "title": "anopisthograph",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 40,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anopisthographs, anopisthographic, opisthograph, manuscript, papyrus, palimpsest, codex, palaeography, blank-unprepared-papyrus-sheet, brief-margin-ostracon-note, single-wax-tablet-memorandum, recto-inscribed-papyrus-letter, alexandrian-luxury-literary-scroll, recycled-two-sided-opisthograph, scraped-and-reused-palimpsest, illuminated-vellum-codex-gathering, monumental-epigraphic-marble-stele"
+    }
+  ]
+}

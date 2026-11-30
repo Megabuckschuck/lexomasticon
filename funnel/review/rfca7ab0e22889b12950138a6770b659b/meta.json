@@ -1,0 +1,29 @@
+{
+  "id": "rfca7ab0e22889b12950138a6770b659b",
+  "slug": "epigone",
+  "title": "epigone",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 43,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "epigones, epigon, epigoni, epigonism, epigonic, imitator, derivative, follower, pioneer, genius, trailblazing-paradigm-originator, bold-avant-garde-innovator, creative-transformative-heir, faithful-apprentice-craftsman, derivative-mannerist-copyist, mechanical-formula-mimic, hollow-pastiche-parodist, uncredited-plagiarist-forger, sterile-echo-without-voice"
+    }
+  ]
+}

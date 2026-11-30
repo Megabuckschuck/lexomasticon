@@ -1,0 +1,29 @@
+{
+  "id": "re785032b890aef05c4bbeea882120438",
+  "slug": "nipshick",
+  "title": "nipshick",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 61,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nipshicks, nipcheese, nip, stingy, miser, skinflint, penny-pincher, open-handed-munificent-benefactor, generous-hospitable-host, careful-budget-conscious-saver, reluctant-coin-counting-patron, petty-farthing-splitting-skinflint, obsessive-gold-hoarding-muckworm, heartless-scrooge-creditor, rapacious-plutocratic-extortionist, abyssal-avaricious-mammon-worship"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rf8a3365080de9c939de5075cb1775c2d",
+  "slug": "irrefragable",
+  "title": "irrefragable",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 29,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "irrefragably, irrefragability, fragile, refract, suffrage, irrefutable, incontrovertible, indisputable, apodictic, proof, transparent-sophistry-fallacy, flimsy-unverified-hearsay, plausible-circumstantial-clue, strong-corroborated-testimony, watertight-forensic-dna-match, apodictic-deductive-syllogism, euclidean-geometric-theorem, fundamental-conservation-law, self-evident-axiomatic-truth"
+    }
+  ]
+}

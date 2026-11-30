@@ -1,0 +1,29 @@
+{
+  "id": "rcbeb58ac34ccd905b0dcab928fa944d5",
+  "slug": "omphaloskepsis",
+  "title": "omphaloskepsis",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 45,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "omphaloskeptic, omphalos, sceptic, scope, navel-gazing, introspection, meditation, hesychasm, solipsism, selfless-altruistic-world-engagement, empirical-scientific-telescope-inquiry, open-eyed-zazen-presence, healthy-reflective-self-examination, insular-ivory-tower-brooding, narcissistic-mirror-preoccupation, circular-rumination-paralysis, hermetic-solipsistic-enclosure, total-cosmic-self-absorption"
+    }
+  ]
+}

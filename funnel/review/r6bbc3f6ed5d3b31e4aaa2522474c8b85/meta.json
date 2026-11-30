@@ -1,0 +1,29 @@
+{
+  "id": "r6bbc3f6ed5d3b31e4aaa2522474c8b85",
+  "slug": "jargonelle",
+  "title": "jargonelle",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 57,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "jargonelles, jargon-pear, pear, orchard, pomology, cultivar, botany, astringent-unripe-wild-crab-pear, rock-hard-autumn-warden-cooking-pear, crisp-green-conference-pear, honeyed-william-bartlett-pear, sun-warmed-walled-garden-jargonelle, buttery-doyenne-du-comice, poached-spiced-saffron-pear, versailles-royal-potager-harvest, mythic-hesperidean-orchard-fruit"
+    }
+  ]
+}

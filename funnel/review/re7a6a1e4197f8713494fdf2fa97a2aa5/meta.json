@@ -1,0 +1,29 @@
+{
+  "id": "re7a6a1e4197f8713494fdf2fa97a2aa5",
+  "slug": "inquiline",
+  "title": "inquiline",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 26,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "inquilines, inquilinism, inquilinous, colony, cultivate, commensal, symbiosis, nest, dwelling, myrmecophile, ecology, solitary-hermit-crab-shell, accidental-transient-shelter-seeker, sparrow-nesting-in-white-stork-aerie, gopher-tortoise-burrow-commensal, myrmecophile-beetle-in-ant-chamber, obligate-mutualistic-symbiont, brood-parasitic-common-cuckoo, kleptoparasitic-skua-raider, lethal-parasitoid-wasp"
+    }
+  ]
+}

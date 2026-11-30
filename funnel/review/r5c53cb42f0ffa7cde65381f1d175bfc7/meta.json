@@ -1,0 +1,29 @@
+{
+  "id": "r5c53cb42f0ffa7cde65381f1d175bfc7",
+  "slug": "mump",
+  "title": "mump",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 60,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mumped, mumping, mumps, mumper, sulk, pout, mope, beg, mumble, radiant-zestful-exuberance, cheerful-open-faced-smile, quiet-thoughtful-reserve, mild-frowning-disappointment, brooding-corner-sulkiness, pitiful-street-corner-mumping, bitter-sour-misanthropy, despairing-melancholic-torpor, abyssal-stygian-gloom"
+    }
+  ]
+}

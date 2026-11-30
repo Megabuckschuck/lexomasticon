@@ -1,0 +1,29 @@
+{
+  "id": "r622664471d63050d4d93f4ff5d47a4c4",
+  "slug": "lurdan",
+  "title": "lurdan",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 5,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lurdans, lurdane, lurdanry, idler, sluggard, sloomy, scots, dullard, tireless-zealous-craftsman, steady-industrious-yeoman, unhurried-daydreaming-stroller, sloomy-reluctant-worker, slovenly-slubberdegullion, torpid-good-for-nothing-drone, witless-ballad-era-blockhead, incorrigible-parasitic-sluggard, catatonic-abyss-of-sloth"
+    }
+  ]
+}

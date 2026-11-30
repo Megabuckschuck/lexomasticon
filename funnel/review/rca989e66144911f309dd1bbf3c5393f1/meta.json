@@ -1,0 +1,34 @@
+{
+  "id": "rca989e66144911f309dd1bbf3c5393f1",
+  "slug": "irenic",
+  "title": "irenic",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 28,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "irenics, irenical, irenically, irenicism, irene, conciliatory, peaceful, equanimity, ataraxia, diplomacy, incendiary-eristic-warfare, bitter-sectarian-polemic, adversarial-courtroom-cross-examination, cool-neutral-arbitration, charitable-ecumenical-dialogue, forbearing-restorative-reconciliation, stoic-ataraxia-tranquillity, blessed-peacemaker-harmony, universal-cosmic-eironeia-peace"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "prioritizing → prioritising"
+    }
+  ]
+}

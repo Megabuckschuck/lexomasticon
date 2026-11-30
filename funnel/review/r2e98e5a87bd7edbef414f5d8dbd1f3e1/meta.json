@@ -1,0 +1,29 @@
+{
+  "id": "r2e98e5a87bd7edbef414f5d8dbd1f3e1",
+  "slug": "intumescence",
+  "title": "intumescence",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 27,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "intumescent, tumescence, tumescent, tumid, tumour, swelling, enlargement, oedema, turgor, expansion, thumb, desiccated-atrophied-contraction, complete-detumescent-subsidence, resting-baseline-tissue-tone, mild-cellular-turgor-hydration, pronounced-local-oedema-swelling, rising-spring-river-freshet, taut-distended-vascular-engorgement, volcanic-magma-chamber-doming, maximal-cosmic-inflation"
+    }
+  ]
+}

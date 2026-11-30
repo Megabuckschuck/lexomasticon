@@ -1,0 +1,29 @@
+{
+  "id": "rce1b2ff2b987157a655fa81fa707a386",
+  "slug": "immarcescible",
+  "title": "immarcescible",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 22,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "immarcescibly, marcescent, marcescence, amaranthine, unfading, imperishable, eternal, ephemeral, fleeting-mayfly-spark, ephemeral-morning-dewdrop, marcescent-winter-oak-leaf, hardy-perennial-garden-herb, amaranthine-poetic-garland, carved-granite-monument, inscribed-bronze-tablet, platonic-eternal-form, transcendent-immortal-eternity"
+    }
+  ]
+}

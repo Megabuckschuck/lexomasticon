@@ -1,0 +1,29 @@
+{
+  "id": "r95a39f8631e013a948294a4f6ac009cc",
+  "slug": "gallinipper",
+  "title": "gallinipper",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 54,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gallinippers, nipper, mosquito, crane-fly, entomology, folklore, swamp, silent-non-biting-lake-midge, tiny-woodland-sandfly-gnat, common-dusk-house-mosquito, striped-tiger-day-mosquito, shaggy-legged-psorophora-ciliata, striped-tabanid-horsefly-zetter, giant-australian-march-fly, mythic-paul-bunyan-behemoth-mosquito, prehistoric-carboniferous-meganeura"
+    }
+  ]
+}

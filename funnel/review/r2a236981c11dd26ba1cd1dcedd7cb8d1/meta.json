@@ -1,0 +1,29 @@
+{
+  "id": "r2a236981c11dd26ba1cd1dcedd7cb8d1",
+  "slug": "gobslotch",
+  "title": "gobslotch",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 111,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gobslotches, gobslotched, gobslotching, gob, slouch, glutton, sluggard, disciplined-ascetic-artisan, brisk-temperate-farmhand, hearty-honest-trencherman, unhurried-fireside-lounger, voracious-guttling-banqueter, work-dodging-scobberlotcher, torpid-unwashed-lurdan, slovenly-slubberdegullion-glutton, rabelaisian-gargantua-archetype"
+    }
+  ]
+}

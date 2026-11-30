@@ -1,0 +1,29 @@
+{
+  "id": "r903af48d2659f469d79107625ae8a704",
+  "slug": "deasil",
+  "title": "deasil",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 169,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "deiseil, dexterous, dexter, clockwise, sunwise, auspicious, folklore, scots, abyssal-widdershins-cosmic-inversion, standing-stone-anticlockwise-turn, mirror-reversed-looking-glass-axis, stationary-north-south-sundial-gnomon, highland-hearth-sunwise-procession, clockwise-astrolabe-celestial-sweep, dextrorotatory-dna-double-helix-twist, heliotropic-sunflower-dawn-to-dusk-arc, harmonious-copernican-planetary-orbit"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rf83e15b79f556eb907cfeccf052fb414",
+  "slug": "vigintiquinque",
+  "title": "vigintiquinque",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vigintiquinquennial, vigintillion, vicennial, quintuple, quinquennial, twenty-five, quarter-century, numeral, pentagon, jubilee, zero-void-origin, unitary-monad-one, decimal-decade-ten, vigesimal-score-twenty, half-century-quinquaginta-fifty, centenary-centum-hundred, millennial-mille-thousand, myriad-ten-thousand, transfinite-cantorian-infinity"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r5e78a0484cc6d040a8a152ff08fa0af4",
+  "slug": "mandible",
+  "title": "mandible",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 86,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mandibles, mandibular, submandibular, mandibulate, jawbone, tmj, mastication, anatomy, fixed-neurocranial-braincase-vault, stationary-upper-jaw-maxilla, mental-symphysis-infant-chin-fusion, lower-alveolar-dental-arch, temporomandibular-hinge-gliding-joint, masseter-and-temporalis-bite-levers, articulated-human-vocal-resonance, uniquely-human-protruding-chin-landmark, complete-dynamic-craniofacial-system"
+    }
+  ]
+}

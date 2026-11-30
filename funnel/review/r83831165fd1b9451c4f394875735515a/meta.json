@@ -1,0 +1,29 @@
+{
+  "id": "r83831165fd1b9451c4f394875735515a",
+  "slug": "ischium",
+  "title": "ischium",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 83,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ischia, ischial, ischiadic, sciatica, pelvis, hipbone, anatomy, coccygeal-vestigial-tailbone, anterior-pubic-symphysis-arch, flared-iliac-crest-wing, acetabular-hip-socket-cup, weight-bearing-ischial-tuberosity-sit-bone, hamstring-tendon-proximal-anchor, complete-fused-os-coxae-hipbone, bipedal-human-pelvic-girdle, upright-human-skeletal-axis"
+    }
+  ]
+}

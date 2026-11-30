@@ -1,0 +1,29 @@
+{
+  "id": "re6f8592e2b5691e5e8fafb32760864f7",
+  "slug": "ywis",
+  "title": "ywis",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 132,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wis, wit, wise, yblent, certainly, surely, truly, truth, baseless-idle-rumour, hesitant-perchance-speculation, reasonable-probable-inference, earnest-candid-statement, sworn-medieval-charter-attestation, corroborated-eyewitness-chronicle, irrefragable-logical-demonstration, apodictic-geometric-certainty, eternal-self-evident-truth"
+    }
+  ]
+}

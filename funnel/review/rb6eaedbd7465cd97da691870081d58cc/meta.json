@@ -1,0 +1,29 @@
+{
+  "id": "rb6eaedbd7465cd97da691870081d58cc",
+  "slug": "mooncalf",
+  "title": "mooncalf",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 157,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mooncalves, moon, calf, simpleton, daydreamer, lunatic, shakespeare, razor-sharp-pragmatic-strategist, alert-observant-naturalist, poetic-star-gazing-romantic, harmless-dardledumdue-daydreamer, shakespearean-tempest-island-comic-foil, gullible-fopdoodle-simpleton, blundering-zounderkite-dunce, thick-headed-jobbernowl-blockhead, archetypal-medieval-lunatic-fool"
+    }
+  ]
+}

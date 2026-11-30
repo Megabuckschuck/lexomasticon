@@ -1,0 +1,29 @@
+{
+  "id": "r9219dadd0eb806f45d89d8edbe25bb2b",
+  "slug": "peripeteia",
+  "title": "peripeteia",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 46,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "peripeteias, peripetia, peripety, reversal, anagnorisis, catharsis, tragedy, eucatastrophe, poetics, flat-unchanging-narrative-stasis, gradual-predictable-progression, minor-plot-complication, rising-dramatic-foreshadowing, simultaneous-anagnorisis-recognition, tolkienian-joyful-eucatastrophe, sophoclean-tragic-catastrophe, cathartic-audience-transfiguration, cosmic-wheel-of-fortune-inversion"
+    }
+  ]
+}

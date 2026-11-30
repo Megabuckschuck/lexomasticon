@@ -1,0 +1,29 @@
+{
+  "id": "r68abd1881555f5220bdb929c75a49a88",
+  "slug": "un-swanlike",
+  "title": "un-swanlike",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 145,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "swanlike, swan, ungainly, awkward, clumsy, graceful, dickensian, sublime-pavlova-dying-swan-ballet-poise, serene-gliding-mute-swan-on-lake, poised-ballroom-waltz-grace, ordinary-unhurried-pedestrian-gait, waddling-riverbank-goose-scramble, gangly-adolescent-stumble, clattering-slapstick-pratfall, lumbering-ogre-blunder, total-chaotic-uncoordinated-collapse"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ra1db902b739e174cdeb7aea8036161de",
+  "slug": "jobbernowl",
+  "title": "jobbernowl",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 89,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "jobbernowls, jobbernowlism, nowl, blockhead, dunce, simpleton, luminous-renaissance-polymath, sharp-witted-court-scholar, honest-unlettered-yeoman, absent-minded-dreamer, absurd-fopdoodle-simpleton, heavy-headed-lurdan-dullard, gullible-mooncalf-dunderhead, incorrigible-zounderkite-dunce, archetypal-moliere-comic-blockhead"
+    }
+  ]
+}

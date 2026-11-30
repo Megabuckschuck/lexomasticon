@@ -1,0 +1,29 @@
+{
+  "id": "r1b2bd23098186914c7f801cf05e7e5e6",
+  "slug": "fyle",
+  "title": "fyle",
+  "source": "funnel/inbox/Funnel-Inbox 4.md",
+  "piece": 14,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fyled, fyling, fyles, foul, filth, defile, soil, stain, tarnish, scots, immaculate-snow-white-purity, freshly-laundered-sunlit-linen, faint-dust-mote-speck, light-chalk-smudge, deep-peat-mud-splatter, greasy-soot-and-tar-stain, midden-heap-contamination, macbethian-moral-defilement, irreversible-stygian-pollution"
+    }
+  ]
+}
