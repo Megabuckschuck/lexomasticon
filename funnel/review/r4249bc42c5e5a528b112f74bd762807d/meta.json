@@ -1,0 +1,29 @@
+{
+  "id": "r4249bc42c5e5a528b112f74bd762807d",
+  "slug": "zeno's-paradox",
+  "title": "Zeno's paradox",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 89,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zenos-paradoxes, quantum-zeno-effect, paradox, calculus, achilles, dialectic, simple-arithmetic-addition, finite-geometric-step, parmenidean-elenctic-riddle, archimedean-method-of-exhaustion, convergent-infinite-geometric-series, newton-leibniz-infinitesimal-calculus, cauchy-weierstrass-epsilon-delta-limit, cantorian-continuum-set-theory, quantum-zeno-measurement-freeze"
+    }
+  ]
+}

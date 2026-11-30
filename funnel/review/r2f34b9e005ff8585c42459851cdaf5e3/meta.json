@@ -1,0 +1,34 @@
+{
+  "id": "r2f34b9e005ff8585c42459851cdaf5e3",
+  "slug": "zenosyne",
+  "title": "zenosyne",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 90,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vellichor, kenopsia, nostalgia, temporality, endless-childhood-summer-afternoon, novel-first-journey-dilation, unhurried-seasonal-rhythm, steady-clockwork-hour, familiar-routine-year-compression, decade-slipping-like-a-season, fleeting-autumnal-retrospect, ephemeral-mayfly-heartbeat, timeless-eternity-beyond-clocks"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "realization → realisation"
+    }
+  ]
+}

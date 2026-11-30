@@ -1,0 +1,29 @@
+{
+  "id": "rda0d53fa8f4a618c51a5a7cdf511a114",
+  "slug": "zendik",
+  "title": "zendik",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zendiks, zindiq, freethinker, heretic, sceptic, manichaeism, zoroastrianism, heterodoxy, inquisitorial-zealot-dogmatist, unquestioning-doctrinaire-conformist, orthodox-textual-commentator, curious-philosophical-questioner, abbasid-rationalist-mutazilite, manichaean-dualist-scholar, daring-iconoclastic-freethinker, radical-epistemological-sceptic, unfettered-sovereign-mind"
+    }
+  ]
+}

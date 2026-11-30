@@ -1,0 +1,29 @@
+{
+  "id": "ra705fd1bedea353bd8bef5bc8e311b0c",
+  "slug": "zegedine",
+  "title": "zegedine",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 59,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zegedines, battle-axe, halberd, poleaxe, fokos, hussar, armoury, wooden-shepherds-staff, hungarian-fokos-walking-axe, short-francisca-throwing-axe, single-handed-horseman-hatchet, crescent-bladed-berdiche, two-handed-danish-broadaxe, swiss-infantry-halberd, ceremonial-palace-partizan, mythic-labrys-double-axe"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r05054bddd00408121f2119fa412d268f",
+  "slug": "zelatrix",
+  "title": "zelatrix",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 67,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zelatrices, zeal, abbess, novice, mentor, devotee, convent, ardour, indifferent-outsider, casual-convent-guest, newly-entered-postulant, junior-choir-novice, mistress-of-novices, professed-cloister-nun, prioress-of-observance, reverend-mother-abbess, mystic-contemplative-saint"
+    }
+  ]
+}

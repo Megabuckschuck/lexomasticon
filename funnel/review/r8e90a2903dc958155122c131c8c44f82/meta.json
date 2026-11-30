@@ -1,0 +1,39 @@
+{
+  "id": "r8e90a2903dc958155122c131c8c44f82",
+  "slug": "zakat",
+  "title": "zakat",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zakah, sadaqah, nisab, almsgiving, charity, stewardship, purification, miserly-hoarding, grudging-token-coin, casual-spare-change, voluntary-sadaqah-gift, tithe-of-firstfruits, communal-waqf-endowment, sacrificial-munificence, radical-renunciation, universal-caritas"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "percent → per cent"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r7b3a522aa99752b3e8bc59d558d19b91"
+    }
+  ]
+}

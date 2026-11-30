@@ -1,0 +1,29 @@
+{
+  "id": "r967f61abe0ebc18e58c2e01cef75cd9b",
+  "slug": "zander",
+  "title": "zander",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 15,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zanders, pike-perch, walleye, perch, freshwater, ichthyology, anglers, tiny-minnow-fry, stream-gudgeon, river-perch, north-american-walleye, hungarian-lake-balaton-fogas, northern-pike-esox, danube-huchen-salmon, caspian-beluga-sturgeon, leviathan-of-the-deep"
+    }
+  ]
+}

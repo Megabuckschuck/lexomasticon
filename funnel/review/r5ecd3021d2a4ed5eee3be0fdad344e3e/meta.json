@@ -1,0 +1,29 @@
+{
+  "id": "r5ecd3021d2a4ed5eee3be0fdad344e3e",
+  "slug": "zelator",
+  "title": "zelator",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 66,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zelators, zeal, mentor, aspirant, novice, devotee, monasticism, ardour, indifferent-outsider, casual-curious-visitor, newly-admitted-postulant, junior-neophyte-novice, senior-novice-master, professed-cloister-monk, prior-of-observance, abbot-spiritual-father, mystic-contemplative-sage"
+    }
+  ]
+}

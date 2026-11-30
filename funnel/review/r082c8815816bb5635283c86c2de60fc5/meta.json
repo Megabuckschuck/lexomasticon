@@ -1,0 +1,29 @@
+{
+  "id": "r082c8815816bb5635283c86c2de60fc5",
+  "slug": "zampogna",
+  "title": "zampogna",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zampogne, zampognaro, symphony, symphonic, bagpipe, pastoral, drone, aerophone, reed, single-cane-pennywhistle, shepherd-panpipes, sardinian-launeddas-triple-pipe, scottish-smallpipes, great-highland-bagpipe, irish-uilleann-pipes, chamber-reed-organ, baroque-church-organ, full-orchestral-symphony"
+    }
+  ]
+}

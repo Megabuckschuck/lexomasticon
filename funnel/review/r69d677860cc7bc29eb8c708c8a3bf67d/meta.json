@@ -1,0 +1,29 @@
+{
+  "id": "r69d677860cc7bc29eb8c708c8a3bf67d",
+  "slug": "zeno",
+  "title": "Zeno",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 83,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zenonian, stoicism, paradox, ataraxia, dialectic, pre-philosophical-mythic-wonder, milesian-natural-inquiry, parmenidean-monism-of-being, socratic-elenctic-questioning, zenonian-dialectical-paradox, stoa-poikile-stoic-virtue, chrysippean-propositional-logic, cantorian-transfinite-mathematics, perennial-philosophical-wisdom"
+    }
+  ]
+}

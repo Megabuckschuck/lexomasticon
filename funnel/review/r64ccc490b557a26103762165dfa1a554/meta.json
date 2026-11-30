@@ -1,0 +1,29 @@
+{
+  "id": "r64ccc490b557a26103762165dfa1a554",
+  "slug": "zenocentric",
+  "title": "zenocentric",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 86,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "jovicentric, zenographic, jupiter, heliocentric, geocentric, orbit, astronomy, topocentric-observatory-frame, selenocentric-lunar-frame, geocentric-earth-frame, areocentric-martian-frame, kronocentric-saturnian-frame, heliocentric-solar-system-frame, solar-system-barycentric-frame, galactocentric-milky-way-frame, cosmological-comoving-frame"
+    }
+  ]
+}

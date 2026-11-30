@@ -1,0 +1,29 @@
+{
+  "id": "rc1276a6b59cba57b5600f890fe280698",
+  "slug": "zealous",
+  "title": "zealous",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 50,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zealously, zealousness, zeal, zealotry, jealous, ardent, fervent, enthusiastic, devoted, diligent, catatonic-indifference, apathetic-shrug, lukewarm-half-heartedness, steady-conscientious-effort, ardent-wholehearted-devotion, passionate-crusading-fervour, overzealous-rigour, unyielding-zealotry, incandescent-fanaticism"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r7043aa637de96e4fb7de7ace31ac18dd",
+  "slug": "zari",
+  "title": "zari",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 7,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zardozi, zar, brocade, embroidery, silk, gold, carcanet, raw-unspun-jute-fibre, homespun-cotton-thread, dyed-mercerised-embroidery-floss, mulberry-silk-filament, zardozi-couched-goldwork, varanasi-kinkhwab-brocade, safavid-velvet-gold-tapestry, byzantine-imperial-chrysography, mythic-cloth-of-gold"
+    }
+  ]
+}

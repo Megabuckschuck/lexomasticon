@@ -1,0 +1,29 @@
+{
+  "id": "r247267109e114b9344d0c261e8ee7c38",
+  "slug": "time-delay",
+  "title": "time delay",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 63,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "time-delays, delay, latency, timer, echo, synchronisation, interval, instantaneous-quantum-collapse, zero-latency-light-flash, millisecond-audio-slapback-echo, camera-shutter-self-timer, transatlantic-satellite-lag, earth-mars-radio-round-trip, stellar-light-year-lookback, geological-epoch-lag, cosmological-deep-time"
+    }
+  ]
+}

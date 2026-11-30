@@ -1,0 +1,29 @@
+{
+  "id": "rf4ab25ffda9fb80a4cdd461e022f1e9f",
+  "slug": "zelotypia",
+  "title": "zelotypia",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 71,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zelotipia, zelotypias, zeal, jealous, jealousy, envy, melancholy, rivalry, othello-syndrome, radiant-firgun-compersion, serene-unconditional-trust, fleeting-pang-of-envy, guarded-romantic-insecurity, suspicious-rivalry-fixation, paranoid-infidelity-obsession, tormented-burtonian-melancholy, delusional-othello-syndrome, destructive-monomaniacal-fury"
+    }
+  ]
+}

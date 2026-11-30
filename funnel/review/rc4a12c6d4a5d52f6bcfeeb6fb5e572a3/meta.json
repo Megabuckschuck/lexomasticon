@@ -1,0 +1,34 @@
+{
+  "id": "rc4a12c6d4a5d52f6bcfeeb6fb5e572a3",
+  "slug": "zaftig",
+  "title": "zaftig",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zoftig, sap, sappy, curvaceous, voluptuous, buoyant, foison, sybarite, mensch, skeletal-emaciation, gaunt-ascetic-spareness, slender-willowiness, lithe-athletic-build, voluptuous-opulence, cornucopian-abundance, sybaritic-luxuriance, baroque-extravagance, gargantuan-plenitude"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "rafeae64d063e8d27324cbbd9befe0cc7"
+    }
+  ]
+}

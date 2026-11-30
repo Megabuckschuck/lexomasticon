@@ -1,0 +1,29 @@
+{
+  "id": "r1b4c44ecff028fa9006daef2c3bcc978",
+  "slug": "zek",
+  "title": "zek",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 64,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zeks, gulag, prisoner, inmate, witness, solzhenitsyn, endurance, unfettered-sovereign-citizen, paroled-probationer, house-arrest-detainee, county-gaol-prisoner, kolyma-permafrost-camp-inmate, solitary-confinement-captive, penal-colony-convict, oubliette-dungeon-prisoner, totalitarian-annihilation-victim"
+    }
+  ]
+}

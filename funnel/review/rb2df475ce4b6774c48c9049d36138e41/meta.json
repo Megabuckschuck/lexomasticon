@@ -1,0 +1,29 @@
+{
+  "id": "rb2df475ce4b6774c48c9049d36138e41",
+  "slug": "zampone",
+  "title": "zampone",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 13,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zamponi, zampa, cotechino, zabaglione, charcuterie, lentils, modena, sausage, conviviality, plain-boiled-lentils, salted-pancetta-rasher, simple-country-salsiccia, modenese-cotechino, zampone-con-lenticchie, truffle-studded-galantine, slow-braised-osso-buco, renaissance-banquet-roast, cornucopian-capodanno-feast"
+    }
+  ]
+}

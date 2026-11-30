@@ -1,0 +1,29 @@
+{
+  "id": "rf8977d54b9210980c4efc78d1d5a497e",
+  "slug": "zenography",
+  "title": "zenography",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 88,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zenographic, zenographical, zenographer, jupiter, geography, selenography, areography, astronomy, cartography, naked-eye-wandering-star-observation, galilean-four-moon-sketchbook, early-telescopic-belt-drawing, great-red-spot-longitude-tracking, voyager-cloud-band-photomosaic, juno-perijove-microwave-tomography, comparative-gas-giant-meteorology, exoplanetary-hot-jupiter-atmospheric-mapping, universal-celestial-cartography"
+    }
+  ]
+}

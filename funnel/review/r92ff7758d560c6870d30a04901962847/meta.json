@@ -1,0 +1,29 @@
+{
+  "id": "r92ff7758d560c6870d30a04901962847",
+  "slug": "zeta",
+  "title": "zeta",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 103,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zetas, riemann-zeta-function, zeta-potential, z, greek-alphabet, prime-numbers, mathematics, alpha, phoenician-zayin-weapon-glyph, archaic-greek-epigraphic-zeta, classical-ionic-sixth-letter-zeta, roman-adopted-final-letter-z, colloid-electrochemical-zeta-potential, control-system-damping-ratio-zeta, euler-product-prime-series, riemann-analytic-continuation-zeta-function, millennium-prize-riemann-hypothesis"
+    }
+  ]
+}

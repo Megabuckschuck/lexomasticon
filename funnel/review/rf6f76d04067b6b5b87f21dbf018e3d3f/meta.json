@@ -1,0 +1,29 @@
+{
+  "id": "rf6f76d04067b6b5b87f21dbf018e3d3f",
+  "slug": "zanjero",
+  "title": "zanjero",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zanjeros, zanja, irrigation, acequia, stewardship, potrero, parched-dry-arroyo, unregulated-mud-trench, seasonal-village-cistern, local-ditch-tender, acequia-mayordomo, municipal-aqueduct-engineer, watershed-river-commissioner, transbasin-hydraulic-architect, sovereign-steward-of-waters"
+    }
+  ]
+}

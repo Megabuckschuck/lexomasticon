@@ -1,0 +1,34 @@
+{
+  "id": "r1fd70f63e7a6df2c95217c7cd17bc059",
+  "slug": "zero-sum-game",
+  "title": "zero-sum game",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 101,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zero-sum, positive-sum-game, negative-sum-game, game-theory, minimax, chess, economics, arbitrage, catastrophic-negative-sum-attrition, mutually-costly-price-war, pure-luck-coin-toss-transfer, poker-table-chip-redistribution, minimax-chess-endgame-duel, prisoners-dilemma-trust-test, pareto-optimal-bargaining, positive-sum-comparative-advantage-trade, abundant-synergistic-commonwealth"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "behavior → behaviour"
+    }
+  ]
+}

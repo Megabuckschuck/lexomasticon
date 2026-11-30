@@ -1,0 +1,29 @@
+{
+  "id": "rff079651026f6c64be504e61e81754d0",
+  "slug": "zati",
+  "title": "zati",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 42,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zatis, bonnet-macaque, macaque, primate, fauna, tiny-pygmy-marmoset, slender-galago-bushbaby, vervet-savanna-monkey, long-tailed-crab-eating-macaque, northern-rhesus-macaque, lion-tailed-nilgiri-macaque, sacred-hanuman-langur, mountain-mandrill, great-hominid-ape"
+    }
+  ]
+}

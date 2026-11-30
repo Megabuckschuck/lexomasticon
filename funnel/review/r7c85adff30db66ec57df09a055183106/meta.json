@@ -1,0 +1,34 @@
+{
+  "id": "r7c85adff30db66ec57df09a055183106",
+  "slug": "zero-hour",
+  "title": "zero hour",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 98,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zero-hours, zero, h-hour, t-minus-zero, threshold, decisive, reckoning, distant-preliminary-planning, early-logistics-mobilisation, t-minus-one-hour-briefing, final-countdown-seconds, first-wave-execution-breach, peak-mid-operation-engagement, decisive-turning-point, consolidation-and-stand-down, historical-retrospect-aftermath"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "synchronized → synchronised"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ra8e31094b3034c7c43e9f4d8d88a0266",
+  "slug": "zapateado",
+  "title": "zapateado",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 4,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zapateados, flamenco, percussion, rhythm, silent-barefoot-glide, soft-sand-shuffle, light-waltz-step, irish-soft-shoe-reel, argentine-gaucho-malambo, high-velocity-flamenco-taconeo, thunderous-tablao-crescendo, polyrhythmic-percussion-symphony, seismic-dionysian-frenzy"
+    }
+  ]
+}

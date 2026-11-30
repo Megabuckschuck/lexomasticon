@@ -1,0 +1,29 @@
+{
+  "id": "rdb06ceb9b1ded43876a45ef2441f823b",
+  "slug": "zebu",
+  "title": "zebu",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 56,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zebus, brahman, cattle, bos-indicus, dewlap, aurochs, potrero, pastoral, wild-indian-aurochs, indus-valley-harappan-bull, village-draft-ox, sacred-nandi-temple-bull, gujarati-gir-dairy-cow, american-brahman-sire, queensland-droughtmaster-hybrid, brazilian-nelore-herd, global-tropical-pastoral-heritage"
+    }
+  ]
+}

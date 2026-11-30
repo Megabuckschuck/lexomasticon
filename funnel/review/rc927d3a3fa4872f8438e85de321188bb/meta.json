@@ -1,0 +1,29 @@
+{
+  "id": "rc927d3a3fa4872f8438e85de321188bb",
+  "slug": "zenzic",
+  "title": "zenzic",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 92,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zenzizenzic, census, square, algebra, exponent, robert-recorde, mathematics, zeroeth-power-unity, linear-first-power-root, golden-ratio-quadratic-root, cossic-unknown-quantity-radix, cubic-third-power-solid, zenzizenzic-fourth-power, zenzicubic-sixth-power, zenzizenzizenzic-eighth-power, transfinite-cantorian-exponent"
+    }
+  ]
+}

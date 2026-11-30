@@ -1,0 +1,29 @@
+{
+  "id": "rc82068fef712e36edf48daf1bf4fe099",
+  "slug": "zazzy",
+  "title": "zazzy",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 47,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zazzier, zazziest, zazzily, snazzy, jazzy, stylish, flashy, pizzazz, drab-threadbare-rags, plain-grey-uniform, neat-smart-casual, dapper-tailored-suit, snazzy-jazz-age-ensemble, sequined-cabaret-glamour, flamboyant-haute-couture, peacock-imperial-pageantry, dazzling-celestial-splendour"
+    }
+  ]
+}

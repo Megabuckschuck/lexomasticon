@@ -1,0 +1,29 @@
+{
+  "id": "rd27f60c915b4e9049a0b4277155f2ecf",
+  "slug": "zenithal",
+  "title": "zenithal",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 82,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "circumzenithal, azimuthal, overhead, meridian, eclipse, astronomy, nadir, subterranean-nadiral-depth, grazing-horizon-angle, low-oblique-slant-ray, mid-latitude-elevated-beam, pantheon-oculus-vertical-shaft, equatorial-noon-verticality, circumzenithal-ice-crystal-halo, meteor-shower-zenithal-hourly-rate, absolute-celestial-perpendicular"
+    }
+  ]
+}

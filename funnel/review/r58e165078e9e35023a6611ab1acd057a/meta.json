@@ -1,0 +1,29 @@
+{
+  "id": "r58e165078e9e35023a6611ab1acd057a",
+  "slug": "zeeman-effect",
+  "title": "Zeeman effect",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 58,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anomalous-zeeman-effect, stark-effect, spectroscopy, magnetism, quantum-mechanics, spectrum, electron-spin, eclipse, astrophysics, degenerate-zero-field-atomic-state, natural-spectral-line-width, doppler-thermal-line-broadening, paschen-back-strong-field-regime, anomalous-spin-multiplet-splitting, solar-sunspot-magnetograph-mapping, magnetar-extreme-quantum-field, quantum-electrodynamic-lamb-shift, unified-gauge-field-symmetry"
+    }
+  ]
+}

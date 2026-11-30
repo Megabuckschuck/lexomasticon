@@ -1,0 +1,29 @@
+{
+  "id": "r2a2f5bb994179f571b655487b5809355",
+  "slug": "z-clipping",
+  "title": "z-clipping",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 48,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "z-buffer, z-fighting, clipping, frustum, computer-graphics, rendering, polygon, perspective, rasterisation, zero-dimensional-point, two-dimensional-screen-clipping, orthographic-box-culling, back-face-polygon-culling, six-plane-view-frustum-clipping, hierarchical-z-buffer-occlusion, portal-and-bsp-visibility-culling, real-time-raytraced-bvh-traversal, infinite-volumetric-world-rendering"
+    }
+  ]
+}

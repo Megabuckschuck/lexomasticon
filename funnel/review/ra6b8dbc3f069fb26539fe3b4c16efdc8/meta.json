@@ -1,0 +1,29 @@
+{
+  "id": "ra6b8dbc3f069fb26539fe3b4c16efdc8",
+  "slug": "zeptomole",
+  "title": "zeptomole",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 97,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zeptomoles, zepto-, mole, attomole, yoctomole, avogadro, molecule, nanotechnology, metrology, chemistry, single-indivisible-atom, yoctomole-sub-unit-fraction, attomole-million-molecule-trace, femtomole-cellular-assay, picomole-hormone-concentration, nanomole-laboratory-reagent, millimole-clinical-electrolyte, macroscopic-avogadro-mole"
+    }
+  ]
+}

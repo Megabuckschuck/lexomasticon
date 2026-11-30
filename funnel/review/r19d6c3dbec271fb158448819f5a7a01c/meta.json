@@ -1,0 +1,29 @@
+{
+  "id": "r19d6c3dbec271fb158448819f5a7a01c",
+  "slug": "zemblanity",
+  "title": "zemblanity",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 72,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zemblanities, zemblan, serendipity, misfortune, disillusionment, discovery, doomscrolling, irony, miraculous-eucatastrophe-windfall, golden-serendipity-in-serendip, pleasant-unlooked-for-coincidence, neutral-expected-outcome, predictable-self-inflicted-disappointment, compulsive-doomscrolling-dread, pandoras-box-grim-revelation, arctic-nova-zembla-desolation, inescapable-tragic-anagnorisis"
+    }
+  ]
+}

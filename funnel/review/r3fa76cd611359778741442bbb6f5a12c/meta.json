@@ -1,0 +1,29 @@
+{
+  "id": "r3fa76cd611359778741442bbb6f5a12c",
+  "slug": "zappy",
+  "title": "zappy",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 5,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zappier, zappiest, zappily, zappiness, zap, zippy, snappy, lively, buoyant, yare, catatonic-torpor, sloomy-sluggishness, lukewarm-languor, steady-measured-pace, zippy-effervescence, electric-vivacity, mercurial-brilliance, incandescent-exuberance, lightning-bolt-vitality"
+    }
+  ]
+}

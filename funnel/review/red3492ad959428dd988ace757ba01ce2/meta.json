@@ -1,0 +1,29 @@
+{
+  "id": "red3492ad959428dd988ace757ba01ce2",
+  "slug": "zelotic",
+  "title": "zelotic",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 70,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zeal, zealotry, jealous, fanatical, partisan, dogmatic, militant, ardour, equanimity, detached-sceptical-neutrality, pragmatic-bipartisan-compromise, earnest-civic-advocacy, zealous-wholehearted-service, doctrinaire-party-orthodoxy, uncompromising-sectarian-militancy, inquisitorial-dogmatism, incendiary-extremism, apocalyptic-fanaticism"
+    }
+  ]
+}

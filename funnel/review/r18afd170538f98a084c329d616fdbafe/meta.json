@@ -1,0 +1,34 @@
+{
+  "id": "r18afd170538f98a084c329d616fdbafe",
+  "slug": "zedoary",
+  "title": "zedoary",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 57,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zedoaries, turmeric, ginger, galangal, rhizome, spice, botany, raw-unscented-cassava-root, mild-fresh-ginger-shoot, aromatic-galangal-rhizome, golden-culinary-turmeric, camphor-scented-kapur-kachri, venetian-apothecary-theriac, silk-road-caravan-spice-chest, distilled-botanical-elixir, mythic-ambrosial-incense"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "distill → distil"
+    }
+  ]
+}

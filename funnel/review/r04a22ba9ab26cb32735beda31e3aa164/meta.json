@@ -1,0 +1,29 @@
+{
+  "id": "r04a22ba9ab26cb32735beda31e3aa164",
+  "slug": "zenzizenzizenzic",
+  "title": "zenzizenzizenzic",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 93,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zenzizenzic, zenzicubic, eighth-power, exponent, robert-recorde, algebra, orthography, pangram, linear-first-power-x, zenzic-second-power-square, cubic-third-power-volume, zenzizenzic-fourth-power-tesseract, sixteenth-power-hypercube, exponential-binary-doubling, astronomical-order-of-magnitude, googol-ten-to-the-hundredth, transfinite-alephs-of-infinity"
+    }
+  ]
+}

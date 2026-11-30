@@ -1,0 +1,29 @@
+{
+  "id": "rb7523cb99e2e4c1bf5abe2b44fa5ed31",
+  "slug": "zebras",
+  "title": "zebras",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 51,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zebra, equid, striation, savanna, camouflage, solid-bay-domestic-pony, dapple-grey-andalusian, striped-quagga-relic, mountain-zebra-hartmann, grevys-imperial-zebra, striped-okapi-forest-giraffid, bengal-tiger-striation, naval-dazzle-camouflage-fleet, op-art-monochrome-illusion"
+    }
+  ]
+}

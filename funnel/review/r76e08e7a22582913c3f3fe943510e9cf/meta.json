@@ -1,0 +1,29 @@
+{
+  "id": "r76e08e7a22582913c3f3fe943510e9cf",
+  "slug": "zealot",
+  "title": "zealot",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 49,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zealots, zeal, zealotry, jealous, fanatic, partisan, dogmatist, ardour, equanimity, apathetic-bystander, cool-pragmatic-moderate, earnest-supporter, passionate-advocate, doctrinaire-ideologue, uncompromising-dogmatist, militant-extremist, inquisitorial-fanatic, apocalyptic-absolutist"
+    }
+  ]
+}

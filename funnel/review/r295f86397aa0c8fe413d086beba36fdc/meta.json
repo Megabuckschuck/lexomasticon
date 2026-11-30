@@ -1,0 +1,29 @@
+{
+  "id": "r295f86397aa0c8fe413d086beba36fdc",
+  "slug": "zenaida",
+  "title": "zenaida",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 75,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zenaidas, dove, pigeon, ornithology, anguilla, galapagos, tiny-diamond-dove, slender-inca-ground-dove, white-winged-desert-dove, north-american-mourning-dove, galapagos-endemic-dove, eurasian-collared-turtle-dove, iridescent-nicobar-pigeon, crowned-victoria-pigeon, mythic-dove-of-peace"
+    }
+  ]
+}

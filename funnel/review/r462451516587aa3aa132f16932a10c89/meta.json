@@ -1,0 +1,29 @@
+{
+  "id": "r462451516587aa3aa132f16932a10c89",
+  "slug": "zarf",
+  "title": "zarf",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 6,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zarfs, finjan, filigree, chalice, hospitality, coffee, vessel, ottoman, raw-clay-pinch-pot, corrugated-paper-sleeve, turned-wooden-coaster, hammered-copper-saucer, pierced-silver-telkari-holder, russian-silver-podstakannik, gilded-ottoman-coffee-service, enamelled-royal-chalice, jewelled-imperial-goblet"
+    }
+  ]
+}

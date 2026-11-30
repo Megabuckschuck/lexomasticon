@@ -1,0 +1,29 @@
+{
+  "id": "rdfc758ee6041398dfa34a631d9ca7f67",
+  "slug": "zanella",
+  "title": "zanella",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 16,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zanellas, twill, worsted, lining, quill-wheel, bare-thrum, raw-unspun-cotton-boll, loose-plain-muslin, calico-lining-cloth, glazed-cotton-sateen, fine-worsted-serge, waterproof-ventile-gabardine, lustrous-silk-twill, woven-jacquard-damask, imperial-cloth-of-gold"
+    }
+  ]
+}

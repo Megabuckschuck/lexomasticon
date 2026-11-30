@@ -1,0 +1,29 @@
+{
+  "id": "rc341500a0da9ce4dad9cad2da46b3ef1",
+  "slug": "zazen",
+  "title": "zazen",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 45,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zazens, zen, zabuton, zafu, meditation, mindfulness, contemplation, ataraxia, stillness, dhyana, frantic-pell-mell-agitation, restless-daydreaming, quiet-seated-reading, guided-breath-relaxation, shikantaza-just-sitting, deep-sesshin-retreat-stillness, stoic-ataraxia-equanimity, samadhi-absorptive-oneness, unconditioned-nirvanic-peace"
+    }
+  ]
+}

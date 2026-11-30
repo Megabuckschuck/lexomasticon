@@ -1,0 +1,29 @@
+{
+  "id": "r079e5d2aa6446ed75bbf90a74e883422",
+  "slug": "zeroable",
+  "title": "zeroable",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 100,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zero, zeroed, zeroing, tare, calibration, baseline, reset, metrology, sensor, permanently-drifted-uncalibrated-gauge, fixed-factory-offset-dial, manual-screw-adjusted-balance, push-button-tare-kitchen-scale, auto-zeroing-digital-multimeter, self-calibrating-atomic-reference, cryptographic-zero-knowledge-reset, absolute-zero-kelvin-ground-state, primordial-tabula-rasa-origin"
+    }
+  ]
+}

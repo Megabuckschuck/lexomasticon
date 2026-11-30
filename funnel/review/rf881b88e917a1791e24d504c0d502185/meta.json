@@ -1,0 +1,39 @@
+{
+  "id": "rf881b88e917a1791e24d504c0d502185",
+  "slug": "zamacueca",
+  "title": "zamacueca",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zamacuecas, cueca, zamba, marinera, hemiola, cajon, courtship, solemn-processional-pavane, slow-bolero-cadence, lyrical-argentine-zamba, chilean-national-cueca, coastal-peruvian-marinera, fiery-andalusian-zambra, percussive-zapateado, frenzied-tarantella, dionysian-bacchanal-dance"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterized → characterised"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r7dfd7dc03e21de6d3ebdb8a9b3879c3e"
+    }
+  ]
+}

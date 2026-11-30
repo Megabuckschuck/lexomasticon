@@ -1,0 +1,29 @@
+{
+  "id": "r06a2c30aee60f254c4f11fb33090ba58",
+  "slug": "zebroid",
+  "title": "zebroid",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 54,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zebroids, zebra, zorse, zonkey, hybrid, mule, equid, genetics, purebred-thoroughbred-horse, standard-domestic-donkey, classic-horse-donkey-mule, zebrinny-stallion-zebra-cross, zebrule-zebra-horse-cross, zonkey-zebra-donkey-hybrid, quagga-selective-backcross, wild-grevys-zebra, ancestral-proto-equid"
+    }
+  ]
+}

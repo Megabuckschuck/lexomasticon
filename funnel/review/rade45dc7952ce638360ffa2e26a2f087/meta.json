@@ -1,0 +1,29 @@
+{
+  "id": "rade45dc7952ce638360ffa2e26a2f087",
+  "slug": "zarzuela",
+  "title": "zarzuela",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 9,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zarzuelas, zarzuelero, operetta, libretto, theatre, unaccompanied-street-ballad, spoken-entremes-interlude, chamber-tonadilla-duet, one-act-genero-chico, grand-three-act-zarzuela, french-opera-comique, viennese-singspiel-opera, verdi-grand-opera, wagnerian-gesamtkunstwerk"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r0f7a8b8fb0fed97a22c808ec9379b993",
+  "slug": "zemni",
+  "title": "zemni",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 74,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zemnis, spalax, mole-rat, fossorial, subterranean, chthonic, humus, surface-meadow-field-mouse, shallow-burrowing-hamster, garden-pocket-gopher, european-talpa-mole, naked-eusocial-mole-rat, cape-golden-mole-zalambdodont, australian-marsupial-mole, deep-chthonic-troglobite, mythic-telluric-earth-dweller"
+    }
+  ]
+}

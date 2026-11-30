@@ -1,0 +1,34 @@
+{
+  "id": "rcf469a6391aa160715dfd1370302dccf",
+  "slug": "zend",
+  "title": "zend",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 77,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zend-avesta, know, gnosis, avesta, zoroastrianism, commentary, exegesis, philology, oral-gathic-hymn-chant, canonical-avestan-scripture, interlinear-word-gloss, pahlavi-literal-translation, denkard-encyclopedic-synthesis, comparative-philological-lexicon, hermeneutic-philosophical-treatise, enlightenment-orientalist-edition, universal-corpus-of-wisdom"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "encyclopedic → encyclopaedic"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rb83782a16c5cd5cb9f0d3a41e5314ab4",
+  "slug": "zatch",
+  "title": "zatch",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 41,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zatches, gourd, pumpkin, squash, cucurbit, botany, tiny-wild-gherkin, slender-courgette, striped-pattypan-squash, bottle-calabash-gourd, ribbed-autumn-pumpkin, heirloom-cinderella-squash, hubbard-winter-gourd, giant-prize-winning-pumpkin, mythic-harvest-cornucopia"
+    }
+  ]
+}

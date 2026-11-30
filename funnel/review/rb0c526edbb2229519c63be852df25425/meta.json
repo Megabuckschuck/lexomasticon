@@ -1,0 +1,29 @@
+{
+  "id": "rb0c526edbb2229519c63be852df25425",
+  "slug": "zanni",
+  "title": "Zanni",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zannis, harlequin, commedia-dellarte, clown, jester, improvisation, ludification, satire, austere-tragic-chorus, deadpan-straight-man, dry-ironic-wit, court-jester-fool, acrobatic-arlecchino, zany-slapstick-clown, farcical-harlequinade, surreal-absurdist-buffoon, carnivalesque-lord-of-misrule"
+    }
+  ]
+}

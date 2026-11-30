@@ -1,0 +1,29 @@
+{
+  "id": "r7ae3508b61df2a4e0941acfd357d8cd7",
+  "slug": "zenocratic",
+  "title": "zenocratic",
+  "source": "funnel/inbox/Funnel-Inbox 3.md",
+  "piece": 87,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zenocracy, zeus, sovereignty, olympian, aristocratic, democratic, stoicism, primordial-hesiodic-chaos, uranian-sky-dominion, kronian-titan-age, titanomachy-struggle-for-olympus, olympian-aegis-order, stoic-logos-cosmopolis, philosopher-king-governance, constitutional-republican-law, universal-cosmic-harmony"
+    }
+  ]
+}
