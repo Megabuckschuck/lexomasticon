@@ -192,6 +192,8 @@ AI account.
 | Process | Bulk files are split into one entry each, then each entry loses anything after its versioning block (`trimAfterVersioning`, also used by Add words). Each entry gets `funnel/review/<id>/` with `entry.md` (what joins the library), `source.md` (as uploaded) and `meta.json` (problems). `<id>` is `r` + 32 random hex. Inbox files are removed only after their review copies are written | `FunnelRunner`, `checkBatch` |
 | Review list | One "Funnel review" issue (split by size under 60,000 bytes): `- [ ] r<id> · <title>`; blocked words have no box and say "needs fixing". Full problems: `funnel/review/SUMMARY.md` | `review_list.dart` |
 | Approve | The owner ticks a box. Ticks count only when the owner alone has edited the issue since the bot last wrote it (GraphQL `userContentEdits`), from the owner's own event or a later run; otherwise they are dropped and the owner re-ticks; only exact canonical lines with one known id count; the move re-checks every blocking rule, never overwrites a root file and keeps `entry.md` byte for byte | `FunnelRunner._approve` |
+| Double saves | Of one word in one upload only the last copy is kept; an exact copy of a waiting or library word is dropped; a changed copy of a waiting word replaces it (old folder and line go). Reported as `dropped` | `FunnelRunner._newest` |
+| Discard | A library duplicate's line has a second line `- [ ] discard r<id> · <title>`; ticking it (same owner rule as approve) deletes that upload's folder, library untouched. Read before approvals, so ticked both ways = discarded. Only for words whose recorded problems show the duplicate | `discardedIds`, `FunnelRunner.run` |
 | Reject | Delete the word's `funnel/review/<id>/` folder; the next run drops it from the list | reconcile |
 | Fix | Edit `funnel/review/<id>/entry.md`; every run re-checks each waiting word and redraws its line | `FunnelRunner._recheck` |
 | Next words | `funnel/next-words.md`: synonyms, antonyms, continuum and related words with no entry yet, capped by `Next list limit:` in `funnel/settings.md` (default 50) | `next_words.dart` |
@@ -202,7 +204,8 @@ same rules as `tool/sync_corpus.dart`), a word type without definitions, a
 title that isn't a safe file name. Warnings: a word already in the library
 (its line says so; ticking writes the new text into that one library file,
 keeping its name so links still work; refused when more than one file is that
-word, or when the line didn't say so yet),
+word, or when the line didn't say so yet; its discard line throws the upload
+away instead),
 missing template sections (`kEpicheiremaRequired`, v1.4), seed not at (7) on
 its continuum line (`continuumLine`, one-line or one bullet per stop), links
 to words with no entry, American spelling (`british_spelling.dart`; Australian

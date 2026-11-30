@@ -13,7 +13,11 @@ New words come in here, get checked, and wait for your tick before they join the
    in the next build.
 4. **Fix before ticking.** Each waiting word is in `funnel/review/<id>/entry.md`. Edit it in Working
    Copy and push; it is checked again when you tick it.
-5. **Reject.** Delete the word's `funnel/review/<id>` folder.
+5. **Saved a word twice?** Nothing to do: the funnel keeps the newest copy and drops the older one,
+   and an exact copy of a word you already have is ignored.
+6. **Already in the library?** Its line says so. Tick it to replace the library copy, or tick the
+   `discard` line under it to throw the new upload away.
+7. **Reject.** Delete the word's `funnel/review/<id>` folder.
 
 ## Files here
 

@@ -63,6 +63,8 @@ void main(List<String> args) {
         'approved': r.approved,
         'processed': r.processed,
         'refused': r.refused,
+        'discarded': r.discarded,
+        'dropped': r.dropped,
         'ignored': r.ignored,
       };
       if (opt('--out') case final String out) {
@@ -72,6 +74,8 @@ void main(List<String> args) {
         ..writeln('${dryRun ? '[dry run] ' : ''}approved: ${r.approved}')
         ..writeln('processed: ${r.processed}')
         ..writeln('refused: ${r.refused}')
+        ..writeln('discarded: ${r.discarded}')
+        ..writeln('dropped: ${r.dropped}')
         ..writeln('ignored: ${r.ignored}')
         ..writeln('issues: ${r.issues.length} to write, close ${r.close}');
     case 'scan':
