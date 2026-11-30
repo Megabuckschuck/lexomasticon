@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: stoic
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## stoic
 
 *stoic (adjective, noun), plural: stoics • /ˈstoʊ.ɪk/* • **5 Letters • Philosophical & Behavioural Adjective/Noun • Lexomasticon Continuum Seed: Unflappable Equanimity & Principled Endurance**
@@ -32,8 +23,8 @@ Derived via Latin *Stoicus* from Greek *Stōïkos* ("pertaining to the Stoa"), n
 
 ### lexical family
 * **Root**: Greek *Stoa* ("painted colonnade/porch" in Athens)
-* **Family Group**: [[Stoic]] • [[Stoical]] • [[Stoically]] • [[Stoicism]]
-* **Related Entries**: [[Hysteria]] • [[Panic]] • [[Agitation]] • [[Stoic]] • [[Equanimity]] • [[Imperturbable]] • [[Ataraxia]]
+* **Family Group**: [[stoic]] • [[stoical]] • [[stoically]] • [[dtoicism]]
+* **Related Entries**: [[hysteria]] • [[panic]] • [[agitation]] • [[stoic]] • [[equanimity]] • [[imperturbable]] • [[ataraxia]]
 * **Family Theme**: Unflappable Equanimity • Principled Endurance • Inner Citadel • Cognitive Mastery
 
 ### rhyming words
@@ -94,7 +85,7 @@ Finnish • stoalainen / tyyni
 </details>
 
 ### lexomasticon continuum
-(1) Histrionic → (2) Frantic → (3) Volatile → (4) Anxious → (5) Restless → (6) Composed → **(7) Stoic** → (8) Steely → (9) Equanimous → (10) Unflappable → (11) Imperturbable → (12) Phlegmatic → (13) Impassive → (14) Detached → (15) Ataraxic-Void
+(1) histrionic → (2) frantic → (3) volatile → (4) anxious → (5) restless → (6) composed → **(7) stoic** → (8) steely → (9) equanimous → (10) unflappable → (11) imperturbable → (12) phlegmatic → (13) impassive → (14) detached → (15) ataraxic-boid
 
 ### discovery value
 Stoic is the inner citadel of the human mind. Named after a simple painted porch in Athens where thinkers gathered in the open air, *stoic* reminds us that while we cannot control storms, losses, or sudden crises, we always hold the steering wheel of our own response.
