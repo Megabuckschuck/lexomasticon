@@ -24,7 +24,7 @@ Borrowed directly from Latin *venetus* ("sea-blue, bluish-green, Venetian blue")
 
 ### lexical family
 * **Root:** Latin *Veneti* (ancient Italic people of the Veneto) + *-us*
-* **Family Group:** [[Venetian]], [[Veneto]], [[Venetic]]
+* **Family Group:** [[Venetian]], [[veneto]], [[venetic]]
 * **Related Entries:** [[cerulean]], [[azure]], [[cyan]], [[glaucous]], [[thalassic]]
 * **Family Theme:** Sea-blue hues, Venetian maritime heritage, and classical Roman colour lore.
 
