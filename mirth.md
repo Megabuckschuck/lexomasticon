@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: mirth
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## mirth
 
 *mirth (noun) • /mɜːθ/* • **5 Letters • Affective & Literary Noun • Lexomasticon Continuum Seed: Buoyant Gladness & Shared Merriment**
