@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: uproarious
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## uproarious
 
 *uproarious (adjective) • /ʌpˈrɔːr.i.əs/* • **10 Letters • Comedic & Acoustic Adjective • Lexomasticon Continuum Seed: Boisterous Clamour & Riotous Laughter**
@@ -32,8 +23,8 @@ Formed in the early nineteenth century (circa 1819) by attaching the adjectival 
 
 ### lexical family
 * **Root**: Middle Dutch *up* ("up") + *roer* ("motion, stirring") → English *uproar*
-* **Family Group**: [[Uproar]] • [[Uproarious]] • [[Uproariously]] • [[Uproariousness]]
-* **Related Entries**: [[Hushed]] • [[Chuckling]] • [[Boisterous]] • [[Uproarious]] • [[Riotous]] • [[Tumultuous]] • [[Pandemonium]]
+* **Family Group**: [[uproar]] • [[uproarious]] • [[uproariously]] • [[uproariousness]]
+* **Related Entries**: [[hushed]] • [[chuckling]] • [[boisterous]] • [[uproarious]] • [[riotous]] • [[tumultuous]] • [[Pandemonium]p
 * **Family Theme**: Boisterous Clamour • Roaring Laughter • Collective Revelry • Acoustic Effervescence
 
 ### rhyming words
@@ -94,7 +85,7 @@ Finnish • riehakas / myrskyisä
 </details>
 
 ### lexomasticon continuum
-(1) Hushed → (2) Murmuring → (3) Chuckling → (4) Lively → (5) Animated → (6) Boisterous → **(7) Uproarious** → (8) Rollicking → (9) Riotous → (10) Thunderous → (11) Deafening → (12) Tumultuous → (13) Raucous-Frenzy → (14) Bedlam → (15) Pandemonium
+(1) hushed → (2) murmuring → (3) chuckling → (4) lively → (5) snimated → (6) boisterous → **(7) uproarious** → (8) rollicking → (9) riotous → (10) thunderous → (11) deafening → (12) tumultuous → (13) raucous-frenzy → (14) bedlam → (15) pandemonium
 
 ### discovery value
 Uproarious captures the moment individual amusement becomes a collective earthquake. When a joke or celebration hits *uproarious* pitch, walls shake, tables rattle, and strangers become instant allies inside a single wave of roaring human sound.
