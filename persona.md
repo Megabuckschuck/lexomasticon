@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: persona
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## persona
 
 *persona (noun) • /pəˈsoʊnə/ • 7 Letters • Interface Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived directly from Latin *persona* (mask, character actor, public face), orig
 
 ### ### lexical family
 * **Root**: Latin *persona* (mask, public face, sounding-through vessel, projected character role)
-* **Related Entries**: [[Identity]] • [[Mask]] • [[Avatar]] • [[Proxy]] • [[Profile]] • [[Facade]]
+* **Related Entries**: [[identity]] • [[mask]] • [[avatar]] • [[proxy]] • [[profile]] • [[facade]]
 * **Family Theme**: Public Presentation • Complexity Abstraction • Role Projection • Interface Masking
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • persona
 </details>
 
 ### ### lexomasticon continuum
-(1) Raw-Data → (2) Shadow → (4) Facade → **(8) Persona** → (9) Profile → (11) Avatar → (12) Absolute
+(1) raw-data → (2) shadow → (4) facade → **(8) persona** → (9) profile → (11) avatar → (12) absolute
 
 ### ### discovery value
 Persona captures the structural evolutionary triumph of complexity abstraction. While rendering un-masked, raw source data blocks directly onto frontend systems creates user confusion and layout crowding, polished interface layers present clean, focused interaction points down-pipe.
