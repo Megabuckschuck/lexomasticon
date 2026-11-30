@@ -76,8 +76,12 @@ class LexomasticonApp extends StatelessWidget {
           value: key == null || key.isEmpty ? null : imageSearch(key),
         ),
         BlocProvider<RecentWordsCubit>(
-          create: (_) =>
-              RecentWordsCubit(initial: recentWords, save: saveRecentWords),
+          create: (context) => RecentWordsCubit(
+            initial: recentWords,
+            save: saveRecentWords,
+            limit: () =>
+                context.read<DesignConfigCubit>().state.layout.recentWordsMax,
+          ),
         ),
         BlocProvider<SearchCubit>(
           create: (context) => SearchCubit(

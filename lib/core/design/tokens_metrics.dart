@@ -368,6 +368,7 @@ class LayoutTokens {
     required this.suggestionLimit,
     required this.imageCount,
     required this.imageTitleMaxLines,
+    required this.recentWordsMax,
   });
 
   factory LayoutTokens.fromJson(
@@ -436,6 +437,12 @@ class LayoutTokens {
         min: 0,
       ),
       imageCount: readInt(json, 'imageCount', fallback.imageCount, min: 1),
+      recentWordsMax: readInt(
+        json,
+        'recentWordsMax',
+        fallback.recentWordsMax,
+        min: 1,
+      ),
       imageTitleMaxLines: readInt(
         json,
         'imageTitleMaxLines',
@@ -474,6 +481,9 @@ class LayoutTokens {
   /// How many pictures See Images shows (Brave returns at most 100).
   final int imageCount;
 
+  /// How many words Recent History keeps.
+  final int recentWordsMax;
+
   /// Lines of page title under each See Images picture.
   final int imageTitleMaxLines;
 
@@ -490,6 +500,7 @@ class LayoutTokens {
     int? suggestionLimit,
     int? imageCount,
     int? imageTitleMaxLines,
+    int? recentWordsMax,
   }) {
     return LayoutTokens(
       contentMaxWidth: contentMaxWidth ?? this.contentMaxWidth,
@@ -507,6 +518,7 @@ class LayoutTokens {
       suggestionLimit: suggestionLimit ?? this.suggestionLimit,
       imageCount: imageCount ?? this.imageCount,
       imageTitleMaxLines: imageTitleMaxLines ?? this.imageTitleMaxLines,
+      recentWordsMax: recentWordsMax ?? this.recentWordsMax,
     );
   }
 }

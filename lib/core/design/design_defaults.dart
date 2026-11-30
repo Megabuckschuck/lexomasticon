@@ -133,6 +133,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     suggestionLimit: 5,
     imageCount: 5,
     imageTitleMaxLines: 2,
+    recentWordsMax: 10,
   ),
 
   // Motion, in milliseconds.

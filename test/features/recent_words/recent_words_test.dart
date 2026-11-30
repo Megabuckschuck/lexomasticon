@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lexomasticon/app/ui_keys.dart';
@@ -31,6 +32,21 @@ void main() {
 
       cubit.record('   ');
       expect(cubit.state.first.word, 'WORD5');
+    });
+
+    test('the cap follows the Design Panel setting (client 30 Nov)', () {
+      var now = start;
+      var limit = 20;
+      final cubit = RecentWordsCubit(clock: () => now, limit: () => limit);
+      for (var i = 0; i < 25; i++) {
+        now = now.add(const Duration(minutes: 1));
+        cubit.record('word$i');
+      }
+      expect(cubit.state, hasLength(20));
+
+      limit = 15;
+      cubit.record('word24');
+      expect(cubit.state, hasLength(15));
     });
 
     test('a word drops off a week after it was last used', () {
@@ -112,6 +128,30 @@ void main() {
       find.byKey(UiKeys.searchField, skipOffstage: false),
     );
     expect(field.controller!.text, 'epicheirema');
+  });
+
+  testWidgets('20 words fit in the open menu, landscape', (tester) async {
+    await pumpLexomasticon(
+      tester,
+      size: kIpadLandscape,
+      config: kDefaultDesignConfig.copyWith(
+        layout: kDefaultDesignConfig.layout.copyWith(recentWordsMax: 20),
+      ),
+    );
+    final RecentWordsCubit cubit = tester
+        .element(find.byKey(UiKeys.recentWordsButton))
+        .read<RecentWordsCubit>();
+    for (var i = 0; i < 20; i++) {
+      cubit.record('word$i');
+    }
+    await tester.tap(find.byKey(UiKeys.recentWordsButton));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(find.byKey(UiKeys.recentWord('word19')), findsOneWidget);
+    expect(
+      find.byKey(UiKeys.recentWord('word0'), skipOffstage: false),
+      findsOneWidget,
+    );
   });
 
   testWidgets('the history button reads "Recent History" to VoiceOver', (
