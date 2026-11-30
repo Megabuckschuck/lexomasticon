@@ -213,7 +213,8 @@ no setting to hide it. The counter shows the total number of entries in the
 library, counted once the library has loaded (a moment after the app opens);
 until then it shows the placeholder.
 
-The history button beside Home opens **Recent History**: the last 10 words (set in the Design Panel)
+The history button beside Home opens **Recent History**: the last words
+(10 by default; "Recent History: number of words" in the Design Panel, 5–30)
 searched or tapped as links, newest first, with no repeats. A word with no entry
 is not added. Each word drops off a week after it was last used.
 Tapping a word opens its entry again, from the home page or from an entry page. The button uses the Home icon size and colour. The list is

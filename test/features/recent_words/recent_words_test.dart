@@ -80,6 +80,20 @@ void main() {
       );
       expect(cubit.state.map((w) => w.word), <String>['fresh']);
     });
+
+    test('words over a lowered limit are saved away on start-up', () {
+      final saved = <List<RecentWord>>[];
+      final cubit = RecentWordsCubit(
+        initial: <RecentWord>[
+          for (var i = 0; i < 30; i++) RecentWord('word$i', start),
+        ],
+        clock: () => start.add(const Duration(hours: 1)),
+        limit: () => 5,
+        save: (w) async => saved.add(w),
+      );
+      expect(cubit.state, hasLength(5));
+      expect(saved.single, hasLength(5));
+    });
   });
 
   test('store round-trips and skips bad items', () {
@@ -130,28 +144,42 @@ void main() {
     expect(field.controller!.text, 'epicheirema');
   });
 
-  testWidgets('20 words fit in the open menu, landscape', (tester) async {
+  testWidgets('30 words: the oldest scrolls into view and reruns, landscape', (
+    tester,
+  ) async {
     await pumpLexomasticon(
       tester,
       size: kIpadLandscape,
       config: kDefaultDesignConfig.copyWith(
-        layout: kDefaultDesignConfig.layout.copyWith(recentWordsMax: 20),
+        layout: kDefaultDesignConfig.layout.copyWith(recentWordsMax: 30),
       ),
     );
     final RecentWordsCubit cubit = tester
         .element(find.byKey(UiKeys.recentWordsButton))
         .read<RecentWordsCubit>();
-    for (var i = 0; i < 20; i++) {
+    for (var i = 0; i < 30; i++) {
       cubit.record('word$i');
     }
     await tester.tap(find.byKey(UiKeys.recentWordsButton));
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
-    expect(find.byKey(UiKeys.recentWord('word19')), findsOneWidget);
-    expect(
-      find.byKey(UiKeys.recentWord('word0'), skipOffstage: false),
-      findsOneWidget,
+    expect(find.byKey(UiKeys.recentWord('word29')), findsOneWidget);
+
+    // The menu stays clear of Home.
+    final Rect home = tester.getRect(find.byKey(UiKeys.homeAnchor));
+    final Rect newest = tester.getRect(find.byKey(UiKeys.recentWord('word29')));
+    expect(newest.overlaps(home), isFalse);
+
+    final Finder oldest = find.byKey(UiKeys.recentWord('word0'));
+    await tester.ensureVisible(oldest);
+    await tester.pumpAndSettle();
+    expect(tester.getRect(oldest).overlaps(home), isFalse);
+    await tester.tap(oldest);
+    await tester.pumpAndSettle();
+    final field = tester.widget<TextField>(
+      find.byKey(UiKeys.searchField, skipOffstage: false),
     );
+    expect(field.controller!.text, 'word0');
   });
 
   testWidgets('the history button reads "Recent History" to VoiceOver', (

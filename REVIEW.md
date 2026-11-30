@@ -48,8 +48,9 @@ result. Each of these is a real failure:
   does nothing, opens the wrong word, or crashes.
 - `< X >` is wrong: back/forward don't follow the trail, forward isn't greyed
   out at the newest page, or X doesn't return Home.
-- Recent History is wrong: it repeats a word (ignoring case), shows more than
-  10 words, keeps words older than a week, or isn't newest first.
+- Recent History is wrong: it repeats a word (ignoring case), shows more
+  words than the Design Panel's "Recent History: number of words" (default
+  10), keeps words older than a week, or isn't newest first.
 
 **Layout and design**
 - Something overlaps, clips or goes off screen in portrait 834×1194, landscape

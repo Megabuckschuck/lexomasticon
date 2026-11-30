@@ -6,8 +6,8 @@ in `docs/SETTINGS_GUIDE.md`.
 
 ## What's in the app (Milestones 1–4)
 
-- Home: title, tagline, search, Recent History (newest first, 10 words, a week
-  each), the entry counter, and the `< X >` bar.
+- Home: title, tagline, search, Recent History (newest first, 10 words by default, set
+  in the Design Panel, a week each), the entry counter, and the `< X >` bar.
 - Entry page: The Surface (title, part of speech, definition, Related Entries)
   and With The Works (every section of the file). Encyclopedia, adage and
   phrase entries show The Surface only.

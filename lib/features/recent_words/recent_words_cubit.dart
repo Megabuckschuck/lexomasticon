@@ -32,7 +32,13 @@ class RecentWordsCubit extends Cubit<List<RecentWord>> {
        _limit = limit ?? _defaultLimit,
        super(
          _live(initial, (clock ?? DateTime.now)(), (limit ?? _defaultLimit)()),
-       );
+       ) {
+    // Words dropped on start-up (expired, or over a lowered limit) are saved
+    // away too, so they can't come back after a restart.
+    if (state.length != initial.length) {
+      _save?.call(state);
+    }
+  }
 
   static int _defaultLimit() => maxWords;
 
