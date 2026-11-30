@@ -83,15 +83,27 @@ String displayTitle(String title) {
   return t.replaceAllMapped(_markdownControl, (m) => '\\${m[0]}');
 }
 
+/// A newer version of a library word: a second line lets the author throw
+/// the upload away (also when it needs fixing); ticking the word itself
+/// replaces the library copy only when nothing blocks it.
+bool isLibraryDuplicate(ReviewMeta m) =>
+    m.problems.any((p) => p.code == ProblemCode.duplicateOfLibrary);
+
 /// `- [ ] r<id> · <title>`, or `- r<id> · <title> · needs fixing` for a word
 /// that can't be approved (no box to tick). A newer version of a library
-/// word says so, as ticking it replaces the old one.
+/// word says so, as ticking it replaces the old one, and gets a
+/// `- [ ] discard r<id> · <title>` line under it.
 /// A word followed by cut words gets a count (no untrusted text) after it.
 String issueLine(ReviewMeta m, {bool ticked = false}) {
+  final bool dup = isLibraryDuplicate(m);
   final String line = m.blocking
       ? '- ${m.id} · ${displayTitle(m.title)} · needs fixing'
       : '- [${ticked ? 'x' : ' '}] ${m.id} · ${displayTitle(m.title)}'
-            '${m.problems.any((p) => p.code == ProblemCode.duplicateOfLibrary) ? ' · already in the library (ticking replaces it)' : ''}';
+            '${dup ? ' · already in the library (ticking replaces it)' : ''}';
+  final String discard = dup
+      ? '\n- [ ] discard ${m.id} · ${displayTitle(m.title)} '
+            '(tick to throw this upload away)'
+      : '';
   final int cut = m.problems
       .where((FunnelProblem p) => p.code == ProblemCode.wordsCutAfterVersioning)
       .fold(
@@ -99,18 +111,27 @@ String issueLine(ReviewMeta m, {bool ticked = false}) {
         (int n, FunnelProblem p) => n + '${p.detail}'.split(', ').length,
       );
   return cut == 0
-      ? line
+      ? '$line$discard'
       : '$line · $cut more word${cut == 1 ? '' : 's'} after it '
-            '${cut == 1 ? 'was' : 'were'} cut: upload them again';
+            '${cut == 1 ? 'was' : 'were'} cut: upload them again$discard';
 }
 
 final RegExp _tickedLine = RegExp(r'^- \[[xX]\] (r[0-9a-f]{32}) · ');
+final RegExp _discardLine = RegExp(r'^- \[[xX]\] discard (r[0-9a-f]{32}) · ');
 final RegExp _anyId = RegExp(r'r[0-9a-f]{32}');
 
 /// Ids on exact ticked lines that hold exactly one id.
 Set<String> tickedIds(String body) => <String>{
   for (final String line in body.split(RegExp(r'\r?\n')))
     if (_tickedLine.firstMatch(line) case final RegExpMatch m
+        when _anyId.allMatches(line).length == 1)
+      m[1]!,
+};
+
+/// Ids on exact ticked discard lines that hold exactly one id.
+Set<String> discardedIds(String body) => <String>{
+  for (final String line in body.split(RegExp(r'\r?\n')))
+    if (_discardLine.firstMatch(line) case final RegExpMatch m
         when _anyId.allMatches(line).length == 1)
       m[1]!,
 };
@@ -187,7 +208,8 @@ String problemText(FunnelProblem p) {
     ProblemCode.unsafeName => 'The title "$d" can\'t be used as a file name.',
     ProblemCode.missingDefinitions => 'No definitions section.',
     ProblemCode.duplicateOfLibrary =>
-      'Already in the library as "$d": ticking replaces it.',
+      'Already in the library as "$d": tick it to replace the library copy, '
+          'or tick its discard line to throw this upload away.',
     ProblemCode.trimmedAfterVersioning =>
       'Text after the versioning section was removed: "$d"',
     ProblemCode.wordsCutAfterVersioning =>

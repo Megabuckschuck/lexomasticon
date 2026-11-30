@@ -196,6 +196,13 @@ class FunnelReport {
   final List<String> processed = <String>[];
   final List<String> refused = <String>[];
 
+  /// Library duplicates thrown away by a ticked discard line.
+  final List<String> discarded = <String>[];
+
+  /// Uploads dropped as double saves: an exact copy of a waiting or library
+  /// word, or an older copy of a word in the same upload.
+  final List<String> dropped = <String>[];
+
   /// Inbox files left alone (not Markdown, unreadable).
   final List<String> ignored = <String>[];
   List<IssuePlan> issues = <IssuePlan>[];
@@ -244,13 +251,28 @@ class FunnelRunner {
     };
     final bool eventIsOurs =
         event != null && issues.any((i) => i.number == event.number);
-    final Set<String> ticked = !approve
+    Set<String> owned(Set<String> Function(String) read) => !approve
         ? const <String>{}
         : <String>{
             for (final IssueSnapshot i in issues)
-              if (i.open && i.ownerEdited) ...tickedIds(i.body),
-            if (eventIsOurs && event.ownerEdited) ...tickedIds(event.body),
+              if (i.open && i.ownerEdited) ...read(i.body),
+            if (eventIsOurs && event.ownerEdited) ...read(event.body),
           };
+    // Discard first, so a word ticked both ways is thrown away, never
+    // replaced. Only lines the funnel drew count: library duplicates.
+    final Set<String> discard = owned(discardedIds);
+    for (final String id in discard) {
+      final _Item? item = review[id];
+      if (item == null || !isLibraryDuplicate(item.meta)) {
+        continue;
+      }
+      if (!dryRun) {
+        item.dir.deleteSync(recursive: true);
+      }
+      review.remove(id);
+      report.discarded.add(item.meta.slug);
+    }
+    final Set<String> ticked = owned(tickedIds);
     for (final String id in ticked) {
       final _Item? item = review[id];
       if (item == null) {
@@ -495,7 +517,7 @@ class FunnelRunner {
         },
       ),
     );
-    for (final CheckedPiece p in checked) {
+    for (final CheckedPiece p in _newest(checked, library, review, report)) {
       String id = generateReviewId(_rng);
       while (review.containsKey(id) ||
           Directory('$_funnel/review/$id').existsSync()) {
@@ -527,6 +549,78 @@ class FunnelRunner {
         f.deleteSync();
       }
     }
+  }
+
+  /// Double saves (client 30 Nov): of the same word twice in one file only
+  /// the later copy stays (two files in one run both stay: their names say
+  /// nothing about which was saved last); an exact copy of a waiting or
+  /// library word is dropped unless text was cut after its versioning (that
+  /// text must stay visible); a changed copy of a waiting word takes its
+  /// place (the old folder goes). Runs are in upload order, so a later run's
+  /// copy is the newer one.
+  List<CheckedPiece> _newest(
+    List<CheckedPiece> checked,
+    List<Entry> library,
+    Map<String, _Item> review,
+    FunnelReport report,
+  ) {
+    Set<String> keysOf(CheckedPiece p) => <String>{
+      normalizeKey(p.slug),
+      normalizeKey(p.entry.title),
+    };
+    final List<CheckedPiece> last = <CheckedPiece>[];
+    final Set<String> seen = <String>{};
+    for (final CheckedPiece p in checked.reversed) {
+      final String file = p.submission.source;
+      final Set<String> keys = <String>{
+        for (final k in keysOf(p)) '$file\u0000$k',
+      };
+      if (keys.any(seen.contains)) {
+        report.dropped.add(p.slug);
+        continue;
+      }
+      seen.addAll(keys);
+      last.insert(0, p);
+    }
+    final List<CheckedPiece> out = <CheckedPiece>[];
+    for (final CheckedPiece p in last) {
+      final Set<String> keys = keysOf(p);
+      final String text = p.text.trim();
+      final bool cut =
+          p.removed.isNotEmpty ||
+          p.problems.any(
+            (FunnelProblem x) =>
+                x.code == ProblemCode.trimmedAfterVersioning ||
+                x.code == ProblemCode.wordsCutAfterVersioning,
+          );
+      final List<_Item> waiting = <_Item>[
+        for (final _Item i in review.values)
+          if (<String>{
+            normalizeKey(i.meta.slug),
+            normalizeKey(i.meta.title),
+          }.any(keys.contains))
+            i,
+      ];
+      final bool inLibrary = library.any(
+        (Entry e) =>
+            _fileOf[e] != null &&
+            _keys(e).any(keys.contains) &&
+            _readOr(_fileOf[e]!.path, '').trim() == text,
+      );
+      if (!cut &&
+          (inLibrary || waiting.any((_Item i) => i.text.trim() == text))) {
+        report.dropped.add(p.slug);
+        continue;
+      }
+      for (final _Item old in waiting) {
+        if (!dryRun) {
+          old.dir.deleteSync(recursive: true);
+        }
+        review.remove(old.meta.id);
+      }
+      out.add(p);
+    }
+    return out;
   }
 
   /// Re-checks every waiting word from its entry.md, so a fix (or a slip)

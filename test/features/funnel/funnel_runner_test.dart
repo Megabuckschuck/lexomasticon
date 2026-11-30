@@ -90,14 +90,30 @@ void main() {
     );
   });
 
-  test('two byte-identical entries in one run are two review items', () {
-    inbox('a/same.md', _entry('same'));
-    inbox('b/same.md', _entry('same'));
+  test('the same word twice in one file: one review item, the later one', () {
+    // Client 30 Nov: double saves get one line, newest kept.
+    inbox(
+      'batch.md',
+      '${_entry('same')}\n\n'
+          '${_entry('same').replaceFirst('From Latin.', 'Later.')}',
+    );
+    final FunnelReport r = FunnelRunner(root).run();
+    final List<Directory> dirs = reviewDirs();
+    expect(dirs, hasLength(1));
+    expect(
+      File('${dirs.single.path}/entry.md').readAsStringSync(),
+      contains('Later.'),
+    );
+    expect(r.issues.single.body.split('· same'), hasLength(2));
+  });
+
+  test('the same word in two files of one run: both stay for review', () {
+    // File names say nothing about which was saved last (review FUNNEL-002).
+    inbox('z/same.md', _entry('same'));
+    inbox('a/same.md', _entry('same').replaceFirst('From Latin.', 'Other.'));
     FunnelRunner(root).run();
     final List<ReviewMeta> metas = reviewDirs().map(metaOf).toList();
     expect(metas, hasLength(2));
-    expect(metas.map((m) => m.id).toSet(), hasLength(2));
-    // Re-checked against each other: each points at the other's id.
     for (final ReviewMeta m in metas) {
       final ReviewMeta other = metas.firstWhere((o) => o.id != m.id);
       expect(m.problems.map((p) => p.detail), contains(other.id));
@@ -346,16 +362,173 @@ void main() {
     expect(File('${root.path}/funnel/next-words.md').existsSync(), isFalse);
   });
 
-  test('a word already on review is flagged on re-upload, not overwritten', () {
+  test('a newer upload of a waiting word replaces it on the list', () {
     inbox('alpha.md', _entry('alpha'));
     FunnelRunner(root).run();
     final String first = idFor('alpha');
+    inbox('alpha.md', _entry('alpha').replaceFirst('From Latin.', 'Newer.'));
+    final FunnelReport r = FunnelRunner(root).run();
+    final List<Directory> dirs = reviewDirs();
+    expect(dirs, hasLength(1));
+    expect(metaOf(dirs.single).id, isNot(first));
+    expect(
+      File('${dirs.single.path}/entry.md').readAsStringSync(),
+      contains('Newer.'),
+    );
+    expect(r.issues.single.body, isNot(contains(first)));
+  });
+
+  test('an identical re-upload of a waiting word is ignored', () {
     inbox('alpha.md', _entry('alpha'));
     FunnelRunner(root).run();
+    final String first = idFor('alpha');
+    inbox('again/alpha.md', _entry('alpha'));
+    FunnelRunner(root).run();
+    expect(reviewDirs().map(metaOf).map((m) => m.id), <String>[first]);
+    expect(
+      Directory(
+        '${root.path}/funnel/inbox',
+      ).listSync(recursive: true).whereType<File>(),
+      isEmpty,
+    );
+  });
+
+  test('a copy with chatter after versioning is kept, never dropped', () {
+    // Review FUNNEL-001: the cut text must stay visible in source.md.
+    inbox('library.md', '${_entry('library')}\nWant another word?\n');
+    inbox('alpha.md', _entry('alpha'));
+    FunnelRunner(root).run();
+    inbox('again/alpha.md', '${_entry('alpha')}\nShall I go on?\n');
+    FunnelRunner(root).run();
     final List<ReviewMeta> metas = reviewDirs().map(metaOf).toList();
-    expect(metas, hasLength(2));
-    final ReviewMeta second = metas.firstWhere((m) => m.id != first);
-    expect(second.problems.map((p) => p.detail), contains(first));
+    final ReviewMeta lib = metas.firstWhere((m) => m.slug == 'library');
+    expect(
+      lib.problems.map((p) => p.code),
+      contains(ProblemCode.trimmedAfterVersioning),
+    );
+    final ReviewMeta alpha = metas.lastWhere((m) => m.slug == 'alpha');
+    expect(
+      File(
+        '${root.path}/funnel/review/${alpha.id}/source.md',
+      ).readAsStringSync(),
+      contains('Shall I go on?'),
+    );
+  });
+
+  test('an exact copy of a library word is ignored', () {
+    inbox('library.md', _entry('library'));
+    final FunnelReport r = FunnelRunner(root).run();
+    expect(reviewDirs(), isEmpty);
+    expect(r.issues, isEmpty);
+  });
+
+  group('discard', () {
+    String discardBody(FunnelReport r, String id, {bool replace = false}) {
+      String body = r.issues.map((i) => i.body).join('\n');
+      body = body.replaceFirst('- [ ] discard $id', '- [x] discard $id');
+      if (replace) {
+        body = body.replaceFirst('- [ ] $id', '- [x] $id');
+      }
+      return body;
+    }
+
+    test('ticking discard throws the upload away, library untouched', () {
+      final String libraryText = File(
+        '${root.path}/library.md',
+      ).readAsStringSync();
+      inbox(
+        'library.md',
+        _entry('library').replaceFirst('From Latin.', 'New.'),
+      );
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('library');
+      expect(first.issues.single.body, contains('- [ ] discard $id · library'));
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[
+          IssueSnapshot(1, discardBody(first, id), ownerEdited: true),
+        ],
+      );
+      expect(r.discarded, <String>['library']);
+      expect(r.approved, isEmpty);
+      expect(reviewDirs(), isEmpty);
+      expect(File('${root.path}/library.md').readAsStringSync(), libraryText);
+    });
+
+    test('replace and discard both ticked: discard wins', () {
+      final String libraryText = File(
+        '${root.path}/library.md',
+      ).readAsStringSync();
+      inbox(
+        'library.md',
+        _entry('library').replaceFirst('From Latin.', 'New.'),
+      );
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('library');
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[
+          IssueSnapshot(
+            1,
+            discardBody(first, id, replace: true),
+            ownerEdited: true,
+          ),
+        ],
+      );
+      expect(r.discarded, <String>['library']);
+      expect(r.approved, isEmpty);
+      expect(File('${root.path}/library.md').readAsStringSync(), libraryText);
+    });
+
+    test('a library duplicate that needs fixing can still be discarded', () {
+      // Review FUNNEL-003.
+      final String broken = _entry('library')
+          .replaceFirst('### definitions\n* **Elementary**: a library.\n\n', '')
+          .replaceFirst('From Latin.', 'New.');
+      inbox('library.md', broken);
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('library');
+      expect(
+        first.issues.single.body,
+        contains('- $id · library · needs fixing'),
+      );
+      expect(first.issues.single.body, contains('- [ ] discard $id · library'));
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[
+          IssueSnapshot(1, discardBody(first, id), ownerEdited: true),
+        ],
+      );
+      expect(r.discarded, <String>['library']);
+      expect(reviewDirs(), isEmpty);
+    });
+
+    test('a discard line typed by hand for a new word does nothing', () {
+      inbox('alpha.md', _entry('alpha'));
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('alpha');
+      expect(first.issues.single.body, isNot(contains('discard')));
+      final String body =
+          '${first.issues.single.body}- [x] discard $id · alpha\n';
+      final FunnelReport r = FunnelRunner(
+        root,
+      ).run(issues: <IssueSnapshot>[IssueSnapshot(1, body, ownerEdited: true)]);
+      expect(r.discarded, isEmpty);
+      expect(reviewDirs(), hasLength(1));
+    });
+
+    test('a discard tick from someone else is not trusted', () {
+      inbox(
+        'library.md',
+        _entry('library').replaceFirst('From Latin.', 'New.'),
+      );
+      final FunnelReport first = FunnelRunner(root).run();
+      final String id = idFor('library');
+      final FunnelReport r = FunnelRunner(root).run(
+        issues: <IssueSnapshot>[
+          IssueSnapshot(1, discardBody(first, id), ownerEdited: false),
+        ],
+      );
+      expect(r.discarded, isEmpty);
+      expect(reviewDirs(), hasLength(1));
+    });
   });
 
   test('names in funnel/settings.md keep their capital', () {
