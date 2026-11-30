@@ -7,8 +7,9 @@ import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/funnel/domain/british_spelling.dart';
 import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
 
+/// [file] is the word file's path from the repo root, for the links;
 /// [source] is the file as written, for the line numbers in the report.
-typedef ScanSubject = ({String slug, String source, Entry entry});
+typedef ScanSubject = ({String slug, String file, String source, Entry entry});
 
 /// The 1-based lines of [source] where [word] appears (translations and
 /// Morse blocks left out); case-insensitive when [anyCase].
@@ -24,11 +25,20 @@ List<int> _linesOf(String source, String word, {bool anyCase = false}) {
   ];
 }
 
-String _where(List<int> lines) => switch (lines) {
-  [] => '',
-  [final int one] => 'line $one',
-  _ => 'lines ${lines.join(', ')}',
-};
+/// The word file as seen from `funnel/library-scan.md`, opened on GitHub.
+String _link(String file) =>
+    '../${file.split('/').map(Uri.encodeComponent).join('/')}';
+
+/// Each line number links to that line (`?plain=1`: GitHub shows a
+/// Markdown file's lines only in its plain view).
+String _where(List<int> lines, String file) {
+  String at(int n) => '[$n](${_link(file)}?plain=1#L$n)';
+  return switch (lines) {
+    [] => '',
+    [final int one] => '[line $one](${_link(file)}?plain=1#L$one)',
+    _ => 'lines ${lines.map(at).join(', ')}',
+  };
+}
 
 /// [names]: names without an entry (`Names:` in `funnel/settings.md`);
 /// proper nouns in the library are names already.
@@ -59,15 +69,15 @@ String libraryScanMarkdown(
     if (caps.isNotEmpty) {
       capitals++;
     }
-    body.writeln('## ${w.slug}');
+    body.writeln('## [${w.slug}](${_link(w.file)})');
     for (final SpellingHit h in us) {
-      final String at = _where(_linesOf(w.source, h.us, anyCase: true));
+      final String at = _where(_linesOf(w.source, h.us, anyCase: true), w.file);
       body.writeln('- ${at.isEmpty ? '' : '$at: '}${h.us} → ${h.uk}');
     }
     if (caps.isNotEmpty) {
       final List<String> located = <String>[
         for (final String c in caps)
-          switch (_where(_linesOf(w.source, c))) {
+          switch (_where(_linesOf(w.source, c), w.file)) {
             '' => c,
             final String at => '$c ($at)',
           },
@@ -79,7 +89,7 @@ String libraryScanMarkdown(
   final int n = words.length;
   return '# Library scan: American spellings and capitals\n\n'
       'A list to fix by hand in each word file; nothing has been changed. '
-      'Line numbers are the lines of the word file as shown on GitHub. '
+      'Tap a word to open its file, or a line number to jump to that line. '
       '$spelling of $n words have American spellings; '
       '$capitals of $n words have capitals that are not names (in the '
       'lexical family links or the continuum line). If one of those is a '

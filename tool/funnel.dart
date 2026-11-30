@@ -80,6 +80,7 @@ void main(List<String> args) {
         final String source = f.readAsStringSync();
         words.add((
           slug: slug,
+          file: f.uri.pathSegments.last,
           source: source,
           entry: parseEntry(source, fileName: f.uri.pathSegments.last),
         ));

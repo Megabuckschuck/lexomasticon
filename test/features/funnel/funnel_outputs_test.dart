@@ -13,6 +13,7 @@ void main() {
       final String md = libraryScanMarkdown(<ScanSubject>[
         (
           slug: 'hungry',
+          file: 'hungry.md',
           source: '',
           entry: parseEntry(
             '## hungry\n\n### etymology\nIts color.\n\n### definitions\nThe center.\n',
@@ -21,6 +22,7 @@ void main() {
         ),
         (
           slug: 'wisdom',
+          file: 'wisdom.md',
           source: '',
           entry: parseEntry(
             '## wisdom\n\n### definitions\nColour.\n',
@@ -29,10 +31,10 @@ void main() {
         ),
       ]);
       expect(md, contains('nothing has been changed'));
-      expect(md, contains('## hungry'));
+      expect(md, contains('## [hungry](../hungry.md)'));
       expect(md, contains('color → colour'));
       expect(md, contains('center → centre'));
-      expect(md, isNot(contains('## wisdom')));
+      expect(md, isNot(contains('wisdom.md')));
       expect(md, contains('1 of 2 words have American spellings'));
     });
 
@@ -40,6 +42,7 @@ void main() {
       final String md = libraryScanMarkdown(<ScanSubject>[
         (
           slug: 'hungry',
+          file: 'hungry.md',
           source: '',
           entry: parseEntry(
             '---\ntype: dictionary-seed\n---\n## hungry\n\n'
@@ -51,6 +54,7 @@ void main() {
         ),
         (
           slug: 'everest',
+          file: 'everest.md',
           source: '',
           entry: parseEntry(
             '---\ntype: dictionary-seed\nis_proper_noun: true\n---\n## Everest\n',
@@ -58,7 +62,7 @@ void main() {
           ),
         ),
       ]);
-      expect(md, contains('## hungry'));
+      expect(md, contains('## [hungry](../hungry.md)'));
       expect(md, contains('- capitals: Peckish, Hungry'));
       expect(md, isNot(contains('Everest,')));
       expect(md, isNot(contains('Metabolic')));
@@ -73,12 +77,37 @@ void main() {
       final String md = libraryScanMarkdown(<ScanSubject>[
         (
           slug: 'hungry',
+          file: 'hungry.md',
           source: source,
           entry: parseEntry(source, fileName: 'hungry.md'),
         ),
       ]);
-      expect(md, contains('- line 7: color → colour'));
-      expect(md, contains('- capitals: Peckish (line 10)'));
+      expect(
+        md,
+        contains('- [line 7](../hungry.md?plain=1#L7): color → colour'),
+      );
+      expect(
+        md,
+        contains('- capitals: Peckish ([line 10](../hungry.md?plain=1#L10))'),
+      );
+    });
+
+    test('links each word to its file, spaces and quotes encoded', () {
+      // Client 30 Nov: one tap from the list to the file on GitHub.
+      const String source =
+          '## quai\n\n### lexical family\n'
+          '* **Related Entries**: [[Seine]] • [[Shoal]]\n';
+      final String md = libraryScanMarkdown(<ScanSubject>[
+        (
+          slug: 'quai-d’orsay',
+          file: 'quai d’orsay.md',
+          source: source,
+          entry: parseEntry(source, fileName: 'quai d’orsay.md'),
+        ),
+      ]);
+      const String url = '../quai%20d%E2%80%99orsay.md';
+      expect(md, contains('## [quai-d’orsay]($url)'));
+      expect(md, contains('[line 4]($url?plain=1#L4)'));
     });
 
     test('words in the translations and Morse blocks are not flagged', () {
@@ -94,11 +123,12 @@ void main() {
       final String md = libraryScanMarkdown(<ScanSubject>[
         (
           slug: 'equipollent',
+          file: 'equipollent.md',
           source: source,
           entry: parseEntry(source, fileName: 'equipollent.md'),
         ),
       ]);
-      expect(md, isNot(contains('## equipollent')));
+      expect(md, isNot(contains('equipollent.md')));
     });
   });
 
