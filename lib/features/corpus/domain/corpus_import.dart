@@ -40,9 +40,10 @@ class ImportPlan {
 final RegExp _typeKey = RegExp(r'^\s*type\s*:', multiLine: true);
 
 /// A `**Definitions**` / `**Etymology**` label line, or a `### etymology`
-/// heading: the mark of an entry written without front matter.
+/// heading (marks doubled too: `### ### etymology`): the mark of an entry
+/// written without front matter.
 final RegExp kEntryLabel = RegExp(
-  r'^(?:\*\*(?:definitions?|etymology)\*\*|#{2,6}\s*(?:definitions?|etymology)\s*$)',
+  r'^(?:\*\*(?:definitions?|etymology)\*\*|#{2,6}(?:[ \t]+#{1,6})?\s*(?:definitions?|etymology)\s*$)',
   caseSensitive: false,
   multiLine: true,
 );

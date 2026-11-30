@@ -71,8 +71,9 @@ void main() {
           )
           .textSpan!
           .toPlainText(includeSemanticsLabels: false),
-      'Related Entries: Enthymeme • Syllogism • Dialectic • Ratiocination • '
-      'Sophism • Logomachy • Epicheirema',
+      // Lower case since his 30 Nov edit.
+      'Related Entries: enthymeme • syllogism • dialectic • ratiocination • '
+      'sophism • logomachy • epicheirema',
     );
     expect(find.text(_copy.entryWorksButton), findsOneWidget);
     for (final text in _allText(tester)) {

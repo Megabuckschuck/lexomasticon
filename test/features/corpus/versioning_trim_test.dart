@@ -72,7 +72,10 @@ void main() {
   test(
     'bidiurnal-seismic pulse: paste artifact dropped, all 4 fields kept',
     () {
-      final String src = File('bidiurnal-seismic pulse.md').readAsStringSync();
+      // His real file as of 6da7416 (fixture: he has since rewritten it).
+      final String src = File(
+        'test/fixtures/corpus/bidiurnal-seismic-pulse-paste.md',
+      ).readAsStringSync();
       final VersioningTrim t = trimAfterVersioning('$src\nAnything else?\n');
       final String tail = t.text.substring(t.text.indexOf('### versioning'));
       expect(tail, isNot(contains('Use code with caution')));
