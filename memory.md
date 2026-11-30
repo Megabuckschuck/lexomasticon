@@ -32,7 +32,7 @@ Derived via Anglo-Norman *memorie* and Old French *memoire* from Latin *memoria*
 
 ### lexical family
 * **Root**: Latin *memor* (mindful) → *memoria* (remembrance)
-* **Related Entries**: [[Anamnesis]] • [[Eidetic]] • [[Recollection]] • [[Mnemonic]] • [[Oblivion]] • [[Retrospection]]
+* **Related Entries**: [[anamnesis]] • [[eidetic]] • [[recollection]] • [[mnemonic]] • [[oblivion]] • [[retrospection]]
 * **Family Theme**: Temporal Continuity • Cognitive Retention • Archival Persistence • Reconstruction
 
 ### rhyming words
@@ -93,7 +93,7 @@ Finnish • muisti
 </details>
 
 ### lexomasticon continuum
-(1) Oblivion → (2) Amnesia → (4) Fleeting → **(7) Memory** → (9) Retentive → (11) Eidetic → (12) Anamnesis
+(1) oblivion → (2) amnesia → (4) fleeting → **(7) memory** → (9) retentive → (11) eidetic → (12) anamnesis
 
 ### discovery value
 Memory is the thread that stitches fleeting moments into a coherent life. Rooted in the ancient Indo-European *(s)mer-* ("to care for, hold in mind"), it reminds us that remembering is an active act of preservation against the drift of time.
