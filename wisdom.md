@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: wisdom
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## wisdom
 
 *wisdom (noun) • /ˈwɪzdəm/ • 6 Letters • Synthesis Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Middle English from Old English *wīsdōm*, from *wīs* (wise, knowi
 
 ### ### lexical family
 * **Root**: Proto-Indo-European *weid-* (to witness, visually capture, know fundamentally)
-* **Related Entries**: [[Insight]] • [[Sagacity]] • [[Prudence]] • [[Knowledge]] • [[Discernment]] • [[Synthesis]]
+* **Related Entries**: [[insight]] • [[sagacity]] • [[prudence]] • [[knowledge]] • [[discernment]] • [[synthesis]]
 * **Family Theme**: Data Synthesis • Long-Term Optimisation • Perspective Deepening • Pattern Mastery
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • viisaus
 </details>
 
 ### ### lexomasticon continuum
-(1) Folly → (2) Ignorance → (4) Information → **(8) Wisdom** → (9) Insight → (11) Sagacity → (12) Absolute
+(1) folly → (2) ignorance → (4) information → **(8) wisdom** → (9) insight → (11) sagacity → (12) absolute
 
 ### ### discovery value
 Wisdom captures the structural evolutionary triumph of pattern synthesis. While short-sighted, data-heavy systems drop compute efficiency by chasing short-term volatile signals, deep structural overview structures ensure stable execution metrics over extended horizons.
