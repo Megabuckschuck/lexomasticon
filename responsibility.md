@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: responsibility
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## responsibility
 
 *responsibility (noun) • /rɪˌspɒnsəˈbɪlɪti/ • 14 Letters • Ownership Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived from Latin *responsus*, past participle of *respondere* (to answer, offe
 
 ### ### lexical family
 * **Root**: Latin *respondere* (to pledge return performance, act as final answer point, lock accountability)
-* **Related Entries**: [[Accountability]] • [[Duties]] • [[Obligation]] • [[Liability]] • [[Ownership]] • [[Blame]]
+* **Related Entries**: [[accountability]] • [[duties]] • [[obligation]] • [[liability]] • [[ownership]] • [[blame]]
 * **Family Theme**: Core Ownership • Execution Liability • Binding Accountability • Tracked Tracking
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • vastuullisuus
 </details>
 
 ### ### lexomasticon continuum
-(1) Volatility → (2) Neglect → (4) Preference → **(7) Responsibility** → (8) Duties → (9) Obligation → (11) Mandate
+(1) volatility → (2) neglect → (4) preference → **(7) responsibility** → (8) duties → (9) obligation → (11) mandate
 
 ### ### discovery value
 Responsibility captures the structural evolutionary triumph of explicit trace assignment. While un-owned, floating variables trigger silent memory leaks that rot computing throughput, direct accountability tokens guarantee precise root failure debugging instantly.
