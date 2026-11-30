@@ -12,10 +12,10 @@ Coined as the atomic structural unit of the *lexomasticon* corpus, blending Anci
 * **Lexomasticon Definition:** The single faceted crystal inside the lattice—holding root, sound, definition, and continuum-place within one luminous lexical seed.
 
 ### usage examples
-* **Historical Usage:** Just as twentieth-century linguists formalised the *lexeme* and biologists mapped the *genome*, the *Lexomasticon* establishes the *lexom* as its foundational unit of lexical curation.
+* **Historical Usage:** Just as twentieth-century linguists formalised the *lexeme* and biologists mapped the *genome*, the *lexomasticon* establishes the *lexom* as its foundational unit of lexical curation.
 * **Commercial Usage:** Knowledge-graph engineers ingest each structured *lexom* Markdown file from the repository inbox into relational and semantic search indices.
 * **Academic Usage:** Computational lexicographers analyse how a standardised *lexom* schema preserves semantic depth across elementary, standard, and philosophical registers.
-* **Lexomasticon Usage:** Within the continuum of linguistic units, a lexom represents a fully realised, multidimensional lexical seed rather than a bare dictionary headword.
+* **lexomasticon Usage:** Within the continuum of linguistic units, a lexom represents a fully realised, multidimensional lexical seed rather than a bare dictionary headword.
 
 ### pronunciation
 * **Phonetic:** LEK-som
@@ -27,7 +27,7 @@ Coined as the atomic structural unit of the *lexomasticon* corpus, blending Anci
 * **Root:** Ancient Greek *léxis* (word, speech) + *-ōma* / *-ome* (complete structural unit)
 * **Family Group:** [[lexomasticon]], [[lexoms]], [[lexeme]], [[lexicon]], [[lexical]], [[morphology]]
 * **Related Entries:** [[lexeme]], [[seed]], [[monograph]], [[node]], [[etymology]], [[continuum]]
-* **Family Theme:** Foundational lexical units, Lexomasticon architecture, and structured word-seeds.
+* **Family Theme:** Foundational lexical units, lexomasticon architecture, and structured word-seeds.
 
 ### rhyming words
 * **Exact Rhymes:** transom, ransom, handsome (in vowel-matched dialects)
@@ -48,7 +48,7 @@ unindexed fragment, bare headword, orphan stub, chaotic jumble, noise
 * **Associated Archetypes:** The Lexicographer, The Seed-Keeper, The Architect of Meaning
 
 ### search matches
-lexom, Lexomasticon foundational lexical unit, Greek lexis word -ome unit, structured markdown seed
+lexom, lexomasticon foundational lexical unit, Greek lexis word -ome unit, structured markdown seed
 
 ### word-game metadata
 * **Scrabble Score:** 14 points
@@ -103,7 +103,7 @@ lexom, Lexomasticon foundational lexical unit, Greek lexis word -ome unit, struc
 High Architectural & Etymological Precision — Names the foundational atom of your entire repository (*léxis* "word" + *-ome* "complete system"), uniting classical philology with modern knowledge-graph engineering.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** L-Series
 * **Revision State:** Dense Obsidian Unified Format
