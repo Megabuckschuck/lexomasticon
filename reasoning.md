@@ -1,4 +1,4 @@
-markdown
+
 ## reasoning
 
 *reasoning (noun)* • **9 Letters • Abstract Noun • Lexomasticon Continuum Seed: Logic**
