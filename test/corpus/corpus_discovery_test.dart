@@ -33,6 +33,12 @@ void main() {
       expect(isCorpusSource('## h\n\n### etymology\nFrom Greek.\n'), isTrue);
     });
 
+    test('doubled heading marks without front matter (client 30 Nov)', () {
+      // He removed the front matter from words written `### ### definitions`;
+      // 23 of them dropped out of the app.
+      expect(isCorpusSource('## ## h\n\n### ### definitions\n1. A.\n'), isTrue);
+    });
+
     test('untyped front matter and plain notes are not entries', () {
       expect(isCorpusSource('---\ntitle: x\n---\n# x\n'), isFalse);
       expect(isCorpusSource('# plain\n\nJust notes.\n'), isFalse);
