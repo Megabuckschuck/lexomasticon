@@ -30,7 +30,7 @@ Borrowed directly from Arabic *walīmah* (وَلِيمَة, "banquet, wedding fe
 * **Family Theme:** Wedding banquets, public announcement of marriage, and communal hospitality.
 
 ### rhyming words
-* **Exact Rhymes:** Lima, prima, edema, schema, emphysema (in non-rhotic/vowel-matched speech)
+* **Exact Rhymes:** Lima, prima, oedema, schema, emphysema (in non-rhotic/vowel-matched speech)
 * **Near Rhymes:** dreamer, steamer, streamer, redeemer
 
 ### synonyms
