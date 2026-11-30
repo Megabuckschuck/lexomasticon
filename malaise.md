@@ -32,8 +32,8 @@ Borrowed in the mid-eighteenth century (circa 1768) directly from French *malais
 
 ### lexical family
 * **Root**: Old French *mal* ("bad, ill") + *aise* ("ease, comfort")
-* **Family Group**: [[Malaise]] • [[Malady]] • [[Ease]] • [[Unease]]
-* **Related Entries**: [[Vitality]] • [[Vigour]] • [[Fatigue]] • [[Listlessness]] • [[Malaise]] • [[Languor]] • [[Ennui]] • [[Prostration]]
+* **Family Group**: [[malaise]] • [malady]] • [[ease]] • [[lnease]]
+* **Related Entries**: [[vitality]] • [[vigour]] • [[fatigue]] • [[listlessness]] • [[malaise]] • [[languor]] • [[ennui]] • [[prostration]]
 * **Family Theme**: Diffuse Unease • Prodromal Discomfort • Cultural Stagnation • Depleted Vitality
 
 ### rhyming words
