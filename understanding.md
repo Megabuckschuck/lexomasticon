@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: understanding
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## understanding
 
 *understanding (noun) • /ˌʌndəˈstændɪŋ/ • 13 Letters • Comprehension Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Middle English from Old English *understandan*, from *under-* (among
 
 ### ### lexical family
 * **Root**: Old English *understandan* (to stand directly among components, parse relations, master context)
-* **Related Entries**: [[Comprehension]] • [[Perception]] • [[Cognition]] • [[Grasp]] • [[Insight]] • [[Assimilation]]
+* **Related Entries**: [[comprehension]] • [[perception]] • [[cognition]] • [[grasp]] • [[insight]] • [[assimilation]]
 * **Family Theme**: Field Mapping • Ambiguity Resolution • Conceptual Grounding • Full Operational Clarity
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • ymmärrys
 </details>
 
 ### ### lexomasticon continuum
-(1) Confusion → (2) Ignorance → (4) Perception → **(8) Understanding** → (9) Comprehension → (11) Insight → (12) Absolute
+(1) confusion → (2) ignorance → (4) perception → **(8) understanding** → (9) comprehension → (11) insight → (12) absolute
 
 ### ### discovery value
 Understanding captures the structural evolutionary triumph of ambiguity resolution. While unparsed, drifting variables introduce system confusion that stalls compilation pipelines, direct contextual mapping guarantees absolute clarity across parallel data streams.
