@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: malaise
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## malaise
 
 *malaise (noun) • /məˈleɪz/* • **7 Letters • Medical, Psychological & Cultural Noun • Lexomasticon Continuum Seed: Diffuse Unease & Systemic Lethargy**
@@ -94,7 +85,7 @@ Finnish • pahoinvointi / lamaannus
 </details>
 
 ### lexomasticon continuum
-(1) Radiant-Vitality → (2) Vigour → (3) Briskness → (4) Mild-Fatigue → (5) Weariness → (6) Listlessness → **(7) Malaise** → (8) Languor → (9) Ennui → (10) Torpor → (11) Exhaustion → (12) Prostration → (13) Debility → (14) Collapse → (15) Terminal-Exhaustion
+(1) radiant-vitality → (2) vigour → (3) briskness → (4) mild-fatigue → (5) weariness → (6) listlessness → **(7) malaise** → (8) languor → (9) ennui → (10) torpor → (11) exhaustion → (12) prostration → (13) debility → (14) collapse → (15) terminal-exhaustion
 
 ### discovery value
 Malaise names the quiet fog before the storm. Literally meaning "bad ease" in French, *malaise* captures that elusive state—whether inside a human body or an entire civilisation—where nothing has sharply broken yet, but the effortless spark of energy has slipped out of gear.
