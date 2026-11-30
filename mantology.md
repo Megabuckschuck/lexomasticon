@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: mantology
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-19
----
-
 ## mantology
 
 *mantology (noun) • /mænˈtɒlədʒi/ • **9 Letters • Conceptual & Taxonomic Noun • Lexomasticon Continuum Seed***
