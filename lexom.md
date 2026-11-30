@@ -3,11 +3,11 @@
 noun · /ˈlɛk.sɒm/ · 5 letters · Coinage / Lexicographical-Architectural · Continuum Seed
 
 ### etymology
-Coined as the atomic structural unit of the *Lexomasticon* corpus, blending Ancient Greek *léxis* ("word, speech, phrase, diction", derived from *légein* "to gather, choose, speak, recount", root *leg-* "to collect, speak") + *-om* / *-ome* (productive scientific and structural suffix from Greek *-ōma*, denoting a complete functional unit, totality, or system, parallel to *genome*, *biome*, *morpheme*, and *lexeme*). Designates a single, self-contained, multidimensional lexical seed unit—binding etymology, multi-register definitions, acoustics, semantic continuums, and cross-linguistic resonance into one living node.
+Coined as the atomic structural unit of the *lexomasticon* corpus, blending Ancient Greek *léxis* ("word, speech, phrase, diction", derived from *légein* "to gather, choose, speak, recount", root *leg-* "to collect, speak") + *-om* / *-ome* (productive scientific and structural suffix from Greek *-ōma*, denoting a complete functional unit, totality, or system, parallel to *genome*, *biome*, *morpheme*, and *lexeme*). Designates a single, self-contained, multidimensional lexical seed unit—binding etymology, multi-register definitions, acoustics, semantic continuums, and cross-linguistic resonance into one living node.
 
 ### definitions
 * **Elementary Definition:** A single, complete, richly structured word-entry or lexical seed within the *Lexomasticon* knowledge architecture.
-* **Standard Definition:** (Lexomasticon Taxonomy) The fundamental, self-contained lexical unit or seed entry comprising etymological lineage, multi-tier definitions, phonological metadata, continuum placement, and cross-lingual mappings.
+* **Standard Definition:** (lexomasticon Taxonomy) The fundamental, self-contained lexical unit or seed entry comprising etymological lineage, multi-tier definitions, phonological metadata, continuum placement, and cross-lingual mappings.
 * **Advanced Definition:** An atomic semantic-morphological node engineered to function simultaneously as a human-readable lexicographical monograph and a machine-parseable graph entity within an interconnected continuum of meaning.
 * **Lexomasticon Definition:** The single faceted crystal inside the lattice—holding root, sound, definition, and continuum-place within one luminous lexical seed.
 
@@ -34,7 +34,7 @@ Coined as the atomic structural unit of the *Lexomasticon* corpus, blending Anci
 * **Near Rhymes:** blossom, possum, awesome, fathom, atom
 
 ### synonyms
-lexical seed, Lexomasticon entry, semantic node, word-monograph, structured lexeme
+lexical seed, lexomasticon entry, semantic node, word-monograph, structured lexeme
 
 ### antonyms
 unindexed fragment, bare headword, orphan stub, chaotic jumble, noise
