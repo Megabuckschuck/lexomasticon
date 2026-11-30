@@ -1,0 +1,29 @@
+{
+  "id": "r4f663b3bec1698c3c990caf1ff1743e4",
+  "slug": "kanawa-tsugi",
+  "title": "kanawa-tsugi",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "kigumi, tsugite, shiguchi, miyadaiku, komisen, mortise-and-tenon, scarf-joint, joinery, carpentry, dovetail, unjoined-timber-butt, nailed-overlap, plain-halving-scarf, wedged-mortise-tenon, triple-axis-kigumi, seismic-pagoda-core, seamless-monolith"
+    }
+  ]
+}

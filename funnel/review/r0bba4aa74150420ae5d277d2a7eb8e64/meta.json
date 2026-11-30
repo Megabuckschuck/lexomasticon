@@ -1,0 +1,29 @@
+{
+  "id": "r0bba4aa74150420ae5d277d2a7eb8e64",
+  "slug": "meroë",
+  "title": "Meroë",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 123,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "meroitics, kushite, nubian, kush, kandake, simple-stone-cairn, earthen-tumulus, great-pyramid-of-giza, cosmic-mount-meru"
+    }
+  ]
+}

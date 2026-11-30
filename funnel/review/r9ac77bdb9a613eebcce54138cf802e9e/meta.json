@@ -1,0 +1,29 @@
+{
+  "id": "r9ac77bdb9a613eebcce54138cf802e9e",
+  "slug": "wont",
+  "title": "wont",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 31,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wonted, unwonted, wean, winsome, habit, custom, accustomed, praxis, routine, ethos, unprecedented-novelty, unwonted-departure, tentative-experiment, established-custom, ingrained-second-nature, immemorial-tradition, immutable-law"
+    }
+  ]
+}

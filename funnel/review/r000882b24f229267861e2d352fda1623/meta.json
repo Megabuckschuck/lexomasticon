@@ -1,0 +1,34 @@
+{
+  "id": "r000882b24f229267861e2d352fda1623",
+  "slug": "bare-thrum",
+  "title": "bare thrum",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 108,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "thrum, thrums, thrummed, terminus, warp, remnant, fringe, handloom, selvedge, complete-annihilation, exiguous-scrap, unbleached-linen-skein, quill-wheel-bobbin, woven-broadcloth, embroidered-brocade, imperial-tapestry"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "artifact → artefact"
+    }
+  ]
+}

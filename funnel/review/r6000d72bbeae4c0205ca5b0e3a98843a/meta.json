@@ -1,0 +1,29 @@
+{
+  "id": "r6000d72bbeae4c0205ca5b0e3a98843a",
+  "slug": "bellytimber",
+  "title": "bellytimber",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "belly, timber, sustenance, provisions, grub, fare, adams-ale, hollow-famine, exiguous-crust, plain-hardtack, hearty-victuals, savoury-ragout, walima-feast, cornucopian-foison"
+    }
+  ]
+}

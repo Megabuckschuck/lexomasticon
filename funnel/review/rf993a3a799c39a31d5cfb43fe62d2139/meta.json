@@ -1,0 +1,29 @@
+{
+  "id": "rf993a3a799c39a31d5cfb43fe62d2139",
+  "slug": "baarle",
+  "title": "Baarle",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 36,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "baarle-hertog, baarle-nassau, enclave, exclave, border, sovereignty, contiguous-island-nation, natural-river-frontier, simple-peninsular-border, coastal-exclave, nested-counter-enclave, tripoint-confluence, fractal-archipelago"
+    }
+  ]
+}

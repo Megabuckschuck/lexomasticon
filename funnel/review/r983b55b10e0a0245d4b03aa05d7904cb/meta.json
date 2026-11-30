@@ -1,0 +1,39 @@
+{
+  "id": "r983b55b10e0a0245d4b03aa05d7904cb",
+  "slug": "twin-prime-conjecture",
+  "title": "twin prime conjecture",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 116,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "twin-primes, prime-number, polignacs-conjecture, bruns-constant, number-theory, goldbach-euler-theorem, levent-alpoge, sieve-theory, euclids-infinitude-of-primes, bruns-twin-prime-constant, zhang-70-million-prime-gap, maynard-polymath-246-gap, polignacs-general-conjecture, hardy-littlewood-prime-tuples, riemann-hypothesis-synthesis"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "factorization → factorisation"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r202cac4cb93503e0419a0977e66ce7f0"
+    }
+  ]
+}

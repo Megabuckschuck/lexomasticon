@@ -1,0 +1,29 @@
+{
+  "id": "r11973798d0eb7fc958420dd2cd387cec",
+  "slug": "choplogic",
+  "title": "choplogic",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "chop-logic, chop-logical, logical, sophistry, quibbling, hair-splitting, cavillation, pedantry, blatant-non-sequitur, pettifogging-quibble, pedantic-nitpick, dialectical-distinction, sound-syllogism, rigorous-logic, lucid-wisdom"
+    }
+  ]
+}

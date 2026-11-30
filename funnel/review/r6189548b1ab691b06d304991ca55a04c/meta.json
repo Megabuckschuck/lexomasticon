@@ -1,0 +1,29 @@
+{
+  "id": "r6189548b1ab691b06d304991ca55a04c",
+  "slug": "canorous",
+  "title": "canorous",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 41,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "canorously, canorousness, chant, cantata, incantation, accent, melodious, resonant, sonorous, euphonious, mellifluous, dulcet, grating-cacophony, rasping-stridor, plain-spoken-tone, sonorous-resonance, mellifluous-cadence, symphonic-harmony, music-of-the-spheres"
+    }
+  ]
+}

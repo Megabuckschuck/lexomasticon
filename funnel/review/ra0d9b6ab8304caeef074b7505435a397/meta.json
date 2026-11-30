@@ -1,0 +1,29 @@
+{
+  "id": "ra0d9b6ab8304caeef074b7505435a397",
+  "slug": "acedia",
+  "title": "acedia",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 37,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "accidie, acedious, sloth, apathy, ennui, listlessness, torpor, melancholia, catatonic-nihilism, listless-ennui, sober-equanimity, attentive-solicitude, ardent-diligence, passionate-devotion, incandescent-zeal"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rfc3566b059b548a721fc34002ecacbf5",
+  "slug": "salus-populi-suprema-lex",
+  "title": "salus populi suprema lex",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 4,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "salutary, salutation, public, popular, supreme, supremacy, legal, common-good, public-welfare, commonwealth, social-contract, tyrannical-caprice, dynastic-self-interest, formalistic-legalism, constitutional-stewardship, commonwealth-solidarity, enlightened-justice, ideal-polis"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "ra443138e846923698cd47e78830364e8"
+    }
+  ]
+}

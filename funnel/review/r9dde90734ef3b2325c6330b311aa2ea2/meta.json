@@ -1,0 +1,29 @@
+{
+  "id": "r9dde90734ef3b2325c6330b311aa2ea2",
+  "slug": "manlily",
+  "title": "manlily",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 102,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "manly, manliness, unmanly, man, mankind, courageously, bravely, resolutely, fortitude, valour, virtus, craven-capitulation, timorous-flinching, hesitant-compliance, gallant-resolution, heroic-fortitude, spartan-valour, undaunted-immortality"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rc83945d981982123862874d4b82cb95b",
+  "slug": "ecdysis",
+  "title": "ecdysis",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 42,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ecdyses, ecdysial, ecdysone, ecdysozoa, moulting, sloughing, metamorphosis, exoskeleton, cuticle, renewal, rigid-calcification, tightening-carapace, apolysis-separation, soft-shell-expansion, chitinous-rehardening, winged-imago-emergence, complete-metamorphosis"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r8671d5c42ab83328fa52220266e38089"
+    }
+  ]
+}

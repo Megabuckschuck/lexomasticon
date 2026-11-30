@@ -1,0 +1,34 @@
+{
+  "id": "r344a503ec3ddca23c28d3dccdb38be51",
+  "slug": "victuals",
+  "title": "victuals",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 61,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "victual, victualled, victualling, victualler, vittles, vital, vivid, provisions, rations, sustenance, fare, comestibles, empty-larder, exiguous-crust, trail-rations, hearty-larder, walima-banquet, harvest-foison, ambrosial-feast"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r01761fa868309ead37effb1ee005374b"
+    }
+  ]
+}

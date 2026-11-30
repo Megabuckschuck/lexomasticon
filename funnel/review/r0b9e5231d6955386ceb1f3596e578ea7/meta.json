@@ -1,0 +1,29 @@
+{
+  "id": "r0b9e5231d6955386ceb1f3596e578ea7",
+  "slug": "bedswerver",
+  "title": "bedswerver",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 81,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bedswervers, bed-swerver, bed, swerve, adulterer, philanderer, unfaithful, covenant, fidelity, unwavering-conjugal-fidelity, steadfast-devotion, fleeting-temptation, habitual-philanderer, serial-betrayer, brazen-bigamist, total-oath-breaking"
+    }
+  ]
+}

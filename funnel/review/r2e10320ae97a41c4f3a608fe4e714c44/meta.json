@@ -1,0 +1,34 @@
+{
+  "id": "r2e10320ae97a41c4f3a608fe4e714c44",
+  "slug": "foison",
+  "title": "foison",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 66,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "foisons, foisonless, fusion, effusion, profuse, infuse, abundance, plenty, bounty, cornucopia, harvest, famine-dearth, exiguous-pittance, modest-sufficiency, cornucopian-plenty, overflowing-superabundance, golden-age-fecundity, inexhaustible-plenitude"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r44166c8fb914fc2784e8e5c72d319ec7"
+    }
+  ]
+}

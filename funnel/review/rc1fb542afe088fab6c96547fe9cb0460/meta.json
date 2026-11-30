@@ -1,0 +1,29 @@
+{
+  "id": "rc1fb542afe088fab6c96547fe9cb0460",
+  "slug": "dight",
+  "title": "dight",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 24,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dighted, dighting, bedight, ditty, dictate, adorn, array, apparel, accoutre, yare, garnish, stark-naked-bareness, rough-homespun, plain-attire, richly-caparisoned, ceremonial-regalia, imperial-panoply, transfigured-splendour"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r3e239a09f470d30e6b9ff88a3cd7bb70",
+  "slug": "captions",
+  "title": "captions",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "caption, captioned, captioning, capture, captive, accept, capable, subtitles, legend, epigraph, paratext, rubric, annotation, unlabelled-canvas, bare-serial-number, short-tag, explanatory-legend, scholarly-annotation, critical-commentary, comprehensive-monograph"
+    }
+  ]
+}

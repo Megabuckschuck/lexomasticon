@@ -1,0 +1,34 @@
+{
+  "id": "r62877d8b5ee7a4f2e3a11718d130053e",
+  "slug": "cabinda",
+  "title": "Cabinda",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 63,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cabindan, exclave, enclave, corridor, landlocked-heartland, contiguous-coastline, peninsular-salient, maritime-exclave, nested-enclave-baarle, sovereign-archipelago, isolated-oceanic-island"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r8530c744e12dae6e89bce49ac71c5f76"
+    }
+  ]
+}

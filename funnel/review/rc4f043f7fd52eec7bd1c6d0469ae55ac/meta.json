@@ -1,0 +1,29 @@
+{
+  "id": "rc4f043f7fd52eec7bd1c6d0469ae55ac",
+  "slug": "rare-consonant-clusters",
+  "title": "rare consonant clusters",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 136,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "consonant-clusters, phonotactics, digraph, trigraph, blend, tmesis, puggry, pterodactyl, lipogram, logology, open-vowel-hiatus, single-consonant-onset, common-germanic-blend-str, minimal-membership-rare-blend, silent-greek-onset-pt-bd-tm, holoalphabetic-logological-canon"
+    }
+  ]
+}

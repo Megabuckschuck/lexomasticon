@@ -1,0 +1,29 @@
+{
+  "id": "r8a47d5304773f8d4f1e357df5d06cd0b",
+  "slug": "monks-mound",
+  "title": "Monks Mound",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 126,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cahokia, cahokia-mounds, tumulus, earthwork, simple-burial-barrow, conical-woodland-mound, cosmic-mount-meru"
+    }
+  ]
+}

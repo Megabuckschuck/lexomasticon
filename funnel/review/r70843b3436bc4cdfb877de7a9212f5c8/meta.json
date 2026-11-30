@@ -1,0 +1,29 @@
+{
+  "id": "r70843b3436bc4cdfb877de7a9212f5c8",
+  "slug": "apocryphate",
+  "title": "apocryphate",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 91,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "apocrypha, apocryphal, crypt, cryptic, encrypt, impostor, charlatan, spurious, counterfeit, pretender, brazen-con-artist, forged-charlatan, unverified-claimant, aspiring-gentleman, verified-patrician, paragon-of-honour, canonical-exemplar"
+    }
+  ]
+}

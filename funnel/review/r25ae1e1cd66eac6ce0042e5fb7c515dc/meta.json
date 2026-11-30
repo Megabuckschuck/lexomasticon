@@ -1,0 +1,34 @@
+{
+  "id": "r25ae1e1cd66eac6ce0042e5fb7c515dc",
+  "slug": "cape-agulhas",
+  "title": "Cape Agulhas",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 76,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "agulhas, agulhas-current, cape, headland, confluence, meridian, declination, continental-interior-heartland, sheltered-estuary, cape-of-good-hope, oceanic-convergence-zone, roaring-forties-passage, sub-antarctic-convergence, polar-terminus"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "organization → organisation"
+    }
+  ]
+}

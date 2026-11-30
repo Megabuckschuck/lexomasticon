@@ -1,0 +1,34 @@
+{
+  "id": "r8afcf71f2d7bc60849f6905309f47b74",
+  "slug": "welkin",
+  "title": "welkin",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 55,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "welkins, firmament, heavens, sky, empyrean, ether, subterranean-abyss, terrestrial-ground, low-cloud-canopy, stratospheric-azure, celestial-firmament, sidereal-empyrean, infinite-cosmos"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r5649b40da27cfe8cf35e8e677bac50e0"
+    }
+  ]
+}

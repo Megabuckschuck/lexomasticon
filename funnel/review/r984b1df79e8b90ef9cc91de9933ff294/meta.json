@@ -1,0 +1,29 @@
+{
+  "id": "r984b1df79e8b90ef9cc91de9933ff294",
+  "slug": "tomb-of-the-general",
+  "title": "Tomb of the General",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 129,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "meroe, janggun-chong, goguryeo, koguryo, granite, mausoleum, kofun-keyhole-tumulus, giza-style-stone-cairn, cosmic-mount-meru"
+    }
+  ]
+}

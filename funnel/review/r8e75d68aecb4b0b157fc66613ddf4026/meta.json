@@ -1,0 +1,29 @@
+{
+  "id": "r8e75d68aecb4b0b157fc66613ddf4026",
+  "slug": "kazungula",
+  "title": "Kazungula",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "kazungula-bridge, zambezi, quadripoint, tripoint, confluence, border, isolated-atoll, bilateral-border-line, tripoint-junction, near-quadripoint-confluence, multinational-corridor, continental-nexus, global-crossroads"
+    }
+  ]
+}

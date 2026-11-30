@@ -1,0 +1,29 @@
+{
+  "id": "re10c4961ee5a99b73d2d4e981d2e5db8",
+  "slug": "potrero",
+  "title": "potrero",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 88,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "potreros, pullet, pasture, paddock, mesa, corral, meadow, arid-salt-desert, exposed-open-steppe, fenced-timber-corral, lush-leasow-meadow, sheltered-alpine-valley, arcadian-pastoral-basin, edenic-sanctuary"
+    }
+  ]
+}

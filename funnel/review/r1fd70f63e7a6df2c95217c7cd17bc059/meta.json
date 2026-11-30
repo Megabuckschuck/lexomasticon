@@ -23,7 +23,7 @@
     {
       "code": "linkWithoutEntry",
       "blocking": false,
-      "detail": "zero-sum, positive-sum-game, negative-sum-game, game-theory, minimax, chess, economics, arbitrage, catastrophic-negative-sum-attrition, mutually-costly-price-war, pure-luck-coin-toss-transfer, poker-table-chip-redistribution, minimax-chess-endgame-duel, prisoners-dilemma-trust-test, pareto-optimal-bargaining, positive-sum-comparative-advantage-trade, abundant-synergistic-commonwealth"
+      "detail": "zero-sum, positive-sum-game, negative-sum-game, game-theory, minimax, chess, economics, catastrophic-negative-sum-attrition, mutually-costly-price-war, pure-luck-coin-toss-transfer, poker-table-chip-redistribution, minimax-chess-endgame-duel, prisoners-dilemma-trust-test, pareto-optimal-bargaining, positive-sum-comparative-advantage-trade, abundant-synergistic-commonwealth"
     },
     {
       "code": "americanSpelling",

@@ -1,0 +1,34 @@
+{
+  "id": "rbf4934918ef252b6ec18597f94510f14",
+  "slug": "humbugger",
+  "title": "humbugger",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 120,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "humbuggers, humbug, humbugged, humbugging, humbuggery, hoaxer, charlatan, quack, impostor, rigorous-debunker, candid-plain-dealer, harmless-tall-tale-teller, patent-medicine-quack, grand-hoax-impresario, brazen-charlatan, monumental-fraud"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r20ef9056ba7ef10c7d73ff7fb6ce14f9"
+    }
+  ]
+}

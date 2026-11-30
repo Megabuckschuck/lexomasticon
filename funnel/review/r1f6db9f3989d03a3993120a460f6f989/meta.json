@@ -1,0 +1,29 @@
+{
+  "id": "r1f6db9f3989d03a3993120a460f6f989",
+  "slug": "ludification",
+  "title": "ludification",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 92,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ludic, ludicrous, delude, delusion, illusion, prelude, allude, mockery, jest, hoax, play, austere-solemnity, earnest-discourse, gentle-banter, elaborate-hoax, cutting-derision, malicious-delusion, total-deceptive-illusion"
+    }
+  ]
+}

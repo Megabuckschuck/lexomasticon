@@ -1,0 +1,34 @@
+{
+  "id": "r136b2fa39977346b20be5d4f7643873a",
+  "slug": "tidal-disruption-event",
+  "title": "tidal disruption event",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 142,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tde, spaghettification, hills-radius, accretion-disk, black-hole, astrophysics, singularity, supernova, quasar, stable-circular-stellar-orbit, gentle-roche-lobe-overflow, grazing-partial-tidal-stripping, relativistic-jet-outburst, core-collapse-supernova, binary-black-hole-merger, cosmic-big-bang-singularity"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "percent → per cent"
+    }
+  ]
+}

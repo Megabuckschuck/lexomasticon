@@ -1,0 +1,34 @@
+{
+  "id": "r3bb55708e0dd3ba29bbc802159f4c15d",
+  "slug": "obnubilate",
+  "title": "obnubilate",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 34,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "obnubilate"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "obnubilated, obnubilating, obnubilation, nebula, nebulous, nuance, obscure, befog, cloud, obfuscate, dim, overcast, crystalline-lucidity, sunlit-transparency, light-haze, dense-obfuscation, stygian-gloom, total-eclipse, impenetrable-void"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rb695bf82ecad8cdecf7d57d53515518f",
+  "slug": "ragout",
+  "title": "ragout",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 72,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ragouts, ragouted, ragouting, ragu, gusto, disgust, stew, braise, casserole, fricassée, savoury, plain-water-gruel, thin-broth, simple-pot-roast, rich-daube-braise, truffled-fricassée, royal-banquet-piece, ambrosial-feast"
+    }
+  ]
+}

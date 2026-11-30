@@ -1,0 +1,29 @@
+{
+  "id": "r1ff486bc415f7e4b84fa1293e96b975b",
+  "slug": "sybarite",
+  "title": "sybarite",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 75,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sybarites, sybaritic, sybaritical, sybaritism, hedonist, voluptuary, epicure, sensualist, luxuriant, ascetic, stylite-ascetic, austere-spartan, temperate-epicurean, opulent-voluptuary, decadent-luxurist, sardanapalian-excess, insatiable-debauchery"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r0333a59e59b2173f14cab94096a5f615",
+  "slug": "hornussen",
+  "title": "hornussen",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 86,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hornusser, nouss, schindel, hornet, folk-sport, ballistics, bucolic, alpine, meadow, solitary-coin-toss, village-skittles, shinny-and-hurling, cricket-and-baseball, highland-games-gathering, olympic-decathlon, panhellenic-festival"
+    }
+  ]
+}

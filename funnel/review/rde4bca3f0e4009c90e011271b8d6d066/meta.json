@@ -1,0 +1,29 @@
+{
+  "id": "rde4bca3f0e4009c90e011271b8d6d066",
+  "slug": "stoutherie",
+  "title": "stoutherie",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 98,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "stouth, stouthrief, steal, stealth, stealthy, theft, larceny, plunder, booty, contraband, reiver, sacred-trusteeship, lawful-proprietorship, disputed-chattel, highway-brigandage, systematic-pillage, kleptocratic-plunder, total-spoliation"
+    }
+  ]
+}

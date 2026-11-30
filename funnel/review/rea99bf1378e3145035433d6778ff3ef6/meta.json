@@ -1,0 +1,29 @@
+{
+  "id": "rea99bf1378e3145035433d6778ff3ef6",
+  "slug": "leasow",
+  "title": "leasow",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 25,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "leasows, lea, leasowe, meadow, pasture, paddock, sward, glade, barren-salt-pan, stony-heath, rough-scrub-paddock, lush-water-meadow, arcadian-glade, elysian-fields, edenic-garden"
+    }
+  ]
+}

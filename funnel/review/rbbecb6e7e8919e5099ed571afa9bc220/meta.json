@@ -1,0 +1,29 @@
+{
+  "id": "rbbecb6e7e8919e5099ed571afa9bc220",
+  "slug": "graveolent",
+  "title": "graveolent",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 103,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "graveolence, redolent, odour, olfactory, gravity, rank, fetid, pungent, noisome, malodorous, ambrosial-fragrance, balmy-redolence, earthy-musk, rank-effluvium, fetid-miasma, noisome-putrefaction, pestilential-stench"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rb247a32c06e519ee56e313aff9de7c77",
+  "slug": "brophilia",
+  "title": "brophilia",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bro, philia, philosophy, philanthropy, camaraderie, mateship, fraternity, brotherhood, affinity, atomised-solitude, casual-acquaintance, team-collegiality, australian-mateship, sworn-brotherhood, aristotelian-philia, universal-fraternity"
+    }
+  ]
+}

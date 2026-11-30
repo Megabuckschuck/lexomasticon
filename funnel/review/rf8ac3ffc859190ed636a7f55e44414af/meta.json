@@ -1,0 +1,39 @@
+{
+  "id": "rf8ac3ffc859190ed636a7f55e44414af",
+  "slug": "banalise",
+  "title": "banalise",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 44,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "banalised, banalising, banalisation, banal, ban, trivialise, vulgarise, flatten, cliche, desacralise, cheapen, sublime-consecration, poetic-elevation, faithful-preservation, commercial-dilution, hackneyed-kitsch, desecrating-vulgarisation, total-nihilistic-erasure"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "banalize → banalise, trivialize → trivialise"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "rdf9804278edb64815be6b03b33c78e83"
+    }
+  ]
+}

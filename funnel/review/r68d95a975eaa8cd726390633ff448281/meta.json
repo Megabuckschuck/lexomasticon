@@ -1,0 +1,29 @@
+{
+  "id": "r68d95a975eaa8cd726390633ff448281",
+  "slug": "forsooth",
+  "title": "forsooth",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 106,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sooth, soothsayer, soothsay, soothfast, indeed, truly, verily, in-truth, brazen-falsehood, sarcastic-mockery, candid-affirmation, solemn-attestation, sworn-affidavit, apodictical-verity, eternal-truth"
+    }
+  ]
+}

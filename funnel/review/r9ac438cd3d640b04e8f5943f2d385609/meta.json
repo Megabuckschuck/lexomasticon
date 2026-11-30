@@ -1,0 +1,29 @@
+{
+  "id": "r9ac438cd3d640b04e8f5943f2d385609",
+  "slug": "caral",
+  "title": "Caral",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 124,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "meroe, caral-supe, norte-chico, quipu, shicra, nomadic-shell-midden, early-ceremonial-plaza, cosmic-mount-meru"
+    }
+  ]
+}

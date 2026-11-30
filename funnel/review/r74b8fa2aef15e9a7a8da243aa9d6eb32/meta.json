@@ -1,0 +1,29 @@
+{
+  "id": "r74b8fa2aef15e9a7a8da243aa9d6eb32",
+  "slug": "concupiscent",
+  "title": "concupiscent",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "concupiscence, cupid, cupidity, covet, covetous, lustful, ardent, desirous, libidinous, lascivious, ascetic-renunciation, chaste-continent, measured-affection, ardent-infatuation, libidinous-frenzy, insatiable-lust, all-consuming-obsession"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r4c8471570b33a795dbc19cf69aea9fa5",
+  "slug": "apodictical",
+  "title": "apodictical",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 84,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "apodictic, apodictically, apodicticity, paradigm, deictic, indicate, certain, demonstrative, irrefutable, necessary, baseless-conjecture, aporetic-perplexity, probable-inference, euclidean-theorem, tautological-necessity, axiomatic-bedrock, absolute-metaphysical-truth"
+    }
+  ]
+}

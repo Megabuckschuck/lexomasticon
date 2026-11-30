@@ -1,0 +1,29 @@
+{
+  "id": "rc72632a2876ab5803b46e54861de292d",
+  "slug": "katy-freeway",
+  "title": "Katy Freeway",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 141,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "interstate-10, freeway, induced-demand, corridor, infrastructure, urbanism, bottleneck, throughput, footworn-mountain-trail, two-lane-country-road, four-lane-interstate, multilevel-stack-interchange, transcontinental-corridor, planetary-logistics-grid, infinite-horizon-network"
+    }
+  ]
+}

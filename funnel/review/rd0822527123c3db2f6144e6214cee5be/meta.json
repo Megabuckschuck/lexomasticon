@@ -1,0 +1,29 @@
+{
+  "id": "rd0822527123c3db2f6144e6214cee5be",
+  "slug": "wight",
+  "title": "wight",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 30,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wights, aught, naught, not, whit, person, creature, mortal, spectre, fellow, being, absolute-naught, inanimate-stone, fleeting-shade, mortal-citizen, sovereign-agent, heroic-paragon, immortal-archetype"
+    }
+  ]
+}

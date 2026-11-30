@@ -1,0 +1,34 @@
+{
+  "id": "ra87051843821c449817c0844826bb1b9",
+  "slug": "cozener",
+  "title": "cozener",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 113,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cozeners, cozen, cozened, cozening, cozenage, cousin, cheater, swindler, trickster, charlatan, incorruptible-truth-teller, candid-steward, shrewd-bargainer, charlatan-mountebank, forged-impostor, brazen-embezzler, archetypal-deceiver"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r3d9c00161cbe143e7eb4455d1f2df577"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r0e777b03931263430726c62691ac42fb",
+  "slug": "obstreperous",
+  "title": "obstreperous",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 104,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "obstreperously, obstreperousness, strepitous, streperous, clamorous, unruly, boisterous, vociferous, turbulent, rowdy, monastic-silence, placid-compliance, spirited-murmur, vociferous-tumult, riotous-uproar, pandemonium, deafening-anarchy"
+    }
+  ]
+}

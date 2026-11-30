@@ -1,0 +1,34 @@
+{
+  "id": "r1912c727f8bb9f946547125cba5f2879",
+  "slug": "calumet",
+  "title": "calumet",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 67,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "calumets, chalumeau, calamus, peace-pipe, covenant, treaty, catlinite, diplomacy, council, open-warfare, hostile-standoff, tentative-truce, solemn-treaty, fraternal-alliance, sacred-concord, perpetual-peace"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r03cc6f837383a33f19d958b857562c46"
+    }
+  ]
+}

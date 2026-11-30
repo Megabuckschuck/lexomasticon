@@ -1,0 +1,29 @@
+{
+  "id": "r738f6495cb0da7b5c84c8f6f2a994277",
+  "slug": "disple",
+  "title": "disple",
+  "source": "funnel/inbox/Funnel-Inbox 2.md",
+  "piece": 101,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "displed, displing, disples, disciple, discipline, disciplinary, chasten, correct, penance, castigate, spoiled-overindulgence, lax-permissiveness, gentle-admonition, strict-monastic-rule, rigorous-ascetic-penance, severe-castigation, unrelenting-mortification"
+    }
+  ]
+}
