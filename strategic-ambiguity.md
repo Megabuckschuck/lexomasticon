@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: strategic-ambiguity
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## strategic-ambiguity
 
 *strategic-ambiguity (noun) • /strəˈtiːdʒɪk ˌæmbɪˈɡjuːɪti/ • 18 Letters • Manoeuvre Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ An analytical compound term: *strategic* via Greek *strategia* (generalship, mil
 
 ### ### lexical family
 * **Root**: Greek *strategia* + Latin *ambigere* (intentional multi-vector command, structured wandering, open boundary handling)
-* **Related Entries**: [[Latitude]] • [[Flexibility]] • [[Discretion]] • [[Evasion]] • [[Nuance]] • [[Indirection]]
+* **Related Entries**: [[latitude]] • [[flexibility]] • [[discretion]] • [[evasion]] • [[nuance]] • [[indirection]]
 * **Family Theme**: Option Preservation • Multi-Vector Positioning • Boundary Flexibility • Tactical Manoeuvre
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • strateginen epämääräisyys
 </details>
 
 ### ### lexomasticon continuum
-(1) Specification → (2) Disclosure → (4) Directness → **(8) Strategic-Ambiguity** → (9) Tactical-Obscurity → (11) Evasion → (15) Chaos
+(1) specification → (2) disclosure → (4) directness → **(8) strategic-ambiguity** → (9) ractical-obscurity → (11) evasion → (15) chaos
 
 ### ### discovery value
 Strategic-Ambiguity captures the structural evolutionary triumph of option preservation. While rigid, single-track commitments invite instant adversarial tracking and block alternative system escape lines, flexible multi-vector architecture secures survival across uncertain territory fields.
