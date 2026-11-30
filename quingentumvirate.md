@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: quingentumvirate
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## quingentumvirate
 
 *quingentumvirate (noun) • /ˌkwɪndʒɛnˈtʌmvɪrət/ • 17 Letters • Governance Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived from Latin *quingenti* (five hundred) + *vir* (man, official, structural
 
 ### ### lexical family
 * **Root**: Latin *quingenti* + *vir* (five hundred unified authorities, flat distributed governance scaffold)
-* **Related Entries**: [[Triumvirate]] • [[Decemvirate]] • [[Oligarchy]] • [[Consensus]] • [[Council]] • [[Federation]]
+* **Related Entries**: [[triumvirate]] • [[decemvirate]] • [[oligarchy]] • [[consensus]] • [[council]] • [[federation]]
 * **Family Theme**: Distributed Authority • Multi-Nodal Governance • Flat Cluster Structure • Scaled Execution Ring
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • viidensadan neuvosto
 </details>
 
 ### ### lexomasticon continuum
-(1) Singularity → (2) Triumvirate → (4) Decemvirate → **(8) Quingentumvirate** → (9) Assembly → (11) Federation → (15) Global-Matrix
+(1) singularity → (2) triumvirate → (4) decemvirate → **(8) quingentumvirate** → (9) assembly → (11) federation → (15) global-matrix
 
 ### ### discovery value
 Quingentumvirate captures the structural evolutionary triumph of flat, multi-nodal consensus. While single-point authorities trigger systemic corruption or crash under direct assault vectors, five hundred parallel verification keys distribute the operational load seamlessly.
