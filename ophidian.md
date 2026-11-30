@@ -24,7 +24,7 @@ Derived in the early 19th century from Modern Latin *Ophidia* (the taxonomic sub
 
 ### lexical family
 * **Root:** Ancient Greek *ophis* (serpent, snake) → *ophidion* (little snake)
-* **Family Group:** [[ophiology]], [[ophiophagous]], [[ophite]], [[Ophiuchus]]
+* **Family Group:** [[ophiology]], [[ophiophagous]], [[ophite]], [[ophiuchus]]
 * **Related Entries:** [[serpentine]], [[reptilian]], [[sinuous]], [[viperine]], [[colubrine]]
 * **Family Theme:** Serpentine motion, herpetology, and mythic renewal.
 
