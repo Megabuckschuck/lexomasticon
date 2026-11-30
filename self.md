@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: self
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## self
 
 *self (noun) • /sɛlf/ • 4 Letters • Reflexive Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Middle English from Old English *self*, tracing back to Proto-German
 
 ### ### lexical family
 * **Root**: Proto-Germanic *selbaz* (own identity, reflexive boundary loop, isolated local context)
-* **Related Entries**: [[Identity]] • [[Ego]] • [[Subjectivity]] • [[Isolation]] • [[Autonomy]] • [[Individuation]]
+* **Related Entries**: [[identity]] • [[ego]] • [[subjectivity]] • [[isolation]] • [[autonomy]] • [[individuation]]
 * **Family Theme**: Reflexive Isolation • Local Boundary Bounding • Core Identity Mapping • Internal State Focus
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • itse
 </details>
 
 ### ### lexomasticon continuum
-(1) Mass → (2) Exterior → (4) Other → **(8) Self** → (9) Individuation → (11) Subjectivity → (12) Absolute
+(1) mass → (2) exterior → (4) other → **(8) self** → (9) individuation → (11) subjectivity → (12) absolute
 
 ### ### discovery value
 Self captures the structural evolutionary triumph of reflexive isolation. While unbound, open data structures break their settings under external context noise, hardcoded self-referential boundaries shield local computations to guarantee absolute identity preservation.
