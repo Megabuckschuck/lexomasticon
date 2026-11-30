@@ -32,7 +32,7 @@ Derived from Ancient Greek *manteia* (prophecy, divination, oracular power, from
 
 ### lexical family
 * **Root**: Greek *manteia* (divination, prophecy) + *-logia* (systematic study)
-* **Related Entries**: [[Divination]] • [[Augury]] • [[Vaticination]] • [[Oneiromancy]] • [[Chiromancy]] • [[Prognostication]]
+* **Related Entries**: [[divination]] • [[augury]] • [[vaticination]] • [[oneiromancy]] • [[chiromancy]] • [[prognostication]]
 * **Family Theme**: Divinatory Taxonomy • Predictive Sign Reading • Oracular Systems • Symbolic Forecasting
 
 ### rhyming words
