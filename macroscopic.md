@@ -32,8 +32,8 @@ Formed in the nineteenth century (circa 1860s) on the model of *microscopic*, co
 
 ### lexical family
 * **Root**: Greek *makros* ("large, great") + *skopein* ("to look at, observe")
-* **Family Group**: [[Macroscopic]] • [[Macroscopically]] • [[Macroscopy]] • [[Macrocosm]]
-* **Related Entries**: [[Subatomic]] • [[Molecular]] • [[Microscopic]] • [[Macroscopic]] • [[Architectural]] • [[Planetary]] • [[Cosmic]]
+* **Family Group**: [[macroscopic]] • [[macroscopically]] • [[macroscopy]] • [[macrocosm]]
+* **Related Entries**: [[subatomic]] • [[molecular]] • [[microscopic]] • [[macroscopic]] • [[architectural]] • [[planetary]] • [[cosmic]]
 * **Family Theme**: Naked-Eye Scale • Holistic Perspective • Classical Continuum • Spatial Resolution
 
 ### rhyming words
@@ -94,10 +94,10 @@ Finnish • makroskooppinen
 </details>
 
 ### lexomasticon continuum
-(1) Quantum-Subatomic → (2) Molecular → (4) Microscopic → **(7) Macroscopic** → (9) Landscape-Scale → (11) Planetary → (12) Galactic
+(1) quantum-subatomic → (2) molecular → (4) microscopic → **(7) macroscopic** → (9) landscape-scale → (11) planetary → (12) galactic
 
 ### discovery value
-Macroscopic defines the human home scale of reality. Sitting squarely between invisible quantum particles and distant galaxies, *macroscopic* is the domain of stones, trees, rivers, and architecture—where billions of tiny atoms lock together so smoothly that our own eyes and hands can grasp the world directly.
+macroscopic defines the human home scale of reality. Sitting squarely between invisible quantum particles and distant galaxies, *macroscopic* is the domain of stones, trees, rivers, and architecture—where billions of tiny atoms lock together so smoothly that our own eyes and hands can grasp the world directly.
 
 ---
 ### versioning
