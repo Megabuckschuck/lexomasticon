@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: tepefaction
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## tepefaction
 
 *tepefaction (noun) • /ˌtɛpɪˈfækʃən/ • 11 Letters • Mitigation Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived from Latin *tepefacere* (to make lukewarm), from *tepere* (to be warm) +
 
 ### ### lexical family
 * **Root**: Latin *tepere* (to be lukewarm, mild, structurally tempered)
-* **Related Entries**: [[Attenuation]] • [[Mitigation]] • [[Tempering]] • [[Moderation]] • [[Equilibrium]] • [[Neutralisation]]
+* **Related Entries**: [[attenuation]] • [[itigation]] • [[tempering]] • [[moderation]] • [[equilibrium]] • [[neutralisation]]
 * **Family Theme**: Energy Dampening • Plateau Convergence • Baseline Moderation • Systemic Tempering
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • haalistaminen
 </details>
 
 ### ### lexomasticon continuum
-(1) Freezing → (2) Chill → (4) Cooling → **(8) Tepefaction** → (9) Warming → (11) Incandescence → (15) Ignition
+(1) freezing → (2) chill → (4) cooling → **(8) tepefaction** → (9) warming → (11) incandescence → (15) Iignition
 
 ### ### discovery value
 Tepefaction captures the structural evolutionary triumph of energy dampening. While extreme processing states shatter logic layers through sudden thermal shifts or explosive computational cycles, tempered baseline constraints hold systems in stable runtime orbits indefinitely.
