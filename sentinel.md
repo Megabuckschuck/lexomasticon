@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: sentinel
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-05
----
-
 ## ## sentinel
 
 *sentinel (noun) • /ˈsɛntɪnəl/ • 8 Letters • Monitoring Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Middle French *sentinelle* from Old Italian *sentinella*, from *sent
 
 ### ### lexical family
 * **Root**: Latin *sentire* (to perceive, isolate mutations, feel structural shifts)
-* **Related Entries**: [[Guardian]] • [[Watcher]] • [[Telemetry]] • [[Alert]] • [[Perimeter]] • [[Interceptor]]
+* **Related Entries**: [[guardian]] • [[watcher]] • [[telemetry]] • [[alert]] • [[perimeter]] • [[interceptor]]
 * **Family Theme**: Vigilant Interception • Perimeter Integrity • Mutation Detection • Automated Protection
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • vartija
 </details>
 
 ### ### lexomasticon continuum
-(1) Vulnerability → (2) Leak → (4) Blindspot → **(8) Sentinel** → (9) Interceptor → (11) Shield → (12) Absolute
+(1) vulnerability → (2) leak → (4) blindspot → **(8) sentinel** → (9) interceptor → (11) shield → (12) absolute
 
 ### ### discovery value
 Sentinel captures the evolutionary triumph of active environmental preservation. While unmonitored architectures suffer silent corruption from rogue mutations, persistent observation loops secure perimeter integrity automatically.
