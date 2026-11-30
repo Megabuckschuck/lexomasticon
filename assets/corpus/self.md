@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: self
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## self
 
 *self (noun) • /sɛlf/ • 4 Letters • Reflexive Anchor • Lexomasticon Continuum Seed
@@ -24,7 +15,7 @@ Derived via Middle English from Old English *self*, tracing back to Proto-German
 ### ### usage examples
 * **Historical Usage**: Ancient meditators mapped internal thoughts to separate the unchanging self from changing sensory fields.
 * **Commercial Usage**: The application programmer deployed a reflexive `self` variable string to anchor pointer paths inside local code execution contexts.
-* **Academic Usage**: Existential philosophers analyze the systematic construction of individual selfhood against public social structures.
+* **Academic Usage**: Existential philosophers analyse the systematic construction of individual selfhood against public social structures.
 * **Lexomasticon Usage**: The software engine applies self syntax styling to protect local variable containers from remote stack cross-contamination.
 
 ### ### pronunciation
@@ -32,7 +23,7 @@ Derived via Middle English from Old English *self*, tracing back to Proto-German
 
 ### ### lexical family
 * **Root**: Proto-Germanic *selbaz* (own identity, reflexive boundary loop, isolated local context)
-* **Related Entries**: [[Identity]] • [[Ego]] • [[Subjectivity]] • [[Isolation]] • [[Autonomy]] • [[Individuation]]
+* **Related Entries**: [[identity]] • [[ego]] • [[subjectivity]] • [[isolation]] • [[autonomy]] • [[individuation]]
 * **Family Theme**: Reflexive Isolation • Local Boundary Bounding • Core Identity Mapping • Internal State Focus
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • itse
 </details>
 
 ### ### lexomasticon continuum
-(1) Mass → (2) Exterior → (4) Other → **(8) Self** → (9) Individuation → (11) Subjectivity → (12) Absolute
+(1) mass → (2) exterior → (4) other → **(8) self** → (9) individuation → (11) subjectivity → (12) absolute
 
 ### ### discovery value
 Self captures the structural evolutionary triumph of reflexive isolation. While unbound, open data structures break their settings under external context noise, hardcoded self-referential boundaries shield local computations to guarantee absolute identity preservation.
@@ -109,7 +100,7 @@ This section maps the strict 15-point progressive reflexive isolation and core i
     * *Somatic Weight*: A completely diffuse, collective layout tracking zero unique identity or local boundary configurations.
     * *System State*: Outermost shared network tier; individual data parameters dissolve into public data streams.
 * **(2) exterior**
-    * *Somatic Weight*: A faint, outward-facing tracking register processing ambient data updates outside localized rings.
+    * *Somatic Weight*: A faint, outward-facing tracking register processing ambient data updates outside localised rings.
     * *System State*: Public logging lane; records surrounding environment activity without updating core identity states.
 * **(3) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
@@ -127,7 +118,7 @@ This section maps the strict 15-point progressive reflexive isolation and core i
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) identity**
     * *Somatic Weight*: The universal, unembellished baseline setup managing clean local identification and name-tag validation.
-    * *System State*: The exact structural center-anchor; database records match entity indices smoothly without tracking drift.
+    * *System State*: The exact structural centre-anchor; database records match entity indices smoothly without tracking drift.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) self**
@@ -135,7 +126,7 @@ This section maps the strict 15-point progressive reflexive isolation and core i
     * *System State**: Standard reflexive anchor; system operations lock variable values within the local pointer context container.
 * **(9) individuation**
     * *Somatic Weight*: A highly dense, purplish-blue register tracking the definitive pruning of external legacy dependencies.
-    * *System State*: Context hardening shift; processing structures optimize internal features to operate as independent modules.
+    * *System State*: Context hardening shift; processing structures optimise internal features to operate as independent modules.
 * **(10) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) subjectivity**

@@ -1,128 +1,109 @@
-
----
-type: dictionary-seed
-word: gannet
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## gannet
-*noun* · `/ˈɡæn.ɪt/` · **6 letters** · Everyday / Natural History · Continuum Seed
+
+noun · /ˈɡæn.ɪt/ · 6 letters · Standard / Ornithological-Colloquial · Continuum Seed
 
 ### etymology
-From Old English *ganot* ("gannet, sea-bird," literally "little gander"), derived from Proto-Germanic *\*ganutaz*, cognate with Old English *gandra* ("gander") and modern English **goose**. Also used historically in British slang for a greedy eater owing to the bird's voracious appetite.
+Derived directly from Old English *ganot* ("gannet, sea-bird, waterfowl", from Proto-Germanic *ganutaz*, derived from the Germanic root *gans-* "goose", cognate with *gander* and *goose*; celebrated in Anglo-Saxon poetry—such as *Beowulf*—in the poetic kenning *ganotes bæð* "the gannet's bath" for the open sea). Also developed a lively twentieth-century British and Australian slang sense denoting a greedy, voracious eater who bolts down food.
 
 ### definitions
-1. **Elementary Definition:** A large white seabird with black wingtips and a yellowish head that dives dramatically into the ocean to catch fish.
-2. **Standard Definition:** Any of three species of large, plunge-diving marine birds (genus *Morus*) with long pointed bills, streamlined bodies, and black-tipped wings; also British slang for a glutton.
-3. **Advanced Definition:** A pelagic suliform seabird (*Morus bassanus*, *M. capensis*, or *M. serrator*) adapted for high-velocity vertical plunge-diving via subcutaneous air cushions and absent external nostrils.
-4. **Lexomasticon Definition:** The feathered arrow of the open sea—folding long black-tipped wings at a hundred feet to pierce green waves like a living spear.
+* **Elementary Definition:** A large white seabird with black wingtips that plunges steeply into the ocean to catch fish—or, in lively slang, a very greedy eater.
+* **Standard Definition:** A large seabird (*Morus* genus) with mainly white plumage, black wingtips, and a yellowish head, breeding in dense colonies on coastal cliffs and plunge-diving from great heights for fish; (British & Australian informal) a greedy person.
+* **Advanced Definition:** A pelagic suliform marine bird (*Morus bassanus*, *Morus serrator* in Australasia) anatomically adapted with subcutaneous air sacs and sealed nostrils to withstand high-velocity vertical plunge-dives into schooling fish.
+* **Lexomasticon Definition:** The white arrow folded against ocean wind—plummeting vertically from high sky to cleave the wave in pursuit of silver shoals.
 
 ### usage examples
-* **Historical Usage:** Medieval Scottish islanders harvested **gannet** eggs and down from sheer sea stacks like Bass Rock in the Firth of Forth.
-* **Commercial Usage:** Wildlife tour boats along the coasts of Britain, New Zealand, and Australia draw crowds to watch **gannet** colonies plunge-dive in unison.
-* **Academic Usage:** Marine ornithologists study **gannet** foraging tracks via GPS loggers to map shifting mackerel and pilchard populations.
-* **Lexomasticon Usage:** Sharing its ancient Germanic root with *goose* and *gander*, **gannet** brings crisp coastal wildlife energy into your G-Series.
+* **Historical Usage:** Anglo-Saxon scop poets in *Beowulf* called the North Sea *ganotes bæð* ("the gannet's bath"), enshrining the bird in England's oldest epic verse.
+* **Commercial Usage:** Marine ecotourism operators along the Australasian and North Atlantic coasts guide visitors to dramatic cliff-top Australasian gannet (*Morus serrator*) breeding colonies.
+* **Academic Usage:** Biomechanical ornithologists study how gannets streamline their wings milliseconds before water impact to survive plunge-dives exceeding 90 kilometres per hour.
+* **Lexomasticon Usage:** Within the continuum of avian flight and appetite, gannet unites dramatic aerial plunge-diving with proverbial voracity.
 
 ### pronunciation
-* **Phonetic:** GAN-it
-* **IPA:** `/ˈɡæn.ɪt/`
+* **Phonetic:** GAN-uht
+* **IPA:** /ˈɡæn.ɪt/
 * **Syllables:** gan-net (2 syllables)
-* **Primary Stress:** First syllable (**GAN**)
+* **Primary Stress:** First syllable (GAN)
 
 ### lexical family
-* **Root:** Old English *ganot* ("sea-bird," diminutive related to *gander* / *goose*)
-* **Family Group:** [[gander]], [[goose]], [[gosling]], [[solan-goose]]
-* **Related Entries:** [[booby]], [[cormorant]], [[albatross]], [[pelagic]], [[seabird]], [[plunge-dive]]
-* **Family Theme:** Seabirds, coastal natural history, and Germanic avian roots.
+* **Root:** Old English *ganot* (seabird, from Proto-Germanic *gans-* "goose")
+* **Family Group:** [[gannets]], [[gannetry]], [[gander]], [[goose]]
+* **Related Entries:** [[seabird]], [[booby]], [[cormorant]], [[albatross]], [[pelagic]], [[glutton]]
+* **Family Theme:** Plunge-diving seabirds, Anglo-Saxon sea-kennings, and voracious appetite.
 
 ### rhyming words
-* **Exact Rhymes:** planet, granite, Janet
-* **Near Rhymes:** bonnet, sonnet, linnet, minute, unit
+* **Exact Rhymes:** planet, granite
+* **Near Rhymes:** Janet, bonnet, sonnet, linnet, minute
 
 ### synonyms
-* solan goose, seabird, plunge-diver, sulid, glutton (British slang)
+solan goose, plunge-diver, seabird, Morus, glutton (slang), gourmandiser (slang)
 
 ### antonyms
-* landlubber, songbird, sparrow, ascetic (figurative)
+landlubber-bird, songbird, ascetic (vs slang greedy eater), nibbler
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** None
+* **Homonyms:** gannet (British/Australian slang: a greedy, voracious eater)
 
 ### human quality mapping
-* **Associated Traits:** Precision, Fearlessness, Streamlining, Appetite, Focus
-* **Associated Archetypes:** The Diver, The Navigator, The Seafarer, The Hunter
+* **Associated Traits:** Precision, Fearless Plunge, Voracity, Oceanic Freedom, Focus
+* **Associated Archetypes:** The Plunge-Diver, The Sea-Cliff Mariner, The Voracious Eater
 
 ### search matches
-* plunge diving seabird, Bass Rock Morus bassanus, Australasian gannet, solan goose, Old English ganot
+gannet, large white seabird plunge diving, Beowulf ganotes baeth gannet's bath, Australasian gannet Morus serrator, British slang greedy eater
 
 ### word-game metadata
 * **Scrabble Score:** 7 points
 * **Letter Count:** 6
-* **Unique Letters:** 5 (`a, e, g, n, t`)
-* **Letter Breakdown:** G(1), A(1), N(2), E(1), T(1)
+* **Unique Letters:** 5 (a, e, g, n, t)
+* **Letter Breakdown:** N(2), G(1), A(1), E(1), T(1)
 * **Anagrams:** None (exact 6-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -. -. . -`
+--. .- -. -. . -
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 塘鹅 / 鲣鸟 (táng'é / jiānniǎo)
-* **Spanish (Español):** alcatraz (ave marina)
-* **Hindi (हिन्दी):** गैनेट (समुद्री पक्षी) (gaineṭ)
-* **Arabic (العربية):** طائر الأطيش البحري (ṭāʾir al-aṭīsh al-baḥrī)
-* **French (Français):** fou de Bassan
-* **Bengali (বাংলা):** গ্যানেট (সামুদ্রিক পাখি) (gyānēṭa)
-* **Portuguese (Português):** ganso-patola / alcatraz
-* **Russian (Русский):** олуша (olusha)
-* **Japanese (日本語):** カツオドリ / シロカツオドリ (katsuodori)
-* **Punjabi (ਪੰਜਾਬੀ):** ਗੈਨੇਟ (ਸਮੁੰਦਰੀ ਪੰਛੀ) (gainēṭa)
-* **German (Deutsch):** Basstölpel / Tölpel
-* **Indonesian (Bahasa Indonesia):** burung gannet / angsa batu
-* **Vietnamese (Tiếng Việt):** chim ó biển gannet
-* **Filipino (Tagalog):** gannet (ibong-dagat)
-* **Farsi (فارسی):** مرغ سقای دریایی / گنت (ganet)
-* **Tamil (தமிழ்):** கேனெட் கடற்பறவை (kēṉeṭ kaṭaṟpaṟavai)
-* **Māori (Te Reo Māori):** tākapu
-* **Dutch (Nederlands):** jan-van-gent
-* **Swedish (Svenska):** havssula
-* **Norwegian (Norsk):** havsule
-* **Finnish (Suomi):** suula
+* **Spanish:** alcatraz (ave marina)
+* **French:** fou de Bassan
+* **German:** Tölpel / Basstölpel
+* **Italian:** sula
+* **Portuguese:** ganso-patola
+* **Dutch:** jan-van-gent
+* **Russian:** олуша (olusha)
+* **Japanese:** カツオドリ (katsuodori)
+* **Mandarin Chinese:** 塘鹅 (táng'é)
+* **Korean:** 부비새 (bubisae)
+* **Arabic:** طائر الأطيش (ṭāʾir al-uṭaysh)
+* **Hindi:** गैनेट समुद्री पक्षी (gainaiṭa samudrī pakṣī)
+* **Swedish:** havssula
+* **Norwegian:** havsule
+* **Danish:** sule
+* **Polish:** głuptak
+* **Turkish:** sümsük kuşu
+* **Greek:** σούλα (soúla)
+* **Hebrew:** סולה (sulah)
+* **Latin:** sula / morus
+* **Esperanto:** sulo
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[sandpiper]]
-* **(2)** [[tern]]
-* **(3)** [[gull]]
-* **(4)** [[puffin]]
-* **(5)** [[guillemot]]
-* **(6)** [[cormorant]]
-* **(7) gannet**
-* **(8)** [[booby]]
-* **(9)** [[shearwater]]
-* **(10)** [[petrel]]
-* **(11)** [[fulmar]]
-* **(12)** [[skua]]
-* **(13)** [[frigatebird]]
-* **(14)** [[pelican]]
-* **(15)** [[albatross]]
+(1) [[earthbound-wader]]
+(2) [[coastal-gull]]
+(4) [[shearing-petrel]]
+(7) **gannet**
+(9) [[plunge-diving-booby]]
+(11) [[pelagic-frigatebird]]
+(12) [[wandering-albatross]]
+(15) [[soaring-zenith]]
 
 ### discovery value
-**Australasian & Atlantic Icon** — Celebrates one of the ocean's most spectacular aerial divers (known in Māori as *tākapu*).
-
----
+High Ornithological & Literary Precision — Connects Australia's coastal plunge-diving *Morus serrator* directly to Old English epic poetry (*ganotes bæð*, "the gannet's bath") and lively Commonwealth slang.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```

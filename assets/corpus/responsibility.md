@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: responsibility
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## responsibility
 
 *responsibility (noun) • /rɪˌspɒnsəˈbɪlɪti/ • 14 Letters • Ownership Anchor • Lexomasticon Continuum Seed
@@ -24,7 +15,7 @@ Derived from Latin *responsus*, past participle of *respondere* (to answer, offe
 ### ### usage examples
 * **Historical Usage**: Ship-master treaties enforced absolute individual responsibility for cargo preservation during deep ocean transits.
 * **Commercial Usage**: The project curator assigned code block responsibility to senior engineers to lock down deployment pipelines.
-* **Academic Usage**: Jurisprudential theorists analyze how modern corporate legal frameworks divide responsibility across complex networks.
+* **Academic Usage**: Jurisprudential theorists analyse how modern corporate legal frameworks divide responsibility across complex networks.
 * **Lexomasticon Usage**: The software engine applies responsibility syntax styling to trace the exact root IDs of processing exceptions.
 
 ### ### pronunciation
@@ -32,7 +23,7 @@ Derived from Latin *responsus*, past participle of *respondere* (to answer, offe
 
 ### ### lexical family
 * **Root**: Latin *respondere* (to pledge return performance, act as final answer point, lock accountability)
-* **Related Entries**: [[Accountability]] • [[Duties]] • [[Obligation]] • [[Liability]] • [[Ownership]] • [[Blame]]
+* **Related Entries**: [[accountability]] • [[duties]] • [[obligation]] • [[liability]] • [[ownership]] • [[blame]]
 * **Family Theme**: Core Ownership • Execution Liability • Binding Accountability • Tracked Tracking
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • vastuullisuus
 </details>
 
 ### ### lexomasticon continuum
-(1) Volatility → (2) Neglect → (4) Preference → **(7) Responsibility** → (8) Duties → (9) Obligation → (11) Mandate
+(1) volatility → (2) neglect → (4) preference → **(7) responsibility** → (8) duties → (9) obligation → (11) mandate
 
 ### ### discovery value
 Responsibility captures the structural evolutionary triumph of explicit trace assignment. While un-owned, floating variables trigger silent memory leaks that rot computing throughput, direct accountability tokens guarantee precise root failure debugging instantly.
@@ -127,7 +118,7 @@ This section maps the strict 15-point progressive operational tracking and owner
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) responsibility**
     * *Somatic Weight*: The universal, unembellished baseline layout establishing clean systemic ownership of specific data blocks.
-    * *System State*: The absolute center-anchor; operations map variables directly to tracking targets without latency drift.
+    * *System State*: The absolute centre-anchor; operations map variables directly to tracking targets without latency drift.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) duties**
@@ -144,7 +135,7 @@ This section maps the strict 15-point progressive operational tracking and owner
 
 ### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
 * **(12) categorical-imperative**
-    * *Somatic Weight*: An ultra-saturated, unassailable register holding permanent, absolute behavioral rules.
+    * *Somatic Weight*: An ultra-saturated, unassailable register holding permanent, absolute behavioural rules.
     * *System State*: Extreme near-space parameters; execution sequences maintain identical logical enforcement pathways permanently.
 * **(13) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.

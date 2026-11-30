@@ -1,164 +1,110 @@
+Format
+## autonomy
 
----
-type: dictionary-seed
-word: autonomy
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-05
----
+noun · /ɔːˈtɒn.ə.mi/ · 8 letters · Formal / Philosophical-Political · Continuum Seed
 
-## ## autonomy
-h
-*autonomy (noun) • /ɔːˈtɒnəmi/ • 8 Letters • Sovereignty Anchor • Lexomasticon Continuum Seed
+### etymology
+Borrowed in the early 17th century from Ancient Greek *autonomía* ("independence, living by one's own laws"), compounded from *autós* ("self") + *nómos* ("law, custom, usage"). Originally a political term in classical Greece denoting a city-state's right to govern itself under its own laws rather than foreign decrees, later elevated by Immanuel Kant into the foundational principle of modern moral philosophy and personal self-determination.
 
-### ### etymology
-Derived via French *autonomie* from Ancient Greek *autonomia*, from *autonomos* (self-governing), from *auto-* (self) + *nomos* (law or custom), signifying the absolute structural generation of one's own operational laws.
+### definitions
+* **Elementary Definition:** The freedom and right to govern yourself, make your own choices, and act independently without outside control.
+* **Standard Definition:** The right or condition of self-government; freedom from external control or influence; independence; (philosophy) the capacity of a rational individual to make an informed, uncoerced moral decision.
+* **Advanced Definition:** Self-legislation and normative self-determination—whether exercised by a sovereign polity enacting its own statutes, a moral agent acting from rational principle, or an engineered system operating independently.
+* **Lexomasticon Definition:** The compass inscribed by one's own hand—where conduct answers to self-authored law rather than external compulsion.
 
-### ### definitions
-1. Elementary Definition: The right or condition of self-government; independence from outside control or external influence.
-2. Standard Definition: The capacity of an entity or system module to operate independently, execute self-directed processes, and govern its own internal logic vectors.
-3. Advanced Definition: Characterised by an insulated execution runtime containing complete self-contained directive loops, immune to background environmental drift.
-4. Lexomasticon Definition: The exact systemic tracking threshold where a processing framework isolates its compute threads to run independent of remote execution triggers.
+### usage examples
+* **Historical Usage:** Classical Greek city-states guarded their civic *autonomia* fiercely in interstate treaties against imperial interference.
+* **Commercial Usage:** High-trust engineering teams thrive when given clear strategic guardrails paired with high operational autonomy.
+* **Academic Usage:** Bioethicists rank respect for patient autonomy alongside beneficence and non-maleficence as a core pillar of clinical ethics.
+* **Lexomasticon Usage:** Within the continuum of agency, autonomy represents principled self-legislation rather than lawless caprice.
 
-### ### usage examples
-* **Historical Usage**: Autonomous city-states minted their own currency networks to protect their economic sovereignty from external empires.
-* **Commercial Usage**: The network administrator granted complete autonomy to the edge processing nodes to reduce cloud transmission dependency.
-* **Academic Usage**: Roboticists analyze the precise computational parameters required to secure machine autonomy during unstructured space operations.
-* **Lexomasticon Usage**: The software engine applies autonomy syntax styling to isolate self-directed threads running within closed sandbox perimeters.
+### pronunciation
+* **Phonetic:** aw-TON-uh-mee
+* **IPA:** /ɔːˈtɒn.ə.mi/
+* **Syllables:** au-ton-o-my (4 syllables)
+* **Primary Stress:** Second syllable (TON)
 
-### ### pronunciation
-*Phonetic: aw-TON-uh-mee • IPA: /ɔːˈtɒnəmi/ • Syllables: au • ton • o • my • Primary Stress: ton
+### lexical family
+* **Root:** Ancient Greek *autós* (self) + *nómos* (law, custom)
+* **Family Group:** [[autonomous]], [[autonomously]], [[autonomist]], [[heteronomy]], [[economy]], [[numismatist]]
+* **Related Entries:** [[self-determination]], [[sovereignty]], [[independence]], [[agency]], [[autarky]], [[liberty]]
+* **Family Theme:** Self-legislation, moral agency, and independent self-governance.
 
-### ### lexical family
-* **Root**: Ancient Greek *autonomos* (independent execution, self-contained rule generation)
-* **Related Entries**: [[Sovereignty]] • [[Independence]] • [[Isolation]] • [[Freedom]] • [[Agency]] • [[Self-Determination]]
-* **Family Theme**: Independent Execution • Internal Governance • Sandbox Isolation • Absolute Domain Sovereignty
+### rhyming words
+* **Exact Rhymes:** economy, astronomy, agronomy, taxonomy, gastronomy, physiognomy, Deuteronomy
+* **Near Rhymes:** anatomy, dichotomy, lobotomy, sodomy
 
-### ### rhyming words
-* economy • astronomy • gastronomy • monotony (approximate)
+### synonyms
+self-government, independence, self-determination, sovereignty, self-rule, freedom, agency
 
-### ### synonyms
-* independence • sovereignty • self-government • freedom • self-rule • agency • isolation
+### antonyms
+heteronomy, subjugation, dependence, servitude, coercion, bondage, vassalage
 
-### ### antonyms
-* dependency • subjugation • reliance • alignment • compliance • integration
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
-### ### homophones / homonyms
-* No direct English homophones identified • No direct homonyms identified
+### human quality mapping
+* **Associated Traits:** Self-Determination, Integrity, Independence, Moral Agency, Responsibility
+* **Associated Archetypes:** The Free Citizen, The Self-Governing Sage, The Independent Pioneer
 
-### ### human quality mapping
-* **Associated Traits**: Self-Reliance • Internal Fortitude • Boundary Mastery • Clear Vision • Individual Integrity
-* **Associated Archetypes**: The Sovereign • The Independent Operator • The Lone Pioneer • The Insulated Fortress
+### search matches
+autonomy, right or condition of self-government, Greek autos nomos self law, Kantian moral autonomy, patient autonomy bioethics
 
-### ### search matches
-* autonomy execution boundaries • independent processing frameworks • sandbox isolation history • internal governance parameters
-
-### ### word-game metadata
-* Scrabble Score: 13 • Letter Count: 8 • Unique Letters: 6 • Letter Breakdown: Ax1 • Ux1 • Tx1 • Ox2 • Nx1 • My1
+### word-game metadata
+* **Scrabble Score:** 13 points
+* **Letter Count:** 8
+* **Unique Letters:** 7 (a, m, n, o, t, u, y)
+* **Letter Breakdown:** O(2), A(1), U(1), T(1), N(1), M(1), Y(1)
+* **Anagrams:** None (exact 8-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-A U T O N O M Y
 .- ..- - --- -. --- -- -.--
-
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 自主权
-Spanish • autonomía
-Hindi • स्वायत्तता
-Arabic • استقلالية
-French • autonomie
-Bengali • স্বায়ত্তশাসন
-Portuguese • autonomia
-Russian • автономия
-Japanese • 自主性 (じしゅせい / ジシュセイ)
-Punjabi • ਖੁਦਮੁਖਤਿਆਰੀ
-German • Autonomie
-Indonesian • otonomi
-Vietnamese • quyền tự trị
-Filipino • kasarinlan
-Farsi • خودمختاری
-Tamil • தன்னாட்சி
-Māori • motuhaketanga
-Dutch • autonomie
-Swedish • autonomi
-Norwegian • autonomi
-Finnish • autonomia
-
+* **Spanish:** autonomía
+* **French:** autonomie
+* **German:** Autonomie
+* **Italian:** autonomia
+* **Portuguese:** autonomia
+* **Dutch:** autonomie
+* **Russian:** автономия (avtonomiya)
+* **Japanese:** 自律 (jiritsu)
+* **Mandarin Chinese:** 自主权 (zìzhǔquán)
+* **Korean:** 자율성 (jayulseong)
+* **Arabic:** استقلالية ذاتية (istiqlāliyyah dhātiyyah)
+* **Hindi:** स्वायत्तता (svāyattatā)
+* **Swedish:** autonomi
+* **Norwegian:** autonomi
+* **Danish:** autonomi
+* **Polish:** autonomia
+* **Turkish:** özerklik
+* **Greek:** αυτονομία (aftonomía)
+* **Hebrew:** אוטונומיה (otonomyah)
+* **Latin:** autonomia
+* **Esperanto:** aŭtonomio
 </details>
 
-### ### lexomasticon continuum
-(1) Subjugation → (2) Dependency → (4) Alignment → **(7) Autonomy** → (9) Independence → (11) Sovereignty → (15) Absolutism
+### lexomasticon continuum
+(1) [[bondage]]
+(2) [[subjugation]]
+(4) [[tutelage]]
+(7) **autonomy**
+(9) [[self-determination]]
+(11) [[sovereignty]]
+(12) [[autarky]]
+(15) [[absolute-liberty]]
 
-### ### discovery value
-Autonomy captures the evolutionary triumph of self-contained runtime architecture. While dependent, deeply integrated systems collapse under cascading remote failures, decoupled sovereign components maintain operational stability automatically.
+### discovery value
+High Philosophical & Etymological Precision — Reveals that true autonomy is never mere absence of rules, but literally *self-law* (*autós + nómos*), uniting political freedom with rational self-mastery.
 
----
-
-## ## III. THE AUTONOMY CONTINUUM (1 - 15 MATRIX)
-
-This section maps the strict 15-point progressive operational independence and framework isolation gradient.
-
-### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
-* **(1) subjugation**
-    * *Somatic Weight*: A flat, heavily bound register tracking total dependency on external control parameters.
-    * *System State*: External control layer; internal logic vectors are entirely overwritten by master processes.
-* **(2) dependency**
-    * *Somatic Weight*: A faint, trailing sync line tracking continuous reliance on upstream network nodes.
-    * *System State*: Vulnerable configuration profile; execution stalls immediately if remote connections drop out.
-* **(3) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-
-### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
-* **(4) alignment**
-    * *Somatic Weight*: A light, responsive blue track demonstrating coordinated processing with adjacent modules.
-    * *System State*: Co-processing validation layer; internal variables match shared environmental trends safely.
-* **(5) latitude**
-    * *Somatic Weight*: A moderately weighted, flexible layout tracking defined variations within specific boundary parameters.
-    * *System State*: Safe execution buffer; allocates bounded operational leeway to secondary processing threads.
-* **(6) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-
-### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
-* **(7) autonomy**
-    * *Somatic Weight*: The universal, standard baseline configuration for self-contained, self-governing runtime loops.
-    * *System State*: The absolute center-weight anchor; processes execute native instructions with zero external reliance.
-
-### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
-* **(8) insulation**
-    * *Somatic Weight*: A crisp, hard-edged register marking active network isolation from external parameters.
-    * *System State*: Hardening sandbox anchor; verification modules block unexpected interactive input streams.
-* **(9) independence**
-    * *Somatic Weight*: A dense, self-sustaining purplish-blue register processing completely decoupled workflows.
-    * *System State*: Core architecture shift; runtime loops break external sync ties to preserve total local control.
-* **(10) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-* **(11) sovereignty**
-    * *Somatic Weight*: A heavy, sunless deep register where internal law-generation logic suppresses all remote overrides.
-    * *System State*: Maximum security ring; the execution plane blocks non-local authority variables unconditionally.
-
-### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
-* **(12) autarky**
-    * *Somatic Weight*: An ultra-saturated, completely self-sufficient register holding zero external transaction lines.
-    * *System State*: Extreme near-space boundaries; processing environments run entirely on pre-allocated local assets.
-* **(13) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-* **(14) absolute-isolation**
-    * *Somatic Weight*: An intensely dark mass of decoupled compute completely disconnected from the broader matrix.
-    * *System State*: Advanced containment architecture; communications channels seal completely to preserve local state parity.
-* **(15) absolutism**
-    * *Somatic Weight*: The absolute peak limit of the sovereignty axis; total systemic self-encapsulation.
-    * *System State*: Total matrix capture; the internal execution model dominates the active space without alternative pathing.
-
----
-
-### ### versioning
-* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
-* **Entry Status**: Unified Blueprint Seed Operational
-* **Corpus Location**: A-Series
-* **Revision State**: Dense Obsidian Unified Format
+### versioning
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: A-Series
+Revision State: Dense Obsidian Unified Format

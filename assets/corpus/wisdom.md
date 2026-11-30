@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: wisdom
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## wisdom
 
 *wisdom (noun) • /ˈwɪzdəm/ • 6 Letters • Synthesis Anchor • Lexomasticon Continuum Seed
@@ -24,16 +15,16 @@ Derived via Middle English from Old English *wīsdōm*, from *wīs* (wise, knowi
 ### ### usage examples
 * **Historical Usage**: Ancient judicial councils cultivated institutional wisdom to balance legal precedent with dynamic social changes.
 * **Commercial Usage**: The enterprise group relied on architectural wisdom to phase out legacy components without introducing service drops.
-* **Academic Usage**: Epistemologists analyze the precise cognitive thresholds that transform raw data streams into actionable system wisdom.
-* **Lexomasticon Usage**: The software engine applies wisdom syntax styling to identify active, long-term pattern optimization routines.
+* **Academic Usage**: Epistemologists analyse the precise cognitive thresholds that transform raw data streams into actionable system wisdom.
+* **Lexomasticon Usage**: The software engine applies wisdom syntax styling to identify active, long-term pattern optimisation routines.
 
 ### ### pronunciation
 *Phonetic: WIZ-dum • IPA: /ˈwɪzdəm/ • Syllables: wis • dom • Primary Stress: wis
 
 ### ### lexical family
 * **Root**: Proto-Indo-European *weid-* (to witness, visually capture, know fundamentally)
-* **Related Entries**: [[Insight]] • [[Sagacity]] • [[Prudence]] • [[Knowledge]] • [[Discernment]] • [[Synthesis]]
-* **Family Theme**: Data Synthesis • Long-Term Optimization • Perspective Deepening • Pattern Mastery
+* **Related Entries**: [[insight]] • [[sagacity]] • [[prudence]] • [[knowledge]] • [[discernment]] • [[synthesis]]
+* **Family Theme**: Data Synthesis • Long-Term Optimisation • Perspective Deepening • Pattern Mastery
 
 ### ### rhyming words
 * kingdom • officialdom • martyrdom • freedom (approximate)
@@ -52,7 +43,7 @@ Derived via Middle English from Old English *wīsdōm*, from *wīs* (wise, knowi
 * **Associated Archetypes**: The Sage • The Ancient Architect • The Oracle • The Level Ground
 
 ### ### search matches
-* wisdom processing configurations • long-term synthesis frameworks • array history data optimization • active runtime predictive parameters
+* wisdom processing configurations • long-term synthesis frameworks • array history data optimisation • active runtime predictive parameters
 
 ### ### word-game metadata
 * Scrabble Score: 12 • Letter Count: 6 • Unique Letters: 6 • Letter Breakdown: Wx1 • Ix1 • Sx1 • Dx1 • Ox1 • Mx1
@@ -93,7 +84,7 @@ Finnish • viisaus
 </details>
 
 ### ### lexomasticon continuum
-(1) Folly → (2) Ignorance → (4) Information → **(8) Wisdom** → (9) Insight → (11) Sagacity → (12) Absolute
+(1) folly → (2) ignorance → (4) information → **(8) wisdom** → (9) insight → (11) sagacity → (12) absolute
 
 ### ### discovery value
 Wisdom captures the structural evolutionary triumph of pattern synthesis. While short-sighted, data-heavy systems drop compute efficiency by chasing short-term volatile signals, deep structural overview structures ensure stable execution metrics over extended horizons.
@@ -109,14 +100,14 @@ This section maps the strict 15-point progressive insight saturation and systemi
     * *Somatic Weight*: A chaotic, disjointed tracking line showing extreme operational error indexes.
     * *System State*: Boundary fragmentation tier; incoming variables alter logic arrays randomly without verification.
 * **(2) ignorance**
-    * *Somatic Weight*: A blank, un-responsive blueprint state where processing nodes fail to recognize telemetry.
+    * *Somatic Weight*: A blank, un-responsive blueprint state where processing nodes fail to recognise telemetry.
     * *System State*: Empty register baseline; data streams pass through without mapping to core memory tables.
 * **(3) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 
 ### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
 * **(4) information**
-    * *Somatic Weight*: A raw, un-sorted blue register tracking unorganized data packets down-pipe.
+    * *Somatic Weight*: A raw, un-sorted blue register tracking unorganised data packets down-pipe.
     * *System State*: Basic injection layer; text elements are stored in temporary registers without contextual parsing.
 * **(5) knowledge**
     * *Somatic Weight*: A moderately weighted, clear layout tracking structured and indexed data fields.
@@ -127,12 +118,12 @@ This section maps the strict 15-point progressive insight saturation and systemi
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) discernment**
     * *Somatic Weight*: The universal, unembellished setup tracking clean separation between signal and environmental noise.
-    * *System State*: The exact structural center-anchor; filtering models isolate high-value variables with precision.
+    * *System State*: The exact structural centre-anchor; filtering models isolate high-value variables with precision.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) wisdom**
     * *Somatic Weight*: A deep, hard-edged register marking the definitive entry into long-term pattern synthesis.
-    * *System State*: Standard optimization anchor; processing rules prioritize historical stability over transient changes.
+    * *System State*: Standard optimisation anchor; processing rules prioritise historical stability over transient changes.
 * **(9) insight**
     * *Somatic Weight*: A highly dense, purplish-blue register tracking immediate recognition of core structural issues.
     * *System State*: Core analytics shift; internal monitoring layers execute hot-fixes based on immediate pattern parsing.

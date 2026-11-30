@@ -14,8 +14,8 @@ From Medieval Latin *realitatem* ("legal validity, actual existence"), from Late
 
 ### usage examples
 * **Historical Usage**: Quantum mechanics forced twentieth-century physicists to radically revise their baseline assumptions about subatomic reality.
-* **Commercial Usage**: Virtual reality developers fine-tuned their spatial tracking matrices to minimize the sensory gap separating the simulation from physical reality.
-* **Academic Usage**: Social constructionists analyze how cultural communities build shared linguistic frameworks to interpret historical reality.
+* **Commercial Usage**: Virtual reality developers fine-tuned their spatial tracking matrices to minimise the sensory gap separating the simulation from physical reality.
+* **Academic Usage**: Social constructionists analyse how cultural communities build shared linguistic frameworks to interpret historical reality.
 * **Lexomasticon Usage**: Reality remains the ultimate critic; you can manipulate informational signals for a time, but the physical ledger always enforces the true baseline balance.
 
 ### pronunciation
@@ -23,7 +23,7 @@ From Medieval Latin *realitatem* ("legal validity, actual existence"), from Late
 
 ### lexical family
 * **Root**: Latin res ("thing, matter, fact")
-* **Related Entries**: [[Absolute]] • [[Determinism]] • [[Verification]] • [[Empiricism]] • [[Fact]] • [[Objectivity]]
+* **Related Entries**: [[absolute]] • [[determinism]] • [[verification]] • [[empiricism]] • [[fact]] • [[objectivity]]
 * **Family Theme**: Logic • Structure • Reality
 
 ### rhyming words

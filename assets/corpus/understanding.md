@@ -1,24 +1,15 @@
 
----
-type: dictionary-seed
-word: understanding
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## understanding
 
 *understanding (noun) • /ˌʌndəˈstændɪŋ/ • 13 Letters • Comprehension Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
-Derived via Middle English from Old English *understandan*, from *under-* (among, between) + *standan* (to stand), signifying the literal positioning of oneself directly within the center of a structural field to grasp its entire layout.
+Derived via Middle English from Old English *understandan*, from *under-* (among, between) + *standan* (to stand), signifying the literal positioning of oneself directly within the centre of a structural field to grasp its entire layout.
 
 ### ### definitions
 1. Elementary Definition: The ability to understand something; comprehension of a concept, situation, or message.
-2. Standard Definition: The mental capacity to perceive, analyze, and logically map the structural interactions and rules governing a complex framework.
-3. Advanced Definition: Characterised by an explicit operational model layer that completely internalizes external variables to eliminate system ambiguity.
+2. Standard Definition: The mental capacity to perceive, analyse, and logically map the structural interactions and rules governing a complex framework.
+3. Advanced Definition: Characterised by an explicit operational model layer that completely internalises external variables to eliminate system ambiguity.
 4. Lexomasticon Definition: The exact systemic tracking threshold where a processing module achieves complete data resolution and resolves matching input states safely.
 
 ### ### usage examples
@@ -32,14 +23,14 @@ Derived via Middle English from Old English *understandan*, from *under-* (among
 
 ### ### lexical family
 * **Root**: Old English *understandan* (to stand directly among components, parse relations, master context)
-* **Related Entries**: [[Comprehension]] • [[Perception]] • [[Cognition]] • [[Grasp]] • [[Insight]] • [[Assimilation]]
+* **Related Entries**: [[comprehension]] • [[perception]] • [[cognition]] • [[grasp]] • [[insight]] • [[assimilation]]
 * **Family Theme**: Field Mapping • Ambiguity Resolution • Conceptual Grounding • Full Operational Clarity
 
 ### ### rhyming words
 * landing • expanding • commanding Bird-brain • outstanding • demanding (approximate)
 
 ### ### synonyms
-* comprehension • grasp • perception Bird-brain • apprehension • discernment • cognition • realization • command
+* comprehension • grasp • perception Bird-brain • apprehension • discernment • cognition • realisation • command
 
 ### ### antonyms
 * misunderstanding • ignorance • confusion • perplexity • blindness • void
@@ -93,7 +84,7 @@ Finnish • ymmärrys
 </details>
 
 ### ### lexomasticon continuum
-(1) Confusion → (2) Ignorance → (4) Perception → **(8) Understanding** → (9) Comprehension → (11) Insight → (12) Absolute
+(1) confusion → (2) ignorance → (4) perception → **(8) understanding** → (9) comprehension → (11) insight → (12) absolute
 
 ### ### discovery value
 Understanding captures the structural evolutionary triumph of ambiguity resolution. While unparsed, drifting variables introduce system confusion that stalls compilation pipelines, direct contextual mapping guarantees absolute clarity across parallel data streams.
@@ -117,7 +108,7 @@ This section maps the strict 15-point progressive comprehension saturation and d
 ### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
 * **(4) perception**
     * *Somatic Weight*: A faint, early blue tracking line capturing raw surface-level sensory signals.
-    * *System State*: Low-density observation tier; registers catalog incoming data flows without establishing deep context links.
+    * *System State*: Low-density observation tier; registers catalogue incoming data flows without establishing deep context links.
 * **(5) recognition**
     * *Somatic Weight*: A moderately weighted, clear layout identifying repeating data shapes or structural definitions.
     * *System State*: Local database validation; confirms live variables match previously logged model instances.
@@ -127,7 +118,7 @@ This section maps the strict 15-point progressive comprehension saturation and d
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) grasp**
     * *Somatic Weight*: The universal, standard baseline configuration for securing an immediate manual lock on information structures.
-    * *System State*: The exact structural center-anchor; processing modules hold data fields securely for clean evaluation.
+    * *System State*: The exact structural centre-anchor; processing modules hold data fields securely for clean evaluation.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) understanding**
@@ -143,7 +134,7 @@ This section maps the strict 15-point progressive comprehension saturation and d
     * *System State*: Failure transmission loss prevention; complex systems resolve hidden data structures instantly via condensed model tracking.
 
 ### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
-* **(12) realization**
+* **(12) realisation**
     * *Somatic Weight*: An ultra-saturated, luminescent layout tracking total baseline integration and absolute field clarity.
     * *System State*: Extreme near-space parameters; all operational fields resolve inside a perfectly transparent state register.
 * **(13) [UNPOPULATED]**

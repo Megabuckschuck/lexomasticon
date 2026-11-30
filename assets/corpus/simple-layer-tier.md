@@ -38,7 +38,7 @@ status: "fully-formed-and-indexed"
 * **dissipate** — To scatter or fade away. [[dissipate]]
 * **defenestration** — Throwing something or someone out of a window. [[defenestration]]
 
-## 4. Psychological, Emotional & Behavioral States
+## 4. Psychological, Emotional & Behavioural States
 * **cathexis** — Emotional or mental energy invested in someone or something. [[cathexis]]
 * **eidetic** — Extremely vivid, detailed memory. [[eidetic]]
 * **hypnagogic** — The state between wakefulness and sleep. [[hypnagogic]]
@@ -59,5 +59,5 @@ status: "fully-formed-and-indexed"
 * **stasibasiphobia** — Fear of standing or walking. [[stasibasiphobia]]
 * **taphephobia** — Fear of being buried alive. [[taphephobia]]
 * **venustraphobia** — Fear of beautiful women. [[venustraphobia]]
-* **xanthophobia** — Fear of the color yellow. [[xanthophobia]]
+* **xanthophobia** — Fear of the colour yellow. [[xanthophobia]]
 * **zemmiphobia** — Fear of the great mole-rat. [[zemmiphobia]]

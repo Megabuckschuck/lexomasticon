@@ -1,121 +1,109 @@
-
----
-type: dictionary-seed
-word: gamophagia
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## gamophagia
-*noun* · `/ˌɡæm.oʊˈfeɪ.dʒi.ə/` · **10 letters** · Specialized / Biological · Continuum Seed
+
+noun · /ˌɡæm.əˈfeɪ.dʒi.ə/ · 10 letters · Technical / Biological-Ecological · Continuum Seed
 
 ### etymology
-19th-century biological formation from Ancient Greek *gamos* ("marriage, sexual union, gamete") + combining vowel *-o-* + *phagein* ("to eat, consume, devour") + *-ia*. Coined in early embryology and cytology to describe the absorption or consumption of one gamete (or reproductive element) by another during fertilization or nutrient transfer.
+Formed in modern biological Latin from Ancient Greek *gámos* ("marriage, sexual union, mate") + *-phagia* ("eating, consuming, feeding upon", derived from *phageîn* "to eat, devour", cognate with *oesophagus*, *bacteriophage*, and *anthropophagy*). Established in zoology, entomology, and evolutionary ecology to designate the consumption of one mate by the other before, during, or immediately after copulation (sexual cannibalism, as famously observed in certain mantids, spiders, and scorpions).
 
 ### definitions
-1. **Elementary Definition:** The biological process in which one reproductive cell absorbs or consumes another during early development.
-2. **Standard Definition:** The absorption, ingestion, or disappearance of the male or female gamete (or auxiliary reproductive cells) within the partner cell following union.
-3. **Advanced Definition:** A cytological phenomenon in which one gametic element or nurse cell is engulfed and assimilated by the zygote or dominant gamete to nourish early embryogenesis.
-4. **Lexomasticon Definition:** The sacrificial alchemy of cellular union—where one partner dissolves entirely into the other to fuel the birth of new life.
+* **Elementary Definition:** The biological behaviour in which one animal eats its mate before, during, or right after mating (sexual cannibalism).
+* **Standard Definition:** (Biology & Zoology) The eating or consumption of a sexual partner before, during, or after copulation; sexual cannibalism.
+* **Advanced Definition:** An extreme mating-system strategy—predominantly female-on-male among arachnids and praying mantises—wherein somatic consumption of the mate provides direct nutritional investment toward offspring fecundity or prolonged sperm transfer.
+* **Lexomasticon Definition:** The fatal nuptial feast—where biological union and ultimate consumption collapse into a single evolutionary act.
 
 ### usage examples
-* **Historical Usage:** Nineteenth-century microscopists coined **gamophagia** while observing how sperm cytoplasm is absorbed inside the egg following fertilization.
-* **Commercial Usage:** Developmental biology archives index **gamophagia** among classical cytological terms describing cytoplasmic assimilation.
-* **Academic Usage:** In certain invertebrates and algae, **gamophagia** ensures that supernumerary gametes or nurse cells contribute metabolic reserves to the developing embryo.
-* **Lexomasticon Usage:** Paired beside *gamogenesis*, **gamophagia** reveals the quieter, assimilative side of cellular fusion.
+* **Historical Usage:** Early modern naturalists marvelling at the praying mantis (*Mantis religiosa*) documented female gamophagia long before evolutionary cost-benefit models explained it.
+* **Commercial Usage:** Nature documentary filmmakers frequently feature gamophagia in redback spiders and mantids to illustrate dramatic evolutionary trade-offs.
+* **Academic Usage:** Behavioural ecologists test whether male Australian redback spiders actively facilitate female gamophagia to double copulation duration and paternity share.
+* **Lexomasticon Usage:** Within the continuum of biological union, gamophagia marks the stark evolutionary paradox where mating ends in literal consumption.
 
 ### pronunciation
-* **Phonetic:** gam-oh-FAY-jee-uh
-* **IPA:** `/ˌɡæm.oʊˈfeɪ.dʒi.ə/`
+* **Phonetic:** gam-uh-FAY-jee-uh
+* **IPA:** /ˌɡæm.əˈfeɪ.dʒi.ə/
 * **Syllables:** gam-o-pha-gi-a (5 syllables)
-* **Primary Stress:** Third syllable (**PHA**)
+* **Primary Stress:** Third syllable (PHA)
 
 ### lexical family
-* **Root:** Greek *gamos* (union, gamete) + *phagein* (to eat, consume)
-* **Family Group:** [[gamete]], [[gamogenesis]], [[phagocytosis]], [[anthropophagia]], [[dysphagia]]
-* **Related Entries:** [[assimilation]], [[syngamy]], [[absorption]], [[zygote]], [[endocytosis]]
-* **Family Theme:** Cellular assimilation, biological nourishment, and Greek *-phagia* compounds.
+* **Root:** Ancient Greek *gámos* (marriage, mate) + *phageîn* (to eat, devour)
+* **Family Group:** [[gamophagy]], [[gamophagous]], [[gamete]], [[gammogenesis]], [[anthropophagy]], [[bacteriophage]]
+* **Related Entries:** [[sexual-cannibalism]], [[predation]], [[copulation]], [[nuptial-gift]], [[arachnid]], [[mantid]]
+* **Family Theme:** Sexual cannibalism, consuming a mate, and evolutionary trade-offs.
 
 ### rhyming words
-* **Exact Rhymes:** dysphagia, aphasia, anthropophagia, geophagia, coprophagia, onychophagia
-* **Near Rhymes:** nostalgia, neuralgia, myalgia, contagion
+* **Exact Rhymes:** dysphagia, aphagia, polyphagia, anthropophagia, coprophagia, onychophagia
+* **Near Rhymes:** nostalgia, neuralgia, Australia, regalia
 
 ### synonyms
-* gamete absorption, cytoplasmic assimilation, gametic engulfment, syngamic consumption
+sexual cannibalism, mate-eating, gamophagy, post-copulatory cannibalism
 
 ### antonyms
-* gamete expulsion, cellular division, mitosis, fission, segregation
+monogamous pair-bonding, parental co-care, mate-guarding, mutual nourishment
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Assimilation, Sacrifice, Nourishment, Integration, Transformation
-* **Associated Archetypes:** The Vessel, The Alchemist, The Nurturer, The Synthesis
+* **Associated Traits:** Fatal Union, Evolutionary Sacrifice, Predatory Consumption, Extremity, Survival Drive
+* **Associated Archetypes:** The Black Widow, The Praying Mantis, The Fatal Bride
 
 ### search matches
-* gamete absorption, Greek root phagein, rare -phagia words, early cytology terms, gamogenesis
+gamophagia, eating of sexual partner sexual cannibalism, Greek gamos phagein eat mate, Australian redback spider sexual cannibalism
 
 ### word-game metadata
 * **Scrabble Score:** 18 points
 * **Letter Count:** 10
-* **Unique Letters:** 7 (`a, g, h, i, m, o, p`)
-* **Letter Breakdown:** G(2), A(3), M(1), O(1), P(1), H(1), I(1)
+* **Unique Letters:** 7 (a, g, h, i, m, o, p)
+* **Letter Breakdown:** A(3), G(2), M(1), O(1), P(1), H(1), I(1)
 * **Anagrams:** None (exact 10-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -- --- .--. .... .- --. .. .-`
+--. .- -- --- .--. .... .- --. .. .-
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 配子吞噬 / 配子吸收 (pèizǐ tūnshì)
-* **Spanish (Español):** gamofagia
-* **Hindi (हिन्दी):** युग्मक-भक्षण / युग्मक अवशोषण (yugmak-bhakṣaṇ)
-* **Arabic (العربية):** ابتلاع المشيج (ibtilāʿ al-mashīj)
-* **French (Français):** gamophagie
-* **Bengali (বাংলা):** গ্যামোফ্যাজিয়া / জননকোষ শোষণ (gyāmōphyājiẏā)
-* **Portuguese (Português):** gamofagia
-* **Russian (Русский):** гамофагия (gamofagiya)
-* **Japanese (日本語):** 配偶子貪食 / ガモファギア (haigūshi donshoku)
-* **Punjabi (ਪੰਜਾਬੀ):** ਯੁਗਮਕ ਸੋਖਣ (yugamaka sōkhaṇa)
-* **German (Deutsch):** Gamophagie
-* **Indonesian (Bahasa Indonesia):** gamofagia (penyerapan gamet)
-* **Vietnamese (Tiếng Việt):** sự thực bào giao tử
-* **Filipino (Tagalog):** gamophagia
-* **Farsi (فارسی):** گاموفاژی / جذب گامت (gāmofāzhī)
-* **Tamil (தமிழ்):** பாலணு உட்கிரகித்தல் (pālaṇu uṭkirakittal)
-* **Māori (Te Reo Māori):** horomitanga pūtau whakakotahi
-* **Dutch (Nederlands):** gamofagie
-* **Swedish (Svenska):** gamofagi
-* **Norwegian (Norsk):** gamofagi
-* **Finnish (Suomi):** gamofagia
+* **Spanish:** gamofagia
+* **French:** gamophagie
+* **German:** Gamophagie
+* **Italian:** gamofagia
+* **Portuguese:** gamofagia
+* **Dutch:** gamofagie
+* **Russian:** гамофагия (gamofagiya)
+* **Japanese:** 交尾共食い (kōbi tomogui)
+* **Mandarin Chinese:** 嗜偶同类相食 (shì'ǒu tónglèi xiāngshí)
+* **Korean:** 교미 동족포식 (gyomi dongjokposik)
+* **Arabic:** افتراس الشريك التزاوجي (iftirās ash-sharīk at-tazāwujī)
+* **Hindi:** युग्म-भक्षण (yugma-bhakṣaṇa)
+* **Swedish:** sexuell kannibalism
+* **Norwegian:** seksuell kannibalisme
+* **Danish:** seksuel kannibalisme
+* **Polish:** gamofagia
+* **Turkish:** eş yeme (cinsel yamyamlık)
+* **Greek:** γαμοφαγία (gamofagía)
+* **Hebrew:** גמופגיה (gamofagyah)
+* **Latin:** gamophagia
+* **Esperanto:** gamofagio
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[repulsion]]
-* **(2)** [[contact]]
-* **(4)** [[adhesion]]
-* **(7) gamophagia**
-* **(9)** [[engulfment]]
-* **(11)** [[assimilation]]
-* **(12)** [[fusion]]
-* **(15)** [[symbiosis]]
+(1) [[lifelong-pair-bonding]]
+(2) [[nuptial-gift-offering]]
+(4) [[post-mating-separation]]
+(7) **gamophagia**
+(9) [[fatal-somersault-sacrifice]]
+(11) [[predatory-ambush]]
+(12) [[total-consumption]]
+(15) [[obliteration]]
 
 ### discovery value
-**Rare Classical Compound** — Bridges Greek *gamos* and *phagein* in a 10-letter cytological term rarely seen outside historical biology lexicons.
-
----
+High Zoological & Etymological Precision — Unites Greek *gámos* ("marriage") and *phageîn* ("to eat") into a clinically exact noun for sexual cannibalism, notably exemplified by Australia's native redback spider.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```

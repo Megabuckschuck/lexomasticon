@@ -1,85 +1,109 @@
+## jack-block
 
----
-type: dictionary-seed
-word: jack block
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
-## jack block
-
-*jack block (noun) • /ˈdʒæk ˌblɒk/* • **10 Letters • Nautical Rigging • Lexomasticon Continuum Seed: Pulley Transit & Topmast Security**
+noun · /ˈdʒæk ˌblɒk/ · 9 letters (compound) · Technical / Nautical · Continuum Seed
 
 ### etymology
-A traditional maritime term combining *jack* (auxiliary naval device) and *block* (pulley casing), historically used in square-rigged ships to hoist or lower topgallant masts and yards. In the Lexomasticon framework, it marks the exact structural pivot point for vertical rigging adjustments and high-altitude load lines.
+Compounded in 18th- and 19th-century Royal Navy and merchant-marine rigging terminology from *jack* (a general nautical and mechanical term for a small, handy, secondary device or spar, derived from the familiar given name *Jack*, pet form of *John*) + *block* (from Middle Dutch *blok* "log, wooden pulley housing", cognate with *blockade*). Denotes a small pulley block attached near the topgallant masthead of a square-rigged sailing ship, through which a *jack-rope* or *jack-stay* is rove to hoist and strike the topgallant yard cleanly.
 
 ### definitions
-1. Elementary Definition: A heavy wooden or metal pulley block used on a ship to hoist or strike the topmasts.
-2. Standard Definition: A specialized, heavy-duty tackle block secured at the masthead to handle extreme vertical tension during high-altitude spar adjustments.
-3. Advanced Definition: A structural load-bearing pulley assembly engineered to redirect high-tension kinetic vectors along vertical guide matrices.
-4. Lexomasticon Definition: A system routing block that intercepts high-priority data arrays, funneling them up to high-altitude memory caches.
+* **Elementary Definition:** (Nautical) A small pulley block near the top of a sailing ship's mast used to raise and lower the upper sail yards.
+* **Standard Definition:** (Nautical) A small single pulley block seized to the masthead cap or topgallant rigging of a square-rigged vessel, through which a line passes to sway up or strike a topgallant yard.
+* **Advanced Definition:** An auxiliary masthead tackle sheave engineered to provide fair vertical lead when sending light upper yards aloft or down on deck during heavy-weather rig reduction.
+* **Lexomasticon Definition:** The small iron-strapped pulley high against the sky—guiding upper spars smoothly upward or safely down before the rising gale.
 
 ### usage examples
-* **Historical Usage**: During the storm, the boatswain cleared the jack block line to prevent the main topmast from snapping.
-* **Commercial Usage**: The crane manufacturer patterned its high-altitude wire guides after traditional maritime jack block assemblies.
-* **Academic Usage**: Naval architects analyze the friction coefficients of historical wooden jack blocks under heavy gale loads.
-* **Lexomasticon Usage**: The data pipeline sends raw files through a jack block function to smooth out transit spikes during high-load intervals.
+* **Historical Usage:** Tall-ship topmen working aloft in nineteenth-century clipper ships rove the yard-rope through the masthead jack-block before swaying up the topgallant yard.
+* **Commercial Usage:** Traditional square-riggers and maritime heritage dockyards maintain authentic lignum-vitae jack-blocks for sail-training vessels.
+* **Academic Usage:** Naval historians consult nineteenth-century seamanship manuals like Darcy Lever's *The Young Sea Officer's Sheet Anchor* to verify exact jack-block leads.
+* **Lexomasticon Usage:** Within the continuum of nautical rigging, a jack-block serves as a compact, high-altitude mechanical pivot alongside *gantline*.
 
 ### pronunciation
-*Phonetic: JAK-blok • IPA: /ˈdʒæk ˌblɒk/ • Syllables: jack • block • Primary Stress: jack*
+* **Phonetic:** JAK-blok
+* **IPA:** /ˈdʒæk ˌblɒk/
+* **Syllables:** jack-block (2 syllables)
+* **Primary Stress:** First syllable (JACK)
 
 ### lexical family
-* **Root**: Maritime Rigging Terminology
-* **Related Entries**: [[Pulley]] • [[Spar]] • [[Topmast]] • [[Rigging]] • [[Sheave]]
-* **Family Theme**: Mechanical Advantage • High-Altitude Stability • Tension Management
+* **Root:** English *jack* (handy auxiliary device) + Middle Dutch *blok* (pulley casing)
+* **Family Group:** [[jack-blocks]], [[jack]], [[jackstaff]], [[jack-cross-t]], [[block-and-tackle]]
+* **Related Entries:** [[gantline]], [[pulley]], [[sheave]], [[masthead]], [[yardarm]], [[rigging]]
+* **Family Theme:** Nautical rigging pulleys, upper-mast hardware, and age-of-sail seamanship.
 
 ### rhyming words
-* back-dock • black-rock • track-lock
+* **Exact Rhymes:** (block) clock, dock, flock, lock, mock, knock, rock, shock, sock, stock
+* **Near Rhymes:** (block) hawk, talk, walk, chalk
 
 ### synonyms
-* rigging-block • hoist-pulley • masthead-tackle • guide-sheave
+masthead pulley, topgallant block, auxiliary sheave, rigging block
 
 ### antonyms
-* ballast-weight • floor-tie • slack-line • unrigged
+deadeye (unwheeled lanyard block), fixed cleat, bollard, anchor bit
+
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Technical Foresight • Elevated Safety • High-Altitude Competence • High-Tension Calm
-* **Associated Archetypes**: The Rigger • The Able Seaman • The Master Builder • The High-Wire Specialist
+* **Associated Traits:** Mechanical Leverage, High-Altitude Utility, Compact Precision, Seamanship
+* **Associated Archetypes:** The Topman, The Tall-Ship Rigger, The Bosun
 
 ### search matches
-* square-rigger rigging guides • jack block mechanical advantage • historical naval tackle diagrams • high-tension pulley line configurations
+jack-block, nautical pulley block topgallant yard, Darcy Lever Sheet Anchor jack-block, tall ship rigging blocks
 
 ### word-game metadata
-* Letter Count: 10 • Unique Letters: 7 • Letter Breakdown: J×1 • A×1 • C×2 • K×2 • B×1 • L×1 • O×1 • Anagrams: None
+* **Scrabble Score:** 26 points
+* **Letter Count:** 9 (letters; 10 characters with hyphen)
+* **Unique Letters:** 7 (a, b, c, j, k, l, o)
+* **Letter Breakdown:** K(2), C(2), J(1), A(1), B(1), L(1), O(1)
+* **Anagrams:** None (exact 9-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-J A C K _ B L O C K
-.--- .- -.-. -.- / -... .-.. --- -.-. -.-
+.--- .- -.-. -.- -....- -... .-.. --- -.-. -.-
+</details>
 
+<details>
+<summary>Global Translations (21 Languages)</summary>
+
+* **Spanish:** motón de mastelero
+* **French:** poulie de perroquet
+* **German:** Bramstengenblock
+* **Italian:** bozzello di velaccio
+* **Portuguese:** moitão de joanete
+* **Dutch:** bramstengblok
+* **Russian:** брам-блок (bram-blok)
+* **Japanese:** ジャックブロック（檣頭滑車） (jakku burokku)
+* **Mandarin Chinese:** 桅顶小滑车 (wéidǐng xiǎohuáchē)
+* **Korean:** 잭블록（돛대 꼭대기 도르래） (jaekbeullok)
+* **Arabic:** بكرة الصاري العليا (bakarat aṣ-ṣārī al-ʿulyā)
+* **Hindi:** मस्तूल घिरनी (mastūla ghiranī)
+* **Swedish:** bramstångsblock
+* **Norwegian:** bramstangblokk
+* **Danish:** bramstangsblok
+* **Polish:** blok stengowy
+* **Turkish:** gabya makarası
+* **Greek:** τροχαλία ιστού (trochalía istoú)
+* **Hebrew:** גלגלת תורן עליונה (galgelet toren elyonah)
+* **Latin:** trochlea malaris
+* **Esperanto:** mastopulio
 </details>
 
 ### lexomasticon continuum
-(1) Loose-Rope → (4) Cleat → **(7) jack block** → (11) Winch-Gear → (15) Gantry-Hoist
+(1) [[fixed-belaying-pin]]
+(2) [[deadeye-lanyard]]
+(4) [[single-cheek-block]]
+(7) **jack-block**
+(9) [[double-purchase-tackle]]
+(11) [[capstan-windlass]]
+(12) [[heavy-gantry-hoist]]
+(15) [[orbital-crane]]
 
----
+### discovery value
+High Maritime & Etymological Precision — Preserves authentic square-rigged seamanship vocabulary, showing how everyday *jack* became the sailor's favourite name for any clever, hard-working piece of rigging hardware.
 
-## III. THE JACK BLOCK CONTINUUM (1 – 15 MATRIX)
-
-### BASELINE ANCHOR: THE MASTHEAD SHEAVE (VALUE 7)
-*   **(7) jack block**
-    *   *Somatic Weight:* Hardened timber or metal casing containing a high-friction sheave core built for vertical pulling lines.
-    *   *System State:* Rigging line stabilized; data flow routes cleanly through high-elevation pivot nodes.
-
----
-
-### IV. SYSTEM MATRIX LOGS
-*   `Log-ID: 2026-11-06-JKB-01` • Rigging block threshold validated via naval schemas.
-```
-
-Use code with caution.
-
----
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format

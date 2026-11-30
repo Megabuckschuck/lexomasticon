@@ -1,86 +1,109 @@
-
 ## love
 
-*love (noun), plural: loves* • **4 Letters • Abstract Noun • Lexomasticon Continuum Seed: Benevolence**
+noun (and verb) · /lʌv/ · 4 letters · Standard / Existential-Ethical · Continuum Seed
 
 ### etymology
-From Middle English *luve*, from Old English *lufu*, from a Proto-Germanic root meaning "dear, precious, beloved." It shares ancient roots with the Latin *libet* ("it pleases") and the word *belief*, fundamentally connecting affection with holding something dear or true.
+Derived directly from Old English *lufu* ("love, affection, friendliness, inclination"), from Proto-Germanic *lubō* ("love, care, desire"), from the Proto-Indo-European root *leubh-* ("to care, desire, love, cherish", cognate with Latin *libīdō* "desire", *libet* "it pleases", Sanskrit *lubhyati* "desires", and English *belief* and *lief*). Encompasses the richest spectrum of human attachment—differentiated in classical Greek into *agápē* (unconditional, self-giving care), *philía* (deep friendship), *érōs* (passionate longing), and *storgḗ* (familial affection).
 
 ### definitions
-1. Elementary Definition: A very strong feeling of liking and caring for a person or thing.
-2. Standard Definition: An intense feeling of deep affection; a profound psychological and emotional bond characterized by care, intimacy, and commitment.
-3. Advanced Definition: The supreme homeostatic affective matrix, whereby an individual prioritizes the welfare, structural integrity, and flourishing of another conscious node above their own immediate utility.
-4. Lexomasticon Definition: A powerful binding force within a network, dissolving personal boundaries to synthesize separate agents into a resilient, collaborative super-structure.
+* **Elementary Definition:** A deep feeling of warm affection, care, devotion, and attachment toward another person, living being, or cherished pursuit.
+* **Standard Definition:** An intense feeling of deep affection; a great interest and pleasure in something; (tennis/squash) a score of zero; (verb) to feel deep affection or care for.
+* **Advanced Definition:** A foundational relational orientation and ethical commitment uniting affective attachment, benevolent attentiveness (*agápē* and *philía*), and active willing of another's flourishing.
+* **Lexomasticon Definition:** The hearth-flame that warms without consuming—where one life recognises, cherishes, and shelters the sacred worth of another.
 
 ### usage examples
-* **Historical Usage**: Classical Greek philosophers divided love into distinct vectors, tracking its progression from *eros* to *agape*.
-* **Commercial Usage**: Brand loyalists demonstrate a deep affinity that resembles love, consistently defending the ecosystem against competitors.
-* **Academic Usage**: Evolutionary biologists analyze the neurochemical underpinnings of romantic love as an adaptation to ensure group cohesion.
-* **Lexomasticon Usage**: Love operates as the ultimate antientropic force, drawing scattered entities together to repair structural decay.
+* **Historical Usage:** Classical philosophers from Plato's *Symposium* to Dante's *Paradiso* placed love at the centre of ethics and cosmology as the motive force drawing soul toward truth and goodness.
+* **Commercial Usage:** Literary anthologists and cultural historians examine how expressions of familial, romantic, and civic love anchor human resilience across every era.
+* **Academic Usage:** Developmental psychologists and attachment theorists demonstrate that consistent early caregiving love shapes lifelong emotional regulation and empathy.
+* **Lexomasticon Usage:** Within the continuum of human relation, love represents the supreme unifying bond integrating *empathy*, *firgun*, and *forbearance*.
 
 ### pronunciation
-*Phonetic: LUV • IPA: /lʌv/ • Syllables: love • Primary Stress: love*
+* **Phonetic:** luv
+* **IPA:** /lʌv/
+* **Syllables:** love (1 syllable)
+* **Primary Stress:** First syllable (LOVE)
 
 ### lexical family
-* **Root**: Proto-Indo-European *leubh-* ("to care, desire, love")
-* **Related Entries**: [[Benevolence]] • [[Altruism]] • [[Empathy]] • [[Cohesion]] • [[Symbiosis]] • [[Affinity]]
-* **Family Theme**: Connection • Affection • Cohesion
+* **Root:** Old English *lufu* (love, care, from Proto-Indo-European *leubh-* "to care, desire")
+* **Family Group:** [[lovely]], [[lover]], [[loving]], [[beloved]], [[lovelorn]], [[belief]], [[lief]]
+* **Related Entries:** [[affection]], [[agape]], [[philia]], [[devotion]], [[compassion]], [[tenderness]]
+* **Family Theme:** Deep affection, unconditional care, friendship, and human attachment.
 
 ### rhyming words
-* dove • glove • shove • above
+* **Exact Rhymes:** dove, glove, shove, above
+* **Near Rhymes:** move, prove, groove, of
 
 ### synonyms
-* affection • devotion • attachment • adoration • altruism • affinity • tenderness
+affection, devotion, tenderness, care, adoration, fondness, attachment, agápē, philía
 
 ### antonyms
-* hate • malevolence • apathy • hostility • indifference • alienation
+hatred, malice, apathy, loathing, animosity, indifference, abhorrence, enmity
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* **Homophones:** None
+* **Homonyms:** love (sport scoring noun: zero in tennis or squash, likely from French *l'œuf* "the egg" representing a zero)
 
 ### human quality mapping
-* **Associated Traits**: Compassion • Altruism • Vulnerability • Empathy • Loyalty • Magnanimity
-* **Associated Archetypes**: Caregiver • Lover • Healer • Guardian
+* **Associated Traits:** Tenderness, Devotion, Self-Giving Care, Attentiveness, Fidelity
+* **Associated Archetypes:** The Beloved, The Caregiver, The Devoted Friend
 
 ### search matches
-* deep affection • altruistic connection • emotional attachment • neurochemical bonding • interpersonal intimacy • core values alignment
+love, intense feeling of deep affection, Old English lufu PIE leubh etymology, agape philia eros storge
 
 ### word-game metadata
-* Scrabble Score: 7 • Letter Count: 4 • Unique Letters: 4 • Letter Breakdown: E×1 • L×1 • O×1 • V×1 • Anagrams: Voles (plural form), Olves (archaic variants)
+* **Scrabble Score:** 7 points
+* **Letter Count:** 4
+* **Unique Letters:** 4 (e, l, o, v)
+* **Letter Breakdown:** L(1), O(1), V(1), E(1)
+* **Anagrams:** vole (exact 4-letter anagram)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-L O V E
-.-.. --- ...- .
-
+.-.. --- ...- .
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 爱  
-Spanish • amor  
-Hindi • प्रेम / प्यार  
-Arabic • حب  
-French • amour  
-Bengali • ভালোবাসা  
-Portuguese • amor  
-Russian • любовь  
-Japanese • 愛  
-Punjabi •  ਪਿਆਰ  
-German • Liebe  
-Indonesian • cinta  
-Vietnamese • tình yêu  
-Filipino • pag-ibig  
-Farsi • عشق  
-Tamil • அன்பு / காதல்  
-Māori • aroha  
-Dutch • liefde  
-Swedish • kärlek  
-Norwegian • kjærlighet  
-Finnish • rakkaus
-
+* **Spanish:** amor
+* **French:** amour
+* **German:** Liebe
+* **Italian:** amore
+* **Portuguese:** amor
+* **Dutch:** liefde
+* **Russian:** любовь (lyubov)
+* **Japanese:** 愛 (ai)
+* **Mandarin Chinese:** 爱 (ài)
+* **Korean:** 사랑 (sarang)
+* **Arabic:** الحب (al-ḥubb)
+* **Hindi:** प्रेम (prema)
+* **Swedish:** kärlek
+* **Norwegian:** kjærlighet
+* **Danish:** kærlighed
+* **Polish:** miłość
+* **Turkish:** sevgi / aşk
+* **Greek:** αγάπη (agápi)
+* **Hebrew:** אהבה (ahavah)
+* **Latin:** amor / caritas
+* **Esperanto:** amo
 </details>
 
-### lexomasti
+### lexomasticon continuum
+(1) [[visceral-hatred]]
+(2) [[cold-indifference]]
+(4) [[warm-goodwill]]
+(7) **love**
+(9) [[steadfast-devotion]]
+(11) [[sacrificial-caritas]]
+(12) [[unconditional-agape]]
+(15) [[transcendent-grace]]
+
+### discovery value
+High Existential & Etymological Precision — Connects the Indo-European root *leubh-* ("to care, cherish") with *belief*, showing that to love and to believe spring from the same ancient root of trust.
+
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** L-Series
+* **Revision State:** Dense Obsidian Unified Format

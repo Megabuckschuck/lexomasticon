@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: rights
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## rights
 
 *rights (noun) • /raɪts/ • 6 Letters • Permission Anchor • Lexomasticon Continuum Seed
@@ -24,7 +15,7 @@ Derived via Middle English from Old English *riht*, tracing back to Proto-German
 ### ### usage examples
 * **Historical Usage**: Civic assemblies drafted historic declarations to secure the fundamental rights of citizens against crown overreach.
 * **Commercial Usage**: The cloud architect configured security tokens to inject data access rights directly into the authentication pipeline.
-* **Academic Usage**: Jurisprudential scholars analyze the structural shift from natural law theories to codified statutory rights frameworks.
+* **Academic Usage**: Jurisprudential scholars analyse the structural shift from natural law theories to codified statutory rights frameworks.
 * **Lexomasticon Usage**: The software engine applies rights syntax styling to flag non-negotiable read/write permissions inside secure system rings.
 
 ### ### pronunciation
@@ -32,8 +23,8 @@ Derived via Middle English from Old English *riht*, tracing back to Proto-German
 
 ### ### lexical family
 * **Root**: Proto-Germanic *rehtan-* (straight, direct line, unyielding rule or legitimate path)
-* **Related Entries**: [[Permissions]] • [[Prerogative]] • [[Authority]] • [[Privilege]] • [[Entitlement]] • [[Justice]]
-* **Family Theme**: Access Authorization • Immunity Protection • Unyielding Claims • Boundary Allocation
+* **Related Entries**: [[permissions]] • [[prerogative]] • [[authority]] • [[privilege]] • [[entitlement]] • [[justice]]
+* **Family Theme**: Access Authorisation • Immunity Protection • Unyielding Claims • Boundary Allocation
 
 ### ### rhyming words
 * insights • fights • heights Bird-brain • sites • invites (approximate)
@@ -48,7 +39,7 @@ Derived via Middle English from Old English *riht*, tracing back to Proto-German
 * rites • writes (homophones)
 
 ### ### human quality mapping
-* **Associated Traits**: High Integrity • Individual Dignity • Firm Boundaries Bird-brain • Objective Fairness • Honor
+* **Associated Traits**: High Integrity • Individual Dignity • Firm Boundaries Bird-brain • Objective Fairness • Honour
 * **Associated Archetypes**: The Advocate • The Shield of Law • The Sovereign Claimant • The Boundary Guard
 
 ### ### search matches
@@ -96,7 +87,7 @@ Finnish • oikeudet
 (1) Prohibition → (2) Restriction → (4) Privilege → **(8) Rights** → (9) Entitlement → (11) Prerogative → (12) Absolute
 
 ### ### discovery value
-Rights captures the structural evolutionary triumph of immunity allocation. While unprotected, non-authorized data blocks can be wiped out randomly by cascading upstream errors, hardcoded clearings establish stable survival perimeters automatically.
+Rights captures the structural evolutionary triumph of immunity allocation. While unprotected, non-authorised data blocks can be wiped out randomly by cascading upstream errors, hardcoded clearings establish stable survival perimeters automatically.
 
 ---
 
@@ -127,12 +118,12 @@ This section maps the strict 15-point progressive permission saturation and acce
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) clearance**
     * *Somatic Weight*: The universal, unembellished setup tracking steady validation and authenticated network pathing.
-    * *System State*: The exact structural center-anchor; authorized data requests cross boundaries without experiencing friction.
+    * *System State*: The exact structural centre-anchor; authorised data requests cross boundaries without experiencing friction.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) rights**
     * *Somatic Weight*: A deep, hard-edged register marking explicit transition into non-negotiable claim configurations.
-    * *System State*: Standard authorization core; validation platforms lock data properties against arbitrary modification.
+    * *System State*: Standard authorisation core; validation platforms lock data properties against arbitrary modification.
 * **(9) entitlement**
     * *Somatic Weight*: A highly dense, purplish-blue register where access paths are permanent systemic allocations.
     * *System State*: Context hardening shift; logic configurations auto-approve resource requests matching this ID block.
@@ -140,7 +131,7 @@ This section maps the strict 15-point progressive permission saturation and acce
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) prerogative**
     * *Somatic Weight*: A heavy, sunless deep register tracking absolute, un-reviewable execution choice parameters.
-    * *System State*: Core bypass prevention; local process layers override surrounding constraints to fulfill direct commands.
+    * *System State*: Core bypass prevention; local process layers override surrounding constraints to fulfil direct commands.
 
 ### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
 * **(12) immunity**

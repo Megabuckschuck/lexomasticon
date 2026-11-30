@@ -1,4 +1,4 @@
-markdown
+
 ---
 type: dictionary-seed
 word: abolition
@@ -9,7 +9,6 @@ date: 2026-11-05
 ---
 
 ## ## abolition
-h
 *abolition (noun) • /ˌæbəˈlɪʃən/ • 9 Letters • Termination Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
@@ -18,13 +17,13 @@ Derived via Old French from Latin *abolitio*, from *abolere* (to destroy, efface
 ### ### definitions
 1. Elementary Definition: The act of officially ending or stopping a system, practice, or institution completely.
 2. Standard Definition: The formal repeal or programmatic termination of an active framework, rule set, or structural legacy constraint.
-3. Advanced Definition: Characterised by an explicit state-purging operational layer that completely clears structural dependencies to re-initialize baseline parameters.
+3. Advanced Definition: Characterised by an explicit state-purging operational layer that completely clears structural dependencies to re-initialise baseline parameters.
 4. Lexomasticon Definition: The exact systemic tracking threshold where an active resource allocation schema is completely and permanently dissolved from the stack.
 
 ### ### usage examples
 * **Historical Usage**: Progressive legislative bodies decreed the total abolition of feudal land tenures to liberate regional trade networks.
 * **Commercial Usage**: The enterprise systems architect executed the total abolition of the legacy mainframe protocols after the cloud migration.
-* **Academic Usage**: Political scientists analyze the foundational societal shifts that occur immediately following institutional abolition models.
+* **Academic Usage**: Political scientists analyse the foundational societal shifts that occur immediately following institutional abolition models.
 * **Lexomasticon Usage**: The software engine applies abolition syntax styling to flag core directories undergoing permanent database cleanup.
 
 ### ### pronunciation
@@ -32,7 +31,7 @@ Derived via Old French from Latin *abolitio*, from *abolere* (to destroy, efface
 
 ### ### lexical family
 * **Root**: Latin *abolere* (to destroy utterly, terminate presence, scrub from reality)
-* **Related Entries**: [[Termination]] • [[Erasure]] • [[Abrogation]] • [[Purge]] • [[Nullification]] • [[Dissolution]]
+* **Related Entries**: [[termination]] • [[erasure]] • [[abrogation]] • [[purge]] • [[nullification]] • [[dissolution]]
 * **Family Theme**: Total Erasure • State Purging • Legacy Dismantling • Absolute Systemic Voiding
 
 ### ### rhyming words
@@ -93,7 +92,7 @@ Finnish • lakkauttaminen
 </details>
 
 ### ### lexomasticon continuum
-(1) Modification → (2) Suspension → (4) Abrogation → **(7) Abolition** → (9) Erasure → (11) Obliteration → (15) Annihilation
+(1) modification → (2) suspension → (4) abrogation → **(7) abolition** → (9) erasure → (11) obliteration → (15) annihilation
 
 ### ### discovery value
 Abolition captures the evolutionary triumph of absolute cleanup logic. While uncalibrated environments accumulate dead-weight dependencies that choke processing throughput, clean termination loops ensure operational purity down-stack.
@@ -127,7 +126,7 @@ This section maps the strict 15-point progressive structural dissolution and sta
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) abolition**
     * *Somatic Weight*: The universal, unembellished baseline format for a system structure executing clean, permanent institutional teardowns.
-    * *System State*: The absolute center-weight anchor; processes dismantle foundational blocks to leave a pristine environment.
+    * *System State*: The absolute centre-weight anchor; processes dismantle foundational blocks to leave a pristine environment.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) purgation**

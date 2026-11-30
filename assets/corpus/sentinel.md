@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: sentinel
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-05
----
-
 ## ## sentinel
 
 *sentinel (noun) • /ˈsɛntɪnəl/ • 8 Letters • Monitoring Anchor • Lexomasticon Continuum Seed
@@ -16,7 +7,7 @@ date: 2026-11-05
 Derived via Middle French *sentinelle* from Old Italian *sentinella*, from *sentire* (to perceive, watch, feel), tracing back to Proto-Indo-European *sent-* (to head for, go, perceive), signifying an active structural guard tracking perimeter state mutations.
 
 ### ### definitions
-1. Elementary Definition: A soldier or guard whose job is to stand and watch a specific area to prevent unauthorized access.
+1. Elementary Definition: A soldier or guard whose job is to stand and watch a specific area to prevent unauthorised access.
 2. Standard Definition: An indicator value, code token, or automated process designed to monitor system health and trip boundary alerts.
 3. Advanced Definition: Characterised by an active, hyper-vigilant observation loop that continuously intercepts telemetry to prevent drift.
 4. Lexomasticon Definition: The exact systemic tracking threshold where monitoring nodes trigger automated overrides to protect runtime compliance.
@@ -24,15 +15,15 @@ Derived via Middle French *sentinelle* from Old Italian *sentinella*, from *sent
 ### ### usage examples
 * **Historical Usage**: Border forts positioned alerts along high ridgelines to function as physical sentinels against invasion forces.
 * **Commercial Usage**: The infrastructure team configured automated sentinels to intercept rogue database transactions instantly.
-* **Academic Usage**: Systems engineers analyze the exact detection latency of concurrent sentinels during multi-node attack simulations.
-* **Lexomasticon Usage**: The software engine applies sentinel syntax styling to identify active perimeter defense checkpoints.
+* **Academic Usage**: Systems engineers analyse the exact detection latency of concurrent sentinels during multi-node attack simulations.
+* **Lexomasticon Usage**: The software engine applies sentinel syntax styling to identify active perimeter defence checkpoints.
 
 ### ### pronunciation
 *Phonetic: SEN-tih-nul • IPA: /ˈsɛntɪnəl/ • Syllables: sen • ti • nel • Primary Stress: sen
 
 ### ### lexical family
 * **Root**: Latin *sentire* (to perceive, isolate mutations, feel structural shifts)
-* **Related Entries**: [[Guardian]] • [[Watcher]] • [[Telemetry]] • [[Alert]] • [[Perimeter]] • [[Interceptor]]
+* **Related Entries**: [[guardian]] • [[watcher]] • [[telemetry]] • [[alert]] • [[perimeter]] • [[interceptor]]
 * **Family Theme**: Vigilant Interception • Perimeter Integrity • Mutation Detection • Automated Protection
 
 ### ### rhyming words
@@ -48,7 +39,7 @@ Derived via Middle French *sentinelle* from Old Italian *sentinella*, from *sent
 * No direct English homophones identified • No direct homonyms identified
 
 ### ### human quality mapping
-* **Associated Traits**: High Vigilance • Reliability • Protective Focus • Observational Rigor • Accountability
+* **Associated Traits**: High Vigilance • Reliability • Protective Focus • Observational Rigour • Accountability
 * **Associated Archetypes**: The Night Watchman • The Shield • The Automated Alert • The Eternal Guard
 
 ### ### search matches
@@ -93,7 +84,7 @@ Finnish • vartija
 </details>
 
 ### ### lexomasticon continuum
-(1) Vulnerability → (2) Leak → (4) Blindspot → **(8) Sentinel** → (9) Interceptor → (11) Shield → (12) Absolute
+(1) vulnerability → (2) leak → (4) blindspot → **(8) sentinel** → (9) interceptor → (11) shield → (12) absolute
 
 ### ### discovery value
 Sentinel captures the evolutionary triumph of active environmental preservation. While unmonitored architectures suffer silent corruption from rogue mutations, persistent observation loops secure perimeter integrity automatically.
@@ -102,7 +93,7 @@ Sentinel captures the evolutionary triumph of active environmental preservation.
 
 ## ## III. THE SENTINEL CONTINUUM (1 - 15 MATRIX)
 
-This section maps the strict 15-point progressive observational vigilance and perimeter-defense gradient.
+This section maps the strict 15-point progressive observational vigilance and perimeter-defence gradient.
 
 ### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
 * **(1) vulnerability**
@@ -127,7 +118,7 @@ This section maps the strict 15-point progressive observational vigilance and pe
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) observation**
     * *Somatic Weight*: The universal, passive tracking layout monitoring system processes without tripping alerts.
-    * *System State*: The structural center-weight anchor; log files compile baseline traffic for forensic auditing.
+    * *System State*: The structural centre-weight anchor; log files compile baseline traffic for forensic auditing.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) sentinel**
@@ -140,12 +131,12 @@ This section maps the strict 15-point progressive observational vigilance and pe
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) shield**
     * *Somatic Weight*: A massive, reinforced deep-water blue register where incoming adversarial signals are crushed.
-    * *System State*: Core system isolation layer; completely immunizes processing threads against external mutation attempts.
+    * *System State*: Core system isolation layer; completely immunises processing threads against external mutation attempts.
 
 ### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
 * **(12) bastion**
     * *Somatic Weight*: An ultra-saturated, unassailable architecture register running locked diagnostic checks.
-    * *System State*: Extreme near-space parameters; structural core parameters operate behind absolute logical defense fields.
+    * *System State*: Extreme near-space parameters; structural core parameters operate behind absolute logical defence fields.
 * **(13) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(14) absolute**
@@ -153,7 +144,7 @@ This section maps the strict 15-point progressive observational vigilance and pe
     * *System State*: Advanced security layering; structural processes lock within an impenetrable, self-validating state block.
 * **(15) axiom-guard**
     * *Somatic Weight*: The absolute maximum limit of the protective axis; final systemic lock.
-    * *System State*: Total operational preservation; unauthorized data states cannot formulate or cross into the environment.
+    * *System State*: Total operational preservation; unauthorised data states cannot formulate or cross into the environment.
 
 ---
 

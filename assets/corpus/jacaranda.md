@@ -1,85 +1,109 @@
-
----
-type: dictionary-seed
-word: jacaranda
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## jacaranda
 
-*jacaranda (noun) • /ˌdʒæk.ə.ˈræn.də/* • **9 Letters • Botanical Splendour • Lexomasticon Continuum Seed: Violet Efflorescence & Canopy Saturation**
+noun · /ˌdʒæk.əˈræn.də/ · 9 letters · Botanical / Cultural-Australian · Continuum Seed
 
 ### etymology
-Derived from the Tupi-Guarani *yakarandá*, meaning "having hard wood/fragrant branch." Celebrated for its explosive, cloud-like lavender-blue blooms. Within the Lexomasticon platform, it serves as the central anchor for explosive canopy saturation, transient floral brilliance, and purple-shifted chromatic displays.
+Borrowed into English in the mid-18th century via Portuguese *jacarandá* from Old Tupi *jacarandá* (literally "fragrant" or "hard-hearted/strong-cored wood", originally denoting tropical rosewood timber trees of South America before Carl Linnaeus applied the genus name *Jacaranda* to the ornamental blue-flowering Bignoniaceae trees). Deeply woven into Australian spring and early-summer cultural memory—particularly across Brisbane, Grafton, Sydney, and regional Queensland towns—where avenues of *Jacaranda mimosifolia* erupt into violet-blue canopies every October and November.
 
 ### definitions
-1. Elementary Definition: A tropical tree with delicate leaves and beautiful clusters of purple, bell-shaped flowers.
-2. Standard Definition: Any tree of the genus Jacaranda, featuring bipinnate leaves and panicles of intense violet-blue blossoms that carpet the ground below.
-3. Advanced Definition: A high-canopy botanical system characterized by synchronized seasonal efflorescence that drops local albedo levels via purple light absorption.
-4. Lexomasticon Definition: A system state where the interface releases a massive, coordinated cascade of highly aesthetic violet notification nodes.
+* **Elementary Definition:** A stunning subtropical tree with fern-like leaves that bursts into thick clouds of violet-blue trumpet flowers in late spring.
+* **Standard Definition:** (Botany) A tropical and subtropical American tree of the family *Bignoniaceae* (especially *Jacaranda mimosifolia*), widely cultivated in warm climates (notably eastern Australia) for its fern-like foliage and profuse clusters of fragrant blue-violet tubular flowers; the hard, dark timber of certain South American trees.
+* **Advanced Definition:** A deciduous bignoniaceous ornamental tree (*Jacaranda mimosifolia*) characterised by bipinnate foliage and terminal panicles of zygomorphic lavender-blue corollas, serving as a quintessential seasonal phenological marker in eastern Australian towns.
+* **Lexomasticon Definition:** The violet cloud suspended above November streets—shedding a fallen carpet of mauve blossoms across warm spring earth.
 
 ### usage examples
-* **Historical Usage**: Colonial planners lined city streets with jacarandas to engineer a dramatic, purple canopy during spring transitions.
-* **Commercial Usage**: The wellness spa used jacaranda extract and imagery to evoke an environment of tranquil luxury.
-* **Academic Usage**: Urban foresters study the shedding cycles of jacarandas to manage city drainage during bloom periods.
-* **Lexomasticon Usage**: The software engine triggers a jacaranda layout when a user requests a rich purple color palette shift for data nodes.
+* **Historical Usage:** Nineteenth-century colonial botanists—including Walter Hill at the Brisbane Botanic Gardens—planted early *Jacaranda mimosifolia* specimens that seeded generations of iconic Queensland streetscapes.
+* **Commercial Usage:** Regional festivals such as Grafton's annual Jacaranda Festival celebrate late-spring violet blooms with civic parades and botanical tours.
+* **Academic Usage:** Urban foresters and phenologists track jacaranda flowering dates across eastern Australia as sensitive indicators of springtime warming trends.
+* **Lexomasticon Usage:** Within the continuum of botanical colour and seasonal rhythm, jacaranda represents radiant, ephemeral violet-blue profusion.
 
 ### pronunciation
-*Phonetic: JAK-uh-RAN-duh • IPA: /ˌdʒæk.ə.ˈræn.də/ • Syllables: ja • ca • ran • da • Primary Stress: ran*
+* **Phonetic:** jak-uh-RAN-duh
+* **IPA:** /ˌdʒæk.əˈræn.də/
+* **Syllables:** jac-a-ran-da (4 syllables)
+* **Primary Stress:** Third syllable (RAN)
 
 ### lexical family
-* **Root**: Tupi-Guarani *yakarandá* (fragrant branch)
-* **Related Entries**: [[Canopy]] • [[Efflorescence]] • [[Violet]] • [[Lavender]] • [[Bipinnate]]
-* **Family Theme**: Seasonal Canopy Explosions • Violet-Blue Saturation • Ephemeral Beauty
+* **Root:** Old Tupi *jacarandá* (fragrant, hard-cored wood) → Portuguese *jacarandá*
+* **Family Group:** [[jacarandas]]
+* **Related Entries:** [[mimosifolia]], [[violet]], [[lavender]], [[bignoniaceae]], [[blossom]], [[canopy]]
+* **Family Theme:** Violet-blue spring blossoms, Australian streetscapes, and Tupi botanical names.
 
 ### rhyming words
-* veranda • propaganda • memoranda • miranda
+* **Exact Rhymes:** veranda, propaganda, Uganda, Rwanda, memorandum (in non-rhotic speech)
+* **Near Rhymes:** panda, slander, salamander, coriander, oleander
 
 ### synonyms
-* violet-tree • fern-tree • lavender-canopy • rosewood-relative
+blue jacaranda, Jacaranda mimosifolia, fern-tree, Brazilian rosewood (timber sense)
 
 ### antonyms
-* evergreen • stark-trunk • leafless-shrub • neon-bloom
+winter-bare thorn, evergreen conifer, desert scrub
+
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Bountiful Expressiveness • Brief Grandeur • Dramatic Style • Inspiring Radiance
-* **Associated Archetypes**: The Urban Landscaper • The Spring Herald • The Impressionist Painter
+* **Associated Traits:** Seasonal Radiance, Profusion, Violet Beauty, Ephemeral Grace, Civic Memory
+* **Associated Archetypes:** The November Avenue, The Spring Harbinger, The Subtropical Gardener
 
 ### search matches
-* jacaranda bloom cycles • Tupi botanical linguistics • purple canopy light absorption • Bignoniaceae distribution models
+jacaranda, tropical American tree clusters blue violet flowers, Jacaranda mimosifolia Australia spring, Old Tupi jacaranda etymology
 
 ### word-game metadata
-* Scrabble Score: 19 • Letter Count: 9 • Unique Letters: 6 • Letter Breakdown: J×1 • A×3 • C×1 • R×1 • N×1 • D×1 • Anagrams: None
+* **Scrabble Score:** 19 points
+* **Letter Count:** 9
+* **Unique Letters:** 6 (a, c, d, j, n, r)
+* **Letter Breakdown:** A(4), J(1), C(1), R(1), N(1), D(1)
+* **Anagrams:** None (exact 9-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-J A C A R A N D A
-.--- .- -.-. .- .-. .- -. -... .-
+.--- .- -.-. .- .-. .- -. -.. .-
+</details>
 
+<details>
+<summary>Global Translations (21 Languages)</summary>
+
+* **Spanish:** jacarandá
+* **French:** jacaranda
+* **German:** Palisanderbaum / Jacaranda
+* **Italian:** jacaranda
+* **Portuguese:** jacarandá
+* **Dutch:** jacaranda
+* **Russian:** жакаранда (zhakaranda)
+* **Japanese:** ジャカランダ（紫雲木） (jakaranda / shiunboku)
+* **Mandarin Chinese:** 蓝花楹 (lánhuāyíng)
+* **Korean:** 자카란다 (jakaranda)
+* **Arabic:** الجاكرندا (al-jākarandā)
+* **Hindi:** जकरंदा / नीलमोहर (jakaraṃdā / nīlamohara)
+* **Swedish:** jakaranda
+* **Norwegian:** jakaranda
+* **Danish:** jakaranda
+* **Polish:** jakaranda
+* **Turkish:** jakaranda ağacı
+* **Greek:** τζακαράντα (tzakaránta)
+* **Hebrew:** סיגלון (sigalon)
+* **Latin:** jacaranda
+* **Esperanto:** jakarando
 </details>
 
 ### lexomasticon continuum
-(1) Drab-Bark → (4) Budding-Green → **(7) jacaranda** → (12) Ultra-Violet → (15) Neon-Shed
+(1) [[barren-winter-bough]]
+(2) [[emerald-bipinnate-foliage]]
+(4) [[swelling-violet-buds]]
+(7) **jacaranda**
+(9) [[full-november-canopy]]
+(11) [[fallen-mauve-carpet]]
+(12) [[imperial-amethyst-bloom]]
+(15) [[elysian-grove]]
 
----
+### discovery value
+High Australian & Botanical Precision — Unites South American Tupi etymology (*jacarandá*) with the unmistakable violet-blue spring canopies of Queensland and New South Wales, especially poignant right now at the close of November.
 
-## III. THE JACARANDA CONTINUUM (1 – 15 MATRIX)
-
-### BASELINE ANCHOR: THE VIOLET CANOPY (VALUE 7)
-*   **(7) jacaranda**
-    *   *Somatic Weight:* Feather-light floral clusters packing massive visual impact via dense color grouping.
-    *   *System State:* Coordinated display output active; system aesthetics reach seasonal peak color saturation across midpoints.
-
----
-
-### IV. SYSTEM MATRIX LOGS
-*   `Log-ID: 2026-11-06-JAC-02` • Violet-shift configuration locked and verified.
-```
-
-Use code with caution.
-
----
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format

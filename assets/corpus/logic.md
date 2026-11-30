@@ -1,86 +1,109 @@
-
 ## logic
 
-*logic (noun)* • **5 Letters • Abstract Noun • Lexomasticon Continuum Seed: Logic**
+noun · /ˈlɒdʒ.ɪk/ · 5 letters · Standard / Philosophical-Computational · Continuum Seed
 
 ### etymology
-From Old French *logique*, from Latin *logica*, from Greek *logikē (technē)*, meaning "the reasoning art," from *logos* ("word, reason, speech, ratio"). It established the formal science of analyzing structural truths independent of empirical content in classical academies.
+Entered Middle English in the mid-14th century via Old French *logique* from Late Latin *logica* ("the art of reasoning"), borrowed from Ancient Greek *logikḗ (tékhnē)* ("reasoning art"), feminine of *logikós* ("of or pertaining to reason, speech, or discourse"), derived from *lógos* ("word, reason, speech, account, proportion, rational principle", from *légein* "to gather, count, speak", cognate with *lexicon*, *analogy*, and *dialogue*). Anchors Western and Eastern philosophy (Aristotle's *Organon*, Stoic propositional logic, Nyāya), mathematics (Boole, Frege, Gödel), and digital computer architecture (Boolean logic gates).
 
 ### definitions
-1. Elementary Definition: A proper, sensible way of thinking about something.
-2. Standard Definition: Reasoning conducted or assessed according to strict principles of validity; a particular system or codification of principles of proof and inference.
-3. Advanced Definition: The formal axiomatic science that codifies the structural syntax of truth, defining the invariant rules across which assertions must progress to generate certain conclusions.
-4. Lexomasticon Definition: The deep algorithmic code of reality, acting as the structural trellis that ensures cognitive signals remain coherent, verifiable, and free from internal collapse.
+* **Elementary Definition:** Clear, valid, step-by-step reasoning that tests whether conclusions truly follow from given facts or premises.
+* **Standard Definition:** Reasoning conducted or assessed according to strict principles of validity; a particular system or codification of the principles of proof and inference; the quality of being justifiable by reason.
+* **Advanced Definition:** The formal science of valid inference and deductive/inductive entailment—spanning classical syllogistics, first-order predicate calculus, modal systems, and silicon Boolean switching circuits.
+* **Lexomasticon Definition:** The plumb-line stretched across thought—ensuring every stone of inference rests squarely upon the premise beneath it.
 
 ### usage examples
-* **Historical Usage**: Aristotle's *Organon* laid out the initial rules of formal logic that governed European scholastic debate for two millennia.
-* **Commercial Usage**: Software developers built complex validation checks using boolean logic to prevent dirty data from corrupting the master table.
-* **Academic Usage**: Computational linguists analyze the underlying logic of natural languages to improve machine learning parsing algorithms.
-* **Lexomasticon Usage**: Logic demands total obedience to structure, proving that any system built on a flawed premise will eventually tear itself apart.
+* **Historical Usage:** Aristotle codified formal deductive logic in his *Prior Analytics* by analysing how valid syllogisms preserve truth regardless of subject matter.
+* **Commercial Usage:** Hardware architects design billions of microscopic CMOS logic gates onto silicon microprocessors to execute binary arithmetic at gigahertz speeds.
+* **Academic Usage:** Mathematical logicians examine Kurt Gödel's incompleteness theorems to understand the inherent boundaries of formal axiomatic systems.
+* **Lexomasticon Usage:** Within the continuum of thought and proof, logic supplies the rigorous connective spine linking *evidence* to *knowledge*.
 
 ### pronunciation
-*Phonetic: LOJ-ik • IPA: /ˈlɒdʒ.ɪk/ • Syllables: log • ic • Primary Stress: log*
+* **Phonetic:** LOJ-ik
+* **IPA:** /ˈlɒdʒ.ɪk/
+* **Syllables:** log-ic (2 syllables)
+* **Primary Stress:** First syllable (LOG)
 
 ### lexical family
-* **Root**: Greek logos ("reason, word, proportion")
-* **Related Entries**: [[Syllogism]] • [[Ratiocination]] • [[Dialectic]] • [[Epicheirema]] • [[Determinism]] • [[Validation]]
-* **Family Theme**: Logic • Structure • Truth
+* **Root:** Ancient Greek *lógos* (word, reason, account) + *-ikós*
+* **Family Group:** [[logical]], [[logically]], [[logician]], [[illogical]], [[analogous]], [[syllogism]], [[lexicon]]
+* **Related Entries:** [[reason]], [[deduction]], [[inference]], [[validity]], [[syllogism]], [[epicheirema]]
+* **Family Theme:** Valid reasoning, formal inference, and Greek *lógos*.
 
 ### rhyming words
-* project (near rhyme) • abject (near rhyme)
+* **Exact Rhymes:** hydrologic, geologic, biologic, ecologic,ologic (compound *-logic* terms)
+* **Near Rhymes:** magic, tragic, comic, tonic, sonic
 
 ### synonyms
-* reasoning • ratiocination • deduction • consistency • validity • calculation • rationale
+reasoning, rationality, deduction, inference, coherence, soundness, syllogistics, ratiocination
 
 ### antonyms
-* irrationality • fallacy • absurdity • guesswork • inconsistency
+fallacy, sophistry, absurdity, irrationality, non-sequitur, incoherence, paralogism
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Analytical Precision • Rationality • Objectivity • Clarity • Discipline • Realism
-* **Associated Archetypes**: Scholar • Engineer • Analyst • Philosopher
+* **Associated Traits:** Coherence, Rigour, Clarity of Inference, Rationality, Soundness
+* **Associated Archetypes:** The Logician, The Geometrician of Thought, The Systems Architect
 
 ### search matches
-* formal reasoning • deductive argument • boolean principles • analytical framework • sound inference • structural validity
+logic, reasoning conducted according to strict principles of validity, Greek logos etymology, Aristotle Boolean logic
 
 ### word-game metadata
-* Scrabble Score: 10 • Letter Count: 5 • Unique Letters: 5 • Letter Breakdown: C×1 • G×1 • I×1 • L×1 • O×1 • Anagrams: None identified
+* **Scrabble Score:** 8 points
+* **Letter Count:** 5
+* **Unique Letters:** 5 (c, g, i, l, o)
+* **Letter Breakdown:** L(1), O(1), G(1), I(1), C(1)
+* **Anagrams:** None (exact 5-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-L O G I C
-.-.. --- --. .. -.-.
-
+.-.. --- --. .. -.-.
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 逻辑  
-Spanish • lógica  
-Hindi • तर्क  
-Arabic • منطق  
-French • logique  
-Bengali • যুক্তিবিজ্ঞান  
-Portuguese • lógica  
-Russian • логика  
-Japanese • 論理 / ロジック  
-Punjabi • ਤਰਕ  
-German • Logik  
-Indonesian • logika  
-Vietnamese • logic / luận lý  
-Filipino • lohika  
-Farsi • منطق  
-Tamil • தர்க்கம்  
-Māori • arorau  
-Dutch • logica  
-Swedish • logik  
-Norwegian • logikk  
-Finnish • logiikka
-
+* **Spanish:** lógica
+* **French:** logique
+* **German:** Logik
+* **Italian:** logica
+* **Portuguese:** lógica
+* **Dutch:** logica
+* **Russian:** логика (logika)
+* **Japanese:** 論理学 / 論理 (ronrigaku / ronri)
+* **Mandarin Chinese:** 逻辑 (luóji)
+* **Korean:** 논리 (nolli)
+* **Arabic:** المنطق (al-manṭiq)
+* **Hindi:** तर्कशास्त्र (tarkaśāstra)
+* **Swedish:** logik
+* **Norwegian:** logikk
+* **Danish:** logik
+* **Polish:** logika
+* **Turkish:** mantık
+* **Greek:** λογική (logikí)
+* **Hebrew:** לוגיקה / היגיון (logikah / higayon)
+* **Latin:** logica
+* **Esperanto:** logiko
 </details>
 
-### lexomasti
+### lexomasticon continuum
+(1) [[incoherent-delirium]]
+(2) [[sophistical-fallacy]]
+(4) [[loose-intuition]]
+(7) **logic**
+(9) [[syllogistic-deduction]]
+(11) [[predicate-calculus]]
+(12) [[formal-proof]]
+(15) [[apodictic-necessity]]
+
+### discovery value
+High Philosophical & Computational Precision — Connects ancient Greek *lógos* ("reason, gathered speech") directly to the silicon logic gates powering modern computation, revealing thought's enduring architecture.
+
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** L-Series
+* **Revision State:** Dense Obsidian Unified Format

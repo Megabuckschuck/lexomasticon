@@ -1,85 +1,109 @@
-
----
-type: dictionary-seed
-word: jackals
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## jackals
 
-*jackals (noun • plural) • /ˈdʒæk.əlz/* • **7 Letters • Canid Pack • Lexomasticon Continuum Seed: Scavenging Pack-Vectors & Opportunistic Harrying**
+noun (plural of jackal) · /ˈdʒæk.ɔːlz/ · 7 letters · Standard / Zoological-Metaphorical · Continuum Seed
 
 ### etymology
-Derived via Turkish *çakal* from the Persian *shagāl*, tracing back to the Sanskrit *sṛgāla* ("the howler"). It identifies medium-sized, opportunistic canids native to Africa and Eurasia. In the Lexomasticon, it represents distributed pack scavengers, high-frequency coordination over fragments, and persistent peripheral harrying networks.
+Plural of *jackal*, borrowed in the early 17th century via Turkish *çakal* ("jackal") from Persian *šagāl* ("jackal", derived from Sanskrit *śṛgālaḥ* "jackal, the howler", related to Sanskrit *śṛg-* "to howl, cry out"). Historically stereotyped in European literature as cowardly scavengers trailing lions—a misconception corrected by modern field zoology, which revealed jackals (*Canis* and *Lupulella* species) to be agile, monogamous, cooperative hunters across Africa and Eurasia.
 
 ### definitions
-1. Elementary Definition: Wild, dog-like animals that hunt or scavenge in packs across plains and deserts.
-2. Standard Definition: Plurality of opportunistic Canis species characterized by sharp auditory communication, nocturnal hunting, and carrion utilization.
-3. Advanced Definition: A distributed agent network optimized for rapid exploitation of broken, static, or discarded system resource nodes.
-4. Lexomasticon Definition: A system state where multiple small, low-tier automated processes converge to pick apart a crashed memory block.
+* **Elementary Definition:** Wild, slender, dog-like animals native to Africa and Asia that hunt small prey and scavenge in packs—or, figuratively, opportunistic people who profit from others' misfortune.
+* **Standard Definition:** Slender, long-legged wild dogs (*Canis aureus*, *Lupulella mesomelas*, *Lupulella adusta*) native to Africa and southern Asia that feed on carrion, game, and fruit and often hunt cooperatively; (figuratively) people who perform dishonest or base tasks for another, or opportunistic scavengers.
+* **Advanced Definition:** Medium-sized omnivorous canids adapted to open savannas and arid scrublands, exhibiting long-term pair-bonding, territorial vocalisation, and flexible foraging across trophic levels.
+* **Lexomasticon Definition:** The twilight runners of the thornveld—whose eerie, echoing chorus greets dusk across open savanna and desert edge.
 
 ### usage examples
-* **Historical Usage**: Desert travelers noted how jackals shadowed caravans, waiting for nightfall to scavenge food scraps.
-* **Commercial Usage**: The venture capital firm was labeled a pack of jackals for buying and liquidating bankrupt factories.
-* **Academic Usage**: Ecologists analyze how jackals coordinate vocalizations to defend territory boundaries against larger apex predators.
-* **Lexomasticon Usage**: The software engine activates a jackals protocol to harvest lingering fragments from aborted process threads.
+* **Historical Usage:** Ancient Egyptian funerary iconography depicted the jackal-headed god Anubis guarding necropolises because wild golden jackals haunted desert cemetery edges at twilight.
+* **Commercial Usage:** Wildlife conservation photographers in East Africa document black-backed jackal pairs cooperatively defending pups against larger predators.
+* **Academic Usage:** Behavioural ecologists study cooperative breeding and alloparenting in golden jackals, where older offspring help raise younger siblings.
+* **Lexomasticon Usage:** Within the continuum of canid ecology and metaphor, jackals contrast wild, adaptable twilight agility against unfair literary caricature.
 
 ### pronunciation
-*Phonetic: JAK-ulz • IPA: /ˈdʒæk.əlz/ • Syllables: jack • als • Primary Stress: jack*
+* **Phonetic:** JAK-awlz
+* **IPA:** /ˈdʒæk.ɔːlz/
+* **Syllables:** jack-als (2 syllables)
+* **Primary Stress:** First syllable (JACK)
 
 ### lexical family
-* **Root**: Sanskrit *sṛgāla* (the howler)
-* **Related Entries**: [[Coyote]] • [[Scavenger]] • [[Canid]] • [[Pack]] • [[Opportunist]]
-* **Family Theme**: Distributed Foraging • Opportunistic Clean-Up • Peripheral Packing
+* **Root:** Sanskrit *śṛgālaḥ* (jackal, howler) → Persian *šagāl* → Turkish *çakal*
+* **Family Group:** [[jackal]], [[jackalish]]
+* **Related Entries:** [[canid]], [[coyote]], [[scavenger]], [[hyena]], [[anubis]], [[opportunist]]
+* **Family Theme:** Afro-Eurasian wild canids, twilight howling, and opportunistic scavenging.
 
 ### rhyming words
-* crackles • shackles • tackles • back-lines (approximate)
+* **Exact Rhymes:** crackles, shackles, tackles, cackles, grackles
+* **Near Rhymes:** calls, falls, halls, walls, stalls
 
 ### synonyms
-* scavengers • wild-dogs • carrion-feeders • opportunists • harriers
+wild canids, golden jackals, scavengers, opportunists (figurative), lackeys (figurative)
 
 ### antonyms
-* apex-hunters • solitary-guardians • lions • isolationists
+lions (traditional literary foil), apex predators, benefactors, paragons
+
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Resourceful Opportunism • Keen Alertness • Cooperative Survival • Ruthless Efficiency
-* **Associated Archetypes**: The Scavenger Crew • The Salvage Broker • The Peripheral Tracker
+* **Associated Traits:** Adaptability, Opportunism, Twilight Vigilance, Cooperative Kinship, Cunning
+* **Associated Archetypes:** Anubis the Tomb-Guardian, The Savanna Forager, The Opportunist
 
 ### search matches
-* jackal vocalization coordination • Canis aureus pack dynamics • opportunistic carnivore models • software memory scrap harvesting
+jackals, slender long-legged wild dogs Africa Asia, Sanskrit srgalah Persian shagal etymology, Anubis jackal
 
 ### word-game metadata
-* Scrabble Score: 20 • Letter Count: 7 • Unique Letters: 6 • Letter Breakdown: J×1 • A×2 • C×1 • K×1 • L×1 • S×1 • Anagrams: None
+* **Scrabble Score:** 16 points
+* **Letter Count:** 7
+* **Unique Letters:** 6 (a, c, j, k, l, s)
+* **Letter Breakdown:** A(2), J(1), C(1), K(1), L(1), S(1)
+* **Anagrams:** None (exact 7-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-J A C K A L S
-.--- .- -.-. -.- .- .-.. ...
+.--- .- -.-. -.- .- .-.. ...
+</details>
 
+<details>
+<summary>Global Translations (21 Languages)</summary>
+
+* **Spanish:** chacales
+* **French:** chacals
+* **German:** Schakale
+* **Italian:** sciacalli
+* **Portuguese:** chacais
+* **Dutch:** jakhalzen
+* **Russian:** шакалы (shakaly)
+* **Japanese:** ジャッカル (jakkaru)
+* **Mandarin Chinese:** 豺狼 / 胡狼 (cháiláng / húlang)
+* **Korean:** 자칼 (jakal)
+* **Arabic:** بنات آوى (banāt āwā)
+* **Hindi:** सियार / शृगाल (siyāra / śṛgāla)
+* **Swedish:** schakaler
+* **Norwegian:** sjakaler
+* **Danish:** sjakaler
+* **Polish:** szakale
+* **Turkish:** çakallar
+* **Greek:** τσακάλια (tsakália)
+* **Hebrew:** תנים (tanim)
+* **Latin:** thoes / canis aureus
+* **Esperanto:** ŝakaloj
 </details>
 
 ### lexomasticon continuum
-(1) Solitary-Stalker → (4) Pair-Trackers → **(7) jackals** → (11) Wolf-Pack → (15) Devouring-Swarm
+(1) [[docile-lapdog]]
+(2) [[village-cur]]
+(4) [[red-fox]]
+(7) **jackals**
+(9) [[coyote-pack]]
+(11) [[african-wild-dog]]
+(12) [[grey-wolf]]
+(15) [[apex-dire-wolf]]
 
----
+### discovery value
+High Zoological & Etymological Precision — Traces a Silk Road animal name from Sanskrit *śṛgālaḥ* ("howler") through Persian and Turkish into English, separating rich biological reality from old literary myth.
 
-## III. THE JACKALS CONTINUUM (1 – 15 MATRIX)
-
-### BASELINE ANCHOR: THE OPPORTUNISTIC PACK (VALUE 7)
-*   **(7) jackals**
-    *   *Somatic Weight:* Lean, muscular, agile wild forms coordinating rapidly via high-pitched acoustic vectors.
-    *   *System State:* Resource cleanup active; small parallel sub-routines cleanly dismantle detached memory containers.
-
----
-
-### IV. SYSTEM MATRIX LOGS
-*   `Log-ID: 2026-11-06-JKL-01` • Plural canid scavenger array verified.
-```
-
-Use code with caution.
-
----
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format

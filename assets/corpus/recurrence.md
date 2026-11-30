@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: recurrence
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## recurrence
 
 *recurrence (noun) • /rɪˈkʌrəns/ • 10 Letters • Iteration Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived from Latin *recurrentem*, present participle of *recurrere* (to run back
 
 ### ### lexical family
 * **Root**: Latin *recurrere* (to run back, loop again, re-enter the active tracking track)
-* **Related Entries**: [[Iteration]] • [[Repetition]] • [[Periodicity]] • [[Cycle]] • [[Recursion]] • [[Return]]
+* **Related Entries**: [[iteration]] • [[repetition]] • [[periodicity]] • [[cycle]] • [[recursion]] • [[return]]
 * **Family Theme**: Cyclical Iteration • Loop Enforcement • Rhythmic Return • Processing Continuity
 
 ### ### rhyming words
@@ -93,10 +84,10 @@ Finnish • uusiutuminen
 </details>
 
 ### ### lexomasticon continuum
-(1) Discontinuity → (2) Cessation → (4) Anomaly → **(8) Recurrence** → (9) Iteration → (11) Periodicity → (15) Eternity
+(1) discontinuity → (2) cessation → (4) anomaly → **(8) recurrence** → (9) iteration → (11) periodicity → (15) eternity
 
 ### ### discovery value
-Recurrence captures the structural evolutionary triumph of loop engineering. While chaotic, non-repeating data flashes exhaust compute through endless initialization overhead, strict rhythmic returns establish highly optimized tracking pathways down-stack.
+Recurrence captures the structural evolutionary triumph of loop engineering. While chaotic, non-repeating data flashes exhaust compute through endless initialisation overhead, strict rhythmic returns establish highly optimised tracking pathways down-stack.
 
 ---
 
@@ -127,19 +118,19 @@ This section maps the strict 15-point progressive cyclical repetition and loop s
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) return**
     * *Somatic Weight*: The universal, standard baseline configuration tracking the safe re-entry of data streams to root sectors.
-    * *System State*: The exact structural center-anchor; linear files route back home cleanly without introducing latency drift.
+    * *System State*: The exact structural centre-anchor; linear files route back home cleanly without introducing latency drift.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) recurrence**
-    * *Somatic Weight*: A deep, hard-edged register marking explicit transition into organized periodic repetition.
+    * *Somatic Weight*: A deep, hard-edged register marking explicit transition into organised periodic repetition.
     * *System State*: Standard resource routing anchor; system rules expect and prepare for recurring input loops.
 * **(9) iteration**
-    * *Somatic Weight*: A highly dense, structured purplish-blue register processing successive optimization passes.
-    * *System State*: Core loop optimization shift; internal states cycle repeatedly to refine calculation accuracy.
+    * *Somatic Weight*: A highly dense, structured purplish-blue register processing successive optimisation passes.
+    * *System State*: Core loop optimisation shift; internal states cycle repeatedly to refine calculation accuracy.
 * **(10) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) periodicity**
-    * *Somatic Weight*: A heavy, sunless deep register where all irregular or variable loop behaviors are suppressed.
+    * *Somatic Weight*: A heavy, sunless deep register where all irregular or variable loop behaviours are suppressed.
     * *System State*: Schema bypass prevention; system timing modules lock execution loops into immutable frequency grids.
 
 ### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
