@@ -336,7 +336,7 @@ test round-trips every panel row through its path, so a row pointing at the
 wrong setting fails.
 
 **Recent Words.** The history button beside Home
-(`lib/features/recent_words/`) lists the last 10 words found by search or
+(`lib/features/recent_words/`) lists the last `layout.recentWordsMax` (10) words found by search or
 opened from a link, newest first,
 with no repeats (ignoring case); each drops off a week after it was last used.
 `SearchCubit(onSearch:)` records each found entry's title and

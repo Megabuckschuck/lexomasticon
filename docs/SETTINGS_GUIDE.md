@@ -91,6 +91,7 @@ Setting names are written as `group.name` (for example `copy.tagline`).
 | Recent Words menu outline | `colors.menuBorder` | `#6B717C` | History menu |
 | Recent Words menu position: shift right / gap above the button | `sizes.recentMenuShiftX`, `sizes.recentMenuLift` | `24`, `8` | History menu |
 | Recent History: height of each word row | `sizes.recentItemHeight` | `36` | History menu |
+| Recent History: how many words it keeps | `layout.recentWordsMax` | `10` (Design Panel: 5–30) | History menu |
 | Crimson accent | `colors.accentCrimson` | `#C2414B` | Muted crimson |
 | Purple accent | `colors.accentPurple` | `#8B6CEF` | Obsidian-like purple |
 | **Which accent is used** | `accent` | `crimson` | `crimson` or `purple` |
@@ -212,7 +213,8 @@ no setting to hide it. The counter shows the total number of entries in the
 library, counted once the library has loaded (a moment after the app opens);
 until then it shows the placeholder.
 
-The history button beside Home opens **Recent History**: the last 10 words
+The history button beside Home opens **Recent History**: the last words
+(10 by default; "Recent History: number of words" in the Design Panel, 5–30)
 searched or tapped as links, newest first, with no repeats. A word with no entry
 is not added. Each word drops off a week after it was last used.
 Tapping a word opens its entry again, from the home page or from an entry page. The button uses the Home icon size and colour. The list is

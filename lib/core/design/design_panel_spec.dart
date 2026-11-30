@@ -676,6 +676,14 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       whole: true,
       read: (c) => c.layout.imageTitleMaxLines.toDouble(),
     ),
+    PanelSlider(
+      'Recent History: number of words',
+      const <String>['layout', 'recentWordsMax'],
+      min: 5,
+      max: 30,
+      whole: true,
+      read: (c) => c.layout.recentWordsMax.toDouble(),
+    ),
     PanelChoice(
       'Home position',
       const <String>['layout', 'homeAnchorAlignment'],
