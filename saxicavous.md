@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: saxicavous
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-04
----
-
 ## saxicavous
 
 *saxicavous (adjective) • /ˌsækˈsɪkəvəs/* • **10 Letters • Geological & Malacological Adjective • Lexomasticon Continuum Seed: Material Penetration & Structural Boring**
@@ -32,7 +23,7 @@ Derived from the Latin *saxum* ("rock, stone") combined with *cavus* ("hollow, e
 
 ### lexical family
 * **Root**: Latin *saxum* (rock) + *cavare* (to hollow out)
-* **Related Entries**: [[Bore]] • [[Perforate]] • [[Excavate]] • [[Lithophagous]] • [[Trenchant]] • [[Troglobitic]] • [[Erode]]
+* **Related Entries**: [[bore]] • [[perforate]] • [[excavate]] • [[lithophagous]] • [[trenchant]] • [[troglobitic]] • [[erode]]
 * **Family Theme**: Material Breach • Subterranean Excavation • Structural Piercing • Persistent Attrition
 
 ### rhyming words
@@ -93,7 +84,7 @@ Finnish • kivenporaava
 </details>
 
 ### lexomasticon continuum
-(1) Skimming → (2) Scratching → (4) Boring → **(7) Saxicavous** → (9) Excavating → (11) Tunneling → (12) Coring
+(1) skimming → (2) scratching → (4) boring → **(7) saxicavous** → (9) excavating → (11) tunneling → (12) Corinc
 
 ### discovery value
 Saxicavous captures the profound philosophical truth of soft systems overcoming absolute hard limits. While violent energy shatters stone instantaneously with massive kinetic waste, the saxicavous instinct relies on localised, uninterrupted concentration to systematically occupy and reshape hostile, dense, and unyielding material from the inside out.
