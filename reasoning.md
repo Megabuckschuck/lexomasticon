@@ -23,7 +23,7 @@ From Middle English *resoning*, a noun of action from *reasonen* ("to argue, thi
 
 ### lexical family
 * **Root**: Latin ratio ("calculation, reason, proportion")
-* **Related Entries**: [[Logic]] • [[Ratiocination]] • [[Syllogism]] • [[Epicheirema]] • [[Verification]] • [[Dialectic]]
+* **Related Entries**: [[logic]] • [[ratiocination]] • [[syllogism]] • [[epicheirema]] • [[verification]] • [[dialectic]]
 * **Family Theme**: Logic • Structure • Mind
 
 ### rhyming words
