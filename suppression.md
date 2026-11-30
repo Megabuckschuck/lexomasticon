@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: suppression
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## suppression
 
 *suppression (noun) • /səˈprɛʃən/ • 11 Letters • Containment Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Old French from Latin *suppressio*, from *supprimere* (to press down
 
 ### ### lexical family
 * **Root**: Latin *premere* (to press down, hold under, extinguish presence via force)
-* **Related Entries**: [[Containment]] • [[Repression]] • [[Extinction]] • [[Inhibition]] • [[Quelling]] • [[Silence]]
+* **Related Entries**: [[containment]] • [[repression]] • [[extinction]] • [[inhibition]] • [[quelling]] • [[silence]]
 * **Family Theme**: Vector Flattening • Signal Neutralisation • Forceful Isolation • Perimeter Restraint
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • tukahduttaminen
 </details>
 
 ### ### lexomasticon continuum
-(1) Amplification → (2) Leak → (4) Moderation → **(8) Suppression** → (9) Inhibition → (11) Repression → (15) Extinction
+(1) amplification → (2) leak → (4) moderation → **(8) suppression** → (9) inhibition → (11) repression → (15) extinction
 
 ### ### discovery value
 Suppression captures the structural evolutionary triumph of vector flattening. While uncalibrated environments permit noise variables to compound until cascading core failures occur, immediate programmatic containment guarantees absolute canvas purity down-stack.
