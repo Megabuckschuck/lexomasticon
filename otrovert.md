@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: otrovert
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-05
----
-
 ## otrovert
 
 *otrovert (noun) • /ˈɒt.rəʊ.vɜːt/* • **8 Letters • Rhetorical Noun • Lexomasticon Continuum Seed: Identity, Deliberate Variance & Expression**
@@ -32,7 +23,7 @@ Derived from the Latin *otro-* (other, distinct) and *vertere* (to turn). Develo
 
 ### lexical family
 * **Root**: Latin *vertere* (to turn, to direct)
-* **Related Entries**: [[Introvert]] • [[Extrovert]] • [[Ambivert]] • [[Centrovert]] • [[Isolant]] • [[Divergent]] • [[Sovereign]]
+* **Related Entries**: [[introvert]] • [[extrovert]] • [[ambivert]] • [[centrovert]] • [[isolant]] • [[divergent]] • [[sovereign]]
 * **Family Theme**: Identity Orientation • Expression Vectors • Individualistic Variance • Autonomous Alignment
 
 ### rhyming words
@@ -93,7 +84,7 @@ Finnish • otrovertti
 </details>
 
 ### lexomasticon continuum
-(1) Assimilate → (2) Conformist → (4) Ambivert → **(8) Otrovert** → (11) Divergent → (12) Isolant → (15) Sovereign
+(1) assimilate → (2) conformist → (4) ambivert → **(8) otrovert** → (11) divergent → (12) isolant → (15) sovereign
 
 ### discovery value
 Otrovert represents a critical departure from dualistic, restrictive models of human personality. It establishes that individual expression is not merely a choice between absorbing external environments or withdrawing inward, but can be an active, deliberate turning toward unmapped spaces of identity—allowing a mind to execute autonomous trajectories without fracturing its structural relationship to the wider social sphere.
