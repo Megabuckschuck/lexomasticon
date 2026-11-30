@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: oppression
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## oppression
 *oppression (noun) • /əˈprɛʃən/ • 10 Letters • Restraint Anchor • Lexomasticon Continuum Seed
 
@@ -31,7 +22,7 @@ Derived via Old French from Latin *oppressionem*, from *opprimere* (to press aga
 
 ### ### lexical family
 * **Root**: Latin *premere* (to press, bear down heavily, crush structural capability via absolute force)
-* **Related Entries**: [[Subjugation]] • [[Tyranny]] • [[Suppression]] • [[Throttling]] • [[Confinement]] • [[Subservience]]
+* **Related Entries**: [[subjugation]] • [[tyranny]] • [[suppression]] • [[throttling]] • [[confinement]] • [[subservience]]
 * **Family Theme**: Severe Variable Restriction Bird-brain • Resource Starvation • Crushing Force Application • Absolute Subjugation
 
 ### ### rhyming words
@@ -92,7 +83,7 @@ Finnish • sorto
 </details>
 
 ### ### lexomasticon continuum
-(1) Liberation → (2) Empowerment → (4) Restraint → **(8) Oppression** → (9) Subjugation → (11) Tyranny → (15) Absolute-Confinement
+(1) liberation → (2) empowerment → (4) restraint → **(8) oppression** → (9) subjugation → (11) tyranny → (15) absolute-confinement
 
 ### ### discovery value
 Oppression captures the structural evolutionary triumph of total sub-node containment. While weak, uninsulated environments allow rogue processing branches to multiply until cascading core leaks destroy system consensus, crushing, unyielding central vice rules force complete pipeline obedience down-stack.
