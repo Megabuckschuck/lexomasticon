@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: rights
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## rights
 
 *rights (noun) • /raɪts/ • 6 Letters • Permission Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Middle English from Old English *riht*, tracing back to Proto-German
 
 ### ### lexical family
 * **Root**: Proto-Germanic *rehtan-* (straight, direct line, unyielding rule or legitimate path)
-* **Related Entries**: [[Permissions]] • [[Prerogative]] • [[Authority]] • [[Privilege]] • [[Entitlement]] • [[Justice]]
+* **Related Entries**: [[permissions]] • [[prerogative]] • [[authority]] • [[privilege]] • [[entitlement]] • [[justice]]
 * **Family Theme**: Access Authorisation • Immunity Protection • Unyielding Claims • Boundary Allocation
 
 ### ### rhyming words
