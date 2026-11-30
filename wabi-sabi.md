@@ -1,11 +1,3 @@
----
-type: dictionary-seed
-word: wabi sabi
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
 
 ## wabi sabi
 *noun* · `/ˌwɑː.bi ˈsɑː.bi/` · **8 letters** · Everyday / Aesthetic & Philosophical Core · Continuum Seed
