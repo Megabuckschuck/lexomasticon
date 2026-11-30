@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: morality
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-19
----
-
 ## morality
 
 *morality (noun) • /məˈræləti/ • **8 Letters • Ethical & Philosophical Noun • Lexomasticon Continuum Seed***
@@ -32,7 +23,7 @@ Derived via Old French *moralité* from Late Latin *mōrālitās* ("manner, char
 
 ### lexical family
 * **Root**: Latin *mōs / mōris* (custom, character, moral norm)
-* **Related Entries**: [[Ethics]] • [[Virtue]] • [[Conscience]] • [[Rectitude]] • [[Deontology]] • [[Integrity]]
+* **Related Entries**: [[ethics]] • [[virtue]] • [[conscience]] • [[rectitude]] • [[deontology]] • [[integrity]]
 * **Family Theme**: Normative Ethics • Moral Agency • Right & Wrong • Civic & Personal Conscience
 
 ### rhyming words
@@ -92,8 +83,8 @@ Finnish • moraali
 
 </details>
 
-### lexomasticon continuum
-(1) Depravity → (2) Immorality → (4) Amorality → **(7) Morality** → (9) Rectitude → (11) Virtue → (12) Sanctity
+### Lexomasticon continuum
+(1) depravity → (2) immorality → (4) amorality → **(7) morality** → (9) rectitude → (11) virtue → (12) sanctity
 
 ### discovery value
 Morality is the invisible architecture that makes trust possible among strangers. Coined by Cicero from *mōs* (custom and character), it bridges the inner voice of conscience with the outer pact of shared human dignity.
