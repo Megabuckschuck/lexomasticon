@@ -48,7 +48,7 @@ methodical, organised, focused, meticulous, composed, systematic, collected
 * **Associated Archetypes:** The Absent-Minded Professor, The Whimsical Neighbour, The Scatterbrained Artist
 
 ### search matches
-scatty, forgetful disorganized silly erratic way, British slang scatterbrained, scatty meaning
+scatty, forgetful disorganised silly erratic way, British slang scatterbrained, scatty meaning
 
 ### word-game metadata
 * **Scrabble Score:** 9 points
