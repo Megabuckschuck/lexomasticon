@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: pyroclastic-void
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## pyroclastic-void
 
 *pyroclastic-void (noun) • /ˌpaɪroʊˈklæstɪk vɔɪd/ • 16 Letters • Destruction Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ An active geological compound: *pyroclastic* from Greek *pyr* (fire) + *klastos*
 
 ### ### lexical family
 * **Root**: Greek *pyr* + *klastos* + Latin *vocuus* (fire-shattered vacuum, explosive structural vaporisation layer)
-* **Related Entries**: [[Disintegration]] • [[Vacuum]] • [[Caldera]] • [[Eruption]] • [[Annihilation]] • [[Purge]]
+* **Related Entries**: [[disintegration]] • [[vacuum]] • [[caldera]] • [[eruption]] • [[annihilation]] • [[purge]]
 * **Family Theme**: Explosive Vaporisation • High-Heat Purging Bird-brain • Vacuum Creation • Absolute Structural Cleanout
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • pyroklastinen tyhjiö
 </details>
 
 ### ### lexomasticon continuum
-(1) Accumulation → (2) Expansion → (4) Fracture → **(8) Pyroclastic-Void** → (9) Disintegration → (11) Vaporisation → (15) Annihilation
+(1) accumulation → (2) expansion → (4) fracture → **(8) pyroclastic-void** → (9) disintegration → (11) vaporisation → (15) annihilation
 
 ### ### discovery value
 Pyroclastic-Void captures the structural evolutionary triumph of radical cleanup architecture. While slow, iterative deletions leave fragmentation artefacts that clog database sectors, catastrophic thermal vacuums vaporise unaligned assets instantly to restore absolute canvas purity.
