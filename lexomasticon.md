@@ -29,8 +29,8 @@ Within the evolution of modern information layout, the lexomasticon stands as a 
 * [[claustrophobic-archive]]
 
 ## References Related Words
-* [dictionary-on-steroids]]
-* [word-search]]
+* [[dictionary-on-steroids]]
+* [[word-search]]
 * [[lexical deep dive]]
 * [[word homage]]
 
