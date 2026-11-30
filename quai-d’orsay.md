@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: Quai d'Orsay
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## Quai d'Orsay
 *proper noun (metonym)* · `/ˌkeɪ dɔːrˈseɪ/` · **10 letters** · Specialised / Diplomatic & Cultural · Continuum Seed
 
