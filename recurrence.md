@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: recurrence
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## recurrence
 
 *recurrence (noun) • /rɪˈkʌrəns/ • 10 Letters • Iteration Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived from Latin *recurrentem*, present participle of *recurrere* (to run back
 
 ### ### lexical family
 * **Root**: Latin *recurrere* (to run back, loop again, re-enter the active tracking track)
-* **Related Entries**: [[Iteration]] • [[Repetition]] • [[Periodicity]] • [[Cycle]] • [[Recursion]] • [[Return]]
+* **Related Entries**: [[iteration]] • [[repetition]] • [[periodicity]] • [[cycle]] • [[recursion]] • [[return]]
 * **Family Theme**: Cyclical Iteration • Loop Enforcement • Rhythmic Return • Processing Continuity
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • uusiutuminen
 </details>
 
 ### ### lexomasticon continuum
-(1) Discontinuity → (2) Cessation → (4) Anomaly → **(8) Recurrence** → (9) Iteration → (11) Periodicity → (15) Eternity
+(1) discontinuity → (2) cessation → (4) anomaly → **(8) recurrence** → (9) iteration → (11) periodicity → (15) eternity
 
 ### ### discovery value
 Recurrence captures the structural evolutionary triumph of loop engineering. While chaotic, non-repeating data flashes exhaust compute through endless initialisation overhead, strict rhythmic returns establish highly optimised tracking pathways down-stack.
