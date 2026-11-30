@@ -23,7 +23,7 @@ From Medieval Latin *realitatem* ("legal validity, actual existence"), from Late
 
 ### lexical family
 * **Root**: Latin res ("thing, matter, fact")
-* **Related Entries**: [[Absolute]] • [[Determinism]] • [[Verification]] • [[Empiricism]] • [[Fact]] • [[Objectivity]]
+* **Related Entries**: [[absolute]] • [[determinism]] • [[verification]] • [[empiricism]] • [[fact]] • [[objectivity]]
 * **Family Theme**: Logic • Structure • Reality
 
 ### rhyming words
