@@ -20,10 +20,10 @@ From French *manipulation*, from *manipuler* ("to handle, operate with the hands
 
 ### pronunciation
 *Phonetic: muh-nip-yoo-LAY-shun • IPA: /məˌnɪp.jəˈleɪ.ʃən/ • Syllables: ma • nip • u • la • tion • Primary Stress: lay*
-
+Stratagem]] • [[Coercion]] • [[Artifice]] • [[Influence]] • [[Hegemony
 ### lexical family
 * **Root**: Latin manus ("hand") + plere ("to fill")
-* **Related Entries**: [[Stratagem]] • [[Coercion]] • [[Artifice]] • [[Influence]] • [[Hegemony]] • [[Subversion]]
+* **Related Entries**: [[stratagem]] • [[coercion]] • [[artifice]] • [[influence]] • [[hegemony]] • [[subversion]]
 * **Family Theme**: Power • Control • Design
 
 ### rhyming words
