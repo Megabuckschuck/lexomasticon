@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: persuasion
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## persuasion
 
 *persuasion (noun) • /pəˈsweɪʒən/ • 10 Letters • Guidance Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Old French from Latin *persuasionem*, from *persuadere* (to convince
 
 ### ### lexical family
 * **Root**: Latin *persuadere* (to advise thoroughly, sweeten paths, logically align independent choice vectors)
-* **Related Entries**: [[Rhetoric]] • [[Guidance]] • [[Influence]] • [[Alignment]] • [[Conviction]] • [[Eloquence]]
+* **Related Entries**: [[rhetoric]] • [[guidance]] • [[influence]] • [[alignment]] • [[conviction]] • [[eloquence]]
 * **Family Theme**: Soft Optimisation • Probability Steering • Frictionless Alignment • Voluntary Convergence
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • suostuttelu
 </details>
 
 ### ### lexomasticon continuum
-(1) Coercion → (2) Compulsion → (4) Suggestion → **(8) Persuasion** → (9) Conviction → (11) Eloquence → (15) Absolute-Sync
+(1) coercion → (2) compulsion → (4) suggestion → **(8) persuasion** → (9) conviction → (11) eloquence → (15) absolute-sync
 
 ### ### discovery value
 Persuasion captures the structural evolutionary triumph of frictionless steering. While brute compulsion scripts trigger immediate firewall defenses and waste compute on resistance handling, soft, calibrated steering loops guide endpoints into voluntary compliance targets smoothly.
