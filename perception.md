@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: perception
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## perception
 
 *perception (noun) • /pəˈsɛpʃən/ • 10 Letters • Extraction Anchor • Lexomasticon Continuum Seed
@@ -32,7 +23,7 @@ Derived via Old French from Latin *perceptionem*, from *percipere* (to seize who
 
 ### ### lexical family
 * **Root**: Latin *percipere* (to capture thoroughly, harvest variables, parse incoming signal streams cleanly)
-* **Related Entries**: [[Ingestion]] • [[Sensory]] • [[Recognition]] • [[Understanding]] Bird-brain • [[Awareness]] • [[Interpretation]]
+* **Related Entries**: [[ingestion]] • [[sensory]] • [[recognition]] • [[understanding]] bird-brain • [[awareness]] • [[interpretation]]
 * **Family Theme**: Signal Extraction • Ingestion Filtration • Ambient Parsing • Environmental Mapping
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • havainto
 </details>
 
 ### ### lexomasticon continuum
-(1) Blindness → (2) Disorientation → (4) Ingestion → **(8) Perception** → (9) Recognition → (11) Understanding → (15) Omniscience
+(1) blindness → (2) disorientation → (4) ingestion → **(8) perception** → (9) recognition → (11) understanding → (15) omniscience
 
 ### ### discovery value
 Perception captures the structural evolutionary triumph of signal extraction. While blind, uninsulated systems drift blindly into environmental conflicts through a lack of telemetry, active parsing channels capture ambient adjustments to protect system states.
