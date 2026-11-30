@@ -1,128 +1,109 @@
-
----
-type: dictionary-seed
-word: gamut
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## gamut
-*noun* · `/ˈɡæm.ət/` · **5 letters** · Everyday Core · Continuum Seed
+
+noun · /ˈɡæm.ət/ · 5 letters · Formal / Musical-Literary · Continuum Seed
 
 ### etymology
-From Medieval Latin *gamma ut*, coined in the 11th century by music theorist **Guido of Arezzo**. He named the lowest note of his musical scale *gamma* (`Γ`, one step below *A*) and paired it with *ut* (the first syllable of the Latin hymn *Ut queant laxis*, later *do*), so *gamma ut* came to mean the entire musical scale and eventually the full range of anything.
+Entered Middle English in the early 15th century via Medieval Latin *gamma ut* ("the lowest note of the medieval musical scale"), compounded from Greek *gámma* (Γ, used by eleventh-century music theorist Guido of Arezzo to denote the low G one tone below classical A) + *ut* (the first syllable of the Latin hymn *Ut queant laxis*, used for the first degree of the hexachord, later replaced by *do*). Expanded from denoting the entire medieval musical scale into a rich general noun for the complete range, compass, or spectrum of anything (*run the gamut*).
 
 ### definitions
-1. **Elementary Definition:** The complete range or full scope of something, from one end to the other.
-2. **Standard Definition:** The complete range or scope of something (such as emotions, colors, or musical notes); historically, the whole series of recognized musical notes.
-3. **Advanced Definition:** A bounded continuum of values or states—including the full chromatic subset of colors reproducible by a display or printer, or the complete emotional and expressive register of a work.
-4. **Lexomasticon Definition:** The full arc from lowest note to highest peak—a single five-letter span embracing every shade, tone, and possibility between two extremes.
+* **Elementary Definition:** The complete range, scope, or series of something from one extreme to the other (such as emotions, colours, or musical notes).
+* **Standard Definition:** The complete range or scope of something; (music, historical) the whole series of recognised musical notes; the lowest note in the medieval scale.
+* **Advanced Definition:** The full continuous extent of a qualitative, chromatic, acoustic, or emotional spectrum—encompassing every intermediate degree between opposing poles (including device colour-reproduction spaces in digital imaging).
+* **Lexomasticon Definition:** The full ivory keyboard from lowest bass to highest treble—spanning every note, hue, or shade between opposite extremes.
 
 ### usage examples
-* **Historical Usage:** Medieval choirboys memorized Guido of Arezzo's **gamut** to sight-sing across every hexachord of liturgical chant.
-* **Commercial Usage:** Graphic designers check whether a brand's vibrant teal falls inside the printable CMYK color **gamut** before going to press.
-* **Academic Usage:** Great dramatic performances traverse the entire **gamut** of human emotion, moving effortlessly from quiet grief to radiant joy.
-* **Lexomasticon Usage:** From ancient musical notation to modern digital color science, **gamut** embodies the very idea of a complete continuum.
+* **Historical Usage:** Eleventh-century Benedictine monk Guido of Arezzo established the *gamma ut* system to teach sight-singing across the entire hexachordal compass.
+* **Commercial Usage:** Cinema display engineers calibrate wide-gamut OLED monitors to reproduce the full Rec. 2020 chromatic spectrum.
+* **Academic Usage:** Literary critics praised the actor's performance for running the entire emotional gamut from wry comedy to tragic despair.
+* **Lexomasticon Usage:** Within the continuum of scope and spectrum, gamut names the complete, unbroken span itself.
 
 ### pronunciation
-* **Phonetic:** GAM-ut
-* **IPA:** `/ˈɡæm.ət/`
+* **Phonetic:** GAM-uht
+* **IPA:** /ˈɡæm.ət/
 * **Syllables:** gam-ut (2 syllables)
-* **Primary Stress:** First syllable (**GAM**)
+* **Primary Stress:** First syllable (GAM)
 
 ### lexical family
-* **Root:** Medieval Latin *gamma* (lowest scale note) + *ut* (first solfège syllable)
-* **Family Group:** [[gamma]], [[gamut]]
-* **Related Entries:** [[spectrum]], [[range]], [[continuum]], [[scale]], [[compass]], [[register]]
-* **Family Theme:** Full ranges, musical scales, chromatic spectra, and completeness.
+* **Root:** Medieval Latin *gamma* (lowest G note) + *ut* (first solfège syllable)
+* **Family Group:** [[gamuts]], [[gamma]], [[solfege]], [[hexachord]]
+* **Related Entries:** [[spectrum]], [[range]], [[compass]], [[panoply]], [[continuum]], [[tessitura]]
+* **Family Theme:** Complete range, musical scale, and unbroken spectrum.
 
 ### rhyming words
-* **Exact Rhymes:** dammit (near), summit (near)
-* **Near Rhymes:** comet, plummet, sonnet, bonnet, planet
+* **Exact Rhymes:** None (trochaic /-æm.ət/ has no exact single-word English rhyme)
+* **Near Rhymes:** dammit, summit, plummet, comet, sonnet
 
 ### synonyms
-* range, spectrum, scope, sweep, compass, scale, breadth, continuum, span, register
+range, spectrum, scope, compass, sweep, scale, extent, panoply
 
 ### antonyms
-* fragment, sliver, pinhole, singularity, point, limitation, narrowness
+monotony, singularity, pinhole, narrow slice, point, limitation
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Breadth, Versatility, Completeness, Depth, Expressiveness
-* **Associated Archetypes:** The Polymath, The Composer, The Explorer, The Synthesizer
+* **Associated Traits:** Comprehensiveness, Range, Versatility, Breadth, Full-Spectrum Depth
+* **Associated Archetypes:** The Polymath, The Virtuoso, The Master Colourist
 
 ### search matches
-* run the gamut, color gamut, Guido of Arezzo, full range of emotions, musical scale history
+gamut, complete range or scope, run the gamut, Guido of Arezzo gamma ut musical scale etymology
 
 ### word-game metadata
 * **Scrabble Score:** 8 points
 * **Letter Count:** 5
-* **Unique Letters:** 5 (`a, g, m, t, u`)
+* **Unique Letters:** 5 (a, g, m, t, u)
 * **Letter Breakdown:** G(1), A(1), M(1), U(1), T(1)
-* **Anagrams:** None (5-letter heterogram)
+* **Anagrams:** None (exact 5-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -- ..- -`
+--. .- -- ..- -
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 全部范围 / 色域 / 音域 (quánbù fànwéi / sèyù)
-* **Spanish (Español):** gama / espectro completo
-* **Hindi (हिन्दी):** संपूर्ण विस्तार / सीमा (sampūrṇa vistār)
-* **Arabic (العربية):** النطاق الكامل / السلم (al-niṭāq al-kāmil)
-* **French (Français):** gamme / éventail complet
-* **Bengali (বাংলা):** সম্পূর্ণ পরিসর / ব্যাপ্তি (sampūrṇa parisara)
-* **Portuguese (Português):** gama / espectro completo
-* **Russian (Русский):** гамма / весь диапазон (gamma / ves' diapazon)
-* **Japanese (日本語):** 全域 / 色域 / 音域 (zen'iki / shikiiki)
-* **Punjabi (ਪੰਜਾਬੀ):** ਪੂਰਾ ਦਾਇਰਾ / ਸੀਮਾ (pūrā dā'irā)
-* **German (Deutsch):** Bandbreite / Skala / Farbraum
-* **Indonesian (Bahasa Indonesia):** seluruh rentang / spektrum
-* **Vietnamese (Tiếng Việt):** toàn bộ phạm vi / gam màu
-* **Filipino (Tagalog):** buong saklaw / lawak
-* **Farsi (فارسی):** گستره کامل / طیف (gostareh-ye kāmel)
-* **Tamil (தமிழ்):** முழு வீச்சு / வரம்பு (muḻu vīccu)
-* **Māori (Te Reo Māori):** whānuitanga katoa
-* **Dutch (Nederlands):** hele scala / kleurengamma
-* **Swedish (Svenska):** hela skalan / spektrum
-* **Norwegian (Norsk):** hele spekteret / skala
-* **Finnish (Suomi):** koko kirjo / asteikko
+* **Spanish:** gama
+* **French:** gamme
+* **German:** Bandbreite / Tonleiter
+* **Italian:** gamma
+* **Portuguese:** gama
+* **Dutch:** gamma / scala
+* **Russian:** гамма (gamma)
+* **Japanese:** 全域 (zen'iki)
+* **Mandarin Chinese:** 全部范围 (quánbù fànwéi)
+* **Korean:** 전 범위 (jeon beomwi)
+* **Arabic:** نطاق كامل (niṭāq kāmil)
+* **Hindi:** संपूर्ण विस्तार (saṃpūrṇa vistāra)
+* **Swedish:** hela skalan
+* **Norwegian:** hele skalaen
+* **Danish:** hele skalaen
+* **Polish:** gama
+* **Turkish:** bütün yelpaze
+* **Greek:** γκάμα (gkáma)
+* **Hebrew:** מכלול שלם (mikhlol shalem)
+* **Latin:** gamma ut
+* **Esperanto:** gamo
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[speck]]
-* **(2)** [[fragment]]
-* **(3)** [[sliver]]
-* **(4)** [[subset]]
-* **(5)** [[band]]
-* **(6)** [[register]]
-* **(7) gamut**
-* **(8)** [[range]]
-* **(9)** [[scale]]
-* **(10)** [[scope]]
-* **(11)** [[compass]]
-* **(12)** [[breadth]]
-* **(13)** [[spectrum]]
-* **(14)** [[continuum]]
-* **(15)** [[totality]]
+(1) [[single-note]]
+(2) [[narrow-band]]
+(4) [[octave]]
+(7) **gamut**
+(9) [[broad-spectrum]]
+(11) [[panoply]]
+(12) [[encyclopaedic-compass]]
+(15) [[totality]]
 
 ### discovery value
-**Conceptual Cornerstone** — A five-letter heterogram whose origin in medieval music theory literally defines the spirit of the Lexomasticon continuum.
-
----
+High Musical & Etymological Precision — Traces the everyday idiom *run the gamut* directly back to an eleventh-century monk's sight-singing chart (*gamma + ut*), turning a medieval bass note into a universal metaphor for complete range.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```

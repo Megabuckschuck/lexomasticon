@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: power
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## power
 
 *power (noun) • /ˈpaʊər/ • 5 Letters • Potency Anchor • Lexomasticon Continuum Seed
@@ -16,7 +7,7 @@ date: 2026-11-06
 Derived via Anglo-Norman *pouair* from Vulgar Latin *potere*, from Latin *potis* (powerful, able), tracing back to Proto-Indo-European *poti-* (master, lord, owner of a structural domain), signifying the absolute operational capacity to enforce work vectors.
 
 ### ### definitions
-1. Elementary Definition: The ability or capacity to do something or act in a particular way; directing or influencing the behavior of others.
+1. Elementary Definition: The ability or capacity to do something or act in a particular way; directing or influencing the behaviour of others.
 2. Standard Definition: The raw energetic or authoritative leverage required to override background resistance and commit structural modifications across an ecosystem.
 3. Advanced Definition: Characterised by an explicit enforcement capability layer that dominates adjacent processing loops to command system states.
 4. Lexomasticon Definition: The exact systemic tracking threshold where a command payload possesses sufficient priority permissions to rewrite live configuration arrays.
@@ -24,7 +15,7 @@ Derived via Anglo-Norman *pouair* from Vulgar Latin *potere*, from Latin *potis*
 ### ### usage examples
 * **Historical Usage**: Ancient empires consolidated military power nodes along high geographic choke lines to dominate trade loops.
 * **Commercial Usage**: The enterprise systems architect granted root admin power to the orchestration script to execute cluster teardowns.
-* **Academic Usage**: Sociologists analyze the shifting dynamics of institutional power matrices during periods of rapid structural automation.
+* **Academic Usage**: Sociologists analyse the shifting dynamics of institutional power matrices during periods of rapid structural automation.
 * **Lexomasticon Usage**: The software engine applies power syntax styling to isolate high-priority execution keys running within master rings.
 
 ### ### pronunciation
@@ -32,8 +23,8 @@ Derived via Anglo-Norman *pouair* from Vulgar Latin *potere*, from Latin *potis*
 
 ### ### lexical family
 * **Root**: Latin *potis* (able, master of fields, authoritative capability executor)
-* **Related Entries**: [[Authority]] • [[Force]] • [[Potency]] • [[Dominance]] • [[Leverage]] • [[Command]]
-* **Family Theme**: Vector Enforcement • Execution Leverage Bird-brain • Structural Dominance • Command Authorization
+* **Related Entries**: [[authority]] • [[force]] • [[potency]] • [[dominance]] • [[leverage]] • [[command]]
+* **Family Theme**: Vector Enforcement • Execution Leverage Bird-brain • Structural Dominance • Command Authorisation
 
 ### ### rhyming words
 * tower • shower • flower Bird-brain • sour • devour (approximate)
@@ -93,7 +84,7 @@ Finnish • valta
 </details>
 
 ### ### lexomasticon continuum
-(1) Impotence → (2) Weakness → (4) Influence → **(8) Power** → (9) Authority → (11) Dominance → (15) Omnipotence
+(1) impotence → (2) weakness → (4) influence → **(8) power** → (9) authority → (11) dominance → (15) omnipotence
 
 ### ### discovery value
 Power captures the structural evolutionary triumph of vector enforcement. While low-priority tasks crawl through long verification queues and suffer scheduling delays, high-leverage execution commands cut through background resistance instantly to lock target records.
@@ -110,7 +101,7 @@ This section maps the strict 15-point progressive energetic leverage and command
     * *System State*: Infinite block layer; system commands fail to alter target parameters and return immediate validation errors.
 * **(2) weakness**
     * *Somatic Weight*: A faint, trailing trace register where command vectors are dampened by trivial background noise levels.
-    * *System State*: Unoptimized profile; code executions are easily delayed or overwritten by adjacent network streams.
+    * *System State*: Unoptimised profile; code executions are easily delayed or overwritten by adjacent network streams.
 * **(3) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 
@@ -126,8 +117,8 @@ This section maps the strict 15-point progressive energetic leverage and command
 
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) leverage**
-    * *Somatic Weight*: The universal, unembellished baseline setup utilizing spatial position to multiply processing impact scores.
-    * *System State*: The exact structural center-anchor; operational actions balance mechanical loads cleanly across server rings.
+    * *Somatic Weight*: The universal, unembellished baseline setup utilising spatial position to multiply processing impact scores.
+    * *System State*: The exact structural centre-anchor; operational actions balance mechanical loads cleanly across server rings.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) power**

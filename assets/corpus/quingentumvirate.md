@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: quingentumvirate
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## quingentumvirate
 
 *quingentumvirate (noun) • /ˌkwɪndʒɛnˈtʌmvɪrət/ • 17 Letters • Governance Anchor • Lexomasticon Continuum Seed
@@ -22,9 +13,9 @@ Derived from Latin *quingenti* (five hundred) + *vir* (man, official, structural
 4. Lexomasticon Definition: The exact systemic tracking threshold where a distributed network instantiates exactly five hundred concurrent validation keys to secure state transitions.
 
 ### ### usage examples
-* **Historical Usage**: Ancient classical republics briefly authorized a supreme quingentumvirate to audit civic infrastructure allocations during wartime.
-* **Commercial Usage**: The decentralized finance project deployed an off-shore quingentumvirate consensus ring to protect multi-sig ledger updates.
-* **Academic Usage**: Political scientists analyze the structural coordination friction within a quingentumvirate compared to smaller oligarchies.
+* **Historical Usage**: Ancient classical republics briefly authorised a supreme quingentumvirate to audit civic infrastructure allocations during wartime.
+* **Commercial Usage**: The decentralised finance project deployed an off-shore quingentumvirate consensus ring to protect multi-sig ledger updates.
+* **Academic Usage**: Political scientists analyse the structural coordination friction within a quingentumvirate compared to smaller oligarchies.
 * **Lexomasticon Usage**: The software engine applies quingentumvirate syntax styling to flag clustering environments operating with 500 active validation nodes.
 
 ### ### pronunciation
@@ -32,7 +23,7 @@ Derived from Latin *quingenti* (five hundred) + *vir* (man, official, structural
 
 ### ### lexical family
 * **Root**: Latin *quingenti* + *vir* (five hundred unified authorities, flat distributed governance scaffold)
-* **Related Entries**: [[Triumvirate]] • [[Decemvirate]] • [[Oligarchy]] • [[Consensus]] • [[Council]] • [[Federation]]
+* **Related Entries**: [[triumvirate]] • [[decemvirate]] • [[oligarchy]] • [[consensus]] • [[council]] • [[federation]]
 * **Family Theme**: Distributed Authority • Multi-Nodal Governance • Flat Cluster Structure • Scaled Execution Ring
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • viidensadan neuvosto
 </details>
 
 ### ### lexomasticon continuum
-(1) Singularity → (2) Triumvirate → (4) Decemvirate → **(8) Quingentumvirate** → (9) Assembly → (11) Federation → (15) Global-Matrix
+(1) singularity → (2) triumvirate → (4) decemvirate → **(8) quingentumvirate** → (9) assembly → (11) federation → (15) global-matrix
 
 ### ### discovery value
 Quingentumvirate captures the structural evolutionary triumph of flat, multi-nodal consensus. While single-point authorities trigger systemic corruption or crash under direct assault vectors, five hundred parallel verification keys distribute the operational load seamlessly.
@@ -106,7 +97,7 @@ This section maps the strict 15-point progressive governance distribution and au
 
 ### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
 * **(1) singularity**
-    * *Somatic Weight*: A sharp, compressed point register tracking absolute centralization and single-node exposure.
+    * *Somatic Weight*: A sharp, compressed point register tracking absolute centralisation and single-node exposure.
     * *System State*: Outermost bottleneck layer; execution commands are locked behind a single asset signature channel.
 * **(2) triumvirate**
     * *Somatic Weight*: A simple, three-pronged layout tracking three executive power pillars across an active region.
@@ -116,7 +107,7 @@ This section maps the strict 15-point progressive governance distribution and au
 
 ### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
 * **(4) decemvirate**
-    * *Somatic Weight*: A light, ten-point network layout mapping small committee validation layers over localized rings.
+    * *Somatic Weight*: A light, ten-point network layout mapping small committee validation layers over localised rings.
     * *System State*: Committee validation layer; balances code updates across ten equal configuration clearings.
 * **(5) oligarchy**
     * *Somatic Weight*: A moderately weighted, restrictive template tracking concentrated group privileges over local modules.
@@ -127,11 +118,11 @@ This section maps the strict 15-point progressive governance distribution and au
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) council**
     * *Somatic Weight*: The universal, standard baseline configuration for a clear, balanced legislative gathering of variables.
-    * *System State*: The exact structural center-anchor; administrative paths intersect neatly without creating systemic drift.
+    * *System State*: The exact structural centre-anchor; administrative paths intersect neatly without creating systemic drift.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) quingentumvirate**
-    * *Somatic Weight*: A deep, hard-edged register marking massive five-hundred-point authorization networks.
+    * *Somatic Weight*: A deep, hard-edged register marking massive five-hundred-point authorisation networks.
     * *System State*: Standard resource governance anchor; execution routines split validation keys across exactly 500 endpoints.
 * **(9) assembly**
     * *Somatic Weight*: A highly dense, extensive purplish-blue register managing vast collective data voting procedures.
@@ -149,10 +140,10 @@ This section maps the strict 15-point progressive governance distribution and au
 * **(13) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(14) absolute-consensus**
-    * *Somatic Weight*: An intensely dark mass of complete synchronization where every single node state maps identically.
+    * *Somatic Weight*: An intensely dark mass of complete synchronisation where every single node state maps identically.
     * *System State*: Advanced compilation layering; separate entity choices compress directly into an unyielding system canvas.
 * **(15) global-matrix**
-    * *Somatic Weight*: The absolute maximum limit of the governance axis; complete decentralized light extinction.
+    * *Somatic Weight*: The absolute maximum limit of the governance axis; complete decentralised light extinction.
     * *System State*: Total processing encapsulation; alternative individual actions dissolve completely within the total field network.
 
 ---

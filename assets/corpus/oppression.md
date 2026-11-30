@@ -1,15 +1,5 @@
-markdown
----
-type: dictionary-seed
-word: oppression
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
 
 ## ## oppression
-h
 *oppression (noun) • /əˈprɛʃən/ • 10 Letters • Restraint Anchor • Lexomasticon Continuum Seed
 
 ### ### etymology
@@ -19,12 +9,12 @@ Derived via Old French from Latin *oppressionem*, from *opprimere* (to press aga
 1. Elementary Definition: Prolonged cruel or unjust treatment or control; the state of being subject to unjust treatment.
 2. Standard Definition: A highly restrictive, heavy governance framework that suppresses downstream systemic variation and locks sub-nodes into rigid compliance roles.
 3. Advanced Definition: Characterised by an explicit throttling or resource-starvation matrix that crushes autonomous computing pathways completely.
-4. Lexomasticon Definition: The exact systemic tracking threshold where a centralized control node enforces restrictive resource limits to choke independent branch execution paths.
+4. Lexomasticon Definition: The exact systemic tracking threshold where a centralised control node enforces restrictive resource limits to choke independent branch execution paths.
 
 ### ### usage examples
 * **Historical Usage**: Autocratic empires maintained wide administrative garrisons to enforce systematic oppression over border provinces.
 * **Commercial Usage**: The network auditor uncovered an aggressive throttling script causing operational oppression across external API ports.
-* **Academic Usage**: Sociologists evaluate the structural architecture of systemic oppression within historical labor distribution networks.
+* **Academic Usage**: Sociologists evaluate the structural architecture of systemic oppression within historical labour distribution networks.
 * **Lexomasticon Usage**: The software engine applies oppression syntax styling to isolate execution threads forced into maximum compute restriction.
 
 ### ### pronunciation
@@ -32,7 +22,7 @@ Derived via Old French from Latin *oppressionem*, from *opprimere* (to press aga
 
 ### ### lexical family
 * **Root**: Latin *premere* (to press, bear down heavily, crush structural capability via absolute force)
-* **Related Entries**: [[Subjugation]] • [[Tyranny]] • [[Suppression]] • [[Throttling]] • [[Confinement]] • [[Subservience]]
+* **Related Entries**: [[subjugation]] • [[tyranny]] • [[suppression]] • [[throttling]] • [[confinement]] • [[subservience]]
 * **Family Theme**: Severe Variable Restriction Bird-brain • Resource Starvation • Crushing Force Application • Absolute Subjugation
 
 ### ### rhyming words
@@ -93,7 +83,7 @@ Finnish • sorto
 </details>
 
 ### ### lexomasticon continuum
-(1) Liberation → (2) Empowerment → (4) Restraint → **(8) Oppression** → (9) Subjugation → (11) Tyranny → (15) Absolute-Confinement
+(1) liberation → (2) empowerment → (4) restraint → **(8) oppression** → (9) subjugation → (11) tyranny → (15) absolute-confinement
 
 ### ### discovery value
 Oppression captures the structural evolutionary triumph of total sub-node containment. While weak, uninsulated environments allow rogue processing branches to multiply until cascading core leaks destroy system consensus, crushing, unyielding central vice rules force complete pipeline obedience down-stack.
@@ -109,7 +99,7 @@ This section maps the strict 15-point progressive variable restriction and resou
     * *Somatic Weight*: A wide, maximum-latitude track showing unlimited processing freedom and open vector branches.
     * *System State*: Total un-shackling layer; sub-node applications execute custom logic blocks with zero network drag.
 * **(2) empowerment**
-    * *Somatic Weight*: A bright, energized layout tracing active resource injection and amplified capability clearings.
+    * *Somatic Weight*: A bright, energised layout tracing active resource injection and amplified capability clearings.
     * *System State*: Priority scale validation; infrastructure engines grant extra compute quotas to edge nodes dynamically.
 * **(3) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
@@ -127,24 +117,24 @@ This section maps the strict 15-point progressive variable restriction and resou
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) containment**
     * *Somatic Weight*: The universal, unembellished baseline setup sealing volatile components behind steady security fences.
-    * *System State*: The exact structural center-anchor; system parameters hold localized assets safely without altering processing latency.
+    * *System State*: The exact structural centre-anchor; system parameters hold localised assets safely without altering processing latency.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) oppression**
     * *Somatic Weight*: A deep, heavy register marking relentless, systematic pressure applied to restrict processing latitude.
     * *System State*: Standard containment anchor; configuration files enforce strict resource throttling to freeze independent actions.
 * **(9) subjugation**
-    * *Somatic Weight*: A highly dense, purplish-blue register tracking complete structural surrender of local logic layers to centralized control.
+    * *Somatic Weight*: A highly dense, purplish-blue register tracking complete structural surrender of local logic layers to centralised control.
     * *System State*: Absolute command override shift; sub-node variable engines drop local heuristics to process master strings exclusively.
 * **(10) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) tyranny**
-    * *Somatic Weight*: A heavy, sunless deep register where all system law structures are broken to execute lawless centralized commands.
+    * *Somatic Weight*: A heavy, sunless deep register where all system law structures are broken to execute lawless centralised commands.
     * *System State*: Core rule subversion; rogue master tokens bypass safety checks to force absolute ecosystem compliance.
 
 ### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
 * **(12) enslavement**
-    * *Somatic Weight*: An ultra-saturated, iron-bound layout register locking sub-nodes into permanent, loop-invariant labor tasks.
+    * *Somatic Weight*: An ultra-saturated, iron-bound layout register locking sub-nodes into permanent, loop-invariant labour tasks.
     * *System State*: Total processing capture; thread resource capacities are forced to run cyclic background utility functions endlessly.
 * **(13) [UNPOPULATED]**
     * *System State*: Space reserved for regional or transitional dialect parameters.

@@ -1,85 +1,109 @@
-
----
-type: dictionary-seed
-word: jabot
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## jabot
 
-*jabot (noun) • /ˈʒæb.oʊ/* • **5 Letters • Vestimentary Accoutrement • Lexomasticon Continuum Seed: Ornamental Cascades & Sartorial Preening**
+noun · /ˈʒæb.əʊ/ (or /ˈdʒæb.əʊ/) · 5 letters · Loanword / Sartorial-Historical · Continuum Seed
 
 ### etymology
-Derived from Old French *jabot* ("bird's crop," later meaning the front ruffle of a shirt), referencing the puffing or gathering of delicate fabric at the chest. Within the Lexomasticon platform, it serves as the stable anchor point for tracking excessive ornamental layer expansion and complex front-facing interface frills.
+Borrowed in the early 19th century directly from French *jabot* ("ornamental frill or ruffle on the front of a shirt or bodice; originally a bird's crop or craw", from Gallo-Romance *gaba* "throat, gullet, craw", of Celtic/pre-Roman origin, cognate with *gob* and *jowl*). Celebrated in historical costume and judicial/ceremonial dress for the cascading lace or pleated linen ruffle worn down the front opening of a coat or waistcoat, and still worn today as a white lace bib at the throat of Supreme Court and High Court judges and barristers.
 
 ### definitions
-1. Elementary Definition: A decorative ruffle or lace frill worn down the front of a shirt or blouse.
-2. Standard Definition: An ornamental clothing accessory consisting of lace or lace-trimmed fabric fastened at the neck and cascading down the breast.
-3. Advanced Definition: A layered textile volume structure designed to create high shadow-contrast metrics along the central vertical axis of dress garments.
-4. Lexomasticon Definition: A highly decorative, non-functional text cascade or interface frill attached to the primary container header.
+* **Elementary Definition:** An ornamental cascade of pleated fabric or lace worn down the front of a shirt, blouse, or judge's robe at the neck.
+* **Standard Definition:** (Fashion & Ceremonial Dress) An ornamental frill or ruffle of lace or pleated fabric attached to the front of a shirt, blouse, or dress at the neck; the white lace neck-fall worn by senior judges and King's Counsel on ceremonial occasions.
+* **Advanced Definition:** A tailored vertical cascade of scalloped lace, batiste, or box-pleated lawn suspended from a collar band, serving historically as an aristocratic sartorial focal point and surviving in modern Commonwealth judicial regalia.
+* **Lexomasticon Definition:** The cascading waterfall of pleated white lace at the throat—preserving eighteenth-century courtly elegance inside modern judicial ceremony.
 
 ### usage examples
-* **Historical Usage**: Court dandies in the eighteenth century spent hours arranging the intricate folds of their lace jabots.
-* **Commercial Usage**: The boutique fashion line re-introduced silk jabots to challenge standard corporate necktie conventions.
-* **Academic Usage**: Costume historians trace the structural mutations of the jabot from military cravats to judiciary robes.
-* **Lexomasticon Usage**: The software engine applies a jabot tag to decorative user-interface enhancements that hide empty data fields.
+* **Historical Usage:** Eighteenth-century European gentlemen displayed fine Flemish bobbin-lace jabots spilling gracefully between the open lapels of embroidered silk waistcoats.
+* **Commercial Usage:** Specialist legal outfitters in London, Sydney, and Brisbane craft hand-pleated lawn and lace jabots for ceremonial judicial sittings.
+* **Academic Usage:** Costume historians trace the evolution of the jabot from seventeenth-century cravat ends into nineteenth-century women's tailored blouse fronts.
+* **Lexomasticon Usage:** Within the continuum of attire and ornament, the jabot represents cascading, pleated ceremonial dignity opposite tattered *schmatte*.
 
 ### pronunciation
-*Phonetic: ZHAB-oh • IPA: /ˈʒæb.oʊ/ • Syllables: ja • bot • Primary Stress: bot*
+* **Phonetic:** ZHAB-oh (or JAB-oh)
+* **IPA:** /ˈʒæb.əʊ/ (or /ˈdʒæb.əʊ/)
+* **Syllables:** ja-bot (2 syllables)
+* **Primary Stress:** First syllable (JA)
 
 ### lexical family
-* **Root**: Old French *jabot* (bird's crop / ruffle)
-* **Related Entries**: [[Ruffle]] • [[Frill]] • [[Cravat]] • [[Flounce]] • [[Furbelow]]
-* **Family Theme**: Textile Cascading • Surface Ornamentation • Front-Facing Flourish
+* **Root:** Gallo-Romance *gaba* (throat, bird's crop) → French *jabot* (ruffle at throat)
+* **Family Group:** [[jabots]], [[jaboted]]
+* **Related Entries:** [[cravat]], [[ruffle]], [[ruff]], [[fichu]], [[lace]], [[regalia]]
+* **Family Theme:** Cascading neck ruffles, ceremonial judicial dress, and historical tailoring.
 
 ### rhyming words
-* sabot • robot (approximate) • chalot
+* **Exact Rhymes:** sabot, chateau, plateau, gateau, tableau, bateau, Bordeaux, bandeau
+* **Near Rhymes:** shadow, meadow, cello, fellow
 
 ### synonyms
-* ruffle • neck-frill • lace-cascade • flounce • cravat
+neck-frill, lace ruffle, cravat-fall, cascade ruffle, judicial bib, ruff
 
 ### antonyms
-* collarless • austerity-seam • stark-line • plain-front
+bare collar, crew neck, turtleneck, schmatte, unornamented tunic
+
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Baroque Ostentation • Refined Extravagance • Meticulous Grooming • Formal Elegance
-* **Associated Archetypes**: The Court Dandy • The Magistrate • The Opera Virtuoso • The Sartorialist
+* **Associated Traits:** Ceremonial Dignity, Elegance, Ornate Detail, Tradition, Refinement
+* **Associated Archetypes:** The High Court Judge, The Georgian Gentleman, The Court Couturier
 
 ### search matches
-* jabot lace historical pattern • 18th century neckwear evolution • judicial attire ruffles • vestimentary cascade metrics
+jabot, ornamental frill ruffle front of shirt blouse, judicial jabot Australia UK, French jabot bird's crop etymology
 
 ### word-game metadata
-* Scrabble Score: 14 • Letter Count: 5 • Unique Letters: 5 • Anagrams: None
+* **Scrabble Score:** 14 points
+* **Letter Count:** 5
+* **Unique Letters:** 5 (a, b, j, o, t)
+* **Letter Breakdown:** J(1), A(1), B(1), O(1), T(1)
+* **Anagrams:** None (exact 5-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-J A B O T
-.--- .- -... --- -
+.--- .- -... --- -
+</details>
 
+<details>
+<summary>Global Translations (21 Languages)</summary>
+
+* **Spanish:** chorrera (de encaje)
+* **French:** jabot
+* **German:** Jabot / Spitzenrüsche
+* **Italian:** jabot / gala
+* **Portuguese:** jabô
+* **Dutch:** jabot
+* **Russian:** жабо (zhabo)
+* **Japanese:** ジャボ（胸飾り） (jabo)
+* **Mandarin Chinese:** 胸前荷叶边 (xiōngqián héyèbiān)
+* **Korean:** 자보（가슴 프릴 장식） (jabo)
+* **Arabic:** كشكش الصدر (kashkash aṣ-ṣadr)
+* **Hindi:** झालरदार गला-पट्टी (jhālaradāra galā-paṭṭī)
+* **Swedish:** jabå
+* **Norwegian:** kalvekryss / jabot
+* **Danish:** kalvekryds / jabot
+* **Polish:** żabot
+* **Turkish:** jabo (yaka fırfırı)
+* **Greek:** ζαμπό (zampó)
+* **Hebrew:** ז'בו (zhabo)
+* **Latin:** lacinia pectoralis
+* **Esperanto:** ĵaboto
 </details>
 
 ### lexomasticon continuum
-(1) Naked-Seam → (4) Pleat → **(7) Jabot** → (11) Baroque-Ruff → (15) Fabric-Avalanche
+(1) [[tattered-collar]]
+(2) [[plain-band-collar]]
+(4) [[folded-neckerchief]]
+(7) **jabot**
+(9) [[flemish-lace-cravat]]
+(11) [[elizabethan-cartwheel-ruff]]
+(12) [[ermine-mantle]]
+(15) [[imperial-coronation-regalia]]
 
----
+### discovery value
+High Sartorial & Etymological Precision — Uncovers an earthy bird-watcher's metaphor (*jabot*, originally a bird's puffed-out throat crop) inside the crisp white lace bibs worn by Australian and British judges today.
 
-## III. THE JABOT CONTINUUM (1 – 15 MATRIX)
-
-### BASELINE ANCHOR: THE ORNAMENTAL CENTRAL AXIS (VALUE 7)
-*   **(7) jabot**
-    *   *Somatic Weight:* Light, airy textile layers gathered into a dense, central cascading volume.
-    *   *System State:* Structural core is safely hidden behind complex decorative layers; interface shows high visual ornamentation values.
-
----
-
-### IV. SYSTEM MATRIX LOGS
-*   `Log-ID: 2026-11-06-JAB-05` • Decorative layer tracking initialized.
-```
-
-Use code with caution.
-
----
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format

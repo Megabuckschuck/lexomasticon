@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: molendinaceous
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-19
----
-
 ## molendinaceous
 
 *molendinaceous (adjective) • /ˌmɒlɛndɪˈneɪʃəs/ • **14 Letters • Botanical & Morphological Adjective • Lexomasticon Continuum Seed***
@@ -32,7 +23,7 @@ Derived from Latin *molendīna / molendīnum* ("mill, mill-house," from *molere*
 
 ### lexical family
 * **Root**: Latin *molendīnum* (mill) + *-aceous* (resembling)
-* **Related Entries**: [[Cruciform]] • [[Verticillate]] • [[Radial]] • [[Anemochory]] • [[Foliaceous]] • [[Stellate]]
+* **Related Entries**: [[cruciform]] • [[verticillate]] • [[radial]] • [[anemochory]] • [[foliaceous]] • [[stellate]]
 * **Family Theme**: Botanical Morphology • Windmill Symmetry • Radial Vanes • Rare Taxonomic Adjectives
 
 ### rhyming words
@@ -93,7 +84,7 @@ Finnish • tuulimyllymäinen
 </details>
 
 ### lexomasticon continuum
-(1) Amorphous → (2) Asymmetrical → (4) Cruciate → **(7) Molendinaceous** → (9) Verticillate → (11) Pinwheel → (12) Kaleidoscopic
+(1) amorphous → (2) asymmetrical → (4) cruciate → **(7) molendinaceous** → (9) verticillate → (11) pinwheel → (12) kaleidoscopic
 
 ### discovery value
 Molendinaceous is a jewel of nineteenth-century botanical observation. By borrowing the Latin word for a grain mill (*molendīnum*) to describe the twisted, wind-catching vanes of a flower or winged seed, it captures the quiet kinship between human engineering and natural geometry.
@@ -127,14 +118,14 @@ This section maps the strict 15-point progressive radial-vane morphology and aer
 ### BASELINE ANCHOR: WINDMILL MORPHOLOGY (VALUE 7)
 * **(7) molendinaceous**
   * *Somatic Weight*: The universal, standard baseline configuration for botanical structures resembling the sails of a windmill.
-  * *System State*: The absolute center-weight anchor of the matrix; state where radial vanes exhibit aerodynamic pitch and rotational symmetry.
+  * *System State*: The absolute centre-weight anchor of the matrix; state where radial vanes exhibit aerodynamic pitch and rotational symmetry.
 
 ### HIGH-MIDDLE TIER: SPIRAL ROTATIONAL COMPLEXITY (VALUES 8 – 11)
 * **(8) [UNPOPULATED]**
   * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(9) verticillate**
   * *Somatic Weight*: A tiered, whorled ring of organs radiating gracefully around a central vertical axis.
-  * *System State*: Stacked radial array; synchronized nodes orbit a shared central spine.
+  * *System State*: Stacked radial array; synchronised nodes orbit a shared central spine.
 * **(10) [UNPOPULATED]**
   * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(11) pinwheel**
@@ -151,7 +142,7 @@ This section maps the strict 15-point progressive radial-vane morphology and aer
   * *Somatic Weight*: A mathematically precise golden-angle spiral governing every leaf, seed, and petal.
   * *System State*: Fibonacci divergence lock (137.5°); optimal packing efficiency achieved across radial plane.
 * **(15) mandala-absolute**
-  * *Somatic Weight*: The absolute maximum limit of the morphology axis; total, harmonic radial perfection uniting center and circumference.
+  * *Somatic Weight*: The absolute maximum limit of the morphology axis; total, harmonic radial perfection uniting centre and circumference.
   * *System State*: Total matrix symmetry; every radial vector resolves into complete concentric equilibrium.
 
 ---

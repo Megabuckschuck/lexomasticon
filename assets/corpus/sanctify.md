@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: sanctify
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## sanctify
 
 *sanctify (verb), past: sanctified, participle: sanctifying • /ˈsæŋk.tɪ.faɪ/* • **8 Letters • Sacred & Transitive Verb • Lexomasticon Continuum Seed: Consecration & Moral Elevation**
@@ -32,9 +23,9 @@ Derived via Old French *saintifier* from Late Latin *sanctificare* ("to make hol
 
 ### lexical family
 * **Root**: Latin *sanctus* ("holy, sacred") + *facere* ("to make")
-* **Family Group**: [[Sanctify]] • [[Sanctified]] • [[Sanctifying]] • [[Sanctification]] • [[Sanctity]] • [[Sanctuary]]
-* **Related Entries**: [[Purify]] • [[Dedicate]] • [[Bless]] • [[Sanctify]] • [[Consecrate]] • [[Hallow]] • [[Canonize]]
-* **Family Theme**: Consecration • Sacred Elevation • Moral Legitimization • Inviolable Reverence
+* **Family Group**: [[sanctify]] • [[sanctified]] • [[sanctifying]] • [[sanctification]] • [[sanctity]] • [[sanctuary]]
+* **Related Entries**: [[purify]] • [[dedicate]] • [[bless]] • [[sanctify]] • [[consecrate]] • [[Hallow]] • [[Canonise]]
+* **Family Theme**: Consecration • Sacred Elevation • Moral Legitimisation • Inviolable Reverence
 
 ### rhyming words
 * quantify • justify • certify • ratify • fortify • dignify
@@ -43,7 +34,7 @@ Derived via Old French *saintifier* from Late Latin *sanctificare* ("to make hol
 * consecrate • hallow • bless • purify • dedicate • anoint • enshrine
 
 ### antonyms
-* desecrate • profane • defile • taint • secularize • debase
+* desecrate • profane • defile • taint • secularise • debase
 
 ### homophones / homonyms
 * No direct English homophones identified • No direct homonyms identified
@@ -64,7 +55,7 @@ Derived via Old French *saintifier* from Late Latin *sanctificare* ("to make hol
 S A N C T I F Y
 ... .- -. -.-. - .. ..-. -.--
 
-</details>
+</tails>
 
 <details>
 <summary><strong>Global Translations</strong></summary>
@@ -94,7 +85,7 @@ Finnish • pyhittää
 </details>
 
 ### lexomasticon continuum
-(1) Cleanse → (2) Dedicate → (4) Bless → **(7) Sanctify** → (9) Consecrate → (11) Hallow → (12) Apotheosize
+(1) cleanse → (2) dedicate → (4) bless → **(7) sanctify** → (9) consecrate → (11) hallow → (12) apotheosize
 
 ### discovery value
 Sanctify reveals humanity's deepest instinct for protecting what matters most. Whenever a culture wants to lift a vow, a memory, a forest, or a principle above everyday wear and tear, it does not merely pass a rule—it *sanctifies* it, wrapping ordinary reality in enduring reverence so future generations will treat it as untouchable.

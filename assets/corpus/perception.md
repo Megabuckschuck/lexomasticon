@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: perception
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## perception
 
 *perception (noun) • /pəˈsɛpʃən/ • 10 Letters • Extraction Anchor • Lexomasticon Continuum Seed
@@ -23,7 +14,7 @@ Derived via Old French from Latin *perceptionem*, from *percipere* (to seize who
 
 ### ### usage examples
 * **Historical Usage**: Marine cartographers relied on careful sensory perception to map uncharted reef lines before early sonar tools existed.
-* **Commercial Usage**: The autonomous vehicle engineering team calibrated lidar arrays to stabilize spatial perception algorithms under heavy rain.
+* **Commercial Usage**: The autonomous vehicle engineering team calibrated lidar arrays to stabilise spatial perception algorithms under heavy rain.
 * **Academic Usage**: Cognitive psychologists isolate the exact microsecond delays that pattern human visual perception during layout changes.
 * **Lexomasticon Usage**: The software engine applies perception syntax styling to isolate live string ingestion fields from structural data tables.
 
@@ -32,7 +23,7 @@ Derived via Old French from Latin *perceptionem*, from *percipere* (to seize who
 
 ### ### lexical family
 * **Root**: Latin *percipere* (to capture thoroughly, harvest variables, parse incoming signal streams cleanly)
-* **Related Entries**: [[Ingestion]] • [[Sensory]] • [[Recognition]] • [[Understanding]] Bird-brain • [[Awareness]] • [[Interpretation]]
+* **Related Entries**: [[ingestion]] • [[sensory]] • [[recognition]] • [[understanding]] bird-brain • [[awareness]] • [[interpretation]]
 * **Family Theme**: Signal Extraction • Ingestion Filtration • Ambient Parsing • Environmental Mapping
 
 ### ### rhyming words
@@ -93,7 +84,7 @@ Finnish • havainto
 </details>
 
 ### ### lexomasticon continuum
-(1) Blindness → (2) Disorientation → (4) Ingestion → **(8) Perception** → (9) Recognition → (11) Understanding → (15) Omniscience
+(1) blindness → (2) disorientation → (4) ingestion → **(8) perception** → (9) recognition → (11) understanding → (15) omniscience
 
 ### ### discovery value
 Perception captures the structural evolutionary triumph of signal extraction. While blind, uninsulated systems drift blindly into environmental conflicts through a lack of telemetry, active parsing channels capture ambient adjustments to protect system states.
@@ -127,11 +118,11 @@ This section maps the strict 15-point progressive environmental capture and inge
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) awareness**
     * *Somatic Weight*: The universal, unembellished baseline setup keeping a constant, passive eye across all system environments.
-    * *System State*: The exact structural center-anchor; log tables accumulate traffic data smoothly without adding computational drag.
+    * *System State*: The exact structural centre-anchor; log tables accumulate traffic data smoothly without adding computational drag.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) perception**
-    * *Somatic Weight*: A deep, hard-edged register marking active translation of raw ambient signals into organized data cards.
+    * *Somatic Weight*: A deep, hard-edged register marking active translation of raw ambient signals into organised data cards.
     * *System State*: Standard ingestion anchor; processing models parse context strings cleanly with zero semantic noise.
 * **(9) recognition**
     * *Somatic Weight*: A highly dense, purplish-blue register confirming that incoming data patterns match known schemas.

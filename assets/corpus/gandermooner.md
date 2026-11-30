@@ -1,121 +1,109 @@
-
----
-type: dictionary-seed
-word: gandermooner
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## gandermooner
-*noun* · `/ˈɡæn.dərˌmuː.nər/` · **12 letters** · Specialized / Dialect · Continuum Seed
+
+noun · /ˈɡæn.dəˌmuː.nər/ · 12 letters · Archaic / 19th-Century Dialect · Continuum Seed
 
 ### etymology
-19th-century English dialect compound recorded in the *English Dialect Dictionary* and 19th-century British slang lexicons, formed from **gander** (a male goose, from Old English *gandra*) + **mooner** (from **moon**, Old English *mōna*, referring to the "gander-month"—the postpartum month after a wife's childbirth when a husband was left wandering like a solitary gander).
+Originates in 19th-century British provincial dialect and slang (recorded in John Camden Hotten's *The Slang Dictionary*, 1864, and Joseph Wright's *English Dialect Dictionary*), compounded from *gander* ("male goose", from Old English *gandra*, applied colloquially to a foolish or wandering fellow, or to the month-long period following childbirth when a husband was traditionally left on his own—the "gander-month") + *mooner* ("one who wanders idly or gazes at the moon", derived from *moon*, from Old English *mōna*). Coined to denote a married man who flirts, strays, or seeks amusement away from home during his wife's confinement after childbirth.
 
 ### definitions
-1. **Elementary Definition:** An old-fashioned English dialect word for a married man who flirts or strays while his wife is recovering from childbirth.
-2. **Standard Definition:** A husband who seeks romantic or amorous company elsewhere during his wife's confinement or postpartum recovery month ("gander-month").
-3. **Advanced Definition:** A 19th-century British regionalism derived from *gander-month*, denoting a philandering or wandering spouse during the traditional lying-in period following birth.
-4. **Lexomasticon Definition:** The folkloric portrait of restless domestic straying—a colourful Victorian compound capturing the straying eye of a husband during the quiet month after childbirth.
+* **Elementary Definition:** An old-fashioned British dialect word for a married man who flirts or wanders around looking for amusement while his wife is recovering after having a baby.
+* **Standard Definition:** (Archaic / British Dialect) A married man who flirts or pays attention to other women during the "gander-month" (the month following his wife's confinement after childbirth).
+* **Advanced Definition:** A nineteenth-century English vernacular noun encoding folkloric domestic morality around the postpartum *gander-month*, satirising a restless husband whose loyalty wanders when household routines are disrupted.
+* **Lexomasticon Definition:** The straying gander under a restless moon—where domestic fidelity wanders astray during the quiet month of postpartum confinement.
 
 ### usage examples
-* **Historical Usage:** Nineteenth-century dialect collectors preserved **gandermooner** alongside *gander-month* as a vivid cautionary term in rural village gossip.
-* **Commercial Usage:** Historical fiction authors writing Victorian tavern scenes occasionally revive **gandermooner** for authentic period dialogue.
-* **Academic Usage:** Socio-historical linguists cite **gandermooner** as evidence of how traditional lying-in customs shaped specialized domestic slang.
-* **Lexomasticon Usage:** Rich with animal metaphor and social satire, **gandermooner** stands out as one of the G-Series' finest dialect curiosities.
+* **Historical Usage:** Victorian dialect glossaries recorded *gandermooner* alongside *gander-month* to preserve rural English folk customs surrounding childbirth and lying-in.
+* **Commercial Usage:** Historical novelists and period dramatists occasionally draw on Victorian slang lexicons for authentic nineteenth-century domestic banter.
+* **Academic Usage:** Social historians examine terms like *gandermooner* to reconstruct working-class Victorian norms governing postpartum care and marital expectations.
+* **Lexomasticon Usage:** Within the continuum of fidelity and wandering, gandermooner captures a specific, folkloric shade of restless, opportunistic straying.
 
 ### pronunciation
-* **Phonetic:** GAN-der-moo-ner
-* **IPA:** `/ˈɡæn.dərˌmuː.nər/`
+* **Phonetic:** GAN-duh-moo-nuh
+* **IPA:** /ˈɡæn.dəˌmuː.nər/
 * **Syllables:** gan-der-moon-er (4 syllables)
-* **Primary Stress:** First syllable (**GAN**)
+* **Primary Stress:** First syllable (GAN)
 
 ### lexical family
-* **Root:** Old English *gandra* (male goose) + *mōna* (moon, month)
-* **Family Group:** [[gander]], [[gander-month]], [[moon]], [[mooner]], [[honeymooner]]
-* **Related Entries:** [[philanderer]], [[gallivant]], [[stray]], [[confinement]], [[dialect]]
-* **Family Theme:** Victorian dialect, domestic folklore, and avian metaphor.
+* **Root:** Old English *gandra* (male goose) + *mōna* (moon) + *-er*
+* **Family Group:** [[gandermooners]], [[gander-month]], [[gander]], [[mooner]], [[honeymoon]]
+* **Related Entries:** [[philanderer]], [[strayer]], [[gallivant]], [[flirt]], [[gander-month]], [[wandering-husband]]
+* **Family Theme:** Postpartum gander-month folklore, wandering husbands, and Victorian dialect.
 
 ### rhyming words
-* **Exact Rhymes:** honeymooner, crooner, swooner, harpooner, ballooner, salooner
-* **Near Rhymes:** sooner, lunar, tuner, schooner
+* **Exact Rhymes:** honeymooner, swooner, crooner, harpooner, schooner
+* **Near Rhymes:** sooner, lunar, tuner, rumour
 
 ### synonyms
-* philanderer, straying husband, gallivanter, libertine, rover, Lothario
+straying husband, philanderer, gallivanter, flirt, gander-month wanderer
 
 ### antonyms
-* faithful husband, homebody, devotee, loyal spouse, uxorious partner
+devoted spouse, faithful husband, homebody, uxorious partner, steadfast mate
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Restlessness, Inconstancy, Wandering, Impulsiveness, Opportunism
-* **Associated Archetypes:** The Stray, The Gallivanter, The Rogue, The Gander
+* **Associated Traits:** Restlessness, Inconstancy, Opportunism, Domestic Detachment, Flirtatiousness
+* **Associated Archetypes:** The Straying Gander, The Restless Husband, The Moon-Wanderer
 
 ### search matches
-* gander-month slang, Victorian dialect words, straying husband word, rare English nouns, English Dialect Dictionary
+gandermooner, married man flirts during wife's confinement, gander-month Victorian slang, Hotten slang dictionary
 
 ### word-game metadata
-* **Scrabble Score:** 18 points
+* **Scrabble Score:** 16 points
 * **Letter Count:** 12
-* **Unique Letters:** 9 (`a, d, e, g, m, n, o, r`)
-* **Letter Breakdown:** G(1), A(1), N(2), D(1), E(2), R(2), M(1), O(2)
+* **Unique Letters:** 9 (a, d, e, g, m, n, o, r)
+* **Letter Breakdown:** N(2), E(2), R(2), O(2), G(1), A(1), D(1), M(1)
 * **Anagrams:** None (exact 12-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -. -.. . .-. -- --- --- -. . .-.`
+--. .- -. -.. . .-. -- --- --- -. . .-.
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 妻子坐月子期间偷腥的丈夫 (qīzi zuòyuèzi qījiān tōuxīng de zhàngfu)
-* **Spanish (Español):** marido infiel durante el posparto (dialectal)
-* **Hindi (हिन्दी):** पत्नी के प्रसूति काल में भटकने वाला पति (patnī ke prasūti kāl meṁ bhaṭakne vālā pati)
-* **Arabic (العربية):** زوج يغازل النساء أثناء نفاس زوجته (zawj yughāzil al-nisāʾ athnāʾ nifās zawjatih)
-* **French (Français):** mari volage pendant les relevailles (argot ancien)
-* **Bengali (বাংলা):** স্ত্রীর প্রসবোত্তর সময়ে বিপথগামী স্বামী (strīra prasabōttara samaẏē bipathagāmī svāmī)
-* **Portuguese (Português):** marido infiel durante o resguardo
-* **Russian (Русский):** гулящий муж во время послеродового периода жены (gulyashchiy muzh)
-* **Japanese (日本語):** 妻の産後に浮気する夫（古語・方言） (tsuma no sango ni uwaki suru otto)
-* **Punjabi (ਪੰਜਾਬੀ):** ਪਤਨੀ ਦੇ ਜਣੇਪੇ ਦੌਰਾਨ ਭਟਕਣ ਵਾਲਾ ਪਤੀ (patanī dē jaṇēpē daurāna bhaṭakaṇa vālā patī)
-* **German (Deutsch):** untreuer Ehemann während des Wochenbetts (veraltet)
-* **Indonesian (Bahasa Indonesia):** suami yang genit saat istrinya masa nifas
-* **Vietnamese (Tiếng Việt):** người chồng trăng hoa khi vợ ở cữ
-* **Filipino (Tagalog):** asawang lalaking nagliligaw habang nagpapagaling ang asawa
-* **Farsi (فارسی):** شوهر هوس‌باز در دوران زایمان همسر (showhar-e havas-bāz dar dowrān-e zāymān-e hamsar)
-* **Tamil (தமிழ்):** மனைவியின் பிரசவ காலத்தில் அலைபாயும் கணவன் (maṉaiviyiṉ piracava kālattil alaipāyum kaṇavaṉ)
-* **Māori (Te Reo Māori):** tāne hīkaka i te wā whānau pēpi
-* **Dutch (Nederlands):** ontrouwe echtgenoot tijdens het kraambed
-* **Swedish (Svenska):** otrogen make under barnsängstiden
-* **Norwegian (Norsk):** utro ektemann i barseltiden
-* **Finnish (Suomi):** uskoton aviomies lapsivuodeaikana
+* **Spanish:** marido callejero durante el posparto
+* **French:** mari volage pendant les relevailles
+* **German:** herumstreunender Ehemann im Wochenbett
+* **Italian:** marito farfallone durante il puerperio
+* **Portuguese:** marido namoradeiro no resguardo
+* **Dutch:** rondzwervende echtgenoot tijdens het kraambed
+* **Russian:** гулящий муж во время родин (gulyashchiy muzh vo vremya rodin)
+* **Japanese:** 妻の産後に浮つく夫 (tsuma no sango ni uwatsuku otto)
+* **Mandarin Chinese:** 妻子坐月子时拈花惹草的丈夫 (qīzi zuòyuèzi shí niānhuārěcǎo de zhàngfu)
+* **Korean:** 아내의 산후조리 기간에 한눈파는 남편 (anaeui sanhujori gigane hannunpaneun nampyeon)
+* **Arabic:** زوج متسكع أثناء نفاس زوجته (zawj mutasakkiʿ athnāʾ nifās zawjatih)
+* **Hindi:** प्रसूति काल में भटकने वाला पति (prasūti kāla meṃ bhaṭakane vālā pati)
+* **Swedish:** kringströvande äkta man under barnsängstiden
+* **Norwegian:** omstreifende ektemann i barseltiden
+* **Danish:** omstrejfende ægtemand i barselstiden
+* **Polish:** mąż szukający przygód w czasie połogu
+* **Turkish:** lohusalık döneminde çapkınlık yapan koca
+* **Greek:** άπιστος σύζυγος κατά τη λοχεία (ápistos sýzygos katá ti locheía)
+* **Hebrew:** בעל משוטט בתקופת משכב הלידה (ba'al meshotet)
+* **Latin:** maritus vagus
+* **Esperanto:** vaganta edzo dum naskoperiodo
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[uxorious]]
-* **(2)** [[devoted]]
-* **(4)** [[domestic]]
-* **(7) gandermooner**
-* **(9)** [[gallivanter]]
-* **(11)** [[philanderer]]
-* **(12)** [[libertine]]
-* **(15)** [[reprobate]]
+(1) [[uxorious-devotion]]
+(2) [[steadfast-fidelity]]
+(4) [[restless-pacing]]
+(7) **gandermooner**
+(9) [[gallivanter]]
+(11) [[philanderer]]
+(12) [[libertine]]
+(15) [[treacherous-adulterer]]
 
 ### discovery value
-**Rare Folkloric Gem** — A 12-letter Victorian dialect compound preserving centuries-old domestic customs and vivid avian humor.
-
----
+High Folkloric & Historical Precision — Preserves a remarkable slice of nineteenth-century English social history (*gander-month* + *mooner*), forming an ironic shadow counterpart to *honeymooner*.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```

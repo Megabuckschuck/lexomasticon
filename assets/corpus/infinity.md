@@ -1,86 +1,109 @@
-
 ## infinity
 
-*infinity (noun), plural: infinities* • **8 Letters • Abstract Noun • Lexomasticon Continuum Seed: Temporality**
+noun · /ɪnˈfɪn.ə.ti/ · 8 letters · Standard / Mathematical-Philosophical · Continuum Seed
 
 ### etymology
-From Old French *infinite*, from Latin *infinitatem* ("boundlessness, endlessness"), from *infinitus* ("boundless, unlimited"), composed of *in-* ("not") and *finitus* ("bounded, limited"). Historically developed across mathematical, astronomical, and theological systems to define that which has no temporal or spatial conclusion.
+Entered Middle English in the late 14th century via Old French *infinité* from Latin *īnfīnitās* ("boundlessness, endlessness, unlimited extent"), derived from *īnfīnītus* ("unbounded, unlimited, endless, innumerable", formed from *in-* "not" + *fīnītus* "finished, bounded, limited", past participle of *fīnīre* "to bound, limit, finish", from *fīnis* "boundary, border, end", cognate with *finite*, *final*, and *define*). Anchors mathematics (Georg Cantor's transfinite set theory), cosmology, and metaphysics as that which exceeds every conceivable boundary or measure.
 
 ### definitions
-1. Elementary Definition: A space, time, or amount that goes on forever and ever without stopping.
-2. Standard Definition: The state or quality of being boundless, endless, or limitless in space, time, or size; a conceptual quantity greater than any assignable number.
-3. Advanced Definition: The abstract mathematical or philosophical continuum representing absolute limitlessness, characterized by the capacity to transcend any finite boundary, iteration, or measurement baseline.
-4. Lexomasticon Definition: The infinite horizon of potential reality, representing an absolute systemic matrix that contains all possible structures, variables, and durations without exhausting itself.
+* **Elementary Definition:** The state or quality of having no end, limit, or boundary in space, time, or number.
+* **Standard Definition:** The state or quality of being infinite; an infinite or immeasurably great number or amount; (mathematics) a number or quantity greater than any assignable quantity or countable number (symbol ∞).
+* **Advanced Definition:** Unbounded ontological, spatial, or mathematical extension—analysed in modern set theory across distinct cardinalities from countable infinity ($\aleph_0$) to uncountable continua ($2^{\aleph_0}$), and in optics as the focal distance at which incoming light rays are parallel.
+* **Lexomasticon Definition:** The horizon that recedes with every step—where boundary stones dissolve into boundless number, space, and eternity.
 
 ### usage examples
-* **Historical Usage**: Ancient cosmologists wrestled with the paradoxes of spatial infinity when mapping the geometry of the visible universe.
-* **Commercial Usage**: Cloud storage architectures leverage scalable computing models to offer developers an illusion of operational infinity.
-* **Academic Usage**: Calculus utilizes the limit concept to systematically compute values that approach infinity without ever becoming unstable.
-* **Lexomasticon Usage**: Infinity stretches the margins of prediction, reminding the rational mind that every absolute system holds depths beyond calculation.
+* **Historical Usage:** English mathematician John Wallis introduced the lemniscate symbol ($\infty$) in 1655 to represent mathematical infinity in *De Sectionibus Conicis*.
+* **Commercial Usage:** Optical camera lenses mark the infinity symbol on focus rings to indicate the hyperfocal setting for distant celestial or landscape subjects.
+* **Academic Usage:** Set theorist Georg Cantor revolutionised nineteenth-century mathematics by proving that some infinities—such as the real numbers—are strictly larger than the infinity of counting integers.
+* **Lexomasticon Usage:** Within the continuum of measure and boundary, infinity represents the absolute transcendence of *limit*.
 
 ### pronunciation
-*Phonetic: in-FIN-ih-tee • IPA: /ɪnˈfɪn.ɪ.ti/ • Syllables: in • fin • i • ty • Primary Stress: fin*
+* **Phonetic:** in-FIN-uh-tee
+* **IPA:** /ɪnˈfɪn.ə.ti/
+* **Syllables:** in-fin-i-ty (4 syllables)
+* **Primary Stress:** Second syllable (FIN)
 
 ### lexical family
-* **Root**: Latin finis ("end, boundary, limit")
-* **Related Entries**: [[Temporality]] • [[Continuity]] • [[Boundlessness]] • [[Absolute]] • [[Transcendence]] • [[Eternity]]
-* **Family Theme**: Time • Expansion • Limits
+* **Root:** Latin *in-* (not) + *fīnis* (boundary, end) + *-itās*
+* **Family Group:** [[infinite]], [[infinitely]], [[infinitesimal]], [[infinitude]], [[finite]], [[final]], [[define]], [[limit]]
+* **Related Entries:** [[eternity]], [[boundlessness]], [[apeiron]], [[transfinite]], [[continuum]], [[limit]]
+* **Family Theme:** Boundlessness, mathematical infinity, and absence of limits.
 
 ### rhyming words
-* affinity • divinity • vicinity • virginity • trinity
+* **Exact Rhymes:** divinity, trinity, affinity, vicinity, virginity, salinity, masculinity, femininity
+* **Near Rhymes:** dignity, benignity, malignity, serenity
 
 ### synonyms
-* boundlessness • eternity • limitlessness • perpetuity • immensity • endlessness
+boundlessness, endlessness, eternity, infinitude, perpetuity, immensity, apeiron, limitlessness
 
 ### antonyms
-* finitude • limitation • restriction • boundary • termination
+finitude, limit, boundary, end, termination, confinement, infinitesimal (scale opposite)
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Visionary Depth • Transcendence • Openness • Wonder • Intellectual Courage • Expansion
-* **Associated Archetypes**: Mystic • Cosmologist • Explorer • Visionary
+* **Associated Traits:** Boundlessness, Transcendence, Vastness, Open-Endedness, Mathematical Depth
+* **Associated Archetypes:** The Set Theorist, The Cosmologist, The Horizon-Gazer
 
 ### search matches
-* mathematical limitlessness • endless continuum • spatial boundlessness • absolute infinity • cosmological scale • structural transcendence
+infinity, state or quality of being infinite, John Wallis infinity symbol 1655, Georg Cantor transfinite sets, Latin infinitas etymology
 
 ### word-game metadata
-* Scrabble Score: 14 • Letter Count: 8 • Unique Letters: 5 • Letter Breakdown: I×3 • N×2 • F×1 • T×1 • Y×1 • Anagrams: None identified
+* **Scrabble Score:** 14 points
+* **Letter Count:** 8
+* **Unique Letters:** 5 (f, i, n, t, y)
+* **Letter Breakdown:** I(3), N(2), F(1), T(1), Y(1)
+* **Anagrams:** None (exact 8-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-I N F I N I T Y
-.. -. ..-. .. -. .. - -.--
-
+.. -. ..-. .. -. .. - -.--
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 无限 / 无穷  
-Spanish • infinidad  
-Hindi • अनंतता  
-Arabic • لانهاية  
-French • infinité  
-Bengali • অসীমতা  
-Portuguese • infinidade  
-Russian • бесконечность  
-Japanese • 無限  
-Punjabi • ਅਨੰਤਤਾ  
-German • Unendlichkeit  
-Indonesian • takhingga  
-Vietnamese • sự vô tận  
-Filipino • kawalang-hanggan  
-Farsi • بی‌نهایت  
-Tamil • அனந்தம் / எல்லையின்மை  
-Māori • murekoatitanga  
-Dutch • oneindigheid  
-Swedish • oändlighet  
-Norwegian • uendelighet  
-Finnish • äärettömyys
-
+* **Spanish:** infinito
+* **French:** infini
+* **German:** Unendlichkeit
+* **Italian:** infinito
+* **Portuguese:** infinito
+* **Dutch:** oneindigheid
+* **Russian:** бесконечность (beskonechnost)
+* **Japanese:** 無限 (mugen)
+* **Mandarin Chinese:** 无穷 (wúqióng)
+* **Korean:** 무한 (muhan)
+* **Arabic:** اللانهاية (al-lānihāyah)
+* **Hindi:** अनंत (anaṃta)
+* **Swedish:** oändlighet
+* **Norwegian:** uendelighet
+* **Danish:** uendelighed
+* **Polish:** nieskończoność
+* **Turkish:** sonsuzluk
+* **Greek:** άπειρο (ápeiro)
+* **Hebrew:** אינסוף (einsof)
+* **Latin:** infinitas
+* **Esperanto:** senfineco
 </details>
 
-### lexomasti
+### lexomasticon continuum
+(1) [[single-point]]
+(2) [[narrow-bound]]
+(4) [[finite-span]]
+(7) **infinity**
+(9) [[countable-aleph-null]]
+(11) [[uncountable-continuum]]
+(12) [[transfinite-hierarchy]]
+(15) [[absolute-apeiron]]
+
+### discovery value
+High Mathematical & Etymological Precision — Preserves the Roman surveyor's boundary stone (*fīnis*) negated by *in-*, marking the exact threshold where finite measurement yields to Cantor's transfinite horizons.
+
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** I-Series
+* **Revision State:** Dense Obsidian Unified Format

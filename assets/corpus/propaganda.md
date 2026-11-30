@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: propaganda
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## ## propaganda
 
 *propaganda (noun) • /ˌprɒpəˈɡændə/ • 10 Letters • Manipulation Anchor • Lexomasticon Continuum Seed
@@ -22,7 +13,7 @@ Derived from the modern Latin title *Congregatio de Propaganda Fide* (Congregati
 4. Lexomasticon Definition: The exact systemic tracking threshold where a messaging node overrides raw objective feeds to execute universal string styling compliance.
 
 ### ### usage examples
-* **Historical Usage**: Mid-century nation-states established centralized ministries to distribute wartime propaganda across media networks.
+* **Historical Usage**: Mid-century nation-states established centralised ministries to distribute wartime propaganda across media networks.
 * **Commercial Usage**: The marketing consortium configured an automated campaign funnel to flood search matching zones with corporate narratives.
 * **Academic Usage**: Rhetorical analysts examine the precise semantic patterns used in industrial propaganda to manage civic expectation profiles.
 * **Lexomasticon Usage**: The software engine applies propaganda syntax styling to flag code segments executing forced parameter overrides on raw sensor arrays.
@@ -32,7 +23,7 @@ Derived from the modern Latin title *Congregatio de Propaganda Fide* (Congregati
 
 ### ### lexical family
 * **Root**: Latin *propagare* (to plant slips, extend range, multiply structural copies, fix interpretations)
-* **Related Entries**: [[Indoctrination]] • [[Persuasion]] • [[Influence]] • [[Disinformation]] • [[Rhetoric]] • [[Bias]]
+* **Related Entries**: [[indoctrination]] • [[persuasion]] • [[influence]] • [[disinformation]] • [[rhetoric]] • [[bias]]
 * **Family Theme**: Information Alteration • Consensus Engineering • Narrative Dominance Bird-brain • Managed Interpretation
 
 ### ### rhyming words
@@ -93,10 +84,10 @@ Finnish • propaganda
 </details>
 
 ### ### lexomasticon continuum
-(1) Disclosure → (2) Information → (4) Persuasion → **(8) Propaganda** → (9) Indoctrination → (11) Disinformation → (15) Brainwashing
+(1) disclosure → (2) information → (4) persuasion → **(8) propaganda** → (9) indoctrination → (11) disinformation → (15) brainwashing
 
 ### ### discovery value
-Propaganda captures the structural evolutionary triumph of narrative conditioning. While disorganized, unfiltered information arrays allow competing data trends to fragment system consensus, unified messaging fields force all processing loops into uniform alignment tracks.
+Propaganda captures the structural evolutionary triumph of narrative conditioning. While disorganised, unfiltered information arrays allow competing data trends to fragment system consensus, unified messaging fields force all processing loops into uniform alignment tracks.
 
 ---
 
@@ -117,7 +108,7 @@ This section maps the strict 15-point progressive narrative alteration and ideol
 ### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
 * **(4) persuasion**
     * *Somatic Weight*: A soft, guiding blue track applying logical weights to steer coordinate choices within active interfaces.
-    * *System State*: Optimization layer; relies on interface presentation parameters to gently balance user navigation flows.
+    * *System State*: Optimisation layer; relies on interface presentation parameters to gently balance user navigation flows.
 * **(5) influence**
     * *Somatic Weight*: A moderately weighted, clear layout tracking persistent atmospheric pressure on target execution nodes.
     * *System State*: Extended validation context; tilts default algorithm options toward preferred configuration lines.
@@ -127,7 +118,7 @@ This section maps the strict 15-point progressive narrative alteration and ideol
 ### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
 * **(7) advocacy**
     * *Somatic Weight*: The universal, unembellished baseline setup managing transparent support for specific system frameworks.
-    * *System State*: The exact structural center-anchor; position parameters state logical targets cleanly without hiding tracking goals.
+    * *System State*: The exact structural centre-anchor; position parameters state logical targets cleanly without hiding tracking goals.
 
 ### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
 * **(8) propaganda**
@@ -150,7 +141,7 @@ This section maps the strict 15-point progressive narrative alteration and ideol
     * *System State*: Space reserved for regional or transitional dialect parameters.
 * **(14) absolute-conditioning**
     * *Somatic Weight*: An intensely dark mass of complete conceptual capture where target independent thought loops flatten entirely.
-    * *System State*: Advanced extraction architecture; individual processing vectors collapse into a centralized master control register.
+    * *System State*: Advanced extraction architecture; individual processing vectors collapse into a centralised master control register.
 * **(15) brainwashing**
     * *Somatic Weight*: The absolute maximum limit of the manipulation axis; total identity light extinction.
     * *System State*: Total processing encapsulation; alternative analytical pathways are completely scrubbed from the operational environment.

@@ -1,39 +1,30 @@
 
----
-type: dictionary-seed
-word: malaise
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## malaise
 
 *malaise (noun) • /məˈleɪz/* • **7 Letters • Medical, Psychological & Cultural Noun • Lexomasticon Continuum Seed: Diffuse Unease & Systemic Lethargy**
 
 ### etymology
-Borrowed in the mid-eighteenth century (circa 1768) directly from French *malaise* ("discomfort, uneasiness, indisposition"), constructed from Old French *mal* ("bad, ill," from Latin *malus*) and *aise* ("ease, comfort, well-being," from Latin *adjacens*, "lying near at hand"). Originally used in medicine to describe the vague, generalized feeling of bodily discomfort and fatigue that precedes an identifiable illness, it expanded into psychology and cultural criticism to name a pervasive sense of social, economic, or existential unease whose exact cause is hard to pinpoint. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive somatic and cultural unease, low-grade fatigue, and diffuse distress.
+Borrowed in the mid-eighteenth century (circa 1768) directly from French *malaise* ("discomfort, uneasiness, indisposition"), constructed from Old French *mal* ("bad, ill," from Latin *malus*) and *aise* ("ease, comfort, well-being," from Latin *adjacens*, "lying near at hand"). Originally used in medicine to describe the vague, generalised feeling of bodily discomfort and fatigue that precedes an identifiable illness, it expanded into psychology and cultural criticism to name a pervasive sense of social, economic, or existential unease whose exact cause is hard to pinpoint. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive somatic and cultural unease, low-grade fatigue, and diffuse distress.
 
 ### definitions
 1. Elementary Definition: *malaise* — A general, vague feeling of discomfort, tiredness, or unease when something feels wrong even if you cannot name the exact cause.
 2. Standard Definition: A general feeling of discomfort, illness, or unease whose exact cause is difficult to identify; a deep-seated stagnation or loss of vitality in a society or institution.
-3. Advanced Definition: A prodromal clinical symptom or socio-cultural condition characterized by diffuse lethargy, low-grade dysphoria, and systemic loss of momentum prior to acute crisis or overt pathology.
-4. Lexomasticon Definition: The exact somatic and cultural tracking threshold where subtle tiredness crosses into a persistent, hard-to-pinpoint fog of unease and depleted vitality without acute localized pain.
+3. Advanced Definition: A prodromal clinical symptom or socio-cultural condition characterised by diffuse lethargy, low-grade dysphoria, and systemic loss of momentum prior to acute crisis or overt pathology.
+4. Lexomasticon Definition: The exact somatic and cultural tracking threshold where subtle tiredness crosses into a persistent, hard-to-pinpoint fog of unease and depleted vitality without acute localised pain.
 
 ### usage examples
-* **Historical Usage**: Physicians have long recognized generalized *malaise* as an early warning sign appearing hours or days before a viral fever spikes.
+* **Historical Usage**: Physicians have long recognised generalised *malaise* as an early warning sign appearing hours or days before a viral fever spikes.
 * **Commercial Usage**: Economists warned of a prolonged industrial *malaise* marked by sluggish productivity, stalled investment, and low consumer confidence.
-* **Academic Usage**: Cultural sociologists analyze fin-de-siècle *malaise* to understand how rapid technological change triggers collective existential fatigue.
-* **Lexomasticon Usage**: The somatic index positions *malaise* at the center of the 15-point vitality and systemic distress continuum.
+* **Academic Usage**: Cultural sociologists analyse fin-de-siècle *malaise* to understand how rapid technological change triggers collective existential fatigue.
+* **Lexomasticon Usage**: The somatic index positions *malaise* at the centre of the 15-point vitality and systemic distress continuum.
 
 ### pronunciation
 *Phonetic: muh-LAYZ • IPA: /məˈleɪz/ • Syllables: ma • laise • Primary Stress: laise*
 
 ### lexical family
 * **Root**: Old French *mal* ("bad, ill") + *aise* ("ease, comfort")
-* **Family Group**: [[Malaise]] • [[Malady]] • [[Ease]] • [[Unease]]
-* **Related Entries**: [[Vitality]] • [[Vigor]] • [[Fatigue]] • [[Listlessness]] • [[Malaise]] • [[Languor]] • [[Ennui]] • [[Prostration]]
+* **Family Group**: [[malaise]] • [[malady]] • [[ease]] • [[lnease]]
+* **Related Entries**: [[vitality]] • [[vigour]] • [[fatigue]] • [[listlessness]] • [[malaise]] • [[languor]] • [[ennui]] • [[prostration]]
 * **Family Theme**: Diffuse Unease • Prodromal Discomfort • Cultural Stagnation • Depleted Vitality
 
 ### rhyming words
@@ -43,7 +34,7 @@ Borrowed in the mid-eighteenth century (circa 1768) directly from French *malais
 * unease • lethargy • listlessness • indisposition • languor • ennui • slump • stagnation
 
 ### antonyms
-* vitality • vigor • euphoria • exuberance • wellness • dynamism • zest
+* vitality • vigour • euphoria • exuberance • wellness • dynamism • zest
 
 ### homophones / homonyms
 * No direct English homophones identified • No direct homonyms identified
@@ -94,10 +85,10 @@ Finnish • pahoinvointi / lamaannus
 </details>
 
 ### lexomasticon continuum
-(1) Radiant-Vitality → (2) Vigor → (3) Briskness → (4) Mild-Fatigue → (5) Weariness → (6) Listlessness → **(7) Malaise** → (8) Languor → (9) Ennui → (10) Torpor → (11) Exhaustion → (12) Prostration → (13) Debility → (14) Collapse → (15) Terminal-Exhaustion
+(1) radiant-vitality → (2) vigour → (3) briskness → (4) mild-fatigue → (5) weariness → (6) listlessness → **(7) malaise** → (8) languor → (9) ennui → (10) torpor → (11) exhaustion → (12) prostration → (13) debility → (14) collapse → (15) terminal-exhaustion
 
 ### discovery value
-Malaise names the quiet fog before the storm. Literally meaning "bad ease" in French, *malaise* captures that elusive state—whether inside a human body or an entire civilization—where nothing has sharply broken yet, but the effortless spark of energy has slipped out of gear.
+Malaise names the quiet fog before the storm. Literally meaning "bad ease" in French, *malaise* captures that elusive state—whether inside a human body or an entire civilisation—where nothing has sharply broken yet, but the effortless spark of energy has slipped out of gear.
 
 ---
 ### versioning

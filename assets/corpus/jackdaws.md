@@ -1,85 +1,109 @@
-
----
-type: dictionary-seed
-word: jackdaws
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## jackdaws
 
-*jackdaws (noun • plural) • /ˈdʒæk.dɔːz/* • **8 Letters • Corvid Collective • Lexomasticon Continuum Seed: Corvid Cleverness & Curio Hoarding**
+noun (plural of jackdaw) · /ˈdʒæk.dɔːz/ · 8 letters · Standard / Ornithological-Literary · Continuum Seed
 
 ### etymology
-Combines *jack* (marking a small variant form) with *daw* (the ancient Germanic name for the bird), identifying *Coloeus monedula*, a small, grey-naped corvid renowned for extreme problem-solving, structural social pairing, and a keen eye for glittering treasures. In the Lexomasticon, it frames active arrays that collect, hoard, and categorize shiny data trinkets or metadata keys.
+Plural of *jackdaw*, compounded in early modern English (attested from the 15th–16th century) from *Jack* (familiar personal name frequently given to tame talking birds, parallel to *robin redbreast* and *magpie*) + *daw* (Middle English *dawe* "jackdaw, crow", of Germanic/onomatopoeic origin imitating the bird's sharp *kya!* / *daw!* call, cognate with Old High German *tāha* "jackdaw"). Celebrated in European folklore, natural history (Konrad Lorenz's *King Solomon's Ring*), and literature for the bird's slate-grey nape, pale silver-blue eyes, social intelligence, and penchant for collecting shiny objects.
 
 ### definitions
-1. Elementary Definition: Small, clever black-and-grey crows known for stealing bright or shiny objects.
-2. Standard Definition: Plurality of small Eurasian corvids characterized by complex nesting habits, pale grey eyes, and high social vocalization intelligence.
-3. Advanced Definition: A multi-agent gathering schema engineered to sweep peripheral layout zones, acquiring non-functional aesthetic code fragments.
-4. Lexomasticon Definition: A background scanning collective that monitors application waste files to harvest discarded authorization tokens.
+* **Elementary Definition:** Small, clever black-and-grey birds of the crow family with pale eyes and a sharp call, famous for nesting in church towers and collecting bright objects.
+* **Standard Definition:** Small Eurasian birds of the crow family (*Coloeus monedula*), with black plumage, a grey nape, pale eyes, and a lively, sociable nature, often nesting in chimneys, cliffs, and church steeples.
+* **Advanced Definition:** Highly social, monogamous corvids exhibiting complex vocal communication, lifelong pair-bonding, linear dominance hierarchies, and advanced cognitive problem-solving.
+* **Lexomasticon Definition:** The silver-eyed watchmen of the belfry—where clever, glossy-black corvids chatter in tight-knit fellowship among ancient stone spires.
 
 ### usage examples
-* **Historical Usage**: Church wardens complained that jackdaws nested in the cathedral belfry, filling the eaves with twigs and lost coins.
-* **Commercial Usage**: The thrift market app selected a pair of stylized jackdaws to head its local asset recovery campaign.
-* **Academic Usage**: Cognitive ornithologists test jackdaws to map visual recognition thresholds for complex mirrored planes.
-* **Lexomasticon Usage**: The software engine dispatches a jackdaws routine to collect unassigned web styling variables during site crawls.
+* **Historical Usage:** Seventeenth-century English churchwardens regularly maintained steeple louvres to prevent jackdaws from filling bell-chambers with heaps of twigs.
+* **Commercial Usage:** Heritage cathedral conservationists install stainless-steel mesh grilles inside historic spire openings to protect masonry from jackdaw nesting debris.
+* **Academic Usage:** Ethologist Konrad Lorenz famously studied a free-flying colony of jackdaws in Austria to uncover the social rituals and pair-bonding rules of corvids.
+* **Lexomasticon Usage:** Within the continuum of avian intelligence and sociality, jackdaws represent agile, inquisitive, communal wit.
 
 ### pronunciation
-*Phonetic: JAK-dawz • IPA: /ˈdʒæk.dɔːz/ • Syllables: jack • daws • Primary Stress: jack*
+* **Phonetic:** JAK-dawz
+* **IPA:** /ˈdʒæk.dɔːz/
+* **Syllables:** jack-daws (2 syllables)
+* **Primary Stress:** First syllable (JACK)
 
 ### lexical family
-* **Root**: Old English *dawe* + *Jack* (small variant)
-* **Related Entries**: [[Crow]] • [[Raven]] • [[Chough]] • [[Curio]] • [[Hoarding]]
-* **Family Theme**: High Social Intelligence • Peripheral Curio Collection • Clever Adaptation
+* **Root:** English *Jack* (familiar bird pet-name) + Middle English *dawe* (imitative of call) + *-s*
+* **Family Group:** [[jackdaw]], [[daw]], [[jack]]
+* **Related Entries:** [[corvid]], [[crow]], [[rook]], [[magpie]], [[raven]], [[chough]]
+* **Family Theme:** Small Eurasian corvids, silver-eyed intelligence, and steeple-dwelling birds.
 
 ### rhyming words
-* back-saws • pack-straws • track-laws
+* **Exact Rhymes:** claws, draws, flaws, jaws, laws, paws, saws, straws, applause, because
+* **Near Rhymes:** doors, floors, roars, scores, shores
 
 ### synonyms
-* small-crows • corvids • choughs • trinket-hoarders • scavengers
+daws, Coloeus monedula, small crows, belfry birds, corvids
 
 ### antonyms
-* eagles • blind-birds • careless-droppers • non-collectors
+solitary raptors, mute swans, flightless birds
+
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Sharp Curiosity • Sociable Intellect • Selective Accumulation • Observant Cleverness
-* **Associated Archetypes**: The Curio Collector • The Belfry Sentinel • The Village Gossip • The Token Scraper
+* **Associated Traits:** Inquisitiveness, Social Loyalty, Cleverness, Talkativeness, Curiosity for Bright Things
+* **Associated Archetypes:** The Belfry Watcher, The Clever Corvid, The Collector of Trinkets
 
 ### search matches
-* jackdaw intelligence tests • Coloeus monedula nesting habits • corvid object accumulation theories • automated token scraping schemas
+jackdaws, small black grey crow family birds, Konrad Lorenz jackdaws King Solomon's Ring, Jack daw etymology
 
 ### word-game metadata
-* Scrabble Score: 22 • Letter Count: 8 • Unique Letters: 7 • Anagrams: None
+* **Scrabble Score:** 19 points
+* **Letter Count:** 8
+* **Unique Letters:** 7 (a, c, d, j, k, s, w)
+* **Letter Breakdown:** A(2), J(1), C(1), K(1), D(1), W(1), S(1)
+* **Anagrams:** None (exact 8-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-J A C K D A W S
-.--- .- -.-. -.- -... .- .-- ...
+.--- .- -.-. -.- -.. .- .-- ...
+</details>
 
+<details>
+<summary>Global Translations (21 Languages)</summary>
+
+* **Spanish:** grajillas
+* **French:** choucas
+* **German:** Dohlen
+* **Italian:** taccole
+* **Portuguese:** gralhas-de-nuca-cinzenta
+* **Dutch:** kauwen
+* **Russian:** галки (galki)
+* **Japanese:** ニシコクマルガラス (nishikokumarugarasu)
+* **Mandarin Chinese:** 寒鸦 (hányā)
+* **Korean:** 갈까마귀 (galkkamagwi)
+* **Arabic:** طيور الزاغ (ṭuyūr az-zāgh)
+* **Hindi:** जैकडॉ पक्षी (jaikaḍŏ pakṣī)
+* **Swedish:** kajor
+* **Norwegian:** kaier
+* **Danish:** alliker
+* **Polish:** kawki
+* **Turkish:** küçük kargalar
+* **Greek:** κάργιες (kárgies)
+* **Hebrew:** קאקים (ka'akim)
+* **Latin:** monedulae
+* **Esperanto:** monedoj
 </details>
 
 ### lexomasticon continuum
-(1) Blind-Forager → (4) Pigeon-Sweep → **(7) jackdaws** → (11) Raven-Council → (15) Omniscient-Swarm
+(1) [[silent-owl]]
+(2) [[solitary-raven]]
+(4) [[glossy-rook]]
+(7) **jackdaws**
+(9) [[chattering-magpies]]
+(11) [[gregarious-starlings]]
+(12) [[clamorous-flock]]
+(15) [[deafening-rookery]]
 
----
+### discovery value
+High Ornithological & Literary Precision — Connects ancient European belfry folklore and Konrad Lorenz's Nobel-winning ethology to an echoic medieval bird name (*Jack + daw*).
 
-## III. THE JACKDAWS CONTINUUM (1 – 15 MATRIX)
-
-### BASELINE ANCHOR: THE BELFRY COLLECTIVE (VALUE 7)
-*   **(7) jackdaws**
-    *   *Somatic Weight:* Light, rapid, feathered aerodynamic mass accented by high-frequency, metallic calling clicks.
-    *   *System State:* Secondary asset recovery mode active; background loops successfully harvest minor cache fragments.
-
----
-
-### IV. SYSTEM MATRIX LOGS
-*   `Log-ID: 2026-11-06-JKD-01` • Corvid collective collection protocols validated.
-```
-
-Use code with caution.
-
----
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format

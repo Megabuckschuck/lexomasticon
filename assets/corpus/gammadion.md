@@ -1,121 +1,109 @@
-
----
-type: dictionary-seed
-word: gammadion
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## gammadion
-*noun* · `/ɡəˈmeɪ.di.ən/` · **9 letters** · Specialized / Historical · Continuum Seed
+
+noun · /ɡəˈmeɪ.di.ɒn/ · 9 letters · Historical / Art-Archaeological · Continuum Seed
 
 ### etymology
-From Byzantine Greek *gammadion* (diminutive of *gamma*, `Γ`), named because the geometric cross-figure is composed of four capital Greek **gamma** (`Γ`) letters joined at right angles. Used in early Christian vestments, Byzantine mosaics, and classical heraldry.
+Borrowed in the 19th century from Byzantine and Medieval Greek *gammádion* ("a figure composed of four capital gammas", diminutive of *gámma* Γ, the third letter of the Greek alphabet, itself borrowed from Phoenician *gīmel*). Originally used by Byzantine ecclesiastical historians and art scholars to describe a decorative cross-like motif formed by four Greek capital gamma (*Γ*) letters joined at their bases—a sacred geometric emblem appearing across early Christian mosaics, liturgical vestments, and ancient Eurasian textiles long before twentieth-century political appropriation.
 
 ### definitions
-1. **Elementary Definition:** A geometric cross pattern formed by four capital Greek gamma (`Γ`) shapes meeting at a center point.
-2. **Standard Definition:** An ancient symmetric cross with four arms bent at right angles (such as a fylfot or cross potent), historically woven into Byzantine liturgical robes and mosaics.
-3. **Advanced Definition:** A cruciform motif constructed from four orthogonal *gamma* (`Γ`) elements, attested across Eurasian antiquity as an emblem of solar rotation, auspiciousness, and early Christian iconography.
-4. **Lexomasticon Definition:** The geometry of fourfold turning—a symmetric architectural cipher born from four interlocking right angles in perpetual rotation.
+* **Elementary Definition:** An ancient geometric cross-shaped symbol formed by four Greek capital gamma (Γ) letters joined together at the centre.
+* **Standard Definition:** (Archaeology & Art History) A cross-like ornamental figure composed of four Greek capital gamma (Γ) letters joined at right angles; a fylfot or ancient hooked cross motif.
+* **Advanced Definition:** A four-fold rotational symmetry emblem found across Greco-Roman mosaics, Byzantine liturgical textiles, and ancient Eurasian iconography, classified in art history by its cruciform gamma construction.
+* **Lexomasticon Definition:** Four right-angled gammas locked at a single axis—an ancient geometric emblem carved into Byzantine stone and woven into sacred cloth.
 
 ### usage examples
-* **Historical Usage:** Byzantine mosaicists inlaid the **gammadion** along the borders of sixth-century basilicas in Ravenna and Constantinople.
-* **Commercial Usage:** Traditional ecclesiastical textile workshops still weave subtle **gammadion** borders onto liturgical stoles and altar cloths.
-* **Academic Usage:** Art historians distinguish the early Christian **gammadion**—often hidden inside catacomb frescoes—from later 20th-century political appropriations of the motif.
-* **Lexomasticon Usage:** Etymologically rooted in the letter *gamma*, **gammadion** reminds us how ancient geometry grew directly out of alphabetic shapes.
+* **Historical Usage:** Early Christian catacomb artists in Rome carved the gammadion onto funerary slabs as a disguised geometric cross motif.
+* **Commercial Usage:** Museum textile conservators catalogue gammadion border patterns when documenting third-century Coptic and Byzantine wool tapestries.
+* **Academic Usage:** Art historians use the technical term gammadion to analyse ancient Mediterranean and Asian geometric motifs strictly within their pre-modern archaeological context.
+* **Lexomasticon Usage:** Within the continuum of sacred geometry and iconography, gammadion preserves precise art-historical nomenclature grounded in Greek alphabetic form.
 
 ### pronunciation
-* **Phonetic:** guh-MAY-dee-un
-* **IPA:** `/ɡəˈmeɪ.di.ən/`
+* **Phonetic:** guh-MAY-dee-on
+* **IPA:** /ɡəˈmeɪ.di.ɒn/
 * **Syllables:** gam-ma-di-on (4 syllables)
-* **Primary Stress:** Second syllable (**MAY**)
+* **Primary Stress:** Second syllable (MA)
 
 ### lexical family
-* **Root:** Greek *gamma* (`Γ`) + diminutive *-dion*
-* **Family Group:** [[gamma]], [[gammicism]]
-* **Related Entries:** [[fylfot]], [[cruciform]], [[motif]], [[heraldry]], [[mosaic]], [[symmetry]]
-* **Family Theme:** Ancient geometry, sacred iconography, and alphabetic ornament.
+* **Root:** Ancient Greek *gámma* (Γ, third letter of Greek alphabet) + *-ádion* (diminutive)
+* **Family Group:** [[gammadia]], [[gamma]], [[gammicism]], [[digamma]]
+* **Related Entries:** [[fylfot]], [[cruciform]], [[iconography]], [[tessellation]], [[motif]], [[tetraskelion]]
+* **Family Theme:** Ancient geometric emblems, Greek alphabetic motifs, and art-historical iconography.
 
 ### rhyming words
-* **Exact Rhymes:** circadian, Akkadian, Arcadian, Canadian, Palladium, stadium
-* **Near Rhymes:** radian, comedian, guardian, meridian
+* **Exact Rhymes:** palladium, stadium, radium, vanadium
+* **Near Rhymes:** accordion, comedian, meridian, obsidian
 
 ### synonyms
-* fylfot, crux gammata, cross cramponnée, tetraskelion, hooked cross
+fylfot, hooked cross, tetraskelion, cruciform gamma motif, cross cramponnée
 
 ### antonyms
-* asymmetry, chaos, amorphousness, linear bar
+Latin cross, tau cross, ankh, circle, asymmetry, amorphousness
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Symmetry, Antiquity, Craftsmanship, Order, Symbolism
-* **Associated Archetypes:** The Mosaicist, The Herald, The Historian, The Geometer
+* **Associated Traits:** Symmetry, Antiquity, Geometric Order, Iconographic Craft, Historical Precision
+* **Associated Archetypes:** The Byzantine Mosaicist, The Art Historian, The Archaeologist
 
 ### search matches
-* crux gammata, Byzantine cross motif, four gammas symbol, fylfot, ancient geometric ornament
+gammadion, cross-like figure four Greek capital gamma letters, Byzantine art gammadion, fylfot synonym
 
 ### word-game metadata
 * **Scrabble Score:** 15 points
 * **Letter Count:** 9
-* **Unique Letters:** 7 (`a, d, g, i, m, n, o`)
+* **Unique Letters:** 7 (a, d, g, i, m, n, o)
 * **Letter Breakdown:** G(1), A(2), M(2), D(1), I(1), O(1), N(1)
 * **Anagrams:** None (exact 9-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -- -- .- -.. .. --- -.`
+--. .- -- -- .- -.. .. --- -.
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 伽马十字纹 / 万字饰纹 (gāmǎ shízì wén)
-* **Spanish (Español):** gamadión / cruz gamada
-* **Hindi (हिन्दी):** गामा-क्रॉस चिह्न (gāmā-krŏs cihna)
-* **Arabic (العربية):** صليب غاما المزخرف (ṣalīb ghāmā al-muzakhraf)
-* **French (Français):** gammadion / croix gammée
-* **Bengali (বাংলা):** গামা-ক্রস নকশা (gāmā-krasa nakśā)
-* **Portuguese (Português):** gamadião / cruz gamada
-* **Russian (Русский):** гаммадион (gammadion)
-* **Japanese (日本語):** ガンマ十字文様 (ganma jūji mon'yō)
-* **Punjabi (ਪੰਜਾਬੀ):** ਗਾਮਾ-ਕ੍ਰਾਸ ਚਿੰਨ੍ਹ (gāmā-krāsa cinnha)
-* **German (Deutsch):** Gammadion / Hakenkreuzmotiv (byzantinisch)
-* **Indonesian (Bahasa Indonesia):** gammadion (motif salib gamma)
-* **Vietnamese (Tiếng Việt):** họa tiết chữ thập gamma
-* **Filipino (Tagalog):** gammadion (disenyong krus na gamma)
-* **Farsi (فارسی):** صلیب گاما (salīb-e gāmā)
-* **Tamil (தமிழ்):** காமா சிலுவை வடிவம் (kāmā ciluvai vaṭivam)
-* **Māori (Te Reo Māori):** tohu rīpeka kāma
-* **Dutch (Nederlands):** gammadion / gammakruis
-* **Swedish (Svenska):** gammadion / gammakors
-* **Norwegian (Norsk):** gammadion / gammakors
-* **Finnish (Suomi):** gammadion / gammaristi
+* **Spanish:** gamadión
+* **French:** gammadion
+* **German:** Gammadion
+* **Italian:** gammadion
+* **Portuguese:** gamádio
+* **Dutch:** gammadion
+* **Russian:** гаммадион (gammadion)
+* **Japanese:** ガンマディオン (ganmadion)
+* **Mandarin Chinese:** 伽马十字纹 (jiāmǎ shízìwén)
+* **Korean:** 감마디온 (gammadion)
+* **Arabic:** صليب غاما الرباعي (ṣalīb ghāmā ar-rubāʿī)
+* **Hindi:** गामा-चतुष्कोण चिह्न (gāmā-catuṣkoṇa cihna)
+* **Swedish:** gammadion
+* **Norwegian:** gammadion
+* **Danish:** gammadion
+* **Polish:** gammadion
+* **Turkish:** gammadion
+* **Greek:** γαμμάδιον (gammádion)
+* **Hebrew:** גמדיון (gamadyon)
+* **Latin:** gammadion
+* **Esperanto:** gamadio
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[dot]]
-* **(2)** [[line]]
-* **(4)** [[angle]]
-* **(7) gammadion**
-* **(9)** [[cruciform]]
-* **(11)** [[tessellation]]
-* **(12)** [[mandala]]
-* **(15)** [[labyrinth]]
+(1) [[formless-mark]]
+(2) [[simple-cross]]
+(4) [[tau-cross]]
+(7) **gammadion**
+(9) [[tetraskelion]]
+(11) [[labyrinthine-knot]]
+(12) [[mandala]]
+(15) [[sacred-tessellation]]
 
 ### discovery value
-**Art-Historical Precision** — Connects directly to **gamma** while preserving the authentic Byzantine term for historic architectural ornament.
-
----
+High Art-Historical & Etymological Precision — Supplies the exact Byzantine scholarly term (*gammádion*, four joined Greek *Γ* letters) needed to discuss ancient Mediterranean and Eurasian iconography accurately.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```

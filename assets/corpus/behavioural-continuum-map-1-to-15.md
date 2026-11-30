@@ -1,7 +1,7 @@
 
 ---
 type: system_framework
-tags: [continuum, mapping, behavior, calibration]
+tags: [continuum, mapping, behaviour, calibration]
 is_proper_noun: false
 part_of_speech: noun
 status: fully-formed
@@ -9,7 +9,7 @@ corridor: architectural-canopy
 emotional_archetype: structural-rehabilitation
 ---
 
-# behavioural-continuum-map-1-to-15 — the calibration index for human behavior across intensity metrics
+# behavioural-continuum-map-1-to-15 — the calibration index for human behaviour across intensity metrics
 
 BEHAVIOURAL CONTINUUM MAP — 1 TO 15
 System Framework Document

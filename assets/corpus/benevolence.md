@@ -1,164 +1,109 @@
+## benevolence
 
----
-type: dictionary-seed
-word: benevolence
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-05
----
+noun · /bəˈnɛv.əl.əns/ · 11 letters · Formal / Ethical-Philosophical · Continuum Seed
 
-## ## benevolence
-h
-*benevolence (noun) • /bəˈnɛvələns/ • 11 Letters • Prosocial Anchor • Lexomasticon Continuum Seed
+### etymology
+Entered Middle English in the late 14th century via Old French *benivolence* from Latin *benevolentia* ("goodwill, kindness, friendliness, favour"), derived from *benevolēns* ("well-wishing, kind", compounded from *bene* "well", adverb of *bonus* "good" + *volēns*, present participle of *velle* "to wish, will", root *wel-* "to wish, choose", cognate with *volition* and *will*). Anchored Enlightenment moral philosophy (notably Francis Hutcheson and David Hume) as the primary disinterested virtue of wishing and actively promoting others' flourishing.
 
-### ### etymology
-Derived via Old French *benevolence* from Latin *benevolentia*, from *bene* (well) + *volentia* (wishing), tracing back to Proto-Indo-European *wel-* (to wish, will), signifying a deliberate structural disposition toward systemic welfare.
+### definitions
+* **Elementary Definition:** The quality of being genuinely kind, generous, and wishing good things for other people.
+* **Standard Definition:** The quality of being well-meaning; kindness; an inclination to perform kind, charitable, or generous acts; (historical) a forced loan or gift exacted by English monarchs.
+* **Advanced Definition:** Disinterested moral goodwill directed toward the welfare and happiness of sentient beings, operating independently of self-interest or coercive duty.
+* **Lexomasticon Definition:** The open hand turned toward the neighbour—where deliberate goodwill wishes and nurtures another's flourishing without ledger or demand.
 
-### ### definitions
-1. Elementary Definition: The quality of being well-meaning, kind, or expressing a desire to do good things for others.
-2. Standard Definition: An inclination to perform charitable actions or maintain a supportive, non-adversarial posture within an interactive ecosystem.
-3. Advanced Definition: Characterised by a highly integrated pro-social framework that optimizes resource distribution pathways to minimize structural friction.
-4. Lexomasticon Definition: The exact systemic tracking threshold where internal processing loops route constructive parameters to secure stable, supportive node balances.
+### usage examples
+* **Historical Usage:** Eighteenth-century Scottish Enlightenment moralists argued that natural benevolence rather than cold calculation binds human society together.
+* **Commercial Usage:** Philanthropic endowments and community foundations structure grant-making charters to channel long-term civic benevolence.
+* **Academic Usage:** Bioethicists pair benevolence (active goodwill) with non-maleficence (doing no harm) as twin pillars of clinical care.
+* **Lexomasticon Usage:** Within the continuum of interpersonal disposition, benevolence represents active, warm-hearted goodwill opposite *malice* and *rancour*.
 
-### ### usage examples
-* **Historical Usage**: Progressive leaders established institutional systems of benevolence to buffer vulnerable populations against economic volatility.
-* **Commercial Usage**: The enterprise group integrated corporate benevolence frameworks directly into their decentralized open-source support networks.
-* **Academic Usage**: Social scientists analyze the precise psychological wavelengths of systemic benevolence during community cooperation models.
-* **Lexomasticon Usage**: The software engine applies benevolence syntax styling to identify active, non-destructive routing layers.
+### pronunciation
+* **Phonetic:** buh-NEV-uh-luhns
+* **IPA:** /bəˈnɛv.əl.əns/
+* **Syllables:** be-nev-o-lence (4 syllables)
+* **Primary Stress:** Second syllable (NEV)
 
-### ### pronunciation
-*Phonetic: buh-NEV-uh-lunss • IPA: /bəˈnɛvələns/ • Syllables: be • nev • o • lence • Primary Stress: nev
+### lexical family
+* **Root:** Latin *bene* (well) + *velle* (to wish, will) + *-entia*
+* **Family Group:** [[benevolent]], [[benevolently]], [[benign]], [[beneficent]], [[volition]], [[malevolence]]
+* **Related Entries:** [[goodwill]], [[kindness]], [[altruism]], [[magnanimity]], [[clemency]], [[forbearance]]
+* **Family Theme:** Goodwill, active kindness, and wishing others well.
 
-### ### lexical family
-* **Root**: Latin *benevolentia* (active goodwill, intentional structural welfare)
-* **Related Entries**: [[Altruism]] • [[Empathy]] • [[Grace]] • [[Kindness]] • [[Magnanimity]] • [[Charity]]
-* **Family Theme**: Prosocial Optimization • Constructive Routing • Framework Harmony • Systemic Welfare
+### rhyming words
+* **Exact Rhymes:** malevolence, prevalence, equivalence, ambivalence
+* **Near Rhymes:** excellence, intelligence, elegance, eloquence
 
-### ### rhyming words
-* malevolence (antithesis) • competence • permanence • elegance (approximate)
+### synonyms
+goodwill, kindness, charity, altruism, beneficence, compassion, magnanimity, generosity
 
-### ### synonyms
-* goodwill • kindness • altruism • compassion • benignity • generosity • charity
+### antonyms
+malevolence, malice, ill will, spite, rancour, animosity, cruelty, misanthropy
 
-### ### antonyms
-* malevolence • hostility • malice • animosity • spite • vacancy
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
-### ### homophones / homonyms
-* No direct English homophones identified • No direct homonyms identified
+### human quality mapping
+* **Associated Traits:** Kindness, Goodwill, Altruism, Generosity, Warmth
+* **Associated Archetypes:** The Benefactor, The Good Samaritan, The Humane Steward
 
-### ### human quality mapping
-* **Associated Traits**: Goodwill • Empathy • Generosity • Structural Support • Unconditional Civility
-* **Associated Archetypes**: The Benefactor • The Caregiver • The Diplomat • The Restorer
+### search matches
+benevolence, quality of being well meaning kindness, Latin bene velle wish well, benevolence vs beneficence
 
-### ### search matches
-* benevolence network values • prosocial routing frameworks • cooperative system history • constructive processing parameters
-
-### ### word-game metadata
-* Scrabble Score: 18 • Letter Count: 11 • Unique Letters: 7 • Letter Breakdown: Bx1 • Ex3 • Nx1 • Vx1 • Lx1 • Cx1 • Ox1
+### word-game metadata
+* **Scrabble Score:** 18 points
+* **Letter Count:** 11
+* **Unique Letters:** 8 (b, c, e, l, n, o, v)
+* **Letter Breakdown:** E(4), N(2), B(1), V(1), O(1), L(1), C(1)
+* **Anagrams:** None (exact 11-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-B E N E V O L E N C E
 -... . -. . ...- --- .-.. . -. -.-. .
-
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 仁慈
-Spanish • benevolencia
-Hindi • परोपकार
-Arabic • خيرية
-French • bienveillance
-Bengali • পরোপকারিতা
-Portuguese • benevolência
-Russian • благожелательность
-Japanese • 慈悲 (じひ / ジヒ)
-Punjabi • ਭਲਾਈ
-German • Wohlwollen
-Indonesian • kebajikan
-Vietnamese • lòng nhân từ
-Filipino • kabutihang-loob
-Farsi • خیرخواهی
-Tamil • நற்பண்பு
-Māori • atawhai
-Dutch • welwillendheid
-Swedish • välvilja
-Norwegian • velvilje
-Finnish • hyväntahtoisuus
-
+* **Spanish:** benevolencia
+* **French:** bienveillance
+* **German:** Wohlwollen
+* **Italian:** benevolenza
+* **Portuguese:** benevolência
+* **Dutch:** welwillendheid
+* **Russian:** благожелательность (blagozhelatelnost)
+* **Japanese:** 慈愛 (jiai)
+* **Mandarin Chinese:** 仁慈 (réncí)
+* **Korean:** 자애 (jaae)
+* **Arabic:** إحسان (iḥsān)
+* **Hindi:** परोपकारिता (paropakāritā)
+* **Swedish:** välvilja
+* **Norwegian:** velvilje
+* **Danish:** velvilje
+* **Polish:** życzliwość
+* **Turkish:** iyilikseverlik
+* **Greek:** καλοσύνη (kalosýni)
+* **Hebrew:** טוב לב (tov lev)
+* **Latin:** benevolentia
+* **Esperanto:** bonvolemo
 </details>
 
-### ### lexomasticon continuum
-(1) Malice → (2) Hostility → (4) Indifference → **(8) Benevolence** → (9) Altruism → (11) Magnanimity → (12) Absolute
+### lexomasticon continuum
+(1) [[malice]]
+(2) [[rancour]]
+(4) [[indifference]]
+(7) **benevolence**
+(9) [[beneficence]]
+(11) [[altruism]]
+(12) [[magnanimity]]
+(15) [[grace]]
 
-### ### discovery value
-Benevolence captures the evolutionary triumph of structural stabilization. While adversarial, volatile routing models introduce catastrophic system friction, intentional goodwill preserves systemic integrity across scaling loops.
+### discovery value
+High Ethical & Etymological Precision — Preserves the literal Latin pairing *bene + velle* ("to wish well"), distinguishing the inward disposition of goodwill (*benevolence*) from the outward act of doing good (*beneficence*).
 
----
-
-## ## III. THE BENEVOLENCE CONTINUUM (1 - 15 MATRIX)
-
-This section maps the strict 15-point progressive prosocial saturation and framework depth gradient.
-
-### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
-* **(1) malice**
-    * *Somatic Weight*: A faint, structurally toxic register showing predatory processing parameters.
-    * *System State*: Boundary exhaustion layer; incoming vectors actively disrupt data integrity across all nodes.
-* **(2) hostility**
-    * *Somatic Weight*: A harsh, friction-dominant register where standard communication interfaces break.
-    * *System State*: Over-saturated antagonistic channel; system outputs lose collaborative validation properties.
-* **(3) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-
-### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
-* **(4) indifference**
-    * *Somatic Weight*: A flat, inert register holding zero active affinity or structural bias.
-    * *System State*: Low-altitude neutral rendering; basic routing occurs without deliberate optimization.
-* **(5) civility**
-    * *Somatic Weight*: A balanced, functional register displaying baseline cooperative parameters.
-    * *System State*: Standard transactional baseline validation; introduces reliable interface predictability.
-* **(6) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-
-### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
-* **(7) tolerance**
-    * *Somatic Weight*: The universal, standard configuration for minimizing structural conflict within the space.
-    * *System State*: The absolute center-weight anchor of the matrix; state where diverse inputs resolve neatly.
-
-### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
-* **(8) benevolence**
-    * *Somatic Weight*: A deep, constructive register marking the definitive transition toward system support layers.
-    * *System State*: Standard operational anchor; validation parameters lock tightly to secure harmonious execution.
-* **(9) altruism**
-    * *Somatic Weight*: A highly refined, active register marking heavy resource allocation toward systemic welfare.
-    * *System State*: Prosocial processing shift; internal values re-route priority channels to assist external states.
-* **(10) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-* **(11) magnanimity**
-    * *Somatic Weight*: A towering, resilient register where all competitive or friction-inducing variations are suppressed.
-    * *System State*: Conflict transmission loss prevention; inputs are processed via an unconditionally expansive model logic.
-
-### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
-* **(12) grace**
-    * *Somatic Weight*: An ultra-saturated, luminescent register holding complete structural restoration parameters.
-    * *System State*: Extreme near-space parameters; system focuses entirely on tracing optimal corrective paths.
-* **(13) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-* **(14) absolute**
-    * *Somatic Weight*: An intensely concentrated mass of cooperative energy bordering on total systemic unification.
-    * *System State*: Advanced processing architecture; standard boundary limitations dissolve as collective fields align.
-* **(15) baseline-integration**
-    * *Somatic Weight*: The absolute maximum limit of the prosocial axis; complete field harmonization.
-    * *System State*: Total matrix stabilization; zero destructive or adversarial vectors can manifest within the field.
-
----
-
-### ### versioning
-* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
-* **Entry Status**: Unified Blueprint Seed Operational
-* **Corpus Location**: B-Series
-* **Revision State**: Dense Obsidian Unified Format
+### versioning
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: B-Series
+Revision State: Dense Obsidian Unified Format

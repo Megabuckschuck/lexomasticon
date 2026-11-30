@@ -1,13 +1,4 @@
 
----
-type: dictionary-seed
-word: memory
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-19
----
-
 ## memory
 
 *memory (noun) • /ˈmɛməri/ • **6 Letters • Cognitive & Temporal Noun • Lexomasticon Continuum Seed***
@@ -23,7 +14,7 @@ Derived via Anglo-Norman *memorie* and Old French *memoire* from Latin *memoria*
 
 ### usage examples
 * **Historical Usage**: Classical rhetoricians cultivated the *ars memoriae*—the art of memory—by mapping complex speeches onto imagined architectural memory palaces.
-* **Commercial Usage**: High-bandwidth solid-state memory modules enable data centers to retrieve massive linguistic datasets with sub-millisecond latency.
+* **Commercial Usage**: High-bandwidth solid-state memory modules enable data centres to retrieve massive linguistic datasets with sub-millisecond latency.
 * **Academic Usage**: Cognitive neuroscientists demonstrate that episodic memory is actively reconstructed during recall rather than played back like an unaltered recording.
 * **Lexomasticon Usage**: Every committed seed in the repository functions as durable external memory for the evolving Lexomasticon architecture.
 
@@ -32,7 +23,7 @@ Derived via Anglo-Norman *memorie* and Old French *memoire* from Latin *memoria*
 
 ### lexical family
 * **Root**: Latin *memor* (mindful) → *memoria* (remembrance)
-* **Related Entries**: [[Anamnesis]] • [[Eidetic]] • [[Recollection]] • [[Mnemonic]] • [[Oblivion]] • [[Retrospection]]
+* **Related Entries**: [[anamnesis]] • [[eidetic]] • [[recollection]] • [[mnemonic]] • [[oblivion]] • [[retrospection]]
 * **Family Theme**: Temporal Continuity • Cognitive Retention • Archival Persistence • Reconstruction
 
 ### rhyming words
@@ -93,7 +84,7 @@ Finnish • muisti
 </details>
 
 ### lexomasticon continuum
-(1) Oblivion → (2) Amnesia → (4) Fleeting → **(7) Memory** → (9) Retentive → (11) Eidetic → (12) Anamnesis
+(1) oblivion → (2) amnesia → (4) fleeting → **(7) memory** → (9) retentive → (11) eidetic → (12) anamnesis
 
 ### discovery value
 Memory is the thread that stitches fleeting moments into a coherent life. Rooted in the ancient Indo-European *(s)mer-* ("to care for, hold in mind"), it reminds us that remembering is an active act of preservation against the drift of time.
@@ -127,7 +118,7 @@ This section maps the strict 15-point progressive cognitive retention and tempor
 ### BASELINE ANCHOR: ACTIVE RETENTION (VALUE 7)
 * **(7) memory**
   * *Somatic Weight*: The universal, standard baseline configuration for encoding, storing, and recalling past experience.
-  * *System State*: The absolute center-weight anchor of the matrix; state where experiential inputs persist reliably across time.
+  * *System State*: The absolute centre-weight anchor of the matrix; state where experiential inputs persist reliably across time.
 
 ### HIGH-MIDDLE TIER: VIVID RECALL (VALUES 8 – 11)
 * **(8) [UNPOPULATED]**

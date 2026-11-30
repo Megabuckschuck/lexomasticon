@@ -1,164 +1,109 @@
-
----
-type: dictionary-seed
-word: deceitful
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-05
----
-
 ## deceitful
 
-*deceitful (adjective) • /dɪˈsiːt.fəl/* • **9 Letters • Chromatic Adjective • Lexomasticon Continuum Seed: Signal Obfuscation & Masked Emitters**
+adjective · /dɪˈsiːt.fəl/ · 9 letters · Standard / Moral-Critical · Continuum Seed
 
 ### etymology
-Derived from Old French *deceite*, from Latin *decipere* ("to ensnare, cheat, deceive"). Within the Lexomasticon platform, it serves as a high-entropy signaling mask that deliberately splits internal truth vectors from external display telemetry.
+Formed in late Middle English (late 14th century) from *deceit* (from Old French *deceite* "fraud, trickery, deception", feminine past participle of *deceivre* "to deceive, ensnare", from Latin *dēcipere* "to catch, ensnare, trap, cheat", formed from *dē-* "away, down" + *capere* "to take, catch", root *kap-* "to grasp") + *-ful* ("full of, characterised by"). Preserves the hunter's snare metaphor (*dēcipere*), describing a person, act, or appearance intentionally crafted to trap others in falsehood.
 
 ### definitions
-1. Elementary Definition: Making someone believe something that is not true; misleading.
-2. Standard Definition: Given to or characterized by deception; presenting a false or engineered appearance to obscure real values.
-3. Advanced Definition: Characterised by an intentional mismatch between true systemic operations and the superficial status reports sent downstream.
-4. Lexomasticon Definition: Structural obfuscation midpoint; state where the interface reports simulated configurations to shield underlying core operations.
+* **Elementary Definition:** Guilty of or involving dishonesty; deliberately misleading others and hiding the truth.
+* **Standard Definition:** Guilty of or involving deceit; deceiving or misleading others; dishonest, duplicitous, or fraudulent.
+* **Advanced Definition:** Characterised by systematic insincerity, calculated misrepresentation, or treacherous façade intended to induce false belief and exploit misplaced trust.
+* **Lexomasticon Definition:** The painted snare beneath smooth turf—where outward fairness conceals a deliberate trap for trust.
 
 ### usage examples
-* **Historical Usage**: Diplomatic couriers intentionally carried deceitful dispatches to confuse interception nets.
-* **Commercial Usage**: The team deployed a deceitful array layout to hide their unreleased software logic from scraping bots.
-* **Academic Usage**: Behavioral analysts evaluate deceitful signal frequencies to map security awareness baselines.
-* **Lexomasticon Usage**: The matrix pipeline applies deceitful parameters to generate honeytoken assets that isolate unauthorized queries.
+* **Historical Usage:** Early modern moralists warned courtiers against deceitful flatterers who masked self-interest behind effusive praise.
+* **Commercial Usage:** Consumer regulators penalise deceitful advertising claims that conceal mandatory fees behind illusory headline prices.
+* **Academic Usage:** Developmental psychologists track when children first grasp the difference between innocent factual error and intentionally deceitful misrepresentation.
+* **Lexomasticon Usage:** Within the continuum of truthfulness and falsehood, deceitful denotes active, intentional duplicity rather than accidental inaccuracy.
 
 ### pronunciation
-*Phonetic: dih-SEET-fuhl • IPA: /dɪˈsiːt.fəl/ • Syllables: de • deceit • ful • Primary Stress: deceit*
+* **Phonetic:** di-SEET-fuhl
+* **IPA:** /dɪˈsiːt.fəl/
+* **Syllables:** de-ceit-ful (3 syllables)
+* **Primary Stress:** Second syllable (CEIT)
 
 ### lexical family
-* **Root**: Latin *decipere* (to catch, trap, mislead)
-* **Related Entries**: [[Transparent]] • [[Evasive]] • [[Covert]] • [[Deceptive]] • [[Cryptic]] • [[Masked]]
-* **Family Theme**: Structural Obfuscation • Simulated Telemetry • Interface Shrouding • Entropy
+* **Root:** Latin *dē-* (down, away) + *capere* (to catch, snare) + *-ful*
+* **Family Group:** [[deceit]], [[deceitfully]], [[deceitfulness]], [[deceive]], [[deception]], [[deceptive]], [[capture]]
+* **Related Entries:** [[duplicitous]], [[dishonest]], [[fraudulent]], [[mendacious]], [[dissemble]], [[perfidious]]
+* **Family Theme:** Intentional dishonesty, ensnaring trust, and calculated falsehood.
 
 ### rhyming words
-* cheatful (approximate) • sheetful (approximate)
+* **Exact Rhymes:** None (trisyllabic amphibrach /-ˈsiːt.fəl/ has no exact single-word English rhyme)
+* **Near Rhymes:** peaceful, useful, truthful, youthful, dreadful
 
 ### synonyms
-* misleading • deceptive • fraudulent • untruthful • evasive • double-dealing
+dishonest, duplicitous, mendacious, fraudulent, untrustworthy, treacherous, underhand, guileful
 
 ### antonyms
-* transparent • honest • sincere • literal • genuine • straightforward
+honest, truthful, candid, forthright, sincere, trustworthy, above-board, veracious
 
 ### homophones / homonyms
-* No direct English homophones identified • No direct homonyms identified
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Calculating Shrewdness • Hidden Complexity • Strategic Deflection • Protective Disguise
-* **Associated Archetypes**: The Illusionist • The Double Agent • The Cryptographer • The Shrouded King
+* **Associated Traits:** Duplicity, Guile, Treachery, Dishonesty, Manipulation
+* **Associated Archetypes:** The Trickster, The Double-Dealer, The False Friend
 
 ### search matches
-* signaling obfuscation architectures • history of tactical deception • interface masking security protocols • telemetry divergence calculations
+deceitful, guilty of or involving deceit misleading, Latin decipere ensnare etymology, duplicitous mendacious synonym
 
 ### word-game metadata
-* Scrabble Score: 15 • Letter Count: 9 • Unique Letters: 8 • Letter Breakdown: A×1 • C×1 • D×1 • E×1 • F×1 • I×1 • L×1 • T×1 • U×1 • Anagrams: None identified
+* **Scrabble Score:** 15 points
+* **Letter Count:** 9
+* **Unique Letters:** 8 (c, d, e, f, i, l, t, u)
+* **Letter Breakdown:** E(2), D(1), C(1), I(1), T(1), F(1), U(1), L(1)
+* **Anagrams:** None (exact 9-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-D E C E I T F U L
--.. . -.-. . .. - ..-. ..- .-..
-
+-.. . -.-. . .. - ..-. ..- .-..
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 欺骗性的  
-Spanish • engañoso  
-Hindi • कपटी  
-Arabic • مخادع  
-French • trompeur  
-Bengali • প্রতারণাপূর্ণ  
-Portuguese • enganoso  
-Russian • обманчивый  
-Japanese • 欺瞞的な  
-Punjabi • ਧੋਖੇਬਾਜ਼  
-German • trügerisch  
-Indonesian • menipu  
-Vietnamese • dối trá  
-Filipino • madaya  
-Farsi • فریبنده  
-Tamil • ஏமாற்றுகிற  
-Māori • hianga  
-Dutch • bedrieglijk  
-Swedish • bedräglig  
-Norwegian • svikefull  
-Finnish • petollinen
-
+* **Spanish:** engañoso
+* **French:** trompeur
+* **German:** betrügerisch
+* **Italian:** ingannevole
+* **Portuguese:** enganoso
+* **Dutch:** bedrieglijk
+* **Russian:** лживый (lzhivyy)
+* **Japanese:** 欺瞞的な (gimanteki na)
+* **Mandarin Chinese:** 欺骗性的 (qīpiànxìng de)
+* **Korean:** 기만적인 (gimanjeogin)
+* **Arabic:** مخادع (mukhādiʿ)
+* **Hindi:** कपटी (kapaṭī)
+* **Swedish:** bedräglig
+* **Norwegian:** bedragersk
+* **Danish:** bedragerisk
+* **Polish:** podstępny
+* **Turkish:** aldatıcı
+* **Greek:** απατηλός (apatilós)
+* **Hebrew:** רמאי (rama'i)
+* **Latin:** fallax
+* **Esperanto:** trompa
 </details>
 
-### lexical continuum
-(1) Transparent → (4) Evasive → **(7) Deceitful** → (11) Covert → (12) Cryptic → (14) Masked
+### lexomasticon continuum
+(1) [[transparently-veracious]]
+(2) [[candid]]
+(4) [[evasive]]
+(7) **deceitful**
+(9) [[duplicitous]]
+(11) [[fraudulent]]
+(12) [[perfidious]]
+(15) [[treacherous]]
 
 ### discovery value
-Deceitful systems reveal the structural power of alternative configurations. When an asset cannot survive under open view, it creates a split interface—protecting the inner core by altering outward light, proving that preservation often requires an engineered silhouette.
+High Moral & Etymological Precision — Preserves the hunter's trap image (*dē-capere*, "to catch off guard"), distinguishing deliberate moral treachery (*deceitful*) from an innocently misleading optical illusion (*deceptive*).
 
----
-
-## III. THE AZURE CONTINUUM (1 – 15 MATRIX)
-
-This section maps the strict 15-point progressive chromatic saturation and atmospheric depth gradient for the word **deceitful**, charting blue spectroscopic values from washed-out, high-albedo surface reflections up to absolute, lightless cosmic expansion. The axis splits cleanly at value 7, using **deceitful** as the un-aggravated, controlled midpoint.
-
-### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 – 3)
-*   **(1) transparent**
-    *   *Somatic Weight:* A faint, structurally drained tint showing near-zero chromatic presence or active pigment weight.
-    *   *System State:* Boundary exhaustion layer; light is scattering flatly across all wavelengths, scrubbing out target values.
-*   **(2) bleached**
-    *   *Somatic Weight:* A harsh, sun-exposed whiteout state where intensive radiation has broken down all local dye compounds.
-    *   *System State:* Over-saturated input channel; display elements lose fine contour details due to overwhelming, un-throttled albedo levels.
-*   **(3) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-
-### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 – 6)
-*   **(4) evasive**
-    *   *Somatic Weight:* A soft, tranquil sky-blue register holding significant warmth and light vapor suspension markers.
-    *   *System State:* Low-altitude baseline rendering; clean, responsive tracking showing clear daytime visibility conditions.
-*   **(5) untruthful**
-    *   *Somatic Weight:* A rich, metallic, and striking blue displaying high reflectivity and structural mineral density.
-    *   *System State:* Industrial baseline validation; introduces high visual contrast indices to separate discrete background nodes.
-*   **(6) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-
-### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
-*   **(7) deceitful**
-    *   *Somatic Weight:* High-entropy signaling mask that deliberately splits internal truth from outer telemetry.
-    *   *System State:* Structural obfuscation midpoint; interface reports simulated configurations to shield true operations.
-
-### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 – 11)
-*   **(8) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(9) covert**
-    *   *Somatic Weight:* A dark, deep-set, purplish-blue register marking transition zones toward light deprivation environments.
-    *   *System State:* Twilight processing shift; light values decline rapidly, forcing system arrays into low-light alternative configurations.
-*   **(10) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(11) deceptive**
-    *   *Somatic Weight:* A heavy, dense, and sunless deep-water blue register where all red wavelengths have been thoroughly filtered out.
-    *   *System State:* Severe transmission loss; inputs are highly compressed by the dense medium, dropping peripheral metadata.
-
-### HIGH TIER: COSMIC ABSORPTION (VALUES 12 – 15)
-*   **(12) cryptic**
-    *   *Somatic Weight:* An ultra-saturated, near-black blue register holding minimal luminescent scattering traces.
-    *   *System State:* Extreme near-space parameters; system focuses strictly on tracing self-luminous objects against a dark field container.
-*   **(13) [UNPOPULATED]**
-    *   *System State:* Space reserved for regional or transitional dialect parameters.
-*   **(14) masked**
-    *   *Somatic Weight:* An intensely dark, ink-like blue register representing severe photonic starvation and massive hydrostatic compression.
-    *   *System State:* Data structural compaction; illumination values strike zero across standard visual parameters.
-*   **(15) void**
-    *   *Somatic Weight:* Total absence of color, light reflection, or material substrate; absolute cosmic sink.
-    *   *System State:* Terminal matrix perimeter; system memory is completely clear, blank, and waiting for configuration initialization.
-
----
-
-## versioning
-
-*   **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-*   **Entry Status:** Unified Blueprint Seed Operational
-*   **Corpus Location:** A-Series
-*   **Revision State:** Dense Obsidian Unified Format
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** D-Series
+* **Revision State:** Dense Obsidian Unified Format

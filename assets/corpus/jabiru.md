@@ -1,85 +1,109 @@
-
----
-type: dictionary-seed
-word: jabiru
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
 ## jabiru
 
-*jabiru (noun) • /ˌdʒæb.ɪ.ˈruː/* • **6 Letters • Avian Stork • Lexomasticon Continuum Seed: Volumetric Stature & Wetland Vigilance**
+noun · /ˈdʒæb.ɪ.ruː/ · 6 letters · Ornithological / Australian-Neotropical · Continuum Seed
 
 ### etymology
-Derived from the Tupi-Guarani *yambirú*, meaning "swollen neck," describing the bird's distinctive inflatable skin pouch. Within the Lexomasticon platform, it serves as a spatial anchor for extreme physical height profiles inside water-saturated environments and static, long-duration observation states.
+Borrowed into English in the late 18th century via Portuguese and French *jabiru* from Old Tupi *jabirú* (or *iabirú*, literally "swollen neck", referring to the bird's inflatable throat pouch). Originally applied to the giant stork of South and Central America (*Jabiru mycteria*), and subsequently adopted in Australia as the universally beloved common name for the black-necked stork (*Ephippiorhynchus asiaticus*), Australia's only native stork species across northern and eastern wetlands.
 
 ### definitions
-1. Elementary Definition: A very large stork with a white body, black neck, and a massive bill, native to the Americas.
-2. Standard Definition: A tall, wading Ciconiiform bird characterized by a massive bill and a distensible throat pouch used for acoustic signaling.
-3. Advanced Definition: An avian apex wetland forager featuring a specific wing-load-to-height configuration optimized for low-frequency thermal soaring.
-4. Lexomasticon Definition: The architectural design token representing a tall, static scanning mast deployed over low-lying data wetlands.
+* **Elementary Definition:** A very tall, striking wetland stork with long red legs, a massive black bill, and glossy black-and-white plumage—Australia's only native stork, and also a giant stork of the Americas.
+* **Standard Definition:** (Ornithology) A large tropical American stork (*Jabiru mycteria*) with white plumage and a bare black head and neck; (Australian English) the black-necked stork (*Ephippiorhynchus asiaticus*), a tall wetland bird of northern and eastern Australia with iridescent black-green head and neck, white body, and long coral-red legs.
+* **Advanced Definition:** Either of two iconic ciconiiform wading predators (*Jabiru mycteria* in the Neotropics; *Ephippiorhynchus asiaticus* in Australasia and South Asia) adapted for stalking shallow floodplains and bill-snapping fish, frogs, and reptiles.
+* **Lexomasticon Definition:** The stately sentinel of monsoon billabongs—standing motionless on coral-red stilts where still water mirrors open sky.
 
 ### usage examples
-* **Historical Usage**: Indigenous hunters tracked the high flights of the jabiru to locate distant, receding seasonal water holes.
-* **Commercial Usage**: The environmental engineering firm selected the jabiru as its mascot for delta restoration projects.
-* **Academic Usage**: Ornithologists measure the throat expansions of the jabiru to evaluate low-frequency communication ranges.
-* **Lexomasticon Usage**: The background operating system assigns a jabiru tag to all data monitoring towers overlooking raw log files.
+* **Historical Usage:** Eighteenth-century European naturalists recorded the Tupi name *jabiru* from Brazilian river estuaries before colonial ornithologists transferred it to Australia's black-necked stork.
+* **Commercial Usage:** Top End and Queensland wetland eco-lodges feature the jabiru on wildlife spotting guides as a flagship icon of northern Australian floodplains.
+* **Academic Usage:** Australian wetland ecologists monitor jabiru breeding success across Kakadu and coastal Queensland lagoons as a sensitive bioindicator of freshwater floodplain health.
+* **Lexomasticon Usage:** Within the continuum of avian grace and stature, the jabiru embodies patient, stilt-legged poise in sunlit wetlands.
 
 ### pronunciation
-*Phonetic: JAB-ih-roo • IPA: /ˌdʒæb.ɪ.ˈruː/ • Syllables: jab • i • ru • Primary Stress: ru*
+* **Phonetic:** JAB-ih-roo
+* **IPA:** /ˈdʒæb.ɪ.ruː/
+* **Syllables:** jab-i-ru (3 syllables)
+* **Primary Stress:** First syllable (JAB)
 
 ### lexical family
-* **Root**: Tupi-Guarani *yambirú* (swollen neck)
-* **Related Entries**: [[Stork]] • [[Heron]] • [[Saddlebill]] • [[Delta]] • [[Wader]]
-* **Family Theme**: Vertical Elevation • Aquatic Stagnation • Massive Scale • Vigilant Monitoring
+* **Root:** Old Tupi *jabirú* (swollen neck) → Portuguese *jabiru*
+* **Family Group:** [[jabirus]]
+* **Related Entries:** [[stork]], [[black-necked-stork]], [[heron]], [[egret]], [[brolga]], [[billabong]]
+* **Family Theme:** Australian and Neotropical storks, wetland wading birds, and Tupi borrowings.
 
 ### rhyming words
-* kangaroo • cariboo • buckaroo • peekaboo
+* **Exact Rhymes:** kangaroo, cockatoo, wallaroo, hullabaloo, caribou, marabou, kinkajou, cockapoo
+* **Near Rhymes:** blue, true, view, canoe, bamboo
 
 ### synonyms
-* giant-stork • marsh-wader • saddle-bill • water-sentinel
+black-necked stork (Australia), Ephippiorhynchus asiaticus, Jabiru mycteria, giant stork
 
 ### antonyms
-* sandpiper • low-flier • swift • darting- Finch
+pelagic seabird, ground-burrowing kiwi, desert cursorial bird
+
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Towering Presence • Silent Deliberation • Unblinking Patience • Spatial Dominance
-* **Associated Archetypes**: The Marsh Sentinel • The Thermal Glider • The High Watchman
+* **Associated Traits:** Stately Poise, Patience, Wetland Vigilance, Elegance, Long-Legged Grace
+* **Associated Archetypes:** The Billabong Sentinel, The Wetland Wader, The Patient Stalker
 
 ### search matches
-* jabiru stork wingspan metrics • Tupi bird name origins • Pantanal marsh wildlife surveys • Ciconiidae nesting structures
+jabiru, black-necked stork Australia, Old Tupi jabiru swollen neck etymology, Jabiru mycteria
 
 ### word-game metadata
-* Scrabble Score: 15 • Letter Count: 6 • Unique Letters: 6 • Anagrams: None
+* **Scrabble Score:** 15 points
+* **Letter Count:** 6
+* **Unique Letters:** 6 (a, b, i, j, r, u)
+* **Letter Breakdown:** J(1), A(1), B(1), I(1), R(1), U(1)
+* **Anagrams:** None (exact 6-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-J A B I R U
-.--- .- -... .. .-. ..-
+.--- .- -... .. .-. ..-
+</details>
 
+<details>
+<summary>Global Translations (21 Languages)</summary>
+
+* **Spanish:** jabirú
+* **French:** jabiru
+* **German:** Jabiru
+* **Italian:** jabiru
+* **Portuguese:** jaburu / tuiuiú
+* **Dutch:** jabiroe
+* **Russian:** ябиру (yabiru)
+* **Japanese:** ズグロコウノトリ / ジャビル (zugurokōnotori / jabiru)
+* **Mandarin Chinese:** 裸颈鹳 / 黑颈鹳 (luǒjǐngguàn / hēijǐngguàn)
+* **Korean:** 자바루황새 (jabaruhwangsae)
+* **Arabic:** لقلق الجابيرو (laqlaq al-jābīrū)
+* **Hindi:** जाबिरू सारस (jābirū sārasa)
+* **Swedish:** jabirustork
+* **Norwegian:** jabirustork
+* **Danish:** jabirustork
+* **Polish:** żabiru
+* **Turkish:** jabiru leyleği
+* **Greek:** γιαμπιρού (giampiroú)
+* **Hebrew:** חסידת ג'בירו (ḥasidat jabiru)
+* **Latin:** jabiru
+* **Esperanto:** jabiruo
 </details>
 
 ### lexomasticon continuum
-(1) Egret → (4) Heron → **(7) Jabiru** → (12) Crane-Tower → (15) Goliath-Mast
+(1) [[squat-sandpiper]]
+(2) [[compact-bittern]]
+(4) [[white-egret]]
+(7) **jabiru**
+(9) [[brolga-crane]]
+(11) [[marabou-stork]]
+(12) [[shoebill]]
+(15) [[prehistoric-azhdarchid]]
 
----
+### discovery value
+High Australian & Etymological Precision — Bridges two continents in six letters, carrying an Indigenous Amazonian Tupi word (*jabirú*, "swollen neck") across the Pacific to become the everyday Australian name for our iconic black-necked stork.
 
-## III. THE JABIRU CONTINUUM (1 – 15 MATRIX)
-
-### BASELINE ANCHOR: THE WETLAND MAST (VALUE 7)
-*   **(7) jabiru**
-    *   *Somatic Weight:* Tall, lean structural lines anchoring a top-heavy, massive beak configuration.
-    *   *System State:* Stationary observation node active; system optimizes long-distance peripheral vision fields across flat layouts.
-
----
-
-### IV. SYSTEM MATRIX LOGS
-*   `Log-ID: 2026-11-06-JAB-04` • Spatial height tracking verified via wetland protocols.
-```
-
-Use code with caution.
-
----
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format

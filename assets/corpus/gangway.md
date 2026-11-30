@@ -1,128 +1,109 @@
-
----
-type: dictionary-seed
-word: gangway
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## gangway
-*noun, interjection* · `/ˈɡæŋ.weɪ/` · **7 letters** · Everyday / Nautical Core · Continuum Seed
+
+noun (and interjection) · /ˈɡæŋ.weɪ/ · 7 letters · Standard / Nautical-Architectural · Continuum Seed
 
 ### etymology
-From Old English *gangweg* ("road, passage, thoroughfare"), composed of *gang* ("a going, walking, journey," from *gangan*, "to go") + *weg* ("way, path"). Retained across centuries in nautical, mining, and theatrical architecture, and shouted as an urgent warning ("Clear the passage!").
+Derived directly from Old English *gangweg* ("a going-way, thoroughfare, passage, road"), compounded from *gang* ("a going, walking, passage", from *gangan* "to go") + *weg* ("way, path, road", root *wegh-* "to go, move, transport"). Preserved across maritime, theatrical, and parliamentary life as a raised walkway bridging a ship to shore, an aisle between rows of seats, or an urgent command to clear a passage (*"Gangway!"*).
 
 ### definitions
-1. **Elementary Definition:** A narrow walkway or removable bridge used to board or leave a ship; also a shout telling people to move out of the way.
-2. **Standard Definition:** A raised, movable bridge or ramp connecting a ship to a pier; an aisle between rows of seats; or an interjection warning bystanders to clear a path.
-3. **Advanced Definition:** An articulated boarding brow in maritime operations, a main haulage tunnel in underground mining, or an elongated stage extension projecting into a theater auditorium.
-4. **Lexomasticon Definition:** The threshold bridge between shore and voyage—a narrow timber or steel artery linking solid ground to the open sea.
+* **Elementary Definition:** A raised bridge or ramp used to walk on and off a ship, or a narrow passage between rows of seats.
+* **Standard Definition:** A raised platform or walkway providing a passage, especially a movable bridge linking a ship's side with a wharf or pier; (British) a passage between rows of seats in a theatre, hall, or parliament; (interjection) "Make way! Clear the path!".
+* **Advanced Definition:** An articulated boarding ramp, brow, or circulation aisle engineered to bridge elevation gaps or partition seating tiers—notably marking the cross-aisle in the British House of Commons separating front-bench party loyalists from independent backbenchers ("below the gangway").
+* **Lexomasticon Definition:** The wooden bridge laid between hull and quay—where sea-voyage steps onto solid land across a narrow, guarded passage.
 
 ### usage examples
-* **Historical Usage:** Ocean-liner passengers waved farewell from the promenade deck moments before crewmen hoisted the wooden **gangway**.
-* **Commercial Usage:** Cruise terminals deploy enclosed, weather-shielded **gangway** bridges so thousands of travelers can embark safely at any tide.
-* **Academic Usage:** Historical linguists note that **gangway** preserves the archaic Germanic verb *gangan* ("to walk"), shared with Scots *gangrel*.
-* **Lexomasticon Usage:** Both a physical bridge and an urgent cry for room to pass, **gangway** embodies transition and forward motion.
+* **Historical Usage:** In the British House of Commons, independent-minded MPs traditionally sat "below the gangway" to signal distance from party leadership.
+* **Commercial Usage:** Cruise terminal engineers design hydraulic, tide-compensating passenger gangways to ensure safe boarding across extreme tidal ranges.
+* **Academic Usage:** Naval architects specify non-slip tread angles and stanchion heights for shipboard accommodation gangways.
+* **Lexomasticon Usage:** Within the continuum of threshold and transit, gangway represents a functional, mobile bridge across an immediate gap.
 
 ### pronunciation
 * **Phonetic:** GANG-way
-* **IPA:** `/ˈɡæŋ.weɪ/`
+* **IPA:** /ˈɡæŋ.weɪ/
 * **Syllables:** gang-way (2 syllables)
-* **Primary Stress:** First syllable (**GANG**)
+* **Primary Stress:** First syllable (GANG)
 
 ### lexical family
-* **Root:** Old English *gang* (a going, passage) + *weg* (way)
-* **Family Group:** [[gang]], [[gangrel]], [[gangplank]], [[way]], [[pathway]]
-* **Related Entries:** [[bridge]], [[aisle]], [[pier]], [[embark]], [[corridor]], [[thoroughfare]]
-* **Family Theme:** Nautical boarding bridges, passages, and clearing a path.
+* **Root:** Old English *gang* (going, passage) + *weg* (way, road)
+* **Family Group:** [[gangways]], [[gang]], [[gangrel]], [[gantry]], [[way]]
+* **Related Entries:** [[walkway]], [[aisle]], [[boarding-ramp]], [[brow]], [[catwalk]], [[passage]]
+* **Family Theme:** Shipboard boarding bridges, theatre aisles, and clearing a path.
 
 ### rhyming words
-* **Exact Rhymes:** runway, subway, highway, pathway, doorway, hallway, archway
-* **Near Rhymes:** day, stay, play, sway, grey
+* **Exact Rhymes:** anyway, archway, carriageway, doorway, fairway, hallway, highway, pathway, railway, runway, stairway, subway
+* **Near Rhymes:** away, delay, display, relay, survey
 
 ### synonyms
-* gangplank, boarding bridge, ramp, walkway, aisle, passage, catwalk, make way
+walkway, boarding ramp, brow, aisle, passage, catwalk, bridge, gangplank
 
 ### antonyms
-* dead end, blockade, barrier, cul-de-sac, obstruction
+dead end, cul-de-sac, barrier, blockade, chasm, bulkhead
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** **gangway** (noun: ship boarding bridge or aisle), **gangway** (interjection: "Clear the way!")
+* **Homonyms:** gangway (interjection: "Clear the way! Stand aside!")
 
 ### human quality mapping
-* **Associated Traits:** Transition, Urgency, Connection, Passage, Directness
-* **Associated Archetypes:** The Sailor, The Herald, The Traveler, The Bridge-Builder
+* **Associated Traits:** Passage, Bridging, Threshold-Crossing, Utility, Clearance
+* **Associated Archetypes:** The Bosun, The Quay-Side Porter, The Backbencher Below the Gangway
 
 ### search matches
-* ship boarding ramp, gangplank synonym, clear the way shout, Old English gangweg, theater aisle
+gangway, raised platform walkway linking ship with wharf, House of Commons below the gangway, Old English gangweg
 
 ### word-game metadata
 * **Scrabble Score:** 14 points
 * **Letter Count:** 7
-* **Unique Letters:** 5 (`a, g, n, w, y`)
-* **Letter Breakdown:** G(2), A(2), N(1), W(1), Y(1)
+* **Unique Letters:** 6 (a, g, n, w, y)
+* **Letter Breakdown:** G(2), A(1), N(1), W(1), Y(1)
 * **Anagrams:** None (exact 7-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -. --. .-- .- -.--`
+--. .- -. --. .-- .- -.--
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 舷梯 / 过道 / 让开 (xiántī / guòdào)
-* **Spanish (Español):** pasarela / plancha de desembarco / ¡paso!
-* **Hindi (हिन्दी):** जहाज़ की सीढ़ी / रास्ता / हटो (jahāz kī sīṛhī)
-* **Arabic (العربية):** سلم السفينة / ممر / افسحوا الطريق (sullam al-safīna)
-* **French (Français):** passerelle / couloir / place !
-* **Bengali (বাংলা):** জাহাজের সিঁড়ি / পথ ছাড়ুন (jāhājēra sim̐ṛi)
-* **Portuguese (Português):** passarela / prancha de embarque / dê passagem!
-* **Russian (Русский):** трап / проход / дорогу! (trap / prokhod)
-* **Japanese (日本語):** 舷梯（タラップ） / 通路 / どいたどいた (tarappu / tsūro)
-* **Punjabi (ਪੰਜਾਬੀ):** ਜਹਾਜ਼ ਦੀ ਪੌੜੀ / ਰਸਤਾ ਛੱਡੋ (jahāza dī pauṛī)
-* **German (Deutsch):** Gangway / Laufsteg / Platz da!
-* **Indonesian (Bahasa Indonesia):** tangga kapal / lorong / minggir!
-* **Vietnamese (Tiếng Việt):** cầu thang lên tàu / lối đi / tránh đường!
-* **Filipino (Tagalog):** andamyo ng barko / daanan / tabi!
-* **Farsi (فارسی):** پل عرشه کشتی / راهرو / راه بدهید (pol-e ʿarsheh-ye keshtī)
-* **Tamil (தமிழ்):** கப்பல் நடைபாலம் / வழிவிடுங்கள் (kappal naṭaipālam)
-* **Māori (Te Reo Māori):** arawhata kaipuke / ara
-* **Dutch (Nederlands):** loopplank / gangpad / ruim baan!
-* **Swedish (Svenska):** landgång / mittgång / ur vägen!
-* **Norwegian (Norsk):** landgang / midtgang / gi plass!
-* **Finnish (Suomi):** laskusilta / käytävä / tietä!
+* **Spanish:** pasarela
+* **French:** passerelle
+* **German:** Gangway / Laufsteg
+* **Italian:** passerella
+* **Portuguese:** passadiço
+* **Dutch:** loopplank
+* **Russian:** трап (trap)
+* **Japanese:** 舷梯 / 通路 (gentei / tsūro)
+* **Mandarin Chinese:** 舷梯 / 过道 (xiántī / guòdào)
+* **Korean:** 현문 사다리 / 통로 (hyeonmun sadari / tongno)
+* **Arabic:** ممر الصعود إلى السفينة (mamarr aṣ-ṣuʿūd ilā as-safīnah)
+* **Hindi:** जहाज़ का सीढ़ी-मार्ग (jahāza kā sīṛhī-mārga)
+* **Swedish:** landgång
+* **Norwegian:** landgang
+* **Danish:** landgang
+* **Polish:** trap
+* **Turkish:** iskele (gemi)
+* **Greek:** διάδρομος επιβίβασης (diádromos epivívasis)
+* **Hebrew:** כבש אונייה (kevesh oniyah)
+* **Latin:** pons navalis
+* **Esperanto:** surŝipiĝa ponto
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[barricade]]
-* **(2)** [[threshold]]
-* **(3)** [[step]]
-* **(4)** [[plank]]
-* **(5)** [[ramp]]
-* **(6)** [[aisle]]
-* **(7) gangway**
-* **(8)** [[gangplank]]
-* **(9)** [[catwalk]]
-* **(10)** [[corridor]]
-* **(11)** [[footbridge]]
-* **(12)** [[causeway]]
-* **(13)** [[pier]]
-* **(14)** [[thoroughfare]]
-* **(15)** [[viaduct]]
+(1) [[unbridged-chasm]]
+(2) [[narrow-plank]]
+(4) [[stepping-stones]]
+(7) **gangway**
+(9) [[covered-bridge]]
+(11) [[colonnade-causeway]]
+(12) [[viaduct]]
+(15) [[grand-thoroughfare]]
 
 ### discovery value
-**Nautical & Etymological Anchor** — Connects Old English *gangan* ("to go") directly with **gangrel** while serving both maritime and theatrical vocabularies.
-
----
+High Maritime & Parliamentary Precision — Preserves an unbroken Old English compound (*gangweg*, "going-way") that bridges ocean liners to wharves while defining political independence in Westminster parliaments.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```

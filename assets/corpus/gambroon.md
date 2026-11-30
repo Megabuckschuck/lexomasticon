@@ -1,121 +1,109 @@
-
----
-type: dictionary-seed
-word: gambroon
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## gambroon
-*noun* · `/ɡæmˈbruːn/` · **8 letters** · Specialized / Literary · Continuum Seed
+
+noun · /ɡæmˈbruːn/ · 8 letters · Historical / Textile · Continuum Seed
 
 ### etymology
-Early 18th century (circa 1720s), of uncertain origin, possibly derived from the Persian port city of **Gombroon** (modern Bandar Abbas), a major historic hub for textile trade between Persia, India, and Europe.
+Named in the late 17th / 18th century after *Gombroon* (the historical English name for the Persian Gulf port city of *Bandar Abbas* in southern Iran, derived from Persian *Gumrūn* "customs house", itself borrowed from Portuguese *comércio* or Greek *koumérki* "customs duty"). Originally applied to Persian trade goods passing through the port—and subsequently to a durable twilled cloth woven of worsted and cotton (or linen) used for linings and summer coats—as well as an archaic synonym for a rustic clown or simpleton.
 
 ### definitions
-1. **Elementary Definition:** A strong, plain-woven cloth made of worsted wool and cotton or linen, once used for sturdy coats and linings.
-2. **Standard Definition:** A twilled or plain-woven worsted and cotton (or linen) fabric traditionally employed for durable garments, linings, and summer trousers.
-3. **Advanced Definition:** A historic hybrid textile combining long-staple worsted yarn with bast or cotton fibers to produce a resilient, breathable weave favored in 18th- and 19th-century tailoring.
-4. **Lexomasticon Definition:** The quiet endurance of utilitarian craft—where humble spun fibers interlock into an unpretentious shield against daily wear.
+* **Elementary Definition:** A strong, twilled fabric woven from wool (worsted) and cotton or linen, historically used for coat linings and durable lightweight garments.
+* **Standard Definition:** (Historical Textiles) A twilled cloth of worsted and cotton, or of linen, used chiefly for linings and summer wear; (archaic dialect) a clown or simpleton.
+* **Advanced Definition:** A tight-woven diagonal-ribbed mercantile textile named after the Persian Gulf entrepôt of Gombroon (Bandar Abbas), prized in eighteenth- and nineteenth-century tailoring for structural durability and breathability.
+* **Lexomasticon Definition:** The diagonal weave of maritime trade—carrying the name of a Persian Gulf customs port into the sturdy linings of tailored coats.
 
 ### usage examples
-* **Historical Usage:** Eighteenth-century colonial tailors stocked rolls of **gambroon** to line riding coats and fashion hard-wearing breeches.
-* **Commercial Usage:** Heritage textile archives preserve samples of **gambroon** to study pre-industrial blends of wool and linen.
-* **Academic Usage:** Probate inventories from the 1760s frequently list **gambroon** waistcoats among the everyday wardrobes of artisans and clerks.
-* **Lexomasticon Usage:** Within the lexicon of historical fabrics, **gambroon** stands as a testament to functional durability over aristocratic silk.
+* **Historical Usage:** East India Company cargo manifests recorded shipments departing Gombroon before the port's name lent itself to durable worsted-cotton gambroon cloth.
+* **Commercial Usage:** Historical costume makers and bespoke heritage tailors consult nineteenth-century textile swatch books to replicate authentic gambroon linings.
+* **Academic Usage:** Economic historians trace words like *gambroon*, *calico*, and *muslin* to map early modern Eurasian maritime textile trade routes.
+* **Lexomasticon Usage:** Within the continuum of textiles and material craft, gambroon represents sturdy, utilitarian structural weave rather than ornamental silk.
 
 ### pronunciation
 * **Phonetic:** gam-BROON
-* **IPA:** `/ɡæmˈbruːn/`
+* **IPA:** /ɡæmˈbruːn/
 * **Syllables:** gam-broon (2 syllables)
-* **Primary Stress:** Second syllable (**BROON**)
+* **Primary Stress:** Second syllable (BROON)
 
 ### lexical family
-* **Root:** Likely toponym *Gombroon* (historic Persian trading port)
-* **Family Group:** [[gambroon]]
-* **Related Entries:** [[worsted]], [[twill]], [[linen]], [[textile]], [[broadcloth]], [[fustian]]
-* **Family Theme:** Historical textiles, woven durability, and mercantile trade routes.
+* **Root:** Toponymic (*Gombroon* / Bandar Abbas, Iran, from Persian *Gumrūn* "customs house")
+* **Family Group:** [[gombroon]]
+* **Related Entries:** [[twill]], [[worsted]], [[calico]], [[muslin]], [[linen]], [[textile]]
+* **Family Theme:** Historical trade textiles, Persian Gulf ports, and twilled linings.
 
 ### rhyming words
-* **Exact Rhymes:** balloon, lagoon, monsoon, platoon, cocoon, tycoon, cartoon, buffoon
-* **Near Rhymes:** prune, tune, dune, moon, spoon
+* **Exact Rhymes:** balloon, baboon, cartoon, cocoon, harpoon, lagoon, monsoon, noon, platoon, raccoon, saloon, spoon, typhoon
+* **Near Rhymes:** dune, June, moon, rune, tune
 
 ### synonyms
-* worsted blend, twill cloth, broadcloth, fustian, serge, bombazine, homespun, buckram
+worsted-cotton twill, lining cloth, twill fabric, Gombroon cloth, summer worsted
 
 ### antonyms
-* gossamer, chiffon, silk, lace, tulle, organza, cobweb, satin
+gossamer, raw fleece, unspun fibre, silk brocade, schmatte (tattered rag)
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** None
+* **Homonyms:** gambroon (archaic dialectal noun: a simpleton or clown)
 
 ### human quality mapping
-* **Associated Traits:** Durability, Practicality, Resilience, Modesty, Craftsmanship
-* **Associated Archetypes:** The Tailor, The Artisan, The Merchant, The Traveler
+* **Associated Traits:** Durability, Utility, Trade-Heritage, Structural Support, Plainness
+* **Associated Archetypes:** The Tailor, The Maritime Merchant, The Textile Archivist
 
 ### search matches
-* historical fabric, worsted cotton blend, Gombroon textile, 18th century tailoring, rare fabric names
+gambroon, twilled cloth worsted cotton linings, Gombroon Bandar Abbas etymology, historical fabric names
 
 ### word-game metadata
 * **Scrabble Score:** 13 points
 * **Letter Count:** 8
-* **Unique Letters:** 7 (`a, b, g, m, n, o, r`)
-* **Letter Breakdown:** G(1), A(1), M(1), B(1), R(1), O(2), N(1)
+* **Unique Letters:** 7 (a, b, g, m, n, o, r)
+* **Letter Breakdown:** O(2), G(1), A(1), M(1), B(1), R(1), N(1)
 * **Anagrams:** None (exact 8-letter)
 
 <details>
 <summary>Morse Code</summary>
 
-`--. .- -- -... .-. --- --- -.`
+--. .- -- -... .-. --- --- -.
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 精纺混纺呢 / 甘布伦织物 (jīngfǎng hùnfǎng ní)
-* **Spanish (Español):** gambrún (tela de estambre y algodón)
-* **Hindi (हिन्दी):** ऊनी और सूती मोटा कपड़ा (ūnī aur sūtī moṭā kapṛā)
-* **Arabic (العربية):** قماش الغمبرون (qumāsh al-ghambrūn)
-* **French (Français):** gambroon (étoffe croisée de laine et coton)
-* **Bengali (বাংলা):** পশম ও তুলার শক্ত কাপড় (paśama ō tulāra śakta kāpaṛa)
-* **Portuguese (Português):** gambrum (tecido resistente de lã e algodão)
-* **Russian (Русский):** гамбрун (плотная шерстяная ткань) (gambrun)
-* **Japanese (日本語):** ギャンブルーン（梳毛と綿の混紡織物） (gyanburūn)
-* **Punjabi (ਪੰਜਾਬੀ):** ਉੱਨ ਅਤੇ ਸੂਤ ਦਾ ਮਜ਼ਬੂਤ ਕੱਪੜਾ (unna atē sūta dā mazabūta kappaṛā)
-* **German (Deutsch):** Gambroon (Kammgarn-Baumwoll-Gewebe)
-* **Indonesian (Bahasa Indonesia):** kain gambroon (tenunan wol dan katun)
-* **Vietnamese (Tiếng Việt):** vải gambroon (vải len pha bông bền chắc)
-* **Filipino (Tagalog):** telang gambroon (matibay na habing lana at bulak)
-* **Farsi (فارسی):** پارچه گمبرون (pārche-ye gombrūn)
-* **Tamil (தமிழ்):** கம்பளி மற்றும் பருத்தி கலந்த துணி (kampaḷi maṟṟum parutti kalanta tuṇi)
-* **Māori (Te Reo Māori):** papanga wūru miro mātotoru
-* **Dutch (Nederlands):** gambroon (stevige wollen-katoenen stof)
-* **Swedish (Svenska):** gambroon (slitstarkt kamgarns- och bomullstyg)
-* **Norwegian (Norsk):** gambroon (slitesterkt ull- og bomullsstoff)
-* **Finnish (Suomi):** gambroon (kestävä kampavilla-puuvillakangas)
+* **Spanish:** tela cruzada de estambre y algodón
+* **French:** tissu croisé de laine peignée et coton
+* **German:** Kammgarn-Baumwoll-Köper
+* **Italian:** tessuto saia di lana pettinata e cotone
+* **Portuguese:** tecido sarjado de lã e algodão
+* **Dutch:** keperstof van kamgaren en katoen
+* **Russian:** камвольно-хлопковая саржа (kamvolno-khlopkovaya sarzha)
+* **Japanese:** 梳毛綿綾織物 (somōmen ayaorimono)
+* **Mandarin Chinese:** 精纺毛棉斜纹布 (jīngfǎng máomián xiéwénbù)
+* **Korean:** 소모면 능직물 (somomyeon neungjingmul)
+* **Arabic:** قماش قطني صوفي مبروم (qumāsh quṭnī ṣūfī mabrūm)
+* **Hindi:** ऊनी-सूती ट्विल कपड़ा (ūnī-sūtī ṭvila kapaṛā)
+* **Swedish:** kypertväv av kamgarn och bomull
+* **Norwegian:** kypertstoff av kamgarn og bomull
+* **Danish:** kipervævet kamgarns- og bomuldsstof
+* **Polish:** tkanina skośna czesankowo-bawełniana
+* **Turkish:** yün-pamuk dimi kumaş
+* **Greek:** δίμιτο ύφασμα μαλλιού και βαμβακιού (dímito ýfasma mallioú kai vamvakioú)
+* **Hebrew:** אריג צמר וכותנה (arig tzemer ve-khutnah)
+* **Latin:** pannus textilis Gombroonensis
+* **Esperanto:** tvila ŝtofo
 </details>
 
 ### lexomasticon continuum
-* **(1)** [[gossamer]]
-* **(2)** [[chiffon]]
-* **(4)** [[linen]]
-* **(7) gambroon**
-* **(9)** [[twill]]
-* **(11)** [[worsted]]
-* **(12)** [[fustian]]
-* **(15)** [[canvas]]
+(1) [[raw-fibre]]
+(2) [[loose-muslin]]
+(4) [[plain-linen]]
+(7) **gambroon**
+(9) [[heavy-worsted]]
+(11) [[canvas-duck]]
+(12) [[brocade]]
+(15) [[cloth-of-gold]]
 
 ### discovery value
-**Material Culture Artifact** — Connects historical linguistics to global silk-and-wool trade routes through a single forgotten tailoring noun.
-
----
+High Historical & Toponymic Precision — Preserves a forgotten chapter of Indian Ocean mercantile history inside a tailoring term, linking seventeenth-century Persian Gulf customs houses (*Gombroon*) to sturdy woven linings.
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```

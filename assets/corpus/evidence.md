@@ -1,86 +1,109 @@
-
 ## evidence
 
-*evidence (noun), plural: evidences* • **8 Letters • Abstract Noun • Lexomasticon Continuum Seed: Verification**
+noun (and verb) · /ˈɛv.ɪ.dəns/ · 8 letters · Standard / Legal-Epistemological · Continuum Seed
 
 ### etymology
-From Old French *evidence*, from Latin *evidentia* ("clearness, distinction, obviousness"), from *evidens* ("apparent, visible, manifest"), composed of *e-* ("out, thoroughly") and *videre* ("to see"). It tracking the transformation of raw observation into a foundational anchor for determining objective reality.
+Entered Middle English in the early 14th century via Old French *evidence* from Late Latin *ēvidentia* ("proof, clearness, distinctness, visibility"), derived from Latin *ēvidēns* ("obvious, apparent, clear, plain to see", formed from *ē-* "out, fully" + *vidēns*, present participle of *vidēre* "to see", root *weid-* "to see, know", cognate with *vision*, *video*, *wisdom*, and *wit*). Anchors empirical science and courtroom procedure as the visible ground upon which rational belief or legal verdict rests.
 
 ### definitions
-1. Elementary Definition: Information or objects that prove something is true.
-2. Standard Definition: The available body of facts or information indicating whether a belief or proposition is true or valid.
-3. Advanced Definition: The empirical data, logical proofs, or material artifacts systematically gathered and analyzed to substantiate a hypothesis or validate a truth claim.
-4. Lexomasticon Definition: An unassailable epistemological artifact that bridges raw operational reality with cognitive consensus, transforming open ambiguity into verified inference.
+* **Elementary Definition:** Facts, objects, signs, or testimony that help prove whether something is true or really happened.
+* **Standard Definition:** The available body of facts or information indicating whether a belief or proposition is true or valid; (law) information drawn from personal testimony, a document, or a material object, used to establish facts in a legal investigation or admissible as testimony in a law court.
+* **Advanced Definition:** Empirical data, testimonial records, or physical traces possessing probative force that raise or lower the epistemic probability of a hypothesis or satisfy legal burdens of proof.
+* **Lexomasticon Definition:** The footprints pressed into clear daylight—where silent facts step forward to bear witness to truth.
 
 ### usage examples
-* **Historical Usage**: The transition from trial by ordeal to a systematic reliance on testimonial evidence marked a massive evolution in jurisprudence.
-* **Commercial Usage**: Enterprise architects gathered empirical server performance evidence before approving the infrastructure migration plan.
-* **Academic Usage**: Theoretical physicists eagerly await experimental evidence from particle accelerators to validate their multi-dimensional equations.
-* **Lexomasticon Usage**: Evidence strips away speculative illusions, forcing cognitive frameworks to conform to the measurable lineaments of reality.
+* **Historical Usage:** Seventeenth-century Royal Society natural philosophers insisted that experimental claims stand on reproducible empirical evidence rather than scholastic authority.
+* **Commercial Usage:** Forensic auditors preserve cryptographic chain-of-custody logs so digital financial evidence remains admissible in court.
+* **Academic Usage:** Epistemologists analyse evidentialism—the thesis that a person is justified in believing a proposition only to the extent that it fits their total evidence.
+* **Lexomasticon Usage:** Within the continuum of proof and belief, evidence provides the visible, grounded bridge connecting raw observation to justified *belief* and *causality*.
 
 ### pronunciation
-*Phonetic: EV-ih-duhns • IPA: /ˈɛv.ɪ.dəns/ • Syllables: ev • i • dence • Primary Stress: ev*
+* **Phonetic:** EV-i-duhns
+* **IPA:** /ˈɛv.ɪ.dəns/
+* **Syllables:** ev-i-dence (3 syllables)
+* **Primary Stress:** First syllable (EV)
 
 ### lexical family
-* **Root**: Latin videre ("to see")
-* **Related Entries**: [[Verification]] • [[Empiricism]] • [[Testimony]] • [[Fact]] • [[Epistemology]] • [[Corroboration]] • [[Manifestation]]
-* **Family Theme**: Truth • Logic • Observation
+* **Root:** Latin *ē-* (out, clearly) + *vidēre* (to see) + *-entia*
+* **Family Group:** [[evident]], [[evidently]], [[evidential]], [[evidentiary]], [[self-evident]], [[vision]], [[providence]]
+* **Related Entries:** [[proof]], [[testimony]], [[corroboration]], [[exhibit]], [[indication]], [[verification]]
+* **Family Theme:** Clear visibility, empirical proof, and legal testimony.
 
 ### rhyming words
-* providence • confidence • residence • diffidence
+* **Exact Rhymes:** providence, residence, incidence, coincidence, diffidence, confidence
+* **Near Rhymes:** eloquence, elegance, relevance, intelligence
 
 ### synonyms
-* proof • data • confirmation • grounds • validation • testimony • corroboration
+proof, testimony, corroboration, verification, documentation, data, grounds, substantiation
 
 ### antonyms
-* counter-evidence • refutation • speculation • conjecture • assumption
+conjecture, speculation, hearsay, fabrication, supposition, refutation, groundlessness
 
 ### homophones / homonyms
-* No common English homophones identified • No direct homonyms identified
+* **Homophones:** None
+* **Homonyms:** evidence (verb: to be or show evidence of; demonstrate)
 
 ### human quality mapping
-* **Associated Traits**: Objectivity • Skepticism • Analytical Precision • Factuality • Critical Thinking • Veracity
-* **Associated Archetypes**: Investigator • Scientist • Scholar • Jurist
+* **Associated Traits:** Clarity, Substantiation, Objectivity, Probity, Groundedness
+* **Associated Archetypes:** The Forensic Investigator, The Empirical Witness, The Jurist
 
 ### search matches
-* empirical data • standard of proof • forensic verification • factual confirmation • scientific justification • substantiating documentation
+evidence, available body of facts indicating belief is true, Latin evidentia clear sight etymology, admissible evidence law
 
 ### word-game metadata
-* Scrabble Score: 14 • Letter Count: 8 • Unique Letters: 6 • Letter Breakdown: C×1 • D×1 • E×3 • I×1 • N×1 • V×1 • Anagrams: None identified
+* **Scrabble Score:** 14 points
+* **Letter Count:** 8
+* **Unique Letters:** 6 (c, d, e, i, n, v)
+* **Letter Breakdown:** E(3), V(1), I(1), D(1), N(1), C(1)
+* **Anagrams:** None (exact 8-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-E V I D E N C E
-. ...- .. -.. . -. -.-. .
-
+. ...- .. -.. . -. -.-. .
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 证据  
-Spanish • evidencia  
-Hindi • साक्ष्य / सबूत  
-Arabic • دليل / بينة  
-French • preuve / évidence  
-Bengali • প্রমাণ  
-Portuguese • evidência / prova  
-Russian • доказательство / улика  
-Japanese • 証拠  
-Punjabi • ਸਬੂਤ  
-German • Beweis / Evidenz  
-Indonesian • bukti  
-Vietnamese • bằng chứng  
-Filipino • ebidensya  
-Farsi • مدرک / گواه  
-Tamil • ஆதாரம்  
-Māori • taunakitanga  
-Dutch • bewijs  
-Swedish • bevis  
-Norwegian • bevis  
-Finnish • todiste
-
+* **Spanish:** evidencia / prueba
+* **French:** preuve
+* **German:** Beweis
+* **Italian:** prova
+* **Portuguese:** evidência / prova
+* **Dutch:** bewijs
+* **Russian:** доказательство (dokazatelstvo)
+* **Japanese:** 証拠 (shōko)
+* **Mandarin Chinese:** 证据 (zhèngjù)
+* **Korean:** 증거 (jeunggeo)
+* **Arabic:** دليل (dalīl)
+* **Hindi:** साक्ष्य (sākṣya)
+* **Swedish:** bevis
+* **Norwegian:** bevis
+* **Danish:** bevis
+* **Polish:** dowód
+* **Turkish:** kanıt
+* **Greek:** απόδειξη (apódeixi)
+* **Hebrew:** ראיה (re'ayah)
+* **Latin:** evidentia
+* **Esperanto:** pruvo
 </details>
 
-### lexomasti
+### lexomasticon continuum
+(1) [[baseless-rumour]]
+(2) [[conjecture]]
+(4) [[circumstantial-clue]]
+(7) **evidence**
+(9) [[corroboration]]
+(11) [[conclusive-proof]]
+(12) [[demonstration]]
+(15) [[apodictic-certainty]]
+
+### discovery value
+High Legal & Epistemological Precision — Connects courtroom proof and scientific verification directly to the Latin verb *vidēre* ("to see"), reminding us that genuine evidence makes hidden truth plainly visible.
+
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** E-Series
+* **Revision State:** Dense Obsidian Unified Format

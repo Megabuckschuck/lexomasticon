@@ -1,30 +1,21 @@
 
----
-type: dictionary-seed
-word: otrovert
-matrix: 15-seed-continuum
-baseline_weight: 8
-status: verified-lexomasticon-core
-date: 2026-11-05
----
-
 ## otrovert
 
 *otrovert (noun) • /ˈɒt.rəʊ.vɜːt/* • **8 Letters • Rhetorical Noun • Lexomasticon Continuum Seed: Identity, Deliberate Variance & Expression**
 
 ### etymology
-Derived from the Latin *otro-* (other, distinct) and *vertere* (to turn). Developed within modern linguistic modeling to identify a specific orientation of human expression that stands separate from the traditional introverted and extroverted spectrum. Within the Lexomasticon platform, it serves as the stable anchor point for tracking structural identity configurations that define themselves through deliberate, alternative differentiation rather than inward withdrawal or outward assimilation.
+Derived from the Latin *otro-* (other, distinct) and *vertere* (to turn). Developed within modern linguistic modelling to identify a specific orientation of human expression that stands separate from the traditional introverted and extroverted spectrum. Within the Lexomasticon platform, it serves as the stable anchor point for tracking structural identity configurations that define themselves through deliberate, alternative differentiation rather than inward withdrawal or outward assimilation.
 
 ### definitions
 1. Elementary Definition: A state of personal expression focused on external distinctiveness.
 2. Standard Definition: A psychological and rhetorical orientation where an individual continuously directs their communication toward establishing alternative frameworks of identity.
-3. Advanced Definition: A behavioral matrix characterized by the deliberate redirection of interpersonal dynamics away from consensus paradigms, prioritizing individualistic variance.
+3. Advanced Definition: A behavioural matrix characterised by the deliberate redirection of interpersonal dynamics away from consensus paradigms, prioritising individualistic variance.
 4. Lexomasticon Definition: A structural framework of self-expression in which identity is dynamically negotiated through precise variations of stance, presentation, and choice.
 
 ### usage examples
 * **Historical Usage**: Early theorists noted the otrovert tendency to break away from standard cultural groupings to preserve individual autonomy.
 * **Commercial Usage**: The branding strategy relied on an otrovert perspective to challenge industry assumptions and craft an alternative market category.
-* **Academic Usage**: The text analyzed the character's behavior as inherently otrovert rather than traditionally reclusive or socially avoidant.
+* **Academic Usage**: The text analysed the character's behaviour as inherently otrovert rather than traditionally reclusive or socially avoidant.
 * **Lexomasticon Usage**: The software engine applies otrovert parameters to allow data modules to maintain unique operational variations independent of global system defaults.
 
 ### pronunciation
@@ -32,7 +23,7 @@ Derived from the Latin *otro-* (other, distinct) and *vertere* (to turn). Develo
 
 ### lexical family
 * **Root**: Latin *vertere* (to turn, to direct)
-* **Related Entries**: [[Introvert]] • [[Extrovert]] • [[Ambivert]] • [[Centrovert]] • [[Isolant]] • [[Divergent]] • [[Sovereign]]
+* **Related Entries**: [[introvert]] • [[extrovert]] • [[ambivert]] • [[centrovert]] • [[isolant]] • [[divergent]] • [[sovereign]]
 * **Family Theme**: Identity Orientation • Expression Vectors • Individualistic Variance • Autonomous Alignment
 
 ### rhyming words
@@ -93,7 +84,7 @@ Finnish • otrovertti
 </details>
 
 ### lexomasticon continuum
-(1) Assimilate → (2) Conformist → (4) Ambivert → **(8) Otrovert** → (11) Divergent → (12) Isolant → (15) Sovereign
+(1) assimilate → (2) conformist → (4) ambivert → **(8) otrovert** → (11) divergent → (12) isolant → (15) sovereign
 
 ### discovery value
 Otrovert represents a critical departure from dualistic, restrictive models of human personality. It establishes that individual expression is not merely a choice between absorbing external environments or withdrawing inward, but can be an active, deliberate turning toward unmapped spaces of identity—allowing a mind to execute autonomous trajectories without fracturing its structural relationship to the wider social sphere.
@@ -119,8 +110,8 @@ This section maps the strict 15-point progressive configuration of identity orie
     *   *Somatic Weight:* A balanced, fluid state shifting reactively between inward reflection and outward social engagements.
     *   *System State:* Dynamic equilibrium; system adjusts interface layouts on the fly based on incoming interpersonal data streams.
 *   **(5) centrovert**
-    *   *Somatic Weight:* A highly stable, centered psychological positioning holding near-equal presence across standard social metrics.
-    *   *System State:* Controlled baseline balancing; acts as the dead-center point of conventional personality tracking architectures.
+    *   *Somatic Weight:* A highly stable, centred psychological positioning holding near-equal presence across standard social metrics.
+    *   *System State:* Controlled baseline balancing; acts as the dead-centre point of conventional personality tracking architectures.
 *   **(6) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional identity parameters.
 
@@ -129,7 +120,7 @@ This section maps the strict 15-point progressive configuration of identity orie
     *   *System State:* Space reserved for regional or transitional identity parameters.
 *   **(8) otrovert**
     *   *Somatic Weight:* The definitive configuration for deliberate, alternative external distinctiveness and personal structural variation.
-    *   *System State:* The active anchor point of intentional variance; configuration where expression consciously turns away from standard spectrums to deploy localized, unique frameworks.
+    *   *System State:* The active anchor point of intentional variance; configuration where expression consciously turns away from standard spectrums to deploy localised, unique frameworks.
 
 ### HIGH-MIDDLE TIER: DELIBERATE SEPARATION (VALUES 9 – 11)
 *   **(9) [UNPOPULATED]**
@@ -137,12 +128,12 @@ This section maps the strict 15-point progressive configuration of identity orie
 *   **(10) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional identity parameters.
 *   **(11) divergent**
-    *   *Somatic Weight:* A sharp, explicit break from consensus trajectories, actively prioritizing alternative logical paths.
-    *   *System State:* Sub-routine branching; processing modules disconnect from main trunk lines to execute highly customized logic sets.
+    *   *Somatic Weight:* A sharp, explicit break from consensus trajectories, actively prioritising alternative logical paths.
+    *   *System State:* Sub-routine branching; processing modules disconnect from main trunk lines to execute highly customised logic sets.
 
 ### HIGH TIER: AUTONOMOUS SOVEREIGNTY (VALUES 12 – 15)
 *   **(12) isolant**
-    *   *Somatic Weight:* A deeply self-contained, insulated state minimizing systemic input channels to protect local core data.
+    *   *Somatic Weight:* A deeply self-contained, insulated state minimising systemic input channels to protect local core data.
     *   *System State:* High-perimeter security mode; inbound communications are strictly filtered to prevent external modification of local states.
 *   **(13) [UNPOPULATED]**
     *   *System State:* Space reserved for regional or transitional identity parameters.

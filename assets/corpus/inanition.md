@@ -1,164 +1,109 @@
-markdown
----
-type: dictionary-seed
-word: inanition
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-05
----
+## inanition
 
-## ## inanition
-h
-*inanition (noun) • /ˌɪnæˈnɪʃən/ • 9 Letters • Depletion Anchor • Lexomasticon Continuum Seed
+noun · /ˌɪn.əˈnɪʃ.ən/ · 9 letters · Formal / Medical-Literary · Continuum Seed
 
-### ### etymology
-Derived via Late Middle English from Late Latin *inanitio*, from *inanire* (to empty), from *inanis* (empty, void, or drained), signifying a complete, structural exhaustion resulting from a lack of nutritional or vital input.
+### etymology
+Borrowed in the late 16th century from Late Latin *inānītiō* ("an emptying out, exhaustion, voidness"), derived from Latin *inānīre* ("to empty, make void"), from *inānis* ("empty, void, hollow, vain, devoid of substance", of uncertain etymology, cognate with *inane*). Established in clinical medicine and literary prose to denote extreme physical exhaustion and wasting caused by prolonged lack of food and water—or, figuratively, spiritual and intellectual emptiness.
 
-### ### definitions
-1. Elementary Definition: exhaustion caused by a lack of nourishment; a state of being completely empty or starved.
-2. Standard Definition: A condition of advanced physical weakness or lethargy brought on by prolonged lack of food or vital sustenance.
-3. Advanced Definition: Characterised by a severe down-scaling of functional energy systems where metabolic or operational infrastructure collapses due to empty input registers.
-4. Lexomasticon Definition: The exact systemic tracking threshold where a processing framework drops its baseline state to navigate absolute dependency exhaustion.
+### definitions
+* **Elementary Definition:** Extreme physical weakness and exhaustion caused by severe lack of food and water, or a state of complete mental and spiritual emptiness.
+* **Standard Definition:** Exhaustion caused by lack of nourishment; starvation; (figurative) emptiness, lifelessness, or lack of intellectual and spiritual vitality.
+* **Advanced Definition:** Terminal catabolic depletion resulting from prolonged caloric and fluid deprivation, marked by severe glycogen, lipid, and structural protein exhaustion; metaphorically, cultural or cognitive vacuity.
+* **Lexomasticon Definition:** The hollowed lamp drained of every drop of oil—where physical frame or inner spirit flickers at the verge of complete exhaustion.
 
-### ### usage examples
-* **Historical Usage**: Desert explorers frequently suffered from extreme inanition long before reaching the secondary oasis perimeters.
-* **Commercial Usage**: The project suffered from operational inanition after funding streams were abruptly frozen by the core stakeholders.
-* **Academic Usage**: Pathologists study the exact cellular breakdown patterns that occur during severe, un-mitigated physiological inanition.
-* **Lexomasticon Usage**: The software engine applies inanition syntax styling to flag threads that have completely exhausted their available resource queues.
+### usage examples
+* **Historical Usage:** Eighteenth- and nineteenth-century shipboard medical logs recorded inanition among shipwreck survivors adrift without fresh water or rations.
+* **Commercial Usage:** Critical-care nutrition specialists monitor refeeding protocols carefully when treating patients recovering from severe clinical inanition.
+* **Academic Usage:** Literary critics occasionally describe late-decadent salon verse as suffering from moral and imaginative inanition.
+* **Lexomasticon Usage:** Within the continuum of nourishment and depletion, inanition marks the terminal nadir beyond *hungry* and *cachexia*.
 
-### ### pronunciation
-*Phonetic: in-uh-NISH-un • IPA: /ˌɪnæˈnɪʃən/ • Syllables: in • a • ni • tion • Primary Stress: nish
+### pronunciation
+* **Phonetic:** in-uh-NISH-uhn
+* **IPA:** /ˌɪn.əˈnɪʃ.ən/
+* **Syllables:** in-a-ni-tion (4 syllables)
+* **Primary Stress:** Third syllable (NISH)
 
-### ### lexical family
-* **Root**: Latin *inanis* (empty, void, stripped of foundational volume)
-* **Related Entries**: [[Starvation]] • [[Atrophy]] • [[Exhaustion]] • [[Famine]] • [[Vacuity]] • [[Emptiness]]
-* **Family Theme**: Resource Exhaustion • Volume Collapse • Void Grounding • Vital Depletion
+### lexical family
+* **Root:** Latin *inānis* (empty, void) + *-ītiō* (action/state suffix)
+* **Family Group:** [[inane]], [[inanity]], [[inanely]], [[exinanition]]
+* **Related Entries:** [[starvation]], [[exhaustion]], [[cachexia]], [[depletion]], [[emptiness]], [[vacuity]]
+* **Family Theme:** Extreme starvation, emptying out, and vital exhaustion.
 
-### ### rhyming words
-* inanition • definition • malnutrition • transition • condition (approximate)
+### rhyming words
+* **Exact Rhymes:** ambition, condition,ition, intuition, nutrition, partition, petition,ition,ition,ition,ition,ition, transition,ition,ition,ition,ition,ition,ition,ITION
+* **Near Rhymes:** mission, vision, decision, precision
 
-### ### synonyms
-* starvation • exhaustion • malnutrition • atrophy • lethargy • emptiness • vacuity
+### synonyms
+starvation, extreme exhaustion, famishment, depletion, marasmus, emptiness, vacuity
 
-### ### antonyms
-* satiety • repletion • abundance • nourishment • plethora • saturation
+### antonyms
+repletion, nourishment, vigour, satiation, plenitude, sustenance, vitality
 
-### ### homophones / homonyms
-* No direct English homophones identified • No direct homonyms identified
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
-### ### human quality mapping
-* **Associated Traits**: Total Emptiness • Resignation • Stripped Clean • Vulnerability • Absolute Need
-* **Associated Archetypes**: The Void • The Spent Battery • The Desolate Horizon • The Empty Vessel
+### human quality mapping
+* **Associated Traits:** Depletion, Hollowness, Frailty, Exhaustion, Void
+* **Associated Archetypes:** The Famished Castaway, The Empty Lamp, The Exhausted Pilgrim
 
-### ### search matches
-* inanition metabolic tracking • resource exhaustion frameworks • starvation physiology history • empty state processing parameters
+### search matches
+inanition, exhaustion caused by lack of nourishment, Latin inanis empty etymology, starvation vs cachexia
 
-### ### word-game metadata
-* Scrabble Score: 12 • Letter Count: 9 • Unique Letters: 5 • Letter Breakdown: Ix3 • Nx2 • Ax1 • Tx1 • Ox1
+### word-game metadata
+* **Scrabble Score:** 9 points
+* **Letter Count:** 9
+* **Unique Letters:** 5 (a, i, n, o, t)
+* **Letter Breakdown:** I(3), N(3), A(1), T(1), O(1)
+* **Anagrams:** None (exact 9-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-I N A N I T I O N
 .. -. .- -. .. - .. --- -.
-
 </details>
 
 <details>
-<summary><strong>Global Translations</strong></summary>
+<summary>Global Translations (21 Languages)</summary>
 
-Mandarin • 饥饿衰竭
-Spanish • inanición
-Hindi • भुखमरी से थकावट
-Arabic • إنهاك الجوع
-French • inanition
-Bengali • অনাহারজনিত ক্ষয়
-Portuguese • inanição
-Russian • истощение от голода
-Japanese • 飢餓衰弱 (きがすいじゃく / キガスイジャク)
-Punjabi • ਭੁੱਖਮਰੀ
-German • Inanition
-Indonesian • inanisi
-Vietnamese • sự kiệt sức vì đói
-Filipino • panghihina sa gutom
-Farsi • بی رمقی ناشی از گرسنگی
-Tamil • பட்டினிச்சோர்வு
-Māori • hemokai kōpaka
-Dutch • inanitie
-Swedish • inanition
-Norwegian • utmattelse
-Finnish • nääntymys
-
+* **Spanish:** inanición
+* **French:** inanition
+* **German:** Entkräftung durch Hunger
+* **Italian:** inedia / inanizione
+* **Portuguese:** inanição
+* **Dutch:** uitputting door honger
+* **Russian:** истощение (istoshcheniye)
+* **Japanese:** 飢餓衰弱 (kiga suijaku)
+* **Mandarin Chinese:** 饥饿衰竭 (jī'è shuāijié)
+* **Korean:** 기아 쇠약 (gia soeyak)
+* **Arabic:** هزال الجوع (huzāl al-jūʿ)
+* **Hindi:** भूख से अत्यंत दुर्बलता (bhūkha se atyaṃta durbalatā)
+* **Swedish:** utmärgling
+* **Norwegian:** utmattelse av sult
+* **Danish:** udmattelse af sult
+* **Polish:** wycieńczenie głodowe
+* **Turkish:** açlıktan bitkin düşme
+* **Greek:** εξάντληση από ασιτία (exántlisi apó asitía)
+* **Hebrew:** תשישות מרעב (tshishut me-ra'av)
+* **Latin:** inanitio
+* **Esperanto:** malsatmorto / elĉerpiĝo
 </details>
 
-### ### lexomasticon continuum
-(1) Satiety → (2) repast → (4) Hunger → **(7) Inanition** → (9) Starvation → (11) Atrophy → (15) Cachexia
+### lexomasticon continuum
+(1) [[gorged-repletion]]
+(2) [[satiated]]
+(4) [[hungry]]
+(7) **inanition**
+(9) [[marasmus]]
+(11) [[extremis]]
+(12) [[moribund-collapse]]
+(15) [[extinction]]
 
-### ### discovery value
-Inanition captures the structural evolutionary triumph of the baseline shift. While standard processing states panic at minor input drops, anchoring at absolute vacancy allows a system to stabilize and rebuild directly from zero.
+### discovery value
+High Clinical & Etymological Precision — Connects physical starvation directly to Latin *inānis* ("empty, void"), capturing the moment when both body and spirit are hollowed out of sustenance.
 
----
-
-## ## III. THE INANITION CONTINUUM (1 - 15 MATRIX)
-
-This section maps the strict 15-point progressive depletion saturation and input-exhaustion gradient.
-
-### ### LOW TIER: HIGH-ALBEDO WASH (VALUES 1 - 3)
-* **(1) satiety**
-    * *Somatic Weight*: A dense, heavily balanced register tracking completely filled capacity limits.
-    * *System State*: Boundary satisfaction layer; incoming data pools stop drawing fresh resources.
-* **(2) repast**
-    * *Somatic Weight*: A comfortable, warm intake register processing fresh nutritional volume allocations.
-    * *System State*: Standard resource ingestion; background processes maintain stable, routine throughput.
-* **(3) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-
-### ### LOW-MIDDLE TIER: RESPONSIVE REFRACTION (VALUES 4 - 6)
-* **(4) hunger**
-    * *Somatic Weight*: A restless, shifting blue layout indicating early signaling for required data inputs.
-    * *System State*: Low-tier alert layer; execution paths function normally but flag approaching resource boundaries.
-* **(5) appetite**
-    * *Somatic Weight*: A clear, targeted motivational register focusing execution vectors on selective input options.
-    * *System State*: Active tracking validation; optimization modules prepare to ingest coming payloads.
-* **(6) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-
-### ### BASELINE ANCHOR: THE ATMOSPHERIC HORIZON (VALUE 7)
-* **(7) inanition**
-    * *Somatic Weight*: The universal, unembellished baseline format for a system stripped completely down to its core skeleton.
-    * *System State*: The absolute center-weight anchor; processing states drop complex tasks to run purely on basic survival threads.
-
-### ### HIGH-MIDDLE TIER: VOLUMETRIC CONDENSATION (VALUES 8 - 11)
-* **(8) deprivation**
-    * *Somatic Weight*: A dry, hard-edged register marking prolonged intervals without input replenishment.
-    * *System State*: Hardening depletion anchor; background threads lock down variables to slow down resource burn rates.
-* **(9) starvation**
-    * *Somatic Weight*: A heavy, deep-set, purplish-blue register where core nodes begin consuming secondary storage elements.
-    * *System State*: Priority scaling shift; internal systems selectively disable non-essential features to preserve primary operational state.
-* **(10) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-* **(11) atrophy**
-    * *Somatic Weight*: A dark, sunless deep register where un-nourished execution blocks begin structural degradation.
-    * *System State*: Structural footprint reduction; logic segments dissolve to match long-term zero-input realities.
-
-### ### HIGH TIER: COSMIC ABSORPTION (VALUES 12 - 15)
-* **(12) emaciation**
-    * *Somatic Weight*: An ultra-saturated, skeletal line register holding minimal functional mass properties.
-    * *System State*: Extreme near-space boundaries; operations are stripped strictly to vital self-evident logical circuits.
-* **(13) [UNPOPULATED]**
-    * *System State*: Space reserved for regional or transitional dialect parameters.
-* **(14) absolute-void**
-    * *Somatic Weight*: An intensely concentrated mass of pure vacancy bordering on total systemic shutdown.
-    * *System State*: Advanced collapse architecture; standard data retrieval structures dissolve into an empty system matrix.
-* **(15) cachexia**
-    * *Somatic Weight*: The absolute maximum limit of the depletion axis; complete structural light extinction.
-    * *System State*: Total processing absorption; the runtime drops completely into irreversible, non-responsive baseline stagnation.
-
----
-
-### ### versioning
-* **Lexomasticon Edition**: 1.4 (Streamlined Architecture)
-* **Entry Status**: Unified Blueprint Seed Operational
-* **Corpus Location**: I-Series
-* **Revision State**: Dense Obsidian Unified Forma
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** I-Series
+* **Revision State:** Dense Obsidian Unified Format

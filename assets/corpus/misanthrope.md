@@ -1,46 +1,37 @@
 
----
-type: dictionary-seed
-word: misanthrope
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-16
----
-
 ## misanthrope
 
 *misanthrope (noun), plural: misanthropes • /ˈmɪs.ən.θroʊp/* • **11 Letters • Psychological & Philosophical Noun • Lexomasticon Continuum Seed: Human Distrust & Social Disillusionment**
 
 ### etymology
-Derived in the sixteenth century from Greek *misánthrōpos* ("hating humankind"), compounding *misein* ("to hate, loathe," from *misos*, "hatred") and *ánthrōpos* ("human being, humankind"). Immortalized in classical antiquity by Timon of Athens and in seventeenth-century literature by Molière's play *Le Misanthrope* (1666), it denotes a person who dislikes, distrusts, or actively avoids human society and harbors a cynical view of human nature. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive social alienation, cynicism toward humanity, and interpersonal withdrawal.
+Derived in the sixteenth century from Greek *misánthrōpos* ("hating humankind"), compounding *misein* ("to hate, loathe," from *misos*, "hatred") and *ánthrōpos* ("human being, humankind"). Immortalised in classical antiquity by Timon of Athens and in seventeenth-century literature by Molière's play *Le Misanthrope* (1666), it denotes a person who dislikes, distrusts, or actively avoids human society and harbors a cynical view of human nature. Within the Lexomasticon framework, it serves as the stable anchor point for tracking progressive social alienation, cynicism toward humanity, and interpersonal withdrawal.
 
 ### definitions
 1. Elementary Definition: *misanthrope* — A person who dislikes human society and generally distrusts or avoids other people.
 2. Standard Definition: A person who hates or distrusts humankind and avoids human society; a cynical hater of humanity.
-3. Advanced Definition: A characterological or philosophical disposition marked by pervasive skepticism toward human altruism, chronic disappointment with social hypocrisy, and deliberate withdrawal from collective fellowship.
+3. Advanced Definition: A characterological or philosophical disposition marked by pervasive scepticism toward human altruism, chronic disappointment with social hypocrisy, and deliberate withdrawal from collective fellowship.
 4. Lexomasticon Definition: The exact social tracking threshold where wounded idealism or acute cynicism solidifies into an enduring personal stance of distrust and aversion toward humankind.
 
 ### usage examples
 * **Historical Usage**: In Molière's 1666 comedy *Le Misanthrope*, the protagonist Alceste denounces polite salon flattery so fiercely that he resolves to abandon human society altogether.
-* **Commercial Usage**: The literary novel centered on an elderly lighthouse keeper—a charming *misanthrope* whose solitude is disrupted by a shipwrecked stranger.
+* **Commercial Usage**: The literary novel centred on an elderly lighthouse keeper—a charming *misanthrope* whose solitude is disrupted by a shipwrecked stranger.
 * **Academic Usage**: Moral philosophers distinguish between the bitter *misanthrope* who despises people out of cruelty and the disillusioned idealist wounded by human hypocrisy.
-* **Lexomasticon Usage**: The interpersonal index positions *misanthrope* at the center of the 15-point social affinity and alienation continuum.
+* **Lexomasticon Usage**: The interpersonal index positions *misanthrope* at the centre of the 15-point social affinity and alienation continuum.
 
 ### pronunciation
 *Phonetic: MIS-uhn-throhp • IPA: /ˈmɪs.ən.θroʊp/ • Syllables: mis • an • thrope • Primary Stress: mis*
 
 ### lexical family
 * **Root**: Greek *misein* ("to hate") + *ánthrōpos* ("human being")
-* **Family Group**: [[Misanthrope]] • [[Misanthropic]] • [[Misanthropical]] • [[Misanthropy]] • [[Misanthropist]]
-* **Related Entries**: [[Philanthropist]] • [[Humanitarian]] • [[Sociable]] • [[Skeptic]] • [[Cynic]] • [[Misanthrope]] • [[Recluse]] • [[Nihilist]]
+* **Family Group**: [[misanthrope]] • [[misanthropic]] • [[misanthropical]] ] • [[misanthropist]]
+* **Related Entries**: [[philanthropist]] • [[humanitarian]] • [[sociable]] • [[sceptic]] • [[cynic]] • [[misanthrope]] • [[recluse]] • [[nihilist]]
 * **Family Theme**: Human Distrust • Social Alienation • Disillusioned Idealism • Solitary Withdrawal
 
 ### rhyming words
 * philanthropist • lycanthrope (approximate) • heliotrope • kaleidoscope • telescope
 
 ### synonyms
-* cynic • people-hater • recluse • curmudgeon • loner • skeptic • Timon
+* cynic • people-hater • recluse • curmudgeon • loner • sceptic • Timon
 
 ### antonyms
 * philanthropist • humanitarian • altruist • extrovert • socialite • optimist
@@ -94,10 +85,10 @@ Finnish • ihmisvihaaja / misantrooppi
 </details>
 
 ### lexomasticon continuum
-(1) Philanthropist → (2) Humanitarian → (3) Altruist → (4) Gregarious → (5) Guarded → (6) Skeptic → **(7) Misanthrope** → (8) Cynic → (9) Curmudgeon → (10) Recluse → (11) Isolationist → (12) Anchorite → (13) Timonist → (14) Antihumanist → (15) Cosmic-Exile
+(1) philanthropist → (2) humanitarian → (3) altruist → (4) gregarious → (5) guarded → (6) sceptic → **(7) misanthrope** → (8) cynic → (9) curmudgeon → (10) recluse → (11) isolationist → (12) anchorite → (13) timonist → (14) antihumanist → (15) cosmic-exile
 
 ### discovery value
-Misanthrope is often the armor worn by a bruised idealist. Tracing back to Greek roots meaning "hatred of humankind," *misanthrope* names that sharp human reflex of pulling up the drawbridge when social hypocrisy grows too loud—reminding us that behind almost every fierce critic of humanity sits someone who once expected people to be better.
+Misanthrope is often the armour worn by a bruised idealist. Tracing back to Greek roots meaning "hatred of humankind," *misanthrope* names that sharp human reflex of pulling up the drawbridge when social hypocrisy grows too loud—reminding us that behind almost every fierce critic of humanity sits someone who once expected people to be better.
 
 ---
 ### versioning

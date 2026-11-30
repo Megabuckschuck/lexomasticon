@@ -1,86 +1,109 @@
+## jack-cross-trees
 
----
-type: dictionary-seed
-word: jack cross tree
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-06
----
-
-## jack cross tree
-
-*jack cross tree (noun) • /ˈdʒæk ˌkrɒs triː/* • **13 Letters • Naval Framework • Lexomasticon Continuum Seed: Lateral Spreading & Masthead Extension**
+noun (plural) · /ˈdʒæk ˌkrɒs.triːz/ · 14 letters (compound) · Technical / Nautical · Continuum Seed
 
 ### etymology
-Derived from traditional maritime construction combining *jack* (auxiliary frame) with *crosstrees* (horizontal timber or metal struts bolted across a masthead to spread shrouds). Inside the Lexomasticon platform, it serves as the core token for lateral bracing, horizontal skeletal support, and structural vector widening at high altitude.
+Compounded in 18th- and 19th-century sailing-ship architecture from *jack* (denoting a light, upper, or auxiliary masthead fitting) + *crosstrees* (compound of *cross* + *tree* "wooden beam, timber", from Old English *trēow* "tree, timber"). Rendered in your note as *jack-cross-t* (an abbreviated logbook/dictionary rendering of *jack-crosstrees*), denoting the single light horizontal iron or timber spreader bars placed at the head of a topgallant mast to give spread to the royal shrouds.
 
 ### definitions
-1. Elementary Definition: Wooden or iron cross-pieces at a ship's masthead used to spread upper rigging lines.
-2. Standard Definition: Horizontal structural timbers or metal supports fixed near the top of a mast to widen the stay angles of topgallant rigging.
-3. Advanced Definition: A high-altitude lateral load distributor engineered to expand the structural baseline width of vertical masts, balancing shear forces.
-4. Lexomasticon Definition: A system structural schema designed to split thin, vertical data hierarchies into broad, parallel horizontal arrays.
+* **Elementary Definition:** (Nautical) The light horizontal spreader bars near the very top of a tall sailing ship's mast that hold the highest rigging wires apart.
+* **Standard Definition:** (Nautical) Light iron or wooden crosstrees fitted at the head of a topgallant mast to spread the royal shrouds and support the upper mast rigging.
+* **Advanced Definition:** High-aspect transverse compression spreaders mounted at the topgallant hounds of square-rigged vessels to increase the stay angle and lateral stiffness of the royal mast.
+* **Lexomasticon Definition:** The slender horizontal arms high in the rigging—spreading fine steel stays wide enough to steady the highest spar against ocean gales.
 
 ### usage examples
-* **Historical Usage**: Lookouts stood balanced just above the jack cross tree to sight whales along the horizon line.
-* **Commercial Usage**: The architecture team adapted the jack cross tree geometry to widen wireless transceiver towers without thickening bases.
-* **Academic Usage**: Engineering professors model the bending stress variations experienced by traditional timber jack cross trees.
-* **Lexomasticon Usage**: The system matrix engages a jack cross tree layout when a single column list needs to expand sideways across a wide viewport.
+* **Historical Usage:** Nineteenth-century iron-hulled windjammers fitted forged iron jack-crosstrees at their topgallant mastheads to brace towering royal sails across the Roaring Forties.
+* **Commercial Usage:** Naval architects and tall-ship restorers inspect jack-crosstree welds and collar bands during five-year rigging surveys.
+* **Academic Usage:** Maritime historians distinguish heavy lower *trestletrees and crosstrees* (which support fighting tops) from slender upper *jack-crosstrees*.
+* **Lexomasticon Usage:** Within the continuum of shipboard structure, jack-crosstrees represent delicate, high-altitude structural bracing.
 
 ### pronunciation
-*Phonetic: JAK-kros-tree • IPA: /ˈdʒæk ˌkrɒs triː/ • Syllables: jack • cross • tree • Primary Stress: jack*
+* **Phonetic:** JAK-kros-treez
+* **IPA:** /ˈdʒæk ˌkrɒs.triːz/
+* **Syllables:** jack-cross-trees (3 syllables)
+* **Primary Stress:** First syllable (JACK)
 
 ### lexical family
-* **Root**: Historical Maritime Carpentry
-* **Related Entries**: [[Crosstree]] • [[Masthead]] • [[Shroud]] • [[Spreader]] • [[Outrigger]]
-* **Family Theme**: Lateral Spreading • High-Altitude Balance • Skeletal Reinforcement
+* **Root:** English *jack* (light upper fitting) + *cross* + Old English *trēow* (timber beam)
+* **Family Group:** [[jack-cross-t]], [[crosstrees]], [[trestletrees]], [[jack]], [[jack-block]], [[jackstaff]]
+* **Related Entries:** [[spreaders]], [[shrouds]], [[masthead]], [[topgallant]], [[rigging]], [[gantline]]
+* **Family Theme:** Upper-mast spreaders, tall-ship rigging geometry, and nautical timberwork.
 
 ### rhyming words
-* track-boss-bee (approximate)
+* **Exact Rhymes:** (crosstrees) trees, breeze, freeze, knees, seas, degrees, trapeze
+* **Near Rhymes:** (crosstrees) ease, please, seize, keys
 
 ### synonyms
-* masthead-spreader • shroud-widener • spar-brace • timber-crosstree
+topgallant crosstrees, upper masthead spreaders, royal spreaders, jack-trees
 
 ### antonyms
-* central-hub • unbraced-pole • vertical-spine • compression-point
+keelson, floor timbers, lower trestletrees, deck beams
+
+### homophones / homonyms
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits**: Broad-Minded Balance • Structural Foresight • Grounded Elevation • Supportive Presence
-* **Associated Archetypes**: The Masthead Lookout • The Framework Carpenter • The Balance Engineer
+* **Associated Traits:** Lateral Balance, High-Altitude Poise, Structural Spread, Slender Strength
+* **Associated Archetypes:** The Naval Architect, The Masthead Lookout, The Square-Rigged Sailor
 
 ### search matches
-* square-rigged mast geometry • jack crosstree shroud expansion • historical nautical engineering diagrams • horizontal spar force vectors
+jack-crosstrees, jack-cross-t nautical, topgallant masthead crosstrees royal shrouds, tall ship spreaders
 
 ### word-game metadata
-* Letter Count: 13 • Unique Letters: 9 • Anagrams: None
+* **Scrabble Score:** 25 points
+* **Letter Count:** 14 (letters; 15 characters with hyphen)
+* **Unique Letters:** 9 (a, c, e, j, k, o, r, s, t)
+* **Letter Breakdown:** S(3), E(2), J(1), A(1), C(1), K(1), R(1), O(1), T(1)
+* **Anagrams:** None (exact 14-letter)
 
 <details>
-<summary><strong>Morse Code</strong></summary>
+<summary>Morse Code</summary>
 
-J A C K _ C R O S S _ T R E E
-.--- .- -.-. -.- / -.-. .-. --- ... ... / - .-. . .
+.--- .- -.-. -.- -....- -.-. .-. --- ... ... - .-. . . ...
+</details>
 
+<details>
+<summary>Global Translations (21 Languages)</summary>
+
+* **Spanish:** crucetas de mastelerillo
+* **French:** barres de perroquet
+* **German:** Bramsaling
+* **Italian:** crocette di velaccio
+* **Portuguese:** vaus de joanete
+* **Dutch:** bramzaling
+* **Russian:** брам-салинг (bram-saling)
+* **Japanese:** ジャッククロスツリー（檣頭横木） (jakku kurosu tsurī)
+* **Mandarin Chinese:** 桅顶小横桁 (wéidǐng xiǎohénghéng)
+* **Korean:** 잭크로스트리（상부 돛대 가로대） (jaekkeuroseuteuri)
+* **Arabic:** عوارض الصاري العليا (ʿawāriḍ aṣ-ṣārī al-ʿulyā)
+* **Hindi:** ऊपरी मस्तूल आड़ी बल्ली (ūparī mastūla āṛī ballī)
+* **Swedish:** bramsaling
+* **Norwegian:** bramsaling
+* **Danish:** bramsaling
+* **Polish:** saling bramowy
+* **Turkish:** babafingo gurcatası
+* **Greek:** σταυρωτά ανωτάτου ιστού (stavrotá anotátou istoú)
+* **Hebrew:** קורות הצלבה עליונות בתורן (korot hatzlavah elyonot)
+* **Latin:** antennae transversae superiores
+* **Esperanto:** supraj mastkrucoj
 </details>
 
 ### lexomasticon continuum
-(1) Naked-Pole → (4) Mast-Cap → **(7) jack cross tree** → (11) Outrigger-Spreader → (15) Wide-Truss-Gantry
+(1) [[keelson-spine]]
+(2) [[lower-deck-beams]]
+(4) [[fighting-top-trestletrees]]
+(7) **jack-crosstrees**
+(9) [[royal-yardarm]]
+(11) [[skysail-pole]]
+(12) [[lightning-spindle]]
+(15) [[zenith-vane]]
 
----
+### discovery value
+High Maritime & Structural Precision — Preserves the architectural anatomy of square-rigged sailing ships, showing how slender *jack-crosstrees* triangulate tension near the highest point of a mast.
 
-## III. THE JACK CROSS TREE CONTINUUM (1 – 15 MATRIX)
-
-### BASELINE ANCHOR: THE HIGH SPREADER (VALUE 7)
-*   **(7) jack cross tree**
-    *   *Somatic Weight:* Rigid, wide horizontal timber beams intersecting a heavy vertical spar axis.
-    *   *System State:* Structural lateral extension engaged; system handles high cross-wind or high-skew forces cleanly.
-
----
-
-### IV. SYSTEM MATRIX LOGS
-*   `Log-ID: 2026-11-06-JCT-01` • Lateral structural matrix verified.
-```
-
-Use code with caution.
-
----
-
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format
