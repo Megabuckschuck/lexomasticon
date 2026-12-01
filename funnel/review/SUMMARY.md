@@ -20,14 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## jargonelle (r6bbc3f6ed5d3b31e4aaa2522474c8b85)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 58.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: jargonelles, jargon-pear, pear, orchard, pomology, cultivar, botany, astringent-unripe-wild-crab-pear, rock-hard-autumn-warden-cooking-pear, crisp-green-conference-pear, honeyed-william-bartlett-pear, sun-warmed-walled-garden-jargonelle, buttery-doyenne-du-comice, poached-spiced-saffron-pear, versailles-royal-potager-harvest, mythic-hesperidean-orchard-fruit.
-
 ## killcow (ra7858effa9f5c4c7fa7e5e0d81b26186)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 4.md`, entry 59.
@@ -75,14 +67,6 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 64.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: dissemblers, dissembling, dissimulation, simulate, hypocrite, deceiver, candour, transparent-ingenuous-open-book, blunt-unfiltered-truth-speaker, tactful-diplomatic-reserve, guarded-poker-faced-negotiator, silken-wheedler-flatterer, charming-beguiler-illusionist, cunning-inveigler-trickster, unscrupulous-machiavel-schemer, master-architect-of-deception.
-
-## inveigler (rc6f4d0cb311f1b8db79a72a976851347)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 65.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: inveiglers, inveigle, inveigled, inveigling, inveiglement, cajoler, trickster, ocular, blunt-unadorned-truth-teller, transparent-rational-advocate, playful-honey-fogle-persuader, persistent-wheedler-coaxer, glamorous-beguiler-enchanter, cunning-confidence-trickster, scheming-machinator-plotter, unscrupulous-machiavel-strategist, svengali-hypnotic-puppet-master.
 
 ## wheedler (r2ab7551be8a400e709db49c2d47a9af5)
 Ready to tick.
