@@ -53,15 +53,6 @@ From `funnel/inbox/Funnel-Inbox 5.md`, entry 20.
 - Links to words with no entry yet: xenon, xenia, fixation, integration, novelty, culmination, lexicon, insular-podsnappery-rejection-of-the-new, hesitant-cautious-first-encounter, curious-exploratory-observation, hospitable-inquiline-coexistence, seamless-catalytic-synthesis, crystallised-architectural-mastery, luminous-zenith-culmination, transcendent-renaissance-polymathy, universal-cosmic-harmony.
 - American spelling: civilization → civilisation.
 
-## languorous (ree5d8e326c8a19e2c0b335f8e2047155)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 21.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: languorously, languorousness, languor, languid, languish, dreamy, unhurried, sultry, relaxation, tennyson, lightning-bolt-frenetic-hyperactivity, brisk-swithe-morning-stride, steady-measured-conversational-pace, unhurried-sunday-daunder-stroll, tennysonian-lotos-eater-golden-afternoon, heavy-lidded-siesta-reverie, torpid-scobberlotcher-immobility, deep-hibernating-winter-slumber, timeless-nirvanic-stillness.
-- American spelling: characterized → characterised, galvanized → galvanised.
-
 ## keynesian (r406f48a6b2a94d5438bd2c4b41a07f17)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 5.md`, entry 22.
@@ -69,14 +60,6 @@ From `funnel/inbox/Funnel-Inbox 5.md`, entry 22.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: keynesians, keynesianism, new-keynesian, post-keynesian, macroeconomics, fiscal-policy, stimulus, multiplier, economy, pure-unregulated-laissez-faire-market, classical-adam-smith-invisible-hand, friedman-rules-based-monetarism, pragmatic-central-bank-rate-tuning, counter-cyclical-public-works-stimulus, bretton-woods-international-monetary-architecture, beveridge-social-welfare-state-planning, comprehensive-indicative-industrial-policy, total-state-command-planned-economy.
-
-## corinc (r5469c2552f0c528de69a9adf57f505c5)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 23.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: core, cordial, concord, incorporate, concinnity, essence, nucleus, unity, identifier, scattered-unlinked-peripheral-fragments, loose-adscititious-outer-shell, assembled-modular-subcomponent, aligned-concentric-inner-ring, harmonious-concinnity-structural-fit, immanent-indwelling-heart-essence, indivisible-atomic-nucleus, crystalline-diamond-lattice-core, primordial-cosmological-singularity.
 
 ## Ursa Major (r3c18e487613690e37f7adac4de2380bf)
 Ready to tick.
@@ -86,22 +69,6 @@ From `funnel/inbox/Funnel-Inbox 5.md`, entry 24.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: ursa-minor, big-dipper, plough, arctic, polaris, constellation, astronomy, navigation, ptolemy, subterranean-sunless-cavern-darkness, single-faint-zenith-star-glimmer, seven-star-plough-asterism-pointer, polaris-north-celestial-pivot, southern-cross-crux-antipodean-beacon, ptolemaic-forty-eight-classical-constellations, milky-way-galactic-spiral-arm, hubble-deep-field-ten-thousand-galaxies, boundless-observable-cosmos.
 - American spelling: centered → centred.
-
-## Magna Carta (r589eb7998aeae74c6c51288db5556970)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 25.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: magna-carta-libertatum, charter, chart, magnitude, runnymede, rule-of-law, constitution, due-process, unchecked-arbitrary-tyrannical-despotism, anglo-saxon-royal-wite-fine-code, henry-i-coronation-charter-of-liberties, runnymede-baronial-meadow-negotiation, clause-thirty-nine-trial-by-peers, habeas-corpus-act-personal-liberty, english-bill-of-rights-1689, universal-declaration-of-human-rights, eternal-harmonious-rule-of-justice.
-
-## Bayeux Tapestry (rb6ac3dbbaf4adc70c52114702cb44132)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 26.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: bayeux, tapestry, crewelwork, norman-conquest, normandy, william-the-conqueror, embroidery, 1066, blank-unspun-flax-linen-bolt, single-crimson-wool-embroidery-stitch, scene-thirty-two-halleys-comet-omen, norman-clinker-built-longship-fleet, seventy-metre-panorama-of-1066-hastings, unesco-memory-of-the-world-archive, trajan-column-sculpted-narrative-spiral, grand-gobelins-royal-woven-masterwork, immortal-woven-fabric-of-human-history.
 
 ## Battle of Hastings (rb4ae49804284e3a60db2e3ac6580643a)
 Ready to tick.
