@@ -1,21 +1,5 @@
 # Funnel review: full problem list
 
-## suborder (rc58aa5d435df524474087d1712a994d4)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 112.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: suborders, subordinal, order, infraorder, superorder, ordain, taxonomy, taxon, clade, genus, phylogeny, hierarchy, species-taxon, genus-cluster, taxonomic-family, biological-order, taxonomic-class, phylum-division, domain-of-life.
-
-## wire-puller (r3614d6b86a298061555b9a7efdb2cda1)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 113.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: wire-pullers, wire-pulling, wire, puller, eminence-grise, kingmaker, puppeteer, power-broker, passive-quockerwodger-pawn, compliant-functionary, parliamentary-whip, sovereign-kingmaker, architect-of-regime, unseen-demiurge.
-
 ## twin prime conjecture (r983b55b10e0a0245d4b03aa05d7904cb)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 2.md`, entry 117.
@@ -26,30 +10,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 117.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r202cac4cb93503e0419a0977e66ce7f0).
 
-## cozener (r3d9c00161cbe143e7eb4455d1f2df577)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 119.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: cozeners, cozen, cozened, cozening, cozenage, cousin, cheater, swindler, trickster, incorruptible-truth-teller, candid-steward, shrewd-bargainer, charlatan-mountebank, forged-impostor, brazen-embezzler, archetypal-deceiver.
-
-## illuder (r30564795901786a54a2c985083f527df)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 120.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: illuders, illude, illuded, illuding, illusion, delude, deceiver, trickster, conjurer, illusionist, lucid-illuminator, candid-observer, playful-conjurer, sophistical-deluder, grand-humbugger, hallucinatory-sorcerer, architect-of-maya.
-
-## humbugger (rbf4934918ef252b6ec18597f94510f14)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 121.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: humbuggers, humbug, humbugged, humbugging, humbuggery, hoaxer, quack, impostor, rigorous-debunker, candid-plain-dealer, harmless-tall-tale-teller, patent-medicine-quack, grand-hoax-impresario, brazen-charlatan, monumental-fraud.
-
 ## twin prime conjecture (r202cac4cb93503e0419a0977e66ce7f0)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
@@ -59,54 +19,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - Links to words with no entry yet: twin-primes, prime-number, polignacs-conjecture, bruns-constant, number-theory, goldbach-euler-theorem, levent-alpoge, sieve-theory, euclids-infinitude-of-primes, bruns-twin-prime-constant, zhang-70-million-prime-gap, maynard-polymath-246-gap, polignacs-general-conjecture, hardy-littlewood-prime-tuples, riemann-hypothesis-synthesis.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
-
-## sacred pyramid (r05f601f5a862fd95578fd310529fd5a6)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 123.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: pyramid, pyramidal, ziggurat, stupa, vimana, tumulus, meroe, brihadeeswarar, hellenikon, simple-stone-cairn, earthen-barrow-tumulus, terraced-pulemelei-mound, stepped-ziggurat-and-koh-ker, teotihuacan-and-brihadeeswarar, great-pyramid-of-giza, cosmic-mount-meru.
-
-## Meroë (r0bba4aa74150420ae5d277d2a7eb8e64)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 124.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: meroitics, kushite, nubian, kush, kandake, simple-stone-cairn, earthen-tumulus, great-pyramid-of-giza, cosmic-mount-meru.
-
-## Caral (r9ac438cd3d640b04e8f5943f2d385609)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 125.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: meroe, caral-supe, norte-chico, quipu, shicra, nomadic-shell-midden, early-ceremonial-plaza, cosmic-mount-meru.
-
-## Akapana (r94b46c0e2341af12b74cd1311374f9a9)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 126.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: tiwanaku, chakana, hydraulics, altiplano, natural-andesite-outcrop, sunken-kalasasaya-court, cosmic-mount-meru.
-
-## Monks Mound (r8a47d5304773f8d4f1e357df5d06cd0b)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 127.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: cahokia, cahokia-mounds, tumulus, earthwork, simple-burial-barrow, conical-woodland-mound, cosmic-mount-meru.
-
-## Teotihuacan (r0ba550bc13ea96d62c28ba89e6ec3343)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 128.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: teotihuacano, talud-tablero, meroe, village-ceremonial-altar, great-pyramid-of-giza, cholula-tlachihualtepetl, cosmic-mount-meru.
 
 ## Great Stupa at Sanchi (ra9516eb06fde3b510a5c9253794045fa)
 Ready to tick.
