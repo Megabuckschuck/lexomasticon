@@ -1,24 +1,5 @@
 # Funnel review: full problem list
 
-## lexom (r70460b53d6c64ec8eb6f2204de416810)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 1.
-- Text after the versioning section was removed: "```"
-- Already in the library as "lexom": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: lexoms, lexeme, lexicon, lexical, morphology, seed, monograph, node, etymology, continuum, phoneme, morpheme, bare-lexeme, semantic-cluster, thematic-series, lexomasticon-corpus, universal-lexicon.
-- Capitals that are not names (make them lowercase): Lexomasticon-corpus.
-
-## liberty (r65a6a8965cd0ea02c6748691051f42ae)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 2.
-- Text after the versioning section was removed: "```"
-- Already in the library as "liberty": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: liberties, liberal, liberate, liberation, libertarian, libertine, deliver, freedom, emancipation, sovereignty, agency, chattel-slavery, subjugation, conditional-parole, constitutional-autonomy, self-sovereignty, emancipated-flourishing, unfettered-transcendence.
-
 ## limit (r033deff460ad434be03e4878ee186e41)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 1.md`, entry 3.
