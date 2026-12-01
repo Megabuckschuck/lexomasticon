@@ -1,45 +1,5 @@
 # Funnel review: full problem list
 
-## expiation (rff30e771266f613da06902364fcea62a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 78.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: expiate, expiated, expiating, expiatory, pious, piety, pity, atonement, reparation, amends, penance, redemption, restitution, brazen-impunity, evasive-denial, hollow-apology, full-restitution, sacrificial-atonement, restorative-reconciliation, transcendent-redemption.
-
-## brophilia (rb247a32c06e519ee56e313aff9de7c77)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 79.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: bro, philia, philosophy, philanthropy, camaraderie, mateship, fraternity, brotherhood, affinity, atomised-solitude, casual-acquaintance, team-collegiality, australian-mateship, sworn-brotherhood, aristotelian-philia, universal-fraternity.
-
-## bellytimber (r6000d72bbeae4c0205ca5b0e3a98843a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 80.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: belly, timber, sustenance, provisions, grub, fare, adams-ale, hollow-famine, exiguous-crust, plain-hardtack, hearty-victuals, savoury-ragout, walima-feast, cornucopian-foison.
-
-## Goldbach–Euler theorem (r3b4753ab5282b847cd3220d0b94dae09)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 83.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: goldbachs-conjecture, bernoulli-numbers, infinite-series, perfect-power, number-theory, levent-alpoge, fermat-point, shors-algorithm, convergence, divergent-harmonic-tail, partial-sum-approximation, bernoulli-alternating-series, basel-zeta-identity, gamma-function-interpolation, euler-product-formula, analytic-number-synthesis.
-
-## reptend (r985218070dbc441369aec86af5c66751)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 84.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: reptends, repetend, repeat, repetition, petition, perpetual, cyclic-number, generating-function, 998001, goldbach-euler-theorem, rational-number, periodicity, terminating-decimal-0.25, single-digit-reptend-one-third, six-digit-cyclic-one-seventh, 998001-three-digit-generator, full-reptend-prime-cycle, generating-function-identity, analytic-number-synthesis.
-
 ## apodictical (r4c8471570b33a795dbc19cf69aea9fa5)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 2.md`, entry 85.
