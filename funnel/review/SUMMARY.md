@@ -1,60 +1,5 @@
 # Funnel review: full problem list
 
-## nikah (r273795b8e254010f60c667e449c9f34d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 20.
-- Text after the versioning section was removed: "```"
-- Already in the library as "nikah": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: nikahs, mankuhah, mahr, covenant, matrimony, betrothal, solitary-celibacy, preliminary-courtship, khitbah-betrothal, walima-banquet, conjugal-fellowship, lifelong-devotion, sacred-union.
-
-## anemoia (r2c1c55f71c1e8a03fbef5410bc1522fb)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 21.
-- Text after the versioning section was removed: "```"
-- Already in the library as "anemoia": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: anemoic, anemone, anemometer, noetic, paranoia, nostalgia, solastalgia, historical-amnesia, indifferent-presentism, antiquarian-curiosity, obsessive-past-fixation.
-
-## aporia (rd53fd64f4787cb3717fc3ac3b3001abd)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 22.
-- Text after the versioning section was removed: "```"
-- Already in the library as "aporia": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: aporias, aporiae, pore, porosity, emporium, impasse, perplexity, paradox, dilemma, quandary, elenchus, blind-dogma, unquestioned-assumption, nagging-doubt, dialectical-synthesis, clarified-insight, demonstrated-proof, apodictic-wisdom.
-
-## sonder (r9e0940372565367680b7591142ba532e)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 23.
-- Text after the versioning section was removed: "```"
-- Already in the library as "sonder": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: sondering, sondered, sunder, sound, empathy, interiority, solastalgia, theory-of-mind, solipsism, egocentric-blindness, casual-curiosity, active-empathy, compassionate-solidarity, universal-kinship, unitive-consciousness.
-- American spelling: realization → realisation.
-
-## mimesis (rc63b6cabf2bf7835ab1010bc19be7aa5)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 24.
-- Text after the versioning section was removed: "```"
-- Already in the library as "mimesis": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: mimetic, mimetically, mime, mimic, mimicry, pantomime, biomimicry, imitation, representation, realism, diegesis, catharsis, emulation, pure-abstraction, stylised-allusion, diegetic-narration, photorealism, exact-replica, indistinguishable-mimicry, total-identity.
-
-## qualitative (rb041ec89c5b5312624bdc10c97852529)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 25.
-- Text after the versioning section was removed: "```"
-- Already in the library as "qualitative": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: qualitatively, quality, qualify, qualification, quantitative, essence, character, texture, phenomenology, descriptive, attribute, pure-numerical-tally, statistical-metric, semi-quantitative-grade, phenomenological-texture, hermeneutic-depth, essential-quiddity, ineffable-essence.
-
 ## respondeat superior (r71c83286ecdbcb7c49a3ada5ad711ec3)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 2.md`, entry 9.
@@ -238,15 +183,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 34.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: defeasibility, defeasibly, indefeasible, defeat, fact, voidable, conditional, provisional, fallibilism, forfeiture, rescission, void-ab-initio, presumptively-invalid, presumptively-valid, entrenched-right, immutable-axiom.
-
-## obnubilate (r3bb55708e0dd3ba29bbc802159f4c15d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 35.
-- Text after the versioning section was removed: "```"
-- Already in the library as "obnubilate": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: obnubilated, obnubilating, obnubilation, nebula, nebulous, nuance, obscure, befog, cloud, obfuscate, dim, overcast, crystalline-lucidity, sunlit-transparency, light-haze, dense-obfuscation, stygian-gloom, total-eclipse, impenetrable-void.
 
 ## concupiscent (r74b8fa2aef15e9a7a8da243aa9d6eb32)
 Ready to tick.
@@ -2749,15 +2685,6 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 133.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: wis, wit, wise, yblent, certainly, surely, truly, truth, baseless-idle-rumour, hesitant-perchance-speculation, reasonable-probable-inference, earnest-candid-statement, sworn-medieval-charter-attestation, corroborated-eyewitness-chronicle, irrefragable-logical-demonstration, apodictic-geometric-certainty, eternal-self-evident-truth.
-
-## filipendulous (r5e50505453dd8d4f3b79593c688740c3)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 134.
-- Text after the versioning section was removed: "```"
-- Already in the library as "filipendulous": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: filipendula, filament, filigree, pendulum, pendulous, suspend, suspended, dangling, thread, precarious, damocles, botany, deep-granite-bedrock-foundation, heavy-iron-harbour-anchor-chain, taut-braided-hemp-suspension-cable, delicate-silver-filigree-pendant, morning-dewdrop-on-gossamer-strand, sword-of-damocles-single-horsehair, weightless-floating-thistledown-seed, zero-gravity-orbital-freefall, pure-ethereal-unattached-spirit.
 
 ## deipnosophist (r3d0b232276279580c574c67f3f5fb620)
 Ready to tick.
