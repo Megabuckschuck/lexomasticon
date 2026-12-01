@@ -9,4 +9,4 @@ Names keep their capital letter. Words that have their own entry marked
 `is_proper_noun: true` count already; add other names below, separated by
 commas (for example: Names: Gambrinus, Guido of Arezzo).
 
-Names: Union-Jack, Waitangi, Lexomasticon, Quai d’Orsay, Venetian, Aboriginal-English, Arnham Land
+Names: Union-Jack, Waitangi, Lexomasticon, Quai d’Orsay, Venetian, Aboriginal-English, Arnham Land, Wagnerian, Keynesian, 
