@@ -20,23 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## Battle of Hastings (rb4ae49804284e3a60db2e3ac6580643a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 27.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: hastings, senlac-hill, 1066, norman-conquest, battle-abbey, william-the-conqueror, harold-godwinson, old-english, middle-english, irenic-diplomatic-treaty-of-peace, anglo-saxon-fyrd-village-muster, stamford-bridge-northern-clash-september-1066, senlac-hill-interlocking-shield-wall, bayeux-tapestry-embroidered-chronicle, westminster-abbey-christmas-1066-coronation, domesday-book-1086-land-survey, anglo-norman-linguistic-renaissance, turning-point-of-world-civilisation.
-
-## Halley's Comet (r86df41a287ced30119de4e46b26dd3aa)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 28.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: 1p-halley, comet, coma, eta-aquariids, orionids, hale-bopp, astronomy, edmond-halley, newton, meteor-shower, fleeting-atmospheric-shooting-star-meteor, annual-orionid-and-eta-aquariid-meteor-shower, short-period-encke-three-year-comet, bayeux-tapestry-1066-portent-apparition, edmond-halley-1705-newtonian-orbit-proof, giotto-spacecraft-1986-nucleus-flyby, great-comet-hale-bopp-1997-spectacle, distant-oort-cloud-icy-reservoir, eternal-celestial-mechanics-of-the-universe.
-- American spelling: recognized → recognised.
-
 ## Hale–Bopp (r5c8dd8d9e9d2b7e1e25c1ace02d568fb)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 5.md`, entry 29.
@@ -53,14 +36,6 @@ From `funnel/inbox/Funnel-Inbox 5.md`, entry 30.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: crux, acrux, mimosa, gacrux, coalsack-nebula, australia, navigation, constellation, uluru, astronomy, northern-circumpolar-ursa-major-bear, equatorial-orion-belt-crossroads, alpha-and-beta-centauri-southern-pointers, velvet-dark-coalsack-emu-nebula, jewel-box-kappa-crucis-star-cluster, south-celestial-pole-navigation-axis, australian-national-flag-five-star-emblem, southern-ocean-polynesian-wayfinding-sky, boundless-antipodean-firmament.
 - American spelling: centered → centred, catalog → catalogue.
-
-## Sydney Harbour Bridge (rbd3772108f210d278d3c0f274fe064fe)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 31.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: the-coathanger, port-jackson, john-bradfield, arch-bridge, australia, engineering, wooden-plank-creek-footbridge, stone-arch-country-river-viaduct, iron-railway-truss-crossing, tyne-bridge-newcastle-prototype-arch, sydney-opera-house-bennelong-point-sails, golden-gate-suspension-span, forths-cantilever-steel-railway-bridge, millau-viaduct-cloud-piercing-deck, cosmic-bifrost-celestial-bridge.
 
 ## Sydney Opera House (rc1bfe1c8bae469eb749449dd468589cf)
 Ready to tick.
