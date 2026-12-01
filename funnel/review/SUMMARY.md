@@ -133,30 +133,6 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 48.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: sciolists, sciolism, sciolistic, science, omniscient, dilettante, smatterer, pseudo-intellectual, humble-abecedarian-beginner, patient-journeyman-student, honest-curious-generalist, playful-amateur-hobbyist, jargon-spouting-armchair-pundit, deceptive-charlatan-quack, seasoned-domain-specialist, erudite-renaissance-polymath, luminous-socratic-wisdom.
 
-## vaticinate (r4f0f89b78822ee4f5d5f52db6576f2b0)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 49.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: vaticinated, vaticinating, vaticinates, vaticination, vaticinator, vatic, prophesy, foretell, oracle, augury, vatican, retrospective-historical-chronicle, sober-statistical-trend-extrapolation, cautious-weather-vane-forecast, intuitive-gut-feeling-hunch, solemn-roman-augural-auspice, ancient-pessomancy-pebble-oracle, delphic-tripod-hexameter-prophecy, apocalyptic-sibylline-vision, omniscient-eternal-providence.
-
-## brank (r3ee6349cc21e0fbc7df9f13605e1efb0)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 50.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: branked, branking, branks, prance, prank, strut, swagger, scots, cowering-meacock-retreat, timid-apologetic-shuffle, steady-unhurried-stride, brisk-confident-march, high-stepping-dressage-piaffe, peacock-ceremonial-pageant, flamboyant-carnival-parade, hubristic-vainglorious-ostentation, mythic-pegasus-sky-prance.
-
-## clackart (r2f5a10cffafb80a7264f36e85ef57a0c)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 51.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: clackarts, clack, clacker, chatterbox, gossip, scots, vow-of-silence-trappist-monk, laconic-spartan-elder, measured-thoughtful-conversationalist, lively-fireside-haver-raconteur, ceaseless-market-square-gossip, repetitive-battology-monologuist, pompous-inaniloquent-windbag, manic-logorrhoea-torrent, deafening-tower-of-babel-din.
-
 ## dadder (r96ed521245966677548912b8b9bcc216)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 4.md`, entry 52.
