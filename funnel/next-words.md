@@ -2,6 +2,34 @@
 
 Words your entries mention that have no entry yet. Write them in Copilot with funnel/COPILOT-PROMPT.md and upload them to funnel/inbox.
 
+- beginner
+- novice
+- neophyte
+- tyro
+- apprentice
+- greenhorn
+- rookie
+- learner
+- virtuoso
+- doyen
+- veteran
+- polymath
+- maestro
+- adept
+- pre-literate-wondering-child
+- diligent-journeyman-apprentice
+- competent-independent-practitioner
+- seasoned-scholarly-specialist
+- inventive-master-craftsman
+- revered-guild-doyen
+- renaissance-polymath-sage
+- timeless-archetypal-preceptor
+- abecedarians
+- abecedary
+- alphabet
+- primer
+- rudimentary
+- pedagogy
 - adjunctive
 - conjunctive
 - connective
@@ -74,31 +102,3 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - nurture
 - respect
 - safeguarding
-- neglect
-- tyranny
-- atrocity
-- abusive
-- abusively
-- abusiveness
-- abuser
-- use
-- usage
-- utility
-- perversion
-- violate
-- mite specialist
-- tick specialist
-- arachnologist
-- acaridologist
-- layperson
-- generalist
-- megafauna zoologist
-- naturalist
-- biologist
-- zoologist
-- oribatologist
-- ixodologist
-- microtaxonomist
-- acarology
-- acarological
-- acari
