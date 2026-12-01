@@ -32,7 +32,7 @@ Named after German economist **Adolph Wagner** (1835–1917), who formulated t
 
 - **Root:** Proper noun _Adolph Wagner_ (German economist) + Old English _lagu_ ("law")
 - **Family Group:** [[Wagnerian]], [[law]]
-- **Related Entries:** [[public-finance]], [[fiscal-policy]], [[Keynesian]], [[expenditure]], [[GDP]], [[macroeconomics]]
+- **Related Entries:** [[public-finance]], [[fiscal-policy]], [[keynesian]], [[expenditure]], [[GDP]], [[macroeconomics]]
 - **Family Theme:** Public finance, economic development, and eponymous scientific laws.
 
 ### rhyming words
