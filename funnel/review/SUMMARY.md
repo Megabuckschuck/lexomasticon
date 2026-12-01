@@ -37,39 +37,6 @@ From `funnel/inbox/Funnel-Inbox 5.md`, entry 86.
 - Links to words with no entry yet: numb, numbly, numbing, benumb, nimble, hyperalgesic-acute-nociceptive-torment, sharp-localized-twinge-and-spasm, dull-fading-tingle-and-paraesthesia, local-anaesthetic-nerve-blockade, heavy-lidded-somnolence-and-falling-asleep, deep-reversible-dormancy-and-torpor, profound-unresponsive-comatose-state, surgical-general-anaesthesia, total-sensory-oblivion.
 - American spelling: localized → localised.
 
-## falling asleep (r3118d039e4a7980f6b0949a25c8f138f)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 87.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: fall-asleep, asleep, sleep, hyper-activity-and-sympathetic-excitation, heightened-vigilance-and-arousal, calm-evening-awareness-and-languor, heavy-lidded-somnolence-and-soporific-drowsiness, sleep-onset-n1-hypnagogic-threshold, deep-slow-wave-restorative-dormancy, hibernal-torpor-and-winter-slumber, profound-unresponsive-comatose-state, timeless-dreamless-oblivion.
-
-## somnolence (r44272cde47646adbcfcfbbf0c62f6491)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 88.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: somnolently, somnambulist, hypnosis, hyper-activity-and-sympathetic-excitation, heightened-vigilance-and-arousal, calm-alert-waking-awareness, languorous-evening-relaxation, falling-asleep-and-sleep-onset, restorative-non-rem-dormancy, hibernal-torpor-and-winter-slumber, deep-unresponsive-comatose-state, abyssal-dreamless-oblivion.
-
-## dormancy (rfed74af45946065a0a3c25f583f8d4f1)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 89.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: dormant, dormitory, dormouse, frenetic-summer-hyper-activity, vigilant-waking-arousal, calm-autumn-quiescence, drowsy-somnolence-and-sleep-onset, latent-under-snow-seed-potential, hibernal-mammalian-torpor, cryptobiotic-tardigrade-suspended-animation, deep-comatose-unresponsiveness, timeless-geological-slumber.
-
-## sleep-onset (r3608cd892cae5cea79ba0d51b056b78a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 90.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: sleep-onset-latency, sleep, sympathetic-hyper-activity-and-arousal, alert-waking-vigilance, heavy-lidded-somnolence, gentle-falling-asleep-descent, stage-n1-hypnagogic-theta-threshold, deep-slow-wave-restorative-dormancy, rem-dream-weaving-architecture, morning-circadian-awakening, radiant-daytime-awareness.
-- American spelling: standardized → standardised.
-
 ## awakening (r809d6ced01b668f12e0dc6f4e22fb700)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 5.md`, entry 91.
@@ -165,15 +132,6 @@ From `funnel/inbox/Funnel-Inbox 5.md`, entry 101.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: coma, comatose-state, cemetery, stupor, obtundation, hyper-active-sympathetic-overdrive, vigilant-and-aroused-awareness, heavy-lidded-somnolent-drowsiness, sluggish-hibernal-torpid-state, glasgow-coma-scale-minimal-brainstem-reflex, deep-pharmacological-general-anaesthesia, isoelectric-cortical-silence, cryogenic-suspended-animation, abyssal-dreamless-oblivion.
 - American spelling: characterized → characterised.
-
-## torpor (r1e54b96d3c2d319013f78f078bcaf042)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 102.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: torpidity, torpedo, frenetic-sympathetic-hyper-activity, high-voltage-neural-excitation, alert-waking-vigilance-and-arousal, heavy-lidded-somnolence, daily-heterothermic-energy-conservation, deep-hibernal-winter-dormancy, cryptobiotic-suspended-animation, profound-comatose-unconsciousness, abyssal-dreamless-oblivion.
-- American spelling: characterized → characterised, vapor → vapour.
 
 ## latent (r3a709c9aa0134eddc0ec116cccf09ebb)
 Ready to tick.
