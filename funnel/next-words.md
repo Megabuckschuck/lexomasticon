@@ -30,6 +30,31 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - primer
 - rudimentary
 - pedagogy
+- alone
+- by oneself
+- solitary
+- unaided
+- solo
+- unaccompanied
+- single-handed
+- together
+- accompanied
+- en masse
+- in chorus
+- surrounded
+- gregariously
+- bustling-festival-charm-of-voices
+- warm-fireside-family-companionship
+- peaceful-chosen-studio-solitude
+- suffolk-schoolroom-hornbook-letter-a
+- solitary-lighthouse-keeper-watch
+- wistful-forlorn-winter-headland
+- hermit-anchorite-desert-cell
+- abyssal-cosmic-isolation
+- abisselfas
+- ampersand
+- suffolk
+- hornbook
 - adjunctive
 - conjunctive
 - connective
@@ -77,28 +102,3 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - erasure
 - dissolution
 - nullification
-- instantiation
-- establishment
-- preservation
-- retention
-- foundation
-- continuation
-- modification
-- suspension
-- obliteration
-- annihilation
-- purge
-- mistreatment
-- maltreatment
-- misuse
-- cruelty
-- invective
-- violation
-- stewardship
-- care
-- protection
-- reverence
-- proper use
-- nurture
-- respect
-- safeguarding
