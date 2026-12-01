@@ -28,22 +28,6 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 59.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: killcows, kill-cow, butcher, slaughterer, bully, scullion, trade, gentle-herb-garden-forager, pastoral-cattle-drover-herdsman, village-provisioner-monger, apprentice-cleaver-journeyman, guild-master-shambles-butcher, artisanal-charcuterie-salumiere, modena-zampone-craftsman, blustering-tavern-thraso-braggart, mythic-herculean-cattle-tamer.
 
-## liripoop (r36d43f0b475a15d57141c92c0d4f06ca)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 60.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: liripoops, liripipe, hood, tippet, simpleton, scholar, regalia, solemn-erudite-chancellor, robed-medieval-oxford-fellow, pompous-pedant-sciolist, playful-court-zany-jester, absurd-foppish-nincompoop, bumbling-village-simpleton, torpid-witless-lurdan, chaotic-slapstick-buffoon, archetypal-holy-fool-carnival.
-
-## mump (r5c53cb42f0ffa7cde65381f1d175bfc7)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 61.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: mumped, mumping, mumps, mumper, sulk, pout, mope, beg, mumble, radiant-zestful-exuberance, cheerful-open-faced-smile, quiet-thoughtful-reserve, mild-frowning-disappointment, brooding-corner-sulkiness, pitiful-street-corner-mumping, bitter-sour-misanthropy, despairing-melancholic-torpor, abyssal-stygian-gloom.
-
 ## nipshick (re785032b890aef05c4bbeea882120438)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 4.md`, entry 62.
