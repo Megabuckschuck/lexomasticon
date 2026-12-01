@@ -20,40 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## stomach-ache (r6a4c4c11b397bdf49863938dd0f629dd)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 70.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: stomach, ache, headache, toothache, homeostasis-serene-bodily-equilibrium, warm-soothing-relief-and-ease, mild-passing-epigastric-qualm, fleeting-nervous-twinge, colloquial-bellyache-discomfort, clinical-abdominal-pain, spasmodic-colic-and-gripe, acute-visceral-distress-and-tormina, agonising-somatic-torment.
-
-## bellyache (r73acb58ecfe9e88f450fac6133325071)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 71.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: bellyaches, bellyaching, bellyached, belly, bellows, serene-abdominal-ease-and-comfort, subtle-epigastric-qualm-or-twinge, everyday-stomach-ache-indigestion, spasmodic-gripe-and-colic, clinical-abdominal-pain, acute-visceral-distress, griping-intestinal-tormina, severe-somatic-torment, abyssal-agony.
-
-## abdominal pain (rc8870fa23110c6d7a600b209589ef984)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 72.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: abdomen, abdominal, pain, visceral-pain, parietal-pain, homeostasis-and-somatic-ease, soothing-analgesic-relief, mild-passing-epigastric-qualm, everyday-stomach-ache-and-bellyache, paroxysmal-colic-and-smooth-muscle-spasm, acute-visceral-distress, severe-griping-tormina, unrelenting-somatic-torment, abyssal-clinical-agony.
-- American spelling: standardized → standardised.
-
-## visceral distress (r1ff61e0f71436bb56a60d3842dcb6ae1)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 73.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: viscera, visceral, eviscerate, distress, stringent, serene-autonomic-homeostasis, deep-visceral-ease-and-comfort, fleeting-epigastric-qualm-or-twinge, everyday-stomach-ache-and-bellyache, clinical-abdominal-pain, paroxysmal-colic-and-smooth-muscle-spasm, griping-intestinal-tormina, acute-somatic-torment, abyssal-existential-agony.
-- American spelling: characterized → characterised, recognized → recognised.
-
 ## colic (r03ff1487bdc22ec3c7baae03bcef5ef2)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 5.md`, entry 74.
@@ -61,31 +27,6 @@ From `funnel/inbox/Funnel-Inbox 5.md`, entry 74.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: colicky, colon, biliary-colic, renal-colic, quiescent-peristaltic-harmony, gentle-analgesic-relief-and-ease, fleeting-intestinal-qualm-or-twinge, everyday-stomach-ache-and-bellyache, rhythmic-smooth-muscle-spasm-and-gripe, acute-visceral-distress, severe-griping-tormina, unrelenting-renal-or-biliary-torment, abyssal-somatic-agony.
-
-## ease (rd8c75933ae06866a6030aa23a3595ac9)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 75.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: easy, easily, easement, disease, unease, appease, agonising-somatic-torment, acute-visceral-distress-and-tormina, everyday-stomach-ache-and-bellyache, gentle-soothing-relief-and-comfort, parasympathetic-quiescence-and-rest, dynamic-physiological-homeostasis, effortless-flow-state-mastery, luminous-eudaemonic-felicity, transcendent-nirvanic-peace.
-
-## comfort (rb901c4b39dd4e255fbbd3b88427017e5)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 76.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: comfortable, comforting, comforter, discomfort, fortitude, unrelenting-somatic-torment, acute-visceral-distress-and-tormina, everyday-stomach-ache-and-bellyache, welcome-analgesic-relief, effortless-bodily-ease, still-parasympathetic-quiescence, dynamic-physiological-homeostasis, hearthside-familial-felicity, transcendent-eudaemonic-peace.
-- American spelling: cozy → cosy.
-
-## quiescence (rf8022a402a98acd4ca4cc8d5a1f5af8e)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 77.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: quiescent, quiescently, quiet, acquiesce, requiem, frenetic-sympathetic-hyper-activity, acute-spasmodic-visceral-distress, restless-twinge-and-agitation, settling-evening-lull-and-relief, regenerative-g0-cellular-dormancy, deep-parasympathetic-homeostasis, hibernal-winter-sanctuary-rest, mirror-still-alpine-lake-twilight, transcendent-cosmic-stillness.
 
 ## relief (r5767a89019f6b4e6e73633f940542fb6)
 Ready to tick.
