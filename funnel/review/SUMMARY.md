@@ -574,7 +574,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 44.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: cabindan, exclave, enclave, corridor, landlocked-heartland, contiguous-coastline, peninsular-salient, maritime-exclave, nested-enclave-baarle, sovereign-archipelago, isolated-oceanic-island.
-- This word is already waiting for review (r8530c744e12dae6e89bce49ac71c5f76).
+- This word is already waiting for review (r62877d8b5ee7a4f2e3a11718d130053e).
 
 ## banalise (rf8ac3ffc859190ed636a7f55e44414af)
 Ready to tick.
@@ -584,7 +584,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 45.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: banalised, banalising, banalisation, banal, ban, trivialise, vulgarise, flatten, cliche, desacralise, cheapen, sublime-consecration, poetic-elevation, faithful-preservation, commercial-dilution, hackneyed-kitsch, desecrating-vulgarisation, total-nihilistic-erasure.
 - American spelling: banalize → banalise, trivialize → trivialise.
-- This word is already waiting for review (r1932e30bdf3535572578113c48659af9).
+- This word is already waiting for review (rdf9804278edb64815be6b03b33c78e83).
 
 ## welkin (r868a7499a795c0e5f47b929dea1ceec2)
 Ready to tick.
@@ -629,7 +629,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 50.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: quisquiliary, quisquiliae, quisquilious, trivial, trifling, detritus, refuse, nugatory, sacred-essential-canon, weighty-scholarship, minor-footnote, ephemeral-chaff, worthless-detritus, swept-refuse, absolute-dross.
-- This word is already waiting for review (rb2c42fd96ef88037c10c2bdeb85ea3f8).
+- This word is already waiting for review (rccbdaf037fdf86d2afec4e3b6d8bb2ca).
 
 ## exiguous (rdd3fb603654c35ec30d531abca1208e3)
 Ready to tick.
@@ -647,7 +647,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 52.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: victual, victualled, victualling, victualler, vittles, vital, vivid, provisions, rations, sustenance, fare, comestibles, empty-larder, exiguous-crust, trail-rations, hearty-larder, walima-banquet, harvest-foison, ambrosial-feast.
-- This word is already waiting for review (r01761fa868309ead37effb1ee005374b).
+- This word is already waiting for review (r344a503ec3ddca23c28d3dccdb38be51).
 
 ## ecdysis (r83d02cf206b16d04efa3c2057458a503)
 Ready to tick.
@@ -656,7 +656,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 53.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: ecdyses, ecdysial, ecdysone, ecdysozoa, moulting, sloughing, metamorphosis, exoskeleton, cuticle, renewal, rigid-calcification, tightening-carapace, apolysis-separation, soft-shell-expansion, chitinous-rehardening, winged-imago-emergence, complete-metamorphosis.
-- This word is already waiting for review (rc83945d981982123862874d4b82cb95b).
+- This word is already waiting for review (r8671d5c42ab83328fa52220266e38089).
 
 ## Cabinda (r8530c744e12dae6e89bce49ac71c5f76)
 Ready to tick.
@@ -693,7 +693,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 57.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: foisons, foisonless, fusion, effusion, profuse, infuse, abundance, plenty, bounty, cornucopia, harvest, famine-dearth, exiguous-pittance, modest-sufficiency, cornucopian-plenty, overflowing-superabundance, golden-age-fecundity, inexhaustible-plenitude.
-- This word is already waiting for review (r2e10320ae97a41c4f3a608fe4e714c44).
+- This word is already waiting for review (rc1379ad8f29c836cc2ff6b0b61e4086c).
 
 ## calumet (r03cc6f837383a33f19d958b857562c46)
 Ready to tick.
@@ -702,7 +702,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 58.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: calumets, chalumeau, calamus, peace-pipe, covenant, treaty, catlinite, diplomacy, council, open-warfare, hostile-standoff, tentative-truce, solemn-treaty, fraternal-alliance, sacred-concord, perpetual-peace.
-- This word is already waiting for review (re639d0cd7b56c362e4965fd46c3c1a1a).
+- This word is already waiting for review (r1912c727f8bb9f946547125cba5f2879).
 
 ## dislimn (r45bf5fdbf82cc21199bae95b1de26b80)
 Ready to tick.
@@ -720,7 +720,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 60.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: quisquiliary, quisquiliae, quisquilious, trivial, trifling, detritus, refuse, nugatory, sacred-essential-canon, weighty-scholarship, minor-footnote, ephemeral-chaff, worthless-detritus, swept-refuse, absolute-dross.
-- This word is already waiting for review (r2bd7fcc4a818137fc565a46dc3fd7e09).
+- This word is already waiting for review (rb2c42fd96ef88037c10c2bdeb85ea3f8).
 
 ## exiguous (r6679ac479ec78d81882c5b78abca33ec)
 Ready to tick.
@@ -738,7 +738,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 62.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: victual, victualled, victualling, victualler, vittles, vital, vivid, provisions, rations, sustenance, fare, comestibles, empty-larder, exiguous-crust, trail-rations, hearty-larder, walima-banquet, harvest-foison, ambrosial-feast.
-- This word is already waiting for review (rf1f287ac632fbca06bdea7a8c1758390).
+- This word is already waiting for review (r01761fa868309ead37effb1ee005374b).
 
 ## ecdysis (r8671d5c42ab83328fa52220266e38089)
 Ready to tick.
@@ -747,7 +747,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 63.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: ecdyses, ecdysial, ecdysone, ecdysozoa, moulting, sloughing, metamorphosis, exoskeleton, cuticle, renewal, rigid-calcification, tightening-carapace, apolysis-separation, soft-shell-expansion, chitinous-rehardening, winged-imago-emergence, complete-metamorphosis.
-- This word is already waiting for review (rc83945d981982123862874d4b82cb95b).
+- This word is already waiting for review (r83d02cf206b16d04efa3c2057458a503).
 
 ## Cabinda (r62877d8b5ee7a4f2e3a11718d130053e)
 Ready to tick.
@@ -811,7 +811,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 70.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: quisquiliary, quisquiliae, quisquilious, trivial, trifling, detritus, refuse, nugatory, sacred-essential-canon, weighty-scholarship, minor-footnote, ephemeral-chaff, worthless-detritus, swept-refuse, absolute-dross.
-- This word is already waiting for review (r2bd7fcc4a818137fc565a46dc3fd7e09).
+- This word is already waiting for review (rccbdaf037fdf86d2afec4e3b6d8bb2ca).
 
 ## exiguous (r7e390bfe42f47c1f36346619727394b1)
 Ready to tick.
@@ -820,7 +820,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 71.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: exiguously, exiguousness, exiguity, exact, exigency, agent, meagre, scanty, paltry, sparse, pittance, total-inanition, starvation-pittance, modest-competence, ample-provision, copious-abundance, cornucopian-superfluity.
-- This word is already waiting for review (rdd3fb603654c35ec30d531abca1208e3).
+- This word is already waiting for review (r6679ac479ec78d81882c5b78abca33ec).
 
 ## victuals (r01761fa868309ead37effb1ee005374b)
 Ready to tick.
@@ -829,7 +829,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 72.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: victual, victualled, victualling, victualler, vittles, vital, vivid, provisions, rations, sustenance, fare, comestibles, empty-larder, exiguous-crust, trail-rations, hearty-larder, walima-banquet, harvest-foison, ambrosial-feast.
-- This word is already waiting for review (rf1f287ac632fbca06bdea7a8c1758390).
+- This word is already waiting for review (r344a503ec3ddca23c28d3dccdb38be51).
 
 ## ragout (rb695bf82ecad8cdecf7d57d53515518f)
 Ready to tick.
