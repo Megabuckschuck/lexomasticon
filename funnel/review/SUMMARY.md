@@ -20,39 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## culch (rd2138d106fb7400d2839a34cc08f3242)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 12.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: cultch, culchy, clutter, rubbish, odds-and-ends, oyster, immaculate-snod-minimalist-sanctuary, curated-museum-archive-vitrine, tidy-well-labelled-workshop-bench, lived-in-family-parlour-bric-a-brac, weathered-maine-cedar-shed-odds-and-ends, tangled-farrago-of-attic-relics, overflowing-dockyard-scrap-heap, chaotic-hoarder-labyrinth, abyssal-entropic-landfill.
-- American spelling: specialized → specialised.
-
-## mulligrubs (r39cfed448d41ead6ddbdc2604ccc05ba)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 13.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: mulligrub, grub, sulkiness, gloom, blues, melancholy, radiant-effervescent-felicity, sunny-morning-good-humour, calm-neutral-equanimity, passing-cloudy-day-wistfulness, corner-pouting-mump-sulk, heavy-victorian-spleen-melancholy, griping-collywobbles-stomach-ache, deep-saturnine-despondency, abyssal-stygian-despair.
-
-## snoose (r28ce9304965e879aaa5b5d4df2cb0e6d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 14.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: snooses, snus, snuff, tobacco, midwest, scandinavian, dialect, crisp-pine-scented-northwoods-air, herbal-wintergreen-mint-lozenge, dried-burley-tobacco-leaf-bundle, finely-ground-eighteenth-century-snuff, minnesota-timber-camp-round-tin, twisted-plug-chewing-tobacco, aromatic-briar-pipe-smoke, hand-rolled-havana-cigar, heavy-industrial-foundry-haze.
-
-## preacher's nose (rd7a44c4d6622d1a45b6333d2bd46ddab)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 15.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: parson's-nose, pope's-nose, uropygium, pygostyle, poultry, euphemism, culinary, sunday-dinner, lean-carved-white-turkey-breast, golden-wishbone-furcula-arch, crispy-roasted-drumstick-leg, savory-herb-basted-oyster-cut, charcoal-grilled-yakitori-bonjiri-skewer, sunday-carving-platter-folk-banter, victorian-polite-table-euphemism, rabelaisian-banquet-whole-roast-fowl, mythic-cornucopia-harvest-feast.
-
 ## dogfall (rc985222990feaf30141d39dca05ef906)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 5.md`, entry 16.
