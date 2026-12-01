@@ -1,0 +1,29 @@
+{
+  "id": "r5469c2552f0c528de69a9adf57f505c5",
+  "slug": "corinc",
+  "title": "corinc",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 22,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "core, cordial, concord, incorporate, concinnity, essence, nucleus, unity, identifier, scattered-unlinked-peripheral-fragments, loose-adscititious-outer-shell, assembled-modular-subcomponent, aligned-concentric-inner-ring, harmonious-concinnity-structural-fit, immanent-indwelling-heart-essence, indivisible-atomic-nucleus, crystalline-diamond-lattice-core, primordial-cosmological-singularity"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r6cab7de685ce602b6b20e3e320f16a49",
+  "slug": "reject",
+  "title": "reject",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 133,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rejection, rejected, rejecting, wholehearted-welcome-and-embrace, formal-ratification-and-acceptance, conditional-provisional-consideration, polite-hesitation-and-deferral, null-hypothesis-scientific-falsification, alloimmune-graft-rejection-response, total-repudiation-and-veto, complete-separative-expulsion, abject-banishment-into-exile"
+    }
+  ]
+}

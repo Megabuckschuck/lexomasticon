@@ -1,0 +1,34 @@
+{
+  "id": "r3e60d5106934ebe45bad595c37ba6234",
+  "slug": "comatose",
+  "title": "comatose",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 100,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "coma, comatose-state, cemetery, stupor, obtundation, hyper-active-sympathetic-overdrive, vigilant-and-aroused-awareness, heavy-lidded-somnolent-drowsiness, sluggish-hibernal-torpid-state, glasgow-coma-scale-minimal-brainstem-reflex, deep-pharmacological-general-anaesthesia, isoelectric-cortical-silence, cryogenic-suspended-animation, abyssal-dreamless-oblivion"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterized → characterised"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r2c7c858a011bdfeedba5f66ed04f041a",
+  "slug": "subject",
+  "title": "subject",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 134,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "subjective, subjectivity, subjection, external-objective-world-object, sovereign-monarch-and-lawgiver, immune-exempt-and-unconditional, general-background-context, grammatical-agent-and-sentential-core, kantian-conscious-perceiving-ego, clinical-research-volunteer-participant, material-subjected-to-stress-testing, complete-latin-iacere-six-prefix-constellation"
+    }
+  ]
+}

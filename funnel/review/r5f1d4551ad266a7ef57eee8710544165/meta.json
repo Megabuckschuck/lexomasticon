@@ -1,0 +1,34 @@
+{
+  "id": "r5f1d4551ad266a7ef57eee8710544165",
+  "slug": "spasm",
+  "title": "spasm",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 82,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "spasms, spasmodic, spastic, antispasmodic, bronchospasm, deep-parasympathetic-quiescence-and-ease, balanced-neuromuscular-homeostasis, fleeting-localized-muscle-twinge, paroxysmal-intestinal-gripe-and-colic, sustained-tetanic-calf-or-smooth-muscle-cramp, acute-visceral-distress, severe-twisting-intestinal-tormina, unrelenting-somatic-torment, abyssal-convulsive-agony"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "depolarization → depolarisation, localized → localised"
+    }
+  ]
+}

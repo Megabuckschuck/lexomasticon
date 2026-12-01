@@ -1,0 +1,29 @@
+{
+  "id": "r77da2f00d3c75b59e22db851dab65801",
+  "slug": "gripe",
+  "title": "gripe",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 81,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gripes, griping, griped, gripe-water, grip, grasp, serene-abdominal-ease-and-relief, balanced-physiological-homeostasis, fleeting-epigastric-qualm-or-twinge, everyday-stomach-ache-and-bellyache, paroxysmal-colic-and-muscular-spasm, acute-visceral-distress, severe-twisting-tormina, unrelenting-somatic-torment, abyssal-agony"
+    }
+  ]
+}

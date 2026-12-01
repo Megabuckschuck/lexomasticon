@@ -1,0 +1,29 @@
+{
+  "id": "r9eeae894c4eea18d6e3985c486ecf49a",
+  "slug": "amity-point",
+  "title": "Amity Point",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 36,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pulan, amity, queensland, moreton-bay, friendship, turbulent-south-passage-ocean-bar, rocky-point-lookout-pacific-cliffs, dunwich-gumpi-ferry-harbour, eucalyptus-foreshore-koala-canopy, pulan-sunset-timber-jetty-dolphins, calm-rainbow-channel-sheltered-waters, moreton-island-mulgumpin-tangalooma-view, glass-house-mountains-western-sunset-silhouette, irenic-haven-of-coastal-friendship"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r406f48a6b2a94d5438bd2c4b41a07f17",
+  "slug": "keynesian",
+  "title": "keynesian",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 21,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "keynesians, keynesianism, new-keynesian, post-keynesian, macroeconomics, fiscal-policy, stimulus, multiplier, economy, pure-unregulated-laissez-faire-market, classical-adam-smith-invisible-hand, friedman-rules-based-monetarism, pragmatic-central-bank-rate-tuning, counter-cyclical-public-works-stimulus, bretton-woods-international-monetary-architecture, beveridge-social-welfare-state-planning, comprehensive-indicative-industrial-policy, total-state-command-planned-economy"
+    }
+  ]
+}

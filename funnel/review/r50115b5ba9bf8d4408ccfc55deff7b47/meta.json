@@ -1,0 +1,29 @@
+{
+  "id": "r50115b5ba9bf8d4408ccfc55deff7b47",
+  "slug": "torment",
+  "title": "torment",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 84,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "torments, tormented, tormenting, tormentor, torture, homeostasis-and-serene-bodily-ease, welcome-analgesic-relief-and-comfort, fleeting-twinge-and-qualm, everyday-stomach-ache-and-bellyache, paroxysmal-colic-gripe-and-spasm, severe-intestinal-tormina-and-visceral-distress, unbearable-acute-nociceptive-shock, existential-despair-and-desolation, abyssal-dantean-inferno-agony"
+    }
+  ]
+}

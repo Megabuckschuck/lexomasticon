@@ -1,0 +1,29 @@
+{
+  "id": "rc985222990feaf30141d39dca05ef906",
+  "slug": "dogfall",
+  "title": "dogfall",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 15,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dogfalls, fall, dog, draw, tie, stalemate, wrestling, appalachian, deadlock, overwhelming-uncontested-landslide-triumph, clean-decisive-championship-pin, narrow-single-point-edge, hairline-photo-finish-margin, appalachian-fairground-simultaneous-tumble, prolonged-chess-grandmaster-stalemate, frozen-trench-deadlock-impasse, mutually-exhausted-double-forfeit, eternal-cosmic-equilibrium-of-forces"
+    }
+  ]
+}

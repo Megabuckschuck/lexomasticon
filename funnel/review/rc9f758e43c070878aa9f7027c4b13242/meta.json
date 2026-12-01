@@ -1,0 +1,29 @@
+{
+  "id": "rc9f758e43c070878aa9f7027c4b13242",
+  "slug": "humiliation",
+  "title": "humiliation",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 106,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "humiliate, humiliated, humiliating, humble, humility, radiant-exaltation-and-triumph, noble-dignity-and-justified-pride, gracious-voluntary-humility, passing-blush-of-embarrassment, public-ignominy-and-degradation, moral-debasement-and-servility, wretchedness-and-squalor, abject-despair-and-desolation, total-annihilated-oblivion"
+    }
+  ]
+}

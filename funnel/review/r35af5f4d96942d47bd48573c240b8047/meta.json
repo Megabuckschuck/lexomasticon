@@ -1,0 +1,29 @@
+{
+  "id": "r35af5f4d96942d47bd48573c240b8047",
+  "slug": "degradation",
+  "title": "degradation",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 105,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "degrade, degraded, degrading, grade, degree, gradual, transcendent-exaltation-and-majesty, noble-dignity-and-eminence, courteous-humility-and-modesty, mild-embarrassment-and-chagrin, acute-public-humiliation-and-ignominy, moral-debasement-and-servility, wretchedness-and-material-squalor, abject-despair-and-desolation, total-annihilated-oblivion"
+    }
+  ]
+}

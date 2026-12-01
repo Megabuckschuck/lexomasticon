@@ -1,0 +1,34 @@
+{
+  "id": "r3c18e487613690e37f7adac4de2380bf",
+  "slug": "ursa-major",
+  "title": "Ursa Major",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 23,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ursa-minor, big-dipper, plough, arctic, polaris, constellation, astronomy, navigation, ptolemy, subterranean-sunless-cavern-darkness, single-faint-zenith-star-glimmer, seven-star-plough-asterism-pointer, polaris-north-celestial-pivot, southern-cross-crux-antipodean-beacon, ptolemaic-forty-eight-classical-constellations, milky-way-galactic-spiral-arm, hubble-deep-field-ten-thousand-galaxies, boundless-observable-cosmos"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "centered → centred"
+    }
+  ]
+}

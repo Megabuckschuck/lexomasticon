@@ -1,0 +1,34 @@
+{
+  "id": "r10522d6e44ef1dd2532e3b08e76a80dd",
+  "slug": "vigilant",
+  "title": "vigilant",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 95,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vigilantly, vigil, vigilante, comatose-deep-unresponsiveness, torpid-hibernal-sluggishness, heavy-lidded-somnolent-drowsiness, calmly-aware-waking-presence, sentinel-watchful-guardian, physiologically-aroused-readiness, sympathetically-excited-alarm, hyper-alert-adrenaline-surge, all-seeing-argus-watchfulness"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterized → characterised"
+    }
+  ]
+}

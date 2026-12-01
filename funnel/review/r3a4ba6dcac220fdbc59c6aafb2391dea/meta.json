@@ -1,0 +1,29 @@
+{
+  "id": "r3a4ba6dcac220fdbc59c6aafb2391dea",
+  "slug": "qualm",
+  "title": "qualm",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 80,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "qualms, qualmish, qualmishness, scruple, misgiving, serene-ease-and-unshakeable-aplomb, balanced-physiological-homeostasis, fleeting-muscular-twinge, everyday-stomach-ache-and-queasiness, acute-visceral-distress, griping-colic-and-spasm, severe-intestinal-tormina, unrelenting-somatic-torment, abyssal-existential-agony"
+    }
+  ]
+}

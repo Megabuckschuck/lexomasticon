@@ -1,0 +1,34 @@
+{
+  "id": "rf7b61d61d2ddd4b228cf3d113efbb863",
+  "slug": "isolating",
+  "title": "isolating",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 140,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "isolate, isolated, isolation, insular, insulate, insulin, peninsula, dense-interconnected-ecosystem-web, communal-fellowship-and-mingling, selective-analytical-filtering, separative-and-uncoupling-boundary, controlling-single-experimental-variable, high-voltage-dielectric-insulation, quarantine-containment-sanctuary, desolation-of-involuntary-exile, solitary-lighthouse-island-singularity"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "revolutionized → revolutionised"
+    }
+  ]
+}

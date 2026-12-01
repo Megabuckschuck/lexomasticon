@@ -1,0 +1,29 @@
+{
+  "id": "rc04b081fe1df42458e381f852871408a",
+  "slug": "abjectness",
+  "title": "abjectness",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 129,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "transcendent-exaltation-and-majesty, noble-dignity-and-eminence, humbled-grounded-modesty, public-degradation-and-ignominy, debasement-and-servility, wretchedness-squalor-and-despair, abject-and-abjectly-triad, annihilated-existential-void, abyssal-stygian-oblivion"
+    }
+  ]
+}

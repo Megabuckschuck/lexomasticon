@@ -1,0 +1,29 @@
+{
+  "id": "r05b78a6b0a3db6326c4792d1641030c1",
+  "slug": "suborbital",
+  "title": "suborbital",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 67,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "suborbitally, orbital, orbit, troposphere-subsonic-airliner-cruise, stratosphere-high-altitude-weather-balloon, mesopause-sounding-rocket-ascent, edge-of-space-100-kilometre-karman-crossing, freedom-7-parabolic-microgravity-apogee, low-earth-orbit-7-8-km-per-second-circle, cislunar-space-lunar-transfer-trajectory, heliocentric-interplanetary-voyage, interstellar-escape-velocity-flight"
+    }
+  ]
+}

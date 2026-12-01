@@ -1,0 +1,34 @@
+{
+  "id": "r8008dac9f42e3d27983f218500cf8538",
+  "slug": "ground-zero",
+  "title": "ground zero",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 51,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ground-zeros, ground, zero, epicentre, baseline, abyssal-plain-sub-oceanic-depth, subterranean-crustal-hypocentre, sea-level-zero-tide-gauge-datum, terrestrial-surface-solid-bedrock, basaltic-ridge-elevated-crest, the-shorthand-peaks-alpine-summits, troposphere-and-stratosphere-ascent, edge-of-space-100-kilometre-altitude, deep-space-cosmic-zenith"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "center → centre"
+    }
+  ]
+}

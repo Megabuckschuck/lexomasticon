@@ -1,0 +1,29 @@
+{
+  "id": "rc1be6aa0b30e82203800444ac74b8fd2",
+  "slug": "point-lookout",
+  "title": "Point Lookout",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 34,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mooloomba, north-gorge-walk, queensland, headland, whale-watching, sheltered-amity-point-western-jetty, dunwich-gumpi-bay-ferry-landing, cylinder-beach-crescent-surf-bay, north-gorge-pandanus-cliff-trail, easternmost-point-of-queensland-rock-shelf, humpback-whale-migration-ocean-corridor, cape-byron-easternmost-australian-mainland, south-pacific-coral-sea-horizon, boundless-panoramic-oceanic-vista"
+    }
+  ]
+}

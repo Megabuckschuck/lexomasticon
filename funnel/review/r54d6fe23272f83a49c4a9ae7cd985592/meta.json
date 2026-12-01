@@ -1,0 +1,29 @@
+{
+  "id": "r54d6fe23272f83a49c4a9ae7cd985592",
+  "slug": "uluṟu",
+  "title": "Uluṟu",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 32,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "uluru-kata-tjuta, anangu, tjukurpa, kata-tjuta, australia, monolith, inselberg, unesco, single-pebble-desert-wash-stone, weathered-sandstone-outcrop-tor, sacred-temenos-sanctuary-enclosure, kata-tjuta-thirty-six-conglomerate-domes, anangu-tjukurpa-living-cultural-landscape, double-listed-unesco-world-heritage-icon, mount-sinai-and-olympus-sacred-peaks, continental-craton-ancient-shield, primordial-tectonic-heart-of-earth"
+    }
+  ]
+}

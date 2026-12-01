@@ -1,0 +1,34 @@
+{
+  "id": "r315e2caa66e33c5f03141f9cc4fac9ca",
+  "slug": "100-kilometre-altitude",
+  "title": "100-kilometre altitude",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 47,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "karman-line, abyssal-plain-minus-five-kilometre-depth, sea-level-zero-metre-vertical-datum, the-shorthand-peaks-eight-kilometre-summits, armstrong-limit-nineteen-kilometre-boiling-point, edge-of-space-aerospace-threshold, low-earth-orbit-four-hundred-kilometre-iss, geostationary-orbit-35786-kilometre-ring, cislunar-space-384400-kilometre-lunar-distance, deep-space-light-year-scales"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised, recognized → recognised"
+    }
+  ]
+}

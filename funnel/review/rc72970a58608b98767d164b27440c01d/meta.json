@@ -1,0 +1,29 @@
+{
+  "id": "rc72970a58608b98767d164b27440c01d",
+  "slug": "terrestrial-surface",
+  "title": "terrestrial surface",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 52,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "terra, terrain, territory, abyssal-plain-deep-benthic-sediment, lithosphere-rigid-tectonic-plate, sea-level-coastal-shoreline, ground-zero-surveyor-origin-pin, basaltic-ridge-and-shorthand-peaks, troposphere-planetary-boundary-layer, stratosphere-and-mesopause-envelope, edge-of-space-100-kilometre-altitude, deep-space-interstellar-cosmos"
+    }
+  ]
+}

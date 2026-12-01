@@ -1,0 +1,34 @@
+{
+  "id": "rc8870fa23110c6d7a600b209589ef984",
+  "slug": "abdominal-pain",
+  "title": "abdominal pain",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 71,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abdomen, abdominal, pain, visceral-pain, parietal-pain, homeostasis-and-somatic-ease, soothing-analgesic-relief, mild-passing-epigastric-qualm, everyday-stomach-ache-and-bellyache, paroxysmal-colic-and-smooth-muscle-spasm, acute-visceral-distress, severe-griping-tormina, unrelenting-somatic-torment, abyssal-clinical-agony"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised"
+    }
+  ]
+}

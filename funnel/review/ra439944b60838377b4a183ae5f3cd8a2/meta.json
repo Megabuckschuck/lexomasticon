@@ -1,0 +1,29 @@
+{
+  "id": "ra439944b60838377b4a183ae5f3cd8a2",
+  "slug": "champs-élysées",
+  "title": "Champs-Élysées",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 38,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "avenue-des-champs-elysees, elysian, arc-de-triomphe, axe-historique, paris, boulevard, tour-de-france, elysium, narrow-flint-walled-sussex-twitten, cobbled-yorkshire-ginnel-passageway, quiet-left-bank-parisian-rue, tree-lined-haussmannian-boulevard, place-de-la-concorde-to-arc-de-triomphe-vista, bastille-day-tricolore-ceremonial-parade, ten-kilometre-parisian-axe-historique, classical-roman-via-sacra-triumphal-way, mythic-greek-elysian-fields-of-the-blessed"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "r1b395e69189fe79b67337c7adddc6dc8",
+  "slug": "arousal",
+  "title": "arousal",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 92,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "arouse, arousing, rouse, deep-comatose-cortical-silence, hibernal-torpor-and-dormancy, heavy-lidded-somnolence, calm-relaxed-waking-awareness, yerkes-dodson-optimal-vigilance-peak, high-voltage-neural-excitation, sympathetic-fight-or-flight-surge, frenetic-hyper-activity, overwhelmed-manic-overstimulation"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised, energized → energised"
+    }
+  ]
+}

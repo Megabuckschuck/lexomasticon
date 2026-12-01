@@ -1,0 +1,34 @@
+{
+  "id": "r2663a3099b21ef0c0f1f1e970d3f8184",
+  "slug": "troposphere",
+  "title": "troposphere",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 55,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tropospheric, tropopause, mesosphere, lithosphere-solid-tectonic-bedrock, sea-level-and-terrestrial-surface, the-shorthand-peaks-eight-kilometre-summits, cumulonimbus-storm-clouds-and-jet-streams, tropopause-commercial-airliner-ceiling, stratosphere-ozone-shield-layer, mesopause-and-thermosphere-ascent, edge-of-space-100-kilometre-altitude, exosphere-outermost-geocorona"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterized → characterised"
+    }
+  ]
+}

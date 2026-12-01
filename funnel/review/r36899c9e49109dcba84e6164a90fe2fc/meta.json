@@ -1,0 +1,29 @@
+{
+  "id": "r36899c9e49109dcba84e6164a90fe2fc",
+  "slug": "abisselfa",
+  "title": "abisselfa",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 10,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abisselfas, ampersand, alone, solitary, suffolk, hornbook, bustling-festival-charm-of-voices, warm-fireside-family-companionship, quiet-two-person-conversational-tete-a-tete, peaceful-chosen-studio-solitude, suffolk-schoolroom-hornbook-letter-a, solitary-lighthouse-keeper-watch, wistful-forlorn-winter-headland, hermit-anchorite-desert-cell, abyssal-cosmic-isolation"
+    }
+  ]
+}

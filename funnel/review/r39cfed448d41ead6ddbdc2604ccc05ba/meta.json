@@ -1,0 +1,29 @@
+{
+  "id": "r39cfed448d41ead6ddbdc2604ccc05ba",
+  "slug": "mulligrubs",
+  "title": "mulligrubs",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mulligrub, grub, sulkiness, gloom, blues, melancholy, radiant-effervescent-felicity, sunny-morning-good-humour, calm-neutral-equanimity, passing-cloudy-day-wistfulness, corner-pouting-mump-sulk, heavy-victorian-spleen-melancholy, griping-collywobbles-stomach-ache, deep-saturnine-despondency, abyssal-stygian-despair"
+    }
+  ]
+}

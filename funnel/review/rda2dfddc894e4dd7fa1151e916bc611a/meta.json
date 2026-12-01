@@ -1,0 +1,34 @@
+{
+  "id": "rda2dfddc894e4dd7fa1151e916bc611a",
+  "slug": "deep-space",
+  "title": "deep-space",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 60,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "deep-space-network, interstellar-space, abyssal-plain-six-kilometre-ocean-depth, sea-level-and-terrestrial-surface, edge-of-space-100-kilometre-altitude, low-earth-orbit-and-cislunar-space, itu-two-million-kilometre-deep-space-threshold, outer-solar-system-kuiper-belt-and-oort-cloud, voyager-heliopause-interstellar-frontier, galactic-spiral-arm-nebulae, boundless-observable-universe"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised"
+    }
+  ]
+}

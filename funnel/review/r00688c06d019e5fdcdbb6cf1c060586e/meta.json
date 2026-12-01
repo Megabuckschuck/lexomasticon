@@ -1,0 +1,29 @@
+{
+  "id": "r00688c06d019e5fdcdbb6cf1c060586e",
+  "slug": "ignominy",
+  "title": "ignominy",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 107,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ignominiously, nominal, nominate, name, radiant-exaltation-and-glory, illustrious-eminence-and-nobility, unblemished-civic-dignity, mild-private-embarrassment, acute-public-humiliation-and-degradation, moral-debasement-and-servility, wretchedness-and-squalor, abject-despair-and-desolation, total-annihilated-oblivion"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r42db88b1cc190ded5594ee82c2b60d7d",
+  "slug": "despair",
+  "title": "despair",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 111,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "despairing, despairingly, desperate, desperation, prosper, transcendent-exaltation-and-joy, radiant-hope-and-elevation, steady-stoic-forbearance, passing-melancholy-and-mulligrubs, degradation-and-wretchedness, bleak-emotional-desolation, abject-crushed-spirit, annihilated-existential-void, abyssal-stygian-oblivion"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r902f20ee5249a824f1d5a737d6d122ab",
+  "slug": "dunwich",
+  "title": "Dunwich",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gumpi, quandamooka, queensland, moreton-bay, ferry, open-ocean-mainland-cleveland-departure, moreton-bay-rainbow-channel-crossing, red-bluff-sandstone-shoreline-jetty, historic-1827-convict-stone-causeway, gumpi-quandamooka-cultural-heart, island-crossroad-to-brown-lake-and-gorge, amity-point-northern-channel-village, point-lookout-pacific-headland-summit, complete-minjerribah-island-community"
+    }
+  ]
+}

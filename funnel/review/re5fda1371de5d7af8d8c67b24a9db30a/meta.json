@@ -1,0 +1,29 @@
+{
+  "id": "re5fda1371de5d7af8d8c67b24a9db30a",
+  "slug": "desolate",
+  "title": "desolate",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 125,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "desolately, desolateness, solitary, sole, lush-populous-thriving-sanctuary, exalted-and-dignified-fellowship, quiet-solitary-contemplation, autumnal-windswept-heather-moor, forsaken-grief-and-desolation, debased-and-ignominious-ruin, abject-crushed-spirit, annihilated-scorched-earth-void, abyssal-stygian-nothingness"
+    }
+  ]
+}

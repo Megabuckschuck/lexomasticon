@@ -1,0 +1,29 @@
+{
+  "id": "r95a60cd2565521f2a1da5f04f246fe7d",
+  "slug": "lithosphere",
+  "title": "lithosphere",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 53,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lithospheric, asthenosphere, hydrosphere, atmosphere, biosphere, inner-core-solid-iron-nickel-heart, asthenosphere-ductile-convecting-mantle, oceanic-lithosphere-dense-basaltic-plate, abyssal-plain-pelagic-sediment-blanket, terrestrial-surface-continental-granite-crust, basaltic-ridge-and-the-shorthand-peaks, troposphere-and-stratosphere-gaseous-envelope, edge-of-space-100-kilometre-altitude, exosphere-outermost-planetary-halo"
+    }
+  ]
+}

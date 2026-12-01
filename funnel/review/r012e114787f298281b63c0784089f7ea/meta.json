@@ -1,0 +1,29 @@
+{
+  "id": "r012e114787f298281b63c0784089f7ea",
+  "slug": "erdős–ginzburg–ziv-theorem",
+  "title": "Erdős–Ginzburg–Ziv theorem",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "egz-theorem, egz-constant, zero-sum-theory, cauchy-davenport-theorem, combinatorics, pigeonhole-principle, ramsey-theory, number-theory, arbitrary-unstructured-integer-set, dirichlet-basic-pigeonhole-principle, extremal-2n-minus-2-counterexample-sequence, cauchy-davenport-modular-sumset-bound, olympiad-three-of-five-divisible-by-three-case, chevalley-warning-polynomial-zero-proof, davenport-group-zero-sum-constant, kemnitz-two-dimensional-lattice-theorem, universal-ramsey-combinatorial-inevitability"
+    }
+  ]
+}

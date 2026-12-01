@@ -1,0 +1,29 @@
+{
+  "id": "rc1bfe1c8bae469eb749449dd468589cf",
+  "slug": "sydney-opera-house",
+  "title": "Sydney Opera House",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 31,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "jorn-utzon, bennelong-point, tubowgule, architecture, unesco, australia, opera, open-air-timber-village-bandstand, intimate-chamber-music-salon, historic-victorian-velvet-theatre, sydney-harbour-bridge-steel-arch, jorn-utzon-spherical-tile-sail-vaults, unesco-twentieth-century-architectural-wonder, paris-eiffel-tower-wrought-iron-spire, guggenheim-bilbao-titanium-curves, sublime-apotheosis-of-human-architecture"
+    }
+  ]
+}

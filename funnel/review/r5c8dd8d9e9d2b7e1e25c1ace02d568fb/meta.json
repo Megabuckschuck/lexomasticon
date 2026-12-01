@@ -1,0 +1,29 @@
+{
+  "id": "r5c8dd8d9e9d2b7e1e25c1ace02d568fb",
+  "slug": "hale–bopp",
+  "title": "Hale–Bopp",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 28,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "c-1995-o1, great-comet-of-1997, comet, astronomy, oort-cloud, perihelion, spectacle, telescopic-faint-kuiper-belt-object, fleeting-grazing-sungrazer-comet, periodic-seventy-six-year-halleys-comet, july-1995-sagittarius-backyard-discovery, eighteen-month-naked-eye-twilight-beacon, triple-tailed-dust-ion-and-sodium-plume, great-comet-of-1811-napoleonic-sky, four-millennium-oort-cloud-odyssey, sublime-celestial-phenomenon"
+    }
+  ]
+}

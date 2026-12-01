@@ -1,0 +1,29 @@
+{
+  "id": "rebe3ee5ba1c4bdfe0e6b57ab609d56eb",
+  "slug": "pecksniffian",
+  "title": "pecksniffian",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 2,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pecksniff, pecksniffianism, pecksniffery, hypocritical, sanctimonious, dickensian, tartuffian, transparent-ingenuous-humility, genuine-quiet-good-samaritan-kindness, polite-conventional-social-courtesy, slightly-self-conscious-charity, seth-pecksniff-unctuous-parlour-sermon, deceptive-lip-worshiper-piety, moliere-tartuffe-calculated-swindle, corrupt-predatory-charlatan-preacher, abyssal-diabolical-hypocrisy"
+    }
+  ]
+}

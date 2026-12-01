@@ -1,0 +1,29 @@
+{
+  "id": "r60fca9a4857c76eea6a3454a4ee41f15",
+  "slug": "basaltic-ridge",
+  "title": "basaltic-ridge",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 43,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "basalt, basaltic, ridge, escarpment, mid-ocean-ridge, volcanic, abyssal-plain-deep-ocean-floor, sea-level-tidal-datum-baseline, terrestrial-surface-continental-crust, the-shorthand-peaks-alpine-summits, troposphere-weather-bearing-sky, stratosphere-ozone-layer-envelope, mesopause-coldest-atmospheric-ceiling, edge-of-space-100-kilometre-karman-line, deep-space-intergalactic-void"
+    }
+  ]
+}

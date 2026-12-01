@@ -1,0 +1,29 @@
+{
+  "id": "raf706d09b332d1bed6aa26a09b1fd923",
+  "slug": "annihilated",
+  "title": "annihilated",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 126,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "annihilate, annihilation, annihilating, nihilism, nil, radiant-exalted-creation-and-glory, noble-dignified-flourishing, chastened-and-humbled-setback, debased-and-ignominious-defeat, desolate-abandoned-ruin, abject-crushed-hopelessness, quantum-matter-antimatter-gamma-flash, scorched-earth-carthaginian-dust, absolute-nihil-zero-oblivion"
+    }
+  ]
+}

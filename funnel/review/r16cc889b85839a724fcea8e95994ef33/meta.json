@@ -1,0 +1,29 @@
+{
+  "id": "r16cc889b85839a724fcea8e95994ef33",
+  "slug": "cislunar-space",
+  "title": "cislunar-space",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 59,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cislunar, translunar, lunar, lagrange-points, terrestrial-surface-and-sea-level, edge-of-space-100-kilometre-altitude, low-earth-orbit-iss-horizon, geostationary-orbit-35786-kilometre-ring, earth-moon-lagrange-points-and-lunar-gateway, translunar-heliocentric-interplanetary-space, heliopause-voyager-interstellar-threshold, deep-space-light-year-nebulae, boundless-intergalactic-cosmos"
+    }
+  ]
+}

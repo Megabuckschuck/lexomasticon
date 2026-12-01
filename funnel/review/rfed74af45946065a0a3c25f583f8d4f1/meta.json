@@ -1,0 +1,29 @@
+{
+  "id": "rfed74af45946065a0a3c25f583f8d4f1",
+  "slug": "dormancy",
+  "title": "dormancy",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 88,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dormant, dormitory, dormouse, frenetic-summer-hyper-activity, vigilant-waking-arousal, calm-autumn-quiescence, drowsy-somnolence-and-sleep-onset, latent-under-snow-seed-potential, hibernal-mammalian-torpor, cryptobiotic-tardigrade-suspended-animation, deep-comatose-unresponsiveness, timeless-geological-slumber"
+    }
+  ]
+}

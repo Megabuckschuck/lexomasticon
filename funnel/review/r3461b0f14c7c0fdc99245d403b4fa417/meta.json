@@ -1,0 +1,29 @@
+{
+  "id": "r3461b0f14c7c0fdc99245d403b4fa417",
+  "slug": "yankee-dime",
+  "title": "Yankee dime",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "yankee-dimes, yankee, dime, decimal, kiss, affection, idiom, americana, frugality, icy-unsoftening-cold-shoulder-snub, distant-formal-tipped-hat-nod, warm-neighbourly-handshake, affectionate-forehead-pat-of-encouragement, grandparent-porch-gate-farewell-kiss, tender-lemman-sweetheart-embrace, passionate-renaissance-sonnet-devotion, sacred-song-of-songs-love-seal, transcendent-cosmic-agape-communion"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r1775b654bec0902388838ecd7411d1c9",
+  "slug": "eject",
+  "title": "eject",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 130,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ejection, ejector, ejecta, trajectory, deep-internal-ingestion-and-absorption, inject-inward-introduction, static-contained-retention, gentle-release-and-detaching, pilot-ejection-seat-rocket-canopy, volcanic-tephra-and-magma-eruption, coronal-mass-ejection-solar-plasma, supernova-stellar-envelope-blast, cosmic-big-bang-expansion"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ra940d4f156ad2adc8c81e33bd5f49d5b",
+  "slug": "afternoonified",
+  "title": "afternoonified",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 5,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "afternoonify, afternoon, noon, fashionable, elegant, victorian, etiquette, coal-soot-unsoaped-chimney-sweep, mud-splashed-early-morning-stable-boots, plain-homespun-morning-breakfast-wrapper, neat-snod-merchant-counting-house-suit, hyde-park-four-oclock-carriage-promenade, silver-tea-service-drawing-room-reception, wlonk-royal-garden-party-splendour, white-tie-opera-gala-magnificence, imperial-coronation-regalia-apotheosis"
+    }
+  ]
+}

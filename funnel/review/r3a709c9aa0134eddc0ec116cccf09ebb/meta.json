@@ -1,0 +1,29 @@
+{
+  "id": "r3a709c9aa0134eddc0ec116cccf09ebb",
+  "slug": "latent",
+  "title": "latent",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 102,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "latently, latency, latent-heat, latent-space, lethargy, non-existent-void-impossibility, deep-comatose-unresponsiveness, hibernal-winter-dormancy, silent-quiescence-and-repose, spring-germination-and-awakening, conscious-waking-awareness, active-arousal-and-excitation, overt-patent-manifestation, full-radiant-actualisation"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rf23409bc5ff9e1bcf03f436eee023b16",
+  "slug": "exaltation",
+  "title": "exaltation",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 113,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exalt, exalting, altitude, abyssal-despair-and-annihilated-void, abject-wretchedness-and-squalor, public-degradation-and-humiliation, quiet-self-respecting-dignity, noble-elevation-and-eminence, sovereign-majesty-and-exalted-poise, beethovenian-choral-ode-to-joy-rapture, skylark-dawn-ascent-into-golden-clouds, transcendent-beatific-apotheosis"
+    }
+  ]
+}

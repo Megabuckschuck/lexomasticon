@@ -1,0 +1,29 @@
+{
+  "id": "ra0969ac2a6ced305fab8640b392918d9",
+  "slug": "dignified",
+  "title": "dignified",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 121,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dignifiedly, dignify, dignitary, undignified, abject-debased-servility, ignominious-public-disgrace, chastened-and-humbled-modesty, everyday-decent-courtesy, grace-under-pressure-stoic-poise, noble-statesmanlike-gravitas, sovereign-majesty-and-eminence, exalted-epic-renown, transcendent-moral-perfection"
+    }
+  ]
+}

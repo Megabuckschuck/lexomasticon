@@ -1,0 +1,34 @@
+{
+  "id": "r3a0f30dd7e570d7e23d6cda8a926aefa",
+  "slug": "empire-state-building",
+  "title": "Empire State Building",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 42,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "empire-state, art-deco, fifth-avenue, manhattan, skyscraper, new-york, architecture, single-story-brownstone-townhouse, flatiron-building-triangular-steel-wedge, woolworth-building-neo-gothic-cathedral-of-commerce, chrysler-building-sunburst-stainless-spire, eighty-sixth-floor-open-air-manhattan-observatory, seven-wonders-of-the-modern-world-canon, one-world-trade-center-freedom-tower, burj-khalifa-desert-megatall-pinnacle, mythic-tower-of-heaven-sky-piercer"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "center → centre"
+    }
+  ]
+}

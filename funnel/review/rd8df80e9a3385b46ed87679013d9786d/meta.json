@@ -1,0 +1,29 @@
+{
+  "id": "rd8df80e9a3385b46ed87679013d9786d",
+  "slug": "space-atmosphere-boundary",
+  "title": "space-atmosphere boundary",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 48,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "atmosphere, sea-level-dense-tropospheric-air, armstrong-limit-ebullism-altitude, mesopause-homopause-mixing-ceiling, 100-kilometre-altitude-karman-datum, thermosphere-ionised-auroral-envelope, exobase-ballistic-hydrogen-escape-level, exosphere-outermost-geocorona-halo, cislunar-space-solar-wind-magnetosphere, deep-space-intergalactic-vacuum"
+    }
+  ]
+}

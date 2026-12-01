@@ -1,0 +1,29 @@
+{
+  "id": "rb834f16fb555d003ea67ca630d44d1c2",
+  "slug": "exceptional",
+  "title": "exceptional",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 142,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exceptionally, exception, except, exceptionalism, capable, capture, uniform-mundane-average-baseline, conventional-everyday-standard, notable-above-average-competence, separative-and-isolating-outlier, peerless-virtuoso-mastery, illustrious-eminence-and-nobility, sovereign-majesty-and-exaltation, transcendent-once-in-a-century-genius, immortal-cosmic-singularity"
+    }
+  ]
+}

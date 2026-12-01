@@ -298,7 +298,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 8.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: vim, virile, major, majesty, magnitude, force-majeure, act-of-god, casus-fortuitus, frustration, liability, cataclysm, preventable-carelessness, foreseeable-squall, unusual-weather-delay, historic-hundred-year-flood, cataclysmic-earthquake, planetary-upheaval, cosmic-apocalypse.
+- Links to words with no entry yet: vim, virile, major, magnitude, force-majeure, act-of-god, casus-fortuitus, frustration, liability, cataclysm, preventable-carelessness, foreseeable-squall, unusual-weather-delay, historic-hundred-year-flood, cataclysmic-earthquake, planetary-upheaval, cosmic-apocalypse.
 - This word is already waiting for review (r6517f621d0f8bd40b67236dff38bdf1b).
 
 ## respondeat superior (r71c83286ecdbcb7c49a3ada5ad711ec3)
@@ -370,7 +370,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 16.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: vim, virile, major, majesty, magnitude, force-majeure, act-of-god, casus-fortuitus, frustration, liability, cataclysm, preventable-carelessness, foreseeable-squall, unusual-weather-delay, historic-hundred-year-flood, cataclysmic-earthquake, planetary-upheaval, cosmic-apocalypse.
+- Links to words with no entry yet: vim, virile, major, magnitude, force-majeure, act-of-god, casus-fortuitus, frustration, liability, cataclysm, preventable-carelessness, foreseeable-squall, unusual-weather-delay, historic-hundred-year-flood, cataclysmic-earthquake, planetary-upheaval, cosmic-apocalypse.
 - This word is already waiting for review (ra7602901ad973ba233a19468003b8e8f).
 
 ## Tusi couple (rff9413583b0754c43ce61f8615307d5e)
@@ -524,7 +524,7 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 38.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: accidie, acedious, sloth, apathy, ennui, listlessness, torpor, melancholia, catatonic-nihilism, listless-ennui, sober-equanimity, attentive-solicitude, ardent-diligence, passionate-devotion, incandescent-zeal.
+- Links to words with no entry yet: accidie, acedious, sloth, apathy, ennui, listlessness, melancholia, catatonic-nihilism, listless-ennui, sober-equanimity, attentive-solicitude, ardent-diligence, passionate-devotion, incandescent-zeal.
 
 ## nepenthes (r26b48c231ff6d7c8ac30afc23cf2aa19)
 Ready to tick.
@@ -2413,7 +2413,7 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 17.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: kecked, kecking, kecks, retch, gag, qualm, scots, relishing-ambrosial-feast-with-gusto, calm-digestive-contentment, faint-passing-qualm, wrinkled-nose-distaste, violent-spasmodic-dry-heave, acute-seasick-vertigo, bilious-stomach-revolt, overwhelming-visceral-revulsion, total-physiological-collapse.
+- Links to words with no entry yet: kecked, kecking, kecks, retch, gag, scots, relishing-ambrosial-feast-with-gusto, calm-digestive-contentment, faint-passing-qualm, wrinkled-nose-distaste, violent-spasmodic-dry-heave, acute-seasick-vertigo, bilious-stomach-revolt, overwhelming-visceral-revulsion, total-physiological-collapse.
 
 ## laal (r9f7cf56f9ff78bac855e8bf1015aa244)
 Ready to tick.
@@ -2574,7 +2574,7 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 37.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: condignly, condignity, dignity, deign, indignant, deserved, fitting, proportionate, punishment, retribution, arbitrary-unprovoked-cruelty, excessive-draconian-overreach, harsh-strict-liability-penalty, firm-corrective-reprimand, balanced-restorative-restitution, tempered-judicial-equity, merciful-forbearing-clemency, unconditional-pardon-and-grace, transcendent-redemptive-harmony.
+- Links to words with no entry yet: condignly, condignity, deign, indignant, deserved, fitting, proportionate, punishment, retribution, arbitrary-unprovoked-cruelty, excessive-draconian-overreach, harsh-strict-liability-penalty, firm-corrective-reprimand, balanced-restorative-restitution, tempered-judicial-equity, merciful-forbearing-clemency, unconditional-pardon-and-grace, transcendent-redemptive-harmony.
 
 ## éclat (r9f90d6b34e9beb6134d3249a9f9b143c)
 Ready to tick.
@@ -2929,7 +2929,7 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 81.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: xyloglyphic, xyloglyphist, xylography, xylophone, hieroglyph, woodcarving, sculpture, relief, timber, craftsmanship, felled-unseasoned-forest-timber, rough-adzed-oak-beam, whittled-shepherd-walking-staff, incised-xylographic-printing-block, carved-tudor-oak-bressummer-lintel, gothic-choir-stall-misericord-relief, japanese-temple-ranma-transom-carving, grinling-gibbons-baroque-limewood-garland, immortal-architectural-masterwork.
+- Links to words with no entry yet: xyloglyphic, xyloglyphist, xylography, xylophone, hieroglyph, woodcarving, sculpture, timber, craftsmanship, felled-unseasoned-forest-timber, rough-adzed-oak-beam, whittled-shepherd-walking-staff, incised-xylographic-printing-block, carved-tudor-oak-bressummer-lintel, gothic-choir-stall-misericord-relief, japanese-temple-ranma-transom-carving, grinling-gibbons-baroque-limewood-garland, immortal-architectural-masterwork.
 
 ## bressummer (r8954d09e6acd3d8e0ce23c36883a176a)
 Ready to tick.
@@ -3066,7 +3066,7 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 98.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: collywobble, colic, wobble, queasiness, butterflies, stomachache, borborygmus, imperturbable-iron-stomached-stoic, serene-after-dinner-contentment, faint-pre-speech-pulse-flutter, mild-passing-indigestion-qualm, opening-night-stage-fright-jitters, acute-seasick-deck-queasiness, spasmodic-keck-dry-heave, griping-intestinal-colic-spasm, overwhelming-visceral-nausea.
+- Links to words with no entry yet: collywobble, wobble, queasiness, butterflies, stomachache, borborygmus, imperturbable-iron-stomached-stoic, serene-after-dinner-contentment, faint-pre-speech-pulse-flutter, mild-passing-indigestion-qualm, opening-night-stage-fright-jitters, acute-seasick-deck-queasiness, spasmodic-keck-dry-heave, griping-intestinal-colic-spasm, overwhelming-visceral-nausea.
 
 ## dander (rcf612fe2d5a11c4d5b8ae96987e021db)
 Ready to tick.
@@ -3258,7 +3258,7 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 122.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: forlornly, forlornness, forlorn-hope, lose, loose, forsaken, abandoned, desolate, melancholy, keats, radiant-communal-jubilation, warm-fireside-companionship, peaceful-chosen-solitude, wistful-autumn-twilight-nostalgia, keatsian-nightingale-bell-melancholy, windswept-moorland-abandonment, bereft-shipwrecked-castaway, desolate-barren-wasteland, abyssal-existential-dereliction.
+- Links to words with no entry yet: forlornly, forlornness, forlorn-hope, lose, loose, forsaken, abandoned, melancholy, keats, radiant-communal-jubilation, warm-fireside-companionship, peaceful-chosen-solitude, wistful-autumn-twilight-nostalgia, keatsian-nightingale-bell-melancholy, windswept-moorland-abandonment, bereft-shipwrecked-castaway, desolate-barren-wasteland, abyssal-existential-dereliction.
 
 ## yede (r87e7bb6de15e747d9fd81e87fe83acb3)
 Ready to tick.
@@ -3447,7 +3447,7 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 145.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: soap, soaped, soapy, unsaponified, unwashed, pickwickian, dickensian, crowd, immaculate-snod-groomed-elegance, freshly-laundered-lavender-linen, clean-rain-rinsed-face, dust-speckled-traveller-cloak, dickensian-ipswich-election-crowd, coal-soot-chimney-sweep-grime, slovenly-slubberdegullion-disarray, mud-caked-trench-soldier, abyssal-stygian-filth.
+- Links to words with no entry yet: soap, soaped, soapy, unsaponified, unwashed, dickensian, crowd, immaculate-snod-groomed-elegance, freshly-laundered-lavender-linen, clean-rain-rinsed-face, dust-speckled-traveller-cloak, dickensian-ipswich-election-crowd, coal-soot-chimney-sweep-grime, slovenly-slubberdegullion-disarray, mud-caked-trench-soldier, abyssal-stygian-filth.
 
 ## un-swanlike (r68abd1881555f5220bdb929c75a49a88)
 Ready to tick.
@@ -3682,4 +3682,1198 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 174.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: hests, behest, hight, command, order, bidding, decree, shakespeare, humble-whispered-supplication, courteous-optional-invitation, earnest-friendly-request, formal-judicial-summons, prospero-tempest-solemn-behest, royal-seal-parliamentary-proclamation, unquestioned-military-centurion-order, sinai-tablets-divine-commandment, cosmic-fiat-lux-creation-decree.
+
+## Erdős–Ginzburg–Ziv theorem (r012e114787f298281b63c0784089f7ea)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 1.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: egz-theorem, egz-constant, zero-sum-theory, cauchy-davenport-theorem, combinatorics, pigeonhole-principle, ramsey-theory, number-theory, arbitrary-unstructured-integer-set, dirichlet-basic-pigeonhole-principle, extremal-2n-minus-2-counterexample-sequence, cauchy-davenport-modular-sumset-bound, olympiad-three-of-five-divisible-by-three-case, chevalley-warning-polynomial-zero-proof, davenport-group-zero-sum-constant, kemnitz-two-dimensional-lattice-theorem, universal-ramsey-combinatorial-inevitability.
+
+## bumbledom (r8ddb6462f2e885d39380b5ddf6494bba)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 2.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: bumble, bumbledoms, officialdom, bureaucracy, officiousness, dickensian, red-tape, compassionate-common-sense-stewardship, streamlined-transparent-civic-service, routine-municipal-clerkship, fussy-rule-bound-inspector, dickensian-parish-workhouse-beadle, circumlocution-office-endless-red-tape, insular-podsnappery-officialdom, kafkaesque-labyrinthine-bureaucracy, totalitarian-administrative-tyranny.
+
+## pecksniffian (rebe3ee5ba1c4bdfe0e6b57ab609d56eb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 3.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: pecksniff, pecksniffianism, pecksniffery, hypocritical, sanctimonious, dickensian, tartuffian, transparent-ingenuous-humility, genuine-quiet-good-samaritan-kindness, polite-conventional-social-courtesy, slightly-self-conscious-charity, seth-pecksniff-unctuous-parlour-sermon, deceptive-lip-worshiper-piety, moliere-tartuffe-calculated-swindle, corrupt-predatory-charlatan-preacher, abyssal-diabolical-hypocrisy.
+
+## micawberism (r05455f1cee9466a745a6bc5f4139f29a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 4.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: micawber, micawberish, micawberesque, optimism, improvidence, hope, dickensian, abyssal-stygian-despair, grim-fatalistic-catastrophising, cautious-nipshick-penny-pinching, sober-balanced-actuarial-prudence, wilkins-micawber-lemon-punch-toast, sunny-panglossian-best-of-all-worlds, reckless-gambler-all-in-wager, delusional-castle-in-the-air-fantasy, mythic-icarus-sunward-leap.
+- American spelling: modeled → modelled.
+
+## pickwickian (r8c144a2b472cfde709fbb0b4530c8238)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 5.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: pickwick, pickwickianism, jovial, genial, non-literal, idiomatic, dickensian, pragmatics, harsh-literal-personal-invective, strict-verbatim-legalistic-reading, playful-teasing-persiflage-banter, diplomatic-euphemistic-paraphrase, samuel-pickwick-chapter-one-reconciliation, poetic-allegorical-symbolism, philosophical-stipulative-definition, zen-koan-paradoxical-utterance, ineffable-mystical-silence.
+
+## afternoonified (ra940d4f156ad2adc8c81e33bd5f49d5b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 6.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: afternoonify, afternoon, noon, fashionable, elegant, victorian, etiquette, coal-soot-unsoaped-chimney-sweep, mud-splashed-early-morning-stable-boots, plain-homespun-morning-breakfast-wrapper, neat-snod-merchant-counting-house-suit, hyde-park-four-oclock-carriage-promenade, silver-tea-service-drawing-room-reception, wlonk-royal-garden-party-splendour, white-tie-opera-gala-magnificence, imperial-coronation-regalia-apotheosis.
+
+## accidented (r21c9b7b5286fcf810e186ebb0b2fa3e3)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 7.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: accident, accidental, incidence, cadence, cascade, eventful, unpredictable, chequered, rugged, undulating, aleatory, glass-flat-salt-pan-monotony, predictable-clockwork-routine, gently-rolling-meadow-undulation, moderately-eventful-voyage, alpine-switchback-pass-and-surprise-storm, picaresque-novel-series-of-peripeteias, aleatory-dice-roll-caprice-of-fortuna, seismic-fault-line-upheaval, total-chaotic-kaleidoscopic-flux.
+
+## persiflage (r34b27501de713bcd73bfcc912d001489)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 8.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: persifleur, persiflate, sibilant, banter, raillery, badinage, mockery, grave-solemn-funeral-oration, earnest-unvarnished-confession, warm-friendly-fireside-chat, lively-good-natured-chaffing, eighteenth-century-parisian-salon-badinage, oscar-wilde-epigrammatic-repartee, dry-deadpan-ironic-quip, biting-juvenalian-satire, thunderous-oblatrating-invective.
+
+## albertine (r4a6a9a77a9ffe540b5c6622d2eb31510)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 9.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: albertines, albert, shrewd, calculating, victorian, demi-mondaine, strategist, artless-romantic-pastoral-shepherdess, devoted-selfless-lemman-sweetheart, graceful-afternoonified-society-hostess, pragmatic-victorian-marriage-broker, calculating-parisian-demi-mondaine, shrewd-balzacian-salon-financier, unscrupulous-machiavel-courtier, mercenary-venetian-cortigiana-strategist, cold-plutocratic-transactional-power.
+- American spelling: recognize → recognise.
+
+## gamp (ra5b1a608744000f6d6802841a8996671)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 10.
+- Text after the versioning section was removed: "```"
+- Already in the library as "gamp": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: gamps, sairey-gamp, umbrella, brolly, parasol, dickensian, bareheaded-walk-in-gentle-mist, rolled-silk-gentleman-walking-umbrella, folding-pocket-travel-brolly, sturdy-countryside-ash-handled-canopy, sairey-gamp-bulbous-brass-ferruled-umbrella, victorian-market-stall-canvas-awning, stone-cloister-arcade-rain-shelter, timber-bressummer-hearth-roof, pantheon-coffered-dome-oculus.
+
+## abisselfa (r36899c9e49109dcba84e6164a90fe2fc)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 11.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: abisselfas, ampersand, alone, solitary, suffolk, hornbook, bustling-festival-charm-of-voices, warm-fireside-family-companionship, quiet-two-person-conversational-tete-a-tete, peaceful-chosen-studio-solitude, suffolk-schoolroom-hornbook-letter-a, solitary-lighthouse-keeper-watch, wistful-forlorn-winter-headland, hermit-anchorite-desert-cell, abyssal-cosmic-isolation.
+
+## culch (rd2138d106fb7400d2839a34cc08f3242)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 12.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: cultch, culchy, clutter, rubbish, odds-and-ends, oyster, immaculate-snod-minimalist-sanctuary, curated-museum-archive-vitrine, tidy-well-labelled-workshop-bench, lived-in-family-parlour-bric-a-brac, weathered-maine-cedar-shed-odds-and-ends, tangled-farrago-of-attic-relics, overflowing-dockyard-scrap-heap, chaotic-hoarder-labyrinth, abyssal-entropic-landfill.
+- American spelling: specialized → specialised.
+
+## mulligrubs (r39cfed448d41ead6ddbdc2604ccc05ba)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 13.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: mulligrub, grub, sulkiness, gloom, blues, melancholy, radiant-effervescent-felicity, sunny-morning-good-humour, calm-neutral-equanimity, passing-cloudy-day-wistfulness, corner-pouting-mump-sulk, heavy-victorian-spleen-melancholy, griping-collywobbles-stomach-ache, deep-saturnine-despondency, abyssal-stygian-despair.
+
+## snoose (r28ce9304965e879aaa5b5d4df2cb0e6d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 14.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: snooses, snus, snuff, tobacco, midwest, scandinavian, dialect, crisp-pine-scented-northwoods-air, herbal-wintergreen-mint-lozenge, dried-burley-tobacco-leaf-bundle, finely-ground-eighteenth-century-snuff, minnesota-timber-camp-round-tin, twisted-plug-chewing-tobacco, aromatic-briar-pipe-smoke, hand-rolled-havana-cigar, heavy-industrial-foundry-haze.
+
+## preacher's nose (rd7a44c4d6622d1a45b6333d2bd46ddab)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 15.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: parson's-nose, pope's-nose, uropygium, pygostyle, poultry, euphemism, culinary, sunday-dinner, lean-carved-white-turkey-breast, golden-wishbone-furcula-arch, crispy-roasted-drumstick-leg, savory-herb-basted-oyster-cut, charcoal-grilled-yakitori-bonjiri-skewer, sunday-carving-platter-folk-banter, victorian-polite-table-euphemism, rabelaisian-banquet-whole-roast-fowl, mythic-cornucopia-harvest-feast.
+
+## dogfall (rc985222990feaf30141d39dca05ef906)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 16.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: dogfalls, fall, dog, draw, tie, stalemate, wrestling, appalachian, deadlock, overwhelming-uncontested-landslide-triumph, clean-decisive-championship-pin, narrow-single-point-edge, hairline-photo-finish-margin, appalachian-fairground-simultaneous-tumble, prolonged-chess-grandmaster-stalemate, frozen-trench-deadlock-impasse, mutually-exhausted-double-forfeit, eternal-cosmic-equilibrium-of-forces.
+
+## swankey (r0da6e79b87d3f5fd7972ce73f675911c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 17.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: swankeys, swank, swanky, switchel, beverage, molasses, ginger, pennsylvania-dutch, crystal-clear-mountain-spring-water, tangy-new-england-apple-cider-switchel, pennsylvania-stoneware-hayfield-pitcher, foaming-scottish-harvest-bummock-ale, spiced-autumn-mulled-wassail-bowl, artisanal-botanical-ginger-beer, vintage-oak-aged-mead-nectar, mythic-olympian-ambrosia-draught.
+
+## titman (rd9b46973b364e5481b9a6c938ed9780e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 18.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: titmen, titmouse, titbit, runt, undersized, piglet, new-england, dilling, diminutive, microscopic-tardigrade-water-bear, newly-hatched-wren-fledgling, hearth-warmed-new-england-titman-piglet, sturdy-plucky-terrier-pup, full-grown-prize-county-fair-hog, towering-clydesdale-draught-horse, colossal-blue-whale-leviathan, mythic-primordial-behemoth.
+
+## Yankee dime (r3461b0f14c7c0fdc99245d403b4fa417)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 19.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: yankee-dimes, yankee, dime, decimal, kiss, affection, idiom, americana, frugality, icy-unsoftening-cold-shoulder-snub, distant-formal-tipped-hat-nod, warm-neighbourly-handshake, affectionate-forehead-pat-of-encouragement, grandparent-porch-gate-farewell-kiss, tender-lemman-sweetheart-embrace, passionate-renaissance-sonnet-devotion, sacred-song-of-songs-love-seal, transcendent-cosmic-agape-communion.
+
+## zenixation (r331158b5a0f2d5f8c5425d3236d241ff)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 20.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: xenon, xenia, fixation, integration, novelty, culmination, lexicon, insular-podsnappery-rejection-of-the-new, hesitant-cautious-first-encounter, curious-exploratory-observation, hospitable-inquiline-coexistence, seamless-catalytic-synthesis, crystallised-architectural-mastery, luminous-zenith-culmination, transcendent-renaissance-polymathy, universal-cosmic-harmony.
+- American spelling: civilization → civilisation.
+
+## languorous (ree5d8e326c8a19e2c0b335f8e2047155)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 21.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: languorously, languorousness, languor, languid, languish, dreamy, unhurried, sultry, relaxation, tennyson, lightning-bolt-frenetic-hyperactivity, brisk-swithe-morning-stride, steady-measured-conversational-pace, unhurried-sunday-daunder-stroll, tennysonian-lotos-eater-golden-afternoon, heavy-lidded-siesta-reverie, torpid-scobberlotcher-immobility, deep-hibernating-winter-slumber, timeless-nirvanic-stillness.
+- American spelling: characterized → characterised, galvanized → galvanised.
+
+## keynesian (r406f48a6b2a94d5438bd2c4b41a07f17)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 22.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: keynesians, keynesianism, new-keynesian, post-keynesian, macroeconomics, fiscal-policy, stimulus, multiplier, economy, pure-unregulated-laissez-faire-market, classical-adam-smith-invisible-hand, friedman-rules-based-monetarism, pragmatic-central-bank-rate-tuning, counter-cyclical-public-works-stimulus, bretton-woods-international-monetary-architecture, beveridge-social-welfare-state-planning, comprehensive-indicative-industrial-policy, total-state-command-planned-economy.
+
+## corinc (r5469c2552f0c528de69a9adf57f505c5)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 23.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: core, cordial, concord, incorporate, concinnity, essence, nucleus, unity, identifier, scattered-unlinked-peripheral-fragments, loose-adscititious-outer-shell, assembled-modular-subcomponent, aligned-concentric-inner-ring, harmonious-concinnity-structural-fit, immanent-indwelling-heart-essence, indivisible-atomic-nucleus, crystalline-diamond-lattice-core, primordial-cosmological-singularity.
+
+## Ursa Major (r3c18e487613690e37f7adac4de2380bf)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 24.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: ursa-minor, big-dipper, plough, arctic, polaris, constellation, astronomy, navigation, ptolemy, subterranean-sunless-cavern-darkness, single-faint-zenith-star-glimmer, seven-star-plough-asterism-pointer, polaris-north-celestial-pivot, southern-cross-crux-antipodean-beacon, ptolemaic-forty-eight-classical-constellations, milky-way-galactic-spiral-arm, hubble-deep-field-ten-thousand-galaxies, boundless-observable-cosmos.
+- American spelling: centered → centred.
+
+## Magna Carta (r589eb7998aeae74c6c51288db5556970)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 25.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: magna-carta-libertatum, charter, chart, magnitude, runnymede, rule-of-law, constitution, due-process, unchecked-arbitrary-tyrannical-despotism, anglo-saxon-royal-wite-fine-code, henry-i-coronation-charter-of-liberties, runnymede-baronial-meadow-negotiation, clause-thirty-nine-trial-by-peers, habeas-corpus-act-personal-liberty, english-bill-of-rights-1689, universal-declaration-of-human-rights, eternal-harmonious-rule-of-justice.
+
+## Bayeux Tapestry (rb6ac3dbbaf4adc70c52114702cb44132)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 26.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: bayeux, tapestry, crewelwork, norman-conquest, normandy, william-the-conqueror, embroidery, 1066, blank-unspun-flax-linen-bolt, single-crimson-wool-embroidery-stitch, scene-thirty-two-halleys-comet-omen, norman-clinker-built-longship-fleet, seventy-metre-panorama-of-1066-hastings, unesco-memory-of-the-world-archive, trajan-column-sculpted-narrative-spiral, grand-gobelins-royal-woven-masterwork, immortal-woven-fabric-of-human-history.
+
+## Battle of Hastings (rb4ae49804284e3a60db2e3ac6580643a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 27.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: hastings, senlac-hill, 1066, norman-conquest, battle-abbey, william-the-conqueror, harold-godwinson, old-english, middle-english, irenic-diplomatic-treaty-of-peace, anglo-saxon-fyrd-village-muster, stamford-bridge-northern-clash-september-1066, senlac-hill-interlocking-shield-wall, bayeux-tapestry-embroidered-chronicle, westminster-abbey-christmas-1066-coronation, domesday-book-1086-land-survey, anglo-norman-linguistic-renaissance, turning-point-of-world-civilisation.
+
+## Halley's Comet (r86df41a287ced30119de4e46b26dd3aa)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 28.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: 1p-halley, comet, coma, eta-aquariids, orionids, hale-bopp, astronomy, edmond-halley, newton, meteor-shower, fleeting-atmospheric-shooting-star-meteor, annual-orionid-and-eta-aquariid-meteor-shower, short-period-encke-three-year-comet, bayeux-tapestry-1066-portent-apparition, edmond-halley-1705-newtonian-orbit-proof, giotto-spacecraft-1986-nucleus-flyby, great-comet-hale-bopp-1997-spectacle, distant-oort-cloud-icy-reservoir, eternal-celestial-mechanics-of-the-universe.
+- American spelling: recognized → recognised.
+
+## Hale–Bopp (r5c8dd8d9e9d2b7e1e25c1ace02d568fb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 29.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: c-1995-o1, great-comet-of-1997, comet, astronomy, oort-cloud, perihelion, spectacle, telescopic-faint-kuiper-belt-object, fleeting-grazing-sungrazer-comet, periodic-seventy-six-year-halleys-comet, july-1995-sagittarius-backyard-discovery, eighteen-month-naked-eye-twilight-beacon, triple-tailed-dust-ion-and-sodium-plume, great-comet-of-1811-napoleonic-sky, four-millennium-oort-cloud-odyssey, sublime-celestial-phenomenon.
+
+## Southern Cross (r0bb7199be330b21f1e69639ecd2f5b63)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 30.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: crux, acrux, mimosa, gacrux, coalsack-nebula, australia, navigation, constellation, uluru, astronomy, northern-circumpolar-ursa-major-bear, equatorial-orion-belt-crossroads, alpha-and-beta-centauri-southern-pointers, velvet-dark-coalsack-emu-nebula, jewel-box-kappa-crucis-star-cluster, south-celestial-pole-navigation-axis, australian-national-flag-five-star-emblem, southern-ocean-polynesian-wayfinding-sky, boundless-antipodean-firmament.
+- American spelling: centered → centred, catalog → catalogue.
+
+## Sydney Harbour Bridge (rbd3772108f210d278d3c0f274fe064fe)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 31.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: the-coathanger, port-jackson, john-bradfield, arch-bridge, australia, engineering, wooden-plank-creek-footbridge, stone-arch-country-river-viaduct, iron-railway-truss-crossing, tyne-bridge-newcastle-prototype-arch, sydney-opera-house-bennelong-point-sails, golden-gate-suspension-span, forths-cantilever-steel-railway-bridge, millau-viaduct-cloud-piercing-deck, cosmic-bifrost-celestial-bridge.
+
+## Sydney Opera House (rc1bfe1c8bae469eb749449dd468589cf)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 32.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: jorn-utzon, bennelong-point, tubowgule, architecture, unesco, australia, opera, open-air-timber-village-bandstand, intimate-chamber-music-salon, historic-victorian-velvet-theatre, sydney-harbour-bridge-steel-arch, jorn-utzon-spherical-tile-sail-vaults, unesco-twentieth-century-architectural-wonder, paris-eiffel-tower-wrought-iron-spire, guggenheim-bilbao-titanium-curves, sublime-apotheosis-of-human-architecture.
+
+## Uluṟu (r54d6fe23272f83a49c4a9ae7cd985592)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 33.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: uluru-kata-tjuta, anangu, tjukurpa, kata-tjuta, australia, monolith, inselberg, unesco, single-pebble-desert-wash-stone, weathered-sandstone-outcrop-tor, sacred-temenos-sanctuary-enclosure, kata-tjuta-thirty-six-conglomerate-domes, anangu-tjukurpa-living-cultural-landscape, double-listed-unesco-world-heritage-icon, mount-sinai-and-olympus-sacred-peaks, continental-craton-ancient-shield, primordial-tectonic-heart-of-earth.
+
+## North Stradbroke Island (r5f199997cd006652e4d4089539eef06d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 34.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: minjerribah, straddie, quandamooka, queensland, moreton-bay, uluru, shifting-tidal-moreton-bay-sandbar, south-stradbroke-island-narrow-spit, amity-point-pulan-western-bay-haven, dunwich-gumpi-historic-ferry-gateway, point-lookout-mooloomba-pacific-headland, bummiera-brown-lake-perched-dune-waters, kgari-fraser-island-largest-sand-island, great-barrier-reef-coral-sea-archipelago, australian-pacific-continental-shelf.
+
+## Point Lookout (rc1be6aa0b30e82203800444ac74b8fd2)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 35.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: mooloomba, north-gorge-walk, queensland, headland, whale-watching, sheltered-amity-point-western-jetty, dunwich-gumpi-bay-ferry-landing, cylinder-beach-crescent-surf-bay, north-gorge-pandanus-cliff-trail, easternmost-point-of-queensland-rock-shelf, humpback-whale-migration-ocean-corridor, cape-byron-easternmost-australian-mainland, south-pacific-coral-sea-horizon, boundless-panoramic-oceanic-vista.
+
+## Dunwich (r902f20ee5249a824f1d5a737d6d122ab)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 36.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: gumpi, quandamooka, queensland, moreton-bay, ferry, open-ocean-mainland-cleveland-departure, moreton-bay-rainbow-channel-crossing, red-bluff-sandstone-shoreline-jetty, historic-1827-convict-stone-causeway, gumpi-quandamooka-cultural-heart, island-crossroad-to-brown-lake-and-gorge, amity-point-northern-channel-village, point-lookout-pacific-headland-summit, complete-minjerribah-island-community.
+
+## Amity Point (r9eeae894c4eea18d6e3985c486ecf49a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 37.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: pulan, amity, queensland, moreton-bay, friendship, turbulent-south-passage-ocean-bar, rocky-point-lookout-pacific-cliffs, dunwich-gumpi-ferry-harbour, eucalyptus-foreshore-koala-canopy, pulan-sunset-timber-jetty-dolphins, calm-rainbow-channel-sheltered-waters, moreton-island-mulgumpin-tangalooma-view, glass-house-mountains-western-sunset-silhouette, irenic-haven-of-coastal-friendship.
+
+## Eiffel Tower (r39048000706ccb4a4cb8be16eb804ec4)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 38.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: la-dame-de-fer, gustave-eiffel, champ-de-mars, paris, champs-elysees, architecture, wooden-watchtower-palisade-post, medieval-stone-bell-tower-belfry, garabit-viaduct-eiffel-iron-arch, champ-de-mars-1889-fairground-pavilion, la-dame-de-fer-midnight-golden-beacon, chrysler-building-art-deco-spire, empire-state-building-1931-skyline-crown, burj-khalifa-stratospheric-needle, mythic-celestial-axis-mundi-pillar.
+
+## Champs-Élysées (ra439944b60838377b4a183ae5f3cd8a2)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 39.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: avenue-des-champs-elysees, elysian, arc-de-triomphe, axe-historique, paris, boulevard, tour-de-france, elysium, narrow-flint-walled-sussex-twitten, cobbled-yorkshire-ginnel-passageway, quiet-left-bank-parisian-rue, tree-lined-haussmannian-boulevard, place-de-la-concorde-to-arc-de-triomphe-vista, bastille-day-tricolore-ceremonial-parade, ten-kilometre-parisian-axe-historique, classical-roman-via-sacra-triumphal-way, mythic-greek-elysian-fields-of-the-blessed.
+
+## Reims (r140ac97a07d87442910a3a75278f9793)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 40.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: notre-dame-de-reims, champagne, crayeres, champs-elysees, joan-of-arc, france, coronation, neolithic-chalk-plain-encampment, gallo-roman-durocortorum-forum, clovis-496-baptismal-font-of-france, high-gothic-smiling-angel-cathedral-facade, joan-of-arc-1429-royal-coronation-procession, subterranean-roman-chalk-crayeres-cellars, domaine-pommery-elizabethan-revival-estate, may-1945-allied-victory-armistice-room, immortal-heritage-of-french-civilisation.
+
+## Pommery (rb0f2572d7e12546a851fdca21fe7086d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 41.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: champagne-pommery, madame-pommery, cuvee-louise, champagne, brut, unesco, france, crayeres, unfermented-autumn-vineyard-grape-must, rustic-sweetened-nineteenth-century-doux-wine, still-white-coteaux-champenois-vin-clair, deep-roman-chalk-crayeres-second-fermentation, madame-pommery-1874-first-dry-brut-cuvee, prestigious-cuvee-louise-vintage-millesime, unesco-champagne-hillsides-houses-and-cellars, grand-state-banquet-crystal-toast, effervescent-apotheosis-of-celebration.
+
+## Statue of Liberty (r8dcbeff00ae00ae8e220752bc1a1dd44)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 42.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: liberty-enlightening-the-world, lady-liberty, liberty-island, bartholdi, emma-lazarus, new-york, freedom, unesco, heavy-iron-shackles-of-captivity, runnymede-magna-carta-parchment-seal, philadelphia-independence-hall-liberty-bell, paris-workshop-repousse-copper-sheets, new-york-harbor-golden-torch-beacon, emma-lazarus-new-colossus-sonnet-plaque, unesco-universal-heritage-of-freedom, rhodes-ancient-helios-harbour-colossus, eternal-luminescence-of-human-liberty.
+- American spelling: harbor → harbour.
+
+## Empire State Building (r3a0f30dd7e570d7e23d6cda8a926aefa)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 43.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: empire-state, art-deco, fifth-avenue, manhattan, skyscraper, new-york, architecture, single-story-brownstone-townhouse, flatiron-building-triangular-steel-wedge, woolworth-building-neo-gothic-cathedral-of-commerce, chrysler-building-sunburst-stainless-spire, eighty-sixth-floor-open-air-manhattan-observatory, seven-wonders-of-the-modern-world-canon, one-world-trade-center-freedom-tower, burj-khalifa-desert-megatall-pinnacle, mythic-tower-of-heaven-sky-piercer.
+- American spelling: center → centre.
+
+## basaltic-ridge (r60fca9a4857c76eea6a3454a4ee41f15)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 44.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: basalt, basaltic, ridge, escarpment, mid-ocean-ridge, volcanic, abyssal-plain-deep-ocean-floor, sea-level-tidal-datum-baseline, terrestrial-surface-continental-crust, the-shorthand-peaks-alpine-summits, troposphere-weather-bearing-sky, stratosphere-ozone-layer-envelope, mesopause-coldest-atmospheric-ceiling, edge-of-space-100-kilometre-karman-line, deep-space-intergalactic-void.
+
+## the-shorthand-peaks (rab422bdd6dea74d0ac1e9b0e10f2be93)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 45.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: shorthand, peaks, peak, alpine, abyssal-plain-oceanic-trench-depth, sea-level-coastal-baseline, terrestrial-surface-rolling-foothills, basaltic-ridge-volcanic-escarpment, troposphere-jet-stream-cloud-ceiling, stratosphere-upper-atmosphere, mesopause-thermosphere-transition, edge-of-space-100-kilometre-karman-line, outer-space-celestial-expanse.
+
+## edge of space (rcf6504af820b9220d568f08d3e53c9d5)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 46.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: karman-line, abyssal-plain-benthic-ocean-floor, sea-level-mean-tidal-datum, troposphere-cumulonimbus-weather-layer, mesopause-noctilucent-cloud-ceiling, 100-kilometre-altitude-karman-line, low-earth-orbit-iss-sanctuary, exosphere-geocorona-hydrogen-halo, cislunar-space-earth-moon-corridor, deep-space-interstellar-expanse.
+
+## boundary of space (r918fa9a01b3ffb7e038ec026d2adffc7)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 47.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: sea-level-maritime-territorial-baseline, troposphere-commercial-aviation-corridor, stratosphere-high-altitude-balloon-zone, mesopause-upper-atmospheric-limit, 100-kilometre-altitude-fai-karman-datum, low-earth-orbit-satellites-and-stations, cislunar-space-lunar-gateway-zone, interplanetary-heliosphere-realm, boundless-intergalactic-deep-space.
+- American spelling: recognized → recognised.
+
+## 100-kilometre altitude (r315e2caa66e33c5f03141f9cc4fac9ca)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 48.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: karman-line, abyssal-plain-minus-five-kilometre-depth, sea-level-zero-metre-vertical-datum, the-shorthand-peaks-eight-kilometre-summits, armstrong-limit-nineteen-kilometre-boiling-point, edge-of-space-aerospace-threshold, low-earth-orbit-four-hundred-kilometre-iss, geostationary-orbit-35786-kilometre-ring, cislunar-space-384400-kilometre-lunar-distance, deep-space-light-year-scales.
+- American spelling: standardized → standardised, recognized → recognised.
+
+## space-atmosphere boundary (rd8df80e9a3385b46ed87679013d9786d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 49.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: atmosphere, sea-level-dense-tropospheric-air, armstrong-limit-ebullism-altitude, mesopause-homopause-mixing-ceiling, 100-kilometre-altitude-karman-datum, thermosphere-ionised-auroral-envelope, exobase-ballistic-hydrogen-escape-level, exosphere-outermost-geocorona-halo, cislunar-space-solar-wind-magnetosphere, deep-space-intergalactic-vacuum.
+
+## aerospace threshold (rc105ecddb27d65a6ef1caeab8e268b82)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 50.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: sea-level-runway-takeoff-roll, troposphere-subsonic-commercial-cruise, stratosphere-supersonic-sr71-corridor, mesosphere-x15-hypersonic-rocket-plane, 100-kilometre-altitude-karman-line-crossing, low-earth-orbit-orbital-insertion, cislunar-space-trans-lunar-injection, interplanetary-heliocentric-trajectory, interstellar-deep-space-voyage.
+
+## sea level (r7cff4ff6056713190ab64456010c1840)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 51.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: mean-sea-level, msl, altitude, bathymetry, mariana-trench-challenger-deep-minus-11km, abyssal-plain-deep-oceanic-floor, continental-shelf-submerged-margin, intertidal-foreshore-sandbar, terrestrial-surface-coastal-lowland, basaltic-ridge-volcanic-highland, the-shorthand-peaks-eight-thousand-metres, 100-kilometre-altitude-edge-of-space, deep-space-cosmic-horizon.
+
+## ground zero (r8008dac9f42e3d27983f218500cf8538)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 52.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: ground-zeros, ground, zero, epicentre, baseline, abyssal-plain-sub-oceanic-depth, subterranean-crustal-hypocentre, sea-level-zero-tide-gauge-datum, terrestrial-surface-solid-bedrock, basaltic-ridge-elevated-crest, the-shorthand-peaks-alpine-summits, troposphere-and-stratosphere-ascent, edge-of-space-100-kilometre-altitude, deep-space-cosmic-zenith.
+- American spelling: center → centre.
+
+## terrestrial surface (rc72970a58608b98767d164b27440c01d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 53.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: terra, terrain, territory, abyssal-plain-deep-benthic-sediment, lithosphere-rigid-tectonic-plate, sea-level-coastal-shoreline, ground-zero-surveyor-origin-pin, basaltic-ridge-and-shorthand-peaks, troposphere-planetary-boundary-layer, stratosphere-and-mesopause-envelope, edge-of-space-100-kilometre-altitude, deep-space-interstellar-cosmos.
+
+## lithosphere (r95a60cd2565521f2a1da5f04f246fe7d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 54.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: lithospheric, asthenosphere, hydrosphere, atmosphere, biosphere, inner-core-solid-iron-nickel-heart, asthenosphere-ductile-convecting-mantle, oceanic-lithosphere-dense-basaltic-plate, abyssal-plain-pelagic-sediment-blanket, terrestrial-surface-continental-granite-crust, basaltic-ridge-and-the-shorthand-peaks, troposphere-and-stratosphere-gaseous-envelope, edge-of-space-100-kilometre-altitude, exosphere-outermost-planetary-halo.
+
+## abyssal plain (rc47d8710e20308156d32481b4e15c9b9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 55.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: abyss, abyssal, benthic, pelagic, bathymetry, challenger-deep-hadal-subduction-trench, continental-rise-and-submarine-canyon, sea-level-zero-metre-ocean-surface, terrestrial-surface-and-basaltic-ridge, the-shorthand-peaks-highest-summits, troposphere-and-stratosphere-sky, edge-of-space-100-kilometre-altitude, cislunar-space-orbital-realm, deep-space-cosmic-abyss.
+
+## troposphere (r2663a3099b21ef0c0f1f1e970d3f8184)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 56.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: tropospheric, tropopause, mesosphere, lithosphere-solid-tectonic-bedrock, sea-level-and-terrestrial-surface, the-shorthand-peaks-eight-kilometre-summits, cumulonimbus-storm-clouds-and-jet-streams, tropopause-commercial-airliner-ceiling, stratosphere-ozone-shield-layer, mesopause-and-thermosphere-ascent, edge-of-space-100-kilometre-altitude, exosphere-outermost-geocorona.
+- American spelling: characterized → characterised.
+
+## stratosphere (r00bff936737a4e7eaa5ccfce0ef1943b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 57.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: stratospheric, stratopause, ozone-layer, lithosphere-and-terrestrial-surface, troposphere-turbulent-weather-layer, tropopause-commercial-flight-ceiling, armstrong-limit-nineteen-kilometre-ebullism, ozone-layer-ultraviolet-planetary-shield, stratopause-fifty-kilometre-warm-peak, mesosphere-and-mesopause-meteor-burn-zone, edge-of-space-100-kilometre-altitude, thermosphere-and-exosphere-vacuum.
+- American spelling: characterized → characterised.
+
+## low-earth-orbit (r9896aaedce06c68ad81a1918ad63f2ff)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 58.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: leo, orbital, geostationary-orbit, sea-level-launch-pad-ignition, suborbital-parabolic-arc-apogee, edge-of-space-100-kilometre-karman-line, minimum-sustainable-160-kilometre-perigee, international-space-station-408km-horizon, hubble-space-telescope-540km-observatory, medium-and-geostationary-35786km-orbits, cislunar-space-384400km-lunar-corridor, deep-space-interstellar-voyager-frontier.
+- American spelling: characterized → characterised.
+
+## exosphere (rd2af53ffd15c7b1c5af21bda853b31aa)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 59.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: exospheric, exobase, geocorona, lithosphere-and-terrestrial-surface, troposphere-and-stratosphere-air, mesopause-and-thermosphere-ionosphere, exobase-collisionless-transition-500km, ultraviolet-hydrogen-geocorona-halo, low-earth-orbit-and-medium-earth-orbit, cislunar-space-earth-moon-system, heliosphere-interplanetary-solar-wind, deep-space-intergalactic-infinity.
+
+## cislunar-space (r16cc889b85839a724fcea8e95994ef33)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 60.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: cislunar, translunar, lunar, lagrange-points, terrestrial-surface-and-sea-level, edge-of-space-100-kilometre-altitude, low-earth-orbit-iss-horizon, geostationary-orbit-35786-kilometre-ring, earth-moon-lagrange-points-and-lunar-gateway, translunar-heliocentric-interplanetary-space, heliopause-voyager-interstellar-threshold, deep-space-light-year-nebulae, boundless-intergalactic-cosmos.
+
+## deep-space (rda2dfddc894e4dd7fa1151e916bc611a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 61.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: deep-space-network, interstellar-space, abyssal-plain-six-kilometre-ocean-depth, sea-level-and-terrestrial-surface, edge-of-space-100-kilometre-altitude, low-earth-orbit-and-cislunar-space, itu-two-million-kilometre-deep-space-threshold, outer-solar-system-kuiper-belt-and-oort-cloud, voyager-heliopause-interstellar-frontier, galactic-spiral-arm-nebulae, boundless-observable-universe.
+- American spelling: standardized → standardised.
+
+## karman-vortex-street (rca4ce2b48eb80a39b63ead493a0b1cc1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 62.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: von-karman, vortex, karman-line, strouhal-number, reynolds-number, creeping-stokes-viscous-laminar-flow, steady-streamlined-airfoil-boundary-layer, single-symmetric-twin-eddy-wake, shedding-cylindrical-bridge-cable-vortex, orbital-island-cloud-spiral-braid, kelvin-helmholtz-billow-cloud-waves, transitional-boundary-layer-turbulence, fully-developed-kolmogorov-turbulent-cascade, chaotic-supernova-shockwave-plasma.
+- American spelling: mesmerizing → mesmerising, characterized → characterised.
+
+## aerospace (rfa001fb1752acb131cd7fee8b17692f6)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 63.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: aeronautics, aerodynamics, primitive-glider-wright-brothers-kitty-hawk, troposphere-subsonic-jet-transport, stratosphere-supersonic-delta-wing, aerospace-threshold-100-kilometre-sill, reusable-orbital-booster-and-spaceplane, astronautics-interplanetary-mission-control, cislunar-space-artemis-architecture, nuclear-thermal-deep-space-propulsion, interstellar-starship-civilisation.
+
+## astronautics (r8dde41e70e4d06d0ba0e3444fb45de7f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 64.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: astronaut, astronautical, aeronautics, cosmonautics, astrodynamics, ancient-polynesian-wayfinding-star-navigation, keplerian-planetary-laws-of-motion, tsiolkovsky-1903-rocket-equation, suborbital-sounding-rocket-apogee, low-earth-orbit-human-spaceflight, cislunar-space-apollo-and-artemis, interplanetary-slingshot-gravity-assist, voyager-interstellar-heliopause-crossing, intergalactic-starship-civilisation.
+
+## mesopause (rdd001da9c6da34c3bca790297017b290)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 65.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: mesosphere, tropopause, stratopause, thermopause, noctilucent-clouds, troposphere-and-tropopause-ceiling, stratosphere-and-stratopause-warm-layer, mesosphere-meteor-ablation-corridor, noctilucent-electric-blue-ice-clouds, 100-kilometre-altitude-karman-line-threshold, thermosphere-auroral-and-iss-zone, exosphere-outermost-hydrogen-halo, cislunar-space-orbital-expanse, deep-space-cosmic-vacuum.
+
+## thermosphere (r01b58ed6276748225702556ad49c7c80)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 66.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: thermospheric, thermopause, ionosphere, troposphere-and-stratosphere-air, mesopause-eighty-five-kilometre-cold-minimum, 100-kilometre-altitude-karman-line, shimmering-aurora-australis-curtains, international-space-station-orbital-home, thermopause-exobase-boundary, exosphere-outermost-geocorona, cislunar-space-and-lagrange-points, deep-space-cosmic-expanse.
+
+## outer-space (rda4e12822ce368cc5a5f4cf818c0dd9d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 67.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: outer-space-treaty, abyssal-plain-and-lithosphere, sea-level-and-terrestrial-surface, troposphere-and-stratosphere-air, edge-of-space-100-kilometre-threshold, low-earth-orbit-and-geostationary-ring, cislunar-space-earth-moon-corridor, deep-space-interplanetary-and-interstellar, local-group-and-virgo-supercluster, boundless-observable-cosmos.
+
+## suborbital (r05b78a6b0a3db6326c4792d1641030c1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 68.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: suborbitally, orbital, orbit, troposphere-subsonic-airliner-cruise, stratosphere-high-altitude-weather-balloon, mesopause-sounding-rocket-ascent, edge-of-space-100-kilometre-karman-crossing, freedom-7-parabolic-microgravity-apogee, low-earth-orbit-7-8-km-per-second-circle, cislunar-space-lunar-transfer-trajectory, heliocentric-interplanetary-voyage, interstellar-escape-velocity-flight.
+
+## armstrong-limit (ra2494885d9ed0a84241421c2a5e80a8c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 69.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: armstrong-line, ebullism, pressure-suit, abyssal-plain-six-hundred-atmosphere-depth, sea-level-one-atmosphere-physiological-home, the-shorthand-peaks-death-zone-hypoxia, tropopause-commercial-cabin-pressurisation, lower-stratosphere-full-pressure-suit-line, mesopause-eighty-five-kilometre-threshold, edge-of-space-100-kilometre-karman-line, low-earth-orbit-vacuum-eva-spacewalk, deep-space-interplanetary-void.
+- American spelling: pressurized → pressurised.
+
+## stomach-ache (r6a4c4c11b397bdf49863938dd0f629dd)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 70.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: stomach, ache, headache, toothache, homeostasis-serene-bodily-equilibrium, warm-soothing-relief-and-ease, mild-passing-epigastric-qualm, fleeting-nervous-twinge, colloquial-bellyache-discomfort, clinical-abdominal-pain, spasmodic-colic-and-gripe, acute-visceral-distress-and-tormina, agonising-somatic-torment.
+
+## bellyache (r73acb58ecfe9e88f450fac6133325071)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 71.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: bellyaches, bellyaching, bellyached, belly, bellows, serene-abdominal-ease-and-comfort, subtle-epigastric-qualm-or-twinge, everyday-stomach-ache-indigestion, spasmodic-gripe-and-colic, clinical-abdominal-pain, acute-visceral-distress, griping-intestinal-tormina, severe-somatic-torment, abyssal-agony.
+
+## abdominal pain (rc8870fa23110c6d7a600b209589ef984)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 72.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: abdomen, abdominal, pain, visceral-pain, parietal-pain, homeostasis-and-somatic-ease, soothing-analgesic-relief, mild-passing-epigastric-qualm, everyday-stomach-ache-and-bellyache, paroxysmal-colic-and-smooth-muscle-spasm, acute-visceral-distress, severe-griping-tormina, unrelenting-somatic-torment, abyssal-clinical-agony.
+- American spelling: standardized → standardised.
+
+## visceral distress (r1ff61e0f71436bb56a60d3842dcb6ae1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 73.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: viscera, visceral, eviscerate, distress, stringent, serene-autonomic-homeostasis, deep-visceral-ease-and-comfort, fleeting-epigastric-qualm-or-twinge, everyday-stomach-ache-and-bellyache, clinical-abdominal-pain, paroxysmal-colic-and-smooth-muscle-spasm, griping-intestinal-tormina, acute-somatic-torment, abyssal-existential-agony.
+- American spelling: characterized → characterised, recognized → recognised.
+
+## colic (r03ff1487bdc22ec3c7baae03bcef5ef2)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 74.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: colicky, colon, biliary-colic, renal-colic, quiescent-peristaltic-harmony, gentle-analgesic-relief-and-ease, fleeting-intestinal-qualm-or-twinge, everyday-stomach-ache-and-bellyache, rhythmic-smooth-muscle-spasm-and-gripe, acute-visceral-distress, severe-griping-tormina, unrelenting-renal-or-biliary-torment, abyssal-somatic-agony.
+
+## ease (rd8c75933ae06866a6030aa23a3595ac9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 75.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: easy, easily, easement, disease, unease, appease, agonising-somatic-torment, acute-visceral-distress-and-tormina, everyday-stomach-ache-and-bellyache, gentle-soothing-relief-and-comfort, parasympathetic-quiescence-and-rest, dynamic-physiological-homeostasis, effortless-flow-state-mastery, luminous-eudaemonic-felicity, transcendent-nirvanic-peace.
+
+## comfort (rb901c4b39dd4e255fbbd3b88427017e5)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 76.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: comfortable, comforting, comforter, discomfort, fortitude, unrelenting-somatic-torment, acute-visceral-distress-and-tormina, everyday-stomach-ache-and-bellyache, welcome-analgesic-relief, effortless-bodily-ease, still-parasympathetic-quiescence, dynamic-physiological-homeostasis, hearthside-familial-felicity, transcendent-eudaemonic-peace.
+- American spelling: cozy → cosy.
+
+## quiescence (rf8022a402a98acd4ca4cc8d5a1f5af8e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 77.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: quiescent, quiescently, quiet, acquiesce, requiem, frenetic-sympathetic-hyper-activity, acute-spasmodic-visceral-distress, restless-twinge-and-agitation, settling-evening-lull-and-relief, regenerative-g0-cellular-dormancy, deep-parasympathetic-homeostasis, hibernal-winter-sanctuary-rest, mirror-still-alpine-lake-twilight, transcendent-cosmic-stillness.
+
+## relief (r5767a89019f6b4e6e73633f940542fb6)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 78.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: relieve, relieved, relieving, alleviate, elevate, peak-paroxysmal-tormina-and-torment, griping-colic-and-visceral-distress, subsiding-abdominal-spasm, first-warm-wave-of-analgesic-assuagement, deep-exhale-of-bodily-ease-and-comfort, calm-parasympathetic-quiescence, balanced-physiological-homeostasis, joyous-rejuvenated-vitality, transcendent-serene-beatitude.
+
+## homeostasis (rc22cf800493a31d8ab6691ae15be92c9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 79.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: homeostatic, homeostatically, allostasis, stasis, acute-visceral-distress-and-tormina, autonomic-stress-and-sympathetic-alarm, gradual-analgesic-relief-and-recovery, resting-parasympathetic-quiescence, walter-cannon-negative-feedback-wisdom, thermoneutral-bodily-ease-and-comfort, allostatic-adaptive-resilience, gaian-planetary-biospheric-balance, universal-harmonic-equilibrium.
+- American spelling: formalized → formalised, minimize → minimise.
+
+## twinge (r79270fb3d444b5019a24987e1853a6e0)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 80.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: twinges, twinging, twinged, tweak, twitch, pang, numbness-sensory-anesthesia, homeostasis-and-serene-bodily-ease, subtle-epigastric-qualm, everyday-stomach-ache-and-bellyache, rhythmic-colic-and-gripe, acute-muscular-spasm, griping-intestinal-tormina, unrelenting-somatic-torment, abyssal-agony.
+- American spelling: localized → localised, anesthesia → anaesthesia.
+
+## qualm (r3a4ba6dcac220fdbc59c6aafb2391dea)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 81.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: qualms, qualmish, qualmishness, scruple, misgiving, serene-ease-and-unshakeable-aplomb, balanced-physiological-homeostasis, fleeting-muscular-twinge, everyday-stomach-ache-and-queasiness, acute-visceral-distress, griping-colic-and-spasm, severe-intestinal-tormina, unrelenting-somatic-torment, abyssal-existential-agony.
+
+## gripe (r77da2f00d3c75b59e22db851dab65801)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 82.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: gripes, griping, griped, gripe-water, grip, grasp, serene-abdominal-ease-and-relief, balanced-physiological-homeostasis, fleeting-epigastric-qualm-or-twinge, everyday-stomach-ache-and-bellyache, paroxysmal-colic-and-muscular-spasm, acute-visceral-distress, severe-twisting-tormina, unrelenting-somatic-torment, abyssal-agony.
+
+## spasm (r5f1d4551ad266a7ef57eee8710544165)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 83.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: spasms, spasmodic, spastic, antispasmodic, bronchospasm, deep-parasympathetic-quiescence-and-ease, balanced-neuromuscular-homeostasis, fleeting-localized-muscle-twinge, paroxysmal-intestinal-gripe-and-colic, sustained-tetanic-calf-or-smooth-muscle-cramp, acute-visceral-distress, severe-twisting-intestinal-tormina, unrelenting-somatic-torment, abyssal-convulsive-agony.
+- American spelling: depolarization → depolarisation, localized → localised.
+
+## tormina (rd3e7ad485f9fc7284f0702bab155143c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 84.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: torminal, torque, torture, contort, serene-homeostasis-and-bodily-ease, soothing-analgesic-relief-and-quiescence, fleeting-epigastric-qualm-or-twinge, everyday-stomach-ache-and-bellyache, paroxysmal-colic-gripe-and-spasm, acute-visceral-distress, unrelenting-somatic-and-mental-torment, catastrophic-nociceptive-shock, abyssal-existential-agony.
+
+## torment (r50115b5ba9bf8d4408ccfc55deff7b47)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 85.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: torments, tormented, tormenting, tormentor, torture, homeostasis-and-serene-bodily-ease, welcome-analgesic-relief-and-comfort, fleeting-twinge-and-qualm, everyday-stomach-ache-and-bellyache, paroxysmal-colic-gripe-and-spasm, severe-intestinal-tormina-and-visceral-distress, unbearable-acute-nociceptive-shock, existential-despair-and-desolation, abyssal-dantean-inferno-agony.
+
+## numbness (r59f9137d5d084d3ab935a01e74f72bbf)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 86.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: numb, numbly, numbing, benumb, nimble, hyperalgesic-acute-nociceptive-torment, sharp-localized-twinge-and-spasm, dull-fading-tingle-and-paraesthesia, local-anaesthetic-nerve-blockade, heavy-lidded-somnolence-and-falling-asleep, deep-reversible-dormancy-and-torpor, profound-unresponsive-comatose-state, surgical-general-anaesthesia, total-sensory-oblivion.
+- American spelling: localized → localised.
+
+## falling asleep (r3118d039e4a7980f6b0949a25c8f138f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 87.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: fall-asleep, asleep, sleep, hyper-activity-and-sympathetic-excitation, heightened-vigilance-and-arousal, calm-evening-awareness-and-languor, heavy-lidded-somnolence-and-soporific-drowsiness, sleep-onset-n1-hypnagogic-threshold, deep-slow-wave-restorative-dormancy, hibernal-torpor-and-winter-slumber, profound-unresponsive-comatose-state, timeless-dreamless-oblivion.
+
+## somnolence (r44272cde47646adbcfcfbbf0c62f6491)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 88.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: somnolently, somnambulist, hypnosis, hyper-activity-and-sympathetic-excitation, heightened-vigilance-and-arousal, calm-alert-waking-awareness, languorous-evening-relaxation, falling-asleep-and-sleep-onset, restorative-non-rem-dormancy, hibernal-torpor-and-winter-slumber, deep-unresponsive-comatose-state, abyssal-dreamless-oblivion.
+
+## dormancy (rfed74af45946065a0a3c25f583f8d4f1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 89.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: dormant, dormitory, dormouse, frenetic-summer-hyper-activity, vigilant-waking-arousal, calm-autumn-quiescence, drowsy-somnolence-and-sleep-onset, latent-under-snow-seed-potential, hibernal-mammalian-torpor, cryptobiotic-tardigrade-suspended-animation, deep-comatose-unresponsiveness, timeless-geological-slumber.
+
+## sleep-onset (r3608cd892cae5cea79ba0d51b056b78a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 90.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: sleep-onset-latency, sleep, sympathetic-hyper-activity-and-arousal, alert-waking-vigilance, heavy-lidded-somnolence, gentle-falling-asleep-descent, stage-n1-hypnagogic-theta-threshold, deep-slow-wave-restorative-dormancy, rem-dream-weaving-architecture, morning-circadian-awakening, radiant-daytime-awareness.
+- American spelling: standardized → standardised.
+
+## awakening (r809d6ced01b668f12e0dc6f4e22fb700)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 91.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: awaken, awake, watch, deep-unresponsive-comatose-state, hibernal-torpor-and-winter-dormancy, restorative-slow-wave-slumber, pre-dawn-rem-dream-emergence, morning-cortisol-arousal-surge, clear-eyed-waking-awareness, sharp-sentinel-vigilance, heightened-neural-excitation, luminous-epiphanic-enlightenment.
+
+## vigilance (r2f00e5a015f5f50c7d8af3da6da6935c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 92.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: vigilantly, vigil, vigilante, deep-unresponsive-comatose-oblivion, hibernal-torpor-and-dormancy, heavy-lidded-somnolence, calm-everyday-awareness, sentinel-lighthouse-watchfulness, heightened-autonomic-arousal, intense-neural-excitation, frenetic-sympathetic-hyper-activity, hyper-alert-fight-or-flight-alarm.
+- American spelling: popularized → popularised.
+
+## arousal (r1b395e69189fe79b67337c7adddc6dc8)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 93.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: arouse, arousing, rouse, deep-comatose-cortical-silence, hibernal-torpor-and-dormancy, heavy-lidded-somnolence, calm-relaxed-waking-awareness, yerkes-dodson-optimal-vigilance-peak, high-voltage-neural-excitation, sympathetic-fight-or-flight-surge, frenetic-hyper-activity, overwhelmed-manic-overstimulation.
+- American spelling: standardized → standardised, energized → energised.
+
+## excitation (r2eb79c5e88b42ff67521168c9b29511b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 94.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: excite, excited, excitatory, excitement, incite, kinetic, deep-comatose-neuronal-silence, dormancy-and-hibernal-torpor, calm-parasympathetic-quiescence, waking-awareness-and-vigilance, heightened-autonomic-arousal, rapid-glutamatergic-action-potential-burst, frenetic-sympathetic-hyper-activity, runaway-epileptiform-overexcitation, supernova-plasma-ionisation.
+- American spelling: energized → energised, depolarization → depolarisation.
+
+## hyper-activity (r2228fcb0a1e07b4f6db9af22347c8f85)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 95.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: hyperactive, hyperactively, activity, active, hypoactivity, deep-comatose-immobility, hibernal-torpor-and-dormancy, calm-parasympathetic-quiescence, focused-waking-awareness-and-vigilance, heightened-arousal-and-excitation, sympathetic-fight-or-flight-adrenaline-surge, frenetic-locomotor-restlessness, manic-network-hyperexcitability, unbridled-chaotic-turbulence.
+
+## vigilant (r10522d6e44ef1dd2532e3b08e76a80dd)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 96.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: vigilantly, vigil, vigilante, comatose-deep-unresponsiveness, torpid-hibernal-sluggishness, heavy-lidded-somnolent-drowsiness, calmly-aware-waking-presence, sentinel-watchful-guardian, physiologically-aroused-readiness, sympathetically-excited-alarm, hyper-alert-adrenaline-surge, all-seeing-argus-watchfulness.
+- American spelling: characterized → characterised.
+
+## aroused (re0e80689d7ddea870d4f3701405b0e19)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 97.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: arouse, arousing, rouse, comatose-deep-unresponsiveness, torpid-hibernal-sluggishness, heavy-lidded-somnolent-drowsiness, calmly-aware-waking-presence, vigilant-sentinel-watchfulness, high-voltage-neural-excitation, sympathetic-fight-or-flight-surge, frenetic-hyper-activity, peak-galvanised-ecstasy.
+- American spelling: energized → energised, characterized → characterised, desynchronized → desynchronised.
+
+## aware (r6da64cb35f3ff536e9df1a0aaaf74a24)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 98.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: unaware, wary, beware, panorama, comatose-deep-unresponsiveness, numbness-and-sensory-oblivion, torpid-and-somnolent-drowsiness, drowsy-hypnagogic-half-awake-drift, mindful-present-moment-lucidity, vigilant-sentinel-alertness, physiologically-aroused-readiness, heightened-neural-excitation, transcendent-cosmic-omniscience.
+- American spelling: realization → realisation.
+
+## somnolent (r2592fb12d88c29f3c35d45e0ab4af76d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 99.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: somnolently, somnambulist, hyper-active-sympathetic-overdrive, vigilant-and-aroused-alertness, calmly-aware-waking-mind, languorous-late-afternoon-ease, falling-asleep-and-sleep-onset, torpid-hibernal-sluggishness, deep-dormant-slumber, comatose-profound-unresponsiveness, abyssal-dreamless-oblivion.
+
+## torpid (r93477cf7542e83712b2ffa6d50f3b4bb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 100.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: torpidly, torpidity, torpedo, frenetic-sympathetic-hyper-activity, vigilant-and-aroused-alertness, calm-waking-awareness, heavy-lidded-somnolent-drowsiness, hibernal-torpor-and-winter-dormancy, cryptobiotic-suspended-animation, deep-unresponsive-comatose-state, surgical-general-anaesthesia, abyssal-sensory-oblivion.
+- American spelling: characterized → characterised.
+
+## comatose (r3e60d5106934ebe45bad595c37ba6234)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 101.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: coma, comatose-state, cemetery, stupor, obtundation, hyper-active-sympathetic-overdrive, vigilant-and-aroused-awareness, heavy-lidded-somnolent-drowsiness, sluggish-hibernal-torpid-state, glasgow-coma-scale-minimal-brainstem-reflex, deep-pharmacological-general-anaesthesia, isoelectric-cortical-silence, cryogenic-suspended-animation, abyssal-dreamless-oblivion.
+- American spelling: characterized → characterised.
+
+## torpor (r1e54b96d3c2d319013f78f078bcaf042)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 102.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: torpidity, torpedo, frenetic-sympathetic-hyper-activity, high-voltage-neural-excitation, alert-waking-vigilance-and-arousal, heavy-lidded-somnolence, daily-heterothermic-energy-conservation, deep-hibernal-winter-dormancy, cryptobiotic-suspended-animation, profound-comatose-unconsciousness, abyssal-dreamless-oblivion.
+- American spelling: characterized → characterised, vapor → vapour.
+
+## latent (r3a709c9aa0134eddc0ec116cccf09ebb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 103.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: latently, latency, latent-heat, latent-space, lethargy, non-existent-void-impossibility, deep-comatose-unresponsiveness, hibernal-winter-dormancy, silent-quiescence-and-repose, spring-germination-and-awakening, conscious-waking-awareness, active-arousal-and-excitation, overt-patent-manifestation, full-radiant-actualisation.
+
+## hibernal (rb561cf0b0b5e21ae00752f7157c3e317)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 104.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: hibernate, hibernation, hibernator, vernal, aestival, autumnal, aestival-midsummer-solar-zenith, vernal-springtime-awakening, autumnal-golden-leaf-fall, late-november-frost-and-quiescence, deep-winter-solstice-dormancy-and-torpor, latent-subnivean-seed-bank, arctic-polar-night-stillness, glacial-ice-age-suspension, timeless-cryogenic-eternity.
+
+## soporific (r3a557123c2e242492e2f42a1bdc1dcb5)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 105.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: soporifically, sopor, hyper-active-adrenaline-and-caffeine-jolt, vigilant-and-aroused-daytime-alertness, languorous-late-afternoon-calm, gentle-chamomile-and-lullaby-soothing, heavy-lidded-somnolence-and-falling-asleep, clinical-hypnotic-sedation, deep-slow-wave-dormancy, hibernal-torpor-slumber, profound-comatose-unconsciousness.
+
+## degradation (r35af5f4d96942d47bd48573c240b8047)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 106.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: degrade, degraded, degrading, grade, degree, gradual, transcendent-exaltation-and-majesty, noble-dignity-and-eminence, courteous-humility-and-modesty, mild-embarrassment-and-chagrin, acute-public-humiliation-and-ignominy, moral-debasement-and-servility, wretchedness-and-material-squalor, abject-despair-and-desolation, total-annihilated-oblivion.
+
+## humiliation (rc9f758e43c070878aa9f7027c4b13242)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 107.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: humiliate, humiliated, humiliating, humble, humility, radiant-exaltation-and-triumph, noble-dignity-and-justified-pride, gracious-voluntary-humility, passing-blush-of-embarrassment, public-ignominy-and-degradation, moral-debasement-and-servility, wretchedness-and-squalor, abject-despair-and-desolation, total-annihilated-oblivion.
+
+## ignominy (r00688c06d019e5fdcdbb6cf1c060586e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 108.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: ignominiously, nominal, nominate, name, radiant-exaltation-and-glory, illustrious-eminence-and-nobility, unblemished-civic-dignity, mild-private-embarrassment, acute-public-humiliation-and-degradation, moral-debasement-and-servility, wretchedness-and-squalor, abject-despair-and-desolation, total-annihilated-oblivion.
+
+## wretchedness (r28e3e02c6acfaed3a14663681ec016e1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 109.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: wretched, wretchedly, wretch, wreak, wrack, transcendent-exaltation-and-felicity, noble-dignity-and-majesty, modest-everyday-contentment, passing-gloom-and-mulligrubs, degradation-and-humiliation, material-squalor-and-destitution, abject-despair-and-desolation, crushed-spirit-and-servility, total-annihilated-oblivion.
+
+## debasement (r5d341fcd25a0bdef42cc5f623b1d4cf7)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 110.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: debase, debasing, base, abasement, transcendent-exaltation-and-majesty, noble-elevation-and-purity, honourable-civic-dignity, minor-compromise-of-standards, public-degradation-and-ignominy, fawning-servility-and-debased-submission, wretchedness-and-squalor, abject-despair-and-desolation, total-annihilated-oblivion.
+
+## servility (rdd57b00bc501ac5aa3fffcc2a4c1f4fa)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 111.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: servile, servilely, servitude, servant, serve, sycophancy, sovereign-majesty-and-exaltation, noble-autonomy-and-justified-pride, unshakeable-civic-dignity, courteous-respectful-service, fawning-sycophancy-and-debasement, public-humiliation-and-ignominy, wretchedness-and-squalor, abject-despair-and-desolation, total-annihilated-oblivion.
+
+## despair (r42db88b1cc190ded5594ee82c2b60d7d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 112.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: despairing, despairingly, desperate, desperation, prosper, transcendent-exaltation-and-joy, radiant-hope-and-elevation, steady-stoic-forbearance, passing-melancholy-and-mulligrubs, degradation-and-wretchedness, bleak-emotional-desolation, abject-crushed-spirit, annihilated-existential-void, abyssal-stygian-oblivion.
+
+## squalor (rf8e47546087ce4d15af99de0cf664894)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 113.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: squalid, squalidly, squalidness, splendid-royal-majesty-and-exaltation, immaculate-snod-dignity-and-nobility, modest-clean-cottage-simplicity, dusty-neglected-attic-clutter, wretchedness-and-urban-tenement-deprivation, degradation-and-moral-debasement, abject-despair-and-desolation, ruined-wasteland-abandonment, total-annihilated-oblivion.
+- American spelling: characterizing → characterising.
+
+## exaltation (rf23409bc5ff9e1bcf03f436eee023b16)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 114.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: exalt, exalting, altitude, abyssal-despair-and-annihilated-void, abject-wretchedness-and-squalor, public-degradation-and-humiliation, quiet-self-respecting-dignity, noble-elevation-and-eminence, sovereign-majesty-and-exalted-poise, beethovenian-choral-ode-to-joy-rapture, skylark-dawn-ascent-into-golden-clouds, transcendent-beatific-apotheosis.
+
+## dignity (r930478f714712bb752d621e043f8bdbb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 115.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: dignify, dignitary, indignity, indignant, decorum, abject-debasement-and-servility, public-humiliation-and-ignominy, courteous-decency-and-decorum, quiet-everyday-self-respect, kantian-inviolable-intrinsic-human-worth, noble-gravitas-and-dignified-poise, sovereign-majesty-and-eminence, radiant-exaltation-and-honour, transcendent-moral-sovereignty.
+
+## majesty (r67030460cd3aa83a04b5f19e3b5ea369)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 116.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: majestic, majestically, major, magnitude, magnanimous, material-squalor-and-wretchedness, fawning-servility-and-debasement, modest-everyday-simplicity, quiet-self-respecting-dignity, noble-elevation-and-eminence, sovereign-statesmanlike-gravitas, sublime-alpine-and-oceanic-grandeur, transcendent-exaltation-and-glory, cosmic-celestial-sovereignty.
+- American spelling: capitalized → capitalised.
+
+## nobility (r1ca591d8ad4d133e8a7620838521b736)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 117.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: noble, nobly, nobleman, ennoble, ignoble, cognition, fawning-servility-and-debasement, petty-ignominy-and-degradation, honest-everyday-decency, quiet-self-respecting-dignity, magnanimous-courage-and-integrity, sovereign-majesty-and-eminence, chivalric-self-sacrificing-honour, transcendent-exaltation-and-glory, supreme-eudaemonic-virtue.
+- American spelling: recognize → recognise.
+
+## pride (r2a4104d27a7f2562206e55884b041f23)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 118.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: proud, proudly, prideful, prowess, public-humiliation-and-ignominy, fawning-servility-and-debasement, modest-quiet-humility, steady-everyday-self-respect, authentic-pride-in-masterful-craft, unshakeable-dignity-and-nobility, sovereign-majesty-and-eminence, transcendent-exaltation-and-triumph, hubristic-icarus-overreach.
+
+## elevation (rbfb99ce8f0dcd2d2cf76753923a0819a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 119.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: elevate, elevated, elevator, alleviate, levitate, abyssal-plain-and-degradation, sea-level-zero-datum, basaltic-ridge-foothill-climb, quiet-self-respecting-dignity, the-shorthand-peaks-and-eminence, moral-elevation-and-nobility, sovereign-majesty-and-exaltation, 100-kilometre-altitude-edge-of-space, transcendent-cosmic-apotheosis.
+- American spelling: systematized → systematised.
+
+## eminence (r36774bf02c446edefd4540beefa77c95)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 120.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: eminent, eminently, prominence, imminence, mountain, obscure-ignominy-and-disgrace, modest-anonymous-craftsmanship, quiet-self-respecting-dignity, noble-elevation-and-integrity, royal-society-newtonian-distinction, sovereign-majesty-and-renown, the-shorthand-peaks-granite-promontory, transcendent-exaltation-and-glory, immortal-pantheon-of-human-excellence.
+- American spelling: recognized → recognised, capitalized → capitalised.
+
+## exalted (r937b59bbbf7764310e8ce65e8caadf25)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 121.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: exaltedly, exaltedness, exalt, altitude, abject-and-annihilated-nadir, debased-and-ignominious-disgrace, chastened-and-humbled-modesty, calmly-dignified-self-respect, lofty-epic-literary-sublimity, illustrious-eminent-statesmanship, sovereign-majestic-honour, skylark-dawn-rapture, transcendent-cosmic-apotheosis.
+
+## dignified (ra0969ac2a6ced305fab8640b392918d9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 122.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: dignifiedly, dignify, dignitary, undignified, abject-debased-servility, ignominious-public-disgrace, chastened-and-humbled-modesty, everyday-decent-courtesy, grace-under-pressure-stoic-poise, noble-statesmanlike-gravitas, sovereign-majesty-and-eminence, exalted-epic-renown, transcendent-moral-perfection.
+
+## humbled (rda6c58798718dc6b6c423ac6ed506f89)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 123.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: humble, humbly, humility, human, humus, transcendent-exalted-apotheosis, sovereign-majestic-honour, composed-dignified-self-respect, grateful-awe-struck-modesty, chastened-defeat-and-contrition, debased-and-ignominious-disgrace, desolate-grief-and-abandonment, annihilated-and-abject-ruin, abyssal-stygian-oblivion.
+
+## debased (rafbfa5bdb94e0895e9e52d76faeb5a11)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 124.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: debase, debasing, base, abased, transcendent-exalted-apotheosis, composed-dignified-self-respect, chastened-and-humbled-modesty, slightly-compromised-standards, ignominious-public-disgrace, desolate-abandonment-and-grief, abject-crushed-servility, annihilated-existential-ruin, abyssal-stygian-oblivion.
+
+## ignominious (rac8f1fa301a0ecbe3b6ec2025e5becb1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 125.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: ignominiously, nominal, nominate, name, glorious-exalted-triumph, illustrious-dignified-renown, chastened-humbled-retreat, debased-compromised-honour, public-shame-and-ignominy, desolate-abandonment-and-grief, abject-crushed-servility, annihilated-existential-ruin, abyssal-stygian-oblivion.
+
+## desolate (re5fda1371de5d7af8d8c67b24a9db30a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 126.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: desolately, desolateness, solitary, sole, lush-populous-thriving-sanctuary, exalted-and-dignified-fellowship, quiet-solitary-contemplation, autumnal-windswept-heather-moor, forsaken-grief-and-desolation, debased-and-ignominious-ruin, abject-crushed-spirit, annihilated-scorched-earth-void, abyssal-stygian-nothingness.
+
+## annihilated (raf706d09b332d1bed6aa26a09b1fd923)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 127.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: annihilate, annihilation, annihilating, nihilism, nil, radiant-exalted-creation-and-glory, noble-dignified-flourishing, chastened-and-humbled-setback, debased-and-ignominious-defeat, desolate-abandoned-ruin, abject-crushed-hopelessness, quantum-matter-antimatter-gamma-flash, scorched-earth-carthaginian-dust, absolute-nihil-zero-oblivion.
+
+## abject (ra2941ab7e50a86edec0fda6145199fac)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 128.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: transcendent-exalted-apotheosis, sovereign-majesty-and-dignity, chastened-and-humbled-modesty, debased-and-ignominious-disgrace, desolate-grief-and-wretchedness, abject-poverty-and-crushed-servility, annihilated-existential-ruin, latin-iacere-cast-down-root-bridge, abyssal-stygian-oblivion.
+- American spelling: theorized → theorised.
+
+## abjectly (re9c4c0bef223855b51bb7a63191868a6)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 129.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: majestically-and-exaltedly, dignifiedly-and-proudly, modestly-and-humbly, hesitantly-and-embarrassedly, debasedly-and-ignominiously, grovelingly-in-total-servility, hopelessly-in-abject-failure, utterly-crushed-and-annihilated, abyssal-silent-oblivion.
+- American spelling: apologizing → apologising.
+
+## abjectness (rc04b081fe1df42458e381f852871408a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 130.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: transcendent-exaltation-and-majesty, noble-dignity-and-eminence, humbled-grounded-modesty, public-degradation-and-ignominy, debasement-and-servility, wretchedness-squalor-and-despair, abject-and-abjectly-triad, annihilated-existential-void, abyssal-stygian-oblivion.
+
+## eject (r1775b654bec0902388838ecd7411d1c9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 131.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: ejection, ejector, ejecta, trajectory, deep-internal-ingestion-and-absorption, inject-inward-introduction, static-contained-retention, gentle-release-and-detaching, pilot-ejection-seat-rocket-canopy, volcanic-tephra-and-magma-eruption, coronal-mass-ejection-solar-plasma, supernova-stellar-envelope-blast, cosmic-big-bang-expansion.
+
+## inject (r690edfea9e33002b85f85519275aaa20)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 132.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: injection, injector, injectable, explosive-volcanic-and-orbital-ejection, surface-topical-application, gentle-subcutaneous-infusion, targeted-parenteral-vaccination, precision-direct-cylinder-fuel-injection, catalytic-capital-and-idea-infusion, software-dependency-injection-architecture, geothermal-reservoir-fluid-re-injection, vital-promethean-spark-of-animation.
+- American spelling: instill → instil, immunization → immunisation.
+
+## project (r21d77249b26e616d93886a2677a11ef8)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 133.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: projection, projector, projectile, retrospective-historical-reflection, present-moment-observation, initial-sketchbook-hypothesis, collaborative-blueprint-and-charter, optical-light-beam-and-cartographic-map, statistical-future-trend-extrapolation, ballistic-orbital-trajectory-launch, apollo-and-artemis-grand-endeavours, visionary-centennial-civilisational-legacy.
+- American spelling: popularized → popularised.
+
+## reject (r6cab7de685ce602b6b20e3e320f16a49)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 134.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: rejection, rejected, rejecting, wholehearted-welcome-and-embrace, formal-ratification-and-acceptance, conditional-provisional-consideration, polite-hesitation-and-deferral, null-hypothesis-scientific-falsification, alloimmune-graft-rejection-response, total-repudiation-and-veto, complete-separative-expulsion, abject-banishment-into-exile.
+
+## subject (r2c7c858a011bdfeedba5f66ed04f041a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 135.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: subjective, subjectivity, subjection, external-objective-world-object, sovereign-monarch-and-lawgiver, immune-exempt-and-unconditional, general-background-context, grammatical-agent-and-sentential-core, kantian-conscious-perceiving-ego, clinical-research-volunteer-participant, material-subjected-to-stress-testing, complete-latin-iacere-six-prefix-constellation.
+
+## desolation (raf9b51235b5118b7da12d21f50fcdcaa)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 136.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: desolately, solitary, sole, warm-communal-fellowship-and-consolation, lush-thriving-verdant-valley, quiet-chosen-solitude, separative-and-detaching-distance, isolating-exile-and-bereavement, barren-salt-flat-abandonment, abject-despair-and-wretchedness, annihilated-scorched-wasteland, abyssal-cosmic-emptiness.
+
+## separative (r387c5335e645b9ae510ad5e0539e0dda)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 137.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: separate, separation, separately, separator, seamless-monolithic-unity, tightly-coupled-conjunctive-bond, subtle-analytical-differentiation, prism-spectral-light-refraction, disjunctive-either-or-logical-split, detaching-and-uncoupling-release, unyoking-and-isolating-autonomy, complete-centrifugal-dispersion, abyssal-atomised-solitude.
+
+## disjunctive (r29aca346ae3074fdda7dbb563413ef6e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 138.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: disjunction, disjunctively, disjoin, conjunctive, junction, tight-conjunctive-logical-and-gate, yoked-pair-in-harmonic-union, subtle-comparative-contrast, separative-grammatical-departure, inclusive-and-exclusive-or-logic-fork, detaching-and-uncoupling-release, unyoking-twin-oxen-at-dusk, isolating-quarantine-boundary, abyssal-atomised-isolation.
+- American spelling: formalized → formalised.
+
+## detaching (r093b37e6cb62a16fa3a69cbd448583c2)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 139.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: detach, detached, detachment, attach, tack, tightly-riveted-and-attached-bond, magnetic-and-adhesive-cohesion, gentle-loosening-of-a-brass-clasp, separative-and-disjunctive-division, uncoupling-railway-carriages-and-systems, unyoking-and-isolating-autonomy, pyrotechnic-orbital-rocket-stage-separation, mindful-cognitive-non-attachment, complete-centrifugal-freedom.
+
+## uncoupling (r22b1f79914b3cc7e9f9567701c3f33ea)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 140.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: uncouple, uncoupled, couple, coupling, copula, decoupling, welded-monolithic-fusion, tightly-coupled-railway-consist, slackening-mechanical-tension, separative-and-detaching-release, unyoking-paired-oxen-and-burdens, modular-microservice-autonomy, isolating-independent-variables, exceptional-standalone-singularity, complete-centrifugal-liberation.
+- American spelling: modularizing → modularising.
+
+## isolating (rf7b61d61d2ddd4b228cf3d113efbb863)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 141.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: isolate, isolated, isolation, insular, insulate, insulin, peninsula, dense-interconnected-ecosystem-web, communal-fellowship-and-mingling, selective-analytical-filtering, separative-and-uncoupling-boundary, controlling-single-experimental-variable, high-voltage-dielectric-insulation, quarantine-containment-sanctuary, desolation-of-involuntary-exile, solitary-lighthouse-island-singularity.
+- American spelling: revolutionized → revolutionised.
+
+## unyoking (r4e0baf1b48ebc7c6d8d1ea3249e0cd17)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 142.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: unyoke, unyoked, yoke, yoking, junction, yoga, heavy-iron-yoked-plough-toil, tethered-oxen-in-midday-furrow, slackening-harness-straps, uncoupling-and-detaching-links, twilight-pastoral-rest-and-relief, emancipated-self-determined-autonomy, isolating-sovereign-independence, exceptional-standalone-excellence, transcendent-unbound-liberty.
+- American spelling: gray → grey.
+
+## exceptional (rb834f16fb555d003ea67ca630d44d1c2)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 5.md`, entry 143.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: exceptionally, exception, except, exceptionalism, capable, capture, uniform-mundane-average-baseline, conventional-everyday-standard, notable-above-average-competence, separative-and-isolating-outlier, peerless-virtuoso-mastery, illustrious-eminence-and-nobility, sovereign-majesty-and-exaltation, transcendent-once-in-a-century-genius, immortal-cosmic-singularity.
 

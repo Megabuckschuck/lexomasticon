@@ -1,0 +1,29 @@
+{
+  "id": "r387c5335e645b9ae510ad5e0539e0dda",
+  "slug": "separative",
+  "title": "separative",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 136,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "separate, separation, separately, separator, seamless-monolithic-unity, tightly-coupled-conjunctive-bond, subtle-analytical-differentiation, prism-spectral-light-refraction, disjunctive-either-or-logical-split, detaching-and-uncoupling-release, unyoking-and-isolating-autonomy, complete-centrifugal-dispersion, abyssal-atomised-solitude"
+    }
+  ]
+}

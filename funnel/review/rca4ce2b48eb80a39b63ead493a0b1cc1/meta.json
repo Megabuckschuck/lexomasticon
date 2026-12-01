@@ -1,0 +1,34 @@
+{
+  "id": "rca4ce2b48eb80a39b63ead493a0b1cc1",
+  "slug": "karman-vortex-street",
+  "title": "karman-vortex-street",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 61,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "von-karman, vortex, karman-line, strouhal-number, reynolds-number, creeping-stokes-viscous-laminar-flow, steady-streamlined-airfoil-boundary-layer, single-symmetric-twin-eddy-wake, shedding-cylindrical-bridge-cable-vortex, orbital-island-cloud-spiral-braid, kelvin-helmholtz-billow-cloud-waves, transitional-boundary-layer-turbulence, fully-developed-kolmogorov-turbulent-cascade, chaotic-supernova-shockwave-plasma"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "mesmerizing → mesmerising, characterized → characterised"
+    }
+  ]
+}

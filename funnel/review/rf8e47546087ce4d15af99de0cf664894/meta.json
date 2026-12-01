@@ -1,0 +1,34 @@
+{
+  "id": "rf8e47546087ce4d15af99de0cf664894",
+  "slug": "squalor",
+  "title": "squalor",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 112,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "squalid, squalidly, squalidness, splendid-royal-majesty-and-exaltation, immaculate-snod-dignity-and-nobility, modest-clean-cottage-simplicity, dusty-neglected-attic-clutter, wretchedness-and-urban-tenement-deprivation, degradation-and-moral-debasement, abject-despair-and-desolation, ruined-wasteland-abandonment, total-annihilated-oblivion"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterizing → characterising"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r3118d039e4a7980f6b0949a25c8f138f",
+  "slug": "falling-asleep",
+  "title": "falling asleep",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 86,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fall-asleep, asleep, sleep, hyper-activity-and-sympathetic-excitation, heightened-vigilance-and-arousal, calm-evening-awareness-and-languor, heavy-lidded-somnolence-and-soporific-drowsiness, sleep-onset-n1-hypnagogic-threshold, deep-slow-wave-restorative-dormancy, hibernal-torpor-and-winter-slumber, profound-unresponsive-comatose-state, timeless-dreamless-oblivion"
+    }
+  ]
+}

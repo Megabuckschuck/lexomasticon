@@ -1,0 +1,34 @@
+{
+  "id": "r05455f1cee9466a745a6bc5f4139f29a",
+  "slug": "micawberism",
+  "title": "micawberism",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 3,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "micawber, micawberish, micawberesque, optimism, improvidence, hope, dickensian, abyssal-stygian-despair, grim-fatalistic-catastrophising, cautious-nipshick-penny-pinching, sober-balanced-actuarial-prudence, wilkins-micawber-lemon-punch-toast, sunny-panglossian-best-of-all-worlds, reckless-gambler-all-in-wager, delusional-castle-in-the-air-fantasy, mythic-icarus-sunward-leap"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "modeled → modelled"
+    }
+  ]
+}

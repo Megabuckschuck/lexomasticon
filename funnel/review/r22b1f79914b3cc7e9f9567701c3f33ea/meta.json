@@ -1,0 +1,34 @@
+{
+  "id": "r22b1f79914b3cc7e9f9567701c3f33ea",
+  "slug": "uncoupling",
+  "title": "uncoupling",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 139,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "uncouple, uncoupled, couple, coupling, copula, decoupling, welded-monolithic-fusion, tightly-coupled-railway-consist, slackening-mechanical-tension, separative-and-detaching-release, unyoking-paired-oxen-and-burdens, modular-microservice-autonomy, isolating-independent-variables, exceptional-standalone-singularity, complete-centrifugal-liberation"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "modularizing → modularising"
+    }
+  ]
+}

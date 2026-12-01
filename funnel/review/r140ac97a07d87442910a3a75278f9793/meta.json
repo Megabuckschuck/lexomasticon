@@ -1,0 +1,29 @@
+{
+  "id": "r140ac97a07d87442910a3a75278f9793",
+  "slug": "reims",
+  "title": "Reims",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "notre-dame-de-reims, champagne, crayeres, champs-elysees, joan-of-arc, france, coronation, neolithic-chalk-plain-encampment, gallo-roman-durocortorum-forum, clovis-496-baptismal-font-of-france, high-gothic-smiling-angel-cathedral-facade, joan-of-arc-1429-royal-coronation-procession, subterranean-roman-chalk-crayeres-cellars, domaine-pommery-elizabethan-revival-estate, may-1945-allied-victory-armistice-room, immortal-heritage-of-french-civilisation"
+    }
+  ]
+}

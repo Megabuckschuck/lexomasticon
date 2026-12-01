@@ -1,0 +1,29 @@
+{
+  "id": "rd9b46973b364e5481b9a6c938ed9780e",
+  "slug": "titman",
+  "title": "titman",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "titmen, titmouse, titbit, runt, undersized, piglet, new-england, dilling, diminutive, microscopic-tardigrade-water-bear, newly-hatched-wren-fledgling, hearth-warmed-new-england-titman-piglet, sturdy-plucky-terrier-pup, full-grown-prize-county-fair-hog, towering-clydesdale-draught-horse, colossal-blue-whale-leviathan, mythic-primordial-behemoth"
+    }
+  ]
+}

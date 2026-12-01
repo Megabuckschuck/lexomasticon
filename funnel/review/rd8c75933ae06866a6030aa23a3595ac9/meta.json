@@ -1,0 +1,29 @@
+{
+  "id": "rd8c75933ae06866a6030aa23a3595ac9",
+  "slug": "ease",
+  "title": "ease",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 74,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "easy, easily, easement, disease, unease, appease, agonising-somatic-torment, acute-visceral-distress-and-tormina, everyday-stomach-ache-and-bellyache, gentle-soothing-relief-and-comfort, parasympathetic-quiescence-and-rest, dynamic-physiological-homeostasis, effortless-flow-state-mastery, luminous-eudaemonic-felicity, transcendent-nirvanic-peace"
+    }
+  ]
+}

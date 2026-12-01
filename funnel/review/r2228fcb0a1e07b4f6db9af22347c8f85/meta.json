@@ -1,0 +1,29 @@
+{
+  "id": "r2228fcb0a1e07b4f6db9af22347c8f85",
+  "slug": "hyper-activity",
+  "title": "hyper-activity",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 94,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hyperactive, hyperactively, activity, active, hypoactivity, deep-comatose-immobility, hibernal-torpor-and-dormancy, calm-parasympathetic-quiescence, focused-waking-awareness-and-vigilance, heightened-arousal-and-excitation, sympathetic-fight-or-flight-adrenaline-surge, frenetic-locomotor-restlessness, manic-network-hyperexcitability, unbridled-chaotic-turbulence"
+    }
+  ]
+}

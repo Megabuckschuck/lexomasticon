@@ -1,0 +1,34 @@
+{
+  "id": "r79270fb3d444b5019a24987e1853a6e0",
+  "slug": "twinge",
+  "title": "twinge",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "twinges, twinging, twinged, tweak, twitch, pang, numbness-sensory-anesthesia, homeostasis-and-serene-bodily-ease, subtle-epigastric-qualm, everyday-stomach-ache-and-bellyache, rhythmic-colic-and-gripe, acute-muscular-spasm, griping-intestinal-tormina, unrelenting-somatic-torment, abyssal-agony"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "localized → localised, anesthesia → anaesthesia"
+    }
+  ]
+}

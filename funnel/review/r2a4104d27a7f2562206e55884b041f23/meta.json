@@ -1,0 +1,29 @@
+{
+  "id": "r2a4104d27a7f2562206e55884b041f23",
+  "slug": "pride",
+  "title": "pride",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 117,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "proud, proudly, prideful, prowess, public-humiliation-and-ignominy, fawning-servility-and-debasement, modest-quiet-humility, steady-everyday-self-respect, authentic-pride-in-masterful-craft, unshakeable-dignity-and-nobility, sovereign-majesty-and-eminence, transcendent-exaltation-and-triumph, hubristic-icarus-overreach"
+    }
+  ]
+}

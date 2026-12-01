@@ -2,103 +2,103 @@
 
 Words your entries mention that have no entry yet. Write them in Copilot with funnel/COPILOT-PROMPT.md and upload them to funnel/inbox.
 
-- basaltic-ridge
-- the-shorthand-peaks
-- edge of space
-- boundary of space
-- 100-kilometre altitude
-- space-atmosphere boundary
-- aerospace threshold
-- sea level
-- ground zero
-- terrestrial surface
-- lithosphere
-- abyssal plain
-- troposphere
-- stratosphere
-- low-earth-orbit
-- exosphere
-- cislunar-space
-- deep-space
-- karman-vortex-street
-- aerospace
-- astronautics
-- mesopause
-- thermosphere
-- outer-space
-- suborbital
-- armstrong-limit
-- stomach-ache
-- bellyache
-- abdominal pain
-- visceral distress
-- colic
-- ease
-- comfort
-- quiescence
-- relief
-- homeostasis
-- twinge
-- qualm
-- gripe
-- spasm
-- tormina
-- torment
-- numbness
-- falling asleep
-- somnolence
-- dormancy
-- sleep-onset
-- awakening
-- vigilance
-- arousal
-- excitation
-- hyper-activity
-- vigilant
-- aroused
-- aware
-- somnolent
-- torpid
-- comatose
-- torpor
-- latent
-- hibernal
-- soporific
-- degradation
-- humiliation
-- ignominy
-- wretchedness
-- debasement
-- servility
-- despair
-- squalor
-- exaltation
-- dignity
-- majesty
-- nobility
-- pride
-- elevation
-- eminence
-- exalted
-- dignified
-- humbled
-- debased
-- ignominious
-- desolate
-- annihilated
-- abject
-- abjectly
-- abjectness
-- eject
-- inject
-- project
-- reject
-- subject
-- desolation
-- separative
-- disjunctive
-- detaching
-- uncoupling
-- isolating
-- unyoking
-- exceptional
+- adjunctive
+- conjunctive
+- connective
+- unifying
+- copulative
+- linking
+- integrative
+- fused
+- severed
+- isolated
+- irreconcilable
+- abjunction
+- subjunctive
+- yoke
+- unlinking
+- divisive
+- renounce
+- relinquish
+- forswear
+- surrender
+- cede
+- repudiate
+- abdicate
+- claim
+- assert
+- retain
+- indulge
+- grasp
+- usurp
+- arrogate
+- moderate
+- mortify
+- annihilate
+- abnegation
+- abnegator
+- negate
+- negation
+- negative
+- renegade
+- asceticism
+- termination
+- destruction
+- abrogation
+- cancellation
+- erasure
+- dissolution
+- nullification
+- instantiation
+- establishment
+- preservation
+- retention
+- foundation
+- continuation
+- modification
+- suspension
+- obliteration
+- annihilation
+- purge
+- mistreatment
+- maltreatment
+- misuse
+- cruelty
+- invective
+- violation
+- stewardship
+- care
+- protection
+- reverence
+- proper use
+- nurture
+- respect
+- safeguarding
+- neglect
+- tyranny
+- atrocity
+- abusive
+- abusively
+- abusiveness
+- abuser
+- use
+- usage
+- utility
+- perversion
+- violate
+- mite specialist
+- tick specialist
+- arachnologist
+- acaridologist
+- layperson
+- generalist
+- megafauna zoologist
+- naturalist
+- biologist
+- zoologist
+- oribatologist
+- ixodologist
+- microtaxonomist
+- acarology
+- acarological
+- acari

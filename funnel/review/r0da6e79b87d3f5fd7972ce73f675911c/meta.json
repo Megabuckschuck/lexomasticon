@@ -1,0 +1,29 @@
+{
+  "id": "r0da6e79b87d3f5fd7972ce73f675911c",
+  "slug": "swankey",
+  "title": "swankey",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 16,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "swankeys, swank, swanky, switchel, beverage, molasses, ginger, pennsylvania-dutch, crystal-clear-mountain-spring-water, tangy-new-england-apple-cider-switchel, pennsylvania-stoneware-hayfield-pitcher, foaming-scottish-harvest-bummock-ale, spiced-autumn-mulled-wassail-bowl, artisanal-botanical-ginger-beer, vintage-oak-aged-mead-nectar, mythic-olympian-ambrosia-draught"
+    }
+  ]
+}

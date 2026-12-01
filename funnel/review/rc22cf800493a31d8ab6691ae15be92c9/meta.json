@@ -1,0 +1,34 @@
+{
+  "id": "rc22cf800493a31d8ab6691ae15be92c9",
+  "slug": "homeostasis",
+  "title": "homeostasis",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "homeostatic, homeostatically, allostasis, stasis, acute-visceral-distress-and-tormina, autonomic-stress-and-sympathetic-alarm, gradual-analgesic-relief-and-recovery, resting-parasympathetic-quiescence, walter-cannon-negative-feedback-wisdom, thermoneutral-bodily-ease-and-comfort, allostatic-adaptive-resilience, gaian-planetary-biospheric-balance, universal-harmonic-equilibrium"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "formalized → formalised, minimize → minimise"
+    }
+  ]
+}

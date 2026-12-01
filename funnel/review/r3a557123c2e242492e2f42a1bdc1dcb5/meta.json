@@ -1,0 +1,29 @@
+{
+  "id": "r3a557123c2e242492e2f42a1bdc1dcb5",
+  "slug": "soporific",
+  "title": "soporific",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 104,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "soporifically, sopor, hyper-active-adrenaline-and-caffeine-jolt, vigilant-and-aroused-daytime-alertness, languorous-late-afternoon-calm, gentle-chamomile-and-lullaby-soothing, heavy-lidded-somnolence-and-falling-asleep, clinical-hypnotic-sedation, deep-slow-wave-dormancy, hibernal-torpor-slumber, profound-comatose-unconsciousness"
+    }
+  ]
+}

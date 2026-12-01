@@ -1,0 +1,29 @@
+{
+  "id": "r2592fb12d88c29f3c35d45e0ab4af76d",
+  "slug": "somnolent",
+  "title": "somnolent",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 98,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "somnolently, somnambulist, hyper-active-sympathetic-overdrive, vigilant-and-aroused-alertness, calmly-aware-waking-mind, languorous-late-afternoon-ease, falling-asleep-and-sleep-onset, torpid-hibernal-sluggishness, deep-dormant-slumber, comatose-profound-unresponsiveness, abyssal-dreamless-oblivion"
+    }
+  ]
+}

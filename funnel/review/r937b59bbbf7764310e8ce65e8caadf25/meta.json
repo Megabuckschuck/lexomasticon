@@ -1,0 +1,29 @@
+{
+  "id": "r937b59bbbf7764310e8ce65e8caadf25",
+  "slug": "exalted",
+  "title": "exalted",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 120,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exaltedly, exaltedness, exalt, altitude, abject-and-annihilated-nadir, debased-and-ignominious-disgrace, chastened-and-humbled-modesty, calmly-dignified-self-respect, lofty-epic-literary-sublimity, illustrious-eminent-statesmanship, sovereign-majestic-honour, skylark-dawn-rapture, transcendent-cosmic-apotheosis"
+    }
+  ]
+}

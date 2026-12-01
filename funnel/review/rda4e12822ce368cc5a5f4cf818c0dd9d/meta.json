@@ -1,0 +1,29 @@
+{
+  "id": "rda4e12822ce368cc5a5f4cf818c0dd9d",
+  "slug": "outer-space",
+  "title": "outer-space",
+  "source": "funnel/inbox/Funnel-Inbox 5.md",
+  "piece": 66,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "outer-space-treaty, abyssal-plain-and-lithosphere, sea-level-and-terrestrial-surface, troposphere-and-stratosphere-air, edge-of-space-100-kilometre-threshold, low-earth-orbit-and-geostationary-ring, cislunar-space-earth-moon-corridor, deep-space-interplanetary-and-interstellar, local-group-and-virgo-supercluster, boundless-observable-cosmos"
+    }
+  ]
+}
