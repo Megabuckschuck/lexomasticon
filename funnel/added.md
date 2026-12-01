@@ -1,3 +1,3 @@
 # Added through the funnel
 
-Words moved into the library by a tick: 292
+Words moved into the library by a tick: 298

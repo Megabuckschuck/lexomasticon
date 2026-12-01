@@ -1,59 +1,5 @@
 # Funnel review: full problem list
 
-## clinquant (ra7aaa0a3057e8bd51015019d6a651580)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 14.
-- Text after the versioning section was removed: "```"
-- Already in the library as "clinquant": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: clinquants, clink, clinker, tinsel, glittering, meretricious, gilded, flashy, pinchbeck, dull-lead, matte-pewter, burnished-brass, gilded-vermeil, sterling-silver, hallmarked-bullion, pure-24-karat-gold.
-
-## akrasia (r81283744781287f68316dc0726758281)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 15.
-- Text after the versioning section was removed: "```"
-- Already in the library as "akrasia": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: akratic, enkrateia, autocracy, democracy, aristocracy, weakness-of-will, procrastination, impulsivity, self-control, continence, dissonance, catatonic-paralysis, compulsive-addiction, habitual-backsliding, hesitant-resolve, stoic-self-command, unshakable-sovereignty.
-
-## Levent Alpöge (reef18014e707d5c295fdcda969e7c271)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 16.
-- Text after the versioning section was removed: "```"
-- Already in the library as "Levent Alpöge": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: number-theory, elliptic-curve, prime-number, millennium-prize, arithmetic-statistics, shors-algorithm, conjecture, prime-factorisation, automorphic-form, bhargava, elementary-arithmetic, sieve-of-eratosthenes, analytic-prime-theorem, elliptic-curve-modularity, millennium-prize-proof, langlands-unification.
-
-## flingee (rb68a4755f61b220ff72706aba280abfe)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 17.
-- Text after the versioning section was removed: "```"
-- Already in the library as "flingee": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: flingees, fling, flinger, flinging, casual-dater, tryst, paramour, gallivant, fleeting-glance, one-night-tryst, seasonal-romance, serial-monogamist, long-term-partner, betrothed-spouse, eternal-covenant.
-
-## gosh-bustified (ra1f649060c619e50803a6e336ddec279)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 18.
-- Text after the versioning section was removed: "```"
-- Already in the library as "gosh-bustified": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: bustified, gosh, bust, discombobulate, absquatulate, flabbergasted, gobsmacked, dumbfounded, astounded, bamboozled, imperturbable-stoicism, mild-surprise, raised-eyebrow, thunderstruck, petrified-in-awe, catatonic-astonishment.
-
-## munkar (rd9f03775f580e51f7e759e144f685671)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 19.
-- Text after the versioning section was removed: "```"
-- Already in the library as "munkar": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: munkarat, nakir, inkar, maruf, haram, halal, ethics, reprehensible, eschatology, supreme-virtue, maruf-good, mubah-permissible, fahisha-indecency, zulm-oppression, fasad-corruption, abyssal-evil.
-
 ## nikah (r273795b8e254010f60c667e449c9f34d)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 1.md`, entry 20.
