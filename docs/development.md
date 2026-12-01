@@ -190,7 +190,7 @@ AI account.
 |---|---|---|
 | Upload | `.md` files (one word or many) go into `funnel/inbox/`, from Safari (Add file › Upload files) or Working Copy | |
 | Process | Bulk files are split into one entry each, then each entry loses anything after its versioning block (`trimAfterVersioning`, also used by Add words). Each entry gets `funnel/review/<id>/` with `entry.md` (what joins the library), `source.md` (as uploaded) and `meta.json` (problems). `<id>` is `r` + 32 random hex. Inbox files are removed only after their review copies are written | `FunnelRunner`, `checkBatch` |
-| Review list | One "Funnel review" issue (split by size under 60,000 bytes): `- [ ] r<id> · <title>`; blocked words have no box and say "needs fixing". Full problems: `funnel/review/SUMMARY.md` | `review_list.dart` |
+| Review list | One "Funnel review" issue (split by size under 60,000 bytes): a count line (library words, waiting, added through the funnel from `funnel/added.md`), then the words under three headings: "Already in the library", "Waiting twice", "New words". Each word is `- [ ] r<id> · <title>`; blocked words have no box and say "needs fixing". Full problems: `funnel/review/SUMMARY.md` | `review_list.dart` |
 | Approve | The owner ticks a box. Ticks count only when the owner alone has edited the issue since the bot last wrote it (GraphQL `userContentEdits`), from the owner's own event or a later run; otherwise they are dropped and the owner re-ticks; only exact canonical lines with one known id count; the move re-checks every blocking rule, never overwrites a root file and keeps `entry.md` byte for byte | `FunnelRunner._approve` |
 | Double saves | Of one word twice in one file only the later copy is kept (two files in one run both stay: file names don't say which was saved last); an exact copy of a waiting or library word is dropped, unless text was cut after its versioning; a changed copy of a waiting word from a later run replaces it (old folder and line go). Reported as `dropped` | `FunnelRunner._newest` |
 | Discard | A library duplicate's line has a second line `- [ ] discard r<id> · <title>`; ticking it (same owner rule as approve) deletes that upload's folder, library untouched. Read before approvals, so ticked both ways = discarded. Only for words whose recorded problems show the duplicate, blocked ones too | `discardedIds`, `FunnelRunner.run` |
@@ -225,7 +225,7 @@ and only the `git push`/`fetch` get the token, never the funnel itself. From a c
 
 ```bash
 dart run tool/funnel.dart run --dry-run   # what the next run would do
-dart run tool/funnel.dart scan            # funnel/library-scan.md (US spellings, capitals)
+dart run tool/funnel.dart scan            # writes funnel/library-scan.md (US spellings, capitals); removed 1 Dec once clean, run again if needed
 dart run tool/funnel.dart prompt          # funnel/COPILOT-PROMPT.md from funnel/prompt-example.md
 ```
 

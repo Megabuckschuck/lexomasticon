@@ -156,6 +156,63 @@ void main() {
       expect(tickedIds(bodies.single), <String>{_id(2)});
     });
 
+    test('library duplicates first, then words waiting twice, then the '
+        'rest, each under its heading (client 1 Dec)', () {
+      ReviewMeta withProblem(int n, String t, FunnelProblem p) => ReviewMeta(
+        id: _id(n),
+        slug: t,
+        title: t,
+        source: 'funnel/inbox/x.md',
+        piece: n,
+        problems: <FunnelProblem>[p],
+      );
+      final List<ReviewMeta> items = <ReviewMeta>[
+        _meta(_id(1), 'alpha'),
+        withProblem(
+          2,
+          'love',
+          const FunnelProblem(ProblemCode.duplicateOfLibrary, 'love'),
+        ),
+        withProblem(
+          3,
+          'zeta',
+          FunnelProblem(ProblemCode.alreadyOnReview, _id(4)),
+        ),
+        _meta(_id(5), 'beta'),
+      ];
+      final String body = packIssueBodies(
+        items,
+        const <String>{},
+        stats:
+            'Library: 531 words · waiting: 4 · added through the funnel: 280',
+      ).single;
+      final List<String> order = <String>[
+        'Library: 531 words · waiting: 4 · added through the funnel: 280',
+        '### Already in the library (1)',
+        '· love',
+        '### Waiting twice (1)',
+        '· zeta',
+        '### New words (2)',
+        '· alpha',
+        '· beta',
+      ];
+      int at = -1;
+      for (final String o in order) {
+        final int i = body.indexOf(o);
+        expect(i, greaterThan(at), reason: o);
+        at = i;
+      }
+    });
+
+    test('only the headings that have words are drawn', () {
+      final String body = packIssueBodies(<ReviewMeta>[
+        _meta(_id(1), 'alpha'),
+      ], const <String>{}).single;
+      expect(body, isNot(contains('Already in the library (')));
+      expect(body, isNot(contains('Waiting twice')));
+      expect(body, contains('### New words (1)'));
+    });
+
     test('no items, no bodies', () {
       expect(packIssueBodies(const <ReviewMeta>[], const <String>{}), isEmpty);
     });

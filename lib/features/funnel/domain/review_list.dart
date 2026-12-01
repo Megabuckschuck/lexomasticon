@@ -146,34 +146,93 @@ const String kIssueHeader =
 
 /// The review list as issue bodies, each under [kIssueBodyCap] UTF-8 bytes,
 /// keeping the ticks in [ticked].
-List<String> packIssueBodies(List<ReviewMeta> items, Set<String> ticked) {
+List<String> packIssueBodies(
+  List<ReviewMeta> items,
+  Set<String> ticked, {
+  String stats = '',
+}) {
+  // Duplicates first, under their own headings, so they stand out (client
+  // 1 Dec); the order inside each group is kept.
+  int group(ReviewMeta m) => isLibraryDuplicate(m)
+      ? 0
+      : m.problems.any((p) => p.code == ProblemCode.alreadyOnReview)
+      ? 1
+      : 2;
+  final List<List<ReviewMeta>> groups = <List<ReviewMeta>>[
+    <ReviewMeta>[],
+    <ReviewMeta>[],
+    <ReviewMeta>[],
+  ];
+  for (final ReviewMeta m in items) {
+    groups[group(m)].add(m);
+  }
+  final List<String> headings = <String>[
+    '### Already in the library (${groups[0].length}): tick to replace, or '
+        'tick discard to throw the upload away',
+    '### Waiting twice (${groups[1].length}): tick the copy to keep',
+    '### New words (${groups[2].length})',
+  ];
+
   final List<String> bodies = <String>[];
   StringBuffer body = StringBuffer();
   int bytes = 0;
   void start() {
-    body = StringBuffer('$kIssueHeader\n\n');
+    body = StringBuffer(
+      stats.isEmpty ? '$kIssueHeader\n\n' : '$kIssueHeader\n\n$stats\n\n',
+    );
     bytes = utf8.encode('$body').length;
+  }
+
+  void put(String text) {
+    body.write(text);
+    bytes += utf8.encode(text).length;
   }
 
   start();
   bool empty = true;
-  for (final ReviewMeta m in items) {
-    final String line = '${issueLine(m, ticked: ticked.contains(m.id))}\n';
-    final int size = utf8.encode(line).length;
-    if (!empty && bytes + size >= kIssueBodyCap) {
-      bodies.add('$body');
-      start();
-      empty = true;
+  for (int g = 0; g < groups.length; g++) {
+    if (groups[g].isEmpty) {
+      continue;
     }
-    body.write(line);
-    bytes += size;
-    empty = false;
+    final String heading = '${headings[g]}\n';
+    put(heading);
+    for (final ReviewMeta m in groups[g]) {
+      final String line = '${issueLine(m, ticked: ticked.contains(m.id))}\n';
+      final int size = utf8.encode(line).length;
+      if (!empty && bytes + size >= kIssueBodyCap) {
+        bodies.add('$body');
+        start();
+        put(heading);
+      }
+      put(line);
+      empty = false;
+    }
   }
   if (!empty) {
     bodies.add('$body');
   }
   return bodies;
 }
+
+/// The count line at the top of the review list.
+String issueStats({
+  required int library,
+  required int waiting,
+  required int added,
+}) =>
+    'Library: $library words · waiting: $waiting · added through the '
+    'funnel: $added';
+
+final RegExp _addedCount = RegExp(r'tick:\s*(\d+)');
+
+/// How many words ticks have moved into the library, from
+/// `funnel/added.md` (0 when missing or unreadable).
+int addedCount(String text) =>
+    int.tryParse(_addedCount.firstMatch(text)?.group(1) ?? '') ?? 0;
+
+String addedMarkdown(int n) =>
+    '# Added through the funnel\n\nWords moved into the library by a tick: '
+    '$n\n';
 
 /// The full report: every word with every problem, for SUMMARY.md.
 String reviewSummary(List<ReviewMeta> items) {
