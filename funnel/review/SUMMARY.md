@@ -1,42 +1,5 @@
 # Funnel review: full problem list
 
-## stridulation (r1f1296be2bcdd1221a5500e43744f66e)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 10.
-- Text after the versioning section was removed: "```"
-- Already in the library as "stridulation": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: stridulate, stridulatory, stridulant, strident, stridence, chirping, bioacoustics, cicada, cricket, plectrum, resonance, dead-stillness, faint-rustle, single-chirp, rhythmic-trill, cicada-chorus, deafening-stridor, cacophonous-roar.
-
-## firgun (rb85312e38226b5a9cdc0e55579e4b6b9)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 11.
-- Text after the versioning section was removed: "```"
-- Already in the library as "firgun": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: lefargen, mudita, freudenfreude, sympathetic-joy, magnanimity, schadenfreude, generosity, bitter-schadenfreude, corrosive-envy, polite-indifference, warm-congratulation, active-uplift, mudita-delight, boundless-magnanimity.
-
-## broligarchy (rd7730611a143325bb312b829cc5afa4d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 12.
-- Text after the versioning section was removed: "```"
-- Already in the library as "broligarchy": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: broligarch, broligarchic, oligarchy, oligarch, plutocracy, tech-bro, cronyism, technocracy, monopoly, elitism, direct-democracy, constitutional-republic, meritocratic-elite, plutocratic-cartel, unchecked-oligarchy, kleptocracy, absolutist-tyranny.
-
-## aporetic (re922002a59f96654d8d04b9c6d87a51b)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 1.md`, entry 13.
-- Text after the versioning section was removed: "```"
-- Already in the library as "aporetic": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: aporetically, pore, porosity, perplexed, sceptical, dialectical, paradoxical, elenctic, dilemma, dogmatic-assertive, doctrinal, tentatively-inquiring, dialectically-suspended, radically-sceptical, paradox-bound, nihilistically-paralysed.
-- American spelling: skeptic → sceptic, characterized → characterised.
-
 ## clinquant (ra7aaa0a3057e8bd51015019d6a651580)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 1.md`, entry 14.

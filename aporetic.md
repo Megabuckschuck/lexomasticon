@@ -31,7 +31,7 @@ Borrowed in the mid-19th century from Ancient Greek *aporētikós* ("inclined to
 
 ### rhyming words
 * **Exact Rhymes:** poetic,hetic, kinetic, synthetic, aesthetic, prophetic, magnetic, ascetic
-* **Near Rhymes:** sceptic, cryptic, hectic, eclectic
+* **Near Rhymes:** skeptic, cryptic, hectic, eclectic
 
 ### synonyms
 perplexed, doubting, Socratic, unresolved, paradoxical, impasse-bound, sceptical, questioning
@@ -48,7 +48,7 @@ dogmatic, apodictic, conclusive, assertive, doctrinal, resolved, certain
 * **Associated Archetypes:** The Socratic Questioner, The Sceptic, The Seeker at the Crossroads
 
 ### search matches
-aporetic, characterised by aporia doubt impasse, Platonic aporetic dialogues, Greek aporetikos etymology
+aporetic, characterized by aporia doubt impasse, Platonic aporetic dialogues, Greek aporetikos etymology
 
 ### word-game metadata
 * **Scrabble Score:** 12 points
