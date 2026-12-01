@@ -378,6 +378,164 @@ void main() {
     expect(r.issues.single.body, isNot(contains(first)));
   });
 
+  test('a word waiting twice from one file keeps the later copy', () {
+    // Client 1 Dec: 34 words from uploads made before the dedupe were
+    // listed twice; the same rule clears them.
+    inbox('batch.md', _entry('alpha'));
+    FunnelRunner(root).run();
+    final Directory first = reviewDirs().single;
+    final ReviewMeta m = metaOf(first);
+    const String later = 'r0000000000000000000000000000000f';
+    final Directory copy = Directory('${root.path}/funnel/review/$later')
+      ..createSync();
+    File(
+      '${copy.path}/entry.md',
+    ).writeAsStringSync(_entry('alpha').replaceFirst('From Latin.', 'Later.'));
+    File('${copy.path}/source.md').writeAsStringSync(_entry('alpha'));
+    File('${copy.path}/meta.json').writeAsStringSync(
+      jsonEncode(
+        ReviewMeta(
+          id: later,
+          slug: m.slug,
+          title: m.title,
+          source: m.source,
+          piece: m.piece + 1,
+          problems: const <FunnelProblem>[],
+        ).toJson(),
+      ),
+    );
+    final FunnelReport r = FunnelRunner(root).run();
+    expect(reviewDirs().map(metaOf).map((x) => x.id), <String>[later]);
+    expect(r.dropped, <String>[m.slug]);
+  });
+
+  test('a waiting copy with cut text is never cleared', () {
+    inbox('batch.md', '${_entry('alpha')}\nShall I go on?\n');
+    FunnelRunner(root).run();
+    final ReviewMeta m = metaOf(reviewDirs().single);
+    const String later = 'r0000000000000000000000000000000f';
+    final Directory copy = Directory('${root.path}/funnel/review/$later')
+      ..createSync();
+    File('${copy.path}/entry.md').writeAsStringSync(_entry('alpha'));
+    File('${copy.path}/source.md').writeAsStringSync(_entry('alpha'));
+    File('${copy.path}/meta.json').writeAsStringSync(
+      jsonEncode(
+        ReviewMeta(
+          id: later,
+          slug: m.slug,
+          title: m.title,
+          source: m.source,
+          piece: m.piece + 1,
+          problems: const <FunnelProblem>[],
+        ).toJson(),
+      ),
+    );
+    FunnelRunner(root).run();
+    expect(reviewDirs(), hasLength(2));
+  });
+
+  test('a closing code fence after versioning does not count as cut text', () {
+    // Client 1 Dec: his Copilot entries end with ```; 34 doubles stayed.
+    inbox('batch.md', '${_entry('alpha')}\n```\n');
+    FunnelRunner(root).run();
+    final ReviewMeta m = metaOf(reviewDirs().single);
+    expect(
+      m.problems.map((p) => p.code),
+      contains(ProblemCode.trimmedAfterVersioning),
+    );
+    const String later = 'r0000000000000000000000000000000f';
+    final Directory copy = Directory('${root.path}/funnel/review/$later')
+      ..createSync();
+    File('${copy.path}/entry.md').writeAsStringSync(_entry('alpha'));
+    File('${copy.path}/source.md').writeAsStringSync(_entry('alpha'));
+    File('${copy.path}/meta.json').writeAsStringSync(
+      jsonEncode(
+        ReviewMeta(
+          id: later,
+          slug: m.slug,
+          title: m.title,
+          source: m.source,
+          piece: m.piece + 1,
+          problems: m.problems,
+        ).toJson(),
+      ),
+    );
+    FunnelRunner(root).run();
+    expect(reviewDirs().map(metaOf).map((x) => x.id), <String>[later]);
+  });
+
+  void waitingCopy(ReviewMeta m, String source) {
+    const String later = 'r0000000000000000000000000000000f';
+    final Directory copy = Directory('${root.path}/funnel/review/$later')
+      ..createSync();
+    File('${copy.path}/entry.md').writeAsStringSync(_entry('alpha'));
+    File('${copy.path}/source.md').writeAsStringSync(source);
+    File('${copy.path}/meta.json').writeAsStringSync(
+      jsonEncode(
+        ReviewMeta(
+          id: later,
+          slug: m.slug,
+          title: m.title,
+          source: m.source,
+          piece: m.piece + 1,
+          problems: const <FunnelProblem>[],
+        ).toJson(),
+      ),
+    );
+  }
+
+  test('a fence followed by real text still counts as cut text', () {
+    // Review F1: the recorded detail holds only the first cut line.
+    inbox('batch.md', '${_entry('alpha')}\n```\nShall I go on?\n');
+    FunnelRunner(root).run();
+    final ReviewMeta m = metaOf(reviewDirs().single);
+    waitingCopy(m, _entry('alpha'));
+    FunnelRunner(root).run();
+    expect(reviewDirs(), hasLength(2));
+  });
+
+  test('reconcile only redraws: doubles are left alone', () {
+    // Review F2.
+    inbox('batch.md', _entry('alpha'));
+    FunnelRunner(root).run();
+    waitingCopy(metaOf(reviewDirs().single), _entry('alpha'));
+    FunnelRunner(root).run(approve: false, process: false);
+    expect(reviewDirs(), hasLength(2));
+  });
+
+  test('the list shows the library, waiting and added counts', () {
+    File('${root.path}/funnel/added.md')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(
+        '# Added through the funnel\n\nWords moved into the library by a '
+        'tick: 280\n',
+      );
+    inbox('alpha.md', _entry('alpha'));
+    inbox('beta.md', _entry('beta'));
+    final FunnelReport first = FunnelRunner(root).run();
+    expect(
+      first.issues.single.body,
+      contains('Library: 1 words · waiting: 2 · added through the funnel: 280'),
+    );
+    final FunnelReport r = FunnelRunner(root).run(
+      issues: <IssueSnapshot>[
+        IssueSnapshot(
+          1,
+          tickBody(first, <String>[idFor('alpha')]),
+          ownerEdited: true,
+        ),
+      ],
+    );
+    expect(
+      r.issues.single.body,
+      contains('Library: 2 words · waiting: 1 · added through the funnel: 281'),
+    );
+    expect(
+      File('${root.path}/funnel/added.md').readAsStringSync(),
+      contains('tick: 281'),
+    );
+  });
+
   test('an identical re-upload of a waiting word is ignored', () {
     inbox('alpha.md', _entry('alpha'));
     FunnelRunner(root).run();

@@ -12,6 +12,7 @@ import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/data/corpus_discovery.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/corpus/domain/versioning_trim.dart';
 import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
 import 'package:lexomasticon/features/funnel/domain/next_words.dart';
 import 'package:lexomasticon/features/funnel/domain/review_list.dart';
@@ -290,6 +291,9 @@ class FunnelRunner {
     if (process) {
       _process(library, review, report);
     }
+    if (process) {
+      _oneCopyPerFile(review, report);
+    }
 
     _recheck(library, review);
 
@@ -299,7 +303,20 @@ class FunnelRunner {
     // Every tick was consumed above (approved or refused), so the redrawn
     // list starts unticked. A tick made while this run works arrives as the
     // next run's event body, which is read in addition to the issue text.
-    final List<String> bodies = packIssueBodies(waiting, const <String>{});
+    final int added =
+        addedCount(_readOr('$_funnel/added.md', '')) + report.approved.length;
+    if (report.approved.isNotEmpty) {
+      _write('$_funnel/added.md', addedMarkdown(added));
+    }
+    final List<String> bodies = packIssueBodies(
+      waiting,
+      const <String>{},
+      stats: issueStats(
+        library: library.length,
+        waiting: waiting.length,
+        added: added,
+      ),
+    );
     final List<int> numbers = ours.toList()..sort();
     report.issues = <IssuePlan>[
       for (int i = 0; i < bodies.length; i++)
@@ -551,6 +568,38 @@ class FunnelRunner {
     }
   }
 
+  /// Words already waiting twice from one uploaded file (uploads made before
+  /// the double-save rule): the later copy stays, as [_newest] would have
+  /// kept it. A copy with text cut after its versioning is never dropped.
+  void _oneCopyPerFile(Map<String, _Item> review, FunnelReport report) {
+    final List<_Item> items = review.values.toList()
+      ..sort((a, b) => b.meta.piece.compareTo(a.meta.piece));
+    final Set<String> seen = <String>{};
+    for (final _Item i in items) {
+      final Set<String> keys = <String>{
+        '${i.meta.source}\u0000${normalizeKey(i.meta.slug)}',
+        '${i.meta.source}\u0000${normalizeKey(i.meta.title)}',
+      };
+      // The meta keeps only the first cut line; judge the whole upload.
+      final bool cut =
+          i.meta.problems.any(
+            (FunnelProblem x) => x.code == ProblemCode.wordsCutAfterVersioning,
+          ) ||
+          _isText(
+            trimAfterVersioning(_readOr('${i.dir.path}/source.md', '')).removed,
+          );
+      if (!cut && keys.any(seen.contains)) {
+        if (!dryRun) {
+          i.dir.deleteSync(recursive: true);
+        }
+        review.remove(i.meta.id);
+        report.dropped.add(i.meta.slug);
+        continue;
+      }
+      seen.addAll(keys);
+    }
+  }
+
   /// Double saves (client 30 Nov): of the same word twice in one file only
   /// the later copy stays (two files in one run both stay: their names say
   /// nothing about which was saved last); an exact copy of a waiting or
@@ -587,10 +636,11 @@ class FunnelRunner {
       final Set<String> keys = keysOf(p);
       final String text = p.text.trim();
       final bool cut =
-          p.removed.isNotEmpty ||
+          _isText(p.removed) ||
           p.problems.any(
             (FunnelProblem x) =>
-                x.code == ProblemCode.trimmedAfterVersioning ||
+                (x.code == ProblemCode.trimmedAfterVersioning &&
+                    _isText(x.detail ?? '')) ||
                 x.code == ProblemCode.wordsCutAfterVersioning,
           );
       final List<_Item> waiting = <_Item>[
@@ -686,6 +736,10 @@ class FunnelRunner {
       ..writeAsStringSync(text);
   }
 }
+
+/// Cut text worth keeping: any letter or digit. A bare code fence or rule
+/// (Copilot entries often end with ```) is not.
+bool _isText(String s) => RegExp(r'[\p{L}\p{N}]', unicode: true).hasMatch(s);
 
 int _bySource(ReviewMeta a, ReviewMeta b) {
   final int s = a.source.compareTo(b.source);

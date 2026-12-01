@@ -156,6 +156,89 @@ void main() {
       expect(tickedIds(bodies.single), <String>{_id(2)});
     });
 
+    test('library duplicates first, then words waiting twice, then the '
+        'rest, each under its heading (client 1 Dec)', () {
+      ReviewMeta withProblem(int n, String t, FunnelProblem p) => ReviewMeta(
+        id: _id(n),
+        slug: t,
+        title: t,
+        source: 'funnel/inbox/x.md',
+        piece: n,
+        problems: <FunnelProblem>[p],
+      );
+      final List<ReviewMeta> items = <ReviewMeta>[
+        _meta(_id(1), 'alpha'),
+        withProblem(
+          2,
+          'love',
+          const FunnelProblem(ProblemCode.duplicateOfLibrary, 'love'),
+        ),
+        withProblem(
+          3,
+          'zeta',
+          FunnelProblem(ProblemCode.alreadyOnReview, _id(4)),
+        ),
+        _meta(_id(5), 'beta'),
+      ];
+      final String body = packIssueBodies(
+        items,
+        const <String>{},
+        stats:
+            'Library: 531 words · waiting: 4 · added through the funnel: 280',
+      ).single;
+      final List<String> order = <String>[
+        'Library: 531 words · waiting: 4 · added through the funnel: 280',
+        '### Already in the library (1)',
+        '· love',
+        '### Waiting twice (1)',
+        '· zeta',
+        '### New words (2)',
+        '· alpha',
+        '· beta',
+      ];
+      int at = -1;
+      for (final String o in order) {
+        final int i = body.indexOf(o);
+        expect(i, greaterThan(at), reason: o);
+        at = i;
+      }
+    });
+
+    test('a heading never pushes a body over the cap or stands alone', () {
+      // Review F3: 186 duplicates with 72-letter titles end the first body
+      // just under the cap, where the next heading used to overflow it.
+      final List<ReviewMeta> items = <ReviewMeta>[
+        for (int i = 0; i < 186; i++)
+          ReviewMeta(
+            id: _id(i),
+            slug: 'w',
+            title: 'a' * 72,
+            source: 's',
+            piece: i,
+            problems: const <FunnelProblem>[
+              FunnelProblem(ProblemCode.duplicateOfLibrary, 'w'),
+            ],
+          ),
+        for (int i = 186; i < 196; i++) _meta(_id(i), 'b'),
+      ];
+      final List<String> bodies = packIssueBodies(items, const <String>{});
+      for (final String b in bodies) {
+        expect(utf8.encode(b).length, lessThan(kIssueBodyCap));
+        final List<String> lines = b.trimRight().split('\n');
+        expect(lines.last, isNot(startsWith('###')));
+      }
+      expect(RegExp('### New words').allMatches(bodies.join()), hasLength(1));
+    });
+
+    test('only the headings that have words are drawn', () {
+      final String body = packIssueBodies(<ReviewMeta>[
+        _meta(_id(1), 'alpha'),
+      ], const <String>{}).single;
+      expect(body, isNot(contains('Already in the library (')));
+      expect(body, isNot(contains('Waiting twice')));
+      expect(body, contains('### New words (1)'));
+    });
+
     test('no items, no bodies', () {
       expect(packIssueBodies(const <ReviewMeta>[], const <String>{}), isEmpty);
     });
