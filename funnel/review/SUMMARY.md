@@ -20,64 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## Eiffel Tower (r39048000706ccb4a4cb8be16eb804ec4)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 38.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: la-dame-de-fer, gustave-eiffel, champ-de-mars, paris, champs-elysees, architecture, wooden-watchtower-palisade-post, medieval-stone-bell-tower-belfry, garabit-viaduct-eiffel-iron-arch, champ-de-mars-1889-fairground-pavilion, la-dame-de-fer-midnight-golden-beacon, chrysler-building-art-deco-spire, empire-state-building-1931-skyline-crown, burj-khalifa-stratospheric-needle, mythic-celestial-axis-mundi-pillar.
-
-## Champs-Élysées (ra439944b60838377b4a183ae5f3cd8a2)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 39.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: avenue-des-champs-elysees, elysian, arc-de-triomphe, axe-historique, paris, boulevard, tour-de-france, elysium, narrow-flint-walled-sussex-twitten, cobbled-yorkshire-ginnel-passageway, quiet-left-bank-parisian-rue, tree-lined-haussmannian-boulevard, place-de-la-concorde-to-arc-de-triomphe-vista, bastille-day-tricolore-ceremonial-parade, ten-kilometre-parisian-axe-historique, classical-roman-via-sacra-triumphal-way, mythic-greek-elysian-fields-of-the-blessed.
-
-## Reims (r140ac97a07d87442910a3a75278f9793)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 40.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: notre-dame-de-reims, champagne, crayeres, champs-elysees, joan-of-arc, france, coronation, neolithic-chalk-plain-encampment, gallo-roman-durocortorum-forum, clovis-496-baptismal-font-of-france, high-gothic-smiling-angel-cathedral-facade, joan-of-arc-1429-royal-coronation-procession, subterranean-roman-chalk-crayeres-cellars, domaine-pommery-elizabethan-revival-estate, may-1945-allied-victory-armistice-room, immortal-heritage-of-french-civilisation.
-
-## Pommery (rb0f2572d7e12546a851fdca21fe7086d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 41.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: champagne-pommery, madame-pommery, cuvee-louise, champagne, brut, unesco, france, crayeres, unfermented-autumn-vineyard-grape-must, rustic-sweetened-nineteenth-century-doux-wine, still-white-coteaux-champenois-vin-clair, deep-roman-chalk-crayeres-second-fermentation, madame-pommery-1874-first-dry-brut-cuvee, prestigious-cuvee-louise-vintage-millesime, unesco-champagne-hillsides-houses-and-cellars, grand-state-banquet-crystal-toast, effervescent-apotheosis-of-celebration.
-
-## Statue of Liberty (r8dcbeff00ae00ae8e220752bc1a1dd44)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 42.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: liberty-enlightening-the-world, lady-liberty, liberty-island, bartholdi, emma-lazarus, new-york, freedom, unesco, heavy-iron-shackles-of-captivity, runnymede-magna-carta-parchment-seal, philadelphia-independence-hall-liberty-bell, paris-workshop-repousse-copper-sheets, new-york-harbor-golden-torch-beacon, emma-lazarus-new-colossus-sonnet-plaque, unesco-universal-heritage-of-freedom, rhodes-ancient-helios-harbour-colossus, eternal-luminescence-of-human-liberty.
-- American spelling: harbor → harbour.
-
-## Empire State Building (r3a0f30dd7e570d7e23d6cda8a926aefa)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 43.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: empire-state, art-deco, fifth-avenue, manhattan, skyscraper, new-york, architecture, single-story-brownstone-townhouse, flatiron-building-triangular-steel-wedge, woolworth-building-neo-gothic-cathedral-of-commerce, chrysler-building-sunburst-stainless-spire, eighty-sixth-floor-open-air-manhattan-observatory, seven-wonders-of-the-modern-world-canon, one-world-trade-center-freedom-tower, burj-khalifa-desert-megatall-pinnacle, mythic-tower-of-heaven-sky-piercer.
-- American spelling: center → centre.
-
-## basaltic-ridge (r60fca9a4857c76eea6a3454a4ee41f15)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 44.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: basalt, basaltic, ridge, escarpment, mid-ocean-ridge, volcanic, abyssal-plain-deep-ocean-floor, sea-level-tidal-datum-baseline, terrestrial-surface-continental-crust, the-shorthand-peaks-alpine-summits, troposphere-weather-bearing-sky, stratosphere-ozone-layer-envelope, mesopause-coldest-atmospheric-ceiling, edge-of-space-100-kilometre-karman-line, deep-space-intergalactic-void.
-
 ## the-shorthand-peaks (rab422bdd6dea74d0ac1e9b0e10f2be93)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 5.md`, entry 45.
@@ -119,14 +61,6 @@ From `funnel/inbox/Funnel-Inbox 5.md`, entry 49.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: atmosphere, sea-level-dense-tropospheric-air, armstrong-limit-ebullism-altitude, mesopause-homopause-mixing-ceiling, 100-kilometre-altitude-karman-datum, thermosphere-ionised-auroral-envelope, exobase-ballistic-hydrogen-escape-level, exosphere-outermost-geocorona-halo, cislunar-space-solar-wind-magnetosphere, deep-space-intergalactic-vacuum.
-
-## aerospace threshold (rc105ecddb27d65a6ef1caeab8e268b82)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 50.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: sea-level-runway-takeoff-roll, troposphere-subsonic-commercial-cruise, stratosphere-supersonic-sr71-corridor, mesosphere-x15-hypersonic-rocket-plane, 100-kilometre-altitude-karman-line-crossing, low-earth-orbit-orbital-insertion, cislunar-space-trans-lunar-injection, interplanetary-heliocentric-trajectory, interstellar-deep-space-voyage.
 
 ## sea level (r7cff4ff6056713190ab64456010c1840)
 Ready to tick.
