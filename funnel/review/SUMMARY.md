@@ -20,14 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## zebrule (re811fdd7802cfab8523090ebd507e651)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 3.md`, entry 56.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: zebrules, zebra, zorse, mule, hinny, hybrid, heredity, equid, domestic-donkey-jenny, classic-work-mule, zebrinny-stallion-zebra-cross, zonkey-zebra-ass-cross, modern-zorse-show-hybrid, broad-zebroid-category, west-highland-pony-dam, burchells-zebra-stallion, ancestral-equus-lineage.
-
 ## zebu (rdb06ceb9b1ded43876a45ef2441f823b)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 3.md`, entry 57.
