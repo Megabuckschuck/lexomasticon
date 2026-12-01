@@ -20,46 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## mugwump (r7e1200b0adc1e391548d9657fbf54643)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 93.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: mugwumps, mugwumpery, mugwumpian, mugwumpish, independent, non-partisan, reformer, conscience, politics, blind-dogmatic-party-apparatchik, unquestioning-straight-ticket-partisan, cautious-reluctant-party-member, pragmatic-swing-district-moderate, principled-1884-civil-service-reformer, fiercely-autonomous-independent-thinker, non-partisan-constitutional-jurist, solitary-thoreauvian-conscience-dissident, universal-cosmopolitan-citizen.
-
-## blatherskite (r9d7bf25e98c2bf763a0fe5331b2023a7)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 94.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: blatherskites, bletherskate, blather, blether, babbler, windbag, silent-stoic-observer, crisp-laconic-epigrammatist, genial-fireside-haver-teller, lively-clish-ma-claver-gossip, frothy-flummadiddle-spouter, pompous-inaniloquent-windbag, thunderous-cacafuego-braggart, incessant-battology-monologuist, deafening-storm-of-empty-wind.
-
-## slumgullion (r4b7c0ab84b57e5a3bd5a27c72737d0fb)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 95.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: slumgullions, slum, stew, broth, hash, campfire, mark-twain, plain-lukewarm-boiled-water, meagre-workhouse-gruel, simple-camp-pot-broth, improvised-tin-cup-hash, hearty-chuckwagon-mulligan-stew, slow-simmered-provencal-ratatouille, rich-velvety-french-consomme, truffle-infused-renaissance-ragout, ambrosial-olympian-feast.
-
-## bedight (rb27b3fa7ca88548c42310eda976c0aa6)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 108.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: bedighted, bedighting, bedights, adorned, bedecked, arrayed, regalia, stark-unadorned-granite-monolith, humble-unbleached-homespun-cloak, neatly-pressed-linen-tunic, gracefully-dight-ceremonial-robe, wlonk-stately-gold-brocade-mantle, jeweled-byzantine-imperial-dalmatic, spenserian-tournament-pavilion-tapestry, versailles-gilded-hall-of-mirrors, celestial-firmament-bedight-with-stars.
-
-## unruth (rca75be79bd3b40e3b6e7039752b20804)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 109.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: unruths, ruthless, rue, pitilessness, cruelty, callousness, mercy, universal-bodhisattva-compassion, tender-ruthful-mercy, natural-human-ruth-pity, cool-detached-neutrality, callous-stony-indifference, merciless-iron-fisted-severity, sadistic-tyrannical-barbarity, monstrous-inhuman-atrocity, abyssal-stygian-cruelty.
-
 ## cuddy-wifter (r85c2e426260b743f8708868fd119f26b)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 4.md`, entry 110.
