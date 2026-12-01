@@ -20,14 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## temenos (r7c5f34f1bd3bce6756fc73e50912b90a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 35.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: temene, temenoi, temple, contemplate, atom, sanctuary, sacred, privacy, individuation, mandala, exposed-hostile-battlefield, noisy-profane-agora-marketplace, unmarked-open-meadow, quiet-walled-courtyard-garden, jungian-therapeutic-safe-circle, delphic-apollo-temple-precinct, silent-monastic-zendo-sanctuary, innermost-eleusinian-adytum, inviolable-eternal-sanctuary.
-
 ## mirk (rec1d907e31a4bed6ed208a500a5fb776)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 4.md`, entry 36.
@@ -35,38 +27,6 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 36.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: mirks, mirky, mirkness, murk, murky, mirkwood, gloom, darkness, twilight, shadow, scots, blinding-zenithal-noon-glare, clear-golden-morning-sunlight, soft-lambent-candlelight, silver-dusk-twilight, dense-autumn-moorland-fog, moonless-mirkwood-canopy-shadow, deep-subterranean-cavern-gloom, abyssal-ocean-trench-darkness, absolute-stygian-void.
-
-## condign (r43ca0563bbcbf00ca016f3ef8731126b)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 37.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: condignly, condignity, deign, indignant, deserved, fitting, proportionate, punishment, retribution, arbitrary-unprovoked-cruelty, excessive-draconian-overreach, harsh-strict-liability-penalty, firm-corrective-reprimand, balanced-restorative-restitution, tempered-judicial-equity, merciful-forbearing-clemency, unconditional-pardon-and-grace, transcendent-redemptive-harmony.
-
-## éclat (r9f90d6b34e9beb6134d3249a9f9b143c)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 38.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: eclats, eclatant, acclaim, brilliance, panache, triumph, splendour, humiliating-public-fiasco, quiet-unnoticed-departure, respectable-polite-applause, polished-stage-panache, standing-ovation-virtuoso-triumph, royal-gala-splendour, zenith-of-artistic-renown, immortal-historical-apotheosis, transcendent-solar-apogee.
-
-## aegilops (ra4334c75df6599f33e3e9444f0851c9f)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 39.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: aegilopes, aegilopic, ulcer, ophthalmology, goatgrass, wheat, triticum, botany, clear-unblemished-cornea, mild-seasonal-conjunctival-redness, minor-eyelid-stye-hordeolum, blocked-nasolacrimal-tear-duct, chronic-dacryocystitis-fistula, wild-diploid-aegilops-tauschii-grass, neolithic-emmer-wheat-hybridisation, hexaploid-bread-wheat-harvest, hippocratic-medical-encyclopaedia.
-
-## abecedarian (rf996c91056fb902e93c297d9f5882572)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 40.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: abecedarians, abecedary, alphabet, beginner, novice, primer, rudimentary, pedagogy, pre-literate-wondering-child, diligent-journeyman-apprentice, competent-independent-practitioner, seasoned-scholarly-specialist, inventive-master-craftsman, revered-guild-doyen, renaissance-polymath-sage, timeless-archetypal-preceptor.
 
 ## anopisthograph (rb5efad080d80416aa748806da9d0945a)
 Ready to tick.
@@ -124,14 +84,6 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 47.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: peripeteias, peripetia, peripety, reversal, anagnorisis, catharsis, tragedy, eucatastrophe, poetics, flat-unchanging-narrative-stasis, gradual-predictable-progression, minor-plot-complication, rising-dramatic-foreshadowing, simultaneous-anagnorisis-recognition, tolkienian-joyful-eucatastrophe, sophoclean-tragic-catastrophe, cathartic-audience-transfiguration, cosmic-wheel-of-fortune-inversion.
-
-## sciolist (r043073c1df1b832810f4582e1f3aa160)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 48.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: sciolists, sciolism, sciolistic, science, omniscient, dilettante, smatterer, pseudo-intellectual, humble-abecedarian-beginner, patient-journeyman-student, honest-curious-generalist, playful-amateur-hobbyist, jargon-spouting-armchair-pundit, deceptive-charlatan-quack, seasoned-domain-specialist, erudite-renaissance-polymath, luminous-socratic-wisdom.
 
 ## dadder (r96ed521245966677548912b8b9bcc216)
 Ready to tick.
