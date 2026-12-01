@@ -2,6 +2,17 @@
 
 Words your entries mention that have no entry yet. Write them in Copilot with funnel/COPILOT-PROMPT.md and upload them to funnel/inbox.
 
+- 62-mile boundary
+- sea level (0-metre datum)
+- abyssal plain (-4
+- 000 to -6
+- 000 m depth)
+- abyssal-plain-minus-five-kilometre-depth
+- sea-level-zero-metre-vertical-datum
+- edge-of-space-aerospace-threshold
+- geostationary-orbit-35786-kilometre-ring
+- deep-space-light-year-scales
+- karman-line
 - beginner
 - novice
 - neophyte
@@ -91,14 +102,3 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - defiantly
 - majestically
 - exaltedly
-- triumphantly
-- majestically-and-exaltedly
-- dignifiedly-and-proudly
-- modestly-and-humbly
-- hesitantly-and-embarrassedly
-- debasedly-and-ignominiously
-- grovelingly-in-total-servility
-- hopelessly-in-abject-failure
-- utterly-crushed-and-annihilated
-- abyssal-silent-oblivion
-- misery
