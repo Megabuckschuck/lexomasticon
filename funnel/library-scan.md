@@ -2,35 +2,29 @@
 
 A list to fix by hand in each word file; nothing has been changed. Tap a word to open its file, or a line number to jump to that line. 0 of 508 words have American spellings; 20 of 508 words have capitals that are not names (in the lexical family links or the continuum line). If one of those is a name, add it to the Names line in funnel/settings.md.
 
-## [lexom](../lexom.md)
-- capitals: Lexomasticon (lines [9](../lexom.md?plain=1#L9), [12](../lexom.md?plain=1#L12)), Lexomasticon-corpus
 
-## [lexomasticon](../lexomasticon.md)
-- capitals: Lexomasticon
 
 ## [nehrung](../nehrung.md)
-- capitals: Open-Sea ([line 87](../nehrung.md?plain=1#L87)), Shoal ([line 87](../nehrung.md?plain=1#L87)), Sandbar ([line 87](../nehrung.md?plain=1#L87)), Nehrung (lines [7](../nehrung.md?plain=1#L7), [16](../nehrung.md?plain=1#L16), [19](../nehrung.md?plain=1#L19), [25](../nehrung.md?plain=1#L25), [46](../nehrung.md?plain=1#L46), [87](../nehrung.md?plain=1#L87), [90](../nehrung.md?plain=1#L90)), Isthmus ([line 87](../nehrung.md?plain=1#L87)), Peninsula ([line 87](../nehrung.md?plain=1#L87)), Mainland ([line 87](../nehrung.md?plain=1#L87))
+- capitals: Open-Sea ([line 87](../nehrung.md?plain=1#L87)), shoal ([line 87](../nehrung.md?plain=1#L87)), sandbar ([line 87](../nehrung.md?plain=1#L87)), nehrung (lines [7](../nehrung.md?plain=1#L7), [16](../nehrung.md?plain=1#L16), [19](../nehrung.md?plain=1#L19), [25](../nehrung.md?plain=1#L25), [46](../nehrung.md?plain=1#L46), [87](../nehrung.md?plain=1#L87), [90](../nehrung.md?plain=1#L90)), isthmus ([line 87](../nehrung.md?plain=1#L87)), peninsula ([line 87](../nehrung.md?plain=1#L87)), mainland ([line 87](../nehrung.md?plain=1#L87))
 
-## [netherward](../netherward.md)
-- capitals: Netherlands ([line 28](../netherward.md?plain=1#L28))
 
 ## [poignant](../poignant.md)
-- capitals: Fleeting-Wistfulness ([line 88](../poignant.md?plain=1#L88)), Fond-Nostalgia ([line 88](../poignant.md?plain=1#L88)), Tender-Pathos ([line 88](../poignant.md?plain=1#L88)), Poignant (lines [88](../poignant.md?plain=1#L88), [91](../poignant.md?plain=1#L91)), Heartrending ([line 88](../poignant.md?plain=1#L88)), Harrowing ([line 88](../poignant.md?plain=1#L88)), Bereavement ([line 88](../poignant.md?plain=1#L88))
+- capitals: fleeting-wistfulness ([line 88](../poignant.md?plain=1#L88)), fond-nostalgia ([line 88](../poignant.md?plain=1#L88)), tender-pathos ([line 88](../poignant.md?plain=1#L88)), poignant (lines [88](../poignant.md?plain=1#L88), [91](../poignant.md?plain=1#L91)), heartrending ([line 88](../poignant.md?plain=1#L88)), harrowing ([line 88](../poignant.md?plain=1#L88)), bereavement ([line 88](../poignant.md?plain=1#L88))
 
 ## [quai-d’orsay](../quai-d%E2%80%99orsay.md)
 - capitals: Whitehall (lines [6](../quai-d%E2%80%99orsay.md?plain=1#L6), [17](../quai-d%E2%80%99orsay.md?plain=1#L17), [29](../quai-d%E2%80%99orsay.md?plain=1#L29), [51](../quai-d%E2%80%99orsay.md?plain=1#L51), [98](../quai-d%E2%80%99orsay.md?plain=1#L98)), Seine (lines [6](../quai-d%E2%80%99orsay.md?plain=1#L6), [10](../quai-d%E2%80%99orsay.md?plain=1#L10), [29](../quai-d%E2%80%99orsay.md?plain=1#L29), [51](../quai-d%E2%80%99orsay.md?plain=1#L51)), Quai d'Orsay (lines [2](../quai-d%E2%80%99orsay.md?plain=1#L2), [6](../quai-d%E2%80%99orsay.md?plain=1#L6), [15](../quai-d%E2%80%99orsay.md?plain=1#L15), [16](../quai-d%E2%80%99orsay.md?plain=1#L16), [17](../quai-d%E2%80%99orsay.md?plain=1#L17), [18](../quai-d%E2%80%99orsay.md?plain=1#L18), [44](../quai-d%E2%80%99orsay.md?plain=1#L44), [96](../quai-d%E2%80%99orsay.md?plain=1#L96))
 
 ## [sanctify](../sanctify.md)
-- capitals: Hallow ([line 27](../sanctify.md?plain=1#L27)), Canonise ([line 27](../sanctify.md?plain=1#L27))
+- capitals: hallow ([line 27](../sanctify.md?plain=1#L27)), canonise ([line 27](../sanctify.md?plain=1#L27))
 
 ## [saxicavous](../saxicavous.md)
-- capitals: Corinc ([line 87](../saxicavous.md?plain=1#L87))
+- capitals: corinc ([line 87](../saxicavous.md?plain=1#L87))
 
 ## [venetus](../venetus.md)
 - capitals: Venetian (lines [5](../venetus.md?plain=1#L5), [15](../venetus.md?plain=1#L15), [27](../venetus.md?plain=1#L27), [29](../venetus.md?plain=1#L29), [36](../venetus.md?plain=1#L36), [47](../venetus.md?plain=1#L47), [50](../venetus.md?plain=1#L50), [102](../venetus.md?plain=1#L102))
 
 ## [wabi-sabi](../wabi-sabi.md)
-- capitals: Zen (lines [6](../wabi-sabi.md?plain=1#L6), [11](../wabi-sabi.md?plain=1#L11), [29](../wabi-sabi.md?plain=1#L29), [37](../wabi-sabi.md?plain=1#L37), [112](../wabi-sabi.md?plain=1#L112))
+- capitals: zen (lines [6](../wabi-sabi.md?plain=1#L6), [11](../wabi-sabi.md?plain=1#L11), [29](../wabi-sabi.md?plain=1#L29), [37](../wabi-sabi.md?plain=1#L37), [112](../wabi-sabi.md?plain=1#L112))
 
 ## [wadgula](../wadgula.md)
 - capitals: Aboriginal-English ([line 43](../wadgula.md?plain=1#L43)), Arnhem-Land ([line 43](../wadgula.md?plain=1#L43))
