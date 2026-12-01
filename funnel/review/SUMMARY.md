@@ -20,38 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## flother (r63e24bec223e73c4a9b3c029b6e40dba)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 54.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: flothers, flothered, flothering, fluster, flutter, tizzy, commotion, equanimity, dialect, imperturbable-stoic-ataraxia, cool-diplomatic-sangfroid, steady-unhurried-composure, mild-eyebrow-raised-surprise, dadder-rattled-bewilderment, frenzied-hen-coop-commotion, breathless-panic-stricken-flap, corybantic-tumultuous-bedlam, apocalyptic-pandemonium.
-
-## gallinipper (r95a39f8631e013a948294a4f6ac009cc)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 55.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: gallinippers, nipper, mosquito, crane-fly, entomology, folklore, swamp, silent-non-biting-lake-midge, tiny-woodland-sandfly-gnat, common-dusk-house-mosquito, striped-tiger-day-mosquito, shaggy-legged-psorophora-ciliata, striped-tabanid-horsefly-zetter, giant-australian-march-fly, mythic-paul-bunyan-behemoth-mosquito, prehistoric-carboniferous-meganeura.
-
-## honey-fogle (r85d7c8c8dd7c3d9f1f5557f801c62091)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 56.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: honey-fogled, honey-fogling, honeyfuggle, sweet-talk, flattery, coax, blunt-unvarnished-candour, polite-courteous-diplomacy, playful-complimentary-banter, persistent-coaxing-persuasion, silken-wheedler-flattery, charming-beguiler-deception, cunning-inveigler-manipulation, machiavellian-scheming-duplicity, svengali-hypnotic-domination.
-
-## ickle (r4afda8c36287aae1798ef725fc512988)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 57.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: ickled, ickling, ickles, tickle, icicle, little, playful, giggle, heavy-dunter-sledgehammer-blow, firm-shoulder-pat, gentle-hand-on-sleeve, whisper-soft-feather-brush, playful-rib-tickle-giggle, lambent-breeze-on-cheek, gossamer-cobweb-touch, imperceptible-air-current, untouched-ethereal-stillness.
-
 ## jargonelle (r6bbc3f6ed5d3b31e4aaa2522474c8b85)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 4.md`, entry 58.
