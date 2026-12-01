@@ -2686,15 +2686,6 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 133.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: wis, wit, wise, yblent, certainly, surely, truly, truth, baseless-idle-rumour, hesitant-perchance-speculation, reasonable-probable-inference, earnest-candid-statement, sworn-medieval-charter-attestation, corroborated-eyewitness-chronicle, irrefragable-logical-demonstration, apodictic-geometric-certainty, eternal-self-evident-truth.
 
-## deipnosophist (r3d0b232276279580c574c67f3f5fb620)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 135.
-- Text after the versioning section was removed: "```"
-- Already in the library as "deipnosophist": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: deipnosophists, deipnosophistic, sophist, philosophy, conviviality, banquet, table-talk, wit, symposium, gastronomy, sullen-silent-corner-mump, awkward-small-talk-weather-banter, genial-neighbourhood-haver, lively-fireside-raconteur, athenaeus-roman-banquet-symposium, enlightenment-paris-salon-wit, socratic-platonic-symposium-dialogue, humanist-erasmian-convivium-feast, immortal-olympian-ambrosial-discourse.
-
 ## snickersnee (r6337d917f9ca42a477cbf3ce57cd6b75)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 4.md`, entry 136.
@@ -2931,15 +2922,6 @@ From `funnel/inbox/Funnel-Inbox 4.md`, entry 164.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: adscititiously, science, conscience, extrinsic, supplemental, extraneous, innate, indwelling-immanent-divine-essence, organic-genetic-innate-trait, core-structural-load-bearing-beam, harmonious-integral-architectural-wing, bolted-on-victorian-decorative-finial, borrowed-footnote-interpolation, extraneous-digressive-anecdote, superficial-sciolist-buzzword-veneer, wholly-artificial-synthetic-prosthesis.
 
-## pervicacious (r339b59ec0792641dbe55d41e8b71187e)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 4.md`, entry 165.
-- Text after the versioning section was removed: "```"
-- Already in the library as "pervicacious": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: pervicaciously, pervicaciousness, pervicacity, victor, convince, stubborn, obstinate, headstrong, pertinacious, tractable, pliable-wind-bent-willow-reed, docile-accommodating-student, open-minded-evidence-guided-thinker, steadfast-principled-defender, contrary-wilful-froward-rebel, bullheaded-pertinacious-disputant, unsoftening-dombeyan-stone-pride, obdurate-pharaonic-stubbornness, immovable-granite-monolith-obstinacy.
-
 ## gallimaufry (r6e4c6760bba524aa49769ddcc1a51cb0)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 4.md`, entry 166.
@@ -3085,15 +3067,6 @@ From `funnel/inbox/Funnel-Inbox 5.md`, entry 9.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: albertines, albert, shrewd, calculating, victorian, demi-mondaine, strategist, artless-romantic-pastoral-shepherdess, devoted-selfless-lemman-sweetheart, graceful-afternoonified-society-hostess, pragmatic-victorian-marriage-broker, calculating-parisian-demi-mondaine, shrewd-balzacian-salon-financier, unscrupulous-machiavel-courtier, mercenary-venetian-cortigiana-strategist, cold-plutocratic-transactional-power.
 - American spelling: recognize → recognise.
-
-## gamp (ra5b1a608744000f6d6802841a8996671)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 10.
-- Text after the versioning section was removed: "```"
-- Already in the library as "gamp": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: gamps, sairey-gamp, umbrella, brolly, parasol, dickensian, bareheaded-walk-in-gentle-mist, rolled-silk-gentleman-walking-umbrella, folding-pocket-travel-brolly, sturdy-countryside-ash-handled-canopy, sairey-gamp-bulbous-brass-ferruled-umbrella, victorian-market-stall-canvas-awning, stone-cloister-arcade-rain-shelter, timber-bressummer-hearth-roof, pantheon-coffered-dome-oculus.
 
 ## abisselfa (r36899c9e49109dcba84e6164a90fe2fc)
 Ready to tick.
