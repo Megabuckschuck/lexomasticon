@@ -3,7 +3,7 @@
 Change the number below to set how many new words each run adds to
 funnel/next-words.md.
 
-Next list limit: 50
+Next list limit: 100
 
 Names keep their capital letter. Words that have their own entry marked
 `is_proper_noun: true` count already; add other names below, separated by
