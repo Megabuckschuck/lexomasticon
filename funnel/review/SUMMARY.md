@@ -1,53 +1,5 @@
 # Funnel review: full problem list
 
-## respondeat superior (r71c83286ecdbcb7c49a3ada5ad711ec3)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 9.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: respond, responsible, sponsor, superior, superiority, vicarious-liability, agency, tort, negligence, principal, complete-impunity, strictly-personal-fault, negligent-supervision, non-delegable-duty, enterprise-strict-liability, absolute-indemnity, total-sovereign-surety.
-
-## facta probant (rdc62ac104037f9577d045af06a18ed37)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 10.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: fact, factual, prove, proof, probity, probative, approbation, corroboration, veracity, baseless-rumour, unsupported-pleading, circumstantial-inference, corroborated-record, conclusive-demonstration, apodictic-certainty.
-
-## res ipsa loquitur (r6509931f77988d56e49237f1cc4d550b)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 11.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: eloquent, colloquial, soliloquy, loquacious, real, negligence, inference, tort, presumption, inexplicable-mystery, speculative-hunch, circumstantial-clue, prima-facie-proof, irrefutable-presumption, eyewitness-confession, apodictic-certainty.
-
-## res judicata (r5bb6c18d513d4883af46e5e63d26e961)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 12.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: judge, judicial, judicature, adjudicate, prejudice, estoppel, finality, verdict, jurisdiction, unfiled-grievance, lis-pendens, interlocutory-ruling, appellate-affirmance, irreversible-estoppel, constitutional-settlement, eternal-decree.
-
-## salus populi suprema lex (ra443138e846923698cd47e78830364e8)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 13.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: salutary, salutation, public, popular, supreme, supremacy, legal, common-good, public-welfare, commonwealth, social-contract, tyrannical-caprice, dynastic-self-interest, formalistic-legalism, constitutional-stewardship, commonwealth-solidarity, enlightened-justice, ideal-polis.
-
-## stare decisis (r6b130d449399c45779ccaa4d34ca7af7)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 14.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: stand, statute, stable, decide, decision, decisive, incision, precedent, ratio-decidendi, common-law, jurisprudence, arbitrary-palm-tree-whim, ad-hoc-discretion, persuasive-authority, binding-ratio-decidendi, settled-jurisprudence, constitutional-entrenchment, immutable-canon.
-
 ## ultra vires (r17441a43c1122024a507ae4ead891485)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 2.md`, entry 15.
