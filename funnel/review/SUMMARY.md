@@ -20,14 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## dogfall (rc985222990feaf30141d39dca05ef906)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 5.md`, entry 16.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: dogfalls, fall, dog, draw, tie, stalemate, wrestling, appalachian, deadlock, overwhelming-uncontested-landslide-triumph, clean-decisive-championship-pin, narrow-single-point-edge, hairline-photo-finish-margin, appalachian-fairground-simultaneous-tumble, prolonged-chess-grandmaster-stalemate, frozen-trench-deadlock-impasse, mutually-exhausted-double-forfeit, eternal-cosmic-equilibrium-of-forces.
-
 ## swankey (r0da6e79b87d3f5fd7972ce73f675911c)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 5.md`, entry 17.
