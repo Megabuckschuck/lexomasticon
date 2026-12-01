@@ -29,11 +29,6 @@
       "code": "americanSpelling",
       "blocking": false,
       "detail": "banalize → banalise, trivialize → trivialise"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r1932e30bdf3535572578113c48659af9"
     }
   ]
 }

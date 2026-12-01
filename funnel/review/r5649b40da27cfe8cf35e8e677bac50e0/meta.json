@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "welkins, firmament, heavens, sky, empyrean, ether, subterranean-abyss, terrestrial-ground, low-cloud-canopy, stratospheric-azure, celestial-firmament, sidereal-empyrean, infinite-cosmos"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r868a7499a795c0e5f47b929dea1ceec2"
     }
   ]
 }

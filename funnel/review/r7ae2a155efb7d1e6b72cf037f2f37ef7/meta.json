@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "zaguanes, vestibule, courtyard, patio, portico, threshold, open-public-plaza, sunlit-street-threshold, wooden-carriage-gate, shaded-portico, fountain-patio-courtyard, inner-cloister-walk, private-family-hearth, secluded-wunian-sanctuary, innermost-adytum"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "ra3e641b4d0c85b57d4deeb5efda06335"
     }
   ]
 }

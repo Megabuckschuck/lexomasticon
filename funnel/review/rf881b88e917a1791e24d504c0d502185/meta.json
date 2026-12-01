@@ -29,11 +29,6 @@
       "code": "americanSpelling",
       "blocking": false,
       "detail": "characterized → characterised"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r7dfd7dc03e21de6d3ebdb8a9b3879c3e"
     }
   ]
 }

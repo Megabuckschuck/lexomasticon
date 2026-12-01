@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "vim, virile, major, magnitude, force-majeure, act-of-god, casus-fortuitus, frustration, liability, cataclysm, preventable-carelessness, foreseeable-squall, unusual-weather-delay, historic-hundred-year-flood, cataclysmic-earthquake, planetary-upheaval, cosmic-apocalypse"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "ra7602901ad973ba233a19468003b8e8f"
     }
   ]
 }

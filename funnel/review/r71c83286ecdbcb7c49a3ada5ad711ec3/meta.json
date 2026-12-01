@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "respond, responsible, sponsor, superior, superiority, vicarious-liability, agency, tort, negligence, principal, complete-impunity, strictly-personal-fault, negligent-supervision, non-delegable-duty, enterprise-strict-liability, absolute-indemnity, total-sovereign-surety"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r930e012db3c6ecb516e16030b4a69ecd"
     }
   ]
 }

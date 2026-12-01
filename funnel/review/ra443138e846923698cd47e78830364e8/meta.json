@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "salutary, salutation, public, popular, supreme, supremacy, legal, common-good, public-welfare, commonwealth, social-contract, tyrannical-caprice, dynastic-self-interest, formalistic-legalism, constitutional-stewardship, commonwealth-solidarity, enlightened-justice, ideal-polis"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "rfc3566b059b548a721fc34002ecacbf5"
     }
   ]
 }

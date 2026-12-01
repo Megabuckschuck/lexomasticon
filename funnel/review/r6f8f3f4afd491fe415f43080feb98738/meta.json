@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "zaibatsus, keiretsu, chaebol, conglomerate, cartel, holding-company, dynasty, capitalism, solo-artisan-workshop, family-corner-merchant, regional-trading-partnership, joint-stock-company, postwar-keiretsu-alliance, multinational-holding-corporation, sovereign-wealth-conglomerate, monopolistic-megacorp, global-financial-leviathan"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "rf4341703a5d92eea62a744e832c53ee8"
     }
   ]
 }

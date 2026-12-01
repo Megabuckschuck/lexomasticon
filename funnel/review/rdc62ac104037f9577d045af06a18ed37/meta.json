@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "fact, factual, prove, proof, probity, probative, approbation, corroboration, veracity, baseless-rumour, unsupported-pleading, circumstantial-inference, corroborated-record, conclusive-demonstration, apodictic-certainty"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "re3abbfa49b412ecf2ee2adc9f263a544"
     }
   ]
 }

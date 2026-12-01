@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "zamarras, chamarra, simar, sheepskin, fleece, shepherd, transhumance, cloak, jacket, gossamer-linen-tunic, light-cotton-smock, woven-wool-poncho, oiled-canvas-drover-coat, heavy-shearling-greatcoat, alpine-felt-cape, arctic-reindeer-parka, polar-expedition-furs, impenetrable-storm-armour"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r614ada1ed078a2ec2698905e7892aca5"
     }
   ]
 }

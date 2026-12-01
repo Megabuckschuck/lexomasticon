@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "foisons, foisonless, fusion, effusion, profuse, infuse, abundance, plenty, bounty, cornucopia, harvest, famine-dearth, exiguous-pittance, modest-sufficiency, cornucopian-plenty, overflowing-superabundance, golden-age-fecundity, inexhaustible-plenitude"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "rc1379ad8f29c836cc2ff6b0b61e4086c"
     }
   ]
 }

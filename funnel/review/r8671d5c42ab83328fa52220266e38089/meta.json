@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "ecdyses, ecdysial, ecdysone, ecdysozoa, moulting, sloughing, metamorphosis, exoskeleton, cuticle, renewal, rigid-calcification, tightening-carapace, apolysis-separation, soft-shell-expansion, chitinous-rehardening, winged-imago-emergence, complete-metamorphosis"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "rc83945d981982123862874d4b82cb95b"
     }
   ]
 }

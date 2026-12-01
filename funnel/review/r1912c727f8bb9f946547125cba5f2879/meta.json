@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "calumets, chalumeau, calamus, peace-pipe, covenant, treaty, catlinite, diplomacy, council, open-warfare, hostile-standoff, tentative-truce, solemn-treaty, fraternal-alliance, sacred-concord, perpetual-peace"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r03cc6f837383a33f19d958b857562c46"
     }
   ]
 }

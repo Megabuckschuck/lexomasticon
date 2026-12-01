@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "pyramid, pyramidal, ziggurat, stupa, vimana, tumulus, meroe, brihadeeswarar, hellenikon, simple-stone-cairn, earthen-barrow-tumulus, terraced-pulemelei-mound, stepped-ziggurat-and-koh-ker, teotihuacan-and-brihadeeswarar, great-pyramid-of-giza, cosmic-mount-meru"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r42fe38db9b39107447058245ff414f66"
     }
   ]
 }

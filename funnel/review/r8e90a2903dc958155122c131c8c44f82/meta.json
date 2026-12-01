@@ -29,11 +29,6 @@
       "code": "americanSpelling",
       "blocking": false,
       "detail": "percent → per cent"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r7b3a522aa99752b3e8bc59d558d19b91"
     }
   ]
 }

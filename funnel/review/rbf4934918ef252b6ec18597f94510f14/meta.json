@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "humbuggers, humbug, humbugged, humbugging, humbuggery, hoaxer, quack, impostor, rigorous-debunker, candid-plain-dealer, harmless-tall-tale-teller, patent-medicine-quack, grand-hoax-impresario, brazen-charlatan, monumental-fraud"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r20ef9056ba7ef10c7d73ff7fb6ce14f9"
     }
   ]
 }

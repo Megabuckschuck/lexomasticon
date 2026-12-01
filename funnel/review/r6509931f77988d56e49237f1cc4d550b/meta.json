@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "eloquent, colloquial, soliloquy, loquacious, real, negligence, inference, tort, presumption, inexplicable-mystery, speculative-hunch, circumstantial-clue, prima-facie-proof, irrefutable-presumption, eyewitness-confession, apodictic-certainty"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "rbb77de06019b70928af39c00d9af345e"
     }
   ]
 }

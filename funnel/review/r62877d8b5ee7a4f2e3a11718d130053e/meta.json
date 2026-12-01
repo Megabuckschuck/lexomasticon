@@ -24,11 +24,6 @@
       "code": "linkWithoutEntry",
       "blocking": false,
       "detail": "cabindan, exclave, enclave, corridor, landlocked-heartland, contiguous-coastline, peninsular-salient, maritime-exclave, nested-enclave-baarle, sovereign-archipelago, isolated-oceanic-island"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r8530c744e12dae6e89bce49ac71c5f76"
     }
   ]
 }
