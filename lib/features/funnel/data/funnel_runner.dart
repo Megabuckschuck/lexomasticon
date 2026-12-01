@@ -12,6 +12,7 @@ import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/data/corpus_discovery.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/corpus/domain/versioning_trim.dart';
 import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
 import 'package:lexomasticon/features/funnel/domain/next_words.dart';
 import 'package:lexomasticon/features/funnel/domain/review_list.dart';
@@ -290,7 +291,9 @@ class FunnelRunner {
     if (process) {
       _process(library, review, report);
     }
-    _oneCopyPerFile(review, report);
+    if (process) {
+      _oneCopyPerFile(review, report);
+    }
 
     _recheck(library, review);
 
@@ -577,12 +580,14 @@ class FunnelRunner {
         '${i.meta.source}\u0000${normalizeKey(i.meta.slug)}',
         '${i.meta.source}\u0000${normalizeKey(i.meta.title)}',
       };
-      final bool cut = i.meta.problems.any(
-        (FunnelProblem x) =>
-            (x.code == ProblemCode.trimmedAfterVersioning &&
-                _isText(x.detail ?? '')) ||
-            x.code == ProblemCode.wordsCutAfterVersioning,
-      );
+      // The meta keeps only the first cut line; judge the whole upload.
+      final bool cut =
+          i.meta.problems.any(
+            (FunnelProblem x) => x.code == ProblemCode.wordsCutAfterVersioning,
+          ) ||
+          _isText(
+            trimAfterVersioning(_readOr('${i.dir.path}/source.md', '')).removed,
+          );
       if (!cut && keys.any(seen.contains)) {
         if (!dryRun) {
           i.dir.deleteSync(recursive: true);

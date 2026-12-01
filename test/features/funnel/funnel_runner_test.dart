@@ -464,6 +464,45 @@ void main() {
     expect(reviewDirs().map(metaOf).map((x) => x.id), <String>[later]);
   });
 
+  void waitingCopy(ReviewMeta m, String source) {
+    const String later = 'r0000000000000000000000000000000f';
+    final Directory copy = Directory('${root.path}/funnel/review/$later')
+      ..createSync();
+    File('${copy.path}/entry.md').writeAsStringSync(_entry('alpha'));
+    File('${copy.path}/source.md').writeAsStringSync(source);
+    File('${copy.path}/meta.json').writeAsStringSync(
+      jsonEncode(
+        ReviewMeta(
+          id: later,
+          slug: m.slug,
+          title: m.title,
+          source: m.source,
+          piece: m.piece + 1,
+          problems: const <FunnelProblem>[],
+        ).toJson(),
+      ),
+    );
+  }
+
+  test('a fence followed by real text still counts as cut text', () {
+    // Review F1: the recorded detail holds only the first cut line.
+    inbox('batch.md', '${_entry('alpha')}\n```\nShall I go on?\n');
+    FunnelRunner(root).run();
+    final ReviewMeta m = metaOf(reviewDirs().single);
+    waitingCopy(m, _entry('alpha'));
+    FunnelRunner(root).run();
+    expect(reviewDirs(), hasLength(2));
+  });
+
+  test('reconcile only redraws: doubles are left alone', () {
+    // Review F2.
+    inbox('batch.md', _entry('alpha'));
+    FunnelRunner(root).run();
+    waitingCopy(metaOf(reviewDirs().single), _entry('alpha'));
+    FunnelRunner(root).run(approve: false, process: false);
+    expect(reviewDirs(), hasLength(2));
+  });
+
   test('the list shows the library, waiting and added counts', () {
     File('${root.path}/funnel/added.md')
       ..createSync(recursive: true)

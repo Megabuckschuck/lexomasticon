@@ -195,14 +195,21 @@ List<String> packIssueBodies(
       continue;
     }
     final String heading = '${headings[g]}\n';
-    put(heading);
+    final int headingSize = utf8.encode(heading).length;
+    bool first = true;
     for (final ReviewMeta m in groups[g]) {
       final String line = '${issueLine(m, ticked: ticked.contains(m.id))}\n';
-      final int size = utf8.encode(line).length;
+      final int size = utf8.encode(line).length + (first ? headingSize : 0);
+      // A heading goes in only together with its first word, so it never
+      // stands alone or pushes a body over the cap.
       if (!empty && bytes + size >= kIssueBodyCap) {
         bodies.add('$body');
         start();
+        first = true;
+      }
+      if (first) {
         put(heading);
+        first = false;
       }
       put(line);
       empty = false;

@@ -204,6 +204,32 @@ void main() {
       }
     });
 
+    test('a heading never pushes a body over the cap or stands alone', () {
+      // Review F3: 186 duplicates with 72-letter titles end the first body
+      // just under the cap, where the next heading used to overflow it.
+      final List<ReviewMeta> items = <ReviewMeta>[
+        for (int i = 0; i < 186; i++)
+          ReviewMeta(
+            id: _id(i),
+            slug: 'w',
+            title: 'a' * 72,
+            source: 's',
+            piece: i,
+            problems: const <FunnelProblem>[
+              FunnelProblem(ProblemCode.duplicateOfLibrary, 'w'),
+            ],
+          ),
+        for (int i = 186; i < 196; i++) _meta(_id(i), 'b'),
+      ];
+      final List<String> bodies = packIssueBodies(items, const <String>{});
+      for (final String b in bodies) {
+        expect(utf8.encode(b).length, lessThan(kIssueBodyCap));
+        final List<String> lines = b.trimRight().split('\n');
+        expect(lines.last, isNot(startsWith('###')));
+      }
+      expect(RegExp('### New words').allMatches(bodies.join()), hasLength(1));
+    });
+
     test('only the headings that have words are drawn', () {
       final String body = packIssueBodies(<ReviewMeta>[
         _meta(_id(1), 'alpha'),
