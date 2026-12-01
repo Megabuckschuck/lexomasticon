@@ -33,7 +33,7 @@
     {
       "code": "capitalNotName",
       "blocking": false,
-      "detail": "Lexomasticon, Lexomasticon-corpus"
+      "detail": "Lexomasticon-corpus"
     }
   ]
 }

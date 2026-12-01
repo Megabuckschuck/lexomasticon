@@ -8,7 +8,7 @@ From `funnel/inbox/Funnel-Inbox 1.md`, entry 1.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: lexoms, lexeme, lexicon, lexical, morphology, seed, monograph, node, etymology, continuum, phoneme, morpheme, bare-lexeme, semantic-cluster, thematic-series, lexomasticon-corpus, universal-lexicon.
-- Capitals that are not names (make them lowercase): Lexomasticon, Lexomasticon-corpus.
+- Capitals that are not names (make them lowercase): Lexomasticon-corpus.
 
 ## liberty (r65a6a8965cd0ea02c6748691051f42ae)
 Ready to tick.
