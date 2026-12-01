@@ -84,7 +84,7 @@ Finnish • kynnäs
 </details>
 
 ### lexomasticon continuum
-(1) Open-Sea → (2) Shoal → (4) Sandbar → **(7) Nehrung** → (9) Isthmus → (11) Peninsula → (12) Mainland
+(1) open-Sea → (2) shoal → (4) sandbar → **(7) nehrung** → (9) isthmus → (11) peninsula → (12) mainland
 
 ### discovery value
 Nehrung is a triumph of delicate persistence. Built grain by grain where wind meets current, this slender ribbon of sand holds back an entire sea to shelter a quiet lagoon—making it a living geographic metaphor for graceful boundaries.
