@@ -1,0 +1,29 @@
+{
+  "id": "rc506edaea9ae6b145d6f021db19b1e91",
+  "slug": "amarulence",
+  "title": "amarulence",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 4,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "amarulent, amaretto, amarillo, acrimony, saintly-meekness-and-benevolence, grateful-filial-antipelargy, serene-philosophical-wisdom, passing-flurry-of-irritation, acrasial-ill-tempered-outburst, festering-envy-and-wrath, dastardly-malicious-spite, corrosive-misanthropic-gall, abyssal-infernal-hatred"
+    }
+  ]
+}

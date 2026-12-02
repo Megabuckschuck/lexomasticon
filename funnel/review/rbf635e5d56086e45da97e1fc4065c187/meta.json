@@ -1,0 +1,29 @@
+{
+  "id": "rbf635e5d56086e45da97e1fc4065c187",
+  "slug": "trustworthy",
+  "title": "trustworthy",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 33,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "trustworthily, trustworthiness, trust, worthy, true, truth, dastardly-treacherous-betrayal, affictitious-and-fallaciloquent-deceit, shirking-truant-unreliability, everyday-polite-honesty, unwavering-personal-fidelity, fiduciary-legal-and-moral-stewardship, guild-oath-incorruptible-honour, wise-philosophical-integrity, transcendent-cosmic-truth"
+    }
+  ]
+}

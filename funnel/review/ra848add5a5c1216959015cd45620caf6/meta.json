@@ -1,0 +1,29 @@
+{
+  "id": "ra848add5a5c1216959015cd45620caf6",
+  "slug": "dastardly",
+  "title": "dastardly",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dastard, dastardliness, daze, cowardly, treacherous, gallant-vanguard-valour-and-nobility, unimpeachable-trustworthy-fidelity, honest-everyday-fair-play, petty-self-serving-tokenism, ugly-hostile-malice, underhanded-sabotage-and-ambush, treacherous-iago-betrayal, heinous-atrocity-and-cruelty, abyssal-infernal-treachery"
+    }
+  ]
+}

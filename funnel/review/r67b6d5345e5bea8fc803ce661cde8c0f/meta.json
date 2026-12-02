@@ -1,0 +1,29 @@
+{
+  "id": "r67b6d5345e5bea8fc803ce661cde8c0f",
+  "slug": "pulpit",
+  "title": "pulpit",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 50,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pulpits, pulpit-oratory, bully-pulpit, lectern, rostrum, nave-oak-congregation-pew, stone-chancel-step-threshold, simple-wooden-reading-lectern, roman-pulpitum-orator-stage, pisano-sculpted-marble-cathedral-pulpit, abat-voix-acoustic-sounding-board, theodore-roosevelt-bully-pulpit, high-sanctuary-altar-and-holy-communion, luminous-pulpit-wisdom-and-truth"
+    }
+  ]
+}

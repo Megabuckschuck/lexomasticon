@@ -1,0 +1,29 @@
+{
+  "id": "reb7da651bf92339cfee3c8938572dd61",
+  "slug": "inch",
+  "title": "inch",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 42,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "inches, inching, inched, inchworm, ounce, unit, angstrom-atomic-lattice-scale, millimetre-and-barleycorn-grain, twelve-inch-foot-rule, six-foot-nautical-fathom, six-hundred-sixty-foot-furlong, five-thousand-two-hundred-eighty-foot-mile, nautical-knot-ocean-speed, astronomical-unit-earth-sun-orbit, interstellar-light-year-cosmos"
+    }
+  ]
+}

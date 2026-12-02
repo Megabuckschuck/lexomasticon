@@ -1,0 +1,34 @@
+{
+  "id": "rc33f49791f5f5648115597345dda68f8",
+  "slug": "stations-of-the-cross",
+  "title": "stations of the cross",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 13,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "via-crucis, via-dolorosa, station, cross, crucial, crucible, garden-of-gethsemane-midnight-olive-grove, station-i-pilate-condemnation, station-iv-meeting-his-mother, station-vi-veronica-wipes-the-face, station-xii-crucifixion-on-calvary, station-xiv-burial-in-the-tomb, rosary-beads-contemplative-prayer, cathedral-altar-and-holy-communion, easter-dawn-resurrection-light"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "popularized → popularised"
+    }
+  ]
+}

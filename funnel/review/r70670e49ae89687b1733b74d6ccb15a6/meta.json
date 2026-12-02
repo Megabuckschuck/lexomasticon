@@ -1,0 +1,34 @@
+{
+  "id": "r70670e49ae89687b1733b74d6ccb15a6",
+  "slug": "acrimonious",
+  "title": "acrimonious",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 73,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "acrimoniously, acrimony, acrid, acute, serene-harmonious-fellowship, meek-and-cordial-reconciliation, candid-courteous-disagreement, acridulous-tart-repartee, parliamentary-polemical-crossfire, festering-amarulence-and-rancour, acrasial-explosive-fury, venomous-character-assassination, abyssal-irreconcilable-vendetta"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterizing → characterising"
+    }
+  ]
+}

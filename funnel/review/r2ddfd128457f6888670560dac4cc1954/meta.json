@@ -1,0 +1,34 @@
+{
+  "id": "r2ddfd128457f6888670560dac4cc1954",
+  "slug": "7-deadly-sins",
+  "title": "7 deadly sins",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 37,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "capital-vices, seven-heavenly-virtues, hamartia, transcendent-seven-heavenly-virtues, saintly-meekness-and-wise-temperance, faithful-fidelity-and-diligence, everyday-human-temptation, hubris-and-acrasial-wrath, amarulence-envy-and-truant-sloth, dantean-purgatorio-seven-terraces, bosch-table-of-mortal-folly, abyssal-infernal-perdition"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "systematized → systematised, immortalized → immortalised"
+    }
+  ]
+}

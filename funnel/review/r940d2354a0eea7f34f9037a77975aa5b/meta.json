@@ -1,0 +1,29 @@
+{
+  "id": "r940d2354a0eea7f34f9037a77975aa5b",
+  "slug": "jettison",
+  "title": "jettison",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "jettisoned, jettisoning, jetsam, jet, adimpleate-brimming-cargo-loading, heavy-ballast-keel-stability, trimming-sails-in-rising-gale, rhodian-sea-law-emergency-council, jetsam-floating-on-ocean-swell, rocket-payload-fairing-separation, detaching-and-uncoupling-excess-weight, lightened-vessel-riding-high, unencumbered-weightless-freedom"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r59318d00cd91f4003fbc78ecb1ac9770",
+  "slug": "blateration",
+  "title": "blateration",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 7,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "blaterate, blather, blether, luminous-pulpit-eloquence-and-wisdom, pithy-laconic-truth, courteous-everyday-conversation, harmless-fireside-chatter, specious-deceptive-fallaciloquence, shrill-cacophonous-yelp-and-din, pompous-hollow-demagoguery, incoherent-delirious-gibberish, abyssal-tower-of-babel-noise"
+    }
+  ]
+}

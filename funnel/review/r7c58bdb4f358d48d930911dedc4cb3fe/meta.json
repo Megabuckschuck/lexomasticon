@@ -1,0 +1,29 @@
+{
+  "id": "r7c58bdb4f358d48d930911dedc4cb3fe",
+  "slug": "six-circles-theorem",
+  "title": "six circles theorem",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 75,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "malfatti-circles, incircle, tangency, euclidean-geometry, theorem, single-triangle-incircle-and-angle-bisectors, two-corner-tangent-circles, degenerate-period-three-malfatti-subloop, fifth-circle-approaching-closure, sixth-circle-exact-tangency-with-c1, seven-circles-theorem-outer-ring-necklace, steiner-porism-and-descartes-kissing-circles, inversive-mobius-circle-geometry, platonic-cosmic-geometric-harmony"
+    }
+  ]
+}

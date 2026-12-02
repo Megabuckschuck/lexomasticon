@@ -1,0 +1,29 @@
+{
+  "id": "rd444b0d13b4eb98dcf36263488440dfe",
+  "slug": "calf-of-man",
+  "title": "Calf of Man",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "isle-of-man, calf-sound, manx-shearwater, manannan-mac-lir, mainland-great-britain-and-ireland, isle-of-man-mother-island-of-manannan, turbulent-six-hundred-metre-calf-sound, kitterland-tidal-stepping-stone-islet, robert-stevenson-1818-twin-lighthouses, manx-shearwater-and-puffin-nidifice-cliffs, grey-seal-kelp-cove-nursery, isolating-island-sanctuary-solitude, atlantic-irish-sea-horizon"
+    }
+  ]
+}

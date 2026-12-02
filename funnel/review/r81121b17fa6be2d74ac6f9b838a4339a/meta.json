@@ -1,0 +1,29 @@
+{
+  "id": "r81121b17fa6be2d74ac6f9b838a4339a",
+  "slug": "antipelargy",
+  "title": "antipelargy",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 5,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "antipelargic, pelargonium, reciprocity, filial-piety, callous-filial-ingratitude-and-neglect, bitter-amarulence-and-resentment, courteous-everyday-respect, faithful-family-fidelity, white-stork-and-egret-nest-devotion, chinese-fanbu-crow-and-stork-filial-piety, unyielding-aeipathy-of-love, wise-compassionate-stewardship, transcendent-agape-reciprocity"
+    }
+  ]
+}

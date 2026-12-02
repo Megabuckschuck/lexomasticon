@@ -1,0 +1,34 @@
+{
+  "id": "r18e77a2a37254b2754890b8c88096b20",
+  "slug": "tokenism",
+  "title": "tokenism",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 19,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "token, tokenistic, betoken, teach, indicate, paradigm, substantive-solidarity-and-fidelity, trustworthy-fiduciary-stewardship, honest-incremental-reform, well-meaning-initial-gesture, cosmetic-corporate-window-dressing, affictitious-forged-pretence, specious-fallaciloquence-spin, cynical-dastardly-manipulation, abyssal-orwellian-deception"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "theorized → theorised, analyzing → analysing, popularized → popularised"
+    }
+  ]
+}

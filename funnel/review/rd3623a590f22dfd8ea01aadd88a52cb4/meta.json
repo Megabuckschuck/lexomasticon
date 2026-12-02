@@ -1,0 +1,29 @@
+{
+  "id": "rd3623a590f22dfd8ea01aadd88a52cb4",
+  "slug": "truant",
+  "title": "truant",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 32,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "truancy, truants, truanted, truanting, play-truant, unshakeable-fiduciary-stewardship, trustworthy-fidelity-and-diligence, punctual-everyday-attendance, daydreaming-nubivagant-distraction, tom-sawyer-fishing-creek-hooky, chronic-dereliction-of-duty, dastardly-treacherous-desertion, complete-lawless-delinquency, abyssal-nihilistic-abandonment"
+    }
+  ]
+}

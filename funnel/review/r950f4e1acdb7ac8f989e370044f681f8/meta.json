@@ -1,0 +1,34 @@
+{
+  "id": "r950f4e1acdb7ac8f989e370044f681f8",
+  "slug": "hubris",
+  "title": "hubris",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 23,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "``:"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hubristic, hubristically, nemesis, hamartia, saintly-meekness-and-humble-reverence, wise-socratic-self-knowledge, healthy-authentic-pride-in-craft, creeping-overconfidence-after-success, xerxes-whipping-the-hellespont, icarus-melting-wax-wings, tragic-ate-moral-blindness, inevitable-nemesis-retribution, abyssal-luciferian-fall"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "behavioral → behavioural"
+    }
+  ]
+}

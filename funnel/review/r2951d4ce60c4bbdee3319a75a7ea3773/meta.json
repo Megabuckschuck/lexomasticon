@@ -1,0 +1,34 @@
+{
+  "id": "r2951d4ce60c4bbdee3319a75a7ea3773",
+  "slug": "cold-welding",
+  "title": "cold welding",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 66,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cold-weld, weld, welder, ultrasonic-welding, metallic-bonding, oxidized-air-exposed-rough-iron, mechanical-friction-and-wear, high-pressure-anvil-forging, ultra-high-vacuum-surface-outgassing, delocalized-metallic-electron-cloud-merger, gemini-and-galileo-spacecraft-hinge-lock, molybdenum-disulfide-orbital-lubrication, seamless-monolithic-crystal-lattice, cosmic-gravitational-coalescence"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "unoxidized → unoxidised, delocalized → delocalised, oxidized → oxidised"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "r092dff668213a10e1669e5a1268ca7a5",
+  "slug": "mile",
+  "title": "mile",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 81,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "miles, mileage, milestone, nautical-mile, millennium, millimetre, single-inch-thumb-breadth, twelve-inch-foot-rule, six-hundred-sixty-foot-furlong, half-mile-country-lane, nautical-mile-one-arcminute-of-earth-latitude, marathon-twenty-six-point-two-miles, 100-kilometre-altitude-sixty-two-miles, lunar-distance-quarter-million-miles, interstellar-light-year-five-point-eight-eight-trillion-miles"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised, harmonized → harmonised"
+    }
+  ]
+}

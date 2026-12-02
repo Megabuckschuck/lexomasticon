@@ -1,0 +1,29 @@
+{
+  "id": "r9b544fe71bc21a31c0e33b63f34adffb",
+  "slug": "nubivagant",
+  "title": "nubivagant",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 10,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nubivagous, nuance, vagabond, vagrant, extravagant, subterranean-rooted-granite-bedrock, earthbound-pedestrian-footpath, high-architectural-balcony-vista, drifting-cumulus-breeze, soaring-egret-and-albatross-thermals, troposphere-and-stratosphere-glider, alpine-the-shorthand-peaks-ridge, suborbital-parabolic-arc, interstellar-light-year-voyager"
+    }
+  ]
+}

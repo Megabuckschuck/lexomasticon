@@ -1,0 +1,29 @@
+{
+  "id": "r351561d28fa9fa38d8058e00f2cbe778",
+  "slug": "altar",
+  "title": "altar",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 51,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "altars, altarpiece, high-altar, altitude, outer-cathedral-porch-threshold, stations-of-the-cross-nave-aisle, carved-oak-pulpit-of-the-word, white-linen-and-beeswax-candles, holy-communion-bread-and-chalice, gilded-renaissance-altarpiece, st-peters-baldachin-high-altar-rome, exaltation-of-sacred-liturgy, transcendent-heavenly-sanctuary"
+    }
+  ]
+}

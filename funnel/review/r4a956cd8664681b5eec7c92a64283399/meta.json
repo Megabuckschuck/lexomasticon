@@ -1,0 +1,29 @@
+{
+  "id": "r4a956cd8664681b5eec7c92a64283399",
+  "slug": "blowhole",
+  "title": "blowhole",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 15,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "blowholes, blow, hole, spout, cetacean, abyssal-fathom-deep-ocean-dive, submerged-underwater-sea-cave-tunnel, rising-cetacean-ascent-to-light, watertight-muscular-nares-valve, humpback-rainbow-mist-plume-spout, kiama-coastal-basalt-wave-geyser, soaring-white-coastal-egret, nautical-knot-open-ocean-voyage, planetary-biospheric-respiration"
+    }
+  ]
+}

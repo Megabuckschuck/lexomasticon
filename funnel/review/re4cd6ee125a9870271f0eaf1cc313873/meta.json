@@ -1,0 +1,34 @@
+{
+  "id": "re4cd6ee125a9870271f0eaf1cc313873",
+  "slug": "visigothic-kingdom",
+  "title": "Visigothic Kingdom",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 68,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "visigoth, visigoths, ostrogothic-kingdom, toledo, isidore-of-seville, liber-iudiciorum, 410-ce-alaric-sack-of-seven-hills-of-rome, 418-ce-visigothic-kingdom-of-toulouse, 507-ce-transfer-of-royal-capital-to-toledo, 589-ce-third-council-of-toledo-conversion, isidore-of-seville-etymologiae-encyclopaedia, 654-ce-liber-iudiciorum-unified-law-code, treasure-of-guarrazar-gold-votive-crowns, 711-ce-tariq-ibn-ziyad-crossing-at-gibraltar, medieval-andalusian-and-iberian-legacy"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised, centered → centred, standardizes → standardises"
+    }
+  ]
+}

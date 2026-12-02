@@ -1,0 +1,34 @@
+{
+  "id": "r5b5824710da33899cecb99249e298c6e",
+  "slug": "light-year",
+  "title": "light year",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 84,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "light-years, light-second, light-minute, parsec, astronomical-unit, single-inch-thumb-breadth, twelve-inch-foot-rule, statute-land-mile, 100-kilometre-altitude-karman-line, earth-sun-astronomical-unit-eight-light-minutes, proxima-centauri-four-point-two-four-light-years, milky-way-galaxy-hundred-thousand-light-years, andromeda-galaxy-two-point-five-million-light-years, observable-universe-ninety-three-billion-light-years"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised"
+    }
+  ]
+}

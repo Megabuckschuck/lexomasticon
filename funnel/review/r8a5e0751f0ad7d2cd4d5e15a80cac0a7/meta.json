@@ -1,0 +1,34 @@
+{
+  "id": "r8a5e0751f0ad7d2cd4d5e15a80cac0a7",
+  "slug": "behemoth",
+  "title": "behemoth",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 86,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "behemoths, leviathan, colossus, titan, mammoth, gargantuan, microscopic-angstrom-and-inch-scale, everyday-human-foot-stature, towering-mogging-athlete-frame, african-bull-elephant-and-hippopotamus, milton-paradise-lost-primeval-earth-titan, oceanic-leviathan-and-blue-whale, supertanker-and-industrial-juggernaut, lucin-cutoff-transcontinental-causeway, cosmic-astravore-black-hole-leviathan"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "hebraized → hebraised, immortalized → immortalised, organization → organisation, theorized → theorised"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "r540798a03b3798916b34027781e66118",
+  "slug": "portmanteau",
+  "title": "portmanteau",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 40,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "portmanteaus, portmanteaux, portable, mantle, lexical-blend, atomic-unblended-simplex-morpheme, two-distinct-unpacked-words, hyphenated-compound-phrase, victorian-leather-travelling-trunk, lewis-carroll-humpty-dumpty-slithy, everyday-smog-brunch-motel-blends, poetic-joycean-finnegans-wake-coinages, architectural-portmanteau-anthology-film, infinite-combinatorial-lexicon"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "immortalized → immortalised"
+    }
+  ]
+}

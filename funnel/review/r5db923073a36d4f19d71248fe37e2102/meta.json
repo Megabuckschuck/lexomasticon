@@ -1,0 +1,34 @@
+{
+  "id": "r5db923073a36d4f19d71248fe37e2102",
+  "slug": "yelp",
+  "title": "yelp",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "yelps, yelped, yelping, yell, nightingale, absolute-anechoic-chamber-silence, soft-whispered-murmur-and-hush, melodic-nightingale-twilight-song, conversational-spoken-word, startled-fox-and-puppy-bark, noisy-blateration-and-chatter, piercing-alarm-siren-shriek, deafening-thunderclap-roar, cosmic-supernova-shockwave"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "vocalization → vocalisation"
+    }
+  ]
+}

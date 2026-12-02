@@ -1,0 +1,29 @@
+{
+  "id": "r4c46f8f74e1b9c10ace07100cd810dba",
+  "slug": "lucin-cutoff",
+  "title": "Lucin Cutoff",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 89,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "promontory-summit, great-salt-lake, transcontinental-railroad, trestle, causeway, 1869-promontory-summit-steep-mountain-detour, 1902-william-hood-southern-pacific-survey, thirty-eight-thousand-timber-pilings-driven, 1904-twelve-mile-wooden-trestle-opening, 1959-solid-rock-fill-causeway-conversion, two-tone-pink-and-sapphire-satellite-lake, 43-point-7-miles-transcontinental-shortcut, same-time-ramp-and-southwick-jog-landmarks, orbital-earth-observation-human-geometry"
+    }
+  ]
+}

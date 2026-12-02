@@ -1,0 +1,34 @@
+{
+  "id": "rb8e5ec5141e0c43e5a137bb2690d4377",
+  "slug": "noscible",
+  "title": "noscible",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 8,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "noscibility, cognition, cognizable, recognize, gnosis, agnostic, abyssal-unknowable-noumenon, shrouded-inscrutable-mystery, dimly-glimpsed-hypothesis, empirical-observable-clue, clear-structured-cognition, tested-scientific-knowledge, deep-philosophical-wisdom, luminous-wise-discernment, transcendent-cosmic-omniscience"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "recognized → recognised, recognize → recognise"
+    }
+  ]
+}

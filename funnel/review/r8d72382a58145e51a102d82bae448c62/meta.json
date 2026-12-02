@@ -1,0 +1,29 @@
+{
+  "id": "r8d72382a58145e51a102d82bae448c62",
+  "slug": "umbrageous",
+  "title": "umbrageous",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 87,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "umbrageously, umbrage, umbrella, penumbra, sombre, glaring-unshaded-noon-desert, bright-sunlit-balcony-vista, dappled-morning-trellis-shade, cool-garden-of-gethsemane-olive-canopy, milton-edenic-umbrageous-grots, deep-cathedral-cloister-shadow, touchy-umbrage-taking-resentment, lunar-penumbra-eclipse-twilight, abyssal-stygian-umbra-darkness"
+    }
+  ]
+}

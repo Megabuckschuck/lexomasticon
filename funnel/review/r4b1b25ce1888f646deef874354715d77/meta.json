@@ -1,0 +1,29 @@
+{
+  "id": "r4b1b25ce1888f646deef874354715d77",
+  "slug": "penny-farthing",
+  "title": "penny farthing",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 54,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "penny-farthings, penny, farthing, velocipede, bicycle, safety-bicycle, draisienne-wooden-running-machine, iron-tyred-boneshaker-velocipede, starley-ariel-wire-spoked-wheel, fifty-four-inch-front-hub-gear-ratio, thomas-stevens-global-expedition-1884, evandale-tasmania-championship-race, rover-chain-driven-safety-bicycle-1885, pneumatic-dunlop-touring-bicycle, carbon-fibre-aerodynamic-peloton"
+    }
+  ]
+}

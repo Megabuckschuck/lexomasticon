@@ -1,0 +1,34 @@
+{
+  "id": "r75b461ac6280a50c742fc35f10f88b0a",
+  "slug": "finesse",
+  "title": "finesse",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "finessed, finessing, fine, finely, refine, refinement, clumsy-heavy-handed-brute-force, noisy-blateration-and-tactlessness, competent-journeyman-craft, independent-auturgy-execution, contract-bridge-positional-inference, master-horologist-hair-spring-precision, talleyrand-diplomatic-tact-and-grace, wise-philosophical-artistry, transcendent-effortless-sprezzatura"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "analyze → analyse"
+    }
+  ]
+}

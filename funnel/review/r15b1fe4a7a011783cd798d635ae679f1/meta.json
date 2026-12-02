@@ -1,0 +1,34 @@
+{
+  "id": "r15b1fe4a7a011783cd798d635ae679f1",
+  "slug": "egret",
+  "title": "egret",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 55,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "egrets, aigrette, heron, awkward-ugly-clumsiness, muddy-estuary-reed-bed, woven-tree-canopy-nidifice, motionless-lagoon-stalking-poise, snow-white-aigrette-breeding-plumes, white-stork-antipelargy-devotion, nubivagant-coastal-thermal-soaring, audubon-and-rspb-conservation-triumph, transcendent-celestial-grace"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "specialized → specialised"
+    }
+  ]
+}

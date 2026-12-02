@@ -1,0 +1,34 @@
+{
+  "id": "rb845d1daed5ed6cc85e4bc738b7af6ca",
+  "slug": "fiduciary",
+  "title": "fiduciary",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 36,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fiduciarily, fiduciaries, confide, affidavit, bona-fide, dastardly-treacherous-self-dealing, cosmetic-tokenism-and-affictitious-pretence, ordinary-contractual-fair-dealing, dependable-trustworthy-character, cardozo-punctilio-of-honour-standard, unwavering-covenantal-fidelity, wise-prudent-intergenerational-stewardship, saintly-self-sacrificing-devotion, transcendent-cosmic-trust"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised, honor → honour, standardizes → standardises"
+    }
+  ]
+}

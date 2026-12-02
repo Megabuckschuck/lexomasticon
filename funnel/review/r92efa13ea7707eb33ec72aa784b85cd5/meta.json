@@ -1,0 +1,29 @@
+{
+  "id": "r92efa13ea7707eb33ec72aa784b85cd5",
+  "slug": "wise",
+  "title": "wise",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wisely, wiseness, unwise, wit, vision, witness, blind-hubristic-folly-and-ruin, acrasial-impulsive-rashness, noscible-raw-information-gathering, tested-practical-common-sense, aristotelian-phronesis-moral-discernment, socratic-humble-self-knowledge, solomonic-judicial-wisdom, luminous-philosophical-sapience, transcendent-sophia-cosmic-wisdom"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r1f4b029a893b2a4c769b6dc70b9e3b97",
+  "slug": "fidelity",
+  "title": "fidelity",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 38,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "infidelity, high-fidelity, bona-fide, faith, confide, dastardly-perfidious-betrayal, affictitious-forged-distortion, everyday-polite-reliability, trustworthy-personal-honesty, high-fidelity-acoustic-and-quantum-purity, fiduciary-punctilio-of-honour, lifelong-aeipathy-and-antipelargy, covenantal-unshakeable-devotion, transcendent-cosmic-truth"
+    }
+  ]
+}

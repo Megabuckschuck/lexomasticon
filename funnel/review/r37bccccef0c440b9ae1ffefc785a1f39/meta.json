@@ -1,0 +1,34 @@
+{
+  "id": "r37bccccef0c440b9ae1ffefc785a1f39",
+  "slug": "higgs-boson-field",
+  "title": "Higgs boson field",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 60,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "higgs-boson, brout-englert-higgs-mechanism, scalar-field, yukawa-coupling, electroweak-symmetry-breaking, massless-photon-flying-at-light-speed, zero-point-quantum-vacuum-fluctuation, symmetric-pre-electroweak-early-universe, mexican-hat-scalar-potential-minimum, yukawa-coupling-electron-and-quark-mass, cern-lhc-july-2012-125-gev-resonance, atomic-matter-and-planetary-gravity, interstellar-light-year-starlight, cosmic-symphony-of-fundamental-fields"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised, quantized → quantised, standardizes → standardises"
+    }
+  ]
+}

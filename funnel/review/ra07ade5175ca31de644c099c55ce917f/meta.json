@@ -1,0 +1,29 @@
+{
+  "id": "ra07ade5175ca31de644c099c55ce917f",
+  "slug": "nidifice",
+  "title": "nidifice",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 9,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nidify, nidification, nidus, nest, niche, exposed-windswept-barren-rock, fallen-twig-and-moss-gathering, hollow-tree-cavity-roost, woven-hedgerow-finch-cradle, egret-heronry-canopy-sanctuary, white-stork-rooftop-antipelargy-nest, high-cliffside-golden-eagle-eyrie, sheltered-architectural-balcony, celestial-sanctuary-of-peace"
+    }
+  ]
+}

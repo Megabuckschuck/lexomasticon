@@ -1,0 +1,29 @@
+{
+  "id": "r7ce20290163b44fbb54f337621e7e956",
+  "slug": "holy-communion",
+  "title": "holy communion",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 52,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "communion, eucharist, holy, community, communicate, ancient-passover-upper-room-table, garden-of-gethsemane-and-stations-of-the-cross, rosary-beads-and-pulpit-scripture, white-linen-sanctuary-altar, consecrated-bread-and-silver-chalice, bach-mass-in-b-minor-choral-glory, 7-hills-of-rome-papal-basilicas, faithful-fidelity-and-antipelargy, transcendent-beatific-communion"
+    }
+  ]
+}

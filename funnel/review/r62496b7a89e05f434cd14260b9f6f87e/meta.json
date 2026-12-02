@@ -1,0 +1,34 @@
+{
+  "id": "r62496b7a89e05f434cd14260b9f6f87e",
+  "slug": "southwick-jog",
+  "title": "Southwick Jog",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 58,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "congamond-lakes, woodward-saffery-line, boundary-anomaly, surveyor-chain, straight-astronomical-parallel-forty-two-north, 1642-woodward-saffery-river-boat-survey-error, 162-year-colonial-town-border-dispute, suffield-enfield-and-woodstock-connecticut-retention, congamond-lakes-three-glacial-basins, 1804-bipartisan-stone-monument-compromise, kentucky-bend-and-northwest-angle-anomalies, cartographic-surveyor-chain-and-transit, planetary-geodetic-meridian-grid"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "finalized → finalised"
+    }
+  ]
+}
