@@ -24,7 +24,7 @@ Derived via Old French *saintifier* from Late Latin *sanctificare* ("to make hol
 ### lexical family
 * **Root**: Latin *sanctus* ("holy, sacred") + *facere* ("to make")
 * **Family Group**: [[sanctify]] • [[sanctified]] • [[sanctifying]] • [[sanctification]] • [[sanctity]] • [[sanctuary]]
-* **Related Entries**: [[purify]] • [[dedicate]] • [[bless]] • [[sanctify]] • [[consecrate]] • [[Hallow]] • [[Canonise]]
+* **Related Entries**: [[purify]] • [[dedicate]] • [[bless]] • [[sanctify]] • [[consecrate]] • [[hallow]] • [[canonise]]
 * **Family Theme**: Consecration • Sacred Elevation • Moral Legitimisation • Inviolable Reverence
 
 ### rhyming words

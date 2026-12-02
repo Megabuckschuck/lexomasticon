@@ -1,21 +1,21 @@
 ## gamp
 
-noun · /ɡæmp/ · 4 letters · British / Literary-Eponymous · Continuum Seed
+noun · /ɡæmp/ · 4 letters · Literary / Dickensian-Sartorial · Continuum Seed
 
 ### etymology
-Eponymously coined in mid-19th-century British English after Mrs Sarah Gamp, the unforgettable, gin-loving monthly nurse in Charles Dickens's novel *Martin Chuzzlewit* (1843–1844), who habitually carried a notoriously bulky, shabby, faded cotton umbrella everywhere she went. Quickly entered British and Commonwealth colloquial speech as a humorous noun for a large, clumsy, poorly rolled umbrella (and historically, in Victorian nursing slang, a midwife or monthly nurse).
+Named in the mid-19th century (attested from 1864) after **Mrs. Sarah ("Sairey") Gamp**, the garrulous, gin-loving, umbrella-toting monthly nurse and midwife in **Charles Dickens's** *Martin Chuzzlewit* (1843–1844)—who carried everywhere a famously bulky, battered, faded-cotton **umbrella** with a brass-ferruled handle (using it to poke companions, hail cabs, and gesture dramatically!). Entered British English as a humorous, affectionate noun for **an umbrella** (especially a large, slightly battered or bulky one).
 
 ### definitions
-* **Elementary Definition:** A humorous, old-fashioned British word for a large, bulky, shabby, or badly rolled umbrella.
-* **Standard Definition:** (Informal / Dated British) An umbrella, especially a large, bulky, or untidily rolled one; (historical slang) a midwife or monthly nurse.
-* **Advanced Definition:** A Dickensian literary eponym transferring the comic physical traits of Sarah Gamp's oversized cotton brolly into an enduring vernacular noun for an unwieldy umbrella.
-* **Lexomasticon Definition:** The battered, bulging canopy tucked beneath a Victorian arm—carrying the comic shadow of Dickensian London through sudden downpours.
+* **Elementary Definition:** A charming British word (named after Mrs. Sarah Gamp in *Martin Chuzzlewit*) for **an umbrella**—especially a big, sturdy, or slightly battered one.
+* **Standard Definition:** (Informal & British Literary) An umbrella (derived from Mrs. Sarah Gamp in Dickens's *Martin Chuzzlewit*).
+* **Advanced Definition:** A Victorian literary-material eponymous metonym (*Mrs. Sarah Gamp*, 1844 → *gamp* = "umbrella", 1864), demonstrating how a vivid Dickensian character prop passed directly into everyday British colloquial nouns (alongside *Pickwickian*, *Pecksniffian*, *Bumbledom*, and *Micawberism* in your batch!).
+* **Lexomasticon Definition:** A bulbous faded-green cotton umbrella with a curved horn handle resting beside a Victorian hearth—preserving Mrs. Sarah Gamp's unforgettable silhouette in four crisp letters.
 
 ### usage examples
-* **Historical Usage:** Following the serialisation of *Martin Chuzzlewit* in 1844, Londoners immediately began calling any bulky, ill-rolled umbrella a "gamp".
-* **Commercial Usage:** Heritage British umbrella makers in London's West End contrast sleek, tightly furled bespoke silk umbrellas with a floppy, bulging gamp.
-* **Academic Usage:** Lexical historians cite *gamp* alongside *bovarism* and *quixotic* as premier examples of fictional characters entering everyday English dictionaries.
-* **Lexomasticon Usage:** Within the continuum of everyday objects and etymology, gamp represents comic literary immortality condensed into four letters.
+* **Historical Usage:** In Charles Dickens's *Martin Chuzzlewit* (1844), Mrs. Sairey Gamp's oversized, patched umbrella became so iconic that within twenty years Londoners were calling any bulky umbrella a *"gamp"*.
+* **Commercial Usage:** British umbrella makers, historical costumers, and crossword/Scrabble players (G-A-M-P, 9 points!) cherish *gamp* as a punchy four-letter literary noun.
+* **Academic Usage:** Lexical historians cite *gamp* alongside *brolly* and *parapluie* to show how British English coined playful colloquialisms for rainy-day gear.
+* **Lexomasticon Usage:** Within the continuum of shelter and sartorial craft, gamp pairs with *bressummer* and *zendalet* as a beloved Dickensian object-word.
 
 ### pronunciation
 * **Phonetic:** gamp
@@ -24,31 +24,31 @@ Eponymously coined in mid-19th-century British English after Mrs Sarah Gamp, the
 * **Primary Stress:** First syllable (GAMP)
 
 ### lexical family
-* **Root:** Eponymous (*Mrs Sarah Gamp*, Charles Dickens's *Martin Chuzzlewit*, 1844)
-* **Family Group:** [[gamps]], [[gampish]]
-* **Related Entries:** [[umbrella]], [[brolly]], [[parasol]], [[ombrophobe]], [[dickensian]], [[schmatte]]
-* **Family Theme:** Bulky umbrellas, Dickensian eponyms, and British colloquialisms.
+* **Root:** Literary eponym *Mrs. Sarah Gamp* (Charles Dickens's *Martin Chuzzlewit*, 1843–1844)
+* **Family Group:** [[gamps]], [[sairey-gamp]]
+* **Related Entries:** [[umbrella]], [[brolly]], [[parasol]], [[dickensian]], [[pecksniffian]], [[bumbledom]]
+* **Family Theme:** An umbrella (especially large or battered), derived from Mrs. Sarah Gamp in *Martin Chuzzlewit*.
 
 ### rhyming words
 * **Exact Rhymes:** camp, clamp, cramp, damp, lamp, ramp, scamp, stamp, tamp, tramp, vamp
 * **Near Rhymes:** bump, dump, hump, jump, lump, pump
 
 ### synonyms
-umbrella, brolly, bumbershoot, gingham, parasol, canopy
+umbrella, brolly, bumbershoot, parapluie, parasol (sun counterpart)
 
 ### antonyms
-sunshade-absence, exposure, slicker, bareheadedness
+parasol (sunshade in dry weather), open bareheaded exposure
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Bulkiness, Eccentricity, Shabby Practicality, Dickensian Humour, Shelter
-* **Associated Archetypes:** Mrs Sarah Gamp, The Eccentric Londoner, The Rain-Dodger
+* **Associated Traits:** Rainy-Day Pragmatism, Dickensian Character Humour, Sturdy Shelter, British Colloquial Wit
+* **Associated Archetypes:** Dickens's Mrs. Sarah Gamp, The London Rainy-Day Pedestrian, The Victorian Nurse
 
 ### search matches
-gamp, large bulky umbrella Sarah Gamp Martin Chuzzlewit Dickens, British slang umbrella, Dickensian eponyms
+gamp, umbrella Mrs Sarah Gamp Dickens Martin Chuzzlewit etymology
 
 ### word-game metadata
 * **Scrabble Score:** 9 points
@@ -66,41 +66,43 @@ gamp, large bulky umbrella Sarah Gamp Martin Chuzzlewit Dickens, British slang u
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** paraguas grande y destartalado
-* **French:** riflard
-* **German:** klobiger Regenschirm
-* **Italian:** ombrellone sformato
-* **Portuguese:** guarda-chuva desajeitado
-* **Dutch:** logge paraplu
-* **Russian:** громоздкий зонт (gromozdkiy zont)
-* **Japanese:** 不格好な大傘 (bukakkō na ōgasa)
-* **Mandarin Chinese:** 笨重的大雨伞 (bènzhòng de dàyǔsǎn)
-* **Korean:** 투박한 큰 우산 (tubakhan keun usan)
-* **Arabic:** مظلة كبيرة رثة (miẓallah kabīrah raththah)
-* **Hindi:** भद्दा बड़ा छाता (bhaddā baṛā chātā)
-* **Swedish:** klumpigt paraply
-* **Norwegian:** klumpete paraply
-* **Danish:** klodset paraply
-* **Polish:** niezdarny parasol
-* **Turkish:** hantal şemsiye
-* **Greek:** ογκώδης ομπρέλα (onkódis ombréla)
-* **Hebrew:** מטרייה מגושמת (mitriyah megushemet)
-* **Latin:** umbella informis
-* **Esperanto:** dika pluvombrelo
+* **Spanish:** paraguas (especialmente grande o viejo; dickensiano *gamp*)
+* **French:** parapluie / riflard (dickensien *gamp*)
+* **German:** Regenschirm / Parapluie (dickenssch *Gamp*)
+* **Italian:** ombrello (grande e un po' malandato; dickensiano)
+* **Portuguese:** guarda-chuva (grande ou gasto; dickensiano)
+* **Dutch:** paraplu / regenscherm (dickensiaans *gamp*)
+* **Russian:** зонт / большой потрёпанный зонтик (диккенс. *gamp*) (zont)
+* **Japanese:** 雨傘・大きな蝙蝠傘（ディケンズ『マーティン・チャズルウィット』由来） (amagasa / kōmorigasa)
+* **Mandarin Chinese:** 雨伞（尤指大而旧的雨伞；狄更斯小说人物衍生词） (yǔsǎn)
+* **Korean:** 우산（특히 크고 낡은 우산；디킨스 소설 유래） (usan)
+* **Arabic:** مظلّة مطر كبيرة (من شخصية سارة غامب عند ديكنز) (miẓallat maṭar)
+* **Hindi:** छाता / छतरी (डिकेंस के पात्र सारा गैम्प से व्युत्पन्न) (chātā / chatarī)
+* **Swedish:** paraply (stort och slitet; dickensianskt)
+* **Norwegian:** paraply (stor og slitt; dickensiansk)
+* **Danish:** paraply (stor og slidt; dickensiansk)
+* **Polish:** parasol (duży i wysłużony; dickensowski)
+* **Turkish:** şemsiye (büyük ve eski; Dickens)
+* **Greek:** ομπρέλα (μεγάλη και φθαρμένη· ντικενσιανό) (ompréla)
+* **Hebrew:** מטרייה גדולה (דיקנסי) (mitriyah gedolah)
+* **Latin:** umbella / umbraculum
+* **Esperanto:** pluvombrelo (dikensa)
 </details>
 
 ### lexomasticon continuum
-(1) [[bareheaded-exposure]]
-(2) [[pocket-folding-brolly]]
-(4) [[walking-stick-umbrella]]
+(1) [[bareheaded-walk-in-gentle-mist]]
+(2) [[rolled-silk-gentleman-walking-umbrella]]
+(4) [[folding-pocket-travel-brolly]]
+(5) [[sturdy-countryside-ash-handled-canopy]]
 (7) **gamp**
-(9) [[oversized-gingham]]
-(11) [[golf-canopy]]
-(12) [[pavilion-tent]]
-(15) [[colonnade-arcade]]
+(8) [[sairey-gamp-bulbous-brass-ferruled-umbrella]]
+(10) [[victorian-market-stall-canvas-awning]]
+(11) [[stone-cloister-arcade-rain-shelter]]
+(13) [[timber-bressummer-hearth-roof]]
+(15) [[pantheon-coffered-dome-oculus]]
 
 ### discovery value
-High Literary & Etymological Precision — Preserves Charles Dickens's comedic immortality in four crisp letters, turning Sarah Gamp's battered umbrella into a permanent British noun.
+High Literary & Word-Game Precision — Forms a four-letter isogram (`g-a-m-p`, 9 points) that joins *Pecksniffian* from the very same Dickens novel (*Martin Chuzzlewit*, 1844) to prove how deeply Charles Dickens furnished the English language!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

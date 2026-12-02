@@ -1,59 +1,59 @@
 ## filipendulous
 
-adjective · /ˌfɪl.ɪˈpɛn.djʊ.ləs/ · 13 letters · Technical / Botanical-Entomological · Continuum Seed
+adjective · /ˌfɪl.ɪˈpɛn.djʊ.ləs/ · 13 letters · Literary / Botanical-Classical · Continuum Seed
 
 ### etymology
-Formed in modern scientific Latin from Latin *fīlum* ("thread, filament, fibre", genitive *fīlī*, root *gwhi-* "thread, tendon", cognate with *file*, *filament*, and *profile*) + *pendulus* ("hanging down, suspended, pendent", derived from *pendēre* "to hang, be suspended", root *(s)pend-* "to pull, stretch, spin", cognate with *pendulum*, *suspend*, and *pendant*) + *-ous*. Established in botany and entomology to describe biological structures—such as tubers, seed pods, insect cocoons, or leaf tips—that hang suspended by a fine, thread-like filament.
+Borrowed in the 17th century (recorded in Sir Thomas Browne's *Pseudodoxia Epidemica*, 1646, and Samuel Johnson's 1755 *Dictionary*) from New Latin *fīlipendulus* ("hanging by a thread, suspended by a slender filament", compounded from Latin *fīlum* "thread, filament, string", root *gʷʰī-* "thread, tendon", cognate with *file*, *filament*, *filigree*, and *profile* + *pendulus* "hanging down, dangling", from *pendēre* "to hang", root *(s)pend-* "to pull, stretch, spin", cognate with *pendulum*, *pendant*, *suspend*, and *depend*). Also gives its name to the meadowsweet/dropwort plant genus *Filipendula* (whose root tubers hang together by slender thread-like fibres!). Designates anything **suspended or hanging by a single thread**—literally or figuratively.
 
 ### definitions
-* **Elementary Definition:** Hanging down suspended from a very thin, thread-like stalk or fibre.
-* **Standard Definition:** (Botany & Entomology) Hanging by a thread or slender filament; suspended from a thread-like pedicel, root fibre, or silk strand.
-* **Advanced Definition:** Pertaining to a morphological attachment in which a root tuber (as in *Filipendula*), fruit, sporangium, or pupal cocoon dangles freely from a delicate, filiform peduncle or silken thread.
-* **Lexomasticon Definition:** The dewdrop poised upon a spider's strand—suspended in quiet equilibrium by a single hair-thin thread.
+* **Elementary Definition:** Suspended or hanging by a slender thread—a wonderfully vivid classical word for anything dangling precariously from a single thread or filament.
+* **Standard Definition:** (Literary & Botanical) Suspended or hanging by a thread; (botany) having tubers or swellings connected by thread-like fibres (as in dropwort, *Filipendula*).
+* **Advanced Definition:** A Renaissance Greco-Latinate descriptive compound (*Latin fīlum* "thread" + *pendulus* "hanging", immortalised by Sir Thomas Browne and Samuel Johnson), bridging botanical root-morphology with the classical Sword of Damocles trope of precarious suspension.
+* **Lexomasticon Definition:** The single crystal dewdrop trembling at the tip of a silver spider's thread—capturing delicate, precarious suspension in thirteen musical Latinate letters.
 
 ### usage examples
-* **Historical Usage:** Eighteenth-century botanists named the meadowsweet genus *Filipendula* for the filipendulous root tubers hanging along its slender underground fibres.
-* **Commercial Usage:** Botanical illustrators and macro-nature photographers highlight filipendulous seed pods to showcase delicate structural suspension.
-* **Academic Usage:** Entomologists examine how filipendulous pupal suspension protects developing larvae from crawling terrestrial predators.
-* **Lexomasticon Usage:** Within the continuum of physical suspension, filipendulous captures fragile, thread-borne hanging rather than heavy, rigid anchoring.
+* **Historical Usage:** In 1646, Sir Thomas Browne used *filipendulous* in *Pseudodoxia Epidemica*, and Samuel Johnson preserved it in his 1755 *Dictionary* as *"hanging by a thread"*.
+* **Commercial Usage:** Botanists, jewellery designers, and essayists invoke *filipendulous* to evoke delicate filigree pendants or precarious situations hanging by a thread.
+* **Academic Usage:** Plant taxonomists classify meadowsweet and dropwort in the rose-family genus *Filipendula* because their root nodules hang along slender thread-like rootlets.
+* **Lexomasticon Usage:** Within the continuum of balance and suspension, filipendulous opens your fifth screenshot (`image_7aacub`) alongside *deipnosophist* and *scripturient*.
 
 ### pronunciation
-* **Phonetic:** fil-ih-PEN-dyoo-luhs
+* **Phonetic:** fil-i-PEN-dyoo-luhs (or fil-i-PEN-juh-luhs)
 * **IPA:** /ˌfɪl.ɪˈpɛn.djʊ.ləs/
 * **Syllables:** fil-i-pen-du-lous (5 syllables)
 * **Primary Stress:** Third syllable (PEN)
 
 ### lexical family
-* **Root:** Latin *fīlum* (thread, genitive *fīlī*) + *pendulus* (hanging) + *-ous*
-* **Family Group:** [[filipendula]], [[pendulous]], [[filament]], [[filiform]], [[pendulum]], [[suspend]]
-* **Related Entries:** [[suspended]], [[dangling]], [[pendent]], [[filiform]], [[pedicellate]], [[gossamer]]
-* **Family Theme:** Hanging by a thread, slender filaments, and delicate suspension.
+* **Root:** Latin *fīlum* (thread) + Latin *pendulus* (hanging, from *pendēre*) → New Latin *fīlipendulus*
+* **Family Group:** [[filipendula]], [[filament]], [[filigree]], [[pendulum]], [[pendulous]], [[suspend]]
+* **Related Entries:** [[suspended]], [[dangling]], [[thread]], [[precarious]], [[damocles]], [[botany]]
+* **Family Theme:** Suspended or hanging by a thread, dropwort root tubers (*Filipendula*), and Latin *fīlum + pendulus*.
 
 ### rhyming words
-* **Exact Rhymes:** pendulous, incredulous, credulous, sedulous, tremulous
-* **Near Rhymes:** nebulous, fabulous, miraculous, ridiculous
+* **Exact Rhymes:** pendulous, incredulous, sedulous, tremulous
+* **Near Rhymes:** fabulous, miraculous, ridiculous, meticulous, scrupulous
 
 ### synonyms
-thread-hung, filament-suspended, pendulous, dangling, pendent, filiform-stalked
+hanging by a thread, suspended, dangling, pendulous, precarious, tenuous
 
 ### antonyms
-sessile, rooted, grounded, rigid, bolted, cantilevered, upright
+firmly anchored, grounded, embedded, immovable, rooted
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Delicacy, Suspension, Fragile Poise, Tenacity, Fineness
-* **Associated Archetypes:** The Silk-Spinner, The Field Naturalist, The Suspended Lantern
+* **Associated Traits:** Delicate Suspension, Precarious Poise, Filigree Grace, Tenuous Balance
+* **Associated Archetypes:** Damocles Beneath the Thread, Sir Thomas Browne, The Botanical Taxonomist
 
 ### search matches
-filipendulous, hanging by a thread botany entomology, Filipendula meadowsweet etymology, Latin filum pendulus
+filipendulous, suspended hanging by a thread Latin filum pendulus etymology
 
 ### word-game metadata
 * **Scrabble Score:** 19 points
 * **Letter Count:** 13
-* **Unique Letters:** 9 (d, e, f, i, l, n, o, p, s, u)
+* **Unique Letters:** 10 (d, e, f, i, l, n, o, p, s, u)
 * **Letter Breakdown:** I(2), L(2), U(2), F(1), P(1), E(1), N(1), D(1), O(1), S(1)
 * **Anagrams:** None (exact 13-letter)
 
@@ -66,41 +66,43 @@ filipendulous, hanging by a thread botany entomology, Filipendula meadowsweet et
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** filipéndulo
-* **French:** filipendule
-* **German:** fadenhängend
-* **Italian:** filipendulo
-* **Portuguese:** filipêndulo
-* **Dutch:** draadhangend
-* **Russian:** висящий на нити (visyashchiy na niti)
-* **Japanese:** 糸状に垂れ下がった (shijō ni taresagatta)
-* **Mandarin Chinese:** 丝状悬垂的 (sīzhuàng xuánchuí de)
-* **Korean:** 실처럼 매달린 (silcheoreom maedallin)
-* **Arabic:** معلّق بخيط رفيع (muʿallaq bi-khayṭ rafīʿ)
-* **Hindi:** सूत्र-लंबित (sūtra-laṃbita)
-* **Swedish:** trådhängande
-* **Norwegian:** trådhengende
-* **Danish:** trådhængende
-* **Polish:** wiszący na nitce
-* **Turkish:** ince iplikle sarkan
-* **Greek:** νηματοκρεμής (nimatokremís)
-* **Hebrew:** תלוי על חוט (talui al ḥut)
+* **Spanish:** filipéndulo / que pende de un hilo (literario y botánica)
+* **French:** filipendule / suspendu à un fil
+* **German:** an einem Faden hängend (botanisch *Filipendula*)
+* **Italian:** filipendulo / appeso a un filo
+* **Portuguese:** filipêndulo / pendurado por um fio
+* **Dutch:** aan een draad hangend (filipendula)
+* **Russian:** висящий на ниточке / нитевидно-висячий (visyashchiy na nitochke)
+* **Japanese:** 一本の糸で吊り下がった・薄氷を踏むような（文語・植物学） (ippon no ito de tsurisagatta)
+* **Mandarin Chinese:** 悬于一线的 / 丝状悬垂的（文学与植物学术语） (xuán yú yīxiàn de)
+* **Korean:** 실 한 올에 매달린 / 아슬아슬하게 걸린（문어·식물학） (sil han ore maedallin)
+* **Arabic:** معلّق بخيط رفيع / متدلٍّ بخيط (أدبي ونباتي) (muʿallaq bi-khayṭ rafīʿ)
+* **Hindi:** एक पतले धागे से लटका हुआ (साहित्यिक व वनस्पति शब्द) (eka patale dhāge se laṭakā huā)
+* **Swedish:** hängande i en tråd (filipendula)
+* **Norwegian:** hengende i en tråd
+* **Danish:** hængende i en tråd
+* **Polish:** wiszący na włosku / nitkowato zwisający
+* **Turkish:** pamuk ipliğine bağlı / ince bir iple asılı
+* **Greek:** κρεμασμένος από μια κλωστή (kremasménos apó mia klostí)
+* **Hebrew:** תלוי על חוט השערה / משתלשל על פתיל (talui al ḥut ha-se'arah)
 * **Latin:** filipendulus
-* **Esperanto:** fadenpenda
+* **Esperanto:** fadenpendola / pendanta per fadeno
 </details>
 
 ### lexomasticon continuum
-(1) [[embedded-in-bedrock]]
-(2) [[sessile]]
-(4) [[stalked]]
+(1) [[deep-granite-bedrock-foundation]]
+(2) [[heavy-iron-harbour-anchor-chain]]
+(4) [[taut-braided-hemp-suspension-cable]]
+(5) [[delicate-silver-filigree-pendant]]
 (7) **filipendulous**
-(9) [[gossamer-hung]]
-(11) [[drifting]]
-(12) [[airborne]]
-(15) [[weightless]]
+(8) [[morning-dewdrop-on-gossamer-strand]]
+(10) [[sword-of-damocles-single-horsehair]]
+(11) [[weightless-floating-thistledown-seed]]
+(13) [[zero-gravity-orbital-freefall]]
+(15) [[pure-ethereal-unattached-spirit]]
 
 ### discovery value
-High Botanical & Etymological Precision — Fuses Latin *fīlī* ("of a thread") and *pendulus* ("hanging") into a single musical adjective describing life suspended on a gossamer strand, shared with the meadowsweet genus *Filipendula*.
+High Literary & Botanical Precision — Scores **19 Scrabble points** (f-i-l-i-p-e-n-d-u-l-o-u-s) while connecting Sir Thomas Browne and Samuel Johnson to the meadowsweet genus *Filipendula* ("hanging by a thread").
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

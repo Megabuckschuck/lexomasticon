@@ -48,7 +48,7 @@ solipsism, egocentrism, main-character syndrome, narcissism, dehumanisation, myo
 * **Associated Archetypes:** The Street Observer, The Empathic Witness, The Fathomer of Lives
 
 ### search matches
-sonder, realisation each random passerby living life as vivid complex as own, John Koenig Dictionary of Obscure Sorrows, sonder etymology
+sonder, realization each random passerby living life as vivid complex as own, John Koenig Dictionary of Obscure Sorrows, sonder etymology
 
 ### word-game metadata
 * **Scrabble Score:** 7 points

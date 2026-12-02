@@ -84,7 +84,7 @@ Finnish • kivenporaava
 </details>
 
 ### lexomasticon continuum
-(1) skimming → (2) scratching → (4) boring → **(7) saxicavous** → (9) excavating → (11) tunneling → (12) Corinc
+(1) skimming → (2) scratching → (4) boring → **(7) saxicavous** → (9) excavating → (11) tunneling → (12) corinc
 
 ### discovery value
 Saxicavous captures the profound philosophical truth of soft systems overcoming absolute hard limits. While violent energy shatters stone instantaneously with massive kinetic waste, the saxicavous instinct relies on localised, uninterrupted concentration to systematically occupy and reshape hostile, dense, and unyielding material from the inside out.

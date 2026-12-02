@@ -85,7 +85,7 @@ Finnish • koskettava / riipaiseva
 </details>
 
 ### lexomasticon continuum
-(1) Fleeting-Wistfulness → (2) Fond-Nostalgia → (4) Tender-Pathos → **(7) Poignant** → (9) Heartrending → (11) Harrowing → (12) Bereavement
+(1) fleeting-wistfulness → (2) fond-nostalgia → (4) tender-pathos → **(7) poignant** → (9) heartrending → (11) harrowing → (12) bereavement
 
 ### discovery value
 Poignant captures the quiet needle-prick of human memory. Rooted in the Latin word for "to pierce," *poignant* shows that the deepest emotions rarely arrive with loud drama—they slip past our defenses in a single photograph, an old song, or a fleeting goodbye that reminds us how brief and precious life really is.
