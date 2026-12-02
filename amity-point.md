@@ -25,7 +25,7 @@ Known traditionally to the **Quandamooka people** as **Pulan**, and named **Amit
 
 ### lexical family
 * **Root:** Latin *amīcitia* → Old French *amitié* (*Amity* = "friendship", via brig *Amity*, 1824) + Latin *pūnctum* (*Point*); Quandamooka name **Pulan**
-* **Family Group:** [[pulan]], [[North-Stradbroke-Island]], [[Point-Lookout]], [[Dunwich]], [[Amity]]
+* **Family Group:** [[Pulan]], [[North-Stradbroke-Island]], [[Point-Lookout]], [[Dunwich]], [[Amity]]
 * **Related Entries:** [[North-Stradbroke-Island]], [[Point-Lookout]], [[Dunwich]], [[Queensland]], [[Moreton-Bay]], [[friendship]]
 * **Family Theme:** Peaceful northwestern fishing village of North Stradbroke Island (Pulan), brig *Amity* (1824), and sunset bay serenity.
 
