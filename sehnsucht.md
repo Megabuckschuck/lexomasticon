@@ -1,6 +1,4 @@
-## sehnsucht
-
-noun · /ˈzeɪn.zʊxt/ · 9 letters · Loanword / Philosophical · Continuum Seed
+## sehnsucht * noun · /ˈzeɪn.zʊxt/ · 9 letters · Loanword / Philosophical · Continuum Seed
 
 ### etymology
 Borrowed into English in the 19th century directly from German *Sehnsucht* ("ardent yearning, wistful longing"), compounded from *sehnen* ("to yearn, pine, long") + *Sucht* ("sickness, addiction, passion", from Old High German *suht* "illness", related to *siech* "sick"). Elevated by German Romanticism (Novalis, Friedrich Schlegel) and later C. S. Lewis into a major philosophical term for an inconsolable longing for an unattainable or transcendent homeland.
