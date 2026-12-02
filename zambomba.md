@@ -26,10 +26,7 @@ Borrowed in the 19th century from Spanish *zambomba* (an expressive onomatopoeic
 ### lexical family
 * **Root:** Spanish onomatopoeic *zambomba* (*zam-bom!* booming friction drum)
 * **Family Group:** [[zambombas]], [[zambombazo]], [[bombo]]
-* **Related Entries:** [[friction-drum]], [[cu
-```
-
-ica]], [[percussion]], [[zampogna]], [[zambra]], [[villancico]]
+* **Related Entries:** [[friction-drum]], [[cuica]], [[percussion]], [[zampogna]], [[zambra]], [[villancico]]
 
 - **Family Theme:** Spanish Christmas friction drum, stick-slip acoustic resonance, and festive folk percussion.
 
