@@ -668,6 +668,33 @@ void main() {
     expect(word.center.dy, moreOrLessEquals(lang.center.dy, epsilon: 4));
   });
 
+  testWidgets('a translations heading with "(21 Languages)" stays folded', (
+    tester,
+  ) async {
+    // Client's real file (2 Dec): the list showed open, with no fold.
+    final wand = parseEntry(
+      File(
+        'test/fixtures/corpus/translations-21-languages.md',
+      ).readAsStringSync(),
+      fileName: 'wand.md',
+    );
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      corpus: FixedCorpusRepository(
+        CorpusIndex(<Entry>[
+          ...kTestCorpus.entries.where((e) => e.id != wand.id),
+          wand,
+        ]),
+      ),
+    );
+    await _search(tester, 'wand');
+    await _openWorks(tester);
+    expect(find.byKey(UiKeys.translationRows), findsNothing);
+    await _tap(tester, find.text('Global Translations (21 Languages)'));
+    expect(find.byKey(UiKeys.translationRows), findsOneWidget);
+  });
+
   testWidgets('Recent History rows use the row height setting', (tester) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await _search(tester, 'epicheirema');

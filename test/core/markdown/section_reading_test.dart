@@ -37,6 +37,18 @@ void main() {
     );
   });
 
+  test('a trailing note in brackets keeps the role', () {
+    // Client's files (Dec): `### Global Translations (21 Languages)` showed
+    // the whole list instead of the folded row.
+    SectionRole role(String h) => roleOf(_entry('## $h\n...').sections.single);
+    expect(
+      role('Global Translations (21 Languages)'),
+      SectionRole.translations,
+    );
+    expect(role('Morse Code (International)'), SectionRole.morse);
+    expect(role('Translations (21 Languages):'), SectionRole.translations);
+  });
+
   test('display headings drop numbering and a trailing colon', () {
     expect(
       displayHeading('2. The Four Core Definitions'),

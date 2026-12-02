@@ -59,10 +59,14 @@ const Map<SectionRole, Set<String>> roleAliases = <SectionRole, Set<String>>{
   },
 };
 
+final RegExp _trailingNote = RegExp(r'\s*\([^()]*\)$');
+
 SectionRole roleOf(Section section) {
   final String h = normalizeHeading(section.heading);
+  // `Global Translations (21 Languages)` is still the translations section.
+  final String bare = h.replaceFirst(_trailingNote, '');
   for (final MapEntry<SectionRole, Set<String>> e in roleAliases.entries) {
-    if (e.value.contains(h)) {
+    if (e.value.contains(h) || e.value.contains(bare)) {
       return e.key;
     }
   }
