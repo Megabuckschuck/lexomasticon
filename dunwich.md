@@ -8,6 +8,9 @@ Known traditionally to the **Quandamooka people** as **Gumpi**, and named **Dunw
 ### definitions
 **Elementary Definition:** **dunwich** — (Geography) The historic main port town and ferry gateway on the western shore of **North Stradbroke Island, Queensland**—traditionally named **Gumpi** by the Quandamooka people, named in 1827 after Dunwich in Suffolk, England, and the **second-oldest European settlement in Queensland**.
 
+* **Legal & Native Title Status:** Following the landmark *Mabo* High Court rulings (1988–1992), the **Quandamooka People** lodged native title claims in **1995** covering **Dunwich (*Gumpi*), Point Lookout (*Mulumba*), and Amity Point (*Pulan*)** across **Minjerribah (North Stradbroke Island)**. Culminating in a **Federal Court consent determination in July 2011** and accompanying Indigenous Land Use Agreements (ILUAs), the ruling halted the release or sale of **unallocated Crown land** into new private subdivisions across the island while leaving **all existing private freehold property titles at Dunwich, Point Lookout, and Amity Point intact and unaffected**.
+
+
 **Standard Definition:** (Australian Geography) A coastal town on the western side of North Stradbroke Island in Moreton Bay, Queensland, Australia (indigenous name *Gumpi*), serving as the island's principal port and administrative centre.
 
 **Advanced Definition:** A historic Moreton Bay coastal settlement (27°30′S, 153°24′E), serving successively as a convict-era outstation and cotton store (1827), quarantine station (1850), and benevolent asylum (1865–1946) before becoming the modern vehicular-barge and passenger-ferry hub linking Cleveland to Minjerribah.
