@@ -11,6 +11,9 @@ Named **Point Lookout** on **17 May 1770** by Lieutenant **James Cook** aboard H
 * **Advanced Definition:** The easternmost landmass of mainland/island Queensland ($27^\circ 26'\text{S},\ 153^\circ 33'\text{E}$), formed by resistant Mesozoic **rhyolite volcanic cliffs** that anchor the northern end of North Stradbroke Island's sand barrier and provide one of Australia's premier land-based vantage points for migrating **humpback whales** (*Megaptera novaeangliae*), dolphins, and manta rays.
 * **Lexomasticon Definition:** Pandanus-crowned volcanic rhyolite cliffs plunging into foaming turquoise Pacific swells while migrating humpback whales breach offshore—the easternmost edge of Queensland.
 
+* **Legal & Native Title Status:** Following the landmark *Mabo* High Court rulings (1988–1992), the **Quandamooka People** lodged native title claims in **1995** covering **Dunwich (*Gumpi*), Point Lookout (*Mulumba*), and Amity Point (*Pulan*)** across **Minjerribah (North Stradbroke Island)**. Culminating in a **Federal Court consent determination in July 2011** and accompanying Indigenous Land Use Agreements (ILUAs), the ruling halted the release or sale of **unallocated Crown land** into new private subdivisions across the island while leaving **all existing private freehold property titles at Dunwich, Point Lookout, and Amity Point intact and unaffected**.
+
+
 ### usage examples
 * **Historical Usage:** On 17 May 1770, Captain James Cook charted *Point Lookout* (*Mooloomba*) from the deck of the *Endeavour*, noting its prominent headland jutting into the Coral Sea.
 * **Commercial Usage:** Visitors walk the scenic **North Gorge Walk** at *Point Lookout* year-round to spot wild kangaroos, sea turtles, dolphins, and winter-spring humpback whales.
