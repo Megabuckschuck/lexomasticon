@@ -1,0 +1,29 @@
+{
+  "id": "r93b20ceb6c744d3c3ea5ddb95db1968b",
+  "slug": "abisselfas",
+  "title": "abisselfas",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 19,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "a-per-se, alphabet, primer, pre-literate-spoken-nursery-rhyme, carved-wooden-colonial-hornbook-paddle, ibisselfi-and-obisselfo-single-letter-chants, ampersand-and-per-se-and-27th-character, new-england-primer-illustrated-alphabet, modern-phonics-sight-word-literacy, dingbat-and-typographic-glyph-craft, polymath-scholarly-philology, transcendent-logos-and-written-word"
+    }
+  ]
+}

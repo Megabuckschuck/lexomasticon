@@ -1,0 +1,29 @@
+{
+  "id": "rb0b186f6b9b1e9b55c23b2dda44fe391",
+  "slug": "rookie",
+  "title": "rookie",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 9,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rookies, rookiedom, rookie-of-the-year, recruit, tyro-and-greenhorn-initial-drills, novice-and-neophyte-foundational-study, apprentice-and-learner-guided-practice, adept-reliable-roster-contributor, veteran-ten-season-team-captain, virtuoso-and-maestro-hall-of-fame-genius, doyen-elder-statesman-of-the-game, polymath-multi-disciplinary-master, transcendent-legendary-immortality"
+    }
+  ]
+}

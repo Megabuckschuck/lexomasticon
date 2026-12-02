@@ -1,0 +1,34 @@
+{
+  "id": "r1ed09a011c61bcb9b5fb2cd60d306413",
+  "slug": "neophyte",
+  "title": "neophyte",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 5,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "neophytes, neophytic, neophytism, phytoplankton, neon, unplanted-dormant-seed-potential, novice-taking-first-structured-steps, apprentice-and-learner-growing-roots, adept-flowering-skilled-competence, veteran-deep-rooted-oak-endurance, maestro-and-virtuoso-full-bloom, doyen-patriarch-of-the-grove, polymath-forest-of-wisdom, transcendent-cosmic-tree-of-knowledge"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "lexicalized → lexicalised, emphasizing → emphasising, baptized → baptised"
+    }
+  ]
+}

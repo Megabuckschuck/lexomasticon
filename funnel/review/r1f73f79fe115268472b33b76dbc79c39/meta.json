@@ -1,0 +1,34 @@
+{
+  "id": "r1f73f79fe115268472b33b76dbc79c39",
+  "slug": "maestro",
+  "title": "maestro",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 15,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "maestros, maestri, master, magisterial, magistrate, novice-and-tyro-reading-first-clef, apprentice-and-learner-practising-scales, adept-orchestral-section-player, virtuoso-soloist-dazzling-cadenza, bernstein-and-toscanini-podium-leadership, doyen-revered-conservatory-mentor, veteran-decades-of-symphonic-craft, polymath-composer-conductor-philosopher, transcendent-cosmic-symphony-harmony"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "immortalized → immortalised"
+    }
+  ]
+}

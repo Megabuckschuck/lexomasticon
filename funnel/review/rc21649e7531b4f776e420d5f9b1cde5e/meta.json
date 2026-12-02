@@ -1,0 +1,34 @@
+{
+  "id": "rc21649e7531b4f776e420d5f9b1cde5e",
+  "slug": "en-masse",
+  "title": "en masse",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mass, massive, massif, levee-en-masse, duguth, wraecca, solitary-wræcca-lone-pilgrim, one-by-one-piecemeal-trickle, small-conversational-table-circle, gregariously-mingling-festival-crowd, starling-murmuration-wheel-in-unison, 1793-levee-en-masse-national-mobilization, unanimous-civic-assembly-acclamation, continental-wildebeest-herd-migration, transcendent-cosmic-symphonic-chorus"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "mobilization → mobilisation, popularized → popularised, synchronized → synchronised"
+    }
+  ]
+}

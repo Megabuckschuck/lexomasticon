@@ -973,7 +973,7 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 133.
 - Text after the versioning section was removed: "```"
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: wretch, wretched, wreak, wreck, wrack, recke, cherished-member-of-warm-mead-hall-duguth, sudden-banishment-and-loss-of-mund, isolating-solitary-journey-into-unknown, desolate-winter-sea-paths-wræclastas, exeter-book-wanderer-and-seafarer-elegy, modern-english-wretch-semantic-shift, german-recke-valiant-knight-errant-contrast, pilgrim-discovery-of-inner-wisdom, transcendent-homecoming-and-redemption.
+- Links to words with no entry yet: wretch, wreak, wreck, wrack, recke, cherished-member-of-warm-mead-hall-duguth, sudden-banishment-and-loss-of-mund, isolating-solitary-journey-into-unknown, desolate-winter-sea-paths-wræclastas, exeter-book-wanderer-and-seafarer-elegy, modern-english-wretch-semantic-shift, german-recke-valiant-knight-errant-contrast, pilgrim-discovery-of-inner-wisdom, transcendent-homecoming-and-redemption.
 - American spelling: immortalized → immortalised.
 
 ## wrāþ \(wrap\) (r44e39ddd04a1378b1f1f17444f334ee1)
@@ -1313,4 +1313,400 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 172.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: hirquitick, hircine, voice-break, crystalline-cathedral-choirboy-treble, thin-fledgling-pule-whimper, spirited-young-shaver-boyhood, first-unexpected-pubertal-octave-crack, henry-cockeram-1623-inkhorn-glossary, latin-hirquitallire-sabine-he-goat-root, settled-resonant-baritone-speaking-voice, operatic-basso-profundo-chest-resonance, transcendent-cosmic-harmonic-symphony.
 - American spelling: immortalized → immortalised.
+
+## homeostasis (rbe170251a6d8d315c2d4f49d46c682df)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 1.
+- Text after the versioning section was removed: "```"
+- Already in the library as "homeostasis": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: homeostatic, homeostatically, stasis, static, allostasis, milieu-interieur, subtle-thermoregulatory-negative-feedback, steady-37-degree-healthy-equilibrium, mild-epigastric-butterfly-flutter, sudden-nauseous-qualm-unease, acute-paroxysmal-spasm-surge, autonomic-vagal-recovery-curve, allostasis-adaptive-stress-recalibration, walter-cannon-wisdom-of-the-body, transcendent-cosmic-systems-harmony.
+- American spelling: popularized → popularised.
+
+## epigastric (rcf934025291d61a83bd9d644de1f22ab)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 2.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: epigastrium, gastric, gastronomy, gastropod, gastritis, stomach, cranial-crown-and-cervical-neck, thoracic-sternum-and-xiphoid-arch, celiac-plexus-gut-brain-butterflies, sudden-nauseous-qualm-unease, umbilical-mid-abdominal-region, hypogastric-lower-pelvic-region, homeostasis-autonomic-visceral-balance, rasceta-palmar-wrist-flexion-creases, transcendent-holistic-human-anatomy.
+- American spelling: localize → localise, localization → localisation.
+
+## qualm (r86edc068deee5de76cb7fdabaaa8533e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 3.
+- Text after the versioning section was removed: "```"
+- Already in the library as "qualm": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: qualms, qualmish, qualmishly, qualmishness, quell, qual, callous-shameless-snollygoster-indifference, serene-unruffled-calm-equanimity, subtle-epigastric-butterfly-flutter, polite-reasoned-demur-hesitation, twinge-of-conscience-moral-scruple, chastened-remorseful-reconsideration, acute-paroxysmal-wave-of-nausea, fiduciary-principled-rectitude, transcendent-spotless-conscience.
+
+## paroxysmal (r1466820cf61854ea9c083768122835c4)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 4.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: paroxysm, paroxysmally, oxygen, oxymoron, acute, homeostasis-serene-steady-equilibrium, quiescence-motionless-still-waters, gentle-epigastric-flutter, sudden-sharp-qualm-twinge, acrasial-uncontrollable-emotional-storm, clinical-arrhythmia-spike-waveform, plinian-volcanic-eruption-climax, cataclysmic-seismic-shockwave, abyssal-supernova-explosion.
+- American spelling: characterized → characterised.
+
+## novice (r1cadd7a5ad01f1fa0263c2dcd8c3c948)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 5.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: novices, novitiate, novel, innovate, neophyte-newly-planted-initiate, tyro-and-greenhorn-first-steps, apprentice-and-learner-guided-practice, adept-competent-skilled-practitioner, veteran-seasoned-duguth-campaigner, virtuoso-and-maestro-supreme-artistry, doyen-senior-respected-authority, polymath-universal-renaissance-mastery, apotheosis-transcendent-perfection.
+- American spelling: characterized → characterised.
+
+## neophyte (r1ed09a011c61bcb9b5fb2cd60d306413)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 6.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: neophytes, neophytic, neophytism, phytoplankton, neon, unplanted-dormant-seed-potential, novice-taking-first-structured-steps, apprentice-and-learner-growing-roots, adept-flowering-skilled-competence, veteran-deep-rooted-oak-endurance, maestro-and-virtuoso-full-bloom, doyen-patriarch-of-the-grove, polymath-forest-of-wisdom, transcendent-cosmic-tree-of-knowledge.
+- American spelling: lexicalized → lexicalised, emphasizing → emphasising, baptized → baptised.
+
+## tyro (r6538475bf3e2ae35dc37882800c7057a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 7.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: tyros, tiro, tironian-notes, novice-and-neophyte-classroom-threshold, greenhorn-and-rookie-first-field-trial, apprentice-and-learner-workshop-practice, adept-skilled-independent-craftsman, veteran-exact-roman-antonym-of-tyro, virtuoso-and-maestro-concert-mastery, doyen-senior-guild-authority, polymath-renaissance-universal-mind, apotheosis-of-human-mastery.
+
+## apprentice (r878a1272a294cdc3d29df8dc7fe03474)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 8.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: apprentices, apprenticed, apprenticing, apprenticeship, apprehend, comprehend, brand-new-novice-and-tyro-threshold, neophyte-newly-planted-curiosity, greenhorn-and-rookie-first-day, guided-learner-observing-workshop, journeyman-independent-craft-competence, adept-fluid-intuitive-skill, veteran-decades-of-tested-craft, maestro-and-virtuoso-masterpiece-artistry, doyen-and-polymath-transcendent-mastery.
+- American spelling: internalize → internalise.
+
+## greenhorn (r4deb9e5749da612f86d090211c7b8a2e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 9.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: greenhorns, tenderfoot, rookie-and-tyro-first-day-on-the-field, novice-and-neophyte-classroom-foundations, apprentice-and-learner-guided-craft, adept-competent-independent-skill, veteran-seasoned-campaign-survivor, maestro-and-virtuoso-peak-artistry, doyen-revered-elder-statesman, polymath-universal-intellectual-mastery, apotheosis-of-human-excellence.
+
+## rookie (rb0b186f6b9b1e9b55c23b2dda44fe391)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 10.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: rookies, rookiedom, rookie-of-the-year, recruit, tyro-and-greenhorn-initial-drills, novice-and-neophyte-foundational-study, apprentice-and-learner-guided-practice, adept-reliable-roster-contributor, veteran-ten-season-team-captain, virtuoso-and-maestro-hall-of-fame-genius, doyen-elder-statesman-of-the-game, polymath-multi-disciplinary-master, transcendent-legendary-immortality.
+
+## learner (r2b90c159952397a102d1f1bf0a83c082)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 11.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: learners, learn, learned, learning, lore, lifelong-learner, closed-minded-unteachable-pedant, novice-and-tyro-initial-awakening, apprentice-guided-workshop-practice, mnemonics-and-deliberate-study-habits, adept-confident-self-directed-inquiry, veteran-reflective-practitioner, polymath-interdisciplinary-synthesis, wise-socratic-lifelong-student, transcendent-akashic-omniscience.
+
+## virtuoso (r06b009b85dc7761b9b5049c78919a497)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 12.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: virtuosos, virtuosi, virtuosity, virtuosic, virile, novice-and-tyro-first-scales, apprentice-and-learner-daily-etudes, adept-polished-recital-competence, veteran-seasoned-orchestral-principal, paganini-and-liszt-transcendent-technique, maestro-conducting-symphonic-finesse, doyen-revered-conservatory-patriarch, polymath-universal-renaissance-virtuoso, apotheosis-of-pure-artistic-grace.
+- American spelling: immortalized → immortalised, characterized → characterised.
+
+## doyen (r2e94e088618965b49f43b1368db3a9f1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 13.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: doyenne, doyens, dean, decade, decimal, neophyte-and-tyro-first-day-arrival, apprentice-and-learner-early-guild-years, adept-respected-mid-career-craftsman, veteran-decades-of-seasoned-service, 1815-congress-of-vienna-diplomatic-doyen, eminent-luminary-and-maestro-authority, polymath-interdisciplinary-elder-sage, wise-philosophical-statesman-legacy, transcendent-immortal-canon-patriarch.
+
+## veteran (reb121f11d9725193a731e3eea075fddc)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 14.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: veterans, inveterate, veterinary, duguth, tyro-and-rookie-first-day-basic-training, greenhorn-and-novice-first-campaign, apprentice-and-learner-growing-skill, adept-competent-field-specialist, duguth-anglo-saxon-veteran-shield-wall, doyen-senior-institutional-patriarch, maestro-and-virtuoso-grand-mastery, polymath-seasoned-renaissance-sage, transcendent-immortal-legion-honour.
+- American spelling: organizations → organisations.
+
+## polymath (r29cae029393745f351dc51e78dfe55d8)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 15.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: polymaths, polymathy, polymathic, mathematics, polyglot, novice-and-learner-first-spark-of-curiosity, single-subject-monomath-specialist, dual-discipline-scientist-artist-bridge, protean-versatile-cross-domain-explorer, leonardo-da-vinci-and-leibniz-universal-genius, virtuoso-and-maestro-expressive-synthesis, doyen-and-veteran-encyclopedic-wisdom, wise-philosophical-unity-of-knowledge, transcendent-akashic-omniscience.
+- American spelling: specialization → specialisation, encyclopedic → encyclopaedic.
+
+## maestro (r1f73f79fe115268472b33b76dbc79c39)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 16.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: maestros, maestri, master, magisterial, magistrate, novice-and-tyro-reading-first-clef, apprentice-and-learner-practising-scales, adept-orchestral-section-player, virtuoso-soloist-dazzling-cadenza, bernstein-and-toscanini-podium-leadership, doyen-revered-conservatory-mentor, veteran-decades-of-symphonic-craft, polymath-composer-conductor-philosopher, transcendent-cosmic-symphony-harmony.
+- American spelling: immortalized → immortalised.
+
+## adept (rcfc57440398adcea01b52622f612b9ba)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 17.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: adepts, adeptly, adeptness, apt, adapt, inept-clumsy-novice-bungling, tyro-and-rookie-first-guided-attempts, apprentice-and-learner-structured-drills, competent-journeyman-craftsman, renaissance-adeptus-magnum-opus-mastery, veteran-decades-of-deft-finesse, virtuoso-and-maestro-effortless-artistry, polymath-and-doyen-universal-eminence, apotheosis-of-human-capability.
+- American spelling: generalized → generalised.
+
+## en masse (rc21649e7531b4f776e420d5f9b1cde5e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 18.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: mass, massive, massif, levee-en-masse, duguth, wraecca, solitary-wræcca-lone-pilgrim, one-by-one-piecemeal-trickle, small-conversational-table-circle, gregariously-mingling-festival-crowd, starling-murmuration-wheel-in-unison, 1793-levee-en-masse-national-mobilization, unanimous-civic-assembly-acclamation, continental-wildebeest-herd-migration, transcendent-cosmic-symphonic-chorus.
+- American spelling: mobilization → mobilisation, popularized → popularised, synchronized → synchronised.
+
+## gregariously (r6179dd5e879f236b88957bbdd3db423a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 19.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: gregarious, gregariousness, congregate, segregate, aggregate, egregious, wraecca, isolating-hermit-lighthouse-solitude, lucifugous-quiet-corner-introvert, one-on-one-fireside-conversation, small-friendly-neighbourhood-gathering, convivial-ordinary-tavern-fellowship, en-masse-synchronised-crowd-celebration, schooling-pelagic-dolphins-and-starlings, global-festival-human-solidarity, transcendent-universal-brotherhood.
+- American spelling: organized → organised.
+
+## abisselfas (r93b20ceb6c744d3c3ea5ddb95db1968b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 20.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: a-per-se, alphabet, primer, pre-literate-spoken-nursery-rhyme, carved-wooden-colonial-hornbook-paddle, ibisselfi-and-obisselfo-single-letter-chants, ampersand-and-per-se-and-27th-character, new-england-primer-illustrated-alphabet, modern-phonics-sight-word-literacy, dingbat-and-typographic-glyph-craft, polymath-scholarly-philology, transcendent-logos-and-written-word.
+
+## ampersand (ra5ec6d04961fa137f5b136a6b6805a3f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 21.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: ampersands, ligature, et-cetera, first-century-pompeii-cursive-et-ligature, marcus-tullius-tiro-roman-shorthand, carolingian-minuscule-monastic-manuscript, claude-garamond-italic-et-ligature, colonial-hornbook-27th-alphabet-character, abisselfas-and-per-se-and-recitation, 1837-dictionary-codification-of-ampersand, unicode-u0026-and-dingbat-typography, transcendent-conjunctive-unity-of-and.
+
+## Suffolk (rc8067854bd76a8c71027f7d419918c85)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 22.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: norfolk, east-anglia, sutton-hoo, suffolk-punch, ipswich, duguth, fifth-century-anglian-north-sea-landfall, sutton-hoo-wuffingas-royal-ship-burial, medieval-dunwich-sunken-cathedral-port, lavenham-and-long-melford-wool-churches, john-constable-dedham-vale-pastoral-light, 1827-queensland-dunwich-gumpi-namesake, suffolk-punch-chestnut-draught-horse, norfolk-and-suffolk-east-anglian-twin-folk, transcendent-anglo-saxon-cultural-memory.
+
+## hornbook (rff720d9bdadc9f4855a5484fe1915ba0)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 23.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: hornbooks, primer, alphabet, carved-runic-ash-stave-inscription, scraped-translucent-cattle-horn-sheet, printed-blackletter-alphabet-and-lords-prayer, abisselfas-and-ampersand-schoolhouse-chant, shakespeare-loves-labours-lost-hornbook-jest, colonial-new-england-primer-woodcuts, mass-printed-pocket-dictionary, polymath-universal-research-library, transcendent-living-lexomasticon-archive.
+- American spelling: artifact → artefact.
+
+## wretched (r77386e5bb5bbcadaa16693b19ac8cbaf)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 24.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: wretchedly, wretch, wraecca, wreak, miserable-and-hopeless-deep-affliction, degraded-and-pitiable-fallen-state, servile-grovelling-and-cringing-submission, chastened-and-humbled-awakening, modesty-and-dignity-grounded-poise, noble-and-defiant-moral-courage, proud-eminent-and-elevated-stature, majestic-and-sovereign-grandeur, exalted-transcendent-apotheosis.
+
+## miserable (rae3f4fcf446ee35411c7dcc8bd071902)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 25.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: miserably, miserableness, misery, commiserate, miser, wretched-exile-stricken-sorrow, hopeless-and-desolate-despair, degraded-and-pitiable-abjection, chastened-and-humbled-sobering, modesty-and-quiet-dignity, noble-courage-rising-from-hardship, proud-and-elevated-self-respect, majestic-sovereign-triumph, transcendent-apotheosis-of-joy.
+
+## hopeless (r421268058b78d22c65fd27ead84fcfeb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 26.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: hopelessly, hopelessness, hope, hopeful, wretched-and-miserable-deep-affliction, degraded-and-pitiable-humiliation, chastened-and-humbled-quiet-pause, first-spark-of-defiant-hope, dignity-and-modesty-regained-footing, noble-and-proud-self-mastery, elevated-and-eminent-purpose, majestic-sovereign-triumph, transcendent-apotheosis-of-light.
+
+## degraded (r56dde87fecb79c816abb27d7d602b932)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 27.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: degrade, degrading, biodegradable, grade, degree, progress, wretched-and-miserable-suffering, servile-grovelling-and-cringing-abasement, chastened-and-humbled-sober-reflection, dignity-inherent-human-worth-reclaimed, noble-self-respect-and-honour, elevated-exact-upward-latin-mirror, eminent-and-proud-stature, majestic-sovereign-splendour, exalted-and-transcendent-apotheosis.
+- American spelling: gray → grey.
+
+## servile (r587ea7b537712aca9b66d7d903392c27)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 28.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: servilely, servitude, servant, subservient, grovelling-and-cringing-abject-pleading, chastened-and-humbled-quiet-self-awareness, modesty-and-humble-voluntary-service, dignity-upright-citizen-equality, noble-and-defiant-moral-backbone, proud-and-elevated-self-possession, majestic-and-eminent-leadership, sovereign-autonomous-self-rule, transcendent-apotheosis-of-freedom.
+
+## grovelling (re45483ca2cf8a2ea4dd5ca8051e1b219)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 29.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: grovel, grovelled, groveller, servile-submissive-disposition, cringing-flinching-recoil, chastened-and-humbled-quiet-self-reflection, dignity-standing-upright-on-ones-feet, modesty-and-noble-equanimity, proud-and-defiant-chin-held-high, elevated-and-eminent-presence, majestic-and-sovereign-poise, transcendent-apotheosis-of-spirit.
+- American spelling: apologizing → apologising.
+
+## cringing (r9adb5f21170e8c8b7ef79dd34e24b4d4)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 30.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: cringe, cringed, cringer, cringeworthy, crinkle, servile-and-grovelling-abject-submission, pitiable-vulnerable-humiliation, chastened-and-humbled-calm-steadying, dignity-unflinching-upright-posture, modesty-and-graceful-composure, defiant-unyielding-courage, noble-and-proud-self-mastery, majestic-and-sovereign-presence, transcendent-apotheosis-of-fearlessness.
+
+## pitiable (rd576629667aa30fe68e6565c5a22815c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 31.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: pitiably, pity, pitiful, pitiless, piety, pious, compassion, wretched-and-miserable-affliction, hopeless-and-degraded-descent, servile-grovelling-and-cringing-abasement, noble-compassionate-knightly-rescue, dignity-and-modesty-restored-standing, proud-and-defiant-self-respect, elevated-and-eminent-character, majestic-and-sovereign-splendour, transcendent-apotheosis-of-grace.
+
+## noble (r8f24575a64ba790449020edb0ac9f9ff)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 32.
+- Missing sections: part of speech, lexomasticon continuum, versioning.
+- Links to words with no entry yet: nobly, nobleman, ennoble, pitiable-and-degraded-lowliness, chastened-and-humbled-awakening, modesty-and-dignity-reclaimed-honour, proud-and-defiant-moral-courage, eminent-and-elevated-distinction, majestic-and-sovereign-splendour, exalted-human-magnanimity, transcendent-philosophical-wisdom, apotheosis-of-immortal-virtue.
+- American spelling: recognize → recognise.
+
+## proud (re576843c130b41dcc8fe99fe7260de75)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 33.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: proudly, proudness, prowess, improve, grovelling-and-cringing-abject-abasement, chastened-and-humbled-quiet-reflection, modesty-and-humble-grounded-grace, dignity-and-noble-self-respect, defiant-unbowed-courage-before-tyranny, majestic-and-eminent-stature, exalted-and-sovereign-triumph, superbia-hubristic-pride-cautionary-edge, transcendent-apotheosis-of-harmonised-virtue.
+
+## majestic (r8a7607e725c161a52424ace0373e80b9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 34.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: majestically, major, magnificent, magnitude, wretched-and-pitiable-squalor, humble-modest-everyday-grace, noble-and-dignified-composure, proud-and-eminent-bearing, kata-tjuta-and-ennedi-monumental-grandeur, sovereign-and-majesty-royal-splendour, exalted-symphonic-sublimity, transcendent-starlit-cosmos-awe, apotheosis-of-eternal-radiance.
+- American spelling: characterized → characterised.
+
+## eminent (r98c28ca4de90583422b77286f3c5629e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 35.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: eminently, prominent, imminent, mountain, obscure-and-ignominious-anonymity, humble-modest-everyday-artisan, competent-adept-practitioner, noble-and-respected-community-pillar, doyen-and-veteran-institutional-authority, elevated-and-majestic-statesmanship, exalted-canon-of-human-genius, sovereign-and-transcendent-legacy, apotheosis-of-immortal-renown.
+
+## elevated (r065119ddcd238383588e3236ad171b2a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 36.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: elevate, elevating, elevator, lever, levitate, alleviate, degraded-stepped-down-abasement, grovelling-prone-earthbound-lowliness, ground-level-modest-everyday-walk, noble-upright-moral-bearing, girder-spanned-viaduct-above-valley, eminent-and-majestic-summit-view, exalted-longinian-sublime-eloquence, transcendent-stratospheric-perspective, apotheosis-of-celestial-ascension.
+- American spelling: theorizing → theorising.
+
+## defiant (r98ee6d92677b8d3f4064b6d35a5c79e3)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 37.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: defiantly, defiance, defy, defied, servile-and-cringing-compliant-submission, hopeless-resignation-and-surrender, quiet-principled-demur-hesitation, brave-spoken-expostulate-protest, 1215-runnymede-chivalric-diffidatio, noble-and-proud-unflinching-stance, sovereign-self-determining-liberty, exalted-heroic-courage-against-odds, transcendent-triumph-of-the-unconquered-spirit.
+
+## transcendent (rcadca6efc478d2086b46062651fba65c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 38.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: transcend, transcendence, transcendental, transcendentalism, ascend, descend, degraded-and-hopeless-earthbound-weight, ordinary-everyday-empirical-horizon, elevated-mountain-pass-perspective, defiant-climb-above-storm-clouds, kant-and-emerson-metaphysical-awakening, euler-transcendental-numbers-pi-and-e, exalted-rapturous-summit-illumination, apotheosis-divine-culmination, akashic-omniscience-infinite-cosmos.
+
+## exalted (re85e754ac5e6b9d3315396c660aeb0e8)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 39.
+- Text after the versioning section was removed: "```"
+- Already in the library as "exalted": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: exalt, exalting, altitude, alto, degraded-and-humbled-lowly-station, chastened-quiet-self-examination, dignity-and-modesty-grounded-balance, noble-and-elevated-upright-stature, wuldor-cathedral-choral-splendour, transcendent-cloud-piercing-vision, majestic-and-sovereign-coronation, apotheosis-climactic-zenith, transcendent-eternal-beatitude.
+
+## apotheosis (r80995f400773c1dbc806ff7373826a5f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 40.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: apotheoses, apotheosize, theology, pantheon, enthusiasm, wretched-and-hopeless-deepest-nadir, degraded-and-pitiable-valley-floor, dignity-and-modesty-solid-foothills, noble-and-proud-alpine-ridge, majestic-and-sovereign-high-peaks, transcendent-and-exalted-cloud-piercing-spire, beethoven-seventh-symphony-apotheosis-of-dance, ovid-metamorphoses-starry-constellation, akashic-omniscience-infinite-light.
+- American spelling: immortalized → immortalised.
+
+## sovereign (r06c0e780354bb5ac6b6ea785997c840b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 41.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: sovereigns, sovereignty, sovereignly, superior, supreme, servile-and-grovelling-subjugation, vassal-dependent-tributary-state, defiant-struggle-for-independence, constitutional-popular-self-rule, 1817-pistrucci-australian-and-british-gold-sovereign, majesty-and-dignity-regal-poise, stoic-inner-volition-self-mastery, exalted-and-transcendent-statesmanship, apotheosis-of-universal-harmony.
+- American spelling: analyze → analyse.
+
+## majesty (rccc73843a4f97bc3abe84f19fe0c1be7)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 42.
+- Text after the versioning section was removed: "```"
+- Already in the library as "majesty": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: majesties, majestically, major, magnanimous, wretched-and-squalid-lowliness, humble-everyday-simplicity, dignity-and-modesty-quiet-self-respect, noble-and-eminent-bearing, sovereign-constitutional-authority, alpine-cathedral-peak-natural-sublimity, wuldor-anglo-saxon-radiant-splendour, transcendent-and-exalted-awe, apotheosis-cosmic-grandeur.
+
+## dignity (rb360b75c31d199afbc2a407acaa87727)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 43.
+- Text after the versioning section was removed: "```"
+- Already in the library as "dignity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: dignities, dignify, dignitary, indignant, decent, decorum, degraded-and-servile-loss-of-self-respect, grovelling-and-cringing-abject-posture, chastened-and-humbled-quiet-awakening, modesty-unassuming-grounded-balance, 1948-universal-declaration-born-equal-in-dignity, noble-and-sovereign-upright-autonomy, majesty-and-eminent-gravitas, transcendent-and-exalted-human-spirit, apotheosis-of-inalienable-worth.
+- American spelling: center → centre.
+
+## chastened (r2423b6f5386afec97914d07ed71e7d29)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 44.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: chasten, chastening, chaste, castigate, brazen-unrepentant-hubris-and-arrogance, apotheosis-and-majesty-dizzying-summit, unexpected-setback-or-wise-expostulate-counsel, sudden-qualm-of-self-examination, humbled-earth-grounded-gratitude, modesty-quiet-balanced-proportion, dignity-unbroken-self-respect, wise-socratic-self-knowledge, transcendent-serenity-of-ego-free-grace.
+
+## humbled (rc906b830e342c2ecfe59211c547e1d60)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 45.
+- Text after the versioning section was removed: "```"
+- Already in the library as "humbled": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: humble, humbling, humility, humus, human, haughty-hubristic-tower-of-babel, exalted-and-proud-dizzying-altitude, chastened-first-pruning-of-arrogance, stargazing-wonder-at-infinite-cosmos, latin-humus-and-guma-earthling-kinship, modesty-and-dignity-balanced-poise, meek-strength-under-gentle-control, wise-socratic-knowing-what-one-knows-not, transcendent-grace-of-quiet-service.
+- American spelling: realizing → realising.
+
+## modesty (r66079f4bf7cdd3a5c3e33c2482028073)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 7.md`, entry 46.
+- Text after the versioning section was removed: "```"
+- Missing sections: part of speech.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: modest, modestly, immodest, immodesty, moderate, modus, boastful-ostentatious-vainglory, servile-and-cringing-self-erasure, chastened-pruning-of-excess-ego, humbled-earth-grounded-gratitude, cicero-de-officiis-modus-due-measure, dignity-and-meek-harmonious-poise, marie-curie-and-darwin-unassuming-genius, homeostasis-living-balance-full-circle, transcendent-wisdom-of-quiet-grace.
+- American spelling: harmonizes → harmonises.
 

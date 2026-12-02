@@ -1,0 +1,34 @@
+{
+  "id": "r80995f400773c1dbc806ff7373826a5f",
+  "slug": "apotheosis",
+  "title": "apotheosis",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "apotheoses, apotheosize, theology, pantheon, enthusiasm, wretched-and-hopeless-deepest-nadir, degraded-and-pitiable-valley-floor, dignity-and-modesty-solid-foothills, noble-and-proud-alpine-ridge, majestic-and-sovereign-high-peaks, transcendent-and-exalted-cloud-piercing-spire, beethoven-seventh-symphony-apotheosis-of-dance, ovid-metamorphoses-starry-constellation, akashic-omniscience-infinite-light"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "immortalized → immortalised"
+    }
+  ]
+}

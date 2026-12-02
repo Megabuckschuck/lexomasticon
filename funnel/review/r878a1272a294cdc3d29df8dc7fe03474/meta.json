@@ -1,0 +1,34 @@
+{
+  "id": "r878a1272a294cdc3d29df8dc7fe03474",
+  "slug": "apprentice",
+  "title": "apprentice",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 7,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "apprentices, apprenticed, apprenticing, apprenticeship, apprehend, comprehend, brand-new-novice-and-tyro-threshold, neophyte-newly-planted-curiosity, greenhorn-and-rookie-first-day, guided-learner-observing-workshop, journeyman-independent-craft-competence, adept-fluid-intuitive-skill, veteran-decades-of-tested-craft, maestro-and-virtuoso-masterpiece-artistry, doyen-and-polymath-transcendent-mastery"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "internalize → internalise"
+    }
+  ]
+}

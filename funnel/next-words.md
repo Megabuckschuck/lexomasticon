@@ -1,3 +1,104 @@
 # Next words
 
 Words your entries mention that have no entry yet. Write them in Copilot with funnel/COPILOT-PROMPT.md and upload them to funnel/inbox.
+
+- 62-mile boundary
+- sea level (0-metre datum)
+- abyssal plain (-4
+- 000 to -6
+- 000 m depth)
+- abyssal-plain-minus-five-kilometre-depth
+- sea-level-zero-metre-vertical-datum
+- edge-of-space-aerospace-threshold
+- geostationary-orbit-35786-kilometre-ring
+- deep-space-light-year-scales
+- karman-line
+- belly pain
+- stomach pain
+- gastralgia
+- tormina (clinical griping)
+- analgesia
+- homeostasis-and-somatic-ease
+- soothing-analgesic-relief
+- mild-passing-epigastric-qualm
+- everyday-stomach-ache-and-bellyache
+- paroxysmal-colic-and-smooth-muscle-spasm
+- acute-visceral-distress
+- severe-griping-tormina
+- unrelenting-somatic-torment
+- abyssal-clinical-agony
+- abdomen
+- abdominal
+- pain
+- visceral-pain
+- parietal-pain
+- beginner
+- pre-literate-wondering-child
+- diligent-journeyman-apprentice
+- competent-independent-practitioner
+- seasoned-scholarly-specialist
+- inventive-master-craftsman
+- revered-guild-doyen
+- renaissance-polymath-sage
+- timeless-archetypal-preceptor
+- abecedarians
+- abecedary
+- alphabet
+- primer
+- rudimentary
+- pedagogy
+- alone
+- by oneself
+- solitary
+- unaided
+- solo
+- unaccompanied
+- single-handed
+- together
+- accompanied
+- in chorus
+- surrounded
+- bustling-festival-charm-of-voices
+- warm-fireside-family-companionship
+- peaceful-chosen-studio-solitude
+- suffolk-schoolroom-hornbook-letter-a
+- solitary-lighthouse-keeper-watch
+- wistful-forlorn-winter-headland
+- hermit-anchorite-desert-cell
+- abyssal-cosmic-isolation
+- transcendent-exalted-apotheosis
+- sovereign-majesty-and-dignity
+- chastened-and-humbled-modesty
+- debased-and-ignominious-disgrace
+- desolate-grief-and-wretchedness
+- abject-poverty-and-crushed-servility
+- annihilated-existential-ruin
+- latin-iacere-cast-down-root-bridge
+- abyssal-stygian-oblivion
+- servilely
+- grovellingly
+- miserably
+- hopelessly
+- submissively
+- ignominiously
+- utterly
+- dignifiedly
+- proudly
+- nobly
+- defiantly
+- majestically
+- exaltedly
+- triumphantly
+- majestically-and-exaltedly
+- dignifiedly-and-proudly
+- modestly-and-humbly
+- hesitantly-and-embarrassedly
+- debasedly-and-ignominiously
+- grovelingly-in-total-servility
+- hopelessly-in-abject-failure
+- utterly-crushed-and-annihilated
+- abyssal-silent-oblivion
+- misery
+- hopelessness
+- baseness
+- self-respect

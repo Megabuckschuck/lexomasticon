@@ -1,0 +1,29 @@
+{
+  "id": "re576843c130b41dcc8fe99fe7260de75",
+  "slug": "proud",
+  "title": "proud",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 32,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "proudly, proudness, prowess, improve, grovelling-and-cringing-abject-abasement, chastened-and-humbled-quiet-reflection, modesty-and-humble-grounded-grace, dignity-and-noble-self-respect, defiant-unbowed-courage-before-tyranny, majestic-and-eminent-stature, exalted-and-sovereign-triumph, superbia-hubristic-pride-cautionary-edge, transcendent-apotheosis-of-harmonised-virtue"
+    }
+  ]
+}

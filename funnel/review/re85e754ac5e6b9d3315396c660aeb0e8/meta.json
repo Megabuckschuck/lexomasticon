@@ -1,0 +1,34 @@
+{
+  "id": "re85e754ac5e6b9d3315396c660aeb0e8",
+  "slug": "exalted",
+  "title": "exalted",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 38,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "exalted"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exalt, exalting, altitude, alto, degraded-and-humbled-lowly-station, chastened-quiet-self-examination, dignity-and-modesty-grounded-balance, noble-and-elevated-upright-stature, wuldor-cathedral-choral-splendour, transcendent-cloud-piercing-vision, majestic-and-sovereign-coronation, apotheosis-climactic-zenith, transcendent-eternal-beatitude"
+    }
+  ]
+}

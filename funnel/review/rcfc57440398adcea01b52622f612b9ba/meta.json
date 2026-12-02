@@ -1,0 +1,34 @@
+{
+  "id": "rcfc57440398adcea01b52622f612b9ba",
+  "slug": "adept",
+  "title": "adept",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 16,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "adepts, adeptly, adeptness, apt, adapt, inept-clumsy-novice-bungling, tyro-and-rookie-first-guided-attempts, apprentice-and-learner-structured-drills, competent-journeyman-craftsman, renaissance-adeptus-magnum-opus-mastery, veteran-decades-of-deft-finesse, virtuoso-and-maestro-effortless-artistry, polymath-and-doyen-universal-eminence, apotheosis-of-human-capability"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "generalized → generalised"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "reb121f11d9725193a731e3eea075fddc",
+  "slug": "veteran",
+  "title": "veteran",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 13,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "veterans, inveterate, veterinary, duguth, tyro-and-rookie-first-day-basic-training, greenhorn-and-novice-first-campaign, apprentice-and-learner-growing-skill, adept-competent-field-specialist, duguth-anglo-saxon-veteran-shield-wall, doyen-senior-institutional-patriarch, maestro-and-virtuoso-grand-mastery, polymath-seasoned-renaissance-sage, transcendent-immortal-legion-honour"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "organizations → organisations"
+    }
+  ]
+}

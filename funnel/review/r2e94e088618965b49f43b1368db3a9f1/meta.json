@@ -1,0 +1,29 @@
+{
+  "id": "r2e94e088618965b49f43b1368db3a9f1",
+  "slug": "doyen",
+  "title": "doyen",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "doyenne, doyens, dean, decade, decimal, neophyte-and-tyro-first-day-arrival, apprentice-and-learner-early-guild-years, adept-respected-mid-career-craftsman, veteran-decades-of-seasoned-service, 1815-congress-of-vienna-diplomatic-doyen, eminent-luminary-and-maestro-authority, polymath-interdisciplinary-elder-sage, wise-philosophical-statesman-legacy, transcendent-immortal-canon-patriarch"
+    }
+  ]
+}

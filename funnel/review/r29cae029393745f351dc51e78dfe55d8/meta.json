@@ -1,0 +1,34 @@
+{
+  "id": "r29cae029393745f351dc51e78dfe55d8",
+  "slug": "polymath",
+  "title": "polymath",
+  "source": "funnel/inbox/Funnel-Inbox 7.md",
+  "piece": 14,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "polymaths, polymathy, polymathic, mathematics, polyglot, novice-and-learner-first-spark-of-curiosity, single-subject-monomath-specialist, dual-discipline-scientist-artist-bridge, protean-versatile-cross-domain-explorer, leonardo-da-vinci-and-leibniz-universal-genius, virtuoso-and-maestro-expressive-synthesis, doyen-and-veteran-encyclopedic-wisdom, wise-philosophical-unity-of-knowledge, transcendent-akashic-omniscience"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "specialization → specialisation, encyclopedic → encyclopaedic"
+    }
+  ]
+}
