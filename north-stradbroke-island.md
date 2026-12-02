@@ -11,6 +11,9 @@ Known traditionally to the **Quandamooka people** (the Nunukul, Goenpul, and Ngu
 * **Advanced Definition:** A Quaternary aeolian-marine barrier sand island ($38\text{ km}$ long, up to $11\text{ km}$ wide, area $275.2\text{ km}^2$) anchored by Mesozoic rhyolite/sandstone headlands at **Point Lookout (Mooloomba)**, featuring perched freshwater dune lakes (**Bummiera / Brown Lake** and **Kaboora / Blue Lake**) and three historic townships (**Dunwich / Gumpi**, **Amity Point / Pulan**, and **Point Lookout / Mooloomba**).
 * **Lexomasticon Definition:** Thirty-eight kilometres of golden Pacific surf beaches, ancient paperbark freshwater lakes, and windswept pandanus headlands shimmering across Moreton Bay—affectionately known across Queensland as *"Straddie"*.
 
+* **Legal & Native Title Status:** Following the landmark *Mabo* High Court rulings (1988–1992), the **Quandamooka People** lodged native title claims in **1995** covering **Dunwich (*Gumpi*), Point Lookout (*Mulumba*), and Amity Point (*Pulan*)** across **Minjerribah (North Stradbroke Island)**. Culminating in a **Federal Court consent determination in July 2011** and accompanying Indigenous Land Use Agreements (ILUAs), the ruling halted the release or sale of **unallocated Crown land** into new private subdivisions across the island while leaving **all existing private freehold property titles at Dunwich, Point Lookout, and Amity Point intact and unaffected**.
+
+
 ### usage examples
 * **Historical Usage:** Archaeological sites on *North Stradbroke Island (Minjerribah)* document continuous **Quandamooka** habitation stretching back more than **21,000 years**, making it one of Australia's richest coastal cultural landscapes.
 * **Commercial Usage:** Accessible by vehicle barge and water taxi from Cleveland (Brisbane) to *Dunwich*, *North Stradbroke Island* ("Straddie") is southeast Queensland's beloved island getaway.
