@@ -5,10 +5,10 @@ proper noun (coastal township) · /ˈdʌn.ɪtʃ/ (or /ˈdʌn.wɪtʃ/) · 7 lette
 ### etymology
 Known traditionally to the **Quandamooka people** as **Gumpi**, and named **Dunwich** in **1827** by Governor Sir Ralph Darling and Captain Henry John Rous after **Dunwich** on the coast of **Suffolk, England** (from Old English *Dūnwic* "hill-harbour / hill-trading-port", compounded from *dūn* "hill, down" + *wīc* "harbour, bay, trading settlement", borrowed from Latin *vīcus* "village, quarter", cognate with *vicinity* and *wick*). Located on the calm western Moreton Bay shore of **North Stradbroke Island (Minjerribah)**, **Dunwich** is the island's main administrative township and ferry gateway—and the **second-oldest European settlement in Queensland** (established in 1827–1828, just three years after Brisbane)!
 
-### definitions
-* **Elementary Definition:** (Geography) The historic main port town and ferry gateway on the western shore of **North Stradbroke Island**, Queensland—traditionally named **Gumpi** by the Quandamooka people, named in **1827** after Dunwich in Suffolk, England, and the **second-oldest European settlement in Queensland**.
+### definitions* 
+**Elementary Definition:** **dunwich** — (Geography) The historic main port town and ferry gateway on the western shore of **North Stradbroke Island, Queensland**—traditionally named **Gumpi** by the Quandamooka people, named in 1827 after Dunwich in Suffolk, England, and the **second-oldest European settlement in Queensland**.
 * **Standard Definition:** (Australian Geography) A coastal town on the western side of North Stradbroke Island in Moreton Bay, Queensland, Australia (indigenous name *Gumpi*), serving as the island's principal port and administrative centre.
-* **Advanced Definition:** A historic Moreton Bay coastal settlement ($27^\circ 30'\text{S},\ 153^\circ 24'\text{E}$), serving successively as a convict-era outstation and cotton store (1827), quarantine station (1850), and benevolent asylum (1865–1946) before becoming the modern vehicular-barge and passenger-ferry hub linking Cleveland to Minjerribah.
+* **Advanced Definition:** A historic Moreton Bay coastal settlement (27°30′S, 153°24′E), serving successively as a convict-era outstation and cotton store (1827), quarantine station (1850), and benevolent asylum (1865–1946) before becoming the modern vehicular-barge and passenger-ferry hub linking Cleveland to Minjerribah.
 * **Lexomasticon Definition:** Calm turquoise Moreton Bay waters lapping against historic stone seawalls and red-earth bluffs where ferries arrive from the mainland—the welcoming gateway of North Stradbroke Island.
 
 ### usage examples
