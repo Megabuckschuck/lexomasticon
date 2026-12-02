@@ -1,0 +1,34 @@
+{
+  "id": "r92378be6af327f9e97e4c79b67b89f6f",
+  "slug": "brontide",
+  "title": "brontide",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 140,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "brontides, brontosaurus, brontology, barisal-guns, mistpouffers, seneca-guns, anechoic-silent-granite-bedrock, sub-audible-infrasonic-earth-microseism, 10-to-80-hz-cymatics-low-bass-standing-wave, coastal-mistpouffer-and-barisal-gun-boom, tito-alippi-1903-geophysical-classification, atmospheric-temperature-inversion-acoustic-duct, rolling-cumulonimbus-summer-thunderclap, volcanic-krakatoa-global-barometric-wave, cosmic-gravitational-wave-spacetime-hum"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "organization → organisation, analyze → analyse"
+    }
+  ]
+}

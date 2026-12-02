@@ -1,0 +1,29 @@
+{
+  "id": "rd31aa7de8e83470560602058c1f61453",
+  "slug": "wyrd",
+  "title": "wyrd",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 122,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "weird, weird-sisters, urdr, norns, worth, duguth, arbitrary-unconnected-coin-toss-chance, everyday-human-volition-and-choice, beowulf-gaeth-a-wyrd-swa-hio-scel, wanderer-elegy-wyrd-bith-ful-araed, norse-norns-urdr-watering-yggdrasil, king-alfred-boethius-providence-synthesis, shakespeare-macbeth-three-weird-sisters, woven-tapestry-of-interconnected-events, transcendent-cosmic-destiny"
+    }
+  ]
+}

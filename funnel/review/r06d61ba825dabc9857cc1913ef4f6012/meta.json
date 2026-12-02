@@ -1,0 +1,29 @@
+{
+  "id": "r06d61ba825dabc9857cc1913ef4f6012",
+  "slug": "shaver",
+  "title": "shaver",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 160,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "shavers, shave, shaved, shaving, shaveling, aftershave, toddling-infant-in-wooden-cradle, barefoot-riverbank-little-shaver-lad, gleg-quick-witted-apprentice-boy, shrewd-bargaining-yankee-peddler, mark-twain-and-dickens-spirited-youth, seasoned-master-craftsman-and-mentor, respected-duguth-community-elder, wise-silver-haired-patriarch, transcendent-eternal-youth-of-spirit"
+    }
+  ]
+}

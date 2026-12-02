@@ -1,0 +1,34 @@
+{
+  "id": "r2c86df563f351ea892db12b1680d73cc",
+  "slug": "girder",
+  "title": "girder",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 107,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "girders, box-girder, plate-girder, i-beam, gird, girdle, slender-wooden-roof-lath, oak-timber-framed-floor-joist, cantilevered-architectural-balcony-beam, rolled-steel-i-beam-flange-and-web, riveted-railway-plate-girder-viaduct, prestressed-concrete-highway-box-girder, stephenson-britannia-tubular-iron-bridge, skyscraper-moment-resisting-steel-skeleton, continental-suspension-span-engineering"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised, analyze → analyse, maximizes → maximises, standardizes → standardises"
+    }
+  ]
+}

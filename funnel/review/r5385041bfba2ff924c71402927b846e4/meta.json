@@ -1,0 +1,34 @@
+{
+  "id": "r5385041bfba2ff924c71402927b846e4",
+  "slug": "kata-tjuta",
+  "title": "Kata Tjuta",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 111,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "uluru, walpa-gorge, valley-of-the-winds, tjukurpa, inselberg, conglomerate, 550-million-year-old-petermann-orogeny-alluvial-fan, uluru-eastern-arkose-sandstone-monolith, thirty-six-crimson-conglomerate-domes, walpa-gorge-and-valley-of-the-winds, 546-metre-towering-desert-summit, 1985-anangu-traditional-owner-handback, marble-rock-and-wave-rock-monoliths, ennedi-massif-sahara-sandstone-arches, sacred-tjukurpa-continental-songlines"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised, standardizes → standardises"
+    }
+  ]
+}

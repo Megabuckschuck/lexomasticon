@@ -1,0 +1,29 @@
+{
+  "id": "r4f348f7295bde656dd90da00d9f37c9d",
+  "slug": "eidetic-memory",
+  "title": "eidetic memory",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 116,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "eidetic, eidetiker, idea, hyperthymesia, synaesthesia, aphantasia-non-visual-abstract-recall, ordinary-fleeting-sensory-icon-decay, trained-mnemonics-memory-palace, clinical-childhood-eidetic-after-image, stephen-wiltshire-helicopter-skyline-panorama, daniel-tammet-synaesthetic-22514-digits-of-pi, kim-peek-rain-man-dual-page-megasavant, hyperthymesia-total-autobiographical-recall, transcendent-cosmic-akashic-omniscience"
+    }
+  ]
+}

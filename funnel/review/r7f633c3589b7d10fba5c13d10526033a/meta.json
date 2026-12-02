@@ -1,0 +1,39 @@
+{
+  "id": "r7f633c3589b7d10fba5c13d10526033a",
+  "slug": "foison",
+  "title": "foison",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 143,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "foison"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "foisons, foisonless, fusion, profusion, effusion, desolate-barren-drought-famine, meagre-subsistence-rationing, steady-seasonal-orchard-yield, brimming-adimpleate-granary-storehouse, shakespeare-tempest-ceres-harvest-blessing, golden-cornucopia-of-autumn-plenty, wynn-and-wuldor-festive-harvest-feast, inexhaustible-ecological-biodiversity, transcendent-cosmic-generosity"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "immortalized → immortalised"
+    }
+  ]
+}

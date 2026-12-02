@@ -1,0 +1,34 @@
+{
+  "id": "rb14e28fecc7de40c842fb85b9cf7a662",
+  "slug": "circumbendibus",
+  "title": "circumbendibus",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 153,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "circumbendibuses, circumlocution, circuitous, circumference, omnibus, bend, lucin-cutoff-ruler-straight-beeline, gleg-pithy-laconic-epigram, clear-direct-step-by-step-guide, scenic-country-lane-meander, coleridge-and-irving-digressive-yarn, labyrinthine-bureaucratic-red-tape, endless-dreigh-fireside-monologue, blateration-empty-verbal-spiral, abyssal-borgesian-infinite-labyrinth"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "popularized → popularised, modeled → modelled, satirizing → satirising"
+    }
+  ]
+}

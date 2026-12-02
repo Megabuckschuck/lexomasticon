@@ -1,0 +1,29 @@
+{
+  "id": "rc977bede688960ddf141048cd6bc2b02",
+  "slug": "wer",
+  "title": "wer",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 123,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "werewolf, wergild, world, virile, duguth, childhood-fosterling-in-anglo-saxon-hall, freeman-ceorl-ploughing-open-field, legal-wergild-oath-worthy-householder, wer-ald-age-of-humankind-world, poetic-guma-noble-hero-and-bridegroom, honoured-duguth-veteran-shield-wall, mund-sworn-guardian-protector, latin-vir-and-sanskrit-vira-heroic-kin, transcendent-human-dignity"
+    }
+  ]
+}

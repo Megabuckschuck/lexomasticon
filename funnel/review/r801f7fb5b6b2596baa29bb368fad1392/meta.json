@@ -1,0 +1,34 @@
+{
+  "id": "r801f7fb5b6b2596baa29bb368fad1392",
+  "slug": "augend-and-addend",
+  "title": "augend and addend",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 164,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "augend, addend, augment, addition, sum, minuend, subtrahend, zero-additive-identity-neutral-element, single-unit-increment-plus-one, 17th-century-latin-gerundive-arithmetic, augendus-starting-quantity-to-be-increased, commutative-property-a-plus-b-equals-b-plus-a, cpu-binary-alu-adder-circuit-registers, obelus-division-and-inverse-operations, euler-identity-mathematical-harmony, transcendent-infinite-series-convergence"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "symbolized → symbolised, standardized → standardised"
+    }
+  ]
+}

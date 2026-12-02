@@ -1,0 +1,34 @@
+{
+  "id": "raee17670a63acdb6a5c3aa7d6c2e4ec4",
+  "slug": "atrabilious",
+  "title": "atrabilious",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 101,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "atrabiliously, atrabiliousness, atrabile, bile, bilious, melancholy, radiant-sanguine-sunlit-joy, serene-meek-equanimity, thoughtful-autumnal-pensiveness, lucifugous-twilight-withdrawal, dyspeptic-acrimonious-irritability, festering-amarulence-and-gall, burton-anatomy-of-melancholy-gloom, saturnine-leaden-despair, abyssal-stygian-melancholia"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised, standardizes → standardises"
+    }
+  ]
+}

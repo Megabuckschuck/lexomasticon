@@ -1,0 +1,29 @@
+{
+  "id": "r049368b1388cefeb6f7794c155834e9f",
+  "slug": "griffonage",
+  "title": "griffonage",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 151,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "griffonages, griffonner, griffe, grip, scrawl, calligraphy, illuminated-vellum-calligraphy-finesse, copperplate-engraved-italic-penmanship, neat-everyday-cursive-notebook, hurried-marginal-lecture-jotting, frenzied-midnight-poet-draft-scrawl, notorious-illegible-medical-prescription, cryptic-cipher-glyph-scratch, blotted-ink-smudged-parchment, abyssal-indecipherable-chaos"
+    }
+  ]
+}

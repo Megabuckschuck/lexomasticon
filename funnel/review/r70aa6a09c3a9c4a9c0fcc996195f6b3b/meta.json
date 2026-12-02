@@ -1,0 +1,29 @@
+{
+  "id": "r70aa6a09c3a9c4a9c0fcc996195f6b3b",
+  "slug": "mund",
+  "title": "mund",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 127,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mundbyrd, edmund, raymond, sigismund, emancipate, mandate, duguth, vulnerable-unprotected-wræcca-exile, sworn-household-threshold-sanctuary, mundbyrd-anglo-saxon-guardian-oath, edmund-and-raymond-noble-protector-names, cyninges-mund-expansion-into-kings-peace, roman-manus-and-fiduciary-guardianship, unshakeable-trustworthy-fidelity, constitutional-rule-of-law-sanctuary, transcendent-divine-providence"
+    }
+  ]
+}

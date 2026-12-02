@@ -1,0 +1,29 @@
+{
+  "id": "rc3ecdcd18158892935b4b1b735790140",
+  "slug": "ordinary",
+  "title": "ordinary",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 157,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ordinaries, ordinarily, order, ordain, extraordinary, subordinate, extraordinary-wundor-miraculous-marvel, sworn-anglo-saxon-household-mund, medieval-pilgrim-monastery-hospitium, colonial-county-court-regulated-tariff, williamsburg-tavern-table-d-hote-supper, lanthorn-lit-coach-yard-and-stables, convivial-fireside-potation-toast, everyday-steadfast-civic-order, transcendent-universal-hospitality"
+    }
+  ]
+}

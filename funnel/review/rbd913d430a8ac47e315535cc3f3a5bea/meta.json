@@ -1,0 +1,34 @@
+{
+  "id": "rbd913d430a8ac47e315535cc3f3a5bea",
+  "slug": "sabby",
+  "title": "sabby",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 159,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "savvy, sabe, sapient, sage, savant, homo-sapiens, baffled-uncomprehending-mome-confusion, halting-hesitant-guesswork, steady-book-learned-comprehension, 1785-boston-harbour-do-you-sabby, modern-savvy-street-smart-acumen, gleg-instant-lightning-uptake, fathom-deep-sounding-mastery, wise-sapient-philosophical-insight, transcendent-akashic-omniscience"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "saber → sabre"
+    }
+  ]
+}

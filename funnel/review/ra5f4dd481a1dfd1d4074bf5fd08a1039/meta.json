@@ -1,0 +1,34 @@
+{
+  "id": "ra5f4dd481a1dfd1d4074bf5fd08a1039",
+  "slug": "lucifugous",
+  "title": "lucifugous",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 102,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lucifugal, lucid, luminous, fugitive, refuge, centrifuge, heliotropic-sunflower-noon-radiance, diurnal-open-savanna-daylight, dappled-umbrageous-forest-canopy, crepuscular-dusk-owl-awakening, seneca-midnight-candlelit-study, troglobitic-limestone-cavern-fauna, atrabilious-shuttered-room-recluse, benthic-hadal-abyssal-ocean-floor, abyssal-stygian-eternal-night"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterizing → characterising"
+    }
+  ]
+}

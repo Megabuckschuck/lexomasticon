@@ -1,0 +1,29 @@
+{
+  "id": "r72cc1a498ea58c2ae11e5136641dda19",
+  "slug": "octothorpe",
+  "title": "octothorpe",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 162,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "octothorpes, hash, hashtag, pound-sign, number-sign, single-ink-period-dot, two-dot-colon-and-obelus-division, four-line-crosshatch-grid, 1968-bell-labs-touch-tone-keypad, markdown-double-hash-entry-heading, c-and-python-preprocessor-directive, global-social-media-hashtag-graph, dingbat-and-unicode-symbol-repertoire, transcendent-universal-semiotic-code"
+    }
+  ]
+}

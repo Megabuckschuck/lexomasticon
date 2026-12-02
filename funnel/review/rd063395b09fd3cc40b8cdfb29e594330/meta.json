@@ -1,0 +1,34 @@
+{
+  "id": "rd063395b09fd3cc40b8cdfb29e594330",
+  "slug": "mnemonics",
+  "title": "mnemonics",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 115,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mnemonic, mnemonically, mnemonist, mnemosyne, amnesia, lethe-river-of-oblivion-and-amnesia, unassisted-fragile-rote-repetition, simple-musical-alphabet-song-chunking, acronym-and-acrostic-peg-encoding, simonides-method-of-loci-memory-palace, hippocampal-spatial-navigation-recall, eidetic-memory-photographic-vividness, memory-metal-nitinol-atomic-shape-recall, mnemosyne-eternal-fountain-of-wisdom"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "visualization → visualisation, memorize → memorise"
+    }
+  ]
+}

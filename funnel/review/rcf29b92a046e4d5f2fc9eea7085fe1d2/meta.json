@@ -1,0 +1,34 @@
+{
+  "id": "rcf29b92a046e4d5f2fc9eea7085fe1d2",
+  "slug": "wyrm",
+  "title": "wyrm",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 129,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wyrms, worm, lindworm, vermilion, vermin, jormungandr, humble-garden-soil-earthworm, coiled-heathland-adder-viper, nine-herbs-charm-venemous-wyrm, worm-head-sea-cliff-promontory, beowulf-fifty-foot-fire-breathing-barrow-dragon, tolkien-glaurung-and-smaug-golden-hoard, behemoth-and-leviathan-primordial-titans, jormungandr-encircling-midgard-ocean, transcendent-cosmic-ouroboros"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "aging → ageing, generalized → generalised"
+    }
+  ]
+}

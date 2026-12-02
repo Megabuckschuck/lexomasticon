@@ -1,0 +1,34 @@
+{
+  "id": "r283a1ceddcd7c3cedb9e8df2e7083fd7",
+  "slug": "pronk",
+  "title": "pronk",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 148,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pronks, pronked, pronking, stotting, springbok, prance, torpid-motionless-savanna-heat-rest, quiet-alert-ear-twitch-vigilance, playful-lamb-gambol-in-spring-meadow, springbok-white-dorsal-crest-flare, cheetah-chase-honest-signalling-deterrence, wynn-pure-unbridled-animal-delight, synchronized-herd-savanna-bounding, aerial-ballet-gravity-defying-leap, transcendent-joyous-ascension"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "synchronized → synchronised"
+    }
+  ]
+}

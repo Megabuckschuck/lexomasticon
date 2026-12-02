@@ -1,0 +1,29 @@
+{
+  "id": "r705bb74eb539bf9bbace5f38c94f6500",
+  "slug": "lanthorn",
+  "title": "lanthorn",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 156,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lanthorns, lantern, lamp, horn, candle, beacon, unprotected-flickering-tallow-candle-in-gale, scraped-translucent-amber-cattle-horn-pane, hammered-tin-colonial-watchmans-frame, shakespeare-midsummer-nights-dream-horned-moon, boston-and-williamsburg-cobblestone-watch, swinging-ordinary-tavern-porch-beacon, nineteenth-century-hurricane-glass-lantern, lighthouse-fresnel-lens-coastal-beam, transcendent-guiding-starlight"
+    }
+  ]
+}

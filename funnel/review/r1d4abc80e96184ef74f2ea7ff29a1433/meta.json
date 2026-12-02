@@ -1,0 +1,29 @@
+{
+  "id": "r1d4abc80e96184ef74f2ea7ff29a1433",
+  "slug": "wīte",
+  "title": "wīte",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 135,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wite-fine, twit, wit, witness, nith, wrath, innocent-unblemished-mund-peace, minor-breach-and-twit-reproach, witnessed-shire-moot-testimony, wergild-restorative-kin-compensation, king-alfred-domboc-royal-penalty, wræcca-banishment-into-exile, dantean-purgatorial-penance, abyssal-torment-and-affliction, transcendent-mercy-and-absolution"
+    }
+  ]
+}

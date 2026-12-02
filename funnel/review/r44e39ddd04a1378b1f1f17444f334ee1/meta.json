@@ -1,0 +1,34 @@
+{
+  "id": "r44e39ddd04a1378b1f1f17444f334ee1",
+  "slug": "wrāþ-(wrap)",
+  "title": "wrāþ (wrap)",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 133,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wrath, wroth, wrathful, writhe, wreath, wrong, nith, saintly-meek-gentleness-under-control, calm-stoic-equanimity, acridulous-sharp-irritation, acrimonious-bitter-reproach, acrasial-ungoverned-choleric-outburst, ira-wrath-seven-deadly-sins, beowulf-battle-fury-and-nith-hostility, hubristic-xerxes-whipping-the-hellespont, abyssal-apocalyptic-tempest"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "conceptualized → conceptualised, romanized → romanised"
+    }
+  ]
+}

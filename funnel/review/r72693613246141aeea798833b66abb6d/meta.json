@@ -1,0 +1,29 @@
+{
+  "id": "r72693613246141aeea798833b66abb6d",
+  "slug": "deleteriate",
+  "title": "deleteriate",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 118,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "deleterious, delete, deletion, indelible, adimpleate-brimming-creation-and-fullness, indelible-carved-granite-inscription, gentle-marginal-correction, partial-fading-palimpsest-ink, complete-tabula-rasa-erasure, annihilated-total-reduction-to-zero, abyssal-oblivion-and-void, cosmic-entropy-dissolution, transcendent-phoenix-renewal"
+    }
+  ]
+}

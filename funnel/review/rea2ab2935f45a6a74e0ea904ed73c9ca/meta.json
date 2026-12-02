@@ -1,0 +1,34 @@
+{
+  "id": "rea2ab2935f45a6a74e0ea904ed73c9ca",
+  "slug": "fribble",
+  "title": "fribble",
+  "source": "funnel/inbox/Funnel-Inbox 6.md",
+  "piece": 154,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fribbles, fribbled, fribbling, fribbler, fribblement, frivolous, wise-philosophical-depth-and-gravity, earnest-fiduciary-craftsman-stewardship, lighthearted-playful-banter, harmless-idle-daydreaming, garrick-1747-mr-fribble-stage-caricature, fard-and-snuffbox-drawing-room-vanity, mome-and-lobcock-comic-buffoonery, blateration-empty-chatter-spiral, abyssal-hollow-nihilistic-triviality"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "immortalized → immortalised, popularized → popularised"
+    }
+  ]
+}
