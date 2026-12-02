@@ -7,9 +7,9 @@ Known traditionally to the **Quandamooka people** as **Gumpi**, and named **Dunw
 
 ### definitions* 
 **Elementary Definition:** **dunwich** — (Geography) The historic main port town and ferry gateway on the western shore of **North Stradbroke Island, Queensland**—traditionally named **Gumpi** by the Quandamooka people, named in 1827 after Dunwich in Suffolk, England, and the **second-oldest European settlement in Queensland**.
-* **Standard Definition:** (Australian Geography) A coastal town on the western side of North Stradbroke Island in Moreton Bay, Queensland, Australia (indigenous name *Gumpi*), serving as the island's principal port and administrative centre.
-* **Advanced Definition:** A historic Moreton Bay coastal settlement (27°30′S, 153°24′E), serving successively as a convict-era outstation and cotton store (1827), quarantine station (1850), and benevolent asylum (1865–1946) before becoming the modern vehicular-barge and passenger-ferry hub linking Cleveland to Minjerribah.
-* **Lexomasticon Definition:** Calm turquoise Moreton Bay waters lapping against historic stone seawalls and red-earth bluffs where ferries arrive from the mainland—the welcoming gateway of North Stradbroke Island.
+**Standard Definition:** (Australian Geography) A coastal town on the western side of North Stradbroke Island in Moreton Bay, Queensland, Australia (indigenous name *Gumpi*), serving as the island's principal port and administrative centre.
+**Advanced Definition:** A historic Moreton Bay coastal settlement (27°30′S, 153°24′E), serving successively as a convict-era outstation and cotton store (1827), quarantine station (1850), and benevolent asylum (1865–1946) before becoming the modern vehicular-barge and passenger-ferry hub linking Cleveland to Minjerribah.
+**Lexomasticon Definition:** Calm turquoise Moreton Bay waters lapping against historic stone seawalls and red-earth bluffs where ferries arrive from the mainland—the welcoming gateway of North Stradbroke Island.
 
 ### usage examples
 * **Historical Usage:** Established in 1827 on traditional **Gumpi** country, *Dunwich* is the second-oldest European town in Queensland after Brisbane, named after the historic Suffolk port of Dunwich (just up the coast from where your earlier word *abisselfa* was recorded!).
