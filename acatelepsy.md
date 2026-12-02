@@ -104,6 +104,6 @@ High Philosophical & Etymological Precision — Preserves the classical Greek me
 
 ### versioning
 * Lexomasticon Edition: 1.4 (Streamlined Architecture)
-* **  Entry Status: Unified Blueprint Seed Operational
-* **  Corpus Location: A-Series
-* **  Revision State: Dense Obsidian Unified Format
+* Entry Status: Unified Blueprint Seed Operational
+* Corpus Location: A-Series
+* Revision State: Dense Obsidian Unified Format
