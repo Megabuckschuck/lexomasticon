@@ -1,0 +1,34 @@
+{
+  "id": "rd51da63639f17fbc6533eda7d81cb9ab",
+  "slug": "mokorotlo",
+  "title": "mokorotlo",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 49,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "flag-of-lesotho, king-moshoeshoe-i-and-thaba-bosiu, mount-qiloane, sesotho-language, vexillology, sesotho-ho-korotla-praise-poetry, maloti-mountains-and-moseha-grass, mount-qiloane-sandstone-pinnacle, flag-of-lesotho-khotso-pula-nala, basotho-blanket-and-textile-heritage, vernacular-architecture-basotho-hat-maseru, intangible-craft-and-oral-tradition, transcendent-cultural-heritage"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "modeled → modelled"
+    }
+  ]
+}

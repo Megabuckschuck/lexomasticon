@@ -1,0 +1,34 @@
+{
+  "id": "ra6739c0222c54f599903e56a6b1af896",
+  "slug": "anagnorisis",
+  "title": "anagnorisis",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 43,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hamartia, catharsis, aristotle-poetics, epiphany, greek-gignosko-to-know-root, aristotle-poetics-complex-plot, hamartia-tragic-error-and-ignorance, dramatic-irony-and-concealed-identity, peripeteia-sudden-reversal-of-fortune, sophocles-oedipus-rex-revelation, catharsis-emotional-purification, epiphany-and-self-knowledge, transcendent-truth-and-awakening"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "realization → realisation, realizes → realises"
+    }
+  ]
+}

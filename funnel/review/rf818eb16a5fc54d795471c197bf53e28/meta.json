@@ -1,0 +1,29 @@
+{
+  "id": "rf818eb16a5fc54d795471c197bf53e28",
+  "slug": "acnestis",
+  "title": "acnestis",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 15,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "interscapular-region, allogrooming, backscratcher, greek-aknestis-homer-and-aristotle, interscapular-anatomy-and-blind-spot, social-allogrooming-and-mutual-aid, embodied-human-vulnerability, transcendent-human-dignity-and-freedom"
+    }
+  ]
+}

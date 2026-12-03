@@ -1,0 +1,29 @@
+{
+  "id": "rbb9a222bb7195f18b98dc01c2bedd5ac",
+  "slug": "all-overish",
+  "title": "all-overish",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "out-of-sorts, indisposed, old-english-eall-and-ofer, british-and-australian-somatic-idioms, prodromal-malaise-and-autonomic-unease, hale-and-hearty-vitality, transcendent-human-dignity-and-freedom"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rcd5e5810ed2d736772963ae293d21567",
+  "slug": "armillary-sphere",
+  "title": "armillary sphere",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 48,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "celestial-sphere, ecliptic-and-zodiac, astrolabe, ptolemy-almagest, flag-of-portugal, zhang-heng-astronomer, latin-armilla-bracelet-etymology, celestial-equator-ecliptic-and-colures, eratosthenes-and-ptolemy-armillary-astronomy, zhang-heng-water-powered-armillary-125-ce, tycho-brahe-equatorial-armillary, flag-of-portugal-armillary-emblem, mariner-astrolabe-and-celestial-navigation, copernican-heliocentric-model, transcendent-cosmic-order"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "visualization → visualisation"
+    }
+  ]
+}

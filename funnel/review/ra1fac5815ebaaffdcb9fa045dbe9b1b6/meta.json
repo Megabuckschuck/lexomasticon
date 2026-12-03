@@ -1,0 +1,34 @@
+{
+  "id": "ra1fac5815ebaaffdcb9fa045dbe9b1b6",
+  "slug": "title-8-united-states-code-codification",
+  "title": "Title 8 United States Code codification",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 32,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mccarran-walter-act, hart-celler-immigration-act-of-1965, codex, latin-codex-wooden-tablet-of-laws, piecemeal-statutes-1790-to-1950, aliens-and-nationality-statutory-taxonomy, family-and-skill-preference-categories, immigration-act-of-1990-amendments, enduring-rule-of-law-architecture"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "organization → organisation, organized → organised"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rf49e05eac2474bb4af0756f0623b31ff",
+  "slug": "fluctuat-nec-mergitur",
+  "title": "Fluctuat nec mergitur",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 53,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "coat-of-arms-of-paris, marchands-de-leau-seine-guild, ile-de-la-cite, fluctuate, submerge, civic-solidarity, transcendent-human-dignity-and-freedom, latin-fluctuare-and-mergere-roots, nautae-parisiaci-and-marchands-de-leau, ile-de-la-cite-seine-river-commerce, coat-of-arms-and-silver-ship-of-paris, haussmann-1853-civic-codification, survival-through-sieges-and-revolutions, november-2015-parisian-civic-solidarity, unconquerable-urban-resilience"
+    }
+  ]
+}

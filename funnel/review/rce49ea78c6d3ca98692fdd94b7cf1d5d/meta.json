@@ -1,0 +1,34 @@
+{
+  "id": "rce49ea78c6d3ca98692fdd94b7cf1d5d",
+  "slug": "repeal-of-racial-bars-to-naturalisation",
+  "title": "Repeal of racial bars to naturalisation",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 31,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "1790-naturalization-act-free-white-persons, mccarran-walter-act, hart-celler-immigration-act-of-1965, ozawa-and-thind-supreme-court-cases-1922-1923, magnuson-act-1943-and-luce-celler-act-1946, section-311-eight-usc-1422-citizenship-clause, fourteenth-amendment-equal-protection"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "naturalized → naturalised, naturalization → naturalisation"
+    }
+  ]
+}

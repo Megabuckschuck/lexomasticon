@@ -1,0 +1,29 @@
+{
+  "id": "rb9ed19204ecfcd40c136048f12694b35",
+  "slug": "pot-valiant",
+  "title": "pot-valiant",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 9,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pot-valour, valiant, valour, old-english-pott-and-latin-valere, dutch-courage-seventeenth-century-idiom, soberly-steadfast-fortitude, transcendent-self-mastery-and-equanimity"
+    }
+  ]
+}

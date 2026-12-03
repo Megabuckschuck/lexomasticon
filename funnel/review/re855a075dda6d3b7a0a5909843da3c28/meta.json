@@ -1,0 +1,29 @@
+{
+  "id": "re855a075dda6d3b7a0a5909843da3c28",
+  "slug": "biblioklept",
+  "title": "biblioklept",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 22,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bibliophile, bibliomania, bibliography, kleptomania, phoenician-port-byblos-and-papyrus, greek-biblion-and-kleptes, medieval-monastic-book-curses, guglielmo-libri-manuscript-thefts, stewardship-of-shared-knowledge, transcendent-human-dignity-and-freedom"
+    }
+  ]
+}

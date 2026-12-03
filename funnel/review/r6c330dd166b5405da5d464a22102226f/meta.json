@@ -1,0 +1,29 @@
+{
+  "id": "r6c330dd166b5405da5d464a22102226f",
+  "slug": "ucalegon",
+  "title": "ucalegon",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 1,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "virgil-aeneid-book-ii, antonomasia, proximate-peril, mutual-aid, virgil-aeneid-book-ii-fall-of-troy, oukalegon-greek-irony-not-caring, iam-proximus-ardet-ucalegon, proximate-peril-and-shared-risk, civic-solidarity-and-mutual-aid, transcendent-human-dignity-and-freedom"
+    }
+  ]
+}

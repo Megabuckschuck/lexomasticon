@@ -1,0 +1,29 @@
+{
+  "id": "rd93bd0a06b40bf25e262b4d3b924452a",
+  "slug": "conjubilant",
+  "title": "conjubilant",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 3,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "jubilant, jubilation, jubilee, latin-iubilum-shepherds-cry-of-joy, jubilant-and-jubilee, sympathetic-joy-mudita-resonance, communal-triumph-and-solidarity, transcendent-human-dignity-and-freedom"
+    }
+  ]
+}

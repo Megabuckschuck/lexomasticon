@@ -1,0 +1,39 @@
+{
+  "id": "r819ee07ac98b9e21d1d8eb3d722134ab",
+  "slug": "concupiscent",
+  "title": "concupiscent",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 57,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "concupiscent"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "concupiscence, cupidity, cupid, covet, epithymetikon, temperance-and-self-restraint, transcendent-self-mastery, indo-european-kwep-to-smoke-or-boil, latin-cupere-and-cupid-root, plato-republic-epithymetikon-appetitive-soul, augustine-and-aquinas-on-concupiscentia, cupidity-and-covetous-longing, temperance-and-ordering-of-desire, continency-and-self-restraint, sublimation-of-human-appetite"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterized → characterised, analyze → analyse"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "racd6e63c2bc633e45cff13869c670f52",
+  "slug": "nakhchivan",
+  "title": "Nakhchivan",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 25,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exclave-and-enclave, south-caucasus, araz-river, momine-khatun-mausoleum, treaties-of-moscow-and-kars-1921, ajami-nakhchivani-momine-khatun-mausoleum, duzdagh-five-thousand-year-salt-mines, non-contiguous-exclaves-and-enclaves, claudii-ptolemaei-naxuana-geography, noah-mount-ararat-first-descent-legend, araz-river-silk-road-corridor, south-caucasus-silk-road-crossroads, transcendent-geopolitical-heritage"
+    }
+  ]
+}

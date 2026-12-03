@@ -1,0 +1,29 @@
+{
+  "id": "r0c89ba602a400839122ba88d4029e63b",
+  "slug": "perpotation",
+  "title": "perpotation",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "potable, potion, latin-per-and-potare-drink-through, cicero-philippics-critique-of-excess, temperance-and-self-restraint, transcendent-self-mastery-and-equanimity"
+    }
+  ]
+}

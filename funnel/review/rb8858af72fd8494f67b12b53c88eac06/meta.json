@@ -1,0 +1,29 @@
+{
+  "id": "rb8858af72fd8494f67b12b53c88eac06",
+  "slug": "shahada",
+  "title": "shahada",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 55,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tawhid-islamic-monotheism, five-pillars-of-islam, thuluth-arabic-calligraphy, flag-of-saudi-arabia, adhan-call-to-prayer, arabic-trilateral-root-sh-h-d-witness, tawhid-strict-islamic-monotheism, five-pillars-of-islam-arkan, adhan-and-salat-liturgical-witness, umayyad-696-ce-epigraphic-coinage, thuluth-and-kufic-sacred-calligraphy, flag-of-saudi-arabia-calligraphic-banner, comparative-monotheistic-creeds, transcendent-spiritual-conviction"
+    }
+  ]
+}

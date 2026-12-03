@@ -1,0 +1,34 @@
+{
+  "id": "rd8121728814957f08b3cb3efe9616c6e",
+  "slug": "suppletion",
+  "title": "suppletion",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 60,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "suppletive, supply, supplement, morphology, inflectional-paradigm, analogical-levelling, etymology, grammaticalisation, latin-sub-and-plere-to-fill-up, inflectional-morphology-and-paradigms, hermann-osthoff-suppletivwesen-1899, go-went-and-good-better-best-root-fusion, high-frequency-lexical-preservation, heteroclisis-and-stem-alternation, analogical-levelling-in-regular-verbs, diachronic-historical-linguistics, transcendent-linguistic-architecture"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "regularize → regularise, memorize → memorise, formalized → formalised"
+    }
+  ]
+}

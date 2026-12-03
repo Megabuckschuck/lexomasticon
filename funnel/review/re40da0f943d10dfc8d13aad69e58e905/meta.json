@@ -1,0 +1,29 @@
+{
+  "id": "re40da0f943d10dfc8d13aad69e58e905",
+  "slug": "celoricate",
+  "title": "celoricate",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 56,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "loricate, lorica-segmentata, cuirass, carapace, panoply, latin-lorum-leather-strap-etymology, roman-lorica-hamata-and-segmentata, mediaeval-cuirass-and-brigandine, seventeenth-century-hard-word-dictionaries, loricate-zoological-dermal-armour, osteoderms-and-protective-carapaces, panoply-and-defensive-craftsmanship, structural-resilience-against-impact, transcendent-fortitude-and-protection"
+    }
+  ]
+}

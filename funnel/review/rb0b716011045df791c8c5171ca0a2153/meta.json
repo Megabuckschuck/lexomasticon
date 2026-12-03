@@ -1,0 +1,29 @@
+{
+  "id": "rb0b716011045df791c8c5171ca0a2153",
+  "slug": "meldrop",
+  "title": "meldrop",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 23,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "drop, scots-lexicon, lexical-gap, older-scots-mel-and-old-english-dropa, gavin-douglas-and-william-dunbar-lexicon, lexical-gap-fillers-in-english, unvarnished-human-candour, transcendent-human-dignity-and-freedom"
+    }
+  ]
+}

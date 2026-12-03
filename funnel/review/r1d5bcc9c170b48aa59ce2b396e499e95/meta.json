@@ -1,0 +1,29 @@
+{
+  "id": "r1d5bcc9c170b48aa59ce2b396e499e95",
+  "slug": "anadiplosis",
+  "title": "anadiplosis",
+  "source": "funnel/inbox/Funnel-Inbox 8.md",
+  "piece": 40,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gradatio-climax, epanalepsis, anaphora, epistrophe, chiasmus, greek-ana-and-diploos-folding-back, figures-of-lexical-repetition, anaphora-and-epistrophe, epanalepsis-framing-repetition, latin-reduplicatio-rhetorical-chaining, gradatio-and-climax-escalation, sorites-chain-syllogism, oratorical-cadence-and-cohesion, transcendent-rhetorical-mastery"
+    }
+  ]
+}
