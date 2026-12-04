@@ -20,56 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## Wave Rock (r20e7526a8c5d0496e68522c1528d587b)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 114.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: katter-kich, hyden, flared-slope, inselberg, yilgarn-craton, 2-point-7-billion-year-old-yilgarn-craton-granite, subsurface-acidic-groundwater-chemical-weathering, concave-flared-slope-etchplanation-stripping, vertical-iron-oxide-and-charcoal-mineral-stripes, 15-metre-crested-granite-breaker-overhang, ballardong-noongar-katter-kich-dreaming, 1951-hyden-granite-rainwater-catchment-wall, kata-tjuta-and-marble-rock-monoliths, planetary-sculpted-stone-symphony.
-
-## mnemonics (rd063395b09fd3cc40b8cdfb29e594330)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 116.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: mnemonic, mnemonically, mnemonist, mnemosyne, amnesia, lethe-river-of-oblivion-and-amnesia, unassisted-fragile-rote-repetition, simple-musical-alphabet-song-chunking, acronym-and-acrostic-peg-encoding, simonides-method-of-loci-memory-palace, hippocampal-spatial-navigation-recall, eidetic-memory-photographic-vividness, memory-metal-nitinol-atomic-shape-recall, mnemosyne-eternal-fountain-of-wisdom.
-- American spelling: visualization → visualisation, memorize → memorise.
-
-## eidetic memory (r4f348f7295bde656dd90da00d9f37c9d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 117.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: eidetic, eidetiker, idea, hyperthymesia, synaesthesia, aphantasia-non-visual-abstract-recall, ordinary-fleeting-sensory-icon-decay, trained-mnemonics-memory-palace, clinical-childhood-eidetic-after-image, stephen-wiltshire-helicopter-skyline-panorama, daniel-tammet-synaesthetic-22514-digits-of-pi, kim-peek-rain-man-dual-page-megasavant, hyperthymesia-total-autobiographical-recall, transcendent-cosmic-akashic-omniscience.
-
-## Akashic omniscience (re34638eccde12b925a9997bb42c293e9)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 118.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: akasha, akashic-records, omniscience, omniscient, science, fleeting-mortal-forgetfulness-and-amnesia, structured-human-mnemonics-memory-palace, photographic-eidetic-memory-recall, thermoelastic-memory-metal-crystal-recall, sanskrit-akasha-luminous-fifth-element, theosophical-akashic-records-book-of-life, quantum-unitarity-conservation-of-information, wise-philosophical-cosmic-discernment, transcendent-infinite-all-knowing-light.
-- American spelling: standardized → standardised, popularized → popularised, standardizes → standardises.
-
-## deleteriate (r72693613246141aeea798833b66abb6d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 119.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: deleterious, delete, deletion, indelible, adimpleate-brimming-creation-and-fullness, indelible-carved-granite-inscription, gentle-marginal-correction, partial-fading-palimpsest-ink, complete-tabula-rasa-erasure, annihilated-total-reduction-to-zero, abyssal-oblivion-and-void, cosmic-entropy-dissolution, transcendent-phoenix-renewal.
-
-## expostulate (r0cb37245188b6794cc8b0fde0c393bd6)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 120.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: expostulation, expostulatory, postulate, postulation, pray, silent-complicit-acquiescence, courteous-principled-demur, tactful-finesse-suggestion, earnest-friendly-caution, shakespearean-hamlet-urgent-remonstrance, parliamentary-principled-protest, acrimonious-bitter-confrontation, prophet-speaking-truth-to-hubris, transcendent-moral-courage.
-
 ## intercalate (rb9213dcbc59a276922386a34aa6e987e)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 6.md`, entry 121.
@@ -137,14 +87,6 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 135.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: wood, woods, woodland, woodstock, wootton, saewudu, desolate-barren-treeless-moorland, sprouting-acorn-and-hazel-copse, umbrageous-dappled-oak-grove, anglo-saxon-weald-primeval-woodland, beowulf-kenning-saewudu-ocean-vessel, bossloper-frontier-woodsman-trail, ancient-cathedral-timber-truss-craft, redwood-sequoia-old-growth-sanctuary, transcendent-cosmic-world-tree-yggdrasil.
-
-## wīte (r1d4abc80e96184ef74f2ea7ff29a1433)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 136.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: wite-fine, twit, wit, witness, nith, wrath, innocent-unblemished-mund-peace, minor-breach-and-twit-reproach, witnessed-shire-moot-testimony, wergild-restorative-kin-compensation, king-alfred-domboc-royal-penalty, wræcca-banishment-into-exile, dantean-purgatorial-penance, abyssal-torment-and-affliction, transcendent-mercy-and-absolution.
 
 ## wundor (r354cc0d7b7239deb7a0c5df9affe3dfe)
 Ready to tick.
