@@ -1,21 +1,21 @@
 ## dignity
 
-noun · /ˈdɪɡ.nə.ti/ · 7 letters · Ethics, Law & Philosophy / Inherent Human Worth & Composed Self-Respect · Continuum Seed
+noun · /ˈdɪɡ.nə.ti/ · 7 letters · Ethics, Human Rights & Character / Inherent Worth, Self-Respect & Composed, Honourable Bearing · Continuum Seed
 
 ### etymology
-Borrowed in the early 13th century via Old French *dignité* from Classical Latin *dignitās* ("worthiness, merit, grandeur, rank, self-respect, honour"), derived from Latin *dignus* ("worthy, deserving, fitting, proper", root *deḱ-* "to take, accept, welcome, be fitting", cognate with *decent*, *decorum*, *dignified*, *indignant*, *condign*, *docile*, and *doctor* — literally **"inherent worthiness and fitting honour"**!). Designates both **the composed, serious, and self-respecting manner that commands respect** and **the foundational moral-legal principle of inherent, inviolable human worth**—anchoring the ethical heart of your Dignity & Exaltation continuum right beside **dignified**, **majesty**, **nobility**, and **exaltation**!
+Borrowed in the early 13th century via Old French *dignité* from Classical Latin *dignitās* ("worth, merit, desert, greatness, rank, honour, moral weight"), derived from Classical Latin *dignus* ("worthy, deserving, fitting, suitable", root *deḱ-* "to take, accept, welcome, be fitting", cognate with *decent*, *decorum*, *indignant*, *condign*, *disciple*, *doctor*, and *dogma* — literally **"inherent moral worth and composed self-respect"**!). Anchors both **Stoic ethics** (Cicero's *dignitās hominis*) and **Article 1 of the 1948 Universal Declaration of Human Rights** (*"All human beings are born free and equal in dignity and rights"*)—standing directly opposite **degraded**, **servile**, **grovelling**, and **cringing**!
 
 ### definitions
-* **Elementary Definition:** (Ethics & Everyday) **Calm, serious self-respect and noble bearing** that earns respect from others—and the **fundamental, equal worth that every human being deserves** simply for being human.
-* **Standard Definition:** The state or quality of being worthy of honour or respect; a composed or serious manner or style; a sense of pride in oneself; self-respect.
-* **Advanced Definition:** The foundational axiomatic principle of modern ethics, Kantian moral philosophy (*Würde* = intrinsic, priceless value beyond any market price, *Groundwork of the Metaphysics of Morals*, 1785), and international human-rights law (Article 1 of the **1948 Universal Declaration of Human Rights**: *"All human beings are born free and equal in dignity and rights"*), standing as the unshakeable bulwark against **degradation**, **humiliation**, **debasement**, **servility**, and **abjectness**.
-* **Lexomasticon Definition:** A tall, straight-backed cedar standing unbowed through winter gale and summer heat alike—naming inviolable human worth and quiet self-respect in seven noble letters.
+* **Elementary Definition:** (Character & Rights) **Quiet, calm self-respect and composed, honourable behaviour**—plus the **built-in human worth that every single person possesses simply by being human** (from Latin *dignus* = "worthy", sharing its root with *decent* and *decorum*)!
+* **Standard Definition:** The state or quality of being worthy of honour or respect; a composed or serious manner or style.
+* **Advanced Definition:** A foundational ethical-juridical and characterological noun (*Classical Latin dignitās* = "intrinsic worth"), bridging **Kantian moral philosophy** (treating every human being as an end in themselves rather than a mere tool) and **1948 UN Universal Human Rights jurisprudence** with **quiet Stoic composure under adversity**—standing directly opposite **degraded**, **servile**, **grovelling**, and **cringing**, and pairing directly with **modesty**!
+* **Lexomasticon Definition:** Upright cedar columns supporting an uncarved limestone portico bathed in calm morning sunlight—naming inherent human worth and composed self-respect in seven enduring Latin letters.
 
 ### usage examples
-* **Historical Usage:** In 1785, philosopher **Immanuel Kant** famously distinguished *price* (things that can be replaced by an equivalent) from **dignity** (human persons, who possess an unconditional, irreplaceable intrinsic worth).
-* **Commercial Usage:** Medical ethics, elder-care charters, workplace-respect policies, and human-rights treaties place human *dignity* at the centre of every standard of care.
-* **Academic Usage:** Etymologists link **dignity** (*Latin dignus* = "worthy") to **decent** and **decorum** via PIE *deḱ-* ("to be fitting/acceptable"), showing how inner worth and outward grace belong to the same root family.
-* **Lexomasticon Usage:** Within the continuum of dignity and abjection, dignity serves as the **central ethical pillar** paired with **dignified**, **majesty**, **nobility**, and **exaltation** directly opposite **degradation**, **humiliation**, **ignominy**, **debasement**, and **servility**!
+* **Historical Usage:** From Cicero's *De Officiis* (*dignitās* as universal human rational worth) and Pico della Mirandola's 1486 *Oration on the Dignity of Man* to the 1948 Universal Declaration of Human Rights, *dignity* became the cornerstone of modern ethics.
+* **Commercial Usage:** Bioethicists, constitutional courts, and workplace leaders center *dignity* as the non-negotiable standard of respectful treatment.
+* **Academic Usage:** Etymologists point out the rich family sharing PIE *deḱ-* ("to accept/be fitting"): **dignity** ("worth"), **decent** ("becoming/fitting"), **decorum** ("propriety"), and **indignant** ("aroused when *dignity* is violated")!
+* **Lexomasticon Usage:** Within the continuum of your Elevation Arc, dignity stands at the moral anchor right after **sovereign** and **majesty**, directly opposite **degraded**, **servile**, **grovelling**, and **cringing**, and leading into **chastened**, **humbled**, and **modesty**!
 
 ### pronunciation
 * **Phonetic:** DIG-ni-tee
@@ -24,38 +24,38 @@ Borrowed in the early 13th century via Old French *dignité* from Classical Lati
 * **Primary Stress:** First syllable (DIG)
 
 ### lexical family
-* **Root:** PIE *deḱ-* (to accept, be fitting) → Latin *dignus* (worthy) → Classical Latin *dignitās* → Old French *dignité* [cognate with *decent* & *decorum*]
-* **Family Group:** [[dignified]], [[dignify]], [[dignitary]], [[indignity]], [[indignant]], [[decorum]]
-* **Related Entries:** [[dignified]], [[exaltation]], [[majesty]], [[nobility]], [[pride]], [[degradation]], [[humiliation]]
-* **Family Theme:** Inherent human worthiness, self-respect, and composed bearing (*Latin dignitās*); Kantian moral axiom.
+* **Root:** PIE *deḱ-* (to accept, be fitting) → Latin *dignus* (worthy) → Classical Latin *dignitās* → Old French *dignité* [cognate with *decent*, *decorum*, *indignant*, & *condign*]
+* **Family Group:** [[dignities]], [[dignify]], [[dignified]], [[dignitary]], [[indignant]], [[decent]], [[decorum]]
+* **Related Entries:** [[noble]], [[sovereign]], [[majesty]], [[modesty]], [[humbled]], [[chastened]], [[degraded]], [[servile]], [[fiduciary]]
+* **Family Theme:** Inherent worthiness of honour and respect; composed, self-respecting bearing (*Latin dignitās* = "worth").
 
 ### rhyming words
-* **Exact Rhymes:** benignity, indignity, malignity
-* **Near Rhymes:** affinity, divinity, infinity, serenity, trinity, vicinity
+* **Exact Rhymes:** benignity, malignity
+* **Near Rhymes:** affinity, divinity, infinity, serenity, trinity, unity, vicinity
 
 ### synonyms
-self-respect, honour, nobility, majesty, gravitas, decorum, poise, worthiness, stature
+self-respect, nobility, poise, decorum, gravitas, honour, worth, majesty, composure
 
 ### antonyms
-degradation, humiliation, ignominy, debasement, servility, abjectness, indignity, shame
+degradation (degraded), indignity, ignominy, servility (servile), grovelling, cringing, dishonour
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Inviolable Human Worth, Composed Self-Respect, Quiet Gravitas, Unbowed Integrity
-* **Associated Archetypes:** Immanuel Kant the Moral Philosopher, The Unbowed Statesperson, The Defender of Human Rights
+* **Associated Traits:** Inherent Inalienable Human Worth, Composed Stoic Poise, Kantian Moral Respect, Quiet Gravitas Under Pressure
+* **Associated Archetypes:** Cicero Writing *De Officiis*, Eleanor Roosevelt Drafting the 1948 Universal Declaration, The Upright Citizen Refusing to Grovel
 
 ### search matches
-dignity, state quality worthy honour self-respect Kant Latin dignitas etymology
+dignity, state quality worthy honour respect Latin dignitas dignus etymology
 
 ### word-game metadata
 * **Scrabble Score:** 12 points
 * **Letter Count:** 7
 * **Unique Letters:** 6 (d, g, i, n, t, y)
 * **Letter Breakdown:** I(2), D(1), G(1), N(1), T(1), Y(1)
-* **Anagrams:** None (exact 7-letter)
+* **Anagrams:** None (exact 7-letter `Y` + `G` + `D` noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,43 +66,43 @@ dignity, state quality worthy honour self-respect Kant Latin dignitas etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** dignidad
-* **French:** dignité
-* **German:** Würde / Dignität
-* **Italian:** dignità
-* **Portuguese:** dignidade
-* **Dutch:** waardigheid
-* **Russian:** достоинство (dostoinstvo)
-* **Japanese:** 尊厳・威厳・品格（ディグニティ） (songen / igen / hinkaku)
-* **Mandarin Chinese:** 尊严 / 端庄 / 高贵 (zūnyán / duānzhuāng)
+* **Spanish:** dignidad / decoro / pundonor / nobleza
+* **French:** dignité / noblesse / maintien / honneur
+* **German:** Würde / Anstand / Hoheit / Selbstachtung
+* **Italian:** dignità / decoro / compostezza / onore
+* **Portuguese:** dignidade / decoro / honra / brio
+* **Dutch:** waardigheid / eerbaarheid / zelfrespect
+* **Russian:** достоинство / благородство / чувство собственного достоинства (dostoinstvo)
+* **Japanese:** 尊厳・品位・威厳（ディグニティ） (songen / hin'i / igun)
+* **Mandarin Chinese:** 尊严 / 端庄 / 高贵品格 (zūnyán / duānzhuāng)
 * **Korean:** 존엄 / 품위 / 위엄 (joneom / pumwi)
 * **Arabic:** كرامة / عِزّة نفس / وقار (karāmah / waqār)
 * **Hindi:** गरिमा / आत्मसम्मान / मर्यादा (garimā / ātmasammāna)
-* **Swedish:** värdighet
-* **Norwegian:** verdighet
-* **Danish:** værdighed
-* **Polish:** godność
-* **Turkish:** onur / haysiyet / vakar
-* **Greek:** αξιοπρέπεια (axioprépeia)
-* **Hebrew:** כבוד האדם / הדרת כבוד (kvod ha-adam / hadrat kavod)
-* **Latin:** dignitas
-* **Esperanto:** digno / indeco
+* **Swedish:** värdighet / anseende / självrespekt
+* **Norwegian:** verdighet / anseelse / selvrespekt
+* **Danish:** værdighed / anseelse / selvrespekt
+* **Polish:** godność / powaga / szlachetność
+* **Turkish:** onur / haysiyet / vakar / saygınlık
+* **Greek:** αξιοπρέπεια / σεμνότητα / κύρος (axioprépeia)
+* **Hebrew:** כבוד האדם / הדר / מכובדות (kevod ha-adam / hadar)
+* **Latin:** dignitas / decus / gravitas
+* **Esperanto:** digno / indeco / memrespekto
 </details>
 
 ### lexomasticon continuum
-(1) [[abject-debasement-and-servility]]
-(2) [[public-humiliation-and-ignominy]]
-(4) [[courteous-decency-and-decorum]]
-(5) [[quiet-everyday-self-respect]]
+(1) [[degraded-and-servile-loss-of-self-respect]]
+(2) [[grovelling-and-cringing-abject-posture]]
+(4) [[chastened-and-humbled-quiet-awakening]]
+(5) [[modesty-unassuming-grounded-balance]]
 (7) **dignity**
-(8) [[kantian-inviolable-intrinsic-human-worth]]
-(10) [[noble-gravitas-and-dignified-poise]]
-(11) [[sovereign-majesty-and-eminence]]
-(13) [[radiant-exaltation-and-honour]]
-(15) [[transcendent-moral-sovereignty]]
+(8) [[1948-universal-declaration-born-equal-in-dignity]]
+(10) [[noble-and-sovereign-upright-autonomy]]
+(11) [[majesty-and-eminent-gravitas]]
+(13) [[transcendent-and-exalted-human-spirit]]
+(15) [[apotheosis-of-inalienable-worth]]
 
 ### discovery value
-High Philosophical & Etymological Precision — Connects **dignity** (*Latin dignitās*) directly to **decent** and **decorum** via PIE *deḱ-* ("to be fitting/worthy"), anchoring Kant's unconditional human worth and Article 1 of the Universal Declaration of Human Rights!
+High Historical & Etymological Precision — Unpacks **dignity** (*Latin dignitās* ← *dignus* = "worthy"), connects it to **decent**, **decorum**, and **indignant** via PIE *deḱ-*, anchors **Article 1 of the 1948 Universal Declaration of Human Rights**, and stands directly opposite **degraded**, **servile**, **grovelling**, and **cringing**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

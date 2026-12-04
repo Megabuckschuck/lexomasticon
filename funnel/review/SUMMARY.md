@@ -1580,15 +1580,6 @@ From `funnel/inbox/Funnel-Inbox 7.md`, entry 38.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: transcend, transcendence, transcendental, transcendentalism, ascend, descend, degraded-and-hopeless-earthbound-weight, ordinary-everyday-empirical-horizon, elevated-mountain-pass-perspective, defiant-climb-above-storm-clouds, kant-and-emerson-metaphysical-awakening, euler-transcendental-numbers-pi-and-e, exalted-rapturous-summit-illumination, apotheosis-divine-culmination, akashic-omniscience-infinite-cosmos.
 
-## exalted (re85e754ac5e6b9d3315396c660aeb0e8)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 39.
-- Text after the versioning section was removed: "```"
-- Already in the library as "exalted": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: exalt, exalting, altitude, alto, degraded-and-humbled-lowly-station, chastened-quiet-self-examination, dignity-and-modesty-grounded-balance, noble-and-elevated-upright-stature, wuldor-cathedral-choral-splendour, transcendent-cloud-piercing-vision, majestic-and-sovereign-coronation, apotheosis-climactic-zenith, transcendent-eternal-beatitude.
-
 ## apotheosis (r80995f400773c1dbc806ff7373826a5f)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 7.md`, entry 40.
@@ -1607,25 +1598,6 @@ From `funnel/inbox/Funnel-Inbox 7.md`, entry 41.
 - Links to words with no entry yet: sovereigns, sovereignty, sovereignly, superior, supreme, servile-and-grovelling-subjugation, vassal-dependent-tributary-state, defiant-struggle-for-independence, constitutional-popular-self-rule, 1817-pistrucci-australian-and-british-gold-sovereign, majesty-and-dignity-regal-poise, stoic-inner-volition-self-mastery, exalted-and-transcendent-statesmanship, apotheosis-of-universal-harmony.
 - American spelling: analyze → analyse.
 
-## majesty (rccc73843a4f97bc3abe84f19fe0c1be7)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 42.
-- Text after the versioning section was removed: "```"
-- Already in the library as "majesty": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: majesties, majestically, major, magnanimous, wretched-and-squalid-lowliness, humble-everyday-simplicity, dignity-and-modesty-quiet-self-respect, noble-and-eminent-bearing, sovereign-constitutional-authority, alpine-cathedral-peak-natural-sublimity, wuldor-anglo-saxon-radiant-splendour, transcendent-and-exalted-awe, apotheosis-cosmic-grandeur.
-
-## dignity (rb360b75c31d199afbc2a407acaa87727)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 43.
-- Text after the versioning section was removed: "```"
-- Already in the library as "dignity": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: dignities, dignify, dignitary, indignant, decent, decorum, degraded-and-servile-loss-of-self-respect, grovelling-and-cringing-abject-posture, chastened-and-humbled-quiet-awakening, modesty-unassuming-grounded-balance, 1948-universal-declaration-born-equal-in-dignity, noble-and-sovereign-upright-autonomy, majesty-and-eminent-gravitas, transcendent-and-exalted-human-spirit, apotheosis-of-inalienable-worth.
-- American spelling: center → centre.
-
 ## chastened (r2423b6f5386afec97914d07ed71e7d29)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 7.md`, entry 44.
@@ -1633,16 +1605,6 @@ From `funnel/inbox/Funnel-Inbox 7.md`, entry 44.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: chasten, chastening, chaste, castigate, brazen-unrepentant-hubris-and-arrogance, apotheosis-and-majesty-dizzying-summit, unexpected-setback-or-wise-expostulate-counsel, sudden-qualm-of-self-examination, humbled-earth-grounded-gratitude, modesty-quiet-balanced-proportion, dignity-unbroken-self-respect, wise-socratic-self-knowledge, transcendent-serenity-of-ego-free-grace.
-
-## humbled (rc906b830e342c2ecfe59211c547e1d60)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 45.
-- Text after the versioning section was removed: "```"
-- Already in the library as "humbled": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: humble, humbling, humility, humus, human, haughty-hubristic-tower-of-babel, exalted-and-proud-dizzying-altitude, chastened-first-pruning-of-arrogance, stargazing-wonder-at-infinite-cosmos, latin-humus-and-guma-earthling-kinship, modesty-and-dignity-balanced-poise, meek-strength-under-gentle-control, wise-socratic-knowing-what-one-knows-not, transcendent-grace-of-quiet-service.
-- American spelling: realizing → realising.
 
 ## modesty (r66079f4bf7cdd3a5c3e33c2482028073)
 Ready to tick.
@@ -2109,16 +2071,6 @@ From `funnel/inbox/Funnel-Inbox 8.md`, entry 57.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: loricate, lorica-segmentata, cuirass, carapace, panoply, latin-lorum-leather-strap-etymology, roman-lorica-hamata-and-segmentata, mediaeval-cuirass-and-brigandine, seventeenth-century-hard-word-dictionaries, loricate-zoological-dermal-armour, osteoderms-and-protective-carapaces, panoply-and-defensive-craftsmanship, structural-resilience-against-impact, transcendent-fortitude-and-protection.
-
-## concupiscent (r819ee07ac98b9e21d1d8eb3d722134ab)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 8.md`, entry 58.
-- Text after the versioning section was removed: "```"
-- Already in the library as "concupiscent": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: concupiscence, cupidity, cupid, covet, epithymetikon, temperance-and-self-restraint, transcendent-self-mastery, indo-european-kwep-to-smoke-or-boil, latin-cupere-and-cupid-root, plato-republic-epithymetikon-appetitive-soul, augustine-and-aquinas-on-concupiscentia, cupidity-and-covetous-longing, temperance-and-ordering-of-desire, continency-and-self-restraint, sublimation-of-human-appetite.
-- American spelling: characterized → characterised, analyze → analyse.
 
 ## eode (rf51853fc0c7502a316fdfdea96b0cd9c)
 Ready to tick.
