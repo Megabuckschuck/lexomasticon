@@ -63,15 +63,6 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 155.
 - Links to words with no entry yet: fribbles, fribbled, fribbling, fribbler, fribblement, frivolous, wise-philosophical-depth-and-gravity, earnest-fiduciary-craftsman-stewardship, lighthearted-playful-banter, harmless-idle-daydreaming, garrick-1747-mr-fribble-stage-caricature, fard-and-snuffbox-drawing-room-vanity, mome-and-lobcock-comic-buffoonery, blateration-empty-chatter-spiral, abyssal-hollow-nihilistic-triviality.
 - American spelling: immortalized → immortalised, popularized → popularised.
 
-## cozen (r5395dc31afa5954eee3ed5d996b0aa6a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 156.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: cozened, cozening, cozenage, cousin, fiduciary-unshakeable-trustworthy-integrity, candid-honest-merchant-dealing, playful-harmless-april-fools-prank, gloze-flattering-rationalization, shakespeare-merry-wives-cousin-cozen-pun, snollygoster-stump-speech-confidence-trick, specious-fallaciloquence-swindle, dastardly-embezzlement-betrayal, abyssal-perfidious-treachery.
-- American spelling: immortalized → immortalised, rationalization → rationalisation.
-
 ## lanthorn (r705bb74eb539bf9bbace5f38c94f6500)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 6.md`, entry 157.
@@ -140,24 +131,6 @@ From `funnel/inbox/Funnel-Inbox 7.md`, entry 2.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: epigastrium, gastric, gastronomy, gastropod, gastritis, stomach, cranial-crown-and-cervical-neck, thoracic-sternum-and-xiphoid-arch, celiac-plexus-gut-brain-butterflies, sudden-nauseous-qualm-unease, umbilical-mid-abdominal-region, hypogastric-lower-pelvic-region, homeostasis-autonomic-visceral-balance, rasceta-palmar-wrist-flexion-creases, transcendent-holistic-human-anatomy.
 - American spelling: localize → localise, localization → localisation.
-
-## paroxysmal (r1466820cf61854ea9c083768122835c4)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 4.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: paroxysm, paroxysmally, oxygen, oxymoron, acute, homeostasis-serene-steady-equilibrium, quiescence-motionless-still-waters, gentle-epigastric-flutter, sudden-sharp-qualm-twinge, acrasial-uncontrollable-emotional-storm, clinical-arrhythmia-spike-waveform, plinian-volcanic-eruption-climax, cataclysmic-seismic-shockwave, abyssal-supernova-explosion.
-- American spelling: characterized → characterised.
-
-## novice (r1cadd7a5ad01f1fa0263c2dcd8c3c948)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 5.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: novices, novitiate, novel, innovate, neophyte-newly-planted-initiate, tyro-and-greenhorn-first-steps, apprentice-and-learner-guided-practice, adept-competent-skilled-practitioner, veteran-seasoned-duguth-campaigner, virtuoso-and-maestro-supreme-artistry, doyen-senior-respected-authority, polymath-universal-renaissance-mastery, apotheosis-transcendent-perfection.
-- American spelling: characterized → characterised.
 
 ## neophyte (r1ed09a011c61bcb9b5fb2cd60d306413)
 Ready to tick.
