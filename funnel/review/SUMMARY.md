@@ -20,41 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## Cold War ideological screening (r6aec33923f99e2bf6c6b528131e7d96f)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 8.md`, entry 34.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: mccarran-walter-act, truman-1952-veto-and-congressional-override, hart-celler-immigration-act-of-1965, magna-carta-to-bill-of-rights-constitutional-arc, mccarran-internal-security-act-of-1950, korean-war-and-early-cold-war-context, ina-section-212-a-28-exclusion-clause, kleindienst-v-mandel-supreme-court-1972, immigration-act-of-1990-ideological-repeal, first-amendment-free-expression-at-borders, constitutional-liberty-and-due-process.
-- American spelling: popularized → popularised, authorizing → authorising.
-
-## Hart–Celler Immigration Act of 1965 (r01d5c1a57ba4255a46c360313281a93f)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 8.md`, entry 35.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: 1924-national-origins-quota-act, truman-1952-veto-and-congressional-override, mccarran-walter-act, jfk-a-nation-of-immigrants-1958, abolition-of-national-origins-quotas, family-reunification-and-skill-preferences, equal-per-country-visa-caps, pluralistic-democratic-citizenship.
-- American spelling: prioritizing → prioritising, harbor → harbour, gray → grey.
-
-## universal equal citizenship (r7c98074fa2838aef7a8253867517da7e)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 8.md`, entry 36.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: 1790-naturalization-act-free-white-persons, mccarran-walter-act, hart-celler-immigration-act-of-1965, transcendent-human-dignity-and-freedom, magna-carta-to-bill-of-rights-constitutional-arc, fourteenth-amendment-birthright-and-equal-protection, udhr-article-15-right-to-nationality, civic-solidarity.
-- American spelling: harmonizing → harmonising, naturalization → naturalisation.
-
-## neum (r689421e37ebdeb024a7b0f929da0a42d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 8.md`, entry 37.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: neume, neumatic, pneuma, gregorian-chant, guido-of-arezzo-musical-staff, solfege-ut-re-mi, square-notation, oral-liturgical-chant-transmission, greek-pneuma-breath-and-neuma-gesture, chironomic-hand-gesture-conducting, adiastematic-staffless-st-gall-notation, virga-punctum-pes-and-clivis-ligatures, guido-of-arezzo-four-line-musical-staff, square-gregorian-chant-notation, mensural-rhythm-and-modern-staff, transcendent-musical-harmony.
-
 ## Beaufort's Dyke (r53267ff0a0900fcc3939194cd53f1493)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 8.md`, entry 38.
