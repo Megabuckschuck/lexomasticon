@@ -195,15 +195,6 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 21.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: wisely, wiseness, unwise, wit, vision, witness, blind-hubristic-folly-and-ruin, acrasial-impulsive-rashness, noscible-raw-information-gathering, tested-practical-common-sense, aristotelian-phronesis-moral-discernment, socratic-humble-self-knowledge, solomonic-judicial-wisdom, luminous-philosophical-sapience, transcendent-sophia-cosmic-wisdom.
 
-## wisdom (r310dbb4aa301bda82f7a0e6928ef6e3b)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 22.
-- Text after the versioning section was removed: "```"
-- Already in the library as "wisdom": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: wisely, wisdom-tooth, wit, vision, kingdom, freedom, reckless-hubristic-folly, noisy-empty-blateration, noscible-facts-and-data, accumulated-experiential-knowledge, berlin-paradigm-life-pragmatic-judgment, socratic-humility-and-self-mastery, solomonic-compassionate-equity, philosophical-sapience-and-truth, transcendent-divine-sophia.
-
 ## meek (r892eebd27216ffc031b04e996bbcfa3f)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 6.md`, entry 23.
@@ -502,15 +493,6 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 70.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: gibraltar, jabal-tariq, strait-of-gibraltar, pillars-of-hercules, mons-calpe, abyssal-strait-of-gibraltar-sill-channel, atlantic-and-mediterranean-current-exchange, greco-roman-mons-calpe-pillar-of-hercules, 711-ce-umayyad-berber-fleet-landing, jabal-tariq-to-gibraltar-phonetic-evolution, 426-metre-jurassic-limestone-monolith, barbary-macaque-limestone-crags, visigothic-kingdom-iberian-turning-point, intercontinental-gateway-between-europe-and-africa.
 - American spelling: recognize → recognise.
-
-## leman (r22de6da4269cc98689ad067e6cc89780)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 71.
-- Text after the versioning section was removed: "```"
-- Already in the library as "leman": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: lemans, beloved, believe, bitter-amarulence-and-enmity, indifferent-cold-stranger, gentle-courteous-admirer, tender-medieval-ballad-sweetheart, chaucerian-courtly-truelove, steadfast-covenantal-fidelity, unyielding-aeipathy-of-devotion, petrarchan-immortal-muse, transcendent-cosmic-union.
 
 ## jangler (r1a1dc70e9dff1a4539299402459c7276)
 Ready to tick.
@@ -1017,16 +999,6 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 138.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: wittols, wittoldry, cuckold, wit, witan, unshakeable-covenantal-fidelity, vigilant-othello-jealous-suspicion, naive-unknowing-duped-spouse, silent-embarrassed-marital-denial, shakespeare-merry-wives-of-windsor-ford, jacobean-city-comedy-complaisant-husband, compromised-self-respect-and-ignominy, cynical-mercenary-connivance, abyssal-moral-abdication.
 
-## bezonian (rb6a5857bdabe6393537adb0673712d1f)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 139.
-- Text after the versioning section was removed: "```"
-- Already in the library as "bezonian": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: bezonians, bisogno, besoin, knave, varlet, duguth, honoured-duguth-seasoned-noble-veteran, chivalrous-fiduciary-gentleman, honest-humble-apprentice, green-untested-bisono-recruit, shakespeare-pistol-under-which-king-bezonian, tudor-tavern-cutpurse-and-knave, dastardly-treacherous-scoundrel, ignominious-outlaw-ruffian, abyssal-villainous-depravity.
-- American spelling: popularized → popularised, immortalized → immortalised.
-
 ## cockshut (r4d47c8add1dff293b565d070448716a5)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 6.md`, entry 140.
@@ -1062,16 +1034,6 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 143.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: glozed, glozing, glozer, gloss, glossary, polyglot, blunt-unvarnished-candid-truth, faithful-scholarly-marginal-gloss, courteous-diplomatic-finesse-tact, blandiloquent-flattering-compliment, shakespeare-henry-v-specious-legal-spin, milton-paradise-lost-glozing-tempter, deceptive-cozen-and-fallaciloquence, corrupt-whitewash-cover-up, abyssal-perjured-falsehood.
 - American spelling: rationalization → rationalisation, scrutinize → scrutinise.
-
-## foison (r7f633c3589b7d10fba5c13d10526033a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 144.
-- Text after the versioning section was removed: "```"
-- Already in the library as "foison": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: foisons, foisonless, fusion, profusion, effusion, desolate-barren-drought-famine, meagre-subsistence-rationing, steady-seasonal-orchard-yield, brimming-adimpleate-granary-storehouse, shakespeare-tempest-ceres-harvest-blessing, golden-cornucopia-of-autumn-plenty, wynn-and-wuldor-festive-harvest-feast, inexhaustible-ecological-biodiversity, transcendent-cosmic-generosity.
-- American spelling: immortalized → immortalised.
 
 ## fard (r0eab0cf297901d4919a9e2736d3c0b14)
 Ready to tick.
@@ -1314,16 +1276,6 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 172.
 - Links to words with no entry yet: hirquitick, hircine, voice-break, crystalline-cathedral-choirboy-treble, thin-fledgling-pule-whimper, spirited-young-shaver-boyhood, first-unexpected-pubertal-octave-crack, henry-cockeram-1623-inkhorn-glossary, latin-hirquitallire-sabine-he-goat-root, settled-resonant-baritone-speaking-voice, operatic-basso-profundo-chest-resonance, transcendent-cosmic-harmonic-symphony.
 - American spelling: immortalized → immortalised.
 
-## homeostasis (rbe170251a6d8d315c2d4f49d46c682df)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 1.
-- Text after the versioning section was removed: "```"
-- Already in the library as "homeostasis": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: homeostatic, homeostatically, stasis, static, allostasis, milieu-interieur, subtle-thermoregulatory-negative-feedback, steady-37-degree-healthy-equilibrium, mild-epigastric-butterfly-flutter, sudden-nauseous-qualm-unease, acute-paroxysmal-spasm-surge, autonomic-vagal-recovery-curve, allostasis-adaptive-stress-recalibration, walter-cannon-wisdom-of-the-body, transcendent-cosmic-systems-harmony.
-- American spelling: popularized → popularised.
-
 ## epigastric (rcf934025291d61a83bd9d644de1f22ab)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 7.md`, entry 2.
@@ -1332,15 +1284,6 @@ From `funnel/inbox/Funnel-Inbox 7.md`, entry 2.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: epigastrium, gastric, gastronomy, gastropod, gastritis, stomach, cranial-crown-and-cervical-neck, thoracic-sternum-and-xiphoid-arch, celiac-plexus-gut-brain-butterflies, sudden-nauseous-qualm-unease, umbilical-mid-abdominal-region, hypogastric-lower-pelvic-region, homeostasis-autonomic-visceral-balance, rasceta-palmar-wrist-flexion-creases, transcendent-holistic-human-anatomy.
 - American spelling: localize → localise, localization → localisation.
-
-## qualm (r86edc068deee5de76cb7fdabaaa8533e)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 3.
-- Text after the versioning section was removed: "```"
-- Already in the library as "qualm": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: qualms, qualmish, qualmishly, qualmishness, quell, qual, callous-shameless-snollygoster-indifference, serene-unruffled-calm-equanimity, subtle-epigastric-butterfly-flutter, polite-reasoned-demur-hesitation, twinge-of-conscience-moral-scruple, chastened-remorseful-reconsideration, acute-paroxysmal-wave-of-nausea, fiduciary-principled-rectitude, transcendent-spotless-conscience.
 
 ## paroxysmal (r1466820cf61854ea9c083768122835c4)
 Ready to tick.
