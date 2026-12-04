@@ -20,32 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## behemoth (r8a5e0751f0ad7d2cd4d5e15a80cac0a7)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 87.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: behemoths, leviathan, colossus, titan, mammoth, gargantuan, microscopic-angstrom-and-inch-scale, everyday-human-foot-stature, towering-mogging-athlete-frame, african-bull-elephant-and-hippopotamus, milton-paradise-lost-primeval-earth-titan, oceanic-leviathan-and-blue-whale, supertanker-and-industrial-juggernaut, lucin-cutoff-transcontinental-causeway, cosmic-astravore-black-hole-leviathan.
-- American spelling: hebraized → hebraised, immortalized → immortalised, organization → organisation, theorized → theorised.
-
-## umbrageous (r8d72382a58145e51a102d82bae448c62)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 88.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: umbrageously, umbrage, umbrella, penumbra, sombre, glaring-unshaded-noon-desert, bright-sunlit-balcony-vista, dappled-morning-trellis-shade, cool-garden-of-gethsemane-olive-canopy, milton-edenic-umbrageous-grots, deep-cathedral-cloister-shadow, touchy-umbrage-taking-resentment, lunar-penumbra-eclipse-twilight, abyssal-stygian-umbra-darkness.
-
-## same-time ramp (r4dd53f146d54c20e5544c4a1f5dbf77f)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 89.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: ramp-metering, staggered-ramp, merge-lane, interchange, throughput, gridlocked-unmetered-arterial-spillback, single-lane-alternating-staggered-meter, dual-lane-asphalt-storage-queue, loop-detector-mainline-gap-sensor, synchronized-twin-emerald-signal-release, smooth-paired-platoon-highway-merge, corridor-wide-adaptive-traffic-harmony, lucin-cutoff-transcontinental-rail-shortcut, effortless-frictionless-kinesis.
-- American spelling: optimizing → optimising, synchronized → synchronised.
-
 ## Lucin Cutoff (r4c46f8f74e1b9c10ace07100cd810dba)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 6.md`, entry 90.
@@ -123,69 +97,6 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 106.
 - Links to words with no entry yet: marguerite, margherita, margarine, maggie, margot, greta, pearl, raw-oceanic-oyster-grain-of-sand, iridescent-nacre-mother-of-pearl-layers, old-persian-marwarid-and-greek-margarites, st-margaret-of-scotland-medieval-heritage, marguerite-daisy-and-pizza-margherita, margaret-river-western-australia-coast, luminous-south-sea-pearl-necklace, timeless-classic-onomastic-grace, celestial-pearl-of-great-price.
 - American spelling: standardized → standardised, standardizes → standardises.
 
-## mome (rc31f3c94cb5881ff0090448ffe97443c)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 107.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: momes, momus, mummer, wise-philosophical-clarity, witty-elizabethan-court-jester, shakespeare-comedy-of-errors-mome, tudor-lobcock-village-clown, lewis-carroll-1871-jabberwocky-mome-raths, humpty-dumpty-from-home-portmanteau, monty-python-absurdist-wordplay, surrealist-dada-nonsense-verse, infinite-wonderland-imagination.
-- American spelling: immortalized → immortalised.
-
-## girder (r2c86df563f351ea892db12b1680d73cc)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 108.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: girders, box-girder, plate-girder, i-beam, gird, girdle, slender-wooden-roof-lath, oak-timber-framed-floor-joist, cantilevered-architectural-balcony-beam, rolled-steel-i-beam-flange-and-web, riveted-railway-plate-girder-viaduct, prestressed-concrete-highway-box-girder, stephenson-britannia-tubular-iron-bridge, skyscraper-moment-resisting-steel-skeleton, continental-suspension-span-engineering.
-- American spelling: standardized → standardised, analyze → analyse, maximizes → maximises, standardizes → standardises.
-
-## pelf (ra2a23646ab97513fe9c425dd8de75bbe)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 109.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: pilfer, pilferage, lucre, mammon, booty, plunder, saintly-voluntary-poverty-and-charity, fiduciary-trustworthy-stewardship, oracle-of-omaha-patient-value-compounding, honest-artisan-earned-wages, spenser-cave-of-mammon-piled-gold, avaritia-greed-seven-deadly-sins, pilfered-pirate-treasure-coffer, dastardly-embezzlement-and-fraud, abyssal-midas-golden-curse.
-- American spelling: satirize → satirise.
-
-## memory metal (rb422a5039ccbfbee350e6d578f6c65c6)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 110.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: shape-memory-alloy, nitinol, martensite, austenite, superelasticity, plastically-bent-lead-and-soft-iron, cold-worked-twinned-martensite-wire, buehler-1959-naval-ordnance-pipe-lighter-spark, gentle-thermal-activation-threshold, reversible-austenite-crystal-phase-snapback, superelastic-coronary-stent-and-archwire, nasa-superelastic-planetary-rover-tires, mnemonics-and-eidetic-memory-cognitive-recall, transcendent-self-restoring-cosmic-order.
-- American spelling: memorized → memorised.
-
-## drastic (r0d4c76fcd9b17a680380143704db7587)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 111.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: drastically, drasticness, drama, dramatic, dramaturgy, timid-hesitant-demur-delay, gentle-incremental-tweak, measured-prudent-adjustment, firm-decisive-course-correction, emergency-jettison-cargo-release, sweeping-structural-overhaul, radical-revolutionary-transformation, scorched-earth-total-reset, abyssal-cataclysmic-upheaval.
-- American spelling: standardized → standardised, standardizes → standardises.
-
-## Kata Tjuta (r5385041bfba2ff924c71402927b846e4)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 112.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: uluru, walpa-gorge, valley-of-the-winds, tjukurpa, inselberg, conglomerate, 550-million-year-old-petermann-orogeny-alluvial-fan, uluru-eastern-arkose-sandstone-monolith, thirty-six-crimson-conglomerate-domes, walpa-gorge-and-valley-of-the-winds, 546-metre-towering-desert-summit, 1985-anangu-traditional-owner-handback, marble-rock-and-wave-rock-monoliths, ennedi-massif-sahara-sandstone-arches, sacred-tjukurpa-continental-songlines.
-- American spelling: standardized → standardised, standardizes → standardises.
-
-## Marble Rock (rd35d503e13baefba69180c0131f5074e)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 113.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: marble-rocks, bhedaghat, dhuandhar-falls, narmada-river, metamorphic-rock, ancient-precambrian-dolomitic-limestone, intense-crustal-metamorphic-recrystallization, dhuandhar-falls-misty-smoke-cascade, emerald-narmada-river-gorge-incision, 100-foot-rose-and-ivory-marble-cliffs, sharad-purnima-full-moon-boat-voyage, kata-tjuta-red-conglomerate-domes, wave-rock-western-australia-granite-crest, planetary-crystalline-geological-splendour.
-- American spelling: recrystallization → recrystallisation.
-
 ## Wave Rock (r20e7526a8c5d0496e68522c1528d587b)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 6.md`, entry 114.
@@ -193,15 +104,6 @@ From `funnel/inbox/Funnel-Inbox 6.md`, entry 114.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: katter-kich, hyden, flared-slope, inselberg, yilgarn-craton, 2-point-7-billion-year-old-yilgarn-craton-granite, subsurface-acidic-groundwater-chemical-weathering, concave-flared-slope-etchplanation-stripping, vertical-iron-oxide-and-charcoal-mineral-stripes, 15-metre-crested-granite-breaker-overhang, ballardong-noongar-katter-kich-dreaming, 1951-hyden-granite-rainwater-catchment-wall, kata-tjuta-and-marble-rock-monoliths, planetary-sculpted-stone-symphony.
-
-## Roseline (r866037a8541094619408c4b5cb0396cb)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 6.md`, entry 115.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: rose-line, rosalind, rose, meridian, saint-sulpice, provencal-rose-garden-and-rosary-beads, st-roseline-of-villeneuve-medieval-heritage, 1727-henri-sully-saint-sulpice-gnomon, inlaid-brass-meridian-across-limestone-floor, vernal-equinox-sunbeam-solstice-calibration, paris-meridian-pre-1884-global-timekeeping, margaret-and-roseline-classic-onomastics, southwick-jog-and-meridian-geometry, celestial-ecliptic-orbital-harmony.
-- American spelling: popularized → popularised.
 
 ## mnemonics (rd063395b09fd3cc40b8cdfb29e594330)
 Ready to tick.
