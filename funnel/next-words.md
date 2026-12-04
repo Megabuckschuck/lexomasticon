@@ -13,6 +13,55 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - geostationary-orbit-35786-kilometre-ring
 - deep-space-light-year-scales
 - karman-line
+- Seven Capital Vices
+- Septem Peccata Mortalia
+- cardinal sins
+- deadly vices
+- Seven Heavenly Virtues (Humility
+- Charity
+- Patience
+- Kindness
+- Chastity
+- Temperance
+- Diligence)
+- meekness
+- transcendent-seven-heavenly-virtues
+- saintly-meekness-and-wise-temperance
+- faithful-fidelity-and-diligence
+- everyday-human-temptation
+- hubris-and-acrasial-wrath
+- amarulence-envy-and-truant-sloth
+- dantean-purgatorio-seven-terraces
+- bosch-table-of-mortal-folly
+- abyssal-infernal-perdition
+- capital-vices
+- seven-heavenly-virtues
+- hamartia
+- Septimontium
+- Seven Hills
+- Eternal City hills (Aventine
+- Caelian
+- Capitoline
+- Esquiline
+- Palatine
+- Quirinal
+- Viminal)
+- (geographical contrast) Tiber floodplain
+- Campus Martius
+- Pontine Marshes
+- tiber-river-alluvial-floodplain
+- drained-cloaca-maxima-roman-forum
+- aventine-and-caelian-residential-hills
+- quirinal-and-viminal-eastern-ridges
+- palatine-hill-birthplace-of-palace
+- esquiline-hill-maecenas-gardens
+- golden-milestone-zero-mile-marker
+- eternal-city-classical-civilisation
+- palatine-hill
+- capitoline-hill
+- palace
+- capitol
+- rome
 - belly pain
 - stomach pain
 - gastralgia
@@ -53,52 +102,3 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - unaided
 - solo
 - unaccompanied
-- single-handed
-- together
-- accompanied
-- in chorus
-- surrounded
-- bustling-festival-charm-of-voices
-- warm-fireside-family-companionship
-- peaceful-chosen-studio-solitude
-- suffolk-schoolroom-hornbook-letter-a
-- solitary-lighthouse-keeper-watch
-- wistful-forlorn-winter-headland
-- hermit-anchorite-desert-cell
-- abyssal-cosmic-isolation
-- transcendent-exalted-apotheosis
-- sovereign-majesty-and-dignity
-- chastened-and-humbled-modesty
-- debased-and-ignominious-disgrace
-- desolate-grief-and-wretchedness
-- abject-poverty-and-crushed-servility
-- annihilated-existential-ruin
-- latin-iacere-cast-down-root-bridge
-- abyssal-stygian-oblivion
-- servilely
-- grovellingly
-- miserably
-- hopelessly
-- submissively
-- ignominiously
-- utterly
-- dignifiedly
-- proudly
-- nobly
-- defiantly
-- majestically
-- exaltedly
-- triumphantly
-- majestically-and-exaltedly
-- dignifiedly-and-proudly
-- modestly-and-humbly
-- hesitantly-and-embarrassedly
-- debasedly-and-ignominiously
-- grovelingly-in-total-servility
-- hopelessly-in-abject-failure
-- utterly-crushed-and-annihilated
-- abyssal-silent-oblivion
-- misery
-- hopelessness
-- baseness
-- self-respect
