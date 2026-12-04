@@ -20,66 +20,6 @@ From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - American spelling: factorization → factorisation.
 - This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
-## defiant (r98ee6d92677b8d3f4064b6d35a5c79e3)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 37.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: defiantly, defiance, defy, defied, servile-and-cringing-compliant-submission, hopeless-resignation-and-surrender, quiet-principled-demur-hesitation, brave-spoken-expostulate-protest, 1215-runnymede-chivalric-diffidatio, noble-and-proud-unflinching-stance, sovereign-self-determining-liberty, exalted-heroic-courage-against-odds, transcendent-triumph-of-the-unconquered-spirit.
-
-## transcendent (rcadca6efc478d2086b46062651fba65c)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 38.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: transcend, transcendence, transcendental, transcendentalism, ascend, descend, degraded-and-hopeless-earthbound-weight, ordinary-everyday-empirical-horizon, elevated-mountain-pass-perspective, defiant-climb-above-storm-clouds, kant-and-emerson-metaphysical-awakening, euler-transcendental-numbers-pi-and-e, exalted-rapturous-summit-illumination, apotheosis-divine-culmination, akashic-omniscience-infinite-cosmos.
-
-## apotheosis (r80995f400773c1dbc806ff7373826a5f)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 40.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: apotheoses, apotheosize, theology, pantheon, enthusiasm, wretched-and-hopeless-deepest-nadir, degraded-and-pitiable-valley-floor, dignity-and-modesty-solid-foothills, noble-and-proud-alpine-ridge, majestic-and-sovereign-high-peaks, transcendent-and-exalted-cloud-piercing-spire, beethoven-seventh-symphony-apotheosis-of-dance, ovid-metamorphoses-starry-constellation, akashic-omniscience-infinite-light.
-- American spelling: immortalized → immortalised.
-
-## chastened (r2423b6f5386afec97914d07ed71e7d29)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 44.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: chasten, chastening, chaste, castigate, brazen-unrepentant-hubris-and-arrogance, apotheosis-and-majesty-dizzying-summit, unexpected-setback-or-wise-expostulate-counsel, sudden-qualm-of-self-examination, humbled-earth-grounded-gratitude, modesty-quiet-balanced-proportion, dignity-unbroken-self-respect, wise-socratic-self-knowledge, transcendent-serenity-of-ego-free-grace.
-
-## modesty (r66079f4bf7cdd3a5c3e33c2482028073)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 7.md`, entry 46.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: modest, modestly, immodest, immodesty, moderate, modus, boastful-ostentatious-vainglory, servile-and-cringing-self-erasure, chastened-pruning-of-excess-ego, humbled-earth-grounded-gratitude, cicero-de-officiis-modus-due-measure, dignity-and-meek-harmonious-poise, marie-curie-and-darwin-unassuming-genius, homeostasis-living-balance-full-circle, transcendent-wisdom-of-quiet-grace.
-- American spelling: harmonizes → harmonises.
-
-## McCarran–Walter Act (r7cc44ab500ff2f3630b0c30b63a8991a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 8.md`, entry 1.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: immigration-and-nationality-act-1952, hart-celler-act-1965, repeal-of-racial-naturalisation-bars, national-origins-quota-system, magna-carta-to-bill-of-rights-constitutional-arc, transcendent-human-dignity-and-freedom, peasants-revolt, 1790-naturalization-act-and-exclusion-laws, 1924-national-origins-quota-act, truman-1952-veto-and-congressional-override, abolition-of-racial-bars-to-naturalisation, hart-celler-immigration-act-of-1965.
-- American spelling: naturalization → naturalisation, reorganized → reorganised.
-
-## nastify (r3a400d96975d853fc057d19c10661ba2)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 8.md`, entry 6.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: nasty, nastiness, defile, sully, purify, middle-english-nasti-and-latin-facere, sully-and-befoul, purify-and-cleanse, transcendent-human-dignity-and-freedom.
-- American spelling: sanitize → sanitise.
-
 ## objectee (rcc94c1dbe2d12ce8f59cc356c1c0a4b9)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 8.md`, entry 7.
@@ -87,14 +27,6 @@ From `funnel/inbox/Funnel-Inbox 8.md`, entry 7.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: objector, objection, objective, latin-ob-and-iacere-throw-against, objector-and-objection, agent-or-versus-patient-ee-morphology, parliamentary-point-of-order, dialectical-disputation-and-rebuttal, transcendent-human-dignity-and-freedom.
-
-## debacchate (r22c524cd522e6c62feed1d99faee9b9d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 8.md`, entry 8.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: bacchanal, bacchanalia, dionysian, greco-roman-bacchus-and-dionysus, bacchanalia-and-dionysian-frenzy, apollonian-restraint-versus-dionysian-abandon, transcendent-self-mastery-and-equanimity.
 
 ## recogitate (r564c9990d2cd1da0efb81d9514ccdb49)
 Ready to tick.
