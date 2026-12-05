@@ -1,0 +1,30 @@
+{
+  "id": "rf367db45b59478e3edb2adb0ed03513f",
+  "slug": "napier's-7-digit-multiplication",
+  "title": "Napier's 7-digit multiplication",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech, versioning"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "position 18 of 29"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "antilog, mantissa, napiers-bones, slide-rule, trigonometry, isomorphism, interpolation, astronomy, rabdologia, abacus, calculating-clock, multiplication, arithmometer, computation, microprocessor"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "mechanize → mechanise"
+    }
+  ]
+}

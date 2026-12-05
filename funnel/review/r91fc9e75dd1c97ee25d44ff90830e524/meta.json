@@ -1,0 +1,29 @@
+{
+  "id": "r91fc9e75dd1c97ee25d44ff90830e524",
+  "slug": "logarithm",
+  "title": "logarithm",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 19,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "logarithmic, antilog, exponent, mantissa, characteristic, slide-rule, napiers-bones, proportion, kinematics, isomorphism, astronomy, calculus"
+    }
+  ]
+}

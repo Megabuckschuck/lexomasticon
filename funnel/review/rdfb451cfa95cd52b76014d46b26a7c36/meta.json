@@ -1,0 +1,29 @@
+{
+  "id": "rdfb451cfa95cd52b76014d46b26a7c36",
+  "slug": "kinkajou",
+  "title": "kinkajou",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 9,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "carcajou, wolverine-gulo-gulo, algonquian-loanwords-in-english, semantic-shift, potos-flavus, algonquian-kuekuatsheu-wolverine-root, gulo-gulo-boreal-mustelid, carcajou-canadian-french-doublet, seventeenth-century-new-france-natural-history, buffon-histoire-naturelle-taxonomic-transfer, potos-flavus-neotropical-procyonid, semantic-displacement-in-zoology, etymological-doublets-in-english, transcendent-linguistic-curiosity"
+    }
+  ]
+}

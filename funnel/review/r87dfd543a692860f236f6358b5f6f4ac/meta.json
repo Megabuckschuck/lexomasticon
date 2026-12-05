@@ -1,0 +1,34 @@
+{
+  "id": "r87dfd543a692860f236f6358b5f6f4ac",
+  "slug": "rootedness",
+  "title": "rootedness",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 3,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "topophilia, stewardship, indo-european-wrehd-root-and-radix, topophilia-love-of-place, simone-weil-the-need-for-roots-1949, intergenerational-community-memory, civic-stewardship-and-belonging, transcendent-human-dignity-and-freedom"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "recognized → recognised, harmonizing → harmonising, stabilizing → stabilising"
+    }
+  ]
+}

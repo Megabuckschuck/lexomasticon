@@ -1,0 +1,34 @@
+{
+  "id": "re3ada9f6d928c76ec564fe6f3302ffb1",
+  "slug": "chinch",
+  "title": "chinch",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 13,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cimex-lectularius, chinch-bug-blissus-leucopterus, hemiptera, entomology, lexical-displacement, colonial-american-english, classical-latin-cimex-etymology, spanish-chinche-loanword-transfer, cimex-lectularius-and-colonial-hygiene, lexical-displacement-by-transparent-compounds, blissus-leucopterus-agricultural-chinch-bug, hemiptera-piercing-sucking-mouthparts, integrated-pest-management-agronomy, diachronic-vocabulary-survival, transcendent-scientific-observation"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "specialized → specialised"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r104ede2cd9e09af01eee3de157e1d858",
+  "slug": "heimweh",
+  "title": "Heimweh",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 2,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nostalgia, indo-european-key-peaceful-settlement-root, german-heim-and-weh-home-woe, johannes-hofer-1688-nostalgia-dissertation, displacement-grief-and-memory, transcendent-belonging-and-home"
+    }
+  ]
+}

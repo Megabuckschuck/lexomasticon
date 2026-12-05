@@ -1,0 +1,39 @@
+{
+  "id": "rd237a74a10167d328b4f5978b0add5f6",
+  "slug": "querencia",
+  "title": "querencia",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 5,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "querencia"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "topophilia, sanctuary, latin-quaerere-and-spanish-querer-to-love, ethological-homing-and-territorial-refuge, psychological-safety-and-restoration, biophilic-sanctuary-design, authentic-selfhood-and-stewardship, transcendent-belonging-and-home"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "popularized → popularised, harmonizing → harmonising"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "r6d2549a6ab14bf62dc9296957b27f760",
+  "slug": "fox-fire",
+  "title": "fox-fire",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 11,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bioluminescence, mycelium, armillaria-mellea, ignis-fatuus, luciferin-and-luciferase, saprotroph, saprotrophic-wood-decay-and-mycelium, 1483-catholicon-anglicum-foxfyre, aristotle-de-anima-cold-light-observation, armillaria-and-mycena-luminous-fungi, 3-hydroxyhispidin-luciferin-pathway, nocturnal-insect-spore-dispersal, mark-twain-huckleberry-finn-foxfire, ignis-fatuus-and-woodland-folklore, transcendent-bioluminescent-wonder"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "oxidize → oxidise"
+    }
+  ]
+}

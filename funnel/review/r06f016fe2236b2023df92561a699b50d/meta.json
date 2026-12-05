@@ -1,0 +1,29 @@
+{
+  "id": "r06f016fe2236b2023df92561a699b50d",
+  "slug": "domesticity",
+  "title": "domesticity",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 6,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "domestic, domicile, domain, indo-european-dem-to-build-and-timber-root, latin-domus-house-and-household, hospitable-hearth-stewardship, everyday-ritual-and-home-order, tranquil-sanctuary-and-restoration, transcendent-belonging-and-home"
+    }
+  ]
+}

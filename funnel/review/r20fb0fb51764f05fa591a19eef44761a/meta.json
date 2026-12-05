@@ -1,0 +1,29 @@
+{
+  "id": "r20fb0fb51764f05fa591a19eef44761a",
+  "slug": "lightwood",
+  "title": "lightwood",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fatwood, oleoresin-and-turpentine, naval-stores, kindling, acacia-implexa, tinderbox, old-english-leoht-and-wudu-roots, coniferous-oleoresin-and-terpene-synthesis, 1624-colonial-lightwood-torches, fatwood-heartwood-preservation, colonial-naval-stores-tar-pitch-turpentine, tinderbox-flint-and-steel-firemaking, frontier-bushcraft-and-self-reliance, transcendent-resourcefulness-and-sustenance"
+    }
+  ]
+}

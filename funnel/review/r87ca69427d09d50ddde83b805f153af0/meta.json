@@ -1,0 +1,34 @@
+{
+  "id": "r87ca69427d09d50ddde83b805f153af0",
+  "slug": "chore",
+  "title": "chore",
+  "source": "funnel/inbox/Funnel-Inbox 9.md",
+  "piece": 16,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "char-and-charwoman, stewardship, routine, old-english-cierran-to-turn-root, anglo-saxon-cierr-turn-of-work, british-char-and-charwoman-doublet, transatlantic-chare-to-chore-shift, shared-household-and-farm-duties, cyclical-rhythm-of-daily-labour, dependable-stewardship-and-habits, transcendent-dignity-of-honest-labour"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "galvanized → galvanised, organization → organisation"
+    }
+  ]
+}
