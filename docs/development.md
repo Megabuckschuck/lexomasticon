@@ -95,6 +95,7 @@ in step 2.
 | Status bar | `UIStatusBarStyleLightContent` + `AnnotatedRegion` at runtime | `tool/ios_setup.sh` |
 | Export compliance | `ITSAppUsesNonExemptEncryption = false` | `tool/ios_setup.sh` |
 | Files app access | `UIFileSharingEnabled` + `LSSupportsOpeningDocumentsInPlace` = true: Files shows On My iPad › Lexomasticon › imported (one `<id>.md` per added word) so the client can upload them to GitHub; edits/deletes there apply on next launch | `ios/Runner/Info.plist` |
+| Privacy manifest | `NSPrivacyTracking = false`; UserDefaults reason `CA92.1` (Design Panel edits and Recent Words saved on the device via `shared_preferences`); collected data: Search History, not linked to the user, not tracking, App Functionality (See Images sends the word to Brave, which keeps query logs up to 90 days). Plugins ship their own manifests. Check: Organizer › archive › Generate Privacy Report. Keep the App Store privacy label and privacy policy in line with it | `ios/Runner/PrivacyInfo.xcprivacy` (Runner target, Copy Bundle Resources) |
 | Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
 | Fonts | system SF Pro (`typography.fontFamily = null`), offline | — |
