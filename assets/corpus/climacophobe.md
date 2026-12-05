@@ -103,7 +103,7 @@ climacophobe, fear of stairs, stair phobia, climacophobia, fear of falling downs
 High Clinical & Etymological Precision — Connects the clinical fear of stairs directly to the Greek *klîmax* ("ladder"), illuminating the architectural origin behind the modern literary word "climax".
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: C-Series
-Revision State: Dense Obsidian Unified Format
+* Lexomasticon Edition: 1.4 (Streamlined Architecture)
+* Entry Status: Unified Blueprint Seed Operational
+* Corpus Location: C-Series
+* Revision State: Dense Obsidian Unified Format

@@ -103,7 +103,7 @@ acatalepsy, philosophical doctrine nothing known with absolute certainty, Greek 
 High Philosophical & Etymological Precision — Preserves the classical Greek metaphor of *grasping* knowledge with the mind (*lambánein*), giving a rigorous name to principled epistemic humility.
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: A-Series
-Revision State: Dense Obsidian Unified Format
+* Lexomasticon Edition: 1.4 (Streamlined Architecture)
+* Entry Status: Unified Blueprint Seed Operational
+* Corpus Location: A-Series
+* Revision State: Dense Obsidian Unified Format

@@ -1,21 +1,21 @@
 ## foison
 
-noun · /ˈfɔɪ.zən/ · 6 letters · Archaic / Literary-Agrarian · Continuum Seed
+noun (archaic & literary) · /ˈfɔɪ.zən/ · 6 letters · Agriculture, Shakespeare & Literature / Rich Harvest, Abundance, Plenty & Overflowing Fertility · Continuum Seed
 
 ### etymology
-Entered Middle English in the 14th century via Old French *foison* ("abundance, plenty, harvest yield, profusion, power, energy") from Latin *fūsiō* ("a pouring forth, outpouring, abundance, effusion", genitive *fūsiōnis*, derived from *fundere* "to pour, melt, scatter", root *gheu-* "to pour", cognate with *fuse*, *fusion*, *effusion*, and *profuse*). Immortally spoken by Gonzalo in Shakespeare's *The Tempest* (*"All foison, all abundance, to feed my innocent people"*), naming the bountiful outpouring of harvest, vitality, and generous plenty.
+Borrowed in the late 13th century from Old French *foison* ("abundance, plenty, profusion, rich harvest, energy"), descended from Classical Latin *fūsiō* (genitive *fūsiōnis* "a pouring forth, outpouring, effusion, profusion", derived from *fundere* "to pour, melt, shed abundantly", root *gʰewd-* "to pour", cognate with *fusion*, *profusion*, *effusion*, *diffuse*, *confuse*, and *foundry* — literally **"an abundant outpouring of harvest plenty"**!). Immortalized by **William Shakespeare** in *The Tempest* (Act II, Scene 1: Gonzalo's utopian dream of *"all foison, all abundance, / To feed my innocent people"*, and Act IV, Scene 1: Ceres's harvest blessing *"Earth's increase, foison plenty, / Barns and garners never empty"*) and *Macbeth*—pairing directly with **adimpleate** ("filled to the brim")!
 
 ### definitions
-* **Elementary Definition:** An old-fashioned literary word for rich abundance, plentiful harvest, and overflowing bounty.
-* **Standard Definition:** (Archaic / Literary) Abundance; plenty; a bountiful harvest or yield; (obsolete/Scots) pith, strength, or vitality.
-* **Advanced Definition:** An agrarian and poetic noun derived from Latin *fūsiō* ("outpouring"), evoking nature's ungrudging seasonal fecundity, overflowing granaries, and intrinsic vital nourishment.
-* **Lexomasticon Definition:** The golden sheaf poured overflowing from the harvest wain—where earth's generosity answers patient labour in abundant plenty.
+* **Elementary Definition:** (Literature & Harvest) A **poetic, Shakespearean word for overflowing abundance, rich harvest, and plenty**—literally meaning **"a generous outpouring"** (sharing its Latin root *fundere* = "to pour" with *profusion* and *fusion*)!
+* **Standard Definition:** (Archaic / Literary) Abundance, plenty, or rich harvest; (Scots) natural strength, pith, or nourishment.
+* **Advanced Definition:** An Anglo-Norman agricultural-poetic noun (*Old French foison* from Latin *fūsiō* = "outpouring"), celebrated in Shakespeare's *The Tempest* and *Antony and Cleopatra* (*"No autumn 'twas / That grew the more by reaping"*) as the supreme emblem of **nature's inexhaustible generosity**—standing directly beside **adimpleate** ("brimming fullness") and **wynn** ("joy")!
+* **Lexomasticon Definition:** Golden sheaves of ripe autumn wheat overflowing an oak harvest wain beside baskets of ruby apples and honeycombs—naming bountiful harvest abundance in six Shakespearean letters.
 
 ### usage examples
-* **Historical Usage:** In Shakespeare's *The Tempest* (Act 2, Scene 1), Gonzalo envisions an ideal island commonwealth blessed with effortless natural *foison* and abundance.
-* **Commercial Usage:** Artisan heritage bakeries and organic estate vineyards occasionally name seasonal harvest cuvées *Foison* to celebrate rich vintage yields.
-* **Academic Usage:** Early modern literary scholars examine *foison* in Shakespeare's sonnets and *The Tempest* as a key emblem of regenerative natural bounty.
-* **Lexomasticon Usage:** Within the continuum of abundance and scarcity, foison stands as rich harvest outpouring directly opposite *exiguous*, *dearth*, and *inanition*.
+* **Historical Usage:** In Shakespeare's *The Tempest* (Act IV, Scene 1), the harvest goddess Ceres blesses Miranda and Ferdinand with *"Earth's increase, foison plenty, / Barns and garners never empty"*, making *foison* English literature's signature word for bountiful harvest.
+* **Commercial Usage:** Artisanal bakers, cider-makers, winemakers, and agricultural writers revive *foison* to evoke rich, natural fertility and harvest abundance.
+* **Academic Usage:** Etymologists point out that **foison** (*Old French foison* ← *Latin fūsiō*) is an **etymological doublet of `fusion`**—both come from Latin *fūsiō* ("a pouring forth")!
+* **Lexomasticon Usage:** Within the continuum of abundance and scarcity, foison pairs directly with **adimpleate**, **wynn**, and **healthy** directly opposite **desolate** famine!
 
 ### pronunciation
 * **Phonetic:** FOY-zuhn
@@ -24,36 +24,36 @@ Entered Middle English in the 14th century via Old French *foison* ("abundance, 
 * **Primary Stress:** First syllable (FOI)
 
 ### lexical family
-* **Root:** Latin *fundere* (to pour) → *fūsiō* (outpouring, abundance) → Old French *foison*
-* **Family Group:** [[foisons]], [[foisonless]], [[fusion]], [[effusion]], [[profuse]], [[infuse]]
-* **Related Entries:** [[abundance]], [[plenty]], [[bounty]], [[cornucopia]], [[harvest]], [[exiguous]]
-* **Family Theme:** Harvest abundance, overflowing plenty, and Shakespearean pastoral bounty.
+* **Root:** PIE *gʰewd-* (to pour) → Latin *fundere* → *fūsiō* (outpouring, profusion) → Old French *foison* [exact doublet of *fusion*; cognate with *profusion*]
+* **Family Group:** [[foisons]], [[foisonless]], [[fusion]], [[profusion]], [[effusion]], [[adimpleate]]
+* **Related Entries:** [[adimpleate]], [[wynn]], [[wudu]], [[healthy]], [[wuldor]], [[desolate]]
+* **Family Theme:** Rich harvest, overflowing abundance, plenty, and fertility (*Old French foison* = "outpouring").
 
 ### rhyming words
 * **Exact Rhymes:** poison
-* **Near Rhymes:** horizon, bison, season, reason, treason
+* **Near Rhymes:** moisten, liaison, horizon, bison
 
 ### synonyms
-abundance, plenty, bounty, profusion, cornucopia, plenitude, richness, fecundity
+abundance, plenty, profusion, bounty, fertility, cornucopia, opulence, rich harvest, adimpleation
 
 ### antonyms
-dearth, scarcity, exiguity, famine, penury, paucity, barrenness, foisonless
+scarcity, dearth, famine, paucity, barrenness, desolation, penury
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Generous Bounty, Fecundity, Harvest Richness, Vital Nourishment, Overflow
-* **Associated Archetypes:** The Harvest Steward, Gonzalo of *The Tempest*, The Abundant Earth
+* **Associated Traits:** Overflowing Harvest Generosity, Earthly Fertility, Shakespearean Ceres Blessing, Unstinting Plenty
+* **Associated Archetypes:** Ceres Blessing the Harvest in *The Tempest*, Gonzalo's Island Commonwealth, The Autumn Grain-Wain Harvester
 
 ### search matches
-foison, abundance plenty harvest Shakespeare Tempest, Latin fusio pouring forth etymology, foison vs exiguous
+foison, abundance plenty rich harvest Shakespeare Tempest Latin fusio etymology
 
 ### word-game metadata
 * **Scrabble Score:** 9 points
 * **Letter Count:** 6
-* **Unique Letters:** 6 (f, i, n, o, s)
+* **Unique Letters:** 6 (f, i, n, o, s) — *6 unique letters (f, i, n, o, s, o)* -> *5 unique letters (f, i, n, o, s)*
 * **Letter Breakdown:** O(2), F(1), I(1), S(1), N(1)
 * **Anagrams:** None (exact 6-letter)
 
@@ -66,41 +66,43 @@ foison, abundance plenty harvest Shakespeare Tempest, Latin fusio pouring forth 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** abundancia / profusión
-* **French:** foison (abondance)
-* **German:** Überfluss / Fülle
-* **Italian:** dovizia / abbondanza
-* **Portuguese:** abundância / fartura
-* **Dutch:** overvloed
-* **Russian:** изобилие / обилие (izobiliye / obiliye)
-* **Japanese:** 豊穣・豊富 (hōjō / hōfu)
-* **Mandarin Chinese:** 丰饶 / 富足 (fēngráo / fùzú)
-* **Korean:** 풍요 / 풍부함 (pungyo / pungbuham)
-* **Arabic:** وفرة / فيض (wafrah / fayḍ)
-* **Hindi:** प्रचुरता / भरपूर फसल (pracuratā)
-* **Swedish:** överflöd / ymnighet
-* **Norwegian:** overflod / rikdom
-* **Danish:** overflod / rigdom
-* **Polish:** obfitość / dostatek
-* **Turkish:** bolluk / bereket
-* **Greek:** αφθονία (afthonía)
-* **Hebrew:** שפע (shefa)
-* **Latin:** copia / ubertas
-* **Esperanto:** abundo / riĉeco
+* **Spanish:** abundancia / profusión / cosecha abundante (arcaico / francés *foison*)
+* **French:** foison / abondance / profusion / moisson riche
+* **German:** Fülle / Überfluss / reiche Ernte (altertümlich *foison*)
+* **Italian:** abbondanza / profusione / dovizia / raccolto ricco (arcaico *foison*)
+* **Portuguese:** abundância / profusão / fartura / colheita farta (arcaico *foison*)
+* **Dutch:** overvloed / rijkdom / weelde (verouderd *foison*)
+* **Russian:** изобилие / богатство урожая / щедрость (izobiliye)
+* **Japanese:** 豊穣・豊富・大収穫（古語・シェイクスピア：フォイゾン） (hōjō / hōfu / foizon)
+* **Mandarin Chinese:** 丰饶 / 丰富 / 大丰收（古语・莎士比亚用词 foison） (fēngráo / fēngfù)
+* **Korean:** 풍요 / 풍부함 / 풍작（고어・셰익스피어 용어 foison） (pungyo / pungjak)
+* **Arabic:** وفرة / خِصب / حصاد غزير（أدبي قديم foison） (wafrah / khiṣb)
+* **Hindi:** प्रचुरता / भरपूर फ़सल / समृद्धि（प्राचीन अंग्रेज़ी foison） (pracuratā / samṛddhi)
+* **Swedish:** överflöd / ymnighet / rik skörd (ålderdomligt *foison*)
+* **Norwegian:** overflod / rikdom / grøde (gammeldags *foison*)
+* **Danish:** overflod / rigdom / rig høst (gammeldags *foison*)
+* **Polish:** obfitość / dostatek / urodzaj (przestarzałe *foison*)
+* **Turkish:** bolluk / bereket / verimlilik (eski *foison*)
+* **Greek:** αφθονία / ευφορία / πλούσια σοδειά (afthonía / efforía)
+* **Hebrew:** שפע / פוריות / יבול עשיר (shefa / poriyut)
+* **Latin:** abundantia / copia / ubertas / fusio
+* **Esperanto:** abundo / riĉa rikolto / fekundeco (arkaika *foison*)
 </details>
 
 ### lexomasticon continuum
-(1) [[famine-dearth]]
-(2) [[exiguous-pittance]]
-(4) [[modest-sufficiency]]
+(1) [[desolate-barren-drought-famine]]
+(2) [[meagre-subsistence-rationing]]
+(4) [[steady-seasonal-orchard-yield]]
+(5) [[brimming-adimpleate-granary-storehouse]]
 (7) **foison**
-(9) [[cornucopian-plenty]]
-(11) [[overflowing-superabundance]]
-(12) [[golden-age-fecundity]]
-(15) [[inexhaustible-plenitude]]
+(8) [[shakespeare-tempest-ceres-harvest-blessing]]
+(10) [[golden-cornucopia-of-autumn-plenty]]
+(11) [[wynn-and-wuldor-festive-harvest-feast]]
+(13) [[inexhaustible-ecological-biodiversity]]
+(15) [[transcendent-cosmic-generosity]]
 
 ### discovery value
-High Poetic & Etymological Precision — Uncovers Latin *fūsiō* ("an outpouring") inside Shakespeare's harvest-word *foison*, creating a striking phonetic contrast with its exact rhyme *poison*.
+High Literary & Etymological Precision — Reveals that **foison** (*"harvest abundance"*) and **fusion** are exact etymological doublets from Latin *fūsiō* ("a pouring forth"), quotes **Shakespeare's *The Tempest***, and rhymes cleanly with **poison**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

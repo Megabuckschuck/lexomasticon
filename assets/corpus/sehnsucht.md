@@ -1,5 +1,4 @@
-## sehnsucht
-
+## sehnsucht 
 noun · /ˈzeɪn.zʊxt/ · 9 letters · Loanword / Philosophical · Continuum Seed
 
 ### etymology
