@@ -6,7 +6,7 @@ proper noun (coastal township) · /ˈdʌn.ɪtʃ/ (or /ˈdʌn.wɪtʃ/) · 7 lette
 Known traditionally to the **Quandamooka people** as **Gumpi**, and named **Dunwich** in **1827** by Governor Sir Ralph Darling and Captain Henry John Rous after **Dunwich** on the coast of **Suffolk, England** (from Old English *Dūnwic* "hill-harbour / hill-trading-port", compounded from *dūn* "hill, down" + *wīc* "harbour, bay, trading settlement", borrowed from Latin *vīcus* "village, quarter", cognate with *vicinity* and *wick*). Located on the calm western Moreton Bay shore of **North Stradbroke Island (Minjerribah)**, **Dunwich** is the island's main administrative township and ferry gateway—and the **second-oldest European settlement in Queensland** (established in 1827–1828, just three years after Brisbane)!
 
 ### definitions
-**Elementary Definition: — (Geography) The historic main port town and ferry gateway on the western shore of **North Stradbroke Island, Queensland**—traditionally named **Gumpi** by the Quandamooka people, named in 1827 after Dunwich in Suffolk, England, and the **second-oldest European settlement in Queensland**.
+**Elementary Definition:** (Geography) The historic main port town and ferry gateway on the western shore of **North Stradbroke Island, Queensland**—traditionally named **Gumpi** by the Quandamooka people, named in 1827 after Dunwich in Suffolk, England, and the **second-oldest European settlement in Queensland**.
 
 **Standard Definition:** (Australian Geography) A coastal town on the western side of North Stradbroke Island in Moreton Bay, Queensland, Australia (indigenous name *Gumpi*), serving as the island's principal port and administrative centre.
 
