@@ -1,54 +1,5 @@
 # Funnel review: full problem list
 
-## grace (r655df860833a6b5594b7f5cf5a3a2012)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 19.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: graceful, gracious, gratitude, grateful, ingratiate, disgrace, gratis, tact, clumsy-stumble, awkwardness, stiff-decorum, composure, sprezzatura, sublime-elegance, transcendent-mercy, beatific-charisma.
-
-## gravitas (raa35e0cc03e27faeb5b2f81882ac92bd)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 20.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: grave, gravitate, aggravate, grief, grievous, buffoonery, flippancy, earnestness, auctoritas, solemnity, magisterial-presence, austere-majesty, monolithic-sobriety.
-
-## gravity (ra8c59c970399b15a99b10624e77cbcb1)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 21.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: gravitation, gravitational, gravitate, grave, microgravity, vortex, weightlessness, lunar-pull, terrestrial-weight, escape-velocity, orbital-resonance, relativistic-spacetime-curvature, neutron-star-density, black-hole-singularity.
-
-## grit (rc9719026345cf56825259ffb332ae0cd)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 22.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: gritty, grittiness, grits, groats, grate, gravel, valour, traction, capitulation, timidity, hesitation, resolve, fortitude, indomitability, adamantine-endurance.
-
-## gruff (r03ae440f75161da69a7e64988aba88f7)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 23.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: gruffly, gruffness, rough, bluff, curt, tact, candour, crusty, mellifluous-suavity, affable-courtesy, plain-spoken, blunt, brusque, surly, churlish, vitriolic-hostility.
-- American spelling: harbor → harbour.
-
-## gullible (rc598df2be7b51875dc1f2e991f365b07)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 24.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: gullibility, gullibly, gull, beguile, gullet, trust, ingenuous, paranoid-cynicism, hyper-sceptical, discerning-scepticism, open-minded-trust, over-credulous, easily-duped, willfully-blind, delusional-assent, total-deception-capture.
-
 ## harmony (reb60b70bb88d7a24b3fda1edbb009e84)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 25.
