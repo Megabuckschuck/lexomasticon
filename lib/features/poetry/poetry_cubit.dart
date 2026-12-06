@@ -17,6 +17,7 @@ enum PoetryError { writeFailed, styleFailed }
 @immutable
 class PoemResult {
   const PoemResult({
+    this.id = 0,
     required this.request,
     required this.poem,
     required this.seedRanges,
@@ -25,6 +26,9 @@ class PoemResult {
     this.noteFailed = false,
   });
 
+  /// Which successful Write this is; the note keeps it, so the page can
+  /// tell a new poem (even with the same text) from a note arriving.
+  final int id;
   final PoemRequest request;
   final String poem;
   final List<(int, int)> seedRanges;
@@ -33,6 +37,7 @@ class PoemResult {
   final bool noteFailed;
 
   PoemResult withNote(String? note) => PoemResult(
+    id: id,
     request: request,
     poem: poem,
     seedRanges: seedRanges,
@@ -108,6 +113,7 @@ class PoetryCubit extends Cubit<PoetryState> {
   // The note belongs to a finished poem's snapshot, so form edits don't
   // cancel it; only a new note (Write or retry) or close do.
   int _noteToken = 0;
+  int _resultSeq = 0;
   int _availabilityToken = 0;
   int _ownerSeq = 0;
   int? _busyOwner;
@@ -224,6 +230,7 @@ class PoetryCubit extends Cubit<PoetryState> {
         return;
       }
       final PoemResult result = PoemResult(
+        id: ++_resultSeq,
         request: request,
         poem: poem,
         seedRanges: seedWordRanges(

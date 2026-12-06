@@ -121,11 +121,40 @@ class _Boxes extends StatelessWidget {
   }
 }
 
-/// Crisp white verse; the seed's words in crimson.
-class _Poem extends StatelessWidget {
+/// Crisp white verse; the seed's words in crimson. A new poem scrolls
+/// itself into view.
+class _Poem extends StatefulWidget {
   const _Poem({required this.result});
 
   final PoemResult result;
+
+  @override
+  State<_Poem> createState() => _PoemState();
+}
+
+class _PoemState extends State<_Poem> {
+  @override
+  void initState() {
+    super.initState();
+    _reveal();
+  }
+
+  @override
+  void didUpdateWidget(_Poem old) {
+    super.didUpdateWidget(old);
+    if (old.result.id != widget.result.id) {
+      _reveal();
+    }
+  }
+
+  void _reveal() => WidgetsBinding.instance.addPostFrameCallback((_) {
+    if (mounted) {
+      Scrollable.ensureVisible(
+        context,
+        duration: context.designRead.motion.pageTransition,
+      );
+    }
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -137,17 +166,20 @@ class _Poem extends StatelessWidget {
     final TextStyle crimson = body.copyWith(color: design.colors.entryHeadword);
     final List<TextSpan> spans = <TextSpan>[];
     int at = 0;
-    for (final (int start, int end) in result.seedRanges) {
+    for (final (int start, int end) in widget.result.seedRanges) {
       if (start > at) {
-        spans.add(TextSpan(text: result.poem.substring(at, start)));
+        spans.add(TextSpan(text: widget.result.poem.substring(at, start)));
       }
       spans.add(
-        TextSpan(text: result.poem.substring(start, end), style: crimson),
+        TextSpan(
+          text: widget.result.poem.substring(start, end),
+          style: crimson,
+        ),
       );
       at = end;
     }
-    if (at < result.poem.length) {
-      spans.add(TextSpan(text: result.poem.substring(at)));
+    if (at < widget.result.poem.length) {
+      spans.add(TextSpan(text: widget.result.poem.substring(at)));
     }
     return Text.rich(
       TextSpan(style: body, children: spans),

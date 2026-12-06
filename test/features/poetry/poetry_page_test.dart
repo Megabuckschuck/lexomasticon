@@ -339,4 +339,80 @@ void main() {
       }
     }
   });
+
+  testWidgets('the app name shows in capitals above the page name', (
+    tester,
+  ) async {
+    await openPoetry(tester);
+    expect(find.text('LEXOMASTICON'), findsWidgets);
+    expect(find.byKey(UiKeys.poetryAppTitle), findsOneWidget);
+  });
+
+  testWidgets('Write closes the keyboard and brings the poem into view', (
+    tester,
+  ) async {
+    final ScriptedWriter w = ScriptedWriter(<Object>[regular, note]);
+    await openPoetry(tester, writer: w, size: kIpadPortrait, keyboard: 320);
+    await tester.tap(find.byKey(UiKeys.poetryThemeField));
+    await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'the tide');
+    await tester.pumpAndSettle();
+    bool typing() =>
+        FocusManager.instance.primaryFocus?.context
+            ?.findAncestorWidgetOfExactType<EditableText>() !=
+        null;
+    expect(typing(), isTrue);
+    await tester.ensureVisible(find.byKey(UiKeys.poetryWrite));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(UiKeys.poetryWrite));
+    await tester.pumpAndSettle();
+    expect(typing(), isFalse);
+    final Rect poem = tester.getRect(find.byKey(UiKeys.poetryPoem));
+    final Rect ground = tester.getRect(find.byKey(UiKeys.groundLayer));
+    final Rect canopy = tester.getRect(find.byKey(UiKeys.canopy));
+    expect(poem.top, greaterThanOrEqualTo(canopy.bottom));
+    expect(poem.top, lessThan(ground.top));
+  });
+
+  testWidgets('a new poem scrolls itself into view, even the same text twice', (
+    tester,
+  ) async {
+    final ScriptedWriter w = ScriptedWriter(<Object>[
+      regular,
+      note,
+      regular,
+      note,
+    ]);
+    await openPoetry(tester, writer: w, size: kIpadPortrait);
+    await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'the tide');
+    await tester.pumpAndSettle();
+    ScrollPosition position() => tester
+        .state<ScrollableState>(
+          find
+              .descendant(
+                of: find.byKey(UiKeys.poetryPage),
+                matching: find.byType(Scrollable),
+              )
+              .first,
+        )
+        .position;
+    Future<void> writeFromBottomEdge() async {
+      // Write at the very bottom edge, so the poem starts off-screen.
+      await tester.ensureVisible(find.byKey(UiKeys.poetryWrite));
+      await tester.pumpAndSettle();
+      position().jumpTo(0);
+      await tester.pumpAndSettle();
+      final double before = position().pixels;
+      await tester.tap(find.byKey(UiKeys.poetryWrite), warnIfMissed: false);
+      await tester.pumpAndSettle();
+      expect(position().pixels, greaterThan(before));
+      final Rect poem = tester.getRect(find.byKey(UiKeys.poetryPoem));
+      expect(
+        poem.top,
+        lessThan(tester.getRect(find.byKey(UiKeys.groundLayer)).top),
+      );
+    }
+
+    await writeFromBottomEdge();
+    await writeFromBottomEdge(); // identical poem text, a new Write
+  });
 }

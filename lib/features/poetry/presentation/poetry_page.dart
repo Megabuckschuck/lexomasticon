@@ -61,6 +61,13 @@ class _PoetryBodyState extends State<_PoetryBody> {
     final Widget header = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
+        // His file: the app's name, always in capitals, above the page.
+        Text(
+          design.copy.title.toUpperCase(),
+          key: UiKeys.poetryAppTitle,
+          style: styles.canopyLink,
+          textAlign: TextAlign.center,
+        ),
         Text(
           copy.buttonLabel,
           style: styles.entryTitle,
