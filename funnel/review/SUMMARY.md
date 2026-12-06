@@ -1366,16 +1366,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 185.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: whimsical, whimsically, whimsicality, whim, whim-wham, grey-utilitarian-drabness, solemn-bureaucratic-literalism, dry-academic-wordplay, charming-architectural-detail, software-easter-egg-delight, edward-lear-limerick-nonsense, carrollian-looking-glass-wonder, miyazakian-floating-castle-magic, joyful-cosmic-play-lila.
 
-## wisdom (r7e3d9ce6016679b1af0fc229f1309efc)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 186.
-- Text after the versioning section was removed: "```"
-- Already in the library as "wisdom": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: wisely, wiseness, wit, vision, idea, veda, willful-hubristic-folly, fragmented-raw-data, bookish-untested-knowledge, street-smart-shrewdness, aristotelian-practical-phronesis, socratic-epistemic-humility, berlin-paradigm-life-pragmatics, contemplative-philosophical-sophia, transcendent-compassionate-prajna.
-- American spelling: counselor → counsellor, willful → wilful.
-
 ## zeal (r6d78308e3b1264678a1e304b99ed4b86)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 187.
@@ -1383,33 +1373,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 187.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: zealously, zealousness, zealotry, jealous, apathy, courage, catatonic-nihilistic-apathy, tepid-perfunctory-compliance, mild-polite-interest, steady-professional-diligence, harmonious-autonomous-passion, incandescent-reformist-ardour, unquenchable-pioneering-devotion, white-hot-creative-fervour, blind-dogmatic-zealotry.
-
-## zenith (rd4e0d9624adb63d7ccc2a6e71ef3dce0)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 188.
-- Text after the versioning section was removed: "```"
-- Already in the library as "zenith": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: azimuth, nadir, astrolabe, meridian, compass, subterranean-nadir-abyss, low-horizon-dawn-emergence, mid-altitude-ascending-arc, upper-culmination-approach, airmass-one-astrolabe-sightline, periclean-or-song-dynasty-golden-age, keplerian-orbital-apogee, civilisational-renaissance-noon, transcendent-celestial-apotheosis.
-
-## zephyr (r5dcdda0d0c098ea757e673ef6b7e29f9)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 189.
-- Text after the versioning section was removed: "```"
-- Already in the library as "zephyr": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: zephyrs, zephyrous, breeze, mistral, sirocco, boreal, serenity, ephemeral, dead-airless-stagnation, barely-perceptible-candle-flicker, cool-dawn-valley-drift, rustling-aspen-breeze, botticellian-rose-strewn-west-wind, steady-maritime-trade-wind, brisk-autumn-gust, howling-atlantic-gale, cataclysmic-cyclonic-tempest.
-
-## zest (r15b8f2a2bd66211efc0992390f059dd7)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 190.
-- Text after the versioning section was removed: "```"
-- Already in the library as "zest": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: zesty, zestful, zestfully, zestfulness, zester, flavedo, grey-anhedonic-exhaustion, bland-unseasoned-routine, polite-lukewarm-participation, brisk-morning-alertness, microplaned-citrus-oil-spark, infectious-creative-verve, seligman-wholehearted-life-vitality, effervescent-dionysian-joie-de-vivre, incandescent-solar-exuberance.
 
 ## aberration (r02d6784124bac96075fbf203a8297a60)
 Ready to tick.
@@ -1475,15 +1438,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 198.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: acne, acute, acrobat, acid, craft, abysmal-rock-bottom-trough, apprentice-early-attempts, solid-journeyman-competence, ascending-creative-maturity, classical-greek-fortieth-year-prime, parthenon-sculptural-perfection, virtuoso-concert-culmination, zenithal-civilisational-apogee, platonic-archetypal-perfection.
 
-## acumen (r4b95236abb8e3d6394504a27b0160e56)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 199.
-- Text after the versioning section was removed: "```"
-- Already in the library as "acumen": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: acute, acutely, acuity, acupuncture, eager, lucidity, blunt-obtuse-blindness, naive-surface-literalism, bookish-rule-following, quick-tactical-street-smarts, clinical-pattern-recognition-diagnostician, ciceronian-forensic-penetration, buffett-munger-capital-allocation-savvy, aristotelian-practical-phronesis, transcendent-sagacious-omniscience.
-
 ## adamant (r3db3a2ded9b5b132048b5d09de2ce405)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 200.
@@ -1491,15 +1445,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 200.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: adamantly, adamantine, diamond, daunt, undaunted, tame, spineless-fickle-weathervane, hesitant-vacillating-wavering, open-minded-provisional-stance, firm-principled-preference, unshakeable-jury-holdout, covalent-sp3-diamond-tetrahedron, promethean-unbroken-defiance, categorical-moral-imperative, immutable-cosmic-bedrock.
-
-## adept (r77f2de601a55d0ba51f7d04629b532a2)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 201.
-- Text after the versioning section was removed: "```"
-- Already in the library as "adept": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: adeptly, adeptness, apt, aptitude, attitude, adapt, craft, bungling-inept-clumsiness, hesitant-first-day-novice, rule-bound-apprentice, reliable-journeyman-practitioner, dreyfus-intuitive-expert, renaissance-alchemical-adeptus, cross-domain-polymathic-craftsman, virtuoso-concert-soloist, effortless-taoist-butcher-ding-mastery.
 
 ## adjacent (r1b7741dfef5ef6794a6e47193748fb4b)
 Ready to tick.
