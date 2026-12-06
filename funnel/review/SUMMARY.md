@@ -154,15 +154,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 29.
 - Links to words with no entry yet: honourable, honorary, honorific, dishonour, honest, honesty, valour, ignominious-treachery, disgrace, opportunistic-expediency, basic-decency, probity, chivalric-rectitude, incorruptible-nobility, civic-laureate-esteem, immortal-renown.
 - American spelling: honor → honour.
 
-## hubris (rd19876792eedf169bd1c4bc31ad171bb)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 30.
-- Text after the versioning section was removed: "```"
-- Already in the library as "hubris": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: hubristic, hubristically, nemesis, ate, hamartia, delusion, abject-self-abnegation, healthy-self-regard, bold-confidence, overweening-arrogance, infatuated-blindness, delusional-omnipotence, promethean-defiance, nemesis-ruin.
-
 ## humility (rec27ba2996448a0fa938da8ac9948960)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 31.
@@ -357,15 +348,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 54.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: lead, leader, leading, mislead, stewardship, fellowship, trust, aimless-drift, coercive-bossing, routine-supervision, competent-management, servant-stewardship, transformational-vision, crisis-statesmanship, epoch-defining-guidance, immortal-exemplar.
 
-## legitimacy (r76d238bb0d6429a1cd0853fc7b913203)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 55.
-- Text after the versioning section was removed: "```"
-- Already in the library as "legitimacy": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: legitimate, legitimise, legal, legality, legislate, illegitimate, trust, naked-usurpation, coercive-tyranny, de-facto-control, bare-statutory-legality, procedural-fairness, rational-legal-mandate, constitutional-consent, popular-sovereignty, sacred-civic-covenant.
-
 ## levity (r8c14775b9fb344ec897b12a5af8f6a5e)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 56.
@@ -511,15 +493,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 73.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: niched, niche-market, ecological-niche, nest, nestle, nidus, taxonomy, adaptation, rootless-displacement, undifferentiated-generalism, broad-market-presence, emergent-specialisation, defensible-micro-habitat, hutchinsonian-hypervolume, symbiotic-co-evolution, irreplaceable-keystone-role, apex-ecological-monopoly.
 - American spelling: realized → realised.
-
-## nobility (rd7a23e47e577252972ecd56c629dc97c)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 74.
-- Text after the versioning section was removed: "```"
-- Already in the library as "nobility": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: nobly, nobleman, ennoble, ignoble, noblesse-oblige, valour, ignoble-baseness, petty-self-interest, ordinary-decency, civic-courtesy, aristotelian-magnanimity, chivalric-self-sacrifice, stoic-sovereignty-of-soul, transcendent-sublimity.
 
 ## nonsense (rbaab540fd824154b16a3158f2cb73423)
 Ready to tick.
@@ -1048,15 +1021,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 139.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: strategic, strategically, strategist, strategise, stratagem, tactics, blind-impulsive-flailing, reactive-firefighting, isolated-tactical-manoeuvre, linear-project-checklist, asymmetric-leverage-positioning, game-theoretic-contingent-tree, clausewitzian-ends-ways-means, grand-statecraft-architectonics, epochal-master-stroke.
 
-## stultify (r14f0c54178ba01231b0be272274bef72)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 140.
-- Text after the versioning section was removed: "```"
-- Already in the library as "stultify": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: stultifying, stultified, stultification, stolid, stultiloquence, galvanising-inspiration, invigorating-challenge, neutral-routine, mild-tedium, bureaucratic-suffocation, rote-cognitive-numbing, institutional-ossification, total-creative-atrophy, soul-crushing-stupefaction.
-
 ## succinct (r596198921a90d4fe48d7baea53ef5730)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 141.
@@ -1321,15 +1285,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 172.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: vacillating, vacillated, vacillation, vacillatory, waver, oscillate, catatonic-choice-paralysis, frantic-hourly-flip-flopping, chronic-committee-dithering, cautious-pro-con-deliberation, tentative-provisional-step, calibrated-bayesian-commitment, resolute-executive-decision, cortes-burning-the-ships-resolve, unshakeable-adamantine-conviction.
 
-## vanguard (r6b387155a3b637af4261c901acbb8c5b)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 173.
-- Text after the versioning section was removed: "```"
-- Already in the library as "vanguard": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: avant-garde, van, guard, guardian, ward, rearguard, catalyst, courage, entrenched-rearguard-orthodoxy, late-majority-followers, fast-second-imitators, early-adopter-bridge, trailblazing-field-scouts, saint-simonian-avant-garde, zero-to-one-first-principles-pioneer, paradigm-shattering-revolutionary, epoch-defining-promethean-firebringer.
-
 ## velocity (reffdfd7a473e50f077d443354c22ed1f)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 174.
@@ -1370,15 +1325,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 178.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: vicariously, vicariousness, vicar, vicissitude, vice, proxy, empathy, imagination, catharsis, sympathy, solipsistic-emotional-numbness, detached-clinical-observation, polite-secondhand-curiosity, bandurian-observational-modelling, page-turning-literary-immersion, parental-pride-in-childs-triumph, aristotelian-theatrical-catharsis, mirror-neuron-somatic-resonance, complete-intersubjective-fusion.
 
-## vigilance (rbfe5189003010f181e091dbf50eed035)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 179.
-- Text after the versioning section was removed: "```"
-- Already in the library as "vigilance": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: vigilantly, vigil, vigilante, vigour, reveille, caution, stewardship, complacent-slumber, culpable-negligence, casual-peripheral-glance, routine-checkpoint-scan, meerkat-sentinel-overwatch, mackworth-radar-signal-discipline, zero-trust-cryptographic-monitoring, ceaseless-argus-eyed-watch, transcendent-mindful-awareness.
-
 ## vindicate (r170f225819b21b58c74013cbfe58d857)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 180.
@@ -1386,15 +1332,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 180.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: vindicated, vindicating, vindication, vindicatory, vindictive, avenge, wrongful-attainder-and-slander, unanswered-suspicion, tentative-circumstantial-doubt, formal-evidentiary-hearing, archival-alibi-corroboration, unanimous-appellate-acquittal, wegenerian-decades-later-scientific-proof, historic-public-rehabilitation, eternal-truth-triumphing-over-time.
-
-## virtuoso (rd48325fd08b8908d75275a09d68e0f3f)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 181.
-- Text after the versioning section was removed: "```"
-- Already in the library as "virtuoso": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: virtuosity, virtuosic, virtual, virile, craft, clumsy-untrained-novice, casual-sunday-dilettante, diligent-conservatory-apprentice, polished-orchestral-professional, effortless-sight-reading-soloist, lisztian-transcendental-etude-master, paganinian-caprice-alchemist, transparent-instrument-soul-unity, apollonian-sublime-artistry.
 
 ## volatile (rd6949a73eb972534143e2cef2586d82a)
 Ready to tick.
