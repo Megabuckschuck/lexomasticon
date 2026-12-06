@@ -1,23 +1,5 @@
 # Funnel review: full problem list
 
-## anecdote (r45a88f384ed9f7ef0d6c4ae365d2aae0)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 218.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: anecdotal, anecdotally, anecdotist, antidote, data, donate, edition, empirical, unverified-malicious-slander-rumour, cherry-picked-hearsay-bias, casual-dinner-table-reminiscence, biographical-character-vignette, procopian-secret-court-chronicle, clinical-n-of-1-case-report, ethnographic-thick-description, stratified-longitudinal-cohort-dataset, meta-analytic-empirical-consensus.
-- American spelling: skeptic → sceptic.
-
-## anomaly (rf37c31b50d61d174c4ac308bb1119826)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 219.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: anomalous, anomalously, anomalies, homogeneous, homologous, same, monotonous-uniform-baseline, minor-gaussian-sensor-noise, local-statistical-outlier, keplerian-orbital-true-anomaly, water-density-maximum-at-4-celsius, mercury-perihelion-43-arcsecond-precession, kuhnian-paradigm-crisis-trigger, cosmic-microwave-background-cold-spot, fundamental-symmetry-breaking-singularity.
-- American spelling: catalyzing → catalysing.
-
 ## anthology (ra7b8f69a58d807d3b33b08616ab72eaa)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 220.
