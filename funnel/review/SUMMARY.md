@@ -1,29 +1,5 @@
 # Funnel review: full problem list
 
-## integrity (r0fa8583901b600dc7625de68f3792761)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 42.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: integral, integrate, integration, integer, entire, disintegrate, trust, corrupt-fragmentation, duplicity, compartmentalised-ethics, situational-honesty, principled-consistency, unbreached-soundness, incorruptible-probity, monolithic-coherence, transcendent-wholeness.
-
-## intuition (rf802c6586810d1e25e5e9587429562d6)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 43.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: intuitive, intuitively, intuit, counterintuitive, tutor, tuition, insight, blind-whim, vague-hunch, somatic-gut-feeling, associative-spark, expert-pattern-recognition, holistic-insight, noetic-apprehension, spinozist-scientia-intuitiva, immediate-omniscience.
-
-## irony (rdcb043754498d61d18e42848051b7b22)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 44.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: ironic, ironical, ironically, ironist, socratic-irony, dramatic-irony, wit, flat-literalism, earnest-directness, playful-understatement, dry-wit, dramatic-asymmetry, biting-sarcasm, juvenalian-satire, tragic-peripeteia, cosmic-absurdity.
-
 ## isobar (r8bab28fab77639517428aab75066969a)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 45.
@@ -39,31 +15,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 46.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: jalopies, clunker, rattletrap, banger, wreck, traction, legacy, seized-scrap-heap, rusted-hulk, backfiring-rattletrap, sputtering-beater, well-worn-daily-driver, reliable-workhorse, restored-classic, precision-grand-tourer, concours-masterpiece.
-
-## judgement (r183435ffd0141e3e53d2661fc7b0ccb2)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 47.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: judge, judicial, judiciary, judicious, adjudicate, blind-prejudice, impulsive-guess, surface-impression, deliberative-appraisal, judicious-discernment, equitable-adjudication, aristotelian-phronesis, solomonic-verdict, infallible-sapience.
-- American spelling: synthesizing → synthesising.
-
-## jurisprudence (rae165c4ffce7facb0f768f67432d159c)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 48.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: jurisprudential, jurist, jury, juridical, arbitrary-edict, ad-hoc-decree, customary-statute, black-letter-codification, precedential-doctrine, constitutional-hermeneutics, analytical-legal-positivism, natural-law-philosophy, transcendent-nomos.
-
-## kudos (rdc72655515a7173aae3bdc1b95483d91)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 49.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: acclaim, laurel, renown, prestige, encomium, valour, merit, public-obloquy, censure, silent-indifference, polite-nod, peer-commendation, standing-ovation, laureate-acclaim, civic-honour, immortal-glory.
 
 ## laconic (rda99c6e73bb865ebed03f2d6681766a9)
 Ready to tick.
