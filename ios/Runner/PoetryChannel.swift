@@ -1,0 +1,91 @@
+import Flutter
+import Foundation
+
+#if canImport(FoundationModels)
+  import FoundationModels
+#endif
+
+/// Poetry Corner's bridge to the on-device Apple model (Foundation Models).
+/// The app still runs on iOS 17: everything here is behind
+/// `canImport` + `#available(iOS 26.0, *)` and the framework is weak-linked.
+///
+/// Methods on `lexomasticon/poetry`:
+/// - `availability` → available | deviceNotEligible |
+///   appleIntelligenceNotEnabled | modelNotReady | unsupported
+/// - `respond` {instructions, prompt} → text, or a FlutterError with code
+///   guardrail | tooLong | failed
+enum PoetryChannel {
+  static func register(with registrar: FlutterPluginRegistrar) {
+    let channel = FlutterMethodChannel(
+      name: "lexomasticon/poetry", binaryMessenger: registrar.messenger())
+    channel.setMethodCallHandler { call, result in
+      switch call.method {
+      case "availability":
+        result(availability())
+      case "respond":
+        guard let args = call.arguments as? [String: Any],
+          let instructions = args["instructions"] as? String,
+          let prompt = args["prompt"] as? String
+        else {
+          result(FlutterError(code: "failed", message: "bad arguments", details: nil))
+          return
+        }
+        respond(instructions: instructions, prompt: prompt, result: result)
+      default:
+        result(FlutterMethodNotImplemented)
+      }
+    }
+  }
+
+  static func availability() -> String {
+    #if canImport(FoundationModels)
+      if #available(iOS 26.0, *) {
+        switch SystemLanguageModel.default.availability {
+        case .available:
+          return "available"
+        case .unavailable(.deviceNotEligible):
+          return "deviceNotEligible"
+        case .unavailable(.appleIntelligenceNotEnabled):
+          return "appleIntelligenceNotEnabled"
+        case .unavailable(.modelNotReady):
+          return "modelNotReady"
+        case .unavailable:
+          return "unsupported"
+        }
+      }
+    #endif
+    return "unsupported"
+  }
+
+  static func respond(instructions: String, prompt: String, result: @escaping FlutterResult) {
+    #if canImport(FoundationModels)
+      if #available(iOS 26.0, *) {
+        Task {
+          // A fresh session per request: nothing carries over between poems.
+          let session = LanguageModelSession(instructions: instructions)
+          do {
+            let response = try await session.respond(to: prompt)
+            let text = response.content
+            await MainActor.run { result(text) }
+          } catch let error as LanguageModelSession.GenerationError {
+            let code: String
+            switch error {
+            case .guardrailViolation: code = "guardrail"
+            case .exceededContextWindowSize: code = "tooLong"
+            default: code = "failed"
+            }
+            await MainActor.run {
+              result(FlutterError(code: code, message: "\(error)", details: nil))
+            }
+          } catch {
+            await MainActor.run {
+              result(FlutterError(code: "failed", message: "\(error)", details: nil))
+            }
+          }
+        }
+        return
+      }
+    #endif
+    result(FlutterError(code: "failed", message: "unsupported", details: nil))
+  }
+}

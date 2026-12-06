@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 import 'package:lexomasticon/core/design/json_readers.dart';
+import 'package:lexomasticon/core/design/tokens_poetry.dart';
 
 /// One canopy link: a stable [id] (used for test keys and, later, routing)
 /// and the visible [label].
@@ -68,6 +69,7 @@ class CopyStrings {
     required this.linkUnavailableNotice,
     required this.trailArrow,
     required this.accordionSemanticsHint,
+    this.poetry = const PoetryCopy(),
   });
 
   factory CopyStrings.fromJson(
@@ -274,6 +276,10 @@ class CopyStrings {
         'accordionSemanticsHint',
         fallback.accordionSemanticsHint,
       ),
+      poetry: PoetryCopy.fromJson(
+        readGroup(json, 'poetry'),
+        fallback: fallback.poetry,
+      ),
     );
   }
 
@@ -404,6 +410,9 @@ class CopyStrings {
   /// VoiceOver hint on a folded section.
   final String accordionSemanticsHint;
 
+  /// Poetry Corner (M7).
+  final PoetryCopy poetry;
+
   CopyStrings copyWith({
     String? appTitle,
     String? title,
@@ -456,6 +465,7 @@ class CopyStrings {
     String? linkUnavailableNotice,
     String? trailArrow,
     String? accordionSemanticsHint,
+    PoetryCopy? poetry,
   }) {
     return CopyStrings(
       appTitle: appTitle ?? this.appTitle,
@@ -527,6 +537,7 @@ class CopyStrings {
       trailArrow: trailArrow ?? this.trailArrow,
       accordionSemanticsHint:
           accordionSemanticsHint ?? this.accordionSemanticsHint,
+      poetry: poetry ?? this.poetry,
     );
   }
 }

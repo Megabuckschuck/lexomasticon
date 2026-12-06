@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/search/launch_page.dart';
 import 'package:lexomasticon/features/search/search_cubit.dart';
 
 final CorpusIndex _index = CorpusIndex(<Entry>[
@@ -52,6 +53,17 @@ void main() {
       expect(cubit.state.entry?.id, 'epicheirema');
       expect(cubit.state.query, 'EPICHEIREMA ');
       expect(searched, <String>['epicheirema']);
+    },
+  );
+
+  test(
+    '"Poetry Corner" launches the page: no lookup, no report, bubble cleared',
+    () async {
+      await cubit.search('  poetry CORNER ');
+      expect(cubit.state.status, SearchStatus.launch);
+      expect(cubit.state.launch, LaunchPage.poetryCorner);
+      expect(cubit.state.query, '');
+      expect(searched, isEmpty);
     },
   );
 

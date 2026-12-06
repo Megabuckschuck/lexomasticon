@@ -1,0 +1,210 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:lexomasticon/app/ui_keys.dart';
+import 'package:lexomasticon/core/design/design_defaults.dart';
+import 'package:lexomasticon/core/design/tokens_poetry.dart';
+import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
+import 'package:lexomasticon/features/corpus/corpus_repository.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
+import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/poetry/poem_writer.dart';
+import 'package:lexomasticon/features/poetry/poetry_cubit.dart';
+
+import '../../helpers/pump_app.dart';
+import 'poetry_cubit_test.dart' show ScriptedWriter, haiku, note;
+
+final PoetryCopy copy = kDefaultDesignConfig.copy.poetry;
+
+Future<void> openPoetry(
+  WidgetTester tester, {
+  PoemWriter writer = const NoPoemWriter(),
+  Size size = kIpadLandscape,
+  double keyboard = 0,
+  CorpusRepository? corpus,
+  bool loadCorpus = true,
+}) async {
+  await pumpLexomasticon(
+    tester,
+    size: size,
+    keyboard: keyboard,
+    poemWriter: writer,
+    corpus: corpus,
+    loadCorpus: loadCorpus,
+  );
+  await tester.tap(find.byKey(UiKeys.poetryButton));
+  await tester.pumpAndSettle();
+}
+
+Finder fieldText(Key key) =>
+    find.descendant(of: find.byKey(key), matching: find.byType(EditableText));
+
+void main() {
+  testWidgets('header, theme stops at 40 with the counter', (tester) async {
+    await openPoetry(tester);
+    expect(find.text(copy.header), findsOneWidget);
+    await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'x' * 60);
+    await tester.pump();
+    expect(
+      tester
+          .widget<EditableText>(fieldText(UiKeys.poetryThemeField))
+          .controller
+          .text,
+      'x' * 40,
+    );
+    expect(find.text('[0 characters remain]'), findsOneWidget);
+  });
+
+  testWidgets('Haiku greys out the custom style', (tester) async {
+    await openPoetry(tester);
+    TextField custom() =>
+        tester.widget<TextField>(find.byKey(UiKeys.poetryCustomStyleField));
+    expect(custom().enabled, isTrue);
+    await tester.tap(find.byKey(UiKeys.poetryStyle));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(copy.styleHaiku).last);
+    await tester.pumpAndSettle();
+    expect(custom().enabled, isFalse);
+  });
+
+  testWidgets('not available: note, Write disabled, Check again', (
+    tester,
+  ) async {
+    final ScriptedWriter w = ScriptedWriter(
+      <Object>[],
+      available: PoemAvailability.appleIntelligenceNotEnabled,
+    );
+    await openPoetry(tester, writer: w);
+    expect(find.text(copy.unavailableOff), findsOneWidget);
+    await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'tide');
+    await tester.pump();
+    expect(
+      tester.widget<FilledButton>(find.byKey(UiKeys.poetryWrite)).onPressed,
+      isNull,
+    );
+    w.available = PoemAvailability.available;
+    await tester.ensureVisible(find.byKey(UiKeys.poetryCheckAgain));
+    await tester.tap(find.byKey(UiKeys.poetryCheckAgain));
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.poetryUnavailable), findsNothing);
+    expect(
+      tester.widget<FilledButton>(find.byKey(UiKeys.poetryWrite)).onPressed,
+      isNotNull,
+    );
+  });
+
+  testWidgets('not supported iPad shows the device note', (tester) async {
+    await openPoetry(tester);
+    expect(find.text(copy.unavailableDevice), findsOneWidget);
+  });
+
+  for (final Size size in <Size>[kIpadLandscape, kIpadPortrait]) {
+    testWidgets('write: poem with crimson seed words and both boxes ($size)', (
+      tester,
+    ) async {
+      final ScriptedWriter w = ScriptedWriter(<Object>[haiku, note]);
+      final CorpusIndex index = CorpusIndex(<Entry>[
+        ...kTestCorpus.entries,
+        const Entry(id: 'tide', title: 'tide', type: 'lexical_seed'),
+      ]);
+      await openPoetry(
+        tester,
+        writer: w,
+        size: size,
+        corpus: FixedCorpusRepository(index),
+      );
+      await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'tid');
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('tide').last);
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'the tide');
+      await tester.tap(find.byKey(UiKeys.poetryStyle));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text(copy.styleHaiku).last);
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.byKey(UiKeys.poetryWrite));
+      await tester.tap(find.byKey(UiKeys.poetryWrite));
+      await tester.pumpAndSettle();
+
+      expect(find.byKey(UiKeys.poetryPoem), findsOneWidget);
+      expect(find.byKey(UiKeys.poetryShapeBox), findsOneWidget);
+      expect(find.byKey(UiKeys.poetryNoteBox), findsOneWidget);
+      expect(find.text('Lines: 3 of 3'), findsOneWidget);
+      expect(find.text(note), findsOneWidget);
+      final Text poem = tester.widget<Text>(find.byKey(UiKeys.poetryPoem));
+      final List<InlineSpan> spans = (poem.textSpan! as TextSpan).children!;
+      final Color crimson = kDefaultDesignConfig.colors.accentCrimson;
+      final List<String> red = spans
+          .whereType<TextSpan>()
+          .where((TextSpan s) => s.style?.color == crimson)
+          .map((TextSpan s) => s.text!)
+          .toList();
+      expect(red, <String>['tide']);
+      expect(tester.takeException(), isNull);
+    });
+  }
+
+  testWidgets('keyboard up in portrait: no overflow', (tester) async {
+    await openPoetry(tester, size: kIpadPortrait, keyboard: 400);
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.byKey(UiKeys.poetryThemeField));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('picker works when opened before the library loads, incl. an '
+      'added word', (tester) async {
+    const Entry added = Entry(
+      id: 'zzaddedword',
+      title: 'zzaddedword',
+      type: 'lexical_seed',
+    );
+    final CorpusIndex index = CorpusIndex(<Entry>[
+      ...kTestCorpus.entries,
+      added,
+    ]);
+    await openPoetry(
+      tester,
+      corpus: FixedCorpusRepository(index),
+      loadCorpus: false,
+    );
+    expect(find.byKey(UiKeys.poetrySeedLoading), findsOneWidget);
+    await tester
+        .element(find.byKey(UiKeys.poetryPage))
+        .read<CorpusCubit>()
+        .load();
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.poetrySeedLoading), findsNothing);
+    await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'zzadd');
+    await tester.pumpAndSettle();
+    expect(find.text('zzaddedword'), findsWidgets);
+    await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'epich');
+    await tester.pumpAndSettle();
+    expect(find.text('epicheirema'), findsWidgets);
+  });
+
+  testWidgets('leaving clears the form', (tester) async {
+    await openPoetry(tester);
+    await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'tide');
+    await tester.tap(find.byKey(UiKeys.poetryExit));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(UiKeys.poetryButton));
+    await tester.pumpAndSettle();
+    expect(
+      tester
+          .widget<EditableText>(fieldText(UiKeys.poetryThemeField))
+          .controller
+          .text,
+      '',
+    );
+    expect(
+      tester
+          .element(find.byKey(UiKeys.poetryPage))
+          .read<PoetryCubit>()
+          .state
+          .request
+          .theme,
+      '',
+    );
+  });
+}

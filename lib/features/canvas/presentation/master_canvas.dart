@@ -9,9 +9,16 @@ import 'package:lexomasticon/features/canvas/presentation/ground/ground_layer.da
 /// bottom. Every page (home now, entry pages in M2/M3) is built inside it,
 /// which keeps the Home anchor omnipresent by construction.
 class MasterCanvas extends StatelessWidget {
-  const MasterCanvas({super.key, required this.body});
+  const MasterCanvas({
+    super.key,
+    required this.body,
+    this.nav = CanopyNav.trail,
+  });
 
   final Widget body;
+
+  /// The corner bar: `< X >` (default) or a single exit X.
+  final CanopyNav nav;
 
   @override
   Widget build(BuildContext context) {
@@ -26,7 +33,7 @@ class MasterCanvas extends StatelessWidget {
         body: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
-            const Canopy(),
+            Canopy(nav: nav),
             Expanded(child: body),
             const GroundLayer(),
           ],

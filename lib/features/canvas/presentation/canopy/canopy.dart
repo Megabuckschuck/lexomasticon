@@ -8,8 +8,15 @@ import 'package:lexomasticon/features/canvas/presentation/canopy/flavour_text.da
 
 /// The top margin: centred link buttons, the switchable flavour text and
 /// the `< X >` bar in the corner (on Home without the X).
+/// Which corner bar a page shows. `exitOnly` is for side pages such as
+/// Poetry Corner: one crimson X, no `<` `>`, so the word trail can't move
+/// while the page is open.
+enum CanopyNav { trail, exitOnly }
+
 class Canopy extends StatelessWidget {
-  const Canopy({super.key});
+  const Canopy({super.key, this.nav = CanopyNav.trail});
+
+  final CanopyNav nav;
 
   @override
   Widget build(BuildContext context) {
@@ -36,7 +43,11 @@ class Canopy extends StatelessWidget {
               maintainSize: true,
               maintainAnimation: true,
               maintainState: true,
-              child: EntryNavBar(onHome: onHome, ghost: true),
+              child: EntryNavBar(
+                onHome: onHome,
+                ghost: true,
+                exitOnly: nav == CanopyNav.exitOnly,
+              ),
             ),
             Expanded(
               child: Column(
@@ -50,7 +61,7 @@ class Canopy extends StatelessWidget {
                 ],
               ),
             ),
-            EntryNavBar(onHome: onHome),
+            EntryNavBar(onHome: onHome, exitOnly: nav == CanopyNav.exitOnly),
           ],
         ),
       ),

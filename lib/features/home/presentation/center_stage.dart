@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
+import 'package:lexomasticon/features/home/presentation/home_page.dart';
 import 'package:lexomasticon/features/home/presentation/title_stack.dart';
 import 'package:lexomasticon/features/search/presentation/search_bubble.dart';
 import 'package:lexomasticon/features/search/presentation/search_notice.dart';
@@ -40,6 +41,14 @@ class CenterStage extends StatelessWidget {
                     SizedBox(height: design.headerToSearchGap),
                     SearchBubble(width: design.bubbleWidthFor(stageWidth)),
                     const SearchNotice(),
+                    TextButton(
+                      key: UiKeys.poetryButton,
+                      onPressed: () => HomePage.openPoetryCorner(context),
+                      child: Text(
+                        design.copy.poetry.buttonLabel,
+                        style: context.styles.canopyLink,
+                      ),
+                    ),
                   ],
                 ),
               ),

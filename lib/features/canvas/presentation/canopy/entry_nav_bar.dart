@@ -14,9 +14,17 @@ import 'package:lexomasticon/features/trail/trail_cubit.dart';
 /// On Home ([onHome]) the bar is `< >`: `<` reopens the last word viewed,
 /// `>` is greyed out and there is no X (nothing to close).
 class EntryNavBar extends StatelessWidget {
-  const EntryNavBar({super.key, this.onHome = false, this.ghost = false});
+  const EntryNavBar({
+    super.key,
+    this.onHome = false,
+    this.ghost = false,
+    this.exitOnly = false,
+  });
 
   final bool onHome;
+
+  /// Side pages (Poetry Corner): just a crimson X that goes Home.
+  final bool exitOnly;
 
   /// An invisible, key-less copy that only takes up the bar's width.
   final bool ghost;
@@ -33,6 +41,15 @@ class EntryNavBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final design = context.design;
     final copy = design.copy;
+    if (exitOnly) {
+      return _NavButton(
+        buttonKey: ghost ? null : UiKeys.poetryExit,
+        icon: design.exitIcon,
+        label: copy.poetry.exitSemanticsLabel,
+        onPressed: () => HomeAnchorButton.goHome(context),
+        color: design.colors.accentCrimson,
+      );
+    }
     final trail = context.watch<TrailCubit>().state;
     final VoidCallback? back = onHome
         ? (trail.current != null ? () => _reopen(context) : null)
@@ -72,12 +89,16 @@ class _NavButton extends StatelessWidget {
     required this.icon,
     required this.label,
     required this.onPressed,
+    this.color,
   });
 
   final Key? buttonKey;
   final IconData icon;
   final String label;
   final VoidCallback? onPressed;
+
+  /// Overrides the enabled colour (the crimson exit X).
+  final Color? color;
 
   @override
   Widget build(BuildContext context) {
@@ -92,7 +113,9 @@ class _NavButton extends StatelessWidget {
         child: Icon(
           icon,
           size: design.sizes.exitIconSize,
-          color: onPressed == null ? colors.navDisabled : colors.textPrimary,
+          color: onPressed == null
+              ? colors.navDisabled
+              : (color ?? colors.textPrimary),
         ),
       ),
     );

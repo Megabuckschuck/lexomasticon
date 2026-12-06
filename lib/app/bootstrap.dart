@@ -12,6 +12,7 @@ import 'package:lexomasticon/features/corpus/corpus_repository.dart';
 import 'package:lexomasticon/features/corpus/imported_corpus_store.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/images/built_in_image_key.dart';
+import 'package:lexomasticon/features/poetry/data/apple_poem_writer.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_store.dart';
 
 /// Loads the design config (defaults + optional JSON override + saved
@@ -43,6 +44,7 @@ Future<void> bootstrap() async {
       entryCountRepository: CorpusEntryCountRepository(corpus),
       importer: CorpusImporter(corpus: corpus, store: importedStore),
       imageKey: imageKey,
+      poemWriter: const AppleOnDevicePoemWriter(),
     ),
   );
   unawaited(corpus.load());
