@@ -1,29 +1,5 @@
 # Funnel review: full problem list
 
-## gastronomy (rc201a21ce07e22bc4f8d045206b1e069)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 2.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: gastronome, gastronomic, gastronomical, gastric, gastroenterology, molecular-gastronomy, terroir, culinary-craft, fermentation, starvation, foraging, sustenance, home-cookery, haute-cuisine, epicurean-banquet, ambrosial-feast.
-
-## Gauss's conjecture (r7fc61a0172f06374625a1eeedb73b053)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 3.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: carl-friedrich-gauss, disquisitiones-arithmeticae, class-number-problem, real-quadratic-field, unique-factorisation, theorem, cohen-lenstra-heuristics, numerical-observation, empirical-pattern, heuristic-prediction, open-problem, partial-bound, conditional-proof, established-lemma, rigorous-theorem, foundational-axiom.
-
-## genuine (r0de699032ebd6bdbbc74c763bd472eb2)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 4.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: genuinely, genuineness, genus, genesis, indigenous, ingenuous, sincerity, forged, feigned, plausible, unverified, authenticated, transparent, incorruptible, veritable, quintessential.
-
 ## germinate (r5661ed9002c392bf37516d90669985b5)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 5.
@@ -1594,16 +1570,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 220.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: anthologies, anthologise, anthologist, anther, chrysanthemum, lexicon, legend, scattered-unindexed-loose-leaves, unfiltered-raw-dump-archive, chronological-complete-collected-works, thematic-classroom-reader, meleager-garland-flower-poetics, palatine-classical-epigram-treasury, norton-or-oxford-canon-compendium, trans-historical-world-literature-tapestry, alexandrian-timeless-human-treasury.
-
-## twin prime conjecture (r202cac4cb93503e0419a0977e66ce7f0)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
-- Text after the versioning section was removed: "```"
-- Already in the library as "twin prime conjecture": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: twin-primes, prime-number, polignacs-conjecture, bruns-constant, number-theory, goldbach-euler-theorem, levent-alpoge, sieve-theory, euclids-infinitude-of-primes, bruns-twin-prime-constant, zhang-70-million-prime-gap, maynard-polymath-246-gap, polignacs-general-conjecture, hardy-littlewood-prime-tuples, riemann-hypothesis-synthesis.
-- American spelling: factorization → factorisation.
 
 ## dromomania (rdf6e2095033d466ebbaf51e163a6a9b4)
 Ready to tick.
