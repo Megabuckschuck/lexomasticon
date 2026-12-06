@@ -1,46 +1,5 @@
 # Funnel review: full problem list
 
-## restraint (rd2762badf9a83289eebbc840d8490921)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 118.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: restrain, restrained, unrestrained, constrain, constraint, stringent, strict, temperance, tact, unbridled-license, impulsive-indulgence, casual-laxity, polite-forbearance, disciplined-self-command, classical-aesthetic-economy, constitutional-judicial-restraint, stoic-ataraxia, sovereign-self-mastery.
-
-## revelation (r5eff88c999c268d15913ac063c415590)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 119.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: reveal, revealing, revelatory, veil, unveil, apocalypse, hermetic-concealment, jealously-guarded-secrecy, veiled-hint, gradual-clue-gathering, dramatic-public-disclosure, archimedean-eureka-insight, gestalt-paradigm-illumination, noetic-epiphany, unveiled-apokalypsis-truth.
-
-## rhetoric (r0433708ca8ac66c759ea118fbe72cfe6)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 120.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: rhetorical, rhetorically, rhetorician, oratory, dialectic, trivium, wit, inarticulate-mumbling, flat-unadorned-report, persuasive-appeal, figurative-eloquence, aristotelian-triadic-mastery, ciceronian-forensic-oratory, hollow-demagogic-bombast, manipulative-sophistry, oracular-civic-immortality.
-
-## rigour (rfe51bc169c58f8752d19a3ea1e809f95)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 121.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: rigorous, rigorously, rigid, rigidity, rigor-mortis, theorem, hand-waving-sloppiness, casual-anecdote, heuristic-sketch, careful-verification, epsilon-delta-analytical-proof, double-blind-experimental-control, axiomatic-deductive-completeness, machine-checked-formal-verification, apodictic-mathematical-certainty.
-- American spelling: rigor → rigour.
-
-## rudimentary (rd23e65f4bec3bf05cdaa8e206cba85c6)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 122.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: rudiment, rudiments, rudimentarily, rude, erudite, erudition, forged-in-void-ignorance, inchoate-stirring, rough-unhewn-sketch, elementary-primer, structured-foundations, journeyman-proficiency, advanced-synthesis, erudite-refinement, consummate-mastery.
-
 ## rust (rfae950927937188cdb080be571199943)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 123.
@@ -49,14 +8,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 123.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: rusting, rustproof, derust, red, russet, passivated-stainless-lustre, oiled-workshop-steel, faint-surface-tarnish, localized-pitting-speck, flaking-oxide-scale, perforated-sheet-corrosion, seized-structural-weld, crumbling-iron-dust, total-entropic-mineralisation.
 - American spelling: localized → localised.
-
-## rusty (re8c5a679424c5b149789b13c36058481)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 124.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: rustily, rustiness, rusting, rustproof, russet, mirror-polished-stainless, razor-sharp-practised, lightly-tarnished, surface-speckled, seized-with-scale, deeply-pitted, flaking-apart, corroded-through, pulverised-iron-oxide.
 
 ## SA spelling test (r4fce6ad748811c9d736fcea1e91a3182)
 Ready to tick.
