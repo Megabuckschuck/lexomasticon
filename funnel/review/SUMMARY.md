@@ -1,13 +1,5 @@
 # Funnel review: full problem list
 
-## gait (rdeaeb25b5445747b5f07769f1b340524)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 1.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: stride, pace, cadence, locomotion, ambulation, trot, gallop, traction, kinetic-equilibrium, biomechanics, stasis, stance, shuffle, amble, brisk-march, canter, full-gallop.
-
 ## gastronomy (rc201a21ce07e22bc4f8d045206b1e069)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 2.
@@ -1603,25 +1595,15 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 220.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: anthologies, anthologise, anthologist, anther, chrysanthemum, lexicon, legend, scattered-unindexed-loose-leaves, unfiltered-raw-dump-archive, chronological-complete-collected-works, thematic-classroom-reader, meleager-garland-flower-poetics, palatine-classical-epigram-treasury, norton-or-oxford-canon-compendium, trans-historical-world-literature-tapestry, alexandrian-timeless-human-treasury.
 
-## twin prime conjecture (r983b55b10e0a0245d4b03aa05d7904cb)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 2.md`, entry 117.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: twin-primes, prime-number, polignacs-conjecture, bruns-constant, number-theory, goldbach-euler-theorem, levent-alpoge, sieve-theory, euclids-infinitude-of-primes, bruns-twin-prime-constant, zhang-70-million-prime-gap, maynard-polymath-246-gap, polignacs-general-conjecture, hardy-littlewood-prime-tuples, riemann-hypothesis-synthesis.
-- American spelling: factorization → factorisation.
-- This word is already waiting for review (r202cac4cb93503e0419a0977e66ce7f0).
-
 ## twin prime conjecture (r202cac4cb93503e0419a0977e66ce7f0)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 2.md`, entry 122.
 - Text after the versioning section was removed: "```"
+- Already in the library as "twin prime conjecture": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: twin-primes, prime-number, polignacs-conjecture, bruns-constant, number-theory, goldbach-euler-theorem, levent-alpoge, sieve-theory, euclids-infinitude-of-primes, bruns-twin-prime-constant, zhang-70-million-prime-gap, maynard-polymath-246-gap, polignacs-general-conjecture, hardy-littlewood-prime-tuples, riemann-hypothesis-synthesis.
 - American spelling: factorization → factorisation.
-- This word is already waiting for review (r983b55b10e0a0245d4b03aa05d7904cb).
 
 ## dromomania (rdf6e2095033d466ebbaf51e163a6a9b4)
 Ready to tick.
@@ -1665,16 +1647,6 @@ From `funnel/inbox/Funnel-Inbox 9.md`, entry 5.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: odometer, exodus, method, greek-hodos-road-and-journey-root, departure-anxiety-and-agoraphobia, gradual-exposure-and-travel-confidence, courageous-exploration, transcendent-equanimity-in-motion-and-rest.
-
-## querencia (rd237a74a10167d328b4f5978b0add5f6)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 9.md`, entry 6.
-- Text after the versioning section was removed: "```"
-- Already in the library as "querencia": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: topophilia, sanctuary, latin-quaerere-and-spanish-querer-to-love, ethological-homing-and-territorial-refuge, psychological-safety-and-restoration, biophilic-sanctuary-design, authentic-selfhood-and-stewardship, transcendent-belonging-and-home.
-- American spelling: popularized → popularised, harmonizing → harmonising.
 
 ## domesticity (r06f016fe2236b2023df92561a699b50d)
 Ready to tick.

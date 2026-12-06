@@ -12,6 +12,11 @@
       "detail": "```"
     },
     {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "twin prime conjecture"
+    },
+    {
       "code": "missingSection",
       "blocking": false,
       "detail": "part of speech"
@@ -29,11 +34,6 @@
       "code": "americanSpelling",
       "blocking": false,
       "detail": "factorization → factorisation"
-    },
-    {
-      "code": "alreadyOnReview",
-      "blocking": false,
-      "detail": "r983b55b10e0a0245d4b03aa05d7904cb"
     }
   ]
 }
