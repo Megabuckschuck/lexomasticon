@@ -1,12 +1,3 @@
-markdown
----
-type: predictive_interface_specification
-corridor: "predictive-search-funnel"
-status: computational_seed
-target_build: "milestone-3-interaction-layer"
-engine: "offline-local-token-prediction-matrix"
-invariants: 3
----
 
 # search stem predictor — predictive interface invariants
 
