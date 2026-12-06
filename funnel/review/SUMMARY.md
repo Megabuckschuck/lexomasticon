@@ -1,54 +1,5 @@
 # Funnel review: full problem list
 
-## harmony (reb60b70bb88d7a24b3fda1edbb009e84)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 25.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: harmonious, harmonise, harmonic, harmonica, disharmony, enharmonic, cacophony, dissonance, friction, coexistence, consonance, polyphonic-concord, symphonic-synthesis, cosmic-harmonia, transcendent-unity.
-
-## haste (r3ed404ccbed1533d85fc71b3600cea0b)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 26.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: hasten, hasty, hastily, hastiness, posthaste, leisurely-pace, measured-deliberation, brisk-alacrity, hurry, precipitation, rash-impulsiveness, headlong-stampede, reckless-frenzy.
-
-## hibernation (r910bd5ec81d5c568161cb29da866da9a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 27.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: hibernate, hibernaculum, estivation, hyper-metabolic-exertion, wakeful-vigilance, circadian-sleep, daily-torpor, brumation, cryptobiosis, anhydrobiosis, suspended-animation.
-
-## hierarchy (r6d32253c1a4f53f6249e824a9cb5a786)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 28.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: hierarchical, hierarchically, hierarch, monarchy, oligarchy, taxonomy, amorphous-anarchy, flat-peer-network, informal-seniority, functional-tiering, chain-of-command, bureaucratic-stratification, feudal-caste-order, theocratic-pyramidal-rule, absolute-monocratic-apex.
-
-## honour (rb9a92b1078068d6d3bcc7959311753e1)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 29.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: honourable, honorary, honorific, dishonour, honest, honesty, valour, ignominious-treachery, disgrace, opportunistic-expediency, basic-decency, probity, chivalric-rectitude, incorruptible-nobility, civic-laureate-esteem, immortal-renown.
-- American spelling: honor → honour.
-
-## humility (rec27ba2996448a0fa938da8ac9948960)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 31.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: humble, humbly, humiliate, humus, human, overweening-hubris, arrogance, vanity, intellectual-fallibilism, self-effacement, servant-hearted-meekness, kenotic-renunciation, total-ego-dissolution.
-
 ## hypothesis (r65695ec792ea692190e8a10388c5a29a)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 32.
