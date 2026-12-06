@@ -142,7 +142,7 @@ class _PoemState extends State<_Poem> {
   @override
   void didUpdateWidget(_Poem old) {
     super.didUpdateWidget(old);
-    if (old.result.poem != widget.result.poem) {
+    if (old.result.id != widget.result.id) {
       _reveal();
     }
   }
