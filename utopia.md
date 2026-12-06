@@ -90,16 +90,16 @@ utopia etymology Thomas More 1516 outopia eutopia, utopia vs dystopia John Stuar
 </details>
 
 ### lexomasticon continuum
-(1) [[orwellian-totalitarian-dystopia]]
-(2) [[cynical-realpolitik-stagnation]]
-(4) [[incremental-municipal-reform]]
-(5) [[ebenezer-howard-garden-city]]
+* **(1) [[orwellian-totalitarian-dystopia]]
+* **(2) [[cynical-realpolitik-stagnation]]
+* **(4) [[incremental-municipal-reform]]
+* **(5) [[ebenezer-howard-garden-city]]
 (7) **utopia**
-(8) [[thomas-more-island-commonwealth]]
-(10) [[platonic-philosopher-republic]]
-(11) [[arcadian-pastoral-harmony]]
-(13) [[post-scarcity-star-trek-federation]]
-(15) [[transcendent-elysian-perfection]]
+* **(8) [[thomas-more-island-commonwealth]]
+* **(10) [[platonic-philosopher-republic]]
+* **(11) [[arcadian-pastoral-harmony]]
+* **(13) [[post-scarcity-star-trek-federation]]
+* **(15) [[transcendent-elysian-perfection]]
 
 ### discovery value
 High Literary & Philosophical Gem — Preserves Sir Thomas More's 1516 bilingual Greek pun (*Ou-topia* "No-Place" vs. *Eu-topia* "Good-Place").
