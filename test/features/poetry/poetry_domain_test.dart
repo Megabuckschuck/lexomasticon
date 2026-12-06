@@ -3,7 +3,10 @@ import 'package:lexomasticon/features/poetry/domain/poem_prompt.dart';
 import 'package:lexomasticon/features/poetry/domain/poem_request.dart';
 import 'package:lexomasticon/features/poetry/domain/poem_text.dart';
 import 'package:lexomasticon/features/poetry/domain/verse_shape.dart';
+import 'package:lexomasticon/features/poetry/poetry_labels.dart';
 import 'package:lexomasticon/features/search/launch_page.dart';
+
+import '../../helpers/pump_app.dart' show kTestCorpus;
 
 const String _haiku =
     'The tide returns home\nsalt and silver on the stones\nthe moon keeps its word';
@@ -381,5 +384,18 @@ void main() {
         contains('You wrote 4 lines.'),
       );
     });
+  });
+
+  test('a real entry seeds the continuum words as well as related ones', () {
+    final PoemSeed seed = seedFromEntry(
+      kTestCorpus.find('epicheirema')!,
+    ).bounded();
+    expect(seed.word, 'epicheirema');
+    expect(
+      seed.related,
+      containsAll(<String>['thought', 'reason', 'argument', 'persuasion']),
+    );
+    expect(seed.related, isNot(contains('epicheirema')));
+    expect(seed.keywords.length, lessThanOrEqualTo(PoemSeed.relatedCount + 1));
   });
 }

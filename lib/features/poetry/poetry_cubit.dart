@@ -104,6 +104,10 @@ class PoetryCubit extends Cubit<PoetryState> {
 
   final PoemWriter _writer;
   int _writeToken = 0;
+
+  // The note belongs to a finished poem's snapshot, so form edits don't
+  // cancel it; only a new note (Write or retry) or close do.
+  int _noteToken = 0;
   int _availabilityToken = 0;
   int _ownerSeq = 0;
   int? _busyOwner;
@@ -229,8 +233,9 @@ class PoetryCubit extends Cubit<PoetryState> {
         shape: appraiseShape(poem, request.style),
       );
       emit(state.copyWith(status: PoetryStatus.done, result: () => result));
-      final String? note = await _writeNote(request, poem, token);
-      if (_stale(token)) {
+      final int noteToken = ++_noteToken;
+      final String? note = await _writeNote(request, poem, noteToken);
+      if (isClosed || noteToken != _noteToken) {
         return;
       }
       emit(state.copyWith(result: () => result.withNote(note)));
@@ -244,9 +249,14 @@ class PoetryCubit extends Cubit<PoetryState> {
       return;
     }
     emit(state.copyWith(busy: true));
-    await _exclusive((int token) async {
-      final String? note = await _writeNote(result.request, result.poem, token);
-      if (_stale(token)) {
+    await _exclusive((int _) async {
+      final int noteToken = ++_noteToken;
+      final String? note = await _writeNote(
+        result.request,
+        result.poem,
+        noteToken,
+      );
+      if (isClosed || noteToken != _noteToken) {
         return;
       }
       emit(state.copyWith(result: () => result.withNote(note)));
@@ -309,13 +319,14 @@ class PoetryCubit extends Cubit<PoetryState> {
   Future<String?> _writeNote(
     PoemRequest request,
     String poem,
-    int token,
+    int noteToken,
   ) async {
+    bool stale() => isClosed || noteToken != _noteToken;
     final PoemPrompt prompt = buildNotePrompt(request, poem);
     for (int attempt = 0; attempt < 2; attempt++) {
       try {
         final String raw = await _writer.respond(prompt);
-        if (_stale(token)) {
+        if (stale()) {
           return null;
         }
         final String? note = normalizeNote(raw);
@@ -323,7 +334,7 @@ class PoetryCubit extends Cubit<PoetryState> {
           return note;
         }
       } on Object {
-        if (_stale(token)) {
+        if (stale()) {
           return null;
         }
       }
@@ -334,6 +345,7 @@ class PoetryCubit extends Cubit<PoetryState> {
   @override
   Future<void> close() {
     _writeToken++;
+    _noteToken++;
     _availabilityToken++;
     return super.close();
   }

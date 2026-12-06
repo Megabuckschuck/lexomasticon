@@ -20,6 +20,9 @@ class PoetryOutput extends StatelessWidget {
     final PoetryState state = context.watch<PoetryCubit>().state;
     final PoemResult? result = state.result;
     final gap = SizedBox(height: design.spacing.paragraphGap);
+    // Landscape: the two boxes side by side (his file); portrait: stacked.
+    final Size size = MediaQuery.sizeOf(context);
+    final bool sideBySide = size.width > size.height;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
@@ -39,39 +42,81 @@ class PoetryOutput extends StatelessWidget {
           gap,
           _Poem(result: result),
           gap,
-          _Box(
-            boxKey: UiKeys.poetryShapeBox,
-            title: copy.shapeTitle,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                for (final String line in copy.shapeLines(result.shape))
-                  Text(line, style: styles.entryMeta),
-              ],
+          _Boxes(
+            sideBySide: sideBySide,
+            gap: design.spacing.paragraphGap,
+            shape: _Box(
+              boxKey: UiKeys.poetryShapeBox,
+              title: copy.shapeTitle,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  for (final String line in copy.shapeLines(result.shape))
+                    Text(line, style: styles.entryMeta),
+                ],
+              ),
             ),
-          ),
-          gap,
-          _Box(
-            boxKey: UiKeys.poetryNoteBox,
-            title: copy.noteTitle,
-            child: result.noteFailed
-                ? Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: <Widget>[
-                      Text(copy.noteFailed, style: styles.entryMeta),
-                      TextButton(
-                        key: UiKeys.poetryNoteRetry,
-                        onPressed: state.canRetryNote
-                            ? context.read<PoetryCubit>().retryNote
-                            : null,
-                        child: Text(copy.noteRetry, style: styles.canopyLink),
-                      ),
-                    ],
-                  )
-                : Text(result.note ?? copy.writing, style: styles.entryMeta),
+            note: _Box(
+              boxKey: UiKeys.poetryNoteBox,
+              title: copy.noteTitle,
+              child: result.noteFailed
+                  ? Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: <Widget>[
+                        Text(copy.noteFailed, style: styles.entryMeta),
+                        TextButton(
+                          key: UiKeys.poetryNoteRetry,
+                          onPressed: state.canRetryNote
+                              ? context.read<PoetryCubit>().retryNote
+                              : null,
+                          child: Text(copy.noteRetry, style: styles.canopyLink),
+                        ),
+                      ],
+                    )
+                  : Text(result.note ?? copy.writing, style: styles.entryMeta),
+            ),
           ),
         ],
       ],
+    );
+  }
+}
+
+/// The two boxes: a row in landscape, a column in portrait.
+class _Boxes extends StatelessWidget {
+  const _Boxes({
+    required this.sideBySide,
+    required this.gap,
+    required this.shape,
+    required this.note,
+  });
+
+  final bool sideBySide;
+  final double gap;
+  final Widget shape;
+  final Widget note;
+
+  @override
+  Widget build(BuildContext context) {
+    if (!sideBySide) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          shape,
+          SizedBox(height: gap),
+          note,
+        ],
+      );
+    }
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          Expanded(child: shape),
+          SizedBox(width: gap),
+          Expanded(child: note),
+        ],
+      ),
     );
   }
 }

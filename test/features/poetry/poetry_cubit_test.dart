@@ -310,4 +310,22 @@ void main() {
     await second;
     expect(w.maxInFlight, 1);
   });
+
+  test(
+    'edit while the note is pending: the note still lands (terminal state)',
+    () async {
+      final Completer<String> notePending = Completer<String>();
+      final ScriptedWriter w = ScriptedWriter(<Object>[haiku, notePending]);
+      final PoetryCubit c = await ready(w);
+      final Future<void> writing = c.write();
+      await Future<void>.delayed(Duration.zero);
+      await Future<void>.delayed(Duration.zero);
+      expect(c.state.status, PoetryStatus.done);
+      c.setTheme('the sea');
+      notePending.complete(note);
+      await writing;
+      expect(c.state.result!.note, note);
+      expect(c.state.busy, isFalse);
+    },
+  );
 }

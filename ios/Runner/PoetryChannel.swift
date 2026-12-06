@@ -57,6 +57,30 @@ enum PoetryChannel {
     return "unsupported"
   }
 
+  #if canImport(FoundationModels)
+    /// iPadOS 27 reports `LanguageModelError`; iPadOS 26 the older
+    /// `LanguageModelSession.GenerationError`. Both map to the same codes so
+    /// the app's "too long" retry works on either.
+    @available(iOS 26.0, *)
+    static func errorCode(_ error: Error) -> String {
+      if #available(iOS 27.0, *), let e = error as? LanguageModelError {
+        switch e {
+        case .contextSizeExceeded: return "tooLong"
+        case .guardrailViolation: return "guardrail"
+        default: return "failed"
+        }
+      }
+      if let e = error as? LanguageModelSession.GenerationError {
+        switch e {
+        case .exceededContextWindowSize: return "tooLong"
+        case .guardrailViolation: return "guardrail"
+        default: return "failed"
+        }
+      }
+      return "failed"
+    }
+  #endif
+
   static func respond(instructions: String, prompt: String, result: @escaping FlutterResult) {
     #if canImport(FoundationModels)
       if #available(iOS 26.0, *) {
@@ -67,19 +91,10 @@ enum PoetryChannel {
             let response = try await session.respond(to: prompt)
             let text = response.content
             await MainActor.run { result(text) }
-          } catch let error as LanguageModelSession.GenerationError {
-            let code: String
-            switch error {
-            case .guardrailViolation: code = "guardrail"
-            case .exceededContextWindowSize: code = "tooLong"
-            default: code = "failed"
-            }
+          } catch {
+            let code = errorCode(error)
             await MainActor.run {
               result(FlutterError(code: code, message: "\(error)", details: nil))
-            }
-          } catch {
-            await MainActor.run {
-              result(FlutterError(code: "failed", message: "\(error)", details: nil))
             }
           }
         }

@@ -251,9 +251,10 @@ CanopyNav.exitOnly)`: one crimson X, no `<` `>`, so the word trail can't move.
   the rest of the attempt. The page draws only from the `PoemResult` snapshot.
 - `PoemWriter` is provided by `LexomasticonApp(poemWriter:)`: the Apple
   writer in `bootstrap`, `NoPoemWriter` (unsupported) by default and in tests.
-- On-device check: `flutter test integration_test/m7_app_test.dart -d "iPad
-  Pro 11-inch (M5)"` writes a real haiku when the Mac's simulator has Apple
-  Intelligence, else checks the "not available" note.
+- On-device check (REVIEW.md simulator flow, walkthrough kept out of the
+  repo): open Poetry Corner, theme "the tide", Haiku, Write. When this Mac's
+  simulator has Apple Intelligence a real haiku and both boxes appear;
+  otherwise the "not available" note shows.
 
 ## 5. Testing
 

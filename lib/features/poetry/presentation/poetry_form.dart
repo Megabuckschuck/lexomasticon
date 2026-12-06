@@ -174,9 +174,8 @@ class _SeedPicker extends StatelessWidget {
                   hintText: copy.seedHint,
                 ),
                 style: context.styles.entryBody,
-                // Clearing the text clears the seed.
-                onChanged: (String text) =>
-                    text.trim().isEmpty ? cubit.setSeed(null) : null,
+                // Typing drops the old seed; choosing a word sets it again.
+                onChanged: (_) => cubit.setSeed(null),
               ),
         ),
         if (corpus is CorpusLoading)

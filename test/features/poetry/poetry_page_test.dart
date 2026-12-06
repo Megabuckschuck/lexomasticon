@@ -207,4 +207,47 @@ void main() {
       '',
     );
   });
+
+  for (final Size size in <Size>[kIpadLandscape, kIpadPortrait]) {
+    testWidgets(
+      'boxes side by side in landscape, stacked in portrait ($size)',
+      (tester) async {
+        final ScriptedWriter w = ScriptedWriter(<Object>[haiku, note]);
+        await openPoetry(tester, writer: w, size: size);
+        await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'the tide');
+        await tester.tap(find.byKey(UiKeys.poetryStyle));
+        await tester.pumpAndSettle();
+        await tester.tap(find.text(copy.styleHaiku).last);
+        await tester.pumpAndSettle();
+        await tester.ensureVisible(find.byKey(UiKeys.poetryWrite));
+        await tester.tap(find.byKey(UiKeys.poetryWrite));
+        await tester.pumpAndSettle();
+        final Rect shape = tester.getRect(find.byKey(UiKeys.poetryShapeBox));
+        final Rect noteBox = tester.getRect(find.byKey(UiKeys.poetryNoteBox));
+        if (size == kIpadLandscape) {
+          expect(noteBox.left, greaterThanOrEqualTo(shape.right));
+          expect(noteBox.top, shape.top);
+        } else {
+          expect(noteBox.top, greaterThanOrEqualTo(shape.bottom));
+          expect(noteBox.left, shape.left);
+        }
+      },
+    );
+  }
+
+  testWidgets('choosing a seed then typing another word drops the old seed', (
+    tester,
+  ) async {
+    await openPoetry(tester);
+    await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'epich');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('epicheirema').last);
+    await tester.pumpAndSettle();
+    PoetryCubit cubit() =>
+        tester.element(find.byKey(UiKeys.poetryPage)).read<PoetryCubit>();
+    expect(cubit().state.request.seed?.word, 'epicheirema');
+    await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'moon');
+    await tester.pump();
+    expect(cubit().state.request.seed, isNull);
+  });
 }
