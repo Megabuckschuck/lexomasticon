@@ -1,0 +1,29 @@
+{
+  "id": "r0e634052b0a8b0d86cb227954cbb2b35",
+  "slug": "alacrity",
+  "title": "alacrity",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 206,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "alacritous, alacritously, allegro, sullen-foot-dragging-refusal, lethargic-procrastination, grudging-minimal-compliance, punctual-routine-fulfilment, sunny-unasked-initiative, allegro-vivace-musical-spark, zestful-vanguard-deployment, effortless-mercurial-dispatch, radiant-joyful-transcendence"
+    }
+  ]
+}

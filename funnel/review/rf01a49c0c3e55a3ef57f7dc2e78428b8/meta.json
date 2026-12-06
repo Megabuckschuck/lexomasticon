@@ -1,0 +1,29 @@
+{
+  "id": "rf01a49c0c3e55a3ef57f7dc2e78428b8",
+  "slug": "leadership",
+  "title": "leadership",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 53,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lead, leader, leading, mislead, stewardship, fellowship, trust, aimless-drift, coercive-bossing, routine-supervision, competent-management, servant-stewardship, transformational-vision, crisis-statesmanship, epoch-defining-guidance, immortal-exemplar"
+    }
+  ]
+}

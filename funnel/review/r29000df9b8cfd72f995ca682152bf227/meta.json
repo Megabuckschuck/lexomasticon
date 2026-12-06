@@ -1,0 +1,29 @@
+{
+  "id": "r29000df9b8cfd72f995ca682152bf227",
+  "slug": "jalopy",
+  "title": "jalopy",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 45,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "jalopies, clunker, rattletrap, banger, wreck, traction, legacy, seized-scrap-heap, rusted-hulk, backfiring-rattletrap, sputtering-beater, well-worn-daily-driver, reliable-workhorse, restored-classic, precision-grand-tourer, concours-masterpiece"
+    }
+  ]
+}

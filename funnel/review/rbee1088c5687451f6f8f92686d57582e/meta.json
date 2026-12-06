@@ -1,0 +1,29 @@
+{
+  "id": "rbee1088c5687451f6f8f92686d57582e",
+  "slug": "passivation",
+  "title": "passivation",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 84,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "passivate, passive, passivity, anodise, galvanise, corrosion-resistance, chemistry, catastrophic-rust-spalling, active-galvanic-pitting, bare-reactive-metal, temporary-oil-coating, self-healing-chromium-oxide-film, anodised-barrier-layer, atomic-layer-dielectric-seal, hermetic-vitreous-encapsulation, noble-metal-incorruptibility"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rdeaeb25b5445747b5f07769f1b340524",
+  "slug": "gait",
+  "title": "gait",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "stride, pace, cadence, locomotion, ambulation, trot, gallop, traction, kinetic-equilibrium, biomechanics, stasis, stance, shuffle, amble, brisk-march, canter, full-gallop"
+    }
+  ]
+}

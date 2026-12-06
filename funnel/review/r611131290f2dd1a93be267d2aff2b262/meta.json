@@ -1,0 +1,29 @@
+{
+  "id": "r611131290f2dd1a93be267d2aff2b262",
+  "slug": "inchoate",
+  "title": "inchoate",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 34,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "inchoately, inchoateness, inchoative, incipient, nascent, non-existent, latent-potential, amorphous-stirring, nascent-spark, structured-draft, articulated-system, mature-form, consummated-perfection"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "reffdfd7a473e50f077d443354c22ed1f",
+  "slug": "velocity",
+  "title": "velocity",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 173,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "velocities, velocipede, velociraptor, vector, vehicle, absolute-inertial-rest, glacial-tectonic-creep, brisk-pedestrian-stride, terminal-free-fall-speed, supersonic-shock-vector, low-earth-orbital-velocity, earth-escape-velocity-11-km-s, relativistic-near-c-dilation, invariant-speed-of-light-c"
+    }
+  ]
+}

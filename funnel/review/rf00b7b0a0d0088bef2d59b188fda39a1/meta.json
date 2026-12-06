@@ -1,0 +1,29 @@
+{
+  "id": "rf00b7b0a0d0088bef2d59b188fda39a1",
+  "slug": "metacognition",
+  "title": "metacognition",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 66,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "metacognitive, cognition, cognitive, recognise, gnosis, blind-autopilot, unexamined-habit, post-hoc-hindsight, surface-self-check, real-time-error-monitoring, calibrated-confidence, adaptive-strategy-switching, socratic-epistemic-vigilance, lucid-noetic-self-mastery"
+    }
+  ]
+}

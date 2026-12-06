@@ -1,0 +1,29 @@
+{
+  "id": "rda99c6e73bb865ebed03f2d6681766a9",
+  "slug": "laconic",
+  "title": "laconic",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 49,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "laconically, laconism, laconia, spartan, brachylogy, wit, logorrheic-verbosity, garrulous-prolixity, conversational-abundance, measured-concision, epigrammatic-pith, telegraphic-ellipsis, monosyllabic-retort, pregnant-silence"
+    }
+  ]
+}

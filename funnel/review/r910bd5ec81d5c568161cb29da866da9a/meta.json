@@ -1,0 +1,29 @@
+{
+  "id": "r910bd5ec81d5c568161cb29da866da9a",
+  "slug": "hibernation",
+  "title": "hibernation",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 26,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hibernate, hibernaculum, estivation, hyper-metabolic-exertion, wakeful-vigilance, circadian-sleep, daily-torpor, brumation, cryptobiosis, anhydrobiosis, suspended-animation"
+    }
+  ]
+}

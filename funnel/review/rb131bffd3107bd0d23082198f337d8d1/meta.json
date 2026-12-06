@@ -1,0 +1,29 @@
+{
+  "id": "rb131bffd3107bd0d23082198f337d8d1",
+  "slug": "adroit",
+  "title": "adroit",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 202,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "adroitly, adroitness, maladroit, direct, rectitude, droit, craft, heavy-handed-maladroit-blunder, stiff-wooden-awkwardness, cautious-two-handed-steadiness, competent-manual-coordination, quick-witted-conversational-repartee, watchmaker-hairspring-delicacy, microsurgical-vasculature-suturing, talleyrandian-diplomatic-sleight, effortless-acrobatic-sprezzatura"
+    }
+  ]
+}

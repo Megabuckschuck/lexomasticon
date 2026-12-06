@@ -1,0 +1,29 @@
+{
+  "id": "r7cda8635cef8b9e2d05c22f31170fb7f",
+  "slug": "meniscus",
+  "title": "meniscus",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 65,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "menisci, meniscal, meniscoid, moon, menses, semilunar, wicking, tension, non-wetting-mercury-dome, convex-capillary-bulge, zero-contact-angle-flat, gentle-wall-wetting, capillary-rise, wicking-ascent, young-laplace-equilibrium, catenoid-liquid-bridge, superfluid-film-climb"
+    }
+  ]
+}

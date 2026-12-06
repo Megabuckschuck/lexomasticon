@@ -1,0 +1,29 @@
+{
+  "id": "r68763f217eb7f13be3d538c9655f4702",
+  "slug": "probability",
+  "title": "probability",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 101,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "probable, probably, improbability, probabilistic, prove, probe, probity, uncertainty, measure-zero-impossibility, black-swan-tail-event, low-prior-odds, equiprobable-coin-flip, bayesian-posterior-confidence, high-significance-corroboration, law-of-large-numbers-convergence, almost-sure-event-p-1, deterministic-necessity"
+    }
+  ]
+}

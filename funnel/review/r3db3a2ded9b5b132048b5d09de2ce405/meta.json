@@ -1,0 +1,29 @@
+{
+  "id": "r3db3a2ded9b5b132048b5d09de2ce405",
+  "slug": "adamant",
+  "title": "adamant",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 199,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "adamantly, adamantine, diamond, daunt, undaunted, tame, spineless-fickle-weathervane, hesitant-vacillating-wavering, open-minded-provisional-stance, firm-principled-preference, unshakeable-jury-holdout, covalent-sp3-diamond-tetrahedron, promethean-unbroken-defiance, categorical-moral-imperative, immutable-cosmic-bedrock"
+    }
+  ]
+}

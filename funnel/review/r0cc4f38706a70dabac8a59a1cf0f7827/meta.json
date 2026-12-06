@@ -1,0 +1,34 @@
+{
+  "id": "r0cc4f38706a70dabac8a59a1cf0f7827",
+  "slug": "unequivocal",
+  "title": "unequivocal",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 169,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "unequivocally, equivocal, equivocation, vocal, voice, equal, lucidity, delphic-riddle-ambiguity, slippery-sophistic-equivocation, hedged-diplomatic-phrasing, plain-working-clarity, categorical-binary-callout, statutory-strict-construction, formal-type-checked-specification, euclidean-demonstrative-proof, apodictic-logical-necessity"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "randomized → randomised"
+    }
+  ]
+}

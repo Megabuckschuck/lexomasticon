@@ -1,0 +1,29 @@
+{
+  "id": "r961665978093847128ba537045414bc3",
+  "slug": "obstinacy",
+  "title": "obstinacy",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 77,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "obstinate, obstinately, constant, constancy, stamina, stance, spineless-vacillation, over-compliant-pliancy, adaptive-flexibility, principled-resolve, mulish-obduracy, sunk-cost-entrenchment, dogmatic-intransigence, fanatical-blindness, suicidal-rigidity"
+    }
+  ]
+}

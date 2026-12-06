@@ -1,0 +1,29 @@
+{
+  "id": "r73f53249fb663a4c809e69b6e7f8678d",
+  "slug": "oversight",
+  "title": "oversight",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 81,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "oversee, overseer, sight, insight, foresight, hindsight, supervision, inadvertent-omission, blind-spot-lapse, laissez-faire-hands-off, periodic-review, active-supervision, independent-audit, regulatory-scrutiny, constitutional-checks-and-balances, panoptic-fiduciary-vigilance"
+    }
+  ]
+}

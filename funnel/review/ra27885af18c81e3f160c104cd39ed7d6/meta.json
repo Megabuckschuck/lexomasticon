@@ -1,0 +1,29 @@
+{
+  "id": "ra27885af18c81e3f160c104cd39ed7d6",
+  "slug": "provenance",
+  "title": "provenance",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 104,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "provenience, venue, advent, convene, intervene, revenue, valuation, trust, forged-attribution, unverified-flea-market-find, oral-hearsay-pedigree, partial-gap-in-records, notarised-chain-of-custody, catalogue-raisonne-documentation, stratigraphic-in-situ-record, cryptographic-merkle-lineage, unbroken-aboriginal-origin"
+    }
+  ]
+}

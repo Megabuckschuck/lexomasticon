@@ -1,0 +1,29 @@
+{
+  "id": "rc1d462a04a69ec00dc7e930907f2f9c9",
+  "slug": "affinity",
+  "title": "affinity",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 205,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "affinities, affine, consanguinity, finite, define, confine, final, empathy, visceral-chemical-repulsion, cold-mutual-antipathy, inert-noble-gas-indifference, polite-acquaintance-nod, shared-border-neighbourly-rapport, goethean-elective-attraction, picomolar-receptor-ligand-lock, symbiotic-co-evolutionary-bond, indivisible-soul-level-resonance"
+    }
+  ]
+}

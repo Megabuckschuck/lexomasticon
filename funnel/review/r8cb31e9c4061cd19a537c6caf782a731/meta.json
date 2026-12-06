@@ -1,0 +1,29 @@
+{
+  "id": "r8cb31e9c4061cd19a537c6caf782a731",
+  "slug": "impartiality",
+  "title": "impartiality",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 33,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "impartial, impartially, partial, partiality, nonpartisan, bipartisan, corrupt-favouritism, partisan-prejudice, implicit-bias, sympathetic-leaning, even-handed-neutrality, procedural-objectivity, disinterested-adjudication, blindfolded-equity, transcendent-justice"
+    }
+  ]
+}

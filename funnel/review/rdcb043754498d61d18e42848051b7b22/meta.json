@@ -1,0 +1,29 @@
+{
+  "id": "rdcb043754498d61d18e42848051b7b22",
+  "slug": "irony",
+  "title": "irony",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 43,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ironic, ironical, ironically, ironist, socratic-irony, dramatic-irony, wit, flat-literalism, earnest-directness, playful-understatement, dry-wit, dramatic-asymmetry, biting-sarcasm, juvenalian-satire, tragic-peripeteia, cosmic-absurdity"
+    }
+  ]
+}

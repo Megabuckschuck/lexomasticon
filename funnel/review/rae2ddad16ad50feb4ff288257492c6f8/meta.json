@@ -1,0 +1,29 @@
+{
+  "id": "rae2ddad16ad50feb4ff288257492c6f8",
+  "slug": "threshold",
+  "title": "threshold",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 158,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "thresholds, thresh, liminal, liminality, subliminal, doorway, catalyst, boundary, deep-sub-threshold-quiescence, dormant-baseline-potential, gradual-subliminal-accumulation, brink-of-activation, all-or-nothing-firing-spike, liminal-rite-of-passage, nonlinear-regime-bifurcation, irreversible-phase-transition, epochal-civilisational-portal"
+    }
+  ]
+}

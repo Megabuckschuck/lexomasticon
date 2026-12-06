@@ -1,0 +1,39 @@
+{
+  "id": "r7e3d9ce6016679b1af0fc229f1309efc",
+  "slug": "wisdom",
+  "title": "wisdom",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 185,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "wisdom"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wisely, wiseness, wit, vision, idea, veda, willful-hubristic-folly, fragmented-raw-data, bookish-untested-knowledge, street-smart-shrewdness, aristotelian-practical-phronesis, socratic-epistemic-humility, berlin-paradigm-life-pragmatics, contemplative-philosophical-sophia, transcendent-compassionate-prajna"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "counselor → counsellor, willful → wilful"
+    }
+  ]
+}

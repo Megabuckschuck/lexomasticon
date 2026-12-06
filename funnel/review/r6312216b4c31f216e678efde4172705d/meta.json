@@ -1,0 +1,34 @@
+{
+  "id": "r6312216b4c31f216e678efde4172705d",
+  "slug": "tapestry",
+  "title": "tapestry",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 148,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tapestried, tapis, warp, weft, loom, gobelin, craft, artifact, unspun-raw-fibre, loose-tangled-threads, plain-monochrome-linen, simple-geometric-weave, flemish-verdure-wall-hanging, bayeux-epic-chronicle, gobelins-royal-silk-and-gold-weave, interwoven-civilisational-memory, cosmic-indigo-and-gold-web"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "artifact → artefact"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ra8c59c970399b15a99b10624e77cbcb1",
+  "slug": "gravity",
+  "title": "gravity",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gravitation, gravitational, gravitate, grave, microgravity, vortex, weightlessness, lunar-pull, terrestrial-weight, escape-velocity, orbital-resonance, relativistic-spacetime-curvature, neutron-star-density, black-hole-singularity"
+    }
+  ]
+}

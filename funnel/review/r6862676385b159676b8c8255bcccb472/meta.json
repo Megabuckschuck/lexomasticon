@@ -1,0 +1,29 @@
+{
+  "id": "r6862676385b159676b8c8255bcccb472",
+  "slug": "ambiguous",
+  "title": "ambiguous",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 211,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ambiguously, ambiguity, unambiguous, ambivalent, ambidextrous, ambient, agent, lucidity, apodictic-unequivocal-axiom, binary-aviation-checklist-callout, plain-monosemous-prose, contextual-conversational-nuance, wittgensteinian-duck-rabbit-bistability, syntactic-garden-path-sentence, delphic-two-edged-prophecy, empsonian-seven-types-of-poetic-ambiguity, quantum-superposition-indeterminacy"
+    }
+  ]
+}

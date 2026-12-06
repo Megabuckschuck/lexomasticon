@@ -1,0 +1,29 @@
+{
+  "id": "r2f2c119c517bcf4698952b2de50193ba",
+  "slug": "precision",
+  "title": "precision",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 98,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "precise, precisely, preciseness, imprecision, incision, concise, chaotic-guesswork, rough-ballpark-estimate, working-approximation, careful-measurement, low-variance-repeatability, micrometer-tolerance, calibrated-metrological-standard, laser-interferometric-exactness, planck-scale-determinacy"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "re1328f0be9afb454cfd88710ec406e2c",
+  "slug": "momentum",
+  "title": "momentum",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 71,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "moment, momentous, momentary, move, motion, motive, mobile, traction, vortex, deadlock-stagnation, static-inertia, first-friction-break, steady-traction, compounding-impetus, unstoppable-flywheel, conserved-vector-surge, relativistic-thrust, cosmic-escape-velocity"
+    }
+  ]
+}

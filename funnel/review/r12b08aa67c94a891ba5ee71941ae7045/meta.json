@@ -1,0 +1,29 @@
+{
+  "id": "r12b08aa67c94a891ba5ee71941ae7045",
+  "slug": "regulation",
+  "title": "regulation",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 112,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "regulate, regulator, regular, regularity, deregulation, rule, unbridled-anarchy, laissez-faire-wild-west, voluntary-industry-code, advisory-guideline, statutory-compliance-standard, homeostatic-feedback-control, prudential-supervisory-regime, constitutional-rule-of-law, total-panoptic-command"
+    }
+  ]
+}

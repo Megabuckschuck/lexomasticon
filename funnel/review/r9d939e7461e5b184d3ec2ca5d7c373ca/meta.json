@@ -1,0 +1,34 @@
+{
+  "id": "r9d939e7461e5b184d3ec2ca5d7c373ca",
+  "slug": "undulate",
+  "title": "undulate",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 168,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "undulating, undulated, undulation, undulatory, inundate, abound, redundant, oscillate, resonance, tide, rigid-geometric-plane, flat-glassy-calm, faint-capillary-ripple, gentle-rolling-hillside, rhythmic-oceanic-swell, anguilliform-aquatic-propulsion, sinusoidal-travelling-wave, harmonic-standing-wave-resonance, cosmic-gravitational-spacetime-ripple"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "traveling → travelling"
+    }
+  ]
+}

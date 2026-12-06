@@ -1,0 +1,29 @@
+{
+  "id": "r50f0ac9d85888a335e75371adac53d83",
+  "slug": "perspective",
+  "title": "perspective",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 87,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "perspectival, perspective-taking, inspect, introspect, retrospect, spectacle, horizon, scale, myopic-tunnel-vision, flat-egocentric-view, single-angle-glimpse, contextual-framing, linear-vanishing-point-depth, multi-vantage-triangulation, empathic-viewpoint-simulation, panoramic-historical-horizon, sub-specie-aeternitatis-clarity"
+    }
+  ]
+}

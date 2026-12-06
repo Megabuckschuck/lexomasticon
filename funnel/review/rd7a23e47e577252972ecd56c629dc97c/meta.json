@@ -1,0 +1,34 @@
+{
+  "id": "rd7a23e47e577252972ecd56c629dc97c",
+  "slug": "nobility",
+  "title": "nobility",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 73,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "nobility"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nobly, nobleman, ennoble, ignoble, noblesse-oblige, valour, ignoble-baseness, petty-self-interest, ordinary-decency, civic-courtesy, aristotelian-magnanimity, chivalric-self-sacrifice, stoic-sovereignty-of-soul, transcendent-sublimity"
+    }
+  ]
+}

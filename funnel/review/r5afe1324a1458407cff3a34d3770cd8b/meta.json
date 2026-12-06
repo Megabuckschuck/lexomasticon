@@ -1,0 +1,29 @@
+{
+  "id": "r5afe1324a1458407cff3a34d3770cd8b",
+  "slug": "reflection",
+  "title": "reflection",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 111,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "reflect, reflective, reflector, reflex, reflexive, inflection, flexible, blind-absorption, unexamined-impulsivity, fleeting-glimpse, casual-recollection, specular-mirror-clarity, deweyan-reflective-inquiry, total-internal-reflection, contemplative-self-knowledge, lucid-noetic-mirror"
+    }
+  ]
+}

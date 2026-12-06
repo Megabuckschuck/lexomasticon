@@ -1,0 +1,29 @@
+{
+  "id": "r6e987ab40207528c388e7637cb09ee56",
+  "slug": "sexy",
+  "title": "sexy",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 132,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sex, sexiness, sexily, unsexy, sexual, sex-appeal, valuation, aesthetics, drab-unsexy-mundanity, plain-functional-utility, neat-presentability, stylish-charm, sleek-showroom-glamour, magnetic-sensual-allure, provocative-charisma, intoxicating-glamour, iconic-aphrodisiac-magnetism"
+    }
+  ]
+}

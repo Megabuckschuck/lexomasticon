@@ -1,0 +1,29 @@
+{
+  "id": "r638ebe70ba220658f9af44d06f03e046",
+  "slug": "inquiry",
+  "title": "inquiry",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "inquire, inquisitive, inquisition, question, quest, require, acquire, dogmatic-apathy, casual-curiosity, pointed-query, preliminary-probe, methodical-investigation, forensic-inquest, scientific-research-programme, judicial-commission, exhaustive-epistemic-reckoning"
+    }
+  ]
+}

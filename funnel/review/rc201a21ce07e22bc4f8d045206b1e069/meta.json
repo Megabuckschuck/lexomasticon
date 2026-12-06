@@ -1,0 +1,29 @@
+{
+  "id": "rc201a21ce07e22bc4f8d045206b1e069",
+  "slug": "gastronomy",
+  "title": "gastronomy",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 1,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gastronome, gastronomic, gastronomical, gastric, gastroenterology, molecular-gastronomy, terroir, culinary-craft, fermentation, starvation, foraging, sustenance, home-cookery, haute-cuisine, epicurean-banquet, ambrosial-feast"
+    }
+  ]
+}

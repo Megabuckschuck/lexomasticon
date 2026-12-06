@@ -1,0 +1,29 @@
+{
+  "id": "r02d6784124bac96075fbf203a8297a60",
+  "slug": "aberration",
+  "title": "aberration",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 190,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "aberrant, aberrational, err, error, erratic, errant, prism, rigid-deterministic-orthodoxy, diffraction-limited-apochromatic-focus, expected-gaussian-baseline, minor-statistical-jitter, seidel-chromatic-lens-fringe, bradley-stellar-velocity-shift, unexplained-experimental-outlier, structural-chromosomal-translocation, radical-paradigm-shattering-anomaly"
+    }
+  ]
+}

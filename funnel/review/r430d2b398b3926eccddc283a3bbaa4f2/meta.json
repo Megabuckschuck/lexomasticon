@@ -1,0 +1,29 @@
+{
+  "id": "r430d2b398b3926eccddc283a3bbaa4f2",
+  "slug": "order",
+  "title": "order",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "orderly, disorder, ordinal, ordinate, coordinate, subordinate, ordain, taxonomy, primordial-chaos, entropic-disarray, loose-improvisation, emergent-pattern, methodical-taxonomy, constitutional-nomos, crystalline-symmetry, cosmic-logos, absolute-architectonic-perfection"
+    }
+  ]
+}

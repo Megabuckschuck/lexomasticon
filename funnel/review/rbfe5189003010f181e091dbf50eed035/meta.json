@@ -1,0 +1,34 @@
+{
+  "id": "rbfe5189003010f181e091dbf50eed035",
+  "slug": "vigilance",
+  "title": "vigilance",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 178,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vigilance"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vigilantly, vigil, vigilante, vigour, reveille, caution, stewardship, complacent-slumber, culpable-negligence, casual-peripheral-glance, routine-checkpoint-scan, meerkat-sentinel-overwatch, mackworth-radar-signal-discipline, zero-trust-cryptographic-monitoring, ceaseless-argus-eyed-watch, transcendent-mindful-awareness"
+    }
+  ]
+}

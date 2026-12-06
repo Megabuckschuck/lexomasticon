@@ -1,0 +1,29 @@
+{
+  "id": "rbaab540fd824154b16a3158f2cb73423",
+  "slug": "nonsense",
+  "title": "nonsense",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 74,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nonsensical, nonsensically, sense, sensible, consensus, nonsense-mutation, wit, incoherent-static-noise, gibberish-babble, sophistic-word-salad, playful-jabberwocky, wry-whimsy, riddling-paradox, literal-common-sense, analytical-lucidity, axiomatic-truth"
+    }
+  ]
+}

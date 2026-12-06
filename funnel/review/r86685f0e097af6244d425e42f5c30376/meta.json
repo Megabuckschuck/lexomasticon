@@ -1,0 +1,29 @@
+{
+  "id": "r86685f0e097af6244d425e42f5c30376",
+  "slug": "acme",
+  "title": "acme",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 197,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "acne, acute, acrobat, acid, craft, abysmal-rock-bottom-trough, apprentice-early-attempts, solid-journeyman-competence, ascending-creative-maturity, classical-greek-fortieth-year-prime, parthenon-sculptural-perfection, virtuoso-concert-culmination, zenithal-civilisational-apogee, platonic-archetypal-perfection"
+    }
+  ]
+}

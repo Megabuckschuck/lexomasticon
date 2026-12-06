@@ -1,0 +1,29 @@
+{
+  "id": "r655df860833a6b5594b7f5cf5a3a2012",
+  "slug": "grace",
+  "title": "grace",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "graceful, gracious, gratitude, grateful, ingratiate, disgrace, gratis, tact, clumsy-stumble, awkwardness, stiff-decorum, composure, sprezzatura, sublime-elegance, transcendent-mercy, beatific-charisma"
+    }
+  ]
+}

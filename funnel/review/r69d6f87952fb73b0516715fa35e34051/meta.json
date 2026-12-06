@@ -1,0 +1,29 @@
+{
+  "id": "r69d6f87952fb73b0516715fa35e34051",
+  "slug": "abysmal",
+  "title": "abysmal",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 195,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abysmally, abyss, abyssal, abysm, bathyscaphe, nadir, mariana-challenger-deep-hadal-trench, catastrophic-system-collapse, dismal-failing-execution, deep-bathypelagic-darkness, murky-sub-par-mediocrity, competent-baseline-craft, high-altitude-alpine-clarity, virtuoso-mastery, sublime-zenithal-perfection"
+    }
+  ]
+}

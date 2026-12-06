@@ -1,0 +1,34 @@
+{
+  "id": "r875fd1d17e4cf32a9816a3e51dbc142d",
+  "slug": "orthography",
+  "title": "orthography",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 80,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "orthographic, orthographically, orthographer, orthodox, typography, calligraphy, syntax, philology, idiosyncratic-scribble, chaotic-cacography, ad-hoc-phonetic-spelling, regional-printer-usage, etymological-morphophonemics, lexicographic-standard, academy-codified-norm, paleographic-fidelity, universal-graphemic-canon"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "color → colour, analyze → analyse, standardization → standardisation"
+    }
+  ]
+}

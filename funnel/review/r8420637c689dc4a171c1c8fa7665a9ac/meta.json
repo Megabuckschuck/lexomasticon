@@ -1,0 +1,29 @@
+{
+  "id": "r8420637c689dc4a171c1c8fa7665a9ac",
+  "slug": "vernacular",
+  "title": "vernacular",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 175,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vernaculars, vernacularly, vernacularisation, dialect, idiom, colloquial, craft, folklore, jargon, esoteric, hermetic-priestly-liturgical-code, opaque-bureaucratic-legalese, academic-technical-jargon, standard-broadcast-prose, dantean-tuscan-poetic-idiom, labovian-unmonitored-home-speech, rudofskian-bioclimatic-folk-architecture, oral-epic-storytelling-tradition, living-earth-rooted-mother-tongue"
+    }
+  ]
+}

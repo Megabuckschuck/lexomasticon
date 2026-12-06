@@ -1,0 +1,29 @@
+{
+  "id": "rf061328d18cffc957caca8658214940a",
+  "slug": "pragmatics",
+  "title": "pragmatics",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 96,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pragmatic, pragmatically, pragmatism, pragmatist, praxis, practical, tact, isolated-phoneme, context-free-dictionary-gloss, formal-syntactic-parse, truth-conditional-semantics, gricean-implicature, illocutionary-speech-act, intersubjective-common-ground, diplomatic-subtext-mastery, total-semiotic-fluency"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "r195e42ef74eeaca86075e85443a8f24a",
+  "slug": "ubiquitous",
+  "title": "ubiquitous",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 166,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ubiquity, ubiquitously, ubiquitousness, ubiquitin, omnipresent, pervasive, tapestried, ephemeral, singular-extinct-relic, hyper-endemic-island-species, sporadic-regional-occurrence, widespread-urban-fixture, cosmopolitan-global-taxon, weiserian-ambient-computing-fabric, cellular-ubiquitin-housekeeping, atmospheric-nitrogen-saturation, cosmic-microwave-background-omnipresence"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "generalizing → generalising, artifacts → artefacts, localized → localised"
+    }
+  ]
+}

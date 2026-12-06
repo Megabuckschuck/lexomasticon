@@ -1,0 +1,29 @@
+{
+  "id": "rae3ff9d895c9ab0e91684df9bca9ddd5",
+  "slug": "trajectory",
+  "title": "trajectory",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 159,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "trajectories, projectile, conjecture, arc, stationary-dead-weight, erratic-brownian-jitter, short-range-linear-hop, galilean-parabolic-arc, guided-mid-course-correction, keplerian-elliptical-orbit, hohmann-fuel-optimal-transfer, gravitational-slingshot-arc, interstellar-hyperbolic-escape"
+    }
+  ]
+}

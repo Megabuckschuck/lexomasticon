@@ -1,0 +1,29 @@
+{
+  "id": "r1a9a854e54f26cd0e77ea0a31b137682",
+  "slug": "satiety",
+  "title": "satiety",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 125,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sate, satiate, satiation, insatiable, satisfy, satisfaction, saturate, temperance, valuation, ravaging-starvation, acute-hunger-pang, first-appetising-bite, approaching-satiation, contented-sufficiency, gossen-marginal-bliss-point, heavy-repletion, cloying-surfeit, nauseated-gluttony"
+    }
+  ]
+}

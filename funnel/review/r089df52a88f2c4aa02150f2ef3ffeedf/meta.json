@@ -1,0 +1,29 @@
+{
+  "id": "r089df52a88f2c4aa02150f2ef3ffeedf",
+  "slug": "germane",
+  "title": "germane",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 5,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "germanely, germaneness, germ, cousin-german, tact, non-sequitur, tangential, incidental, pertinent, apposite, material, decisive, axiomatic-core"
+    }
+  ]
+}

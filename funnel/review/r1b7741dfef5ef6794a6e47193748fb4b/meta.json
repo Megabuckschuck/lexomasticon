@@ -1,0 +1,29 @@
+{
+  "id": "r1b7741dfef5ef6794a6e47193748fb4b",
+  "slug": "adjacent",
+  "title": "adjacent",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 201,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "adjacently, adjacency, subjacent, circumjacent, gist, interjacent, antipodal-planetary-isolation, remote-unconnected-archipelago, regional-same-watershed-neighbour, nearby-walking-distance-block, graph-edge-first-degree-neighbour, kauffman-adjacent-possible-frontier, euclidean-shared-ray-supplementary-angle, contiguous-shared-party-wall, seamless-osmotic-interface"
+    }
+  ]
+}

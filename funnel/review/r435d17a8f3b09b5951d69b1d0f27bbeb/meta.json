@@ -1,0 +1,29 @@
+{
+  "id": "r435d17a8f3b09b5951d69b1d0f27bbeb",
+  "slug": "rehabilitation",
+  "title": "rehabilitation",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 114,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rehabilitate, rehabilitative, rehab, habilitate, able, ability, triage, restoration, terminal-atrophy, chronic-debilitation, acute-stabilisation, early-convalescence, functional-retraining, occupational-reintegration, full-civic-restitution, post-traumatic-growth, transcendent-renaissance"
+    }
+  ]
+}

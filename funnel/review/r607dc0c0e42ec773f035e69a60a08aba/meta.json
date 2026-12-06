@@ -1,0 +1,29 @@
+{
+  "id": "r607dc0c0e42ec773f035e69a60a08aba",
+  "slug": "resolution",
+  "title": "resolution",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 116,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "resolve, resolute, irresolute, solve, solution, dissolve, absolution, tension, irresolute-vacillation, blurred-ambiguity, tentative-leaning, working-settlement, harmonic-tonic-cadence, diffraction-limited-sharpness, unshakeable-vow, diplomatic-treaty-accord, crystalline-teleological-closure"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rcad51c815ca1321ec38dcb466ed6b99d",
+  "slug": "alchemy",
+  "title": "alchemy",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 207,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "alchemist, alchemical, alchemise, chemistry, chemist, elixir, alembic, catalyst, transmute, inert-unrefined-slag, mechanical-surface-gilding, empirical-distillation-apparatus, jabirian-acid-and-alembic-craft, nuclear-particle-accelerator-transmutation, culinary-and-perfumery-blending-magic, jungian-psychological-individuation, creative-adversity-into-wisdom-gold, philosophers-stone-transcendent-unity"
+    }
+  ]
+}

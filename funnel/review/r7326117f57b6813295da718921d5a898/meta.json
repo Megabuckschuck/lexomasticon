@@ -1,0 +1,29 @@
+{
+  "id": "r7326117f57b6813295da718921d5a898",
+  "slug": "paradox",
+  "title": "paradox",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 82,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "paradoxical, paradoxically, orthodox, heterodox, dogma, doxology, theorem, banal-truism, received-orthodoxy, surprising-anomaly, veridical-puzzle, dialectical-tension, self-referential-antinomy, russell-set-crisis, godelian-incompleteness, transcendent-synthesis"
+    }
+  ]
+}

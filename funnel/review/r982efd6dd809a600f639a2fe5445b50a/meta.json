@@ -1,0 +1,34 @@
+{
+  "id": "r982efd6dd809a600f639a2fe5445b50a",
+  "slug": "niche",
+  "title": "niche",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 72,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "niched, niche-market, ecological-niche, nest, nestle, nidus, taxonomy, adaptation, rootless-displacement, undifferentiated-generalism, broad-market-presence, emergent-specialisation, defensible-micro-habitat, hutchinsonian-hypervolume, symbiotic-co-evolution, irreplaceable-keystone-role, apex-ecological-monopoly"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "realized → realised"
+    }
+  ]
+}

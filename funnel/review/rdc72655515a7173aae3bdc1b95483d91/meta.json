@@ -1,0 +1,29 @@
+{
+  "id": "rdc72655515a7173aae3bdc1b95483d91",
+  "slug": "kudos",
+  "title": "kudos",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 48,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "acclaim, laurel, renown, prestige, encomium, valour, merit, public-obloquy, censure, silent-indifference, polite-nod, peer-commendation, standing-ovation, laureate-acclaim, civic-honour, immortal-glory"
+    }
+  ]
+}

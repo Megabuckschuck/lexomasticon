@@ -1,0 +1,29 @@
+{
+  "id": "r3af7a10f88e691a5e4357fe064157c8a",
+  "slug": "temerity",
+  "title": "temerity",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 151,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "temerarious, temerariously, tenebrous, audacity, rashness, courage, caution, paralysing-cowardice, timid-diffidence, circumspect-caution, calculated-courage, brazen-effrontery, headlong-foolhardiness, blind-charge-into-ambush, icarian-hubristic-ascent, suicidal-frenzy"
+    }
+  ]
+}

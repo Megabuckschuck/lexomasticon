@@ -1,0 +1,29 @@
+{
+  "id": "r6d32253c1a4f53f6249e824a9cb5a786",
+  "slug": "hierarchy",
+  "title": "hierarchy",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 27,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hierarchical, hierarchically, hierarch, monarchy, oligarchy, taxonomy, amorphous-anarchy, flat-peer-network, informal-seniority, functional-tiering, chain-of-command, bureaucratic-stratification, feudal-caste-order, theocratic-pyramidal-rule, absolute-monocratic-apex"
+    }
+  ]
+}

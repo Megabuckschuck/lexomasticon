@@ -1,0 +1,34 @@
+{
+  "id": "r4b95236abb8e3d6394504a27b0160e56",
+  "slug": "acumen",
+  "title": "acumen",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 198,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "acumen"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "acute, acutely, acuity, acupuncture, eager, lucidity, blunt-obtuse-blindness, naive-surface-literalism, bookish-rule-following, quick-tactical-street-smarts, clinical-pattern-recognition-diagnostician, ciceronian-forensic-penetration, buffett-munger-capital-allocation-savvy, aristotelian-practical-phronesis, transcendent-sagacious-omniscience"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r8109c7b45b96047b1c7c377d95472e79",
+  "slug": "meteorology",
+  "title": "meteorology",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 67,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "meteorological, meteorologist, meteor, meteorite, atmosphere, vortex, uncertainty, weather-folklore-omen, single-barometer-reading, telegraphic-synoptic-chart, isobaric-frontal-analysis, doppler-radar-nowcasting, navier-stokes-numerical-model, ensemble-probabilistic-forecast, coupled-ocean-atmosphere-simulation, planetary-earth-system-science"
+    }
+  ]
+}

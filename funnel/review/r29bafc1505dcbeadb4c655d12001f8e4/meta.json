@@ -1,0 +1,29 @@
+{
+  "id": "r29bafc1505dcbeadb4c655d12001f8e4",
+  "slug": "whimsy",
+  "title": "whimsy",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 184,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "whimsical, whimsically, whimsicality, whim, whim-wham, grey-utilitarian-drabness, solemn-bureaucratic-literalism, dry-academic-wordplay, charming-architectural-detail, software-easter-egg-delight, edward-lear-limerick-nonsense, carrollian-looking-glass-wonder, miyazakian-floating-castle-magic, joyful-cosmic-play-lila"
+    }
+  ]
+}

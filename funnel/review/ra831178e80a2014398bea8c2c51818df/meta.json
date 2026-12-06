@@ -1,0 +1,29 @@
+{
+  "id": "ra831178e80a2014398bea8c2c51818df",
+  "slug": "synthesis",
+  "title": "synthesis",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 145,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "synthesise, synthetic, synthetically, synthesiser, thesis, antithesis, scattered-fragments, analytic-dissection, juxtaposed-collection, thematic-compilation, interdisciplinary-integration, dialectical-reconciliation, total-chemical-construction, architectonic-unification, transcendent-holistic-gnosis"
+    }
+  ]
+}

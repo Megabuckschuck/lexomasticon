@@ -1,0 +1,34 @@
+{
+  "id": "r14f0c54178ba01231b0be272274bef72",
+  "slug": "stultify",
+  "title": "stultify",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 139,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "stultify"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "stultifying, stultified, stultification, stolid, stultiloquence, galvanising-inspiration, invigorating-challenge, neutral-routine, mild-tedium, bureaucratic-suffocation, rote-cognitive-numbing, institutional-ossification, total-creative-atrophy, soul-crushing-stupefaction"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rd9f2f8655be14d1e1b8254431a97d873",
+  "slug": "prudence",
+  "title": "prudence",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 105,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "prudent, prudently, prudential, imprudence, providence, reckless-temerity, impulsive-haste, timid-hesitation, cautious-care, circumspect-foresight, prudential-stewardship, aristotelian-phronesis, auriga-virtutum-mastery, providential-sapience"
+    }
+  ]
+}

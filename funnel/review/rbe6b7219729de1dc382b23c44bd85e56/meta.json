@@ -1,0 +1,29 @@
+{
+  "id": "rbe6b7219729de1dc382b23c44bd85e56",
+  "slug": "stoicism",
+  "title": "stoicism",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 137,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "stoical, stoically, stoa, logos, ataraxia, prohairesis, hysterical-fragility, querulous-self-pity, brittle-stiff-upper-lip, patient-forbearance, epictetian-dichotomy-of-control, senecan-tranquillity, aurelian-cosmopolitan-duty, unshakeable-ataraxia, sage-harmony-with-logos"
+    }
+  ]
+}

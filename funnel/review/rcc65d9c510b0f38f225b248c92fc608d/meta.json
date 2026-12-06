@@ -1,0 +1,29 @@
+{
+  "id": "rcc65d9c510b0f38f225b248c92fc608d",
+  "slug": "latency",
+  "title": "latency",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 51,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "latently, latent-heat, lethe, lethal, non-existent-void, deep-dormancy, asymptomatic-incubation, coiled-potential, threshold-trigger, initial-signal-propagation, active-manifestation, real-time-execution, instantaneous-actuality"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r57ebe9c5cb383dc4a8e6a7dff8c8ae15",
+  "slug": "reciprocity",
+  "title": "reciprocity",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 109,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "reciprocal, reciprocate, reciprocation, mutuality, bilateral, trust, predatory-exploitation, one-sided-parasitism, grudging-barter, transactional-quid-pro-quo, bilateral-treaty-symmetry, tit-for-tat-cooperation, maussian-gift-covenant, symbiotic-mutualism, golden-rule-fellowship"
+    }
+  ]
+}

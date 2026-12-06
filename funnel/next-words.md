@@ -94,11 +94,11 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - abecedary
 - alphabet
 - primer
-- rudimentary
-- pedagogy
 - alone
 - by oneself
 - solitary
 - unaided
 - solo
 - unaccompanied
+- single-handed
+- together

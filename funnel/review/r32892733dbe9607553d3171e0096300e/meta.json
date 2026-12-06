@@ -1,0 +1,29 @@
+{
+  "id": "r32892733dbe9607553d3171e0096300e",
+  "slug": "scaffolding",
+  "title": "scaffolding",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 127,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "scaffold, scaffolded, falsework, catafalque, structure, unsupported-freefall, sink-or-swim-exposure, minimal-ground-shoring, guided-starter-frame, vygotskian-proximal-lattice, progressive-fading-support, self-supporting-arch-keystone, freestanding-cathedral-vault, autonomous-mastery"
+    }
+  ]
+}

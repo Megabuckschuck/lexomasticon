@@ -1,0 +1,29 @@
+{
+  "id": "r495c3176acfab8db88641dc31461d544",
+  "slug": "prognosis",
+  "title": "prognosis",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 102,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "prognoses, prognostic, prognosticate, prognostication, diagnosis, gnosis, triage, blind-retrospect, present-diagnosis-snapshot, anecdotal-hunch, baseline-trend-extrapolation, biomarker-stratified-outlook, multi-variable-survival-model, high-confidence-trajectory, deterministic-clinical-arc, infallible-prescience"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ra7a74475fb8a03fe48cb9a2a35845955",
+  "slug": "vertigo",
+  "title": "vertigo",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 176,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vertiginous, vertiginously, vortex, convert, invert, universe, verse, illusion, compass, granite-plumb-line-steadiness, calibrated-gyroscopic-balance, mild-post-carousel-sway, precarious-cliff-edge-glance, otoconia-canal-spinning-illusion, hitchcockian-dolly-zoom-abyss, kierkegaardian-dizziness-of-freedom, acute-vestibular-horizon-collapse, total-spatial-maELSTROM-disorientation"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r57592fbec9e81943180b1ec483ed46c5",
+  "slug": "transparency",
+  "title": "transparency",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 161,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "transparent, transparently, translucency, translucent, opacity, appear, lucidity, prism, hermetic-black-box-opacity, deliberate-obfuscation, frosted-translucent-haze, selective-summary-disclosure, open-ledger-auditability, anti-reflective-optical-crystal, reproducible-open-science, zero-knowledge-cryptographic-verifiability, lossless-vacuum-transmittance"
+    }
+  ]
+}

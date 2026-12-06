@@ -1,0 +1,29 @@
+{
+  "id": "rc598df2be7b51875dc1f2e991f365b07",
+  "slug": "gullible",
+  "title": "gullible",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 23,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gullibility, gullibly, gull, beguile, gullet, trust, ingenuous, paranoid-cynicism, hyper-sceptical, discerning-scepticism, open-minded-trust, over-credulous, easily-duped, willfully-blind, delusional-assent, total-deception-capture"
+    }
+  ]
+}

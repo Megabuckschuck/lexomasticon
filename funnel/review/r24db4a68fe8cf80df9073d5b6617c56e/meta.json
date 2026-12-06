@@ -1,0 +1,29 @@
+{
+  "id": "r24db4a68fe8cf80df9073d5b6617c56e",
+  "slug": "transient",
+  "title": "transient",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 160,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "transiently, transience, transit, transition, transitory, intransigent, ephemeral, liminal, nostalgia, planck-time-quantum-flicker, microsecond-voltage-surge, ephemeral-morning-dew, seasonal-wayfarer-sojourn, multi-year-probationary-term, generational-human-lifespan, centennial-oak-endurance, geological-craton-stability, timeless-platonic-eternity"
+    }
+  ]
+}

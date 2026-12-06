@@ -1,0 +1,29 @@
+{
+  "id": "r682590650447d13de79fe6787b2c359a",
+  "slug": "obligation",
+  "title": "obligation",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 75,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "oblige, obligatory, obligate, obliging, ligament, allegiance, trust, unfettered-whim, optional-favour, courtesy-expectation, informal-pledge, fiduciary-duty, contractual-covenant, statutory-mandate, kantian-categorical-duty, sacred-inviolable-vow"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rb9a92b1078068d6d3bcc7959311753e1",
+  "slug": "honour",
+  "title": "honour",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 28,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "honourable, honorary, honorific, dishonour, honest, honesty, valour, ignominious-treachery, disgrace, opportunistic-expediency, basic-decency, probity, chivalric-rectitude, incorruptible-nobility, civic-laureate-esteem, immortal-renown"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "honor → honour"
+    }
+  ]
+}

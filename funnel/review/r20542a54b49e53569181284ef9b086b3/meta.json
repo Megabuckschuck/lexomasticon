@@ -1,0 +1,29 @@
+{
+  "id": "r20542a54b49e53569181284ef9b086b3",
+  "slug": "rationality",
+  "title": "rationality",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 107,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rational, rationally, rationalise, rationale, ratio, irrational, bounded-rationality, delusional-unreason, impulsive-superstition, folk-common-sense, bounded-heuristic-reasoning, deductive-consistency, bayesian-epistemic-coherence, instrumental-decision-optimality, kantian-architectonic-reason, transcendent-logos"
+    }
+  ]
+}

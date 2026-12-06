@@ -1,0 +1,29 @@
+{
+  "id": "r70ce679912078fd9273bae6e28a7b1fb",
+  "slug": "amalgam",
+  "title": "amalgam",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 210,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "amalgamate, amalgamation, amalgamated, mollify, malacology, alloy, immiscible-oil-and-water-separation, coarse-heterogeneous-gravel-pile, layered-sedimentary-strata, loose-cosmetic-suspension, silver-tin-mercury-dental-solid-solution, jazz-afro-cuban-rhythmic-fusion, creole-linguistic-convergence, seamless-interdisciplinary-synthesis, philosophical-coincidentia-oppositorum"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r340e2e55d34b49ac46245a758f53c855",
+  "slug": "parity",
+  "title": "parity",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 83,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "disparity, pair, peer, compare, nonpareil, parity-bit, valuation, stark-disparity, asymmetric-gap, approximate-comparability, functional-equivalence, purchasing-power-equilibrium, xor-error-symmetry, juridical-equality, spatial-inversion-invariance, exact-isomorphism"
+    }
+  ]
+}

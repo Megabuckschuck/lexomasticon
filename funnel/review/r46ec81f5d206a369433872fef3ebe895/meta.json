@@ -1,0 +1,29 @@
+{
+  "id": "r46ec81f5d206a369433872fef3ebe895",
+  "slug": "ablution",
+  "title": "ablution",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 192,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ablutions, ablutionary, alluvial, deluge, lotion, laundry, lavatory, catharsis, serenity, ritual-defilement-and-grime, hasty-dusty-hand-wipe, routine-morning-wash, surgical-antiseptic-scrub, shinto-temizu-bamboo-ladle-rinse, islamic-wudu-prayer-purification, jewish-mikveh-living-water-immersion, eleusinian-lustral-sanctification, transcendent-baptismal-rebirth"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "r8c999085aeb1e144b9331ab217a5dcef",
+  "slug": "optimism",
+  "title": "optimism",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "optimist, optimistic, optimistically, optimal, optimise, optimum, trust, abyssal-despair, fatalistic-defeatism, guarded-pessimism, sober-realism, constructive-confidence, learned-resilient-hope, visionary-buoyancy, utopian-idealism, panglossian-delusion"
+    }
+  ]
+}

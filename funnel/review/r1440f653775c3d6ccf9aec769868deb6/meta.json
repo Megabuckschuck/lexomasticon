@@ -1,0 +1,29 @@
+{
+  "id": "r1440f653775c3d6ccf9aec769868deb6",
+  "slug": "gourmet",
+  "title": "gourmet",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 6,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gourmand, gourmandise, connoisseur, epicure, sommelier, terroir, discernment, artisanal, indiscriminate-glutton, casual-eater, appreciative-diner, foodie, gastronome, maitre-cuisinier, culinary-virtuoso, arbiter-of-taste"
+    }
+  ]
+}

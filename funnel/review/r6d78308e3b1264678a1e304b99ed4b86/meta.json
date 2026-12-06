@@ -1,0 +1,29 @@
+{
+  "id": "r6d78308e3b1264678a1e304b99ed4b86",
+  "slug": "zeal",
+  "title": "zeal",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 186,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zealously, zealousness, zealotry, jealous, apathy, courage, catatonic-nihilistic-apathy, tepid-perfunctory-compliance, mild-polite-interest, steady-professional-diligence, harmonious-autonomous-passion, incandescent-reformist-ardour, unquenchable-pioneering-devotion, white-hot-creative-fervour, blind-dogmatic-zealotry"
+    }
+  ]
+}

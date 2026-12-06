@@ -1,0 +1,29 @@
+{
+  "id": "r7655d2f45ba2bbbc2e7ae97596149020",
+  "slug": "pedagogy",
+  "title": "pedagogy",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 85,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pedagogical, pedagogic, pedagogue, andragogy, demagogue, encyclopaedia, unstructured-sink-or-swim, rote-cramming, didactic-lecturing, guided-demonstration, vygotskian-scaffolding, socratic-maieutics, adaptive-mastery-mentorship, metacognitive-apprenticeship, paideia-holistic-cultivation"
+    }
+  ]
+}

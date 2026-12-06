@@ -1,0 +1,29 @@
+{
+  "id": "r0433708ca8ac66c759ea118fbe72cfe6",
+  "slug": "rhetoric",
+  "title": "rhetoric",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 119,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rhetorical, rhetorically, rhetorician, oratory, dialectic, trivium, wit, inarticulate-mumbling, flat-unadorned-report, persuasive-appeal, figurative-eloquence, aristotelian-triadic-mastery, ciceronian-forensic-oratory, hollow-demagogic-bombast, manipulative-sophistry, oracular-civic-immortality"
+    }
+  ]
+}

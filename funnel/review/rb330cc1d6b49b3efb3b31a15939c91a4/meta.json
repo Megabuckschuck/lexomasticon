@@ -1,0 +1,34 @@
+{
+  "id": "rb330cc1d6b49b3efb3b31a15939c91a4",
+  "slug": "terse",
+  "title": "terse",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 156,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tersely, terseness, detergent, absterge, tergiversate, ornate-baroque-verbosity, garrulous-over-explanation, polite-conversational-padding, lucid-succinct-prose, clipped-telegraphic-dispatch, curt-monosyllabic-snap, spartan-laconic-retort, razor-edge-aphorism, total-verbal-silence"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "labor → labour"
+    }
+  ]
+}

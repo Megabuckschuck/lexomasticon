@@ -1,0 +1,34 @@
+{
+  "id": "r0db991d0cfcc6f5c53d97b04054094e2",
+  "slug": "insubordination",
+  "title": "insubordination",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 40,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "insubordinate, subordinate, subordination, coordinate, ordain, servile-obedience, disciplined-compliance, constructive-dissent, passive-noncompliance, overt-defiance, contumacious-revolt, organised-mutiny, armed-insurrection, total-anarchic-overthrow"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "willful → wilful"
+    }
+  ]
+}

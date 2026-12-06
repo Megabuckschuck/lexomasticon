@@ -1,0 +1,29 @@
+{
+  "id": "rf73bf3a739cff627e6e5d44edf11cc05",
+  "slug": "prototype",
+  "title": "prototype",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 103,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "prototypical, prototyping, archetype, stereotype, type, typography, untested-daydream, napkin-sketch, low-fidelity-wireframe, breadboard-mockup, functional-alpha-build, field-tested-beta, pre-production-pilot, tooled-serial-manufacture, iconic-industrial-archetype"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ree75a06203480354bc189aa7dc3ff37d",
+  "slug": "veracity",
+  "title": "veracity",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 174,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "veracious, veraciously, verity, verify, verisimilitude, verdict, aver, empirical, malicious-perjury-and-slander, habitual-mendacity, selective-self-serving-spin, casual-approximate-anecdote, corroborated-eyewitness-testimony, rankean-primary-archival-proof, double-blind-replicated-data, cryptographically-signed-provenance, incorruptible-crystalline-truth"
+    }
+  ]
+}

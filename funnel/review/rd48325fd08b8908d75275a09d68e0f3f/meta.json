@@ -1,0 +1,34 @@
+{
+  "id": "rd48325fd08b8908d75275a09d68e0f3f",
+  "slug": "virtuoso",
+  "title": "virtuoso",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 180,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "virtuoso"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "virtuosity, virtuosic, virtual, virile, craft, clumsy-untrained-novice, casual-sunday-dilettante, diligent-conservatory-apprentice, polished-orchestral-professional, effortless-sight-reading-soloist, lisztian-transcendental-etude-master, paganinian-caprice-alchemist, transparent-instrument-soul-unity, apollonian-sublime-artistry"
+    }
+  ]
+}

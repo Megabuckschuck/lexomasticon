@@ -1,0 +1,34 @@
+{
+  "id": "r76d238bb0d6429a1cd0853fc7b913203",
+  "slug": "legitimacy",
+  "title": "legitimacy",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 54,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "legitimacy"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "legitimate, legitimise, legal, legality, legislate, illegitimate, trust, naked-usurpation, coercive-tyranny, de-facto-control, bare-statutory-legality, procedural-fairness, rational-legal-mandate, constitutional-consent, popular-sovereignty, sacred-civic-covenant"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rf8c5f29fd68d49882d49eee59cec90b6",
+  "slug": "amenable",
+  "title": "amenable",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 213,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "amenably, amenability, demeanour, promenade, prominent, intractable-recalcitrant-defiance, adamant-unpersuadable-bedrock, skeptical-evidence-demanding-caution, courteous-tentative-openness, helmsman-rudder-responsiveness, mathematically-tractable-closed-form, wholehearted-collaborative-co-creation, compliant-frictionless-concord, effortless-wu-wei-yielding-water"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "skeptical → sceptical"
+    }
+  ]
+}

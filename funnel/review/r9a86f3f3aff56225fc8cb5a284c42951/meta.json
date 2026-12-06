@@ -1,0 +1,29 @@
+{
+  "id": "r9a86f3f3aff56225fc8cb5a284c42951",
+  "slug": "pessimism",
+  "title": "pessimism",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 88,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pessimist, pessimistic, pessimistically, defensive-pessimism, pejorative, panglossian-naive-euphoria, uncritical-optimism, sober-realism, chronic-cynicism, bleak-despondency, fatalistic-resignation, schopenhauerian-world-weariness, abyssal-nihilism"
+    }
+  ]
+}

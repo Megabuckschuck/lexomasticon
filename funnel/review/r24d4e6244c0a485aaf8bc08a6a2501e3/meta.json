@@ -1,0 +1,29 @@
+{
+  "id": "r24d4e6244c0a485aaf8bc08a6a2501e3",
+  "slug": "taciturn",
+  "title": "taciturn",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 146,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "taciturnity, taciturnly, tacit, tacitly, reticent, reticence, incessant-garrulous-chatter, effusive-loquacity, conversational-sociability, measured-verbal-economy, laconic-minimalism, guarded-reticence, stoic-observational-stillness, monastic-vow-of-silence, hermetic-muteness"
+    }
+  ]
+}

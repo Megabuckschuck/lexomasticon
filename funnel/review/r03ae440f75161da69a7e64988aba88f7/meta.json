@@ -1,0 +1,34 @@
+{
+  "id": "r03ae440f75161da69a7e64988aba88f7",
+  "slug": "gruff",
+  "title": "gruff",
+  "source": "funnel/inbox/Funnel-Inbox 10.md",
+  "piece": 22,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "```"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gruffly, gruffness, rough, bluff, curt, tact, candour, crusty, mellifluous-suavity, affable-courtesy, plain-spoken, blunt, brusque, surly, churlish, vitriolic-hostility"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "harbor → harbour"
+    }
+  ]
+}
