@@ -1,69 +1,5 @@
 # Funnel review: full problem list
 
-## isobar (r8bab28fab77639517428aab75066969a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 45.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: isobaric, barometer, barometric, isotherm, isotope, isopleth, topography, vortex, calm-barometric-flat, wide-spaced-isobars, gentle-breeze-gradient, moderate-synoptic-slope, tightening-pressure-contour, gale-force-gradient, cyclonic-wall, hurricane-eyewall-drop, barometric-singularity.
-
-## jalopy (r29000df9b8cfd72f995ca682152bf227)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 46.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: jalopies, clunker, rattletrap, banger, wreck, traction, legacy, seized-scrap-heap, rusted-hulk, backfiring-rattletrap, sputtering-beater, well-worn-daily-driver, reliable-workhorse, restored-classic, precision-grand-tourer, concours-masterpiece.
-
-## laconic (rda99c6e73bb865ebed03f2d6681766a9)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 50.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: laconically, laconism, laconia, spartan, brachylogy, wit, logorrheic-verbosity, garrulous-prolixity, conversational-abundance, measured-concision, epigrammatic-pith, telegraphic-ellipsis, monosyllabic-retort, pregnant-silence.
-
-## lag (rc16950599c2002645333f74bd3ab2b0e)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 51.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: laggard, lagging, jet-lag, time-lag, phase-lag, inertia, synchrony, predictive-anticipation, phase-lead, zero-delay-synchrony, imperceptible-jitter, noticeable-latency, sluggish-backlog, chronic-retardation, systemic-bottleneck, frozen-deadlock.
-
-## latency (rcc65d9c510b0f38f225b248c92fc608d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 52.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: latently, latent-heat, lethe, lethal, non-existent-void, deep-dormancy, asymptomatic-incubation, coiled-potential, threshold-trigger, initial-signal-propagation, active-manifestation, real-time-execution, instantaneous-actuality.
-
-## latitude (r235e2f620689994ff3302e3ed82beffe)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 53.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: latitudinal, longitude, altitude, dilate, oblate, topography, tolerance, horizon, zero-margin-straitjacket, rigid-codification, narrow-corridor, bounded-discretion, generous-leeway, wide-horizon-scope, open-ocean-navigability, unbounded-expanse, panoramic-sovereignty.
-
-## leadership (rf01a49c0c3e55a3ef57f7dc2e78428b8)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 54.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: lead, leader, leading, mislead, stewardship, fellowship, trust, aimless-drift, coercive-bossing, routine-supervision, competent-management, servant-stewardship, transformational-vision, crisis-statesmanship, epoch-defining-guidance, immortal-exemplar.
-
-## levity (r8c14775b9fb344ec897b12a5af8f6a5e)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 56.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: levitate, levitation, alleviate, elevate, lever, light, wit, tact, leaden-solemnity, austere-gravity, earnest-sobriety, warm-good-humour, buoyant-mirth, playful-whimsy, irreverent-flippancy, callous-frivolity, manic-giddiness.
-
 ## libel (r6c06afa4a22e7fd4eab9bd5c48fafe70)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 57.
@@ -144,14 +80,6 @@ From `funnel/inbox/Funnel-Inbox 10.md`, entry 66.
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
 - Links to words with no entry yet: menisci, meniscal, meniscoid, moon, menses, semilunar, wicking, tension, non-wetting-mercury-dome, convex-capillary-bulge, zero-contact-angle-flat, gentle-wall-wetting, capillary-rise, wicking-ascent, young-laplace-equilibrium, catenoid-liquid-bridge, superfluid-film-climb.
-
-## metacognition (rf00b7b0a0d0088bef2d59b188fda39a1)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 67.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: metacognitive, cognition, cognitive, recognise, gnosis, blind-autopilot, unexamined-habit, post-hoc-hindsight, surface-self-check, real-time-error-monitoring, calibrated-confidence, adaptive-strategy-switching, socratic-epistemic-vigilance, lucid-noetic-self-mastery.
 
 ## meteorology (r8109c7b45b96047b1c7c377d95472e79)
 Ready to tick.
