@@ -133,7 +133,8 @@ class _Poem extends StatelessWidget {
     final TextStyle body = context.styles.entryBody.copyWith(
       color: design.colors.textPrimary,
     );
-    final TextStyle crimson = body.copyWith(color: design.colors.accentCrimson);
+    // The brighter crimson (entryHeadword) keeps body-size text readable.
+    final TextStyle crimson = body.copyWith(color: design.colors.entryHeadword);
     final List<TextSpan> spans = <TextSpan>[];
     int at = 0;
     for (final (int start, int end) in result.seedRanges) {

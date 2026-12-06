@@ -232,8 +232,9 @@ class _WriteRow extends StatelessWidget {
         FilledButton(
           key: UiKeys.poetryWrite,
           style: FilledButton.styleFrom(
-            backgroundColor: design.colors.accentCrimson,
-            foregroundColor: design.colors.textPrimary,
+            // Dark text on the brighter crimson reads at 4.5:1 or better.
+            backgroundColor: design.colors.entryHeadword,
+            foregroundColor: design.colors.background,
           ),
           onPressed: state.canWrite ? cubit.write : null,
           child: Text(copy.writeButton),

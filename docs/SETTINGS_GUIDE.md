@@ -371,8 +371,12 @@ changed like the other text.
 | Box titles | `copy.poetry.shapeTitle`, `noteTitle` | `Verse shape`, `Theme and mood` |
 | Left box lines | `copy.poetry.linesFormat`, `stanzasFormat`, `syllablesFormat`, `rhymeFormat` | `Lines: {count} of {expected}`, `Stanzas: {sizes}`, `Syllables (estimate): {list}`, `Rhyme pattern (estimate): {pattern}` |
 
-The seed words in the poem use the accent crimson (`colors.accentCrimson`), as
-does the X and the Write button. Field limits (theme 40, scene and meaning
+The seed words in the poem and the Write button use the brighter crimson
+(`colors.entryHeadword`, readable at body size; the button has dark text), and
+the X uses the accent crimson (`colors.accentCrimson`). The main Poetry Corner
+wording (name, line, field names, Write, errors, box titles) can also be
+changed on the iPad in the Design Panel's Wording section. Recent History is
+not shown on Poetry Corner. Field limits (theme 40, scene and meaning
 300 characters) are fixed by the agreed brief, not settings.
 
 ## 5. Settings outside this configuration, and why

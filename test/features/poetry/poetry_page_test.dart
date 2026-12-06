@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lexomasticon/app/ui_keys.dart';
+import 'package:lexomasticon/core/design/design_config_cubit.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/core/design/tokens_poetry.dart';
 import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
@@ -15,6 +16,10 @@ import '../../helpers/pump_app.dart';
 import 'poetry_cubit_test.dart' show ScriptedWriter, haiku, note;
 
 final PoetryCopy copy = kDefaultDesignConfig.copy.poetry;
+
+const String regular =
+    'the tide comes in\nthe tide goes out\nthe sand stays still\nthe gulls cry out\n\n'
+    'the moon looks down\nthe sea replies\nthe shore keeps time\nthe night goes by';
 
 Future<void> openPoetry(
   WidgetTester tester, {
@@ -32,6 +37,8 @@ Future<void> openPoetry(
     corpus: corpus,
     loadCorpus: loadCorpus,
   );
+  await tester.ensureVisible(find.byKey(UiKeys.poetryButton));
+  await tester.pumpAndSettle();
   await tester.tap(find.byKey(UiKeys.poetryButton));
   await tester.pumpAndSettle();
 }
@@ -133,7 +140,7 @@ void main() {
       expect(find.text(note), findsOneWidget);
       final Text poem = tester.widget<Text>(find.byKey(UiKeys.poetryPoem));
       final List<InlineSpan> spans = (poem.textSpan! as TextSpan).children!;
-      final Color crimson = kDefaultDesignConfig.colors.accentCrimson;
+      final Color crimson = kDefaultDesignConfig.colors.entryHeadword;
       final List<String> red = spans
           .whereType<TextSpan>()
           .where((TextSpan s) => s.style?.color == crimson)
@@ -249,5 +256,87 @@ void main() {
     await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'moon');
     await tester.pump();
     expect(cubit().state.request.seed, isNull);
+  });
+
+  testWidgets('no Recent History on Poetry Corner, so the trail cannot move', (
+    tester,
+  ) async {
+    await openPoetry(tester);
+    expect(find.byKey(UiKeys.homeAnchor), findsOneWidget);
+    expect(find.byKey(UiKeys.recentWordsButton), findsNothing);
+  });
+
+  test('seed words and the Write button meet 4.5:1 contrast', () {
+    double ratio(Color a, Color b) {
+      final double la = a.computeLuminance();
+      final double lb = b.computeLuminance();
+      final double hi = la > lb ? la : lb;
+      final double lo = la > lb ? lb : la;
+      return (hi + 0.05) / (lo + 0.05);
+    }
+
+    final colors = kDefaultDesignConfig.colors;
+    expect(
+      ratio(colors.entryHeadword, colors.background),
+      greaterThanOrEqualTo(4.5),
+    );
+    expect(
+      ratio(colors.background, colors.entryHeadword),
+      greaterThanOrEqualTo(4.5),
+    );
+  });
+
+  testWidgets('a Design Panel edit to copy.poetry shows on the page', (
+    tester,
+  ) async {
+    await openPoetry(tester);
+    tester
+        .element(find.byKey(UiKeys.poetryPage))
+        .read<DesignConfigCubit>()
+        .edit(<String>['copy', 'poetry', 'writeButton'], 'Make a poem');
+    await tester.pumpAndSettle();
+    expect(find.text('Make a poem'), findsOneWidget);
+  });
+
+  group('layout matrix', () {
+    for (final Size size in <Size>[
+      kIpadPortrait,
+      kIpadLandscape,
+      kCompactWindow,
+    ]) {
+      for (final double keyboard in <double>[0, 320]) {
+        testWidgets('$size, keyboard $keyboard: no overflow; theme and Write '
+            'reachable above the Ground Layer', (tester) async {
+          final ScriptedWriter w = ScriptedWriter(<Object>[regular, note]);
+          await openPoetry(tester, writer: w, size: size, keyboard: keyboard);
+          expect(tester.takeException(), isNull);
+          final double ground = tester
+              .getRect(find.byKey(UiKeys.groundLayer))
+              .top;
+          for (final Key key in <Key>[
+            UiKeys.poetryThemeField,
+            UiKeys.poetryWrite,
+          ]) {
+            await tester.ensureVisible(find.byKey(key));
+            await tester.pumpAndSettle();
+            expect(
+              tester.getRect(find.byKey(key)).bottom,
+              lessThanOrEqualTo(ground),
+              reason: '$key under the Ground Layer',
+            );
+          }
+          await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'tide');
+          // Let the caret scroll finish before scrolling to Write.
+          await tester.pumpAndSettle();
+          await tester.ensureVisible(find.byKey(UiKeys.poetryWrite));
+          await tester.pumpAndSettle();
+          await tester.tap(find.byKey(UiKeys.poetryWrite));
+          await tester.pumpAndSettle();
+          await tester.ensureVisible(find.byKey(UiKeys.poetryNoteBox));
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull);
+        });
+      }
+    }
   });
 }

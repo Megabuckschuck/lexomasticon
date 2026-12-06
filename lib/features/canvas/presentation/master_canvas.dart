@@ -35,7 +35,7 @@ class MasterCanvas extends StatelessWidget {
           children: <Widget>[
             Canopy(nav: nav),
             Expanded(child: body),
-            const GroundLayer(),
+            GroundLayer(showRecentWords: nav == CanopyNav.trail),
           ],
         ),
       ),
