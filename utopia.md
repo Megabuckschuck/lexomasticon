@@ -94,7 +94,7 @@ utopia etymology Thomas More 1516 outopia eutopia, utopia vs dystopia John Stuar
 * **(2) [[cynical-realpolitik-stagnation]]
 * **(4) [[incremental-municipal-reform]]
 * **(5) [[ebenezer-howard-garden-city]]
-(7) **utopia**
+* **(7) **utopia**
 * **(8) [[thomas-more-island-commonwealth]]
 * **(10) [[platonic-philosopher-republic]]
 * **(11) [[arcadian-pastoral-harmony]]
