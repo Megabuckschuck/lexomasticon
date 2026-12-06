@@ -339,4 +339,37 @@ void main() {
       }
     }
   });
+
+  testWidgets('the app name shows in capitals above the page name', (
+    tester,
+  ) async {
+    await openPoetry(tester);
+    expect(find.text('LEXOMASTICON'), findsWidgets);
+    expect(find.byKey(UiKeys.poetryAppTitle), findsOneWidget);
+  });
+
+  testWidgets('Write closes the keyboard and brings the poem into view', (
+    tester,
+  ) async {
+    final ScriptedWriter w = ScriptedWriter(<Object>[regular, note]);
+    await openPoetry(tester, writer: w, size: kIpadPortrait, keyboard: 320);
+    await tester.tap(find.byKey(UiKeys.poetryThemeField));
+    await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'the tide');
+    await tester.pumpAndSettle();
+    bool typing() =>
+        FocusManager.instance.primaryFocus?.context
+            ?.findAncestorWidgetOfExactType<EditableText>() !=
+        null;
+    expect(typing(), isTrue);
+    await tester.ensureVisible(find.byKey(UiKeys.poetryWrite));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(UiKeys.poetryWrite));
+    await tester.pumpAndSettle();
+    expect(typing(), isFalse);
+    final Rect poem = tester.getRect(find.byKey(UiKeys.poetryPoem));
+    final Rect ground = tester.getRect(find.byKey(UiKeys.groundLayer));
+    final Rect canopy = tester.getRect(find.byKey(UiKeys.canopy));
+    expect(poem.top, greaterThanOrEqualTo(canopy.bottom));
+    expect(poem.top, lessThan(ground.top));
+  });
 }

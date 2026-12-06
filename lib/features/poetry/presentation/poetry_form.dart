@@ -236,7 +236,13 @@ class _WriteRow extends StatelessWidget {
             backgroundColor: design.colors.entryHeadword,
             foregroundColor: design.colors.background,
           ),
-          onPressed: state.canWrite ? cubit.write : null,
+          onPressed: state.canWrite
+              ? () {
+                  // Close the keyboard so the poem has the screen.
+                  FocusManager.instance.primaryFocus?.unfocus();
+                  cubit.write();
+                }
+              : null,
           child: Text(copy.writeButton),
         ),
         if (unavailable != null) ...<Widget>[
