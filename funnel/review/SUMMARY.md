@@ -1,37 +1,5 @@
 # Funnel review: full problem list
 
-## germinate (r5661ed9002c392bf37516d90669985b5)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 5.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: germination, germinative, germ, regrow, sprout, stratification, desiccation, imbibition, swelling, rooting, foliation, florescence, full-fructification.
-
-## germane (r089df52a88f2c4aa02150f2ef3ffeedf)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 6.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: germanely, germaneness, germ, cousin-german, tact, non-sequitur, tangential, incidental, pertinent, apposite, material, decisive, axiomatic-core.
-
-## gourmet (r1440f653775c3d6ccf9aec769868deb6)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 7.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: gourmand, gourmandise, connoisseur, epicure, sommelier, terroir, discernment, artisanal, indiscriminate-glutton, casual-eater, appreciative-diner, foodie, gastronome, maitre-cuisinier, culinary-virtuoso, arbiter-of-taste.
-
-## governance (rdf9ec735ff01c4c34c5a127800680954)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 10.md`, entry 8.
-- Text after the versioning section was removed: "```"
-- Missing sections: part of speech.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: govern, government, governor, gubernatorial, cybernetics, self-governance, informal-custom, ad-hoc-coordination, management, constitutional-polity, centralised-hegemony, autocracy, totalitarian-tyranny.
-
 ## grace (r655df860833a6b5594b7f5cf5a3a2012)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 10.md`, entry 19.
