@@ -10,6 +10,36 @@ void main() {
   const defaults = kDefaultDesignConfig;
 
   group('fromJson partial override', () {
+    test('copy.poetry: a partial override changes only the named strings', () {
+      final config = DesignConfig.fromJson(const <String, Object?>{
+        'copy': <String, Object?>{
+          'poetry': <String, Object?>{'buttonLabel': 'Poem Nook'},
+        },
+      }, fallback: defaults);
+      expect(config.copy.poetry.buttonLabel, 'Poem Nook');
+      expect(config.copy.poetry.header, defaults.copy.poetry.header);
+      expect(config.copy.title, defaults.copy.title);
+      // Layered again (Design Panel edits re-apply over the current config).
+      final again = DesignConfig.fromJson(const <String, Object?>{
+        'copy': <String, Object?>{'title': 'X'},
+      }, fallback: config);
+      expect(again.copy.poetry.buttonLabel, 'Poem Nook');
+    });
+
+    test('copy.poetry: wrong types and a non-map group fall back', () {
+      final bad = DesignConfig.fromJson(const <String, Object?>{
+        'copy': <String, Object?>{
+          'poetry': <String, Object?>{'buttonLabel': 42, 'writeButton': null},
+        },
+      }, fallback: defaults);
+      expect(bad.copy.poetry.buttonLabel, defaults.copy.poetry.buttonLabel);
+      expect(bad.copy.poetry.writeButton, defaults.copy.poetry.writeButton);
+      final notMap = DesignConfig.fromJson(const <String, Object?>{
+        'copy': <String, Object?>{'poetry': 'nonsense'},
+      }, fallback: defaults);
+      expect(notMap.copy.poetry.header, defaults.copy.poetry.header);
+    });
+
     test('changes only the named typography key', () {
       final config = DesignConfig.fromJson(const <String, Object?>{
         'typography': <String, Object?>{'taglineFontSize': 28},

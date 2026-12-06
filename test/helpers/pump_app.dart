@@ -13,6 +13,7 @@ import 'package:lexomasticon/features/corpus/corpus_repository.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/images/image_search.dart';
+import 'package:lexomasticon/features/poetry/poem_writer.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 
 /// iPad Pro 11" logical sizes plus a compact (Split View / resizable) window.
@@ -65,6 +66,8 @@ Future<void> pumpLexomasticon(
   CorpusImporter Function(CorpusCubit corpus)? importer,
   String imageKey = '',
   ImageSearch Function(String key)? imageSearch,
+  PoemWriter poemWriter = const NoPoemWriter(),
+  bool loadCorpus = true,
 }) async {
   tester.view.devicePixelRatio = 2;
   tester.view.physicalSize = size * 2;
@@ -85,9 +88,13 @@ Future<void> pumpLexomasticon(
       importer: importer?.call(cubit),
       imageKey: imageKey,
       imageSearch: imageSearch ?? (_) => const NoImageSearch(),
+      poemWriter: poemWriter,
     ),
   );
-  await cubit.load();
+  // loadCorpus false: the library stays loading; the test calls load().
+  if (loadCorpus) {
+    await cubit.load();
+  }
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }

@@ -5,6 +5,8 @@ import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/canvas/presentation/master_canvas.dart';
 import 'package:lexomasticon/features/entry/presentation/entry_route.dart';
 import 'package:lexomasticon/features/home/presentation/center_stage.dart';
+import 'package:lexomasticon/features/poetry/presentation/poetry_route.dart';
+import 'package:lexomasticon/features/search/launch_page.dart';
 import 'package:lexomasticon/features/search/search_cubit.dart';
 import 'package:lexomasticon/features/trail/trail_cubit.dart';
 
@@ -26,11 +28,37 @@ class HomePage extends StatelessWidget {
     }
   }
 
+  // Listener callback: a page name typed in the bubble opens that page.
+  static void _openLaunchPage(BuildContext context, SearchState state) {
+    FocusManager.instance.primaryFocus?.unfocus();
+    switch (state.launch) {
+      case LaunchPage.poetryCorner:
+        openPoetryCorner(context);
+      case null:
+        break;
+    }
+  }
+
+  /// Pushes Poetry Corner above Home (search phrase and Home button).
+  static void openPoetryCorner(BuildContext context) {
+    FocusManager.instance.primaryFocus?.unfocus();
+    Navigator.of(
+      context,
+    ).push(PoetryRoute(duration: context.designRead.motion.pageTransition));
+  }
+
+  static void _onSearch(BuildContext context, SearchState state) =>
+      state.status == SearchStatus.launch
+      ? _openLaunchPage(context, state)
+      : _openEntry(context, state);
+
   @override
   Widget build(BuildContext context) {
     return BlocListener<SearchCubit, SearchState>(
-      listenWhen: (_, current) => current.status == SearchStatus.found,
-      listener: _openEntry,
+      listenWhen: (_, current) =>
+          current.status == SearchStatus.found ||
+          current.status == SearchStatus.launch,
+      listener: _onSearch,
       child: const MasterCanvas(body: CenterStage()),
     );
   }

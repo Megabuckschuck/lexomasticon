@@ -7,6 +7,7 @@ import 'package:flutter/painting.dart';
 import 'package:lexomasticon/core/design/design_config.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/core/design/tokens_metrics.dart';
+import 'package:lexomasticon/core/design/tokens_poetry.dart';
 
 sealed class PanelControl {
   const PanelControl(this.label, this.path);
@@ -190,6 +191,16 @@ PanelText _copy(
   String Function(DesignConfig c) read,
 ) => PanelText(label, <String>['copy', key], read: read);
 
+PanelText _poetry(
+  String label,
+  String key,
+  String Function(PoetryCopy p) read,
+) => PanelText(label, <String>[
+  'copy',
+  'poetry',
+  key,
+], read: (c) => read(c.copy.poetry));
+
 PanelText _linkLabel(int index) => PanelText(
   'Top link ${index + 1}',
   const <String>['copy', 'canopyLinks'],
@@ -370,6 +381,25 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       'entryCounterFormatMany',
       (c) => c.copy.entryCounterFormatMany,
     ),
+    _poetry('Poetry Corner name', 'buttonLabel', (p) => p.buttonLabel),
+    _poetry('Poetry Corner line', 'header', (p) => p.header),
+    _poetry('Poetry: seed word', 'seedLabel', (p) => p.seedLabel),
+    _poetry('Poetry: scene', 'sceneLabel', (p) => p.sceneLabel),
+    _poetry('Poetry: theme', 'themeLabel', (p) => p.themeLabel),
+    _poetry('Poetry: meaning', 'meaningLabel', (p) => p.meaningLabel),
+    _poetry('Poetry: style', 'styleLabel', (p) => p.styleLabel),
+    _poetry(
+      'Poetry: custom style',
+      'customStyleLabel',
+      (p) => p.customStyleLabel,
+    ),
+    _poetry('Poetry: tone', 'toneLabel', (p) => p.toneLabel),
+    _poetry('Poetry: Write button', 'writeButton', (p) => p.writeButton),
+    _poetry('Poetry: writing', 'writing', (p) => p.writing),
+    _poetry('Poetry: write failed', 'writeFailed', (p) => p.writeFailed),
+    _poetry('Poetry: style failed', 'styleFailed', (p) => p.styleFailed),
+    _poetry('Poetry: shape box', 'shapeTitle', (p) => p.shapeTitle),
+    _poetry('Poetry: mood box', 'noteTitle', (p) => p.noteTitle),
   ]),
   PanelSection('Text', <PanelControl>[
     _size(

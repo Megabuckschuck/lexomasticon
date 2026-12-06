@@ -13,7 +13,11 @@ import 'package:lexomasticon/features/recent_words/presentation/recent_words_but
 /// A Row with two flexible sides keeps Home centred (or at the start) and
 /// the counter right-aligned without the two ever overlapping.
 class GroundLayer extends StatelessWidget {
-  const GroundLayer({super.key});
+  const GroundLayer({super.key, this.showRecentWords = true});
+
+  /// Side pages (Poetry Corner) hide Recent History: picking a word there
+  /// would move the word trail behind the open page.
+  final bool showRecentWords;
 
   @override
   Widget build(BuildContext context) {
@@ -22,9 +26,12 @@ class GroundLayer extends StatelessWidget {
     final homeAtStart =
         design.layout.homeAnchorAlignment == HomeAnchorAlignment.start;
     // Home with the Recent Words button beside it, kept as one unit.
-    const home = Row(
+    final home = Row(
       mainAxisSize: MainAxisSize.min,
-      children: <Widget>[HomeAnchorButton(), RecentWordsButton()],
+      children: <Widget>[
+        const HomeAnchorButton(),
+        if (showRecentWords) const RecentWordsButton(),
+      ],
     );
     return SafeArea(
       key: UiKeys.groundLayer,

@@ -3,9 +3,11 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/search/launch_page.dart';
 
-/// `searching`: waiting for the library to finish loading.
-enum SearchStatus { idle, searching, found, notFound }
+/// `searching`: waiting for the library to finish loading. `launch`: the
+/// query named a page (e.g. "Poetry Corner"), not a word.
+enum SearchStatus { idle, searching, found, notFound, launch }
 
 @immutable
 class SearchState {
@@ -14,6 +16,7 @@ class SearchState {
     this.status = SearchStatus.idle,
     this.entry,
     this.suggestions = const <Entry>[],
+    this.launch,
   });
 
   /// The text currently in the search bubble (kept in sync via `changed`).
@@ -26,17 +29,21 @@ class SearchState {
   /// Prefix matches for a missed search (status `notFound`).
   final List<Entry> suggestions;
 
+  /// The page to open (status `launch`).
+  final LaunchPage? launch;
+
   @override
   bool operator ==(Object other) =>
       other is SearchState &&
       other.query == query &&
       other.status == status &&
       other.entry == entry &&
+      other.launch == launch &&
       listEquals(other.suggestions, suggestions);
 
   @override
   int get hashCode =>
-      Object.hash(query, status, entry, Object.hashAll(suggestions));
+      Object.hash(query, status, entry, launch, Object.hashAll(suggestions));
 }
 
 /// Looks words up in the library. It never navigates: the home page listens
@@ -69,6 +76,12 @@ class SearchCubit extends Cubit<SearchState> {
     final String query = fixCase(state.query);
     if (query.trim().isEmpty) {
       emit(SearchState(query: query));
+      return;
+    }
+    // A page name opens that page; never "not found", never Recent History.
+    final LaunchPage? page = launchPageFor(query);
+    if (page != null) {
+      emit(SearchState(status: SearchStatus.launch, launch: page));
       return;
     }
     final SearchState searching = SearchState(

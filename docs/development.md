@@ -95,6 +95,7 @@ in step 2.
 | Status bar | `UIStatusBarStyleLightContent` + `AnnotatedRegion` at runtime | `tool/ios_setup.sh` |
 | Export compliance | `ITSAppUsesNonExemptEncryption = false` | `tool/ios_setup.sh` |
 | Files app access | `UIFileSharingEnabled` + `LSSupportsOpeningDocumentsInPlace` = true: Files shows On My iPad › Lexomasticon › imported (one `<id>.md` per added word) so the client can upload them to GitHub; edits/deletes there apply on next launch | `ios/Runner/Info.plist` |
+| Poetry Corner model | Apple Foundation Models (on-device, offline, free) via `ios/Runner/PoetryChannel.swift`, registered in `AppDelegate.didInitializeImplicitFlutterEngine`. Behind `#if canImport(FoundationModels)` + `#available(iOS 26.0, *)`; the framework is weak-linked automatically (check: `otool -l build/ios/iphoneos/Runner.app/Runner` shows `LC_LOAD_WEAK_DYLIB` for FoundationModels), so the app still starts on iOS 17. Needs iPadOS 26 + Apple Intelligence (M1 or later, turned on); otherwise the page shows a "not available" note. Poems and inputs never leave the iPad and are not stored, so the privacy manifest is unchanged | `ios/Runner/PoetryChannel.swift`, `lib/features/poetry/data/apple_poem_writer.dart` |
 | Privacy manifest | `NSPrivacyTracking = false`; UserDefaults reason `CA92.1` (Design Panel edits and Recent Words saved on the device via `shared_preferences`); collected data: Search History, not linked to the user, not tracking, App Functionality (See Images sends the word to Brave, which keeps query logs up to 90 days). Plugins ship their own manifests. Check: Organizer › archive › Generate Privacy Report. Keep the App Store privacy label and privacy policy in line with it | `ios/Runner/PrivacyInfo.xcprivacy` (Runner target, Copy Bundle Resources) |
 | Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
@@ -230,6 +231,31 @@ dart run tool/funnel.dart scan            # writes funnel/library-scan.md (US sp
 dart run tool/funnel.dart prompt          # funnel/COPILOT-PROMPT.md from funnel/prompt-example.md
 ```
 
+### Poetry Corner (M7)
+
+Opens from the Home button or by typing "Poetry Corner" / "Poetry partner"
+(`lib/features/search/launch_page.dart`; `SearchStatus.launch`, never "not
+found", never Recent History). The page uses `MasterCanvas(nav:
+CanopyNav.exitOnly)`: one crimson X, no `<` `>`, so the word trail can't move.
+
+- Domain (pure Dart, `lib/features/poetry/domain/`): `PoemRequest`/`PoemStyle`
+  (stanza sizes), `PoemSeed.bounded()` (caps imported titles/links before they
+  reach a prompt or the crimson matcher), prompt builders, `normalizePoem`,
+  `shapeProblem` (exact line/stanza counts, hard gate), `prosodyProblem`
+  (spelling-based syllables/rhyme, best-effort repair only), `appraiseShape`
+  (left box), `normalizeNote` (2–3 sentences), `seedWordRanges` (crimson).
+- `PoetryCubit`: one native request at a time (`busy` + owner id, cleared in
+  `finally`), `_writeToken` for poem/note work (bumped by edits and close) and
+  a separate `_availabilityToken` (resume / Check again never drops a poem).
+  Up to 2 repair retries; a "too long" reply switches to a minimal prompt for
+  the rest of the attempt. The page draws only from the `PoemResult` snapshot.
+- `PoemWriter` is provided by `LexomasticonApp(poemWriter:)`: the Apple
+  writer in `bootstrap`, `NoPoemWriter` (unsupported) by default and in tests.
+- On-device check (REVIEW.md simulator flow, walkthrough kept out of the
+  repo): open Poetry Corner, theme "the tide", Haiku, Write. When this Mac's
+  simulator has Apple Intelligence a real haiku and both boxes appear;
+  otherwise the "not available" note shows.
+
 ## 5. Testing
 
 `flutter test` runs:
@@ -249,6 +275,10 @@ dart run tool/funnel.dart prompt          # funnel/COPILOT-PROMPT.md from funnel
   `Colors.transparent`), `Icons.*`, `Duration(`, `FontWeight.wNNN` or
   `TextStyle(` appears in `lib/features/**/presentation/` or `lib/app/app.dart`.
   A line may opt out with a trailing `// literal-ok: <reason>`.
+- Poetry Corner (`test/features/poetry/`): domain rules per style, the cubit
+  with a scripted fake writer (malformed replies, retries, exit/edit/resume
+  during a write), the page (limits, greying, crimson, both boxes, loading
+  library) and the Dart side of the native channel.
 
 Not tested in M1: golden images (the test font differs from SF Pro), very
 narrow (320 px) windows, and text-scale stress (the clamp token stays).

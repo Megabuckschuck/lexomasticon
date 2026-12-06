@@ -15,6 +15,30 @@ abstract final class UiKeys {
   static const Key exitButton = ValueKey<String>('exitButton');
   static const Key navBack = ValueKey<String>('navBack');
   static const Key navForward = ValueKey<String>('navForward');
+  static const Key poetryButton = ValueKey<String>('poetryButton');
+  static const Key poetryExit = ValueKey<String>('poetryExit');
+  static const Key poetryPage = ValueKey<String>('poetryPage');
+  static const Key poetrySeedField = ValueKey<String>('poetrySeedField');
+  static const Key poetrySeedLoading = ValueKey<String>('poetrySeedLoading');
+  static const Key poetrySceneField = ValueKey<String>('poetrySceneField');
+  static const Key poetryThemeField = ValueKey<String>('poetryThemeField');
+  static const Key poetryMeaningField = ValueKey<String>('poetryMeaningField');
+  static const Key poetryStyle = ValueKey<String>('poetryStyle');
+  static const Key poetryCustomStyleField = ValueKey<String>(
+    'poetryCustomStyleField',
+  );
+  static const Key poetryWrite = ValueKey<String>('poetryWrite');
+  static const Key poetryWriting = ValueKey<String>('poetryWriting');
+  static const Key poetryPoem = ValueKey<String>('poetryPoem');
+  static const Key poetryShapeBox = ValueKey<String>('poetryShapeBox');
+  static const Key poetryNoteBox = ValueKey<String>('poetryNoteBox');
+  static const Key poetryNoteRetry = ValueKey<String>('poetryNoteRetry');
+  static const Key poetryUnavailable = ValueKey<String>('poetryUnavailable');
+  static const Key poetryCheckAgain = ValueKey<String>('poetryCheckAgain');
+  static const Key poetryError = ValueKey<String>('poetryError');
+  static Key poetryTone(String name) => ValueKey<String>('poetryTone.$name');
+  static Key poetryStyleOption(String name) =>
+      ValueKey<String>('poetryStyle.$name');
   static const Key entryCounter = ValueKey<String>('entryCounter');
   static const Key recentWordsButton = ValueKey<String>('recentWordsButton');
   static const Key entryScroll = ValueKey<String>('entryScroll');

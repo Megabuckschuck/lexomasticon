@@ -354,6 +354,31 @@ reading "Return to The Surface".
 Changes made in `design_defaults.dart` need a new TestFlight build; changes made
 in the Design Panel apply at once on that iPad.
 
+### M. Poetry Corner
+
+Every word on the Poetry Corner page sits under `copy.poetry` and can be
+changed like the other text.
+
+| Element | Setting | Current value |
+|---|---|---|
+| Home button and page name | `copy.poetry.buttonLabel` | `Poetry Corner` |
+| Italic line under the name | `copy.poetry.header` | `Choose as much or as little as you like. Only your Theme and Style are required to begin.` |
+| Field names | `copy.poetry.seedLabel`, `sceneLabel`, `themeLabel`, `meaningLabel`, `styleLabel`, `customStyleLabel`, `toneLabel` | `Seed word`, `Describe the scene`, `Theme (required)`, `Main meaning or feeling`, `Style`, `Custom style`, `Tone` |
+| Counter under a field | `copy.poetry.remainingFormat` | `[{count} characters remain]` |
+| Style names / tone chips | `copy.poetry.styleRegular` … `styleSonnet`, `tonePlayful` … `toneCalm` | `Regular`, `3-Stanzas`, `Haiku`, `Limerick`, `Sonnet`; `Playful`, `Contrast`, `Sad`, `Calm` |
+| Write button / while writing | `copy.poetry.writeButton`, `writing` | `Write poem`, `Writing your poem…` |
+| "Not available" notes | `copy.poetry.unavailableDevice`, `unavailableOff`, `unavailableNotReady`, `checkAgain` | see `lib/core/design/tokens_poetry.dart` |
+| Box titles | `copy.poetry.shapeTitle`, `noteTitle` | `Verse shape`, `Theme and mood` |
+| Left box lines | `copy.poetry.linesFormat`, `stanzasFormat`, `syllablesFormat`, `rhymeFormat` | `Lines: {count} of {expected}`, `Stanzas: {sizes}`, `Syllables (estimate): {list}`, `Rhyme pattern (estimate): {pattern}` |
+
+The seed words in the poem and the Write button use the brighter crimson
+(`colors.entryHeadword`, readable at body size; the button has dark text), and
+the X uses the accent crimson (`colors.accentCrimson`). The main Poetry Corner
+wording (name, line, field names, Write, errors, box titles) can also be
+changed on the iPad in the Design Panel's Wording section. Recent History is
+not shown on Poetry Corner. Field limits (theme 40, scene and meaning
+300 characters) are fixed by the agreed brief, not settings.
+
 ## 5. Settings outside this configuration, and why
 
 - **Launch screen background** (the colour shown for a moment while the app
