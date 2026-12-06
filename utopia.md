@@ -105,7 +105,7 @@ utopia etymology Thomas More 1516 outopia eutopia, utopia vs dystopia John Stuar
 High Literary & Philosophical Gem — Preserves Sir Thomas More's 1516 bilingual Greek pun (*Ou-topia* "No-Place" vs. *Eu-topia* "Good-Place").
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* ** Lexomasticon Edition: 1.4 (Streamlined Architecture)
+* **Entry Status: Unified Blueprint Seed Operational
+* **Corpus Location: T–Z Series
+* **Revision State: Dense Obsidian Unified Format
