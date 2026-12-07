@@ -91,12 +91,11 @@ cliff-sanctuary, Abuna Yemata Guh Fanjingshan Bailong Tianti Zhandao Pedra da Bo
 
 entry:
 
-```
 ### lexomasticon by elevation cliff sanctuaries 
 (1) [[paro-taktsang-tigers-nest-monastery-3050m]] (Tiger's Nest Cliff Monastery — Bhutan, 3,050 m)
 (2) [[abuna-yemata-guh-sky-chapel-2580m]] (Abuna Yemata Guh [Father Yemata's Cave Chapel] — Tigray, Ethiopia, 2,580 m)
 (3) [[fanjingshan-hongyun-jinding-2336m]] (Fanjingshan / Hongyun Jinding [Red Clouds Golden Summit] — Guizhou, China, 2,336 m)
-(4)  — Spain (2,200 m / 750 m gorge):** `[[caminito-del-rey-kings-little-pathway-750m]]` _(fits neatly at slot `(12)` at ~750 m)_ or **Peru (2,430 m)**: `[[huayna-picchu-stairs-of-death-2693m]] (Huayna Picchu [Young Peak Cliff Sanctuary & Temple of the Moon] — Cusco, Peru, 2,693 m)`
+(4)  — Spain (2,200 m / 750 m gorge): [[caminito-del-rey-kings-little-pathway-750m]] _(fits neatly at slot (12) at ~750 m)_ or **Peru (2,430 m)**: [[huayna-picchu-stairs-of-death-2693m]] (Huayna Picchu [Young Peak Cliff Sanctuary & Temple of the Moon] — Cusco, Peru, 2,693 m)
 (5) [[huashan-changkong-zhandao-2155m]] (Huashan Changkong Zhandao [Vast Sky Cliff Plank Road] — Shaanxi, China, 2,155 m)
 (6) [[mangshan-wuzhifeng-five-finger-peak-1913m]] (Mangshan Wuzhifeng [Five Finger Peak Cliff Walkway] — Hunan, China, 1,913 m)
 (7) [[sanqingshan-sunshine-coast-walkway-1819m]] (Sanqingshan [Three Pure Ones Mountain Cliff Walk] — Jiangxi, China, 1,819 m)
@@ -108,10 +107,9 @@ entry:
 (13) [[doline-tiankeng-karst-sinkhole-homestead-900m]] (Doline / Tiankeng [Heavenly Pit Karst Sinkhole Homestead] — Guizhou & Guangxi, China, ~900 m rim)
 (14) [[shenxianju-abode-of-the-immortals-900m]] (Shenxianju [Abode of the Immortals Cliff Stairway] — Taizhou, Zhejiang, China, ~900 m)
 (15) [[danxia-tianti-rock-cut-sky-ladder-650m]] (Danxia Tianti [Rock-Cut Cliff Sky Ladder Stairway] — Danxia Ranges, China, ~650 m)
-(16)  — Greece (613 m):** `[[meteora-holy-trinity-monastery-613m]] (Meteora / Moni Agias Triados [Suspended-in-Air Cliff Monastery] — Thessaly, Greece, 613 m)`
+(16)  — Greece (613 m): [[meteora-holy-trinity-monastery-613m]] (Meteora / Moni Agias Triados [Suspended-in-Air Cliff Monastery] — Thessaly, Greece, 613 m)
 (17) [[shiniuzhai-cliff-convenience-store-400m]] (Shiniuzhai Cliff Store [World's Most Inconvenient Convenience Store] — Pingjiang, Hunan, ~400 m / 120 m sheer drop)
 (18) [[pedra-da-boca-stone-of-the-mouth-336m]] (Pedra da Boca [Stone of the Mouth Granite Monolith] — Araruna, Paraíba, Brazil, 336 m)
-```
 
 discovery value
 
@@ -125,6 +123,3 @@ versioning
 - **Corpus Location:** C-Series
 - **Revision State:** Dense Obsidian Unified Format
 
-```
-
-```

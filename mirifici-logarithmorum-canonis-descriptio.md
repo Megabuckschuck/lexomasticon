@@ -130,7 +130,6 @@ Mirifici Logarithmorum Canonis Descriptio, John Napier 1614 7-digit logarithm ta
 * **Korean:** 『경이로운 로그표의 기술』（존 네이피어, 1614년）
 * **Arabic:** وصف القانون العجيب للّوغاريتمات（جون نابير، 1614）
 * **Hindi:** अद्भुत लघुगणक सारणी का वर्णन（जॉन नेपियर, 1614）
-```
 
 - **Swedish:** _Beskrivning av den underbara logaritmtabellen_ (John Napier, 1614)
 - **Norwegian:** _Beskrivelse av den vidunderlige logaritmetabellen_ (John Napier, 1614)
@@ -167,7 +166,6 @@ versioning
 - **Corpus Location:** M-Series
 - **Revision State:** Dense Obsidian Unified Format
 
-```
 
 peplum
 
@@ -6030,7 +6028,6 @@ versioning
 - **Revision State:** Dense Obsidian Unified Format
 
 
-`
 
 abstemious
 

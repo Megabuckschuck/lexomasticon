@@ -3,7 +3,7 @@
 noun phrase (computational algorithm & interactive walkthrough) · /ˈneɪ.pi.ərz ˈsɛv.ən ˈdɪdʒ.ɪt ˌmʌl.tɪ.plɪˈkeɪ.ʃən/ · 28 letters · History of Mathematics, Logarithmic Calculation & Interactive Practice / Multiplying Any Two 7-Digit Numbers Using One Single Addition via John Napier's 1614 Forward and Reverse Lookup Tables · Continuum Seed
 
 ### etymology
-Named after Scottish mathematician **John Napier** (1550–1617), who proved in his 1614 ***Mirifici Logarithmorum Canonis Descriptio*** that because every trigonometric sine in his canon was scaled to a radius of **`R = 10⁷ = 10,000,000`** (7 digits) via **`NapLog(x) = round(10⁷ · ln(10⁷ / x))`**, the product of any two 7-digit numbers **`A`** and **`B`** satisfies the exact additive identity **`NapLog((A × B) / 10⁷) = NapLog(A) + NapLog(B)`**. Instead of performing **49 single-digit multiplications** and carrying across 14 columns by hand, any reader using the **Forward `NapLog(x)` Table** and **Reverse Lookup (`Anti-NapLog`) Table** in `[[mirifici-logarithmorum-canonis-descriptio]]` can multiply two 7-digit numbers in **three effortless steps**!
+Named after Scottish mathematician **John Napier** (1550–1617), who proved in his 1614 ***Mirifici Logarithmorum Canonis Descriptio*** that because every trigonometric sine in his canon was scaled to a radius of **`R = 10⁷ = 10,000,000`** (7 digits) via **`NapLog(x) = round(10⁷ · ln(10⁷ / x))`**, the product of any two 7-digit numbers **`A`** and **`B`** satisfies the exact additive identity **`NapLog((A × B) / 10⁷) = NapLog(A) + NapLog(B)`**. Instead of performing **49 single-digit multiplications** and carrying across 14 columns by hand, any reader using the **Forward `NapLog(x)` Table** and **Reverse Lookup (`Anti-NapLog`) Table** in [[mirifici-logarithmorum-canonis-descriptio]] can multiply two 7-digit numbers in **three effortless steps**!
 
 ### definitions
 * **Elementary Definition:** (Mathematics & Interactive Practice) A **step-by-step 1614 calculation trick invented by John Napier** that lets anyone multiply two giant **7-digit numbers** together using **just one addition**—by looking up each 7-digit number in the **Forward `NapLog` Table**, adding the two numbers together, and looking up the answer backwards in the **Reverse Lookup Table**!
@@ -12,7 +12,7 @@ Named after Scottish mathematician **John Napier** (1550–1617), who proved in 
 * **Lexomasticon Definition:** Two open quarto pages of 7-digit Napierian tables linked by a single brass pointer and one neat line of ink addition on a seventeenth-century astronomer's desk—naming logarithmic multiplication in four historic words.
 
 ### try-it-yourself walkthrough (using the two lookup tables)
-Open `[[mirifici-logarithmorum-canonis-descriptio]]` alongside this page and test Napier's method yourself on **three ready-to-solve 7-digit multiplications**:
+Open [[mirifici-logarithmorum-canonis-descriptio]] alongside this page and test Napier's method yourself on **three ready-to-solve 7-digit multiplications**:
 
 #### Worked Example 1 (Exact Match From the Tables)
 Multiply **`A = 5,236,068`** by **`B = 8,660,254`**:
@@ -134,7 +134,7 @@ Napier's 7-digit multiplication, multiply 7 digit numbers by addition logarithm 
 
 discovery value
 
-High Mathematical, Pedagogical & Interactive Precision — Delivers a complete **try-it-yourself 7-digit multiplication laboratory** wired directly to the **Forward `NapLog(x)` Table** and **Reverse Lookup (`Anti-NapLog`) Table** in `[[mirifici-logarithmorum-canonis-descriptio]]`, locks the seed strictly at **central fulcrum `(7)`**, and uses clean single-word continuum nodes!
+High Mathematical, Pedagogical & Interactive Precision — Delivers a complete **try-it-yourself 7-digit multiplication laboratory** wired directly to the **Forward `NapLog(x)` Table** and **Reverse Lookup (`Anti-NapLog`) Table** in [[mirifici-logarithmorum-canonis-descriptio]], locks the seed strictly at **central fulcrum `(7)`**, and uses clean single-word continuum nodes!
 
 versioning
 
