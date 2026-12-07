@@ -17,10 +17,10 @@ p.subtitle { text-align:center; color:var(--text-muted); font-size:0.95rem; marg
 .swatch { width:10px; height:10px; border-radius:50%; display:inline-block; }
 .matrix-wrapper { background:var(--panel-bg); border-radius:12px; border:1px solid var(--cell-border); overflow:visible; box-shadow:0 10px 30px rgba(0,0,0,0.4); }
 .table-scroll { overflow-x:auto; overflow-y:visible; padding-top:150px; margin-top:-150px; }
-table { border-collapse:collapse; width:100%; min-width:680px; }
-th, td { padding:14px; text-align:center; border:1px solid var(--cell-border); position:relative; font-size:0.9rem; font-weight:600; }
+table { border-collapse:collapse; width:100%; min-width:320px; table-layout:fixed; }
+th, td { padding:8px 4px; text-align:center; border:1px solid var(--cell-border); position:relative; font-size:0.85rem; font-weight:600;
 th { background:#1e1e24; color:var(--text-muted); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.075em; }
-.year-cell { background:#1c1c21; color:var(--text-main); width:75px; font-weight:700; }
+.year-cell { background:#1c1c21; color:var(--text-main); width:52px; font-weight:700; }
 td[data-winner] { cursor:pointer; outline:none; -webkit-tap-highlight-color:transparent; transition:filter 0.15s ease; }
 td[data-winner]:hover, td[data-winner]:focus { filter:brightness(1.12); z-index:50; }
 .p-rf { background:var(--color-fed); color:#fff; }
