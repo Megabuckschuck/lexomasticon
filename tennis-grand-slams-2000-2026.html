@@ -29,7 +29,7 @@ td[data-winner]:hover, td[data-winner]:focus { filter:brightness(1.12); z-index:
 .p-js { background:var(--color-sin); color:#000; }
 .p-ca { background:var(--color-alc); color:#fff; }
 .p-az { background:var(--color-zve); color:#fff; }
-.p-field { background:var(--color-field); color:#fff; }
+.p-field { background:var(--color-field); color:#000; }
 .p-cancel { background:var(--color-cancel)!important; color:#df99eb!important; font-style:italic; font-weight:bold; border:1px dashed var(--border-cancel)!important; }
 td[data-winner]:hover::after, td[data-winner]:focus::after { content:"Champion: " attr(data-winner) "\A Runner-Up: " attr(data-runnerup) "\A Format: " attr(data-sets) "\A Score: " attr(data-score) "\A Milestone: " attr(data-slam-num); white-space:pre-wrap; position:absolute; bottom:120%; left:50%; transform:translateX(-50%); background:#0b0b0d; color:#fff; padding:13px 14px; border-radius:8px; border:1px solid #374151; box-shadow:0 12px 28px rgba(0,0,0,0.85); font-size:0.82rem; font-weight:400; font-style:normal; line-height:1.55; width:260px; text-align:left; z-index:999; pointer-events:none; }
 td:nth-child(2):hover::after, td:nth-child(2):focus::after { left:0; transform:none; }
