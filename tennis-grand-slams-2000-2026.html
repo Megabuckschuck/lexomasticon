@@ -20,6 +20,10 @@ p.subtitle { text-align:center; color:var(--text-muted); font-size:0.95rem; marg
 table { border-collapse:collapse; width:100%; min-width:320px; table-layout:fixed; }
 th, td { padding:8px 4px; text-align:center; border:1px solid var(--cell-border); position:relative; font-size:0.85rem; font-weight:600; }
 th { background:#1e1e24; color:var(--text-muted); font-size:0.75rem; text-transform:uppercase; letter-spacing:0.05em; }
+th.slam-ao  { background-color: #008000; color: #FFD700; }
+th.slam-fo  { background-color: #C85A32; color: #000000; }
+th.slam-wim { background-color: #4B0082; color: #00CC00; }
+th.slam-uso { background-color: #003399; color: #FF2400; }
 .year-cell { background:#1c1c21; color:var(--text-main); width:52px; font-weight:700; transition:background 0.15s ease, color 0.15s ease; }
 tr:hover .year-cell, tr:focus-within .year-cell { background:#ffffff; color:#0f0f11; }
 td[data-winner]:hover::after, td[data-winner]:focus::after { --slam:"GRAND SLAM"; white-space:pre-wrap; position:absolute; bottom:122%; left:50%; transform:translateX(-50%); background:#0b0b0d; color:#fff; padding:13px 14px; border-radius:8px; border:1px solid #6b7280; box-shadow:0 12px 28px rgba(0,0,0,0.9); font-size:0.82rem; font-weight:400; font-style:normal; line-height:1.55; width:260px; text-align:left; z-index:999; pointer-events:none; content:"📌 " var(--slam) "\A ━━━━━━━━━━━━━━\A Champion: " attr(data-winner) "\A Runner-Up: " attr(data-runnerup) "\A Format: " attr(data-sets) "\A Score: " attr(data-score) "\A Milestone: " attr(data-slam-num); }
