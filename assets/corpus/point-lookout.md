@@ -94,14 +94,25 @@ Point Lookout, North Stradbroke Island Mooloomba Queensland Captain Cook 1770 et
 
 ### lexomasticon continuum
 (1) [[sheltered-amity-point-western-jetty]]
+
 (2) [[dunwich-gumpi-bay-ferry-landing]]
+
 (4) [[cylinder-beach-crescent-surf-bay]]
+
+
+
 (5) [[north-gorge-pandanus-cliff-trail]]
+
 (7) **Point Lookout**
+
 (8) [[easternmost-point-of-queensland-rock-shelf]]
+
 (10) [[humpback-whale-migration-ocean-corridor]]
+
 (11) [[cape-byron-easternmost-australian-mainland]]
+
 (13) [[south-pacific-coral-sea-horizon]]
+
 (15) [[boundless-panoramic-oceanic-vista]]
 
 ### discovery value

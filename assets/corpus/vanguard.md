@@ -1,21 +1,21 @@
 ## vanguard
 
-noun · /ˈvæn.ɡɑːd/ · 8 letters · Military History, Art & Innovation / Forefront of an Army, Movement or Era · Continuum Seed
+noun · /ˈvæn.ɡɑːd/ · 8 letters · Military Science, Art History & Innovation / Foremost Part of an Advancing Force or Leading Edge of New Ideas · Continuum Seed
 
 ### etymology
-Borrowed in the late 15th century from Old French *avant-garde* ("advance guard, foremost division of an army", compounded from Old French *avant* "before, in front, ahead", from Late Latin *abante* "from before", formed from *ab-* "from" + *ante* "before", root *h₂ent-* "front, forehead" + Old French *garde* "guard, watch, protection", of Frankish/Germanic origin *wardōn* "to watch, guard", root *wer-* "to perceive, watch out for", cognate with **aware**, *ward*, *guard*, and *avant-garde* — literally **"the foremost watch/guard marching out in front"**!). Designates both **the troops moving at the head of an advancing army** and **a group of people, artists, or scientists leading the way in new developments, ideas, or cultural movements**!
+Entered late fifteenth-century English via Middle French *avant-garde* ("fore-guard, advance guard"), formed from *avant* ("before, in front," from Late Latin *abante*, "from before," formed from *ab* "from" + *ante* "before") + *garde* ("guard, watch," from Old Frankish *\*wardōn* "to watch, guard," tracing to Proto-Indo-European *\*wer-* "to perceive, watch out for"—cognate with *ward*, *guard*, and *aware*). Moving from medieval cavalry scouts clearing roadblocks ahead of a main column into nineteenth-century aesthetics (*avant-garde* painters and composers), *vanguard* honours those willing to step first into uncharted territory.
 
 ### definitions
-* **Elementary Definition:** (History, Art & Innovation) The **front-most group leading the way forward**—originally the advance scouts at the front of an army, and today **pioneers, inventors, and thinkers at the cutting edge** of new ideas, science, or art (sharing its root with *avant-garde*).
-* **Standard Definition:** A group of people leading the way in new developments or ideas; the foremost part of an advancing army or naval fleet.
-* **Advanced Definition:** A strategic-cultural noun (*Old French avant-garde* = "forefront guard"), uniting **military reconnaissance and point-formation doctrine** with **intellectual, artistic, and technological pioneering** (alongside its French loan-doublet **avant-garde**)—standing directly opposite the *rearguard* and timid conformity.
-* **Lexomasticon Definition:** A sleek bronze-prowed caravel cutting clean through uncharted morning waves ahead of the fleet—naming pioneering leadership at the cutting edge in eight bold letters.
+* **Elementary Definition:** The group of people leading the way in new ideas, art, science, or action—or the front line of an advancing army.
+* **Standard Definition:** A group of people leading the way in new developments or ideas; or the foremost part of an advancing army or naval fleet.
+* **Advanced Definition:** The frontier-breaking cohort operating ahead of mainstream consensus—absorbing early epistemic, aesthetic, or operational friction to map viable pathways for subsequent adoption.
+* **Lexomasticon Definition:** The prow of an icebreaker carving the first open channel through frozen sea—taking the sharpest resistance so the fleet behind can sail freely.
 
 ### usage examples
-* **Historical Usage:** In medieval and Renaissance warfare, the *vanguard* (contracted from *avant-garde*) rode ahead to scout terrain and clear obstacles, while nineteenth- and twentieth-century critics applied *avant-garde* and *vanguard* to bold innovators in science, music, and painting.
-* **Commercial Usage:** Technology pioneers, medical researchers, and clean-energy engineers stand in the *vanguard* of global innovation.
-* **Academic Usage:** Historical linguists love the **etymological doublet** pair **vanguard** (borrowed into Middle English via Anglo-Norman clipping *vantgarde*) and **avant-garde** (re-borrowed intact from modern French in the 19th century): both are the exact same Old French phrase!
-* **Lexomasticon Usage:** Within the continuum of action and courage, vanguard pairs directly with **auturgy**, **wise**, and **finesse** directly opposite **truant** and **dastardly**!
+* **Historical Usage:** In 1825, French social thinker Henri de Saint-Simon first applied the military term *avant-garde* to artists and scientists pioneering social renewal.
+* **Commercial Usage:** Early clinical-trial volunteers and open-source maintainers form the vanguard of breakthrough medical and computational technologies.
+* **Academic Usage:** Diffusion-of-innovations sociologist Everett Rogers mapped how vanguard innovators ($2.5\%$ of a population) bridge laboratory discoveries to early adopters.
+* **Lexomasticon Usage:** Within the innovation continuum, **vanguard** leads **pioneer**, **catalyst**, and **innovation**, crossing the **threshold** ahead of the **ubiquitous** mainstream.
 
 ### pronunciation
 * **Phonetic:** VAN-gard
@@ -24,34 +24,34 @@ Borrowed in the late 15th century from Old French *avant-garde* ("advance guard,
 * **Primary Stress:** First syllable (VAN)
 
 ### lexical family
-* **Root:** Latin *abante* (before) → Old French *avant* + Frankish *wardōn* (to guard) → Old French *avant-garde* [doublet of *avant-garde* & cognate with *aware*]
-* **Family Group:** [[avant-garde]], [[guard]], [[guardian]], [[advance-guard]], [[rearguard]], [[aware]]
-* **Related Entries:** [[auturgy]], [[wise]], [[trustworthy]], [[finesse]], [[truant]], [[dastardly]]
-* **Family Theme:** Foremost part of an advancing force; pioneers leading new developments or ideas (*Old French avant-garde*).
+* **Root:** French *avant* (before) + *garde* (guard) + Old Frankish *\*wardōn* (to watch) + PIE *\*wer-* (to watch)
+* **Family Group:** [[avant-garde]], [[van]], [[guard]], [[guardian]], [[ward]], [[rearguard]]
+* **Related Entries:** [[innovation]], [[catalyst]], [[threshold]], [[courage]], [[trajectory]]
+* **Family Theme:** Advance guard, *avant-garde* frontier, icebreaker prow, and early-adopter leadership (*vanguard*).
 
 ### rhyming words
-* **Exact Rhymes:** (near) standard, tankard, haggard, laggard
-* **Near Rhymes:** guard, hard, yard, card, bard
+* **Exact Rhymes:** rearguard, courtyard, farmyard, graveyard, lanyard, shipyard, vineyard
+* **Near Rhymes:** guard, hard, card, star, afar
 
 ### synonyms
-forefront, avant-garde, pioneers, trailblazers, spearhead, cutting edge, front line, innovators, advance guard
+forefront, avant-garde, spearhead, frontline, pioneers, trailblazers, cutting edge, advance guard, leaders
 
 ### antonyms
-rearguard, followers, laggards, stragglers, arrière-garde, trailing edge
+rearguard, laggards, mainstream, rear, followers, stragglers, orthodoxy
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Trailblazing Courage, Cutting-Edge Vision, Point-Formation Initiative, Pioneering Leadership
-* **Associated Archetypes:** The Uncharted-Ocean Navigator, The Avant-Garde Innovator, The Reconnaissance Scout
+* **Associated Traits:** Frontier Courage, Pathfinding Initiative, Friction-Absorbing Leadership, Early-Adopter Vision
+* **Associated Archetypes:** The Icebreaker Captain, The *Avant-Garde* Studio Pioneer, The Reconnaissance Scout
 
 ### search matches
-vanguard, group people leading way new developments Old French avant-garde etymology
+vanguard etymology French avant-garde, Henri de Saint-Simon avant-garde art 1825, Everett Rogers diffusion of innovations innovators
 
 ### word-game metadata
-* **Scrabble Score:** 13 points
+* **Scrabble Score:** 13 points (V-A-N-G-U-A-R-D)
 * **Letter Count:** 8
 * **Unique Letters:** 7 (a, d, g, n, r, u, v)
 * **Letter Breakdown:** A(2), V(1), N(1), G(1), U(1), R(1), D(1)
@@ -68,44 +68,44 @@ vanguard, group people leading way new developments Old French avant-garde etymo
 
 * **Spanish:** vanguardia
 * **French:** avant-garde
-* **German:** Vorhut / Avantgarde / Speerspitze
+* **German:** Vorhut, Avantgarde, Speerspitze
 * **Italian:** avanguardia
 * **Portuguese:** vanguarda
-* **Dutch:** voorhoede / avant-garde
-* **Russian:** авангард / передовой отряд (avangard / peredovoy otryad)
-* **Japanese:** 先駆・前衛・最前線（ヴァンガード） (senku / zen'ei)
-* **Mandarin Chinese:** 先锋 / 前卫 / 先驱者 (xiānfēng / qiánwèi)
-* **Korean:** 선봉 / 전위 / 선구자 (seonbong / jeonwi)
-* **Arabic:** طليعة / مقدّمة الجيش / روّاد التغيير (ṭalīʿah / muqaddimah)
-* **Hindi:** अग्रदल / अगुवा / पथप्रदर्शक (agradala / aguvā)
-* **Swedish:** förtrupp / avantgarde / spjutspets
-* **Norwegian:** fortropp / avantgarde / spydspiss
-* **Danish:** fortrop / avantgarde / spydspids
-* **Polish:** awangarda / straż przednia / czołówka
-* **Turkish:** öncü / ön saflar / avangart
-* **Greek:** εμπροσθοφυλακή / πρωτοπορία (emprosth随机ylakí / protoporía)
-* **Hebrew:** חלוץ / חוד החנית / אוונגרד (ḥalutz / ḥod ha-ḥanit)
-* **Latin:** prima acies / antecursores / antesignani
-* **Esperanto:** avangardo / antaŭgvardio
+* **Dutch:** voorhoede, avant-garde
+* **Russian:** авангард, передовой отряд (avangard, peredovoy otryad)
+* **Japanese:** 先鋒、前衛、アバンギャルド (senpō, zen'ei, abangyarudo)
+* **Mandarin Chinese:** 先锋、前卫 (xiānfēng, qiánwèi)
+* **Korean:** 선봉, 전위, 아방가르드 (seonbong, jeonwi, abanggareudeu)
+* **Arabic:** طليعة، مقدّمة الركب (ṭalīʿah, muqaddimat al-rakb)
+* **Hindi:** अग्रदल, अगुआ, हरावल (agradal, aguā, harāval)
+* **Swedish:** förtrupp, avantgarde, spjutspets
+* **Norwegian:** fortropp, avantgarde, spydspiss
+* **Danish:** fortrop, avantgarde, spydspids
+* **Polish:** awangarda, straż przednia
+* **Turkish:** öncü, avangart, pişdar
+* **Greek:** πρωτοπορία, εμπροσθοφυλακή (protoporía, emprosthofylakí)
+* **Hebrew:** חלוץ, אוונגרד (chalutz, avangard)
+* **Latin:** prima acies, antesignani
+* **Esperanto:** avangardo, antaŭgvardio
 </details>
 
 ### lexomasticon continuum
-(1) [[lagging-rearguard-stragglers]]
-(2) [[timid-follower-conformity]]
-(4) [[steady-main-column-march]]
-(5) [[independent-auturgy-initiative]]
+(1) [[entrenched-rearguard-orthodoxy]]
+(2) [[late-majority-followers]]
+(4) [[fast-second-imitators]]
+(5) [[early-adopter-bridge]]
 (7) **vanguard**
-(8) [[uncharted-horizon-reconnaissance]]
-(10) [[avant-garde-artistic-and-scientific-breakthrough]]
-(11) [[wise-trailblazing-statesmanship]]
-(13) [[apollo-and-artemis-orbital-pioneers]]
-(15) [[transcendent-civilisational-torchbearers]]
+(8) [[trailblazing-field-scouts]]
+(10) [[saint-simonian-avant-garde]]
+(11) [[zero-to-one-first-principles-pioneer]]
+(13) [[paradigm-shattering-revolutionary]]
+(15) [[epoch-defining-promethean-firebringer]]
 
 ### discovery value
-High Historical & Linguistic Precision — Explains the **etymological doublet** between **vanguard** (clipped via Anglo-Norman) and **avant-garde** (re-borrowed intact from French), connecting both via Frankish *wardōn* ("to watch") to **aware**!
+High Historical & Innovation Bridge — Connects medieval reconnaissance cavalry (*avant-garde*) directly to artistic revolutions and Everett Rogers's innovation curves.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** V-Series
-* **Revision State:** Dense Obsidian Unified Format
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: T–Z Series
+Revision State: Dense Obsidian Unified Format
