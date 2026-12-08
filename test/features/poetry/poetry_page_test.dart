@@ -276,14 +276,9 @@ void main() {
     await openPoetry(tester);
     await tester.ensureVisible(find.byKey(UiKeys.poetryWordsCredit));
     await tester.ensureVisible(find.byKey(UiKeys.poetrySeedField));
-    // The bundled word list is real asset I/O: wait until it shows.
-    for (int i = 0; i < 50 && find.text('moonlight').evaluate().isEmpty; i++) {
-      await tester.runAsync(
-        () => Future<void>.delayed(const Duration(milliseconds: 100)),
-      );
-      await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'moonl');
-      await tester.pumpAndSettle();
-    }
+    // Loaded at start-up, so one keystroke run shows them straight away.
+    await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'moonl');
+    await tester.pumpAndSettle();
     await tester.tap(find.text('moonlight').last);
     await tester.pumpAndSettle();
     final PoetryCubit cubit = tester

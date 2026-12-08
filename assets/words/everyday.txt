@@ -1484,7 +1484,6 @@ arrowhead
 arrowroot
 arroyo
 arse
-arsehole
 arsenal
 arsenic
 arson
@@ -3381,7 +3380,6 @@ buffoonery
 bug
 bugaboo
 bugbear
-bugger
 buggy
 bugle
 bugler
@@ -3424,7 +3422,6 @@ bullish
 bullock
 bullpen
 bullring
-bullshit
 bully
 bulrush
 bulwark
@@ -4417,7 +4414,6 @@ chimpanzee
 chin
 china
 chinchilla
-chink
 chino
 chinos
 chinstrap
@@ -4864,7 +4860,6 @@ cockney
 cockpit
 cockroach
 cockscomb
-cocksucker
 cocksure
 cocktail
 cocky
@@ -5751,7 +5746,6 @@ coolibah
 coolie
 coolly
 coolness
-coon
 coop
 cooper
 cooperate
@@ -6076,10 +6070,8 @@ crankiness
 crankshaft
 cranky
 cranny
-crap
 crape
 crappy
-craps
 crash
 crash-land
 crass
@@ -7348,8 +7340,6 @@ dibble
 dice
 dicey
 dichotomy
-dick
-dicker
 dictate
 dictation
 dictator
@@ -8387,7 +8377,6 @@ dyed-in-the-wool
 dyer
 dyestuff
 dying
-dyke
 dynamic
 dynamical
 dynamically
@@ -9727,8 +9716,6 @@ faddish
 fade
 faecal
 faeces
-fag
-faggot
 fail
 fail-safe
 failing
@@ -9842,7 +9829,6 @@ farmyard
 farrow
 farsighted
 farsightedness
-fart
 farthing
 fascinate
 fascinating
@@ -10947,9 +10933,6 @@ frustrating
 frustration
 fry
 fuchsia
-fuck
-fucker
-fucking
 fuddle
 fuddy-duddy
 fudge
@@ -11640,7 +11623,6 @@ goof-off
 goofy
 google
 googy-egg
-gook
 goon
 goop
 goose
@@ -17710,7 +17692,6 @@ mother
 mother-in-law
 mother-of-pearl
 motherboard
-motherfucker
 motherhood
 motherland
 motherless
@@ -18292,11 +18273,9 @@ nickname
 nicotine
 niece
 nifty
-nigga
 niggard
 niggardliness
 niggardly
-nigger
 niggle
 niggling
 nigh
@@ -20521,8 +20500,6 @@ pirate
 piratical
 pirouette
 piscatorial
-piss
-pissed
 pistachio
 pistil
 pistillate
@@ -23232,10 +23209,8 @@ retake
 retaliate
 retaliation
 retaliatory
-retard
 retardant
 retardation
-retarded
 retch
 retell
 retention
@@ -24922,8 +24897,6 @@ shirt
 shirtsleeve
 shirttail
 shirtwaist
-shit
-shitty
 shiver
 shivery
 shoal
@@ -25503,7 +25476,6 @@ slur
 slurp
 slush
 slushy
-slut
 sluttish
 sly
 slyly
@@ -25955,7 +25927,6 @@ spartan
 spasm
 spasmodic
 spasmodically
-spastic
 spat
 spate
 spatial
@@ -30883,7 +30854,6 @@ westie
 westward
 westwards
 wet
-wetback
 wetland
 wetly
 wetness
@@ -31018,7 +30988,6 @@ whoops
 whoosh
 whopper
 whopping
-whore
 whorehouse
 whorl
 whorled

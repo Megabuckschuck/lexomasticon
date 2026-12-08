@@ -142,33 +142,8 @@ class _LimitedField extends StatelessWidget {
 /// Any word, with every library word offered as you type. The page can open
 /// before the library has loaded, so it follows [CorpusCubit]; a word typed
 /// before then stands on its own until it is picked from the list.
-class _SeedPicker extends StatefulWidget {
+class _SeedPicker extends StatelessWidget {
   const _SeedPicker();
-
-  @override
-  State<_SeedPicker> createState() => _SeedPickerState();
-}
-
-class _SeedPickerState extends State<_SeedPicker> {
-  List<String> _everyday = const <String>[];
-  bool _loading = false;
-
-  @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    if (_loading) {
-      return;
-    }
-    _loading = true;
-    // Until the list arrives the drop-down offers library words only.
-    loadEverydayWords(DefaultAssetBundle.of(context)).then((
-      List<String> words,
-    ) {
-      if (mounted) {
-        setState(() => _everyday = words);
-      }
-    }, onError: (Object _) {});
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -180,6 +155,7 @@ class _SeedPickerState extends State<_SeedPicker> {
     };
     final List<Entry> entries = index?.entries ?? const <Entry>[];
     final cubit = context.read<PoetryCubit>();
+    final List<String> everyday = context.read<EverydayWords>().words;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
@@ -187,7 +163,7 @@ class _SeedPickerState extends State<_SeedPicker> {
           optionsBuilder: (TextEditingValue value) => seedSuggestions(
             value.text,
             entries.map((Entry e) => e.displayTitle),
-            _everyday,
+            everyday,
           ),
           onSelected: (String w) => cubit.setSeed(seedFromTyped(w, index)),
           fieldViewBuilder:

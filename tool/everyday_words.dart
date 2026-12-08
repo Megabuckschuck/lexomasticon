@@ -19,6 +19,37 @@ final RegExp _plainWord = RegExp(r"^[a-z]+(?:[-'][a-z]+)*$");
 final RegExp _firstSize = RegExp(r'^(\d+)');
 const Set<String> _otherRegions = <String>{'US', 'CA'};
 
+/// ESDB marks the worst words with usage notes like `(offensive-1)` and
+/// `(vulgar-1)`; none of those are suggested.
+final RegExp _offensiveNote = RegExp(r'\((?:offensive|vulgar|derogatory)');
+
+/// Slurs ESDB leaves unmarked; reviewed by hand, extend as needed.
+const Set<String> excludedWords = <String>{
+  'fag',
+  'faggot',
+  'nigga',
+  'dyke',
+  'retard',
+  'retarded',
+  'spastic',
+  'spaz',
+  'tranny',
+  'wog',
+  'poof',
+  'poofter',
+  'slut',
+  'whore',
+  'gook',
+  'coon',
+  'chink',
+  'kike',
+  'paki',
+  'wetback',
+  'darkie',
+  'abo',
+  'boong',
+};
+
 /// Lower-case headwords of size [maxSize] or below, Australian spelling,
 /// sorted and unique. Skips names, abbreviations, other regions' words,
 /// rare/archaic marks, misspellings and non-preferred variants.
@@ -31,11 +62,14 @@ List<String> everydayWords(String text, {int maxSize = everydaySize}) {
     ];
     final bool groupHasD = lines.any((l) => l.spellings.containsKey('D'));
     for (final _Line l in lines) {
-      if (l.size > maxSize || l.otherRegion || !_australian(l, groupHasD)) {
+      if (l.size > maxSize ||
+          l.otherRegion ||
+          l.offensive ||
+          !_australian(l, groupHasD)) {
         continue;
       }
       final String? w = _headword(l.lemma);
-      if (w != null) {
+      if (w != null && !excludedWords.contains(w)) {
         words.add(w);
       }
     }
@@ -62,12 +96,19 @@ String? _headword(String lemma) {
 }
 
 class _Line {
-  const _Line(this.size, this.otherRegion, this.spellings, this.lemma);
+  const _Line(
+    this.size,
+    this.otherRegion,
+    this.spellings,
+    this.lemma,
+    this.offensive,
+  );
 
   final int size;
   final bool otherRegion;
   final Map<String, String> spellings;
   final String lemma;
+  final bool offensive;
 
   static _Line? parse(String raw) {
     final List<String> parts = raw.split('#').first.split(': ');
@@ -88,7 +129,13 @@ class _Line {
     }
     // The lemma runs up to its <pos>, {note} or (usage); it may hold spaces.
     final String lemma = parts[lemmaAt].split(RegExp(r' [<{(]')).first.trim();
-    return _Line(int.parse(size.group(1)!), otherRegion, spellings, lemma);
+    return _Line(
+      int.parse(size.group(1)!),
+      otherRegion,
+      spellings,
+      lemma,
+      _offensiveNote.hasMatch(parts[lemmaAt]),
+    );
   }
 }
 

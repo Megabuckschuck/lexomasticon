@@ -23,6 +23,9 @@ const String _sample = '''
 70 [5d+2a]: !abscind <v>
 35 [12dicts]: - <v>: moons
 40 [3esl] 50 [12dicts]: _~: abbr <abbr>
+40 [3esl] 60 [12dicts]: shit <n> (vulgar-1): shits
+40 [3esl] 60 [12dicts]: slurword <n> (offensive-1)
+35 [12dicts] 40 [3esl]: A B: faggot <n>: faggots
 ''';
 
 void main() {
@@ -42,6 +45,10 @@ void main() {
     expect(words.length, greaterThan(25000));
     expect(words, containsAll(<String>['moon', 'colour', 'centre', 'grey']));
     expect(words, isNot(contains('color')));
+    // No slurs or swear words among the suggestions.
+    for (final String w in tool.excludedWords) {
+      expect(words, isNot(contains(w)));
+    }
     expect(words, orderedEquals(List<String>.of(words)..sort()));
     expect(tool.everydayWordsAsset, everydayWordsAsset);
   });

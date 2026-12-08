@@ -14,6 +14,7 @@ import 'package:lexomasticon/features/extras/extra_pages.dart';
 import 'package:lexomasticon/features/extras/web_extra_view.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
 import 'package:lexomasticon/features/images/image_search.dart';
+import 'package:lexomasticon/features/poetry/everyday_words.dart';
 import 'package:lexomasticon/features/poetry/poem_writer.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 import 'package:lexomasticon/features/search/search_cubit.dart';
@@ -36,10 +37,14 @@ class LexomasticonApp extends StatelessWidget {
     this.imageSearch = BraveImageSearch.new,
     this.poemWriter = const NoPoemWriter(),
     this.extraViewer = webExtraViewer,
+    this.everydayWords = const EverydayWords(<String>[]),
   });
 
   /// Shows one of his offline Extras pages; tests pass a fake.
   final ExtraViewer extraViewer;
+
+  /// Poetry Corner's everyday seed suggestions.
+  final EverydayWords everydayWords;
 
   /// Poetry Corner's on-device model; tests pass a fake.
   final PoemWriter poemWriter;
@@ -88,6 +93,7 @@ class LexomasticonApp extends StatelessWidget {
         ),
         RepositoryProvider<PoemWriter>.value(value: poemWriter),
         RepositoryProvider<ExtraViewer>.value(value: extraViewer),
+        RepositoryProvider<EverydayWords>.value(value: everydayWords),
         BlocProvider<RecentWordsCubit>(
           create: (context) => RecentWordsCubit(
             initial: recentWords,

@@ -260,11 +260,11 @@ CanopyNav.exitOnly)`: one crimson X, no `<` `>`, so the word trail can't move.
 - Everyday seed words (CR54, 9 Dec): the drop-down lists library titles first,
   then `assets/words/everyday.txt` (`seedSuggestions`). That list (~31,600
   words, ESDB size 50, Australian spelling, lower-case headwords only) is
-  built by `dart run tool/everyday_words.dart <scowl-pre.txt>` from the
+  built by `dart run tool/everyday_words.dart <scowl-pre.txt>` (no words ESDB marks offensive or vulgar, plus `excludedWords`) from the
   English Speller Database (github.com/en-wl/wordlist, branch v2,
   `data/scowl-pre.txt`; the source stays out of the repo). Its licence needs
   the notice: `assets/words/ESDB-COPYRIGHT.txt` ships with the app and
-  `copy.poetry.wordsCredit` shows at the foot of the form.
+  `copy.poetry.wordsCredit` shows at the foot of the form. `bootstrap` loads the list once (`loadEverydayWords`, none on error) and `LexomasticonApp(everydayWords:)` provides it.
 
 ### Extras (his offline pages)
 
