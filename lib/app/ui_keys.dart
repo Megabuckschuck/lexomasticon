@@ -26,6 +26,7 @@ abstract final class UiKeys {
   static const Key poetryAppTitle = ValueKey<String>('poetryAppTitle');
   static const Key poetrySeedField = ValueKey<String>('poetrySeedField');
   static const Key poetrySeedLoading = ValueKey<String>('poetrySeedLoading');
+  static const Key poetryWordsCredit = ValueKey<String>('poetryWordsCredit');
   static const Key poetrySceneField = ValueKey<String>('poetrySceneField');
   static const Key poetryThemeField = ValueKey<String>('poetryThemeField');
   static const Key poetryMeaningField = ValueKey<String>('poetryMeaningField');

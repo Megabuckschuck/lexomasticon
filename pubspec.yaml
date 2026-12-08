@@ -46,4 +46,5 @@ flutter:
     - assets/config/design_overrides.json
     - assets/corpus/
     - assets/extras/
+    - assets/words/
     - assets/env/

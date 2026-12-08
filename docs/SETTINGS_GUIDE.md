@@ -363,7 +363,8 @@ changed like the other text.
 |---|---|---|
 | Home button and page name | `copy.poetry.buttonLabel` | `Poetry Corner` |
 | Italic line under the name | `copy.poetry.header` | `Choose as much or as little as you like. Only your Theme and Style are required to begin.` |
-| Hint in the seed field | `copy.poetry.seedHint` | `Type any word, or pick one from your library` |
+| Hint in the seed field | `copy.poetry.seedHint` | `Type any word, or pick one from the list` |
+| Credit for the everyday words (required by their licence) | `copy.poetry.wordsCredit` | `Everyday words: English Speller Database, © 2000-2026 Kevin Atkinson` |
 | Field names | `copy.poetry.seedLabel`, `sceneLabel`, `themeLabel`, `meaningLabel`, `styleLabel`, `customStyleLabel`, `toneLabel` | `Seed word`, `Describe the scene`, `Theme (required)`, `Main meaning or feeling`, `Style`, `Custom style`, `Tone` |
 | Counter under a field | `copy.poetry.remainingFormat` | `[{count} characters remain]` |
 | Style names / tone chips | `copy.poetry.styleRegular` … `styleSonnet`, `tonePlayful` … `toneCalm` | `Regular`, `3-Stanzas`, `Haiku`, `Limerick`, `Sonnet`; `Playful`, `Contrast`, `Sad`, `Calm` |

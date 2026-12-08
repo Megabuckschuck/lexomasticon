@@ -257,6 +257,14 @@ CanopyNav.exitOnly)`: one crimson X, no `<` `>`, so the word trail can't move.
   otherwise the "not available" note shows.
 - Seed (CR50, 8 Dec): any typed word is the seed (`seedFromTyped`); a library
   word, typed in full or picked from the list, brings its related words.
+- Everyday seed words (CR54, 9 Dec): the drop-down lists library titles first,
+  then `assets/words/everyday.txt` (`seedSuggestions`). That list (~31,600
+  words, ESDB size 50, Australian spelling, lower-case headwords only) is
+  built by `dart run tool/everyday_words.dart <scowl-pre.txt>` from the
+  English Speller Database (github.com/en-wl/wordlist, branch v2,
+  `data/scowl-pre.txt`; the source stays out of the repo). Its licence needs
+  the notice: `assets/words/ESDB-COPYRIGHT.txt` ships with the app and
+  `copy.poetry.wordsCredit` shows at the foot of the form.
 
 ### Extras (his offline pages)
 
@@ -269,7 +277,8 @@ own `<title>` (`loadExtraPages` reads the asset manifest). A page opens in
 `LexomasticonApp(extraViewer:)`: the app uses `webExtraViewer` (the
 `webview_flutter` package, the iPad's WKWebView; the page's HTML gets a
 no-network Content-Security-Policy from `offlineHtml` (inline styles/scripts,
-`data:` images only) and every navigation off the page is refused, so
+`data:` images only), plus `extraTapOutside` so a tap outside a cell closes
+its pop-up on the iPad and every navigation off the page is refused, so
 Extras stay offline whatever a page links to); tests pass a fake. The
 `webview_flutter_*` platform packages are pinned in `dependency_overrides`
 so the lock keeps Flutter 3.41.6. Side pages share `SideRoute` and the crimson X (`UiKeys.sideExit`,
