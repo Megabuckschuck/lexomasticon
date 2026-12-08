@@ -36,6 +36,28 @@ String extraTitle(String html, String asset) {
       .replaceAll('-', ' ');
 }
 
+/// Nothing from the network: inline styles and scripts, data: images and
+/// fonts only; no fetch, frames, forms or external links.
+const String extraContentPolicy =
+    "default-src 'none'; style-src 'unsafe-inline'; "
+    "script-src 'unsafe-inline'; img-src data:; font-src data:; "
+    "media-src data:; form-action 'none'; base-uri 'none'";
+
+final RegExp _headTag = RegExp(r'<head\b[^>]*>', caseSensitive: false);
+
+/// [html] with [extraContentPolicy] as the first thing in its head, so the
+/// page stays offline whatever it links to. A page with no `<head>` gets
+/// the policy in front.
+String offlineHtml(String html) {
+  const String meta =
+      '<meta http-equiv="Content-Security-Policy" '
+      'content="$extraContentPolicy">';
+  final Match? head = _headTag.firstMatch(html);
+  return head == null
+      ? '$meta$html'
+      : html.replaceRange(head.end, head.end, meta);
+}
+
 /// Every bundled page, sorted by title.
 Future<List<ExtraPage>> loadExtraPages(AssetBundle bundle) async {
   final AssetManifest manifest = await AssetManifest.loadFromAssetBundle(

@@ -27,6 +27,36 @@ void main() {
     });
   });
 
+  group('offlineHtml', () {
+    test('puts the no-network policy first in the head', () {
+      final String out = offlineHtml(
+        '<!DOCTYPE html><html><HEAD lang="en"><title>t</title></head></html>',
+      );
+      expect(
+        out,
+        startsWith(
+          '<!DOCTYPE html><html><HEAD lang="en"><meta '
+          'http-equiv="Content-Security-Policy"',
+        ),
+      );
+      expect(out, contains("default-src 'none'"));
+      expect(out, endsWith('<title>t</title></head></html>'));
+    });
+
+    test('a page without a head still gets it, in front', () {
+      expect(
+        offlineHtml('<p>x</p>'),
+        allOf(startsWith('<meta '), endsWith('<p>x</p>')),
+      );
+    });
+
+    test('the policy allows nothing from the network', () {
+      expect(extraContentPolicy, isNot(contains('http')));
+      expect(extraContentPolicy, isNot(contains('*')));
+      expect(extraContentPolicy, contains("form-action 'none'"));
+    });
+  });
+
   test('his tennis page is bundled and listed by its title', () async {
     TestWidgetsFlutterBinding.ensureInitialized();
     final List<ExtraPage> pages = await loadExtraPages(rootBundle);

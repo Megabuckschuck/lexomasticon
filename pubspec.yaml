@@ -20,10 +20,14 @@ dependencies:
   webview_flutter: ^4.14.1
   yaml: ^3.1.4
 
-# url_launcher_android 6.3.31+ needs Flutter 3.44; held back so the lock
-# keeps the documented Flutter 3.41.6. The app is iPad-only.
+# url_launcher_android 6.3.31+ needs Flutter 3.44, webview_flutter_android
+# 4.14+ needs 3.44 and webview_flutter_wkwebview 3.27+ needs 3.47; held back
+# so the lock keeps the documented Flutter 3.41.6 (the funnel's CI runs
+# `flutter pub get` on it). The app is iPad-only.
 dependency_overrides:
   url_launcher_android: 6.3.30
+  webview_flutter_android: 4.12.0
+  webview_flutter_wkwebview: 3.25.1
 
 dev_dependencies:
   flutter_test:

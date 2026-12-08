@@ -267,9 +267,12 @@ dashes; `test/corpus/corpus_sync_test.dart` fails when it's stale). The Home
 own `<title>` (`loadExtraPages` reads the asset manifest). A page opens in
 `ExtraViewPage` through `ExtraViewer`, provided by
 `LexomasticonApp(extraViewer:)`: the app uses `webExtraViewer` (the
-`webview_flutter` package, the iPad's WKWebView, loading the bundled asset
-offline; JavaScript on, navigation outside the bundle blocked); tests pass a
-fake. Side pages share `SideRoute` and the crimson X (`UiKeys.sideExit`,
+`webview_flutter` package, the iPad's WKWebView; the page's HTML gets a
+no-network Content-Security-Policy from `offlineHtml` (inline styles/scripts,
+`data:` images only) and every navigation off the page is refused, so
+Extras stay offline whatever a page links to); tests pass a fake. The
+`webview_flutter_*` platform packages are pinned in `dependency_overrides`
+so the lock keeps Flutter 3.41.6. Side pages share `SideRoute` and the crimson X (`UiKeys.sideExit`,
 `copy.exitSemanticsLabel`).
 
 ## 5. Testing
