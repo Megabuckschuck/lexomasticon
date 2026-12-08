@@ -1,0 +1,39 @@
+{
+  "id": "rd374edc4210286fe844f1dc6a5d9ee4e",
+  "slug": "special-contributors-charter",
+  "title": "special contributors charter",
+  "source": "funnel/inbox/Special-contributors charter.md",
+  "piece": 0,
+  "blocking": true,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "* **Document Status:** Dormant Charter Seed — Ready for Phase 2 Activation"
+    },
+    {
+      "code": "notDiscoverable",
+      "blocking": true,
+      "detail": "special-contributors-charter.md"
+    },
+    {
+      "code": "notAnEntry",
+      "blocking": true
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wikilink"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "recognized → recognised"
+    }
+  ]
+}
