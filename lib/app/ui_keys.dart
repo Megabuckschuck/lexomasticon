@@ -16,7 +16,12 @@ abstract final class UiKeys {
   static const Key navBack = ValueKey<String>('navBack');
   static const Key navForward = ValueKey<String>('navForward');
   static const Key poetryButton = ValueKey<String>('poetryButton');
-  static const Key poetryExit = ValueKey<String>('poetryExit');
+  static const Key sideExit = ValueKey<String>('sideExit');
+  static const Key extrasButton = ValueKey<String>('extrasButton');
+  static const Key extrasPage = ValueKey<String>('extrasPage');
+  static const Key extrasEmpty = ValueKey<String>('extrasEmpty');
+  static const Key extraView = ValueKey<String>('extraView');
+  static Key extraItem(String asset) => ValueKey<String>('extra.$asset');
   static const Key poetryPage = ValueKey<String>('poetryPage');
   static const Key poetryAppTitle = ValueKey<String>('poetryAppTitle');
   static const Key poetrySeedField = ValueKey<String>('poetrySeedField');

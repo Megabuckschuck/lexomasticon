@@ -100,7 +100,7 @@ in step 2.
 | Launch screen | background `#1C1F24` | `ios/Runner/Base.lproj/LaunchScreen.storyboard` (documented exception: the storyboard can't read the Dart config) |
 | App icon | Flutter placeholder | — |
 | Fonts | system SF Pro (`typography.fontFamily = null`), offline | — |
-| Plugins | `shared_preferences` (Design Panel edits, Recent Words), `file_picker` (Add words; Files picker, no permission string needed) `path_provider` (added words in Documents) and `url_launcher` (See Images' source-page link, opens Safari; https only) via CocoaPods | `ios/Podfile`: `platform :ios, '17.0'` (CocoaPods can't parse `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`) and a `post_install` that raises pod targets to 17.0 (Xcode 27 rejects the plugin's 13.0) |
+| Plugins | `shared_preferences` (Design Panel edits, Recent Words), `file_picker` (Add words; Files picker, no permission string needed) `path_provider` (added words in Documents) `url_launcher` (See Images' source-page link, opens Safari; https only) and `webview_flutter` (Extras pages, bundled HTML in WKWebView, offline) via CocoaPods | `ios/Podfile`: `platform :ios, '17.0'` (CocoaPods can't parse `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`) and a `post_install` that raises pod targets to 17.0 (Xcode 27 rejects the plugin's 13.0) |
 
 `tool/ios_setup.sh` is one-shot: it refuses to run on an already-patched
 project. **To change the bundle id later** (e.g. when transferring to the
@@ -255,6 +255,25 @@ CanopyNav.exitOnly)`: one crimson X, no `<` `>`, so the word trail can't move.
   repo): open Poetry Corner, theme "the tide", Haiku, Write. When this Mac's
   simulator has Apple Intelligence a real haiku and both boxes appear;
   otherwise the "not available" note shows.
+- Seed (CR50, 8 Dec): any typed word is the seed (`seedFromTyped`); a library
+  word, typed in full or picked from the list, brings its related words.
+
+### Extras (his offline pages)
+
+Every `.html` page at the repo root (e.g. `tennis-grand-slams-2000-2026.html`)
+is copied by `tool/sync_corpus.dart` to `assets/extras/` (spaces become
+dashes; `test/corpus/corpus_sync_test.dart` fails when it's stale). The Home
+"Extras" button opens `ExtrasPage`: one link per page, titled by the page's
+own `<title>` (`loadExtraPages` reads the asset manifest). A page opens in
+`ExtraViewPage` through `ExtraViewer`, provided by
+`LexomasticonApp(extraViewer:)`: the app uses `webExtraViewer` (the
+`webview_flutter` package, the iPad's WKWebView; the page's HTML gets a
+no-network Content-Security-Policy from `offlineHtml` (inline styles/scripts,
+`data:` images only) and every navigation off the page is refused, so
+Extras stay offline whatever a page links to); tests pass a fake. The
+`webview_flutter_*` platform packages are pinned in `dependency_overrides`
+so the lock keeps Flutter 3.41.6. Side pages share `SideRoute` and the crimson X (`UiKeys.sideExit`,
+`copy.exitSemanticsLabel`).
 
 ## 5. Testing
 

@@ -17,6 +17,28 @@ void main() {
     );
   });
 
+  test('assets/extras matches the .html pages at the repo root', () {
+    final root = Directory.current;
+    expect(planExtras(root), isNotEmpty);
+    expect(
+      extrasDrift(root),
+      isEmpty,
+      reason:
+          'assets/extras is out of date. Run: dart run tool/sync_corpus.dart',
+    );
+  });
+
+  test('root .html pages become extras, spaces as dashes', () {
+    final dir = Directory.systemTemp.createTempSync('extras_sync');
+    addTearDown(() => dir.deleteSync(recursive: true));
+    File('${dir.path}/My Page.HTML').writeAsStringSync('<p>x</p>');
+    File('${dir.path}/word.md').writeAsStringSync('---\ntype: x\n---\n');
+    Directory('${dir.path}/funnel').createSync();
+    File('${dir.path}/funnel/inner.html').writeAsStringSync('<p>y</p>');
+    expect(planExtras(dir).keys, <String>['My-Page.HTML']);
+    expect(extrasDrift(dir), <String>['missing: My-Page.HTML']);
+  });
+
   test('typed root files are entries, misnamed ones too (and reported)', () {
     final dir = Directory.systemTemp.createTempSync('corpus_sync');
     addTearDown(() => dir.deleteSync(recursive: true));

@@ -23,7 +23,7 @@ class EntryNavBar extends StatelessWidget {
 
   final bool onHome;
 
-  /// Side pages (Poetry Corner): just a crimson X that goes Home.
+  /// Side pages (Poetry Corner, Extras): just a crimson X that goes Home.
   final bool exitOnly;
 
   /// An invisible, key-less copy that only takes up the bar's width.
@@ -43,9 +43,9 @@ class EntryNavBar extends StatelessWidget {
     final copy = design.copy;
     if (exitOnly) {
       return _NavButton(
-        buttonKey: ghost ? null : UiKeys.poetryExit,
+        buttonKey: ghost ? null : UiKeys.sideExit,
         icon: design.exitIcon,
-        label: copy.poetry.exitSemanticsLabel,
+        label: copy.exitSemanticsLabel,
         onPressed: () => HomeAnchorButton.goHome(context),
         color: design.colors.accentCrimson,
       );

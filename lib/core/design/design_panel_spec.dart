@@ -382,6 +382,10 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       (c) => c.copy.entryCounterFormatMany,
     ),
     _poetry('Poetry Corner name', 'buttonLabel', (p) => p.buttonLabel),
+    PanelText('Extras name', const <String>[
+      'copy',
+      'extrasButton',
+    ], read: (DesignConfig c) => c.copy.extrasButton),
     _poetry('Poetry Corner line', 'header', (p) => p.header),
     _poetry('Poetry: seed word', 'seedLabel', (p) => p.seedLabel),
     _poetry('Poetry: scene', 'sceneLabel', (p) => p.sceneLabel),

@@ -1,5 +1,6 @@
 import 'package:lexomasticon/core/design/tokens_poetry.dart';
 import 'package:lexomasticon/core/markdown/section_reading.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/poetry/domain/poem_request.dart';
 import 'package:lexomasticon/features/poetry/domain/verse_shape.dart';
@@ -71,3 +72,15 @@ PoemSeed seedFromEntry(Entry entry) => PoemSeed(
     ...entry.related.map((LinkRef r) => r.label),
   ],
 );
+
+/// What the seed field holds when nothing is picked from the list: a
+/// library word brings its related words, any other word stands on its own
+/// (his "open slather", 8 Dec); blank means no seed.
+PoemSeed? seedFromTyped(String text, CorpusIndex? index) {
+  final String word = text.trim();
+  if (word.isEmpty) {
+    return null;
+  }
+  final Entry? entry = index?.lookup(word);
+  return entry == null ? PoemSeed(word: word) : seedFromEntry(entry);
+}

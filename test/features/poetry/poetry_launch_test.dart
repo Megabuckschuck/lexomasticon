@@ -55,12 +55,12 @@ void main() {
       await tester.pumpAndSettle();
 
       await _type(tester, 'Poetry Corner');
-      expect(find.byKey(UiKeys.poetryExit), findsOneWidget);
+      expect(find.byKey(UiKeys.sideExit), findsOneWidget);
       expect(find.byKey(UiKeys.exitButton), findsNothing);
       expect(find.byKey(UiKeys.navBack), findsNothing);
       expect(find.byKey(UiKeys.navForward), findsNothing);
 
-      await tester.tap(find.byKey(UiKeys.poetryExit));
+      await tester.tap(find.byKey(UiKeys.sideExit));
       await tester.pumpAndSettle();
       expect(find.byType(PoetryPage), findsNothing);
       expect(find.byType(HomePage), findsOneWidget);

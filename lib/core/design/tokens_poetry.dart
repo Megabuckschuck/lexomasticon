@@ -9,11 +9,10 @@ import 'package:lexomasticon/core/design/json_readers.dart';
 class PoetryCopy {
   const PoetryCopy({
     this.buttonLabel = 'Poetry Corner',
-    this.exitSemanticsLabel = 'Close Poetry Corner and return home',
     this.header =
         'Choose as much or as little as you like. Only your Theme and Style are required to begin.',
     this.seedLabel = 'Seed word',
-    this.seedHint = 'Type to find a word',
+    this.seedHint = 'Type any word, or pick one from your library',
     this.seedNone = 'No seed word',
     this.seedLoading = 'Loading words…',
     this.sceneLabel = 'Describe the scene',
@@ -61,11 +60,6 @@ class PoetryCopy {
   }) {
     return PoetryCopy(
       buttonLabel: readString(json, 'buttonLabel', fallback.buttonLabel),
-      exitSemanticsLabel: readString(
-        json,
-        'exitSemanticsLabel',
-        fallback.exitSemanticsLabel,
-      ),
       header: readString(json, 'header', fallback.header),
       seedLabel: readString(json, 'seedLabel', fallback.seedLabel),
       seedHint: readString(json, 'seedHint', fallback.seedHint),
@@ -136,9 +130,6 @@ class PoetryCopy {
 
   /// Home button and page name.
   final String buttonLabel;
-
-  /// VoiceOver label on the crimson X.
-  final String exitSemanticsLabel;
 
   /// Italic line under the title (his file, verbatim).
   final String header;
