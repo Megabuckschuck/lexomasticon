@@ -256,6 +256,18 @@ void main() {
         <String>['Tides', 'tide', 'art'],
       );
     });
+
+    test("possessives count, other contractions don't", () {
+      const String poem = "moonlight's gleam, the moonlight’s glow; don't";
+      final List<(int, int)> ranges = seedWordRanges(poem, <String>[
+        'moonlight',
+        'don',
+      ]);
+      expect(
+        ranges.map(((int, int) r) => poem.substring(r.$1, r.$2)).toList(),
+        <String>["moonlight's", 'moonlight’s'],
+      );
+    });
   });
 
   group('prompt', () {

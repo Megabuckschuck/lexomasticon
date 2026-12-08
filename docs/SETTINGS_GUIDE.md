@@ -363,6 +363,7 @@ changed like the other text.
 |---|---|---|
 | Home button and page name | `copy.poetry.buttonLabel` | `Poetry Corner` |
 | Italic line under the name | `copy.poetry.header` | `Choose as much or as little as you like. Only your Theme and Style are required to begin.` |
+| Hint in the seed field | `copy.poetry.seedHint` | `Type any word, or pick one from your library` |
 | Field names | `copy.poetry.seedLabel`, `sceneLabel`, `themeLabel`, `meaningLabel`, `styleLabel`, `customStyleLabel`, `toneLabel` | `Seed word`, `Describe the scene`, `Theme (required)`, `Main meaning or feeling`, `Style`, `Custom style`, `Tone` |
 | Counter under a field | `copy.poetry.remainingFormat` | `[{count} characters remain]` |
 | Style names / tone chips | `copy.poetry.styleRegular` … `styleSonnet`, `tonePlayful` … `toneCalm` | `Regular`, `3-Stanzas`, `Haiku`, `Limerick`, `Sonnet`; `Playful`, `Contrast`, `Sad`, `Calm` |
@@ -378,6 +379,17 @@ wording (name, line, field names, Write, errors, box titles) can also be
 changed on the iPad in the Design Panel's Wording section. Recent History is
 not shown on Poetry Corner. Field limits (theme 40, scene and meaning
 300 characters) are fixed by the agreed brief, not settings.
+
+### N. Extras
+
+| Element | Setting | Current value |
+|---|---|---|
+| Home button and page name | `copy.extrasButton` (also in the Design Panel's Wording section) | `Extras` |
+| Shown when no page is bundled | `copy.extrasEmpty` | `No extras yet.` |
+
+Each page's name in the list is the page's own title (the `<title>` line in
+its file). To add a page, put the `.html` file at the top of the repository
+next to the word files; the next build includes it.
 
 ## 5. Settings outside this configuration, and why
 

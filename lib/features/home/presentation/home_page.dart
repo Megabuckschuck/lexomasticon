@@ -3,7 +3,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/canvas/presentation/master_canvas.dart';
+import 'package:lexomasticon/features/canvas/presentation/side_route.dart';
 import 'package:lexomasticon/features/entry/presentation/entry_route.dart';
+import 'package:lexomasticon/features/extras/presentation/extras_page.dart';
 import 'package:lexomasticon/features/home/presentation/center_stage.dart';
 import 'package:lexomasticon/features/poetry/presentation/poetry_route.dart';
 import 'package:lexomasticon/features/search/launch_page.dart';
@@ -45,6 +47,17 @@ class HomePage extends StatelessWidget {
     Navigator.of(
       context,
     ).push(PoetryRoute(duration: context.designRead.motion.pageTransition));
+  }
+
+  /// Pushes his Extras list above Home (Home button).
+  static void openExtras(BuildContext context) {
+    FocusManager.instance.primaryFocus?.unfocus();
+    Navigator.of(context).push(
+      SideRoute(
+        duration: context.designRead.motion.pageTransition,
+        builder: (_) => const ExtrasPage(),
+      ),
+    );
   }
 
   static void _onSearch(BuildContext context, SearchState state) =>

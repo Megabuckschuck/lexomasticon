@@ -193,7 +193,7 @@ void main() {
   testWidgets('leaving clears the form', (tester) async {
     await openPoetry(tester);
     await tester.enterText(find.byKey(UiKeys.poetryThemeField), 'tide');
-    await tester.tap(find.byKey(UiKeys.poetryExit));
+    await tester.tap(find.byKey(UiKeys.sideExit));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(UiKeys.poetryButton));
     await tester.pumpAndSettle();
@@ -242,7 +242,7 @@ void main() {
     );
   }
 
-  testWidgets('choosing a seed then typing another word drops the old seed', (
+  testWidgets('any typed word is the seed; a library word keeps its family', (
     tester,
   ) async {
     await openPoetry(tester);
@@ -253,7 +253,19 @@ void main() {
     PoetryCubit cubit() =>
         tester.element(find.byKey(UiKeys.poetryPage)).read<PoetryCubit>();
     expect(cubit().state.request.seed?.word, 'epicheirema');
-    await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'moon');
+    expect(cubit().state.request.seed?.related, isNotEmpty);
+    // A word that is not in the library stands on its own.
+    await tester.enterText(find.byKey(UiKeys.poetrySeedField), ' moon ');
+    await tester.pump();
+    expect(cubit().state.request.seed?.word, 'moon');
+    expect(cubit().state.request.seed?.related, isEmpty);
+    // Typing a library word in full, without picking it, still brings its
+    // related words.
+    await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'Epicheirema');
+    await tester.pump();
+    expect(cubit().state.request.seed?.word, 'epicheirema');
+    expect(cubit().state.request.seed?.related, isNotEmpty);
+    await tester.enterText(find.byKey(UiKeys.poetrySeedField), '  ');
     await tester.pump();
     expect(cubit().state.request.seed, isNull);
   });

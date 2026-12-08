@@ -10,6 +10,8 @@ import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
 import 'package:lexomasticon/features/corpus/corpus_importer.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/entries/entry_counter_cubit.dart';
+import 'package:lexomasticon/features/extras/extra_pages.dart';
+import 'package:lexomasticon/features/extras/web_extra_view.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
 import 'package:lexomasticon/features/images/image_search.dart';
 import 'package:lexomasticon/features/poetry/poem_writer.dart';
@@ -33,7 +35,11 @@ class LexomasticonApp extends StatelessWidget {
     this.imageKey,
     this.imageSearch = BraveImageSearch.new,
     this.poemWriter = const NoPoemWriter(),
+    this.extraViewer = webExtraViewer,
   });
+
+  /// Shows one of his offline Extras pages; tests pass a fake.
+  final ExtraViewer extraViewer;
 
   /// Poetry Corner's on-device model; tests pass a fake.
   final PoemWriter poemWriter;
@@ -81,6 +87,7 @@ class LexomasticonApp extends StatelessWidget {
           value: key == null || key.isEmpty ? null : imageSearch(key),
         ),
         RepositoryProvider<PoemWriter>.value(value: poemWriter),
+        RepositoryProvider<ExtraViewer>.value(value: extraViewer),
         BlocProvider<RecentWordsCubit>(
           create: (context) => RecentWordsCubit(
             initial: recentWords,

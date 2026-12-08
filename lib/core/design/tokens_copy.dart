@@ -70,6 +70,8 @@ class CopyStrings {
     required this.trailArrow,
     required this.accordionSemanticsHint,
     this.poetry = const PoetryCopy(),
+    this.extrasButton = 'Extras',
+    this.extrasEmpty = 'No extras yet.',
   });
 
   factory CopyStrings.fromJson(
@@ -276,6 +278,8 @@ class CopyStrings {
         'accordionSemanticsHint',
         fallback.accordionSemanticsHint,
       ),
+      extrasButton: readString(json, 'extrasButton', fallback.extrasButton),
+      extrasEmpty: readString(json, 'extrasEmpty', fallback.extrasEmpty),
       poetry: PoetryCopy.fromJson(
         readGroup(json, 'poetry'),
         fallback: fallback.poetry,
@@ -413,6 +417,12 @@ class CopyStrings {
   /// Poetry Corner (M7).
   final PoetryCopy poetry;
 
+  /// The Home button (and page title) for his own offline pages.
+  final String extrasButton;
+
+  /// Shown on Extras when no page is bundled.
+  final String extrasEmpty;
+
   CopyStrings copyWith({
     String? appTitle,
     String? title,
@@ -466,6 +476,8 @@ class CopyStrings {
     String? trailArrow,
     String? accordionSemanticsHint,
     PoetryCopy? poetry,
+    String? extrasButton,
+    String? extrasEmpty,
   }) {
     return CopyStrings(
       appTitle: appTitle ?? this.appTitle,
@@ -538,6 +550,8 @@ class CopyStrings {
       accordionSemanticsHint:
           accordionSemanticsHint ?? this.accordionSemanticsHint,
       poetry: poetry ?? this.poetry,
+      extrasButton: extrasButton ?? this.extrasButton,
+      extrasEmpty: extrasEmpty ?? this.extrasEmpty,
     );
   }
 }

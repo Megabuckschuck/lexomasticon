@@ -93,7 +93,8 @@ List<(int, int)> seedWordRanges(String poem, List<String> keywords) {
   words.sort((String a, String b) => b.length.compareTo(a.length));
   final String alternatives = words.map(RegExp.escape).join('|');
   final RegExp pattern = RegExp(
-    "(?<![A-Za-z'])(?:$alternatives)(?:s|es|ed|ing)?(?![A-Za-z'])",
+    // A possessive ("moonlight's", straight or curly) counts as the word.
+    "(?<![A-Za-z'’])(?:$alternatives)(?:['’]s|s|es|ed|ing)?(?![A-Za-z'’])",
     caseSensitive: false,
   );
   return pattern.allMatches(poem).map((Match m) => (m.start, m.end)).toList();

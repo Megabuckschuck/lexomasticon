@@ -5,6 +5,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/poetry/domain/poem_request.dart';
 import 'package:lexomasticon/features/poetry/poetry_cubit.dart';
@@ -130,8 +131,9 @@ class _LimitedField extends StatelessWidget {
   }
 }
 
-/// Every library word, searchable. The page can open before the library
-/// has loaded, so it follows [CorpusCubit] and fills in when ready.
+/// Any word, with every library word offered as you type. The page can open
+/// before the library has loaded, so it follows [CorpusCubit]; a word typed
+/// before then stands on its own until it is picked from the list.
 class _SeedPicker extends StatelessWidget {
   const _SeedPicker();
 
@@ -139,10 +141,11 @@ class _SeedPicker extends StatelessWidget {
   Widget build(BuildContext context) {
     final copy = context.design.copy.poetry;
     final CorpusState corpus = context.watch<CorpusCubit>().state;
-    final List<Entry> entries = switch (corpus) {
-      CorpusReady(:final index) => index.entries,
-      _ => const <Entry>[],
+    final CorpusIndex? index = switch (corpus) {
+      CorpusReady(:final index) => index,
+      _ => null,
     };
+    final List<Entry> entries = index?.entries ?? const <Entry>[];
     final cubit = context.read<PoetryCubit>();
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -174,8 +177,10 @@ class _SeedPicker extends StatelessWidget {
                   hintText: copy.seedHint,
                 ),
                 style: context.styles.entryBody,
-                // Typing drops the old seed; choosing a word sets it again.
-                onChanged: (_) => cubit.setSeed(null),
+                // Any typed word is the seed; choosing from the list sets
+                // the library word with its related words.
+                onChanged: (String text) =>
+                    cubit.setSeed(seedFromTyped(text, index)),
               ),
         ),
         if (corpus is CorpusLoading)

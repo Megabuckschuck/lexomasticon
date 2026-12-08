@@ -89,6 +89,8 @@ Future<void> pumpLexomasticon(
       imageKey: imageKey,
       imageSearch: imageSearch ?? (_) => const NoImageSearch(),
       poemWriter: poemWriter,
+      // The real page needs the iPad's web view; this shows the asset path.
+      extraViewer: (String asset) => Text(asset),
     ),
   );
   // loadCorpus false: the library stays loading; the test calls load().

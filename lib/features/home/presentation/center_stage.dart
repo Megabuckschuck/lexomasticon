@@ -41,13 +41,26 @@ class CenterStage extends StatelessWidget {
                     SizedBox(height: design.headerToSearchGap),
                     SearchBubble(width: design.bubbleWidthFor(stageWidth)),
                     const SearchNotice(),
-                    TextButton(
-                      key: UiKeys.poetryButton,
-                      onPressed: () => HomePage.openPoetryCorner(context),
-                      child: Text(
-                        design.copy.poetry.buttonLabel,
-                        style: context.styles.canopyLink,
-                      ),
+                    Wrap(
+                      alignment: WrapAlignment.center,
+                      children: <Widget>[
+                        TextButton(
+                          key: UiKeys.poetryButton,
+                          onPressed: () => HomePage.openPoetryCorner(context),
+                          child: Text(
+                            design.copy.poetry.buttonLabel,
+                            style: context.styles.canopyLink,
+                          ),
+                        ),
+                        TextButton(
+                          key: UiKeys.extrasButton,
+                          onPressed: () => HomePage.openExtras(context),
+                          child: Text(
+                            design.copy.extrasButton,
+                            style: context.styles.canopyLink,
+                          ),
+                        ),
+                      ],
                     ),
                   ],
                 ),
