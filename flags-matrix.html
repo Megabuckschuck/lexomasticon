@@ -359,9 +359,13 @@ border-radius: 10px; padding: 12px 14px; font-size: 0.94rem; line-height: 1.5; c
     </div>
     <button class="close-btn" id="closeDrawerBtn" aria-label="Close">✕</button>
   </div>
-  <div class="drawer-stats">
+  <div class="drawer-stats" style="grid-template-columns: repeat(3, 1fr);">
     <div class="stat-box">
-      <div class="stat-label">Palette Count & Colors</div>
+      <div class="stat-label">First Flew / Adopted</div>
+      <div class="stat-val" id="dFlew"></div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Palette & Colors</div>
       <div class="stat-val" id="dColors"></div>
     </div>
     <div class="stat-box">
@@ -370,6 +374,10 @@ border-radius: 10px; padding: 12px 14px; font-size: 0.94rem; line-height: 1.5; c
     </div>
   </div>
   <div class="note-box" id="dNotes"></div>
+  <div class="note-box" id="dHistoryBox" style="margin-top:10px; background:rgba(251,191,36,0.09); border-color:rgba(251,191,36,0.32); color:#fef3c7;">
+    <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#fbbf24; margin-bottom:4px;">📜 Design Evolution & Controversies</div>
+    <div id="dHistory"></div>
+  </div>
 </aside>
 <script
 <script>const FLAGS = [  
