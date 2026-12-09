@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Global Land Borders & Geopolitical Status Matrix</title>
+<style>
+  :root {
+    --bg-dark: #0f0f11;
+    --panel-bg: #16161a;
+    --card-bg: #1c1c22;
+    --card-hover: #24242c;
+    --cell-border: #26262e;
+    --text-main: #f3f4f6;
+    --text-muted: #9ca3af;
+    --text-dim: #6b7280;
+    --accent: #38bdf8;
+    --accent-soft: rgba(56, 189, 248, 0.14);
+
+    /* Region Colors */
+    --reg-europe: #60a5fa;
+    --reg-africa: #fbbf24;
+    --reg-asia: #f472b6;
+    --reg-americas: #34d399;
+    --reg-oceania: #2dd4bf;
+    --reg-mideast: #fb923c;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+    padding: 18px 14px 80px;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+
+  /* Region Legend */
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  /* Solo Tier Switcher Bar */
+  .tier-bar {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+    position: sticky;
+    top: 8px;
+    z-index: 20;
+    background: rgba(15, 15, 17, 0.92);
+    backdrop-filter: blur(8px);
+    padding: 6px;
+    border-radius: 12px;
+    border: 1px solid var(--cell-border);
+  }
+
+  @media (max-width: 600px) {
+    .tier-bar {
+      grid-template-columns: repeat(5, 1fr);
+    }
+  }
+
+  .tier-btn {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    color: var(--text-muted);
+    border-radius: 8px;
+    padding: 8px 4px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.16s ease;
+    font-family: inherit;
+  }
+
+  .tier-btn .t-num {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-main);
+  }
+
+  .tier-btn .t-count {
+    font-size: 0.66rem;
+    color: var(--text-dim);
+    margin-top: 1px;
+  }
+
+  .tier-btn:hover {
+    border-color: #3f3f4a;
+    background: var(--card-bg);
+  }
+
+  .tier-btn.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25);
+  }
+
+  .tier-btn.active .t-num {
+    color: var(--accent);
+  }
+
+  .tier-btn.active .t-count {
+    color: #bae6fd;
+  }
+
+  /* Tier Stage Header */
+  .stage-header {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .stage-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .stage-desc {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  /* Sub-division Filter Pills (for Tier 0 & 7+) */
+  .sub-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+
+  .sub-pill {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    color: var(--text-muted);
+    font-size: 0.76rem;
+    font-weight: 600;
+    padding: 6px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .sub-pill:hover {
+    border-color: #4b5563;
+    color: var(--text-main);
+  }
+
+  .sub-pill.active {
+    background: var(--text-main);
+    color: var(--bg-dark);
+    border-color: var(--text-main);
+  }
+
+  /* Subsection Blocks */
+  .sub-section {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+
+  .sub-section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--cell-border);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+  }
+
+  .sub-section-title {
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .sub-badge {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    color: var(--text-muted);
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+
+  /* Country Tile Grid */
+  .country-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    gap: 8px;
+  }
+
+  @media (max-width: 480px) {
+    .country-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .country-tile {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    border-left-width: 3px;
+    border-radius: 8px;
+    padding: 10px 11px;
+    cursor: pointer;
+    text-align: left;
+    color: var(--text-main);
+    font-family: inherit;
+    transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 62px;
+  }
+
+  .country-tile:hover, .country-tile:focus {
+    background: var(--card-hover);
+    transform: translateY(-1px);
+    outline: none;
+  }
+
+  .country-tile:active {
+    transform: scale(0.98);
+  }
+
+  .tile-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .tile-name {
+    font-size: 0.86rem;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .tile-icon {
+    font-size: 0.78rem;
+    flex-shrink: 0;
+  }
+
+  .tile-meta {
+    font-size: 0.71rem;
+    color: var(--text-dim);
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+  }
+
+  .tile-km {
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Overview Grid */
+  .overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px;
+  }
+
+  .ov-card {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 14px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+
+  .ov-card:hover {
+    border-color: var(--accent);
+    background: var(--card-bg);
+  }
+
+  .ov-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+
+  .ov-tier {
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+
+  .ov-num {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 2px 9px;
+    border-radius: 999px;
+  }
+
+  .ov-sub {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  /* Finger-Touch Fly-Out Fact Drawer */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.68);
+    backdrop-filter: blur(3px);
+    z-index: 40;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .drawer-backdrop.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .fact-drawer {
+    position: fixed;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%, 105%);
+    width: 100%;
+    max-width: 560px;
+    max-height: 84vh;
+    overflow-y: auto;
+    background: #18181f;
+    border: 1px solid #32323e;
+    border-bottom: none;
+    border-radius: 18px 18px 0 0;
+    padding: 18px 20px 26px;
+    z-index: 50;
+    box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.7);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @media (min-width: 768px) {
+    .fact-drawer {
+      bottom: auto;
+      top: 50%;
+      border-bottom: 1px solid #32323e;
+      border-radius: 16px;
+      transform: translate(-50%, -44%) scale(0.96);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .fact-drawer.open {
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 1;
+      pointer-events: auto;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .fact-drawer.open {
+      transform: translate(-50%, 0);
+    }
+  }
+
+  .drawer-handle {
+    width: 38px;
+    height: 4px;
+    background: #3f3f4e;
+    border-radius: 999px;
+    margin: 0 auto 14px;
+  }
+
+  @media (min-width: 768px) {
+    .drawer-handle { display: none; }
+  }
+
+  .drawer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    border-bottom: 1px solid var(--cell-border);
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+  }
+
+  .drawer-country {
+    font-size: 1.3rem;
+    font-weight: 700;
+  }
+
+  .drawer-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 6px;
+  }
+
+  .d-tag {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    color: var(--text-muted);
+  }
+
+  .close-btn {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    color: var(--text-muted);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .close-btn:hover {
+  color: var(--text-main);  
+border-color: #4b5563;  
+}
+
+.drawer-stats {  
+display: grid;  
+grid-template-columns: repeat(2, 1fr);  
+gap: 8px;  
+margin-bottom: 14px;  
+}
+
+.stat-box {  
+background: var(--panel-bg);  
+border: 1px solid var(--cell-border);  
+border-radius: 10px;  
+padding: 10px 12px;  
+}
+
+.stat-label {  
+font-size: 0.7rem;  
+text-transform: uppercase;  
+letter-spacing: 0.04em;  
+color: var(--text-dim);  
+}
+
+.stat-val {  
+font-size: 1.02rem;  
+font-weight: 700;  
+margin-top: 2px;  
+color: var(--text-main);  
+}
+
+.neighbor-list {  
+list-style: none;  
+display: flex;  
+flex-direction: column;  
+gap: 6px;  
+margin-top: 8px;  
+}
+
+.neighbor-item {  
+display: flex;  
+justify-content: space-between;  
+align-items: center;  
+background: var(--panel-bg);  
+border: 1px solid var(--cell-border);  
+border-radius: 8px;  
+padding: 8px 12px;  
+font-size: 0.85rem;  
+}
+
+.neighbor-km {  
+font-weight: 600;  
+color: var(--accent);  
+font-variant-numeric: tabular-nums;  
+}
+.note-box { margin-top: 14px; background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 10px 12px; font-size: 0.82rem; color: #e0f2fe; } </style> </head> <body> <header> <h1>Global Land Borders & Geopolitical Matrix</h1> <p class="subtitle">Solo-Tier Focus Engine · Tap Any Border Tier (0–7+) · Touch Any Country for Fact Sheet</p> </header> <div class="legend"> <span class="legend-item"><spanclass="dot" style="background:var(--reg-europe)"></span>Europe</span> <span class="legend-item"><span class="dot" style="background:var(--reg-africa)"></span>Africa</span> <spanclass="legend-item"><span class="dot" style="background:var(--reg-asia)"></span>Asia</span> <span class="legend-item"><span class="dot" style="background:var(--reg-mideast)"></span>Middle East</span> <span class="legend-item"><span class="dot" style="background:var(--reg-americas)"></span>Americas & Caribbean</span> <span class="legend-item"><spanclass="dot" style="background:var(--reg-oceania)"></span>Oceania & Australasia</span> <spanclass="legend-item">🏝️ Island</span> <span class="legend-item">🔒 Landlocked</span> <spanclass="legend-item">⚠️ Special / Disputed</span> </div> <nav class="tier-bar" id="tierBar"></nav> <main id="stageContainer"></main> <div class="drawer-backdrop" id="drawerBackdrop"></div> <aside class="fact-drawer" id="factDrawer" aria-hidden="true"> <div class="drawer-handle"></div> <div class="drawer-header"> <div> <div class="drawer-country" id="dCountry"></div> <div class="drawer-tags" id="dTags"></div> </div> <button class="close-btn"id="closeDrawerBtn" aria-label="Close">✕</button> </div> <div class="drawer-stats"> <divclass="stat-box"> <div class="stat-label">Land Neighbors</div> <div class="stat-val"id="dCount"></div> </div> <div class="stat-box"> <div class="stat-label">Total Land Border</div> <div class="stat-val" id="dTotalKm"></div> </div> </div> <div class="stat-label"id="dNeighborHeader">Neighboring States & Shared Lengths</div> <ul class="neighbor-list"id="dNeighborList"></ul> <div class="note-box" id="dNoteBox" style="display:none;"></div> </aside> <script>
+const BORDERS_DATA = [  
+// ================= TIER 0: 40 NATIONS =================  
+{ name: "Antigua and Barbuda", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Australia", tier: 0, region: "Australasia", group: "Oceania", sub: "Asia & Australasia", cls: "Continent / Island", totalKm: 0, neighbors: [], notes: "Continental island nation; zero land borders." },  
+{ name: "Bahamas", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Bahrain", tier: 0, region: "Middle East", group: "Middle East", sub: "Europe & Middle East", cls: "Island", totalKm: 0, neighbors: [], notes: "Connected to Saudi Arabia via King Fahd Causeway (maritime bridge)." },  
+{ name: "Barbados", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Cape Verde", tier: 0, region: "Africa", group: "Africa", sub: "Africa & Indian Ocean", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Comoros", tier: 0, region: "Africa", group: "Africa", sub: "Africa & Indian Ocean", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Cuba", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "Guantanamo Bay is leased territory, not a sovereign international land border." },  
+{ name: "Dominica", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Fiji", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Grenada", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Iceland", tier: 0, region: "Europe", group: "Europe", sub: "Europe & Middle East", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Jamaica", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Japan", tier: 0, region: "Asia", group: "Asia", sub: "Asia & Australasia", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Kiribati", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Madagascar", tier: 0, region: "Africa", group: "Africa", sub: "Africa & Indian Ocean", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Madeira (Portugal)", tier: 0, region: "Europe", group: "Europe", sub: "Europe & Middle East", cls: "Autonomous Region / Island", totalKm: 0, neighbors: [], notes: "Autonomous Portuguese archipelago in the North Atlantic." },  
+{ name: "Maldives", tier: 0, region: "Asia", group: "Asia", sub: "Asia & Australasia", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Malta", tier: 0, region: "Europe", group: "Europe", sub: "Europe & Middle East", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Marshall Islands", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Mauritius", tier: 0, region: "Africa", group: "Africa", sub: "Africa & Indian Ocean", cls: "Island", totalKm: 0, neighbors: [], notes: "Mistakenly listed as Landlocked in raw text." },  
+{ name: "Micronesia", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "Federated States of Micronesia." },  
+{ name: "Nauru", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "New Zealand", tier: 0, region: "Oceania", group: "Oceania", sub: "Asia & Australasia", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Palau", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Philippines", tier: 0, region: "South East Asia", group: "Asia", sub: "Asia & Australasia", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Saint Kitts and Nevis", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Saint Lucia", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "Mistakenly listed as Landlocked in raw text." },  
+{ name: "Saint Vincent and the Grenadines", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "Mistakenly listed as Landlocked in raw text." },  
+{ name: "Samoa", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "São Tomé and Principe", tier: 0, region: "Africa", group: "Africa", sub: "Africa & Indian Ocean", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Seychelles", tier: 0, region: "Africa", group: "Africa", sub: "Africa & Indian Ocean", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Singapore", tier: 0, region: "South East Asia", group: "Asia", sub: "Asia & Australasia", cls: "Island", totalKm: 0, neighbors: [], notes: "Highly connected via bridges / causeways to Malaysia." },  
+{ name: "Solomon Islands", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "Mistakenly listed as Landlocked in raw text." },  
+{ name: "Sri Lanka", tier: 0, region: "Asia", group: "Asia", sub: "Asia & Australasia", cls: "Island", totalKm: 0, neighbors: [], notes: "Mistakenly listed as Landlocked in raw text." },  
+{ name: "Taiwan", tier: 0, region: "Asia", group: "Asia", sub: "Asia & Australasia", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Tonga", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Trinidad and Tobago", tier: 0, region: "Caribbean", group: "Americas", sub: "Caribbean & Atlantic", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Tuvalu", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "" },  
+{ name: "Vanuatu", tier: 0, region: "Oceania", group: "Oceania", sub: "Oceania & Pacific", cls: "Island", totalKm: 0, neighbors: [], notes: "" },
+
+// ================= TIER 1: 19 NATIONS =================  
+{ name: "Brunei", tier: 1, region: "South East Asia", group: "Asia", cls: "Coastal", totalKm: 381, neighbors: [{ name: "Malaysia (2 segments)", km: "381 km" }], notes: "Divided into two non-contiguous enclaves surrounded by Sarawak, Malaysia." },  
+{ name: "Cyprus", tier: 1, region: "Europe", group: "Europe", cls: "Island", totalKm: 152, neighbors: [{ name: "Akrotiri and Dhekelia (UK)", km: "152 km" }], notes: "Borders British Sovereign Base Areas; UN Buffer Zone separates Republic of Cyprus and Northern Cyprus." },  
+{ name: "Denmark", tier: 1, region: "Europe", group: "Europe", cls: "Island / Peninsula", totalKm: 68, neighbors: [{ name: "Germany", km: "68 km" }], notes: "Mainland Jutland border with Germany; Greenland shares a 1.2 km border with Canada on Hans Island." },  
+{ name: "Dominican Republic", tier: 1, region: "Caribbean", group: "Americas", cls: "Island", totalKm: 360, neighbors: [{ name: "Haiti", km: "360 km" }], notes: "Shares the island of Hispaniola." },  
+{ name: "East Timor", tier: 1, region: "South East Asia", group: "Asia", cls: "Island", totalKm: 228, neighbors: [{ name: "Indonesia", km: "228 km" }], notes: "Includes the Oecusse coastal exclave within Indonesian West Timor." },  
+{ name: "Haiti", tier: 1, region: "Caribbean", group: "Americas", cls: "Island", totalKm: 360, neighbors: [{ name: "Dominican Republic", km: "360 km" }], notes: "Shares the island of Hispaniola." },  
+{ name: "Hong Kong", tier: 1, region: "Asia", group: "Asia", cls: "Special Region", totalKm: 30, neighbors: [{ name: "China", km: "30 km" }], notes: "Special Administrative Region." },  
+{ name: "Ireland", tier: 1, region: "Europe", group: "Europe", cls: "Island", totalKm: 499, neighbors: [{ name: "United Kingdom", km: "499 km" }], notes: "Borders Northern Ireland across the island of Ireland." },  
+{ name: "Lesotho", tier: 1, region: "Africa", group: "Africa", cls: "Landlocked Enclave", totalKm: 909, neighbors: [{ name: "South Africa", km: "909 km" }], notes: "Completely enclaved within South Africa." },  
+{ name: "Macau", tier: 1, region: "Asia", group: "Asia", cls: "Special Region", totalKm: 0.34, neighbors: [{ name: "China", km: "0.34 km" }], notes: "Special Administrative Region; one of the shortest land borders in the world." },  
+{ name: "Monaco", tier: 1, region: "Europe", group: "Europe", cls: "Coastal Enclave", totalKm: 4.4, neighbors: [{ name: "France", km: "4.4 km" }], notes: "Microstate enclave on the French Riviera." },  
+{ name: "Papua New Guinea", tier: 1, region: "Oceania", group: "Oceania", cls: "Island", totalKm: 820, neighbors: [{ name: "Indonesia", km: "820 km" }], notes: "Divides the island of New Guinea along the 141st meridian." },  
+{ name: "Portugal", tier: 1, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 1214, neighbors: [{ name: "Spain", km: "1,214 km" }], notes: "One of the oldest stable borders in Europe." },  
+{ name: "Qatar", tier: 1, region: "Middle East", group: "Middle East", cls: "Peninsular", totalKm: 60, neighbors: [{ name: "Saudi Arabia", km: "60 km" }], notes: "" },  
+{ name: "San Marino", tier: 1, region: "Europe", group: "Europe", cls: "Landlocked Enclave", totalKm: 39, neighbors: [{ name: "Italy", km: "39 km" }], notes: "Completely enclaved within Italy." },  
+{ name: "South Korea", tier: 1, region: "Asia", group: "Asia", cls: "Peninsular Isolation", totalKm: 238, neighbors: [{ name: "North Korea", km: "238 km" }], notes: "Separated by the Korean Demilitarized Zone (DMZ)." },  
+{ name: "The Gambia", tier: 1, region: "Africa", group: "Africa", cls: "Riverine Enclave", totalKm: 740, neighbors: [{ name: "Senegal", km: "740 km" }], notes: "Follows the Gambia River corridor, surrounded on three land sides by Senegal." },  
+{ name: "United Kingdom", tier: 1, region: "Europe", group: "Europe", cls: "Island", totalKm: 499, neighbors: [{ name: "Ireland", km: "499 km" }], notes: "Metropolitan UK borders Ireland (499 km); Overseas Territories also border Spain (Gibraltar) and Cyprus." },  
+{ name: "Vatican City", tier: 1, region: "Europe", group: "Europe", cls: "Landlocked Enclave", totalKm: 3.2, neighbors: [{ name: "Italy", km: "3.2 km" }], notes: "Smallest sovereign state in the world, enclaved within Rome." },
+
+// ================= TIER 2: 29 NATIONS =================  
+{ name: "Abkhazia", tier: 2, region: "Transcaucasia", group: "Europe", cls: "Partially Recognized", totalKm: 382, neighbors: [{ name: "Russia", km: "241 km" }, { name: "Georgia", km: "141 km" }], notes: "Partially recognized state." },  
+{ name: "Andorra", tier: 2, region: "Europe", group: "Europe", cls: "Landlocked", totalKm: 120.3, neighbors: [{ name: "France", km: "56.6 km" }, { name: "Spain", km: "63.7 km" }], notes: "Pyrenean microstate." },  
+{ name: "Bangladesh", tier: 2, region: "Asia", group: "Asia", cls: "Coastal", totalKm: 4246, neighbors: [{ name: "India (2)", km: "4,053 km" }, { name: "Myanmar", km: "193 km" }], notes: "Fifth-longest bilateral land border in the world with India." },  
+{ name: "Belize", tier: 2, region: "Central America", group: "Americas", cls: "Coastal", totalKm: 516, neighbors: [{ name: "Guatemala", km: "266 km" }, { name: "Mexico", km: "250 km" }], notes: "" },  
+{ name: "Bhutan", tier: 2, region: "Asia", group: "Asia", cls: "Landlocked", totalKm: 1075, neighbors: [{ name: "China", km: "470 km" }, { name: "India", km: "605 km" }], notes: "" },  
+{ name: "Canada", tier: 2, region: "North America", group: "Americas", cls: "Coastal", totalKm: 8894.2, neighbors: [{ name: "United States", km: "8,893 km" }, { name: "Greenland (Denmark)", km: "1.2 km" }], notes: "Hans Island Update (2022) established a 1.2 km land border with Greenland (Denmark)." },  
+{ name: "Costa Rica", tier: 2, region: "Central America", group: "Americas", cls: "Coastal", totalKm: 639, neighbors: [{ name: "Nicaragua", km: "309 km" }, { name: "Panama", km: "330 km" }], notes: "" },  
+{ name: "Ecuador", tier: 2, region: "South America", group: "Americas", cls: "Coastal", totalKm: 2010, neighbors: [{ name: "Colombia", km: "590 km" }, { name: "Peru", km: "1,420 km" }], notes: "" },  
+{ name: "El Salvador", tier: 2, region: "Central America", group: "Americas", cls: "Coastal", totalKm: 545, neighbors: [{ name: "Guatemala", km: "203 km" }, { name: "Honduras", km: "342 km" }], notes: "" },  
+{ name: "Equatorial Guinea", tier: 2, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 539, neighbors: [{ name: "Cameroon", km: "189 km" }, { name: "Gabon", km: "350 km" }], notes: "Mainland Río Muni borders Cameroon and Gabon; capital Malabo sits on Bioko Island." },  
+{ name: "Estonia", tier: 2, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 633, neighbors: [{ name: "Latvia", km: "339 km" }, { name: "Russia", km: "294 km" }], notes: "" },  
+{ name: "Eswatini", tier: 2, region: "Africa", group: "Africa", cls: "Landlocked", totalKm: 535, neighbors: [{ name: "Mozambique", km: "105 km" }, { name: "South Africa", km: "430 km" }], notes: "" },  
+{ name: "Guinea-Bissau", tier: 2, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 724, neighbors: [{ name: "Guinea", km: "386 km" }, { name: "Senegal", km: "338 km" }], notes: "" },  
+{ name: "Kuwait", tier: 2, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 462, neighbors: [{ name: "Iraq", km: "240 km" }, { name: "Saudi Arabia", km: "222 km" }], notes: "" },  
+{ name: "Lebanon", tier: 2, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 454, neighbors: [{ name: "Israel", km: "79 km" }, { name: "Syria", km: "375 km" }], notes: "" },  
+{ name: "Liechtenstein", tier: 2, region: "Europe", group: "Europe", cls: "Doubly Landlocked", totalKm: 75, neighbors: [{ name: "Austria", km: "34 km" }, { name: "Switzerland", km: "41 km" }], notes: "One of only two doubly landlocked nations in the world (with Uzbekistan)." },  
+{ name: "Moldova", tier: 2, region: "Europe", group: "Europe", cls: "Landlocked", totalKm: 1189, neighbors: [{ name: "Romania", km: "250 km" }, { name: "Ukraine", km: "939 km" }], notes: "" },  
+{ name: "Mongolia", tier: 2, region: "Asia", group: "Asia", cls: "Landlocked", totalKm: 8162, neighbors: [{ name: "China", km: "4,677 km" }, { name: "Russia", km: "3,485 km" }], notes: "Second-largest landlocked country in the world." },  
+{ name: "Nepal", tier: 2, region: "Asia", group: "Asia", cls: "Landlocked", totalKm: 2926, neighbors: [{ name: "China", km: "1,236 km" }, { name: "India", km: "1,690 km" }], notes: "" },  
+{ name: "Nicaragua", tier: 2, region: "Central America", group: "Americas", cls: "Coastal", totalKm: 1231, neighbors: [{ name: "Costa Rica", km: "309 km" }, { name: "Honduras", km: "922 km" }], notes: "" },  
+{ name: "Panama", tier: 2, region: "Central America", group: "Americas", cls: "Coastal", totalKm: 555, neighbors: [{ name: "Colombia", km: "225 km" }, { name: "Costa Rica", km: "330 km" }], notes: "Darién Gap interrupts the Pan-American Highway along the Colombian border." },  
+{ name: "Sierra Leone", tier: 2, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 958, neighbors: [{ name: "Guinea", km: "652 km" }, { name: "Liberia", km: "306 km" }], notes: "" },  
+{ name: "South Ossetia", tier: 2, region: "Europe / Caucuses", group: "Europe", cls: "Partially Recognized", totalKm: 408, neighbors: [{ name: "Russia", km: "74 km" }, { name: "Georgia", km: "334 km" }], notes: "Partially recognized state." },  
+{ name: "Sweden", tier: 2, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 2233, neighbors: [{ name: "Finland", km: "614 km" }, { name: "Norway", km: "1,619 km" }], notes: "Includes bridge context (Øresund link to Denmark is maritime)." },  
+{ name: "Tunisia", tier: 2, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 1469, neighbors: [{ name: "Algeria", km: "1,010 km" }, { name: "Libya", km: "459 km" }], notes: "" },  
+{ name: "United Arab Emirates", tier: 2, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 867, neighbors: [{ name: "Oman", km: "410 km" }, { name: "Saudi Arabia", km: "457 km" }], notes: "Features complex counter-enclaves (Madha and Nahwa) along the Omani border." },  
+{ name: "United States", tier: 2, region: "North America", group: "Americas", cls: "Coastal", totalKm: 12034, neighbors: [{ name: "Canada", km: "8,893 km" }, { name: "Mexico", km: "3,141 km" }], notes: "Longest international land border in the world shared with Canada." },  
+{ name: "Uruguay", tier: 2, region: "South America", group: "Americas", cls: "Coastal", totalKm: 1564, neighbors: [{ name: "Argentina", km: "579 km" }, { name: "Brazil", km: "985 km" }], notes: "" },  
+{ name: "Yemen", tier: 2, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 1746, neighbors: [{ name: "Oman", km: "288 km" }, { name: "Saudi Arabia", km: "1,458 km" }], notes: "" },
+
+// ================= TIER 3: 31 NATIONS =================  
+{ name: "Bosnia & Herzegovina", tier: 3, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 1459, neighbors: [{ name: "Croatia (2)", km: "932 km" }, { name: "Montenegro", km: "225 km" }, { name: "Serbia (2)", km: "302 km" }], notes: "" },  
+{ name: "Burundi", tier: 3, region: "Africa", group: "Africa", cls: "Landlocked", totalKm: 974, neighbors: [{ name: "DR Congo", km: "233 km" }, { name: "Rwanda", km: "290 km" }, { name: "Tanzania", km: "451 km" }], notes: "" },  
+{ name: "Cambodia", tier: 3, region: "South East Asia", group: "Asia", cls: "Coastal", totalKm: 2572, neighbors: [{ name: "Laos", km: "541 km" }, { name: "Thailand", km: "803 km" }, { name: "Vietnam", km: "1,228 km" }], notes: "" },  
+{ name: "Chile", tier: 3, region: "South America", group: "Americas", cls: "Coastal", totalKm: 6321, neighbors: [{ name: "Argentina (2)", km: "5,300 km" }, { name: "Bolivia", km: "861 km" }, { name: "Peru", km: "160 km" }], notes: "Third-longest bilateral land border in the world with Argentina." },  
+{ name: "Djibouti", tier: 3, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 528, neighbors: [{ name: "Eritrea", km: "125 km" }, { name: "Ethiopia", km: "342 km" }, { name: "Somaliland", km: "61 km" }], notes: "" },  
+{ name: "Eritrea", tier: 3, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 1642, neighbors: [{ name: "Djibouti", km: "125 km" }, { name: "Ethiopia", km: "912 km" }, { name: "Sudan", km: "605 km" }], notes: "" },  
+{ name: "Finland", tier: 3, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 2690, neighbors: [{ name: "Norway", km: "736 km" }, { name: "Sweden", km: "614 km" }, { name: "Russia", km: "1,340 km" }], notes: "" },  
+{ name: "Gabon", tier: 3, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 2551, neighbors: [{ name: "Cameroon", km: "298 km" }, { name: "Rep of Congo", km: "1,903 km" }, { name: "Equatorial Guinea", km: "350 km" }], notes: "" },  
+{ name: "Ghana", tier: 3, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 2094, neighbors: [{ name: "Burkina Faso", km: "549 km" }, { name: "Côte d'Ivoire", km: "668 km" }, { name: "Togo", km: "877 km" }], notes: "" },  
+{ name: "Guyana", tier: 3, region: "South America", group: "Americas", cls: "Coastal", totalKm: 2462, neighbors: [{ name: "Brazil", km: "1,119 km" }, { name: "Suriname", km: "600 km" }, { name: "Venezuela", km: "743 km" }], notes: "" },  
+{ name: "Honduras", tier: 3, region: "Central America", group: "Americas", cls: "Coastal", totalKm: 1520, neighbors: [{ name: "Guatemala", km: "256 km" }, { name: "El Salvador", km: "342 km" }, { name: "Nicaragua", km: "922 km" }], notes: "" },  
+{ name: "Indonesia", tier: 3, region: "South East Asia", group: "Asia", cls: "Island Base", totalKm: 2830, neighbors: [{ name: "East Timor (2)", km: "228 km" }, { name: "Malaysia", km: "1,782 km" }, { name: "Papua New Guinea", km: "820 km" }], notes: "Archipelagic nation sharing land borders across Borneo, Timor, and New Guinea." },  
+{ name: "Liberia", tier: 3, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 1585, neighbors: [{ name: "Guinea", km: "563 km" }, { name: "Côte d'Ivoire", km: "716 km" }, { name: "Sierra Leone", km: "306 km" }], notes: "" },  
+{ name: "Luxembourg", tier: 3, region: "Europe", group: "Europe", cls: "Landlocked", totalKm: 359, neighbors: [{ name: "Belgium", km: "148 km" }, { name: "France", km: "73 km" }, { name: "Germany", km: "138 km" }], notes: "" },  
+{ name: "Malawi", tier: 3, region: "Africa", group: "Africa", cls: "Landlocked", totalKm: 2881, neighbors: [{ name: "Mozambique", km: "1,569 km" }, { name: "Tanzania", km: "475 km" }, { name: "Zambia", km: "837 km" }], notes: "" },  
+{ name: "Malaysia", tier: 3, region: "South East Asia", group: "Asia", cls: "Coastal", totalKm: 2669, neighbors: [{ name: "Brunei (2)", km: "381 km" }, { name: "Indonesia", km: "1,782 km" }, { name: "Thailand", km: "506 km" }], notes: "Connected to Singapore via causeway/bridge." },  
+{ name: "Mexico", tier: 3, region: "Central / North Am.", group: "Americas", cls: "Coastal", totalKm: 4353, neighbors: [{ name: "Belize", km: "250 km" }, { name: "Guatemala", km: "962 km" }, { name: "United States", km: "3,141 km" }], notes: "" },  
+{ name: "Morocco", tier: 3, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 2019, neighbors: [{ name: "Algeria", km: "1,559 km" }, { name: "Western Sahara", km: "443 km" }, { name: "Spain", km: "17 km" }], notes: "Borders Spanish North African exclaves Ceuta, Melilla, and Peñón de Vélez de la Gomera." },  
+{ name: "Netherlands", tier: 3, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 1037.2, neighbors: [{ name: "Belgium", km: "450 km" }, { name: "Germany", km: "577 km" }, { name: "Saint Martin (France)", km: "10.2 km" }], notes: "Includes Caribbean border on the island of Saint Martin / Sint Maarten." },  
+{ name: "North Korea", tier: 3, region: "Asia", group: "Asia", cls: "Coastal", totalKm: 1673, neighbors: [{ name: "China", km: "1,416 km" }, { name: "South Korea", km: "238 km" }, { name: "Russia", km: "19 km" }], notes: "Shortest international border of Russia (19 km along Tumen River)." },  
+{ name: "Norway", tier: 3, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 2551, neighbors: [{ name: "Finland", km: "736 km" }, { name: "Sweden", km: "1,619 km" }, { name: "Russia", km: "196 km" }], notes: "" },  
+{ name: "Oman", tier: 3, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 1374, neighbors: [{ name: "Saudi Arabia", km: "676 km" }, { name: "UAE", km: "410 km" }, { name: "Yemen", km: "288 km" }], notes: "" },  
+{ name: "Palestine", tier: 3, region: "Middle East", group: "Middle East", cls: "Gaza / West Bank", totalKm: 466, neighbors: [{ name: "Egypt", km: "11 km" }, { name: "Israel", km: "358 km" }, { name: "Jordan", km: "97 km" }], notes: "Comprises Gaza Strip and West Bank." },  
+{ name: "Paraguay", tier: 3, region: "South America", group: "Americas", cls: "Landlocked", totalKm: 3920, neighbors: [{ name: "Argentina", km: "1,880 km" }, { name: "Bolivia", km: "750 km" }, { name: "Brazil", km: "1,290 km" }], notes: "" },  
+{ name: "Somalia", tier: 3, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 2343, neighbors: [{ name: "Djibouti", km: "61 km" }, { name: "Ethiopia", km: "1,600 km" }, { name: "Kenya", km: "682 km" }], notes: "" },  
+{ name: "Suriname", tier: 3, region: "South America", group: "Americas", cls: "Coastal", totalKm: 1707, neighbors: [{ name: "Brazil", km: "597 km" }, { name: "French Guiana", km: "510 km" }, { name: "Guyana", km: "600 km" }], notes: "" },  
+{ name: "Togo", tier: 3, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 1647, neighbors: [{ name: "Benin", km: "644 km" }, { name: "Burkina Faso", km: "126 km" }, { name: "Ghana", km: "877 km" }], notes: "" },  
+{ name: "United Kingdom (Incl. OT)", tier: 3, region: "Europe", group: "Europe", cls: "Includes Overseas Terr.", totalKm: 652.2, neighbors: [{ name: "Cyprus (5)", km: "152 km" }, { name: "Ireland", km: "499 km" }, { name: "Spain", km: "1.2 km" }], notes: "Includes Overseas Territories (Akrotiri & Dhekelia in Cyprus, Gibraltar in Spain)." },  
+{ name: "Venezuela", tier: 3, region: "South America", group: "Americas", cls: "Coastal", totalKm: 4993, neighbors: [{ name: "Brazil", km: "2,200 km" }, { name: "Colombia", km: "2,050 km" }, { name: "Guyana", km: "743 km" }], notes: "" },  
+{ name: "Vietnam", tier: 3, region: "South East Asia", group: "Asia", cls: "Coastal", totalKm: 4639, neighbors: [{ name: "Cambodia", km: "1,228 km" }, { name: "China", km: "1,281 km" }, { name: "Laos", km: "2,130 km" }], notes: "" },  
+{ name: "Western Sahara", tier: 3, region: "Africa", group: "Africa", cls: "Disputed Status", totalKm: 2046, neighbors: [{ name: "Algeria", km: "42 km" }, { name: "Mauritania", km: "1,561 km" }, { name: "Morocco", km: "443 km" }], notes: "Disputed territory." },
+
+// ================= TIER 4: 24 NATIONS =================  
+{ name: "Albania", tier: 4, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 717, neighbors: [{ name: "Greece", km: "282 km" }, { name: "Kosovo", km: "112 km" }, { name: "North Macedonia", km: "151 km" }, { name: "Montenegro", km: "172 km" }], notes: "" },  
+{ name: "Angola", tier: 4, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 5198, neighbors: [{ name: "DR Congo (2)", km: "2,511 km" }, { name: "Rep of Congo", km: "201 km" }, { name: "Namibia", km: "1,376 km" }, { name: "Zambia", km: "1,110 km" }], notes: "Includes the coastal exclave of Cabinda." },  
+{ name: "Armenia", tier: 4, region: "Western Asia", group: "Asia", cls: "Landlocked", totalKm: 1254, neighbors: [{ name: "Azerbaijan (6)", km: "787 km" }, { name: "Georgia", km: "164 km" }, { name: "Iran", km: "35 km" }, { name: "Turkey", km: "268 km" }], notes: "Complex border segments with Azerbaijan including Nakhchivan exclave." },  
+{ name: "Belgium", tier: 4, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 1385, neighbors: [{ name: "France", km: "620 km" }, { name: "Germany", km: "167 km" }, { name: "Luxembourg", km: "148 km" }, { name: "Netherlands", km: "450 km" }], notes: "Features Baarle-Hertog / Baarle-Nassau enclave complex with the Netherlands." },  
+{ name: "Benin", tier: 4, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 1989, neighbors: [{ name: "Burkina Faso", km: "306 km" }, { name: "Niger", km: "266 km" }, { name: "Nigeria", km: "773 km" }, { name: "Togo", km: "644 km" }], notes: "" },  
+{ name: "Botswana", tier: 4, region: "Africa", group: "Africa", cls: "Landlocked", totalKm: 4013.15, neighbors: [{ name: "Namibia", km: "1,360 km" }, { name: "South Africa", km: "1,840 km" }, { name: "Zambia", km: "0.15 km" }, { name: "Zimbabwe", km: "813 km" }], notes: "Kazungula border with Zambia (150 m) is the shortest international border between two sovereign states." },  
+{ name: "Czech Republic", tier: 4, region: "Europe", group: "Europe", cls: "Landlocked", totalKm: 2050, neighbors: [{ name: "Austria", km: "362 km" }, { name: "Germany", km: "815 km" }, { name: "Poland", km: "658 km" }, { name: "Slovakia", km: "215 km" }], notes: "" },  
+{ name: "Georgia", tier: 4, region: "Transcaucasia", group: "Europe", cls: "Coastal", totalKm: 1814, neighbors: [{ name: "Armenia", km: "164 km" }, { name: "Azerbaijan", km: "428 km" }, { name: "Russia", km: "894 km" }, { name: "Turkey", km: "273 km" }], notes: "Also borders disputed territories Abkhazia and South Ossetia." },  
+{ name: "Guatemala", tier: 4, region: "Central America", group: "Americas", cls: "Coastal", totalKm: 1687, neighbors: [{ name: "Belize", km: "266 km" }, { name: "El Salvador", km: "203 km" }, { name: "Honduras", km: "256 km" }, { name: "Mexico", km: "962 km" }], notes: "" },  
+{ name: "Israel", tier: 4, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 1068, neighbors: [{ name: "Egypt", km: "208 km" }, { name: "Jordan", km: "307 km" }, { name: "Lebanon", km: "79 km" }, { name: "Syria", km: "83 km" }], notes: "Also borders Gaza Strip and West Bank (Palestine)." },  
+{ name: "Kosovo", tier: 4, region: "Europe", group: "Europe", cls: "Landlocked", totalKm: 701, neighbors: [{ name: "Albania", km: "112 km" }, { name: "Montenegro", km: "79 km" }, { name: "North Macedonia", km: "159 km" }, { name: "Serbia", km: "352 km" }], notes: "Partially recognized Balkan state." },  
+{ name: "Kyrgyzstan", tier: 4, region: "Central Asia", group: "Asia", cls: "Landlocked", totalKm: 4573, neighbors: [{ name: "China", km: "1,063 km" }, { name: "Kazakhstan", km: "1,212 km" }, { name: "Tajikistan", km: "984 km" }, { name: "Uzbekistan", km: "1,314 km" }], notes: "Includes Fergana Valley enclaves." },  
+{ name: "Latvia", tier: 4, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 1370, neighbors: [{ name: "Belarus", km: "161 km" }, { name: "Estonia", km: "339 km" }, { name: "Lithuania", km: "588 km" }, { name: "Russia", km: "282 km" }], notes: "" },  
+{ name: "Lithuania", tier: 4, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 1549, neighbors: [{ name: "Belarus", km: "640 km" }, { name: "Latvia", km: "588 km" }, { name: "Poland", km: "104 km" }, { name: "Russia (Kaliningrad)", km: "261 km" }], notes: "Suwałki Gap links Poland and Lithuania between Belarus and Kaliningrad." },  
+{ name: "Mauritania", tier: 4, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 5002, neighbors: [{ name: "Algeria", km: "460 km" }, { name: "Mali", km: "2,236 km" }, { name: "Senegal", km: "742 km" }, { name: "Western Sahara", km: "1,561 km" }], notes: "" },  
+{ name: "Namibia", tier: 4, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 4220, neighbors: [{ name: "Angola", km: "1,376 km" }, { name: "Botswana", km: "1,360 km" }, { name: "South Africa", km: "1,005 km" }, { name: "Zambia", km: "244 km" }], notes: "Caprivi Strip extends eastward to reach the Zambezi River and Zambia." },  
+{ name: "Nigeria", tier: 4, region: "Africa", group: "Africa", cls: "Coastal", totalKm: 4477, neighbors: [{ name: "Benin", km: "773 km" }, { name: "Cameroon", km: "1,975 km" }, { name: "Chad", km: "85 km" }, { name: "Niger", km: "1,608 km" }], notes: "" },  
+{ name: "Pakistan", tier: 4, region: "South Asia", group: "Asia", cls: "Coastal", totalKm: 7257, neighbors: [{ name: "Afghanistan", km: "2,670 km" }, { name: "China", km: "438 km" }, { name: "India", km: "3,190 km" }, { name: "Iran", km: "959 km" }], notes: "Includes Line of Control in Kashmir and Khunjerab Pass with China." },  
+{ name: "Romania", tier: 4, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 2844, neighbors: [{ name: "Bulgaria", km: "631 km" }, { name: "Hungary", km: "448 km" }, { name: "Moldova", km: "683 km" }, { name: "Serbia", km: "544 km" }, { name: "Ukraine (2)", km: "614 km" }], notes: "5 sovereign neighbors (listed here in 4-tier transition)." },  
+{ name: "Rwanda", tier: 4, region: "Africa", group: "Africa", cls: "Landlocked", totalKm: 930, neighbors: [{ name: "Burundi", km: "315 km" }, { name: "DR Congo", km: "221 km" }, { name: "Tanzania", km: "222 km" }, { name: "Uganda", km: "172 km" }], notes: "" },  
+{ name: "Slovenia", tier: 4, region: "Europe", group: "Europe", cls: "Coastal", totalKm: 1211, neighbors: [{ name: "Austria", km: "318 km" }, { name: "Croatia", km: "670 km" }, { name: "Hungary", km: "102 km" }, { name: "Italy", km: "232 km" }], notes: "" },  
+{ name: "Tajikistan", tier: 4, region: "Central Asia", group: "Asia", cls: "Landlocked", totalKm: 4130, neighbors: [{ name: "Afghanistan", km: "1,357 km" }, { name: "China", km: "477 km" }, { name: "Kyrgyzstan", km: "984 km" }, { name: "Uzbekistan", km: "1,312 km" }], notes: "" },  
+{ name: "Turkmenistan", tier: 4, region: "Central Asia", group: "Asia", cls: "Landlocked (Caspian)", totalKm: 4158, neighbors: [{ name: "Afghanistan", km: "804 km" }, { name: "Iran", km: "1,148 km" }, { name: "Kazakhstan", km: "413 km" }, { name: "Uzbekistan", km: "1,793 km" }], notes: "Borders the endorheic Caspian Sea." },  
+{ name: "Zimbabwe", tier: 4, region: "Africa", group: "Africa", cls: "Landlocked", totalKm: 3229, neighbors: [{ name: "Botswana", km: "813 km" }, { name: "Mozambique", km: "1,402 km" }, { name: "South Africa", km: "230 km" }, { name: "Zambia", km: "763 km" }], notes: "" },
+// ================= TIER 5: 32 NATIONS ================= 
+{ name: "Algeria", tier: 5, region: "North Africa", group: "Africa", cls: "Coastal", totalKm: 6734, neighbors: [{ name: "Libya", km: "989 km" }, { name: "Mali", km: "1,359 km" }, { name: "Mauritania", km: "460 km" }, { name: "Morocco", km: "1,900 km" }, { name: "Niger", km: "951 km" }, { name: "Tunisia", km: "1,034 km" }, { name: "Western Sahara (disputed)", km: "41 km" }], notes: "Counted at 5 UN-recognized neighbors excluding Western Sahara (41 km); 7 if Libya/Tunisia/Morocco/Mauritania/Mali/Niger + Western Sahara are all tallied." }, { name: "Argentina", tier: 5, region: "South America", group: "Americas", cls: "Coastal", totalKm: 11968, neighbors: [{ name: "Bolivia", km: "942 km" }, { name: "Brazil", km: "1,263 km" }, { name: "Chile", km: "6,691 km" }, { name: "Paraguay", km: "2,531 km" }, { name: "Uruguay", km: "541 km" }], notes: "Shares the world's third-longest international land border with Chile."}, { name: "Azerbaijan", tier: 5, region: "Caucasus", group: "Asia", cls: "Landlocked (Caspian)", totalKm: 2468, neighbors: [{ name: "Armenia", km: "996 km" }, { name: "Georgia", km: "428 km" }, { name: "Iran", km: "689 km" }, { name: "Russia", km: "338 km" }, { name: "Turkey", km: "17 km" }], notes: "Borders Turkey via the Nakhchivan exclave; borders the endorheic Caspian Sea." }, { name: "Belarus", tier: 5, region: "Eastern Europe", group: "Europe", cls: "Landlocked", totalKm: 3642, neighbors: [{ name: "Latvia", km: "161 km" }, { name: "Lithuania", km: "640 km" }, { name: "Poland", km: "418 km" }, { name: "Russia", km: "1,312 km" }, { name: "Ukraine", km: "1,111 km" }], notes: "" }, { name: "Bolivia", tier: 5, region: "South America", group: "Americas", cls: "Landlocked", totalKm: 7252, neighbors: [{ name: "Argentina", km: "942 km" }, { name: "Brazil", km: "3,403 km" }, { name: "Chile", km: "942 km" }, { name: "Paraguay", km: "753 km" }, { name: "Peru", km: "1,212 km" }], notes: ""}, { name: "Bulgaria", tier: 5, region: "Balkans", group: "Europe", cls: "Coastal", totalKm: 1806, neighbors: [{ name: "Greece", km: "472 km" }, { name: "North Macedonia", km: "162 km"}, { name: "Romania", km: "605 km" }, { name: "Serbia", km: "344 km" }, { name: "Turkey", km: "223 km" }], notes: "" }, { name: "Burundi", tier: 5, region: "East Africa", group: "Africa", cls: "Landlocked", totalKm: 1140, neighbors: [{ name: "DR Congo", km: "236 km" }, { name: "Rwanda", km: "315 km" }, { name: "Tanzania", km: "589 km" }], notes: "Standard 3 sovereign land neighbors; placed in Tier 5 in select matrices if Lake Tanganyika maritime sectors are split." }, { name: "Cambodia", tier: 5, region: "Southeast Asia", group: "Asia", cls: "Coastal", totalKm: 2530, neighbors: [{ name: "Laos", km: "555 km" }, { name: "Thailand", km: "817 km" }, { name: "Vietnam", km: "1,158 km" }], notes: "Standard 3 land neighbors." }, { name: "Chad", tier: 5, region: "Central Africa", group: "Africa", cls: "Landlocked", totalKm: 6406, neighbors: [{ name: "Cameroon", km: "1,116 km" }, { name: "Central African Republic", km: "1,556 km" }, { name: "Libya", km: "1,050 km" }, { name: "Niger", km: "1,196 km" }, { name: "Nigeria", km: "85 km" }, { name: "Sudan", km: "1,403 km" }], notes: "Shares 6 land borders including the 85 km Lake Chad border with Nigeria." }, { name: "Croatia", tier: 5, region: "Balkans", group: "Europe", cls: "Coastal", totalKm: 2237, neighbors: [{ name: "Bosnia and Herzegovina", km: "956 km" }, { name: "Hungary", km: "348 km" }, { name: "Montenegro", km: "19 km" }, { name: "Serbia", km: "314 km" }, { name: "Slovenia", km: "600 km" }], notes: "" }, { name: "Guinea-Bissau", tier: 5, region: "West Africa", group: "Africa", cls: "Coastal", totalKm: 762, neighbors: [{ name: "Guinea", km: "421 km" }, { name: "Senegal", km: "341 km" }], notes: "2 sovereign land neighbors." }, { name: "Iraq", tier: 5, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 3809, neighbors: [{ name: "Iran", km: "1,599 km" }, { name: "Jordan", km: "179 km" }, { name: "Kuwait", km: "254 km" }, { name: "Saudi Arabia", km: "811 km" }, { name: "Syria", km: "599 km" }, { name: "Turkey", km: "367 km" }], notes: "6 sovereign neighbors." }, { name: "Israel", tier: 5, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 1068, neighbors: [{ name: "Egypt", km: "208 km" }, { name: "Jordan", km: "307 km" }, { name: "Lebanon", km: "81 km" }, { name: "Syria", km: "83 km" }, { name: "Palestine (West Bank & Gaza)", km: "389 km"}], notes: "4 UN member states plus Palestinian territories." }, { name: "Italy", tier: 5, region: "Southern Europe", group: "Europe", cls: "Coastal", totalKm: 1836, neighbors: [{ name: "Austria", km: "404 km" }, { name: "France", km: "476 km" }, { name: "San Marino", km: "37 km" }, { name: "Slovenia", km: "218 km" }, { name: "Switzerland", km: "698 km" }, { name: "Vatican City", km: "3.4 km" }], notes: "6 sovereign land neighbors including enclaved San Marino and Vatican City." }, { name: "Jordan", tier: 5, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 1744, neighbors: [{ name: "Iraq", km: "179 km" }, { name: "Israel", km: "307 km" }, { name: "Saudi Arabia", km: "731 km" }, { name: "Syria", km: "379 km" }, { name: "Palestine (West Bank)", km: "148 km" }], notes: "4 UN member states plus West Bank." }, { name: "Kazakhstan", tier: 5, region: "Central Asia", group: "Asia", cls: "Landlocked (Caspian)", totalKm: 13364, neighbors: [{ name: "China", km: "1,765 km" }, { name: "Kyrgyzstan", km: "1,212 km" }, { name: "Russia", km: "7,644 km" }, { name: "Turkmenistan", km: "413 km" }, { name: "Uzbekistan", km: "2,330 km" }], notes: "World's largest landlocked country; shares the second-longest continuous land border with Russia." }, { name: "Laos", tier: 5, region: "Southeast Asia", group: "Asia", cls: "Landlocked", totalKm: 5274, neighbors: [{ name: "Cambodia", km: "555 km" }, { name: "China", km: "475 km" }, { name: "Myanmar", km: "238 km" }, { name: "Thailand", km: "1,845 km" }, { name: "Vietnam", km: "2,161 km" }], notes: "" }, { name: "Montenegro", tier: 5, region: "Balkans", group: "Europe", cls: "Coastal", totalKm: 680, neighbors: [{ name: "Albania", km: "186 km" }, { name: "Bosnia and Herzegovina", km: "242 km" }, { name: "Croatia", km: "19 km" }, { name: "Serbia", km: "157 km" }, { name: "Kosovo", km: "76 km" }], notes: "4 UN states plus Kosovo (5 total)." }, { name: "Myanmar", tier: 5, region: "Southeast Asia", group: "Asia", cls: "Coastal", totalKm: 6522, neighbors: [{ name: "Bangladesh", km: "271 km" }, { name: "China", km: "2,129 km" }, { name: "India", km: "1,468 km" }, { name: "Laos", km: "238 km" }, { name: "Thailand", km: "2,416 km" }], notes: "" }, { name: "North Macedonia", tier: 5, region: "Balkans", group: "Europe", cls: "Landlocked", totalKm: 838, neighbors: [{ name: "Albania", km: "181 km" }, { name: "Bulgaria", km: "162 km" }, { name: "Greece", km: "234 km" }, { name: "Serbia", km: "101 km" }, { name: "Kosovo", km: "160 km" }], notes: "4 UN states plus Kosovo (5 total)." }, { name: "Peru", tier: 5, region: "South America", group: "Americas", cls: "Coastal", totalKm: 7062, neighbors: [{ name: "Bolivia", km: "1,212 km" }, { name: "Brazil", km: "2,659 km" }, { name: "Chile", km: "168 km" }, { name: "Colombia", km: "1,494 km" }, { name: "Ecuador", km: "1,529 km" }], notes: "" }, { name: "Romania", tier: 5, region: "Eastern Europe", group: "Europe", cls: "Coastal", totalKm: 2844, neighbors: [{ name: "Bulgaria", km: "605 km" }, { name: "Hungary", km: "424 km" }, { name: "Moldova", km: "683 km" }, { name: "Serbia", km: "531 km" }, { name: "Ukraine", km: "601 km" }], notes: "" }, { name: "Senegal", tier: 5, region: "West Africa", group: "Africa", cls: "Coastal", totalKm: 2684, neighbors: [{ name: "The Gambia", km: "749 km" }, { name: "Guinea", km: "363 km" }, { name: "Guinea-Bissau", km: "341 km" }, { name: "Mali", km: "489 km" }, { name: "Mauritania", km: "742 km"}], notes: "Nearly surrounds The Gambia." }, { name: "Slovakia", tier: 5, region: "Central Europe", group: "Europe", cls: "Landlocked", totalKm: 1587, neighbors: [{ name: "Austria", km: "105 km" }, { name: "Czech Republic", km: "241 km" }, { name: "Hungary", km: "627 km" }, { name: "Poland", km: "517 km" }, { name: "Ukraine", km: "97 km" }], notes: "" }, { name: "Spain", tier: 5, region: "Southern Europe", group: "Europe", cls: "Coastal", totalKm: 1952, neighbors: [{ name: "Andorra", km: "63 km" }, { name: "France", km: "646 km" }, { name: "Gibraltar (UK)", km: "1.2 km" }, { name: "Morocco", km: "18.5 km" }, { name: "Portugal", km: "1,224 km" }], notes: "Borders Morocco via Ceuta, Melilla, and Peñón de Vélez de la Gomera."}, { name: "Switzerland", tier: 5, region: "Central Europe", group: "Europe", cls: "Landlocked", totalKm: 1770, neighbors: [{ name: "Austria", km: "158 km" }, { name: "France", km: "525 km" }, { name: "Germany", km: "348 km" }, { name: "Italy", km: "698 km" }, { name: "Liechtenstein", km: "41 km" }], notes: "" }, { name: "Syria", tier: 5, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 2363, neighbors: [{ name: "Iraq", km: "599 km" }, { name: "Israel", km: "83 km" }, { name: "Jordan", km: "379 km" }, { name: "Lebanon", km: "403 km" }, { name: "Turkey", km: "899 km" }], notes: "" }, { name: "Thailand", tier: 5, region: "Southeast Asia", group: "Asia", cls: "Coastal", totalKm: 5673, neighbors: [{ name: "Cambodia", km: "817 km" }, { name: "Laos", km: "1,845 km" }, { name: "Malaysia", km: "595 km" }, { name: "Myanmar", km: "2,416 km" }], notes: "4 sovereign land neighbors." },
+
+{ name: "Uzbekistan", tier: 5, region: "Central Asia", group: "Asia", cls: "Doubly Landlocked", totalKm: 6893, neighbors: [{ name: "Afghanistan", km: "144 km" }, { name: "Kazakhstan", km: "2,330 km" }, { name: "Kyrgyzstan", km: "1,314 km" }, { name: "Tajikistan", km: "1,312 km" }, { name: "Turkmenistan", km: "1,793 km" }], notes: "One of only two doubly landlocked countries in the world (alongside Liechtenstein)." },
+
+// ================= TIER 6: 12 NATIONS =================  
+{ name: "Cameroon", tier: 6, region: "Central Africa", group: "Africa", cls: "Coastal", totalKm: 5018, neighbors: [{ name: "Central African Republic", km: "901 km" }, { name: "Chad", km: "1,116 km" }, { name: "Republic of the Congo", km: "494 km" }, { name: "Equatorial Guinea", km: "183 km" }, { name: "Gabon", km: "349 km" }, { name: "Nigeria", km: "1,975 km" }], notes: "" },  
+{ name: "Central African Republic", tier: 6, region: "Central Africa", group: "Africa", cls: "Landlocked", totalKm: 5920, neighbors: [{ name: "Cameroon", km: "901 km" }, { name: "Chad", km: "1,556 km" }, { name: "DR Congo", km: "1,747 km" }, { name: "Republic of the Congo", km: "487 km" }, { name: "South Sudan", km: "1,055 km" }, { name: "Sudan", km: "174 km" }], notes: "" },  
+{ name: "Colombia", tier: 6, region: "South America", group: "Americas", cls: "Coastal", totalKm: 6672, neighbors: [{ name: "Brazil", km: "1,790 km" }, { name: "Ecuador", km: "708 km" }, { name: "Panama", km: "339 km" }, { name: "Peru", km: "1,494 km" }, { name: "Venezuela", km: "2,341 km" }], notes: "5 sovereign land neighbors." },  
+{ name: "Ethiopia", tier: 6, region: "Horn of Africa", group: "Africa", cls: "Landlocked", totalKm: 5925, neighbors: [{ name: "Djibouti", km: "342 km" }, { name: "Eritrea", km: "1,033 km" }, { name: "Kenya", km: "867 km" }, { name: "Somalia", km: "1,640 km" }, { name: "South Sudan", km: "1,299 km" }, { name: "Sudan", km: "744 km" }], notes: "World's most populous landlocked country." },  
+{ name: "Guinea", tier: 6, region: "West Africa", group: "Africa", cls: "Coastal", totalKm: 4046, neighbors: [{ name: "Côte d'Ivoire", km: "816 km" }, { name: "Guinea-Bissau", km: "421 km" }, { name: "Liberia", km: "590 km" }, { name: "Mali", km: "1,062 km" }, { name: "Senegal", km: "363 km" }, { name: "Sierra Leone", km: "794 km" }], notes: "" },  
+{ name: "India", tier: 6, region: "South Asia", group: "Asia", cls: "Coastal", totalKm: 15106, neighbors: [{ name: "Bangladesh", km: "4,142 km" }, { name: "Bhutan", km: "659 km" }, { name: "China", km: "2,659 km" }, { name: "Myanmar", km: "1,468 km" }, { name: "Nepal", km: "1,770 km" }, { name: "Pakistan", km: "3,190 km" }], notes: "6 effective land neighbors (also claims a 106 km border with Afghanistan via Gilgit-Baltistan)." },  
+{ name: "Kenya", tier: 6, region: "East Africa", group: "Africa", cls: "Coastal", totalKm: 3457, neighbors: [{ name: "Ethiopia", km: "867 km" }, { name: "Somalia", km: "684 km" }, { name: "South Sudan", km: "317 km" }, { name: "Tanzania", km: "775 km" }, { name: "Uganda", km: "814 km" }], notes: "5 sovereign land neighbors." },  
+{ name: "Mozambique", tier: 6, region: "Southern Africa", group: "Africa", cls: "Coastal", totalKm: 4783, neighbors: [{ name: "Eswatini", km: "108 km" }, { name: "Malawi", km: "1,498 km" }, { name: "South Africa", km: "496 km" }, { name: "Tanzania", km: "846 km" }, { name: "Zambia", km: "439 km" }, { name: "Zimbabwe", km: "1,402 km" }], notes: "" },  
+{ name: "South Africa", tier: 6, region: "Southern Africa", group: "Africa", cls: "Coastal", totalKm: 5244, neighbors: [{ name: "Botswana", km: "1,969 km" }, { name: "Eswatini", km: "438 km" }, { name: "Lesotho", km: "1,106 km" }, { name: "Mozambique", km: "496 km" }, { name: "Namibia", km: "1,005 km" }, { name: "Zimbabwe", km: "230 km" }], notes: "Completely surrounds the Kingdom of Lesotho." },  
+{ name: "South Sudan", tier: 6, region: "East Africa", group: "Africa", cls: "Landlocked", totalKm: 6018, neighbors: [{ name: "Central African Republic", km: "1,055 km" }, { name: "DR Congo", km: "714 km" }, { name: "Ethiopia", km: "1,299 km" }, { name: "Kenya", km: "317 km" }, { name: "Sudan", km: "2,158 km" }, { name: "Uganda", km: "475 km" }], notes: "" },  
+{ name: "Uganda", tier: 6, region: "East Africa", group: "Africa", cls: "Landlocked", totalKm: 2729, neighbors: [{ name: "DR Congo", km: "877 km" }, { name: "Kenya", km: "814 km" }, { name: "Rwanda", km: "172 km" }, { name: "South Sudan", km: "475 km" }, { name: "Tanzania", km: "391 km" }], notes: "5 sovereign land neighbors." },
+
+// ================= TIER 7+ (7 TO 14 NEIGHBORS) =================  
+{ name: "Hungary", tier: 7, region: "Central Europe", group: "Europe", cls: "Landlocked", totalKm: 2106, neighbors: [{ name: "Austria", km: "321 km" }, { name: "Croatia", km: "348 km" }, { name: "Romania", km: "424 km" }, { name: "Serbia", km: "164 km" }, { name: "Slovakia", km: "627 km" }, { name: "Slovenia", km: "102 km" }, { name: "Ukraine", km: "120 km" }], notes: "" },  
+{ name: "Mali", tier: 7, region: "West Africa", group: "Africa", cls: "Landlocked", totalKm: 7908, neighbors: [{ name: "Algeria", km: "1,359 km" }, { name: "Burkina Faso", km: "1,325 km" }, { name: "Côte d'Ivoire", km: "599 km" }, { name: "Guinea", km: "1,062 km" }, { name: "Mauritania", km: "2,236 km" }, { name: "Niger", km: "838 km" }, { name: "Senegal", km: "489 km" }], notes: "" },  
+{ name: "Niger", tier: 7, region: "West Africa", group: "Africa", cls: "Landlocked", totalKm: 5834, neighbors: [{ name: "Algeria", km: "951 km" }, { name: "Benin", km: "277 km" }, { name: "Burkina Faso", km: "622 km" }, { name: "Chad", km: "1,196 km" }, { name: "Libya", km: "342 km" }, { name: "Mali", km: "838 km" }, { name: "Nigeria", km: "1,608 km" }], notes: "" },  
+{ name: "Poland", tier: 7, region: "Central Europe", group: "Europe", cls: "Coastal", totalKm: 3071, neighbors: [{ name: "Belarus", km: "418 km" }, { name: "Czech Republic", km: "796 km" }, { name: "Germany", km: "467 km" }, { name: "Lithuania", km: "104 km" }, { name: "Russia (Kaliningrad)", km: "210 km" }, { name: "Slovakia", km: "517 km" }, { name: "Ukraine", km: "535 km" }], notes: "Borders Russia via the Kaliningrad Oblast exclave." },  
+{ name: "Saudi Arabia", tier: 7, region: "Middle East", group: "Middle East", cls: "Coastal", totalKm: 4272, neighbors: [{ name: "Iraq", km: "811 km" }, { name: "Jordan", km: "731 km" }, { name: "Kuwait", km: "221 km" }, { name: "Oman", km: "658 km" }, { name: "Qatar", km: "87 km" }, { name: "United Arab Emirates", km: "457 km" }, { name: "Yemen", km: "1,307 km" }], notes: "Connected to Bahrain via the King Fahd Causeway (25 km maritime bridge)." },  
+{ name: "Sudan", tier: 7, region: "North / East Africa", group: "Africa", cls: "Coastal", totalKm: 6819, neighbors: [{ name: "Central African Republic", km: "174 km" }, { name: "Chad", km: "1,403 km" }, { name: "Egypt", km: "1,276 km" }, { name: "Eritrea", km: "682 km" }, { name: "Ethiopia", km: "744 km" }, { name: "Libya", km: "382 km" }, { name: "South Sudan", km: "2,158 km" }], notes: "" },  
+{ name: "Ukraine", tier: 7, region: "Eastern Europe", group: "Europe", cls: "Coastal", totalKm: 5618, neighbors: [{ name: "Belarus", km: "1,111 km" }, { name: "Hungary", km: "120 km" }, { name: "Moldova", km: "1,202 km" }, { name: "Poland", km: "535 km" }, { name: "Romania", km: "601 km" }, { name: "Russia", km: "1,944 km" }, { name: "Slovakia", km: "97 km" }], notes: "" },
+
+// --- 8 Neighbors ---  
+{ name: "Austria", tier: 8, region: "Central Europe", group: "Europe", cls: "Landlocked", totalKm: 2524, neighbors: [{ name: "Czech Republic", km: "402 km" }, { name: "Germany", km: "801 km" }, { name: "Hungary", km: "321 km" }, { name: "Italy", km: "404 km" }, { name: "Liechtenstein", km: "34 km" }, { name: "Slovakia", km: "105 km" }, { name: "Slovenia", km: "318 km" }, { name: "Switzerland", km: "158 km" }], notes: "" },  
+{ name: "Serbia", tier: 8, region: "Balkans", group: "Europe", cls: "Landlocked", totalKm: 2322, neighbors: [{ name: "Bosnia and Herzegovina", km: "345 km" }, { name: "Bulgaria", km: "344 km" }, { name: "Croatia", km: "314 km" }, { name: "Hungary", km: "164 km" }, { name: "Montenegro", km: "157 km" }, { name: "North Macedonia", km: "101 km" }, { name: "Romania", km: "531 km" }, { name: "Kosovo", km: "366 km" }], notes: "7 UN states plus Kosovo (8 total)." },  
+{ name: "Tanzania", tier: 8, region: "East Africa", group: "Africa", cls: "Coastal", totalKm: 4161, neighbors: [{ name: "Burundi", km: "589 km" }, { name: "DR Congo", km: "479 km" }, { name: "Kenya", km: "775 km" }, { name: "Malawi", km: "512 km" }, { name: "Mozambique", km: "846 km" }, { name: "Rwanda", km: "222 km" }, { name: "Uganda", km: "391 km" }, { name: "Zambia", km: "353 km" }], notes: "" },  
+{ name: "Turkey", tier: 8, region: "Eurasia / Middle East", group: "Middle East", cls: "Coastal", totalKm: 2816, neighbors: [{ name: "Armenia", km: "311 km" }, { name: "Azerbaijan", km: "17 km" }, { name: "Bulgaria", km: "223 km" }, { name: "Georgia", km: "273 km" }, { name: "Greece", km: "192 km" }, { name: "Iran", km: "534 km" }, { name: "Iraq", km: "367 km" }, { name: "Syria", km: "899 km" }], notes: "Transcontinental state spanning Southeastern Europe and Western Asia." },  
+{ name: "Zambia", tier: 8, region: "Southern Africa", group: "Africa", cls: "Landlocked", totalKm: 6043, neighbors: [{ name: "Angola", km: "1,065 km" }, { name: "Botswana", km: "0.15 km" }, { name: "DR Congo", km: "2,332 km" }, { name: "Malawi", km: "847 km" }, { name: "Mozambique", km: "439 km" }, { name: "Namibia", km: "244 km" }, { name: "Tanzania", km: "353 km" }, { name: "Zimbabwe", km: "763 km" }], notes: "Shares the world's shortest international border (~150 m) with Botswana at Kazungula." },
+
+// --- 9 Neighbors ---  
+{ name: "Democratic Republic of the Congo", tier: 9, region: "Central Africa", group: "Africa", cls: "Coastal", totalKm: 10481, neighbors: [{ name: "Angola", km: "2,646 km" }, { name: "Burundi", km: "236 km" }, { name: "Central African Republic", km: "1,747 km" }, { name: "Republic of the Congo", km: "1,229 km" }, { name: "Rwanda", km: "221 km" }, { name: "South Sudan", km: "714 km" }, { name: "Tanzania", km: "479 km" }, { name: "Uganda", km: "877 km" }, { name: "Zambia", km: "2,332 km" }], notes: "Most neighboring countries of any nation in Africa (9)." },  
+{ name: "Germany", tier: 9, region: "Central Europe", group: "Europe", cls: "Coastal", totalKm: 3714, neighbors: [{ name: "Austria", km: "801 km" }, { name: "Belgium", km: "133 km" }, { name: "Czech Republic", km: "704 km" }, { name: "Denmark", km: "140 km" }, { name: "France", km: "418 km" }, { name: "Luxembourg", km: "128 km" }, { name: "Netherlands", km: "575 km" }, { name: "Poland", km: "467 km" }, { name: "Switzerland", km: "348 km" }], notes: "Most neighboring countries of any nation entirely in Europe (9)." },
+
+// --- 10 Neighbors ---  
+{ name: "Brazil", tier: 10, region: "South America", group: "Americas", cls: "Coastal", totalKm: 16145, neighbors: [{ name: "Argentina", km: "1,263 km" }, { name: "Bolivia", km: "3,403 km" }, { name: "Colombia", km: "1,790 km" }, { name: "France (French Guiana)", km: "649 km" }, { name: "Guyana", km: "1,308 km" }, { name: "Paraguay", km: "1,371 km" }, { name: "Peru", km: "2,659 km" }, { name: "Suriname", km: "515 km" }, { name: "Uruguay", km: "1,050 km" }, { name: "Venezuela", km: "2,137 km" }], notes: "Borders every country in South America except Chile and Ecuador; longest border of France is with Brazil." },
+
+// --- 11 Neighbors ---  
+{ name: "France", tier: 11, region: "Western Europe / Overseas", group: "Europe", cls: "Coastal", totalKm: 4176, neighbors: [{ name: "Andorra", km: "55 km" }, { name: "Belgium", km: "556 km" }, { name: "Brazil (via French Guiana)", km: "649 km" }, { name: "Germany", km: "418 km" }, { name: "Italy", km: "476 km" }, { name: "Luxembourg", km: "69 km" }, { name: "Monaco", km: "6 km" }, { name: "Netherlands (Saint Martin)", km: "16 km" }, { name: "Spain", km: "646 km" }, { name: "Suriname (via French Guiana)", km: "556 km" }, { name: "Switzerland", km: "525 km" }], notes: "8 neighbors in metropolitan Europe plus Brazil, Suriname (French Guiana), and Kingdom of the Netherlands (Saint Martin)." },
+
+// --- 14 Neighbors ---  
+{ name: "China", tier: 14, region: "East Asia", group: "Asia", cls: "Coastal", totalKm: 22457, neighbors: [{ name: "Afghanistan", km: "91 km" }, { name: "Bhutan", km: "477 km" }, { name: "India", km: "2,659 km" }, { name: "Kazakhstan", km: "1,765 km" }, { name: "Kyrgyzstan", km: "1,063 km" }, { name: "Laos", km: "475 km" }, { name: "Mongolia", km: "4,630 km" }, { name: "Myanmar", km: "2,129 km" }, { name: "Nepal", km: "1,389 km" }, { name: "North Korea", km: "1,352 km" }, { name: "Pakistan", km: "438 km" }, { name: "Russia", km: "4,179 km" }, { name: "Tajikistan", km: "477 km" }, { name: "Vietnam", km: "1,297 km" }], notes: "Tied with Russia for the most neighboring countries (14); world's longest total land border." },  
+{ name: "Russia", tier: 14, region: "Eurasia", group: "Europe", cls: "Coastal", totalKm: 22408, neighbors: [{ name: "Azerbaijan", km: "338 km" }, { name: "Belarus", km: "1,312 km" }, { name: "China", km: "4,179 km" }, { name: "Estonia", km: "324 km" }, { name: "Finland", km: "1,309 km" }, { name: "Georgia", km: "894 km" }, { name: "Kazakhstan", km: "7,644 km" }, { name: "Latvia", km: "332 km" }, { name: "Lithuania (Kaliningrad)", km: "261 km" }, { name: "Mongolia", km: "3,452 km" }, { name: "North Korea", km: "18 km" }, { name: "Norway", km: "191 km" }, { name: "Poland (Kaliningrad)", km: "210 km" }, { name: "Ukraine", km: "1,944 km" }], notes: "Tied with China for the most neighboring countries (14 UN states); spans 11 time zones." }  
+];
+
+const REGION_COLORS = {  
+"Europe": "var(--reg-europe)",  
+"Africa": "var(--reg-africa)",  
+"Asia": "var(--reg-asia)",  
+"Middle East": "var(--reg-mideast)",  
+"Americas": "var(--reg-americas)",  
+"Oceania": "var(--reg-oceania)"  
+};
+
+const TIERS = [  
+{ id: "overview", label: "All", desc: "Complete 0–14 Tier Spectrum" },  
+{ id: 0, label: "0", desc: "Zero Land Borders · Island & Archipelagic States" },  
+{ id: 1, label: "1", desc: "Single Land Neighbor · Enclaves, Peninsulas & Divided Islands" },  
+{ id: 2, label: "2", desc: "Two Land Neighbors · Buffer & Corridor States" },  
+{ id: 3, label: "3", desc: "Three Land Neighbors · Tri-Border Geopolitics" },  
+{ id: 4, label: "4", desc: "Four Land Neighbors · Continental Crossroads" },  
+{ id: 5, label: "5", desc: "Five Land Neighbors · Multi-Front Regional Hubs" },  
+{ id: 6, label: "6", desc: "Six Land Neighbors · High-Connectivity States" },  
+{ id: "7+", label: "7+", desc: "Seven to Fourteen Neighbors · Super-Connectors" }  
+];
+
+let activeTier = 0;  
+let activeSubFilter = "ALL";
+
+function getTierCountries(tierId) {  
+if (tierId === "overview") return BORDERS_DATA;  
+if (tierId === "7+") return BORDERS_DATA.filter(c => c.tier >= 7);  
+return BORDERS_DATA.filter(c => c.tier === tierId);  
+}
+
+function getStatusIcon(cls) {  
+if (!cls) return "";  
+if (cls.includes("Island")) return "🏝️";  
+if (cls.includes("Landlocked")) return "🔒";  
+if (cls.includes("Special") || cls.includes("Disputed") || cls.includes("Observer")) return "⚠️";  
+return "";  
+}
+
+function renderTierBar() {  
+const bar = document.getElementById("tierBar");  
+bar.innerHTML = TIERS.map(t => {  
+const count = getTierCountries(t.id).length;  
+const isActive = activeTier === t.id ? "active" : "";  
+return `<button class="tier-btn ${isActive}" data-tier="${t.id}"> <span class="t-num">${t.label}</span> <span class="t-count">${count}</span> </button>`;  
+}).join("");
+
+bar.querySelectorAll(".tier-btn").forEach(btn => {  
+btn.addEventListener("click", () => {  
+const val = btn.getAttribute("data-tier");  
+activeTier = (val === "overview" || val === "7+") ? val : Number(val);  
+activeSubFilter = "ALL";  
+renderTierBar();  
+renderStage();  
+});  
+});  
+}
+
+function renderTile(country) {  
+const color = REGION_COLORS[country.group] || "var(--accent)";  
+const icon = getStatusIcon(country.cls);  
+const kmText = country.totalKm > 0 ? `${country.totalKm.toLocaleString()} km` : "0 km";  
+const idx = BORDERS_DATA.indexOf(country);
+
+return `<button class="country-tile" style="border-left-color:${color}" data-idx="${idx}"> <div class="tile-top"> <span class="tile-name">${country.name}</span> ${icon ?`${icon}`: ""} </div> <div class="tile-meta"> <span>${country.region}</span> <span class="tile-km">${kmText}</span> </div> </button>`;  
+}
+
+function renderStage() {  
+const container = document.getElementById("stageContainer");  
+const tierMeta = TIERS.find(t => t.id === activeTier);  
+const items = getTierCountries(activeTier);
+
+if (activeTier === "overview") {  
+const cards = TIERS.filter(t => t.id !== "overview").map(t => {  
+const list = getTierCountries(t.id);  
+return `<div class="ov-card" data-jump="${t.id}"> <div class="ov-top"> <span class="ov-tier">${t.id === "7+" ? "7–14 Neighbors" :`${t.label} ${t.label === "1" ? "Neighbor" : "Neighbors"}`}</span> <span class="ov-num">${list.length} states</span> </div> <div class="ov-sub">${t.desc}</div> </div>` ;  
+}).join("");
+
+container.innerHTML = `<div class="stage-header"> <div> <div class="stage-title">Global Border Spectrum Overview</div> <div class="stage-desc">${BORDERS_DATA.length} sovereign & special-status entities · Tap any tier card to enter solo focus</div> </div> </div> <div class="overview-grid">${cards}</div>`;
+
+container.querySelectorAll(".ov-card").forEach(card => {  
+card.addEventListener("click", () => {  
+const target = card.getAttribute("data-jump");  
+activeTier = (target === "7+") ? "7+" : Number(target);  
+activeSubFilter = "ALL";  
+renderTierBar();  
+renderStage();  
+});  
+});  
+return;  
+}
+
+let html = `<div class="stage-header"> <div> <div class="stage-title"> <span>${activeTier === "7+" ? "Tier 7–14: Super-Connectors" :`Tier ${activeTier}: ${activeTier === 1 ? "1 Land Neighbor" : `${activeTier} Land Neighbors`}`}</span> <span class="ov-num">${items.length}</span> </div> <div class="stage-desc">${tierMeta.desc}</div> </div> </div>` ;
+
+if (activeTier === 0) {  
+const subs = ["ALL", ...new Set(items.map(i => i.sub).filter(Boolean))];  
+html += `<div class="sub-pills">` + subs.map(s =>  
+`<button class="sub-pill ${activeSubFilter === s ? "active" : ""}" data-sub="${s}">${s === "ALL" ? "All Basins" : s}</button>`  
+).join("") + `</div>`;
+
+const grouped = {};  
+items.filter(i => activeSubFilter === "ALL" || i.sub === activeSubFilter).forEach(c => {  
+const key = c.sub || c.group;  
+if (!grouped[key]) grouped[key] = [];  
+grouped[key].push(c);  
+});
+
+Object.entries(grouped).forEach(([subName, list]) => {  
+html += `
+
+${subName}  
+${list.length}  
+  
+${list.map(renderTile).join("")}  
+`; }); } else if (activeTier === "7+") { const counts = ["ALL", ...[...new Set(items.map(i => i.tier))].sort((a, b) => a - b)]; html +=` `+ counts.map(n =>`<button class="sub-pill ${activeSubFilter === String(n) ? "active" : ""}" data-sub="${n}">${n === "ALL" ? "All (7–14)" : `${n} Neighbors`}`).join("") +``;
+
+const tiersPresent = [...new Set(items.map(i => i.tier))].sort((a, b) => a - b)  
+.filter(n => activeSubFilter === "ALL" || String(n) === activeSubFilter);
+
+tiersPresent.forEach(n => {  
+const list = items.filter(i => i.tier === n);  
+html += `
+
+${n} Land Neighbors  
+${list.length}  
+  
+${list.map(renderTile).join("")}  
+`; }); } else { html +=` 
+
+${items.map(renderTile).join("")}  
+`;  
+}
+
+container.innerHTML = html;
+
+container.querySelectorAll(".sub-pill").forEach(pill => {  
+pill.addEventListener("click", () => {  
+activeSubFilter = pill.getAttribute("data-sub");  
+renderStage();  
+});  
+});
+
+container.querySelectorAll(".country-tile").forEach(tile => {  
+tile.addEventListener("click", () => {  
+const idx = Number(tile.getAttribute("data-idx"));  
+openDrawer(BORDERS_DATA[idx]);  
+});  
+});  
+}
+
+function openDrawer(country) {  
+document.getElementById("dCountry").textContent = country.name;
+
+const tagsEl = document.getElementById("dTags");  
+const icon = getStatusIcon(country.cls);  
+tagsEl.innerHTML = `<span class="d-tag" style="border-color:${REGION_COLORS[country.group] || 'var(--cell-border)'}">${country.region}</span> <span class="d-tag">${icon} ${country.cls}</span>`;
+
+document.getElementById("dCount").textContent = country.neighbors.length;  
+document.getElementById("dTotalKm").textContent = country.totalKm > 0 ? `${country.totalKm.toLocaleString()} km` : "0 km (Island)";
+
+const listEl = document.getElementById("dNeighborList");  
+const headerEl = document.getElementById("dNeighborHeader");
+
+if (country.neighbors.length === 0) {  
+headerEl.style.display = "none";  
+listEl.innerHTML = `<li class="neighbor-item"><span>No sovereign land borders</span><span class="neighbor-km">Maritime only</span></li>`;  
+} else {  
+headerEl.style.display = "block";  
+listEl.innerHTML = country.neighbors.map(n => `
+
+`).join("");  
+}
+
+const noteBox = document.getElementById("dNoteBox");  
+if (country.notes) {  
+noteBox.style.display = "block";  
+noteBox.textContent = country.notes;  
+} else {  
+noteBox.style.display = "none";  
+}
+
+document.getElementById("drawerBackdrop").classList.add("open");  
+document.getElementById("factDrawer").classList.add("open");  
+document.getElementById("factDrawer").setAttribute("aria-hidden", "false");  
+}
+
+function closeDrawer() {  
+document.getElementById("drawerBackdrop").classList.remove("open");  
+document.getElementById("factDrawer").classList.remove("open");  
+document.getElementById("factDrawer").setAttribute("aria-hidden", "true");  
+}
+
+document.getElementById("closeDrawerBtn").addEventListener("click", closeDrawer);  
+document.getElementById("drawerBackdrop").addEventListener("click", closeDrawer);  
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+
+renderTierBar();  
+renderStage();
+  
+  
+```
+
