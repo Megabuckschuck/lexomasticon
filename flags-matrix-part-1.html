@@ -1,0 +1,462 @@
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Vexillology Deduction Matrix · Fun with Flags</title>
+<style>
+  :root {
+    --bg-dark: #0f0f11;
+    --panel-bg: #16161b;
+    --card-bg: #1d1d26;
+    --card-hover: #262632;
+    --cell-border: #2c2c38;
+    --text-main: #ffffff;
+    --text-muted: #cbd5e1;
+    --text-dim: #94a3b8;
+    --accent: #38bdf8;
+    --accent-soft: rgba(56, 189, 248, 0.16);
+    --gold: #fbbf24;
+    --green: #34d399;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+    padding: 18px 16px 84px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  header { text-align: center; margin-bottom: 16px; }
+  h1 { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; color: #ffffff; }
+  .subtitle { color: var(--text-muted); font-size: 0.9rem; font-weight: 500; }
+
+  /* Mode Switcher */
+  .mode-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 14px;
+    background: var(--panel-bg);
+    padding: 6px;
+    border-radius: 14px;
+    border: 1px solid var(--cell-border);
+  }
+  .mode-btn {
+    background: transparent;
+    border: 1.5px solid transparent;
+    color: var(--text-muted);
+    border-radius: 10px;
+    padding: 11px 10px;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: center;
+    transition: all 0.15s ease;
+  }
+  .mode-btn .m-title { display: block; font-size: 1rem; font-weight: 800; color: #ffffff; }
+  .mode-btn .m-sub { display: block; font-size: 0.76rem; font-weight: 600; color: var(--text-dim); margin-top: 2px; }
+  .mode-btn.active { background: var(--accent-soft); border-color: var(--accent); }
+  .mode-btn.active .m-title { color: var(--accent); }
+  .mode-btn.active .m-sub { color: #e0f2fe; }
+
+  /* Filter Deck */
+  .filter-deck {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .deck-row-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .deck-label {
+    font-size: 0.76rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-dim);
+  }
+  .reset-btn {
+    background: #272733;
+    border: 1px solid #4b5563;
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 11px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .reset-btn:hover { border-color: var(--accent); }
+
+  .pill-wrap { display: flex; flex-wrap: wrap; gap: 7px; }
+  .f-pill {
+    background: var(--card-bg);
+    border: 1.5px solid var(--cell-border);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.84rem;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: all 0.14s ease;
+  }
+  .f-pill:hover { border-color: #64748b; background: var(--card-hover); }
+  .f-pill.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: #ffffff;
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25);
+  }
+  .swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,0.4);
+  }
+
+  /* Live Vexillologist Readout Banner */
+  .stats-banner {
+    background: linear-gradient(135deg, #18202c 0%, #16161d 100%);
+    border: 1.5px solid rgba(56, 189, 248, 0.35);
+    border-radius: 12px;
+    padding: 13px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .stat-headline { font-size: 1.05rem; font-weight: 800; color: #ffffff; }
+  .stat-headline span { color: var(--accent); }
+  .stat-subline { font-size: 0.84rem; font-weight: 600; color: var(--text-muted); margin-top: 2px; }
+
+  /* Section Split Headers (Exact Colors vs More Colors) */
+  .group-block {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+  }
+  .group-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--cell-border);
+    padding-bottom: 9px;
+    margin-bottom: 12px;
+  }
+  .group-title { font-size: 0.94rem; font-weight: 800; color: #ffffff; text-transform: uppercase; letter-spacing: 0.04em; }
+  .group-count {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  /* Text-Only Dance Floor Grid (No Spoilers!) */
+  .dance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+    gap: 9px;
+    width: 100%;
+  }
+  @media (max-width: 480px) {
+    .dance-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  .nation-tile {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 12px 13px;
+    color: #ffffff;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    width: 100%;
+    transition: transform 0.12s ease, background 0.14s ease;
+  }
+  .nation-tile:hover { background: var(--card-hover); transform: translateY(-1px); }
+  .nation-tile:active { transform: scale(0.98); }
+  .n-name { font-size: 1.02rem; font-weight: 800; color: #ffffff; line-height: 1.25; }
+  .n-hint { font-size: 0.78rem; font-weight: 600; color: var(--text-dim); margin-top: 4px; }
+
+  /* Reverse Vexillologist Vault (Sheldon & Amy Challenge Mode) */
+  .vault-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 12px;
+    width: 100%;
+  }
+  .vault-card {
+    background: var(--panel-bg);
+    border: 1.5px solid var(--cell-border);
+    border-radius: 14px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .v-badge { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gold); }
+  .v-prompt { font-size: 1.04rem; font-weight: 800; color: #ffffff; line-height: 1.35; margin-top: 4px; }
+  .v-input-row { display: flex; gap: 8px; }
+  .v-input {
+    flex: 1;
+    background: var(--card-bg);
+    border: 1.5px solid #3f3f4e;
+    border-radius: 9px;
+    padding: 9px 12px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.94rem;
+    font-weight: 700;
+  }
+  .v-input:focus { outline: none; border-color: var(--accent); }
+  .v-check-btn {
+    background: var(--accent);
+    color: #090d16;
+    border: none;
+    border-radius: 9px;
+    padding: 9px 14px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .v-feedback {
+    display: none;
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+  .v-feedback.win {
+    display: block;
+    background: rgba(52, 211, 153, 0.14);
+    border: 1.5px solid var(--green);
+    color: #ecfdf5;
+  }
+  .v-feedback.try {
+    display: block;
+    background: rgba(251, 191, 36, 0.12);
+    border: 1.5px solid var(--gold);
+    color: #fef3c7;
+  }
+
+  /* Slide-Up Flag Reveal Drawer */
+  .drawer-backdrop {
+    position: fixed; inset: 0; background: rgba(0, 0, 0, 0.76); backdrop-filter: blur(4px);
+    z-index: 40; opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+  }
+  .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+
+  .fact-drawer {
+    position: fixed; left: 50%; bottom: 0; transform: translate(-50%, 105%);
+    width: 100%; max-width: 580px; max-height: 86vh; overflow-y: auto;
+    background: #181820; border: 1.5px solid #3a3a4a; border-bottom: none;
+    border-radius: 20px 20px 0 0; padding: 20px 22px 28px; z-index: 50;
+    box-shadow: 0 -14px 44px rgba(0, 0, 0, 0.8);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @media (min-width: 768px) {
+    .fact-drawer {
+      bottom: auto; top: 50%; border-bottom: 1.5px solid #3a3a4a; border-radius: 18px;
+      transform: translate(-50%, -44%) scale(0.96); opacity: 0; pointer-events: none;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .fact-drawer.open { transform: translate(-50%, -50%) scale(1); opacity: 1; pointer-events: auto; }
+  }
+  @media (max-width: 767px) { .fact-drawer.open { transform: translate(-50%, 0); } }
+
+  .drawer-handle { width: 42px; height: 5px; background: #4b5563; border-radius: 999px; margin: 0 auto 14px; }
+  @media (min-width: 768px) { .drawer-handle { display: none; } }
+
+  .drawer-header {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+    border-bottom: 1px solid var(--cell-border); padding-bottom: 14px; margin-bottom: 16px;
+  }
+  .flag-reveal-box {
+    font-size: 4.2rem;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .drawer-name { font-size: 1.55rem; font-weight: 800; color: #ffffff; }
+  .drawer-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .d-tag { font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 7px; background: var(--card-bg); border: 1px solid #3a3a4a; color: #ffffff; }
+
+  .close-btn {
+    background: #272732; border: 1.5px solid #6b7280; color: #ffffff;
+    width: 42px; height: 42px; border-radius: 11px; font-size: 1.3rem; font-weight: 800;
+```
+
+Use code with caution.
+
+display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0;  
+}  
+.close-btn:hover { border-color: var(--accent); background: #374151; }
+
+.drawer-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 14px; }  
+.stat-box { background: var(--panel-bg); border: 1px solid var(--cell-border); border-radius: 10px; padding: 11px 13px; }  
+.stat-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-dim); }  
+.stat-val { font-size: 1.02rem; font-weight: 800; margin-top: 3px; color: #ffffff; }
+
+.note-box {  
+margin-top: 12px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3);  
+border-radius: 10px; padding: 12px 14px; font-size: 0.94rem; line-height: 1.5; color: #f0f9ff;  
+}  
+  
+  
+
+Vexillology Deduction Matrix
+
+Filter by Color, Stripe Geometry & Charges · Tap Any Nation on the Dance Floor to Reveal Its Flag
+
+🧭 Color & Symbol Funnel  
+Deduce from clues · No early flag spoilers  
+  
+  
+🏆 Fun with Flags Vault  
+Reverse vexillology challenges & trivia  
+  
+
+✕  
+  
+  
+  
+Palette Count & Colors  
+  
+  
+  
+Layout Geometry  
+  
+  
+  
+  
+
+const FLAGS = [  
+// ================= A – L =================  
+{ name: "Afghanistan", flag: "🇦🇫", colors: ["black", "red", "green", "white"], layout: "vertical", charges: ["building", "script"], notes: "Features the national emblem with a mosque, pulpit, wheat wreath, and Arabic Shahada inscription." },  
+{ name: "Albania", flag: "🇦🇱", colors: ["red", "black"], layout: "other", charges: ["animal"], notes: "Pure 2-color flag featuring the black double-headed eagle of Skanderbeg on a crimson field." },  
+{ name: "Algeria", flag: "🇩🇿", colors: ["green", "white", "red"], layout: "vertical", charges: ["celestial"], notes: "Vertical green-and-white bicolor charged with a red crescent and five-pointed star." },  
+{ name: "Andorra", flag: "🇦🇩", colors: ["blue", "yellow", "red"], layout: "vertical", charges: ["building", "script"], notes: "Vertical tricolor with a central coat of arms bearing the Latin motto 'Virtus Unita Fortior'." },  
+{ name: "Angola", flag: "🇦🇴", colors: ["red", "black", "yellow"], layout: "horizontal", charges: ["celestial", "weapon"], notes: "Horizontal red-over-black bicolor with a yellow half-gear, machete, and five-pointed star." },  
+{ name: "Antigua and Barbuda", flag: "🇦🇬", colors: ["red", "black", "blue", "white", "yellow"], layout: "other", charges: ["celestial"], notes: "Features a rising golden sun over black, blue, and white bands framed by two red triangles." },  
+{ name: "Argentina", flag: "🇦🇷", colors: ["light-blue", "white", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Sky-blue and white horizontal triband charged with the golden Sun of May." },  
+{ name: "Armenia", flag: "🇦🇲", colors: ["red", "blue", "orange"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of red, blue, and apricot-orange." },  
+{ name: "Australia", flag: "🇦🇺", colors: ["dark-blue", "red", "white"], layout: "other", charges: ["celestial"], notes: "Blue Ensign defaced with the seven-pointed Commonwealth Star and the five stars of the Southern Cross." },  
+{ name: "Austria", flag: "🇦🇹", colors: ["red", "white"], layout: "horizontal", charges: [], notes: "Pure 2-color red-white-red horizontal triband; one of the oldest national flag designs in the world." },  
+{ name: "Azerbaijan", flag: "🇦🇿", colors: ["light-blue", "red", "green", "white"], layout: "horizontal", charges: ["celestial"], notes: "Horizontal tricolor with a white crescent and an eight-pointed star." },  
+{ name: "Bahamas", flag: "🇧🇸", colors: ["light-blue", "yellow", "black"], layout: "horizontal", charges: [], notes: "Aquamarine and gold horizontal triband with a black hoist triangle." },  
+{ name: "Bahrain", flag: "🇧🇭", colors: ["red", "white"], layout: "other", charges: [], notes: "Pure 2-color red and white flag divided by a five-point serrated zigzag line." },  
+{ name: "Bangladesh", flag: "🇧🇩", colors: ["green", "red"], layout: "other", charges: ["celestial"], notes: "Pure 2-color flag with a red sun disc offset slightly toward the hoist on a dark green field." },  
+{ name: "Barbados", flag: "🇧🇧", colors: ["dark-blue", "yellow", "black"], layout: "vertical", charges: ["weapon"], notes: "Ultramarine and gold vertical triband with a black broken trident head in the center." },  
+{ name: "Belarus", flag: "🇧🇾", colors: ["red", "green", "white"], layout: "horizontal", charges: [], notes: "Horizontal red-over-green bicolor with a vertical traditional ornamental pattern along the hoist." },  
+{ name: "Belgium", flag: "🇧🇪", colors: ["black", "yellow", "red"], layout: "vertical", charges: [], notes: "Pure 3-color vertical tricolor of black, yellow, and red." },  
+{ name: "Belize", flag: "🇧🇿", colors: ["dark-blue", "red", "white", "green", "yellow"], layout: "horizontal", charges: ["plant", "animal", "script"], notes: "Features a mahogany tree, two woodcutters, and a 50-leaf wreath—the most colors of any national flag." },  
+{ name: "Benin", flag: "🇧🇯", colors: ["green", "yellow", "red"], layout: "other", charges: [], notes: "Pure 3-color Pan-African design combining a green hoist band with yellow and red horizontal stripes." },  
+{ name: "Bhutan", flag: "🇧🇹", colors: ["yellow", "orange", "white", "black"], layout: "other", charges: ["animal"], notes: "Diagonally divided yellow and orange field bearing Druk, the white Thunder Dragon." },  
+{ name: "Bolivia", flag: "🇧🇴", colors: ["red", "yellow", "green"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of red, yellow, and green (state flag adds the coat of arms)." },  
+{ name: "Bosnia and Herzegovina", flag: "🇧🇦", colors: ["dark-blue", "yellow", "white"], layout: "other", charges: ["celestial"], notes: "Dark blue field with a yellow right triangle and a diagonal row of white stars." },  
+{ name: "Botswana", flag: "🇧🇼", colors: ["light-blue", "black", "white"], layout: "horizontal", charges: [], notes: "Pure 3-color sky-blue flag with a central black horizontal stripe fimbriated in white." },  
+{ name: "Brazil", flag: "🇧🇷", colors: ["green", "yellow", "dark-blue", "white"], layout: "other", charges: ["celestial", "script"], notes: "Green field with a yellow rhombus and a starry blue globe inscribed with 'Ordem e Progresso'." },  
+{ name: "Brunei", flag: "🇧🇳", colors: ["yellow", "white", "black", "red"], layout: "other", charges: ["celestial", "script"], notes: "Yellow field with diagonal white and black stripes and a red crest bearing Arabic script." },  
+{ name: "Bulgaria", flag: "🇧🇬", colors: ["white", "green", "red"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of white, green, and red." },  
+{ name: "Burkina Faso", flag: "🇧🇫", colors: ["red", "green", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Horizontal red-over-green bicolor charged with a central yellow five-pointed star." },  
+{ name: "Burundi", flag: "🇧🇮", colors: ["red", "green", "white"], layout: "cross", charges: ["celestial"], notes: "White saltire dividing red and green panels with three red stars outlined in green." },  
+{ name: "Cabo Verde", flag: "🇨🇻", colors: ["dark-blue", "white", "red", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Blue field with white-red-white horizontal stripes and a ring of 10 yellow stars." },  
+{ name: "Cambodia", flag: "🇰🇭", colors: ["dark-blue", "red", "white"], layout: "horizontal", charges: ["building"], notes: "Only national flag in the world featuring an actual historic building: Angkor Wat." },  
+{ name: "Cameroon", flag: "🇨🇲", colors: ["green", "red", "yellow"], layout: "vertical", charges: ["celestial"], notes: "Vertical green-red-yellow tricolor with a single yellow star in the center." },  
+{ name: "Canada", flag: "🇨🇦", colors: ["red", "white"], layout: "vertical", charges: ["plant"], notes: "Pure 2-color Canadian pale (1:2:1 vertical triband) bearing a stylized 11-pointed red maple leaf." },  
+{ name: "Central African Republic", flag: "🇨🇫", colors: ["dark-blue", "white", "green", "yellow", "red"], layout: "horizontal", charges: ["celestial"], notes: "Combines French tricolor hues with Pan-African colors via four horizontal stripes, a vertical red band, and a yellow star." },  
+{ name: "Chad", flag: "🇹🇩", colors: ["dark-blue", "yellow", "red"], layout: "vertical", charges: [], notes: "Pure 3-color vertical tricolor of blue, yellow, and red (nearly identical to Romania)." },  
+{ name: "Chile", flag: "🇨🇱", colors: ["white", "red", "dark-blue"], layout: "horizontal", charges: ["celestial"], notes: "White-over-red horizontal bicolor with a blue canton containing a single white star." },  
+{ name: "China", flag: "🇨🇳", colors: ["red", "yellow"], layout: "other", charges: ["celestial"], notes: "Pure 2-color red field with one large yellow star and four smaller yellow stars in the canton." },  
+{ name: "Colombia", flag: "🇨🇴", colors: ["yellow", "dark-blue", "red"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor with a double-width yellow top stripe." },  
+{ name: "Comoros", flag: "🇰🇲", colors: ["yellow", "white", "red", "dark-blue", "green"], layout: "horizontal", charges: ["celestial"], notes: "Four horizontal stripes with a green hoist triangle containing a white crescent and four stars." },  
+{ name: "Congo (Republic of the)", flag: "🇨🇬", colors: ["green", "yellow", "red"], layout: "other", charges: [], notes: "Pure 3-color diagonal triband of green, yellow, and red." },  
+{ name: "Costa Rica", flag: "🇨🇷", colors: ["dark-blue", "white", "red"], layout: "horizontal", charges: [], notes: "Pure 3-color five-stripe horizontal pattern of blue, white, double-red, white, and blue." },  
+{ name: "Côte d'Ivoire", flag: "🇨🇮", colors: ["orange", "white", "green"], layout: "vertical", charges: [], notes: "Pure 3-color vertical tricolor of orange, white, and green." },  
+{ name: "Croatia", flag: "🇭🇷", colors: ["red", "white", "dark-blue", "light-blue", "yellow"], layout: "horizontal", charges: ["animal"], notes: "Red-white-blue horizontal tricolor bearing the checkered shield and five historical crowns." },  
+{ name: "Cuba", flag: "🇨🇺", colors: ["dark-blue", "white", "red"], layout: "horizontal", charges: ["celestial"], notes: "Five alternating blue and white stripes with a red hoist triangle and a single white star." },  
+{ name: "Cyprus", flag: "🇨🇾", colors: ["white", "orange", "green"], layout: "other", charges: ["plant"], notes: "White field displaying a copper-orange silhouette of the island above two green olive branches." },  
+{ name: "Czechia", flag: "🇨🇿", colors: ["white", "red", "dark-blue"], layout: "horizontal", charges: [], notes: "Pure 3-color white-over-red bicolor with a blue triangle extending halfway from the hoist." },
+
+{ name: "Democratic Republic of the Congo", flag: "🇨🇩", colors: ["light-blue", "yellow", "red"], layout: "other", charges: ["celestial"], notes: "Sky-blue field crossed diagonally by a yellow-fimbriated red stripe with a yellow star in the canton." },  
+{ name: "Denmark", flag: "🇩🇰", colors: ["red", "white"], layout: "cross", charges: [], notes: "The Dannebrog—world's oldest continuously used sovereign national flag (in use since 1219)." },  
+{ name: "Djibouti", flag: "🇩🇯", colors: ["light-blue", "green", "white", "red"], layout: "horizontal", charges: ["celestial"], notes: "Light-blue over green bicolor with a white hoist triangle bearing a red five-pointed star." },  
+{ name: "Dominica", flag: "🇩🇲", colors: ["green", "yellow", "black", "white", "red", "purple"], layout: "cross", charges: ["animal", "celestial"], notes: "One of only two sovereign flags in the world containing purple (on the chest of the Sisserou parrot)." },  
+{ name: "Dominican Republic", flag: "🇩🇴", colors: ["dark-blue", "red", "white", "green", "yellow"], layout: "cross", charges: ["plant", "script"], notes: "White centered cross dividing blue and red quarters with a central coat of arms bearing a Bible." },  
+{ name: "Ecuador", flag: "🇪🇨", colors: ["yellow", "dark-blue", "red", "light-blue", "green"], layout: "horizontal", charges: ["animal", "celestial"], notes: "Yellow-blue-red horizontal tricolor charged with a coat of arms featuring an Andean condor and sun." },  
+{ name: "Egypt", flag: "🇪🇬", colors: ["red", "white", "black", "yellow"], layout: "horizontal", charges: ["animal"], notes: "Red-white-black horizontal tricolor with the golden Eagle of Saladin in the center." },  
+{ name: "El Salvador", flag: "🇸🇻", colors: ["dark-blue", "white", "yellow", "green"], layout: "horizontal", charges: ["script"], notes: "Blue-white-blue horizontal triband with a central coat of arms inscribed 'Dios Unión Libertad'." },  
+{ name: "Equatorial Guinea", flag: "🇬🇶", colors: ["green", "white", "red", "light-blue", "yellow"], layout: "horizontal", charges: ["plant", "celestial", "script"], notes: "Horizontal tricolor with a blue triangle and a coat of arms featuring a silk-cotton tree and six stars." },  
+{ name: "Eritrea", flag: "🇪🇷", colors: ["green", "red", "light-blue", "yellow"], layout: "other", charges: ["plant"], notes: "Red triangle extending from the hoist between green and blue triangles, charged with a golden olive wreath." },  
+{ name: "Estonia", flag: "🇪🇪", colors: ["dark-blue", "black", "white"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of cornflower blue, black, and white." },  
+{ name: "Eswatini", flag: "🇸🇿", colors: ["dark-blue", "yellow", "red", "black", "white"], layout: "horizontal", charges: ["weapon"], notes: "Horizontal stripes charged with an Nguni shield, two spears, and feather tassels." },  
+{ name: "Ethiopia", flag: "🇪🇹", colors: ["green", "yellow", "red", "light-blue"], layout: "horizontal", charges: ["celestial"], notes: "Green-yellow-red horizontal tricolor with a central blue disc and golden pentagram." },  
+{ name: "Fiji", flag: "🇫🇯", colors: ["light-blue", "dark-blue", "red", "white", "yellow"], layout: "other", charges: ["animal", "plant"], notes: "Light-blue ensign with the Union Jack in the canton and a shield bearing a lion, dove, and sugarcane." },  
+{ name: "Finland", flag: "🇫🇮", colors: ["white", "dark-blue"], layout: "cross", charges: [], notes: "Pure 2-color white flag with an offset dark-blue Nordic cross." },  
+{ name: "France", flag: "🇫🇷", colors: ["dark-blue", "white", "red"], layout: "vertical", charges: [], notes: "Pure 3-color vertical tricolor of blue, white, and red—inspiration for many modern republican flags." },  
+{ name: "Gabon", flag: "🇬🇦", colors: ["green", "yellow", "light-blue"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of green, yellow, and cerulean blue." },  
+{ name: "Gambia", flag: "🇬🇲", colors: ["red", "dark-blue", "green", "white"], layout: "horizontal", charges: [], notes: "Horizontal stripes of red, blue, and green separated by thin white fimbriations." },  
+{ name: "Georgia", flag: "🇬🇪", colors: ["white", "red"], layout: "cross", charges: [], notes: "Pure 2-color Five-Cross Flag: a large red St. George's cross with four smaller Bolnisi crosses." },  
+{ name: "Germany", flag: "🇩🇪", colors: ["black", "red", "yellow"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of black, red, and gold." },  
+{ name: "Ghana", flag: "🇬🇭", colors: ["red", "yellow", "green", "black"], layout: "horizontal", charges: ["celestial"], notes: "Red-yellow-green horizontal tricolor with a black five-pointed star in the center." },  
+{ name: "Greece", flag: "🇬🇷", colors: ["dark-blue", "white"], layout: "horizontal", charges: [], notes: "Pure 2-color flag with nine blue-and-white horizontal stripes and a white cross canton." },  
+{ name: "Grenada", flag: "🇬🇩", colors: ["red", "yellow", "green"], layout: "other", charges: ["celestial", "plant"], notes: "Red border with seven yellow stars surrounding green and yellow triangles and a nutmeg pod." },  
+{ name: "Guatemala", flag: "🇬🇹", colors: ["light-blue", "white", "green", "yellow"], layout: "vertical", charges: ["animal", "weapon", "plant", "script"], notes: "Sky-blue and white vertical triband bearing a resplendent quetzal, crossed rifles, and scroll." },  
+{ name: "Guinea", flag: "🇬🇳", colors: ["red", "yellow", "green"], layout: "vertical", charges: [], notes: "Pure 3-color vertical tricolor of red, yellow, and green." },  
+{ name: "Guinea-Bissau", flag: "🇬🇼", colors: ["red", "yellow", "green", "black"], layout: "other", charges: ["celestial"], notes: "Red vertical hoist band with a black star alongside yellow and green horizontal stripes." },  
+{ name: "Guyana", flag: "🇬🇾", colors: ["green", "white", "yellow", "black", "red"], layout: "other", charges: [], notes: "The Golden Arrowhead: nested red and yellow triangles fimbriated in black and white on green." },  
+{ name: "Haiti", flag: "🇭🇹", colors: ["dark-blue", "red", "white", "green", "yellow"], layout: "horizontal", charges: ["plant", "weapon"], notes: "Blue-over-red horizontal bicolor with a central white panel bearing a royal palm and cannons." },  
+{ name: "Honduras", flag: "🇭🇳", colors: ["light-blue", "white"], layout: "horizontal", charges: ["celestial"], notes: "Pure 2-color turquoise-blue and white triband with five stars arranged in an X pattern." },  
+{ name: "Hungary", flag: "🇭🇺", colors: ["red", "white", "green"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of red, white, and green." },  
+{ name: "Iceland", flag: "🇮🇸", colors: ["dark-blue", "white", "red"], layout: "cross", charges: [], notes: "Pure 3-color dark-blue field with a white-outlined red Nordic cross." },  
+{ name: "India", flag: "🇮🇳", colors: ["orange", "white", "green", "dark-blue"], layout: "horizontal", charges: [], notes: "Saffron, white, and green horizontal tricolor centered with the 24-spoke navy Ashoka Chakra wheel." },  
+{ name: "Indonesia", flag: "🇮🇩", colors: ["red", "white"], layout: "horizontal", charges: [], notes: "Pure 2-color red-over-white horizontal bicolor (Sang Saka Merah Putih)." },  
+{ name: "Iran", flag: "🇮🇷", colors: ["green", "white", "red"], layout: "horizontal", charges: ["script"], notes: "Green-white-red horizontal tricolor with a red central emblem and 22 Kufic script repetitions." },  
+{ name: "Iraq", flag: "🇮🇶", colors: ["red", "white", "black", "green"], layout: "horizontal", charges: ["script"], notes: "Red-white-black horizontal tricolor inscribed in green Kufic script with 'Allahu Akbar'." },  
+{ name: "Ireland", flag: "🇮🇪", colors: ["green", "white", "orange"], layout: "vertical", charges: [], notes: "Pure 3-color vertical tricolor of green, white, and orange." },  
+{ name: "Israel", flag: "🇮🇱", colors: ["white", "dark-blue"], layout: "horizontal", charges: ["celestial"], notes: "Pure 2-color white field with two horizontal blue stripes and a central Star of David." },  
+{ name: "Italy", flag: "🇮🇹", colors: ["green", "white", "red"], layout: "vertical", charges: [], notes: "Pure 3-color vertical tricolor of green, white, and red (Il Tricolore)." },  
+{ name: "Jamaica", flag: "🇯🇲", colors: ["green", "yellow", "black"], layout: "cross", charges: [], notes: "The ONLY sovereign national flag in the world containing zero red, white, or blue!" },  
+{ name: "Japan", flag: "🇯🇵", colors: ["white", "red"], layout: "other", charges: ["celestial"], notes: "Pure 2-color white rectangular field bearing a centered crimson-red sun disc (Nisshōki)." },  
+{ name: "Jordan", flag: "🇯🇴", colors: ["black", "white", "green", "red"], layout: "horizontal", charges: ["celestial"], notes: "Black-white-green horizontal tricolor with a red hoist chevron and a seven-pointed white star." },  
+{ name: "Kazakhstan", flag: "🇰🇿", colors: ["light-blue", "yellow"], layout: "other", charges: ["celestial", "animal"], notes: "Pure 2-color sky-blue field with a golden sun, soaring steppe eagle, and ornamental hoist band." },  
+{ name: "Kenya", flag: "🇰🇪", colors: ["black", "red", "green", "white"], layout: "horizontal", charges: ["weapon"], notes: "Black, red, and green stripes separated by white, charged with a Maasai shield and two crossed spears." },  
+{ name: "Kiribati", flag: "🇰🇮", colors: ["red", "yellow", "dark-blue", "white"], layout: "horizontal", charges: ["celestial", "animal"], notes: "Red upper half with a golden frigatebird and rising sun over blue-and-white wavy ocean stripes." },  
+{ name: "Kuwait", flag: "🇰🇼", colors: ["green", "white", "red", "black"], layout: "horizontal", charges: [], notes: "Pure 4-color Pan-Arab flag combining green, white, and red stripes with a black hoist trapezoid." },
+
+{ name: "Kyrgyzstan", flag: "🇰🇬", colors: ["red", "yellow"], layout: "other", charges: ["celestial"], notes: "Pure 2-color red field with a 40-ray golden sun crossed by a stylized yurt roof (tündük)." },  
+{ name: "Laos", flag: "🇱🇦", colors: ["red", "dark-blue", "white"], layout: "horizontal", charges: ["celestial"], notes: "Pure 3-color red-blue-red horizontal triband with a large white full-moon disc in the center." },  
+{ name: "Latvia", flag: "🇱🇻", colors: ["red", "white"], layout: "horizontal", charges: [], notes: "Pure 2-color carmine-red flag bisected by a narrow horizontal white stripe (2:1:2)." },  
+{ name: "Lebanon", flag: "🇱🇧", colors: ["red", "white", "green"], layout: "horizontal", charges: ["plant"], notes: "Red-white-red horizontal triband charged with a green Lebanon cedar tree in the center." },  
+{ name: "Lesotho", flag: "🇱🇸", colors: ["dark-blue", "white", "green", "black"], layout: "horizontal", charges: [], notes: "Blue-white-green horizontal tricolor bearing a black traditional Basotho hat (mokorotlo)." },  
+{ name: "Liberia", flag: "🇱🇷", colors: ["red", "white", "dark-blue"], layout: "horizontal", charges: ["celestial"], notes: "Eleven red-and-white stripes with a blue canton containing a single white five-pointed star." },  
+{ name: "Libya", flag: "🇱🇾", colors: ["red", "black", "green", "white"], layout: "horizontal", charges: ["celestial"], notes: "Red-black-green horizontal triband with a white crescent and star centered on the wide black band." },
