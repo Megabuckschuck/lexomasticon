@@ -812,22 +812,31 @@ return map[l] || l;
 function renderApp() {  
 const main = document.getElementById("mainStage");
 
-if (activeView === "vault") {  
-main.innerHTML = `<div class="stats-banner"> <div> <div class="stat-headline">🏆 Sheldon & Amy's <span>"Fun with Flags"</span> Reverse Vault</div> <div class="stat-subline">Type the sovereign nation that matches each vexillological anomaly to earn your badge</div> </div> </div> <div class="vault-grid"> ${VAULT_CHALLENGES.map(v =>`  
-  
-  
-${v.badge}  
-${v.prompt}  
-  
-  
-  
-Verify  
-  
-  
-  
-`).join("")} </div>` ;
-
-main.querySelectorAll(".v-check-btn").forEach(btn => {  
+if (activeView === "vault") {
+    main.innerHTML = `
+      <div class="stats-banner">
+        <div>
+          <div class="stat-headline">🏆 Sheldon & Amy's <span>"Fun with Flags"</span> Reverse Vault</div>
+          <div class="stat-subline">Type the sovereign nation that matches each vexillological anomaly to earn your badge</div>
+        </div>
+      </div>
+      <div class="vault-grid">
+        ${VAULT_CHALLENGES.map(v => `
+          <div class="vault-card">
+            <div>
+              <div class="v-badge">${v.badge}</div>
+              <div class="v-prompt">${v.prompt}</div>
+            </div>
+            <div class="v-input-row">
+              <input type="text" class="v-input" id="inp-${v.id}" placeholder="Enter country name..." />
+              <button class="v-check-btn" data-vid="${v.id}">Verify</button>
+            </div>
+            <div class="v-feedback" id="fb-${v.id}"></div>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  main.querySelectorAll(".v-check-btn").forEach(btn => {  
 btn.addEventListener("click", () => checkVaultAnswer(btn.getAttribute("data-vid")));  
 });  
 main.querySelectorAll(".v-input").forEach(inp => {  
