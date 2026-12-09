@@ -119,9 +119,116 @@ class Submission {
   final bool bulk;
 }
 
+/// Section names Copilot writes as plain lines when its answer is copied as
+/// text (`etymology` alone on a line).
+const Set<String> _plainLabels = <String>{
+  'etymology',
+  'definitions',
+  'usage examples',
+  'pronunciation',
+  'lexical family',
+  'rhyming words',
+  'synonyms',
+  'antonyms',
+  'homophones / homonyms',
+  'human quality mapping',
+  'search matches',
+  'word-game metadata',
+  'lexomasticon continuum',
+  'discovery value',
+  'versioning',
+};
+
+final RegExp _fenceLine = RegExp(r'^\s*```[\w-]*\s*$');
+final RegExp _bareTitle = RegExp(
+  r"^[\p{L}][\p{L}\p{M}\p{N}'’ .-]{0,60}$",
+  unicode: true,
+);
+
+/// Copilot answers copied one word per grey code box, each title a bare line
+/// above its `noun · … · Continuum Seed` line (client 9 Dec: 802 words stuck
+/// as 3 unsplit files). The boxes come off, each title becomes `## title`
+/// and each plain section name a `###` heading. Anything else is unchanged.
+String unboxCopilot(String content) {
+  final List<String> lines = content.split('\n');
+  if (!lines.any(_fenceLine.hasMatch)) {
+    return content;
+  }
+  bool isLabel(String l) => _plainLabels.contains(l.trim().toLowerCase());
+  bool isTitle(int i) {
+    final String t = lines[i].trim();
+    if (!_bareTitle.hasMatch(t) || isLabel(t)) {
+      return false;
+    }
+    for (int j = i + 1; j < lines.length; j++) {
+      final String next = lines[j].trim();
+      if (next.isNotEmpty) {
+        return next.contains(' · ') && !next.startsWith('#');
+      }
+    }
+    return false;
+  }
+
+  final Set<int> titles = <int>{
+    for (int i = 0; i < lines.length; i++)
+      if (isTitle(i)) i,
+  };
+  if (titles.isEmpty) {
+    return content;
+  }
+  final List<String> out = <String>[];
+  bool continuum = false;
+  bool afterTitle = false;
+  for (int i = 0; i < lines.length; i++) {
+    final String l = lines[i];
+    final String t = l.trim();
+    if (_fenceLine.hasMatch(l)) {
+      continue;
+    }
+    if (titles.contains(i)) {
+      out.add('## $t');
+      continuum = false;
+      afterTitle = true;
+      continue;
+    }
+    if (isLabel(t) || t.startsWith('#')) {
+      out.add(t.startsWith('#') ? l : '### $t');
+      continuum = t.toLowerCase().endsWith('lexomasticon continuum');
+      afterTitle = false;
+      continue;
+    }
+    if (afterTitle && t.isNotEmpty) {
+      // `noun · /ipa/ · …` → `*noun* · …`, as the parser reads it; a note in
+      // brackets after the word moves behind the dot.
+      out.add(
+        l.replaceFirstMapped(
+          _plainPos,
+          (m) => '*${m[1]}* · ${m[2] == null ? '' : '${m[2]} · '}',
+        ),
+      );
+      afterTitle = false;
+      continue;
+    }
+    if (continuum) {
+      // One bullet per stop (`(7) word` or `7. word`), so the unlinked seed
+      // line stands on its own and reads as the seed.
+      final RegExpMatch? m = _plainStop.firstMatch(t);
+      if (m != null) {
+        out.add('* (${m[1] ?? m[2]}) ${t.substring(m.end)}');
+        continue;
+      }
+    }
+    out.add(l);
+  }
+  return out.join('\n');
+}
+
+final RegExp _plainPos = RegExp(r'^([a-z][a-z ,./-]{0,30}?)\s*(\([^)]*\))? · ');
+final RegExp _plainStop = RegExp(r'^(?:\((\d{1,2})\)|(\d{1,2})\.)\s+');
+
 /// [content] split into one submission per entry.
 List<Submission> splitSubmission(String source, String content) {
-  final List<String> pieces = splitBulkFile(content);
+  final List<String> pieces = splitBulkFile(unboxCopilot(content));
   return <Submission>[
     for (int i = 0; i < pieces.length; i++)
       Submission(source, i, pieces[i], bulk: pieces.length > 1),
@@ -363,6 +470,14 @@ final RegExp _namesLine = RegExp(
 
 /// `Names: Gambrinus, Guido of Arezzo` in `funnel/settings.md`: names that
 /// keep their capital but have no entry of their own.
+/// `Add new words without a tick: yes` in `funnel/settings.md` (client
+/// 9 Dec). Off when the line is missing or says anything else.
+bool autoAddFromSettings(String settings) => RegExp(
+  r'^\s*add new words without a tick:\s*yes\b',
+  caseSensitive: false,
+  multiLine: true,
+).hasMatch(settings);
+
 List<String> namesFromSettings(String settings) => <String>[
   for (final String n
       in (_namesLine.firstMatch(settings)?.group(1) ?? '').split(','))

@@ -1,6 +1,7 @@
 # The word funnel. Upload entries to funnel/inbox (Safari or Working Copy);
-# tick words on the "Funnel review" issue; ticked words move to the repo root
-# (the library) and appear in the next build. Delete a funnel/review/<id>
+# new words move to the repo root by themselves; the "Funnel review" issue
+# keeps library repeats (tick replace or discard) and files needing fixes; all
+# reach the next build. Delete a funnel/review/<id>
 # folder to reject a word. See docs/development.md › Word funnel.
 name: funnel
 
@@ -129,3 +130,13 @@ jobs:
           for number in $(jq -r '.close[]' "$plan"); do
             gh issue close "$number" --comment 'Nothing left on this list.' > /dev/null
           done
+          # What this run added, dropped or left waiting, as a comment, so
+          # GitHub emails the owner (on the open list, else the newest one).
+          jq -r '.comment // empty' "$plan" > "$RUNNER_TEMP/comment.md"
+          if [ -s "$RUNNER_TEMP/comment.md" ]; then
+            number=$(gh issue list --label funnel-review --state open --json number --jq 'map(.number) | min // empty')
+            [ -n "$number" ] || number=$(gh issue list --label funnel-review --state all --json number --jq 'map(.number) | max // empty')
+            if [ -n "$number" ]; then
+              gh issue comment "$number" --body-file "$RUNNER_TEMP/comment.md" > /dev/null
+            fi
+          fi

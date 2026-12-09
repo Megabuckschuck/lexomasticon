@@ -689,6 +689,33 @@ void main() {
     });
   });
 
+  test('with the no-tick setting, new words go straight to the library; '
+      'a copy of a library word still waits', () {
+    File('${root.path}/funnel/settings.md')
+      ..createSync(recursive: true)
+      ..writeAsStringSync('Add new words without a tick: yes\n');
+    // A changed copy of the library word (an exact one is dropped).
+    inbox(
+      'batch.md',
+      '${_entry('alpha')}\n\n${_entry('library', related: '[[alpha]]')}',
+    );
+    final FunnelReport r = FunnelRunner(root).run();
+    expect(r.approved, <String>['alpha']);
+    expect(File('${root.path}/alpha.md').existsSync(), isTrue);
+    expect(reviewDirs().map(metaOf).map((m) => m.slug), <String>['library']);
+    expect(r.waiting.single.slug, 'library');
+    expect(r.issues.single.body, startsWith(kIssueHeader));
+    expect(r.issues.single.body, contains('- [ ] discard '));
+  });
+
+  test('without the setting, a new word waits for its tick', () {
+    inbox('alpha.md', _entry('alpha'));
+    final FunnelReport r = FunnelRunner(root).run();
+    expect(r.approved, isEmpty);
+    expect(File('${root.path}/alpha.md').existsSync(), isFalse);
+    expect(r.issues.single.body, startsWith(kIssueHeaderTick));
+  });
+
   test('names in funnel/settings.md keep their capital', () {
     inbox('alpha.md', _entry('alpha', related: '[[Gambrinus]] • [[Peckish]]'));
     File('${root.path}/funnel/settings.md')

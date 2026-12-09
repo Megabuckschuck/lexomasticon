@@ -24,6 +24,7 @@ import 'package:lexomasticon/features/funnel/data/funnel_runner.dart';
 import 'package:lexomasticon/features/funnel/domain/copilot_prompt.dart';
 import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
 import 'package:lexomasticon/features/funnel/domain/library_scan.dart';
+import 'package:lexomasticon/features/funnel/domain/review_list.dart';
 
 void main(List<String> args) {
   final String command = args.isEmpty ? 'run' : args.first;
@@ -66,6 +67,16 @@ void main(List<String> args) {
         'discarded': r.discarded,
         'dropped': r.dropped,
         'ignored': r.ignored,
+        'comment': switch (opt('--owner')) {
+          final String owner when !dryRun => runReport(
+            mention: '@$owner',
+            added: r.approved,
+            discarded: r.discarded,
+            dropped: r.dropped,
+            waiting: r.waiting,
+          ),
+          _ => null,
+        },
       };
       if (opt('--out') case final String out) {
         File(out).writeAsStringSync(jsonEncode(plan));
