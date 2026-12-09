@@ -388,6 +388,30 @@ border-radius: 10px; padding: 12px 14px; font-size: 0.94rem; line-height: 1.5; c
     background: rgba(251, 191, 36, 0.12);
     border: 1.5px solid var(--gold);
     color: #fef3c7;
+  }   .v-feedback {
+    position: relative;
+    padding-right: 36px;
+  }
+  .v-fb-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .v-fb-close:hover {
+    background: rgba(255, 255, 255, 0.24);
   } </style>
 </head>
 <body>
@@ -955,22 +979,25 @@ function renderNationTile(f) {
 return `<button class="nation-tile" data-nation="${f.name}"> <div class="n-name">${f.name}</div> <div class="n-hint">${f.colors.length} colors · ${formatLayoutName(f.layout)}</div> </button>`;  
 }
 
-function checkVaultAnswer(vid) {  
-const challenge = VAULT_CHALLENGES.find(v => v.id === vid);  
-const inputEl = document.getElementById(`inp-${vid}`);  
-const fbEl = document.getElementById(`fb-${vid}`);  
-if (!challenge || !inputEl || !fbEl) return;
+function checkVaultAnswer(vid) {
+  const challenge = VAULT_CHALLENGES.find(v => v.id === vid);
+  const inputEl = document.getElementById(`inp-${vid}`);
+  const fbEl = document.getElementById(`fb-${vid}`);
+  if (!challenge || !inputEl || !fbEl) return;
 
-const guess = inputEl.value.trim().toLowerCase();  
-if (!guess) return;
+  const guess = inputEl.value.trim().toLowerCase();
+  if (!guess) return;
 
-if (challenge.answers.some(ans => guess === ans || guess.includes(ans))) {  
-fbEl.className = "v-feedback win";  
-fbEl.innerHTML = `<span style="font-size:1.5rem; margin-right:6px;">${challenge.revealFlag}</span> ${challenge.winText}`;  
-} else {  
-fbEl.className = "v-feedback try";  
-fbEl.textContent = `Not quite "${inputEl.value.trim()}" — think like Sheldon & Amy and try another sovereign nation!`;  
-}  
+  const closeBtnHtml = `<button class="v-fb-close" aria-label="Close" onclick="const fb=this.parentElement; fb.style.display='none'; fb.className='v-feedback'; document.getElementById('inp-${vid}').value='';">✕</button>`;
+
+  fbEl.style.display = "block";
+  if (challenge.answers.some(ans => guess === ans || guess.includes(ans))) {
+    fbEl.className = "v-feedback win";
+    fbEl.innerHTML = `${closeBtnHtml}<span style="font-size:1.5rem; margin-right:6px;">${challenge.revealFlag}</span> ${challenge.winText}`;
+  } else {
+    fbEl.className = "v-feedback try";
+    fbEl.innerHTML = `${closeBtnHtml}Not quite "${inputEl.value.trim()}" — think like Sheldon & Amy and try another sovereign nation!`;
+  }
 }
 
 function openFlagDrawer(name) {
