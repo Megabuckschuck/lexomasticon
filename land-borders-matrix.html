@@ -917,7 +917,7 @@ listEl.innerHTML = `<li class="neighbor-item"><span>No sovereign land borders</
 } else {  
 headerEl.style.display = "block";  
 listEl.innerHTML = country.neighbors.map(n => `
-
+<li class="neighbor-item"><span>${n.name}</span><span class="neighbor-km">${n.km}</span></li>
 `).join("");  
 }
 
@@ -946,7 +946,6 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(
 
 renderTierBar();  
 renderStage();
-  
-  
-```
-
+</script>
+</body>
+</html>
