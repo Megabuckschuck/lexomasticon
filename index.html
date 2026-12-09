@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lexomasticon · Interactive Matrices</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0f0f11;
+    color: #f3f4f6;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    padding: 32px 18px;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  h1 { font-size: 1.65rem; font-weight: 800; margin-bottom: 6px; }
+  p { color: #9ca3af; font-size: 0.92rem; margin-bottom: 24px; }
+  .portal-grid { display: grid; gap: 14px; }
+  .portal-card {
+    display: block;
+    background: #18181f;
+    border: 1px solid #2e2e3a;
+    border-left: 4px solid #38bdf8;
+    border-radius: 12px;
+    padding: 18px 20px;
+    text-decoration: none;
+    color: #ffffff;
+    transition: background 0.15s ease, transform 0.12s ease;
+  }
+  .portal-card:hover { background: #22222c; transform: translateY(-1px); }
+  .card-title { font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; }
+  .card-desc { font-size: 0.85rem; color: #9ca3af; }
+</style>
+</head>
+<body>
+  <h1>Lexomasticon · Extras Portal</h1>
+  <p>Interactive Reference Matrices & Spatial Engines</p>
+  <div class="portal-grid">
+    <a class="portal-card" href="land-borders-matrix.html">
+      <div class="card-title">🌍 Global Land Borders & Geopolitical Matrix</div>
+      <div class="card-desc">Solo-tier focus engine across 0–14 land neighbors with border lengths & fact sheets</div>
+    </a>
+    <a class="portal-card" style="border-left-color:#34d399;" href="tennis-grand-slams-2000-2026.html">
+      <div class="card-title">🎾 Grand Slam Tennis Matrix (2000–2026)</div>
+      <div class="card-desc">Interactive tournament winners, finalists, set scores & milestone counts</div>
+    </a>
+  </div>
+</body>
+</html>
