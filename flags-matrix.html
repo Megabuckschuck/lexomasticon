@@ -328,36 +328,51 @@ display: flex; align-items: center; justify-content: center; cursor: pointer; fl
 .note-box {  
 margin-top: 12px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3);  
 border-radius: 10px; padding: 12px 14px; font-size: 0.94rem; line-height: 1.5; color: #f0f9ff;  
-}  
-  
-  
+}  </style>
+</head>
+<body>
 
-Vexillology Deduction Matrix
+<header>
+  <h1>Vexillology Deduction Matrix</h1>
+  <p class="subtitle">Filter by Color, Stripe Geometry & Charges · Tap Any Nation on the Dance Floor to Reveal Its Flag</p>
+</header>
 
-Filter by Color, Stripe Geometry & Charges · Tap Any Nation on the Dance Floor to Reveal Its Flag
+<nav class="mode-bar" id="modeBar">
+  <button class="mode-btn active" data-view="funnel">
+    <span class="m-title">🧭 Color & Symbol Funnel</span>
+    <span class="m-sub">Deduce from clues · No early flag spoilers</span>
+  </button>
+  <button class="mode-btn" data-view="vault">
+    <span class="m-title">🏆 Fun with Flags Vault</span>
+    <span class="m-sub">Reverse vexillology challenges & trivia</span>
+  </button>
+</nav>
 
-🧭 Color & Symbol Funnel  
-Deduce from clues · No early flag spoilers  
-  
-  
-🏆 Fun with Flags Vault  
-Reverse vexillology challenges & trivia  
-  
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="fact-drawer" id="factDrawer" aria-hidden="true">
+  <div class="drawer-handle"></div>
+  <div class="drawer-header">
+    <div>
+      <div class="flag-reveal-box" id="dFlag"></div>
+      <div class="drawer-name" id="dName"></div>
+      <div class="drawer-tags" id="dTags"></div>
+    </div>
+    <button class="close-btn" id="closeDrawerBtn" aria-label="Close">✕</button>
+  </div>
+  <div class="drawer-stats">
+    <div class="stat-box">
+      <div class="stat-label">Palette Count & Colors</div>
+      <div class="stat-val" id="dColors"></div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Layout Geometry</div>
+      <div class="stat-val" id="dLayout"></div>
+    </div>
+  </div>
+  <div class="note-box" id="dNotes"></div>
+</aside>
 
-✕  
-  
-  
-  
-Palette Count & Colors  
-  
-  
-  
-Layout Geometry  
-
-
-
-
-const FLAGS = [  
+<script>const FLAGS = [  
 // ================= A – L =================  
 { name: "Afghanistan", flag: "🇦🇫", colors: ["black", "red", "green", "white"], layout: "vertical", charges: ["building", "script"], notes: "Features the national emblem with a mosque, pulpit, wheat wreath, and Arabic Shahada inscription." },  
 { name: "Albania", flag: "🇦🇱", colors: ["red", "black"], layout: "other", charges: ["animal"], notes: "Pure 2-color flag featuring the black double-headed eagle of Skanderbeg on a crimson field." },  
