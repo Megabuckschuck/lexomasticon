@@ -117,6 +117,7 @@ jobs:
           set -euo pipefail
           plan="$RUNNER_TEMP/plan.json"
           count=$(jq '.issues | length' "$plan")
+          target=''
           for ((i = 0; i < count; i++)); do
             jq -r ".issues[$i].body" "$plan" > "$RUNNER_TEMP/body.md"
             title=$(jq -r ".issues[$i].title" "$plan")
@@ -124,19 +125,22 @@ jobs:
             if [ -n "$number" ]; then
               gh issue edit "$number" --title "$title" --body-file "$RUNNER_TEMP/body.md" > /dev/null
             else
-              gh issue create --title "$title" --label funnel-review --body-file "$RUNNER_TEMP/body.md" > /dev/null
+              url=$(gh issue create --title "$title" --label funnel-review --body-file "$RUNNER_TEMP/body.md")
+              number="${url##*/}"
             fi
+            target="${target:-$number}"
           done
           for number in $(jq -r '.close[]' "$plan"); do
             gh issue close "$number" --comment 'Nothing left on this list.' > /dev/null
+            target="${target:-$number}"
           done
-          # What this run added, dropped or left waiting, as a comment, so
-          # GitHub emails the owner (on the open list, else the newest one).
+          # What this run added, dropped or left waiting, as a comment on the
+          # funnel's own issue, so GitHub emails the owner.
           jq -r '.comment // empty' "$plan" > "$RUNNER_TEMP/comment.md"
           if [ -s "$RUNNER_TEMP/comment.md" ]; then
-            number=$(gh issue list --label funnel-review --state open --json number --jq 'map(.number) | min // empty')
-            [ -n "$number" ] || number=$(gh issue list --label funnel-review --state all --json number --jq 'map(.number) | max // empty')
-            if [ -n "$number" ]; then
-              gh issue comment "$number" --body-file "$RUNNER_TEMP/comment.md" > /dev/null
+            if [ -n "${target:-}" ]; then
+              gh issue comment "$target" --body-file "$RUNNER_TEMP/comment.md" > /dev/null
+            else
+              gh issue create --title 'Funnel report' --label funnel-review --body-file "$RUNNER_TEMP/comment.md" > /dev/null
             fi
           fi

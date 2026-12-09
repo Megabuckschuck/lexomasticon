@@ -578,7 +578,8 @@ class FunnelRunner {
 
   /// New words go straight into the library, no tick (client 9 Dec). A
   /// word that needs fixing stays on the list; so does a copy of a library
-  /// word, for the author's replace or discard tick.
+  /// word (for the author's replace or discard tick) and a word with more
+  /// words cut after it.
   void _autoAdd(
     List<Entry> library,
     Map<String, _Item> review,
@@ -587,7 +588,13 @@ class FunnelRunner {
     final List<_Item> items = review.values.toList()
       ..sort((a, b) => _bySource(a.meta, b.meta));
     for (final _Item item in items) {
-      if (item.meta.blocking || isLibraryDuplicate(item.meta)) {
+      // Words cut after its versioning would vanish with the folder: they
+      // stay on the list until the author re-uploads them.
+      if (item.meta.blocking ||
+          isLibraryDuplicate(item.meta) ||
+          item.meta.problems.any(
+            (FunnelProblem p) => p.code == ProblemCode.wordsCutAfterVersioning,
+          )) {
         continue;
       }
       if (_approve(item, library, review) == null) {

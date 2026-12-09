@@ -708,6 +708,25 @@ void main() {
     expect(r.issues.single.body, contains('- [ ] discard '));
   });
 
+  test('with the no-tick setting, a word with words cut after it waits', () {
+    File('${root.path}/funnel/settings.md')
+      ..createSync(recursive: true)
+      ..writeAsStringSync('Add new words without a tick: yes\n');
+    inbox(
+      'batch.md',
+      '${_entry('alpha')}Use code with caution.\n\nandouille\n\n'
+          'noun · /x/\n\netymology\n\nFrom French.\n',
+    );
+    final FunnelReport r = FunnelRunner(root).run();
+    expect(r.approved, isEmpty);
+    expect(File('${root.path}/alpha.md').existsSync(), isFalse);
+    final Directory d = reviewDirs().single;
+    expect(
+      File('${d.path}/source.md').readAsStringSync(),
+      contains('andouille'),
+    );
+  });
+
   test('without the setting, a new word waits for its tick', () {
     inbox('alpha.md', _entry('alpha'));
     final FunnelReport r = FunnelRunner(root).run();
