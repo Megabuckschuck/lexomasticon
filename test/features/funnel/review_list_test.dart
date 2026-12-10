@@ -254,4 +254,55 @@ void main() {
     expect(back.blocking, isTrue);
     expect(back.problems.map((p) => '$p'), m.problems.map((p) => '$p'));
   });
+
+  group('run report comment', () {
+    ReviewMeta meta(String title, List<FunnelProblem> problems) => ReviewMeta(
+      id: 'r${'0' * 32}',
+      slug: title,
+      title: title,
+      source: 'funnel/inbox/a.md',
+      piece: 0,
+      problems: problems,
+    );
+
+    test('nothing added, dropped or discarded: no comment', () {
+      expect(
+        runReport(
+          mention: '@owner',
+          added: const <String>[],
+          discarded: const <String>[],
+          dropped: const <String>[],
+          waiting: <ReviewMeta>[
+            meta('finesse', const <FunnelProblem>[
+              FunnelProblem(ProblemCode.duplicateOfLibrary, 'finesse'),
+            ]),
+          ],
+        ),
+        isNull,
+      );
+    });
+
+    test('lists what was added, dropped and what waits for the owner', () {
+      final String r = runReport(
+        mention: '@owner',
+        added: const <String>['koinonia', 'kenopsia'],
+        discarded: const <String>['charm'],
+        dropped: const <String>['yowl'],
+        waiting: <ReviewMeta>[
+          meta('finesse', const <FunnelProblem>[
+            FunnelProblem(ProblemCode.duplicateOfLibrary, 'finesse'),
+          ]),
+          meta('notes_1', const <FunnelProblem>[
+            FunnelProblem(ProblemCode.notAnEntry),
+          ]),
+        ],
+      )!;
+      expect(r, startsWith('@owner '));
+      expect(r, contains('**Added to the library (2):** koinonia, kenopsia'));
+      expect(r, contains('discard tick (1):** charm'));
+      expect(r, contains('(1):** yowl'));
+      expect(r, contains('tick replace or discard (1):** finesse'));
+      expect(r, contains(r'needs fixing (1):** notes\_1'));
+    });
+  });
 }

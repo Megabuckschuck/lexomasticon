@@ -1,6 +1,7 @@
 # The word funnel. Upload entries to funnel/inbox (Safari or Working Copy);
-# tick words on the "Funnel review" issue; ticked words move to the repo root
-# (the library) and appear in the next build. Delete a funnel/review/<id>
+# new words move to the repo root by themselves; the "Funnel review" issue
+# keeps library repeats (tick replace or discard) and files needing fixes; all
+# reach the next build. Delete a funnel/review/<id>
 # folder to reject a word. See docs/development.md › Word funnel.
 name: funnel
 
@@ -116,6 +117,7 @@ jobs:
           set -euo pipefail
           plan="$RUNNER_TEMP/plan.json"
           count=$(jq '.issues | length' "$plan")
+          target=''
           for ((i = 0; i < count; i++)); do
             jq -r ".issues[$i].body" "$plan" > "$RUNNER_TEMP/body.md"
             title=$(jq -r ".issues[$i].title" "$plan")
@@ -123,9 +125,22 @@ jobs:
             if [ -n "$number" ]; then
               gh issue edit "$number" --title "$title" --body-file "$RUNNER_TEMP/body.md" > /dev/null
             else
-              gh issue create --title "$title" --label funnel-review --body-file "$RUNNER_TEMP/body.md" > /dev/null
+              url=$(gh issue create --title "$title" --label funnel-review --body-file "$RUNNER_TEMP/body.md")
+              number="${url##*/}"
             fi
+            target="${target:-$number}"
           done
           for number in $(jq -r '.close[]' "$plan"); do
             gh issue close "$number" --comment 'Nothing left on this list.' > /dev/null
+            target="${target:-$number}"
           done
+          # What this run added, dropped or left waiting, as a comment on the
+          # funnel's own issue, so GitHub emails the owner.
+          jq -r '.comment // empty' "$plan" > "$RUNNER_TEMP/comment.md"
+          if [ -s "$RUNNER_TEMP/comment.md" ]; then
+            if [ -n "${target:-}" ]; then
+              gh issue comment "$target" --body-file "$RUNNER_TEMP/comment.md" > /dev/null
+            else
+              gh issue create --title 'Funnel report' --label funnel-review --body-file "$RUNNER_TEMP/comment.md" > /dev/null
+            fi
+          fi

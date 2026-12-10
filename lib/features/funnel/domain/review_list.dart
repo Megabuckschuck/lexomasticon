@@ -139,10 +139,18 @@ Set<String> discardedIds(String body) => <String>{
 /// GitHub's issue body limit is 65,536 characters; stay well under it.
 const int kIssueBodyCap = 60000;
 
-const String kIssueHeader =
+/// The header when ticking is switched on (`funnel/settings.md`).
+const String kIssueHeaderTick =
     'Tick a word to add it to the library; it appears in the next build. '
     'Words marked "needs fixing" can\'t be ticked: fix the file and upload it '
     'again. Full problem list: funnel/review/SUMMARY.md';
+
+const String kIssueHeader =
+    'New words go into the library by themselves and appear in the next '
+    'build. Only these wait for you: new copies of library words (tick to '
+    'replace the old one, or throw the copy away), and words marked "needs '
+    'fixing" (fix the file and upload it again). Full problem list: '
+    'funnel/review/SUMMARY.md';
 
 /// The review list as issue bodies, each under [kIssueBodyCap] UTF-8 bytes,
 /// keeping the ticks in [ticked].
@@ -150,6 +158,7 @@ List<String> packIssueBodies(
   List<ReviewMeta> items,
   Set<String> ticked, {
   String stats = '',
+  String header = kIssueHeader,
 }) {
   // Duplicates first, under their own headings, so they stand out (client
   // 1 Dec); the order inside each group is kept.
@@ -178,7 +187,7 @@ List<String> packIssueBodies(
   int bytes = 0;
   void start() {
     body = StringBuffer(
-      stats.isEmpty ? '$kIssueHeader\n\n' : '$kIssueHeader\n\n$stats\n\n',
+      stats.isEmpty ? '$header\n\n' : '$header\n\n$stats\n\n',
     );
     bytes = utf8.encode('$body').length;
   }
@@ -240,6 +249,52 @@ int addedCount(String text) =>
 String addedMarkdown(int n) =>
     '# Added through the funnel\n\nWords moved into the library by a tick: '
     '$n\n';
+
+/// The note posted on the review list after a run that changed something,
+/// so GitHub emails the author what happened (client 9 Dec); null when
+/// nothing did. Lists are word titles, each Markdown-escaped.
+String? runReport({
+  required String mention,
+  required List<String> added,
+  required List<String> discarded,
+  required List<String> dropped,
+  required List<ReviewMeta> waiting,
+}) {
+  if (added.isEmpty && discarded.isEmpty && dropped.isEmpty) {
+    return null;
+  }
+  final List<String> library = <String>[
+    for (final ReviewMeta m in waiting)
+      if (isLibraryDuplicate(m)) m.title,
+  ];
+  final List<String> fixing = <String>[
+    for (final ReviewMeta m in waiting)
+      if (m.blocking && !isLibraryDuplicate(m)) m.title,
+  ];
+  final StringBuffer b = StringBuffer('$mention the funnel just ran.\n');
+  void list(String label, List<String> words) {
+    if (words.isEmpty) {
+      return;
+    }
+    String line = words.map(displayTitle).join(', ');
+    if (line.length > _reportCap) {
+      line = '${line.substring(0, line.lastIndexOf(', ', _reportCap))}, …';
+    }
+    b.write('\n**$label (${words.length}):** $line\n');
+  }
+
+  list('Added to the library', added);
+  list('Thrown away by your discard tick', discarded);
+  list('Repeats dropped (an exact or older copy)', dropped);
+  list(
+    'Waiting for you: already in the library, tick replace or discard',
+    library,
+  );
+  list('Waiting for you: needs fixing', fixing);
+  return '$b';
+}
+
+const int _reportCap = 12000;
 
 /// The full report: every word with every problem, for SUMMARY.md.
 String reviewSummary(List<ReviewMeta> items) {

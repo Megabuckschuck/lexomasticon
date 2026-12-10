@@ -377,4 +377,49 @@ void main() {
       expect(namesFromSettings('Next list limit: 50\n'), isEmpty);
     });
   });
+
+  group('Copilot words copied one per grey box (client 9 Dec)', () {
+    const String boxed =
+        '```\nkoinonia\n\nnoun · /ipa/ · 8 letters · Continuum Seed\n\n'
+        'etymology\n\nFrom Greek.\n\ndefinitions\n\n'
+        'Elementary Definition: fellowship.\n\nusage examples\n\n'
+        'Historical Usage: a koinonia.\n\nlexomasticon continuum\n\n'
+        '(1) [[atomisation]]\n(7) koinonia\n(8) [[fellowship]]\n\n'
+        'versioning\n\nLexomasticon Edition: 1.4\n```\n\n---\n\n'
+        '```\npropinquous\n\nadjective (kinship) · /ipa/ · Continuum Seed\n\n'
+        '### etymology\nFrom Latin.\n\n### definitions\n'
+        '* **Elementary Definition:** near.\n\n'
+        '### lexomasticon continuum\n(1) [[topology]]\n'
+        '(7) **propinquous**\n(8) [[propinquity]]\n\n'
+        '### versioning\n* **Lexomasticon Edition:** 1.4\n```\n';
+
+    test('one entry per box, titled, with part of speech and seed', () {
+      final List<Submission> subs = splitSubmission('funnel/inbox/b.md', boxed);
+      expect(subs, hasLength(2));
+      final List<Entry> entries = <Entry>[
+        for (final s in subs) parseEntry(s.text, fileName: 'x.md'),
+      ];
+      expect(entries.map((e) => e.title), <String>['koinonia', 'propinquous']);
+      expect(entries.map((e) => e.partOfSpeech), <String>['noun', 'adjective']);
+      for (final Entry e in entries) {
+        expect(seedProblems(e), isEmpty, reason: e.title);
+      }
+      expect(subs.first.text, isNot(contains('```')));
+      expect(subs.last.text, contains('(kinship) · /ipa/'));
+    });
+
+    test('other files are left exactly as they are', () {
+      const String plain = '## word\n\nnoun · x\n\n### etymology\nOld.\n';
+      expect(unboxCopilot(plain), plain);
+      const String code = '## word\n\n```\nnot a title\n```\n';
+      expect(unboxCopilot(code), code);
+    });
+  });
+
+  test('the no-tick setting reads yes only', () {
+    expect(autoAddFromSettings('Add new words without a tick: yes'), isTrue);
+    expect(autoAddFromSettings('add new words without a tick:  YES\n'), isTrue);
+    expect(autoAddFromSettings('Add new words without a tick: no'), isFalse);
+    expect(autoAddFromSettings(''), isFalse);
+  });
 }

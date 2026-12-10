@@ -5,6 +5,11 @@ funnel/next-words.md.
 
 Next list limit: 100
 
+New words go into the library by themselves. Change yes to no to tick each
+word on the review list first.
+
+Add new words without a tick: yes
+
 Names keep their capital letter. Words that have their own entry marked
 `is_proper_noun: true` count already; add other names below, separated by
 commas (for example: Names: Gambrinus, Guido of Arezzo).

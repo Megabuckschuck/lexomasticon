@@ -208,6 +208,9 @@ class FunnelReport {
   final List<String> ignored = <String>[];
   List<IssuePlan> issues = <IssuePlan>[];
   List<int> close = <int>[];
+
+  /// What is still on the review list after the run.
+  List<ReviewMeta> waiting = <ReviewMeta>[];
 }
 
 class _Item {
@@ -294,12 +297,16 @@ class FunnelRunner {
     if (process) {
       _oneCopyPerFile(review, report);
     }
+    if (process && approve && autoAddFromSettings(_settings)) {
+      _autoAdd(library, review, report);
+    }
 
     _recheck(library, review);
 
     final List<ReviewMeta> waiting = <ReviewMeta>[
       for (final _Item i in review.values) i.meta,
     ]..sort(_bySource);
+    report.waiting = waiting;
     // Every tick was consumed above (approved or refused), so the redrawn
     // list starts unticked. A tick made while this run works arrives as the
     // next run's event body, which is read in addition to the issue text.
@@ -311,6 +318,7 @@ class FunnelRunner {
     final List<String> bodies = packIssueBodies(
       waiting,
       const <String>{},
+      header: autoAddFromSettings(_settings) ? kIssueHeader : kIssueHeaderTick,
       stats: issueStats(
         library: library.length,
         waiting: waiting.length,
@@ -564,6 +572,34 @@ class FunnelRunner {
     if (!dryRun) {
       for (final File f in taken) {
         f.deleteSync();
+      }
+    }
+  }
+
+  /// New words go straight into the library, no tick (client 9 Dec). A
+  /// word that needs fixing stays on the list; so does a copy of a library
+  /// word (for the author's replace or discard tick) and a word with more
+  /// words cut after it.
+  void _autoAdd(
+    List<Entry> library,
+    Map<String, _Item> review,
+    FunnelReport report,
+  ) {
+    final List<_Item> items = review.values.toList()
+      ..sort((a, b) => _bySource(a.meta, b.meta));
+    for (final _Item item in items) {
+      // Words cut after its versioning would vanish with the folder: they
+      // stay on the list until the author re-uploads them.
+      if (item.meta.blocking ||
+          isLibraryDuplicate(item.meta) ||
+          item.meta.problems.any(
+            (FunnelProblem p) => p.code == ProblemCode.wordsCutAfterVersioning,
+          )) {
+        continue;
+      }
+      if (_approve(item, library, review) == null) {
+        review.remove(item.meta.id);
+        report.approved.add(item.meta.slug);
       }
     }
   }
