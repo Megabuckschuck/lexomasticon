@@ -1,4 +1,452 @@
-    <div class="shell-readout" id="shellReadout">Rings: 1 · Val: 1</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Lexomasticon Extras #06 — Periodic Table &amp; Rutherford Explorer (1–118)</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #131722;
+    --panel-2: #191f2e;
+    --border: #262e42;
+    --text: #f3f5f9;
+    --muted: #9aa4bc;
+    --accent: #38bdf8;
+    --gold: #fbbf24;
+    --emerald: #10b981;
+    --coral: #f43f5e;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+  }
+
+  .app-shell {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    max-width: 1040px;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+
+  .locked-stage {
+    flex: 0 0 auto;
+    background: linear-gradient(180deg, #10141f 0%, #0d1018 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 14px 10px;
+    z-index: 20;
+  }
+
+  .top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .brand-tag {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .element-hero-title {
+    font-size: clamp(16px, 2.6vw, 22px);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    text-align: center;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 16px;
+    white-space: nowrap;
+  }
+
+  .element-hero-title span.num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .level-switch {
+    display: flex;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 2px;
+    gap: 2px;
+  }
+
+  .level-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .level-btn.active {
+    background: var(--accent);
+    color: #06101a;
+  }
+
+  .instrument-cluster {
+    display: grid;
+    grid-template-columns: 155px 54px 1fr;
+    gap: 10px;
+    align-items: stretch;
+    margin-bottom: 8px;
+  }
+
+  @media (max-width: 680px) {
+    .instrument-cluster {
+      grid-template-columns: 128px 46px 1fr;
+      gap: 7px;
+    }
+  }
+
+  .atom-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .family-pill {
+    width: 100%;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 3px 6px;
+    border-radius: 6px;
+    background: rgba(56, 189, 248, 0.15);
+    color: var(--accent);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #atomCanvas {
+    width: 112px;
+    height: 112px;
+    display: block;
+  }
+
+  @media (max-width: 680px) {
+    #atomCanvas {
+      width: 92px;
+      height: 92px;
+    }
+  }
+
+  .shell-readout {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.03em;
+  }
+
+  .bowser-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 6px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .bowser-title {
+    font-size: 8.5px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .bowser-track {
+    position: relative;
+    width: 18px;
+    flex: 1;
+    min-height: 78px;
+    margin: 5px 0;
+    background: #0a0d14;
+    border: 1px solid #2c354d;
+    border-radius: 9px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .bowser-fill {
+    width: 100%;
+    height: 90%;
+    background: linear-gradient(180deg, #f43f5e 0%, #fbbf24 55%, #10b981 100%);
+    border-radius: 0 0 8px 8px;
+    transition: height 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease;
+  }
+
+  .bowser-val {
+    font-size: 10px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    color: var(--text);
+  }
+
+  .pt-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 6px 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+
+  .pt-grid {
+    display: grid;
+    grid-template-columns: repeat(18, 1fr);
+    grid-template-rows: repeat(9, 1fr);
+    gap: 2px;
+    width: 100%;
+    height: 112px;
+  }
+
+  @media (max-width: 680px) {
+    .pt-grid {
+      height: 92px;
+      gap: 1.5px;
+    }
+  }
+
+  .pt-tile {
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.1s ease, background 0.15s ease;
+    position: relative;
+  }
+
+  .pt-tile:hover {
+    transform: scale(1.25);
+    z-index: 5;
+    border-color: #ffffff;
+  }
+
+  .pt-tile.same-group {
+    background: rgba(56, 189, 248, 0.28);
+  }
+
+  .pt-tile.active {
+    background: #fbbf24 !important;
+    border-color: #ffffff;
+    box-shadow: 0 0 8px rgba(251, 191, 36, 0.85);
+    transform: scale(1.28);
+    z-index: 6;
+  }
+
+  .pt-meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 4px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .slider-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .step-btn {
+    background: var(--panel-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 11px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .step-btn:active {
+    transform: scale(0.96);
+    background: var(--accent);
+    color: #051019;
+  }
+
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    flex: 1;
+    height: 8px;
+    border-radius: 999px;
+    background: #1e2536;
+    outline: none;
+    border: 1px solid var(--border);
+  }
+
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid #ffffff;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.6);
+  }
+
+  .dict-strip {
+    flex: 0 0 auto;
+    background: #0f131d;
+    border-bottom: 1px solid var(--border);
+    padding: 7px 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-size: 11.5px;
+    line-height: 1.35;
+  }
+
+  .dict-item strong {
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  .dict-item span {
+    color: #cbd5e1;
+  }
+
+  .cards-scroll {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 12px 14px 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .fact-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 13px 15px;
+  }
+
+  .fact-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+  }
+
+  .fact-card-title {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .fact-badge {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--muted);
+  }
+
+  .fact-body {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #e2e8f0;
+  }
+
+  .anomaly-banner {
+    margin-top: 8px;
+    padding: 9px 11px;
+    border-radius: 9px;
+    background: rgba(251, 191, 36, 0.1);
+    border: 1px solid rgba(251, 191, 36, 0.35);
+    font-size: 13px;
+    line-height: 1.48;
+    color: #fef3c7;
+  }
+
+  a.lexo-link {
+    color: #38bdf8;
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(56, 189, 248, 0.65);
+    font-weight: 600;
+    padding: 0 1px;
+  }
+
+  a.lexo-link:hover {
+    color: #fbbf24;
+    border-bottom-color: #fbbf24;
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <section class="locked-stage">
+    <div class="top-bar">
+      <div class="brand-tag">Lexomasticon · Extras #06</div>
+      <div class="element-hero-title" id="heroTitle">
+        <span class="num">#1</span> · Hydrogen (H)
+      </div>
+      <div class="level-switch" role="group" aria-label="Curiosity Level">
+        <button class="level-btn active" id="btnKISS" onclick="setMode('kiss')">Lvl 2–4 KISS</button>
+        <button class="level-btn" id="btnTech" onclick="setMode('tech')">Lvl 5+ Chem</button>
+      </div>
+    </div>
+
+    <div class="instrument-cluster">
+      <div class="atom-card">
+        <div class="family-pill" id="familyPill">Non-Metal</div>
+        <canvas id="atomCanvas" width="224" height="224"></canvas>
+<div class="shell-readout" id="shellReadout">Rings: 1 · Val: 1</div>
       </div>
 
       <!-- 2. Anchored Vertical Reactivity Bowser -->
