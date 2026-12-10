@@ -247,31 +247,46 @@
   <p class="subtitle">Cross-Pacific Leadership Matrix · Tap Any Leader · Jump Between Synchronized Counterparts</p>
 </header>
 
-<div class="legend">
+<<div class="legend">
   <span class="legend-item"><span class="dot" style="background:var(--p-dem)"></span>Democratic (US)</span>
   <span class="legend-item"><span class="dot" style="background:var(--p-rep)"></span>Republican (US)</span>
   <span class="legend-item"><span class="dot" style="background:var(--p-lab)"></span>Labor (AU)</span>
-Liberal / Prot. / Nat. (AU)  
-Country / National (AU)  
-Early U.S. Parties  
+  <span class="legend-item"><span class="dot" style="background:var(--p-lib)"></span>Liberal / Prot. / Nat. (AU)</span>
+  <span class="legend-item"><span class="dot" style="background:var(--p-nat)"></span>Country / National (AU)</span>
+  <span class="legend-item"><span class="dot" style="background:var(--p-hist)"></span>Early U.S. Parties</span>
+</div>
 
-✕  
-  
-  
-  
-Term Dates  
-  
-  
-  
-Deputy / Vice President  
-  
-  
-  
-Overlapping Counterparts in Office  
-  
-  
+<nav class="mode-bar" id="modeBar"></nav>
+<main id="stageContainer"></main>
 
-const LEADERS = [  
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="fact-drawer" id="factDrawer" aria-hidden="true">
+  <div class="drawer-handle"></div>
+  <div class="drawer-header">
+    <div>
+      <div class="drawer-kicker" id="dKicker"></div>
+      <div class="drawer-name" id="dName"></div>
+      <div class="drawer-tags" id="dTags"></div>
+    </div>
+    <button class="close-btn" id="closeDrawerBtn" aria-label="Close">✕</button>
+  </div>
+  <div class="drawer-stats">
+    <div class="stat-box">
+      <div class="stat-label">Term Dates</div>
+      <div class="stat-val" id="dTerm"></div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label" id="dPartnerLabel">Deputy / Vice President</div>
+      <div class="stat-val" id="dPartner"></div>
+    </div>
+  </div>
+  <div class="stat-label" id="dCounterpartHeader">Overlapping Counterparts in Office</div>
+  <div class="portal-grid" id="dPortalList"></div>
+  <div class="note-box" id="dNoteBox"></div>
+</aside>
+
+<script>
+  const LEADERS = [  
 // ================= AUSTRALIAN PRIME MINISTERS (1–31) =================  
 { id: "au-1", country: "AU", num: "1st PM", name: "Edmund Barton", party: "Protectionist", color: "var(--p-lib)", start: "1901-01-01", end: "1903-09-24", years: "1901–1903", partner: "Alfred Deakin (Atty-Gen)", notes: "Australia's inaugural Prime Minister following Federation on 1 January 1901; later became a founding Justice of the High Court of Australia." },  
 { id: "au-2", country: "AU", num: "2nd PM", name: "Alfred Deakin", party: "Protectionist / Commonwealth Liberal", color: "var(--p-lib)", start: "1903-09-24", end: "1910-04-29", years: "1903–04, 1905–08, 1909–10", partner: "Various", notes: "Served three non-consecutive terms; architect of early Australian legislative institutions and invited the U.S. Great White Fleet to visit Australia in 1908." },  
