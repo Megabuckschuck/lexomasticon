@@ -36,7 +36,6 @@
   h1 { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; }
   .subtitle { color: var(--text-muted); font-size: 0.9rem; font-weight: 500; }
 
-  /* Top Mode Switcher */
   .mode-bar {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -64,7 +63,6 @@
   .mode-btn.active .m-title { color: var(--accent); }
   .mode-btn.active .m-sub { color: #d1fae5; }
 
-  /* Date Input Deck */
   .panel {
     background: var(--panel-bg);
     border: 1px solid var(--cell-border);
@@ -115,7 +113,6 @@
   }
   .preset-btn:hover { border-color: var(--accent); color: #ffffff; }
 
-  /* Oversized Hero Day-of-the-Week Display */
   .hero-card {
     background: linear-gradient(145deg, #142620 0%, #16161d 100%);
     border: 1.5px solid rgba(16, 185, 129, 0.45);
@@ -141,7 +138,6 @@
     color: var(--text-dim);
   }
 
-  /* Toggleable Metrology X-Ray */
   .toggle-bar {
     display: flex;
     justify-content: space-between;
@@ -217,7 +213,6 @@
   }
   .ref-card strong { color: #ffffff; display: block; margin-bottom: 3px; font-size: 0.84rem; }
 
-  /* Mental Math Trainer Arena */
   .arena-header {
     display: flex;
     justify-content: space-between;
@@ -299,10 +294,6 @@
     <span class="m-sub">Practice calculating dates in your head</span>
   </button>
 </nav>
-
-<main id="appStage"></main>
-
-<script>
 const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const SHORT_DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -339,9 +330,246 @@ function computeHumanCalendar(day, monthIdx, year) {
 
 let activeTab = "calc";
 let selDay = 10;
-let selMonth = 11; // December
+let selMonth = 11;
 let selYear = 2026;
 let showXray = false;
 
-// Arena State
 let arenaDifficulty = "2000s";
+let arenaDate = null;
+let arenaStreak = 0;
+let arenaAnswered = false;
+
+function generateArenaDate() {
+  let minY = 2000, maxY = 2099;
+  if (arenaDifficulty === "1900s") { minY = 1900; maxY = 2099; }
+  if (arenaDifficulty === "ALL") { minY = 1700; maxY = 2199; }
+
+  const y = Math.floor(Math.random() * (maxY - minY + 1)) + minY;
+  const m = Math.floor(Math.random() * 12);
+  const d = Math.floor(Math.random() * getDaysInMonth(m, y)) + 1;
+  arenaDate = computeHumanCalendar(d, m, y);
+  arenaAnswered = false;
+}
+
+function renderBreakdownHTML(res) {
+  const leapText = res.leap
+    ? (res.leapAdj === -1 ? "Leap Year + Jan/Feb → −1" : "Leap Year (Mar–Dec → 0)")
+    : "Common Year → 0";
+
+  return `
+    <div class="code-grid">
+      <div class="code-card">
+        <div class="c-step">1 · Year Code</div>
+        <div class="c-val">${res.yearCode}</div>
+        <div class="c-formula">(${String(res.yy).padStart(2, "0")} + ⌊${res.yy}÷4⌋) mod 7</div>
+      </div>
+      <div class="code-card">
+        <div class="c-step">2 · Month Code</div>
+        <div class="c-val">${res.monthCode}</div>
+        <div class="c-formula">${MONTHS[res.monthIdx]} (${res.monthCode})</div>
+      </div>
+      <div class="code-card">
+        <div class="c-step">3 · Century Code</div>
+        <div class="c-val">${res.centuryCode}</div>
+        <div class="c-formula">${res.century}00s century = ${res.centuryCode}</div>
+      </div>
+      <div class="code-card">
+        <div class="c-step">4 · Day &amp; Leap</div>
+        <div class="c-val">${res.day}${res.leapAdj === -1 ? " − 1" : ""}</div>
+        <div class="c-formula">${leapText}</div>
+      </div>
+    </div>
+
+    <div class="math-banner">
+      <div><strong>Total Sum:</strong> ${res.yearCode} + ${res.monthCode} + ${res.centuryCode} + ${res.day}${res.leapAdj === -1 ? " − 1" : ""} = <strong>${res.rawSum}</strong></div>
+      <div style="margin-top:4px;"><strong>Divide by 7:</strong> ${res.rawSum} ÷ 7 = ${Math.floor(res.rawSum / 7)} with remainder <strong>${res.remainder}</strong> → <strong>${res.remainder} = ${res.dayName}</strong></div>
+    </div>
+
+    <div class="ref-strip">
+      <div class="ref-card">
+        <strong>Month Mnemonic: 033 · 614 · 625 · 035</strong>
+        Jan 0 · Feb 3 · Mar 3 · Apr 6 · May 1 · Jun 4<br>
+        Jul 6 · Aug 2 · Sep 5 · Oct 0 · Nov 3 · Dec 5
+      </div>
+      <div class="ref-card">
+        <strong>Century &amp; Day Codes</strong>
+        Centuries: 1700s=4 · 1800s=2 · 1900s=0 · 2000s=6<br>
+        Days: 0=Sun · 1=Mon · 2=Tue · 3=Wed · 4=Thu · 5=Fri · 6=Sat
+      </div>
+    </div>
+  `;
+}
+
+function renderCalc() {
+  const maxD = getDaysInMonth(selMonth, selYear);
+  if (selDay > maxD) selDay = maxD;
+  const res = computeHumanCalendar(selDay, selMonth, selYear);
+
+  const dayOptions = Array.from({ length: maxD }, (_, i) =>
+    `<option value="${i + 1}" ${selDay === i + 1 ? "selected" : ""}>${i + 1}</option>`
+  ).join("");
+
+  const monthOptions = MONTHS.map((m, idx) =>
+    `<option value="${idx}" ${selMonth === idx ? "selected" : ""}>${m}</option>`
+  ).join("");
+
+  document.getElementById("appStage").innerHTML = `
+    <section class="panel">
+      <span class="section-label">Enter Any Gregorian Date (Day · Month · Year)</span>
+      <div class="date-controls">
+        <select class="d-select" id="daySel" aria-label="Day">${dayOptions}</select>
+        <select class="d-select" id="monthSel" aria-label="Month">${monthOptions}</select>
+        <input class="d-input" id="yearInp" type="number" min="1583" max="9999" value="${selYear}" aria-label="Year" />
+      </div>
+      <div class="preset-row">
+        <button class="preset-btn" data-date="10-11-2026">Today (10 Dec 2026)</button>
+        <button class="preset-btn" data-date="1-0-1901">AU Federation (1 Jan 1901)</button>
+        <button class="preset-btn" data-date="20-6-1969">Apollo 11 (20 Jul 1969)</button>
+        <button class="preset-btn" data-date="26-0-1788">First Fleet (26 Jan 1788)</button>
+        <button class="preset-btn" data-date="29-1-2000">Leap Day (29 Feb 2000)</button>
+      </div>
+    </section>
+
+    <section class="hero-card">
+      <div class="hero-date">${res.day} ${MONTHS[res.monthIdx]} ${res.year}</div>
+      <div class="hero-day">${res.dayName}</div>
+      <div class="hero-meta">Remainder ${res.remainder} · ${res.leap ? "Leap Year" : "Common Year"}</div>
+    </section>
+
+    <button class="toggle-bar" id="xrayToggleBtn">
+      <span>🧮 4-Code Mental Math Breakdown</span>
+      <span class="toggle-pill">${showXray ? "Hide Metrology ▲" : "Show How It's Calculated ▼"}</span>
+    </button>
+
+    <section class="panel xray-box ${showXray ? "open" : ""}">
+      ${renderBreakdownHTML(res)}
+    </section>
+  `;
+
+  document.getElementById("daySel").addEventListener("change", e => {
+    selDay = parseInt(e.target.value, 10);
+    renderCalc();
+  });
+  document.getElementById("monthSel").addEventListener("change", e => {
+    selMonth = parseInt(e.target.value, 10);
+    renderCalc();
+  });
+  document.getElementById("yearInp").addEventListener("change", e => {
+    const val = parseInt(e.target.value, 10);
+    if (!isNaN(val) && val >= 1583 && val <= 9999) {
+      selYear = val;
+      renderCalc();
+    }
+  });
+  document.querySelectorAll(".preset-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const [d, m, y] = btn.getAttribute("data-date").split("-").map(Number);
+      selDay = d; selMonth = m; selYear = y;
+      renderCalc();
+    });
+  });
+  document.getElementById("xrayToggleBtn").addEventListener("click", () => {
+    showXray = !showXray;
+    renderCalc();
+  });
+}
+
+function renderArena() {
+  if (!arenaDate) generateArenaDate();
+
+  document.getElementById("appStage").innerHTML = `
+    <section class="panel">
+      <div class="arena-header">
+        <div>
+          <span class="section-label">Difficulty Range</span>
+          <div class="preset-row">
+            <button class="preset-btn" style="${arenaDifficulty === "2000s" ? "border-color:var(--accent); color:#fff;" : ""}" data-diff="2000s">2000–2099 (Century = 6)</button>
+            <button class="preset-btn" style="${arenaDifficulty === "1900s" ? "border-color:var(--accent); color:#fff;" : ""}" data-diff="1900s">1900–2099 (0 &amp; 6)</button>
+            <button class="preset-btn" style="${arenaDifficulty === "ALL" ? "border-color:var(--accent); color:#fff;" : ""}" data-diff="ALL">1700–2199 (All Centuries)</button>
+          </div>
+        </div>
+        <div class="streak-badge">🔥 Streak: ${arenaStreak}</div>
+      </div>
+
+      <div class="hero-card" style="margin-bottom:0;">
+        <div class="hero-date">Calculate the Day of the Week:</div>
+        <div class="hero-day" style="font-size:clamp(1.9rem, 6vw, 3rem); color:#ffffff;">${arenaDate.day} ${MONTHS[arenaDate.monthIdx]} ${arenaDate.year}</div>
+        <div class="hero-meta">Add Year + Month + Century + Day (minus 1 if Leap Jan/Feb), then take Remainder ÷ 7</div>
+
+        <div class="day-btn-grid">
+          ${SHORT_DAYS.map((sd, idx) => `
+            <button class="day-guess-btn" data-guess="${idx}">
+              ${sd}
+              <span class="num-hint">Rem ${idx}</span>
+            </button>
+          `).join("")}
+        </div>
+      </div>
+
+      <div class="arena-fb" id="arenaFb"></div>
+    </section>
+  `;
+
+  document.querySelectorAll("[data-diff]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      arenaDifficulty = btn.getAttribute("data-diff");
+      generateArenaDate();
+      renderArena();
+    });
+  });
+
+  document.querySelectorAll("[data-guess]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const guess = parseInt(btn.getAttribute("data-guess"), 10);
+      const fb = document.getElementById("arenaFb");
+      const correct = guess === arenaDate.remainder;
+
+      if (!arenaAnswered) {
+        arenaAnswered = true;
+        if (correct) arenaStreak++;
+        else arenaStreak = 0;
+        document.querySelector(".streak-badge").textContent = `🔥 Streak: ${arenaStreak}`;
+      }
+
+      fb.className = `arena-fb ${correct ? "win" : "miss"}`;
+      fb.innerHTML = `
+        <div>${correct
+          ? `🎯 Spot on! ${arenaDate.day} ${MONTHS[arenaDate.monthIdx]} ${arenaDate.year} is a <strong>${arenaDate.dayName}</strong> (Remainder ${arenaDate.remainder}).`
+          : `❌ Not quite — ${arenaDate.day} ${MONTHS[arenaDate.monthIdx]} ${arenaDate.year} is a <strong>${arenaDate.dayName}</strong> (Remainder ${arenaDate.remainder}).`}</div>
+        <div style="margin-top:12px;">${renderBreakdownHTML(arenaDate)}</div>
+fb.innerHTML = `
+        <div>${correct
+          ? `🎯 Spot on! ${arenaDate.day} ${MONTHS[arenaDate.monthIdx]} ${arenaDate.year} is a <strong>${arenaDate.dayName}</strong> (Remainder ${arenaDate.remainder}).`
+          : `❌ Not quite — ${arenaDate.day} ${MONTHS[arenaDate.monthIdx]} ${arenaDate.year} is a <strong>${arenaDate.dayName}</strong> (Remainder ${arenaDate.remainder}).`}</div>
+        <div style="margin-top:12px;">${renderBreakdownHTML(arenaDate)}</div>
+        <button class="next-q-btn" id="nextArenaBtn">Next Date Challenge →</button>
+      `;
+
+      document.getElementById("nextArenaBtn").addEventListener("click", () => {
+        generateArenaDate();
+        renderArena();
+      });
+    });
+  });
+}
+
+document.getElementById("tabCalc").addEventListener("click", () => {
+  activeTab = "calc";
+  document.getElementById("tabCalc").classList.add("active");
+  document.getElementById("tabArena").classList.remove("active");
+  renderCalc();
+});
+
+document.getElementById("tabArena").addEventListener("click", () => {
+  activeTab = "arena";
+  document.getElementById("tabArena").classList.add("active");
+  document.getElementById("tabCalc").classList.remove("active");
+  renderArena();
+});
+
+renderCalc();
+</script>
+</body>
+</html>
+
+      
