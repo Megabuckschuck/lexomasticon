@@ -450,3 +450,105 @@ function renderStage() {
       <div class="leader-grid">${tiles}</div>
     `;
   } else {
+const auList = LEADERS.filter(l => l.country === "AU");
+    const rows = auList.map(au => {
+      const usMatches = getOverlaps(au);
+      const usButtons = usMatches.map(m => `
+        <button class="sync-pill" style="border-left-color:${m.leader.color}; margin-bottom:6px;" data-id="${m.leader.id}">
+          <div class="sync-role">🇺🇸 ${m.leader.num} · Overlap ${m.overlapLabel}</div>
+          <div class="sync-leader">${m.leader.name}</div>
+        </button>
+      `).join("");
+
+      return `
+        <div class="sync-row">
+          <div class="sync-span">${au.years}</div>
+          <button class="sync-pill" style="border-left-color:${au.color}" data-id="${au.id}">
+            <div class="sync-role">🇦🇺 ${au.num} (${au.party})</div>
+            <div class="sync-leader">${au.name}</div>
+          </button>
+          <div>${usButtons}</div>
+        </div>
+      `;
+    }).join("");
+
+    container.innerHTML = `
+      <div class="stage-header">
+        <div class="stage-title">Synchronized Cross-Pacific Timeline (1901–Present)</div>
+        <div class="stage-desc">Every Australian Prime Minister paired with the U.S. President(s) concurrently in office · Tap either card to inspect</div>
+      </div>
+      <div class="sync-list">${rows}</div>
+    `;
+  }
+
+  container.querySelectorAll("[data-id]").forEach(el => {
+    el.addEventListener("click", () => openDrawerById(el.getAttribute("data-id")));
+  });
+}
+
+function openDrawerById(id) {
+  const leader = LEADERS.find(l => l.id === id);
+  if (!leader) return;
+
+  const flag = leader.country === "US" ? "🇺🇸 United States" : "🇦🇺 Australia";
+  document.getElementById("dKicker").textContent = `${flag} · ${leader.num}`;
+  document.getElementById("dName").textContent = leader.name;
+
+  document.getElementById("dTags").innerHTML = `
+    <span class="d-tag" style="border-color:${leader.color}">${leader.party}</span>
+    <span class="d-tag">${leader.years}</span>
+  `;
+
+  document.getElementById("dTerm").textContent = leader.years;
+  document.getElementById("dPartnerLabel").textContent = leader.country === "US" ? "Vice President" : "Deputy / Key Partner";
+  document.getElementById("dPartner").textContent = leader.partner;
+
+  const overlaps = getOverlaps(leader);
+  const headerEl = document.getElementById("dCounterpartHeader");
+  const listEl = document.getElementById("dPortalList");
+
+  if (overlaps.length === 0) {
+    headerEl.textContent = "Australian Counterpart Status";
+    listEl.innerHTML = `<div class="portal-btn" style="cursor:default;"><span class="portal-name">Pre-Federation Era (1789–1900)</span><span class="portal-meta">Prior to 1 Jan 1901</span></div>`;
+  } else {
+    headerEl.textContent = leader.country === "US"
+      ? `Concurrent Australian Prime Minister(s) · Tap to Jump`
+      : `Concurrent U.S. President(s) · Tap to Jump`;
+
+    listEl.innerHTML = overlaps.map(o => `
+      <button class="portal-btn" style="border-left: 4px solid ${o.leader.color}" data-jump-id="${o.leader.id}">
+        <div>
+          <div class="portal-name">${o.leader.name}</div>
+          <div style="font-size:0.78rem; color:var(--text-dim); font-weight:700;">${o.leader.num} · ${o.leader.party}</div>
+        </div>
+        <span class="portal-meta">Overlap: ${o.overlapLabel} →</span>
+      </button>
+    `).join("");
+
+    listEl.querySelectorAll("[data-jump-id]").forEach(btn => {
+      btn.addEventListener("click", () => openDrawerById(btn.getAttribute("data-jump-id")));
+    });
+  }
+
+  document.getElementById("dNoteBox").textContent = leader.notes;
+
+  document.getElementById("drawerBackdrop").classList.add("open");
+  document.getElementById("factDrawer").classList.add("open");
+  document.getElementById("factDrawer").setAttribute("aria-hidden", "false");
+}
+
+function closeDrawer() {
+  document.getElementById("drawerBackdrop").classList.remove("open");
+  document.getElementById("factDrawer").classList.remove("open");
+  document.getElementById("factDrawer").setAttribute("aria-hidden", "true");
+}
+
+document.getElementById("closeDrawerBtn").addEventListener("click", closeDrawer);
+document.getElementById("drawerBackdrop").addEventListener("click", closeDrawer);
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+
+renderModeBar();
+renderStage();
+</script>
+</body>
+</html>
