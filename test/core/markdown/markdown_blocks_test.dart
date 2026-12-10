@@ -40,6 +40,21 @@ void main() {
     expect(blocks.single.plainText, 'Lying: stating falsehoods often');
   });
 
+  test('code marks around words and links are dropped (Copilot pastes)', () {
+    // limpet.md: seeds for yaud (`(4)` `[[mare]]`, `(5)` `[[workhorse]]`)
+    final block = MarkdownBlocks.parse(
+      'seeds (`(4)` `[[mare]]`, `(5)` `[[workhorse]]`) at `(7)`; lone ` mark',
+    ).single;
+    expect(
+      block.plainText,
+      'seeds ((4) mare, (5) workhorse) at (7); lone mark',
+    );
+    expect(
+      block.runs.where((r) => r.link != null).map((r) => r.link!.target),
+      <String>['mare', 'workhorse'],
+    );
+  });
+
   test('arrows read as →; rules and fences are dropped', () {
     expect(
       _shapes('* [[rhetoric-core]] -> [[epicheirema]]\n---\n```\nx\n```'),
