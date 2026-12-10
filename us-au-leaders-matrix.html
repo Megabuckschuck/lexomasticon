@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>U.S. Presidents & Australian Prime Ministers · Synchronized Matrix</title>
+<style>
+  :root {
+    --bg-dark: #0f0f11;
+    --panel-bg: #16161a;
+    --card-bg: #1c1c24;
+    --card-hover: #252530;
+    --cell-border: #2a2a36;
+    --text-main: #ffffff;
+    --text-muted: #cbd5e1;
+    --text-dim: #94a3b8;
+    --accent: #38bdf8;
+    --accent-soft: rgba(56, 189, 248, 0.16);
+
+    /* Party / Era Stripe Colors */
+    --p-dem: #3b82f6;
+    --p-rep: #ef4444;
+    --p-lab: #f43f5e;
+    --p-lib: #38bdf8;
+    --p-nat: #eab308;
+    --p-hist: #a855f7;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+    padding: 18px 16px 80px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  header { text-align: center; margin-bottom: 16px; }
+  h1 { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; color: #ffffff; }
+  .subtitle { color: var(--text-muted); font-size: 0.9rem; font-weight: 500; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 16px;
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+  /* Mode Switcher Bar */
+  .mode-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+    position: sticky;
+    top: 8px;
+    z-index: 20;
+    background: rgba(15, 15, 17, 0.94);
+    backdrop-filter: blur(8px);
+    padding: 8px;
+    border-radius: 14px;
+    border: 1px solid var(--cell-border);
+  }
+
+  .mode-btn {
+    background: var(--panel-bg);
+    border: 1.5px solid var(--cell-border);
+    color: var(--text-muted);
+    border-radius: 10px;
+    padding: 11px 8px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+    font-family: inherit;
+  }
+  .mode-btn .m-title { font-size: 1rem; font-weight: 800; color: #ffffff; }
+  .mode-btn .m-sub { font-size: 0.74rem; font-weight: 600; color: var(--text-dim); margin-top: 2px; }
+  .mode-btn.active { background: var(--accent-soft); border-color: var(--accent); }
+  .mode-btn.active .m-title { color: var(--accent); }
+  .mode-btn.active .m-sub { color: #e0f2fe; }
+
+  .stage-header {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+  }
+  .stage-title { font-size: 1.2rem; font-weight: 800; color: #ffffff; }
+  .stage-desc { font-size: 0.86rem; color: var(--text-muted); margin-top: 3px; }
+
+  /* Full-Width Multi-Column Leader Grid */
+  .leader-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+    gap: 10px;
+    width: 100%;
+  }
+  @media (max-width: 500px) {
+    .leader-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .leader-tile {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    border-left-width: 4px;
+    border-radius: 10px;
+    padding: 13px 14px;
+    cursor: pointer;
+    text-align: left;
+    color: #ffffff;
+    font-family: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 88px;
+    width: 100%;
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .leader-tile:hover { background: var(--card-hover); transform: translateY(-1px); }
+  .leader-tile:active { transform: scale(0.98); }
+
+  .tile-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+  .tile-num { font-size: 0.78rem; font-weight: 800; color: var(--accent); }
+  .tile-years { font-size: 0.78rem; font-weight: 700; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+  .tile-name { font-size: 1.05rem; font-weight: 800; color: #ffffff; margin: 5px 0 4px; line-height: 1.22; }
+  .tile-party { font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
+
+  /* Dual Overlap Rows */
+  .sync-list { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+  .sync-row {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: grid;
+    grid-template-columns: 110px 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+  }
+  @media (max-width: 680px) {
+    .sync-row { grid-template-columns: 1fr; }
+  }
+  .sync-span { font-size: 0.86rem; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .sync-pill {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    border-left-width: 4px;
+    border-radius: 9px;
+    padding: 10px 12px;
+    color: #ffffff;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    width: 100%;
+  }
+  .sync-pill:hover { background: var(--card-hover); }
+  .sync-role { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: var(--text-dim); }
+  .sync-leader { font-size: 0.98rem; font-weight: 800; color: #ffffff; margin-top: 2px; }
+
+  /* High-Contrast Finger-Press Slide-Up Drawer */
+  .drawer-backdrop {
+    position: fixed; inset: 0; background: rgba(0, 0, 0, 0.74); backdrop-filter: blur(4px);
+    z-index: 40; opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+  }
+  .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+
+  .fact-drawer {
+    position: fixed; left: 50%; bottom: 0; transform: translate(-50%, 105%);
+    width: 100%; max-width: 600px; max-height: 86vh; overflow-y: auto;
+    background: #181820; border: 1.5px solid #3a3a4a; border-bottom: none;
+    border-radius: 20px 20px 0 0; padding: 20px 22px 28px; z-index: 50;
+    box-shadow: 0 -14px 44px rgba(0, 0, 0, 0.78);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @media (min-width: 768px) {
+    .fact-drawer {
+      bottom: auto; top: 50%; border-bottom: 1.5px solid #3a3a4a; border-radius: 18px;
+      transform: translate(-50%, -44%) scale(0.96); opacity: 0; pointer-events: none;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .fact-drawer.open { transform: translate(-50%, -50%) scale(1); opacity: 1; pointer-events: auto; }
+  }
+  @media (max-width: 767px) { .fact-drawer.open { transform: translate(-50%, 0); } }
+
+  .drawer-handle { width: 42px; height: 5px; background: #4b5563; border-radius: 999px; margin: 0 auto 14px; }
+  @media (min-width: 768px) { .drawer-handle { display: none; } }
+
+  .drawer-header {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+    border-bottom: 1px solid var(--cell-border); padding-bottom: 14px; margin-bottom: 16px;
+  }
+  .drawer-kicker { font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); }
+  .drawer-name { font-size: 1.55rem; font-weight: 800; color: #ffffff; margin-top: 2px; }
+  .drawer-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .d-tag { font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 7px; background: var(--card-bg); border: 1px solid #3a3a4a; color: #ffffff; }
+
+  .close-btn {
+    background: #272732; border: 1.5px solid #6b7280; color: #ffffff;
+    width: 42px; height: 42px; border-radius: 11px; font-size: 1.3rem; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0;
+  }
+  .close-btn:hover { border-color: var(--accent); background: #374151; }
+
+  .drawer-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 16px; }
+  .stat-box { background: var(--panel-bg); border: 1px solid var(--cell-border); border-radius: 10px; padding: 11px 13px; }
+  .stat-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-dim); }
+  .stat-val { font-size: 1.05rem; font-weight: 800; margin-top: 3px; color: #ffffff; }
+
+  .portal-grid { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+  .portal-btn {
+    display: flex; justify-content: space-between; align-items: center;
+    background: #20202b; border: 1.5px solid #3b3b4d; border-radius: 10px;
+    padding: 12px 14px; color: #ffffff; font-family: inherit; cursor: pointer; text-align: left;
+  }
+  .portal-btn:hover { border-color: var(--accent); background: #282836; }
+  .portal-name { font-size: 1.04rem; font-weight: 800; color: #ffffff; }
+  .portal-meta { font-size: 0.84rem; font-weight: 700; color: var(--accent); }
+
+  .note-box {
+    margin-top: 16px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 10px; padding: 12px 14px; font-size: 0.92rem; line-height: 1.5; color: #f0f9ff;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>U.S. Presidents & Australian Prime Ministers</h1>
+  <p class="subtitle">Cross-Pacific Leadership Matrix · Tap Any Leader · Jump Between Synchronized Counterparts</p>
+</header>
+
+<div class="legend">
+  <span class="legend-item"><span class="dot" style="background:var(--p-dem)"></span>Democratic (US)</span>
+  <span class="legend-item"><span class="dot" style="background:var(--p-rep)"></span>Republican (US)</span>
+  <span class="legend-item"><span class="dot" style="background:var(--p-lab)"></span>Labor (AU)</span>
+Liberal / Prot. / Nat. (AU)  
+Country / National (AU)  
+Early U.S. Parties  
+
+✕  
+  
+  
+  
+Term Dates  
+  
+  
+  
+Deputy / Vice President  
+  
+  
+  
+Overlapping Counterparts in Office  
+  
+  
+
+const LEADERS = [  
+// ================= AUSTRALIAN PRIME MINISTERS (1–31) =================  
+{ id: "au-1", country: "AU", num: "1st PM", name: "Edmund Barton", party: "Protectionist", color: "var(--p-lib)", start: "1901-01-01", end: "1903-09-24", years: "1901–1903", partner: "Alfred Deakin (Atty-Gen)", notes: "Australia's inaugural Prime Minister following Federation on 1 January 1901; later became a founding Justice of the High Court of Australia." },  
+{ id: "au-2", country: "AU", num: "2nd PM", name: "Alfred Deakin", party: "Protectionist / Commonwealth Liberal", color: "var(--p-lib)", start: "1903-09-24", end: "1910-04-29", years: "1903–04, 1905–08, 1909–10", partner: "Various", notes: "Served three non-consecutive terms; architect of early Australian legislative institutions and invited the U.S. Great White Fleet to visit Australia in 1908." },  
+{ id: "au-3", country: "AU", num: "3rd PM", name: "Chris Watson", party: "Labor", color: "var(--p-lab)", start: "1904-04-27", end: "1904-08-18", years: "1904 (113 days)", partner: "Gregor McGregor", notes: "World's first national Labor Prime Minister, heading a minority government for nearly four months in 1904." },  
+{ id: "au-4", country: "AU", num: "4th PM", name: "George Reid", party: "Free Trade", color: "var(--p-lib)", start: "1904-08-18", end: "1905-07-05", years: "1904–1905", partner: "Allan McLean", notes: "Leader of the Free Trade Party; later served as Australia's first High Commissioner to the United Kingdom." },  
+{ id: "au-5", country: "AU", num: "5th PM", name: "Andrew Fisher", party: "Labor", color: "var(--p-lab)", start: "1908-11-13", end: "1915-10-27", years: "1908–09, 1910–13, 1914–15", partner: "Billy Hughes", notes: "Served three terms; established the Commonwealth Bank, commenced construction of Canberra, and led Australia into WWI." },  
+{ id: "au-6", country: "AU", num: "6th PM", name: "Joseph Cook", party: "Commonwealth Liberal", color: "var(--p-lib)", start: "1913-06-24", end: "1914-09-17", years: "1913–1914", partner: "John Forrest", notes: "Led a one-seat majority government and triggered Australia's first double dissolution election in 1914." },  
+{ id: "au-7", country: "AU", num: "7th PM", name: "Billy Hughes", party: "Labor / Nationalist", color: "var(--p-lib)", start: "1915-10-27", end: "1923-02-09", years: "1915–1923", partner: "Joseph Cook", notes: "Wartime Prime Minister ('The Little Digger') who represented Australia directly at the 1919 Paris Peace Conference alongside Woodrow Wilson." },  
+{ id: "au-8", country: "AU", num: "8th PM", name: "Stanley Bruce", party: "Nationalist", color: "var(--p-lib)", start: "1923-02-09", end: "1929-10-22", years: "1923–1929", partner: "Earle Page", notes: "First Prime Minister to govern from Old Parliament House when the federal capital moved to Canberra in 1927." },  
+{ id: "au-9", country: "AU", num: "9th PM", name: "James Scullin", party: "Labor", color: "var(--p-lab)", start: "1929-10-22", end: "1932-01-06", years: "1929–1932", partner: "Ted Theodore", notes: "Took office two days before the Wall Street Crash of 1929; governed throughout the onset of the Great Depression." },  
+{ id: "au-10", country: "AU", num: "10th PM", name: "Joseph Lyons", party: "United Australia", color: "var(--p-lib)", start: "1932-01-06", end: "1939-04-07", years: "1932–1939", partner: "Earle Page", notes: "Only former Premier of Tasmania to become Prime Minister; first Australian PM to die in office." },  
+{ id: "au-11", country: "AU", num: "11th PM", name: "Earle Page", party: "Country", color: "var(--p-nat)", start: "1939-04-07", end: "1939-04-26", years: "1939 (19 days)", partner: "Caretaker", notes: "Country Party leader who served as caretaker Prime Minister for 19 days following the death of Joseph Lyons." },  
+{ id: "au-12", country: "AU", num: "12th PM", name: "Robert Menzies", party: "United Australia / Liberal", color: "var(--p-lib)", start: "1939-04-26", end: "1966-01-26", years: "1939–41, 1949–66", partner: "Arthur Fadden / John McEwen", notes: "Australia's longest-serving Prime Minister (over 18 years total); founded the modern Liberal Party and signed the ANZUS Treaty." },  
+{ id: "au-13", country: "AU", num: "13th PM", name: "Arthur Fadden", party: "Country", color: "var(--p-nat)", start: "1941-08-29", end: "1941-10-07", years: "1941 (39 days)", partner: "Robert Menzies", notes: "Country Party leader who served 39 days as Prime Minister before losing a budget vote in Parliament." },  
+{ id: "au-14", country: "AU", num: "14th PM", name: "John Curtin", party: "Labor", color: "var(--p-lab)", start: "1941-10-07", end: "1945-07-05", years: "1941–1945", partner: "Frank Forde", notes: "Led Australia through the Pacific War; forged the landmark strategic pivot toward the United States with Franklin D. Roosevelt." },  
+{ id: "au-15", country: "AU", num: "15th PM", name: "Frank Forde", party: "Labor", color: "var(--p-lab)", start: "1945-07-06", end: "1945-07-13", years: "1945 (7 days)", partner: "Caretaker", notes: "Shortest-serving Prime Minister in Australian history (7 days) following John Curtin's death in office." },  
+{ id: "au-16", country: "AU", num: "16th PM", name: "Ben Chifley", party: "Labor", color: "var(--p-lab)", start: "1945-07-13", end: "1949-12-19", years: "1945–1949", partner: "H. V. Evatt", notes: "Post-war reconstruction leader who launched the Snowy Mountains Scheme, post-war immigration program, and Australian citizenship." },  
+{ id: "au-17", country: "AU", num: "17th PM", name: "Harold Holt", party: "Liberal", color: "var(--p-lib)", start: "1966-01-26", end: "1967-12-19", years: "1966–1967", partner: "John McEwen", notes: "Oversaw decimal currency introduction and the 1967 Indigenous referendum; disappeared while swimming at Cheviot Beach in December 1967." },  
+{ id: "au-18", country: "AU", num: "18th PM", name: "John McEwen", party: "Country", color: "var(--p-nat)", start: "1967-12-19", end: "1968-01-10", years: "1967–1968 (22 days)", partner: "Caretaker", notes: "Served as interim Prime Minister for 22 days following Harold Holt's disappearance." },  
+{ id: "au-19", country: "AU", num: "19th PM", name: "John Gorton", party: "Liberal", color: "var(--p-lib)", start: "1968-01-10", end: "1971-03-10", years: "1968–1971", partner: "John McEwen / Doug Anthony", notes: "Only Senator to be appointed Prime Minister before transferring to the House of Representatives." },  
+{ id: "au-20", country: "AU", num: "20th PM", name: "William McMahon", party: "Liberal", color: "var(--p-lib)", start: "1971-03-10", end: "1972-12-05", years: "1971–1972", partner: "Doug Anthony", notes: "Ended 23 consecutive years of Coalition government upon defeat in the 1972 federal election." },  
+{ id: "au-21", country: "AU", num: "21st PM", name: "Gough Whitlam", party: "Labor", color: "var(--p-lab)", start: "1972-12-05", end: "1975-11-11", years: "1972–1975", partner: "Lance Barnard / Jim Cairns / Frank Crean", notes: "Introduced universal healthcare (Medibank), free university tuition, and ended conscription; dismissed by Governor-General Sir John Kerr in 1975." },  
+{ id: "au-22", country: "AU", num: "22nd PM", name: "Malcolm Fraser", party: "Liberal", color: "var(--p-lib)", start: "1975-11-11", end: "1983-03-11", years: "1975–1983", partner: "Doug Anthony", notes: "Won landslide victories in 1975 and 1977; championed multiculturalism, SBS television, and Vietnamese refugee resettlement." },  
+{ id: "au-23", country: "AU", num: "23rd PM", name: "Bob Hawke", party: "Labor", color: "var(--p-lab)", start: "1983-03-11", end: "1991-12-20", years: "1983–1991", partner: "Lionel Bowen / Paul Keating", notes: "Labor's longest-serving PM; floated the Australian dollar, established Medicare and APEC, and won four consecutive elections." },  
+{ id: "au-24", country: "AU", num: "24th PM", name: "Paul Keating", party: "Labor", color: "var(--p-lab)", start: "1991-12-20", end: "1996-03-11", years: "1991–1996", partner: "Brian Howe / Kim Beazley", notes: "Introduced compulsory superannuation, native title legislation, and deepened Asia-Pacific economic engagement." },  
+{ id: "au-25", country: "AU", num: "25th PM", name: "John Howard", party: "Liberal", color: "var(--p-lib)", start: "1996-03-11", end: "2007-12-03", years: "1996–2007", partner: "Tim Fischer / John Anderson / Mark Vaile", notes: "Second-longest-serving PM (11 years, 8 months); enacted national gun control laws and invoked the ANZUS Treaty for the first time in 2001." },  
+{ id: "au-26", country: "AU", num: "26th PM", name: "Kevin Rudd", party: "Labor", color: "var(--p-lab)", start: "2007-12-03", end: "2013-09-18", years: "2007–10, 2013", partner: "Julia Gillard / Anthony Albanese", notes: "Delivered the National Apology to the Stolen Generations, ratified the Kyoto Protocol, and navigated the 2008 Global Financial Crisis." },  
+{ id: "au-27", country: "AU", num: "27th PM", name: "Julia Gillard", party: "Labor", color: "var(--p-lab)", start: "2010-06-24", end: "2013-06-27", years: "2010–2013", partner: "Wayne Swan", notes: "Australia's first female Prime Minister; legislated the National Disability Insurance Scheme (NDIS) and hosted Barack Obama in Canberra in 2011." },  
+{ id: "au-28", country: "AU", num: "28th PM", name: "Tony Abbott", party: "Liberal", color: "var(--p-lib)", start: "2013-09-18", end: "2015-09-15", years: "2013–2015", partner: "Warren Truss", notes: "Repealed the carbon tax, concluded free trade agreements with China, Japan, and South Korea, and led Australia's response to MH17." },  
+{ id: "au-29", country: "AU", num: "29th PM", name: "Malcolm Turnbull", party: "Liberal", color: "var(--p-lib)", start: "2015-09-15", end: "2018-08-24", years: "2015–2018", partner: "Warren Truss / Barnaby Joyce / Michael McCormack", notes: "Oversaw the Australian Marriage Law Postal Survey leading to same-sex marriage legalization in 2017." },
+
+{ id: "au-30", country: "AU", num: "30th PM", name: "Scott Morrison", party: "Liberal", color: "var(--p-lib)", start: "2018-08-24", end: "2022-05-23", years: "2018–2022", partner: "Michael McCormack / Barnaby Joyce", notes: "Led Australia's COVID-19 pandemic response and signed the trilateral AUKUS security partnership with the U.S. and U.K. in 2021." },  
+{ id: "au-31", country: "AU", num: "31st PM", name: "Anthony Albanese", party: "Labor", color: "var(--p-lab)", start: "2022-05-23", end: "2026-12-31", years: "2022–Present", partner: "Richard Marles", notes: "31st and incumbent Prime Minister of Australia; won re-election in May 2025 and advanced AUKUS submarine implementation." },
+  // ================= U.S. PRESIDENTS (1–47) =================
+  { id: "us-1", country: "US", num: "1st Pres.", name: "George Washington", party: "Independent", color: "var(--p-hist)", start: "1789-04-30", end: "1797-03-04", years: "1789–1797", partner: "John Adams", notes: "Unanimously elected inaugural President; established the two-term precedent and warned against entangling foreign alliances in his Farewell Address." },
+  { id: "us-2", country: "US", num: "2nd Pres.", name: "John Adams", party: "Federalist", color: "var(--p-hist)", start: "1797-03-04", end: "1801-03-04", years: "1797–1801", partner: "Thomas Jefferson", notes: "First President to reside in the White House; navigated the Quasi-War with France and oversaw the first peaceful transfer of power between rival parties." },
+  { id: "us-3", country: "US", num: "3rd Pres.", name: "Thomas Jefferson", party: "Democratic-Republican", color: "var(--p-hist)", start: "1801-03-04", end: "1809-03-04", years: "1801–1809", partner: "Aaron Burr / George Clinton", notes: "Principal author of the Declaration of Independence; doubled U.S. territory via the 1803 Louisiana Purchase and commissioned the Lewis and Clark Expedition." },
+  { id: "us-4", country: "US", num: "4th Pres.", name: "James Madison", party: "Democratic-Republican", color: "var(--p-hist)", start: "1809-03-04", end: "1817-03-04", years: "1809–1817", partner: "George Clinton / Elbridge Gerry", notes: "'Father of the Constitution'; led the United States through the War of 1812 against Great Britain." },
+  { id: "us-5", country: "US", num: "5th Pres.", name: "James Monroe", party: "Democratic-Republican", color: "var(--p-hist)", start: "1817-03-04", end: "1825-03-04", years: "1817–1825", partner: "Daniel D. Tompkins", notes: "Presided over the 'Era of Good Feelings' and proclaimed the 1823 Monroe Doctrine opposing European colonization in the Americas." },
+  { id: "us-6", country: "US", num: "6th Pres.", name: "John Quincy Adams", party: "Democratic-Republican", color: "var(--p-hist)", start: "1825-03-04", end: "1829-03-04", years: "1825–1829", partner: "John C. Calhoun", notes: "Son of John Adams; championed internal infrastructure modernization and later served 17 years in the U.S. House of Representatives." },
+  { id: "us-7", country: "US", num: "7th Pres.", name: "Andrew Jackson", party: "Democratic", color: "var(--p-dem)", start: "1829-03-04", end: "1837-03-04", years: "1829–1837", partner: "John C. Calhoun / Martin Van Buren", notes: "Founder of the modern Democratic Party; dismantled the Second Bank of the United States and enforced federal authority during the Nullification Crisis." },
+  { id: "us-8", country: "US", num: "8th Pres.", name: "Martin Van Buren", party: "Democratic", color: "var(--p-dem)", start: "1837-03-04", end: "1841-03-04", years: "1837–1841", partner: "Richard M. Johnson", notes: "First President born as a U.S. citizen rather than a British subject; his term was dominated by the Panic of 1837." },
+  { id: "us-9", country: "US", num: "9th Pres.", name: "William Henry Harrison", party: "Whig", color: "var(--p-hist)", start: "1841-03-04", end: "1841-04-04", years: "1841 (31 days)", partner: "John Tyler", notes: "Shortest presidency in U.S. history (31 days); first President to die in office." },
+  { id: "us-10", country: "US", num: "10th Pres.", name: "John Tyler", party: "Whig / Independent", color: "var(--p-hist)", start: "1841-04-04", end: "1845-03-04", years: "1841–1845", partner: "Office Vacant", notes: "First Vice President to ascend to the presidency upon the death of a president, establishing the 'Tyler Precedent' of full presidential succession." },
+  { id: "us-11", country: "US", num: "11th Pres.", name: "James K. Polk", party: "Democratic", color: "var(--p-dem)", start: "1845-03-04", end: "1849-03-04", years: "1845–1849", partner: "George M. Dallas", notes: "Expanded U.S. territory to the Pacific coast through the Oregon Treaty and the Mexican-American War before retiring after one pledged term." },
+  { id: "us-12", country: "US", num: "12th Pres.", name: "Zachary Taylor", party: "Whig", color: "var(--p-hist)", start: "1849-03-04", end: "1850-07-09", years: "1849–1850", partner: "Millard Fillmore", notes: "Mexican-American War general who opposed the expansion of slavery into newly acquired western territories before dying in office in 1850." },
+  { id: "us-13", country: "US", num: "13th Pres.", name: "Millard Fillmore", party: "Whig", color: "var(--p-hist)", start: "1850-07-09", end: "1853-03-04", years: "1850–1853", partner: "Office Vacant", notes: "Signed the Compromise of 1850 and dispatched Commodore Matthew Perry's expedition to open trade with Japan." },
+  { id: "us-14", country: "US", num: "14th Pres.", name: "Franklin Pierce", party: "Democratic", color: "var(--p-dem)", start: "1853-03-04", end: "1857-03-04", years: "1853–1857", partner: "William R. King", notes: "Signed the Kansas-Nebraska Act of 1854 and completed the Gadsden Purchase along the southern border." },
+  { id: "us-15", country: "US", num: "15th Pres.", name: "James Buchanan", party: "Democratic", color: "var(--p-dem)", start: "1857-03-04", end: "1861-03-04", years: "1857–1861", partner: "John C. Breckinridge", notes: "Only lifelong bachelor President; presided over the deepening sectional crisis immediately preceding the American Civil War." },
+  { id: "us-16", country: "US", num: "16th Pres.", name: "Abraham Lincoln", party: "Republican", color: "var(--p-rep)", start: "1861-03-04", end: "1865-04-15", years: "1861–1865", partner: "Hannibal Hamlin / Andrew Johnson", notes: "Preserved the Union during the American Civil War, issued the Emancipation Proclamation, and was assassinated in April 1865." },
+  { id: "us-17", country: "US", num: "17th Pres.", name: "Andrew Johnson", party: "National Union / Democratic", color: "var(--p-dem)", start: "1865-04-15", end: "1869-03-04", years: "1865–1869", partner: "Office Vacant", notes: "Assumed office after Lincoln's assassination; first U.S. President to be impeached by the House (acquitted by one vote in the Senate)." },
+  { id: "us-18", country: "US", num: "18th Pres.", name: "Ulysses S. Grant", party: "Republican", color: "var(--p-rep)", start: "1869-03-04", end: "1877-03-04", years: "1869–1877", partner: "Schuyler Colfax / Henry Wilson", notes: "Commanding General of the Union Army who enforced Reconstruction civil rights and ratified the 15th Amendment." },
+  { id: "us-19", country: "US", num: "19th Pres.", name: "Rutherford B. Hayes", party: "Republican", color: "var(--p-rep)", start: "1877-03-04", end: "1881-03-04", years: "1877–1881", partner: "William A. Wheeler", notes: "Took office after the disputed 1876 election and initiated federal civil service reform." },
+  { id: "us-20", country: "US", num: "20th Pres.", name: "James A. Garfield", party: "Republican", color: "var(--p-rep)", start: "1881-03-04", end: "1881-09-19", years: "1881 (200 days)", partner: "Chester A. Arthur", notes: "Shot four months into his term and died 79 days later in September 1881." },
+  { id: "us-21", country: "US", num: "21st Pres.", name: "Chester A. Arthur", party: "Republican", color: "var(--p-rep)", start: "1881-09-19", end: "1885-03-04", years: "1881–1885", partner: "Office Vacant", notes: "Signed the Pendleton Civil Service Reform Act establishing merit-based federal employment." },
+  { id: "us-22", country: "US", num: "22nd Pres.", name: "Grover Cleveland (1st)", party: "Democratic", color: "var(--p-dem)", start: "1885-03-04", end: "1889-03-04", years: "1885–1889", partner: "Thomas A. Hendricks", notes: "First Democrat elected after the Civil War; dedicated the Statue of Liberty and signed the Interstate Commerce Act." },
+  { id: "us-23", country: "US", num: "23rd Pres.", name: "Benjamin Harrison", party: "Republican", color: "var(--p-rep)", start: "1889-03-04", end: "1893-03-04", years: "1889–1893", partner: "Levi P. Morton", notes: "Grandson of William Henry Harrison; signed the Sherman Antitrust Act and admitted six western states." },
+  { id: "us-24", country: "US", num: "24th Pres.", name: "Grover Cleveland (2nd)", party: "Democratic", color: "var(--p-dem)", start: "1893-03-04", end: "1897-03-04", years: "1893–1897", partner: "Adlai E. Stevenson I", notes: "First U.S. President to serve two non-consecutive terms (22nd and 24th)." },
+  { id: "us-25", country: "US", num: "25th Pres.", name: "William McKinley", party: "Republican", color: "var(--p-rep)", start: "1897-03-04", end: "1901-09-14", years: "1897–1901", partner: "Garret Hobart / Theodore Roosevelt", notes: "Led the U.S. in the Spanish-American War; in office when Australia federated under Edmund Barton on 1 January 1901." },
+  { id: "us-26", country: "US", num: "26th Pres.", name: "Theodore Roosevelt", party: "Republican", color: "var(--p-rep)", start: "1901-09-14", end: "1909-03-04", years: "1901–1909", partner: "Charles W. Fairbanks", notes: "Youngest person to assume the presidency (age 42); launched the Panama Canal, national parks conservation, and sent the Great White Fleet to Australia in 1908." },
+  { id: "us-27", country: "US", num: "27th Pres.", name: "William Howard Taft", party: "Republican", color: "var(--p-rep)", start: "1909-03-04", end: "1913-03-04", years: "1909–1913", partner: "James S. Sherman", notes: "Only person to serve as both U.S. President and Chief Justice of the United States." },
+  { id: "us-28", country: "US", num: "28th Pres.", name: "Woodrow Wilson", party: "Democratic", color: "var(--p-dem)", start: "1913-03-04", end: "1921-03-04", years: "1913–1921", partner: "Thomas R. Marshall", notes: "Led the U.S. in World War I, created the Federal Reserve, and debated Australian PM Billy Hughes directly over Pacific mandates at Versailles in 1919." },
+  { id: "us-29", country: "US", num: "29th Pres.", name: "Warren G. Harding", party: "Republican", color: "var(--p-rep)", start: "1921-03-04", end: "1923-08-02", years: "1921–1923", partner: "Calvin Coolidge", notes: "Convened the Washington Naval Conference limiting Pacific battleship tonnage before dying in office in August 1923." },
+  { id: "us-30", country: "US", num: "30th Pres.", name: "Calvin Coolidge", party: "Republican", color: "var(--p-rep)", start: "1923-08-02", end: "1929-03-04", years: "1923–1929", partner: "Charles G. Dawes", notes: "Presided over the 'Roaring Twenties' economic boom and signed the Indian Citizenship Act of 1924." },
+  { id: "us-31", country: "US", num: "31st Pres.", name: "Herbert Hoover", party: "Republican", color: "var(--p-rep)", start: "1929-03-04", end: "1933-03-04", years: "1929–1933", partner: "Charles Curtis", notes: "Worked as a mining engineer in Western Australia in the 1890s before serving as President during the onset of the Great Depression." },
+  { id: "us-32", country: "US", num: "32nd Pres.", name: "Franklin D. Roosevelt", party: "Democratic", color: "var(--p-dem)", start: "1933-03-04", end: "1945-04-12", years: "1933–1945", partner: "John Nance Garner / Henry A. Wallace / Harry S. Truman", notes: "Only four-term President; enacted the New Deal and forged the wartime U.S.–Australia Pacific alliance with PM John Curtin." },
+  { id: "us-33", country: "US", num: "33rd Pres.", name: "Harry S. Truman", party: "Democratic", color: "var(--p-dem)", start: "1945-04-12", end: "1953-01-20", years: "1945–1953", partner: "Alben W. Barkley", notes: "Concluded WWII, launched the Marshall Plan, and signed the 1951 ANZUS Security Treaty with Australia and New Zealand." },
+  { id: "us-34", country: "US", num: "34th Pres.", name: "Dwight D. Eisenhower", party: "Republican", color: "var(--p-rep)", start: "1953-01-20", end: "1961-01-20", years: "1953–1961", partner: "Richard Nixon", notes: "Supreme Allied Commander in Europe during WWII; created NASA and the Interstate Highway System." },
+  { id: "us-35", country: "US", num: "35th Pres.", name: "John F. Kennedy", party: "Democratic", color: "var(--p-dem)", start: "1961-01-20", end: "1963-11-22", years: "1961–1963", partner: "Lyndon B. Johnson", notes: "Served in the Solomon Islands during WWII (rescued by Australian coastwatcher Reg Evans); resolved the Cuban Missile Crisis before his assassination in 1963." },
+  { id: "us-36", country: "US", num: "36th Pres.", name: "Lyndon B. Johnson", party: "Democratic", color: "var(--p-dem)", start: "1963-11-22", end: "1969-01-20", years: "1963–1969", partner: "Hubert Humphrey", notes: "Signed the Civil Rights Act of 1964 and Voting Rights Act of 1965; visited Australia in 1966 and attended Harold Holt's memorial service in Melbourne." },
+  { id: "us-37", country: "US", num: "37th Pres.", name: "Richard Nixon", party: "Republican", color: "var(--p-rep)", start: "1969-01-20", end: "1974-08-09", years: "1969–1974", partner: "Spiro Agnew / Gerald Ford", notes: "Opened diplomatic relations with China, ended U.S. troop involvement in Vietnam, and became the only President to resign from office." },
+  { id: "us-38", country: "US", num: "38th Pres.", name: "Gerald Ford", party: "Republican", color: "var(--p-rep)", start: "1974-08-09", end: "1977-01-20", years: "1974–1977", partner: "Nelson Rockefeller", notes: "Only person to serve as both Vice President and President without being elected to either office." },
+  { id: "us-39", country: "US", num: "39th Pres.", name: "Jimmy Carter", party: "Democratic", color: "var(--p-dem)", start: "1977-01-20", end: "1981-01-20", years: "1977–1981", partner: "Walter Mondale", notes: "Brokered the Camp David Accords between Israel and Egypt and won the 2002 Nobel Peace Prize." },
+  { id: "us-40", country: "US", num: "40th Pres.", name: "Ronald Reagan", party: "Republican", color: "var(--p-rep)", start: "1981-01-20", end: "1989-01-20", years: "1981–1989", partner: "George H. W. Bush", notes: "Enacted supply-side tax reforms, expanded defense modernization, and negotiated landmark nuclear arms treaties with the Soviet Union." },
+  { id: "us-41", country: "US", num: "41st Pres.", name: "George H. W. Bush", party: "Republican", color: "var(--p-rep)", start: "1989-01-20", end: "1993-01-20", years: "1989–1993", partner: "Dan Quayle", notes: "Led the international coalition in the 1991 Gulf War and visited Canberra in January 1992 to address the Australian Parliament." },
+  { id: "us-42", country: "US", num: "42nd Pres.", name: "Bill Clinton", party: "Democratic", color: "var(--p-dem)", start: "1993-01-20", end: "2001-01-20", years: "1993–2001", partner: "Al Gore", notes: "Presided over the longest peacetime economic expansion in U.S. history and visited Australia in 1996." },
+  { id: "us-43", country: "US", num: "43rd Pres.", name: "George W. Bush", party: "Republican", color: "var(--p-rep)", start: "2001-01-20", end: "2009-01-20", years: "2001–2009", partner: "Dick Cheney", notes: "Led the U.S. response to September 11 (when PM John Howard invoked the ANZUS Treaty) and signed the Australia–United States Free Trade Agreement." },
+  { id: "us-44", country: "US", num: "44th Pres.", name: "Barack Obama", party: "Democratic", color: "var(--p-dem)", start: "2009-01-20", end: "2017-01-20", years: "2009–2017", partner: "Joe Biden", notes: "First African American President; enacted the Affordable Care Act and announced the U.S. 'Pivot to Asia' in an address to the Australian Parliament in 2011." },
+  { id: "us-45", country: "US", num: "45th Pres.", name: "Donald J. Trump (1st)", party: "Republican", color: "var(--p-rep)", start: "2017-01-20", end: "2021-01-20", years: "2017–2021", partner: "Mike Pence", notes: "Signed the 2017 Tax Cuts and Jobs Act, appointed three Supreme Court Justices, and marked the 100th anniversary of U.S.–Australia 'Mateship' in 2018." },
+  { id: "us-46", country: "US", num: "46th Pres.", name: "Joe Biden", party: "Democratic", color: "var(--p-dem)", start: "2021-01-20", end: "2025-01-20", years: "2021–2025", partner: "Kamala Harris", notes: "Launched the trilateral AUKUS nuclear-powered submarine pact with Australian PM Scott Morrison (2021) and PM Anthony Albanese (2023)." },
+  { id: "us-47", country: "US", num: "47th Pres.", name: "Donald J. Trump (2nd)", party: "Republican", color: "var(--p-rep)", start: "2025-01-20", end: "2026-12-31", years: "2025–Present", partner: "JD Vance", notes: "Second U.S. President (after Grover Cleveland) to serve two non-consecutive terms; incumbent President serving alongside Australian PM Anthony Albanese." }
+];
+
+const EXACT_TERMS = {
+  "au-2":  [["1903-09-24", "1904-04-27"], ["1905-07-05", "1908-11-13"], ["1909-06-02", "1910-04-29"]],
+  "au-5":  [["1908-11-13", "1909-06-02"], ["1910-04-29", "1913-06-24"], ["1914-09-17", "1915-10-27"]],
+  "au-12": [["1939-04-26", "1941-08-29"], ["1949-12-19", "1966-01-26"]],
+  "au-26": [["2007-12-03", "2010-06-24"], ["2013-06-27", "2013-09-18"]]
+};
+
+function getIntervals(leader) {
+  return EXACT_TERMS[leader.id] || [[leader.start, leader.end]];
+}
+
+function getOverlaps(leader) {
+  const targetCountry = leader.country === "US" ? "AU" : "US";
+  const myIntervals = getIntervals(leader);
+  const matches = [];
+
+  LEADERS.filter(l => l.country === targetCountry).forEach(other => {
+    const otherIntervals = getIntervals(other);
+    let sharedRanges = [];
+
+    myIntervals.forEach(([s1, e1]) => {
+      otherIntervals.forEach(([s2, e2]) => {
+        const start = s1 > s2 ? s1 : s2;
+        const end = e1 < e2 ? e1 : e2;
+        if (start < end) {
+          const y1 = start.slice(0, 4);
+          const y2 = end === "2026-12-31" ? "Present" : end.slice(0, 4);
+          sharedRanges.push(y1 === y2 ? y1 : `${y1}–${y2}`);
+        }
+      });
+    });
+
+    if (sharedRanges.length > 0) {
+      matches.push({ leader: other, overlapLabel: [...new Set(sharedRanges)].join(", ") });
+    }
+  });
+
+  return matches;
+}
+
+const MODES = [
+  { id: "US", title: "U.S. Presidents", sub: "1789–Present · 47" },
+  { id: "AU", title: "Australian PMs", sub: "1901–Present · 31" },
+  { id: "SYNC", title: "1901–2026 Sync", sub: "Side-by-Side Overlap" }
+];
+
+let activeMode = "US";
+
+function renderModeBar() {
+  const bar = document.getElementById("modeBar");
+  bar.innerHTML = MODES.map(m => `
+    <button class="mode-btn ${activeMode === m.id ? "active" : ""}" data-mode="${m.id}">
+      <span class="m-title">${m.title}</span>
+      <span class="m-sub">${m.sub}</span>
+    </button>
+  `).join("");
+
+  bar.querySelectorAll(".mode-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeMode = btn.getAttribute("data-mode");
+      renderModeBar();
+      renderStage();
+    });
+  });
+}
+
+function renderStage() {
+  const container = document.getElementById("stageContainer");
+
+  if (activeMode === "US" || activeMode === "AU") {
+    const list = LEADERS.filter(l => l.country === activeMode);
+    const title = activeMode === "US" ? "United States Presidents (1st – 47th)" : "Prime Ministers of Australia (1st – 31st)";
+    const desc = activeMode === "US"
+      ? "Tap any President to view term details and jump directly to their overlapping Australian Prime Ministers"
+      : "Tap any Prime Minister to view term details and jump directly to their overlapping U.S. Presidents";
+
+    const tiles = list.map(l => `
+      <button class="leader-tile" style="border-left-color:${l.color}" data-id="${l.id}">
+        <div class="tile-top">
+          <span class="tile-num">${l.num}</span>
+          <span class="tile-years">${l.years}</span>
+        </div>
+        <div class="tile-name">${l.name}</div>
+        <div class="tile-party">${l.party}</div>
+      </button>
+    `).join("");
+
+    container.innerHTML = `
+      <div class="stage-header">
+        <div class="stage-title">${title}</div>
+        <div class="stage-desc">${desc}</div>
+      </div>
+      <div class="leader-grid">${tiles}</div>
+    `;
+  } else {
