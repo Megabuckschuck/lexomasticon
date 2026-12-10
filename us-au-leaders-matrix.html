@@ -557,7 +557,40 @@ function openDrawerById(id) {
   } else {
     assnBox.style.display = "none";
   }
+const US_HONORS = {
+    "us-1":  { currency: "$1 Bill & 25¢ Quarter", rushmore: true },
+    "us-3":  { currency: "$2 Bill & 5¢ Nickel", rushmore: true },
+    "us-4":  { currency: "$5,000 Bill (discontinued 1969)", rushmore: false },
+    "us-7":  { currency: "$20 Bill", rushmore: false },
+    "us-16": { currency: "$5 Bill & 1¢ Penny", rushmore: true },
+    "us-18": { currency: "$50 Bill", rushmore: false },
+    "us-22": { currency: "$1,000 Bill (discontinued 1969)", rushmore: false },
+    "us-24": { currency: "$1,000 Bill (discontinued 1969)", rushmore: false },
+    "us-25": { currency: "$500 Bill (discontinued 1969)", rushmore: false },
+    "us-26": { currency: null, rushmore: true },
+    "us-28": { currency: "$100,000 Gold Certificate (Fed reserve only)", rushmore: false },
+    "us-32": { currency: "10¢ Dime", rushmore: false },
+    "us-34": { currency: "$1 Eisenhower Dollar Coin (1971–1978)", rushmore: false },
+    "us-35": { currency: "50¢ Half Dollar", rushmore: false }
+  };
 
+  let honorsBox = document.getElementById("dHonorsBox");
+  if (!honorsBox) {
+    honorsBox = document.createElement("div");
+    honorsBox.id = "dHonorsBox";
+    honorsBox.style.cssText = "display:none; margin-bottom:14px; background:rgba(16,185,129,0.13); border:1.5px solid #10b981; border-radius:10px; padding:11px 14px; font-size:0.9rem; font-weight:700; color:#d1fae5;";
+    assnBox.insertAdjacentElement("afterend", honorsBox);
+  }
+  const honor = US_HONORS[leader.id];
+  if (honor) {
+    const parts = [];
+    if (honor.rushmore) parts.push("⛰️ Immortalized on Mount Rushmore National Memorial");
+    if (honor.currency) parts.push(`💵 U.S. Currency: ${honor.currency}`);
+    honorsBox.style.display = "block";
+    honorsBox.innerHTML = parts.join("<br>");
+  } else {
+    honorsBox.style.display = "none";
+  }
   const overlaps = getOverlaps(leader);
   const headerEl = document.getElementById("dCounterpartHeader");
   const listEl = document.getElementById("dPortalList");
