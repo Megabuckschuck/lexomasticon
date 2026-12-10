@@ -1,0 +1,1061 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Vexillology Deduction Matrix · Fun with Flags</title>
+<style>
+  :root {
+    --bg-dark: #0f0f11;
+    --panel-bg: #16161b;
+    --card-bg: #1d1d26;
+    --card-hover: #262632;
+    --cell-border: #2c2c38;
+    --text-main: #ffffff;
+    --text-muted: #cbd5e1;
+    --text-dim: #94a3b8;
+    --accent: #38bdf8;
+    --accent-soft: rgba(56, 189, 248, 0.16);
+    --gold: #fbbf24;
+    --green: #34d399;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+    padding: 18px 16px 84px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  header { text-align: center; margin-bottom: 16px; }
+  h1 { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; color: #ffffff; }
+  .subtitle { color: var(--text-muted); font-size: 0.9rem; font-weight: 500; }
+
+  /* Mode Switcher */
+  .mode-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 14px;
+    background: var(--panel-bg);
+    padding: 6px;
+    border-radius: 14px;
+    border: 1px solid var(--cell-border);
+  }
+  .mode-btn {
+    background: transparent;
+    border: 1.5px solid transparent;
+    color: var(--text-muted);
+    border-radius: 10px;
+    padding: 11px 10px;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: center;
+    transition: all 0.15s ease;
+  }
+  .mode-btn .m-title { display: block; font-size: 1rem; font-weight: 800; color: #ffffff; }
+  .mode-btn .m-sub { display: block; font-size: 0.76rem; font-weight: 600; color: var(--text-dim); margin-top: 2px; }
+  .mode-btn.active { background: var(--accent-soft); border-color: var(--accent); }
+  .mode-btn.active .m-title { color: var(--accent); }
+  .mode-btn.active .m-sub { color: #e0f2fe; }
+
+  /* Filter Deck */
+  .filter-deck {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .deck-row-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .deck-label {
+    font-size: 0.76rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-dim);
+  }
+  .reset-btn {
+    background: #272733;
+    border: 1px solid #4b5563;
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 11px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .reset-btn:hover { border-color: var(--accent); }
+
+  .pill-wrap { display: flex; flex-wrap: wrap; gap: 7px; }
+  .f-pill {
+    background: var(--card-bg);
+    border: 1.5px solid var(--cell-border);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.84rem;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: all 0.14s ease;
+  }
+  .f-pill:hover { border-color: #64748b; background: var(--card-hover); }
+  .f-pill.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: #ffffff;
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25);
+  }
+  .swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,0.4);
+  }
+
+  /* Live Vexillologist Readout Banner */
+  .stats-banner {
+    background: linear-gradient(135deg, #18202c 0%, #16161d 100%);
+    border: 1.5px solid rgba(56, 189, 248, 0.35);
+    border-radius: 12px;
+    padding: 13px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .stat-headline { font-size: 1.05rem; font-weight: 800; color: #ffffff; }
+  .stat-headline span { color: var(--accent); }
+  .stat-subline { font-size: 0.84rem; font-weight: 600; color: var(--text-muted); margin-top: 2px; }
+
+  /* Section Split Headers (Exact Colors vs More Colors) */
+  .group-block {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+  }
+  .group-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--cell-border);
+    padding-bottom: 9px;
+    margin-bottom: 12px;
+  }
+  .group-title { font-size: 0.94rem; font-weight: 800; color: #ffffff; text-transform: uppercase; letter-spacing: 0.04em; }
+  .group-count {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  /* Text-Only Dance Floor Grid (No Spoilers!) */
+  .dance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+    gap: 9px;
+    width: 100%;
+  }
+  @media (max-width: 480px) {
+    .dance-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  .nation-tile {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 12px 13px;
+    color: #ffffff;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    width: 100%;
+    transition: transform 0.12s ease, background 0.14s ease;
+  }
+  .nation-tile:hover { background: var(--card-hover); transform: translateY(-1px); }
+  .nation-tile:active { transform: scale(0.98); }
+  .n-name { font-size: 1.02rem; font-weight: 800; color: #ffffff; line-height: 1.25; }
+  .n-hint { font-size: 0.78rem; font-weight: 600; color: var(--text-dim); margin-top: 4px; }
+
+  /* Reverse Vexillologist Vault (Sheldon & Amy Challenge Mode) */
+  .vault-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 12px;
+    width: 100%;
+  }
+  .vault-card {
+    background: var(--panel-bg);
+    border: 1.5px solid var(--cell-border);
+    border-radius: 14px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .v-badge { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gold); }
+  .v-prompt { font-size: 1.04rem; font-weight: 800; color: #ffffff; line-height: 1.35; margin-top: 4px; }
+  .v-input-row { display: flex; gap: 8px; }
+  .v-input {
+    flex: 1;
+    background: var(--card-bg);
+    border: 1.5px solid #3f3f4e;
+    border-radius: 9px;
+    padding: 9px 12px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.94rem;
+    font-weight: 700;
+  }
+  .v-input:focus { outline: none; border-color: var(--accent); }
+  .v-check-btn {
+    background: var(--accent);
+    color: #090d16;
+    border: none;
+    border-radius: 9px;
+    padding: 9px 14px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .v-feedback {
+    display: none;
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+  .v-feedback.win {
+    display: block;
+    background: rgba(52, 211, 153, 0.14);
+    border: 1.5px solid var(--green);
+    color: #ecfdf5;
+  }
+  .v-feedback.try {
+    display: block;
+    background: rgba(251, 191, 36, 0.12);
+    border: 1.5px solid var(--gold);
+    color: #fef3c7;
+  }
+
+  /* Slide-Up Flag Reveal Drawer */
+  .drawer-backdrop {
+    position: fixed; inset: 0; background: rgba(0, 0, 0, 0.76); backdrop-filter: blur(4px);
+    z-index: 40; opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+  }
+  .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+
+  .fact-drawer {
+    position: fixed; left: 50%; bottom: 0; transform: translate(-50%, 105%);
+    width: 100%; max-width: 580px; max-height: 86vh; overflow-y: auto;
+    background: #181820; border: 1.5px solid #3a3a4a; border-bottom: none;
+    border-radius: 20px 20px 0 0; padding: 20px 22px 28px; z-index: 50;
+    box-shadow: 0 -14px 44px rgba(0, 0, 0, 0.8);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @media (min-width: 768px) {
+    .fact-drawer {
+      bottom: auto; top: 50%; border-bottom: 1.5px solid #3a3a4a; border-radius: 18px;
+      transform: translate(-50%, -44%) scale(0.96); opacity: 0; pointer-events: none;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .fact-drawer.open { transform: translate(-50%, -50%) scale(1); opacity: 1; pointer-events: auto; }
+  }
+  @media (max-width: 767px) { .fact-drawer.open { transform: translate(-50%, 0); } }
+
+  .drawer-handle { width: 42px; height: 5px; background: #4b5563; border-radius: 999px; margin: 0 auto 14px; }
+  @media (min-width: 768px) { .drawer-handle { display: none; } }
+
+  .drawer-header {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+    border-bottom: 1px solid var(--cell-border); padding-bottom: 14px; margin-bottom: 16px;
+  }
+  .flag-reveal-box {
+    font-size: 4.2rem;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .drawer-name { font-size: 1.55rem; font-weight: 800; color: #ffffff; }
+  .drawer-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .d-tag { font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 7px; background: var(--card-bg); border: 1px solid #3a3a4a; color: #ffffff; }
+
+  .close-btn {
+    background: #272732; border: 1.5px solid #6b7280; color: #ffffff;
+    width: 42px; height: 42px; border-radius: 11px; font-size: 1.3rem; font-weight: 800;
+
+
+display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0;  
+}  
+.close-btn:hover { border-color: var(--accent); background: #374151; }
+
+.drawer-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 14px; }  
+.stat-box { background: var(--panel-bg); border: 1px solid var(--cell-border); border-radius: 10px; padding: 11px 13px; }  
+.stat-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-dim); }  
+.stat-val { font-size: 1.02rem; font-weight: 800; margin-top: 3px; color: #ffffff; }
+
+.note-box {  
+margin-top: 12px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3);  
+border-radius: 10px; padding: 12px 14px; font-size: 0.94rem; line-height: 1.5; color: #f0f9ff;  
+}   .vault-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 14px;
+    width: 100%;
+    margin-top: 12px;
+  }
+  .vault-card {
+    background: var(--panel-bg);
+    border: 1.5px solid var(--cell-border);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .v-badge { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gold); }
+  .v-prompt { font-size: 1.05rem; font-weight: 800; color: #ffffff; line-height: 1.4; margin-top: 5px; }
+  .v-input-row { display: flex; gap: 8px; margin-top: 4px; }
+  .v-input {
+    flex: 1;
+    background: var(--card-bg);
+    border: 1.5px solid #4b5563;
+    border-radius: 9px;
+    padding: 10px 12px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.96rem;
+    font-weight: 700;
+  }
+  .v-input:focus { outline: none; border-color: var(--accent); }
+  .v-check-btn {
+    background: var(--accent);
+    color: #090d16;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 16px;
+    font-family: inherit;
+    font-size: 0.92rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .v-feedback {
+    display: none;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+  .v-feedback.win {
+    display: block;
+    background: rgba(52, 211, 153, 0.14);
+    border: 1.5px solid var(--green);
+    color: #ecfdf5;
+  }
+  .v-feedback.try {
+    display: block;
+    background: rgba(251, 191, 36, 0.12);
+    border: 1.5px solid var(--gold);
+    color: #fef3c7;
+  }   .v-feedback {
+    position: relative;
+    padding-right: 36px;
+  }
+  .v-fb-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .v-fb-close:hover {
+    background: rgba(255, 255, 255, 0.24);
+  } </style>
+</head>
+<body>
+
+<header>
+  <h1>Vexillology Deduction Matrix</h1>
+  <p class="subtitle">Filter by Color, Stripe Geometry & Charges · Tap Any Nation on the Dance Floor to Reveal Its Flag</p>
+</header>
+
+<nav class="mode-bar" id="modeBar">
+  <button class="mode-btn active" data-view="funnel">
+    <span class="m-title">🧭 Color & Symbol Funnel</span>
+    <span class="m-sub">Deduce from clues · No early flag spoilers</span>
+  </button>
+  <button class="mode-btn" data-view="vault">
+    <span class="m-title">🏆 Fun with Flags Vault</span>
+    <span class="m-sub">Reverse vexillology challenges & trivia</span>
+  </button>
+</nav>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="fact-drawer" id="factDrawer" aria-hidden="true">
+  <div class="drawer-handle"></div>
+  <div class="drawer-header">
+    <div>
+      <div class="flag-reveal-box" id="dFlag"></div>
+      <div class="drawer-name" id="dName"></div>
+      <div class="drawer-tags" id="dTags"></div>
+    </div>
+    <button class="close-btn" id="closeDrawerBtn" aria-label="Close">✕</button>
+  </div>
+  <div class="drawer-stats" style="grid-template-columns: repeat(3, 1fr);">
+    <div class="stat-box">
+      <div class="stat-label">First Flew / Adopted</div>
+      <div class="stat-val" id="dFlew"></div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Palette & Colors</div>
+      <div class="stat-val" id="dColors"></div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Layout Geometry</div>
+      <div class="stat-val" id="dLayout"></div>
+    </div>
+  </div>
+  <div class="note-box" id="dNotes"></div>
+  <div class="note-box" id="dHistoryBox" style="margin-top:10px; background:rgba(251,191,36,0.09); border-color:rgba(251,191,36,0.32); color:#fef3c7;">
+    <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#fbbf24; margin-bottom:4px;">📜 Design Evolution & Controversies</div>
+    <div id="dHistory"></div>
+  </div>
+</aside>
+  <script>
+const FLAGS = [  
+   // ================= A – L (ENRICHED DOSSIER) =================
+  { name: "Afghanistan", flag: "🇦🇫", flew: "2004 (Republic) / 2021 (Emirate)", colors: ["black", "red", "green", "white"], layout: "vertical", charges: ["building", "script"], notes: "Republic tricolor features the national emblem with a mosque, pulpit, wheat wreath, and Arabic Shahada inscription.", history: "Changed over 25 times since 1880—the most of any nation. Following the 2021 Taliban takeover, the white Shahada banner replaced the black-red-green tricolor domestically, while UN and Olympic bodies continue recognizing the tricolor." },
+  { name: "Albania", flag: "🇦🇱", flew: "7 April 1992 (origin 1443)", colors: ["red", "black"], layout: "other", charges: ["animal"], notes: "Pure 2-color flag featuring the black double-headed eagle of Skanderbeg on a crimson field.", history: "Derives from Gjergj Kastrioti Skanderbeg's 1443 rebellion banner; modified across monarchy (helmet of Skanderbeg), fascist occupation (fasces), and communist rule (yellow-outlined red star removed in 1992)." },
+  { name: "Algeria", flag: "🇩🇿", flew: "3 July 1962", colors: ["green", "white", "red"], layout: "vertical", charges: ["celestial"], notes: "Vertical green-and-white bicolor charged with a red crescent and five-pointed star.", history: "Based on the 19th-century standard of Emir Abdelkader and adopted by the National Liberation Front (FLN) in 1954 before becoming the official flag upon independence from France in 1962." },
+  { name: "Andorra", flag: "🇦🇩", flew: "1866 (standardized 1993)", colors: ["blue", "yellow", "red"], layout: "vertical", charges: ["building", "script"], notes: "Vertical tricolor with a central coat of arms bearing the Latin motto 'Virtus Unita Fortior'.", history: "Combines the blue and red of France with the yellow and red of Catalonia/Spain, reflecting its dual co-principality; frequently confused with Chad, Romania, and Moldova without its coat of arms." },
+  { name: "Angola", flag: "🇦🇴", flew: "11 November 1975", colors: ["red", "black", "yellow"], layout: "horizontal", charges: ["celestial", "weapon"], notes: "Horizontal red-over-black bicolor with a yellow half-gear, machete, and five-pointed star.", history: "Adapted from the MPLA independence movement flag; proposals in 2003 to replace the socialist-era machete-and-gear emblem with a sun motif stalled in parliament." },
+  { name: "Antigua and Barbuda", flag: "🇦🇬", flew: "27 February 1967", colors: ["red", "black", "blue", "white", "yellow"], layout: "other", charges: ["celestial"], notes: "Features a rising golden sun over black, blue, and white bands framed by two red triangles.", history: "Designed by schoolteacher Reginald Samuel in a 1966 national competition ahead of associated statehood, beating over 600 entries." },
+  { name: "Argentina", flag: "🇦🇷", flew: "27 February 1812", colors: ["light-blue", "white", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Sky-blue and white horizontal triband charged with the golden Sun of May.", history: "Created by General Manuel Belgrano during the War of Independence; the 32-ray golden Sun of May (Inti) was added in 1818." },
+  { name: "Armenia", flag: "🇦🇲", flew: "24 August 1990 (origin 1918)", colors: ["red", "blue", "orange"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color horizontal tricolor of red, blue, and apricot-orange.", history: "First flown by the short-lived First Republic of Armenia in 1918, suppressed during 70 years of Soviet rule, and restored in 1990." },
+  { name: "Australia", flag: "🇦🇺", flew: "3 September 1901", colors: ["dark-blue", "red", "white"], layout: "other", charges: ["celestial"], notes: "Blue Ensign defaced with the seven-pointed Commonwealth Star and the five stars of the Southern Cross.", history: "Chosen from 32,823 entries in the 1901 Federal Flag Design Competition; the Commonwealth Star changed from 6 to 7 points in 1908 to represent territories. Ongoing national debate continues over removing the Union Jack canton (Ausflag vs. ANFA)." },
+  { name: "Austria", flag: "🇦🇹", flew: "1 May 1945 (origin 1230)", colors: ["red", "white"], layout: "horizontal", charges: new Array(), notes: "Pure 2-color red-white-red horizontal triband; one of the oldest national flag designs in the world.", history: "Legend traces the Bindenschild to Duke Leopold V's blood-stained white surcoat at the Siege of Acre in 1191; restored in 1945 after Nazi annexation." },
+  { name: "Azerbaijan", flag: "🇦🇿", flew: "5 February 1991 (origin 1918)", colors: ["light-blue", "red", "green", "white"], layout: "horizontal", charges: ["celestial"], notes: "Horizontal tricolor with a white crescent and an eight-pointed star.", history: "Originally adopted by the Azerbaijan Democratic Republic in November 1918 and reinstated in 1991 following the collapse of the Soviet Union." },
+  { name: "Bahamas", flag: "🇧🇸", flew: "10 July 1973", colors: ["light-blue", "yellow", "black"], layout: "horizontal", charges: new Array(), notes: "Aquamarine and gold horizontal triband with a black hoist triangle.", history: "Synthesized from public competition entries by Dr. Hervis Bain for independence in 1973, replacing the British colonial Blue Ensign." },
+  { name: "Bahrain", flag: "🇧🇭", flew: "14 February 2002 (origin 1820)", colors: ["red", "white"], layout: "other", charges: new Array(), notes: "Pure 2-color red and white flag divided by a five-point serrated zigzag line.", history: "Reduced from 28 serrated points to 8 in 1972, and finally standardized to 5 points in 2002 to symbolize the Five Pillars of Islam." },
+  { name: "Bangladesh", flag: "🇧🇩", flew: "17 January 1972", colors: ["green", "red"], layout: "other", charges: ["celestial"], notes: "Pure 2-color flag with a red sun disc offset slightly toward the hoist on a dark green field.", history: "Originally included a golden map silhouette of Bangladesh inside the red disc during the 1971 Liberation War; the map was removed in 1972 so both sides of the flag look identical." },
+  { name: "Barbados", flag: "🇧🇧", flew: "30 November 1966", colors: ["dark-blue", "yellow", "black"], layout: "vertical", charges: ["weapon"], notes: "Ultramarine and gold vertical triband with a black broken trident head in the center.", history: "Designed by art teacher Grantley Prescod; the broken trident shaft deliberately symbolizes breaking with British colonial rule." },
+  { name: "Belarus", flag: "🇧🇾", flew: "7 June 1995 (modified 2012)", colors: ["red", "green", "white"], layout: "horizontal", charges: new Array(), notes: "Horizontal red-over-green bicolor with a vertical traditional ornamental pattern along the hoist.", history: "Controversially restored by referendum in 1995 (stripping the Soviet hammer and sickle) to replace the historic white-red-white flag used from 1991–1995, which remains the banner of the Belarusian democratic opposition." },
+  { name: "Belgium", flag: "🇧🇪", flew: "23 January 1831", colors: ["black", "yellow", "red"], layout: "vertical", charges: new Array(), notes: "Pure 3-color vertical tricolor of black, yellow, and red.", history: "Originally flown with horizontal stripes during the 1830 Belgian Revolution before being rotated to vertical stripes in 1831 to distinguish it from the Netherlands; retains an unusual 13:15 aspect ratio." },
+  { name: "Belize", flag: "🇧🇿", flew: "21 September 1981 (standardized 2019)", colors: ["dark-blue", "red", "white", "green", "yellow"], layout: "horizontal", charges: ["plant", "animal", "script"], notes: "Features a mahogany tree, two woodcutters, and a 50-leaf wreath—the most colors of any national flag.", history: "Added top and bottom red stripes in 1981 to the blue People's United Party flag so both major political parties felt represented; colors and shading were officially standardized in 2019." },
+  { name: "Benin", flag: "🇧🇯", flew: "16 November 1959 (restored 1990)", colors: ["green", "yellow", "red"], layout: "other", charges: new Array(), notes: "Pure 3-color Pan-African design combining a green hoist band with yellow and red horizontal stripes.", history: "Replaced during the Marxist-Leninist People's Republic era (1975–1990) by a green flag with a red star, then restored upon the return to multiparty democracy in 1990." },
+  { name: "Bhutan", flag: "🇧🇹", flew: "1969 (origin 1949)", colors: ["yellow", "orange", "white", "black"], layout: "other", charges: ["animal"], notes: "Diagonally divided yellow and orange field bearing Druk, the white Thunder Dragon.", history: "Evolved from a square 1949 version with a green dragon to a rectangular 1956 version, then shifted the lower half from red to orange in 1969." },
+  { name: "Bolivia", flag: "🇧🇴", flew: "31 October 1851", colors: ["red", "yellow", "green"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color horizontal tricolor of red, yellow, and green.", history: "Under the 2009 Constitution, the indigenous checkerboard Wiphala banner was elevated to dual national flag status alongside the 1851 tricolor." },
+  { name: "Bosnia and Herzegovina", flag: "🇧🇦", flew: "4 February 1998", colors: ["dark-blue", "yellow", "white"], layout: "other", charges: ["celestial"], notes: "Dark blue field with a yellow right triangle and a diagonal row of white stars.", history: "Imposed by the UN High Representative in 1998 after rival Bosniak, Croat, and Serb lawmakers failed to agree on a neutral post-war design free of ethnic symbols." },
+  { name: "Botswana", flag: "🇧🇼", flew: "30 September 1966", colors: ["light-blue", "black", "white"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color sky-blue flag with a central black horizontal stripe fimbriated in white.", history: "Designed to represent water ('pula') and racial harmony between Black and White citizens, deliberately avoiding any single political party's colors." },
+{ name: "Brazil", flag: "🇧🇷", flew: "19 November 1889 (27 stars since 1992)", colors: ["green", "yellow", "dark-blue", "white"], layout: "other", charges: ["celestial", "script"], notes: "Green field with a yellow rhombus and a starry blue globe inscribed with 'Ordem e Progresso'.", history: "Replaced the Imperial Coat of Arms with the Rio de Janeiro night sky of 15 November 1889 upon the fall of the monarchy; stars have expanded from 21 to 27 as new states were created." },
+{ name: "Brunei", flag: "🇧🇳", flew: "29 September 1959", colors: ["yellow", "white", "black", "red"], layout: "other", charges: ["celestial", "script"], notes: "Yellow field with diagonal white and black stripes and a red crest bearing Arabic script.", history: "Started as a plain yellow banner in 1906, added diagonal white and black stripes representing the chief viziers, and incorporated the red royal crest in 1959." },
+{ name: "Bulgaria", flag: "🇧🇬", flew: "16 April 1879 (restored 1990)", colors: ["white", "green", "red"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color horizontal tricolor of white, green, and red.", history: "Adopted after liberation from Ottoman rule in 1879; during the socialist era (1946–1990) a state emblem sat in the upper hoist before being removed in November 1990." },
+{ name: "Burkina Faso", flag: "🇧🇫", flew: "4 August 1984", colors: ["red", "green", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Horizontal red-over-green bicolor charged with a central yellow five-pointed star.", history: "Introduced by President Thomas Sankara on the first anniversary of the 1983 revolution when Upper Volta was renamed Burkina Faso ('Land of Incorruptible People')." },
+{ name: "Burundi", flag: "🇧🇮", flew: "28 June 1967 (ratio updated 1982)", colors: ["red", "green", "white"], layout: "cross", charges: ["celestial"], notes: "White saltire dividing red and green panels with three red stars outlined in green.", history: "Replaced the royal karyenda drum emblem of the 1962–1966 kingdom flag with three stars representing the Hutu, Tutsi, and Twa peoples (and the national motto)." },
+{ name: "Cabo Verde", flag: "🇨🇻", flew: "22 September 1992", colors: ["dark-blue", "white", "red", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Blue field with white-red-white horizontal stripes and a ring of 10 yellow stars.", history: "Abandoned its original 1975 Pan-African red-yellow-green design in 1992 to emphasize Atlantic maritime identity and political separation from Guinea-Bissau." },
+{ name: "Cambodia", flag: "🇰🇭", flew: "24 September 1993 (origin 1948)", colors: ["dark-blue", "red", "white"], layout: "horizontal", charges: ["building"], notes: "Only national flag in the world featuring an actual historic building: Angkor Wat.", history: "Changed six times between 1970 and 1993 across the Khmer Republic, Khmer Rouge (plain red with yellow Angkor Wat), People's Republic, and UNTAC before restoring the 1948 royal design." },
+{ name: "Cameroon", flag: "🇨🇲", flew: "20 May 1975", colors: ["green", "red", "yellow"], layout: "vertical", charges: ["celestial"], notes: "Vertical green-red-yellow tricolor with a single yellow star in the center.", history: "Evolved from two stars on the green band (1961–1975, symbolizing British and French Cameroons) to a single central star representing the unitary state." },
+{ name: "Canada", flag: "🇨🇦", flew: "15 February 1965", colors: ["red", "white"], layout: "vertical", charges: ["plant"], notes: "Pure 2-color Canadian pale (1:2:1 vertical triband) bearing a stylized 11-pointed red maple leaf.", history: "Born out of the heated 1964 Great Canadian Flag Debate led by PM Lester B. Pearson to replace the Canadian Red Ensign; wind-tunnel tests reduced the maple leaf from 13 points to 11 for clarity at a distance." },
+{ name: "Central African Republic", flag: "🇨🇫", flew: "1 December 1958", colors: ["dark-blue", "white", "green", "yellow", "red"], layout: "horizontal", charges: ["celestial"], notes: "Combines French tricolor hues with Pan-African colors via four horizontal stripes, a vertical red band, and a yellow star.", history: "Designed by Barthélemy Boganda in 1958; remarkably survived even Emperor Bokassa's 1976–1979 Central African Empire unchanged." },
+{ name: "Chad", flag: "🇹🇩", flew: "6 November 1959", colors: ["dark-blue", "yellow", "red"], layout: "vertical", charges: new Array(), notes: "Pure 3-color vertical tricolor of blue, yellow, and red.", history: "Subject of a famous diplomatic dispute with Romania after Romania removed its communist coat of arms in 1989, leaving both countries with virtually identical vertical tricolors." },
+{ name: "Chile", flag: "🇨🇱", flew: "18 October 1817", colors: ["white", "red", "dark-blue"], layout: "horizontal", charges: ["celestial"], notes: "White-over-red horizontal bicolor with a blue canton containing a single white star.", history: "La Estrella Solitaria was adopted during the Chilean War of Independence in 1817—predating the similar Texas Lone Star flag by two decades." },
+{ name: "China", flag: "🇨🇳", flew: "1 October 1949", colors: ["red", "yellow"], layout: "other", charges: ["celestial"], notes: "Pure 2-color red field with one large yellow star and four smaller yellow stars in the canton.", history: "Designed by economist Zeng Liansong for the founding of the People's Republic of China in 1949; Mao Zedong removed a hammer-and-sickle motif from inside the large star before final approval." },
+{ name: "Colombia", flag: "🇨🇴", flew: "26 November 1861", colors: ["yellow", "dark-blue", "red"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color horizontal tricolor with a double-width yellow top stripe.", history: "Descends from Francisco de Miranda's 1806 Gran Colombia tricolor; formalized in 1861 with the 2:1:1 horizontal stripe proportion." },
+{ name: "Comoros", flag: "🇰🇲", flew: "23 December 2001", colors: ["yellow", "white", "red", "dark-blue", "green"], layout: "horizontal", charges: ["celestial"], notes: "Four horizontal stripes with a green hoist triangle containing a white crescent and four stars.", history: "Modified repeatedly between 1963 and 2001; the four stripes and four stars represent the archipelago's four islands (including French-administered Mayotte, which Comoros claims)." },
+{ name: "Congo (Republic of the)", flag: "🇨🇬", flew: "18 August 1958 (restored 1991)", colors: ["green", "yellow", "red"], layout: "other", charges: new Array(), notes: "Pure 3-color diagonal triband of green, yellow, and red.", history: "Replaced from 1970 to 1991 by a red communist flag with crossed hammer, hoe, and palm wreath, then reinstated upon the 1991 transition to multiparty democracy." },
+{ name: "Costa Rica", flag: "🇨🇷", flew: "27 November 1906 (origin 1848)", colors: ["dark-blue", "white", "red"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color five-stripe horizontal pattern of blue, white, double-red, white, and blue.", history: "Designed in 1848 by First Lady Pacífica Fernández Oreamuno, inspired by the French Revolution's tricolor." },
+{ name: "Côte d'Ivoire", flag: "🇨🇮", flew: "3 December 1959", colors: ["orange", "white", "green"], layout: "vertical", charges: new Array(), notes: "Pure 3-color vertical tricolor of orange, white, and green.", history: "Adopted ahead of independence from France; frequently confused with Ireland's flag, which reverses the order to green-white-orange." },
+{ name: "Croatia", flag: "🇭🇷", flew: "21 December 1990", colors: ["red", "white", "dark-blue", "light-blue", "yellow"], layout: "horizontal", charges: ["animal"], notes: "Red-white-blue horizontal tricolor bearing the checkered shield and five historical crowns.", history: "Replaced the Yugoslav red star in 1990 with the medieval šahovnica checkerboard topped by a crown of five historic Croatian regions; starting the checkerboard with a red square (vs. white) carries strong political sensitivity." },
+{ name: "Cuba", flag: "🇨🇺", flew: "20 May 1902 (designed 1849)", colors: ["dark-blue", "white", "red"], layout: "horizontal", charges: ["celestial"], notes: "Five alternating blue and white stripes with a red hoist triangle and a single white star.", history: "Designed in 1849 by Narciso López and Emilia Teurbe Tolón in New York; retained unchanged through the 1959 Cuban Revolution." },
+{ name: "Cyprus", flag: "🇨🇾", flew: "16 August 1960 (updated 2006)", colors: ["white", "orange", "green"], layout: "other", charges: ["plant"], notes: "White field displaying a copper-orange silhouette of the island above two green olive branches.", history: "Designed by Turkish Cypriot artist İsmet Güney to avoid Greek blue or Turkish red; under the 1974 division, Northern Cyprus flies a separate crescent-and-star banner." },
+{ name: "Czechia", flag: "🇨🇿", flew: "30 March 1920 (retained 1993)", colors: ["white", "red", "dark-blue"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color white-over-red bicolor with a blue triangle extending halfway from the hoist.", history: "Created for Czechoslovakia in 1920 by adding a blue wedge to the historic white-red Bohemian bicolor; retained by Czechia after the 1993 Velvet Divorce despite a prior agreement not to reuse Czechoslovak symbols." },
+{ name: "Democratic Republic of the Congo", flag: "🇨🇩", flew: "18 February 2006", colors: ["light-blue", "yellow", "red"], layout: "other", charges: ["celestial"], notes: "Sky-blue field crossed diagonally by a yellow-fimbriated red stripe with a yellow star in the canton.", history: "Changed several times across Mobutu's Zaire era (1971–1997, green flag with flaming torch) and Kabila's 1997–2006 six-star blue flag before restoring the 1966–1971 sky-blue design." },
+{ name: "Denmark", flag: "🇩🇰", flew: "15 June 1219 (tradition)", colors: ["red", "white"], layout: "cross", charges: new Array(), notes: "The Dannebrog—world's oldest continuously used sovereign national flag.", history: "According to legend, fell from the sky during the Battle of Lyndanisse in 1219; served as the template for every Nordic cross flag across Scandinavia." },
+{ name: "Djibouti", flag: "🇩🇯", flew: "27 June 1977", colors: ["light-blue", "green", "white", "red"], layout: "horizontal", charges: ["celestial"], notes: "Light-blue over green bicolor with a white hoist triangle bearing a red five-pointed star.", history: "Adapted from the Ligue Populaire Africaine pour l'Indépendance banner upon independence from France in 1977." },
+{ name: "Dominica", flag: "🇩🇲", flew: "3 November 1978 (updated 1990)", colors: ["green", "yellow", "black", "white", "red", "purple"], layout: "cross", charges: ["animal", "celestial"], notes: "One of only two sovereign flags in the world containing purple (on the chest of the Sisserou parrot).", history: "Tweaked three times after 1978 (reordering the cross stripes in 1981, reversing the parrot to face the hoist in 1988, and removing black outlines around the stars in 1990)." },
+{ name: "Dominican Republic", flag: "🇩🇴", flew: "6 November 1844", colors: ["dark-blue", "red", "white", "green", "yellow"], layout: "cross", charges: ["plant", "script"], notes: "White centered cross dividing blue and red quarters with a central coat of arms bearing a Bible.", history: "Conceived by founding father Juan Pablo Duarte in 1838; the only national flag in the world depicting an open Bible (opened to John 8:32)." },
+{ name: "Ecuador", flag: "🇪🇨", flew: "26 September 1860 (updated 2009)", colors: ["yellow", "dark-blue", "red", "light-blue", "green"], layout: "horizontal", charges: ["animal", "celestial"], notes: "Yellow-blue-red horizontal tricolor charged with a coat of arms featuring an Andean condor and sun.", history: "Shares Gran Colombia's yellow-blue-red palette with Colombia and Venezuela; officially standardized its coat of arms details and aspect ratio in 2009." },
+{ name: "Egypt", flag: "🇪🇬", flew: "4 October 1984", colors: ["red", "white", "black", "yellow"], layout: "horizontal", charges: ["animal"], notes: "Red-white-black horizontal tricolor with the golden Eagle of Saladin in the center.", history: "Evolved from the 1952 Free Officers' Revolution flag, through the two-star United Arab Republic flag (1958–1971) and Hawk of Quraish flag (1972–1984), to the golden Eagle of Saladin in 1984." },
+{ name: "El Salvador", flag: "🇸🇻", flew: "17 May 1912", colors: ["dark-blue", "white", "yellow", "green"], layout: "horizontal", charges: ["script"], notes: "Blue-white-blue horizontal triband with a central coat of arms inscribed 'Dios Unión Libertad'.", history: "Restored the 1823 Federal Republic of Central America blue-white-blue stripes in 1912 after decades of flying a stars-and-stripes inspired banner." },
+{ name: "Equatorial Guinea", flag: "🇬🇶", flew: "21 August 1979 (origin 1968)", colors: ["green", "white", "red", "light-blue", "yellow"], layout: "horizontal", charges: ["plant", "celestial", "script"], notes: "Horizontal tricolor with a blue triangle and a coat of arms featuring a silk-cotton tree and six stars.", history: "Defaced during Francisco Macías Nguema's dictatorship (1973–1979) with a political emblem, then restored to its original 1968 independence coat of arms after his overthrow." },
+{ name: "Eritrea", flag: "🇪🇷", flew: "5 December 1995 (origin 1993)", colors: ["green", "red", "light-blue", "yellow"], layout: "other", charges: ["plant"], notes: "Red triangle extending from the hoist between green and blue triangles, charged with a golden olive wreath.", history: "Blended the 1952 UN-era sky-blue and olive-wreath flag with the red triangle of the Eritrean People's Liberation Front." },
+{ name: "Estonia", flag: "🇪🇪", flew: "7 August 1990 (origin 1881)", colors: ["dark-blue", "black", "white"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color horizontal tricolor of cornflower blue, black, and white.", history: "Born in 1881 as the colors of the Estonian Students' Society, adopted as the national flag in 1918, banned during Soviet occupation, and restored in 1990." },
+{ name: "Eswatini", flag: "🇸🇿", flew: "6 October 1968", colors: ["dark-blue", "yellow", "red", "black", "white"], layout: "horizontal", charges: ["weapon"], notes: "Horizontal stripes charged with an Nguni shield, two spears, and feather tassels.", history: "Based on a military standard presented by King Sobhuza II to the Swazi Pioneer Corps in 1941; country name updated from Swaziland to Eswatini in 2018 with the flag unchanged." },
+{ name: "Ethiopia", flag: "🇪🇹", flew: "31 October 1996 (updated 2009)", colors: ["green", "yellow", "red", "light-blue"], layout: "horizontal", charges: ["celestial"], notes: "Green-yellow-red horizontal tricolor with a central blue disc and golden pentagram.", history: "Ethiopia's historic 1897 green-yellow-red tricolor inspired the Pan-African movement; the central blue-and-gold Star of Solomon emblem was added in 1996 and darkened in 2009." },
+{ name: "Fiji", flag: "🇫🇯", flew: "10 October 1970", colors: ["light-blue", "dark-blue", "red", "white", "yellow"], layout: "other", charges: ["animal", "plant"], notes: "Light-blue ensign with the Union Jack in the canton and a shield bearing a lion, dove, and sugarcane.", history: "In 2015–2016, PM Frank Bainimarama proposed removing the Union Jack from Fiji's flag, but scrapped the plan following Fiji's historic first Olympic gold medal win in rugby sevens at Rio 2016." },
+{ name: "Finland", flag: "🇫🇮", flew: "29 May 1918", colors: ["white", "dark-blue"], layout: "cross", charges: new Array(), notes: "Pure 2-color white flag with an offset dark-blue Nordic cross.", history: "Adopted in 1918 after independence from Russia, replacing a temporary red-and-yellow lion flag used during the Finnish Civil War." },
+{ name: "France", flag: "🇫🇷", flew: "15 February 1794 (shade tweaked 2020)", colors: ["dark-blue", "white", "red"], layout: "vertical", charges: new Array(), notes: "Pure 3-color vertical tricolor of blue, white, and red—inspiration for many modern republican flags.", history: "Created during the French Revolution; in 2020 President Emmanuel Macron quietly returned the blue stripe from bright 'EU blue' (introduced in 1976) back to the deeper revolutionary navy blue." },
+{ name: "Gabon", flag: "🇬🇦", flew: "9 August 1960", colors: ["green", "yellow", "light-blue"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color horizontal tricolor of green, yellow, and cerulean blue.", history: "Removed the French tricolor canton from its 1959 colonial flag upon full independence in August 1960." },
+{ name: "Gambia", flag: "🇬🇲", flew: "18 February 1965", colors: ["red", "dark-blue", "green", "white"], layout: "horizontal", charges: new Array(), notes: "Horizontal stripes of red, blue, and green separated by thin white fimbriations.", history: "Designed by accountant Pa Louis Thomasi for independence in 1965; represents the Gambia River (blue) flowing between savanna (red) and forest (green)." },
+{ name: "Georgia", flag: "🇬🇪", flew: "14 January 2004", colors: ["white", "red"], layout: "cross", charges: new Array(), notes: "Pure 2-color Five-Cross Flag: a large red St. George's cross with four smaller Bolnisi crosses.", history: "Adopted after the 2003 Rose Revolution to replace the 1990–2004 dark-red banner with a black-and-white canton." },
+{ name: "Germany", flag: "🇩🇪", flew: "23 May 1949 (origin 1848)", colors: ["black", "red", "yellow"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color horizontal tricolor of black, red, and gold.", history: "Originated in the 1848 revolutions and Weimar Republic (1919–1933); restored in West Germany in 1949 (while East Germany added a hammer-and-compass emblem from 1959 until reunification in 1990)." },
+{ name: "Ghana", flag: "🇬🇭", flew: "6 March 1957 (restored 1966)", colors: ["red", "yellow", "green", "black"], layout: "horizontal", charges: ["celestial"], notes: "Red-yellow-green horizontal tricolor with a black five-pointed star in the center.", history: "Designed by Theodosia Okoh in 1957—the first sub-Saharan post-colonial flag to adopt Ethiopia's Pan-African colors; briefly changed the yellow stripe to white from 1964–1966." },
+{ name: "Greece", flag: "🇬🇷", flew: "22 December 1978 (origin 1822)", colors: ["dark-blue", "white"], layout: "horizontal", charges: new Array(), notes: "Pure 2-color flag with nine blue-and-white horizontal stripes and a white cross canton.", history: "Used as the naval ensign since 1822 while a plain white-cross-on-blue flag served on land; made the sole national flag in 1978 after the fall of the military junta." },
+{ name: "Grenada", flag: "🇬🇩", flew: "7 February 1974", colors: ["red", "yellow", "green"], layout: "other", charges: ["celestial", "plant"], notes: "Red border with seven yellow stars surrounding green and yellow triangles and a nutmeg pod.", history: "Designed by Anthony C. George; features a clove of nutmeg on the green hoist panel celebrating Grenada's fame as the 'Isle of Spice'." },
+{ name: "Guatemala", flag: "🇬🇹", flew: "17 August 1871", colors: ["light-blue", "white", "green", "yellow"], layout: "vertical", charges: ["animal", "weapon", "plant", "script"], notes: "Sky-blue and white vertical triband bearing a resplendent quetzal, crossed rifles, and scroll.", history: "Rotated the Central American blue-white-blue stripes vertically in 1871; the scroll bears the date '15 de Septiembre de 1821'." },
+{ name: "Guinea", flag: "🇬🇳", flew: "10 November 1958", colors: ["red", "yellow", "green"], layout: "vertical", charges: new Array(), notes: "Pure 3-color vertical tricolor of red, yellow, and green.", history: "Adopted immediately after Guinea voted 'No' to the French Community in 1958, mirroring Mali's flag in reverse stripe order." },
+{ name: "Guinea-Bissau", flag: "🇬🇼", flew: "24 September 1973", colors: ["red", "yellow", "green", "black"], layout: "other", charges: ["celestial"], notes: "Red vertical hoist band with a black star alongside yellow and green horizontal stripes.", history: "Adapted from the PAIGC liberation party banner and served as the model for Cabo Verde's flag from 1975 to 1992." },
+{ name: "Guyana", flag: "🇬🇾", flew: "26 May 1966", colors: ["green", "white", "yellow", "black", "red"], layout: "other", charges: new Array(), notes: "The Golden Arrowhead: nested red and yellow triangles fimbriated in black and white on green.", history: "Originally conceived by renowned American vexillologist Whitney Smith (who later added the black and white fimbriations at the College of Arms' suggestion)." },
+{ name: "Haiti", flag: "🇭🇹", flew: "25 February 1986 (origin 1806)", colors: ["dark-blue", "red", "white", "green", "yellow"], layout: "horizontal", charges: ["plant", "weapon"], notes: "Blue-over-red horizontal bicolor with a central white panel bearing a royal palm and cannons.", history: "Created during the Haitian Revolution by tearing the white strip out of the French tricolor; changed to vertical black-and-red under the Duvalier dictatorship (1964–1986) before restoring blue-and-red in 1986." },
+{ name: "Honduras", flag: "🇭🇳", flew: "18 January 1949 (shade updated 2022)", colors: ["light-blue", "white"], layout: "horizontal", charges: ["celestial"], notes: "Pure 2-color turquoise-blue and white triband with five stars arranged in an X pattern.", history: "In January 2022, Honduras officially shifted the outer stripes from dark navy blue back to bright turquoise blue to match the original 1866 legislative decree." },
+{ name: "Hungary", flag: "🇭🇺", flew: "23 May 1957 (origin 1848)", colors: ["red", "white", "green"], layout: "horizontal", charges: new Array(), notes: "Pure 3-color horizontal tricolor of red, white, and green.", history: "Became an iconic symbol of the 1956 Hungarian Revolution when protesters cut the Soviet-style Rákosi coat of arms out of the center, leaving a hole in the flag." },
+{ name: "Iceland", flag: "🇮🇸", flew: "19 June 1915 (official 1944)", colors: ["dark-blue", "white", "red"], layout: "cross", charges: new Array(), notes: "Pure 3-color dark-blue field with a white-outlined red Nordic cross.", history: "Inverts the colors of Norway's flag to symbolize Iceland's volcanic fire (red), ice/glaciers (white), and Atlantic mountains/ocean (blue)." },
+{ name: "India", flag: "🇮🇳", flew: "22 July 1947", colors: ["orange", "white", "green", "dark-blue"], layout: "horizontal", charges: new Array(), notes: "Saffron, white, and green horizontal tricolor centered with the 24-spoke navy Ashoka Chakra wheel.", history: "Evolved from Pingali Venkayya's 1921 Swaraj flag, replacing Mahatma Gandhi's spinning wheel (charkha) with the 24-spoke Ashoka Chakra in July 1947." },
+{ name: "Indonesia", flag: "🇮🇩", flew: "17 August 1945", colors: ["red", "white"], layout: "horizontal", charges: new Array(), notes: "Pure 2-color red-over-white horizontal bicolor (Sang Saka Merah Putih).", history: "Traces its colors to the 13th-century Majapahit Empire; virtually identical to Monaco's flag except for its wider 2:3 aspect ratio." },
+{ name: "Iran", flag: "🇮🇷", flew: "29 July 1980", colors: ["green", "white", "red"], layout: "horizontal", charges: ["script"], notes: "Green-white-red horizontal tricolor with a red central emblem and 22 Kufic script repetitions.", history: "Replaced the historic Lion and Sun emblem following the 1979 Islamic Revolution; the Lion and Sun tricolor remains widely used by the Iranian diaspora and opposition." },
+{ name: "Iraq", flag: "🇮🇶", flew: "22 January 2008", colors: ["red", "white", "black", "green"], layout: "horizontal", charges: ["script"], notes: "Red-white-black horizontal tricolor inscribed in green Kufic script with 'Allahu Akbar'.", history: "Removed the three green Ba'athist stars in 2008 and rendered the Takbir in Kufic script (replacing Saddam Hussein's handwriting, which had been added in 1991)." },
+{ name: "Ireland", flag: "🇮🇪", flew: "21 January 1919 (origin 1848)", colors: ["green", "white", "orange"], layout: "vertical", charges: new Array(), notes: "Pure 3-color vertical tricolor of green, white, and orange.", history: "First flown by Thomas Francis Meagher in Waterford in 1848; explicitly designed with white in the center to signify peace between Irish nationalists (green) and unionists (orange)." },
+{ name: "Israel", flag: "🇮🇱", flew: "28 October 1948", colors: ["white", "dark-blue"], layout: "horizontal", charges: ["celestial"], notes: "Pure 2-color white field with two horizontal blue stripes and a central Star of David.", history: "Adapted from the 1891 Zionist movement banner inspired by the traditional Jewish prayer shawl (tallit)." },
+{ name: "Italy", flag: "🇮🇹", flew: "19 June 1946 (origin 1797)", colors: ["green", "white", "red"], layout: "vertical", charges: new Array(), notes: "Pure 3-color vertical tricolor of green, white, and red (Il Tricolore).", history: "First adopted by the Cispadane Republic in 1797; carried the blue-bordered House of Savoy royal shield from 1861 until the abolition of the monarchy in 1946." },
+{ name: "Jamaica", flag: "🇯🇲", flew: "6 August 1962", colors: ["green", "yellow", "black"], layout: "cross", charges: new Array(), notes: "The ONLY sovereign national flag in the world containing zero red, white, or blue!", history: "Selected from a 1962 independence competition; originally proposed as horizontal stripes before being redesigned as a diagonal gold saltire so it wouldn't resemble Tanganyika's flag." },
+{ name: "Japan", flag: "🇯🇵", flew: "13 August 1999 (origin 1870)", colors: ["white", "red"], layout: "other", charges: ["celestial"], notes: "Pure 2-color white rectangular field bearing a centered crimson-red sun disc (Nisshōki).", history: "Used as Japan's civil/national flag since 1870, though only formally codified as the sole legal national flag in 1999; distinct from the 16-ray Rising Sun military ensign, which remains controversial in East Asia." },
+{ name: "Jordan", flag: "🇯🇴", flew: "16 April 1928", colors: ["black", "white", "green", "red"], layout: "horizontal", charges: ["celestial"], notes: "Black-white-green horizontal tricolor with a red hoist chevron and a seven-pointed white star.", history: "Based on the 1916 Arab Revolt flag, adding a seven-pointed star representing the seven verses of Al-Fatiha (and Jordan's seven hills)." },
+{ name: "Kazakhstan", flag: "🇰🇿", flew: "4 June 1992", colors: ["light-blue", "yellow"], layout: "other", charges: ["celestial", "animal"], notes: "Pure 2-color sky-blue field with a golden sun, soaring steppe eagle, and ornamental hoist band.", history: "Designed by artist Shaken Niyazbekov; the vertical hoist pattern was initially red in early 1992 prototypes before being changed to gold to harmonize with the sun and eagle." },
+{ name: "Kenya", flag: "🇰🇪", flew: "12 December 1963", colors: ["black", "red", "green", "white"], layout: "horizontal", charges: ["weapon"], notes: "Black, red, and green stripes separated by white, charged with a Maasai shield and two crossed spears.", history: "Adapted from the Kenya African National Union (KANU) banner upon independence in 1963 by adding white fimbriations and the Maasai shield." },
+{ name: "Kiribati", flag: "🇰🇮", flew: "12 July 1979", colors: ["red", "yellow", "dark-blue", "white"], layout: "horizontal", charges: ["celestial", "animal"], notes: "Red upper half with a golden frigatebird and rising sun over blue-and-white wavy ocean stripes.", history: "Adapted directly from the 1937 British Gilbert and Ellice Islands coat of arms designed by Sir Arthur Grimble." },
+{ name: "Kuwait", flag: "🇰🇼", flew: "7 September 1961", colors: ["green", "white", "red", "black"], layout: "horizontal", charges: new Array(), notes: "Pure 4-color Pan-Arab flag combining green, white, and red stripes with a black hoist trapezoid.", history: "Adopted shortly after independence from Britain in 1961, replacing earlier red flags inscribed with Arabic calligraphy." },
+{ name: "Kyrgyzstan", flag: "🇰🇬", flew: "3 March 1992 (updated 2023)", colors: ["red", "yellow"], layout: "other", charges: ["celestial"], notes: "Pure 2-color red field with a 40-ray golden sun crossed by a stylized yurt roof (tündük).", history: "In December 2023, parliament controversially straightened the wavy sun rays after officials noted the original rays looked like a sunflower—a symbol of fickleness in local culture." },
+{ name: "Laos", flag: "🇱🇦", flew: "2 December 1975 (origin 1945)", colors: ["red", "dark-blue", "white"], layout: "horizontal", charges: ["celestial"], notes: "Pure 3-color red-blue-red horizontal triband with a large white full-moon disc in the center.", history: "Originally flown by the Lao Issara anti-colonial movement in 1945, then adopted as the national flag by the Pathet Lao in 1975 (replacing the royal three-headed elephant flag)—making Laos the only current communist state without a five-pointed star on its flag." },
+{ name: "Latvia", flag: "🇱🇻", flew: "27 February 1990 (origin 1918)", colors: ["red", "white"], layout: "horizontal", charges: new Array(), notes: "Pure 2-color carmine-red flag bisected by a narrow horizontal white stripe (2:1:2).", history: "Documented in the 13th-century Livonian Rhymed Chronicle (1279), making its crimson-white-crimson motif one of Europe's oldest flag designs." },
+{ name: "Lebanon", flag: "🇱🇧", flew: "7 December 1943", colors: ["red", "white", "green"], layout: "horizontal", charges: ["plant"], notes: "Red-white-red horizontal triband charged with a green Lebanon cedar tree in the center.", history: "Hand-drawn by independence deputies during the November 1943 struggle against French Mandate rule; standardized so the cedar tree is entirely green (removing its brown trunk)." },
+{ name: "Lesotho", flag: "🇱🇸", flew: "4 October 2006", colors: ["dark-blue", "white", "green", "black"], layout: "horizontal", charges: new Array(), notes: "Blue-white-green horizontal tricolor bearing a black traditional Basotho hat (mokorotlo).", history: "Changed three times since 1966—replacing the 1987 military-era shield-and-spears design with the peaceful black mokorotlo hat on the 40th anniversary of independence in 2006." },
+{ name: "Liberia", flag: "🇱🇷", flew: "24 August 1847", colors: ["red", "white", "dark-blue"], layout: "horizontal", charges: ["celestial"], notes: "Eleven red-and-white stripes with a blue canton containing a single white five-pointed star.", history: "Modeled on the U.S. flag by freed African American settlers; its 11 stripes represent the 11 signatories of the Liberian Declaration of Independence." },
+{ name: "Libya", flag: "🇱🇾", flew: "17 February 2011 (origin 1951)", colors: ["red", "black", "green", "white"], layout: "horizontal", charges: ["celestial"], notes: "Red-black-green horizontal triband with a white crescent and star centered on the wide black band.", history: "Originally the 1951–1969 Kingdom of Libya flag; restored during the 2011 revolution to replace Muammar Gaddafi's 1977–2011 solid plain green flag (which was the only monochrome national flag in the world)." },
+  // ================= L – Z (ENRICHED DOSSIER) =================
+  { name: "Liechtenstein", flag: "🇱🇮", flew: "24 June 1937 (updated 1982)", colors: ["dark-blue", "red", "yellow"], layout: "horizontal", charges: ["weapon"], notes: "Blue-over-red horizontal bicolor with a golden princely crown in the upper hoist.", history: "Added the golden princely crown in 1937 after discovering at the 1936 Berlin Olympics that its plain blue-and-red bicolor was identical to Haiti's civil flag." },
+  { name: "Lithuania", flag: "🇱🇹", flew: "20 March 1989 (origin 1918)", colors: ["yellow", "green", "red"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of yellow, green, and red.", history: "Adopted in 1918 upon independence from Russia, suppressed during Soviet annexation, and reinstated in 1989; aspect ratio was widened from 1:2 to 3:5 in 2004." },
+  { name: "Luxembourg", flag: "🇱🇺", flew: "23 June 1972 (origin 1845)", colors: ["red", "white", "light-blue"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of red, white, and sky blue.", history: "Legally specified Pantone 299C sky blue in 1972 to distinguish it from the darker cobalt blue of the Netherlands' flag." },
+  { name: "Madagascar", flag: "🇲🇬", flew: "14 October 1958", colors: ["white", "red", "green"], layout: "other", charges: [], notes: "Pure 3-color design with a vertical white hoist band alongside red and green horizontal stripes.", history: "Combines the traditional red and white of the historic Merina Kingdom with green representing the coastal peoples (Hova) ahead of independence from France." },
+  { name: "Malawi", flag: "🇲🇼", flew: "6 July 1964 (restored 2012)", colors: ["black", "red", "green"], layout: "horizontal", charges: ["celestial"], notes: "Pure 3-color Pan-African horizontal tricolor featuring a red rising sun with 31 rays on the black band.", history: "Controversially replaced in 2010 by President Bingu wa Mutharika with a full white sun design ('Bingu's flag') without public consultation, sparking protests until the 1964 rising-sun flag was restored in 2012." },
+  { name: "Malaysia", flag: "🇲🇾", flew: "16 September 1963", colors: ["red", "white", "dark-blue", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Fourteen alternating red-and-white stripes with a blue canton containing a yellow crescent and 14-point star.", history: "Known as the Jalur Gemilang ('Stripes of Glory'); expanded from 11 stripes/points in 1950 to 14 in 1963 upon the formation of Malaysia (retaining 14 even after Singapore's 1965 exit to represent the federal territories)." },
+  { name: "Maldives", flag: "🇲🇻", flew: "25 July 1965", colors: ["red", "green", "white"], layout: "other", charges: ["celestial"], notes: "Pure 3-color red border surrounding a green rectangle charged with a white vertical crescent.", history: "Evolved from a plain red sultanate banner to include a black-and-white hoist stripe (removed in 1965) and a green panel with a white crescent." },
+  { name: "Mali", flag: "🇲🇱", flew: "1 March 1961", colors: ["green", "yellow", "red"], layout: "vertical", charges: [], notes: "Pure 3-color vertical tricolor of green, yellow, and red.", history: "Originally bore a black stylized human figure (the Kanaga mask) on the central yellow stripe from 1959–1961 before it was removed due to Islamic opposition to depicting human forms." },
+  { name: "Malta", flag: "🇲🇹", flew: "21 September 1964", colors: ["white", "red"], layout: "vertical", charges: ["weapon"], notes: "White-and-red vertical bicolor displaying the silver George Cross outlined in red in the upper hoist.", history: "King George VI awarded the George Cross to the entire island population of Malta in 1942 for wartime bravery; added to the flag's canton upon independence in 1964." },
+  { name: "Marshall Islands", flag: "🇲🇭", flew: "1 May 1979", colors: ["dark-blue", "orange", "white"], layout: "other", charges: ["celestial"], notes: "Dark-blue field crossed diagonally by widening orange and white bands below a 24-pointed white star.", history: "Designed by First Lady Emlain Kabua; the 24-pointed star represents the archipelago's 24 municipalities, with four longer points forming a cross." },
+  { name: "Mauritania", flag: "🇲🇷", flew: "15 August 2017 (origin 1959)", colors: ["green", "yellow", "red"], layout: "horizontal", charges: ["celestial"], notes: "Green field framed top and bottom by red stripes, centered with a golden crescent and star.", history: "Added top and bottom red stripes following a 2017 constitutional referendum to honor the blood shed by anti-colonial resistance fighters." },
+  { name: "Mauritius", flag: "🇲🇺", flew: "12 March 1968", colors: ["red", "dark-blue", "yellow", "green"], layout: "horizontal", charges: [], notes: "Pure 4-color horizontal four-stripe flag of red, blue, yellow, and green.", history: "Designed by schoolteacher Gurudutt Moher and approved by the College of Arms ahead of independence from Britain in 1968." },
+  { name: "Mexico", flag: "🇲🇽", flew: "16 September 1968 (origin 1821)", colors: ["green", "white", "red", "yellow"], layout: "vertical", charges: ["animal", "plant"], notes: "Green-white-red vertical tricolor bearing the coat of arms: a golden eagle perched on a prickly pear cactus devouring a snake.", history: "Adopted its tricolor palette in 1821; the Aztec Tenochtitlan founding emblem in the center was redesigned multiple times before artist Francisco Eppens finalized the current version in 1968." },
+  { name: "Micronesia", flag: "🇫🇲", flew: "10 November 1979", colors: ["light-blue", "white"], layout: "other", charges: ["celestial"], notes: "Pure 2-color light-blue field displaying four white five-pointed stars arranged in a diamond.", history: "Evolved from the six-star UN Trust Territory of the Pacific Islands flag (reduced to four stars representing Chuuk, Kosrae, Pohnpei, and Yap)." },
+  { name: "Moldova", flag: "🇲🇩", flew: "27 April 1990", colors: ["dark-blue", "yellow", "red"], layout: "vertical", charges: ["animal"], notes: "Blue-yellow-red vertical tricolor charged with a golden eagle holding an aurochs shield.", history: "Shares Romania's blue-yellow-red tricolor with an added coat of arms; until 2010 Moldova was one of the few flags whose reverse side omitted the central emblem." },
+  { name: "Monaco", flag: "🇲🇨", flew: "4 April 1881", colors: ["red", "white"], layout: "horizontal", charges: [], notes: "Pure 2-color red-over-white horizontal bicolor (4:5 ratio).", history: "Formally adopted in 1881 from the Grimaldi dynastic colors; protested Indonesia's adoption of an identical red-over-white design in 1945, though Monaco's earlier origin and narrower 4:5 ratio kept both intact." },
+  { name: "Mongolia", flag: "🇲🇳", flew: "12 February 1992 (origin 1945)", colors: ["red", "dark-blue", "yellow"], layout: "vertical", charges: ["celestial"], notes: "Red-blue-red vertical triband featuring the golden Soyombo symbol on the hoist.", history: "Removed the socialist five-pointed star from above the golden Soyombo emblem in 1992 following Mongolia's democratic constitution." },
+  { name: "Montenegro", flag: "🇲🇪", flew: "13 July 2004", colors: ["red", "yellow", "dark-blue", "green"], layout: "other", charges: ["animal", "weapon"], notes: "Crimson flag bordered in gold and centered with the golden double-headed eagle of the Petrović-Njegoš dynasty.", history: "Adopted two years before full independence from Serbia and Montenegro, replacing the 1993–2004 red-blue-white horizontal tricolor." },
+  { name: "Morocco", flag: "🇲🇦", flew: "17 November 1915", colors: ["red", "green"], layout: "other", charges: ["celestial"], notes: "Pure 2-color crimson field centered with a green interlaced five-pointed star (Seal of Solomon).", history: "Sultan Yusef added the green five-pointed star in 1915 to distinguish Morocco's plain red Alaouite banner from other red maritime flags." },
+  { name: "Mozambique", flag: "🇲🇿", flew: "1 May 1983", colors: ["green", "black", "yellow", "white", "red"], layout: "horizontal", charges: ["celestial", "weapon"], notes: "Only national flag in the world featuring a modern assault rifle (AK-47 with bayonet) crossed with a hoe over an open book.", history: "Adapted from the FRELIMO liberation flag; in 2005 a national competition was held to remove the AK-47 from the flag, but the ruling party voted down the proposed replacement." },
+  { name: "Myanmar", flag: "🇲🇲", flew: "21 October 2010", colors: ["yellow", "green", "red", "white"], layout: "horizontal", charges: ["celestial"], notes: "Yellow-green-red horizontal tricolor overlaid with a large white five-pointed star in the center.", history: "Introduced by the military government in 2010 to replace the 1974 socialist-era flag; pro-democracy protesters often fly alternative resistance banners." },
+  { name: "Namibia", flag: "🇳🇦", flew: "21 March 1990", colors: ["dark-blue", "red", "green", "white", "yellow"], layout: "other", charges: ["celestial"], notes: "Diagonally divided blue and green by a white-fimbriated red band, with a 12-ray golden sun in the upper hoist.", history: "Unanimously selected by a multi-party committee from 870 entries upon independence from South Africa in 1990." },
+  { name: "Nauru", flag: "🇳🇷", flew: "31 January 1968", colors: ["dark-blue", "yellow", "white"], layout: "horizontal", charges: ["celestial"], notes: "Pure 3-color navy-blue flag bisected by a narrow yellow equator stripe above a 12-pointed white star.", history: "Designed by a local resident employed by Australian flag-maker Evans; the 12 points represent Nauru's 12 original tribes positioned just south of the Equator." },
+{ name: "Nepal", flag: "🇳🇵", flew: "16 December 1962", colors: ["red", "dark-blue", "white"], layout: "other", charges: ["celestial"], notes: "The ONLY non-rectangular sovereign national flag in the world—formed by two stacked crimson pennants bordered in blue.", history: "Standardized in 1962 with a precise mathematical geometric construction article in Nepal's constitution, removing the human faces that previously appeared inside the sun and crescent moon." },
+{ name: "Netherlands", flag: "🇳🇱", flew: "19 February 1937 (origin c. 1575)", colors: ["red", "white", "dark-blue"], layout: "horizontal", charges: [], notes: "Pure 3-color red-white-blue horizontal tricolor—the oldest continuously used tricolor flag.", history: "Originated as William of Orange's orange-white-blue Prinsenvlag during the Dutch Revolt before the top stripe shifted from orange to red in the 17th century; officially decreed red-white-blue in 1937 to counter far-right revival of the orange version." },
+{ name: "New Zealand", flag: "🇳🇿", flew: "12 June 1902", colors: ["dark-blue", "red", "white"], layout: "other", charges: ["celestial"], notes: "Blue Ensign with the Union Jack in the canton and four red stars outlined in white representing the Southern Cross.", history: "Held the two-stage 2015–2016 New Zealand Flag Referendums pitting Kyle Lockwood's black-and-blue Silver Fern design against the 1902 Blue Ensign; 56.6% of voters chose to retain the current flag." },
+{ name: "Nicaragua", flag: "🇳🇮", flew: "27 August 1971 (origin 1908)", colors: ["dark-blue", "white", "yellow", "green", "purple"], layout: "horizontal", charges: ["script"], notes: "One of only two sovereign flags containing purple (in the rainbow band inside the central triangle coat of arms).", history: "Descends from the 1823 United Provinces of Central America flag; the Phrygian cap and rainbow inside the triangle symbolize liberty and peace." },
+{ name: "Niger", flag: "🇳🇪", flew: "23 November 1959", colors: ["orange", "white", "green"], layout: "horizontal", charges: ["celestial"], notes: "Pure 3-color orange-white-green horizontal tricolor with a solid orange sun disc in the center.", history: "Adopted ahead of independence from France; notably uses an unusual near-square 6:7 aspect ratio." },
+{ name: "Nigeria", flag: "🇳🇬", flew: "1 October 1960", colors: ["green", "white"], layout: "vertical", charges: [], notes: "Pure 2-color green-white-green vertical triband.", history: "Designed by 23-year-old student Michael Taiwo Akinkunmi in 1959; judges removed a red radiating sun he had originally drawn in the center white stripe." },
+{ name: "North Korea", flag: "🇰🇵", flew: "8 September 1948", colors: ["dark-blue", "red", "white"], layout: "horizontal", charges: ["celestial"], notes: "Wide red center panel edged in white between blue stripes, charged with a white disc and red five-pointed star.", history: "Adopted upon the founding of the DPRK in 1948 to replace the traditional Korean Taegeukgi flag (which South Korea retained)." },
+{ name: "North Macedonia", flag: "🇲🇰", flew: "5 October 1995", colors: ["red", "yellow"], layout: "other", charges: ["celestial"], notes: "Pure 2-color crimson flag with a golden sun extending eight broadening rays to the edges.", history: "In 1995, Greece imposed an economic blockade objecting to North Macedonia's 1992 flag bearing the ancient Vergina Sun; the current eight-ray sun was adopted as a diplomatic compromise." },
+{ name: "Norway", flag: "🇳🇴", flew: "13 July 1821", colors: ["red", "white", "dark-blue"], layout: "cross", charges: [], notes: "Pure 3-color crimson field bearing an indigo-blue Nordic cross outlined in white.", history: "Designed by parliamentarian Fredrik Meltzer in 1821 to combine Danish red-and-white with Swedish blue; flew with a 'herring salad' union badge in the canton from 1844 until independence from Sweden in 1905." },
+{ name: "Oman", flag: "🇴🇲", flew: "18 October 1995 (origin 1970)", colors: ["white", "red", "green"], layout: "horizontal", charges: ["weapon"], notes: "White, red, and green horizontal stripes joined by a red vertical hoist band bearing crossed swords and a khanjar dagger.", history: "Introduced by Sultan Qaboos bin Said in 1970 to replace the plain red sultanate flag; standardized its 1:2 proportions in 1995." },
+{ name: "Pakistan", flag: "🇵🇰", flew: "11 August 1947", colors: ["green", "white"], layout: "vertical", charges: ["celestial"], notes: "Pure 2-color dark-green field with a white vertical hoist band and a white crescent and star.", history: "Designed by Syed Amir-uddin Kedwaii from the All-India Muslim League flag, adding the vertical white stripe to represent Pakistan's religious minorities." },
+{ name: "Palau", flag: "🇵🇼", flew: "1 January 1981", colors: ["light-blue", "yellow"], layout: "other", charges: ["celestial"], notes: "Pure 2-color sky-blue field charged with an off-center golden full moon disc.", history: "Designed by Blau J. Skebong; unlike Japan's solar disc, Palau's golden disc represents the full moon—traditionally considered the most auspicious time for fishing, harvesting, and celebrations." },
+{ name: "Palestine", flag: "🇵🇸", flew: "15 November 1988 (origin 1916)", colors: ["black", "white", "green", "red"], layout: "horizontal", charges: [], notes: "Pure 4-color Pan-Arab flag with black-white-green horizontal stripes and a red hoist triangle.", history: "Derives from Sharif Hussein's 1916 Arab Revolt flag; adopted by the Palestine Liberation Organization in 1964 and proclaimed the flag of the State of Palestine in 1988." },
+{ name: "Panama", flag: "🇵🇦", flew: "20 December 1903", colors: ["white", "red", "dark-blue"], layout: "other", charges: ["celestial"], notes: "Pure 3-color quartered flag alternating white squares (with blue and red stars) and solid red and blue quarters.", history: "Designed secretly in November 1903 by Manuel E. Amador and sewn by María Ossa de Amador during Panama's separation from Colombia." },
+{ name: "Papua New Guinea", flag: "🇵🇬", flew: "1 July 1971", colors: ["red", "black", "yellow", "white"], layout: "other", charges: ["animal", "celestial"], notes: "Diagonally divided red and black featuring a golden Raggiana bird-of-paradise and five white Southern Cross stars.", history: "Designed by 15-year-old schoolgirl Susan Karike in 1971, replacing an Australian-proposed vertical tricolor of blue, yellow, and green." },
+{ name: "Paraguay", flag: "🇵🇾", flew: "25 November 1842 (updated 2013)", colors: ["red", "white", "dark-blue", "yellow", "green"], layout: "horizontal", charges: ["celestial", "plant", "script"], notes: "The ONLY sovereign national flag in the world with different obverse and reverse sides (coat of arms on front, Treasury seal on back)!", history: "Adopted under President Carlos Antonio López in 1842; in 2013 the central emblems were simplified to restore their original 19th-century historical appearance." },
+{ name: "Peru", flag: "🇵🇪", flew: "25 February 1825", colors: ["red", "white"], layout: "vertical", charges: [], notes: "Pure 2-color red-white-red vertical triband.", history: "Originally created by General José de San Martín in 1820 with diagonal quarters, then changed to horizontal stripes before Simón Bolívar and Congress established the vertical triband in 1825." },
+{ name: "Philippines", flag: "🇵🇭", flew: "12 June 1898", colors: ["dark-blue", "red", "white", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Blue-over-red horizontal bicolor with a white hoist triangle bearing an eight-ray golden sun and three stars; flown red-side-up in wartime.", history: "Conceived in Hong Kong by Emilio Aguinaldo; uniquely serves as a state-of-war indicator when inverted so the red stripe sits on top." },
+{ name: "Poland", flag: "🇵🇱", flew: "1 August 1919", colors: ["white", "red"], layout: "horizontal", charges: [], notes: "Pure 2-color white-over-red horizontal bicolor.", history: "Derived from the medieval Polish White Eagle on a crimson shield; legally formalized in 1919 after Poland regained independence." },
+{ name: "Portugal", flag: "🇵🇹", flew: "30 June 1911", colors: ["green", "red", "yellow", "white", "dark-blue"], layout: "vertical", charges: ["building"], notes: "Unequal green-and-red vertical bicolor charged with an armillary sphere and shield bearing seven castles.", history: "Replaced Portugal's historic blue-and-white royal flag following the October 1910 Republican Revolution." },
+{ name: "Qatar", flag: "🇶🇦", flew: "9 July 1971", colors: ["red", "white"], layout: "other", charges: [], notes: "Pure 2-color maroon-and-white flag divided by a nine-point serrated line; widest aspect ratio (11:28) of any national flag.", history: "Its signature deep maroon ('Qatar maroon') originated when natural red vegetable dye darkened to purplish-brown under the intense Persian Gulf sun." },
+{ name: "Romania", flag: "🇷🇴", flew: "27 December 1989 (origin 1848)", colors: ["dark-blue", "yellow", "red"], layout: "vertical", charges: [], notes: "Pure 3-color vertical tricolor of cobalt blue, yellow, and red.", history: "Became the defining symbol of the December 1989 Romanian Revolution when protesters cut the communist coat of arms out of the yellow center stripe—creating the famous 'flag with a hole'." },
+{ name: "Russia", flag: "🇷🇺", flew: "22 August 1991 (origin 1696)", colors: ["white", "dark-blue", "red"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of white, blue, and red.", history: "Introduced by Tsar Peter the Great as a merchant ensign in 1696, replaced by the Soviet red banner from 1918–1991, and restored in August 1991; served as the inspiration for the Pan-Slavic colors." },
+{ name: "Rwanda", flag: "🇷🇼", flew: "25 October 2001", colors: ["light-blue", "yellow", "green"], layout: "horizontal", charges: ["celestial"], notes: "Pure 3-color sky-blue, yellow, and green horizontal triband with a 24-ray golden sun in the upper fly.", history: "Adopted in 2001 to replace the 1962–2001 red-yellow-green tricolor bearing a large black letter 'R', which had become painfully associated with the 1994 genocide." },
+{ name: "Saint Kitts and Nevis", flag: "🇰🇳", flew: "19 September 1983", colors: ["green", "red", "black", "yellow", "white"], layout: "other", charges: ["celestial"], notes: "Diagonally divided green and red by a yellow-edged black band bearing two white five-pointed stars.", history: "Designed by student Edrice Lewis ahead of independence in 1983; the two stars represent both hope/liberty and the twin islands of Saint Kitts and Nevis." },
+{ name: "Saint Lucia", flag: "🇱🇨", flew: "1 March 1967 (updated 2002)", colors: ["light-blue", "yellow", "black", "white"], layout: "other", charges: [], notes: "Cerulean-blue field centered with a golden triangle overlapping a white-edged black arrowhead representing the Pitons.", history: "Designed by artist Dunstan St. Omer; the blue background was lightened to cerulean in 2002 to match its original 1967 shade." },
+{ name: "Saint Vincent and the Grenadines", flag: "🇻🇨", flew: "21 October 1985", colors: ["dark-blue", "yellow", "green"], layout: "vertical", charges: [], notes: "Pure 3-color blue-yellow-green vertical triband with three green diamonds arranged in a 'V' for Vincent.", history: "Replaced a controversial 1979–1985 design that featured thin white fimbriations and a breadfruit leaf coat of arms in the center." },
+{ name: "Samoa", flag: "🇼🇸", flew: "24 February 1949", colors: ["red", "dark-blue", "white"], layout: "other", charges: ["celestial"], notes: "Pure 3-color crimson field with a dark-blue canton containing five white stars of the Southern Cross.", history: "Initially featured only four stars in May 1948 before adding the fifth smaller star (Epsilon Crucis) in 1949 to match New Zealand's Southern Cross." },
+{ name: "San Marino", flag: "🇸🇲", flew: "6 April 1862 (updated 2011)", colors: ["white", "light-blue", "yellow", "green"], layout: "horizontal", charges: ["building", "plant", "script"], notes: "White-over-light-blue horizontal bicolor centered with a coat of arms featuring three towers and 'Libertas'.", history: "Traces its white and sky-blue colors back to a 1797 cockade; its coat of arms artwork was legally standardized in 2011." },
+{ name: "São Tomé and Príncipe", flag: "🇸🇹", flew: "5 November 1975", colors: ["green", "yellow", "black", "red"], layout: "horizontal", charges: ["celestial"], notes: "Green-yellow-green horizontal triband with a red hoist triangle and two black five-pointed stars.", history: "Adapted from the MLSTP independence movement flag; the two black stars represent the two main islands of São Tomé and Príncipe." },
+{ name: "Saudi Arabia", flag: "🇸🇦", flew: "15 March 1973", colors: ["green", "white"], layout: "other", charges: ["weapon", "script"], notes: "Pure 2-color green flag inscribed in white Thuluth script with the Shahada above a horizontal sabre.", history: "Because it bears the sacred Islamic creed (Shahada), Saudi Arabia never lowers its flag to half-mast for mourning and manufactures it from two identical sides sewn back-to-back so the script reads right-to-left on both faces." },
+{ name: "Senegal", flag: "🇸🇳", flew: "20 August 1960", colors: ["green", "yellow", "red"], layout: "vertical", charges: ["celestial"], notes: "Green-yellow-red vertical tricolor with a green five-pointed star in the center.", history: "Evolved from the short-lived Mali Federation flag (1959–1960), replacing the black Kanaga stick-figure emblem with a green five-pointed star." },
+{ name: "Serbia", flag: "🇷🇸", flew: "11 November 2010 (origin 1835)", colors: ["red", "dark-blue", "white", "yellow"], layout: "horizontal", charges: ["animal", "weapon"], notes: "Red-blue-white horizontal tricolor charged with a crowned double-headed white eagle shield.", history: "Restored the historic Kingdom of Serbia tricolor and Nemanjić double-headed eagle in 2004 after the dissolution of Yugoslavia, with minor artistic refinements to the eagle in 2010." },
+{ name: "Seychelles", flag: "🇸🇨", flew: "18 June 1996", colors: ["dark-blue", "yellow", "red", "white", "green"], layout: "other", charges: [], notes: "Pure 5-color flag with five oblique bands of blue, yellow, red, white, and green radiating from the lower hoist.", history: "Adopted in 1996 as a unifying multi-party design after earlier flags (1976 blue-and-white saltire and 1977–1996 red-white-green wavy stripes) were tied to rival political factions." },
+{ name: "Sierra Leone", flag: "🇸🇱", flew: "27 April 1961", colors: ["green", "white", "light-blue"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of leaf green, white, and cobalt blue.", history: "Designed by the College of Arms ahead of independence in 1961 to symbolize agriculture/mountains (green), unity/justice (white), and Freetown's natural harbor (blue)." },
+{ name: "Singapore", flag: "🇸🇬", flew: "3 December 1959", colors: ["red", "white"], layout: "horizontal", charges: ["celestial"], notes: "Pure 2-color red-over-white horizontal bicolor with a white crescent and five stars in the upper hoist.", history: "Created in two months by a committee led by Deputy PM Toh Chin Chye upon achieving self-government in 1959, balancing Chinese cultural associations with red and Malay associations with the crescent." },
+{ name: "Slovakia", flag: "🇸🇰", flew: "3 September 1992", colors: ["white", "dark-blue", "red"], layout: "horizontal", charges: ["cross"], notes: "White-blue-red horizontal tricolor bearing a red shield with a white double cross over three blue peaks.", history: "Added the historic Slovak coat of arms offset toward the hoist in 1992 so its white-blue-red Pan-Slavic tricolor would not be identical to Russia's flag." },
+{ name: "Slovenia", flag: "🇸🇮", flew: "25 June 1991", colors: ["white", "dark-blue", "red", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "White-blue-red horizontal tricolor with the Mount Triglav shield and three golden stars.", history: "Replaced the Yugoslav red star with the Mount Triglav emblem upon declaring independence in June 1991; periodic parliamentary proposals have debated a more distinct design to avoid confusion with Russia and Slovakia." },
+{ name: "Solomon Islands", flag: "🇸🇧", flew: "18 November 1977", colors: ["dark-blue", "green", "yellow", "white"], layout: "other", charges: ["celestial"], notes: "Diagonally divided blue and green by a thin yellow stripe, with five white stars in the upper hoist.", history: "The five stars represent the archipelago's five original administrative districts at independence in 1977 (retained even after provinces were later subdivided)." },
+{ name: "Somalia", flag: "🇸🇴", flew: "12 October 1954", colors: ["light-blue", "white"], layout: "other", charges: ["celestial"], notes: "Pure 2-color UN-inspired light-blue field centered with a single white five-pointed star.", history: "Designed by Mohammed Awale Liban in 1954 during the UN trusteeship; the five points of the Star of Unity represent the five regions inhabited by Somali people." },
+{ name: "South Africa", flag: "🇿🇦", flew: "27 April 1994", colors: ["red", "dark-blue", "green", "yellow", "black", "white"], layout: "other", charges: [], notes: "Pure 6-color Y-shaped pall design combining red, white, blue, green, yellow, and black without any coat of arms.", history: "Designed in one week by State Herald Fred Brownell for South Africa's first democratic non-racial election in April 1994, replacing the apartheid-era Oranje, Blanje, Blou flag." },
+{ name: "South Korea", flag: "🇰🇷", flew: "15 October 1949 (origin 1883)", colors: ["white", "red", "dark-blue", "black"], layout: "other", charges: [], notes: "Taegeukgi: white field centered with a red-and-blue Taegeuk circle flanked by four black trigrams.", history: "First proclaimed by King Gojong of Joseon in 1883, banned during Japanese colonial rule (1910–1945), and restored with standardized trigram geometry in 1949." },
+{ name: "South Sudan", flag: "🇸🇸", flew: "9 July 2011 (origin 2005)", colors: ["black", "red", "green", "white", "light-blue", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Six colors: black, red, and green stripes edged in white with a sky-blue hoist triangle and golden star.", history: "Originally the flag of the Sudan People's Liberation Movement; became the national flag of the world's newest UN member state upon independence in July 2011." },
+{ name: "Spain", flag: "🇪🇸", flew: "19 December 1981 (origin 1785)", colors: ["red", "yellow"], layout: "horizontal", charges: ["building", "weapon", "script"], notes: "Red-yellow-red horizontal triband (1:2:1) charged with the royal coat of arms and Pillars of Hercules.", history: "Introduced as a naval ensign by King Charles III in 1785 for high visibility at sea; the current constitutional coat of arms replaced the Franco-era Eagle of Saint John in 1981." },
+{ name: "Sri Lanka", flag: "🇱🇰", flew: "22 May 1972 (origin 1951)", colors: ["yellow", "red", "green", "orange"], layout: "other", charges: ["animal", "weapon", "plant"], notes: "Golden-bordered maroon panel with a sword-wielding golden lion and four bo leaves alongside green and orange stripes.", history: "Added green and orange vertical stripes in 1951 to represent Muslim and Tamil minorities alongside the historic Kandyan lion, and replaced spear tips with four Buddhist bo leaves in 1972." },
+{ name: "Sudan", flag: "🇸🇩", flew: "20 May 1970", colors: ["red", "white", "black", "green"], layout: "horizontal", charges: [], notes: "Pure 4-color Pan-Arab flag with red-white-black horizontal stripes and a green hoist triangle.", history: "Adopted under President Gaafar Nimeiry in 1970 to replace Sudan's original 1956–1970 blue-yellow-green horizontal tricolor." },
+{ name: "Suriname", flag: "🇸🇷", flew: "25 November 1975", colors: ["green", "white", "red", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Green-white-red-white-green horizontal stripes centered with a large yellow five-pointed star.", history: "Replaced the 1959–1975 five-colored-stars-on-white flag upon independence from the Netherlands in 1975." },
+{ name: "Sweden", flag: "🇸🇪", flew: "22 June 1906 (origin c. 1562)", colors: ["dark-blue", "yellow"], layout: "cross", charges: [], notes: "Pure 2-color blue field with an offset golden-yellow Nordic cross.", history: "Lightened from dark navy blue to bright medium blue in 1906 following the dissolution of the union with Norway." },
+{ name: "Switzerland", flag: "🇨🇭", flew: "12 December 1889 (origin 1339)", colors: ["red", "white"], layout: "cross", charges: [], notes: "One of ONLY TWO square (1:1 aspect ratio) sovereign national flags in the world, featuring a bold white Greek cross on red.", history: "Traces to the white cross sewn onto Bernese troops' tunics at the Battle of Laupen in 1339; inspired the inverse Red Cross humanitarian emblem in 1863." },
+{ name: "Syria", flag: "🇸🇾", flew: "8 December 2024 (origin 1932)", colors: ["green", "white", "black", "red"], layout: "horizontal", charges: ["celestial"], notes: "Green-white-black horizontal tricolor charged with three red five-pointed stars on the white center band.", history: "Originally Syria's 1932–1958 independence flag; restored across Syrian embassies and state institutions in December 2024 following the fall of the Assad regime, replacing the 1980–2024 red-white-black two-star Ba'athist flag." },
+{ name: "Tajikistan", flag: "🇹🇯", flew: "24 November 1992", colors: ["red", "white", "green", "yellow"], layout: "horizontal", charges: ["celestial", "weapon"], notes: "Red-white-green horizontal triband centered with a golden crown beneath an arc of seven stars.", history: "Last of the 15 former Soviet republics to replace its Soviet-era flag, retaining the red-white-green color order while adding the golden crown and seven stars." },
+{ name: "Tanzania", flag: "🇹🇿", flew: "30 June 1964", colors: ["green", "light-blue", "black", "yellow"], layout: "other", charges: [], notes: "Pure 4-color flag with a yellow-fimbriated black diagonal band separating green and sky-blue triangles.", history: "Created in 1964 by merging the green-yellow-black flag of mainland Tanganyika with the blue-black-green flag of Zanzibar." },
+{ name: "Thailand", flag: "🇹🇭", flew: "28 September 1917", colors: ["red", "white", "dark-blue"], layout: "horizontal", charges: [], notes: "Pure 3-color five-stripe horizontal flag (Thong Trairong) of red, white, double-navy-blue, white, and red.", history: "King Rama VI replaced Thailand's historic red flag bearing a white elephant in 1917—reportedly after seeing the elephant flag accidentally flown upside down during a flood, and to show solidarity with WWI Allies." },
+{ name: "Timor-Leste", flag: "🇹🇱", flew: "20 May 2002 (origin 1975)", colors: ["red", "yellow", "black", "white"], layout: "other", charges: ["celestial"], notes: "Red field with overlapping yellow and black hoist triangles charged with a white five-pointed star.", history: "First hoisted during the brief nine-day declaration of independence from Portugal in November 1975 before Indonesian occupation, then officially restored at midnight on 20 May 2002." },
+{ name: "Togo", flag: "🇹🇬", flew: "27 April 1960", colors: ["green", "yellow", "red", "white"], layout: "horizontal", charges: ["celestial"], notes: "Five alternating green-and-yellow stripes with a red square canton containing a white five-pointed star.", history: "Designed by artist Paul Ahyi using the golden ratio (1:1.618) for its overall proportions." },
+{ name: "Tonga", flag: "🇹🇴", flew: "4 November 1875", colors: ["red", "white"], layout: "cross", charges: [], notes: "Pure 2-color crimson field with a white canton bearing a bold red couped Greek cross.", history: "Originally a plain white flag with a red cross in 1862; moved the cross into a canton on a red field in 1875 so it would not be confused with the International Red Cross emblem." },
+{ name: "Trinidad and Tobago", flag: "🇹🇹", flew: "31 August 1962", colors: ["red", "white", "black"], layout: "other", charges: [], notes: "Pure 3-color crimson field crossed diagonally from upper hoist to lower fly by a white-edged black band.", history: "Designed by Carlisle Chang for independence in 1962, breaking away from British Blue Ensign colonial conventions." },
+{ name: "Tunisia", flag: "🇹🇳", flew: "3 July 1999 (origin 1827)", colors: ["red", "white"], layout: "other", charges: ["celestial"], notes: "Pure 2-color crimson flag with a centered white disc containing a red crescent and five-pointed star.", history: "Adopted by Husainid Bey Al-Husayn II ibn Mahmud in 1827 after the Battle of Navarino; standardized its exact geometric proportions in 1999." },
+{ name: "Türkiye", flag: "🇹🇷", flew: "5 June 1936 (origin 1844)", colors: ["red", "white"], layout: "other", charges: ["celestial"], notes: "Pure 2-color red field with a white crescent and five-pointed star offset slightly toward the hoist.", history: "Descends from the 1844 Ottoman Tanzimat flag (which transitioned from an eight-pointed to a five-pointed star); exact proportions were codified in the 1936 Turkish Flag Law." },
+{ name: "Turkmenistan", flag: "🇹🇲", flew: "24 January 2001 (origin 1992)", colors: ["green", "red", "white", "yellow"], layout: "vertical", charges: ["celestial", "plant"], notes: "Green field with a vertical red carpet-guls band, olive branches, white crescent, and five stars.", history: "Most intricate national flag design in the world; olive branches from the UN flag were added below the five tribal carpet guls in 1997 to symbolize permanent neutrality." },
+{ name: "Tuvalu", flag: "🇹🇻", flew: "11 April 1997 (origin 1978)", colors: ["light-blue", "dark-blue", "red", "white", "yellow"], layout: "other", charges: ["celestial"], notes: "Light-blue ensign with the Union Jack and nine yellow stars arranged to mirror the nation's nine coral atolls.", history: "From 1996 to 1997, Tuvalu briefly adopted a new flag without the Union Jack, but public backlash led parliament to restore the 1978 nine-star Blue Ensign in April 1997." },
+{ name: "Uganda", flag: "🇺🇬", flew: "9 October 1962", colors: ["black", "yellow", "red", "white"], layout: "horizontal", charges: ["animal"], notes: "Six alternating black, yellow, and red stripes centered with a white disc depicting a grey crowned crane.", history: "Designed by Justice Minister Grace Ibingira using the colors of the Uganda People's Congress; the crane's raised leg symbolizes the nation's forward progress." },
+{ name: "Ukraine", flag: "🇺🇦", flew: "28 January 1992 (origin 1848)", colors: ["light-blue", "yellow"], layout: "horizontal", charges: [], notes: "Pure 2-color blue-over-yellow horizontal bicolor symbolizing blue skies over golden wheat fields.", history: "First flown during the 1848 Springtime of Nations in Lviv, briefly inverted (yellow over blue) in 1918, banned under Soviet rule, and restored in January 1992." },
+{ name: "United Arab Emirates", flag: "🇦🇪", flew: "2 December 1971", colors: ["red", "green", "white", "black"], layout: "horizontal", charges: [], notes: "Pure 4-color Pan-Arab design with a vertical red hoist band alongside green, white, and black horizontal stripes.", history: "Designed by 19-year-old Abdullah Mohammed Al Maainah in a 1971 newspaper competition ahead of the federation of the seven emirates." },
+{ name: "United Kingdom", flag: "🇬🇧", flew: "1 January 1801 (origin 1606)", colors: ["dark-blue", "red", "white"], layout: "cross", charges: [], notes: "Pure 3-color Union Jack superimposing the crosses of St. George, St. Andrew, and St. Patrick.", history: "Created in 1606 under King James VI & I (combining England and Scotland) and updated in 1801 with the red saltire of St. Patrick for Ireland—which is why its diagonal white and red bands are deliberately asymmetrical ('pinwheeled')." },
+{ name: "United States", flag: "🇺🇸", flew: "4 July 1960 (origin 14 June 1777)", colors: ["red", "white", "dark-blue"], layout: "horizontal", charges: ["celestial"], notes: "Pure 3-color Stars and Stripes: 13 red-and-white stripes with 50 white stars on a navy canton.", history: "Modified 26 times since the 1777 Flag Resolution as states joined the Union; the current 50-star layout was designed by 17-year-old high school student Robert G. Heft for a class project (initially earning a B− before his teacher upgraded it to an A when President Eisenhower chose it)." },
+{ name: "Uruguay", flag: "🇺🇾", flew: "11 July 1830", colors: ["white", "dark-blue", "yellow"], layout: "horizontal", charges: ["celestial"], notes: "Nine white-and-blue horizontal stripes with a white canton bearing the golden 16-ray Sun of May.", history: "Reduced from 19 stripes (1828–1830) to 9 stripes representing Uruguay's nine original departments." },
+{ name: "Uzbekistan", flag: "🇺🇿", flew: "18 November 1991", colors: ["light-blue", "white", "red", "green"], layout: "horizontal", charges: ["celestial"], notes: "Sky-blue, white, and green stripes separated by red fimbriations, with a white crescent and 12 stars.", history: "First Central Asian republic to adopt a new post-Soviet flag in November 1991; the 12 stars represent both the 12 historic Uzbek provinces and the months of the solar calendar." },
+{ name: "Vanuatu", flag: "🇻🇺", flew: "18 February 1980", colors: ["red", "green", "black", "yellow"], layout: "horizontal", charges: ["animal", "plant"], notes: "Red and green horizontal bands divided by a black-and-yellow Y-shape containing a boar's tusk and crossed namele fern leaves.", history: "Adapted from the Vanua'aku Pati independence party colors by artist Rick Fraser in 1980." },
+{ name: "Vatican City", flag: "🇻🇦", flew: "7 June 1929 (updated 2023)", colors: ["yellow", "white", "red"], layout: "vertical", charges: ["weapon"], notes: "One of ONLY TWO square (1:1 aspect ratio) sovereign national flags in the world, featuring the crossed Keys of Saint Peter and Papal Tiara.", history: "Adopted under the 1929 Lateran Treaty; in 2023 the Holy See issued an official graphic specification clarifying subtle shading details on the Papal Tiara and keys after widespread online confusion." },
+{ name: "Venezuela", flag: "🇻🇪", flew: "12 March 2006 (origin 1811)", colors: ["yellow", "dark-blue", "red", "white"], layout: "horizontal", charges: ["celestial"], notes: "Yellow-blue-red horizontal tricolor with an arc of eight white five-pointed stars in the center.", history: "In 2006, President Hugo Chávez controversially added an eighth star (representing Guayana Province, per Simón Bolívar's 1817 decree) and turned the white horse on the state coat of arms to gallop left rather than looking backward." },
+{ name: "Vietnam", flag: "🇻🇳", flew: "30 November 1955 (origin 1940)", colors: ["red", "yellow"], layout: "other", charges: ["celestial"], notes: "Pure 2-color crimson field centered with a large golden five-pointed star.", history: "First flown during the 1940 Southern Uprising against French rule; became the flag of all Vietnam upon reunification in 1976 (while the yellow three-striped South Vietnam flag remains widely flown by overseas Vietnamese communities)." },
+{ name: "Yemen", flag: "🇾🇪", flew: "22 May 1990", colors: ["red", "white", "black"], layout: "horizontal", charges: [], notes: "Pure 3-color horizontal tricolor of red, white, and black.", history: "Adopted upon the unification of North Yemen (which had a green star in the center) and South Yemen (which had a light-blue triangle and red star at the hoist) in May 1990." },
+{ name: "Zambia", flag: "🇿🇲", flew: "24 October 1964 (lightened 1996)", colors: ["green", "red", "black", "orange"], layout: "other", charges: ["animal"], notes: "Green field with a vertical tricolor block of red, black, and orange beneath a soaring orange African fish eagle.", history: "Uniquely places its vertical tricolor block in the lower fly rather than the hoist; the background green was brightened to a lighter shade in 1996." },
+{ name: "Zimbabwe", flag: "🇿🇼", flew: "18 April 1980", colors: ["green", "yellow", "red", "black", "white"], layout: "horizontal", charges: ["animal", "celestial"], notes: "Seven horizontal stripes with a black-edged white hoist triangle bearing a red star and the golden Zimbabwe Bird.", history: "Replaced the short-lived Zimbabwe Rhodesia flag upon independence in 1980, featuring the soapstone Zimbabwe Bird carved at Great Zimbabwe." }
+];
+</script>
+<script>
+const COLOR_DEFS = [  
+{ id: "red", label: "Red", hex: "#ef4444" },  
+{ id: "white", label: "White", hex: "#ffffff" },  
+{ id: "any-blue", label: "Blue (Any)", hex: "#3b82f6" },  
+{ id: "dark-blue", label: "Dark / Navy Blue", hex: "#1d4ed8" },  
+{ id: "light-blue", label: "Light / Sky Blue", hex: "#38bdf8" },  
+{ id: "yellow", label: "Yellow / Gold", hex: "#eab308" },  
+{ id: "green", label: "Green", hex: "#22c55e" },  
+{ id: "black", label: "Black", hex: "#111827" },  
+{ id: "orange", label: "Orange", hex: "#f97316" },  
+{ id: "purple", label: "Purple", hex: "#a855f7" }  
+];
+
+const LAYOUT_DEFS = [  
+{ id: "ALL", label: "Any Layout" },  
+{ id: "horizontal", label: "Horizontal Stripes" },  
+{ id: "vertical", label: "Vertical Stripes" },  
+{ id: "cross", label: "Cross / Saltire" },  
+{ id: "other", label: "Non-Striped / Canton / Emblem" }  
+];
+
+const CHARGE_DEFS = [  
+{ id: "celestial", label: "⭐ Celestial (Stars / Sun / Moon)" },  
+{ id: "animal", label: "🦅 Bird / Animal" },  
+{ id: "plant", label: "🌿 Tree / Plant / Wreath" },  
+{ id: "weapon", label: "⚔️ Crown / Weapon / Shield" },  
+{ id: "building", label: "🏛️ Building / Tower" },  
+{ id: "script", label: "📜 Written Script / Motto" }  
+];
+
+const VAULT_CHALLENGES = [  
+{  
+id: "v1",  
+badge: "Unique Geometry · Two-Sided Flag",  
+prompt: "Which sovereign country has the ONLY national flag in the world whose obverse (front) and reverse (back) sides show different emblems?",  
+answers: ["paraguay"],  
+revealFlag: "🇵🇾",  
+winText: "Bazinga! Paraguay (🇵🇾) is the sole UN member state with different front and back designs—the national coat of arms on the obverse and the Treasury seal on the reverse."  
+},  
+{  
+id: "v2",  
+badge: "Aspect Ratio Anomaly · Square Flags",  
+prompt: "Name either of the ONLY TWO sovereign nations in the world whose official national flags are perfect 1:1 squares.",  
+answers: ["switzerland", "vatican", "vatican city", "holy see"],  
+revealFlag: "🇨🇭 🇻🇦",  
+winText: "Spot on! Switzerland (🇨🇭) and Vatican City (🇻🇦) are the only two sovereign nations with square (1:1) national flags."  
+},  
+{  
+id: "v3",  
+badge: "Rarest Color · Purple in Vexillology",  
+prompt: "Purple is the rarest color on national flags. Name either of the ONLY TWO sovereign countries whose flag contains purple.",  
+answers: ["dominica", "nicaragua"],  
+revealFlag: "🇩🇲 🇳🇮",  
+winText: "Vexillology mastery! Dominica (🇩🇲, on the Sisserou parrot's chest) and Nicaragua (🇳🇮, inside the rainbow of its coat of arms) are the only two sovereign flags with purple."  
+},  
+{  
+id: "v4",  
+badge: "Non-Quadrilateral · Stacked Pennants",  
+prompt: "Which country flies the ONLY non-rectangular sovereign national flag in the world?",  
+answers: ["nepal"],  
+revealFlag: "🇳🇵",  
+winText: "Correct! Nepal (🇳🇵) is the only non-rectangular national flag, formed by two overlapping crimson pennants."  
+},  
+{  
+id: "v5",  
+badge: "Color Exclusion · Zero Red, White, or Blue",  
+prompt: "Which country is the ONLY UN member state whose national flag contains NO red, NO white, and NO blue?",  
+answers: ["jamaica"],  
+revealFlag: "🇯🇲",  
+winText: "Brilliant! Jamaica (🇯🇲) uses exclusively green, gold (yellow), and black—making it the sole UN member state without red, white, or blue."  
+},  
+{  
+id: "v6",  
+badge: "Ancient Vexillology · Oldest Design",  
+prompt: "Which European nation flies the world's oldest continuously used national flag (the Dannebrog, dating to 1219)?",  
+answers: ["denmark"],  
+revealFlag: "🇩🇰",  
+winText: "Magnificent! Denmark's Dannebrog (🇩🇰) has been in continuous official use since the 13th century."  
+}  
+];
+
+let activeView = "funnel";  
+let selectedColors = [];  
+let selectedLayout = "ALL";  
+let selectedCharges = [];  
+let exactColorOnly = false;
+
+function flagHasColor(flagObj, colorId) {  
+if (colorId === "any-blue") {  
+return flagObj.colors.includes("dark-blue") || flagObj.colors.includes("light-blue") || flagObj.colors.includes("blue");  
+}  
+if (colorId === "dark-blue") {  
+return flagObj.colors.includes("dark-blue") || flagObj.colors.includes("blue");  
+}  
+return flagObj.colors.includes(colorId);  
+}
+
+function getDistinctColorCount(flagObj) {  
+// Collapse dark-blue + light-blue on same flag (e.g., Croatia/Fiji) into accurate visual color count  
+return flagObj.colors.length;  
+}
+
+function toggleColor(id) {  
+if (id === "any-blue") {  
+selectedColors = selectedColors.filter(c => c !== "dark-blue" && c !== "light-blue");  
+} else if (id === "dark-blue" || id === "light-blue") {  
+selectedColors = selectedColors.filter(c => c !== "any-blue");  
+}  
+if (selectedColors.includes(id)) {  
+selectedColors = selectedColors.filter(c => c !== id);  
+} else {  
+selectedColors.push(id);  
+}  
+renderApp();  
+}
+
+function toggleCharge(id) {  
+if (selectedCharges.includes(id)) {  
+selectedCharges = selectedCharges.filter(c => c !== id);  
+} else {  
+selectedCharges.push(id);  
+}  
+renderApp();  
+}
+
+function resetFilters() {  
+selectedColors = [];  
+selectedLayout = "ALL";  
+selectedCharges = [];  
+exactColorOnly = false;  
+renderApp();  
+}
+
+function getFilteredFlags() {  
+return FLAGS.filter(f => {  
+for (const c of selectedColors) {  
+if (!flagHasColor(f, c)) return false;  
+}  
+if (selectedLayout !== "ALL" && f.layout !== selectedLayout) return false;  
+for (const ch of selectedCharges) {  
+if (!f.charges.includes(ch)) return false;  
+}  
+if (exactColorOnly && selectedColors.length > 0) {  
+if (getDistinctColorCount(f) !== selectedColors.length) return false;  
+}  
+return true;  
+}).sort((a, b) => a.name.localeCompare(b.name));  
+}
+
+function formatColorName(c) {  
+const map = {  
+"red": "Red", "white": "White", "dark-blue": "Dark Blue", "light-blue": "Light Blue",  
+"blue": "Blue", "yellow": "Yellow/Gold", "green": "Green", "black": "Black",  
+"orange": "Orange", "purple": "Purple"  
+};  
+return map[c] || c;  
+}
+
+function formatLayoutName(l) {  
+const map = {  
+"horizontal": "Horizontal Stripes",  
+"vertical": "Vertical Stripes",  
+"cross": "Cross / Saltire",  
+"other": "Non-Striped / Canton / Emblem"  
+};  
+return map[l] || l;  
+}
+
+function renderApp() {  
+const main = document.getElementById("mainStage");
+
+if (activeView === "vault") {
+    main.innerHTML = `
+      <div class="stats-banner">
+        <div>
+          <div class="stat-headline">🏆 Sheldon & Amy's <span>"Fun with Flags"</span> Reverse Vault</div>
+          <div class="stat-subline">Type the sovereign nation that matches each vexillological anomaly to earn your badge</div>
+        </div>
+      </div>
+      <div class="vault-grid">
+        ${VAULT_CHALLENGES.map(v => `
+          <div class="vault-card">
+            <div>
+              <div class="v-badge">${v.badge}</div>
+              <div class="v-prompt">${v.prompt}</div>
+            </div>
+            <div class="v-input-row">
+              <input type="text" class="v-input" id="inp-${v.id}" placeholder="Enter country name..." />
+              <button class="v-check-btn" data-vid="${v.id}">Verify</button>
+            </div>
+            <div class="v-feedback" id="fb-${v.id}"></div>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  main.querySelectorAll(".v-check-btn").forEach(btn => {  
+btn.addEventListener("click", () => checkVaultAnswer(btn.getAttribute("data-vid")));  
+});  
+main.querySelectorAll(".v-input").forEach(inp => {  
+inp.addEventListener("keydown", e => {  
+if (e.key === "Enter") checkVaultAnswer(inp.id.replace("inp-", ""));  
+});  
+});  
+return;  
+}
+
+const matches = getFilteredFlags();  
+const exactMatches = selectedColors.length > 0  
+? matches.filter(f => getDistinctColorCount(f) === selectedColors.length)  
+: [];  
+const moreColorMatches = selectedColors.length > 0  
+? matches.filter(f => getDistinctColorCount(f) > selectedColors.length)  
+: matches;
+
+const activeColorLabels = selectedColors.map(c => COLOR_DEFS.find(d => d.id === c)?.label || c);  
+const headlineText = selectedColors.length === 0 && selectedLayout === "ALL" && selectedCharges.length === 0  
+? `All <span>${FLAGS.length}</span> Sovereign Flags Ready on the Dance Floor`  
+: `<span>${matches.length}</span> Sovereign Flag${matches.length === 1 ? "" : "s"} Match Your Clues (${Math.round((matches.length / FLAGS.length) * 100)}%)`;
+
+const sublineText = selectedColors.length > 0  
+? `Active Colors: ${activeColorLabels.join(" + ")} · ${exactMatches.length} use ONLY these ${selectedColors.length} color(s), ${moreColorMatches.length} have 3+ / additional colors`  
+: `Select a color below (sorted Most Frequent → Least Frequent) to begin narrowing the dance floor`;
+
+let html = `
+
+1. Nominate Colors (Most Frequent → Rarest)  
+↺ Reset Dance Floor  
+  
+  
+${COLOR_DEFS.map(c => `<button class="f-pill ${selectedColors.includes(c.id) ? "active" : ""}" data-color="${c.id}"> <span class="swatch" style="background:${c.hex}"></span>${c.label} </button>`).join("")}  
+  
+
+2. Stripe Direction & Geometry  
+${selectedColors.length > 0 ? `<button class="f-pill ${exactColorOnly ? "active" : ""}" id="exactToggleBtn" style="padding:4px 10px; font-size:0.76rem;"> ${exactColorOnly ? "✓ Locked: Exact Colors Only" : "Lock: Are these ALL the colors?"} </button>` : ""}  
+  
+  
+${LAYOUT_DEFS.map(l => `<button class="f-pill ${selectedLayout === l.id ? "active" : ""}" data-layout="${l.id}">${l.label}</button>`).join("")}  
+  
+
+3. Charges, Celestial Bodies & Emblems  
+  
+  
+${CHARGE_DEFS.map(ch => `<button class="f-pill ${selectedCharges.includes(ch.id) ? "active" : ""}" data-charge="${ch.id}">${ch.label}</button>`).join("")}  
+  
+
+${headlineText}  
+${sublineText}  
+  
+  
+`;
+
+if (matches.length === 0) {  
+html += `  
+  
+No Sovereign Flags Match That Exact Combination
+
+Tap ↺ Reset Dance Floor or uncheck one of your color/symbol filters above.
+
+`; } else if (selectedColors.length > 0 && !exactColorOnly) { if (exactMatches.length > 0) { html +=`   
+  
+  
+Exact ${selectedColors.length}-Color Flags Only (${activeColorLabels.join(" + ")})  
+${exactMatches.length}  
+  
+${exactMatches.map(renderNationTile).join("")}  
+  
+`; } if (moreColorMatches.length > 0) { html +=`   
+  
+  
+Contains ${activeColorLabels.join(" + ")} + Additional Color(s)  
+${moreColorMatches.length}  
+  
+${moreColorMatches.map(renderNationTile).join("")}  
+  
+`; } } else { html +=`   
+  
+  
+Matching Nations on the Dance Floor (Tap to Reveal Flag)  
+${matches.length}  
+  
+${matches.map(renderNationTile).join("")}  
+  
+`;  
+}
+
+main.innerHTML = html;
+
+document.getElementById("resetBtn")?.addEventListener("click", resetFilters);  
+document.getElementById("exactToggleBtn")?.addEventListener("click", () => {  
+exactColorOnly = !exactColorOnly;  
+renderApp();  
+});
+
+main.querySelectorAll("[data-color]").forEach(btn => {  
+btn.addEventListener("click", () => toggleColor(btn.getAttribute("data-color")));  
+});  
+main.querySelectorAll("[data-layout]").forEach(btn => {  
+btn.addEventListener("click", () => {  
+selectedLayout = btn.getAttribute("data-layout");  
+renderApp();  
+});  
+});  
+main.querySelectorAll("[data-charge]").forEach(btn => {  
+btn.addEventListener("click", () => toggleCharge(btn.getAttribute("data-charge")));  
+});  
+main.querySelectorAll("[data-nation]").forEach(tile => {  
+tile.addEventListener("click", () => openFlagDrawer(tile.getAttribute("data-nation")));  
+});  
+}
+
+function renderNationTile(f) {  
+return `<button class="nation-tile" data-nation="${f.name}"> <div class="n-name">${f.name}</div> <div class="n-hint">${f.colors.length} colors · ${formatLayoutName(f.layout)}</div> </button>`;  
+}
+
+function checkVaultAnswer(vid) {
+  const challenge = VAULT_CHALLENGES.find(v => v.id === vid);
+  const inputEl = document.getElementById(`inp-${vid}`);
+  const fbEl = document.getElementById(`fb-${vid}`);
+  if (!challenge || !inputEl || !fbEl) return;
+
+  const guess = inputEl.value.trim().toLowerCase();
+  if (!guess) return;
+
+  const closeBtnHtml = `<button class="v-fb-close" aria-label="Close" onclick="const fb=this.parentElement; fb.style.display='none'; fb.className='v-feedback'; document.getElementById('inp-${vid}').value='';">✕</button>`;
+
+  fbEl.style.display = "block";
+  if (challenge.answers.some(ans => guess === ans || guess.includes(ans))) {
+    fbEl.className = "v-feedback win";
+    fbEl.innerHTML = `${closeBtnHtml}<span style="font-size:1.5rem; margin-right:6px;">${challenge.revealFlag}</span> ${challenge.winText}`;
+  } else {
+    fbEl.className = "v-feedback try";
+    fbEl.innerHTML = `${closeBtnHtml}Not quite "${inputEl.value.trim()}" — think like Sheldon & Amy and try another sovereign nation!`;
+  }
+}
+
+function openFlagDrawer(name) {
+  const f = FLAGS.find(item => item.name === name);
+  if (!f) return;
+
+  document.getElementById("dFlag").textContent = f.flag;
+  document.getElementById("dName").textContent = f.name;
+  document.getElementById("dTags").innerHTML = f.colors.map(c =>
+    `<span class="d-tag">${formatColorName(c)}</span>`
+  ).join("");
+
+  document.getElementById("dFlew").textContent = f.flew || "20th Century";
+  document.getElementById("dColors").textContent = `${f.colors.length} Colors (${f.colors.map(formatColorName).join(", ")})`;
+  document.getElementById("dLayout").textContent = formatLayoutName(f.layout);
+  document.getElementById("dNotes").textContent = f.notes;
+
+  const histBox = document.getElementById("dHistoryBox");
+  const histEl = document.getElementById("dHistory");
+  if (f.history) {
+    histBox.style.display = "block";
+    histEl.textContent = f.history;
+  } else {
+    histBox.style.display = "none";
+  }
+
+  document.getElementById("drawerBackdrop").classList.add("open");
+  document.getElementById("factDrawer").classList.add("open");
+  document.getElementById("factDrawer").setAttribute("aria-hidden", "false");
+}
+
+function closeDrawer() {  
+document.getElementById("drawerBackdrop").classList.remove("open");  
+document.getElementById("factDrawer").classList.remove("open");  
+document.getElementById("factDrawer").setAttribute("aria-hidden", "true");  
+}
+
+document.querySelectorAll(".mode-btn").forEach(btn => {  
+btn.addEventListener("click", () => {  
+document.querySelectorAll(".mode-btn").forEach(b => b.classList.remove("active"));  
+btn.classList.add("active");  
+activeView = btn.getAttribute("data-view");  
+renderApp();  
+});  
+});
+
+document.getElementById("closeDrawerBtn").addEventListener("click", closeDrawer);  
+document.getElementById("drawerBackdrop").addEventListener("click", closeDrawer);  
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+
+// Ensure mainStage container exists right below modeBar  
+if (!document.getElementById("mainStage")) {  
+const mainEl = document.createElement("main");  
+mainEl.id = "mainStage";  
+document.getElementById("modeBar").insertAdjacentElement("afterend", mainEl);  
+}
+
+renderApp();  
+</script>
+</body>
+</html>
