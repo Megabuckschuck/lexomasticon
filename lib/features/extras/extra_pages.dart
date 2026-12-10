@@ -1,19 +1,128 @@
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 
+import 'package:lexomasticon/core/design/json_readers.dart';
+
 /// Where `tool/sync_corpus.dart` puts his root `.html` pages.
 const String extrasAssetDir = 'assets/extras/';
 
 /// Shows one bundled page; the app uses the iPad's web view, tests a fake.
 typedef ExtraViewer = Widget Function(String asset);
 
+/// His own menu page (`index.html` at the repo root, IMG_2249). Not shown as
+/// a page: its cards give the other pages their title, line and colour.
+const String extrasPortalAsset = '${extrasAssetDir}index.html';
+
 /// One of his offline pages (e.g. the tennis ready reckoner).
 class ExtraPage {
-  const ExtraPage({required this.asset, required this.title});
+  const ExtraPage({
+    required this.asset,
+    required this.title,
+    this.description,
+    this.accent,
+  });
 
   final String asset;
   final String title;
+
+  /// The one-line description and edge colour from his menu page, if any.
+  final String? description;
+  final Color? accent;
 }
+
+/// One card on his menu page.
+class PortalCard {
+  const PortalCard({required this.title, this.description, this.accent});
+
+  final String title;
+  final String? description;
+  final Color? accent;
+}
+
+final RegExp _cardTag = RegExp(
+  r'<a\b([^>]*)>(.*?)</a>',
+  caseSensitive: false,
+  dotAll: true,
+);
+final RegExp _hrefAttr = RegExp(
+  r'''href\s*=\s*["']([^"'#?]+)''',
+  caseSensitive: false,
+);
+final RegExp _edgeColour = RegExp(
+  r'border-left(?:-color)?\s*:[^;"}]*?(#[0-9a-fA-F]{6})\b',
+  caseSensitive: false,
+);
+final RegExp _cardRule = RegExp(
+  r'\.portal-card\s*\{([^}]*)\}',
+  caseSensitive: false,
+);
+final RegExp _anyTag = RegExp(r'<[^>]*>');
+final RegExp _spaces = RegExp(r'\s+');
+final RegExp _pageStart = RegExp(
+  r'<!doctype html|<html\b',
+  caseSensitive: false,
+);
+
+RegExp _classDiv(String name) => RegExp(
+  '<div[^>]*class\\s*=\\s*["\'][^"\']*\\b$name\\b[^>]*>(.*?)</div>',
+  caseSensitive: false,
+  dotAll: true,
+);
+
+final RegExp _cardTitle = _classDiv('card-title');
+final RegExp _cardDesc = _classDiv('card-desc');
+
+String _plain(String html) => html
+    .replaceAll(_anyTag, ' ')
+    .replaceAll('&lt;', '<')
+    .replaceAll('&gt;', '>')
+    .replaceAll('&quot;', '"')
+    .replaceAll('&#39;', "'")
+    .replaceAll('&nbsp;', ' ')
+    .replaceAll('&amp;', '&')
+    .replaceAll(_spaces, ' ')
+    .trim();
+
+/// The file name a link points at, as `tool/sync_corpus.dart` names it.
+String _fileName(String path) =>
+    path.split('/').last.replaceAll('%20', '-').replaceAll(' ', '-');
+
+/// His menu page's cards by linked file name, in his order. A card with no
+/// title is skipped; colour comes from the card, else the `.portal-card` rule.
+Map<String, PortalCard> portalCards(String html) {
+  final String? rule = _cardRule.firstMatch(html)?.group(1);
+  final String? ruleHex = rule == null
+      ? null
+      : _edgeColour.firstMatch(rule)?.group(1);
+  final Color? ruleEdge = ruleHex == null ? null : colorFromHex(ruleHex);
+  final Map<String, PortalCard> cards = <String, PortalCard>{};
+  for (final Match a in _cardTag.allMatches(html)) {
+    final String attrs = a.group(1) ?? '';
+    final String body = a.group(2) ?? '';
+    final String? href = _hrefAttr.firstMatch(attrs)?.group(1);
+    if (href == null) {
+      continue;
+    }
+    final String title = _plain(_cardTitle.firstMatch(body)?.group(1) ?? '');
+    if (title.isEmpty) {
+      continue;
+    }
+    final String desc = _plain(_cardDesc.firstMatch(body)?.group(1) ?? '');
+    final String? hex = _edgeColour.firstMatch(attrs)?.group(1);
+    cards.putIfAbsent(
+      _fileName(href),
+      () => PortalCard(
+        title: title,
+        description: desc.isEmpty ? null : desc,
+        accent: (hex == null ? null : colorFromHex(hex)) ?? ruleEdge,
+      ),
+    );
+  }
+  return cards;
+}
+
+/// A whole page, not a pasted piece of code (e.g. `flags-matrix-part-2`).
+bool isExtraPage(String html) => _pageStart.hasMatch(html);
 
 final RegExp _titleTag = RegExp(
   r'<title[^>]*>([^<]*)</title>',
@@ -75,20 +184,51 @@ String offlineHtml(String html) {
       : html.replaceRange(head.end, head.end, meta);
 }
 
-/// Every bundled page, sorted by title.
+/// Every bundled page: the ones on his menu page first, in his order, then
+/// the rest by title. The menu page itself and code pieces are left out.
 Future<List<ExtraPage>> loadExtraPages(AssetBundle bundle) async {
   final AssetManifest manifest = await AssetManifest.loadFromAssetBundle(
     bundle,
   );
-  final List<ExtraPage> pages = <ExtraPage>[
+  final List<String> assets = <String>[
     for (final String asset in manifest.listAssets())
       if (asset.startsWith(extrasAssetDir) &&
           asset.toLowerCase().endsWith('.html'))
-        ExtraPage(
-          asset: asset,
-          title: extraTitle(await bundle.loadString(asset), asset),
-        ),
+        asset,
   ];
-  pages.sort((a, b) => a.title.toLowerCase().compareTo(b.title.toLowerCase()));
+  final Map<String, PortalCard> cards = assets.contains(extrasPortalAsset)
+      ? portalCards(await bundle.loadString(extrasPortalAsset))
+      : const <String, PortalCard>{};
+  final List<String> order = cards.keys.toList();
+  final List<ExtraPage> pages = <ExtraPage>[];
+  for (final String asset in assets) {
+    if (asset == extrasPortalAsset) {
+      continue;
+    }
+    final String html = await bundle.loadString(asset);
+    if (!isExtraPage(html)) {
+      continue;
+    }
+    final PortalCard? card = cards[asset.substring(extrasAssetDir.length)];
+    pages.add(
+      ExtraPage(
+        asset: asset,
+        title: card?.title ?? extraTitle(html, asset),
+        description: card?.description,
+        accent: card?.accent,
+      ),
+    );
+  }
+  int rank(ExtraPage p) {
+    final int i = order.indexOf(p.asset.substring(extrasAssetDir.length));
+    return i < 0 ? order.length : i;
+  }
+
+  pages.sort((a, b) {
+    final int byMenu = rank(a).compareTo(rank(b));
+    return byMenu != 0
+        ? byMenu
+        : a.title.toLowerCase().compareTo(b.title.toLowerCase());
+  });
   return pages;
 }

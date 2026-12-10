@@ -65,19 +65,80 @@ class _ExtrasListState extends State<_ExtrasList> {
                   style: styles.entryMeta,
                 );
               }
-              return Column(
-                children: <Widget>[
-                  for (final ExtraPage page in pages)
-                    TextButton(
-                      key: UiKeys.extraItem(page.asset),
-                      onPressed: () => _open(context, page),
-                      child: Text(page.title, style: styles.canopyLink),
-                    ),
-                ],
+              return ConstrainedBox(
+                constraints: BoxConstraints(
+                  maxWidth: design.layout.contentMaxWidth,
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: <Widget>[
+                    for (final ExtraPage page in pages)
+                      Padding(
+                        padding: EdgeInsets.only(
+                          bottom: design.spacing.paragraphGap,
+                        ),
+                        child: _ExtraCard(
+                          page: page,
+                          onTap: () => _open(context, page),
+                        ),
+                      ),
+                  ],
+                ),
               );
             },
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// One page as a card in his portal look (IMG_2249): coloured left edge,
+/// title, then his one-line description.
+class _ExtraCard extends StatelessWidget {
+  const _ExtraCard({required this.page, required this.onTap});
+
+  final ExtraPage page;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final design = context.design;
+    final styles = context.styles;
+    final String? description = page.description;
+    return Material(
+      color: design.colors.surface,
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedRectangleBorder(
+        side: BorderSide(
+          color: design.colors.familyBoxBorder,
+          width: design.sizes.familyBoxBorderWidth,
+        ),
+        borderRadius: BorderRadius.circular(design.sizes.familyBoxCornerRadius),
+      ),
+      child: InkWell(
+        key: UiKeys.extraItem(page.asset),
+        onTap: onTap,
+        child: Container(
+          constraints: BoxConstraints(minHeight: design.sizes.minTapTarget),
+          padding: EdgeInsets.all(design.spacing.familyBoxPadding),
+          decoration: BoxDecoration(
+            border: Border(
+              left: BorderSide(
+                color: page.accent ?? design.colors.accentCrimson,
+                width: design.sizes.extrasCardEdgeWidth,
+              ),
+            ),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Text(page.title, style: styles.entryStrong),
+              if (description != null)
+                Text(description, style: styles.entryMeta),
+            ],
+          ),
+        ),
       ),
     );
   }

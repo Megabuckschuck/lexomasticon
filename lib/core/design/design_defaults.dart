@@ -117,6 +117,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     groundHeight: 56.0,
     familyBoxBorderWidth: 1.0,
     familyBoxCornerRadius: 12.0,
+    extrasCardEdgeWidth: 4.0, // his Extras portal cards (IMG_2249)
   ),
 
   // J. Layout and orientation.

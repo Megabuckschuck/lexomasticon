@@ -68,14 +68,72 @@ void main() {
     });
   });
 
-  test('his tennis page is bundled and listed by its title', () async {
+  group('portalCards', () {
+    // Shaped like his index.html (IMG_2249).
+    const String portal = '''
+<style>
+  .portal-card { display: block; border-left: 4px solid #38bdf8; }
+  .portal-card:hover { border-left: 4px solid #ffffff; }
+</style>
+<a class="portal-card" href="land-borders-matrix.html">
+  <div class="card-title">🌍 Land &amp; Borders</div>
+  <div class="card-desc">0–14 neighbours</div>
+</a>
+<a class="portal-card" style="border-left-color:#34d399;" href="tennis.html">
+  <div class="card-title">🎾 Tennis</div>
+</a>
+<a href="https://example.com/x.html">plain link, no card title</a>
+<a class="portal-card" href="my%20page.html#top">
+  <div class="card-title"><b>Mine</b></div>
+</a>''';
+
+    test('reads title, line and colour in his order', () {
+      final Map<String, PortalCard> cards = portalCards(portal);
+      expect(cards.keys, <String>[
+        'land-borders-matrix.html',
+        'tennis.html',
+        'my-page.html',
+      ]);
+      final PortalCard land = cards['land-borders-matrix.html']!;
+      expect(land.title, '🌍 Land & Borders');
+      expect(land.description, '0–14 neighbours');
+      // No colour of its own: the .portal-card rule's edge, not :hover's.
+      expect(land.accent, const Color(0xFF38BDF8));
+      expect(cards['tennis.html']!.accent, const Color(0xFF34D399));
+      expect(cards['tennis.html']!.description, isNull);
+      expect(cards['my-page.html']!.title, 'Mine');
+    });
+
+    test('no cards, no colour rule: nothing', () {
+      expect(portalCards('<p>hello</p>'), isEmpty);
+      expect(
+        portalCards(
+          '<a href="a.html"><div class="card-title">A</div></a>',
+        )['a.html']!.accent,
+        isNull,
+      );
+    });
+  });
+
+  test('isExtraPage: a whole page, not a pasted piece of code', () {
+    expect(isExtraPage('<!DOCTYPE html><html></html>'), isTrue);
+    expect(isExtraPage('<HTML lang="en"><body></body></HTML>'), isTrue);
+    expect(isExtraPage('javascript\n\n```\n  { name: "Lithuania" },'), isFalse);
+  });
+
+  test('his pages are listed in his menu order with his cards', () async {
     TestWidgetsFlutterBinding.ensureInitialized();
     final List<ExtraPage> pages = await loadExtraPages(rootBundle);
-    expect(pages.map((p) => p.asset), contains(_tennis));
-    expect(
-      pages.firstWhere((p) => p.asset == _tennis).title,
-      'Grand Slam Tennis (2000 - 2026)',
-    );
+    final List<String> assets = pages.map((p) => p.asset).toList();
+    expect(assets, contains(_tennis));
+    // His menu page and the pasted code piece are not pages.
+    expect(assets, isNot(contains(extrasPortalAsset)));
+    expect(assets, isNot(contains('assets/extras/flags-matrix-part-2.html')));
+    expect(assets.first, 'assets/extras/land-borders-matrix.html');
+    final ExtraPage tennis = pages.firstWhere((p) => p.asset == _tennis);
+    expect(tennis.title, contains('Grand Slam Tennis'));
+    expect(tennis.description, isNotNull);
+    expect(tennis.accent, const Color(0xFF34D399));
   });
 
   for (final size in <Size>[kIpadPortrait, kIpadLandscape]) {
@@ -93,6 +151,13 @@ void main() {
       await tester.runAsync(
         () => Future<void>.delayed(const Duration(milliseconds: 200)),
       );
+      await tester.pumpAndSettle();
+      // Each page is a card with his one-line description.
+      final ExtraPage tennis = (await tester.runAsync(
+        () => loadExtraPages(rootBundle),
+      ))!.firstWhere((p) => p.asset == _tennis);
+      expect(find.text(tennis.description!), findsOneWidget);
+      await tester.ensureVisible(find.byKey(UiKeys.extraItem(_tennis)));
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(UiKeys.extraItem(_tennis)));
       await tester.pumpAndSettle();

@@ -274,8 +274,15 @@ CanopyNav.exitOnly)`: one crimson X, no `<` `>`, so the word trail can't move.
 Every `.html` page at the repo root (e.g. `tennis-grand-slams-2000-2026.html`)
 is copied by `tool/sync_corpus.dart` to `assets/extras/` (spaces become
 dashes; `test/corpus/corpus_sync_test.dart` fails when it's stale). The Home
-"Extras" button opens `ExtrasPage`: one link per page, titled by the page's
-own `<title>` (`loadExtraPages` reads the asset manifest). A page opens in
+"Extras" button opens `ExtrasPage`: one card per page in his portal look
+(IMG_2249: coloured left edge, title, one-line description). His root
+`index.html` is the menu: `portalCards` reads its `<a href>` cards
+(`card-title`, `card-desc`, `border-left-color`, else the `.portal-card`
+rule's edge, else `colors.accentCrimson`) and sets each page's title, line,
+colour and order; pages not on it follow by their own `<title>`.
+`loadExtraPages` (asset manifest) never lists `index.html` itself or a file
+that isn't a whole page (`isExtraPage`: no `<!doctype html`/`<html`, e.g. a
+pasted code piece). A page opens in
 `ExtraViewPage` through `ExtraViewer`, provided by
 `LexomasticonApp(extraViewer:)`: the app uses `webExtraViewer` (the
 `webview_flutter` package, the iPad's WKWebView; the page's HTML gets a
