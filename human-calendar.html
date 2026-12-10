@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Human Calendar · Mental Day-of-the-Week Engine</title>
+<style>
+  :root {
+    --bg-dark: #0f0f11;
+    --panel-bg: #16161b;
+    --card-bg: #1d1d26;
+    --card-hover: #262632;
+    --cell-border: #2c2c38;
+    --text-main: #ffffff;
+    --text-muted: #cbd5e1;
+    --text-dim: #94a3b8;
+    --accent: #10b981;
+    --accent-soft: rgba(16, 185, 129, 0.16);
+    --blue: #38bdf8;
+    --gold: #fbbf24;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+    padding: 18px 16px 80px;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  header { text-align: center; margin-bottom: 16px; }
+  h1 { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; }
+  .subtitle { color: var(--text-muted); font-size: 0.9rem; font-weight: 500; }
+
+  /* Top Mode Switcher */
+  .mode-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 16px;
+    background: var(--panel-bg);
+    padding: 6px;
+    border-radius: 14px;
+    border: 1px solid var(--cell-border);
+  }
+  .mode-btn {
+    background: transparent;
+    border: 1.5px solid transparent;
+    color: var(--text-muted);
+    border-radius: 10px;
+    padding: 11px 10px;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: center;
+    transition: all 0.15s ease;
+  }
+  .mode-btn .m-title { display: block; font-size: 1rem; font-weight: 800; color: #ffffff; }
+  .mode-btn .m-sub { display: block; font-size: 0.76rem; font-weight: 600; color: var(--text-dim); margin-top: 2px; }
+  .mode-btn.active { background: var(--accent-soft); border-color: var(--accent); }
+  .mode-btn.active .m-title { color: var(--accent); }
+  .mode-btn.active .m-sub { color: #d1fae5; }
+
+  /* Date Input Deck */
+  .panel {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .section-label {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-dim);
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .date-controls {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1.2fr;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .d-select, .d-input {
+    background: var(--card-bg);
+    border: 1.5px solid #3f3f4e;
+    border-radius: 10px;
+    padding: 11px 12px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 1.05rem;
+    font-weight: 800;
+    width: 100%;
+  }
+  .d-select:focus, .d-input:focus { outline: none; border-color: var(--accent); }
+
+  .preset-row { display: flex; flex-wrap: wrap; gap: 7px; }
+  .preset-btn {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 6px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .preset-btn:hover { border-color: var(--accent); color: #ffffff; }
+
+  /* Oversized Hero Day-of-the-Week Display */
+  .hero-card {
+    background: linear-gradient(145deg, #142620 0%, #16161d 100%);
+    border: 1.5px solid rgba(16, 185, 129, 0.45);
+    border-radius: 16px;
+    padding: 24px 18px;
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .hero-date { font-size: 1rem; font-weight: 700; color: var(--text-muted); margin-bottom: 6px; }
+  .hero-day {
+    font-size: clamp(2.6rem, 8vw, 4.2rem);
+    font-weight: 900;
+    letter-spacing: 0.03em;
+    color: var(--accent);
+    text-transform: uppercase;
+    line-height: 1.05;
+    text-shadow: 0 0 28px rgba(16, 185, 129, 0.28);
+  }
+  .hero-meta {
+    margin-top: 10px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--text-dim);
+  }
+
+  /* Toggleable Metrology X-Ray */
+  .toggle-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--card-bg);
+    border: 1.5px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+    width: 100%;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.94rem;
+    font-weight: 800;
+    margin-bottom: 14px;
+  }
+  .toggle-bar:hover { border-color: var(--blue); }
+  .toggle-pill {
+    background: rgba(56, 189, 248, 0.16);
+    color: var(--blue);
+    font-size: 0.78rem;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  .xray-box { display: none; }
+  .xray-box.open { display: block; }
+
+  .code-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  @media (min-width: 700px) { .code-grid { grid-template-columns: repeat(4, 1fr); } }
+
+  .code-card {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    border-top: 3px solid var(--blue);
+    border-radius: 11px;
+    padding: 12px;
+  }
+  .c-step { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: var(--text-dim); }
+  .c-val { font-size: 1.75rem; font-weight: 900; color: #ffffff; margin: 4px 0; }
+  .c-formula { font-size: 0.8rem; font-weight: 600; color: var(--text-muted); line-height: 1.35; }
+
+  .math-banner {
+    background: rgba(251, 191, 36, 0.1);
+    border: 1px solid rgba(251, 191, 36, 0.35);
+    border-radius: 11px;
+    padding: 13px 15px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #fef3c7;
+    margin-bottom: 12px;
+    line-height: 1.5;
+  }
+
+  .ref-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+  }
+  .ref-card {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+  }
+  .ref-card strong { color: #ffffff; display: block; margin-bottom: 3px; font-size: 0.84rem; }
+
+  /* Mental Math Trainer Arena */
+  .arena-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .streak-badge {
+    background: rgba(251, 191, 36, 0.15);
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-weight: 800;
+    font-size: 0.88rem;
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+  .day-btn-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    margin-top: 14px;
+  }
+  @media (max-width: 560px) { .day-btn-grid { grid-template-columns: repeat(4, 1fr); } }
+  .day-guess-btn {
+    background: var(--card-bg);
+    border: 1.5px solid #3f3f4e;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 12px 6px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .day-guess-btn:hover { border-color: var(--accent); background: var(--card-hover); }
+  .day-guess-btn .num-hint { display: block; font-size: 0.72rem; color: var(--text-dim); margin-top: 2px; }
+
+  .arena-fb {
+    margin-top: 14px;
+    border-radius: 11px;
+    padding: 13px 15px;
+    font-size: 0.94rem;
+    font-weight: 700;
+    line-height: 1.5;
+    display: none;
+  }
+  .arena-fb.win { display: block; background: rgba(16, 185, 129, 0.15); border: 1.5px solid var(--accent); color: #ecfdf5; }
+  .arena-fb.miss { display: block; background: rgba(239, 68, 68, 0.15); border: 1.5px solid #ef4444; color: #fecaca; }
+
+  .next-q-btn {
+    margin-top: 12px;
+    background: var(--accent);
+    color: #062016;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 18px;
+    font-family: inherit;
+    font-size: 0.94rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Human Calendar</h1>
+  <p class="subtitle">Instant Day-of-the-Week Oracle · Optional 4-Code Mental Math X-Ray & Practice Arena</p>
+</header>
+
+<nav class="mode-bar">
+  <button class="mode-btn active" id="tabCalc">
+    <span class="m-title">📅 Date Oracle</span>
+    <span class="m-sub">Instant day + optional 4-code breakdown</span>
+  </button>
+  <button class="mode-btn" id="tabArena">
+    <span class="m-title">🧠 Mental Math Arena</span>
+    <span class="m-sub">Practice calculating dates in your head</span>
+  </button>
+</nav>
+
+<main id="appStage"></main>
+
+<script>
+const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const SHORT_DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const MONTH_CODES =;
+
+function isLeapYear(y) {
+  return (y % 4 === 0 && y % 100 !== 0) || (y % 400 === 0);
+}
+
+function getDaysInMonth(m, y) {
+  if (m === 1) return isLeapYear(y) ? 29 : 28;
+  return [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m];
+}
+
+function computeHumanCalendar(day, monthIdx, year) {
+  const yy = ((year % 100) + 100) % 100;
+  const yearCode = (yy + Math.floor(yy / 4)) % 7;
+  const monthCode = MONTH_CODES[monthIdx];
+  const century = Math.floor(year / 100);
+  const centuryCode = [6, 4, 2, 0][((century % 4) + 4) % 4];
+  const leap = isLeapYear(year);
+  const leapAdj = (leap && (monthIdx === 0 || monthIdx === 1)) ? -1 : 0;
+
+  const rawSum = yearCode + monthCode + centuryCode + day + leapAdj;
+  const remainder = ((rawSum % 7) + 7) % 7;
+
+  return {
+    day, monthIdx, year, yy,
+    yearCode, monthCode, century, centuryCode,
+    leap, leapAdj, rawSum, remainder,
+    dayName: DAYS[remainder]
+  };
+}
+
+let activeTab = "calc";
+let selDay = 10;
+let selMonth = 11; // December
+let selYear = 2026;
+let showXray = false;
+
+// Arena State
+let arenaDifficulty = "2000s";
