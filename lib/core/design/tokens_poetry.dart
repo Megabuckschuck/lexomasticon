@@ -12,7 +12,9 @@ class PoetryCopy {
     this.header =
         'Choose as much or as little as you like. Only your Theme and Style are required to begin.',
     this.seedLabel = 'Seed word',
-    this.seedHint = 'Type any word, or pick one from your library',
+    this.seedHint = 'Type any word, or pick one from the list',
+    this.wordsCredit =
+        'Everyday words: English Speller Database, © 2000-2026 Kevin Atkinson',
     this.seedNone = 'No seed word',
     this.seedLoading = 'Loading words…',
     this.sceneLabel = 'Describe the scene',
@@ -63,6 +65,7 @@ class PoetryCopy {
       header: readString(json, 'header', fallback.header),
       seedLabel: readString(json, 'seedLabel', fallback.seedLabel),
       seedHint: readString(json, 'seedHint', fallback.seedHint),
+      wordsCredit: readString(json, 'wordsCredit', fallback.wordsCredit),
       seedNone: readString(json, 'seedNone', fallback.seedNone),
       seedLoading: readString(json, 'seedLoading', fallback.seedLoading),
       sceneLabel: readString(json, 'sceneLabel', fallback.sceneLabel),
@@ -135,6 +138,9 @@ class PoetryCopy {
   final String header;
   final String seedLabel;
   final String seedHint;
+
+  /// The licence's required notice for the everyday seed words.
+  final String wordsCredit;
 
   /// Picker entry that clears the seed.
   final String seedNone;

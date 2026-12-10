@@ -13,6 +13,7 @@ import 'package:lexomasticon/features/corpus/corpus_repository.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/images/image_search.dart';
+import 'package:lexomasticon/features/poetry/everyday_words.dart';
 import 'package:lexomasticon/features/poetry/poem_writer.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
 
@@ -47,6 +48,13 @@ final CorpusIndex kTestCorpus = buildCorpusIndex(<CorpusFile>[
   for (final f in Directory('assets/corpus').listSync().whereType<File>())
     if (f.path.endsWith('.md')) (name: f.path, source: f.readAsStringSync()),
 ]);
+
+/// The real everyday seed words, read with dart:io.
+final EverydayWords kTestEverydayWords = EverydayWords(
+  File(
+    everydayWordsAsset,
+  ).readAsLinesSync().where((String w) => w.isNotEmpty).toList(),
+);
 
 /// Pumps [LexomasticonApp] in a fake iPad view of logical [size].
 ///
@@ -91,6 +99,7 @@ Future<void> pumpLexomasticon(
       poemWriter: poemWriter,
       // The real page needs the iPad's web view; this shows the asset path.
       extraViewer: (String asset) => Text(asset),
+      everydayWords: kTestEverydayWords,
     ),
   );
   // loadCorpus false: the library stays loading; the test calls load().

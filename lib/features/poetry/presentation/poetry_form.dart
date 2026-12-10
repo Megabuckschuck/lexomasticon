@@ -8,6 +8,7 @@ import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/poetry/domain/poem_request.dart';
+import 'package:lexomasticon/features/poetry/everyday_words.dart';
 import 'package:lexomasticon/features/poetry/poetry_cubit.dart';
 import 'package:lexomasticon/features/poetry/poetry_labels.dart';
 
@@ -83,6 +84,13 @@ class PoetryForm extends StatelessWidget {
         const _ToneChips(),
         gap,
         const _WriteRow(),
+        gap,
+        // Their licence asks for this notice wherever the words are used.
+        Text(
+          copy.wordsCredit,
+          key: UiKeys.poetryWordsCredit,
+          style: context.styles.entryMeta,
+        ),
       ],
     );
   }
@@ -147,21 +155,17 @@ class _SeedPicker extends StatelessWidget {
     };
     final List<Entry> entries = index?.entries ?? const <Entry>[];
     final cubit = context.read<PoetryCubit>();
+    final List<String> everyday = context.read<EverydayWords>().words;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
-        Autocomplete<Entry>(
-          displayStringForOption: (Entry e) => e.displayTitle,
-          optionsBuilder: (TextEditingValue value) {
-            final String q = value.text.trim().toLowerCase();
-            if (q.isEmpty) {
-              return const Iterable<Entry>.empty();
-            }
-            return entries.where(
-              (Entry e) => e.displayTitle.toLowerCase().startsWith(q),
-            );
-          },
-          onSelected: (Entry e) => cubit.setSeed(seedFromEntry(e)),
+        Autocomplete<String>(
+          optionsBuilder: (TextEditingValue value) => seedSuggestions(
+            value.text,
+            entries.map((Entry e) => e.displayTitle),
+            everyday,
+          ),
+          onSelected: (String w) => cubit.setSeed(seedFromTyped(w, index)),
           fieldViewBuilder:
               (
                 BuildContext context,

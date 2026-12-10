@@ -13,6 +13,7 @@ import 'package:lexomasticon/features/corpus/imported_corpus_store.dart';
 import 'package:lexomasticon/features/entries/entry_count_repository.dart';
 import 'package:lexomasticon/features/images/built_in_image_key.dart';
 import 'package:lexomasticon/features/poetry/data/apple_poem_writer.dart';
+import 'package:lexomasticon/features/poetry/everyday_words.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_store.dart';
 
 /// Loads the design config (defaults + optional JSON override + saved
@@ -29,6 +30,7 @@ Future<void> bootstrap() async {
   const recentWordsStore = RecentWordsStore();
   final recentWords = await recentWordsStore.load();
   final imageKey = await loadBuiltInImageKey(rootBundle);
+  final everydayWords = await loadEverydayWords(rootBundle);
   final importedStore = ImportedCorpusStore();
   final corpus = CorpusCubit(
     AssetCorpusRepository(imported: importedStore.load),
@@ -45,6 +47,7 @@ Future<void> bootstrap() async {
       importer: CorpusImporter(corpus: corpus, store: importedStore),
       imageKey: imageKey,
       poemWriter: const AppleOnDevicePoemWriter(),
+      everydayWords: everydayWords,
     ),
   );
   unawaited(corpus.load());

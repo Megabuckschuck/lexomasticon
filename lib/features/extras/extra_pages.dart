@@ -43,15 +43,32 @@ const String extraContentPolicy =
     "script-src 'unsafe-inline'; img-src data:; font-src data:; "
     "media-src data:; form-action 'none'; base-uri 'none'";
 
+/// On the iPad a tapped cell keeps its pop-up (:hover/:focus) until another
+/// clickable thing is tapped, and plain text isn't clickable. This makes
+/// every element clickable (a no-op listener) so a tap on a year, a header
+/// or the background takes the hover, and blurs whatever had focus.
+const String extraTapOutside =
+    '<style>html{-webkit-tap-highlight-color:transparent}</style>'
+    '<script>(function(){'
+    'function none(){}'
+    "document.addEventListener('touchstart',function(e){"
+    'var a=document.activeElement;'
+    'if(a&&a!==document.body&&!a.contains(e.target)){a.blur();}'
+    '},{capture:true,passive:true});'
+    "document.addEventListener('DOMContentLoaded',function(){"
+    "document.querySelectorAll('html, html *').forEach(function(el){"
+    "el.addEventListener('click',none);});});"
+    '})();</script>';
+
 final RegExp _headTag = RegExp(r'<head\b[^>]*>', caseSensitive: false);
 
 /// [html] with [extraContentPolicy] as the first thing in its head, so the
-/// page stays offline whatever it links to. A page with no `<head>` gets
-/// the policy in front.
+/// page stays offline whatever it links to, then [extraTapOutside]. A page
+/// with no `<head>` gets both in front.
 String offlineHtml(String html) {
   const String meta =
       '<meta http-equiv="Content-Security-Policy" '
-      'content="$extraContentPolicy">';
+      'content="$extraContentPolicy">$extraTapOutside';
   final Match? head = _headTag.firstMatch(html);
   return head == null
       ? '$meta$html'

@@ -270,6 +270,23 @@ void main() {
     expect(cubit().state.request.seed, isNull);
   });
 
+  testWidgets('everyday words fill the seed list, with their credit', (
+    tester,
+  ) async {
+    await openPoetry(tester);
+    await tester.ensureVisible(find.byKey(UiKeys.poetryWordsCredit));
+    await tester.ensureVisible(find.byKey(UiKeys.poetrySeedField));
+    // Loaded at start-up, so one keystroke run shows them straight away.
+    await tester.enterText(find.byKey(UiKeys.poetrySeedField), 'moonl');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('moonlight').last);
+    await tester.pumpAndSettle();
+    final PoetryCubit cubit = tester
+        .element(find.byKey(UiKeys.poetryPage))
+        .read<PoetryCubit>();
+    expect(cubit.state.request.seed?.word, 'moonlight');
+  });
+
   testWidgets('no Recent History on Poetry Corner, so the trail cannot move', (
     tester,
   ) async {

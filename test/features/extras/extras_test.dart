@@ -50,6 +50,17 @@ void main() {
       );
     });
 
+    test('adds the tap-outside closer right after the policy', () {
+      final String out = offlineHtml('<html><head><title>t</title></head>');
+      final int policy = out.indexOf('Content-Security-Policy');
+      final int closer = out.indexOf(extraTapOutside);
+      expect(policy, greaterThan(0));
+      expect(closer, greaterThan(policy));
+      expect(closer, lessThan(out.indexOf('<title>')));
+      expect(extraTapOutside, contains('blur()'));
+      expect(offlineHtml('<p>x</p>'), contains(extraTapOutside));
+    });
+
     test('the policy allows nothing from the network', () {
       expect(extraContentPolicy, isNot(contains('http')));
       expect(extraContentPolicy, isNot(contains('*')));
