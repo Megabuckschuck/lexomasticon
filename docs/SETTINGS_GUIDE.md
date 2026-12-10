@@ -387,9 +387,16 @@ not shown on Poetry Corner. Field limits (theme 40, scene and meaning
 |---|---|---|
 | Home button and page name | `copy.extrasButton` (also in the Design Panel's Wording section) | `Extras` |
 | Shown when no page is bundled | `copy.extrasEmpty` | `No extras yet.` |
+| Card outline / thickness / roundness | `colors.familyBoxBorder`, `sizes.familyBoxBorderWidth`, `sizes.familyBoxCornerRadius` (shared with the Related Entries box) | `#3A3F47`, `1`, `12` |
+| Card background | `colors.surface` | as set |
+| Coloured left edge thickness | `sizes.extrasCardEdgeWidth` (Design Panel: "Extras cards: coloured edge thickness", 0–12) | `4` |
+| Edge colour when his menu page gives none | `colors.accentCrimson` | as set |
 
-Each page's name in the list is the page's own title (the `<title>` line in
-its file). To add a page, put the `.html` file at the top of the repository
+Each page shows as a card. Your `index.html` page is the menu: each card on
+it gives that page its name, its one-line description, its edge colour and
+its place in the list. A page not on the menu still shows, after the others,
+named by its own title (the `<title>` line in its file). The menu page itself
+is not listed, nor a file that isn't a whole page. To add a page, put the `.html` file at the top of the repository
 next to the word files; the next build includes it.
 
 ## 5. Settings outside this configuration, and why

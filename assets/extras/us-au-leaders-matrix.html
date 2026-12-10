@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>U.S. Presidents & Australian Prime Ministers · Synchronized Matrix</title>
+<style>
+  :root {
+    --bg-dark: #0f0f11;
+    --panel-bg: #16161a;
+    --card-bg: #1c1c24;
+    --card-hover: #252530;
+    --cell-border: #2a2a36;
+    --text-main: #ffffff;
+    --text-muted: #cbd5e1;
+    --text-dim: #94a3b8;
+    --accent: #38bdf8;
+    --accent-soft: rgba(56, 189, 248, 0.16);
+
+    /* Party / Era Stripe Colors */
+    --p-dem: #3b82f6;
+    --p-rep: #ef4444;
+    --p-lab: #f43f5e;
+    --p-lib: #38bdf8;
+    --p-nat: #eab308;
+    --p-hist: #a855f7;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+    padding: 18px 16px 80px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  header { text-align: center; margin-bottom: 16px; }
+  h1 { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; color: #ffffff; }
+  .subtitle { color: var(--text-muted); font-size: 0.9rem; font-weight: 500; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 16px;
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+  /* Mode Switcher Bar */
+  .mode-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+    position: sticky;
+    top: 8px;
+    z-index: 20;
+    background: rgba(15, 15, 17, 0.94);
+    backdrop-filter: blur(8px);
+    padding: 8px;
+    border-radius: 14px;
+    border: 1px solid var(--cell-border);
+  }
+
+  .mode-btn {
+    background: var(--panel-bg);
+    border: 1.5px solid var(--cell-border);
+    color: var(--text-muted);
+    border-radius: 10px;
+    padding: 11px 8px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+    font-family: inherit;
+  }
+  .mode-btn .m-title { font-size: 1rem; font-weight: 800; color: #ffffff; }
+  .mode-btn .m-sub { font-size: 0.74rem; font-weight: 600; color: var(--text-dim); margin-top: 2px; }
+  .mode-btn.active { background: var(--accent-soft); border-color: var(--accent); }
+  .mode-btn.active .m-title { color: var(--accent); }
+  .mode-btn.active .m-sub { color: #e0f2fe; }
+
+  .stage-header {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+  }
+  .stage-title { font-size: 1.2rem; font-weight: 800; color: #ffffff; }
+  .stage-desc { font-size: 0.86rem; color: var(--text-muted); margin-top: 3px; }
+
+  /* Full-Width Multi-Column Leader Grid */
+  .leader-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+    gap: 10px;
+    width: 100%;
+  }
+  @media (max-width: 500px) {
+    .leader-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .leader-tile {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    border-left-width: 4px;
+    border-radius: 10px;
+    padding: 13px 14px;
+    cursor: pointer;
+    text-align: left;
+    color: #ffffff;
+    font-family: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 88px;
+    width: 100%;
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .leader-tile:hover { background: var(--card-hover); transform: translateY(-1px); }
+  .leader-tile:active { transform: scale(0.98); }
+
+  .tile-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+  .tile-num { font-size: 0.78rem; font-weight: 800; color: var(--accent); }
+  .tile-years { font-size: 0.78rem; font-weight: 700; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+  .tile-name { font-size: 1.05rem; font-weight: 800; color: #ffffff; margin: 5px 0 4px; line-height: 1.22; }
+  .tile-party { font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
+
+  /* Dual Overlap Rows */
+  .sync-list { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+  .sync-row {
+    background: var(--panel-bg);
+    border: 1px solid var(--cell-border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: grid;
+    grid-template-columns: 110px 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+  }
+  @media (max-width: 680px) {
+    .sync-row { grid-template-columns: 1fr; }
+  }
+  .sync-span { font-size: 0.86rem; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .sync-pill {
+    background: var(--card-bg);
+    border: 1px solid var(--cell-border);
+    border-left-width: 4px;
+    border-radius: 9px;
+    padding: 10px 12px;
+    color: #ffffff;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    width: 100%;
+  }
+  .sync-pill:hover { background: var(--card-hover); }
+  .sync-role { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: var(--text-dim); }
+  .sync-leader { font-size: 0.98rem; font-weight: 800; color: #ffffff; margin-top: 2px; }
+
+  /* High-Contrast Finger-Press Slide-Up Drawer */
+  .drawer-backdrop {
+    position: fixed; inset: 0; background: rgba(0, 0, 0, 0.74); backdrop-filter: blur(4px);
+    z-index: 40; opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+  }
+  .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+
+  .fact-drawer {
+    position: fixed; left: 50%; bottom: 0; transform: translate(-50%, 105%);
+    width: 100%; max-width: 600px; max-height: 86vh; overflow-y: auto;
+    background: #181820; border: 1.5px solid #3a3a4a; border-bottom: none;
+    border-radius: 20px 20px 0 0; padding: 20px 22px 28px; z-index: 50;
+    box-shadow: 0 -14px 44px rgba(0, 0, 0, 0.78);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @media (min-width: 768px) {
+    .fact-drawer {
+      bottom: auto; top: 50%; border-bottom: 1.5px solid #3a3a4a; border-radius: 18px;
+      transform: translate(-50%, -44%) scale(0.96); opacity: 0; pointer-events: none;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .fact-drawer.open { transform: translate(-50%, -50%) scale(1); opacity: 1; pointer-events: auto; }
+  }
+  @media (max-width: 767px) { .fact-drawer.open { transform: translate(-50%, 0); } }
+
+  .drawer-handle { width: 42px; height: 5px; background: #4b5563; border-radius: 999px; margin: 0 auto 14px; }
+  @media (min-width: 768px) { .drawer-handle { display: none; } }
+
+  .drawer-header {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+    border-bottom: 1px solid var(--cell-border); padding-bottom: 14px; margin-bottom: 16px;
+  }
+  .drawer-kicker { font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); }
+  .drawer-name { font-size: 1.55rem; font-weight: 800; color: #ffffff; margin-top: 2px; }
+  .drawer-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .d-tag { font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 7px; background: var(--card-bg); border: 1px solid #3a3a4a; color: #ffffff; }
+
+  .close-btn {
+    background: #272732; border: 1.5px solid #6b7280; color: #ffffff;
+    width: 42px; height: 42px; border-radius: 11px; font-size: 1.3rem; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0;
+  }
+  .close-btn:hover { border-color: var(--accent); background: #374151; }
+
+  .drawer-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 16px; }
+  .stat-box { background: var(--panel-bg); border: 1px solid var(--cell-border); border-radius: 10px; padding: 11px 13px; }
+  .stat-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-dim); }
+  .stat-val { font-size: 1.05rem; font-weight: 800; margin-top: 3px; color: #ffffff; }
+
+  .portal-grid { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+  .portal-btn {
+    display: flex; justify-content: space-between; align-items: center;
+    background: #20202b; border: 1.5px solid #3b3b4d; border-radius: 10px;
+    padding: 12px 14px; color: #ffffff; font-family: inherit; cursor: pointer; text-align: left;
+  }
+  .portal-btn:hover { border-color: var(--accent); background: #282836; }
+  .portal-name { font-size: 1.04rem; font-weight: 800; color: #ffffff; }
+  .portal-meta { font-size: 0.84rem; font-weight: 700; color: var(--accent); }
+
+  .note-box {
+    margin-top: 16px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 10px; padding: 12px 14px; font-size: 0.92rem; line-height: 1.5; color: #f0f9ff;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>U.S. Presidents & Australian Prime Ministers</h1>
+  <p class="subtitle">Cross-Pacific Leadership Matrix · Tap Any Leader · Jump Between Synchronized Counterparts</p>
+</header>
+
+<<div class="legend">
+  <span class="legend-item"><span class="dot" style="background:var(--p-dem)"></span>Democratic (US)</span>
+  <span class="legend-item"><span class="dot" style="background:var(--p-rep)"></span>Republican (US)</span>
+  <span class="legend-item"><span class="dot" style="background:var(--p-lab)"></span>Labor (AU)</span>
+  <span class="legend-item"><span class="dot" style="background:var(--p-lib)"></span>Liberal / Prot. / Nat. (AU)</span>
+  <span class="legend-item"><span class="dot" style="background:var(--p-nat)"></span>Country / National (AU)</span>
+  <span class="legend-item"><span class="dot" style="background:var(--p-hist)"></span>Early U.S. Parties</span>
+</div>
+
+<nav class="mode-bar" id="modeBar"></nav>
+<main id="stageContainer"></main>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="fact-drawer" id="factDrawer" aria-hidden="true">
+  <div class="drawer-handle"></div>
+  <div class="drawer-header">
+    <div>
+      <div class="drawer-kicker" id="dKicker"></div>
+      <div class="drawer-name" id="dName"></div>
+      <div class="drawer-tags" id="dTags"></div>
+    </div>
+    <button class="close-btn" id="closeDrawerBtn" aria-label="Close">✕</button>
+  </div>
+  <div class="drawer-stats">
+    <div class="stat-box">
+      <div class="stat-label">Term Dates</div>
+      <div class="stat-val" id="dTerm"></div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label" id="dPartnerLabel">Vice President / Deputy</div>
+      <div class="stat-val" id="dPartner"></div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Lifespan</div>
+      <div class="stat-val" id="dLife"></div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Home State</div>
+      <div class="stat-val" id="dState"></div>
+    </div>
+  </div>
+  <div id="dAssassinationBox" style="display:none; margin-bottom:14px; background:rgba(239,68,68,0.14); border:1.5px solid #ef4444; border-radius:10px; padding:11px 14px; font-size:0.9rem; font-weight:700; color:#fecaca;"></div>
+  <div id="dHonorsBox" style="display:none; margin-bottom:14px; background:rgba(16,185,129,0.13); border:1.5px solid #10b981; border-radius:10px; padding:11px 14px; font-size:0.9rem; font-weight:700; color:#d1fae5;"></div>
+  <div class="stat-label" id="dCounterpartHeader">Overlapping Counterparts in Office</div>
+  <div class="portal-grid" id="dPortalList"></div>
+  <div class="note-box" id="dNoteBox"></div>
+  <div class="note-box" id="dTriviaBox" style="margin-top:10px; background:rgba(251,191,36,0.09); border-color:rgba(251,191,36,0.32); color:#fef3c7;">
+    <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#fbbf24; margin-bottom:4px;">🏛️ Signature Milestones & Curiosities</div>
+    <div id="dTrivia"></div>
+  </div>
+</aside>
+
+<script>
+  const LEADERS = [  
+  // ================= AUSTRALIAN PRIME MINISTERS (1–31) =================
+  { id: "au-1", country: "AU", num: "1st PM", name: "Edmund Barton", party: "Protectionist", color: "var(--p-lib)", start: "1901-01-01", end: "1903-09-24", years: "1901–1903", life: "1849–1920", state: "New South Wales", partner: "Alfred Deakin (Atty-Gen)", notes: "Australia's inaugural Prime Minister following Federation on 1 January 1901.", trivia: "Nicknamed 'Toby Tosspot' by the Bulletin for his love of fine dining and wine; stepped down in 1903 to become one of the three founding Justices of the High Court of Australia." },
+  { id: "au-2", country: "AU", num: "2nd PM", name: "Alfred Deakin", party: "Protectionist / Commonwealth Liberal", color: "var(--p-lib)", start: "1903-09-24", end: "1910-04-29", years: "1903–04, 1905–08, 1909–10", life: "1856–1919", state: "Victoria", partner: "Various", notes: "Served three non-consecutive terms and built Australia's early federal institutions.", trivia: "Declined a knighthood three times and secretly wrote anonymous political commentary on his own government for London's Morning Post while serving as Prime Minister." },
+  { id: "au-3", country: "AU", num: "3rd PM", name: "Chris Watson", party: "Labor", color: "var(--p-lab)", start: "1904-04-27", end: "1904-08-18", years: "1904 (113 days)", life: "1867–1941", state: "New South Wales", partner: "Gregor McGregor", notes: "Headed the world's first national Labor government for nearly four months in 1904.", trivia: "Born in Valparaíso, Chile, and took office at age 37—making him both the youngest Prime Minister in Australian history and the first national social-democratic/labor head of government anywhere in the world." },
+  { id: "au-4", country: "AU", num: "4th PM", name: "George Reid", party: "Free Trade", color: "var(--p-lib)", start: "1904-08-18", end: "1905-07-05", years: "1904–1905", life: "1845–1918", state: "New South Wales", partner: "Allan McLean", notes: "Leader of the Free Trade Party; later served as Australia's first High Commissioner to the UK.", trivia: "Famous for his monocle, walrus moustache, and razor-sharp wit—when a heckler pointed to his large belly and asked what he was going to name it, Reid replied, 'If it's a boy, I'll call it George; if it's a girl, Victoria; if it's wind, I'll name it after you!'" },
+  { id: "au-5", country: "AU", num: "5th PM", name: "Andrew Fisher", party: "Labor", color: "var(--p-lab)", start: "1908-11-13", end: "1915-10-27", years: "1908–09, 1910–13, 1914–15", life: "1862–1928", state: "Queensland", partner: "Billy Hughes", notes: "Served three terms, founded the Commonwealth Bank, and launched the construction of Canberra.", trivia: "Scottish-born former coal miner from Gympie, Queensland, who pledged Australia would defend Britain 'to our last man and our last shilling' at the outbreak of World War I in 1914." },
+  { id: "au-6", country: "AU", num: "6th PM", name: "Joseph Cook", party: "Commonwealth Liberal", color: "var(--p-lib)", start: "1913-06-24", end: "1914-09-17", years: "1913–1914", life: "1860–1947", state: "New South Wales", partner: "John Forrest", notes: "Led a one-seat majority government and triggered Australia's first double dissolution election in 1914.", trivia: "Began working in English coal mines at age 9 and originally entered politics as a Labor MP before switching sides to lead the fusion Liberal Party." },
+  { id: "au-7", country: "AU", num: "7th PM", name: "Billy Hughes", party: "Labor / Nationalist", color: "var(--p-lib)", start: "1915-10-27", end: "1923-02-09", years: "1915–1923", life: "1862–1952", state: "New South Wales", partner: "Joseph Cook", notes: "Wartime Prime Minister ('The Little Digger') who represented Australia at the 1919 Paris Peace Conference.", trivia: "Expelled from the Labor Party over conscription yet stayed Prime Minister by forming a new party; served a record 51 years continuously in Federal Parliament (1901–1952)." },
+  { id: "au-8", country: "AU", num: "8th PM", name: "Stanley Bruce", party: "Nationalist", color: "var(--p-lib)", start: "1923-02-09", end: "1929-10-22", years: "1923–1929", life: "1883–1967", state: "Victoria", partner: "Earle Page", notes: "First Prime Minister to govern from Old Parliament House when the federal capital moved to Canberra in 1927.", trivia: "First sitting Australian Prime Minister to lose his own parliamentary seat at a general election (Flinders, 1929)—a fate shared only with John Howard in 2007." },
+  { id: "au-9", country: "AU", num: "9th PM", name: "James Scullin", party: "Labor", color: "var(--p-lab)", start: "1929-10-22", end: "1932-01-06", years: "1929–1932", life: "1876–1953", state: "Victoria", partner: "Ted Theodore", notes: "Governed throughout the onset of the Great Depression.", trivia: "Sworn into office just two days before the October 1929 Wall Street Crash; his hair famously turned from auburn to snow-white under the strain of the Depression." },
+  { id: "au-10", country: "AU", num: "10th PM", name: "Joseph Lyons", party: "United Australia", color: "var(--p-lib)", start: "1932-01-06", end: "1939-04-07", years: "1932–1939", life: "1879–1939", state: "Tasmania", partner: "Earle Page", notes: "Only former Premier of Tasmania to become Prime Minister; first Australian PM to die in office.", trivia: "Father of 12 children with Dame Enid Lyons (who later became the first woman elected to the House of Representatives and first female federal Cabinet minister)." },
+  { id: "au-11", country: "AU", num: "11th PM", name: "Earle Page", party: "Country", color: "var(--p-nat)", start: "1939-04-07", end: "1939-04-26", years: "1939 (19 days)", life: "1880–1961", state: "New South Wales", partner: "Caretaker", notes: "Country Party leader who served as caretaker Prime Minister for 19 days after Joseph Lyons' death.", trivia: "Trained surgeon who delivered a blistering personal attack on Robert Menzies on the floor of Parliament rather than serve under him as PM." },
+  { id: "au-12", country: "AU", num: "12th PM", name: "Robert Menzies", party: "United Australia / Liberal", color: "var(--p-lib)", start: "1939-04-26", end: "1966-01-26", years: "1939–41, 1949–66", life: "1894–1978", state: "Victoria", partner: "Arthur Fadden / John McEwen", notes: "Australia's longest-serving Prime Minister (18 years, 5 months across two non-consecutive stints).", trivia: "Holds the all-time Australian longevity record (over 18 years total); founded the modern Liberal Party in 1944, championed the 1951 ANZUS Treaty, and later served as Lord Warden of the Cinque Ports." },
+  { id: "au-13", country: "AU", num: "13th PM", name: "Arthur Fadden", party: "Country", color: "var(--p-nat)", start: "1941-08-29", end: "1941-10-07", years: "1941 (39 days)", life: "1894–1973", state: "Queensland", partner: "Robert Menzies", notes: "Country Party leader who served 39 days as Prime Minister before losing a parliamentary budget vote.", trivia: "Quipped that his 39-day premiership was 'like the reign of a butterfly'—though he went on to serve a record eight years as Federal Treasurer under Menzies." },
+  { id: "au-14", country: "AU", num: "14th PM", name: "John Curtin", party: "Labor", color: "var(--p-lab)", start: "1941-10-07", end: "1945-07-05", years: "1941–1945", life: "1885–1945", state: "Western Australia", partner: "Frank Forde", notes: "Led Australia through World War II in the Pacific and forged the strategic alliance with the United States.", trivia: "Famously declared in December 1941 that 'Australia looks to America, free of any pangs as to our traditional links or kinship with the United Kingdom'; died in office six weeks before WWII ended." },
+  { id: "au-15", country: "AU", num: "15th PM", name: "Frank Forde", party: "Labor", color: "var(--p-lab)", start: "1945-07-06", end: "1945-07-13", years: "1945 (7 days)", life: "1890–1983", state: "Queensland", partner: "Caretaker", notes: "Shortest-serving Prime Minister in Australian history (just 7 days) following John Curtin's death.", trivia: "Holds the all-time Australian record for shortest tenure (6–13 July 1945) as caretaker PM until the Labor caucus elected Ben Chifley." },
+  { id: "au-16", country: "AU", num: "16th PM", name: "Ben Chifley", party: "Labor", color: "var(--p-lab)", start: "1945-07-13", end: "1949-12-19", years: "1945–1949", life: "1885–1951", state: "New South Wales", partner: "H. V. Evatt", notes: "Post-war reconstruction Prime Minister who launched the Snowy Mountains Scheme and Australian citizenship.", trivia: "Former Bathurst steam-locomotive engine driver who permanently damaged his vocal cords speaking outdoors during the 1917 rail strike, giving him his famous gravelly rasp." },
+  { id: "au-17", country: "AU", num: "17th PM", name: "Harold Holt", party: "Liberal", color: "var(--p-lib)", start: "1966-01-26", end: "1967-12-19", years: "1966–1967", life: "1908–1967", state: "Victoria", partner: "John McEwen", notes: "Oversaw decimal currency introduction and the landmark 1967 Indigenous referendum.", trivia: "Vanished without a trace on 17 December 1967 while swimming in heavy surf at Cheviot Beach, Victoria—sparking one of Australia's largest search operations and inspiring Melbourne's Harold Holt Memorial Swimming Centre." },
+  { id: "au-18", country: "AU", num: "18th PM", name: "John McEwen", party: "Country", color: "var(--p-nat)", start: "1967-12-19", end: "1968-01-10", years: "1967–1968 (22 days)", life: "1900–1980", state: "Victoria", partner: "Caretaker", notes: "Served as interim Prime Minister for 22 days following Harold Holt's disappearance.", trivia: "Nicknamed 'Black Jack'; vetoed Liberal deputy leader William McMahon from succeeding Holt, clearing the path for Senator John Gorton." },
+  { id: "au-19", country: "AU", num: "19th PM", name: "John Gorton", party: "Liberal", color: "var(--p-lib)", start: "1968-01-10", end: "1971-03-10", years: "1968–1971", life: "1911–2002", state: "Victoria", partner: "John McEwen / Doug Anthony", notes: "Only Senator in Australian history to be appointed Prime Minister before transferring to the House.", trivia: "Former WWII Hurricane fighter pilot whose face was reconstructed after crashing on Bintan Island; famously voted himself out of office by casting his own tie-breaking vote against himself in a 1971 party-room confidence motion." },
+  { id: "au-20", country: "AU", num: "20th PM", name: "William McMahon", party: "Liberal", color: "var(--p-lib)", start: "1971-03-10", end: "1972-12-05", years: "1971–1972", life: "1908–1988", state: "New South Wales", partner: "Doug Anthony", notes: "Ended 23 consecutive years of Coalition government upon defeat in the 1972 federal election.", trivia: "Became a father at age 60 and had three young children living in The Lodge during his premiership." },
+  { id: "au-21", country: "AU", num: "21st PM", name: "Gough Whitlam", party: "Labor", color: "var(--p-lab)", start: "1972-12-05", end: "1975-11-11", years: "1972–1975", life: "1916–2014", state: "New South Wales", partner: "Lance Barnard / Jim Cairns / Frank Crean", notes: "Introduced universal healthcare (Medibank), free university tuition, and ended military conscription.", trivia: "Only Australian Prime Minister dismissed from office by the Governor-General (Sir John Kerr, on 11 November 1975), prompting Whitlam's famous steps-of-Parliament speech: 'Well may we say God save the Queen, because nothing will save the Governor-General!'" },
+  { id: "au-22", country: "AU", num: "22nd PM", name: "Malcolm Fraser", party: "Liberal", color: "var(--p-lib)", start: "1975-11-11", end: "1983-03-11", years: "1975–1983", life: "1930–2015", state: "Victoria", partner: "Doug Anthony", notes: "Won landslide elections in 1975 and 1977; championed multiculturalism, SBS, and Vietnamese refugee resettlement.", trivia: "At 196 cm (6 ft 5 in), shares the distinction with Gough Whitlam as Australia's tallest Prime Minister; infamously lost his trousers in a Memphis hotel lobby during a 1986 overseas visit." },
+  { id: "au-23", country: "AU", num: "23rd PM", name: "Bob Hawke", party: "Labor", color: "var(--p-lab)", start: "1983-03-11", end: "1991-12-20", years: "1983–1991", life: "1929–2019", state: "Victoria", partner: "Lionel Bowen / Paul Keating", notes: "Labor's longest-serving PM; floated the Australian dollar, established Medicare and APEC, and won four elections.", trivia: "Held the Guinness World Record at Oxford University in 1954 for sculling a 2.5-pint yard of ale in 11 seconds—a feat he credited in his memoirs with endearing him to Australian voters." },
+  { id: "au-24", country: "AU", num: "24th PM", name: "Paul Keating", party: "Labor", color: "var(--p-lab)", start: "1991-12-20", end: "1996-03-11", years: "1991–1996", life: "b. 1944", state: "New South Wales", partner: "Brian Howe / Kim Beazley", notes: "Introduced compulsory superannuation, native title legislation, and deepened Asia-Pacific ties.", trivia: "Legendary parliamentary orator ('The Placido Domingo of Australian politics') famous for calling opponents 'unrepresentative swill' and 'all tip and no iceberg', and for collecting 18th-century French Empire clocks." },
+  { id: "au-25", country: "AU", num: "25th PM", name: "John Howard", party: "Liberal", color: "var(--p-lib)", start: "1996-03-11", end: "2007-12-03", years: "1996–2007", life: "b. 1939", state: "New South Wales", partner: "Tim Fischer / John Anderson / Mark Vaile", notes: "Second-longest-serving PM (11 years, 8 months); enacted national gun laws and invoked ANZUS in 2001.", trivia: "In Washington, D.C. on September 11, 2001; went on to become only the second sitting Australian PM (after Stanley Bruce in 1929) to lose his own electorate (Bennelong) at the 2007 election." },
+  { id: "au-26", country: "AU", num: "26th PM", name: "Kevin Rudd", party: "Labor", color: "var(--p-lab)", start: "2007-12-03", end: "2013-09-18", years: "2007–10, 2013", life: "b. 1957", state: "Queensland", partner: "Julia Gillard / Anthony Albanese", notes: "Delivered the National Apology to the Stolen Generations and navigated the 2008 Global Financial Crisis.", trivia: "Fluent Mandarin speaker who later served as Australian Ambassador to the United States in Washington, D.C." },
+  { id: "au-27", country: "AU", num: "27th PM", name: "Julia Gillard", party: "Labor", color: "var(--p-lab)", start: "2010-06-24", end: "2013-06-27", years: "2010–2013", life: "b. 1961", state: "Victoria", partner: "Wayne Swan", notes: "Australia's first female Prime Minister; legislated the NDIS and hosted Barack Obama in Canberra in 2011.", trivia: "Delivered her internationally viral 15-minute 'Misogyny Speech' in Parliament in October 2012, which was later named the most unforgettable moment in Australian television history." },
+  { id: "au-28", country: "AU", num: "28th PM", name: "Tony Abbott", party: "Liberal", color: "var(--p-lib)", start: "2013-09-18", end: "2015-09-15", years: "2013–2015", life: "b. 1957", state: "New South Wales", partner: "Warren Truss", notes: "Repealed the carbon tax and concluded free trade agreements with China, Japan, and South Korea.", trivia: "Active volunteer surf lifesaver and rural firefighter who made headlines in 2015 by biting straight into a raw unpeeled brown onion during a Tasmanian farm visit." },
+  { id: "au-29", country: "AU", num: "29th PM", name: "Malcolm Turnbull", party: "Liberal", color: "var(--p-lib)", start: "2015-09-15", end: "2018-08-24", years: "2015–2018", life: "b. 1954", state: "New South Wales", partner: "Warren Truss / Barnaby Joyce / Michael McCormack", notes: "Oversaw the 2017 Australian Marriage Law Postal Survey leading to same-sex marriage legalization.", trivia: "Former Rhodes Scholar, barrister (who defended Peter Wright in the 'Spycatcher' trial), and tech entrepreneur who co-founded OzEmail." },
+  { id: "au-30", country: "AU", num: "30th PM", name: "Scott Morrison", party: "Liberal", color: "var(--p-lib)", start: "2018-08-24", end: "2022-05-23", years: "2018–2022", life: "b. 1968", state: "New South Wales", partner: "Michael McCormack / Barnaby Joyce", notes: "Led Australia's COVID-19 pandemic response and signed the trilateral AUKUS security pact in 2021.", trivia: "Later became the subject of a parliamentary censure after it emerged he had secretly sworn himself into five additional ministerial portfolios during the pandemic." },
+  { id: "au-31", country: "AU", num: "31st PM", name: "Anthony Albanese", party: "Labor", color: "var(--p-lab)", start: "2022-05-23", end: "2026-12-31", years: "2022–Present", life: "b. 1963", state: "New South Wales", partner: "Richard Marles", notes: "31st and incumbent Prime Minister of Australia; won a landslide re-election in May 2025.", trivia: "First Australian Prime Minister with a non-Anglo-Celtic surname (Italian heritage); grew up in public housing in Camperdown, Sydney, raised by a single mother on a disability pension." },
+  // ================= U.S. PRESIDENTS (1–47 ENRICHED) =================
+  { id: "us-1", country: "US", num: "1st Pres.", name: "George Washington", party: "Independent", color: "var(--p-hist)", start: "1789-04-30", end: "1797-03-04", years: "1789–1797", life: "1732–1799", state: "Virginia", partner: "John Adams", notes: "Unanimously elected inaugural President; established the two-term precedent.", trivia: "Only President unanimously elected by the Electoral College (twice) and the only President who never lived in Washington, D.C. (serving in New York City and Philadelphia)." },
+  { id: "us-2", country: "US", num: "2nd Pres.", name: "John Adams", party: "Federalist", color: "var(--p-hist)", start: "1797-03-04", end: "1801-03-04", years: "1797–1801", life: "1735–1826", state: "Massachusetts", partner: "Thomas Jefferson", notes: "First President to reside in the White House; navigated the Quasi-War with France.", trivia: "Father of 6th President John Quincy Adams (first father–son presidential pair); died on 4 July 1826—the 50th anniversary of the Declaration of Independence—hours after his rival-turned-friend Thomas Jefferson." },
+  { id: "us-3", country: "US", num: "3rd Pres.", name: "Thomas Jefferson", party: "Democratic-Republican", color: "var(--p-hist)", start: "1801-03-04", end: "1809-03-04", years: "1801–1809", life: "1743–1826", state: "Virginia", partner: "Aaron Burr / George Clinton", notes: "Principal author of the Declaration of Independence; completed the 1803 Louisiana Purchase.", trivia: "Founded the University of Virginia and sold his personal 6,487-volume library to rebuild the Library of Congress after the British burned it in 1814." },
+  { id: "us-4", country: "US", num: "4th Pres.", name: "James Madison", party: "Democratic-Republican", color: "var(--p-hist)", start: "1809-03-04", end: "1817-03-04", years: "1809–1817", life: "1751–1836", state: "Virginia", partner: "George Clinton / Elbridge Gerry", notes: "'Father of the Constitution'; led the United States through the War of 1812.", trivia: "Shortest and lightest U.S. President in history at 5 ft 4 in (163 cm) and roughly 100 lbs (45 kg)." },
+  { id: "us-5", country: "US", num: "5th Pres.", name: "James Monroe", party: "Democratic-Republican", color: "var(--p-hist)", start: "1817-03-04", end: "1825-03-04", years: "1817–1825", life: "1758–1831", state: "Virginia", partner: "Daniel D. Tompkins", notes: "Presided over the 'Era of Good Feelings' and proclaimed the 1823 Monroe Doctrine.", trivia: "Last of the Founding Father Presidents; Monrovia, the capital of Liberia, is the only foreign national capital named after a U.S. President." },
+  { id: "us-6", country: "US", num: "6th Pres.", name: "John Quincy Adams", party: "Democratic-Republican", color: "var(--p-hist)", start: "1825-03-04", end: "1829-03-04", years: "1825–1829", life: "1767–1848", state: "Massachusetts", partner: "John C. Calhoun", notes: "Son of 2nd President John Adams; championed national infrastructure and science.", trivia: "First son of a President to become President; after leaving the White House, served 17 years in the U.S. House of Representatives leading the anti-slavery 'Gag Rule' fight, collapsing on the House floor in 1848." },
+  { id: "us-7", country: "US", num: "7th Pres.", name: "Andrew Jackson", party: "Democratic", color: "var(--p-dem)", start: "1829-03-04", end: "1837-03-04", years: "1829–1837", life: "1767–1845", state: "Tennessee", partner: "John C. Calhoun / Martin Van Buren", notes: "Founder of the modern Democratic Party; enforced federal authority during the Nullification Crisis.", trivia: "First target of a presidential assassination attempt (1835, when both of the assailant's flintlock pistols misfired and the 67-year-old Jackson beat him with his walking cane)." },
+  { id: "us-8", country: "US", num: "8th Pres.", name: "Martin Van Buren", party: "Democratic", color: "var(--p-dem)", start: "1837-03-04", end: "1841-03-04", years: "1837–1841", life: "1782–1862", state: "New York", partner: "Richard M. Johnson", notes: "Helped organize the Democratic Party; presidency dominated by the Panic of 1837.", trivia: "First U.S. President born as an American citizen after the Declaration of Independence (all seven predecessors were born British subjects), and the only President whose first language was Dutch rather than English." },
+  { id: "us-9", country: "US", num: "9th Pres.", name: "William Henry Harrison", party: "Whig", color: "var(--p-hist)", start: "1841-03-04", end: "1841-04-04", years: "1841 (31 days)", life: "1773–1841", state: "Ohio", partner: "John Tyler", notes: "Shortest presidency in U.S. history (31 days); first President to die in office.", trivia: "Delivered the longest inaugural address in U.S. history (8,445 words, nearly two hours) without a coat or hat in freezing weather—and died of pneumonia/enteric fever exactly 31 days later." },
+  { id: "us-10", country: "US", num: "10th Pres.", name: "John Tyler", party: "Whig / Independent", color: "var(--p-hist)", start: "1841-04-04", end: "1845-03-04", years: "1841–1845", life: "1790–1862", state: "Virginia", partner: "Office Vacant", notes: "First Vice President to ascend to the presidency upon a president's death ('His Accidency').", trivia: "Fathered 15 children (more than any other President); remarkably, one of his grandsons (born in 1928) lived into the 2020s." },
+  { id: "us-11", country: "US", num: "11th Pres.", name: "James K. Polk", party: "Democratic", color: "var(--p-dem)", start: "1845-03-04", end: "1849-03-04", years: "1845–1849", life: "1795–1849", state: "Tennessee", partner: "George M. Dallas", notes: "Expanded U.S. territory to the Pacific coast via the Oregon Treaty and Mexican-American War.", trivia: "Fulfilled every major campaign promise—including acquiring California and the Southwest—and voluntarily retired after a single term, dying just 103 days after leaving office." },
+  { id: "us-12", country: "US", num: "12th Pres.", name: "Zachary Taylor", party: "Whig", color: "var(--p-hist)", start: "1849-03-04", end: "1850-07-09", years: "1849–1850", life: "1784–1850", state: "Louisiana", partner: "Millard Fillmore", notes: "Mexican-American War general ('Old Rough and Ready') who died in office after 16 months.", trivia: "Never voted in a presidential election prior to running himself, and died in July 1850 from acute gastroenteritis after consuming iced milk and cherries on a sweltering Fourth of July." },
+  { id: "us-13", country: "US", num: "13th Pres.", name: "Millard Fillmore", party: "Whig", color: "var(--p-hist)", start: "1850-07-09", end: "1853-03-04", years: "1850–1853", life: "1800–1874", state: "New York", partner: "Office Vacant", notes: "Signed the Compromise of 1850 and dispatched Commodore Matthew Perry to open trade with Japan.", trivia: "Last President from the Whig Party; installed the first permanent library and cooking stove in the White House." },
+  { id: "us-14", country: "US", num: "14th Pres.", name: "Franklin Pierce", party: "Democratic", color: "var(--p-dem)", start: "1853-03-04", end: "1857-03-04", years: "1853–1857", life: "1804–1869", state: "New Hampshire", partner: "William R. King", notes: "Signed the Kansas-Nebraska Act of 1854 and completed the Gadsden Purchase.", trivia: "Memorized his entire 3,319-word inaugural address without notes and affirmed rather than swore the oath of office." },
+  { id: "us-15", country: "US", num: "15th Pres.", name: "James Buchanan", party: "Democratic", color: "var(--p-dem)", start: "1857-03-04", end: "1861-03-04", years: "1857–1861", life: "1791–1868", state: "Pennsylvania", partner: "John C. Breckinridge", notes: "Presided over the deepening sectional crisis immediately preceding the American Civil War.", trivia: "Only lifelong bachelor U.S. President; his niece Harriet Lane served as White House hostess." },
+  { id: "us-16", country: "US", num: "16th Pres.", name: "Abraham Lincoln", party: "Republican", color: "var(--p-rep)", start: "1861-03-04", end: "1865-04-15", years: "1861–1865", life: "1809–1865", state: "Illinois", partner: "Hannibal Hamlin / Andrew Johnson", assassinated: "Assassinated 14 April 1865 (died 15 April) by John Wilkes Booth at Ford's Theatre, Washington, D.C.", notes: "Preserved the Union during the Civil War and issued the Emancipation Proclamation.", trivia: "Tallest U.S. President at 6 ft 4 in (193 cm); first Republican President, first President to be assassinated, and the only President to hold a U.S. patent (for a device to lift riverboats over shoals)." },
+  { id: "us-17", country: "US", num: "17th Pres.", name: "Andrew Johnson", party: "National Union / Democratic", color: "var(--p-dem)", start: "1865-04-15", end: "1869-03-04", years: "1865–1869", life: "1808–1875", state: "Tennessee", partner: "Office Vacant", notes: "Assumed office after Lincoln's assassination; oversaw early Reconstruction and purchased Alaska.", trivia: "First U.S. President to be impeached by the House of Representatives (1868), surviving removal in the Senate by a single vote; later returned to the U.S. Senate in 1875." },
+  { id: "us-18", country: "US", num: "18th Pres.", name: "Ulysses S. Grant", party: "Republican", color: "var(--p-rep)", start: "1869-03-04", end: "1877-03-04", years: "1869–1877", life: "1822–1885", state: "Illinois", partner: "Schuyler Colfax / Henry Wilson", notes: "Commanding General of the Union Army who enforced Reconstruction civil rights and ratified the 15th Amendment.", trivia: "Was once ticketed $20 for speeding in his horse-drawn carriage in Washington, D.C.; wrote his acclaimed Personal Memoirs while dying of throat cancer, finishing days before his death to secure his family's finances." },
+  { id: "us-19", country: "US", num: "19th Pres.", name: "Rutherford B. Hayes", party: "Republican", color: "var(--p-rep)", start: "1877-03-04", end: "1881-03-04", years: "1877–1881", life: "1822–1893", state: "Ohio", partner: "William A. Wheeler", notes: "Took office after the disputed 1876 election and initiated federal civil service reform.", trivia: "Installed the very first telephone in the White House in 1879—whose phone number was simply '1'." },
+  { id: "us-20", country: "US", num: "20th Pres.", name: "James A. Garfield", party: "Republican", color: "var(--p-rep)", start: "1881-03-04", end: "1881-09-19", years: "1881 (200 days)", life: "1831–1881", state: "Ohio", partner: "Chester A. Arthur", assassinated: "Shot 2 July 1881 by Charles J. Guiteau at the Baltimore & Potomac Railroad Station, Washington, D.C.; died 19 September 1881.", notes: "Second-shortest presidency in U.S. history (200 days); advocated civil service reform and universal education.", trivia: "Ambidextrous polymath who could simultaneously write Greek with one hand and Latin with the other, and published an original proof of the Pythagorean theorem." },
+  { id: "us-21", country: "US", num: "21st Pres.", name: "Chester A. Arthur", party: "Republican", color: "var(--p-rep)", start: "1881-09-19", end: "1885-03-04", years: "1881–1885", life: "1829–1886", state: "New York", partner: "Office Vacant", notes: "Signed the Pendleton Civil Service Reform Act establishing merit-based federal employment.", trivia: "Known as 'Elegant Arthur' for owning 80 pairs of trousers; had Louis Comfort Tiffany completely redecorate the White House after auctioning off wagonloads of historic furniture." },
+  { id: "us-22", country: "US", num: "22nd Pres.", name: "Grover Cleveland (1st)", party: "Democratic", color: "var(--p-dem)", start: "1885-03-04", end: "1889-03-04", years: "1885–1889", life: "1837–1908", state: "New York", partner: "Thomas A. Hendricks", notes: "First Democrat elected after the Civil War; dedicated the Statue of Liberty in 1886.", trivia: "Only President to be married inside the White House (marrying 21-year-old Frances Folsom in the Blue Room in 1886) and one of only two Presidents (alongside Donald Trump) to serve split, non-consecutive terms." },
+  { id: "us-23", country: "US", num: "23rd Pres.", name: "Benjamin Harrison", party: "Republican", color: "var(--p-rep)", start: "1889-03-04", end: "1893-03-04", years: "1889–1893", life: "1833–1901", state: "Indiana", partner: "Levi P. Morton", notes: "Grandson of 9th President William Henry Harrison; signed the Sherman Antitrust Act and admitted six states.", trivia: "First President to have electric lights installed in the White House—though he and First Lady Caroline were so wary of getting shocked that they often refused to touch the wall switches." },
+  { id: "us-24", country: "US", num: "24th Pres.", name: "Grover Cleveland (2nd)", party: "Democratic", color: "var(--p-dem)", start: "1893-03-04", end: "1897-03-04", years: "1893–1897", life: "1837–1908", state: "New York", partner: "Adlai E. Stevenson I", notes: "Returned to defeat Benjamin Harrison in 1892, becoming both the 22nd and 24th President.", trivia: "For 128 years (1897–2025), Cleveland was the sole U.S. President to serve two non-consecutive terms until Donald Trump repeated the feat in 2025; the Baby Ruth candy bar was named after his daughter Ruth." },
+  { id: "us-25", country: "US", num: "25th Pres.", name: "William McKinley", party: "Republican", color: "var(--p-rep)", start: "1897-03-04", end: "1901-09-14", years: "1897–1901", life: "1843–1901", state: "Ohio", partner: "Garret Hobart / Theodore Roosevelt", assassinated: "Shot 6 September 1901 by Leon Czolgosz at the Pan-American Exposition in Buffalo, New York; died 14 September 1901.", notes: "Led the U.S. in the Spanish-American War; in office when Australia federated on 1 January 1901.", trivia: "Third assassinated U.S. President; his death in Buffalo prompted Congress to assign the U.S. Secret Service to full-time presidential protection." },
+  { id: "us-26", country: "US", num: "26th Pres.", name: "Theodore Roosevelt", party: "Republican", color: "var(--p-rep)", start: "1901-09-14", end: "1909-03-04", years: "1901–1909", life: "1858–1919", state: "New York", partner: "Charles W. Fairbanks", notes: "Youngest person to assume the presidency (age 42); launched the Panama Canal and national parks.", trivia: "Inspired the 'Teddy Bear' after refusing to shoot a captured black bear during a 1902 Mississippi hunting trip; fifth cousin of Franklin D. Roosevelt and first American to win a Nobel Peace Prize." },
+  { id: "us-27", country: "US", num: "27th Pres.", name: "William Howard Taft", party: "Republican", color: "var(--p-rep)", start: "1909-03-04", end: "1913-03-04", years: "1909–1913", life: "1857–1930", state: "Ohio", partner: "James S. Sherman", notes: "Only person in U.S. history to serve as both President and Chief Justice of the United States.", trivia: "Heaviest U.S. President (over 330 lbs / 150 kg)—inspiring the famous White House bathtub legend (a massive 7-foot custom tub was installed so he could bathe comfortably) and the tradition of Presidents throwing the ceremonial first pitch on Baseball Opening Day." },
+  { id: "us-28", country: "US", num: "28th Pres.", name: "Woodrow Wilson", party: "Democratic", color: "var(--p-dem)", start: "1913-03-04", end: "1921-03-04", years: "1913–1921", life: "1856–1924", state: "New Jersey", partner: "Thomas R. Marshall", notes: "Led the U.S. in WWI, created the Federal Reserve, and debated Billy Hughes at Versailles.", trivia: "Only U.S. President to earn a Ph.D. (in political science from Johns Hopkins) and former President of Princeton University." },
+  { id: "us-29", country: "US", num: "29th Pres.", name: "Warren G. Harding", party: "Republican", color: "var(--p-rep)", start: "1921-03-04", end: "1923-08-02", years: "1921–1923", life: "1865–1923", state: "Ohio", partner: "Calvin Coolidge", notes: "Convened the Washington Naval Conference before dying suddenly in San Francisco in August 1923.", trivia: "First sitting President to speak over the radio and first to own a personal radio set inside the White House." },
+  { id: "us-30", country: "US", num: "30th Pres.", name: "Calvin Coolidge", party: "Republican", color: "var(--p-rep)", start: "1923-08-02", end: "1929-03-04", years: "1923–1929", life: "1872–1933", state: "Massachusetts", partner: "Charles G. Dawes", notes: "Presided over the 'Roaring Twenties' economic boom and signed the Indian Citizenship Act of 1924.", trivia: "Nicknamed 'Silent Cal'; famously kept a pet raccoon named Rebecca at the White House and was sworn into office at 2:47 a.m. by his notary-public father by kerosene lamp in Vermont." },
+  { id: "us-31", country: "US", num: "31st Pres.", name: "Herbert Hoover", party: "Republican", color: "var(--p-rep)", start: "1929-03-04", end: "1933-03-04", years: "1929–1933", life: "1874–1964", state: "California", partner: "Charles Curtis", notes: "Presided over the onset of the Great Depression; first President born west of the Mississippi River.", trivia: "Worked as a mining engineer in Kalgoorlie and Leonora, Western Australia in 1897–1898 (where he wrote a famous poem to a local barmaid) and spoke fluent Mandarin with First Lady Lou Henry Hoover." },
+  { id: "us-32", country: "US", num: "32nd Pres.", name: "Franklin D. Roosevelt", party: "Democratic", color: "var(--p-dem)", start: "1933-03-04", end: "1945-04-12", years: "1933–1945", life: "1882–1945", state: "New York", partner: "John Nance Garner / Henry A. Wallace / Harry S. Truman", notes: "Longest-serving U.S. President (over 12 years); led the New Deal and Allied victory in WWII.", trivia: "ONLY U.S. President elected four times (1932, 1936, 1940, 1944)—leading directly to the 22nd Amendment's two-term limit; first President to appear on television and fly in an airplane while in office." },
+  { id: "us-33", country: "US", num: "33rd Pres.", name: "Harry S. Truman", party: "Democratic", color: "var(--p-dem)", start: "1945-04-12", end: "1953-01-20", years: "1945–1953", life: "1884–1972", state: "Missouri", partner: "Alben W. Barkley", notes: "Concluded WWII, launched the Marshall Plan, and signed the 1951 ANZUS Treaty with Australia.", trivia: "His middle initial 'S' stands for nothing at all (honoring both grandfathers, Anderson Shipp Truman and Solomon Young), and he was the last U.S. President without a college degree." },
+  { id: "us-34", country: "US", num: "34th Pres.", name: "Dwight D. Eisenhower", party: "Republican", color: "var(--p-rep)", start: "1953-01-20", end: "1961-01-20", years: "1953–1961", life: "1890–1969", state: "Kansas", partner: "Richard Nixon", notes: "Supreme Allied Commander in Europe during WWII; created NASA and the Interstate Highway System.", trivia: "First President to serve over all 50 states (after Alaska and Hawaii were admitted in 1959) and only five-star General of the Army to become President." },
+  { id: "us-35", country: "US", num: "35th Pres.", name: "John F. Kennedy", party: "Democratic", color: "var(--p-dem)", start: "1961-01-20", end: "1963-11-22", years: "1961–1963", life: "1917–1963", state: "Massachusetts", partner: "Lyndon B. Johnson", assassinated: "Assassinated 22 November 1963 by Lee Harvey Oswald in Dealey Plaza, Dallas, Texas.", notes: "Resolved the Cuban Missile Crisis, launched the Apollo Moon program, and was assassinated in Dallas.", trivia: "Youngest elected U.S. President (age 43), first Roman Catholic President, and the only President to win a Pulitzer Prize (for Profiles in Courage); rescued in WWII by Solomon Islanders and Australian coastwatcher Reg Evans." },
+  { id: "us-36", country: "US", num: "36th Pres.", name: "Lyndon B. Johnson", party: "Democratic", color: "var(--p-dem)", start: "1963-11-22", end: "1969-01-20", years: "1963–1969", life: "1908–1973", state: "Texas", partner: "Hubert Humphrey", notes: "Signed the Civil Rights Act of 1964, Voting Rights Act of 1965, and Medicare.", trivia: "Tied with Abraham Lincoln as tallest U.S. President at 6 ft 4 in (193 cm); first sitting U.S. President to visit Australia (1966) and returned in December 1967 for Harold Holt's memorial service." },
+  { id: "us-37", country: "US", num: "37th Pres.", name: "Richard Nixon", party: "Republican", color: "var(--p-rep)", start: "1969-01-20", end: "1974-08-09", years: "1969–1974", life: "1913–1994", state: "California", partner: "Spiro Agnew / Gerald Ford", notes: "Opened diplomatic relations with China, ended U.S. troop involvement in Vietnam, and resigned over Watergate.", trivia: "ONLY U.S. President in history to resign from office (9 August 1974); also spoke with the Apollo 11 astronauts on the Moon via telephone in July 1969." },
+  { id: "us-38", country: "US", num: "38th Pres.", name: "Gerald Ford", party: "Republican", color: "var(--p-rep)", start: "1974-08-09", end: "1977-01-20", years: "1974–1977", life: "1913–2006", state: "Michigan", partner: "Nelson Rockefeller", notes: "Assumed the presidency upon Richard Nixon's resignation and pardoned Nixon a month later.", trivia: "ONLY person in U.S. history to serve as both Vice President and President without ever being elected to either office (appointed VP under the 25th Amendment after Spiro Agnew resigned)." },
+  { id: "us-39", country: "US", num: "39th Pres.", name: "Jimmy Carter", party: "Democratic", color: "var(--p-dem)", start: "1977-01-20", end: "1981-01-20", years: "1977–1981", life: "1924–2024", state: "Georgia", partner: "Walter Mondale", notes: "Brokered the Camp David Accords between Israel and Egypt and created the Department of Energy.", trivia: "Longest-lived U.S. President in history (passing away in December 2024 at age 100), first President born in a hospital, and winner of the 2002 Nobel Peace Prize." },
+  { id: "us-40", country: "US", num: "40th Pres.", name: "Ronald Reagan", party: "Republican", color: "var(--p-rep)", start: "1981-01-20", end: "1989-01-20", years: "1981–1989", life: "1911–2004", state: "California", partner: "George H. W. Bush", notes: "Enacted sweeping tax reforms, modernized U.S. defense, and negotiated historic nuclear arms reductions.", trivia: "Former Hollywood film actor and Governor of California; survived a 1981 assassination attempt just 69 days into his presidency and was the oldest person elected President until Donald Trump and Joe Biden." },
+  { id: "us-41", country: "US", num: "41st Pres.", name: "George H. W. Bush", party: "Republican", color: "var(--p-rep)", start: "1989-01-20", end: "1993-01-20", years: "1989–1993", life: "1924–2018", state: "Texas", partner: "Dan Quayle", notes: "Led the international coalition in the 1991 Gulf War and navigated the peaceful end of the Cold War.", trivia: "Father of 43rd President George W. Bush (second father–son presidential pair after John and John Quincy Adams); celebrated his 90th birthday by tandem skydiving." },
+  { id: "us-42", country: "US", num: "42nd Pres.", name: "Bill Clinton", party: "Democratic", color: "var(--p-dem)", start: "1993-01-20", end: "2001-01-20", years: "1993–2001", life: "b. 1946", state: "Arkansas", partner: "Al Gore", notes: "Presided over the longest peacetime economic expansion in U.S. history and signed NAFTA.", trivia: "First Rhodes Scholar elected President, accomplished saxophone player, and second President impeached by the House (acquitted by the Senate in 1999)." },
+  { id: "us-43", country: "US", num: "43rd Pres.", name: "George W. Bush", party: "Republican", color: "var(--p-rep)", start: "2001-01-20", end: "2009-01-20", years: "2001–2009", life: "b. 1946", state: "Texas", partner: "Dick Cheney", notes: "Led the U.S. after September 11 (when PM John Howard invoked ANZUS) and signed the Australia–U.S. FTA.", trivia: "Son of 41st President George H. W. Bush; former managing general partner of the Texas Rangers baseball team and the only President to earn an MBA." },
+  { id: "us-44", country: "US", num: "44th Pres.", name: "Barack Obama", party: "Democratic", color: "var(--p-dem)", start: "2009-01-20", end: "2017-01-20", years: "2009–2017", life: "b. 1961", state: "Illinois", partner: "Joe Biden", notes: "First African American President; enacted the Affordable Care Act and announced the 'Pivot to Asia' in Canberra.", trivia: "First President born in Hawaii (and spent part of his childhood in Indonesia); won the 2009 Nobel Peace Prize and two Grammy Awards for spoken-word audiobook recordings." },
+  { id: "us-45", country: "US", num: "45th Pres.", name: "Donald J. Trump (1st)", party: "Republican", color: "var(--p-rep)", start: "2017-01-20", end: "2021-01-20", years: "2017–2021", life: "b. 1946", state: "New York", partner: "Mike Pence", notes: "Signed the 2017 Tax Cuts and Jobs Act, appointed three Supreme Court Justices, and brokered the Abraham Accords.", trivia: "First U.S. President with zero prior military or government service before taking office." },
+  { id: "us-46", country: "US", num: "46th Pres.", name: "Joe Biden", party: "Democratic", color: "var(--p-dem)", start: "2021-01-20", end: "2025-01-20", years: "2021–2025", life: "b. 1942", state: "Delaware", partner: "Kamala Harris", notes: "Launched the trilateral AUKUS nuclear submarine pact with Australia and the UK.", trivia: "Oldest person to serve as U.S. President (age 82 at the end of his term) and first President from Delaware." },
+  { id: "us-47", country: "US", num: "47th Pres.", name: "Donald J. Trump (2nd)", party: "Republican", color: "var(--p-rep)", start: "2025-01-20", end: "2026-12-31", years: "2025–Present", life: "b. 1946", state: "Florida", partner: "JD Vance", notes: "Second U.S. President (after Grover Cleveland) to serve two split, non-consecutive terms.", trivia: "Joined Grover Cleveland (22nd & 24th) as only the second President in U.S. history to return to the White House after leaving office (45th & 47th)." }
+];
+    const EXACT_TERMS = {
+  "au-2":  [["1903-09-24", "1904-04-27"], ["1905-07-05", "1908-11-13"], ["1909-06-02", "1910-04-29"]],
+  "au-5":  [["1908-11-13", "1909-06-02"], ["1910-04-29", "1913-06-24"], ["1914-09-17", "1915-10-27"]],
+  "au-12": [["1939-04-26", "1941-08-29"], ["1949-12-19", "1966-01-26"]],
+  "au-26": [["2007-12-03", "2010-06-24"], ["2013-06-27", "2013-09-18"]]
+};
+const US_HONORS = {
+  "us-1":  { currency: "$1 Bill & 25¢ Quarter", rushmore: true },
+  "us-3":  { currency: "$2 Bill & 5¢ Nickel", rushmore: true },
+  "us-4":  { currency: "$5,000 Bill (discontinued 1969)", rushmore: false },
+  "us-7":  { currency: "$20 Bill", rushmore: false },
+  "us-16": { currency: "$5 Bill & 1¢ Penny", rushmore: true },
+  "us-18": { currency: "$50 Bill", rushmore: false },
+  "us-22": { currency: "$1,000 Bill (discontinued 1969)", rushmore: false },
+  "us-24": { currency: "$1,000 Bill (discontinued 1969)", rushmore: false },
+  "us-25": { currency: "$500 Bill (discontinued 1969)", rushmore: false },
+  "us-26": { currency: null, rushmore: true },
+  "us-28": { currency: "$100,000 Gold Certificate (Fed reserve only)", rushmore: false },
+  "us-32": { currency: "10¢ Dime", rushmore: false },
+  "us-34": { currency: "$1 Eisenhower Dollar Coin (1971–1978)", rushmore: false },
+  "us-35": { currency: "50¢ Half Dollar", rushmore: false }
+};
+
+function getIntervals(leader) {
+  return EXACT_TERMS[leader.id] || [[leader.start, leader.end]];
+}
+
+function getOverlaps(leader) {
+  const targetCountry = leader.country === "US" ? "AU" : "US";
+  const myIntervals = getIntervals(leader);
+  const matches = [];
+
+  LEADERS.filter(l => l.country === targetCountry).forEach(other => {
+    const otherIntervals = getIntervals(other);
+    let sharedRanges = [];
+
+    myIntervals.forEach(([s1, e1]) => {
+      otherIntervals.forEach(([s2, e2]) => {
+        const start = s1 > s2 ? s1 : s2;
+        const end = e1 < e2 ? e1 : e2;
+        if (start < end) {
+          const y1 = start.slice(0, 4);
+          const y2 = end === "2026-12-31" ? "Present" : end.slice(0, 4);
+          sharedRanges.push(y1 === y2 ? y1 : `${y1}–${y2}`);
+        }
+      });
+    });
+
+    if (sharedRanges.length > 0) {
+      matches.push({ leader: other, overlapLabel: [...new Set(sharedRanges)].join(", ") });
+    }
+  });
+
+  return matches;
+}
+
+const MODES = [
+  { id: "US", title: "U.S. Presidents", sub: "1789–Present · 47" },
+  { id: "AU", title: "Australian PMs", sub: "1901–Present · 31" },
+  { id: "SYNC", title: "1901–2026 Sync", sub: "Side-by-Side Overlap" }
+];
+
+let activeMode = "US";
+
+function renderModeBar() {
+  const bar = document.getElementById("modeBar");
+  bar.innerHTML = MODES.map(m => `
+    <button class="mode-btn ${activeMode === m.id ? "active" : ""}" data-mode="${m.id}">
+      <span class="m-title">${m.title}</span>
+      <span class="m-sub">${m.sub}</span>
+    </button>
+  `).join("");
+
+  bar.querySelectorAll(".mode-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeMode = btn.getAttribute("data-mode");
+      renderModeBar();
+      renderStage();
+    });
+  });
+}
+
+function renderStage() {
+  const container = document.getElementById("stageContainer");
+
+  if (activeMode === "US" || activeMode === "AU") {
+    const list = LEADERS.filter(l => l.country === activeMode);
+    const title = activeMode === "US" ? "United States Presidents (1st – 47th)" : "Prime Ministers of Australia (1st – 31st)";
+    const desc = activeMode === "US"
+      ? "Tap any President for VP, lifespan, home state, curiosities & overlapping Australian PMs"
+      : "Tap any Prime Minister for deputy, lifespan, home state, curiosities & overlapping U.S. Presidents";
+
+    const tiles = list.map(l => `
+      <button class="leader-tile" style="border-left-color:${l.color}" data-id="${l.id}">
+        <div class="tile-top">
+          <span class="tile-num">${l.num}${l.assassinated ? ' · <span style="color:#f87171;">⚠️ Assassinated</span>' : ''}</span>
+          <span class="tile-years">${l.years}</span>
+        </div>
+        <div class="tile-name">${l.name}</div>
+        <div class="tile-party">${l.party} · ${l.state || ""}</div>
+        <div style="font-size:0.75rem; color:#94a3b8; font-weight:700; margin-top:4px;">${l.country === "US" ? "VP: " : "Deputy: "}${l.partner}</div>
+      </button>
+    `).join("");
+
+    container.innerHTML = `
+      <div class="stage-header">
+        <div class="stage-title">${title}</div>
+        <div class="stage-desc">${desc}</div>
+      </div>
+      <div class="leader-grid">${tiles}</div>
+    `;
+  } else {
+    const auList = LEADERS.filter(l => l.country === "AU");
+    const rows = auList.map(au => {
+      const usMatches = getOverlaps(au);
+      const usButtons = usMatches.map(m => `
+        <button class="sync-pill" style="border-left-color:${m.leader.color}; margin-bottom:6px;" data-id="${m.leader.id}">
+          <div class="sync-role">🇺🇸 ${m.leader.num} · Overlap ${m.overlapLabel}${m.leader.assassinated ? ' · ⚠️' : ''}</div>
+          <div class="sync-leader">${m.leader.name}</div>
+        </button>
+      `).join("");
+
+      return `
+        <div class="sync-row">
+          <div class="sync-span">${au.years}</div>
+          <button class="sync-pill" style="border-left-color:${au.color}" data-id="${au.id}">
+            <div class="sync-role">🇦🇺 ${au.num} (${au.party})</div>
+            <div class="sync-leader">${au.name}</div>
+          </button>
+          <div>${usButtons}</div>
+        </div>
+      `;
+    }).join("");
+
+    container.innerHTML = `
+      <div class="stage-header">
+        <div class="stage-title">Synchronized Cross-Pacific Timeline (1901–Present)</div>
+        <div class="stage-desc">Every Australian Prime Minister paired with the U.S. President(s) concurrently in office · Tap either card to inspect</div>
+      </div>
+      <div class="sync-list">${rows}</div>
+    `;
+  }
+
+  container.querySelectorAll("[data-id]").forEach(el => {
+    el.addEventListener("click", () => openDrawerById(el.getAttribute("data-id")));
+  });
+}
+
+function openDrawerById(id) {
+  const leader = LEADERS.find(l => l.id === id);
+  if (!leader) return;
+
+  const flag = leader.country === "US" ? "🇺🇸 United States" : "🇦🇺 Australia";
+  document.getElementById("dKicker").textContent = `${flag} · ${leader.num}`;
+  document.getElementById("dName").textContent = leader.name;
+
+  document.getElementById("dTags").innerHTML = `
+    <span class="d-tag" style="border-color:${leader.color}">${leader.party}</span>
+    <span class="d-tag">${leader.years}</span>
+    ${leader.assassinated ? '<span class="d-tag" style="border-color:#ef4444; color:#fecaca;">⚠️ Assassinated in Office</span>' : ''}
+  `;
+
+  document.getElementById("dTerm").textContent = leader.years;
+  document.getElementById("dPartnerLabel").textContent = leader.country === "US" ? "Vice President" : "Deputy / Key Partner";
+  document.getElementById("dPartner").textContent = leader.partner;
+  document.getElementById("dLife").textContent = leader.life || "—";
+  document.getElementById("dState").textContent = leader.state || "—";
+
+  const assnBox = document.getElementById("dAssassinationBox");
+  if (leader.assassinated) {
+    assnBox.style.display = "block";
+    assnBox.textContent = `⚠️ ${leader.assassinated}`;
+  } else {
+    assnBox.style.display = "none";
+  }
+const US_HONORS = {
+    "us-1":  { currency: "$1 Bill & 25¢ Quarter", rushmore: true },
+    "us-3":  { currency: "$2 Bill & 5¢ Nickel", rushmore: true },
+    "us-4":  { currency: "$5,000 Bill (discontinued 1969)", rushmore: false },
+    "us-7":  { currency: "$20 Bill", rushmore: false },
+    "us-16": { currency: "$5 Bill & 1¢ Penny", rushmore: true },
+    "us-18": { currency: "$50 Bill", rushmore: false },
+    "us-22": { currency: "$1,000 Bill (discontinued 1969)", rushmore: false },
+    "us-24": { currency: "$1,000 Bill (discontinued 1969)", rushmore: false },
+    "us-25": { currency: "$500 Bill (discontinued 1969)", rushmore: false },
+    "us-26": { currency: null, rushmore: true },
+    "us-28": { currency: "$100,000 Gold Certificate (Fed reserve only)", rushmore: false },
+    "us-32": { currency: "10¢ Dime", rushmore: false },
+    "us-34": { currency: "$1 Eisenhower Dollar Coin (1971–1978)", rushmore: false },
+    "us-35": { currency: "50¢ Half Dollar", rushmore: false }
+  };
+
+  let honorsBox = document.getElementById("dHonorsBox");
+  if (!honorsBox) {
+    honorsBox = document.createElement("div");
+    honorsBox.id = "dHonorsBox";
+    honorsBox.style.cssText = "display:none; margin-bottom:14px; background:rgba(16,185,129,0.13); border:1.5px solid #10b981; border-radius:10px; padding:11px 14px; font-size:0.9rem; font-weight:700; color:#d1fae5;";
+    assnBox.insertAdjacentElement("afterend", honorsBox);
+  }
+  const honor = US_HONORS[leader.id];
+  if (honor) {
+    const parts = [];
+    if (honor.rushmore) parts.push("⛰️ Immortalized on Mount Rushmore National Memorial");
+    if (honor.currency) parts.push(`💵 U.S. Currency: ${honor.currency}`);
+    honorsBox.style.display = "block";
+    honorsBox.innerHTML = parts.join("<br>");
+  } else {
+    honorsBox.style.display = "none";
+  }
+  const overlaps = getOverlaps(leader);
+  const headerEl = document.getElementById("dCounterpartHeader");
+  const listEl = document.getElementById("dPortalList");
+
+  if (overlaps.length === 0) {
+    headerEl.textContent = "Australian Counterpart Status";
+    listEl.innerHTML = `<div class="portal-btn" style="cursor:default;"><span class="portal-name">Pre-Federation Era (1789–1900)</span><span class="portal-meta">Prior to 1 Jan 1901</span></div>`;
+  } else {
+    headerEl.textContent = leader.country === "US"
+      ? `Concurrent Australian Prime Minister(s) · Tap to Jump`
+      : `Concurrent U.S. President(s) · Tap to Jump`;
+
+    listEl.innerHTML = overlaps.map(o => `
+      <button class="portal-btn" style="border-left: 4px solid ${o.leader.color}" data-jump-id="${o.leader.id}">
+        <div>
+          <div class="portal-name">${o.leader.name}</div>
+          <div style="font-size:0.78rem; color:var(--text-dim); font-weight:700;">${o.leader.num} · ${o.leader.party}</div>
+        </div>
+        <span class="portal-meta">Overlap: ${o.overlapLabel} →</span>
+      </button>
+    `).join("");
+
+    listEl.querySelectorAll("[data-jump-id]").forEach(btn => {
+      btn.addEventListener("click", () => openDrawerById(btn.getAttribute("data-jump-id")));
+    });
+  }
+
+  document.getElementById("dNoteBox").textContent = leader.notes;
+
+  const triviaBox = document.getElementById("dTriviaBox");
+  const triviaEl = document.getElementById("dTrivia");
+  if (leader.trivia) {
+    triviaBox.style.display = "block";
+    triviaEl.textContent = leader.trivia;
+  } else {
+    triviaBox.style.display = "none";
+  }
+
+  document.getElementById("drawerBackdrop").classList.add("open");
+  document.getElementById("factDrawer").classList.add("open");
+  document.getElementById("factDrawer").setAttribute("aria-hidden", "false");
+}
+
+function closeDrawer() {
+  document.getElementById("drawerBackdrop").classList.remove("open");
+  document.getElementById("factDrawer").classList.remove("open");
+  document.getElementById("factDrawer").setAttribute("aria-hidden", "true");
+}
+
+document.getElementById("closeDrawerBtn").addEventListener("click", closeDrawer);
+document.getElementById("drawerBackdrop").addEventListener("click", closeDrawer);
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+
+renderModeBar();
+renderStage();
+</script>
+</body>
+</html>

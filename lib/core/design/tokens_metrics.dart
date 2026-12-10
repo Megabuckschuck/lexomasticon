@@ -215,6 +215,7 @@ class SizeTokens {
     required this.familyBoxBorderWidth,
     required this.familyBoxCornerRadius,
     required this.accordionIconSize,
+    required this.extrasCardEdgeWidth,
   });
 
   factory SizeTokens.fromJson(
@@ -282,6 +283,11 @@ class SizeTokens {
         'accordionIconSize',
         fallback.accordionIconSize,
       ),
+      extrasCardEdgeWidth: readDouble(
+        json,
+        'extrasCardEdgeWidth',
+        fallback.extrasCardEdgeWidth,
+      ),
     );
   }
 
@@ -311,6 +317,9 @@ class SizeTokens {
   /// The chevron on a folded section.
   final double accordionIconSize;
 
+  /// The coloured left edge of each card on the Extras page.
+  final double extrasCardEdgeWidth;
+
   SizeTokens copyWith({
     double? searchMaxWidth,
     double? searchHeight,
@@ -328,6 +337,7 @@ class SizeTokens {
     double? familyBoxBorderWidth,
     double? familyBoxCornerRadius,
     double? accordionIconSize,
+    double? extrasCardEdgeWidth,
   }) {
     return SizeTokens(
       searchMaxWidth: searchMaxWidth ?? this.searchMaxWidth,
@@ -348,6 +358,7 @@ class SizeTokens {
       familyBoxCornerRadius:
           familyBoxCornerRadius ?? this.familyBoxCornerRadius,
       accordionIconSize: accordionIconSize ?? this.accordionIconSize,
+      extrasCardEdgeWidth: extrasCardEdgeWidth ?? this.extrasCardEdgeWidth,
     );
   }
 }
