@@ -1,0 +1,25 @@
+{
+  "id": "rc91f32a55b16958655a5881bb702ec3a",
+  "slug": "logarithm",
+  "title": "logarithm",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 92,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "logarithm"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exponent, arithmetic, mantissa, astronomy, ratio"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Benford’s Law"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r9b437fa2b46a55549bd150de8d686125",
+  "slug": "imprecate",
+  "title": "imprecate",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 264,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "imprecate"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "performative, invective"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "anathematize → anathematise"
+    }
+  ]
+}

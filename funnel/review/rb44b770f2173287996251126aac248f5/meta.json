@@ -1,0 +1,20 @@
+{
+  "id": "rb44b770f2173287996251126aac248f5",
+  "slug": "parity",
+  "title": "parity",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 166,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "parity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "moiety, equivalence, balance, peer"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ra3645ec672f7867e6d28fc7fac2c822d",
+  "slug": "fidelity",
+  "title": "fidelity",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 202,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fidelity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "loyalty, faith, constancy, accuracy, perfidy, trust"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "symbolize → symbolise"
+    }
+  ]
+}

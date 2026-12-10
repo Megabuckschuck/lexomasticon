@@ -1,0 +1,25 @@
+{
+  "id": "rd646d81ec21967793105f8df85e11326",
+  "slug": "gait",
+  "title": "gait",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 129,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gait"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "stride, pace, step, trot, canter, locomotion, biomechanics, posture, rhythm"
+    }
+  ]
+}

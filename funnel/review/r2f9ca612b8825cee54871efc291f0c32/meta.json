@@ -1,0 +1,30 @@
+{
+  "id": "r2f9ca612b8825cee54871efc291f0c32",
+  "slug": "yaw",
+  "title": "yaw",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 115,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yaw"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pitch, roll, rudder, heading, azimuth, gyroscope, aerodynamics, navigation, kinematics, physics"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "stabilize → stabilise"
+    }
+  ]
+}

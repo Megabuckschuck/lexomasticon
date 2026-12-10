@@ -1,0 +1,25 @@
+{
+  "id": "r5ec532669d9ba3d4372773fb0dcd0070",
+  "slug": "charm",
+  "title": "charm",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 293,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "charm"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "talisman, chant, amulet, quark, warmth, aesthetics"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "r45c10c4ca195ed9261e0c745e3054a92",
+  "slug": "yelp",
+  "title": "yelp",
+  "source": "funnel/inbox/Folder-Inbox 11.md",
+  "piece": 119,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yelp"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "yelped, yelping, yap, bark, cry, silence, bay, bellow"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "raabff5258bd3df1ce053dded0b7c7b37"
+    }
+  ]
+}

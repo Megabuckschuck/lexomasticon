@@ -1,0 +1,30 @@
+{
+  "id": "r5bcdcb86013650fcf2d9c0efd98c1459",
+  "slug": "yoke",
+  "title": "yoke",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 235,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yoke"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "join, harness, conjugate, zygote, partnership, traction, teamwork, sever"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "synchronized → synchronised"
+    }
+  ]
+}

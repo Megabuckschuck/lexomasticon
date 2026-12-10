@@ -1,0 +1,20 @@
+{
+  "id": "r9769267804b9cf28d9e57b603c3c08d8",
+  "slug": "hospitality",
+  "title": "hospitality",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "hospitality"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "generosity, guest, host, anthropology, ethics"
+    }
+  ]
+}

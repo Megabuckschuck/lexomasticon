@@ -1,0 +1,25 @@
+{
+  "id": "r182cfe37a6f65aa39d8612aa0ec74466",
+  "slug": "finesse",
+  "title": "finesse",
+  "source": "funnel/inbox/Folder-Inbox 11.md",
+  "piece": 64,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "finesse"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "finessed, finessing, fine, finely, finery, refine, refinement, subtlety, delicacy, craftsmanship, embellish, crudeness, bluntness, neatness, polish, virtuosity, perfection"
+    }
+  ]
+}

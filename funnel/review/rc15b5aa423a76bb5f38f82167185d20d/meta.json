@@ -1,0 +1,20 @@
+{
+  "id": "rc15b5aa423a76bb5f38f82167185d20d",
+  "slug": "yautia",
+  "title": "yautia",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 114,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yautia"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cassava, corm, tuber, aroid, ethnobotany, agronomy"
+    }
+  ]
+}

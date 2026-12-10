@@ -1,0 +1,20 @@
+{
+  "id": "rf5fea3dadc99a2dd2f04b5819d435b04",
+  "slug": "sanctuary",
+  "title": "sanctuary",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 71,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sanctuary"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "refuge, haven, asylum, preserve, sacred, conservation, shelter, protection, ethics"
+    }
+  ]
+}

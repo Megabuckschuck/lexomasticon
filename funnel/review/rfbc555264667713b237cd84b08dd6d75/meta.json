@@ -1,0 +1,20 @@
+{
+  "id": "rfbc555264667713b237cd84b08dd6d75",
+  "slug": "transparency",
+  "title": "transparency",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 111,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "transparency"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "clarity, openness, candour, transparent, optics, opacity"
+    }
+  ]
+}

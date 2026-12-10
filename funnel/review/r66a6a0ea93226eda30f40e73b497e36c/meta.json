@@ -1,0 +1,30 @@
+{
+  "id": "r66a6a0ea93226eda30f40e73b497e36c",
+  "slug": "petrichor",
+  "title": "petrichor",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 21,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "petrichor"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "petrichors, geosmin, ichor, petrify, drought, breeze, deluge, sublime, transcendence"
+    }
+  ]
+}

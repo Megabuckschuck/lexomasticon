@@ -1,0 +1,25 @@
+{
+  "id": "rf64bd2e5568584fc65a7cf74f4d3104a",
+  "slug": "decorum",
+  "title": "decorum",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 241,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "decorum"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "civility, propriety, etiquette, vulgarity"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "harmonize → harmonise"
+    }
+  ]
+}

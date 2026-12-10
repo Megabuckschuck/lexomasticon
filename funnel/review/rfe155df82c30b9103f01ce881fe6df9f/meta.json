@@ -1,0 +1,25 @@
+{
+  "id": "rfe155df82c30b9103f01ce881fe6df9f",
+  "slug": "polymath",
+  "title": "polymath",
+  "source": "funnel/inbox/Folder-Inbox 11.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "polymath"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "polymathic, polymathy, savant, erudite, scholar, genius, ignoramus, specialist, omniscient"
+    }
+  ]
+}

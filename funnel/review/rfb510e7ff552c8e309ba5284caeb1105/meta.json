@@ -1,0 +1,24 @@
+{
+  "id": "rfb510e7ff552c8e309ba5284caeb1105",
+  "slug": "rhetoric",
+  "title": "rhetoric",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 269,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "rhetoric"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "argument, ethos, logos"
+    }
+  ]
+}

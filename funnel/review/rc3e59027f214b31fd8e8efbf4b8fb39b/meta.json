@@ -1,0 +1,25 @@
+{
+  "id": "rc3e59027f214b31fd8e8efbf4b8fb39b",
+  "slug": "aposiopesis",
+  "title": "aposiopesis",
+  "source": "funnel/inbox/Folder-Inbox 11.md",
+  "piece": 93,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "aposiopesis"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "aposiopetic, reticence, silence, suspension, elaboration, hush"
+    }
+  ]
+}

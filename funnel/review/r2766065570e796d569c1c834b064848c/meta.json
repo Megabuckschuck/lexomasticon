@@ -1,0 +1,30 @@
+{
+  "id": "r2766065570e796d569c1c834b064848c",
+  "slug": "clamour",
+  "title": "clamour",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 294,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "clamour"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "outcry, uproar, din, claim"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "clamor → clamour"
+    }
+  ]
+}

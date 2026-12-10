@@ -1,0 +1,30 @@
+{
+  "id": "r68b3312b5d55421add937de439bc5376",
+  "slug": "desolation",
+  "title": "desolation",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 11,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "desolation"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "desolated, desolating, solitary, solo, barrenness, void, ghost-town, abandonment"
+    }
+  ]
+}

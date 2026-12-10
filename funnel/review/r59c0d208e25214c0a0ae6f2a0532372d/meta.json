@@ -1,0 +1,25 @@
+{
+  "id": "r59c0d208e25214c0a0ae6f2a0532372d",
+  "slug": "pirouette",
+  "title": "pirouette",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 216,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pirouette"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equestrian, spin, pivot, balance, ballet, stasis"
+    }
+  ]
+}

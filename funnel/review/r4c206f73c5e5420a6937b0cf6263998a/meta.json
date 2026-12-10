@@ -1,0 +1,20 @@
+{
+  "id": "r4c206f73c5e5420a6937b0cf6263998a",
+  "slug": "dignified",
+  "title": "dignified",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 25,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "dignified"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "composed, respect, ethics, character"
+    }
+  ]
+}

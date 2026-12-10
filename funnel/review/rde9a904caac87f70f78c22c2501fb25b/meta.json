@@ -1,0 +1,20 @@
+{
+  "id": "rde9a904caac87f70f78c22c2501fb25b",
+  "slug": "mastery",
+  "title": "mastery",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 171,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "mastery"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "master, masterful, masterpiece, magistrate, magnitude, craftsmanship, apprenticeship, practice, virtuosity, excellence"
+    }
+  ]
+}

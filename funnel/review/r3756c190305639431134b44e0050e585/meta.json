@@ -1,0 +1,25 @@
+{
+  "id": "r3756c190305639431134b44e0050e585",
+  "slug": "yoga",
+  "title": "yoga",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 228,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yoga"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "meditation, mindfulness, sutra, pranayama, asana, union, distraction"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "popularized → popularised, systematized → systematised"
+    }
+  ]
+}

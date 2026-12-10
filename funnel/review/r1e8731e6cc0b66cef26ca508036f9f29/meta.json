@@ -1,0 +1,30 @@
+{
+  "id": "r1e8731e6cc0b66cef26ca508036f9f29",
+  "slug": "yawp",
+  "title": "yawp",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 119,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yawp"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "literature"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "clamor → clamour"
+    }
+  ]
+}

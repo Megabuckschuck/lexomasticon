@@ -1,0 +1,20 @@
+{
+  "id": "rf195b6f1b992e657f64422f3043aa09e",
+  "slug": "impartiality",
+  "title": "impartiality",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 160,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "impartiality"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "impartial, neutrality, objectivity, fairness, detachment, recusal"
+    }
+  ]
+}

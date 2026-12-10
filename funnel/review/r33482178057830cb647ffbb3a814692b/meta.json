@@ -1,0 +1,25 @@
+{
+  "id": "r33482178057830cb647ffbb3a814692b",
+  "slug": "gourmet",
+  "title": "gourmet",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 128,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gourmet"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gourmand, epicure, cuisine, culinary, savour, delicacy, ingredient"
+    }
+  ]
+}

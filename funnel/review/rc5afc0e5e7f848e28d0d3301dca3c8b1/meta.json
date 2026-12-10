@@ -1,0 +1,20 @@
+{
+  "id": "rc5afc0e5e7f848e28d0d3301dca3c8b1",
+  "slug": "affable",
+  "title": "affable",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 31,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "affable"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "genial, cordial, amiable, approachable, fable, conversation"
+    }
+  ]
+}

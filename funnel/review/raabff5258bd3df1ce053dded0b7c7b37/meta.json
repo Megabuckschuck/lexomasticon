@@ -1,0 +1,35 @@
+{
+  "id": "raabff5258bd3df1ce053dded0b7c7b37",
+  "slug": "yelp",
+  "title": "yelp",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 132,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yelp"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "yell, bioacoustics, ethology, semantics, philology"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "vocalization → vocalisation, vocalizations → vocalisations"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r45c10c4ca195ed9261e0c745e3054a92"
+    }
+  ]
+}

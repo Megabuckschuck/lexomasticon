@@ -1,0 +1,30 @@
+{
+  "id": "r0577bad582620992d51ecd1d31fdf969",
+  "slug": "anthology",
+  "title": "anthology",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "anthology"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anthologies, anthologise, anthologist, chrysanthemum, lexicon, garland, collection, fragment, miscellany, treasury, omnibus, encyclopaedia"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r5ccd5c203f0f8d3ab4e2236e42d015ec",
+  "slug": "adamant",
+  "title": "adamant",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "adamant"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "inflexible, adamantine, tame, mineralogy, conviction, ethics"
+    }
+  ]
+}

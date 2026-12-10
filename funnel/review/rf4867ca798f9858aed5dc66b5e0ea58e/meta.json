@@ -1,0 +1,30 @@
+{
+  "id": "rf4867ca798f9858aed5dc66b5e0ea58e",
+  "slug": "yowl",
+  "title": "yowl",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 135,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yowl"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bioacoustics, phonology"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "vocalization → vocalisation, characterized → characterised"
+    }
+  ]
+}

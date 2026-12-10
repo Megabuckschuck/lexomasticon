@@ -1,0 +1,25 @@
+{
+  "id": "r53f0d795e44b4606c5192baa9e3c257d",
+  "slug": "somnolent",
+  "title": "somnolent",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 146,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "somnolent"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hypnosis, neurology, slumber, etymology, philology, literature"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterized → characterised"
+    }
+  ]
+}

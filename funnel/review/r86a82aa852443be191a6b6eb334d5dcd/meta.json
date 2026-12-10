@@ -1,0 +1,25 @@
+{
+  "id": "r86a82aa852443be191a6b6eb334d5dcd",
+  "slug": "icebox",
+  "title": "icebox",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 186,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "icebox"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "koelkast, pantry, cold, preservation, ijskrist, insulation, thaw"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "galvanized → galvanised"
+    }
+  ]
+}

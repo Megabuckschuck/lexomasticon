@@ -1,0 +1,20 @@
+{
+  "id": "r490718cb66e854b72e2ff4dc2c7f2290",
+  "slug": "logic",
+  "title": "logic",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 169,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "logic"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "logical, logician, illogical, syllogism, logos, proof"
+    }
+  ]
+}

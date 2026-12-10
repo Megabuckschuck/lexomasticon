@@ -1,32 +1,470 @@
 # Funnel review: full problem list
 
-## folder inbox 11 (ra78845983457f627247b79aa36368a36)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/Folder-Inbox 11.md`, entry 1.
-- **blocking** The app would not pick this file up (folder-inbox-11.md): it needs a `type:` line in its front matter and a normal file name.
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- Links to words with no entry yet: koine, cenobite, cenobitic, epicene, fellowship, communion, solidarity, camaraderie, conviviality, thiasos, atomisation, acquaintance, association, unison, fellow, fellows, fellowman, befriend, koinonia, companionship, kinship, atom, atomic, atomise, atomistic, anatomy, alienation, isolation, fragmentation, estrangement, void, comrade, comradeship, chamber, camera, amity, aloofness, courtesy, brotherhood, solid, solidify, consolidate, soldier, solder, unity, cohesion, division, cooperation, unanimity, oneness, commune, communal, communicate, community, excommunicate, intimacy, dialogue, rapport, reverence, transcendence, thiasic, thiasote, revelry, jamboree, dulia, asceticism, euphoria, ecstasy, acquaint, acquainted, acquaintanceship, recognise, cognition, cognisant, stranger, passerby, contact, associate, colleague, companion, friend, confidant, kin, associated, associative, social, society, dissociation, guild, alliance, coalition, unite, unified, unanimous, sonic, resonance, concord, cacophony, discord, counterpoint, gibber, gibbering, jabber, fustian, galimatias, amphigory, bosh, poppycock, codswallop, humbug, verity, perspicuity, eloquence, badinage, prate, babel, pronoun, pronominal, noun, nominal, nomenclature, she, her, hers, herself, woman, it, its, itself, what, which, he, him, his, himself, man, mucidity, mucidness, mucus, mucous, mucilage, mucosa, musty, mouldy, slimy, viscous, dank, fetid, fusty, arid, crisp, damp, putrid, peñón, isthmus, tombolo, enclave, exclave, plaza-de-soberanía, Gibraltar, Ceuta, Melilla, peninsula, frontier, Vatican-City-Border, Point-Roberts, Llívia, Baarle-Hertog, Kaliningrad, Canada-United-States-Border, alankar, alliteration, assonance, consonance, euphony, kavya, cadence, onomatopoeia, incantation, prose, mantra, macaronics, macaronism, macaroni, polyglot, hybrid, code-switching, pastiche, creole, pidgin, idiomatic, loanword, bilingual, mucilaginous, mucosal, mucoid, phlegm, saliva, secretion, gel, viscosity, slime, desiccation, vapour, moisture, paste, clot, crust, autodidactic, autodidacticism, didactic, didactics, scholar, philocalist, erudite, maverick, ignoramus, pupil, savant, omniscient, ist, phile, philocaly, philocalic, calligraphy, kaleidoscope, kalokagathia, aesthete, connoisseur, autodidact, cacophobia, beauty, vandal, philistine, utilitarian, observer, admirer, devotee, visionary, alliterate, alliterative, alliteratively, letter, literary, literature, anupras alankar, rhyme, polymathic, polymathy, mathematics, chrestomathy, genius, specialist, philistinism, philistinic, boor, barbarian, materialist, psammophilous, psammophyte, psammite, arenaceous, xerophile, halophile, littoral, arenicolous, thalassophile, desert, pelagic, aquatic, riparian, eremophile, lithophile, nescient, science, scientific, omniscience, prescience, conscience, ignorance, agnosticism, unknowing, oblivion, innocence, curiosity, unawareness, naivety, erudition, fecundity, fecundate, fecundation, infecund, infecundity, fertile, prolific, abundant, lush, generative, barren, sterile, fallow, arable, luxuriant, cornucopian, littorally, sublittoral, supralittoral, psammophile, coastal, intertidal, abyssal, neritic, dune, inland, montane, alpine, xerophilous, xerophyte, xeriscape, xerography, fecund, hydrophile, hygrophile, mesophile, thermophile, extremophile, prescient, presciently, nescience, foresight, clairvoyance, anticipation, prophecy, hindsight, omnisciently, omnipotent, enlightenment, truth, pansophy, prolifically, prolificacy, proliferate, proliferation, proletariat, copious, sparse, measured, productive, arena, arenicolite, fossorial, saxicolous, halophilic, halophyte, halite, halogen, glycophyte, brackish, barophile, eremophilous, Eremophila, eremite, hermit, urbanite, anchorite, ascetic, oblivious, obliviously, obliviousness, obliterate, amnesia, unconsciousness, forgetfulness, obscurity, awaking, remembrance, barrenly, barrenness, barrens, bleak, depleted, fallowed, fallowing, fallowness, dormant, quiescent, replenished, sown, luxuriantly, luxuriance, luxuriate, luxury, luxurious, verdant, teeming, cornucopia, copiously, opulent, horn, bountiful, scarce, sufficient, inexhaustible, zither, zitherist, kora, oud, rebab, fiddle, lyre, calabash, monochord, bow, dulcimer, harp, dzo, dzomo, yak, bovine, ox, bison, calf, heifer, bullock, buffalo, aurochs, zhuzhed, zhuzhing, zhoosh, embellish, spruce, flourish, flair, ostentatious, neglect, tidy, arrange, adorn, gild, overdecorate, sable, zibelline, cashmere, velvet, worsted, damask, brocade, ermine, burlap, canvas, tweed, zibibbo, raisin, grape, must, passito, brandy, cordial, arak, verjuice, spirit, zigged, zigging, zags, zigzag, zigzagging, zag, veer, swerve, pivot, meander, deflect, beeline, straight, curve, tack, labyrinth, ziggurats, pyramid, step-pyramid, monolith, citadel, acropolis, spire, obelisk, mound, tumulus, mastaba, terrace, zill, zil, cymbals, castanets, sistrum, chime, tambourine, gong, tinkle, bell, thunder, Spongia-zimocca, sponge, pumice, coral, porous, absorbent, flint, felt, chamois, fleece, gossamer, zinc, zinciferous, zincky, zincography, zincoid, zincous, galvanise, metallic, galvanic, alloy, brass, oxide, mineral, ore, calamine, galvanised, zincic, metalliferous, auriferous, argentiferous, smelted, refined, zinky, bluish-grey, pewter, slate, patina, warm, golden, steely, glacial, zincograph, zincographer, zincographic, zincographical, lithography, engraving, etching, intaglio, printmaking, cartography, sketch, woodcut, photogravure, offset, typography, metalloid, crystalline, zincite, isomorphous, amorphous, earthy, elemental, saline, trace-element, trace, dilute, saturated, alloyed, monochordal, chord, chordophone, harpsichord, clavichord, zeze, string, sonometer, koras, jeli, griot, lute, symphony, urus, oxen, zho, cattle, megafauna, leviathan, finessed, finessing, fine, finely, finery, refine, refinement, zhuzh, subtlety, delicacy, craftsmanship, crudeness, bluntness, neatness, polish, virtuosity, perfection, sables, zibeline, mink, heraldic, regalia, appassimento, passum, zibib, nectar, fortified, mastabas, ziggurat, catacomb, platform, sistra, seismic, seismology, zills, carillon, chammy, shammies, zimocca, suede, sandpaper, silk, lithograph, lithographer, lithographic, photolithography, chromolithography, photography, yads, yad-vashem, pointer, stylus, bookmark, parchment, scroll, cantillation, fingertip, ruler, ferule, lectern, loupe, microscope, yada-yada-yada, yakety-yak, et-cetera, banter, yabba, yabber, yaani, ellipsis, verbatim, exposition, summary, filler, chatter, blabber, gibberish, yaffed, yaffing, yaffingale, yap, bark, silence, whimper, yip, bay, howl, roar, yaff, yaffle, nightingale, woodpecker, kingfisher, warbler, songbird, croak, caw, chirp, thrush, lark, Nd-YAG, yttrium, garnet, zirconia, corundum, diamond, crystal, laser, glass, quartz, spinel, sapphire, moissanite, jaeger, jager, yacht, huntsman, sharpshooter, skirmisher, ranger, scout, marksman, civilian, fusilier, grenadier, cuirassier, Yagi-Uda, yagis, antenna, dipole, aerial, radar, transducer, parabolic, wire, monopole, whip, helical, phased-array, radio-telescope, yahoos, yahooism, lout, hurrah, houyhnhnm, sophisticate, courtier, rustic, bumpkin, oaf, hooligan, yahrzeits, yortsayt, anniversary, memorial, vigil, elegy, requiem, forgetting, recollection, keepsake, commemoration, immortality, commiserate, commiserated, commiserating, commiserative, misery, ya haram, sympathy, condolence, compassion, pity, lamentation, callousness, indifference, concern, solace, hospitable, hospitably, hospital, host, hostel, guest, yaama, welcome, generosity, salutation, ostracism, cordiality, xenia, viz, scilicet, evident, vision, licence, namely, explication, clarification, specification, vagueness, generality, paraphrase, definition, marrons, marroning, yabby, gilgie, crayfish, lobster, crustacean, billabong, shrimp, koonac, langoustine, crab, astacopsis, ellipses, elliptical, elliptically, ellipse, yada yada, omission, pleonasm, verbosity, elaboration, contraction, laconicism, nightingales, gale, melody, blackbird, aria, moissanites, silicon-carbide, carborundum, yag, meteorite, starlight, houyhnhnms, yahoo, paragon, sage, vigilante, invigilate, reveille, yahrzeit, watchfulness, slumber, requiems, quiet, acquiesce, tranquil, dirge, threnody, monument, xenial, xenophobia, xenophile, proxenos, hospitality, friendship, suspicion, sanctuary, sc, videlicet, statute, gilgies, jilgie, marron, prawn, krill, aposiopetic, reticence, suspension, hush, skirmish, skirmished, skirmishing, scrimmage, yager, parabola, parabolically, paraboloid, parable, yagi, focus, conic, telescope, omnidirectional, concave, reflector, salute, salutary, salutatory, safe, salvation, greeting, nod, embrace, ostracise, ostracised, ostracising, ostraka, oyster, banishment, exile, shunning, coldness, expose, expound, expository, expositor, position, composition, clarity, elucidation, hint, commentary, treatise, encyclopaedia, paraphrased, paraphrasing, paraphraser, paraphrastic, phrase, translation, gloss, quotation, taciturnly, tacit, tacitly, reticent, muteness, murmur, chat, garrulity, nattered, nattering, natterer, chinwag, prattle, taciturnity, gossip, prattled, prattling, prattler, natter, babble, twaddle, babbled, babbling, babbler, jabbered, jabbering, jabberer, gabble, blabbered, blabbering, blabbermouth, blab, tattle, discretion, crayfishes, crawfish, crawdad, Astacopsis-gouldi, astacology, landlubbers, landlubberly, lubber, yachty, mariner, skipper, circumnavigator, sailor, nautical, inlander, passenger, paddler, boater, seafarer, skippered, skippering, ship, shipmate, landlubber, navigator, captain, helmsman, mariners, marine, maritime, submarine, rosemary, voyager, explorer, circumnavigate, circumnavigation, navigate, naval, odyssey, pioneer, styluses, styli, style, stylish, stiletto, yad, burin, ferules, ferular, baton, telescopic-pointer, laser-pointer, lecterns, lecture, lecturer, legible, lexicon, lectionary, folio, ambo, scriptorium, loupes, hand-lens, stereoscope, electron-microscope, pleonastic, pleonastically, redundancy, laconically, laconism, succinctness, pithiness, whimpered, whimpering, whimperer, whine, sigh, yelped, yelping, yelper, cry, bellow, howled, howling, howler, ululate, wail, roared, roaring, roarer, uproar, boom, rumble, warblers, warbled, warbling, whirl, thrushes, song-thrush, mistle-thrush, mavis, mockingbird, larks, skylark, larkspur, larking, dawn, bobolink, canary, zircon, zirconium, cubic-zirconia, ceramic, corundums, ruby, emery, emerald, diamonds, diamante, adamantine, carbon, graphite, sharpshooters, sharpshooting, shooter, rifleman, rangers, range, ranged, ranging, grenadiers, grenade, pomegranate, granary, infantry, guardsman, dragoon, dipoles, dipolar, pole, polar, helix, helices, helically, helicoid, helicopter, spiral, interferometer, radio-astronomy, cosmos, dish, observatory, deep-space-network, boors, boorish, boorishly, boorishness, neighbour, churl, brute, louts, loutish, loutishly, loutishness, thug, barbarians, barbaric, barbarism, barbarity, barbarous, savage, elegies, elegiac, elegiacal, elegist, elegise, eulogy, commemorate, commemorated, commemorating, commemorative, tribute, Tetragrammaton, Jehovah, Yahwist, Hallelujah, Elohim, Adonai, numinous, omnipotence, ineffable, yairs, weir, gear, creel, fyke, estuary, trawl, aquaculture, handline, keddle, pound-net, seine, longline, Yajurveda, yajamana, yagna, oblation, Agni, consecration, ritual, profanity, petition, prayer, libation, homa, sanctification, yakhdans, yakhchal, chest, trunk, icebox, pannier, valise, satchel, coffer, strongbox, refrigerator, cryostat, tofu, yaki, yakisoba, yakitori, yakiudon, yakumi, sukiyaki, dashi, soybean, soy-milk, kinugoshi, momen-tofu, agedashi, aburaage, nabemono, kaiseki, soba, yakidofu, teppanyaki, ramen, zaru-soba, somen, okonomiyaki, matsuri, banquet, yakitori-ya, tare, charcoal, sashimi, steamed, kushiyaki, teriyaki, robatayaki, hibachi, udon, noodle, flour, kake-udon, izakaya, feast, hard-yakka, yakker, toil, graft, elbow-grease, drudgery, labour, diligence, idleness, tinkering, slog, herculean, yakows, cow, mule, liger, beefalo, purebred, hinny, chimera, yaks, yakow, khullu, tundra, barn, byre, pasture, hill, plateau, steppe, mountain, summit, yakuzen, umami, wasabi, shiso, garnish, condiment, plainness, salt, relish, spice, elixir, yales, Yale-of-Beaufort, ibex, griffin, manticore, wyvern, bestiary, antelope, hart, unicorn, dragon, yammered, yammering, yammerer, grumble, clatter, harangue, tirade, clamour, yang-chin, qin, guqin, santur, cimbalom, psaltery, piano, yaniros, somersault, salto, vault, gymnastics, pirouette, stance, handstand, cartwheel, handspring, twisting-vault, tsukahara, triple-back, yantras, Sri-Yantra, mandala, tantra, yajna, bindu, geometry, contemplation, dot, triangle, hexagon, tessellation, rose-window, Yao-minimax-principle, minimax, algorithm, heuristic, determinism, stochastic, complexity, guesswork, duality, undecidability, numinously, numinousness, numen, Yahweh, sacred, profane, mundane, wonder, tetragram, grammar, grammarian, epigram, HaShem, omnipotently, potent, potential, impotence, frailty, strength, ineffably, ineffability, effable, fable, infant, sublime, prosaic, articulable, creels, crate, hurdle, yair, wicker, basket, weirs, ward, wary, dam, sluice, barrage, fykes, fyke-net, gillnet, trawled, trawling, trawler, trawlerman, purse-seine, libations, libatory, oblations, oblatory, oblate, offer, offering, devotion, gift, dedication, consecrate, consecrated, consecrating, sacrament, desecration, blessing, ordination, sanctified, sanctifying, sanctity, saint, purity, defilement, purification, panniers, pantry, company, yakhdan, hamper, coffers, coffered, coffin, iceboxes, ice, icehouse, larder, cooler, freezer, cryostats, cryogenic, cryogenics, thermostat, superconductor, quantum, Dewar-flask, supercooler, absolute-zero, agedashi-dofu, karaage, hiyayakko, oden, inarizushi, kitsune-udon, ganmodoki, warishita, shabu-shabu, nabe, donabe, chankonabe, irori, ramens, ramen-ya, kansui, toshikoshi-soba, buckwheat, modanyaki, takoyaki, teppan, kushi, teri, glaze, shioyaki, unagi-kabayaki, robata, hearth, sumibiyaki, hibachis, brazier, binchotan, shichirin, udons, sanuki-udon, tenobe-somen, nagashi-somen, nyumen, hiyamugi, izakayas, sakaya, sake, yatai, tavern, bistro, banquets, banqueted, banqueting, banqueter, bench, bank, snack, repast, symposium, gala, grafted, grafting, grafter, engraft, yakka, toiled, toiling, toiler, toilsome, exertion, travail, drudge, drudged, drudging, drudgingly, monotony, play, grind, servitude, Hercules, Heracles, titanic, colossal, effortless, arduous, prodigious, beefaloes, cattalo, mules, muleteer, mulish, mulishly, donkey, camo, tigon, hinnies, wolphin, ligers, lion, tiger, barns, barnyard, barnstorm, barley, hills, hilly, hillside, hillock, foothill, uphill, valley, ridge, mountains, mountainous, mountaineer, mount, promontory, massif, pashmina, guard-hair, vicuna, wasabis, sawa-wasabi, samegawa, ginger, garnished, garnishing, garniture, garment, garrison, condiments, condimental, umamis, glutamate, savour, ibexes, ibices, caprid, yale, griffins, gryphon, griffon, hippogriff, manticores, sphinx, basilisk, wyverns, viper, viviparous, cockatrice, hydra, grumbled, grumbling, grumbler, grump, yammer, complaint, grouse, harangued, haranguing, haranguer, ring, diatribe, monologue, rant, tirades, retire, attire, invective, fulmination, clamours, clamoured, clamouring, clamorous, claim, proclaim, din, hubbub, santurs, santoor, yangqin, klavier, cimbaloms, cymbal, cembalo, fortepiano, dulcimers, dulcet, autoharp, zithers, guitar, sitar, cithara, handstands, handstanding, headstand, stand, yaniro, balance, saltos, salient, exult, salmon, acrobatics, twisting-salto, somersaults, somersaulted, somersaulting, layout, pirouettes, pirouetted, pirouetting, spin, axel, aerial-twist, bindus, tilaka, yantra, point, rosette, mandalas, mandalic, circle, pantheon, labyrinths, labyrinthine, labyrinthian, pilgrimage, maze, cloister, cathedral, tessellate, tessellated, tessellating, tessera, mosaic, polygon, wallpaper-group, quasicrystal, fractal, heuristics, heuristically, eureka, Yao's principle, proof, deterministic, determine, determined, terminus, indeterminism, chance, necessity, minimaxes, maximin, minimize, maximize, game-theory, saddle-point, algorithms, algorithmic, algorithmically, algorism, algebra, procedure, computation.
+## polymath (rfe155df82c30b9103f01ce881fe6df9f)
+Ready to tick.
+From `funnel/inbox/Folder-Inbox 11.md`, entry 21.
+- Text after the versioning section was removed: "---"
+- Already in the library as "polymath": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: polymathic, polymathy, savant, erudite, scholar, genius, ignoramus, specialist, omniscient.
 
-## funnel inbox 12 (r0963e49ceab64e62d97421312e615fc4)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/Funnel-Inbox 12.md`, entry 1.
-- Text after the versioning section was removed: "```"
-- **blocking** Not a word entry (no title and definitions).
-- Missing sections: part of speech, etymology, definitions, usage examples, lexical family, synonyms, antonyms, lexomasticon continuum, versioning.
-- Links to words with no entry yet: kenopsic, cenotaph, kenosis, liminal, eerie, nostalgia, stillness, bustle, hush, ghost-town, abandonment, void, florilegia, flora, floral, flourish, lexicon, commonplace-book, chrestomathy, compendium, garland, selection, fragment, miscellany, treasury, omnibus, encyclopaedia, redamant, amity, amorous, enamoured, unrequited, devotion, affection, agape, indifference, fondness, tenderness, ardour, ceraunophile, ceraunophilic, keraunograph, astraphobia, fulmination, tempest, sublime, unease, curiosity, exhilaration, transcendence, anhedonic, hedonism, hedonist, sweet, apathy, ennui, contentment, euphoria, joy, delight, equanimity, elation, sacrosanctity, sacred, sanctuary, consecration, inviolable, hallowed, reverence, profane, desecration, disposable, respected, cherished, revered, consecrated, eleutheromaniac, liberal, deliver, emancipation, subjugation, freedom, captivity, compliance, independence, serene, serenity, serenade, dew, drizzle, mizzle, cloudburst, twilight, drought, mist, sunshower, rain, downpour, deluge, bustled, bustling, bustler, kenopsia, clamour, commotion, liminality, subliminal, limen, eliminate, eerier, eeriest, eerily, eeriness, ghostly, desolated, desolating, solitary, solo, barrenness, anthologies, anthologise, anthologist, chrysanthemum, florilegium, collection, commonplace-books, commonplace, topos, notebook, chrestomathies, chrestomathic, mathematics, reader, primer, compendia, compendiums, compendious, ponder, pensive, digest, requite, requited, unrequitedly, quietus, redamancy, yearning, amities, amicable, amiable, enmity, fellowship, goodwill, camaraderie, concord, reciprocal, reciprocate, reciprocated, reciprocating, mutuality, selfishness, solidarity, agapic, agapae, compassion, charity, astraphobic, brontophobia, ceraunophobia, ceraunophilia, fear, thunder, petrichors, geosmin, ichor, petrify, serein, breeze, fulminated, fulminating, fulgent, flame, lightning, spark, thunderclap, tempests, tempestuous, tempestuously, temporal, gale, calm, squall, cyclone, apathetic, apathetically, pathos, empathy, sympathy, anhedonia, ennuyé, annoy, odious, boredom, listlessness, content, contented, contentedly, contain, discontent, gratitude, euphoric, euphorically, dysphoria, profaned, profaning, profanely, profanity, profanation, fane, sacrosanct, secular, hallow, hallowing, Halloween, holy, whole, health, venerable, sanctuaries, sanctity, saint, refuge, asylum, exposed, shelter, haven, inviolably, inviolability, violate, violet-no -> violation, violable, protected, unassailable, absolute, subjugate, subjugated, subjugating, yoke, join, conjugal, eleutheromania, liberties, liberate, liberation, autonomous, autonomously, autonomic, economy, astronomy, agency, self-determination, emancipate, emancipated, emancipating, emancipator, manual, capture, manumission, enfranchisement, dews, dewy, dewdrop, dewfall, dewpoint, mizzles, mizzled, mizzling, mizzly, fog, drizzles, drizzled, drizzling, drizzly, dreary, sprinkle, sunshowers, shower, rainbow, yap, yapped, yapping, yappy, yabba, yammer, chatter, loquacity, reticence, cacophony, silence, banter, garrulity, prattle, yapoks, water-opossum, opossum, marsupial, bandicoot, platypus, otter, quoll, koala, wombat, water-rat, beaver, seal, yapps, full-yapp, semi-yapp, limp-binding, vellum, folio, octavo, codex, bookbinding, scroll, pamphlet, paperback, hardcover, in-yarak, falconry, goshawk, mettle, keenness, lethargy, apex, warm-up, fettle, flow-state, yarboroughs, bridge, combinatorics, grand-slam, trump, wager, odds, misdeal, singleton, trick, rubber, small-slam, royal-flush, yards, yardage, yardarm, yardland, yardstick, courtyard, garden, yard of ale, league, cubit, ell, rod, chain, yards-of-ale, yard, ale, flagon, tankard, dram, goblet, horn-cup, pitcher, jeroboam, amphora, tun, yardages, acreage, tonnage, point, footage, mileage, expanse, yardangs, mega-yardang, dune, barchan, mesa, butte, erosion, aeolian, ripple, loess, hoodoo, inselberg, gear, yarely, garb, garnish, ready, nimble, helm, agile, seamanship, tiller, alert, prompt, brisk, responsive, yarl, yarr, snarl, howl, wail, ululation, keening, cadence, resonance, whisper, murmur, growl, kippah, skullcap, tallit, tefillin, headwear, liturgy, tradition, observance, cap, yarn, wind, windlass, winder, spindle, skein, hank, spinning, loom, textile, fleece, fibre, bobbin, earth, peat, turf, mire, fen, bog, peatland, humus, topsoil, geology, gravel, yarra, riverbank, swagman, sundowner, battler, itinerant, vagrant, oratory, soapbox, folklore, drifter, brumby, waler, stockhorse, mount, steed, drover, stockman, outback, bushcraft, foal, colt, wattle, acacia, mulga, brigalow, gidyea, phyllode, heartwood, timber, botany, bushland, seedling, milfoil, achillea, herb, poultice, woundwort, phytotherapy, alkaloid, meadow, floret, haemostasis, omoiyari, wa, kindness, gentleness, courtesy, mildness, warmth, minka, ryokan, shoin, tatami, engawa, pavilion, mansion, estate, architecture, dwelling, manor, veil, niqab, hijab, chador, muslin, shawl, attire, privacy, fabric, scarf, sabre, scimitar, kilij, blade, pommel, cutlass, dagger, steel, forging, metallurgy, knife, eucalyptus, jarrah, karri, marri, wandoo, hardwood, forestry, strength, sapling, bark, natter, blather, gossip, conversation, speech, discourse, dialogue, ululate, ululant, owl, yarling, chant, acoustics, trill, yarmulke, menorah, dome, yarnwindle, thread, wool, weaving, wetland, yarpha, sphagnum, carbon, ecology, soapboxer, podium, rostrum, lectern, dais, yarra-banker, forum, voice, debate, yarraman, mustang, stallion, muster, phyllodic, chlorophyll, foliage, petiole, lamina, yarran, transpiration, adaptation, haemostatic, haemorrhage, haematology, haemoglobin, stasis, platelet, coagulation, fibrin, yarrow, physiology, vessel, injury, clot, healing, yasashii, omotenashi, tact, consideration, solicitude, yashiki, machiya, carpentry, joinery, thatch, hearth, craftsmanship, mousseline, cotton, calico, cambric, gauze, yashmak, weave, garment, pummel, pomade, pomegranate, hilt, tang, yataghan, saddle, counterweight, grip, apiculture, yatter, patter, charger, endurance, hospitality, station, keen, lament, elegy, dirge, mourning, grief, ma, veranda, eaves, cavalry, swag, swaggie, battle, battling, mateship, toiler, trefoil, tzitzit, mantle, coil, rigging, spool, shuttle, reel, spin, spinner, distaff, mitosis, helmsman, rudder, wheel, steer, yare, navigation, course, compass, keel, clamorous, claim, exclaim, proclaim, clarion, din, outcry, uproar, revere, reverent, reverential, reverend, veneration, respect, deference, awe, heirloom, warp, weft, fenland, marsh, hydrology, groundwater, orator, oration, oratorical, oral, peroration, eloquence, declamation, drove, droving, drive, overlander, herd, pastoralism, wattleseed, blossom, legume, mimosa, gum-arabic, sapwood, xylem, duramen, cambium, eucalypt, eucalyptol, operculum, bantering, badinage, repartee, raillery, wit, backblocks, hinterland, frontier, seaboard, geography, sabretache, fencing, bush, bushwalker, woodland, scrubland, understorey, conservation, folklorist, folkloric, folk, lore, folktale, ballad, mythology, proverb, storytelling, legend, heritage, anthropology, cadenza, cascade, decadence, case, accent, rhythm, tempo, meter, pulse, step, lilt, terrain, territory, terrestrial, subterranean, mediterranean, soil, microclimate, topography, palate, connoisseur, cuisine, discriminate, discrimination, criterion, crisis, determinant, polynomial, quadratic, factorization, gauses-conjecture, number-theory, integer, coefficient, invariant, algebra, pertinence, pertinently, pertain, impertinent, tenacious, relevant, apposite, connected, applicable, apropos, material, essential, provenience, venue, advent, origin, lineage, authentic, terroir, source, pedigree, custody, veracious, verify, veritable, verdict, aver, candour, honesty, accuracy, probity, truth, canopy, till, seaman, mariner, sailor, pilotage, gastronome, gastronomic, gastric, gastropod, culinary, harvest, gourmand, epicure, savour, delicacy, ingredient, stride, pace, trot, canter, locomotion, biomechanics, posture, germen, germ, germaneness, kindred, pertinent, coherence, genuinely, genuineness, ingenuous, genus, genesis, sincere, honest, candid, sterling, discriminant, class-number, heegner-number, theorem, proof, elliptic-curve, loam, chatterbox, listener, stud, appositely, appositeness, apposition, position, opposite, fitting, apt, felicitous, palatable, palatal, unpalatable, taste, flavour, aroma, rhetorical, rhetorician, word, dialectic, araucaria, conifer, gondwana, seed, anabranch, oxbow, lagoon, waterhole, creek, stream, meander, billabong, floodplain, eloquent, eloquently, elocution, colloquial, soliloquy, literature, generosity, opercular, operculate, cover, aperture, calyptra, bud, calyx, morphology, prime, modular, yatterer, mustering, demonstrate, remonstrate, monitor, monument, rally, malapropos, propose, proposition, purpose, timely, humic, humify, human, humble, litter, compost, humbly, humanity, grounding, cryptography, geometry, number, botanical, botanist, botanize, biology, acoustic, acoustical, acoustician, hear, psychoacoustics, vibration, wave, physics, text, texture, context, architect, technology, ecological, ecologist, ecosystem, ecotone, habitat, integral, integrate, entire, rectitude, architectural, tectonic, structure, design, engineering, equestrian, equid, zoology, discursive, current, curriculum, excursion, forest, forester, afforestation, reforestation, silviculture, logical, logician, illogical, syllogism, logos, biological, biologist, biosphere, biodiversity, cell, evolution, science, master, masterful, masterpiece, magistrate, magnitude, apprenticeship, practice, virtuosity, excellence, wisely, vision, veda, discernment, ethics, history, silvicultural, silviculturist, sylvan, arboriculture, dialectical, dialectician, dialect, epistemology, philosopher, philosophical, philosophize, sophia, philanthropy, wonder, zoological, zoologist, zoo, zodiac, protozoa, fauna, ethology, mathematical, mathematician, geographic, geographical, geographer, cartography, landscape, scientific, scientist, scientifically, conscience, conscious, experiment, canopied, crown, awning, connoisseurship, cognition, recognize, gnosis, know, aesthetics, forge, forger, fabricate, anvil, ore, smelting, tempering, metallurgical, metallurgist, metal, alloy, liturgical, liturgist, laity, lay, prayer, ritual, gatehouse, mare, jade, nag, draught, plough, croft, scots, yearling, yawl, yowl, yawp, ketch, dinghy, taro, cassava, tuber, corm, yam, araceae, cultivar, starch, ethnobotany, agronomy, pitch, roll, bearing, azimuth, gyroscope, kinematics, aerodynamics, sloop, schooner, mizzen, rig, hull, transom, chasm, breach, gulf, disparity, hiatus, rift, lacuna, contrast, yawn, yawning gap, drowsy, sleepy, slumber, fatigue, tedious, rest, circadian, yaul, shout, utterance, prosody, lyric, expression, poetics, spirochete, lesion, pathology, epidemiology, eradication, bacterium, antibiotic, penicillin, dermatology, medicine, dreamtime, totem, ancestor, ethnography, songline, cosmology, appellation, epithet, moniker, sobriquet, alias, archaism, etymology, philology, thou, thee, you, pronoun, thorn, nominative, deixis, typography, palaeography, grammar, peer, cohort, contemporary, generation, compeer, kinship, age, elder, sociology, yeanling, lamb, ewe, kid, flock, parturition, pastoral, shepherd, livestock, husbandry, yean, fledgling, neonatal, filly, juvenile, thoroughbred, weaning, neonate, perennial, evergreen, continuous, calendar, season, seasonal, annual, chronometry, climate, intermittent, naysayer, assent, affirmation, optimist, conformist, dissent, groupthink, fermentation, leaven, sourdough, fungus, enzyme, microbiology, glycolysis, genome, baking, biochemistry, argot, cant, slang, burglar, safecracker, noir, criminology, sociolinguistics, milch, pasture, lactation, agrarian, bunting, finch, lark, hedgerow, birdsong, plumage, passerine, granivore, bioacoustics, ornithology, barker, howler, vocalization, call, canid, mimicry, yuan, won, currency, coinage, numismatics, mint, exchange, longing, macroeconomics, busybody, matchmaker, onomastics, archetype, yeomanry, freeholder, husbandman, franklin, steward, gentry, longbow, civic, stewardship, yeoman, peasantry, militia, commonwealth, no, yea, nay, yeasayer, boolean, yesterday, yesteryear, eve, past, bygone, retrospect, yester, today, tomorrow, day, yestermorn, yesternight, dusk, vespers, yestereve, morn, dawn, sunrise, matins, night, nocturne, vigil, dream, vintage, still, already, nevertheless, however, nonetheless, aspect, presupposition, anticipation, syntax, sasquatch, cryptid, sherpa, glacier, himalayas, ursid, expedition, aril, paclitaxel, gymnosperm, dendrology, pharmacognosy, didgeridoo, aerophone, timbre, overtone, formant, ethnomusicology, yielding, output, return, elasticity, plasticity, stress, dividend, mechanics, economics, yield, supple, pliant, ductile, compliant, flexibility, compromise, materials, yelper, chirp, vulpine, onomatopoeia, yip, hooray, whoopee, glee, jubilation, interjection, celebration, ground, world, pedology, phonology, fragrance, perfumery, terpene, distillation, linalool, austronesian, chemistry, yobbo, lout, hooligan, anagram, semordnilap, register, civility, falsetto, melody, larynx, harmonics, meditation, mindfulness, breath, sanskrit, balance, probiotic, dairy, curd, kefir, lactobacillus, casein, yeast, nutrition, yoga, yogini, sage, ascetic, contemplation, yogi, harness, coupling, linkage, zygote, conjugate, rustic, bucolic, bumpkin, peasant, exonym, provincial, albumen, ovum, embryo, vitellus, lecithin, emulsion, lipid, tempera, embryology, yonder, this, that, hither, demonstrative, distal, horizon, yon, vista, distance, beyond, antiquity, chronicle, year, your, yours, yourself, ye, addressee, youngster, youth, offspring, growth, vitality, ontogeny, young, child, adolescent, yealing, mentorship, thy, possessive, determiner, belonging, thine, valediction, correspondence, yourselves, reflexive, identity, adolescence, feline, agave, xerophyte, mutualism, coevolution, pollination, saponin, rosette, desert, yuletide, solstice, christmas, carol, midwinter, feast, yule, tide, delicious, tasty, savoury, scrumptious, gustation, appetite, ger, felt, lattice, nomadic, steppe, yclept, certainty, indeed, modality, citrus, mandarin, pomelo, ponzu, limonene, flavedo, dissuade, protest, obtest, persuade, postulate, argument, interloper, intrude, encroach, meddle, trespass, boundary, monopoly, discretion, deprecate, curse, malediction, performative, invective, attest, testify, beseech, supplicate, entreat, witness, peregrine, falcon, raptor, eyrie, pilgrim, migration, acre, deter, advise, suave, counsel, admonish, petition, grievance, objection, ethos, convince, advocate, interlope, obtrude, intrusion, pluton, infringe, crook, margin, tamper, interfere, medley, border, anathema, blessing, benediction, hex, bane, spell, diction, execration, disapprove, self-deprecating, obsolescence, depreciate, lifecycle, benefit, implore, seek, plead, clemency, civics, certify, corroborate, authenticity, peregrin, hawk, eagle, talon, predator, kestrel, merlin, avian, taxonomy, vociferate, boisterous, decorum, disrupt, interrogate, summon, appeal, question, parliament, subjectivity, eradicate, uproot, excise, extirpation, abolish, extinction, biosecurity, surgery, taproot, instil, imbue, nurture, indoctrinate, habituate, habit, cultivate, education, exculpate, culpable, culprit, implicate, accuse, blame, guilt, exonerate, demeanour, misconduct, infraction, offence, felony, transgression, law, manifestation, evident, palpable, reveal, inventory, apparent, conspicuous, lading, phenotype, logistics, enchant, allure, charisma, talisman, amulet, quark, obstreperise, vociferous, vocal, tumultuous, turbulence, agitation, chaos, psychology, composure, propriety, etiquette, decent, interrogation, interpellate, examine, query, cross-examine, probe, summons, convene, cite, subpoena, mandate, courage, appellate, entreaty, tribunal, precedent, answerability, audit, extirpate, root, displace, transplant, resect, incise, redact, duty, precise, concise, tariff, taxation, lexicography, radical, radicle, vaccine, public-health, extinct, extinguish, fossil, endangered, palaeontology, inculcate, infuse, distil, saturate, permeate, imbibe, dye, inspire, nourish, foster, upbringing, accustom, inure, condition, habituation, neuroplasticity, synapse, sensitise, neuroscience, implication, implicit, imply, inculpate, entail, involve, culpability, blameworthy, negligence, absolve, acquit, alibi, innocence, offender, suspect, perpetrator, cause, misdemeanour, mien, deportment, manner, conduct, violation, fracture, rule, impropriety, malpractice, felon, crime, indictment, treason, manifest, obvious, self-evident, clear, clarity, tactile, palpate, palpitate, haptic, perceptible, sensory, uncover, disclose, unveil, conceal, discovery, catalogue, stock, ledger, archive, supply, lure, fascination, gracious, elegance, mercy, enchantment, captivate, fascinate, charismatic, presence.
-- American spelling: cozy → cosy.
+## finesse (r182cfe37a6f65aa39d8612aa0ec74466)
+Ready to tick.
+From `funnel/inbox/Folder-Inbox 11.md`, entry 65.
+- Text after the versioning section was removed: "---"
+- Already in the library as "finesse": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: finessed, finessing, fine, finely, finery, refine, refinement, subtlety, delicacy, craftsmanship, embellish, crudeness, bluntness, neatness, polish, virtuosity, perfection.
 
-## funnel inbox 13 (rf3d538fbfccfa25b2eea8819ca300bfe)
-**Needs fixing before it can be ticked.**
-From `funnel/inbox/Funnel-Inbox 13.md`, entry 1.
-- Text after the versioning section was removed: "```"
-- **blocking** Not a word entry (no title and definitions).
+## aposiopesis (rc3e59027f214b31fd8e8efbf4b8fb39b)
+Ready to tick.
+From `funnel/inbox/Folder-Inbox 11.md`, entry 94.
+- Text after the versioning section was removed: "---"
+- Already in the library as "aposiopesis": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: aposiopetic, reticence, silence, suspension, elaboration, hush.
+
+## yelp (r45c10c4ca195ed9261e0c745e3054a92)
+Ready to tick.
+From `funnel/inbox/Folder-Inbox 11.md`, entry 120.
+- Text after the versioning section was removed: "---"
+- Already in the library as "yelp": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (6).
+- Links to words with no entry yet: yelped, yelping, yap, bark, cry, silence, bay, bellow.
+- This word is already waiting for review (raabff5258bd3df1ce053dded0b7c7b37).
+
+## desolation (r68b3312b5d55421add937de439bc5376)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 12.
+- Text after the versioning section was removed: "---"
+- Already in the library as "desolation": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (9).
+- Links to words with no entry yet: desolated, desolating, solitary, solo, barrenness, void, ghost-town, abandonment.
+
+## anthology (r0577bad582620992d51ecd1d31fdf969)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 13.
+- Text after the versioning section was removed: "---"
+- Already in the library as "anthology": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: anthologies, anthologise, anthologist, chrysanthemum, lexicon, garland, collection, fragment, miscellany, treasury, omnibus, encyclopaedia.
+
+## reciprocity (r518bec25f6c3798c4d7ae8171f58dd92)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 19.
+- Text after the versioning section was removed: "---"
+- Already in the library as "reciprocity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (6).
+- Links to words with no entry yet: reciprocal, reciprocate, reciprocated, reciprocating, mutuality, selfishness, devotion.
+- American spelling: organization → organisation.
+
+## petrichor (r66a6a0ea93226eda30f40e73b497e36c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 22.
+- Text after the versioning section was removed: "---"
+- Already in the library as "petrichor": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: petrichors, geosmin, ichor, petrify, drought, breeze, deluge, sublime, transcendence.
+
+## liberty (r5cd595ac47675f9a8d65992fcb6b185c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 34.
+- Text after the versioning section was removed: "---"
+- Already in the library as "liberty": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (6).
+- Links to words with no entry yet: liberties, liberal, liberate, liberation, deliver, freedom, captivity, compliance, transcendence.
+
+## autonomy (r6627037f51301cb54cfeec3378f98c2d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 35.
+- Text after the versioning section was removed: "---"
+- Already in the library as "autonomy": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (6).
+- Links to words with no entry yet: autonomous, autonomously, autonomic, economy, astronomy, agency, captivity, compliance, self-determination, transcendence.
+- This word is already waiting for review (r9a7de2f94902aaea6eb6dd9b88cf8a00).
+
+## natter (r5e663af7dbf6347ea9bdfae988f79c4a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 85.
+- Already in the library as "natter": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Missing sections: part of speech.
+- Links to words with no entry yet: chatter, patter, blather, conversation, dialogue, gossip, speech, silence, murmur, whisper.
+
+## provenance (r74ccbb2b91bab1ac572840532d342f11)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 120.
+- Already in the library as "provenance": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: provenience, venue, advent, origin, lineage, authentic, source, pedigree, custody.
+
+## veracity (r9845c1bca770ecb7cab807fff3f88f0c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 121.
+- Already in the library as "veracity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: veracious, verify, veritable, verdict, aver, candour, honesty, accuracy, probity, truth.
+
+## gastronomy (r55ba1c7444a12fd7ca7606a97f772bad)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 128.
+- Already in the library as "gastronomy": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: gastronome, gastronomic, gastric, gastropod, economy, cuisine, culinary, harvest.
+
+## gourmet (r33482178057830cb647ffbb3a814692b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 129.
+- Already in the library as "gourmet": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: gourmand, epicure, cuisine, culinary, savour, delicacy, ingredient.
+
+## gait (rd646d81ec21967793105f8df85e11326)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 130.
+- Already in the library as "gait": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: stride, pace, step, trot, canter, locomotion, biomechanics, posture, rhythm.
+
+## germane (rbeccc5f219f5a869d3da2d501d430e6d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 131.
+- Already in the library as "germane": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: germen, germ, germaneness, relevant, connected, material, coherence.
+
+## genuine (r3d1262a0848a6f48ac459a8fe03b3ea6)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 132.
+- Already in the library as "genuine": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: genuinely, genuineness, ingenuous, genus, genesis, authentic, sincere, honest, candid, sterling, truth.
+
+## humility (r1162dc23801ed36c64a7fc9897d77ef4)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 158.
+- Already in the library as "humility": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: humble, humbly, human, humanity, grounding, curiosity.
+
+## integrity (re7ed23ba23abbac50d8c2069d86b00f0)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 165.
+- Already in the library as "integrity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: integer, integral, integrate, entire, tact, candour, probity, rectitude.
+
+## equine (r76e9a8523d935841d2366d31b98e7f86)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 167.
+- Already in the library as "equine": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: equestrian, equid, foal.
+
+## logic (r490718cb66e854b72e2ff4dc2c7f2290)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 170.
+- Already in the library as "logic": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: logical, logician, illogical, syllogism, logos, proof.
+
+## mastery (rde9a904caac87f70f78c22c2501fb25b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 172.
+- Already in the library as "mastery": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: master, masterful, masterpiece, magistrate, magnitude, craftsmanship, apprenticeship, practice, virtuosity, excellence.
+
+## wisdom (r123617bd41d9e57f92e76b30cf49f3b9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 173.
+- Already in the library as "wisdom": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: wisely, wit, vision, veda, discernment, ethics.
+
+## philosophy (rb8a1141f3ce6ba1babac7f290137c987)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 177.
+- Already in the library as "philosophy": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: philosopher, philosophical, philosophize, sophia, philanthropy, wonder, ethics.
+- American spelling: philosophize → philosophise.
+
+## yate (r8f34d26fd72f30f5b5dff1637e5c1491)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 188.
+- Already in the library as "yate": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: hardwood, timber, sapling.
+
+## ywis (r2f9ccd0746ba289b2cea617a11b18cee)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 261.
+- Already in the library as "ywis": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: wit, certainty, indeed, archaism, modality, etymology, palaeography, philology.
+
+## expostulate (rb631f55ab733ff3d6ffd428b7fc38b1f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 263.
+- Already in the library as "expostulate": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: postulate, argument.
+
+## imprecate (r9b437fa2b46a55549bd150de8d686125)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 265.
+- Already in the library as "imprecate": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: performative, invective.
+- American spelling: anathematize → anathematise.
+
+## rhetoric (rfb510e7ff552c8e309ba5284caeb1105)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 270.
+- Already in the library as "rhetoric": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: proximate, kindred, neighbouring, proximity, contiguous, kinship, topology, anthropology, cursory, superficial, mechanical, desultory, diligent, function, negligent, careless, conscientious, craftsmanship, meticulous, psychology, repellent, forbidding, abrasive, grating, off-putting, barb, prickly, delightful, sociable, aesthetics, relentless, inevitable, implacable, unyielding, unstoppable, oral, oration, entropy, fate, chronometry, physics, gracious, poised, tasteful, refined, decorum, demeanour, sportsmanship, character, gregarious, companionable, convivial, cordial, social, society, hospitality, fellowship, delight, delectable, charming, enchanting, joyful, pleasant, winsome, savour, happiness, rebarbative, welcome, unwanted, uninvited, intrusive, boundary, propinquous, sociology, immediate, approximate, causation, mechanism, ultimate, biology, adjoining, hypotenuse, triangle, angle, geometry, mathematics, kin, lineage, cognate, family, kind, linguistics, perfunctory, hasty, thorough, course, courier, skim, surface, shallow, profound, face, anatomy, depth, epistemology, diligence, industrious, persevering, stewardship, neglect, ethics, painstaking, scrupulous, fastidious, punctilious, metrology, semantics, repel, repulsive, hydrophobic, deterrent, attractive, forbid, austere, grim, ominous, stern, welcoming, abrade, abrasion, friction, harsh, erase, razor, gentle, tribology, tactful, disconcerting, unpleasant, inviting, unwelcome, register, tact, inexorable, incessant, persistent, relent, lithe, unceasing, inevitability, unavoidable, certain, necessity, contingent, predestined, eclipse, unappeasable, placate, placid, conciliatory, conflict, energy, disorder, information, boltzmann, irreversible, science, classy, courteous, magnanimous, gratitude, composed, respect, balanced, ponder, biomechanics, fair-play, chivalry, sport, magnanimity, congregate, flock, herd, community, ecology, companion, friendly, pantry, camaraderie, friendship, jovial, festive, vivacious, vital, feast, genial, amiable, approachable, fable, ineffable, conversation, delicious, exquisite, palatable, scrumptious, joy, endearing, allure, enchant, captivating, magical, wonder, fascinating, chant, winning, wish, win, wholesome, greet, receive, receptive, invitation, guest, unbidden, unsolicited, interlope, invite, invited, intrude, obtrusive, invasive, granite, plutonic, privacy, geology, generosity, host, suffrage, emancipate, franchise, liberate, empower, disenfranchise, citizen, ballot, democracy, civics, conciliate, harmonize, mediate, arbitrate, appease, reconciliation, audit, synthesize, inner-peace, peace, proportionate, equivalent, commensurable, measure, dimension, incommensurate, exemplar, model, admirable, commendable, virtuous, example, saintly, excellence, mentorship, serenity, equanimity, tranquillity, composure, stillness, reconcile, mindfulness, ataraxia, exemplary, compassionate, altruistic, selfless, sanctuary, sacred, patience, abhorrent, odious, incompatible, repugnance, impugn, pugnacious, conscience, resolute, steadfast, inflexible, yield, strength, tenacious, mechanics, enfranchise, suffragette, vote, emancipation, manumit, free, charter, licence, frank, privilege, economics, marginalise, exclude, disenfranchisement, subjugate, pacify, harmonise, conciliation, council, diplomacy, attune, blend, synthesise, melody, chord, consonance, integrate, music, mediation, intermediate, medium, middle, bridge, combine, thesis, antithesis, analyse, chemistry, commensurate, proportional, proportion, ratio, portion, equal, corresponding, value, measurable, incommensurable, rational, disparity, peer, pair, balance, paragon, archetype, paradigm, praiseworthy, laudable, admire, miracle, commend, recommend, meritorious, righteous, serene, calm, clarity, unanimous, tranquil, quiet, quiescent, epicurean, compassion, empathetic, benevolent, sympathy, kindness, generous, cooperation, empathy, philanthropic, unselfish, selflessness, devotion, sacrifice, refuge, haven, asylum, preserve, conservation, shelter, protection, abhor, repugnant, loathsome, detestable, horror, revulsion, odium, annoy, heinous, compatible, contradictory, irreconcilable, inconsistent, immunology, challenge, dispute, question, contest, expunge, resolve, determined, solve, purposeful, courage, loyal, constant, faithful, stead, fasten, diamond, adamantine, tame, mineralogy, conviction, retain, maintain, flourishing, blossoming, phenology, individuation, ikigai, kintsugi, botany, scale-invariance, forensics, mantissa, statistics, distribution, conjecture, iteration, hailstone, number-theory, Pólya’s Conjecture, algorithm, dynamical, orbit, counterexample, prime-factor, Collatz Conjecture, liouville, proof, riemann, induction, disuse, obsolescence, archaic, abrogation, custom, consuetude, repeal, obsolete, statute, history, inculpatory, culpable, incriminating, exculpatory, culprit, exculpate, lucidity, eloquence, inspect, spectrum, exposition, obscurity, effulgent, radiant, resplendent, luminous, fulgent, brilliant, gleaming, optics, astronomy, oubaitori, seasonality, phase, migration, climate, blossom, blooming, budding, flora, maturation, flourish, thriving, eudaimonia, prospering, well-being, languishing, individual, differentiation, selfhood, actualisation, identity, integration, metaphysics, Benford’s Law, exponent, arithmetic, invariant, fractal, self-similar, power-law, hail, stone, cumulonimbus, weather, iterate, repetition, recursion, reiterate, item, convergence, computing, refutation, falsification, exception, divisor, composite, factorisation, prime, cryptography, atom, superannuation, deprecation, lifecycle, abandonment, inactivity, use, utility, physiology, abrogate, annulment, rescission, treaty, prerogative, tradition, habit, ethos, accustom, usage, culpatory, inculpate, exonerating, vindicating, innocence, exonerate, acquittal, blameworthy, accountable, negligence, mens-rea, blameless, implicating, crime, criterion, perspicuity, lucid, elucidate, insight, neuroscience, astute, discerning, insightful, shrewd, perceptive, sagacious, clarify, illuminate, explain, explicate, obfuscate, openness, candour, transparent, opacity, jade, mare, workhorse, limpet, yawl, steed, palfrey, dray, philology, etymology, thoroughbred, yowl, yawp, jolly-boat, ululate, skiff, dinghy, onomastics, malanga, tannia, taro, cocoyam, cassava, corm, tuber, aroid, ethnobotany, agronomy, pitch, roll, rudder, heading, azimuth, gyroscope, aerodynamics, navigation, kinematics, ketch, sloop, mizzen, yaul, schooner, yaw, circumnavigation, seamanship, maritime, chasm, hiatus, gulf, abyss, yawny, geography, drowsy, sleepy, yawning gap, lethargic, circadian, alert, squawk, whoop, onomatopoeia, poetry, free-verse, literature, yaud, stallion, filly, marshal, colt, zoology, clydesdale, draught, endurance, reliability, engineering, jadeite, nephrite, jaded, lapidary, chaucer, barnacle, mollusc, gastropod, intertidal, goethite, biomimetics, petrology, lamprey, malacology, howl, bioacoustics, phonology, owl, ethnomusicology, phonetics, tender, yautia, austronesian, yell, nightingale, ethology, cheer, pertussis, crane, jubilation, squall, squeak, phonaestheme, transponder, cockatoo, cutter, catch, median, clipper, chaos, gape, geomorphology, lacuna, syllable, pause, interval, chronology, compare, inequality, policy, arch, graph-theory, span, connection, sleep, slumber, melatonin, rest, chronobiology, fatigue, microsleep, ergonomics, hypnosis, neurology, diurnal, rhythm, phoneme, morpheme, prosody, metaphor, cadence, metre, verse, perineal, pelvis, pelvic, obstetrics, diaphragm, pubis, coccyx, fascia, continence, amicable, amity, counsel, admissibility, litigation, neutrality, brief, appellate, perineum, sacrum, ilium, skeleton, hip, diaphragmatic, phrenic, thorax, respiration, aperture, midriff, fascial, myofascial, collagen, ligament, matrix, sheath, tendon, proprioception, biotensegrity, obstetric, obstetrician, midwifery, perinatal, neonatology, torch-test, cytomegalovirus, gestation, antenatal, parturition, medicine, counsellor, consult, consultant, advocate, barrister, amicus, advice, deliberation, guidance, advocacy, briefly, briefing, concise, facts, precedent, summary, submission, impartial, objectivity, fairness, detachment, recusal, moiety, fraction, bisection, dichotomy, apportionment, partition, taxonomy, segregation, allocation, unification, division, quota, ration, monopolization, duality, binary, dilemma, continuum, equivalence, nascent, embryonic, emerging, fledgling, inception, genesis, ontogeny, consummate, aggrieved, affronted, outraged, resentful, indignation, disdain, complacent, hind, caudal, behind, anterior, dorsal, axis, rear, subsequent, ventral, prior, stag, hart, fawn, cervid, buck, venison, woodland, macropod, doe, antler, heraldry, rut, posterior, coccygeal, coda, cranial, rostral, vertebra, fluke, beeldig, quaint, scenic, sublime, tableau, landscape, painterly, comely, bleak, picturesque, charisma, rapport, boorish, sculpture, stature, graceful, classical, ungainly, statuesque, heritage, antiquarian, nostalgia, curious, cognition, ultramodern, mood, disposition, ambiance, affect, constitution, humour, personality, tuning, caprice, temperament, inclination, propensity, arrangement, aptitude, atmosphere, ambient, aura, milieu, tone, sterility, emotion, valence, affection, sentiment, apathy, ijskrist, rime, glaze, crystal, hoarfrost, cryogenics, freeze, nucleation, dew, thaw, frost, accretion, supercooled, fog, dendrite, lattice, quartz, mineral, goniometer, amorphous, neuron, synapse, snowflake, axon, koelkast, icebox, larder, chiller, preservation, frigid, cold, coolant, furnace, refrigerator, insulation, hearth, provisions, cupboard, cellar, sustenance, scarcity, gelid, crisper, boiler, incipient, innate, natal, renaissance, moribund, pluripotent, emergence, prominent, unfolding, complexity, dawning, receding, nestling, flight, ornithology, sapling, independence, hound, canine, domestication, cynic, cynosure, wolf, pack, loyalty, feline, parlour, chamber, conviviality, camera, domicile, interior, exterior, killjoy, pedant, curmudgeon, spoilsport, banter, solemnity, wet blanket, raconteur, gaze, ocular, intimacy, vulnerability, optic, intersubjectivity, eye, aloofness, dressage, pirouette, helix, spiral, equestrian, turret, cavalry, pivot, ammonite, prance, halt, transition, renewal, midlife, milestone, hond, scent, greyhound, track, quarry, cuspid, kennel, mammalian, company, comrade, adversary, faith, constancy, accuracy, perfidy, trust, woonkamer, salon, parley, scullery, bicameral, cavity, vault, courtyard, focus, warmth, embers, exile, symposium, sociability, vitality, misanthropy, dryshite, dampen, nitpicker, formalism, erudition, nuance, humanist, cantankerous, churl, miser, optimist, repartee, wit, raillery, solidarity, opia, contemplate, stargaze, glance, overlook, retina, binoculars, monocle, saccade, tactile, closeness, familiarity, confidant, alienation, exposure, invulnerability, caracole, unruliness, spin, ballet, stasis, coil, volute, vortex, curvature, rectilinear, nautilus, whorl, phyllotaxis, empty-nester, self-reliance, freedom, agency, dependence, liminality, passage, metamorphosis, evolution, regeneration, revitalization, spring, rejuvenation, self-determination, heteronomy, hooliganism, loutishness, boorishness, incivility, back-slang, rowdiness, vandalism, civility, Mandelbrot set, Julia set, renormalization, dynamical systems, equipotential, conformal, rigidity, bifurcation, yoctosecond, zeptogram, dalton, proton, quectogram, attogram, mass, quantum, yottagram, yoctogram, zeptosecond, attosecond, quark, Planck time, femtosecond, lifetime, aeon, palatalization, diphthong, glide, iota, epenthesis, articulation, accent, sound change, yod-dropping, yogic, yogini, yoke, meditation, sutra, pranayama, asana, union, distraction, thorn, eth, rune, palaeography, ash, vellum, manuscript, typography, alphabet, paraphernalia, neologism, mumbo-jumbo, trappings, yoga, seance, lexicon, authenticity, contemplative, breathwork, frenetic, sage, yogi, sadhana, dilettante, tally-ho, halloo, exclamation, interjection, hike, cry, exuberance, whisper, jest, gag, laughter, gelotology, punchline, vaudeville, sob, yokefellow, join, harness, conjugate, zygote, partnership, traction, teamwork, sever, collaborator, partner, colleague, consort, antagonist, sumo, shimenawa, grandmaster, pinnacle, champion, ritual, ceremony, dohyo, yobbery, eponym, public order, uncouth, coarseness, churlishness, courtesy, urbanity, citizenship, disrespect, propriety, etiquette, vulgarity, Yoccoz parapuzzle, cardioid, complex plane, self-similarity, Euclidean, Fatou set, orb, universality, scaling, fixed point, singularity, homeomorphism, manifold, connectivity, fragmentation, nanomechanics, macromolecule, femtogram, zettagram, isotope, proteomics, stoichiometry, molecule, kilogram.
-- American spelling: catalyzing → catalysing, paralyzing → paralysing, modeled → modelled, characterized → characterised, gray → grey, center → centre, organized → organised, harmonize → harmonise, renormalization → renormalisation, stabilize → stabilise, cozy → cosy, clamor → clamour, revitalize → revitalise, vocalization → vocalisation, vocalizations → vocalisations, pediatric → paediatric, analyze → analyse, percent → per cent, optimizing → optimising, stabilizer → stabiliser, stabilizing → stabilising, revolutionized → revolutionised, behavioral → behavioural, synchronized → synchronised, characterizing → characterising, recognizing → recognising, harmonizing → harmonising, lexicalized → lexicalised, specialized → specialised, organizing → organising, reorganize → reorganise, monopolization → monopolisation, organize → organise, crystallization → crystallisation, standardized → standardised, stabilization → stabilisation, symbolized → symbolised, popularizing → popularising, theorized → theorised, recognize → recognise, popularized → popularised, optimize → optimise, rigor → rigour, galvanized → galvanised, maximize → maximise, organization → organisation, industrializing → industrialising, modernization → modernisation, specialization → specialisation, symbolize → symbolise, humorless → humourless, moralizing → moralising, realizations → realisations, realize → realise, reorganization → reorganisation, downsizing → downsising, parlor → parlour, symbolizing → symbolising, characterization → characterisation, satirize → satirise, satirized → satirised, satirizing → satirising, analyzed → analysed, scrutinize → scrutinise, revitalization → revitalisation, organizations → organisations, generalizing → generalising, visualization → visualisation, hadronization → hadronisation, thermalize → thermalise, hadronize → hadronise, standardizing → standardising, yodization → yodisation, palatalization → palatalisation, diphthongization → diphthongisation, realization → realisation, civilization → civilisation, delabialization → delabialisation, depalatalization → depalatalisation, monophthongization → monophthongisation, systematized → systematised, commercialized → commercialised, skepticism → scepticism, synchronizes → synchronises, generalization → generalisation, recognized → recognised, immortalized → immortalised, visualized → visualised, generalized → generalised, normalization → normalisation, standardization → standardisation.
-- Capitals that are not names (make them lowercase): Pólya’s Conjecture, Collatz Conjecture, Benford’s Law.
+- Links to words with no entry yet: argument, ethos, logos.
+
+## charm (r5ec532669d9ba3d4372773fb0dcd0070)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 294.
+- Already in the library as "charm": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: talisman, chant, amulet, quark, warmth, aesthetics.
+
+## clamour (r2766065570e796d569c1c834b064848c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 295.
+- Already in the library as "clamour": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: outcry, uproar, din, claim.
+- American spelling: clamor → clamour.
+
+## tumult (rc1f813429eaf72461c70b44b63a910ae)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 297.
+- Already in the library as "tumult": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: tumultuous, uproar, commotion, turbulence, agitation, chaos, psychology, composure.
+
+## accountability (rf48943ea8d4f26564d45c02f44e89660)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 302.
+- Already in the library as "accountability": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: answerability, stewardship, audit, ethics.
+
+## grace (r48c3fbff64f58e0b7cfe9fc0c6f336f1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 12.md`, entry 324.
+- Already in the library as "grace": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: gratitude, elegance, mercy, kindness, aesthetics.
+
+## propinquity (rd456581b5c79e168add0f12969f53599)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 9.
+- Already in the library as "propinquity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: proximity, neighbouring, kinship, sociology.
+- American spelling: catalyzing → catalysing.
+
+## adjacent (rec516e482162fce7deb344ab474b9fe1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 11.
+- Already in the library as "adjacent": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: contiguous, adjoining, neighbouring, hypotenuse, triangle, angle, geometry.
+
+## dignified (r4c206f73c5e5420a6937b0cf6263998a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 26.
+- Already in the library as "dignified": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: composed, respect, ethics, character.
+
+## affable (rc5afc0e5e7f848e28d0d3301dca3c8b1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 32.
+- Already in the library as "affable": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: genial, cordial, amiable, approachable, fable, conversation.
+
+## hospitality (r9769267804b9cf28d9e57b603c3c08d8)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 40.
+- Already in the library as "hospitality": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: generosity, guest, host, anthropology, ethics.
+
+## sanctuary (rf5fea3dadc99a2dd2f04b5819d435b04)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 72.
+- Already in the library as "sanctuary": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: refuge, haven, asylum, preserve, sacred, conservation, shelter, protection, ethics.
+
+## adamant (r5ccd5c203f0f8d3ab4e2236e42d015ec)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 79.
+- Already in the library as "adamant": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: inflexible, adamantine, tame, mineralogy, conviction, ethics.
+
+## desuetude (r12e34b0722de3a3f052c1fd7e9cceddf)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 85.
+- Already in the library as "desuetude": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: archaic, custom, repeal, obsolete, statute, linguistics, history.
+
+## logarithm (rc91f32a55b16958655a5881bb702ec3a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 93.
+- Already in the library as "logarithm": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: exponent, arithmetic, mantissa, astronomy, ratio.
+- Capitals that are not names (make them lowercase): Benford’s Law.
+
+## culpable (re0f05e3c831ae326e46c9203e6121fe5)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 107.
+- Already in the library as "culpable": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: blameworthy, accountable, negligence, mens-rea, ethics, blameless.
+
+## perspicacious (r69a20ddec2804945fdba61947df76f91)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 110.
+- Already in the library as "perspicacious": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: astute, discerning, insightful, shrewd, inspect, perceptive, sagacious, epistemology, insight, psychology.
+
+## transparency (rfbc555264667713b237cd84b08dd6d75)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 112.
+- Already in the library as "transparency": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: clarity, openness, candour, transparent, optics, opacity.
+
+## yaud (rf1a715ae5ad3c1ab59136937f3bd0b6b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 113.
+- Already in the library as "yaud": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: palfrey, dray, philology, etymology, thoroughbred, history.
+
+## yaul (r3f9dab47d67c6346ed43beefc0081173)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 114.
+- Already in the library as "yaul": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: skiff, dinghy, onomastics, etymology.
+
+## yautia (rc15b5aa423a76bb5f38f82167185d20d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 115.
+- Already in the library as "yautia": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: cassava, corm, tuber, aroid, ethnobotany, agronomy.
+
+## yaw (r2f9ca612b8825cee54871efc291f0c32)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 116.
+- Already in the library as "yaw": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: pitch, roll, rudder, heading, azimuth, gyroscope, aerodynamics, navigation, kinematics, physics.
+- American spelling: stabilize → stabilise.
+
+## yawning gap (r46f292bf61d5cb8109ddaa1ac2861d21)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 118.
+- Already in the library as "yawning gap": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: gulf, abyss, etymology.
+
+## yawny (rf13f39b50c718c64d50e6223e4edeeb0)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 119.
+- Already in the library as "yawny": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: lethargic, empathy, physiology, neuroscience, alert.
+- American spelling: characterized → characterised, cozy → cosy.
+
+## yawp (r1e8731e6cc0b66cef26ca508036f9f29)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 120.
+- Already in the library as "yawp": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: literature.
+- American spelling: clamor → clamour.
+
+## yawl (r556df7c18c3145cf3c3e9002c82847c9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 127.
+- Already in the library as "yawl": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: rudder, navigation, circumnavigation, maritime.
+
+## yelp (raabff5258bd3df1ce053dded0b7c7b37)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 133.
+- Already in the library as "yelp": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: yell, bioacoustics, ethology, semantics, philology.
+- American spelling: vocalization → vocalisation, vocalizations → vocalisations.
+- This word is already waiting for review (r45c10c4ca195ed9261e0c745e3054a92).
+
+## yowl (rf4867ca798f9858aed5dc66b5e0ea58e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 136.
+- Already in the library as "yowl": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: bioacoustics, phonology.
+- American spelling: vocalization → vocalisation, characterized → characterised.
+
+## somnolent (r53f0d795e44b4606c5192baa9e3c257d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 147.
+- Already in the library as "somnolent": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: hypnosis, neurology, slumber, etymology, philology, literature.
+- American spelling: characterized → characterised.
+
+## impartiality (rf195b6f1b992e657f64422f3043aa09e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 161.
+- Already in the library as "impartiality": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: impartial, neutrality, objectivity, fairness, detachment, recusal.
+
+## parity (rb44b770f2173287996251126aac248f5)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 167.
+- Already in the library as "parity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: moiety, equivalence, balance, peer.
+
+## icebox (r86a82aa852443be191a6b6eb334d5dcd)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 187.
+- Already in the library as "icebox": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: koelkast, pantry, cold, preservation, ijskrist, insulation, thaw.
+- American spelling: galvanized → galvanised.
+
+## fidelity (ra3645ec672f7867e6d28fc7fac2c822d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 203.
+- Already in the library as "fidelity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: loyalty, faith, constancy, accuracy, perfidy, trust.
+- American spelling: symbolize → symbolise.
+
+## banter (r1fe7d4f4cb42d624e851b8c5d9d195c3)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 211.
+- Already in the library as "banter": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: repartee, wit, raillery, solemnity.
+- American spelling: satirized → satirised.
+
+## pirouette (r59c0d208e25214c0a0ae6f2a0532372d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 217.
+- Already in the library as "pirouette": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: equestrian, spin, pivot, balance, ballet, stasis.
+
+## autonomy (r9a7de2f94902aaea6eb6dd9b88cf8a00)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 223.
+- Already in the library as "autonomy": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: agency, self-determination, freedom, heteronomy.
+- American spelling: organizations → organisations.
+- This word is already waiting for review (r6627037f51301cb54cfeec3378f98c2d).
+
+## yoga (r3756c190305639431134b44e0050e585)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 229.
+- Already in the library as "yoga": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: meditation, mindfulness, sutra, pranayama, asana, union, distraction.
+- American spelling: popularized → popularised, systematized → systematised.
+
+## yoke (r5bcdcb86013650fcf2d9c0efd98c1459)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 236.
+- Already in the library as "yoke": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: join, harness, conjugate, zygote, partnership, traction, teamwork, sever.
+- American spelling: synchronized → synchronised.
+
+## decorum (rf64bd2e5568584fc65a7cf74f4d3104a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 13.md`, entry 242.
+- Already in the library as "decorum": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: civility, propriety, etiquette, vulgarity.
+- American spelling: harmonize → harmonise.
 
 ## special contributors charter (rd374edc4210286fe844f1dc6a5d9ee4e)
 **Needs fixing before it can be ticked.**

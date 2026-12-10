@@ -1,0 +1,25 @@
+{
+  "id": "r76e9a8523d935841d2366d31b98e7f86",
+  "slug": "equine",
+  "title": "equine",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 166,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "equine"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equestrian, equid, foal"
+    }
+  ]
+}

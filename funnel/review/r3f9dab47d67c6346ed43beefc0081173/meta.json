@@ -1,0 +1,25 @@
+{
+  "id": "r3f9dab47d67c6346ed43beefc0081173",
+  "slug": "yaul",
+  "title": "yaul",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 113,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yaul"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "skiff, dinghy, onomastics, etymology"
+    }
+  ]
+}

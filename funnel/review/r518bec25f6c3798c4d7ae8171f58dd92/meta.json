@@ -1,0 +1,35 @@
+{
+  "id": "r518bec25f6c3798c4d7ae8171f58dd92",
+  "slug": "reciprocity",
+  "title": "reciprocity",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "reciprocity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "reciprocal, reciprocate, reciprocated, reciprocating, mutuality, selfishness, devotion"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "organization → organisation"
+    }
+  ]
+}

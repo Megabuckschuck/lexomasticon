@@ -1,0 +1,20 @@
+{
+  "id": "r3d1262a0848a6f48ac459a8fe03b3ea6",
+  "slug": "genuine",
+  "title": "genuine",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 131,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "genuine"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "genuinely, genuineness, ingenuous, genus, genesis, authentic, sincere, honest, candid, sterling, truth"
+    }
+  ]
+}

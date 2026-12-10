@@ -1,0 +1,30 @@
+{
+  "id": "r9a7de2f94902aaea6eb6dd9b88cf8a00",
+  "slug": "autonomy",
+  "title": "autonomy",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 222,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "autonomy"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "agency, self-determination, freedom, heteronomy"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "organizations → organisations"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r6627037f51301cb54cfeec3378f98c2d"
+    }
+  ]
+}

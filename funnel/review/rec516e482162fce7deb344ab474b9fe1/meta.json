@@ -1,0 +1,20 @@
+{
+  "id": "rec516e482162fce7deb344ab474b9fe1",
+  "slug": "adjacent",
+  "title": "adjacent",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 10,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "adjacent"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "contiguous, adjoining, neighbouring, hypotenuse, triangle, angle, geometry"
+    }
+  ]
+}

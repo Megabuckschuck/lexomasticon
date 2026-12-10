@@ -1,0 +1,20 @@
+{
+  "id": "re0f05e3c831ae326e46c9203e6121fe5",
+  "slug": "culpable",
+  "title": "culpable",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 106,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "culpable"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "blameworthy, accountable, negligence, mens-rea, ethics, blameless"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rbeccc5f219f5a869d3da2d501d430e6d",
+  "slug": "germane",
+  "title": "germane",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 130,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "germane"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "germen, germ, germaneness, relevant, connected, material, coherence"
+    }
+  ]
+}

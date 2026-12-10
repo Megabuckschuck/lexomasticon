@@ -1,0 +1,25 @@
+{
+  "id": "rf13f39b50c718c64d50e6223e4edeeb0",
+  "slug": "yawny",
+  "title": "yawny",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 118,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yawny"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lethargic, empathy, physiology, neuroscience, alert"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "characterized → characterised, cozy → cosy"
+    }
+  ]
+}

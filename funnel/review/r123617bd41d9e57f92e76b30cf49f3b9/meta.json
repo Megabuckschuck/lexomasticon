@@ -1,0 +1,20 @@
+{
+  "id": "r123617bd41d9e57f92e76b30cf49f3b9",
+  "slug": "wisdom",
+  "title": "wisdom",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 172,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "wisdom"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wisely, wit, vision, veda, discernment, ethics"
+    }
+  ]
+}

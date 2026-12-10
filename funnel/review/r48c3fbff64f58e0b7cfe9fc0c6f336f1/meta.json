@@ -1,0 +1,25 @@
+{
+  "id": "r48c3fbff64f58e0b7cfe9fc0c6f336f1",
+  "slug": "grace",
+  "title": "grace",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 323,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "grace"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gratitude, elegance, mercy, kindness, aesthetics"
+    }
+  ]
+}

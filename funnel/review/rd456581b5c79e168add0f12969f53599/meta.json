@@ -1,0 +1,25 @@
+{
+  "id": "rd456581b5c79e168add0f12969f53599",
+  "slug": "propinquity",
+  "title": "propinquity",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 8,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "propinquity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "proximity, neighbouring, kinship, sociology"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "catalyzing → catalysing"
+    }
+  ]
+}

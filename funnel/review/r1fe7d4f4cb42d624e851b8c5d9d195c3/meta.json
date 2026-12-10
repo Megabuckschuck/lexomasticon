@@ -1,0 +1,30 @@
+{
+  "id": "r1fe7d4f4cb42d624e851b8c5d9d195c3",
+  "slug": "banter",
+  "title": "banter",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 210,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "banter"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "repartee, wit, raillery, solemnity"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "satirized → satirised"
+    }
+  ]
+}

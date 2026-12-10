@@ -1,0 +1,20 @@
+{
+  "id": "re7ed23ba23abbac50d8c2069d86b00f0",
+  "slug": "integrity",
+  "title": "integrity",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 164,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "integrity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "integer, integral, integrate, entire, tact, candour, probity, rectitude"
+    }
+  ]
+}

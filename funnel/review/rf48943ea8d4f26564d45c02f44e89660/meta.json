@@ -1,0 +1,20 @@
+{
+  "id": "rf48943ea8d4f26564d45c02f44e89660",
+  "slug": "accountability",
+  "title": "accountability",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 301,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "accountability"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "answerability, stewardship, audit, ethics"
+    }
+  ]
+}

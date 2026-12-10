@@ -1,0 +1,30 @@
+{
+  "id": "r5cd595ac47675f9a8d65992fcb6b185c",
+  "slug": "liberty",
+  "title": "liberty",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 33,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "liberty"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "liberties, liberal, liberate, liberation, deliver, freedom, captivity, compliance, transcendence"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rf1a715ae5ad3c1ab59136937f3bd0b6b",
+  "slug": "yaud",
+  "title": "yaud",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 112,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yaud"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "palfrey, dray, philology, etymology, thoroughbred, history"
+    }
+  ]
+}

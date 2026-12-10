@@ -1,0 +1,20 @@
+{
+  "id": "r8f34d26fd72f30f5b5dff1637e5c1491",
+  "slug": "yate",
+  "title": "yate",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 187,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yate"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hardwood, timber, sapling"
+    }
+  ]
+}

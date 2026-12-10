@@ -1,0 +1,35 @@
+{
+  "id": "r6627037f51301cb54cfeec3378f98c2d",
+  "slug": "autonomy",
+  "title": "autonomy",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 34,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "---"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "autonomy"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "autonomous, autonomously, autonomic, economy, astronomy, agency, captivity, compliance, self-determination, transcendence"
+    },
+    {
+      "code": "alreadyOnReview",
+      "blocking": false,
+      "detail": "r9a7de2f94902aaea6eb6dd9b88cf8a00"
+    }
+  ]
+}

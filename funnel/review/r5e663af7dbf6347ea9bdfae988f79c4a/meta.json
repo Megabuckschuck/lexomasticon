@@ -1,0 +1,25 @@
+{
+  "id": "r5e663af7dbf6347ea9bdfae988f79c4a",
+  "slug": "natter",
+  "title": "natter",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 84,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "natter"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "chatter, patter, blather, conversation, dialogue, gossip, speech, silence, murmur, whisper"
+    }
+  ]
+}

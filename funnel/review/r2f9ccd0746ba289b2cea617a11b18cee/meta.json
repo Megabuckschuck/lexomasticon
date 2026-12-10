@@ -1,0 +1,20 @@
+{
+  "id": "r2f9ccd0746ba289b2cea617a11b18cee",
+  "slug": "ywis",
+  "title": "ywis",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 260,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ywis"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wit, certainty, indeed, archaism, modality, etymology, palaeography, philology"
+    }
+  ]
+}

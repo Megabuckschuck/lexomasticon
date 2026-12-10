@@ -1,0 +1,25 @@
+{
+  "id": "r556df7c18c3145cf3c3e9002c82847c9",
+  "slug": "yawl",
+  "title": "yawl",
+  "source": "funnel/inbox/Funnel-Inbox 13.md",
+  "piece": 126,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yawl"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rudder, navigation, circumnavigation, maritime"
+    }
+  ]
+}

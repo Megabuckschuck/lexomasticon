@@ -1,0 +1,25 @@
+{
+  "id": "rb8a1141f3ce6ba1babac7f290137c987",
+  "slug": "philosophy",
+  "title": "philosophy",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 176,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "philosophy"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "philosopher, philosophical, philosophize, sophia, philanthropy, wonder, ethics"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "philosophize → philosophise"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rb631f55ab733ff3d6ffd428b7fc38b1f",
+  "slug": "expostulate",
+  "title": "expostulate",
+  "source": "funnel/inbox/Funnel-Inbox 12.md",
+  "piece": 262,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "expostulate"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "postulate, argument"
+    }
+  ]
+}
