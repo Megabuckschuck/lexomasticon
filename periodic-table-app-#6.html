@@ -1,0 +1,470 @@
+    <div class="shell-readout" id="shellReadout">Rings: 1 · Val: 1</div>
+      </div>
+
+      <!-- 2. Anchored Vertical Reactivity Bowser -->
+      <div class="bowser-card">
+        <div class="bowser-title">Reactivity</div>
+        <div class="bowser-track">
+          <div class="bowser-fill" id="bowserFill" style="height: 90%;"></div>
+        </div>
+        <div class="bowser-val" id="bowserVal">90%</div>
+      </div>
+
+      <!-- 3. Suspended 118-Element Periodic Table Map -->
+      <div class="pt-card">
+        <div class="pt-grid" id="ptGrid"></div>
+        <div class="pt-meta-strip">
+          <span id="metaProtons">Protons: 1 · Neutrons: 0</span>
+          <span id="metaWeight">Weight: 1.008 · Pauling: 2.20</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1 -> 118 Scrubber Slider -->
+    <div class="slider-row">
+      <button class="step-btn" onclick="stepElement(-1)">◀ Prev</button>
+      <input type="range" id="elSlider" min="1" max="118" value="1" oninput="selectElement(parseInt(this.value, 10))" />
+      <button class="step-btn" onclick="stepElement(1)">Next ▶</button>
+    </div>
+  </section>
+
+  <!-- INSTANT PLAIN-ENGLISH DICTIONARY STRIP -->
+  <div class="dict-strip">
+    <div class="dict-item"><strong>Valence:</strong> <span>Outer-ring electrons that touch, trade, or bond.</span></div>
+    <div class="dict-item"><strong>Shell:</strong> <span>Energy tier around the nucleus (2-8-18-32).</span></div>
+    <div class="dict-item"><strong>Atomic #:</strong> <span>Proton count—the element's permanent ID.</span></div>
+    <div class="dict-item"><strong>Pauling:</strong> <span>0-to-4 electron tug-of-war score.</span></div>
+  </div>
+
+  <!-- SCROLLABLE KISS FACTOID CARDS -->
+  <main class="cards-scroll" id="cardsScroll">
+    <article class="fact-card">
+      <div class="fact-card-header">
+        <span class="fact-card-title">1 · Everyday Real-World Phenomenon</span>
+        <span class="fact-badge" id="badgeRow">Row 1 · Column 1</span>
+      </div>
+      <p class="fact-body" id="cardEveryday"></p>
+    </article>
+
+    <article class="fact-card">
+      <div class="fact-card-header">
+        <span class="fact-card-title">2 · Engineering & Modern Tech</span>
+        <span class="fact-badge" id="badgeState">Gas</span>
+      </div>
+      <p class="fact-body" id="cardEngineering"></p>
+    </article>
+
+    <article class="fact-card">
+      <div class="fact-card-header">
+        <span class="fact-card-title">3 · Bonding, Volatility & Reactivity Cliff</span>
+        <span class="fact-badge" id="badgePauling">Pauling: 2.20</span>
+      </div>
+      <p class="fact-body" id="cardBonding"></p>
+      <div class="anomaly-banner" id="anomalyBox" style="display:none;"></div>
+    </article>
+
+    <article class="fact-card">
+      <div class="fact-card-header">
+        <span class="fact-card-title">4 · Group Identity & Family Decoder</span>
+        <span class="fact-badge" id="badgeFamily">Non-Metal</span>
+      </div>
+      <p class="fact-body" id="cardFamily"></p>
+    </article>
+  </main>
+</div>
+
+<script>
+const LEXO_LINKS = {
+  "valence": "../V-Series/valence.html",
+  "electron shell": "../E-Series/electron-shell.html",
+  "nucleus": "../N-Series/nucleus.html",
+  "proton": "../P-Series/proton.html",
+  "neutron": "../N-Series/neutron.html",
+  "atomic number": "../A-Series/atomic-number.html",
+  "atomic weight": "../A-Series/atomic-weight.html",
+  "isotope": "../I-Series/isotope.html",
+  "noble gas": "../N-Series/noble-gas.html",
+  "halogen": "../H-Series/halogen.html",
+  "alkali metal": "../A-Series/alkali-metal.html",
+  "metalloid": "../M-Series/metalloid.html",
+  "electronegativity": "../E-Series/electronegativity.html",
+  "Pauling scale": "../P-Series/Pauling-scale.html",
+  "ionic bond": "../I-Series/ionic-bond.html",
+  "Palladium": "../P-Series/Palladium.html"
+};
+
+function autoLinkLexo(text) {
+  let out = text;
+  const keys = Object.keys(LEXO_LINKS).sort((a, b) => b.length - a.length);
+  for (const term of keys) {
+    const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(`\\b(${escaped}s?)\\b`, 'i');
+    out = out.replace(regex, `<a href="${LEXO_LINKS[term]}" class="lexo-link" target="_blank" rel="noopener">$1</a>`);
+  }
+  return out;
+}
+
+// [Z, Sym, Name, Weight, Group, Row, Col, Shells[], React%, Pauling, State, EverydayHook, TechUse, AnomalyNote]
+const RAW_ELEMENTS = [
+  [1,"H","Hydrogen","1.008","Non-Metal",1,1,[1],90,"2.20","Gas","Makes up 75% of all normal matter in the universe and pairs with Oxygen to form every drop of water on Earth.","Powers zero-emission hydrogen fuel cells, rocket propellants, and clean industrial ammonia synthesis.","Dual-Family Rule-Breaker: Sits atop Column 1 with 1 valence electron, yet behaves like a non-metal gas that can either give or steal 1 electron."],
+  [2,"He","Helium","4.003","Noble Gas",1,18,[2],0,"—","Gas","Lifts party balloons because it is lighter than air and never catches fire—unlike Hydrogen.","Super-cools superconducting MRI hospital magnets down to -269°C and pressurises rocket fuel tanks.","First Full Ring: Its inner shell locks completely shut at 2 electrons, dropping reactivity to 0%."],
+  [3,"Li","Lithium","6.94","Alkali Metal",2,1,[2,1],88,"0.98","Solid","A metal so feather-light it floats on oil and can be sliced effortlessly with a kitchen butter knife.","Forms the heart of rechargeable lithium-ion batteries in smartphones, laptops, and electric vehicles.",""],
+  [4,"Be","Beryllium","9.012","Alkaline Earth",2,2,[2,2],55,"1.57","Solid","Found in natural emerald and aquamarine gemstones, giving them their signature crystal structure.","Builds feather-light, ultra-stiff gold-coated mirrors for the James Webb Space Telescope.",""],
+  [5,"B","Boron","10.81","Metalloid",2,13,[2,3],35,"2.04","Solid","Strengthens Pyrex kitchen glassware so baking dishes survive sudden oven-to-fridge temperature swings.","Reinforces aerospace fibreglass, neodymium super-magnets, and nuclear reactor control rods.",""],
+  [6,"C","Carbon","12.011","Non-Metal",2,14,[2,4],45,"2.55","Solid","Forms both soft pencil graphite and the hardest natural diamonds—plus the backbone of every DNA molecule.","Engineered into ultra-light carbon-fibre aircraft wings, graphene sheets, and water filters.","Four-Way Connector: With 4 valence electrons, Carbon refuses ionic theft and shares four covalent bonds instead."],
+  [7,"N","Nitrogen","14.007","Non-Metal",2,15,[2,5],40,"3.04","Gas","Makes up 78% of the air you breathe right now, quietly diluting Oxygen so forests don't burst into flame.","Liquid Nitrogen flash-freezes food and biological samples, while nitrogen fertilisers feed global crops.",""],
+  [8,"O","Oxygen","15.999","Non-Metal",2,16,[2,6],85,"3.44","Gas","Drives every breath your lungs take, every campfire flame, and the slow rusting of iron outdoors.","Powers hospital life-support systems, steelmaking furnaces, and liquid-oxygen space rockets.",""],
+  [9,"F","Fluorine","18.998","Halogen",2,17,[2,7],100,"3.98","Gas","Added in tiny trace amounts to toothpaste to lock minerals into tooth enamel and stop cavities.","Creates ultra-slippery PTFE (Teflon) coatings and high-performance refrigerants.","Ultimate Electron Thief: Ranks #1 on the Pauling scale (3.98)—just 1 electron shy of Neon's full ring."],
+  [10,"Ne","Neon","20.180","Noble Gas",2,18,[2,8],0,"—","Gas","Glows unmistakable fiery red-orange when high voltage excites it inside glass advertising signs.","Used in high-voltage surge arrestors, helium-neon alignment lasers, and cryogenic coolers.","The Seismic Cliff: Adding 1 proton to violent Fluorine snaps the 2nd shell shut at 8—plunging reactivity from 100% to 0%."],
+  [11,"Na","Sodium","22.990","Alkali Metal",3,1,[2,8,1],92,"0.93","Solid","Half of everyday table salt—yet in pure metal form it fizzes violently and ignites on contact with water.","Cools fast-breeder nuclear reactors and illuminates city highways in golden-orange sodium streetlamps.",""],
+  [12,"Mg","Magnesium","24.305","Alkaline Earth",3,2,[2,8,2],60,"1.31","Solid","Sits at the centre of every green chlorophyll molecule, helping plants turn sunlight into sugar.","Blends into ultra-light aircraft and laptop alloys and burns blinding white in emergency flares.",""],
+  [13,"Al","Aluminium","26.982","Post-Transition",3,13,[2,8,3],42,"1.61","Solid","Forms an invisible, self-healing oxide skin in air so drink cans and window frames never rust away.","Builds commercial airliner fuselages, high-voltage power lines, and heat sinks.",""],
+  [14,"Si","Silicon","28.085","Metalloid",3,14,[2,8,4],35,"1.90","Solid","Makes up beach sand, quartz crystals, and window glass—the second most abundant element in Earth's crust.","The king of semiconductors: etched into billions of microscopic transistor switches inside every computer chip.",""],
+  [15,"P","Phosphorus","30.974","Non-Metal",3,15,[2,8,5],65,"2.19","Solid","Coats the strike strip on matchboxes and carries cellular energy (ATP) inside every living muscle.","Essential ingredient in agricultural fertilisers, LED phosphors, and safety matches.",""],
+  [16,"S","Sulfur","32.06","Non-Metal",3,16,[2,8,6],75,"2.58","Solid","Bright yellow volcanic crystals that give garlic, onions, and hot springs their pungent aroma.","Vulcanises natural rubber into tough car tyres and produces sulfuric acid for industry.",""],
+  [17,"Cl","Chlorine","35.45","Halogen",3,17,[2,8,7],96,"3.16","Gas","Keeps swimming pools crystal clear and pairs with Sodium to form harmless table salt on your dinner plate.","Purifies municipal drinking water worldwide and manufactures durable PVC piping.",""],
+  [18,"Ar","Argon","39.948","Noble Gas",3,18,[2,8,8],0,"—","Gas","Makes up nearly 1% of Earth's atmosphere—every breath you take contains millions of inert Argon atoms.","Fills double-glazed thermal windows and shields molten metal during precision TIG welding.","Third Noble Cliff: Seals the 2-8-8 shell ladder completely shut, dropping reactivity straight to 0%."],
+  [19,"K","Potassium","39.098","Alkali Metal",4,1,[2,8,8,1],95,"0.82","Solid","Fires the electrical nerve impulses in your heart and brain—abundant in bananas, potatoes, and leafy greens.","Essential plant fertiliser nutrient and oxidiser in specialty glass and fireworks.",""],
+  [20,"Ca","Calcium","40.078","Alkaline Earth",4,2,[2,8,8,2],65,"1.00","Solid","Builds human bones, teeth, seashells, chalk cliffs, and marble statues.","Forms the chemical backbone of Portland cement, concrete skyscrapers, and steel refining.",""],
+  [21,"Sc","Scandium","44.956","Transition Metal",4,3,[2,8,9,2],45,"1.36","Solid","Marks the spot where Row 4 widens to begin tucking electrons into inner 3d transition shells.","Alloys with Aluminium to create ultra-strong, featherweight aerospace parts and pro baseball bats.",""],
+  [22,"Ti","Titanium","47.867","Transition Metal",4,4,[2,8,10,2],35,"1.54","Solid","As strong as steel yet 45% lighter, and completely ignored by the human immune system.","Builds jet-engine compressor blades, spacecraft hulls, and permanent surgical hip and dental implants.",""],
+  [23,"V","Vanadium","50.942","Transition Metal",4,5,[2,8,11,2],38,"1.63","Solid","Gives high-speed spanners, wrenches, and crankshafts their extraordinary shock resistance.","Powers giant grid-scale vanadium redox flow batteries that store wind and solar electricity.",""],
+  [24,"Cr","Chromium","51.996","Transition Metal",4,6,[2,8,13,1],32,"1.66","Solid","Gives rubies their deep red sparkle, emeralds their green hue, and chrome bumpers their mirror shine.","Mixed into steel to create rust-proof stainless steel cutlery and surgical tools.","Shell-Snatching Anomaly: Pulls 1 outer electron down into its 3rd ring so its 3d subshell sits symmetrically half-full (13)."],
+  [25,"Mn","Manganese","54.938","Transition Metal",4,7,[2,8,13,2],40,"1.55","Solid","Essential trace mineral helping enzymes protect cells and giving amethyst gemstones their violet tint.","Removes brittleness from molten steel and powers modern EV battery cathodes.",""],
+  [26,"Fe","Iron","55.845","Transition Metal",4,8,[2,8,14,2],48,"1.83","Solid","Carries oxygen through your bloodstream in red haemoglobin and forms Earth's magnetic molten core.","The foundation of global civilisation: forged into structural steel bridges, railways, and permanent magnets.",""],
+  [27,"Co","Cobalt","58.933","Transition Metal",4,9,[2,8,15,2],40,"1.88","Solid","Prized for centuries by glassmakers and potters for producing rich, luminous cobalt-blue pigments.","Stabilises high-energy lithium-ion battery cathodes and high-temperature jet-turbine superalloys.",""],
+  [28,"Ni","Nickel","58.693","Transition Metal",4,10,[2,8,16,2],35,"1.91","Solid","Naturally abundant in iron-nickel meteorites that have fallen to Earth from ancient asteroids.","Mints durable silver-toned coins, stainless steel, and high-capacity rechargeable battery cells.",""],
+  [29,"Cu","Copper","63.546","Transition Metal",4,11,[2,8,18,1],28,"1.90","Solid","One of the few metals with natural colour—gleaming warm reddish-gold and naturally antimicrobial on doorknobs.","Carries electricity through home wiring, electric motors, and bronze/brass alloys.","Full-18 Snap: Pulls an outer electron inward to snap its 3rd ring completely full at 18 (2-8-18-1)."],
+  [30,"Zn","Zinc","65.38","Transition Metal",4,12,[2,8,18,2],45,"1.65","Solid","Supports human immune healing and sense of taste, and blocks UV rays in mineral sunscreens.","Galvanises corrugated steel roofs and bridges with a sacrificial anti-rust coating.",""],
+  [31,"Ga","Gallium","69.723","Post-Transition",4,13,[2,8,18,3],38,"1.81","Solid","A solid silver metal that melts right in the palm of your warm hand at just 29.8°C.","Forms Gallium Nitride (GaN) chips inside blue/white LEDs, fast phone chargers, and 5G radar.",""],
+  [32,"Ge","Germanium","72.630","Metalloid",4,14,[2,8,18,4],32,"2.01","Solid","A lustrous, brittle staircase metalloid that enabled the invention of the very first transistor in 1947.","Forms the transparent core of high-speed fibre-optic internet cables and thermal night-vision lenses.",""],
+  [33,"As","Arsenic","74.922","Metalloid",4,15,[2,8,18,5],50,"2.18","Solid","Infamous throughout history as a classic Victorian poison, yet vital in ultra-pure electronic form.","Combines with Gallium to build ultra-fast solar cells and satellite microwave microchips.",""],
+  [34,"Se","Selenium","78.971","Non-Metal",4,16,[2,8,18,6],62,"2.55","Solid","Changes electrical conductivity when light hits it—found naturally in Brazil nuts as a trace antioxidant.","Powers laser-printer photocopier drums, thin-film solar cells, and ruby-red glass tints.",""],
+  [35,"Br","Bromine","79.904","Halogen",4,17,[2,8,18,7],92,"2.96","Liquid","One of only two elements on the entire Periodic Table that is a liquid at room temperature (fuming dark red).","Used in flame-retardant plastics, hot-tub water sanitisers, and precision photographic chemistry.",""],
+  [36,"Kr","Krypton","83.798","Noble Gas",4,18,[2,8,18,8],0,"3.00","Gas","Produces a brilliant white glow when electrified—completely unrelated to Superman's fictional green rock.","Powers high-intensity airport runway strobes, camera flashes, and energy-saving window insulation.",""],
+  [37,"Rb","Rubidium","85.468","Alkali Metal",5,1,[2,8,18,8,1],97,"0.82","Solid","Ignites spontaneously in open air and explodes furiously in water—so soft it resembles warm wax.","Drives ultra-precise atomic clocks inside GPS satellites and colours fireworks deep purple.",""],
+  [38,"Sr","Strontium","87.62","Alkaline Earth",5,2,[2,8,18,8,2],68,"0.95","Solid","Gives Fourth of July and New Year's Eve fireworks their dazzling, unmistakable crimson-red bursts.","Used in emergency highway flares, glow-in-the-dark pigments, and sensitive-toothpastes.",""],
+  [39,"Y","Yttrium","88.906","Transition Metal",5,3,[2,8,18,9,2],45,"1.22","Solid","Discovered in a quarry in Ytterby, Sweden—a single village that gave four different elements their names.","Creates crisp white LED lighting phosphors, surgical YAG lasers, and high-temperature superconductors.",""],
+  [40,"Zr","Zirconium","91.224","Transition Metal",5,4,[2,8,18,10,2],35,"1.33","Solid","Forms sparkling cubic zirconia gemstones and resists extreme heat and acid corrosion.","Clads uranium fuel rods inside nuclear power reactors because neutrons pass right through it.",""],
+  [41,"Nb","Niobium","92.906","Transition Metal",5,5,[2,8,18,12,1],32,"1.60","Solid","Turns into a zero-resistance superconductor when cooled near absolute zero, and anodises into rainbow jewellery.","Builds the giant superconducting magnets inside hospital MRI scanners and CERN particle accelerators.",""],
+  [42,"Mo","Molybdenum","95.95","Transition Metal",5,6,[2,8,18,13,1],30,"2.16","Solid","Melts at a staggering 2,623°C—far above steel—and helps soil bacteria convert air into plant nutrients.","Hardens armour-plate steel, high-stress drill bits, and industrial engine lubricants.",""],
+  [43,"Tc","Technetium","98","Transition Metal",5,7,[2,8,18,13,2],40,"1.90","Solid","The first element ever created artificially in a laboratory (1937)—every single atom of it is radioactive.","Technetium-99m is the world's #1 medical imaging isotope, used in tens of millions of hospital scans yearly.","Radioactive Island Anomaly: Surrounded on all sides by rock-solid metals, yet Technetium has zero stable isotopes."],
+  [44,"Ru","Ruthenium","101.07","Transition Metal",5,8,[2,8,18,15,1],25,"2.20","Solid","An ultra-rare platinum-group metal that dramatically boosts wear resistance with just a tiny trace.","Hardens electrical contacts, fountain-pen nibs, and high-density computer hard-drive platters.",""],
+  [45,"Rh","Rhodium","102.91","Transition Metal",5,9,[2,8,18,16,1],20,"2.28","Solid","One of the rarest and most expensive precious metals on Earth—plated onto white gold for mirror brilliance.","Scrubs toxic nitrogen oxides out of vehicle exhaust inside automotive catalytic converters.",""],
+  [46,"Pd","Palladium","106.42","Transition Metal",5,10,[2,8,18,18,0],22,"2.20","Solid","Can soak up 900 times its own volume in Hydrogen gas like a metallic sponge at room temperature.","Essential catalyst in car exhaust converters, hydrogen fuel-cell purifiers, and fine white-gold alloys.","Empty 5th Ring Anomaly: Palladium pulls both outer electrons down into its 4th shell (2-8-18-18-0)—the ONLY non-noble gas whose occupied shells are all completely full!"],
+  [47,"Ag","Silver","107.87","Transition Metal",5,11,[2,8,18,18,1],24,"1.93","Solid","The #1 conductor of both electricity and heat of any element, and the most reflective polished metal.","Conducts current inside solar-panel gridlines, precision electronics, mirrors, and Sterling silver.",""],
+  [48,"Cd","Cadmium","112.41","Transition Metal",5,12,[2,8,18,18,2],40,"1.69","Solid","Historically produced brilliant cadmium-yellow and cadmium-red artist oil paints.","Powers utility-scale cadmium-telluride thin-film solar panels and nuclear reactor neutron absorbers.",""],
+  [49,"In","Indium","114.82","Post-Transition",5,13,[2,8,18,18,3],36,"1.78","Solid","So soft you can dent it with a fingernail and hear a high-pitched 'tin cry' when a bar is bent.","Forms transparent, electrically conductive Indium Tin Oxide (ITO) on every smartphone and tablet touchscreen.",""],
+  [50,"Sn","Tin","118.71","Post-Transition",5,14,[2,8,18,18,4],32,"1.96","Solid","Alloying Copper with Tin launched the human Bronze Age over 5,000 years ago.","Forms lead-free electronic circuit solder and non-toxic protective linings inside food cans.",""],
+  [51,"Sb","Antimony","121.76","Metalloid",5,15,[2,8,18,18,5],45,"2.05","Solid","Ground into dark kohl eyeliner in ancient Egypt; expands slightly as it freezes into solid metal.","Fire-proofs aircraft fabrics and plastics, hardens lead-acid car batteries, and sharpens printing type.",""],
+  [52,"Te","Tellurium","127.60","Metalloid",5,16,[2,8,18,18,6],52,"2.10","Solid","A rare, brittle silver-white metalloid that imparts a distinct garlic-like breath if trace dust is inhaled.","Powers solid-state Peltier thermoelectric coolers, rewritable optical discs, and solar cells.",""],
+  [53,"I","Iodine","126.90","Halogen",5,17,[2,8,18,18,7],85,"2.66","Solid","Dark metallic-looking crystals that skip melting and sublime straight into vivid violet vapour when warmed.","Added to iodised table salt to keep human thyroid glands healthy and used as a surgical antiseptic.",""],
+  [54,"Xe","Xenon","131.29","Noble Gas",5,18,[2,8,18,18,8],0,"2.60","Gas","The first noble gas ever coaxed into forming a chemical compound in 1962—glows electric blue-violet.","Propels deep-space ion-thruster probes (like NASA's Dawn spacecraft) and powers IMAX cinema projectors.",""],
+  [55,"Cs","Caesium","132.91","Alkali Metal",6,1,[2,8,18,18,8,1],99,"0.79","Solid","Melts at 28.4°C into a shimmering liquid gold-tinted metal that explodes violently on contact with ice.","Defines the exact official length of one second worldwide via caesium-133 atomic clocks.",""],
+  [56,"Ba","Barium","137.33","Alkaline Earth",6,2,[2,8,18,18,8,2],70,"0.89","Solid","Produces vibrant emerald-green bursts in fireworks and blocks X-rays cleanly.","Used in hospital 'barium meal' drinks to illuminate the digestive tract on diagnostic X-rays.",""],
+  [57,"La","Lanthanum","138.91","Lanthanide",8,3,[2,8,18,18,9,2],50,"1.10","Solid","Opens the 15-element Lanthanide rare-earth row where electrons tuck deep inside the 4th shell's f-attic.","Crafts high-refractive camera lenses, studio carbon-arc lights, and hybrid-car battery electrodes.",""],
+  [58,"Ce","Cerium","140.12","Lanthanide",8,4,[2,8,18,19,9,2],52,"1.12","Solid","The most abundant rare-earth metal—produces bright hot sparks when scraped against steel.","Makes self-cleaning oven walls, glass-polishing powders, and cigarette-lighter flints.",""],
+  [59,"Pr","Praseodymium","140.91","Lanthanide",8,5,[2,8,18,21,8,2],48,"1.13","Solid","Filters out harsh yellow glare—used in specialized safety goggles for glassblowers and welders.","Strengthens aircraft-engine magnesium alloys and tints glass a crisp leek-green.",""],
+  [60,"Nd","Neodymium","144.24","Lanthanide",8,6,[2,8,18,22,8,2],48,"1.14","Solid","Creates the strongest permanent magnets known to science—capable of lifting thousands of times their weight.","Drives wind-turbine generators, electric-car traction motors, smartphone speakers, and headphones.",""],
+  [61,"Pm","Promethium","145","Lanthanide",8,7,[2,8,18,23,8,2],46,"1.13","Solid","The only radioactive rare-earth element—named after Prometheus who stole fire from Olympus.","Powers miniature nuclear betavoltaic batteries for deep-space probes and pacemakers.","Second Radioactive Island: Like Technetium above it, Promethium has zero stable isotopes despite solid neighbours."],
+  [62,"Sm","Samarium","150.36","Lanthanide",8,8,[2,8,18,24,8,2],45,"1.17","Solid","Stays strongly magnetic even at blistering temperatures where Neodymium magnets lose their pull.","Builds high-temperature aerospace magnets, electric-guitar pickups, and targeted cancer therapies.",""],
+  [63,"Eu","Europium","151.96","Lanthanide",8,9,[2,8,18,25,8,2],55,"1.20","Solid","Glows vivid red or blue under ultraviolet blacklight—the most chemically reactive rare-earth metal.","Creates the anti-counterfeiting fluorescent ink on Euro banknotes and bright TV/LED red phosphors.",""],
+  [64,"Gd","Gadolinium","157.25","Lanthanide",8,10,[2,8,18,25,9,2],45,"1.20","Solid","Possesses powerful magnetic properties that sharpen contrast inside medical scans.","Injected safely as a chelated contrast agent to make tumours and blood vessels glow on MRI scans.",""],
+  [65,"Tb","Terbium","158.93","Lanthanide",8,11,[2,8,18,27,8,2],44,"1.20","Solid","Changes physical shape slightly in a magnetic field—capable of turning a tabletop into a loudspeaker.","Generates pure emerald-green phosphors in low-energy fluorescent tubes and smartphone displays.",""],
+  [66,"Dy","Dysprosium","162.50","Lanthanide",8,12,[2,8,18,28,8,2],44,"1.22","Solid","Named from Greek 'dysprositos' (hard to get)—keeps EV magnets working inside hot motors.","Essential additive in offshore wind-turbine magnets, electric-vehicle motors, and data-storage discs.",""],
+  [67,"Ho","Holmium","164.93","Lanthanide",8,13,[2,8,18,29,8,2],43,"1.23","Solid","Carries the highest magnetic strength of any naturally occurring element on the Periodic Table.","Concentrates magnetic flux inside ultra-high-field MRI pole pieces and precision surgical lasers.",""],
+  [68,"Er","Erbium","167.26","Lanthanide",8,14,[2,8,18,30,8,2],42,"1.24","Solid","Gives optical glass a soft rose-pink tint and amplifies light signals without converting them to electricity.","Sits inside undersea fibre-optic amplifier repeaters that carry global internet traffic across oceans.",""],
+  [69,"Tm","Thulium","168.93","Lanthanide",8,15,[2,8,18,31,8,2],42,"1.25","Solid","The rarest naturally occurring stable lanthanide—emits crisp blue light when excited.","Powers portable, battery-operated X-ray machines used by field medics and engineers.",""],
+  [70,"Yb","Ytterbium","173.05","Lanthanide",8,16,[2,8,18,32,8,2],45,"1.10","Solid","Finally packs the 4th shell's 4f attic completely full at 32 electrons (2-8-18-32-8-2).","Builds ultra-accurate optical lattice atomic clocks and high-power industrial fibre lasers.","4th Shell Full at 32: Completes the 32-electron capacity of Shell 4!"],
+  [71,"Lu","Lutetium","174.97","Lanthanide",8,17,[2,8,18,32,9,2],40,"1.27","Solid","The densest and hardest of all lanthanide metals—named after Lutetia, the Roman name for Paris.","Forms scintillator detector crystals inside hospital PET cancer-imaging scanners.",""],
+  [72,"Hf","Hafnium","178.49","Transition Metal",6,4,[2,8,18,32,10,2],35,"1.30","Solid","Chemically nearly identical to Zirconium above it, yet absorbs neutrons 600 times more strongly.","Builds nuclear submarine control rods and ultra-thin insulating gates inside modern microchips.",""],
+  [73,"Ta","Tantalum","180.95","Transition Metal",6,5,[2,8,18,32,11,2],25,"1.50","Solid","Completely immune to almost all acids below 150°C and welcomed safely by human bone and tissue.","Packs high-density miniature capacitors into every smartphone and coats surgical bone plates.",""],
+  [74,"W","Tungsten","183.84","Transition Metal",6,6,[2,8,18,32,12,2],25,"2.36","Solid","Holds the highest melting point of any pure metal on Earth: an astonishing 3,422°C.","Glows white-hot inside incandescent filaments, TIG welding electrodes, and armour-piercing tools.",""],
+  [75,"Re","Rhenium","186.21","Transition Metal",6,7,[2,8,18,32,13,2],24,"1.90","Solid","One of the rarest elements in Earth's crust with the third-highest melting point (3,186°C).","Strengthens single-crystal nickel superalloy turbine blades inside modern supersonic jet engines.",""],
+  [76,"Os","Osmium","190.23","Transition Metal",6,8,[2,8,18,32,14,2],20,"2.20","Solid","The densest naturally occurring element on Earth—twice as heavy as lead, with a bluish-silver sheen.","Tips wear-proof fountain-pen nibs, phonograph needles, and electrical switch contacts.",""],
+  [77,"Ir","Iridium","192.22","Transition Metal",6,9,[2,8,18,32,15,2],15,"2.20","Solid","Famous worldwide as the 'dinosaur-asteroid element' found in a thin clay layer 66 million years old.","Builds spark-plug tips that last 100,000 miles and crucibles that grow smartphone sapphire crystals.",""],
+  [78,"Pt","Platinum","195.08","Transition Metal",6,10,[2,8,18,32,17,1],15,"2.28","Solid","A noble precious metal so resistant to corrosion it never tarnishes even after centuries.","Catalyses clean exhaust converters, hydrogen fuel cells, and life-saving cisplatin cancer drugs.",""],
+  [79,"Au","Gold","196.97","Transition Metal",6,11,[2,8,18,32,18,1],12,"2.54","Solid","Its warm yellow colour comes from Einstein's relativity slowing inner electrons—never rusts or tarnishes.","Coats corrosion-proof microchip connectors, astronaut helmet visors, and fine jewellery.","Relativistic Gold Sheen: Snaps Shell 5 to 18 (2-8-18-32-18-1) while relativistic physics shifts light absorption into golden yellow."],
+  [80,"Hg","Mercury","200.59","Transition Metal",6,12,[2,8,18,32,18,2],30,"2.00","Liquid","The only metal on the Periodic Table that flows as a heavy, silvery liquid at room temperature.","Used in precision barometers, fluorescent lighting vapour, and scientific reference electrodes.",""],
+  [81,"Tl","Thallium","204.38","Post-Transition",6,13,[2,8,18,32,18,3],42,"1.62","Solid","A soft grey metal historically notorious as a tasteless poison, now strictly controlled.","Used in specialized infrared optical lenses and cardiac stress-test imaging tracers.",""],
+  [82,"Pb","Lead","207.2","Post-Transition",6,14,[2,8,18,32,18,4],35,"2.33","Solid","Dense, soft, and easy to cast—the final stable resting stop for decaying Uranium and Thorium chains.","Shields hospital X-ray rooms and nuclear reactors, and powers reliable 12-volt car starter batteries.",""],
+  [83,"Bi","Bismuth","208.98","Post-Transition",6,15,[2,8,18,32,18,5],35,"2.02","Solid","Grows stunning rainbow-iridescent hopper crystals and serves as the soothing active ingredient in Pepto-Bismol.","Replaces toxic lead in plumbing brass, fishing sinkers, and low-melting fire-sprinkler fuses.",""],
+  [84,"Po","Polonium","209","Metalloid",6,16,[2,8,18,32,18,6],55,"2.00","Solid","Discovered by Marie and Pierre Curie in 1898 and named after Marie's homeland, Poland.","Eliminates static electricity in industrial paper mills and powered early Soviet lunar rovers.",""],
+  [85,"At","Astatine","210","Halogen",6,17,[2,8,18,32,18,7],75,"2.20","Solid","The rarest naturally occurring element in Earth's crust—less than one gram exists across the entire planet.","Researched in targeted alpha-particle cancer radiotherapy to destroy microscopic tumours.",""],
+  [86,"Rn","Radon","222","Noble Gas",6,18,[2,8,18,32,18,8],0,"2.20","Gas","A heavy, invisible radioactive noble gas that seeps naturally out of granite rocks and soil into basements.","Monitored by home radon detectors and studied in geological fault-line tracking.",""],
+  [87,"Fr","Francium","223","Alkali Metal",7,1,[2,8,18,32,18,8,1],100,"0.70","Solid","The puffiest, largest-radius atom and lowest Pauling score (0.70) on the entire Periodic Table.","So fiercely radioactive (22-minute half-life) that only a few thousand atoms are ever trapped in laser cages.","Corner Extreme (Bottom-Left): Maximum atomic puffiness and weakest grip on its 7th-ring electron."],
+  [88,"Ra","Radium","226","Alkaline Earth",7,2,[2,8,18,32,18,8,2],72,"0.90","Solid","Isolated by Marie Curie in 1898—glows faint eerie blue in the dark from intense radioactivity.","Historically painted onto luminous watch dials; now used in targeted Radium-223 bone-cancer therapy.",""],
+  [89,"Ac","Actinium","227","Actinide",9,3,[2,8,18,32,18,9,2],55,"1.10","Solid","Glows pale blue in the dark and launches the 15-element radioactive Actinide series.","Studied as an ultra-potent targeted alpha-emitter for precision oncology.",""],
+  [90,"Th","Thorium","232.04","Actinide",9,4,[2,8,18,32,18,10,2],50,"1.30","Solid","Three times more abundant in Earth's crust than Uranium—keeps Earth's interior warm via slow decay.","Coats high-temperature gas-lantern mantles and fuels next-generation molten-salt nuclear reactors.",""],
+  [91,"Pa","Protactinium","231.04","Actinide",9,5,[2,8,18,32,20,9,2],48,"1.50","Solid","A rare, bright silver-grey radioactive actinide that decays into Actinium—hence its name.","Used by oceanographers to trace ancient deep-sea circulation currents over tens of thousands of years.",""],
+  [92,"U","Uranium","238.03","Actinide",9,6,[2,8,18,32,21,9,2],52,"1.38","Solid","The heaviest element found in significant quantities in nature—one pellet equals a tonne of coal in energy.","Fuels nuclear power plants generating low-carbon electricity worldwide and colours vintage Vaseline glass.",""],
+  [93,"Np","Neptunium","237","Actinide",9,7,[2,8,18,32,22,9,2],50,"1.36","Solid","The very first synthetic transuranium element discovered in 1940—named after planet Neptune.","Irradiated in reactors to produce Plutonium-238 batteries for deep-space spacecraft.",""],
+  [94,"Pu","Plutonium","244","Actinide",9,8,[2,8,18,32,24,8,2],50,"1.28","Solid","Warm to the touch from its own radioactive alpha decay—named after Pluto.","Plutonium-238 thermoelectric batteries have powered Voyager 1, Voyager 2, Curiosity, and Perseverance on Mars.",""],
+  [95,"Am","Americium","243","Actinide",9,9,[2,8,18,32,25,8,2],48,"1.30","Solid","Hides quietly inside millions of household ceiling smoke detectors—emitting gentle alpha particles that sense smoke.","Saves lives daily in ionisation smoke alarms and industrial thickness gauges.",""],
+  [96,"Cm","Curium","247","Actinide",9,10,[2,8,18,32,25,9,2],46,"1.30","Solid","Named in honour of Marie and Pierre Curie—glows purple-red in the dark from intense self-heating.","Powered the Alpha Particle X-Ray Spectrometers that analysed Martian rocks on NASA rovers.",""],
+  [97,"Bk","Berkelium","247","Actinide",9,11,[2,8,18,32,27,8,2],45,"1.30","Solid","Synthesised in Berkeley, California in 1949—only milligram quantities have ever been made.","Serves as the essential target material bombarded in particle accelerators to create Tennessine (#117).",""],
+  [98,"Cf","Californium","251","Actinide",9,12,[2,8,18,32,28,8,2],45,"1.30","Solid","A single microgram of Californium-252 emits 170 million neutrons every minute.","Used to kick-start nuclear reactors, scan aircraft wings for hidden metal fatigue, and prospect for oil.",""],
+  [99,"Es","Einsteinium","252","Actinide",9,13,[2,8,18,32,29,8,2],44,"1.30","Solid","First discovered in 1952 in the coral debris of the first hydrogen-bomb test and named for Albert Einstein.","Studied in specialized radiochemistry labs to probe how relativity bends heavy-element bonds.",""],
+  [100,"Fm","Fermium","257","Actinide",9,14,[2,8,18,32,30,8,2],44,"1.30","Solid","Named after nuclear pioneer Enrico Fermi—the heaviest element that can be formed by neutron bombardment.","Produced purely for fundamental nuclear structure research in femtogram trace quantities.",""],
+  [101,"Md","Mendelevium","258","Actinide",9,15,[2,8,18,32,31,8,2],43,"1.30","Solid","Named after Dmitri Mendeleev—synthesised in 1955 just one atom at a time!","Demonstrated that single-atom chemistry could identify brand-new elements on the Periodic Table.",""],
+  [102,"No","Nobelium","259","Actinide",9,16,[2,8,18,32,32,8,2],45,"1.30","Solid","Named after Alfred Nobel—fills the 5th shell's 5f attic completely full at 32 electrons.","Studied in heavy-ion accelerator facilities to test relativistic periodic trends.","5th Shell Full at 32: Locks Shell 5 to 32 electrons (2-8-18-32-32-8-2)."],
+  [103,"Lr","Lawrencium","266","Actinide",9,17,[2,8,18,32,32,8,3],42,"1.30","Solid","Closes out the 15-element Actinide series—named after Ernest Lawrence, inventor of the cyclotron.","Used in single-atom gas-phase experiments to measure first ionisation energies at the bottom of the f-block.",""],
+  [104,"Rf","Rutherfordium","267","Transition Metal",7,4,[2,8,18,32,32,10,2],38,"—","Solid","Named after Ernest Rutherford—the very first superheavy transactinide transition metal.","Synthesised atom-by-atom in heavy-ion colliders; half-life of roughly one minute.",""],
+  [105,"Db","Dubnium","268","Transition Metal",7,5,[2,8,18,32,32,11,2],36,"—","Solid","Named after the Joint Institute for Nuclear Research in Dubna, Russia.","Studied via rapid automated chemistry to confirm it behaves like Tantalum above it.",""],
+  [106,"Sg","Seaborgium","269","Transition Metal",7,6,[2,8,18,32,32,12,2],35,"—","Solid","Named after Glenn Seaborg—the first element ever named after a living person (1994).","Confirmed to form volatile hexacarbonyl compounds just like Molybdenum and Tungsten.",""],
+  [107,"Bh","Bohrium","270","Transition Metal",7,7,[2,8,18,32,32,13,2],34,"—","Solid","Named after Danish atomic pioneer Niels Bohr, creator of the electron-shell ring model.","Synthesised in particle accelerators; chemically mirrors Rhenium in Group 7.",""],
+  [108,"Hs","Hassium","277","Transition Metal",7,8,[2,8,18,32,32,14,2],32,"—","Solid","Named after the German state of Hesse (Darmstadt), where six superheavy elements were born.","Forms volatile Hassium tetroxide, proving it follows Osmium's Group 8 chemistry.",""],
+  [109,"Mt","Meitnerium","278","Transition Metal",7,9,[2,8,18,32,32,15,2],30,"—","Solid","Honours Austrian-Swedish physicist Lise Meitner, co-discoverer of nuclear fission.","Exists for fractions of a second in heavy-ion fusion experiments.",""],
+  [110,"Ds","Darmstadtium","281","Transition Metal",7,10,[2,8,18,32,32,17,1],28,"—","Solid","Synthesised in Darmstadt, Germany in 1994 by fusing Nickel-62 into Lead-208.","Predicted to be an ultra-dense noble transition metal below Platinum.",""],
+  [111,"Rg","Roentgenium","282","Transition Metal",7,11,[2,8,18,32,32,18,1],26,"—","Solid","Named after Wilhelm Röntgen, discoverer of X-rays—sits directly below Gold in Group 11.","Relativistic effects likely give it a silvery rather than golden sheen.",""],
+  [112,"Cn","Copernicium","285","Transition Metal",7,12,[2,8,18,32,32,18,2],30,"—","Gas","Named after astronomer Nicolaus Copernicus—predicted to be an extremely volatile liquid or gas metal.","Tested on gold-plated detectors to measure its remarkably weak metallic bonding.",""],
+  [113,"Nh","Nihonium","286","Post-Transition",7,13,[2,8,18,32,32,18,3],38,"—","Solid","Named after 'Nihon' (Japan)—the first element discovered and named in Asia (RIKEN, 2004).","Synthesised by colliding Zinc-70 beams into Bismuth-209 targets.",""],
+  [114,"Fl","Flerovium","289","Post-Transition",7,14,[2,8,18,32,32,18,4],25,"—","Gas","Named after physicist Georgy Flyorov—sits near the predicted 'Island of Nuclear Stability'.","Behaves almost like a volatile noble gas due to extreme relativistic shell closure.",""],
+  [115,"Mc","Moscovium","290","Post-Transition",7,15,[2,8,18,32,32,18,5],40,"—","Solid","Named after the Moscow region—synthesised via Calcium-48 beams hitting Americium-243.","Decays rapidly through Nihonium in milliseconds during collider experiments.",""],
+  [116,"Lv","Livermorium","293","Post-Transition",7,16,[2,8,18,32,32,18,6],45,"—","Solid","Honours Lawrence Livermore National Laboratory in California—sits in the Oxygen/Sulfur group.","Synthesised by fusing Calcium-48 into Curium-248 targets.",""],
+  [117,"Ts","Tennessine","294","Halogen",7,17,[2,8,18,32,32,18,7],65,"—","Solid","Named for Tennessee (Oak Ridge National Lab)—the second-heaviest element ever created.","Relativistic spin-orbit splitting makes it behave more like a metalloid than a classic halogen.",""],
+  [118,"Og","Oganesson","294","Noble Gas",7,18,[2,8,18,32,32,18,8],15,"—","Solid","Named after nuclear physicist Yuri Oganessian—completes the 118-element Periodic Table (2-8-18-32-32-18-8)!","Relativistic Quantum Twist: Unlike every lighter noble gas, Oganesson is predicted to be a reactive solid at room temperature!"]
+];
+const ELEMENTS = RAW_ELEMENTS.map(e => ({
+  z: e[0], sym: e[1], name: e[2], weight: e[3], group: e[4],
+  row: e[5], col: e[6], shells: e[7], react: e[8], pauling: e[9],
+  state: e[10], everyday: e[11], tech: e[12], anomaly: e[13]
+}));
+
+const GROUP_COLORS = {
+  "Alkali Metal":     { bg: "rgba(244,63,94,0.22)",  fg: "#fb7185", bd: "rgba(244,63,94,0.45)" },
+  "Alkaline Earth":   { bg: "rgba(251,146,60,0.22)", fg: "#fdba74", bd: "rgba(251,146,60,0.45)" },
+  "Transition Metal": { bg: "rgba(56,189,248,0.18)", fg: "#7dd3fc", bd: "rgba(56,189,248,0.4)" },
+  "Post-Transition":  { bg: "rgba(45,212,191,0.18)", fg: "#5eead4", bd: "rgba(45,212,191,0.4)" },
+  "Metalloid":        { bg: "rgba(251,191,36,0.22)", fg: "#fcd34d", bd: "rgba(251,191,36,0.45)" },
+  "Non-Metal":        { bg: "rgba(52,211,153,0.20)", fg: "#6ee7b7", bd: "rgba(52,211,153,0.4)" },
+  "Halogen":          { bg: "rgba(232,121,249,0.22)",fg: "#f0abfc", bd: "rgba(232,121,249,0.45)" },
+  "Noble Gas":        { bg: "rgba(167,139,250,0.25)",fg: "#c4b5fd", bd: "rgba(167,139,250,0.5)" },
+  "Lanthanide":       { bg: "rgba(96,165,250,0.22)", fg: "#93c5fd", bd: "rgba(96,165,250,0.45)" },
+  "Actinide":         { bg: "rgba(248,113,113,0.22)",fg: "#fca5a5", bd: "rgba(248,113,113,0.45)" }
+};
+
+let currentZ = 1;
+let currentMode = "kiss";
+let animPhase = 0;
+
+function setMode(mode) {
+  currentMode = mode;
+  document.getElementById("btnKISS").classList.toggle("active", mode === "kiss");
+  document.getElementById("btnTech").classList.toggle("active", mode === "tech");
+  renderCards();
+}
+
+function stepElement(delta) {
+  const next = Math.min(118, Math.max(1, currentZ + delta));
+  selectElement(next);
+}
+
+function buildPTGrid() {
+  const grid = document.getElementById("ptGrid");
+  grid.innerHTML = "";
+  ELEMENTS.forEach(el => {
+    const tile = document.createElement("div");
+    tile.className = "pt-tile";
+    tile.style.gridRow = el.row;
+    tile.style.gridColumn = el.col;
+    tile.dataset.z = el.z;
+    tile.dataset.col = el.col;
+    tile.dataset.group = el.group;
+    tile.title = `#${el.z} ${el.name} (${el.sym})`;
+    tile.onclick = () => selectElement(el.z);
+    grid.appendChild(tile);
+  });
+}
+
+function selectElement(z) {
+  currentZ = z;
+  const el = ELEMENTS[z - 1];
+  document.getElementById("elSlider").value = z;
+
+  document.getElementById("heroTitle").innerHTML = `<span class="num">#${el.z}</span> · ${el.name} (${el.sym})`;
+
+  const style = GROUP_COLORS[el.group] || GROUP_COLORS["Non-Metal"];
+  const pill = document.getElementById("familyPill");
+  pill.textContent = el.group;
+  pill.style.background = style.bg;
+  pill.style.color = style.fg;
+  pill.style.borderColor = style.bd;
+
+  const valence = el.z === 46 ? "0 (Empty 5th)" : el.shells[el.shells.length - 1];
+  document.getElementById("shellReadout").textContent = `Rings: ${el.shells.join("-")} · Val: ${valence}`;
+
+  const fill = document.getElementById("bowserFill");
+  fill.style.height = `${el.react}%`;
+  if (el.react === 0) {
+    fill.style.background = "#10b981";
+  } else if (el.react >= 85) {
+    fill.style.background = "linear-gradient(180deg, #f43f5e 0%, #fb7185 100%)";
+  } else {
+    fill.style.background = "linear-gradient(180deg, #fbbf24 0%, #38bdf8 100%)";
+  }
+  document.getElementById("bowserVal").textContent = el.react === 0 ? "EMPTY" : `${el.react}%`;
+
+  const approxMass = Math.round(parseFloat(el.weight));
+  const neutrons = Math.max(0, approxMass - el.z);
+  document.getElementById("metaProtons").textContent = `Protons: ${el.z} · Neutrons: ~${neutrons}`;
+  document.getElementById("metaWeight").textContent = `Weight: ${el.weight} · Pauling: ${el.pauling}`;
+
+  document.querySelectorAll(".pt-tile").forEach(tile => {
+    const tz = parseInt(tile.dataset.z, 10);
+    const tcol = parseInt(tile.dataset.col, 10);
+    tile.classList.toggle("active", tz === el.z);
+    tile.classList.toggle("same-group", tz !== el.z && tcol === el.col && el.row <= 7);
+  });
+
+  renderCards();
+}
+
+function renderCards() {
+  const el = ELEMENTS[currentZ - 1];
+  const prevEl = currentZ > 1 ? ELEMENTS[currentZ - 2] : null;
+  const nextEl = currentZ < 118 ? ELEMENTS[currentZ] : null;
+
+  document.getElementById("badgeRow").textContent = `Row ${el.row <= 7 ? el.row : el.row - 2} · Column ${el.col}`;
+  document.getElementById("badgeState").textContent = `${el.state} at Room Temp`;
+  document.getElementById("badgePauling").textContent = `Pauling: ${el.pauling}`;
+  document.getElementById("badgeFamily").textContent = el.group;
+
+  document.getElementById("cardEveryday").innerHTML = autoLinkLexo(el.everyday);
+  document.getElementById("cardEngineering").innerHTML = autoLinkLexo(el.tech);
+
+  const valenceCount = el.shells[el.shells.length - 1];
+  let bondingText = "";
+  if (currentMode === "kiss") {
+    if (el.group === "Noble Gas" && el.z !== 118) {
+      bondingText = `${el.name} has a completely full outer electron shell (${el.shells.join("-")}). Because its outside ring is already locked shut, it refuses to give, steal, or share valence electrons—dropping the Reactivity bowser straight to EMPTY (0%).`;
+    } else if (el.group === "Halogen") {
+      bondingText = `Sitting in Column 17 with 7 valence electrons, ${el.name} is just 1 single electron shy of a full ring. It acts like an aggressive electron thief (Pauling scale ${el.pauling}), snapping into an ionic bond with metals—yet step one proton right to ${nextEl ? nextEl.name : "the next element"} and reactivity plunges off a cliff!`;
+    } else if (el.group === "Alkali Metal") {
+      bondingText = `With just 1 lonely valence electron riding on its outermost electron shell (${el.shells.join("-")}), ${el.name} treats that spare electron like a hot potato—flinging it away to form an ionic bond with non-metals and fizzing fiercely in water.`;
+    } else if (el.z === 46) {
+      bondingText = `Watch the dashed 5th ring on Palladium! Normally Row 5 elements put 1 or 2 valence electrons in their 5th electron shell, but Palladium pulls both down to snap its 4th ring shut at 18 (2-8-18-18-0). Even empty, that 5th ring exists as an available energy parking zone.`;
+    } else {
+      bondingText = `${el.name} carries ${valenceCount} valence electron${valenceCount === 1 ? "" : "s"} on its outermost electron shell (${el.shells.join("-")}) with a Pauling scale tug-of-war score of ${el.pauling}. ${prevEl ? `Moving right from ${prevEl.name} adds 1 positive proton to the nucleus, pulling the electron shells slightly tighter.` : ""}`;
+    }
+  } else {
+    const zEffNote = `Z=${el.z} nuclear charge across shell configuration [${el.shells.join(", ")}]`;
+    if (el.z === 46) {
+      bondingText = `Ground-state configuration [Kr] 4d¹⁰ 5s⁰ makes Palladium the sole non-noble element with zero n=5 occupancy. Exchange-energy stabilisation favours complete 4d¹⁰ subshell closure over 5s filling, leaving low-lying unoccupied 5s/5p bands that enable dissociative H₂ chemisorption and cross-coupling catalysis.`;
+    } else if (el.group === "Noble Gas") {
+      bondingText = `Closed-shell Group 18 configuration (${el.shells.join("-")}) maximises first ionisation enthalpy and effective nuclear charge (Z_eff), yielding near-zero electron affinity and negligible standard chemical reactivity (except heavy relativistic Xe/Rn fluorides and predicted Og solid-state spin-orbit coupling).`;
+    } else if (el.group === "Halogen") {
+      bondingText = `Group 17 ns² np⁵ valence configuration with high Z_eff and Pauling electronegativity (${el.pauling}) drives strongly exothermic one-electron reduction to halide anions (X⁻) via ionic bond formation with electropositive s-block metals.`;
+    } else {
+      bondingText = `${zEffNote} yields a Pauling scale electronegativity of ${el.pauling}. Increasing Z_eff across Period ${el.row <= 7 ? el.row : el.row - 2} contracts covalent/atomic radii while raising first ionisation enthalpy, modulating redox potentials and bond polarity.`;
+    }
+  }
+  document.getElementById("cardBonding").innerHTML = autoLinkLexo(bondingText);
+
+  const anomBox = document.getElementById("anomalyBox");
+  if (el.anomaly) {
+    anomBox.style.display = "block";
+    anomBox.innerHTML = autoLinkLexo(`⚡ <strong>Curiosity Spotlight:</strong> ${el.anomaly}`);
+  } else {
+    anomBox.style.display = "none";
+  }
+
+  const FAMILY_GUIDES = {
+    "Alkali Metal": "Alkali Metals (Column 1) are butter-soft, shiny metals with 1 lonely valence electron. Unlike calm structural metals, they react violently with water to shed that single outer electron and form strong alkaline solutions.",
+    "Alkaline Earth": "Alkaline Earth Metals (Column 2) carry 2 valence electrons on their outer ring. They are harder and calmer than Alkali Metals, yet still readily donate both outer electrons to form rocky minerals, bones, and fireworks.",
+    "Transition Metal": "Transition Metals (Columns 3–12) form the wide middle bridge of the Periodic Table. Instead of adding new valence electrons to the outside ring, they tuck electrons into inner d-shells—giving them tough strength, high melting points, magnetism, and vivid colours.",
+    "Post-Transition": "Post-Transition Metals sit just left of the Metalloid staircase. Softer and lower-melting than Transition Metals (like Tin, Lead, and hand-melting Gallium), they bridge true metallic strength and covalent non-metal behaviour.",
+    "Metalloid": "Metalloids (B, Si, Ge, As, Sb, Te, Po) form the famous diagonal staircase separating Metals on the left from Non-Metals on the right. They look shiny like metals yet shatter like glass—and their tunable electrical conductivity makes them the semiconductor switch inside every computer chip.",
+    "Non-Metal": "Non-Metals (top-right and Hydrogen) lack metallic shine, cannot be hammered into wires, and hold tightly onto their valence electrons. Instead of giving electrons away like metals, Non-Metals share or borrow electrons to build gases, water, and living DNA.",
+    "Halogen": "Halogens (Column 17 — Greek for 'salt-makers') sit one step left of the Noble Gases with 7 valence electrons. Desperate for 1 final electron to complete an 8-electron ring, Halogens are fiercely reactive and pair with Alkali Metals to create crystalline salts.",
+    "Noble Gas": "Noble Gases (Column 18) sit at the far-right finish line of every row with completely full valence shells (2 or 8). Self-contained and balanced, they refuse to trade electrons—making them ideal inert shields for welding, lighting, and MRI cooling.",
+    "Lanthanide": "Lanthanides (#57–71, the top suspended f-block row) tuck electrons deep inside the 4th shell's 4f attic while keeping identical outer rings. That hidden inner filling gives them extraordinary magnetic and light-emitting superpowers for EV motors, lasers, and smartphone screens.",
+    "Actinide": "Actinides (#89–103, the bottom suspended f-block row) fill the deep 5f inner subshell inside massive, proton-crowded nuclei. Every single Actinide is radioactive, powering nuclear reactors, smoke detectors (Americium), and deep-space Voyager probes (Plutonium)."
+  };
+  document.getElementById("cardFamily").innerHTML = autoLinkLexo(FAMILY_GUIDES[el.group] || "");
+}
+
+function drawAtom() {
+  const canvas = document.getElementById("atomCanvas");
+  const ctx = canvas.getContext("2d");
+  const w = canvas.width;
+  const h = canvas.height;
+  const cx = w / 2;
+  const cy = h / 2;
+  ctx.clearRect(0, 0, w, h);
+
+  const el = ELEMENTS[currentZ - 1];
+  const shells = el.shells;
+  const numRings = shells.length;
+  const maxR = 96;
+  const minR = 26;
+  const stepR = numRings > 1 ? (maxR - minR) / (numRings - 1) : 0;
+
+  shells.forEach((count, idx) => {
+    const r = numRings === 1 ? 46 : minR + idx * stepR;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI * 2);
+    if (count === 0) {
+      ctx.setLineDash([5, 4]);
+      ctx.strokeStyle = "rgba(251, 191, 36, 0.75)";
+      ctx.lineWidth = 2;
+    } else {
+      ctx.setLineDash([]);
+      ctx.strokeStyle = idx === numRings - 1 ? "rgba(56, 189, 248, 0.55)" : "rgba(148, 163, 184, 0.25)";
+      ctx.lineWidth = idx === numRings - 1 ? 2 : 1.3;
+    }
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    if (count > 0) {
+      const dir = idx % 2 === 0 ? 1 : -1;
+      const speed = 0.012 / (idx * 0.55 + 1);
+      const baseAngle = animPhase * speed * dir;
+      for (let i = 0; i < count; i++) {
+        const angle = baseAngle + (i * Math.PI * 2) / count;
+        const ex = cx + Math.cos(angle) * r;
+        const ey = cy + Math.sin(angle) * r;
+        ctx.beginPath();
+        ctx.arc(ex, ey, idx === numRings - 1 ? 4.2 : 3.1, 0, Math.PI * 2);
+        ctx.fillStyle = idx === numRings - 1 ? "#fbbf24" : "#38bdf8";
+        ctx.fill();
+      }
+    }
+  });
+
+  const grad = ctx.createRadialGradient(cx, cy, 2, cx, cy, 20);
+  grad.addColorStop(0, "#fb7185");
+  grad.addColorStop(0.65, "#e11d48");
+  grad.addColorStop(1, "rgba(225, 29, 72, 0)");
+  ctx.beginPath();
+  ctx.arc(cx, cy, 20, 0, Math.PI * 2);
+  ctx.fillStyle = grad;
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.arc(cx, cy, 14, 0, Math.PI * 2);
+  ctx.fillStyle = "#1e1b2e";
+  ctx.fill();
+  ctx.lineWidth = 1.5;
+  ctx.strokeStyle = "#fb7185";
+  ctx.stroke();
+
+  ctx.fillStyle = "#ffffff";
+  ctx.font = "800 12px -apple-system, BlinkMacSystemFont, sans-serif";
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.fillText(el.sym, cx, cy + 0.5);
+
+  animPhase += 1;
+  requestAnimationFrame(drawAtom);
+}
+
+buildPTGrid();
+selectElement(1);
+requestAnimationFrame(drawAtom);
+</script>
+</body>
+</html>
+
+
+    
