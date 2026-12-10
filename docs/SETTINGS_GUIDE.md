@@ -389,7 +389,7 @@ not shown on Poetry Corner. Field limits (theme 40, scene and meaning
 | Shown when no page is bundled | `copy.extrasEmpty` | `No extras yet.` |
 | Card outline / thickness / roundness | `colors.familyBoxBorder`, `sizes.familyBoxBorderWidth`, `sizes.familyBoxCornerRadius` (shared with the Related Entries box) | `#3A3F47`, `1`, `12` |
 | Card background | `colors.surface` | as set |
-| Coloured left edge thickness | `sizes.extrasCardEdgeWidth` | `4` |
+| Coloured left edge thickness | `sizes.extrasCardEdgeWidth` (Design Panel: "Extras cards: coloured edge thickness", 0–12) | `4` |
 | Edge colour when his menu page gives none | `colors.accentCrimson` | as set |
 
 Each page shows as a card. Your `index.html` page is the menu: each card on

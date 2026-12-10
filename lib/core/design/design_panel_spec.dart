@@ -671,6 +671,14 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       (c) => c.sizes.homeIconSize,
     ),
     _size(
+      'Extras cards: coloured edge thickness',
+      'sizes',
+      'extrasCardEdgeWidth',
+      0,
+      12,
+      (c) => c.sizes.extrasCardEdgeWidth,
+    ),
+    _size(
       'Title height, portrait (-1 top, 1 bottom)',
       'layout',
       'centerStageBiasPortrait',

@@ -1,6 +1,8 @@
+import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lexomasticon/app/ui_keys.dart';
+import 'package:lexomasticon/core/design/design_defaults.dart';
 import 'package:lexomasticon/features/extras/extra_pages.dart';
 import 'package:lexomasticon/features/extras/presentation/extras_page.dart';
 import 'package:lexomasticon/features/home/presentation/home_page.dart';
@@ -170,4 +172,34 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   }
+
+  testWidgets('the card edge follows the edge thickness setting', (
+    tester,
+  ) async {
+    const double edge = 9;
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      config: kDefaultDesignConfig.copyWith(
+        sizes: kDefaultDesignConfig.sizes.copyWith(extrasCardEdgeWidth: edge),
+      ),
+    );
+    await tester.tap(find.byKey(UiKeys.extrasButton));
+    await tester.pumpAndSettle();
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 200)),
+    );
+    await tester.pumpAndSettle();
+    final Container card = tester.widget<Container>(
+      find
+          .descendant(
+            of: find.byKey(UiKeys.extraItem(_tennis)),
+            matching: find.byType(Container),
+          )
+          .first,
+    );
+    final BoxDecoration box = card.decoration! as BoxDecoration;
+    expect((box.border! as Border).left.width, edge);
+    expect((box.border! as Border).left.color, const Color(0xFF34D399));
+  });
 }
