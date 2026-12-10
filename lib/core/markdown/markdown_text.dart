@@ -19,9 +19,11 @@ abstract final class MarkdownText {
   /// left by pasting from an AI chat.
   static final RegExp imageArtifact = RegExp(r'\s?\[image_[^\[\]]*\]');
 
-  /// [text] without [imageArtifact]s.
+  /// [text] without [imageArtifact]s or code marks. Copilot wraps words and
+  /// links in backticks (`` `[[mare]]` ``); the canvas shows code as plain
+  /// text anyway, and a mark split from its pair by a link would show.
   static String stripArtifacts(String text) =>
-      text.replaceAll(imageArtifact, '');
+      text.replaceAll(imageArtifact, '').replaceAll('`', '');
   static final RegExp _space = RegExp(r'\s+');
 
   /// The links in [text], in order, de-duplicated.
