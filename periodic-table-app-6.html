@@ -567,7 +567,6 @@ function autoLinkLexo(text) {
   return out;
 }
 
-// [Z, Sym, Name, Weight, Group, Row, Col, Shells[], React%, Pauling, State, EverydayHook, TechUse, AnomalyNote]
 const RAW_ELEMENTS = [
   [1,"H","Hydrogen","1.008","Non-Metal",1,1,[1],90,"2.20","Gas","Makes up 75% of all normal matter in the universe and pairs with Oxygen to form every drop of water on Earth.","Powers zero-emission hydrogen fuel cells, rocket propellants, and clean industrial ammonia synthesis.","Dual-Family Rule-Breaker: Sits atop Column 1 with 1 valence electron, yet behaves like a non-metal gas that can either give or steal 1 electron."],
   [2,"He","Helium","4.003","Noble Gas",1,18,[2],0,"—","Gas","Lifts party balloons because it is lighter than air and never catches fire—unlike Hydrogen.","Super-cools superconducting MRI hospital magnets down to -269°C and pressurises rocket fuel tanks.","First Full Ring: Its inner shell locks completely shut at 2 electrons, dropping reactivity to 0%."],
@@ -577,7 +576,7 @@ const RAW_ELEMENTS = [
   [6,"C","Carbon","12.011","Non-Metal",2,14,[2,4],45,"2.55","Solid","Forms both soft pencil graphite and the hardest natural diamonds—plus the backbone of every DNA molecule.","Engineered into ultra-light carbon-fibre aircraft wings, graphene sheets, and water filters.","Four-Way Connector: With 4 valence electrons, Carbon refuses ionic theft and shares four covalent bonds instead."],
   [7,"N","Nitrogen","14.007","Non-Metal",2,15,[2,5],40,"3.04","Gas","Makes up 78% of the air you breathe right now, quietly diluting Oxygen so forests don't burst into flame.","Liquid Nitrogen flash-freezes food and biological samples, while nitrogen fertilisers feed global crops.",""],
   [8,"O","Oxygen","15.999","Non-Metal",2,16,[2,6],85,"3.44","Gas","Drives every breath your lungs take, every campfire flame, and the slow rusting of iron outdoors.","Powers hospital life-support systems, steelmaking furnaces, and liquid-oxygen space rockets.",""],
-  [9,"F","Fluorine","18.998","Halogen",2,17,[2,7],100,"3.98","Gas","Added in tiny trace amounts to toothpaste to lock minerals into tooth enamel and stop cavities.","Creates ultra-slippery PTFE (Teflon) coatings and high-performance refrigerants.","Ultimate Electron Thief: Ranks #1 on the Pauling scale (3.98)—just 1 electron shy of Neon's full ring."],
+  [9,"F","Fluorine","18.998","Halogen",2,17,[2,7],100,"3.98","Gas","Added in tiny trace amounts to toothpaste to lock minerals into tooth enamel and stop cavities.","Creates ultra-slippery PTFE (Teflon) coatings and high-performance refrigerants.","Ultimate Electron Thief: Ranks #1 in electron pull—just 1 electron shy of Neon's full ring."],
   [10,"Ne","Neon","20.180","Noble Gas",2,18,[2,8],0,"—","Gas","Glows unmistakable fiery red-orange when high voltage excites it inside glass advertising signs.","Used in high-voltage surge arrestors, helium-neon alignment lasers, and cryogenic coolers.","The Seismic Cliff: Adding 1 proton to violent Fluorine snaps the 2nd shell shut at 8—plunging reactivity from 100% to 0%."],
   [11,"Na","Sodium","22.990","Alkali Metal",3,1,[2,8,1],92,"0.93","Solid","Half of everyday table salt—yet in pure metal form it fizzes violently and ignites on contact with water.","Cools fast-breeder nuclear reactors and illuminates city highways in golden-orange sodium streetlamps.",""],
   [12,"Mg","Magnesium","24.305","Alkaline Earth",3,2,[2,8,2],60,"1.31","Solid","Sits at the centre of every green chlorophyll molecule, helping plants turn sunlight into sugar.","Blends into ultra-light aircraft and laptop alloys and burns blinding white in emergency flares.",""],
@@ -629,7 +628,7 @@ const RAW_ELEMENTS = [
   [58,"Ce","Cerium","140.12","Lanthanide",8,4,[2,8,18,19,9,2],52,"1.12","Solid","The most abundant rare-earth metal—produces bright hot sparks when scraped against steel.","Makes self-cleaning oven walls, glass-polishing powders, and cigarette-lighter flints.",""],
   [59,"Pr","Praseodymium","140.91","Lanthanide",8,5,[2,8,18,21,8,2],48,"1.13","Solid","Filters out harsh yellow glare—used in specialized safety goggles for glassblowers and welders.","Strengthens aircraft-engine magnesium alloys and tints glass a crisp leek-green.",""],
   [60,"Nd","Neodymium","144.24","Lanthanide",8,6,[2,8,18,22,8,2],48,"1.14","Solid","Creates the strongest permanent magnets known to science—capable of lifting thousands of times their weight.","Drives wind-turbine generators, electric-car traction motors, smartphone speakers, and headphones.",""],
-  [61,"Pm","Promethium","145","Lanthanide",8,7,[2,8,18,23,8,2],46,"1.13","Solid","The only radioactive rare-earth element—named after Prometheus who stole fire from Olympus.","Powers miniature nuclear betavoltaic batteries for deep-space probes and pacemakers.","Second Radioactive Island: Like Technetium above it, Promethium has zero stable isotopes despite solid neighbours."],
+ [61,"Pm","Promethium","145","Lanthanide",8,7,[2,8,18,23,8,2],46,"1.13","Solid","The only radioactive rare-earth element—named after Prometheus who stole fire from Olympus.","Powers miniature nuclear betavoltaic batteries for deep-space probes and pacemakers.","Second Radioactive Island: Like Technetium above it, Promethium has zero stable isotopes despite solid neighbours."],
   [62,"Sm","Samarium","150.36","Lanthanide",8,8,[2,8,18,24,8,2],45,"1.17","Solid","Stays strongly magnetic even at blistering temperatures where Neodymium magnets lose their pull.","Builds high-temperature aerospace magnets, electric-guitar pickups, and targeted cancer therapies.",""],
   [63,"Eu","Europium","151.96","Lanthanide",8,9,[2,8,18,25,8,2],55,"1.20","Solid","Glows vivid red or blue under ultraviolet blacklight—the most chemically reactive rare-earth metal.","Creates the anti-counterfeiting fluorescent ink on Euro banknotes and bright TV/LED red phosphors.",""],
   [64,"Gd","Gadolinium","157.25","Lanthanide",8,10,[2,8,18,25,9,2],45,"1.20","Solid","Possesses powerful magnetic properties that sharpen contrast inside medical scans.","Injected safely as a chelated contrast agent to make tumours and blood vessels glow on MRI scans.",""],
@@ -655,7 +654,7 @@ const RAW_ELEMENTS = [
   [84,"Po","Polonium","209","Metalloid",6,16,[2,8,18,32,18,6],55,"2.00","Solid","Discovered by Marie and Pierre Curie in 1898 and named after Marie's homeland, Poland.","Eliminates static electricity in industrial paper mills and powered early Soviet lunar rovers.",""],
   [85,"At","Astatine","210","Halogen",6,17,[2,8,18,32,18,7],75,"2.20","Solid","The rarest naturally occurring element in Earth's crust—less than one gram exists across the entire planet.","Researched in targeted alpha-particle cancer radiotherapy to destroy microscopic tumours.",""],
   [86,"Rn","Radon","222","Noble Gas",6,18,[2,8,18,32,18,8],0,"2.20","Gas","A heavy, invisible radioactive noble gas that seeps naturally out of granite rocks and soil into basements.","Monitored by home radon detectors and studied in geological fault-line tracking.",""],
-  [87,"Fr","Francium","223","Alkali Metal",7,1,[2,8,18,32,18,8,1],100,"0.70","Solid","The puffiest, largest-radius atom and lowest Pauling score (0.70) on the entire Periodic Table.","So fiercely radioactive (22-minute half-life) that only a few thousand atoms are ever trapped in laser cages.","Corner Extreme (Bottom-Left): Maximum atomic puffiness and weakest grip on its 7th-ring electron."],
+  [87,"Fr","Francium","223","Alkali Metal",7,1,[2,8,18,32,18,8,1],100,"0.70","Solid","The puffiest, largest-radius atom and weakest electron holder on the entire Periodic Table.","So fiercely radioactive (22-minute half-life) that only a few thousand atoms are ever trapped in laser cages.","Corner Extreme (Bottom-Left): Maximum atomic puffiness and weakest grip on its 7th-ring electron."],
   [88,"Ra","Radium","226","Alkaline Earth",7,2,[2,8,18,32,18,8,2],72,"0.90","Solid","Isolated by Marie Curie in 1898—glows faint eerie blue in the dark from intense radioactivity.","Historically painted onto luminous watch dials; now used in targeted Radium-223 bone-cancer therapy.",""],
   [89,"Ac","Actinium","227","Actinide",9,3,[2,8,18,32,18,9,2],55,"1.10","Solid","Glows pale blue in the dark and launches the 15-element radioactive Actinide series.","Studied as an ultra-potent targeted alpha-emitter for precision oncology.",""],
   [90,"Th","Thorium","232.04","Actinide",9,4,[2,8,18,32,18,10,2],50,"1.30","Solid","Three times more abundant in Earth's crust than Uranium—keeps Earth's interior warm via slow decay.","Coats high-temperature gas-lantern mantles and fuels next-generation molten-salt nuclear reactors.",""],
@@ -695,17 +694,29 @@ const ELEMENTS = RAW_ELEMENTS.map(e => ({
 }));
 
 const GROUP_COLORS = {
-  "Alkali Metal":     { bg: "rgba(244,63,94,0.22)",  fg: "#fb7185", bd: "rgba(244,63,94,0.45)" },
-  "Alkaline Earth":   { bg: "rgba(251,146,60,0.22)", fg: "#fdba74", bd: "rgba(251,146,60,0.45)" },
-  "Transition Metal": { bg: "rgba(56,189,248,0.18)", fg: "#7dd3fc", bd: "rgba(56,189,248,0.4)" },
-  "Post-Transition":  { bg: "rgba(45,212,191,0.18)", fg: "#5eead4", bd: "rgba(45,212,191,0.4)" },
-  "Metalloid":        { bg: "rgba(251,191,36,0.22)", fg: "#fcd34d", bd: "rgba(251,191,36,0.45)" },
-  "Non-Metal":        { bg: "rgba(52,211,153,0.20)", fg: "#6ee7b7", bd: "rgba(52,211,153,0.4)" },
-  "Halogen":          { bg: "rgba(232,121,249,0.22)",fg: "#f0abfc", bd: "rgba(232,121,249,0.45)" },
-  "Noble Gas":        { bg: "rgba(167,139,250,0.25)",fg: "#c4b5fd", bd: "rgba(167,139,250,0.5)" },
-  "Lanthanide":       { bg: "rgba(96,165,250,0.22)", fg: "#93c5fd", bd: "rgba(96,165,250,0.45)" },
-  "Actinide":         { bg: "rgba(248,113,113,0.22)",fg: "#fca5a5", bd: "rgba(248,113,113,0.45)" }
+  "Alkali Metal":     { bg: "rgba(244,63,94,0.25)",  fg: "#fb7185", bd: "rgba(244,63,94,0.5)" },
+  "Alkaline Earth":   { bg: "rgba(251,146,60,0.25)", fg: "#fdba74", bd: "rgba(251,146,60,0.5)" },
+  "Transition Metal": { bg: "rgba(56,189,248,0.20)", fg: "#7dd3fc", bd: "rgba(56,189,248,0.45)" },
+  "Post-Transition":  { bg: "rgba(45,212,191,0.20)", fg: "#5eead4", bd: "rgba(45,212,191,0.45)" },
+  "Metalloid":        { bg: "rgba(251,191,36,0.25)", fg: "#fcd34d", bd: "rgba(251,191,36,0.5)" },
+  "Non-Metal":        { bg: "rgba(52,211,153,0.22)", fg: "#6ee7b7", bd: "rgba(52,211,153,0.45)" },
+  "Halogen":          { bg: "rgba(232,121,249,0.25)",fg: "#f0abfc", bd: "rgba(232,121,249,0.5)" },
+  "Noble Gas":        { bg: "rgba(167,139,250,0.28)",fg: "#c4b5fd", bd: "rgba(167,139,250,0.55)" },
+  "Lanthanide":       { bg: "rgba(96,165,250,0.25)", fg: "#93c5fd", bd: "rgba(96,165,250,0.5)" },
+  "Actinide":         { bg: "rgba(248,113,113,0.25)",fg: "#fca5a5", bd: "rgba(248,113,113,0.5)" }
 };
+
+const ROMAN_GROUPS = {
+  1: "IA", 2: "IIA", 3: "IIIB", 4: "IVB", 5: "VB", 6: "VIB",
+  7: "VIIB", 8: "VIIIB", 9: "VIIIB", 10: "VIIIB", 11: "IB", 12: "IIB",
+  13: "IIIA", 14: "IVA", 15: "VA", 16: "VIA", 17: "VIIA", 18: "VIIIA"
+};
+
+function getGroupLabel(el) {
+  if (el.group === "Lanthanide") return "f-Block · Lanthanide Series";
+  if (el.group === "Actinide") return "f-Block · Actinide Series";
+  return `Group ${el.col} (${ROMAN_GROUPS[el.col]}) · ${el.group}`;
+}
 
 let currentZ = 1;
 let currentMode = "kiss";
@@ -723,23 +734,10 @@ function stepElement(delta) {
   selectElement(next);
 }
 
-const ROMAN_GROUPS = {
-  1: "IA", 2: "IIA", 3: "IIIB", 4: "IVB", 5: "VB", 6: "VIB",
-  7: "VIIB", 8: "VIIIB", 9: "VIIIB", 10: "VIIIB", 11: "IB", 12: "IIB",
-  13: "IIIA", 14: "IVA", 15: "VA", 16: "VIA", 17: "VIIA", 18: "VIIIA"
-};
-
-function getGroupLabel(el) {
-  if (el.group === "Lanthanide") return "f-Block · Lanthanide Series";
-  if (el.group === "Actinide") return "f-Block · Actinide Series";
-  return `Group ${el.col} (${ROMAN_GROUPS[el.col]}) · ${el.group}`;
-}
-
 function buildPTGrid() {
   const grid = document.getElementById("ptGrid");
   const ptCard = grid.parentNode;
 
-  // Add Live Period (Row) + Roman Group + Family Header inside PT Radar
   if (!document.getElementById("ptLiveAxis")) {
     const axisBar = document.createElement("div");
     axisBar.id = "ptLiveAxis";
@@ -767,7 +765,6 @@ function buildPTGrid() {
     grid.appendChild(tile);
   });
 
-  // Add Family Colour Key beneath PT Grid
   if (!document.getElementById("ptLegend")) {
     const legend = document.createElement("div");
     legend.id = "ptLegend";
@@ -834,7 +831,6 @@ function selectElement(z) {
 
   renderCards();
 }
-
 function renderCards() {
   const el = ELEMENTS[currentZ - 1];
   const prevEl = currentZ > 1 ? ELEMENTS[currentZ - 2] : null;
@@ -846,7 +842,6 @@ function renderCards() {
   document.getElementById("badgeState").textContent = `${el.state} at Room Temp`;
   document.getElementById("badgeFamily").textContent = `${el.group} Family`;
 
-  // Strictly hide Pauling in KISS Mode; reveal with plain explanation at Level 5+
   if (currentMode === "kiss") {
     document.getElementById("badgePauling").textContent = `${roman} · ${el.group}`;
   } else {
@@ -873,7 +868,6 @@ function renderCards() {
       bondingText = `Sitting in Period ${periodNum}, ${roman} (${el.group}), ${el.name} carries ${valenceCount} valence electron${valenceCount === 1 ? "" : "s"} on its outermost electron shell (${el.shells.join("-")}). ${prevEl ? `Stepping right from ${prevEl.name} adds 1 positive proton to the nucleus, pulling its electron shells slightly tighter.` : ""}`;
     }
   } else {
-    // Level 5+ Chem Mode: Introduces & Explains Pauling Score clearly
     const paulingExplain = el.pauling === "—"
       ? `No Pauling electronegativity score is assigned because ${el.name} does not form standard covalent electron-sharing bonds.`
       : `On the Pauling scale (a 0.7-to-4.0 index of how strongly an atom pulls shared bonding electrons toward itself), ${el.name} scores ${el.pauling}—${parseFloat(el.pauling) >= 3.0 ? "a fierce electron attractor that creates strongly polar or ionic bonds." : parseFloat(el.pauling) <= 1.2 ? "a weak electron holder that readily donates valence electrons to become a positive cation." : "an intermediate puller typical of metallic or covalent network elements."}`;
@@ -898,27 +892,15 @@ function renderCards() {
 
   const FAMILY_GUIDES = {
     "Alkali Metal": "Alkali Metals (Group 1 / Roman IA) are butter-soft, shiny metals with 1 lonely valence electron. Unlike calm structural metals, they react violently with water to shed that single outer electron and form strong alkaline solutions.",
-  document.getElementById("cardBonding").innerHTML = autoLinkLexo(bondingText);
-
-  const anomBox = document.getElementById("anomalyBox");
-  if (el.anomaly) {
-    anomBox.style.display = "block";
-    anomBox.innerHTML = autoLinkLexo(`⚡ <strong>Curiosity Spotlight:</strong> ${el.anomaly}`);
-  } else {
-    anomBox.style.display = "none";
-  }
-
-  const FAMILY_GUIDES = {
-    "Alkali Metal": "Alkali Metals (Column 1) are butter-soft, shiny metals with 1 lonely valence electron. Unlike calm structural metals, they react violently with water to shed that single outer electron and form strong alkaline solutions.",
-    "Alkaline Earth": "Alkaline Earth Metals (Column 2) carry 2 valence electrons on their outer ring. They are harder and calmer than Alkali Metals, yet still readily donate both outer electrons to form rocky minerals, bones, and fireworks.",
-    "Transition Metal": "Transition Metals (Columns 3–12) form the wide middle bridge of the Periodic Table. Instead of adding new valence electrons to the outside ring, they tuck electrons into inner d-shells—giving them tough strength, high melting points, magnetism, and vivid colours.",
-    "Post-Transition": "Post-Transition Metals sit just left of the Metalloid staircase. Softer and lower-melting than Transition Metals (like Tin, Lead, and hand-melting Gallium), they bridge true metallic strength and covalent non-metal behaviour.",
+    "Alkaline Earth": "Alkaline Earth Metals (Group 2 / Roman IIA) carry 2 valence electrons on their outer ring. They are harder and calmer than Alkali Metals, yet still readily donate both outer electrons to form rocky minerals, bones, and fireworks.",
+    "Transition Metal": "Transition Metals (Groups 3–12 / Roman IIIB–IIB) form the wide middle bridge of the Periodic Table. Instead of adding new valence electrons to the outside ring, they tuck electrons into inner d-shells—giving them tough strength, high melting points, magnetism, and vivid colours.",
+    "Post-Transition": "Post-Transition Metals (Groups 13–16 / Roman IIIA–VIA) sit just left of the Metalloid staircase. Softer and lower-melting than Transition Metals (like Tin, Lead, and hand-melting Gallium), they bridge true metallic strength and covalent non-metal behaviour.",
     "Metalloid": "Metalloids (B, Si, Ge, As, Sb, Te, Po) form the famous diagonal staircase separating Metals on the left from Non-Metals on the right. They look shiny like metals yet shatter like glass—and their tunable electrical conductivity makes them the semiconductor switch inside every computer chip.",
-    "Non-Metal": "Non-Metals (top-right and Hydrogen) lack metallic shine, cannot be hammered into wires, and hold tightly onto their valence electrons. Instead of giving electrons away like metals, Non-Metals share or borrow electrons to build gases, water, and living DNA.",
-    "Halogen": "Halogens (Column 17 — Greek for 'salt-makers') sit one step left of the Noble Gases with 7 valence electrons. Desperate for 1 final electron to complete an 8-electron ring, Halogens are fiercely reactive and pair with Alkali Metals to create crystalline salts.",
-    "Noble Gas": "Noble Gases (Column 18) sit at the far-right finish line of every row with completely full valence shells (2 or 8). Self-contained and balanced, they refuse to trade electrons—making them ideal inert shields for welding, lighting, and MRI cooling.",
-    "Lanthanide": "Lanthanides (#57–71, the top suspended f-block row) tuck electrons deep inside the 4th shell's 4f attic while keeping identical outer rings. That hidden inner filling gives them extraordinary magnetic and light-emitting superpowers for EV motors, lasers, and smartphone screens.",
-    "Actinide": "Actinides (#89–103, the bottom suspended f-block row) fill the deep 5f inner subshell inside massive, proton-crowded nuclei. Every single Actinide is radioactive, powering nuclear reactors, smoke detectors (Americium), and deep-space Voyager probes (Plutonium)."
+    "Non-Metal": "Non-Metals (Groups 14–16 / Roman IVA–VIA, plus Hydrogen) lack metallic shine, cannot be hammered into wires, and hold tightly onto their valence electrons. Instead of giving electrons away like metals, Non-Metals share or borrow electrons to build gases, water, and living DNA.",
+    "Halogen": "Halogens (Group 17 / Roman VIIA — Greek for 'salt-makers') sit one step left of the Noble Gases with 7 valence electrons. Desperate for 1 final electron to complete an 8-electron ring, Halogens are fiercely reactive and pair with Alkali Metals to create crystalline salts.",
+    "Noble Gas": "Noble Gases (Group 18 / Roman VIIIA) sit at the far-right finish line of every row with completely full valence shells (2 or 8). Self-contained and balanced, they refuse to trade electrons—making them ideal inert shields for welding, lighting, and MRI cooling.",
+    "Lanthanide": "Lanthanides (#57–71, Period 6 f-Block) tuck electrons deep inside the 4th shell's 4f attic while keeping identical outer rings. That hidden inner filling gives them extraordinary magnetic and light-emitting superpowers for EV motors, lasers, and smartphone screens.",
+    "Actinide": "Actinides (#89–103, Period 7 f-Block) fill the deep 5f inner subshell inside massive, proton-crowded nuclei. Every single Actinide is radioactive, powering nuclear reactors, smoke detectors (Americium), and deep-space Voyager probes (Plutonium)."
   };
   document.getElementById("cardFamily").innerHTML = autoLinkLexo(FAMILY_GUIDES[el.group] || "");
 }
@@ -935,22 +917,22 @@ function drawAtom() {
   const el = ELEMENTS[currentZ - 1];
   const shells = el.shells;
   const numRings = shells.length;
-  const maxR = 96;
-  const minR = 26;
+  const maxR = Math.min(w, h) * 0.43;
+  const minR = Math.min(w, h) * 0.12;
   const stepR = numRings > 1 ? (maxR - minR) / (numRings - 1) : 0;
 
   shells.forEach((count, idx) => {
-    const r = numRings === 1 ? 46 : minR + idx * stepR;
+    const r = numRings === 1 ? Math.min(w, h) * 0.24 : minR + idx * stepR;
     ctx.beginPath();
     ctx.arc(cx, cy, r, 0, Math.PI * 2);
     if (count === 0) {
       ctx.setLineDash([5, 4]);
-      ctx.strokeStyle = "rgba(251, 191, 36, 0.75)";
+      ctx.strokeStyle = "rgba(251, 191, 36, 0.8)";
       ctx.lineWidth = 2;
     } else {
       ctx.setLineDash([]);
-      ctx.strokeStyle = idx === numRings - 1 ? "rgba(56, 189, 248, 0.55)" : "rgba(148, 163, 184, 0.25)";
-      ctx.lineWidth = idx === numRings - 1 ? 2 : 1.3;
+      ctx.strokeStyle = idx === numRings - 1 ? "rgba(56, 189, 248, 0.6)" : "rgba(148, 163, 184, 0.28)";
+      ctx.lineWidth = idx === numRings - 1 ? 2.2 : 1.4;
     }
     ctx.stroke();
     ctx.setLineDash([]);
@@ -964,32 +946,32 @@ function drawAtom() {
         const ex = cx + Math.cos(angle) * r;
         const ey = cy + Math.sin(angle) * r;
         ctx.beginPath();
-        ctx.arc(ex, ey, idx === numRings - 1 ? 4.2 : 3.1, 0, Math.PI * 2);
+        ctx.arc(ex, ey, idx === numRings - 1 ? 4.4 : 3.2, 0, Math.PI * 2);
         ctx.fillStyle = idx === numRings - 1 ? "#fbbf24" : "#38bdf8";
         ctx.fill();
       }
     }
   });
 
-  const grad = ctx.createRadialGradient(cx, cy, 2, cx, cy, 20);
+  const grad = ctx.createRadialGradient(cx, cy, 2, cx, cy, 22);
   grad.addColorStop(0, "#fb7185");
   grad.addColorStop(0.65, "#e11d48");
   grad.addColorStop(1, "rgba(225, 29, 72, 0)");
   ctx.beginPath();
-  ctx.arc(cx, cy, 20, 0, Math.PI * 2);
+  ctx.arc(cx, cy, 22, 0, Math.PI * 2);
   ctx.fillStyle = grad;
   ctx.fill();
 
   ctx.beginPath();
-  ctx.arc(cx, cy, 14, 0, Math.PI * 2);
+  ctx.arc(cx, cy, 15, 0, Math.PI * 2);
   ctx.fillStyle = "#1e1b2e";
   ctx.fill();
-  ctx.lineWidth = 1.5;
+  ctx.lineWidth = 1.6;
   ctx.strokeStyle = "#fb7185";
   ctx.stroke();
 
   ctx.fillStyle = "#ffffff";
-  ctx.font = "800 12px -apple-system, BlinkMacSystemFont, sans-serif";
+  ctx.font = "800 13px -apple-system, BlinkMacSystemFont, sans-serif";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
   ctx.fillText(el.sym, cx, cy + 0.5);
@@ -1001,7 +983,7 @@ function drawAtom() {
 buildPTGrid();
 selectElement(1);
 requestAnimationFrame(drawAtom);
-</script>
+  
 </body>
 </html>
 
