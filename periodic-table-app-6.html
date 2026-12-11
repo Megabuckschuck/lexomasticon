@@ -723,8 +723,30 @@ function stepElement(delta) {
   selectElement(next);
 }
 
+const ROMAN_GROUPS = {
+  1: "IA", 2: "IIA", 3: "IIIB", 4: "IVB", 5: "VB", 6: "VIB",
+  7: "VIIB", 8: "VIIIB", 9: "VIIIB", 10: "VIIIB", 11: "IB", 12: "IIB",
+  13: "IIIA", 14: "IVA", 15: "VA", 16: "VIA", 17: "VIIA", 18: "VIIIA"
+};
+
+function getGroupLabel(el) {
+  if (el.group === "Lanthanide") return "f-Block · Lanthanide Series";
+  if (el.group === "Actinide") return "f-Block · Actinide Series";
+  return `Group ${el.col} (${ROMAN_GROUPS[el.col]}) · ${el.group}`;
+}
+
 function buildPTGrid() {
   const grid = document.getElementById("ptGrid");
+  const ptCard = grid.parentNode;
+
+  // Add Live Period (Row) + Roman Group + Family Header inside PT Radar
+  if (!document.getElementById("ptLiveAxis")) {
+    const axisBar = document.createElement("div");
+    axisBar.id = "ptLiveAxis";
+    axisBar.style.cssText = "width:100%;display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:800;color:#fbbf24;background:rgba(255,255,255,0.04);border:1px solid #262e42;border-radius:6px;padding:3px 8px;margin-bottom:5px;letter-spacing:0.02em;";
+    ptCard.insertBefore(axisBar, grid);
+  }
+
   grid.innerHTML = "";
   ELEMENTS.forEach(el => {
     const tile = document.createElement("div");
@@ -733,11 +755,30 @@ function buildPTGrid() {
     tile.style.gridColumn = el.col;
     tile.dataset.z = el.z;
     tile.dataset.col = el.col;
+    tile.dataset.row = el.row;
     tile.dataset.group = el.group;
-    tile.title = `#${el.z} ${el.name} (${el.sym})`;
+    const style = GROUP_COLORS[el.group];
+    if (style) {
+      tile.style.background = style.bg;
+      tile.style.borderColor = style.bd;
+    }
+    tile.title = `#${el.z} ${el.name} (${el.sym}) · ${getGroupLabel(el)}`;
     tile.onclick = () => selectElement(el.z);
     grid.appendChild(tile);
   });
+
+  // Add Family Colour Key beneath PT Grid
+  if (!document.getElementById("ptLegend")) {
+    const legend = document.createElement("div");
+    legend.id = "ptLegend";
+    legend.style.cssText = "display:flex;flex-wrap:wrap;justify-content:center;gap:3px 7px;margin-top:5px;font-size:9.5px;font-weight:700;color:#cbd5e1;";
+    const fams = ["Alkali Metal", "Alkaline Earth", "Transition Metal", "Metalloid", "Non-Metal", "Halogen", "Noble Gas", "Lanthanide", "Actinide"];
+    legend.innerHTML = fams.map(f => {
+      const c = GROUP_COLORS[f];
+      return `<span style="display:inline-flex;align-items:center;gap:3px;"><i style="width:7px;height:7px;border-radius:2px;background:${c.fg};display:inline-block;"></i>${f.replace(" Metal", "")}</span>`;
+    }).join("");
+    ptCard.insertBefore(legend, grid.nextSibling);
+  }
 }
 
 function selectElement(z) {
@@ -749,7 +790,9 @@ function selectElement(z) {
 
   const style = GROUP_COLORS[el.group] || GROUP_COLORS["Non-Metal"];
   const pill = document.getElementById("familyPill");
-  pill.textContent = el.group;
+  pill.textContent = el.group === "Lanthanide" || el.group === "Actinide"
+    ? el.group
+    : `${el.group} · ${ROMAN_GROUPS[el.col]}`;
   pill.style.background = style.bg;
   pill.style.color = style.fg;
   pill.style.borderColor = style.bd;
@@ -768,16 +811,25 @@ function selectElement(z) {
   }
   document.getElementById("bowserVal").textContent = el.react === 0 ? "EMPTY" : `${el.react}%`;
 
+  const periodNum = el.row <= 7 ? el.row : el.row - 2;
+  const axisBar = document.getElementById("ptLiveAxis");
+  if (axisBar) {
+    axisBar.innerHTML = `<span>Row (Period): ${periodNum}</span><span>${getGroupLabel(el)}</span>`;
+  }
+
   const approxMass = Math.round(parseFloat(el.weight));
   const neutrons = Math.max(0, approxMass - el.z);
   document.getElementById("metaProtons").textContent = `Protons: ${el.z} · Neutrons: ~${neutrons}`;
-  document.getElementById("metaWeight").textContent = `Weight: ${el.weight} · Pauling: ${el.pauling}`;
+  document.getElementById("metaWeight").textContent = `Weight: ${el.weight} · Family: ${el.group}`;
 
   document.querySelectorAll(".pt-tile").forEach(tile => {
     const tz = parseInt(tile.dataset.z, 10);
     const tcol = parseInt(tile.dataset.col, 10);
+    const trow = parseInt(tile.dataset.row, 10);
+    const isSameCol = tz !== el.z && tcol === el.col && el.row <= 7 && trow <= 7;
+    const isSameRow = tz !== el.z && trow === el.row;
     tile.classList.toggle("active", tz === el.z);
-    tile.classList.toggle("same-group", tz !== el.z && tcol === el.col && el.row <= 7);
+    tile.style.outline = isSameCol ? "1.5px solid #38bdf8" : (isSameRow ? "1px solid rgba(251,191,36,0.45)" : "none");
   });
 
   renderCards();
@@ -787,11 +839,21 @@ function renderCards() {
   const el = ELEMENTS[currentZ - 1];
   const prevEl = currentZ > 1 ? ELEMENTS[currentZ - 2] : null;
   const nextEl = currentZ < 118 ? ELEMENTS[currentZ] : null;
+  const periodNum = el.row <= 7 ? el.row : el.row - 2;
+  const roman = el.group === "Lanthanide" || el.group === "Actinide" ? "f-Block" : `Group ${el.col} (${ROMAN_GROUPS[el.col]})`;
 
-  document.getElementById("badgeRow").textContent = `Row ${el.row <= 7 ? el.row : el.row - 2} · Column ${el.col}`;
+  document.getElementById("badgeRow").textContent = `Period ${periodNum} · ${roman}`;
   document.getElementById("badgeState").textContent = `${el.state} at Room Temp`;
-  document.getElementById("badgePauling").textContent = `Pauling: ${el.pauling}`;
-  document.getElementById("badgeFamily").textContent = el.group;
+  document.getElementById("badgeFamily").textContent = `${el.group} Family`;
+
+  // Strictly hide Pauling in KISS Mode; reveal with plain explanation at Level 5+
+  if (currentMode === "kiss") {
+    document.getElementById("badgePauling").textContent = `${roman} · ${el.group}`;
+  } else {
+    document.getElementById("badgePauling").textContent = el.pauling === "—"
+      ? `${roman} · Inert/Synthetic`
+      : `Pauling: ${el.pauling} / 4.0`;
+  }
 
   document.getElementById("cardEveryday").innerHTML = autoLinkLexo(el.everyday);
   document.getElementById("cardEngineering").innerHTML = autoLinkLexo(el.tech);
@@ -800,28 +862,42 @@ function renderCards() {
   let bondingText = "";
   if (currentMode === "kiss") {
     if (el.group === "Noble Gas" && el.z !== 118) {
-      bondingText = `${el.name} has a completely full outer electron shell (${el.shells.join("-")}). Because its outside ring is already locked shut, it refuses to give, steal, or share valence electrons—dropping the Reactivity bowser straight to EMPTY (0%).`;
+      bondingText = `${el.name} belongs to the Noble Gas family in Group 18 (Roman VIIIA) with a completely full outer electron shell (${el.shells.join("-")}). Because its outside ring is locked shut, it refuses to give, steal, or share valence electrons—dropping the Reactivity bowser straight to EMPTY (0%).`;
     } else if (el.group === "Halogen") {
-      bondingText = `Sitting in Column 17 with 7 valence electrons, ${el.name} is just 1 single electron shy of a full ring. It acts like an aggressive electron thief (Pauling scale ${el.pauling}), snapping into an ionic bond with metals—yet step one proton right to ${nextEl ? nextEl.name : "the next element"} and reactivity plunges off a cliff!`;
+      bondingText = `As a member of the Halogen "salt-maker" family in Group 17 (Roman VIIA) with 7 valence electrons, ${el.name} is just 1 electron shy of a full ring. It greedily snaps into an ionic bond with metals—yet step one proton right to ${nextEl ? nextEl.name : "the next element"} in Group 18 (VIIIA) and reactivity plunges off a cliff!`;
     } else if (el.group === "Alkali Metal") {
-      bondingText = `With just 1 lonely valence electron riding on its outermost electron shell (${el.shells.join("-")}), ${el.name} treats that spare electron like a hot potato—flinging it away to form an ionic bond with non-metals and fizzing fiercely in water.`;
+      bondingText = `As an Alkali Metal in Group 1 (Roman IA) with just 1 lonely valence electron riding on its outermost electron shell (${el.shells.join("-")}), ${el.name} treats that spare electron like a hot potato—flinging it away to form an ionic bond with non-metals and fizzing fiercely in water.`;
     } else if (el.z === 46) {
-      bondingText = `Watch the dashed 5th ring on Palladium! Normally Row 5 elements put 1 or 2 valence electrons in their 5th electron shell, but Palladium pulls both down to snap its 4th ring shut at 18 (2-8-18-18-0). Even empty, that 5th ring exists as an available energy parking zone.`;
+      bondingText = `Watch the dashed 5th ring on Palladium! Normally Period 5 Transition Metals in Group 10 (Roman VIIIB) keep electrons in their 5th electron shell, but Palladium pulls both down to snap its 4th ring shut at 18 (2-8-18-18-0). Even empty, that 5th ring exists as an available energy parking zone.`;
     } else {
-      bondingText = `${el.name} carries ${valenceCount} valence electron${valenceCount === 1 ? "" : "s"} on its outermost electron shell (${el.shells.join("-")}) with a Pauling scale tug-of-war score of ${el.pauling}. ${prevEl ? `Moving right from ${prevEl.name} adds 1 positive proton to the nucleus, pulling the electron shells slightly tighter.` : ""}`;
+      bondingText = `Sitting in Period ${periodNum}, ${roman} (${el.group}), ${el.name} carries ${valenceCount} valence electron${valenceCount === 1 ? "" : "s"} on its outermost electron shell (${el.shells.join("-")}). ${prevEl ? `Stepping right from ${prevEl.name} adds 1 positive proton to the nucleus, pulling its electron shells slightly tighter.` : ""}`;
     }
   } else {
-    const zEffNote = `Z=${el.z} nuclear charge across shell configuration [${el.shells.join(", ")}]`;
+    // Level 5+ Chem Mode: Introduces & Explains Pauling Score clearly
+    const paulingExplain = el.pauling === "—"
+      ? `No Pauling electronegativity score is assigned because ${el.name} does not form standard covalent electron-sharing bonds.`
+      : `On the Pauling scale (a 0.7-to-4.0 index of how strongly an atom pulls shared bonding electrons toward itself), ${el.name} scores ${el.pauling}—${parseFloat(el.pauling) >= 3.0 ? "a fierce electron attractor that creates strongly polar or ionic bonds." : parseFloat(el.pauling) <= 1.2 ? "a weak electron holder that readily donates valence electrons to become a positive cation." : "an intermediate puller typical of metallic or covalent network elements."}`;
+
     if (el.z === 46) {
-      bondingText = `Ground-state configuration [Kr] 4d¹⁰ 5s⁰ makes Palladium the sole non-noble element with zero n=5 occupancy. Exchange-energy stabilisation favours complete 4d¹⁰ subshell closure over 5s filling, leaving low-lying unoccupied 5s/5p bands that enable dissociative H₂ chemisorption and cross-coupling catalysis.`;
+      bondingText = `Ground-state configuration [Kr] 4d¹⁰ 5s⁰ makes Palladium (Group 10 / VIIIB) the sole non-noble element with zero n=5 occupancy. ${paulingExplain}`;
     } else if (el.group === "Noble Gas") {
-      bondingText = `Closed-shell Group 18 configuration (${el.shells.join("-")}) maximises first ionisation enthalpy and effective nuclear charge (Z_eff), yielding near-zero electron affinity and negligible standard chemical reactivity (except heavy relativistic Xe/Rn fluorides and predicted Og solid-state spin-orbit coupling).`;
-    } else if (el.group === "Halogen") {
-      bondingText = `Group 17 ns² np⁵ valence configuration with high Z_eff and Pauling electronegativity (${el.pauling}) drives strongly exothermic one-electron reduction to halide anions (X⁻) via ionic bond formation with electropositive s-block metals.`;
+      bondingText = `Closed-shell Group 18 (VIIIA) configuration (${el.shells.join("-")}) maximises first ionisation enthalpy and effective nuclear charge (Z_eff), yielding negligible standard reactivity. ${paulingExplain}`;
     } else {
-      bondingText = `${zEffNote} yields a Pauling scale electronegativity of ${el.pauling}. Increasing Z_eff across Period ${el.row <= 7 ? el.row : el.row - 2} contracts covalent/atomic radii while raising first ionisation enthalpy, modulating redox potentials and bond polarity.`;
+      bondingText = `Period ${periodNum}, ${roman} (${el.group}) configuration [${el.shells.join(", ")}] governs its redox and bonding profile. ${paulingExplain}`;
     }
   }
+  document.getElementById("cardBonding").innerHTML = autoLinkLexo(bondingText);
+
+  const anomBox = document.getElementById("anomalyBox");
+  if (el.anomaly) {
+    anomBox.style.display = "block";
+    anomBox.innerHTML = autoLinkLexo(`⚡ <strong>Curiosity Spotlight:</strong> ${el.anomaly}`);
+  } else {
+    anomBox.style.display = "none";
+  }
+
+  const FAMILY_GUIDES = {
+    "Alkali Metal": "Alkali Metals (Group 1 / Roman IA) are butter-soft, shiny metals with 1 lonely valence electron. Unlike calm structural metals, they react violently with water to shed that single outer electron and form strong alkaline solutions.",
   document.getElementById("cardBonding").innerHTML = autoLinkLexo(bondingText);
 
   const anomBox = document.getElementById("anomalyBox");
