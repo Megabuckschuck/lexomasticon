@@ -537,6 +537,13 @@
 </div>
 
 <script>
+window.onerror = function(msg, url, line) {
+  document.getElementById("cardEveryday").innerHTML =
+    "<strong style='color:#fb7185;'>JS Syntax Error on Line " + line + ":</strong> " + msg;
+};
+</script>
+  
+<script>
 const LEXO_LINKS = {
   "valence": "../V-Series/valence.html",
   "electron shell": "../E-Series/electron-shell.html",
@@ -628,7 +635,7 @@ const RAW_ELEMENTS = [
   [58,"Ce","Cerium","140.12","Lanthanide",8,4,[2,8,18,19,9,2],52,"1.12","Solid","The most abundant rare-earth metal—produces bright hot sparks when scraped against steel.","Makes self-cleaning oven walls, glass-polishing powders, and cigarette-lighter flints.",""],
   [59,"Pr","Praseodymium","140.91","Lanthanide",8,5,[2,8,18,21,8,2],48,"1.13","Solid","Filters out harsh yellow glare—used in specialized safety goggles for glassblowers and welders.","Strengthens aircraft-engine magnesium alloys and tints glass a crisp leek-green.",""],
   [60,"Nd","Neodymium","144.24","Lanthanide",8,6,[2,8,18,22,8,2],48,"1.14","Solid","Creates the strongest permanent magnets known to science—capable of lifting thousands of times their weight.","Drives wind-turbine generators, electric-car traction motors, smartphone speakers, and headphones.",""],
- [61,"Pm","Promethium","145","Lanthanide",8,7,[2,8,18,23,8,2],46,"1.13","Solid","The only radioactive rare-earth element—named after Prometheus who stole fire from Olympus.","Powers miniature nuclear betavoltaic batteries for deep-space probes and pacemakers.","Second Radioactive Island: Like Technetium above it, Promethium has zero stable isotopes despite solid neighbours."],
+  [61,"Pm","Promethium","145","Lanthanide",8,7,[2,8,18,23,8,2],46,"1.13","Solid","The only radioactive rare-earth element—named after Prometheus who stole fire from Olympus.","Powers miniature nuclear betavoltaic batteries for deep-space probes and pacemakers.","Second Radioactive Island: Like Technetium above it, Promethium has zero stable isotopes despite solid neighbours."],
   [62,"Sm","Samarium","150.36","Lanthanide",8,8,[2,8,18,24,8,2],45,"1.17","Solid","Stays strongly magnetic even at blistering temperatures where Neodymium magnets lose their pull.","Builds high-temperature aerospace magnets, electric-guitar pickups, and targeted cancer therapies.",""],
   [63,"Eu","Europium","151.96","Lanthanide",8,9,[2,8,18,25,8,2],55,"1.20","Solid","Glows vivid red or blue under ultraviolet blacklight—the most chemically reactive rare-earth metal.","Creates the anti-counterfeiting fluorescent ink on Euro banknotes and bright TV/LED red phosphors.",""],
   [64,"Gd","Gadolinium","157.25","Lanthanide",8,10,[2,8,18,25,9,2],45,"1.20","Solid","Possesses powerful magnetic properties that sharpen contrast inside medical scans.","Injected safely as a chelated contrast agent to make tumours and blood vessels glow on MRI scans.",""],
