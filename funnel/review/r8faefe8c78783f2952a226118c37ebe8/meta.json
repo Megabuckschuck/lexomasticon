@@ -1,0 +1,25 @@
+{
+  "id": "r8faefe8c78783f2952a226118c37ebe8",
+  "slug": "momentum",
+  "title": "momentum",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 122,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "momentum"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "momenta, momentous, momentary, moment, motion, move, shove, force, kinetic-energy, conservation-law, propulsion"
+    }
+  ]
+}

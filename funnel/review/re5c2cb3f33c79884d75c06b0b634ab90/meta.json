@@ -1,0 +1,25 @@
+{
+  "id": "re5c2cb3f33c79884d75c06b0b634ab90",
+  "slug": "ataraxia",
+  "title": "ataraxia",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ataraxia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ataractic, ataraxic, taraxis, epicureanism, aponia, turbulence, pause, composure, eudaimonia"
+    }
+  ]
+}

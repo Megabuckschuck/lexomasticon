@@ -1,0 +1,25 @@
+{
+  "id": "r7cb03e05ff10c0011cbcf9dd80ce4af8",
+  "slug": "conviviality",
+  "title": "conviviality",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 87,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "conviviality"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "convivially, convive, vivacious, vitality, eudaimonia"
+    }
+  ]
+}

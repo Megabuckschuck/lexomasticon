@@ -1,0 +1,25 @@
+{
+  "id": "r547420a994dec3d7c7daeb295852d1b2",
+  "slug": "convalescence",
+  "title": "convalescence",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 159,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "convalescence"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "convalesce, convalescent, valour, vitality, regimen, healing, restoration, stamina, illness"
+    }
+  ]
+}

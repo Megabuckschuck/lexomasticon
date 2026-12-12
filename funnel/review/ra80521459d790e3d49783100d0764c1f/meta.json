@@ -1,0 +1,25 @@
+{
+  "id": "ra80521459d790e3d49783100d0764c1f",
+  "slug": "doxa",
+  "title": "doxa",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 153,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "doxa"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "doxology, orthodoxy, heterodoxy, dogma, impression"
+    }
+  ]
+}

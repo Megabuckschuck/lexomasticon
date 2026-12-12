@@ -1,0 +1,30 @@
+{
+  "id": "rc302a1fda8f7dd88c26cbbc3102e617b",
+  "slug": "acatelepsy",
+  "title": "acatelepsy",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 47,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "acatalepsy"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "acataleptic, catalepsy, cataleptic, skepticism, epistemology, fallibilism, agnosticism, unknowability, mystery"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "skepticism → scepticism, skeptical → sceptical, skeptic → sceptic"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r82889cf22740de64fc342b05c67cf25c",
+  "slug": "doyen",
+  "title": "doyen",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 136,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "doyen"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "doyenne, doyens, dean, deanery, decade, mentorship, stewardship, elder, journeyman, craftsmanship, legacy"
+    }
+  ]
+}

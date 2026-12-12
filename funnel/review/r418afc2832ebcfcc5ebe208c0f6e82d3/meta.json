@@ -1,0 +1,25 @@
+{
+  "id": "r418afc2832ebcfcc5ebe208c0f6e82d3",
+  "slug": "aporia",
+  "title": "aporia",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 174,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "aporia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "aporetics, pore, porosity"
+    }
+  ]
+}

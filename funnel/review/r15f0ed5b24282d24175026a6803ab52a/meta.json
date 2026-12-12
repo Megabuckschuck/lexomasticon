@@ -1,0 +1,25 @@
+{
+  "id": "r15f0ed5b24282d24175026a6803ab52a",
+  "slug": "zenosyne",
+  "title": "zenosyne",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 74,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "zenosyne"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zenosynic, mnemosyne, euphrosyne, nostalgia, temporality, mindfulness, moment, novelty, routine, presence, timelessness"
+    }
+  ]
+}

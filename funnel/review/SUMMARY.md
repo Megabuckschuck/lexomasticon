@@ -185,7 +185,7 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 188.
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 12.md`, entry 261.
 - Already in the library as "ywis": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: wit, certainty, indeed, archaism, modality, etymology, palaeography, philology.
+- Links to words with no entry yet: wit, certainty, indeed, archaism, modality, etymology, philology.
 
 ## expostulate (rb631f55ab733ff3d6ffd428b7fc38b1f)
 Ready to tick.
@@ -465,6 +465,77 @@ From `funnel/inbox/Funnel-Inbox 13.md`, entry 242.
 - Already in the library as "decorum": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: civility, propriety, etiquette, vulgarity.
 - American spelling: harmonize → harmonise.
+
+## ataraxia (re5c2cb3f33c79884d75c06b0b634ab90)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 36.
+- Already in the library as "ataraxia": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (6).
+- Links to words with no entry yet: ataractic, ataraxic, taraxis, epicureanism, aponia, turbulence, pause, composure, eudaimonia.
+
+## acatelepsy (rc302a1fda8f7dd88c26cbbc3102e617b)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 48.
+- Already in the library as "acatalepsy": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (6).
+- Links to words with no entry yet: acataleptic, catalepsy, cataleptic, skepticism, epistemology, fallibilism, agnosticism, unknowability, mystery.
+- American spelling: skepticism → scepticism, skeptical → sceptical, skeptic → sceptic.
+
+## zenosyne (r15f0ed5b24282d24175026a6803ab52a)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 75.
+- Already in the library as "zenosyne": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (6).
+- Links to words with no entry yet: zenosynic, mnemosyne, euphrosyne, nostalgia, temporality, mindfulness, moment, novelty, routine, presence, timelessness.
+
+## conviviality (r7cb03e05ff10c0011cbcf9dd80ce4af8)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 88.
+- Already in the library as "conviviality": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: convivially, convive, vivacious, vitality, eudaimonia.
+
+## portmanteau (r69e1d7c20e5e5aa032b7dc86c8623e27)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 101.
+- Already in the library as "portmanteau": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: portmanteaus, portmanteaux, portmanteau-word, blend, coinage, etymology, lexicography, morpheme, clipping, canon.
+
+## momentum (r8faefe8c78783f2952a226118c37ebe8)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 123.
+- Already in the library as "momentum": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (6).
+- Links to words with no entry yet: momenta, momentous, momentary, moment, motion, move, shove, force, kinetic-energy, conservation-law, propulsion.
+
+## doyen (r82889cf22740de64fc342b05c67cf25c)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 137.
+- Already in the library as "doyen": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (8).
+- Links to words with no entry yet: doyenne, doyens, dean, deanery, decade, mentorship, stewardship, elder, journeyman, craftsmanship, legacy.
+
+## doxa (ra80521459d790e3d49783100d0764c1f)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 154.
+- Already in the library as "doxa": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (2).
+- Links to words with no entry yet: doxology, orthodoxy, heterodoxy, dogma, impression.
+
+## convalescence (r547420a994dec3d7c7daeb295852d1b2)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 160.
+- Already in the library as "convalescence": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (6).
+- Links to words with no entry yet: convalesce, convalescent, valour, vitality, regimen, healing, restoration, stamina, illness.
+
+## aporia (r418afc2832ebcfcc5ebe208c0f6e82d3)
+Ready to tick.
+From `funnel/inbox/Funnel-Index 16.md`, entry 175.
+- Already in the library as "aporia": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: aporetics, pore, porosity.
 
 ## special contributors charter (rd374edc4210286fe844f1dc6a5d9ee4e)
 **Needs fixing before it can be ticked.**

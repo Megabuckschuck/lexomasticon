@@ -1,0 +1,25 @@
+{
+  "id": "r69e1d7c20e5e5aa032b7dc86c8623e27",
+  "slug": "portmanteau",
+  "title": "portmanteau",
+  "source": "funnel/inbox/Funnel-Index 16.md",
+  "piece": 100,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "portmanteau"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "portmanteaus, portmanteaux, portmanteau-word, blend, coinage, etymology, lexicography, morpheme, clipping, canon"
+    }
+  ]
+}
