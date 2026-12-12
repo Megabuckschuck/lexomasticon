@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lexomasticon — App 7: Solar System Kinetic Engine</title>
+  <style>
+    :root {
+      --bg-void: #0b0c10;
+      --bg-panel: #1f2833;
+      --bg-panel-hover: #26313f;
+      --cyan-bright: #66fcf1;
+      --teal-mid: #45a29e;
+      --text-white: #ffffff;
+      --text-muted: #9aa5b1;
+      --accent-red: #e05a47;
+      --border-subtle: #2e3b4b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-void);
+      color: var(--text-white);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 16px;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 720px;
+      background-color: var(--bg-void);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 18px 22px 22px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65);
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .app-badge {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal-mid);
+    }
+
+    .appendix-loader {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .file-btn {
+      background: transparent;
+      color: var(--text-muted);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 11px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .file-btn:hover {
+      color: var(--cyan-bright);
+      border-color: var(--teal-mid);
+    }
+
+    .status-dot {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--bg-void);
+      border-radius: 8px;
+      cursor: pointer;
+      margin-bottom: 14px;
+    }
+
+    .display-frame {
+      background-color: var(--bg-panel);
+      border: 2px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 22px 26px 24px;
+      min-height: 245px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+      user-select: none;
+    }
+
+    .display-frame:hover {
+      border-color: var(--teal-mid);
+      background-color: var(--bg-panel-hover);
+    }
+
+    .planet-title {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--cyan-bright);
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+
+    .metric-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--teal-mid);
+      margin-bottom: 18px;
+    }
+
+    .metric-value {
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text-white);
+      max-width: 580px;
+      margin: 0 auto 18px;
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .progress-strip {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .pip {
+      width: 18px;
+      height: 4px;
+      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.14);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .pip.active {
+      background: var(--cyan-bright);
+      transform: scaleY(1.35);
+    }
+
+    .control-panel {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    button.ctrl-btn {
+      padding: 10px 8px;
+      border-radius: 7px;
+      border: 1px solid var(--teal-mid);
+      font-size: 13px;
+      cursor: pointer;
+      transition: transform 0.08s ease, opacity 0.15s ease, background 0.15s ease;
+    }
+
+    button.ctrl-btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-planet {
+      background-color: var(--teal-mid);
+      color: var(--bg-void);
+      font-weight: 800;
+    }
+
+    .btn-planet:hover {
+      background-color: var(--cyan-bright);
+      border-color: var(--cyan-bright);
+    }
+
+    .btn-fact {
+      background-color: var(--bg-panel);
+      color: var(--cyan-bright);
+      font-weight: 600;
+    }
+
+    .btn-fact:hover {
+      background-color: var(--bg-panel-hover);
+    }
+
+    .hint-footer {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 540px) {
+      .control-panel {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .planet-title {
+        font-size: 24px;
+      }
+      .metric-value {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <div class="top-bar">
+      <span class="app-badge">App 7 · Lexomasticon Axial Tilt Kinetic Engine</span>
+      <div class="appendix-loader">
+        <span class="status-dot" id="matrixStatus">Built-in 8×12 Matrix</span>
+        <label class="file-btn" for="mdInput">Load .md Appendix</label>
+        <input type="file" id="mdInput" accept=".md,.txt" hidden />
+      </div>
+    </div>
+
+    <canvas id="kineticCanvas" width="680" height="145" title="Click any planet to jump directly to it"></canvas>
+
+    <div class="display-frame" id="displayFrame" title="Click card or press Down Arrow for next fact">
+      <div>
+        <div class="planet-title" id="lblPlanet">Mercury</div>
+        <div class="metric-label" id="lblMetric">Light Travel Time</div>
+      </div>
+      <div class="metric-value" id="lblValue"></div>
+      <div class="progress-strip" id="progressStrip"></div>
+    </div>
+
+    <div class="control-panel">
+      <button class="ctrl-btn btn-planet" id="btnPrevPlanet">◁ Planet</button>
+      <button class="ctrl-btn btn-fact" id="btnPrevMetric">⌥ Prev Fact</button>
+      <button class="ctrl-btn btn-fact" id="btnNextMetric">⌘ Next Fact</button>
+      <button class="ctrl-btn btn-planet" id="btnNextPlanet">Planet ▷</button>
+    </div>
+
+    <div class="hint-footer">
+      Click any planet on the orbital bar · Click card for next fact · Keys: ← / → Planet, ↑ / ↓ Fact
+    </div>
+  </div>
+
+  <script>
+    const PLANETS = ["Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"];
+
+    const METRICS = [
+      "Light Travel Time",
+      "Orbit Duration",
+      "Surface Temperature",
+      "Radius & Circumference",
+      "Speed of Rotation",
+      "Axial Tilt Angle",
+      "Moons",
+      "Distance to Earth",
+      "Gravitational Pull",
+      "Discovery",
+      "Flybys",
+      "Factoid"
+    ];
+
+    const ROTATION_SPEEDS = {
+      Mercury: 0.5,
+      Venus: -0.1,
+      Earth: 5.0,
+      Mars: 4.8,
+      Jupiter: 12.0,
+      Saturn: 11.0,
+      Uranus: -7.0,
+      Neptune: 10.0
+    };
+
+    const AXIAL_TILTS = {
+      Mercury: (0.03 * Math.PI) / 180,
+      Venus: (177.3 * Math.PI) / 180,
+      Earth: (23.4 * Math.PI) / 180,
+      Mars: (25.2 * Math.PI) / 180,
+      Jupiter: (3.1 * Math.PI) / 180,
+      Saturn: (26.7 * Math.PI) / 180,
+      Uranus: (97.8 * Math.PI) / 180,
+      Neptune: (28.3 * Math.PI) / 180
+    };
+
+    const P_COLORS = ["#aaaaaa", "#e3bb76", "#2b82c9", "#e05a47", "#d4a373", "#e2bf7d", "#4b9cd3", "#3a6073"];
+    const P_SIZES =;
+
+    let dataMatrix = {
+      Mercury: {
+        "Light Travel Time": "3.2 minutes from the Sun (average 57.9 million km).",
+        "Orbit Duration": "87.97 Earth days — racing around the Sun at 47.4 km/s.",
+        "Surface Temperature": "-180 °C at night to +430 °C by day (widest temperature swing of any planet).",
+        "Radius & Circumference": "Mean radius: 2,439.7 km · Equatorial circumference: 15,329 km.",
+        "Speed of Rotation": "10.89 km/h at the equator (one sidereal spin takes 58.65 Earth days).",
+        "Axial Tilt Angle": "0.034° — virtually upright, leaving polar craters in permanent shadow.",
+        "Moons": "0 known natural satellites.",
+        "Distance to Earth": "77 million km (closest approach) to 222 million km (far side of Sun).",
+        "Gravitational Pull": "3.7 m/s² (~38% of Earth's surface gravity).",
+        "Discovery": "Known since antiquity; observed by Babylonian astronomers as early as the 14th century BCE.",
+        "Flybys": "Mariner 10 (1974–75), MESSENGER (2008–15), and BepiColombo (2021–25).",
+        "Factoid": "Mercury lacks a thick atmosphere, trapping no heat despite closeness to the Sun."
+      },
+      Venus: {
+        "Light Travel Time": "6.0 minutes from the Sun (average 108.2 million km).",
+        "Orbit Duration": "224.7 Earth days in a nearly circular orbit.",
+        "Surface Temperature": "+465 °C average — hotter than Mercury due to a runaway CO₂ greenhouse.",
+        "Radius & Circumference": "Mean radius: 6,051.8 km · Equatorial circumference: 38,025 km.",
+        "Speed of Rotation": "6.52 km/h retrograde (backward) — one sidereal rotation takes 243 Earth days.",
+        "Axial Tilt Angle": "177.3° — spun virtually upside down relative to its orbital plane.",
+        "Moons": "0 known natural satellites.",
+        "Distance to Earth": "38 million km at inferior conjunction — Earth's closest planetary neighbour.",
+        "Gravitational Pull": "8.87 m/s² (~90.4% of Earth's surface gravity).",
+        "Discovery": "Known since prehistoric antiquity as both the Morning Star and Evening Star.",
+        "Flybys": "Venera series, Mariner 2 (first successful planetary flyby, 1962), Magellan, and Akatsuki.",
+        "Factoid": "Venus spins so backward and slowly that its day is longer than its entire orbital year."
+      },
+      Earth: {
+
+      
