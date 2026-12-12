@@ -105,7 +105,7 @@ pragmatics vs semantics linguistics, H. P. Grice cooperative principle implicatu
 High Linguistic & AI Keystone — Explains the gap between what words say in a dictionary and what human beings actually accomplish when speaking together.
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: P–R Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition: 1.4 (Streamlined Architecture)
+* **Entry Status: Unified Blueprint Seed Operational
+* **Corpus Location: P–R Series
+* **Revision State: Dense Obsidian Unified bʰeyd
