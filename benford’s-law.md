@@ -1,9 +1,15 @@
 ## Benford’s Law
 
-*proper noun* · (probability theory, forensic accounting, logarithmic scaling & Frank Benford / Simon Newcomb) · /ˈbɛn.fərdz lɔː/ · 11 letters (13 characters) · Probability Theory, Forensic Accounting & Mathematical Physics / The Empirical Statistical Law That in Many Naturally Occurring Scale-Invariant Datasets, Leading Digit $d \in \{1,\dots,9\}$ Occurs with Probability $P(d) = \log_{10}\!\left(1 + \frac{1}{d}\right)$, Making $1$ Appear ~30.1% of the Time and $9$ Only ~4.6% · Continuum Seed
+etymology
 
-### etymology
-Named after American electrical engineer and physicist **Frank Benford** (1883–1948), who published *"The Law of Anomalous Numbers"* in **1938** after noticing that the early pages of logarithm tables (starting with digits **1** and **2**) were far more worn than the back pages—building upon Canadian-American astronomer **Simon Newcomb** (1835–1909), who had first observed the identical logarithmic-table wear pattern in **1881**! Paired with **Law** (inherited from Old English *lagu* < Old Norse *\*lagu* = *"something laid down or fixed"*, < Proto-Indo-European **\*legʰ-** = *"to lie, lay"*), **Benford’s Law** (proven rigorously via **scale invariance** and **base invariance** by mathematician Theodore Hill in **1995**) is one of mathematics' most astonishing bridges between pure number theory and real-world fraud detection!
+Named after American electrical engineer and physicist Frank Benford (1883–1948), who published his landmark 1938 paper "The Law of Anomalous Numbers" after noticing that the front pages of logarithm tables were far more worn than the back pages—building upon an earlier 1881 observation by Canadian-American astronomer Simon Newcomb. Combined with law (from Old English lagu, "rule prescribed by authority", from Old Norse *lagu). Names the counterintuitive logarithmic distribution governing leading digits across scale-invariant natural, economic, and physical datasets.
+
+definitions
+
+Elementary Definition: A surprising math rule showing that in many real-world lists of numbers—like river lengths, city populations, stock prices, and electricity bills—the number 1 shows up as the first digit about 30% of the time, while 9 shows up less than 5% of the time.
+Standard Definition: (Probability & Statistics) Also called the Newcomb–Benford law or first-digit law; an empirical observation that in many naturally occurring numerical datasets, the leading digit d ∈ {1, …, 9} occurs with probability P(d) = log₁₀(1 + 1/d), decreasing monotonically from ~30.1% for 1 to ~4.6% for 9.
+Advanced Definition: The unique base-invariant and scale-invariant logarithmic distribution on mantissas (proven rigorously by Theodore Hill in 1995 via base-invariance and random-samples-from-random-distributions theorems), widely deployed in forensic accounting, election-audit diagnostics, and scientific data-integrity verification.
+Lexomasticon Definition: Nature's hidden thumbprint on numbers—the logarithmic heartbeat proving that authentic river lengths, star distances, and honest ledgers lean overwhelmingly toward the digit 1, instantly exposing invented figures that try too hard to look "random."
 
 ### definitions
 * **Elementary Definition:** (Maths, Detectives & Number Patterns) A **surprising 11-letter maths law (named after physicist Frank Benford in 1938 and astronomer Simon Newcomb in 1881) showing that in real-world lists of numbers—like river lengths, city populations, and electricity bills—numbers starting with the digit *1* appear almost one-third of the time (30.1%), while numbers starting with *9* appear less than one-twentieth of the time (4.6%), helping maths detectives spot fake or made-up numbers!**
