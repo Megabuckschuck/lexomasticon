@@ -5,7 +5,7 @@ noun · /əˈfɪn.ə.ti/ · 8 letters · Chemistry, Anthropology & Aesthetics / 
 ### etymology
 Entered Middle English (around 1300, originally in canon and civil law for relationship by marriage as opposed to blood *consanguinity*) via Old French *afinité* from Latin *affīnitās* ("bordering on, neighbourhood, relationship by marriage, connection"), derived from *affīnis* ("bordering on, adjacent, related by marriage"), formed from *ad-* ("to, toward") + *fīnis* ("border, boundary, end," tracing to Proto-Indo-European *\*bʰeyd-* "to split, cleave"—cognate with *fine*, *finish*, *finite*, *define*, and *confine*). From neighbours sharing a border (*ad-fīnis*) to eighteenth-century chemists (Torbern Bergman's *Elective Affinities* and Goethe's 1809 novel *Die Wahlverwandtschaften*), *affinity* names the magnetic pull that draws compatible minds, molecules, and arts together.
 
-{•  (Voiced aspirated bilabial stop): Pronounced like a b immediately followed by a breathy puff of air (h)—very similar to the sound भ (bh) in Hindi/Sanskrit (as in Bharata or bhumi).
+bʰeyd - (Voiced aspirated bilabial stop): Pronounced like a b immediately followed by a breathy puff of air (h)—very similar to the sound भ (bh) in Hindi/Sanskrit (as in Bharata or bhumi).
 • *bʰeyd-: The standard linguistic reconstruction of the Proto-Indo-European root meaning "to split, cleave, separate"—which evolved in Latin into findere ("to split") and fīnis ("border, boundary, end"—literally a dividing line cut into the earth), and in English into bite, bitter, and fissure.}
 
 
