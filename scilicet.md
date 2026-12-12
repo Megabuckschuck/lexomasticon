@@ -1,6 +1,6 @@
 ## scilicet
 
-*adverb* · /ˈsɪl.ɪ.set/ · 8 letters · Legal / Classical · Continuum Seed
+*adverb* · /ˈsɪl.ɪ.set/ · 8 letters · Legal / Classical 
 
 ### etymology
 
@@ -8,10 +8,10 @@ Entered English in the late 15th century directly from Latin scilicet ("namely, 
 
 ### definitions
 
-Elementary Definition: A formal legal and scholarly word meaning "namely" or "to wit", used to specify exact facts or details (often abbreviated sc.).
-Standard Definition: That is to say; namely; to wit (used in legal documents and scholarly annotations to clarify an ambiguity or supply an omitted word).
-Advanced Definition: A classical jurisprudential and philological specification marker—inviting the reader into exact, authoritative knowledge ("one is permitted to know") where general phrasing might leave doubt.
-Lexomasticon Definition: The jurist's key to exact knowledge—unlocking general phrasing with the crisp classical assurance "one may know precisely this".
+* **Elementary Definition: A formal legal and scholarly word meaning "namely" or "to wit", used to specify exact facts or details (often abbreviated sc.).
+* **Standard Definition: That is to say; namely; to wit (used in legal documents and scholarly annotations to clarify an ambiguity or supply an omitted word).
+* **Advanced Definition: A classical jurisprudential and philological specification marker—inviting the reader into exact, authoritative knowledge ("one is permitted to know") where general phrasing might leave doubt.
+* **Lexomasticon Definition: The jurist's key to exact knowledge—unlocking general phrasing with the crisp classical assurance "one may know precisely this".
 
 ### usage examples
 
@@ -120,7 +120,7 @@ Etymological & Legal Bridge — Unites the Latin scire ("to know") family with v
 
 ### versioning
 
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: S-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition: 1.4 (Streamlined Architecture)
+* **Entry Status: Unified Blueprint Seed Operational
+* **Corpus Location: S-Series
+* **Revision State: Dense Obsidian Unified Format
