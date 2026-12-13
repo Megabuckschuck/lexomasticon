@@ -1225,6 +1225,12 @@ const SUBSHELL_ORDER = [
       _origSelectElement(z);
       updateOriginBadge(z);
     };
+  const _origSelectWithOrigin = selectElement;
+    selectElement = function(z) {
+      _origSelectWithOrigin(z);
+      const mp = document.getElementById("metaProtons");
+      if (mp) mp.textContent = mp.textContent.replace("Neutrons: -", "Neutrons: ");
+    };
 buildPTGrid();
 selectElement(1);
 requestAnimationFrame(drawAtom);
