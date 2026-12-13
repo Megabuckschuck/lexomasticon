@@ -441,113 +441,62 @@
     color: #fbbf24;
     border-bottom-color: #fbbf24;
   }
-  const COUNTRY_NAMES = {
-      AU: "Australia", CN: "China", US: "United States", RU: "Russia", CA: "Canada",
-      CL: "Chile", PE: "Peru", BR: "Brazil", ZA: "South Africa", CD: "DR Congo",
-      ID: "Indonesia", IN: "India", KZ: "Kazakhstan", MX: "Mexico", AR: "Argentina",
-      QA: "Qatar", DZ: "Algeria", NO: "Norway", JP: "Japan", DE: "Germany",
-      FR: "France", SE: "Sweden", FI: "Finland", PL: "Poland", TR: "Turkey",
-      MA: "Morocco", JO: "Jordan", BO: "Bolivia", RW: "Rwanda", NG: "Nigeria",
-      UZ: "Uzbekistan", NA: "Namibia", NE: "Niger", MY: "Malaysia", TH: "Thailand",
-      VN: "Vietnam", MM: "Myanmar", PH: "Philippines", PG: "Papua New Guinea",
-      NC: "New Caledonia", CU: "Cuba", GA: "Gabon", GH: "Ghana", GN: "Guinea",
-      JM: "Jamaica", IS: "Iceland", AE: "UAE", SA: "Saudi Arabia", IR: "Iran",
-      IQ: "Iraq", NL: "Netherlands", BE: "Belgium", UK: "United Kingdom", IT: "Italy",
-      ES: "Spain", PT: "Portugal", AT: "Austria", CH: "Switzerland", CZ: "Czechia",
-      UA: "Ukraine", KR: "South Korea", TW: "Taiwan", IL: "Israel", EG: "Egypt",
-      TN: "Tunisia", SN: "Senegal", MG: "Madagascar", MZ: "Mozambique", TZ: "Tanzania",
-      ZM: "Zambia", ZW: "Zimbabwe", BW: "Botswana", CO: "Colombia", EC: "Ecuador",
-      VE: "Venezuela", GY: "Guyana", SR: "Suriname", GL: "Greenland", Global: "Atmosphere / Oceans Worldwide"
-    };
-
-    const ORIGIN_INFO = {
-      R: {
-        label: "R · Raw / Primordial Earth Element",
-        cls: "origin-R",
-        fact: "Forged in ancient stars and supernovae before Earth formed 4.54 billion years ago, and extracted directly from natural ores, brines, or air today."
-      },
-      OW: {
-        label: "OW · Old-World Decay / Trace Element",
-        cls: "origin-OW",
-        fact: "Original primordial supply decayed away eons ago; only fleeting trace atoms regenerate inside Uranium/Thorium ores, while usable amounts come from reactors."
-      },
-      MM: {
-        label: "MM · 100% Man-Made Synthetic Element",
-        cls: "origin-MM",
-        fact: "Does not exist naturally on Earth; created artificially atom-by-atom inside nuclear reactors or heavy-ion particle accelerators."
-      }
-    };
-
-    // Format: atomicNumber: ["R"|"OW"|"MM", "C1, C2, C3"]
-    const ORIGIN_DATA = {
-      1: ["R", "Global, US, CN"], 2: ["R", "US, QA, DZ"], 3: ["R", "AU, CL, CN"], 4: ["R", "US, CN, MZ"],
-      5: ["R", "TR, US, CL"], 6: ["R", "CN, IN, ID"], 7: ["R", "Global, CN, IN"], 8: ["R", "Global, CN, US"],
-      9: ["R", "CN, MX, ZA"], 10: ["R", "Global, US, CN"], 11: ["R", "CN, US, IN"], 12: ["R", "CN, US, RU"],
-      13: ["R", "AU, GN, CN"], 14: ["R", "CN, RU, BR"], 15: ["R", "CN, MA, US"], 16: ["R", "CN, US, RU"],
-      17: ["R", "CN, US, DE"], 18: ["R", "Global, CN, US"], 19: ["R", "CA, RU, CN"], 20: ["R", "CN, US, IN"],
-      21: ["R", "CN, RU, PH"], 22: ["R", "CN, MZ, ZA"], 23: ["R", "CN, RU, ZA"], 24: ["R", "ZA, TR, KZ"],
-      25: ["R", "ZA, GA, AU"], 26: ["R", "AU, BR, CN"], 27: ["R", "CD, ID, RU"], 28: ["R", "ID, PH, RU"],
-      29: ["R", "CL, PE, CD"], 30: ["R", "CN, PE, AU"], 31: ["R", "CN, JP, KR"], 32: ["R", "CN, RU, US"],
-      33: ["R", "PE, CN, MA"], 34: ["R", "CN, JP, DE"], 35: ["R", "IL, JO, US"], 36: ["R", "Global, US, CN"],
-      37: ["R", "NA, ZW, CA"], 38: ["R", "ES, CN, MX"], 39: ["R", "CN, MM, AU"], 40: ["R", "AU, ZA, CN"],
-      41: ["R", "BR, CA, RU"], 42: ["R", "CN, CL, US"], 43: ["OW", "US, CA, NL"], 44: ["R", "ZA, RU, ZW"],
-      45: ["R", "ZA, RU, ZW"], 46: ["R", "RU, ZA, CA"], 47: ["R", "MX, CN, PE"], 48: ["R", "CN, KR, JP"],
-      49: ["R", "CN, KR, JP"], 50: ["R", "CN, ID, MM"], 51: ["R", "CN, TJ, RU"], 52: ["R", "CN, RU, JP"],
-      53: ["R", "CL, JP, US"], 54: ["R", "Global, US, CN"], 55: ["R", "CA, ZW, NA"], 56: ["R", "CN, IN, MA"],
-      57: ["R", "CN, US, AU"], 58: ["R", "CN, US, AU"], 59: ["R", "CN, US, AU"], 60: ["R", "CN, US, AU"],
-      61: ["OW", "US, RU, FR"], 62: ["R", "CN, US, AU"], 63: ["R", "CN, US, AU"], 64: ["R", "CN, US, AU"],
-      65: ["R", "CN, MM, AU"], 66: ["R", "CN, MM, AU"], 67: ["R", "CN, MM, AU"], 68: ["R", "CN, MM, AU"],
-      69: ["R", "CN, MM, AU"], 70: ["R", "CN, MM, AU"], 71: ["R", "CN, MM, AU"], 72: ["R", "FR, US, AU"],
-      73: ["R", "CD, RW, BR"], 74: ["R", "CN, VN, RU"], 75: ["R", "CL, PL, US"], 76: ["R", "ZA, RU, CA"],
-      77: ["R", "ZA, RU, ZW"], 78: ["R", "ZA, RU, ZW"], 79: ["R", "CN, AU, RU"], 80: ["R", "CN, MX, TJ"],
-      81: ["R", "CN, KZ, RU"], 82: ["R", "CN, AU, PE"], 83: ["R", "CN, LA, KR"], 84: ["OW", "RU, US, FR"],
-      85: ["OW", "US, CH, RU"], 86: ["OW", "US, CA, RU"], 87: ["OW", "US, FR, CH"], 88: ["OW", "CA, BE, RU"],
-      89: ["OW", "US, DE, RU"], 90: ["R", "IN, BR, AU"], 91: ["OW", "UK, US, RU"], 92: ["R", "KZ, CA, NA"],
-      93: ["OW", "US, RU, FR"], 94: ["OW", "RU, US, FR"], 95: ["MM", "US, RU, FR"], 96: ["MM", "US, RU, DE"],
-      97: ["MM", "US, RU, DE"], 98: ["MM", "US, RU, DE"], 99: ["MM", "US, RU, DE"], 100: ["MM", "US, RU, DE"],
-      101: ["MM", "US, RU, DE"], 102: ["MM", "RU, US, SE"], 103: ["MM", "US, RU, DE"], 104: ["MM", "RU, US, DE"],
-      105: ["MM", "RU, US, DE"], 106: ["MM", "US, RU, DE"], 107: ["MM", "DE, RU, JP"], 108: ["MM", "DE, RU, JP"],
-      109: ["MM", "DE, RU, JP"], 110: ["MM", "DE, RU, US"], 111: ["MM", "DE, RU, JP"], 112: ["MM", "DE, RU, JP"],
-      113: ["MM", "JP, RU, US"], 114: ["MM", "RU, US, DE"], 115: ["MM", "RU, US, DE"], 116: ["MM", "RU, US, DE"],
-      117: ["MM", "RU, US, DE"], 118: ["MM", "RU, US, JP"]
-    };
-
-    function updateOriginBadge(z) {
-      const badge = document.getElementById("originBadge");
-      const shortEl = document.getElementById("originShort");
-      const popEl = document.getElementById("originPopover");
-      if (!badge || !shortEl || !popEl) return;
-
-      const entry = ORIGIN_DATA[z] || ["R", "CN, AU, US"];
-      const code = entry[0];
-      const rawCodes = entry[1];
-      const meta = ORIGIN_INFO[code];
-
-      badge.className = "origin-wrap " + meta.cls;
-      shortEl.textContent = code + " (" + rawCodes + ")";
-
-      const expandedCountries = rawCodes
-        .split(",")
-        .map((c) => {
-          const trimmed = c.trim();
-          return COUNTRY_NAMES[trimmed] || trimmed;
-        })
-        .join(", ");
-
-      const heading = code === "MM" ? "Top Synthesis Labs: " : "Top Producing Nations: ";
-      popEl.innerHTML =
-        '<div class="origin-pop-title ' + meta.cls + '">' + meta.label + "</div>" +
-        '<div class="origin-pop-countries">' + heading + expandedCountries + "</div>" +
-        "<div>" + meta.fact + "</div>";
+    .origin-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-left: 8px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(15, 23, 42, 0.85);
+      transition: border-color 0.15s ease, transform 0.1s ease;
     }
-
-    const originBadgeEl = document.getElementById("originBadge");
-    if (originBadgeEl) {
-      originBadgeEl.addEventListener("click", (e) => {
-        e.stopPropagation();
-        originBadgeEl.classList.toggle("open");
-      });
-      document.addEventListener("click", () => originBadgeEl.classList.remove("open"));
+    .origin-wrap:hover, .origin-wrap.open {
+      border-color: #66fcf1;
+    }
+    .origin-R { color: #34d399; }
+    .origin-OW { color: #fbbf24; }
+    .origin-MM { color: #a78bfa; }
+    .origin-popover {
+      display: none;
+      position: absolute;
+      bottom: calc(100% + 10px);
+      right: 0;
+      width: 280px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: #0f172a;
+      border: 1px solid #45a29e;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
+      color: #e2e8f0;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.45;
+      text-align: left;
+      z-index: 999;
+      pointer-events: none;
+    }
+    .origin-wrap:hover .origin-popover,
+    .origin-wrap.open .origin-popover {
+      display: block;
+    }
+    .origin-pop-title {
+      font-weight: 800;
+      font-size: 12px;
+      margin-bottom: 4px;
+      letter-spacing: 0.03em;
+    }
+    .origin-pop-countries {
+      color: #66fcf1;
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-size: 11.5px;
     }
 </style>
 </head>
