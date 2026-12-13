@@ -963,12 +963,12 @@
     }
 
     document.getElementById("btnPrevYear").onclick = () => {
-      currentIdx = (currentIdx + 1) % filteredList.length;
+      currentIdx = (currentIdx - 1) % filteredList.length;
       renderYearStrip();
       renderCard();
     };
     document.getElementById("btnNextYear").onclick = () => {
-      currentIdx = (currentIdx - 1 + filteredList.length) % filteredList.length;
+      currentIdx = (currentIdx + 1 + filteredList.length) % filteredList.length;
       renderYearStrip();
       renderCard();
     };
