@@ -1,0 +1,696 @@
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Phrontistery · App 9: 20 Greek Symbols Explorer</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-2: #1a2333;
+      --border: #2a364d;
+      --text: #eef2f9;
+      --muted: #9aa8c2;
+      --accent: #38bdf8;
+      --gold: #fbbf24;
+      --emerald: #34d399;
+      --purple: #c084fc;
+      --rose: #fb7185;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: 4rem;
+    }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(11, 15, 23, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.25rem;
+    }
+    .header-inner {
+      max-width: 1180px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; gap: 0.85rem;
+      align-items: center; justify-content: space-between;
+    }
+    .brand h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; display: flex; align-items: center; gap: 0.5rem; }
+    .brand h1 span.badge {
+      font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;
+      background: rgba(56, 189, 248, 0.16); color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35); padding: 0.2rem 0.55rem; border-radius: 999px;
+    }
+    .brand p { font-size: 0.83rem; color: var(--muted); }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    input[type="search"] {
+      background: var(--surface); border: 1px solid var(--border); color: var(--text);
+      padding: 0.55rem 0.85rem; border-radius: 10px; font-size: 0.9rem; min-width: 210px; outline: none;
+    }
+    input[type="search"]:focus { border-color: var(--accent); }
+    .filter-btn {
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+      padding: 0.5rem 0.8rem; border-radius: 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+    }
+    .filter-btn:hover, .filter-btn.active { background: var(--surface-2); color: var(--text); border-color: var(--accent); }
+    main { max-width: 1180px; margin: 1.5rem auto 0; padding: 0 1.25rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; }
+    .tile {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.15rem; cursor: pointer; display: flex; flex-direction: column;
+      justify-content: space-between; min-height: 168px; user-select: none;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .tile:hover, .tile:active { transform: translateY(-3px); border-color: var(--accent); }
+    .tile-top { display: flex; justify-content: space-between; align-items: flex-start; }
+    .tile-num { font-size: 0.75rem; font-weight: 700; color: var(--muted); }
+    .tier-pill { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.18rem 0.5rem; border-radius: 999px; }
+    .tier-Foundational { background: rgba(52, 211, 153, 0.14); color: var(--emerald); }
+    .tier-Intermediate { background: rgba(251, 191, 36, 0.14); color: var(--gold); }
+    .tier-Advanced { background: rgba(192, 132, 252, 0.14); color: var(--purple); }
+    .glyph { font-size: 3rem; font-weight: 700; line-height: 1.1; margin: 0.55rem 0; font-family: "Times New Roman", Georgia, serif; }
+    .tile-name { font-size: 1rem; font-weight: 700; }
+    .tile-domain { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
+    .drawer-backdrop {
+      position: fixed; inset: 0; background: rgba(5, 8, 14, 0.78); backdrop-filter: blur(6px);
+      z-index: 50; opacity: 0; pointer-events: none; transition: opacity 0.25s ease;
+    }
+    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+    .drawer {
+      position: fixed; top: 0; right: 0; width: min(940px, 100vw); height: 100vh;
+      background: var(--bg); border-left: 1px solid var(--border); z-index: 60;
+      transform: translateX(100%); transition: transform 0.28s ease; overflow-y: auto; padding: 1.5rem 1.5rem 4rem;
+    }
+    .drawer.open { transform: translateX(0); }
+    .drawer-header {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem;
+      padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); position: sticky; top: -1.5rem; background: var(--bg); padding-top: 1rem; z-index: 10;
+    }
+    .drawer-title-group { display: flex; align-items: center; gap: 1rem; }
+    .drawer-glyph {
+      font-size: 3.6rem; font-family: "Times New Roman", Georgia, serif; background: var(--surface);
+      border: 1px solid var(--border); width: 78px; height: 78px; border-radius: 16px;
+      display: grid; place-items: center; color: var(--accent); flex-shrink: 0;
+    }
+    .close-btn {
+      background: var(--surface-2); border: 1px solid var(--border); color: var(--text);
+      width: 44px; height: 44px; border-radius: 12px; font-size: 1.35rem; font-weight: 700; cursor: pointer; display: grid; place-items: center; flex-shrink: 0;
+    }
+    .close-btn:hover { border-color: var(--rose); color: var(--rose); }
+    .section { margin-top: 1.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.2rem; }
+    .section h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.75rem; }
+    .tiers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.85rem; }
+    .tier-box { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 0.95rem; }
+    .tier-box h4 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.4rem; }
+    .tier-box.kiss h4 { color: var(--emerald); }
+    .tier-box.mod h4 { color: var(--gold); }
+    .tier-box.high h4 { color: var(--purple); }
+    .tier-box p { font-size: 0.88rem; }
+    .formula-box {
+      background: #080c12; border: 1px solid var(--border); border-radius: 10px;
+      padding: 0.85rem 1rem; font-family: "Courier New", Courier, monospace; font-size: 0.98rem; color: var(--gold); overflow-x: auto; margin-bottom: 0.65rem;
+    }
+    .factoid-list { list-style: none; display: grid; gap: 0.55rem; }
+    .factoid-list li { font-size: 0.9rem; padding-left: 1.1rem; position: relative; }
+    .factoid-list li::before { content: "◆"; position: absolute; left: 0; color: var(--accent); font-size: 0.7rem; top: 0.2rem; }
+    .graph-wrap { display: flex; flex-direction: column; gap: 0.75rem; }
+    canvas { width: 100%; max-height: 270px; background: #080c12; border: 1px solid var(--border); border-radius: 10px; }
+    .slider-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; font-size: 0.86rem; }
+    .slider-row input[type="range"] { flex: 1; min-width: 160px; accent-color: var(--accent); }
+    .action-btn {
+      background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; border: none;
+      padding: 0.65rem 1rem; border-radius: 10px; font-weight: 700; font-size: 0.86rem; cursor: pointer; display: inline-flex; align-items: center; gap: 0.45rem;
+    }
+    .cf-panel { margin-top: 1rem; background: #080c12; border: 1px solid var(--accent); border-radius: 12px; padding: 1.1rem; display: none; }
+    .cf-panel.open { display: block; }
+    .vinculum-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.85rem; margin-top: 0.85rem; }
+    .v-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 0.85rem; font-family: "Times New Roman", Georgia, serif; }
+    .v-card h5 { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 0.75rem; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; }
+    .frac-tower { font-size: 0.98rem; line-height: 1.3; color: var(--text); overflow-x: auto; }
+    .f-row { display: inline-flex; align-items: center; gap: 0.3rem; }
+    .f-stack { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; }
+    .f-num { padding: 0 0.25rem; }
+    .f-den { border-top: 1.5px solid var(--accent); padding: 0.12rem 0.25rem 0; }
+    .def-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.65rem; }
+    .def-item { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 0.7rem 0.85rem; font-size: 0.85rem; }
+    .def-item strong { color: var(--gold); display: block; margin-bottom: 0.15rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>The Phrontistery <span class="badge">App 9 · Greek Symbols</span></h1>
+        <p>Tap any symbol tile for a full-screen slide-out card · Offline Self-Contained Edition</p>
+      </div>
+      <div class="controls">
+        <input type="search" id="searchInput" placeholder="Search symbol, formula, domain..." aria-label="Search symbols" />
+        <button class="filter-btn active" data-tier="All">All (20)</button>
+        <button class="filter-btn" data-tier="Foundational">Foundational</button>
+        <button class="filter-btn" data-tier="Intermediate">Intermediate</button>
+        <button class="filter-btn" data-tier="Advanced">Advanced</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid" id="symbolGrid"></div>
+  </main>
+
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-title-group">
+        <div class="drawer-glyph" id="dGlyph">π</div>
+        <div>
+          <h2 id="dTitle">Pi (π)</h2>
+          <p id="dSub" style="color: var(--muted); font-size: 0.88rem;"></p>
+        </div>
+      </div>
+      <button class="close-btn" id="closeDrawer" aria-label="Close card">✕</button>
+    </div>
+    <div id="drawerBody"></div>
+  </aside>
+
+  <script>
+    const PI_15 = "3.141592653589793";
+    const PI_NUM = 3.141592653589793;
+
+    const SYMBOLS = [
+      {
+        num: 1, glyph: "π", name: "Pi", pron: "PYE (Greek: pee)", tier: "Foundational",
+        domain: "Geometry · Calculus · Polar Coordinates · Number Theory",
+        kiss: `Pi (π ≈ ${PI_15}) is the exact ratio of any circle's distance around (circumference) to its distance straight across through the centre (diameter). No matter whether a circle is a coin or a planet, C ÷ d always equals ${PI_15}...`,
+        moderate: `An irrational, transcendental constant (${PI_15}...) governing Euclidean circle area (A = πr²), arc length (s = rθ), sector area (½r²θ), radian angle measure (180° = π rad), and polar coordinate periodicity (r = f(θ)).`,
+        high: `Appears across Fourier analysis, Gaussian probability normalization (1/√(2πσ²)), complex analysis (Euler's identity e^(iπ) + 1 = 0), and Bernhard Riemann's zeta function where ζ(2) = ∑(1/n²) = π²/6 ≈ 1.644934066848226.`,
+        formula: `C = 2πr = πd   |   A = πr²   |   π ≈ ${PI_15}   |   ζ(2) = π²/6`,
+        whereUsed: "GPS orbital timing, aerospace trajectory integration, structural arch & dome engineering, signal processing (FFT), statistics, and cosmology.",
+        achievements: "Proved irrational by Johann Lambert (1761) and transcendental by Ferdinand von Lindemann (1882)—settling the 2,000-year Greek riddle of squaring the circle.",
+        contributors: "Archimedes of Syracuse (polygon bounds), Liu Hui, Zu Chongzhi (355/113), Madhava of Sangamagrama, Leonhard Euler, Srinivasa Ramanujan.",
+        factoids: [
+          `15-digit value used in all calculations here: π = ${PI_15}.`,
+          "Irrational & Transcendental: Its decimal expansion never terminates or repeats, and π is never the root of any non-zero polynomial with integer coefficients.",
+          "Thales' Semicircle Theorem: Any triangle inscribed inside a semicircle with the diameter as its hypotenuse forms a guaranteed 90° right angle at the circumference.",
+          "Tangent–Radius Rule: A line tangent to a circle meets the radius at the point of contact at an exact 90° perpendicular angle; two tangents from an external point have equal length.",
+          "Polar Coordinates: Replacing Cartesian (x, y) with radial distance and angle (r, θ) uses x = r·cos(θ), y = r·sin(θ), turning spirals, cardioids, and planetary orbits into clean equations.",
+          "Calculus Integration: Integrating √(r² − x²) from −r to +r yields ½πr², and rotating curves around an axis uses V = π∫[f(x)]² dx."
+        ],
+        definitions: [
+          { term: "Radius (r)", desc: "Distance from the exact centre of a circle to any point on its boundary (half the diameter)." },
+          { term: "Diameter (d)", desc: "Longest chord passing straight through the centre; d = 2r." },
+          { term: "Circumference (C)", desc: `Total perimeter around the circle; C = πd = 2πr (using π ≈ ${PI_15}).` },
+          { term: "Arc", desc: "A smooth curved segment along the circumference between two points; length s = rθ (θ in radians)." },
+          { term: "Sector", desc: "A 'pizza-slice' region bounded by two radii and an arc; area = ½r²θ." },
+          { term: "Quadrant", desc: "One-quarter of a circle bounded by two perpendicular radii (90° = π/2 rad); area = ¼πr²." },
+          { term: "Chord & Secant", desc: "A chord joins two points on a circle internally; a secant is a line slicing right through two points." },
+          { term: "Tangent", desc: "A straight line touching the circle at exactly one point, perpendicular (90°) to the radius there." }
+        ],
+        sliderLabel: "Circle Radius r (units)", sliderMin: 1, sliderMax: 25, sliderStep: 0.5, sliderDefault: 7,
+        isPi: true
+      },
+      {
+        num: 2, glyph: "θ", name: "Theta", pron: "THAY-tuh", tier: "Foundational",
+        domain: "Trigonometry · Polar Coordinates · Navigation",
+        kiss: "Theta (θ) is the favourite letter mathematicians use to label an unknown angle—like the tilt of a ramp, a slice of pizza, or the bearing of a ship.",
+        moderate: "Represents angular displacement in degrees or radians (where 2π radians = 360°), anchoring sine, cosine, tangent, and polar coordinate rotation.",
+        high: "Serves as the azimuthal or polar angle in spherical/cylindrical coordinate systems, phase angle in phasor analysis, and potential temperature in meteorology.",
+        formula: "sin²(θ) + cos²(θ) = 1   |   θ (rad) = θ° × (π / 180)",
+        whereUsed: "Surveying, celestial navigation, robotics kinematics, antenna beamforming, and computer graphics.",
+        achievements: "Unified right-triangle ratios with circular wave motion via Euler's formula e^(iθ) = cos(θ) + i·sin(θ).",
+        contributors: "Hipparchus of Nicaea, Aryabhata, Leonhard Euler.",
+        factoids: ["At θ = π/4 rad (45°), sin(θ) and cos(θ) are exactly equal (√2/2 ≈ 0.70710678).", "In polar coordinates (r, θ), sweeping θ from 0 to 2π traces a full circle."],
+        sliderLabel: "Angle θ (degrees)", sliderMin: 0, sliderMax: 360, sliderStep: 5, sliderDefault: 45
+      },
+      {
+        num: 3, glyph: "Δ", name: "Delta (Uppercase)", pron: "DEL-tuh", tier: "Foundational",
+        domain: "Calculus · Physics · Engineering · Economics",
+        kiss: "Uppercase Delta (Δ) is shaped like a triangle and simply means 'change in'—how much something grew, cooled down, or moved from start to finish.",
+        moderate: "Denotes a finite difference Δx = x₂ − x₁, forming the slope ratio Δy/Δx that shrinks into the derivative dy/dx as Δx approaches zero.",
+        high: "Represents the Laplace operator Δf = ∇²f in partial differential equations, symmetric difference of sets (A Δ B), and option price sensitivity in finance.",
+        formula: "Δx = x_final − x_initial   |   Slope m = Δy / Δx",
+        whereUsed: "Rocketry delta-v budgets, thermodynamics (ΔH, ΔS), financial hedging, and version control diffs.",
+        achievements: "Enabled Newtonian and Leibnizian calculus by formalizing finite increments before taking limits.",
+        contributors: "Gottfried Wilhelm Leibniz, Isaac Newton, Pierre-Simon Laplace.",
+        factoids: ["Named after the triangular shape of the Nile River delta.", "In orbital mechanics, Δv ('delta-vee') measures the total velocity change needed to reach another orbit or planet."],
+        sliderLabel: "Step Width Δx", sliderMin: 0.1, sliderMax: 3, sliderStep: 0.1, sliderDefault: 1.2
+      },
+      {
+        num: 4, glyph: "Σ", name: "Sigma (Uppercase)", pron: "SIG-muh", tier: "Foundational",
+        domain: "Series · Statistics · Computer Science",
+        kiss: "Uppercase Sigma (Σ) is a giant shorthand instruction that says 'add all of these numbers together from start to finish.'",
+        moderate: "Compactly expresses arithmetic, geometric, and infinite series ∑ aᵢ from index i = m to n, as well as sample means x̄ = (1/n)∑xᵢ.",
+        high: "Defines Riemann sums ∫f(x)dx = lim ∑f(xᵢ)Δx, covariance matrices Σ, and discrete Fourier transforms.",
+        formula: "∑ (i=1 to n) i = n(n + 1) / 2   |   ∑ (n=1 to ∞) 1/n² = π²/6",
+        whereUsed: "Spreadsheet formulas, statistical variance, machine learning loss functions, and actuarial tables.",
+        achievements: "Allowed mathematicians to manipulate infinite series and discover identities like Basel's π²/6.",
+        contributors: "Leonhard Euler (introduced ∑ notation in 1755), Carl Friedrich Gauss.",
+        factoids: ["Young Gauss famously summed 1 to 100 in seconds using 50 × 101 = 5,050.", "Adding 1/n diverges slowly, whereas adding 1/n² converges to π²/6."],
+        sliderLabel: "Upper Limit N terms", sliderMin: 1, sliderMax: 50, sliderStep: 1, sliderDefault: 12
+      },
+      {
+        num: 5, glyph: "μ", name: "Mu", pron: "MYOO", tier: "Foundational",
+        domain: "Statistics · Physics · Metric Prefixes",
+        kiss: "Mu (μ) stands for the true average (mean) of a whole group—and in metric measurements, it means 'one-millionth' (micro, like a micrometre).",
+        moderate: "Denotes population mean in probability distributions, coefficient of friction (F_f = μN), and magnetic permeability μ₀.",
+        high: "Represents reduced mass in two-body orbital mechanics, chemical potential in thermodynamics, and the Möbius function μ(n) in number theory.",
+        formula: "μ = (1/N) ∑ xᵢ   |   F_friction = μ · N",
+        whereUsed: "Quality control, medical imaging (attenuation coefficients), automotive tyre grip testing, and microchip fabrication (μm).",
+        achievements: "Anchored Gaussian error analysis and modern statistical inference.",
+        contributors: "Carl Friedrich Gauss, Guillaume Amontons, Charles-Augustin de Coulomb.",
+        factoids: ["A human hair is roughly 70 μm (micrometres) wide.", "In physics, the muon is an elementary particle 207 times heavier than an electron."],
+        sliderLabel: "Distribution Mean μ", sliderMin: -3, sliderMax: 3, sliderStep: 0.2, sliderDefault: 0
+      },
+      {
+        num: 6, glyph: "Ω", name: "Omega (Uppercase)", pron: "oh-MAY-guh", tier: "Intermediate",
+        domain: "Electronics · Cosmology · Computer Science",
+        kiss: "Uppercase Omega (Ω) measures electrical resistance in ohms—how strongly a wire slows down electric current—and stands for the grand finale.",
+        moderate: "Defines the SI unit of electrical resistance (R = V/I in Ω), sample space of all possible outcomes in probability, and solid angle in steradians.",
+        high: "Denotes the cosmic density parameter Ω = ρ/ρ_c determining whether the universe is flat, open, or closed, plus Big-Omega asymptotic lower bounds.",
+        formula: "R = V / I (Ohms, Ω)   |   Ω_total = Ω_matter + Ω_Λ ≈ 1.00",
+        whereUsed: "Circuit design, speaker impedance matching, cosmological modeling, and algorithm complexity.",
+        achievements: "Enabled quantitative electrical engineering via Georg Ohm's 1827 law.",
+        contributors: "Georg Simon Ohm, Andrey Kolmogorov, Alexander Friedmann.",
+        factoids: ["Omega is the 24th and final letter of the Greek alphabet—hence 'Alpha to Omega'.", "Superconductors drop to an exact resistance of 0 Ω below their critical temperature."],
+        sliderLabel: "Resistance R (Ω) at 12V", sliderMin: 1, sliderMax: 24, sliderStep: 1, sliderDefault: 6
+      },
+      {
+        num: 7, glyph: "σ", name: "Sigma (Lowercase)", pron: "SIG-muh", tier: "Intermediate",
+        domain: "Statistics · Mechanics · Chemistry",
+        kiss: "Lowercase Sigma (σ) measures how spread out numbers are from the average—small σ means tightly clustered, large σ means widely scattered.",
+        moderate: "Represents standard deviation (square root of variance), mechanical normal stress (σ = F/A), and Stefan–Boltzmann radiation constant.",
+        high: "Denotes Pauli spin matrices in quantum mechanics, electrical conductivity, and sigma covalent bonds in molecular orbital theory.",
+        formula: "σ = √[ (1/N) ∑ (xᵢ − μ)² ]   |   Stress σ = Force / Area",
+        whereUsed: "Six Sigma manufacturing quality, financial volatility risk, bridge stress analysis, and astrophysics.",
+        achievements: "Quantified uncertainty and experimental confidence intervals across all empirical sciences.",
+        contributors: "Karl Pearson (coined 'standard deviation' and σ notation in 1894), Augustin-Louis Cauchy.",
+        factoids: ["In a normal bell curve, 68.27% of data falls within ±1σ and 99.73% within ±3σ.", "Particle physicists require a 5σ certainty (1 in 3.5 million chance of fluke) to claim a new discovery."],
+        sliderLabel: "Standard Deviation σ", sliderMin: 0.4, sliderMax: 2.5, sliderStep: 0.1, sliderDefault: 1.0
+      },
+      {
+        num: 8, glyph: "Π", name: "Pi (Uppercase)", pron: "PYE", tier: "Intermediate",
+        domain: "Algebra · Combinatorics · Dimensional Analysis",
+        kiss: "Uppercase Pi (Π) works just like uppercase Sigma (Σ), except instead of adding a list of numbers together, it multiplies them all together.",
+        moderate: "Compactly writes products ∏ aᵢ (such as n! = ∏ k from 1 to n) and Euler's infinite product formula connecting primes to the zeta function.",
+        high: "Powers the Buckingham Π theorem in dimensional analysis and Cartesian products across topological spaces.",
+        formula: "n! = ∏ (k=1 to n) k   |   ζ(s) = ∏_p (1 − p^(−s))^(−1)",
+        whereUsed: "Combinatorics, wind-tunnel scale modeling (Buckingham Π), and prime number theory.",
+        achievements: "Linked all prime numbers into a single infinite product via Euler's 1737 identity.",
+        contributors: "Leonhard Euler, Edgar Buckingham.",
+        factoids: ["The empty product (multiplying zero terms) is defined as 1, just as the empty sum is 0.", "Buckingham's Π theorem lets engineers test miniature aircraft models in wind tunnels."],
+        sliderLabel: "Factorial Product N!", sliderMin: 1, sliderMax: 10, sliderStep: 1, sliderDefault: 5
+      },
+      {
+        num: 9, glyph: "ε", name: "Epsilon", pron: "EP-sih-lon", tier: "Intermediate",
+        domain: "Calculus · Electromagnetism · Computer Science",
+        kiss: "Epsilon (ε) stands for a tiny, whisper-small positive number—used when mathematicians zoom in closer and closer to a point.",
+        moderate: "Anchors the rigorous (ε, δ) definition of limits in calculus, mechanical strain (ε = ΔL/L), and permittivity of free space ε₀.",
+        high: "Represents the Levi-Civita permutation tensor εᵢⱼₖ, machine epsilon in floating-point arithmetic, and empty strings in formal automata.",
+        formula: "0 < |x − c| < δ ⇒ |f(x) − L| < ε   |   c = 1 / √(μ₀ε₀)",
+        whereUsed: "Real analysis proofs, numerical floating-point precision, capacitor design, and aerodynamics.",
+        achievements: "Placed calculus on rock-solid logical foundations in the 19th century, banishing vague 'infinitesimal' paradoxes.",
+        contributors: "Augustin-Louis Cauchy, Karl Weierstrass, James Clerk Maxwell.",
+        factoids: ["Standard 64-bit IEEE floating-point machine epsilon is 2^(−52) ≈ 2.22 × 10^(−16).", "Maxwell proved light speed c = 1/√(μ₀ε₀) directly from electric permittivity ε₀ and magnetic permeability μ₀."],
+        sliderLabel: "Tolerance Band ε", sliderMin: 0.05, sliderMax: 1.0, sliderStep: 0.05, sliderDefault: 0.25
+      },
+      {
+        num: 10, glyph: "λ", name: "Lambda", pron: "LAM-duh", tier: "Intermediate",
+        domain: "Wave Physics · Linear Algebra · Computer Science",
+        kiss: "Lambda (λ) measures wavelength—the physical distance from the crest of one ocean, sound, or light wave to the very next crest.",
+        moderate: "Relates wave speed, frequency, and wavelength (v = fλ), marks radioactive decay constants, and denotes eigenvalues (Av = λv) in linear algebra.",
+        high: "Names Alonzo Church's lambda calculus (the mathematical foundation of functional programming) and Einstein's cosmological constant Λ.",
+        formula: "v = f · λ   |   A·v = λ·v   |   N(t) = N₀·e^(−λt)",
+        whereUsed: "Fibre-optic telecommunications, laser spectroscopy, Google PageRank eigenvalues, and Python/JS lambda functions.",
+        achievements: "Connected wave optics, quantum de Broglie matter waves (λ = h/p), and universal computation.",
+        contributors: "Louis de Broglie, Alonzo Church, David Hilbert, Albert Einstein.",
+        factoids: ["Visible green light has a wavelength λ of roughly 530 nanometres.", "Every anonymous 'lambda function' in modern coding is named after Alonzo Church's 1930s λ-calculus."],
+        sliderLabel: "Wavelength λ (relative)", sliderMin: 0.5, sliderMax: 4.0, sliderStep: 0.1, sliderDefault: 1.5
+      },
+{
+        num: 11, glyph: "φ", name: "Phi", pron: "FYE (or FEE)", tier: "Intermediate",
+        domain: "Geometry · Art & Phyllotaxis · Electromagnetism",
+        kiss: "Phi (φ ≈ 1.618033988749895) is the Golden Ratio—a special proportion found in spirals, pinecones, sunflowers, and balanced architecture.",
+        moderate: "Satisfies φ = (1 + √5)/2 = 1 + 1/φ, governs Fibonacci ratio limits, and denotes magnetic flux Φ_B and Euler's totient function φ(n).",
+        high: "Appears as the golden angle 2π(1 − 1/φ) ≈ 137.508° in botanical phyllotaxis, wavefunction phases, and scalar fields in quantum field theory.",
+        formula: "φ = (1 + √5) / 2 ≈ 1.618033988749895   |   φ² = φ + 1",
+        whereUsed: "Botanical spiral modeling, RSA public-key cryptography (Euler's totient φ(n)), electromagnetic induction, and design grids.",
+        achievements: "Proved to be the 'most irrational' number by Hurwitz's theorem because its continued fraction is all 1s: [1; 1, 1, 1, ...].",
+        contributors: "Euclid, Leonardo of Pisa (Fibonacci), Johannes Kepler, Leonhard Euler.",
+        factoids: ["Its continued fraction [1; 1, 1, 1, ...] converges more slowly than any other irrational number.", "Sunflower seeds pack at the golden angle 137.508° so no seed ever shadows its inner neighbour."],
+        sliderLabel: "Fibonacci Pair Index n", sliderMin: 2, sliderMax: 18, sliderStep: 1, sliderDefault: 10
+      },
+      {
+        num: 12, glyph: "ω", name: "Omega (Lowercase)", pron: "oh-MAY-guh", tier: "Intermediate",
+        domain: "Rotational Mechanics · Wave Physics · Set Theory",
+        kiss: "Lowercase Omega (ω) measures how fast something spins—like the number of radians a bicycle wheel or planet turns through every second.",
+        moderate: "Defines angular velocity ω = dθ/dt = 2πf, simple harmonic angular frequency ω = √(k/m), and AC circuit reactance (X_L = ωL).",
+        high: "Denotes the first transfinite ordinal number ω in Georg Cantor's set theory and primitive cube roots of unity in abstract algebra.",
+        formula: "ω = 2πf = 2π / T   |   v_tangential = r · ω",
+        whereUsed: "Electric motors, gyroscopes, AC power grids (50/60 Hz → 314.16 / 376.99 rad/s), and orbital mechanics.",
+        achievements: "Bridged linear Newtonian mechanics with rotational dynamics and harmonic oscillators.",
+        contributors: "Leonhard Euler, Christiaan Huygens, Georg Cantor.",
+        factoids: ["Earth rotates at ω ≈ 7.2921159 × 10^(−5) rad/s (2π radians per sidereal day).", "Notice how π (3.141592653589793) sits directly inside ω = 2πf."],
+        sliderLabel: "Angular Speed ω (rad/s)", sliderMin: 0.5, sliderMax: 6.0, sliderStep: 0.25, sliderDefault: 2.0
+      },
+      {
+        num: 13, glyph: "ρ", name: "Rho", pron: "ROH", tier: "Intermediate",
+        domain: "Fluid Mechanics · Materials · Statistics",
+        kiss: "Rho (ρ) measures density—how tightly packed mass is inside a given space, explaining why iron sinks while cork floats.",
+        moderate: "Defines mass density ρ = m/V, electrical resistivity (R = ρL/A), and Pearson/Spearman correlation coefficients (−1 ≤ ρ ≤ +1).",
+        high: "Represents the density matrix ρ̂ in quantum statistical mechanics and radial distance in cylindrical/spherical coordinates.",
+        formula: "ρ = mass / Volume   |   R = ρ · (L / A)",
+        whereUsed: "Submarine buoyancy, aerodynamics (air density ρ in lift ½ρv²SC_L), semiconductor doping, and financial correlation matrices.",
+        achievements: "Enabled Archimedes' buoyancy principle and modern continuum fluid dynamics (Navier–Stokes equations).",
+        contributors: "Archimedes of Syracuse, Claude-Louis Navier, George Gabriel Stokes, Karl Pearson.",
+        factoids: ["Osmium is Earth's densest naturally occurring element at ρ ≈ 22.59 g/cm³.", "Water reaches its maximum density (1.000 g/cm³) at 4 °C, allowing ice to float and protect aquatic life."],
+        sliderLabel: "Fluid Density ρ (g/cm³)", sliderMin: 0.2, sliderMax: 3.0, sliderStep: 0.1, sliderDefault: 1.0
+      },
+      {
+        num: 14, glyph: "τ", name: "Tau", pron: "TOW (rhymes with now)", tier: "Intermediate",
+        domain: "Mechanics · Electronics · Circle Geometry",
+        kiss: "Tau (τ) measures twisting force (torque) when you turn a wrench—and is also celebrated by many mathematicians as the full-turn circle constant τ = 2π.",
+        moderate: "Represents torque τ = r × F, RC/RL circuit time constants (τ = RC), and mean particle lifetime in radioactive decay.",
+        high: "Denotes shear stress in continuum mechanics, Ramanujan's tau function τ(n) in modular forms, and proper time in special/general relativity.",
+        formula: "τ = r · F · sin(θ)   |   τ_RC = R · C   |   τ_circle = 2π ≈ 6.283185307179586",
+        whereUsed: "Engine torque ratings, camera shutter/capacitor discharge timing, structural shear analysis, and relativistic GPS clocks.",
+        achievements: "Unified rotational leverage with exponential decay time constants across physics and engineering.",
+        contributors: "Archimedes (law of the lever), Srinivasa Ramanujan, Hermann Minkowski.",
+        factoids: ["After 1 time constant (t = τ = RC), a charging capacitor reaches 1 − 1/e ≈ 63.21% of full voltage.", "Advocates of 'Tau Day' (June 28) note that τ = 2π ≈ 6.283185307179586 makes a quarter-turn τ/4 instead of π/2."],
+        sliderLabel: "Time Constant τ (s)", sliderMin: 0.5, sliderMax: 5.0, sliderStep: 0.25, sliderDefault: 1.5
+      },
+      {
+        num: 15, glyph: "κ", name: "Kappa", pron: "KAP-uh", tier: "Advanced",
+        domain: "Differential Geometry · Materials · Epidemiology",
+        kiss: "Kappa (κ) measures how sharply a road, lens, or space curves—zero means a flat straight line, while a tight hairpin turn has high curvature.",
+        moderate: "Defines geometric curvature κ = 1/R (reciprocal of osculating circle radius), dielectric constant, and thermal conductivity.",
+        high: "Denotes Einstein's gravitational constant κ = 8πG/c⁴, condition number κ(A) in numerical linear algebra, and Cohen's kappa inter-rater agreement.",
+        formula: "κ = 1 / R_curvature   |   G_μν = (8πG / c⁴) T_μν",
+        whereUsed: "Railway track transition curves, optical lens grinding, numerical matrix stability, and medical diagnostic agreement.",
+        achievements: "Allowed Gauss and Riemann to measure intrinsic curvature of surfaces and four-dimensional spacetime.",
+        contributors: "Carl Friedrich Gauss, Bernhard Riemann, Albert Einstein, Jacob Cohen.",
+        factoids: ["A straight line has radius of curvature R = ∞, so its curvature κ = 0.", "Highway engineers use clothoid spirals where curvature κ increases linearly with distance so drivers turn smoothly."],
+        sliderLabel: "Osculating Radius R", sliderMin: 0.5, sliderMax: 8.0, sliderStep: 0.25, sliderDefault: 2.0
+      },
+        {
+        num: 16, glyph: "χ", name: "Chi", pron: "KYE", tier: "Advanced",
+        domain: "Statistics · Topology · Electromagnetism",
+        kiss: "Chi (χ) powers the Chi-Squared (χ²) test—a detective tool that checks whether experimental results happened by pure luck or a real pattern.",
+        moderate: "Defines Pearson's χ² goodness-of-fit statistic, magnetic/electric susceptibility (χ_m, χ_e), and chromatic number χ(G) in graph theory.",
+        high: "Represents the Euler characteristic χ = V − E + F = 2 − 2g in algebraic topology and Dirichlet characters in analytic number theory.",
+        formula: "χ² = ∑ (Observed − Expected)² / Expected   |   χ_Euler = V − E + F",
+        whereUsed: "Clinical drug trials, genetics Mendelian ratio testing, 3D mesh topology validation, and MRI magnetic materials.",
+        achievements: "Launched modern hypothesis testing (Karl Pearson, 1900) and topological classification of surfaces.",
+        contributors: "Karl Pearson, Leonhard Euler, Henri Poincaré.",
+        factoids: ["Every convex polyhedron (cube, tetrahedron, soccer ball) satisfies V − E + F = 2.", "The letter X in 'Xmas' comes from the Greek letter Chi (Χ), the first letter of Christos."],
+        sliderLabel: "Degrees of Freedom k", sliderMin: 1, sliderMax: 12, sliderStep: 1, sliderDefault: 4
+      },
+      {
+        num: 17, glyph: "ψ", name: "Psi", pron: "SYE (or PSYE)", tier: "Advanced",
+        domain: "Quantum Mechanics · Fluid Flow · Botany",
+        kiss: "Psi (ψ) is the quantum wavefunction—a mathematical wave that predicts where an electron or photon is most likely to be found.",
+        moderate: "Governs the Schrödinger equation, where |ψ(x,t)|² gives probability density (Born rule), plus stream functions in 2D fluid dynamics.",
+        high: "Denotes the digamma function ψ(x) = Γ'(x)/Γ(x) (whose value ψ(1) = −γ equals the negative Euler–Mascheroni constant!) and water potential in plants.",
+        formula: "iℏ ∂ψ/∂t = Ĥψ   |   Probability Density P = |ψ|²   |   ψ(1) = −γ",
+        whereUsed: "Semiconductor quantum tunneling, MRI spectroscopy, quantum computing qubits, and molecular drug modeling.",
+        achievements: "Unlocked atomic structure, chemical bonding, and all modern solid-state electronics.",
+        contributors: "Erwin Schrödinger, Max Born, Paul Dirac, Niels Bohr.",
+        factoids: ["Born's rule links complex wavefunction amplitude ψ to real probability via |ψ|².", "The digamma function satisfies ψ(1) = −γ ≈ −0.5772156649, linking directly to the Euler–Mascheroni constant."],
+        sliderLabel: "Quantum Harmonic Mode n", sliderMin: 1, sliderMax: 6, sliderStep: 1, sliderDefault: 2
+      },
+      {
+        num: 18, glyph: "Γ", name: "Gamma (Uppercase)", pron: "GAM-uh", tier: "Advanced",
+        domain: "Complex Analysis · Probability · Fluid Dynamics",
+        kiss: "Uppercase Gamma (Γ) extends factorials (like 5! = 120) smoothly to fractions and decimals—answering what 'half-factorial' (½)! equals.",
+        moderate: "Defined by Γ(z) = ∫₀^∞ t^(z−1)e^(−t) dt, satisfying Γ(n) = (n − 1)! and the remarkable identity Γ(½) = √π ≈ 1.772453850905516.",
+        high: "Anchors Gamma/Beta probability distributions, Christoffel symbols Γ^λ_μν in general relativity, and circulation in aerodynamics.",
+        formula: "Γ(n) = (n − 1)!   |   Γ(½) = √π ≈ 1.772453850905516",
+        whereUsed: "Bayesian statistics, waiting-time queuing models, Einstein field equations, and aircraft wing lift.",
+        achievements: "Generalized discrete combinatorics into continuous complex analysis via Euler's integral.",
+        contributors: "Leonhard Euler, Adrien-Marie Legendre, Carl Friedrich Gauss.",
+        factoids: [`Plug ½ into the Gamma function and π emerges magically: Γ(½) = √π ≈ 1.772453850905516.`, "The Gamma function has no zeros anywhere in the entire complex plane."],
+        sliderLabel: "Input z for Γ(z)", sliderMin: 0.5, sliderMax: 6.0, sliderStep: 0.5, sliderDefault: 3.5
+      },
+      {
+        num: 19, glyph: "γ", name: "Gamma (Lowercase)", pron: "GAM-uh", tier: "Advanced",
+        domain: "Relativity · Number Theory · Nuclear Physics",
+        kiss: "Lowercase Gamma (γ) measures Einstein's relativistic time-stretching factor at near-light speeds—and names high-energy gamma rays.",
+        moderate: "Defines the Lorentz factor γ = 1/√(1 − v²/c²), photon symbol γ, adiabatic heat capacity ratio (γ = C_p/C_v), and surface tension.",
+        high: "Denotes the Euler–Mascheroni constant γ = lim(H_n − ln n) ≈ 0.577215664901532, whose irrationality remains one of math's great open problems.",
+        formula: "γ_Lorentz = 1 / √(1 − v²/c²)   |   γ_Euler = lim (∑ 1/k − ln n) ≈ 0.5772156649",
+        whereUsed: "GPS relativistic satellite clock corrections, particle accelerators (LHC), rocket nozzle thermodynamics, and analytic number theory.",
+        achievements: "Quantified time dilation and length contraction in special relativity while anchoring prime-number asymptotics.",
+        contributors: "Hendrik Lorentz, Albert Einstein, Leonhard Euler, Lorenzo Mascheroni.",
+        factoids: ["At 99.5% the speed of light, γ ≈ 10—meaning 1 year aboard a ship equals 10 years on Earth.", "Euler–Mascheroni γ ≈ 0.5772156649 bridges the divergent harmonic series with the natural logarithm."],
+        sliderLabel: "Velocity v (% of light speed c)", sliderMin: 0, sliderMax: 99, sliderStep: 1, sliderDefault: 80
+      },
+      {
+        num: 20, glyph: "ζ", name: "Zeta", pron: "ZAY-tuh", tier: "Advanced",
+        domain: "Analytic Number Theory · Quantum Physics · Control",
+        kiss: "Zeta (ζ) sums infinite fractions raised to a power—unlocking hidden patterns in prime numbers and proving that 1 + 1/4 + 1/9 + 1/16 + ... equals π²/6.",
+        moderate: "Defined for Re(s) > 1 by ζ(s) = ∑(1/n^s) = ∏_p (1 − p^(−s))^(−1), plus damping ratio ζ in mechanical/control engineering.",
+        high: "Analytically continued across the complex plane by Bernhard Riemann (1859), whose functional equation uses 2π and whose non-trivial zeros on Re(s) = ½ form the $1M Riemann Hypothesis.",
+        formula: "ζ(s) = ∑ (n=1 to ∞) 1/n^s   |   ζ(2) = π²/6 ≈ 1.644934066848226",
+        whereUsed: "Prime number distribution, cryptography, Casimir quantum vacuum energy regularization, and suspension damping.",
+        achievements: "Bridged continuous complex analysis, circle geometry (π), and the discrete distribution of prime numbers.",
+        contributors: "Leonhard Euler, Bernhard Riemann, Jacques Hadamard, Larry Guth & James Maynard.",
+        factoids: [`Euler solved the Basel Problem in 1734: ζ(2) = π²/6 ≈ 1.644934066848226 (using π = ${PI_15}).`, "Through analytic continuation, ζ(−1) assigns the regularized value −1/12 used in string theory and Casimir physics."],
+        sliderLabel: "Exponent s in ζ(s) (s > 1)", sliderMin: 1.2, sliderMax: 6.0, sliderStep: 0.2, sliderDefault: 2.0
+      }
+    ];
+    const grid = document.getElementById("symbolGrid");
+    const drawer = document.getElementById("drawer");
+    const backdrop = document.getElementById("backdrop");
+    const closeBtn = document.getElementById("closeDrawer");
+    const searchInput = document.getElementById("searchInput");
+    let activeTier = "All";
+
+    function renderGrid() {
+      const q = searchInput.value.trim().toLowerCase();
+      grid.innerHTML = "";
+      SYMBOLS.filter(s => {
+        const tierOk = activeTier === "All" || s.tier === activeTier;
+        const text = `${s.name} ${s.glyph} ${s.domain} ${s.kiss} ${s.formula}`.toLowerCase();
+        return tierOk && (!q || text.includes(q));
+      }).forEach(sym => {
+        const card = document.createElement("div");
+        card.className = "tile";
+        card.innerHTML = `<div class="tile-top"><span class="tile-num">#${String(sym.num).padStart(2, "0")}</span><span class="tier-pill tier-${sym.tier}">${sym.tier}</span></div><div class="glyph">${sym.glyph}</div><div><div class="tile-name">${sym.name}</div><div class="tile-domain">${sym.domain}</div></div>`;
+        card.addEventListener("click", () => openCard(sym));
+        grid.appendChild(card);
+      });
+    }
+
+    function openCard(sym) {
+      document.getElementById("dGlyph").textContent = sym.glyph;
+      document.getElementById("dTitle").textContent = `${sym.name} (${sym.glyph})`;
+      document.getElementById("dSub").textContent = `Pronounced: ${sym.pron} · ${sym.tier} · ${sym.domain}`;
+
+      let extraHtml = "";
+      if (sym.isPi) {
+        const defsHtml = sym.definitions.map(d => `<div class="def-item"><strong>${d.term}</strong>${d.desc}</div>`).join("");
+        extraHtml = `
+          <div class="section">
+            <h3>Circle Geometry & Anatomy Dictionary</h3>
+            <div class="def-grid">${defsHtml}</div>
+          </div>
+          <div class="section">
+            <h3>Continued Fractional Expansion of π (Nested Vinculum Lab)</h3>
+            <p style="font-size:0.88rem;color:var(--muted);margin-bottom:0.75rem;">Watch how subtracting the integer part and taking reciprocals of <strong>π ≈ ${PI_15}</strong> builds descending fraction-of-fractions that collapse upward into famous rational approximations.</p>
+            <button class="action-btn" id="toggleCfBtn">Open / Collapse 4-Rung Vinculum Tower & 5th-Convergent Challenge</button>
+            <div class="cf-panel" id="cfPanel">
+              <div style="font-size:0.84rem;color:var(--muted);margin-bottom:0.65rem;">Step-by-step extraction: π = 3 + 0.141592653589793 → 1 / 0.141592653589793 = <strong>7</strong>.0625133... → 1 / 0.0625133... = <strong>15</strong>.9965944... → 1 / 0.9965944... = <strong>1</strong>.0034172... → 1 / 0.0034172... = <strong>292</strong>.63459...</div>
+              <div class="vinculum-grid">
+                <div class="v-card"><h5>1st Expansion → 3</h5><div class="frac-tower">π ≈ <strong>3</strong><br><span style="font-size:0.82rem;color:var(--muted);">Error: 0.141592653589793</span></div></div>
+                <div class="v-card"><h5>2nd Expansion → 22/7</h5><div class="frac-tower"><span class="f-row">3 + <span class="f-stack"><span class="f-num">1</span><span class="f-den">7</span></span> = <span class="f-stack"><span class="f-num">21 + 1</span><span class="f-den">7</span></span> = <strong>22/7</strong></span><br><span style="font-size:0.82rem;color:var(--muted);">≈ 3.142857142857143 (Archimedes)</span></div></div>
+                <div class="v-card"><h5>3rd Expansion → 333/106</h5><div class="frac-tower"><span class="f-row">3 + <span class="f-stack"><span class="f-num">1</span><span class="f-den">7 + <span class="f-stack"><span class="f-num">1</span><span class="f-den">15</span></span></span></span> = 3 + <span class="f-stack"><span class="f-num">15</span><span class="f-den">106</span></span> = <strong>333/106</strong></span><br><span style="font-size:0.82rem;color:var(--muted);">≈ 3.141509433962264</span></div></div>
+                <div class="v-card"><h5>4th Expansion → 355/113</h5><div class="frac-tower"><span class="f-row">3 + <span class="f-stack"><span class="f-num">1</span><span class="f-den">7 + <span class="f-stack"><span class="f-num">1</span><span class="f-den">15 + <span class="f-stack"><span class="f-num">1</span><span class="f-den">1</span></span></span></span></span></span> = 3 + <span class="f-stack"><span class="f-num">16</span><span class="f-den">113</span></span> = <strong>355/113</strong></span><br><span style="font-size:0.82rem;color:var(--muted);">≈ 3.141592920353982 (Milü · 6 decimals!)</span></div></div>
+              </div>
+              <div style="margin-top:0.9rem;padding-top:0.85rem;border-top:1px solid var(--border);font-size:0.86rem;">
+                <strong>Curious Mind Challenge (5th Expansion, next partial quotient = 292):</strong><br>
+                Use the recurrence <em>p₅ = 292·p₄ + p₃</em> and <em>q₅ = 292·q₄ + q₃</em> with 355/113 and 333/106:
+                <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.5rem;align-items:center;">
+                  <input type="number" id="num5Input" placeholder="Numerator p₅" style="background:var(--surface);border:1px solid var(--border);color:var(--text);padding:0.45rem 0.65rem;border-radius:8px;width:140px;" />
+                  <span>/</span>
+                  <input type="number" id="den5Input" placeholder="Denominator q₅" style="background:var(--surface);border:1px solid var(--border);color:var(--text);padding:0.45rem 0.65rem;border-radius:8px;width:150px;" />
+                  <button class="action-btn" id="check5Btn" type="button">Verify 5th Convergent</button>
+                </div>
+                <div id="cf5Result" style="margin-top:0.45rem;font-weight:600;"></div>
+              </div>
+            </div>
+          </div>`;
+      }
+      document.getElementById("drawerBody").innerHTML = `
+        <div class="section">
+          <h3>Three-Tier Academic Ladder</h3>
+          <div class="tiers-grid">
+            <div class="tier-box kiss"><h4>KISS · Intuitive</h4><p>${sym.kiss}</p></div>
+            <div class="tier-box mod"><h4>Moderate · Applied</h4><p>${sym.moderate}</p></div>
+            <div class="tier-box high"><h4>High · Formal & Research</h4><p>${sym.high}</p></div>
+          </div>
+        </div>
+        <div class="section">
+          <h3>Core Formulas & Interactive Visualizer</h3>
+          <div class="formula-box">${sym.formula}</div>
+          <div class="graph-wrap">
+            <canvas id="symCanvas" width="760" height="250"></canvas>
+            <div class="slider-row">
+              <label for="paramSlider"><strong>${sym.sliderLabel}:</strong> <span id="sliderVal">${sym.sliderDefault}</span></label>
+              <input type="range" id="paramSlider" min="${sym.sliderMin}" max="${sym.sliderMax}" step="${sym.sliderStep}" value="${sym.sliderDefault}" />
+            </div>
+            <div id="liveReadout" style="font-size:0.88rem;color:var(--emerald);font-weight:600;"></div>
+          </div>
+        </div>
+        ${extraHtml}
+        <div class="section">
+          <h3>Factoids & Key Rules</h3>
+          <ul class="factoid-list">${sym.factoids.map(f => `<li>${f}</li>`).join("")}</ul>
+        </div>
+        <div class="section">
+          <h3>Real-World Usage, Vital Achievements & Contributors</h3>
+          <p style="font-size:0.9rem;margin-bottom:0.5rem;"><strong style="color:var(--gold);">Used Where:</strong> ${sym.whereUsed}</p>
+          <p style="font-size:0.9rem;margin-bottom:0.5rem;"><strong style="color:var(--emerald);">Vital Achievements:</strong> ${sym.achievements}</p>
+          <p style="font-size:0.9rem;"><strong style="color:var(--purple);">Major Contributors:</strong> ${sym.contributors}</p>
+        </div>`;
+
+      if (sym.isPi) {
+        document.getElementById("toggleCfBtn").addEventListener("click", () => {
+          document.getElementById("cfPanel").classList.toggle("open");
+        });
+        document.getElementById("check5Btn").addEventListener("click", () => {
+          const n = Number(document.getElementById("num5Input").value);
+          const d = Number(document.getElementById("den5Input").value);
+          const out = document.getElementById("cf5Result");
+          if (n === 103993 && d === 33102) {
+            out.style.color = "var(--emerald)";
+            out.textContent = `Spot on! 103993 / 33102 = ${(103993 / 33102).toFixed(15)} (accurate to 9 decimal places!)`;
+          } else {
+            out.style.color = "var(--gold)";
+            out.textContent = "Hint: p₅ = 292 × 355 + 333 = 103993, q₅ = 292 × 113 + 106 = 33102.";
+          }
+        });
+      }
+
+      const slider = document.getElementById("paramSlider");
+      const valSpan = document.getElementById("sliderVal");
+      const draw = () => {
+        const v = parseFloat(slider.value);
+        valSpan.textContent = v;
+        renderGraph(sym, v);
+      };
+      slider.addEventListener("input", draw);
+      draw();
+      drawer.classList.add("open");
+      backdrop.classList.add("open");
+      drawer.setAttribute("aria-hidden", "false");
+    }
+    function renderGraph(sym, v) {
+      const canvas = document.getElementById("symCanvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const w = canvas.width, h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+      ctx.strokeStyle = "#182234"; ctx.lineWidth = 1;
+      for (let x = 0; x < w; x += 38) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
+      for (let y = 0; y < h; y += 38) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+      const readout = document.getElementById("liveReadout");
+
+      if (sym.glyph === "π") {
+        const cx = 190, cy = h / 2, rPx = 30 + v * 2.8;
+        ctx.strokeStyle = "#38bdf8"; ctx.lineWidth = 2.5;
+        ctx.beginPath(); ctx.arc(cx, cy, rPx, 0, 2 * PI_NUM); ctx.stroke();
+        ctx.strokeStyle = "#fbbf24"; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(cx - rPx, cy); ctx.lineTo(cx + rPx, cy); ctx.stroke();
+        const tx = cx + rPx * Math.cos(-PI_NUM / 3), ty = cy + rPx * Math.sin(-PI_NUM / 3);
+        ctx.strokeStyle = "#34d399";
+        ctx.beginPath(); ctx.moveTo(cx - rPx, cy); ctx.lineTo(tx, ty); ctx.lineTo(cx + rPx, cy); ctx.stroke();
+        ctx.strokeStyle = "#fb7185"; ctx.setLineDash([5, 4]);
+        ctx.beginPath(); ctx.moveTo(cx + rPx, cy - rPx * 0.9); ctx.lineTo(cx + rPx, cy + rPx * 0.9); ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillStyle = "#eef2f9"; ctx.font = "13px sans-serif";
+        ctx.fillText(`Diameter d = ${(2 * v).toFixed(2)}`, 390, 55);
+        ctx.fillText(`Circumference C = πd = ${(2 * PI_NUM * v).toFixed(12)}`, 390, 85);
+        ctx.fillText(`Area A = πr² = ${(PI_NUM * v * v).toFixed(12)}`, 390, 115);
+        ctx.fillStyle = "#34d399"; ctx.fillText("Green: Thales' inscribed semicircle triangle = 90°", 390, 150);
+        ctx.fillStyle = "#fb7185"; ctx.fillText("Pink dashed: Tangent perpendicular (90°) to radius", 390, 180);
+        readout.textContent = `Using π = ${PI_15} → C = ${(2 * PI_NUM * v).toFixed(10)} | A = ${(PI_NUM * v * v).toFixed(10)}`;
+      } else if (sym.glyph === "θ") {
+        const cx = 200, cy = h / 2, r = 82, rad = v * PI_NUM / 180;
+        ctx.strokeStyle = "#475569"; ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * PI_NUM); ctx.stroke();
+        const px = cx + r * Math.cos(-rad), py = cy + r * Math.sin(-rad);
+        ctx.strokeStyle = "#38bdf8"; ctx.lineWidth = 2.5;
+        ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(px, py); ctx.stroke();
+        ctx.strokeStyle = "#34d399"; ctx.beginPath(); ctx.moveTo(px, cy); ctx.lineTo(px, py); ctx.stroke();
+        ctx.strokeStyle = "#fbbf24"; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(px, cy); ctx.stroke();
+        readout.textContent = `θ = ${v}° = ${rad.toFixed(6)} rad | sin(θ) = ${Math.sin(rad).toFixed(5)} | cos(θ) = ${Math.cos(rad).toFixed(5)}`;
+      } else if (sym.glyph === "σ" || sym.glyph === "μ") {
+        const mu = sym.glyph === "μ" ? v : 0, sig = sym.glyph === "σ" ? v : 1.0;
+        ctx.strokeStyle = "#38bdf8"; ctx.lineWidth = 2.5; ctx.beginPath();
+        for (let px = 40; px < w - 40; px++) {
+          const x = (px - w / 2) / 75;
+          const yVal = (1 / (sig * Math.sqrt(2 * PI_NUM))) * Math.exp(-0.5 * Math.pow((x - mu) / sig, 2));
+          const py = h - 30 - yVal * 320;
+          px === 40 ? ctx.moveTo(px, py) : ctx.lineTo(px, py);
+        }
+        ctx.stroke();
+        readout.textContent = `Gaussian PDF with μ = ${mu.toFixed(2)}, σ = ${sig.toFixed(2)} (normalized by 1/√(2πσ²) with π = ${PI_15})`;
+      } else if (sym.glyph === "λ" || sym.glyph === "ω" || sym.glyph === "ψ") {
+        const freq = sym.glyph === "λ" ? (2 / v) : v;
+        ctx.strokeStyle = "#c084fc"; ctx.lineWidth = 2.5; ctx.beginPath();
+        for (let px = 30; px < w - 30; px++) {
+          const t = (px - 30) / 90, env = sym.glyph === "ψ" ? Math.exp(-0.25 * Math.pow(t - 3.8, 2)) : 1;
+          const py = h / 2 - Math.sin(freq * t) * 78 * env;
+          px === 30 ? ctx.moveTo(px, py) : ctx.lineTo(px, py);
+        }
+        ctx.stroke();
+        readout.textContent = `Wave profile at parameter = ${v} · Angular cycle scaled by 2π ≈ ${(2 * PI_NUM).toFixed(12)}`;
+      } else if (sym.glyph === "Σ" || sym.glyph === "ζ") {
+        const N = sym.glyph === "Σ" ? Math.round(v) : 30, sPow = sym.glyph === "ζ" ? v : 2;
+        let sum = 0; const barW = (w - 80) / N;
+        for (let k = 1; k <= N; k++) {
+          const term = 1 / Math.pow(k, sPow); sum += term; ctx.fillStyle = "#38bdf8";
+          const bh = Math.min(180, term * 170);
+          ctx.fillRect(40 + (k - 1) * barW, h - 28 - bh, Math.max(2, barW - 2), bh);
+        }
+        const exact2 = (PI_NUM * PI_NUM) / 6;
+        readout.textContent = sym.glyph === "ζ"
+          ? `Partial sum ζ(${sPow}) over 30 terms = ${sum.toFixed(10)} (at s=2, exact π²/6 = ${exact2.toFixed(12)})`
+          : `Basel series ∑(1/k²) for k = 1..${N}: ${sum.toFixed(10)} → approaches π²/6 = ${exact2.toFixed(12)}`;
+      } else {
+        ctx.strokeStyle = "#34d399"; ctx.lineWidth = 2.5; ctx.beginPath();
+        for (let px = 40; px < w - 40; px++) {
+          const x = (px - 40) / (w - 80), y = Math.pow(x, 1.5) * Math.min(1, v / 10), py = h - 30 - y * 180;
+          px === 40 ? ctx.moveTo(px, py) : ctx.lineTo(px, py);
+        }
+        ctx.stroke();
+        let note = `Parameter = ${v}`;
+        if (sym.glyph === "γ") { const b = v / 100; note = `At v = ${v}% c → Lorentz factor γ = ${(1 / Math.sqrt(1 - b * b)).toFixed(6)} | Euler–Mascheroni γ ≈ 0.577215664901532`; }
+        else if (sym.glyph === "φ") { let a = 1, b = 1; for (let i = 2; i < v; i++) { [a, b] = [b, a + b]; } note = `F(${v})/F(${v - 1}) = ${b}/${a} = ${(b / a).toFixed(12)} → Golden Ratio φ ≈ 1.618033988749895`; }
+        else if (sym.glyph === "Ω") { note = `At V = 12V and R = ${v} Ω → Current I = V/R = ${(12 / v).toFixed(4)} A`; }
+        readout.textContent = note;
+      }
+    }
+    function closeDrawer() { drawer.classList.remove("open"); backdrop.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); }
+    closeBtn.addEventListener("click", closeDrawer);
+    backdrop.addEventListener("click", closeDrawer);
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+    searchInput.addEventListener("input", renderGrid);
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active"); activeTier = btn.dataset.tier; renderGrid();
+      });
+    });
+    renderGrid();
+  </script>
+</body>
+</html>
+
+      
+      
