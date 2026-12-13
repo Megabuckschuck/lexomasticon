@@ -1153,7 +1153,73 @@ const COUNTRY_NAMES = {
       });
       document.addEventListener("click", () => originBadgeEl.classList.remove("open"));
     }
+const SUBSHELL_ORDER = [
+      ["1s", 2], ["2s", 2], ["2p", 6], ["3s", 2], ["3p", 6],
+      ["4s", 2], ["3d", 10], ["4p", 6], ["5s", 2], ["4d", 10],
+      ["5p", 6], ["6s", 2], ["4f", 14], ["5d", 10], ["6p", 6],
+      ["7s", 2], ["5f", 14], ["6d", 10], ["7p", 6]
+    ];
 
+    const OUTER_EXCEPTIONS = {
+      24: "3d⁵ 4s¹", 29: "3d¹⁰ 4s¹", 41: "4d⁴ 5s¹", 42: "4d⁵ 5s¹",
+      44: "4d⁷ 5s¹", 45: "4d⁸ 5s¹", 46: "4d¹⁰", 47: "4d¹⁰ 5s¹",
+      57: "5d¹ 6s²", 58: "4f¹ 5d¹ 6s²", 64: "4f⁷ 5d¹ 6s²",
+      78: "4f¹⁴ 5d⁹ 6s¹", 79: "4f¹⁴ 5d¹⁰ 6s¹", 89: "6d¹ 7s²",
+      90: "6d² 7s²", 91: "5f² 6d¹ 7s²", 92: "5f³ 6d¹ 7s²",
+      93: "5f⁴ 6d¹ 7s²", 96: "5f⁷ 6d¹ 7s²", 103: "5f¹⁴ 7s² 7p¹"
+    };
+
+    const SUPER_DIGITS = {
+      "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴",
+      "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹"
+    };
+
+    function toSuperscript(n) {
+      return String(n).split("").map((d) => SUPER_DIGITS[d] || d).join("");
+    }
+
+    function getOuterShellConfig(z) {
+      if (OUTER_EXCEPTIONS[z]) return OUTER_EXCEPTIONS[z];
+      let rem = z;
+      const filled = [];
+      for (const [sub, cap] of SUBSHELL_ORDER) {
+        if (rem <= 0) break;
+        const take = Math.min(rem, cap);
+        filled.push({ sub, n: parseInt(sub[0], 10), count: take });
+        rem -= take;
+      }
+      const maxN = Math.max(...filled.map((f) => f.n));
+      const outer = filled.filter((f) => f.n === maxN || f.count < (f.sub[1] === "d" ? 10 : f.sub[1] === "f" ? 14 : 99));
+      const parts = outer.length ? outer : [filled[filled.length - 1]];
+      return parts.map((p) => p.sub + toSuperscript(p.count)).join(" ");
+    }
+
+    function updateOuterShellPill(z) {
+      const famEl = document.getElementById("atomFamily") || document.querySelector(".family-pill, .atom-family");
+      if (!famEl || !famEl.parentElement) return;
+
+      let pill = document.getElementById("outerShellPill");
+      if (!pill) {
+        pill = document.createElement("div");
+        pill.id = "outerShellPill";
+        pill.style.cssText =
+          "display:inline-block;margin:6px auto 2px;padding:3px 12px;border-radius:999px;" +
+          "font-size:12px;font-weight:700;letter-spacing:0.04em;transition:all 0.2s ease;";
+        famEl.insertAdjacentElement("afterend", pill);
+      }
+
+      const cs = window.getComputedStyle(famEl);
+      pill.style.backgroundColor = cs.backgroundColor;
+      pill.style.color = cs.color;
+      pill.style.border = cs.border || "1px solid rgba(255,255,255,0.25)";
+      pill.textContent = "Outer Shell: " + getOuterShellConfig(z);
+    }
+
+    const _origUpdateOrigin = updateOriginBadge;
+    updateOriginBadge = function(z) {
+      _origUpdateOrigin(z);
+      updateOuterShellPill(z);
+    };
     const _origSelectElement = selectElement;
     selectElement = function(z) {
       _origSelectElement(z);
