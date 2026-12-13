@@ -850,49 +850,101 @@
       document.getElementById("countBadge").textContent = filteredList.length + " Shown · 1861–2026";
     }
 
-    function sexLabel(code) {
-      if (code === "M") return "Mare / Filly";
-      if (code === "H") return "Stallion / Entire";
-      if (code === "C") return "Colt (3YO)";
-      return "Gelding";
+    function buildBenfordHtml() {
+      const counts = { 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0 };
+      let total = 0;
+      allEditions.forEach((ed) => {
+        if (ed.b >= 1) {
+          const d = parseInt(String(ed.b).charAt(0), 10);
+          if (counts[d] !== undefined) { counts[d]++; total++; }
+        }
+      });
+      let html = "<p><strong>Formula:</strong> P(d) = log₁₀(1 + 1/d). Because Melbourne Cup fields cap at 24 starters, barriers 1 and 10–19 all start with digit <strong>1</strong> (~45.8% uniform vs <strong>30.1%</strong> Benford law), while digits 3–9 represent single gates only:</p><br>";
+      for (let d = 1; d !== 10; d++) {
+        const actualPct = total ? ((counts[d] / total) * 100) : 0;
+        const benfordPct = Math.log10(1 + 1 / d) * 100;
+        html +=
+          '<div class="benford-row">' +
+            "<div><strong>Digit " + d + "</strong></div>" +
+            '<div class="bar-track">' +
+              '<div class="bar-actual" style="width:' + Math.min(actualPct * 2, 100).toFixed(1) + '%;"></div>' +
+              '<div class="bar-theory" style="left:' + Math.min(benfordPct * 2, 98).toFixed(1) + '%;"></div>' +
+            "</div>" +
+            "<div>" + actualPct.toFixed(1) + "% vs " + benfordPct.toFixed(1) + "%</div>" +
+          "</div>";
+      }
+      html += "<br><p style='font-size:12px;color:#94a3b8;'>Cyan bar = Actual Cup Winners · Gold tick = Benford's Law P(d) = log₁₀(1 + 1/d)</p>";
+      return html;
     }
 
-    function renderCard() {
-      const ed = filteredList.at(currentIdx);
-      if (!ed) return;
-      const distNote = ed.y >= 1972 ? "3200m (Metric)" : "2 Miles (3218.7m)";
-      const tagsHtml = ed.tags.map((tg) => {
-        const cls = tg.includes("3-Peat") || tg.includes("2x") || tg.includes("Double") ? "gold" :
-                    tg.includes("Protest") || tg.includes("Vacant") || tg.includes("Last") ? "rose" : "";
-        return '<span class="tag-badge ' + cls + '">' + tg + "</span>";
-      }).join("");
+    const DRAWERS = new Array(
+      { tag: "Trainer / Jockey / Owner", title: "All-Time Legends", body: () => "<strong>Most Wins — Trainer:</strong> Bart Cummings (12 wins: 1965, 1966, 1967, 1974, 1975, 1977, 1979, 1990, 1991, 1996, 1999, 2008). Lee Freedman &amp; Etienne de Mestre share 2nd with 5 each.<br><br><strong>Most Wins — Jockey:</strong> Bobbie Lewis (4: 1902, 1915, 1919, 1927) &amp; Harry White (4: 1974, 1975, 1978, 1979).<br><br><strong>Most Wins — Owner:</strong> Lloyd Williams (7 wins: 1981, 1985, 2007, 2012, 2016, 2017, 2020), ahead of Etienne de Mestre (5) and Dato Tan Chin Nam (4)." },
+      { tag: "3-Peat & 2x Winners", title: "Multiple Cup Winners", body: () => "<strong>3-Peat (Only Horse):</strong> Makybe Diva (2003, 2004, 2005 — carrying 51 kg, 55.5 kg, then 58 kg).<br><br><strong>Two-Time Winners (4 Horses):</strong> Archer (1861, 1862), Peter Pan (1932, 1934), Rain Lover (1968, 1969), and Think Big (1974, 1975)." },
+      { tag: "Handicap vs WFA", title: "Weights & Heavy Champions", body: () => "<strong>Never Weight-for-Age:</strong> The Melbourne Cup has <em>always</em> been a Quality Handicap since 1861, deliberately weighting champions to give lighter horses a chance.<br><br><strong>Heaviest Winning Weights:</strong> Carbine (1890) won carrying <strong>66.0 kg (10 st 5 lb)</strong>; Poitrel (1920) carried <strong>63.5 kg</strong>; Phar Lap (1930) carried <strong>62.5 kg</strong> (and ran 8th carrying 68 kg in 1931).<br><br><strong>Lightest Winner:</strong> Banker (1863) carried <strong>33.5 kg</strong>." },
+      { tag: "2-Mile vs 3200m", title: "1972 Metric Transition & Times", body: () => "<strong>1861–1971 (2 Miles = 3,218.69 m):</strong> Fastest was Rain Lover (1968) in <strong>3:19.10</strong>. Slowest ever were Archer (1861) and Lantern (1864) in <strong>3:52.00</strong>.<br><br><strong>1972–Present (3,200 m):</strong> Shortened by 18.69 metres (~1.1 seconds). Course record is <strong>Kingston Rule (1990) in 3:16.30</strong>. Slowest metric Cup was Van Der Hum (1976) in <strong>3:34.10</strong> on a flooded track." },
+      { tag: "Benford's Law", title: "Barrier Draw Validator", body: () => buildBenfordHtml() },
+      { tag: "Mares vs Stallions", title: "Sex & Age Breakdown", body: () => "<strong>Stallions / Entires &amp; Colts:</strong> Historically dominated early Cups (including 22 three-year-old winners, though no 3YO has won since Skipton in 1941).<br><br><strong>Mares &amp; Fillies:</strong> Have won 16 editions — highlighted by Briseis (1876), Auraria (1895), Sister Olive (1921), Rivette (1939), Light Fingers (1965), Let's Elope (1991), Ethereal (2001), Makybe Diva (2003–05), and Verry Elleegant (2021)." },
+      { tag: "Caulfield Double", title: "Caulfield–Melbourne Double", body: () => "<strong>12 Horses Have Completed the Spring Double:</strong> Poseidon (1906), The Trump (1937), Rivette (1939), Rising Fast (1954 — also won Cox Plate), Even Stevens (1962), Galilee (1966), Gurner's Lane (1982), Let's Elope (1991), Doriemus (1995), Might And Power (1997), Ethereal (2001), and Without A Fight (2023)." },
+      { tag: "Protests & Last-to-1st", title: "Anomalies, Protests & Odds-On", body: () => "<strong>Closest Finishes:</strong> Dunaden over Red Cadeaux (2011) and Viewed over Bauer (2008) — both won by a microscopic nose (~0.02L).<br><br><strong>Came From Last:</strong> Kiwi (1983) was dead last rounding the home turn before flying past all 23 rivals; Zulu (1881) also stormed from last in a 33-horse field.<br><br><strong>Protests &amp; Relegations:</strong> No first-past-the-post winner has ever been stripped of 1st on protest, though Hall Mark (1933) and Rain Lover (1969) survived runner-up protests, and in 2019 Master Of Reality was relegated from 2nd to 4th.<br><br><strong>Odds-On Favourites:</strong> Only Phar Lap (1930, 8-11 on) and Revenue (1901, 7-4 on) won as odds-on favourites; 100-1 roughies won five times (1871, 1936, 1940, 2015)." },
+      { tag: "Female Pilots & Raiders", title: "Historic Trailblazers", body: () => "<strong>Female Jockeys:</strong> Michelle Payne broke a 154-year barrier winning on 100-1 outsider Prince Of Penzance (2015) from barrier 1.<br><br><strong>Foreign Raiders:</strong> Ireland's Vintage Crop (1993) opened the international era, followed by Media Puzzle (2002), Delta Blues (2006, Japan), Americain (2010, France), Dunaden (2011, France), Protectionist (2014, Germany), Rekindling (2017, Ireland), Cross Counter (2018, UK), and Twilight Payment (2020, Ireland)." }
+    );
 
-      document.getElementById("winnerCard").innerHTML =
-        '<div class="wc-top"><div>' +
-          '<div class="wc-year">' + ed.y + " Melbourne Cup · " + distNote + "</div>" +
-          '<div class="wc-horse">' + ed.w + "</div>" +
-          '<div class="wc-tags">' + tagsHtml + "</div>" +
-        "</div></div>" +
-        '<div class="podium-grid">' +
-          '<div class="pod-box"><div class="pod-rank">🥇 1st Winner</div><div class="pod-name">' + ed.w + "</div></div>" +
-          '<div class="pod-box"><div class="pod-rank">🥈 2nd Runner-Up</div><div class="pod-name">' + ed.s + "</div></div>" +
-          '<div class="pod-box"><div class="pod-rank">🥉 3rd Place</div><div class="pod-name">' + ed.t + "</div></div>" +
-          '<div class="pod-box"><div class="pod-rank">🏁 Last / Field Note</div><div class="pod-name">' + ed.l + "</div></div>" +
-        "</div>" +
-        '<div class="stats-grid">' +
-          '<div class="stat-item"><span class="stat-lbl">Jockey</span>' + ed.j + "</div>" +
-          '<div class="stat-item"><span class="stat-lbl">Trainer</span>' + ed.tr + "</div>" +
-          '<div class="stat-item"><span class="stat-lbl">Owner</span>' + ed.ow + "</div>" +
-          '<div class="stat-item"><span class="stat-lbl">Weight · Barrier</span>' + ed.wt + " · Gate " + (ed.b || "—") + "</div>" +
-          '<div class="stat-item"><span class="stat-lbl">Odds · Margin</span>$' + ed.o + " · " + ed.m + "</div>" +
-          '<div class="stat-item"><span class="stat-lbl">Time · Category</span>' + ed.tm + " · " + sexLabel(ed.sex) + "</div>" +
-        "</div>" +
-        '<div class="note-box">' + ed.note + "</div>";
+    function openModal(title, html) {
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalBody").innerHTML = html;
+      document.getElementById("modalBackdrop").classList.add("open");
     }
-    document.getElementById("modalBackdrop").classList.remove("open");
+
+    function openEditorModal() {
+      const ed = filteredList.at(currentIdx) || FUTURE_ENTRIES.at(0);
+      openModal("Edit / Add Melbourne Cup Year (" + ed.y + ")",
+        '<div style="display:grid;gap:8px;font-size:12px;">' +
+          '<label>Year: <input id="inY" type="number" value="' + ed.y + '" style="width:90px;padding:4px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>1st Winner: <input id="inW" value="' + (ed.w.startsWith("VACANT") ? "" : ed.w) + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>2nd Runner-Up: <input id="inS" value="' + ed.s + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>3rd Place: <input id="inT" value="' + ed.t + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>Last Horse: <input id="inL" value="' + ed.l + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>Jockey / Trainer / Owner: <input id="inJTO" value="' + ed.j + " | " + ed.tr + " | " + ed.ow + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>Weight · Barrier · Odds · Margin · Time: <input id="inStats" value="' + ed.wt + " | " + ed.b + " | " + ed.o + " | " + ed.m + " | " + ed.tm + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>Factoid Note: <input id="inNote" value="' + ed.note + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<button id="saveYearBtn" style="margin-top:6px;padding:9px;background:#66fcf1;color:#0b0c10;font-weight:800;border:none;border-radius:7px;cursor:pointer;">Save Year to Browser</button>' +
+        "</div>"
+      );
+      document.getElementById("saveYearBtn").onclick = () => {
+        const yVal = parseInt(document.getElementById("inY").value, 10) || ed.y;
+        const jto = document.getElementById("inJTO").value.split("|");
+        const st = document.getElementById("inStats").value.split("|");
+        const updated = {
+          y: yVal,
+          w: document.getElementById("inW").value.trim() || "TBD",
+          s: (document.getElementById("inS").value || "—").trim(),
+          t: (document.getElementById("inT").value || "—").trim(),
+          l: (document.getElementById("inL").value || "—").trim(),
+          j: (jto.at(0) || "—").trim(),
+          tr: (jto.at(1) || "—").trim(),
+          ow: (jto.at(2) || "—").trim(),
+          wt: (st.at(0) || "—").trim(),
+          b: parseInt((st.at(1) || "0").trim(), 10) || 0,
+          o: (st.at(2) || "—").trim(),
+          m: (st.at(3) || "—").trim(),
+          tm: (st.at(4) || "—").trim(),
+          sex: ed.sex || "G",
+          tags: new Array("Updated Entry"),
+          note: document.getElementById("inNote").value.trim()
+        };
+        try {
+          const store = JSON.parse(localStorage.getItem("lexo_melb_cup_custom") || "{}");
+          store[yVal] = updated;
+          localStorage.setItem("lexo_melb_cup_custom", JSON.stringify(store));
+        } catch (err) {}
+        const idxAll = allEditions.findIndex((x) => x.y === yVal);
+        if (idxAll !== -1) allEditions[idxAll] = updated;
+        else allEditions.unshift(updated);
+        allEditions.sort((a, b) => b.y - a.y);
+        applyFilter(activeFilter);
+        document.getElementById("modalBackdrop").classList.remove("open");
       };
     }
-
     function renderDrawers() {
       const strip = document.getElementById("drawerStrip");
       strip.innerHTML = "";
