@@ -1189,7 +1189,7 @@ const SUBSHELL_ORDER = [
         rem -= take;
       }
       const maxN = Math.max(...filled.map((f) => f.n));
-      const outer = filled.filter((f) => f.n === maxN || f.count < (f.sub[1] === "d" ? 10 : f.sub[1] === "f" ? 14 : 99));
+      const outer = filled.filter((f) => f.n === maxN || (f.sub.includes("d") && f.count !== 10) || (f.sub.includes("f") && f.count !== 14));
       const parts = outer.length ? outer : [filled[filled.length - 1]];
       return parts.map((p) => p.sub + toSuperscript(p.count)).join(" ");
     }
