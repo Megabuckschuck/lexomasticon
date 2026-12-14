@@ -389,3 +389,110 @@ javascript
       }
       renderAll();
     }
+function finishWin() {
+      clearInterval(state.timerId); state.status = "won";
+      document.getElementById("startBtn").disabled = true; document.getElementById("pauseBtn").disabled = true;
+      const st = loadStore(), lv = st.levels[state.level];
+      lv.won++; if (state.errors === 0) lv.zeroErr++;
+      const isNewTimeRec = lv.bestTime === null || state.seconds < lv.bestTime;
+      if (isNewTimeRec) lv.bestTime = state.seconds;
+      st.top10.push({ level: state.level, seconds: state.seconds, moves: state.moves, errors: state.errors, date: new Date().toLocaleDateString() });
+      st.top10.sort((a, b) => a.seconds - b.seconds || a.errors - b.errors);
+      st.top10 = st.top10.slice(0, 10);
+
+      let ratingHtml = "", isNewScoreRec = false;
+      if (lv.won <= 20) {
+        lv.calTimes.push(state.seconds); lv.calMoves.push(state.moves);
+        if (lv.won === 20) {
+          lv.benchTime = lv.calTimes.reduce((a, b) => a + b, 0) / 20;
+          lv.benchMoves = lv.calMoves.reduce((a, b) => a + b, 0) / 20;
+        }
+      } else {
+        const mult = lv.won / Math.max(1, lv.started);
+        const raw = 80 * (lv.benchTime / Math.max(1, state.seconds)) + 80 * (lv.benchMoves / Math.max(1, state.moves));
+        const score = Math.round(raw * mult);
+        isNewScoreRec = lv.topScore === null || score > lv.topScore;
+        if (isNewScoreRec) lv.topScore = score;
+        ratingHtml = `<div style="margin-top:0.45rem;font-size:0.95rem;"><strong>${state.level} Rating Score:</strong> <span style="color:var(--gold);font-size:1.15rem;">${score}</span> (Top: ${lv.topScore})</div>`;
+      }
+      saveStore(st);
+      playTone([523.25, 659.25, 783.99, 1046.5], 0.14);
+
+      const badges = [];
+      if (isNewTimeRec) badges.push(`<span class="badge-chip" style="background:var(--gold);color:#000;">⚡ New ${state.level} Record Time!</span>`);
+      if (state.errors === 0) badges.push(`<span class="badge-chip" style="background:var(--emerald);color:#000;">✨ Flawless 0-Error Solve!</span>`);
+      if (isNewScoreRec) badges.push(`<span class="badge-chip" style="background:var(--accent);color:#000;">🏆 New ${state.level} Top Score!</span>`);
+      const b = document.getElementById("celebrateBanner");
+      b.innerHTML = `<h3 style="color:var(--gold);font-size:1.15rem;">🎉 ${state.level} Board Conquered in ${formatTime(state.seconds)}!</h3><div>${badges.join("")}</div>${ratingHtml}`;
+      b.classList.add("show");
+    }
+
+    function renderAll() {
+      document.getElementById("timerDisplay").textContent = formatTime(state.seconds);
+      document.getElementById("movesDisplay").textContent = state.moves;
+      document.getElementById("errText").textContent = `${state.errors}/3`;
+      [1, 2, 3].forEach(i => document.getElementById(`d${i}`).classList.toggle("hit", i <= state.errors));
+      const counts = Array(10).fill(0);
+      state.board.forEach((v, i) => { if (v > 0 && v === state.solution[i]) counts[v]++; });
+      const gridEl = document.getElementById("sudokuGrid"); gridEl.innerHTML = "";
+      state.board.forEach((val, idx) => {
+        const r = Math.floor(idx / 9), c = idx % 9, cell = document.createElement("div");
+        cell.className = "cell" + (c === 2 || c === 5 ? " b-right" : "") + (r === 2 || r === 5 ? " b-bottom" : "");
+        if (val > 0) {
+          cell.textContent = val; cell.classList.add(state.puzzle[idx] !== 0 ? "given" : "user");
+          if (counts[val] === 9) cell.classList.add("completed-num");
+          if (val === state.selectedDigit && !state.eraseMode) cell.classList.add("same");
+        } else if (state.notes[idx].size > 0) {
+          const ng = document.createElement("div"); ng.className = "notes-grid";
+          for (let n = 1; n <= 9; n++) { const s = document.createElement("span"); s.textContent = state.notes[idx].has(n) ? n : ""; ng.appendChild(s); }
+          cell.appendChild(ng);
+        }
+        cell.addEventListener("click", () => handleCellClick(idx)); gridEl.appendChild(cell);
+      });
+      const pad = document.getElementById("numpad"); pad.innerHTML = "";
+      for (let d = 1; d <= 9; d++) {
+        const btn = document.createElement("button"); btn.textContent = d;
+        btn.className = "num-btn" + (counts[d] === 9 ? " done" : "") + (state.selectedDigit === d && !state.eraseMode ? " selected" : "");
+        btn.disabled = counts[d] === 9;
+        btn.addEventListener("click", () => { state.selectedDigit = d; state.eraseMode = false; renderAll(); });
+        pad.appendChild(btn);
+      }
+      document.getElementById("noteBtn").textContent = `✏️ Pencil Note: ${state.noteMode ? "ON" : "OFF"}`;
+      document.getElementById("noteBtn").classList.toggle("active", state.noteMode);
+      document.getElementById("eraseBtn").classList.toggle("active", state.eraseMode);
+    }
+
+    function renderTables() {
+      const st = loadStore();
+      document.getElementById("top10Body").innerHTML = st.top10.length
+        ? st.top10.map((r, i) => `<tr><td>${i + 1}</td><td>${r.level}</td><td><strong>${formatTime(r.seconds)}</strong></td><td>${r.moves}</td><td>${r.errors}</td><td>${r.date}</td></tr>`).join("")
+        : `<tr><td colspan="6" style="color:var(--muted);">No completed solves yet — conquer a board to claim #1!</td></tr>`;
+      let totS = 0, totW = 0, totZ = 0;
+      document.getElementById("levelStatsBody").innerHTML = ["Apprentice", "Scholar", "Master", "Grandmaster"].map(l => {
+        const d = st.levels[l]; totS += d.started; totW += d.won; totZ += d.zeroErr;
+        return `<tr><td><strong>${l}</strong></td><td>${d.started}</td><td>${d.won}</td><td>${d.zeroErr}</td><td>${d.bestTime !== null ? formatTime(d.bestTime) : "—"}</td><td>${d.won >= 21 && d.topScore !== null ? d.topScore : "—"}</td></tr>`;
+      }).join("");
+      document.getElementById("overallStats").innerHTML = `<div class="stat-card"><small>Games Started</small><strong>${totS}</strong></div><div class="stat-card"><small>Games Won</small><strong>${totW}</strong></div><div class="stat-card"><small>Flawless (0-Err)</small><strong>${totZ}</strong></div><div class="stat-card"><small>Win Rate</small><strong>${totS ? Math.round((totW / totS) * 100) : 0}%</strong></div>`;
+    }
+
+    document.getElementById("newGameBtn").addEventListener("click", () => initGame(document.getElementById("levelSelect").value));
+    document.getElementById("levelSelect").addEventListener("change", e => initGame(e.target.value));
+    document.getElementById("startBtn").addEventListener("click", startOrResume);
+    document.getElementById("veilStartBtn").addEventListener("click", startOrResume);
+    document.getElementById("pauseBtn").addEventListener("click", pauseGame);
+    document.getElementById("noteBtn").addEventListener("click", () => { state.noteMode = !state.noteMode; state.eraseMode = false; renderAll(); });
+    document.getElementById("eraseBtn").addEventListener("click", () => { state.eraseMode = !state.eraseMode; renderAll(); });
+    document.getElementById("soundToggle").addEventListener("click", e => { state.sound = !state.sound; e.target.textContent = state.sound ? "🔊 Sound" : "🔇 Muted"; });
+    document.getElementById("themeToggle").addEventListener("click", () => document.body.classList.toggle("light"));
+    [["navPlay", "playView"], ["navScores", "scoresView"], ["navStats", "statsView"]].forEach(([bId, vId]) => {
+      document.getElementById(bId).addEventListener("click", () => {
+        document.querySelectorAll(".view-panel").forEach(v => v.classList.remove("active"));
+        document.getElementById(vId).classList.add("active");
+        ["navPlay", "navScores", "navStats"].forEach(id => document.getElementById(id).classList.toggle("active", id === bId));
+        if (vId !== "playView") renderTables();
+      });
+    });
+    initGame("Scholar");
+  </script>
+</body>
+</html>
