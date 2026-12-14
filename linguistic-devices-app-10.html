@@ -303,22 +303,10 @@ html
       if (d.isNoun) { document.querySelectorAll(".noun-chip").forEach(btn => btn.addEventListener("click", () => { document.getElementById("nounOut").textContent = btn.dataset.info; })); }
       drawer.classList.add("open"); backdrop.classList.add("open"); drawer.setAttribute("aria-hidden", "false");
     }
-
     function closeDrawer() { drawer.classList.remove("open"); backdrop.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); }
-    document.getElementById("closeBtn").addEventListener("click", closeDrawer);
-    backdrop.addEventListener("click", closeDrawer);
-    document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
-    document.getElementById("searchBox").addEventListener("input", render);
-    document.querySelectorAll(".tab-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active"); currentFilter = btn.dataset.filter; render();
-      });
-    });
-    render();
+    document.getElementById("closeBtn").addEventListener("click", closeDrawer); backdrop.addEventListener("click", closeDrawer); document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); }); document.getElementById("searchBox").addEventListener("input", render); document.querySelectorAll(".tab-btn").forEach(btn => { btn.addEventListener("click", () => { document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active")); btn.classList.add("active"); currentFilter = btn.dataset.filter; render(); }); }); render();
   </script>
 </body>
-</html>
     
 
     
