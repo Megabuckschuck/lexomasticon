@@ -172,12 +172,6 @@
         <button class="btn" id="themeToggle">☀️/🌙</button>
       </div>
     </div>
-
-Use code with caution.
-
-Chunk 4 of 6: Play Controls, Board Markup & State Initialization (Paste Directly Below Chunk 3)
-
-html
     <div id="playView" class="view-panel active" style="padding:0;background:transparent;border:none;">
       <div class="control-panel">
         <div class="pill-row">
@@ -239,12 +233,6 @@ html
     const STORE_KEY = "lexomasticon_sudoku_v10";
     let state = { level: "Scholar", puzzle: [], solution: [], board: [], notes: [], errors: 0, moves: 0, seconds: 0, status: "ready", selectedDigit: 1, noteMode: false, eraseMode: false, timerId: null, sound: true };
 
-
-    Here are Chunks 5 and 6 (Final) of lexomasticon-sudoku-app-10.html—each kept strictly under 72 lines so there is zero parser spillage!
-
-Chunk 5 of 6: Persistent Storage, Sound Effects & Unique-Solution Sudoku Generator (Paste Directly Below Chunk 4)
-
-javascript
     function loadStore() {
       const def = { top10: [], levels: {} };
       ["Apprentice", "Scholar", "Master", "Grandmaster"].forEach(l => {
