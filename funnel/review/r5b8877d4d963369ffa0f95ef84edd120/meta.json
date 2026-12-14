@@ -1,0 +1,25 @@
+{
+  "id": "r5b8877d4d963369ffa0f95ef84edd120",
+  "slug": "umami",
+  "title": "umami",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 114,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "umami"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "glutamate, inosinate, guanylate, dashi, chemoreception, savoury, savouring"
+    }
+  ]
+}

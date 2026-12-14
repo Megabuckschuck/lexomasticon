@@ -1,0 +1,25 @@
+{
+  "id": "r0db2ed530ebd3b283c3b12aa2215177d",
+  "slug": "equanimity",
+  "title": "equanimity",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "equanimity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "equanimous, equal, animate, magnanimity, pusillanimity, clarity"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r5ac42dfd0f450c455183a5f8be2ab642",
+  "slug": "symmetry",
+  "title": "symmetry",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 113,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "symmetry"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "symmetric, symmetrical, asymmetry, antisymmetry, supersymmetry, geometry, proportion, balance, law"
+    }
+  ]
+}

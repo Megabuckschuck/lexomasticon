@@ -7,13 +7,6 @@ From `funnel/inbox/Folder-Inbox 11.md`, entry 21.
 - Already in the library as "polymath": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: polymathic, polymathy, savant, erudite, scholar, genius, ignoramus, specialist, omniscient.
 
-## finesse (r182cfe37a6f65aa39d8612aa0ec74466)
-Ready to tick.
-From `funnel/inbox/Folder-Inbox 11.md`, entry 65.
-- Text after the versioning section was removed: "---"
-- Already in the library as "finesse": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: finessed, finessing, fine, finely, finery, refine, refinement, subtlety, delicacy, craftsmanship, embellish, crudeness, bluntness, neatness, polish, virtuosity, perfection.
-
 ## aposiopesis (rc3e59027f214b31fd8e8efbf4b8fb39b)
 Ready to tick.
 From `funnel/inbox/Folder-Inbox 11.md`, entry 94.
@@ -44,7 +37,7 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 13.
 - Text after the versioning section was removed: "---"
 - Already in the library as "anthology": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (5).
-- Links to words with no entry yet: anthologies, anthologise, anthologist, chrysanthemum, lexicon, garland, collection, fragment, miscellany, treasury, omnibus, encyclopaedia.
+- Links to words with no entry yet: anthologies, anthologise, anthologist, chrysanthemum, garland, collection, fragment, miscellany, treasury, omnibus, encyclopaedia.
 
 ## reciprocity (r518bec25f6c3798c4d7ae8171f58dd92)
 Ready to tick.
@@ -129,7 +122,7 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 131.
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 12.md`, entry 132.
 - Already in the library as "genuine": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: genuinely, genuineness, ingenuous, genus, genesis, authentic, sincere, honest, candid, sterling, truth.
+- Links to words with no entry yet: genuinely, genuineness, ingenuous, genus, authentic, sincere, honest, candid, sterling, truth.
 
 ## humility (r1162dc23801ed36c64a7fc9897d77ef4)
 Ready to tick.
@@ -156,12 +149,6 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 170.
 - Already in the library as "logic": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: logical, logician, illogical, syllogism, logos, proof.
 
-## mastery (rde9a904caac87f70f78c22c2501fb25b)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 12.md`, entry 172.
-- Already in the library as "mastery": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: master, masterful, masterpiece, magistrate, magnitude, craftsmanship, apprenticeship, practice, virtuosity, excellence.
-
 ## wisdom (r123617bd41d9e57f92e76b30cf49f3b9)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 12.md`, entry 173.
@@ -185,7 +172,7 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 188.
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 12.md`, entry 261.
 - Already in the library as "ywis": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: wit, certainty, indeed, archaism, modality, etymology, philology.
+- Links to words with no entry yet: wit, certainty, indeed, archaism, modality, etymology.
 
 ## expostulate (rb631f55ab733ff3d6ffd428b7fc38b1f)
 Ready to tick.
@@ -234,13 +221,6 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 302.
 - Already in the library as "accountability": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: answerability, stewardship, audit, ethics.
 
-## grace (r48c3fbff64f58e0b7cfe9fc0c6f336f1)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 12.md`, entry 324.
-- Already in the library as "grace": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- Links to words with no entry yet: gratitude, elegance, mercy, kindness, aesthetics.
-
 ## propinquity (rd456581b5c79e168add0f12969f53599)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 13.md`, entry 9.
@@ -272,12 +252,6 @@ From `funnel/inbox/Funnel-Inbox 13.md`, entry 40.
 - Already in the library as "hospitality": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: generosity, guest, host, anthropology, ethics.
 
-## sanctuary (rf5fea3dadc99a2dd2f04b5819d435b04)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 13.md`, entry 72.
-- Already in the library as "sanctuary": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: refuge, haven, asylum, preserve, sacred, conservation, shelter, protection, ethics.
-
 ## adamant (r5ccd5c203f0f8d3ab4e2236e42d015ec)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 13.md`, entry 79.
@@ -291,24 +265,11 @@ From `funnel/inbox/Funnel-Inbox 13.md`, entry 85.
 - Already in the library as "desuetude": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: archaic, custom, repeal, obsolete, statute, linguistics, history.
 
-## logarithm (rc91f32a55b16958655a5881bb702ec3a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 13.md`, entry 93.
-- Already in the library as "logarithm": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: exponent, arithmetic, mantissa, astronomy, ratio.
-- Capitals that are not names (make them lowercase): Benford’s Law.
-
 ## culpable (re0f05e3c831ae326e46c9203e6121fe5)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 13.md`, entry 107.
 - Already in the library as "culpable": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: blameworthy, accountable, negligence, mens-rea, ethics, blameless.
-
-## perspicacious (r69a20ddec2804945fdba61947df76f91)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 13.md`, entry 110.
-- Already in the library as "perspicacious": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: astute, discerning, insightful, shrewd, inspect, perceptive, sagacious, epistemology, insight, psychology.
 
 ## transparency (rfbc555264667713b237cd84b08dd6d75)
 Ready to tick.
@@ -320,7 +281,7 @@ From `funnel/inbox/Funnel-Inbox 13.md`, entry 112.
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 13.md`, entry 113.
 - Already in the library as "yaud": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: palfrey, dray, philology, etymology, thoroughbred, history.
+- Links to words with no entry yet: palfrey, dray, etymology, thoroughbred, history.
 
 ## yaul (r3f9dab47d67c6346ed43beefc0081173)
 Ready to tick.
@@ -376,7 +337,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 13.md`, entry 133.
 - Already in the library as "yelp": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Missing sections: part of speech.
-- Links to words with no entry yet: yell, bioacoustics, ethology, semantics, philology.
+- Links to words with no entry yet: yell, bioacoustics, ethology, semantics.
 - American spelling: vocalization → vocalisation, vocalizations → vocalisations.
 - This word is already waiting for review (r45c10c4ca195ed9261e0c745e3054a92).
 
@@ -392,7 +353,7 @@ From `funnel/inbox/Funnel-Inbox 13.md`, entry 136.
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 13.md`, entry 147.
 - Already in the library as "somnolent": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: hypnosis, neurology, slumber, etymology, philology, literature.
+- Links to words with no entry yet: hypnosis, neurology, slumber, etymology, literature.
 - American spelling: characterized → characterised.
 
 ## impartiality (rf195b6f1b992e657f64422f3043aa09e)
@@ -400,12 +361,6 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 13.md`, entry 161.
 - Already in the library as "impartiality": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: impartial, neutrality, objectivity, fairness, detachment, recusal.
-
-## parity (rb44b770f2173287996251126aac248f5)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 13.md`, entry 167.
-- Already in the library as "parity": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: moiety, equivalence, balance, peer.
 
 ## icebox (r86a82aa852443be191a6b6eb334d5dcd)
 Ready to tick.
@@ -459,12 +414,224 @@ From `funnel/inbox/Funnel-Inbox 13.md`, entry 236.
 - Links to words with no entry yet: join, harness, conjugate, zygote, partnership, traction, teamwork, sever.
 - American spelling: synchronized → synchronised.
 
-## decorum (rf64bd2e5568584fc65a7cf74f4d3104a)
+## finesse (r0e5a091a7394a866c528adf5c0a159ad)
 Ready to tick.
-From `funnel/inbox/Funnel-Inbox 13.md`, entry 242.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 3.
+- Already in the library as "finesse": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: fine, finely, finery, refine, tact, deftness, style.
+
+## decorum (r7cc32372aeb6d7e3eca44c9015d93dd2)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 7.
 - Already in the library as "decorum": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: civility, propriety, etiquette, vulgarity.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: decorous, decorously, decent, decency, decorate, tact, civility, ethics.
+
+## mountain (r3d0aba145f66c49c602e0d578d96e670)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 13.
+- Already in the library as "mountain": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: mountains, mount, mountainous, mountaineer, montane, piedmont, endurance.
+
+## equanimity (r0db2ed530ebd3b283c3b12aa2215177d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 19.
+- Already in the library as "equanimity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: equanimous, equal, animate, magnanimity, pusillanimity, clarity.
+
+## serenity (rb1c82cfe4b36f2e8388a8435b9ec9454)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 20.
+- Already in the library as "serenity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: serene, serenely, serenade, stillness, clarity, acceptance, peace.
+
+## optimism (r95d1b153a7c1b89b4ccb281eed83b73e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 21.
+- Already in the library as "optimism": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: optimist, optimistic, optimal, optimize, optimum, opus, hope, agency, buoyancy, wellbeing.
+- American spelling: summarizing → summarising, popularized → popularised, satirized → satirised, optimize → optimise.
+
+## harmony (r83b2fcd0fed196ec8d8e6eb7d0521543)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 22.
+- Already in the library as "harmony": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: harmonious, harmonize, harmonic, harmonica, disharmony, philharmonic, proportion, resonance, accord, wellbeing.
 - American spelling: harmonize → harmonise.
+
+## poise (re1c19f3d44cc329d53b904e0b53fd18c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 23.
+- Already in the library as "poise": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: counterpoise, avoirdupois, pendulum, ponder, balance, readiness.
+
+## watershed (rf5990154d5cd08269c97966e28cf030f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 28.
+- Already in the library as "watershed": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: watersheds, catchment, drainage-basin, divide, turning-point, stewardship, clarity, river.
+
+## zenith (r711f498f36f8914bad8fea689ddd74d3)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 33.
+- Already in the library as "zenith": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: azimuth, nadir, horizon, navigation, illumination.
+
+## mastery (ra9fd65c38dc6ddb45bc1b61e9e733430)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 36.
+- Already in the library as "mastery": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: master, masterful, masterpiece, magistrate, craftsmanship, discipline, virtuosity, mentorship.
+
+## recrudesce (rf5f163da54eea857b8c6d2d83e8c385a)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 46.
+- Already in the library as "recrudesce": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: recrudescence, recrudescent, crude, cruel, raw, resurgence, embers, revival, pathology, persistence.
+
+## parity (r51a50505d1bacaca505d1b48af5d8ca6)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 66.
+- Text after the versioning section was removed: "."
+- Already in the library as "parity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: pair, peer, compare, nonpareil, subpar, mirror, fairness, balance, equivalence, law.
+
+## catalyst (rf1d2fa889aed4f09d09219ce47949f98)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 67.
+- Already in the library as "catalyst": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (1).
+- Links to words with no entry yet: catalysis, catalytic, catalyze, biocatalyst, enzyme, activation, spark, leverage, transformation.
+- American spelling: catalyze → catalyse.
+
+## gravitas (r7edde8d5fc7f1b49aa56ccff8540b562)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 71.
+- Already in the library as "gravitas": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: grave, gravitate, aggravate, grief, substance.
+
+## dormancy (rc4e3bac1a63319d96231e57ee9e3c18d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 74.
+- Already in the library as "dormancy": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (1).
+- Links to words with no entry yet: dormant, dormitory, dormouse, endorm, embers, seed-bank, patience, germination, endurance, readiness.
+
+## peripeteia (recf963c944d23e4b27c568acb6076f34)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 80.
+- Already in the library as "peripeteia": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: peripety, catharsis, catastrophe, symptom, narrative, drama, reversal, turning-point, poetics.
+
+## grace (r24a442bff813efe0cbec7dcdb8a72a23)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 82.
+- Already in the library as "grace": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: graceful, grateful, gratitude, gratis, disgrace, mercy, kindness, goodwill, joy.
+
+## curmudgeon (r5db444ebc839ac6b9b7e28d8295666a9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 84.
+- Already in the library as "curmudgeon": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: curmudgeonly, curmudgeonliness, humour, candour, warmth.
+
+## satire (rbb15016628e09a79fc102b637ff3b276)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 85.
+- Already in the library as "satire": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (2).
+- Links to words with no entry yet: satirical, satirize, satirist, sate, saturate, humour, wit, candour, truth.
+- American spelling: criticize → criticise, realizes → realises, satirize → satirise.
+
+## sanctuary (r7cab73d8426bed8e97802fe1f5cf61d2)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 90.
+- Already in the library as "sanctuary": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: sanctity, sanctum, saint, sacred, refuge, stewardship, peace.
+
+## logarithm (r40747ab24b17dbf1646135dd86a066c0)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 108.
+- Already in the library as "logarithm": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (2).
+- Links to words with no entry yet: logarithmic, antilogarithm, slide-rule, natural-logarithm, arithmetic, Euler–Mascheroni constant, scale, compression, proportion.
+- Capitals that are not names (make them lowercase): Euler–Mascheroni constant.
+
+## symmetry (r5ac42dfd0f450c455183a5f8be2ab642)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 114.
+- Already in the library as "symmetry": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: symmetric, symmetrical, asymmetry, antisymmetry, supersymmetry, geometry, proportion, balance, law.
+
+## umami (r5b8877d4d963369ffa0f95ef84edd120)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 115.
+- Already in the library as "umami": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: glutamate, inosinate, guanylate, dashi, chemoreception, savoury, savouring.
+
+## gustation (rac9172d55d887f2b49b4309a942b9087)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 119.
+- Already in the library as "gustation": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (1).
+- Links to words with no entry yet: gustatory, gusto, disgust, degustation, choose, chemoreception, discernment, savouring.
+- American spelling: appetizer → appetiser, recognize → recognise, specialized → specialised, flavor → flavour.
+
+## intuition (r5afe2d6044dd4fb4d3bfd7985728fabb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 126.
+- Already in the library as "intuition": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: intuitive, intuitively, intuit, counterintuitive, tutor, discernment, insight, attunement, pattern-recognition.
+- American spelling: crystallized → crystallised.
+
+## mizzle (r9a2569f91457e70a91ede4c8bb14b5de)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 127.
+- Already in the library as "mizzle": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: mist, misty, mizzling, phiz, stealth, atmosphere, fog, subtlety, weather.
+- American spelling: materialize → materialise.
+
+## alliteration (r7b2aea8a80e03fefd12dc7dd240b4557)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 140.
+- Already in the library as "alliteration": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (2).
+- Links to words with no entry yet: alliterate, alliterative, letter, literature, literal, literacy, rhythm, musicality, language.
+
+## perspicacious (r4e243832078e284c840a6f0edc73691e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 141.
+- Already in the library as "perspicacious": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: perspicacity, perspicuous, inspect, spectacles, introspection, discernment, clarity, insight, truth.
+
+## wyrd (rf74c1872e6dac719dd66190c5c05d509)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 17.md`, entry 146.
+- Already in the library as "wyrd": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: weird, worth, vertex, universe, revert, courage, destiny, agency, fortitude.
 
 ## ataraxia (re5c2cb3f33c79884d75c06b0b634ab90)
 Ready to tick.
@@ -493,7 +660,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Index 16.md`, entry 88.
 - Already in the library as "conviviality": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (5).
-- Links to words with no entry yet: convivially, convive, vivacious, vitality, eudaimonia.
+- Links to words with no entry yet: convivially, convive, vivacious, eudaimonia.
 
 ## portmanteau (r69e1d7c20e5e5aa032b7dc86c8623e27)
 Ready to tick.
@@ -528,7 +695,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Index 16.md`, entry 160.
 - Already in the library as "convalescence": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (6).
-- Links to words with no entry yet: convalesce, convalescent, valour, vitality, regimen, healing, restoration, stamina, illness.
+- Links to words with no entry yet: convalesce, convalescent, valour, regimen, healing, restoration, stamina, illness.
 
 ## aporia (r418afc2832ebcfcc5ebe208c0f6e82d3)
 Ready to tick.

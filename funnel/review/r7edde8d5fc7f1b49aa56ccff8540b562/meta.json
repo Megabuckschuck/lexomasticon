@@ -1,0 +1,25 @@
+{
+  "id": "r7edde8d5fc7f1b49aa56ccff8540b562",
+  "slug": "gravitas",
+  "title": "gravitas",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 70,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gravitas"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "grave, gravitate, aggravate, grief, substance"
+    }
+  ]
+}

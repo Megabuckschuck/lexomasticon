@@ -1,0 +1,25 @@
+{
+  "id": "r5db444ebc839ac6b9b7e28d8295666a9",
+  "slug": "curmudgeon",
+  "title": "curmudgeon",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 83,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "curmudgeon"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "curmudgeonly, curmudgeonliness, humour, candour, warmth"
+    }
+  ]
+}

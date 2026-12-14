@@ -1,0 +1,30 @@
+{
+  "id": "r5afe2d6044dd4fb4d3bfd7985728fabb",
+  "slug": "intuition",
+  "title": "intuition",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 125,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "intuition"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "intuitive, intuitively, intuit, counterintuitive, tutor, discernment, insight, attunement, pattern-recognition"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "crystallized → crystallised"
+    }
+  ]
+}

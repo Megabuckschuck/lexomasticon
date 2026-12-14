@@ -62,6 +62,24 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - palace
 - capitol
 - rome
+- counting-frame
+- suanpan
+- calculating-board
+- schoty
+- electronic-calculator
+- quantum-computer
+- mental-reckoning
+- finger
+- tally
+- place-value
+- slide-rule
+- analytical-engine
+- microprocessor
+- computation
+- abacist
+- abaci
+- abacuses
+- arithmetic
 - belly pain
 - stomach pain
 - gastralgia
@@ -84,21 +102,3 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - beginner
 - pre-literate-wondering-child
 - diligent-journeyman-apprentice
-- competent-independent-practitioner
-- seasoned-scholarly-specialist
-- inventive-master-craftsman
-- revered-guild-doyen
-- renaissance-polymath-sage
-- timeless-archetypal-preceptor
-- abecedarians
-- abecedary
-- alphabet
-- primer
-- deviation
-- divergence
-- irregularity
-- eccentricity
-- quirk
-- oddity
-- lapse
-- outlier

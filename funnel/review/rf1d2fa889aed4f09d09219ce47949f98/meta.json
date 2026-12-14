@@ -1,0 +1,30 @@
+{
+  "id": "rf1d2fa889aed4f09d09219ce47949f98",
+  "slug": "catalyst",
+  "title": "catalyst",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 66,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "catalyst"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "catalysis, catalytic, catalyze, biocatalyst, enzyme, activation, spark, leverage, transformation"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "catalyze → catalyse"
+    }
+  ]
+}

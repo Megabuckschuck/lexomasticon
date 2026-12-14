@@ -1,0 +1,25 @@
+{
+  "id": "recf963c944d23e4b27c568acb6076f34",
+  "slug": "peripeteia",
+  "title": "peripeteia",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "peripeteia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "peripety, catharsis, catastrophe, symptom, narrative, drama, reversal, turning-point, poetics"
+    }
+  ]
+}

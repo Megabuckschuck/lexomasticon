@@ -1,0 +1,25 @@
+{
+  "id": "rf5f163da54eea857b8c6d2d83e8c385a",
+  "slug": "recrudesce",
+  "title": "recrudesce",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 45,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "recrudesce"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "recrudescence, recrudescent, crude, cruel, raw, resurgence, embers, revival, pathology, persistence"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rc4e3bac1a63319d96231e57ee9e3c18d",
+  "slug": "dormancy",
+  "title": "dormancy",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 73,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "dormancy"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dormant, dormitory, dormouse, endorm, embers, seed-bank, patience, germination, endurance, readiness"
+    }
+  ]
+}

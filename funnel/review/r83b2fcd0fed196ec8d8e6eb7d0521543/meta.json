@@ -1,0 +1,30 @@
+{
+  "id": "r83b2fcd0fed196ec8d8e6eb7d0521543",
+  "slug": "harmony",
+  "title": "harmony",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 21,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "harmony"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "harmonious, harmonize, harmonic, harmonica, disharmony, philharmonic, proportion, resonance, accord, wellbeing"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "harmonize → harmonise"
+    }
+  ]
+}

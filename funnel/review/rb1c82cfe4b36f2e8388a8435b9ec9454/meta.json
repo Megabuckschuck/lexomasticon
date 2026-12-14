@@ -1,0 +1,25 @@
+{
+  "id": "rb1c82cfe4b36f2e8388a8435b9ec9454",
+  "slug": "serenity",
+  "title": "serenity",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 19,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "serenity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "serene, serenely, serenade, stillness, clarity, acceptance, peace"
+    }
+  ]
+}

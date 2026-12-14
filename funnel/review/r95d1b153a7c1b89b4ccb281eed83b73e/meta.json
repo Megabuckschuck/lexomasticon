@@ -1,0 +1,30 @@
+{
+  "id": "r95d1b153a7c1b89b4ccb281eed83b73e",
+  "slug": "optimism",
+  "title": "optimism",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "optimism"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "optimist, optimistic, optimal, optimize, optimum, opus, hope, agency, buoyancy, wellbeing"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "summarizing → summarising, popularized → popularised, satirized → satirised, optimize → optimise"
+    }
+  ]
+}

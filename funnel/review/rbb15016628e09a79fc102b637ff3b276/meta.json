@@ -1,0 +1,30 @@
+{
+  "id": "rbb15016628e09a79fc102b637ff3b276",
+  "slug": "satire",
+  "title": "satire",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 84,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "satire"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "satirical, satirize, satirist, sate, saturate, humour, wit, candour, truth"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "criticize → criticise, realizes → realises, satirize → satirise"
+    }
+  ]
+}

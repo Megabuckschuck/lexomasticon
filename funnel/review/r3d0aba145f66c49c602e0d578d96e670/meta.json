@@ -1,0 +1,25 @@
+{
+  "id": "r3d0aba145f66c49c602e0d578d96e670",
+  "slug": "mountain",
+  "title": "mountain",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "mountain"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mountains, mount, mountainous, mountaineer, montane, piedmont, endurance"
+    }
+  ]
+}

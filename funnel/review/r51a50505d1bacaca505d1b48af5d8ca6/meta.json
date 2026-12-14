@@ -1,0 +1,30 @@
+{
+  "id": "r51a50505d1bacaca505d1b48af5d8ca6",
+  "slug": "parity",
+  "title": "parity",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 65,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "."
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "parity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pair, peer, compare, nonpareil, subpar, mirror, fairness, balance, equivalence, law"
+    }
+  ]
+}

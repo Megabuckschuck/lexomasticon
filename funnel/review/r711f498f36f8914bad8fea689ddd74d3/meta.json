@@ -1,0 +1,25 @@
+{
+  "id": "r711f498f36f8914bad8fea689ddd74d3",
+  "slug": "zenith",
+  "title": "zenith",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 32,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "zenith"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "azimuth, nadir, horizon, navigation, illumination"
+    }
+  ]
+}

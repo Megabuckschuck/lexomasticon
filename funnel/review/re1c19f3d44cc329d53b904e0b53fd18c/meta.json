@@ -1,0 +1,25 @@
+{
+  "id": "re1c19f3d44cc329d53b904e0b53fd18c",
+  "slug": "poise",
+  "title": "poise",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 22,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "poise"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "counterpoise, avoirdupois, pendulum, ponder, balance, readiness"
+    }
+  ]
+}

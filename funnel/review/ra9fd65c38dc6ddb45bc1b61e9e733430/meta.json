@@ -1,0 +1,25 @@
+{
+  "id": "ra9fd65c38dc6ddb45bc1b61e9e733430",
+  "slug": "mastery",
+  "title": "mastery",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "mastery"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "master, masterful, masterpiece, magistrate, craftsmanship, discipline, virtuosity, mentorship"
+    }
+  ]
+}

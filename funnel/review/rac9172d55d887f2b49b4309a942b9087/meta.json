@@ -1,0 +1,30 @@
+{
+  "id": "rac9172d55d887f2b49b4309a942b9087",
+  "slug": "gustation",
+  "title": "gustation",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 118,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gustation"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gustatory, gusto, disgust, degustation, choose, chemoreception, discernment, savouring"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "appetizer → appetiser, recognize → recognise, specialized → specialised, flavor → flavour"
+    }
+  ]
+}

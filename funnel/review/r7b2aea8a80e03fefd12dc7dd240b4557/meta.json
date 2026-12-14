@@ -1,0 +1,25 @@
+{
+  "id": "r7b2aea8a80e03fefd12dc7dd240b4557",
+  "slug": "alliteration",
+  "title": "alliteration",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 139,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "alliteration"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "alliterate, alliterative, letter, literature, literal, literacy, rhythm, musicality, language"
+    }
+  ]
+}

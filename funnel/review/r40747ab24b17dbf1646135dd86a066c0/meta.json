@@ -1,0 +1,30 @@
+{
+  "id": "r40747ab24b17dbf1646135dd86a066c0",
+  "slug": "logarithm",
+  "title": "logarithm",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 107,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "logarithm"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "logarithmic, antilogarithm, slide-rule, natural-logarithm, arithmetic, Euler–Mascheroni constant, scale, compression, proportion"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Euler–Mascheroni constant"
+    }
+  ]
+}

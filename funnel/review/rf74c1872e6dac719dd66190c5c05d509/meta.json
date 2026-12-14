@@ -1,0 +1,25 @@
+{
+  "id": "rf74c1872e6dac719dd66190c5c05d509",
+  "slug": "wyrd",
+  "title": "wyrd",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 145,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "wyrd"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "weird, worth, vertex, universe, revert, courage, destiny, agency, fortitude"
+    }
+  ]
+}

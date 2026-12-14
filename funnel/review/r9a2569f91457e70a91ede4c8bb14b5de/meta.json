@@ -1,0 +1,30 @@
+{
+  "id": "r9a2569f91457e70a91ede4c8bb14b5de",
+  "slug": "mizzle",
+  "title": "mizzle",
+  "source": "funnel/inbox/Funnel-Inbox 17.md",
+  "piece": 126,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "mizzle"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mist, misty, mizzling, phiz, stealth, atmosphere, fog, subtlety, weather"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "materialize → materialise"
+    }
+  ]
+}
