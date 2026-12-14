@@ -90,9 +90,9 @@
     .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--border); }
     .dot.hit { background: var(--rose); border-color: var(--rose); }
     .board-wrap {
-      position: relative; margin-top: 0.75rem; background: var(--surface);
-      border: 2px solid var(--box-line); border-radius: 14px; padding: 0.45rem;
-      aspect-ratio: 1 / 1; width: 100%; max-width: 520px; margin-left: auto; margin-right: auto;
+      position: relative; margin: 0.65rem auto 0; background: var(--surface);
+      border: 2px solid var(--box-line); border-radius: 14px; padding: 0.4rem;
+      width: min(92vw, 430px); height: min(92vw, 430px);
     }
     .board-wrap.flash-warn { animation: amberFlash 0.36s ease-in-out 2; }
     @keyframes amberFlash {
