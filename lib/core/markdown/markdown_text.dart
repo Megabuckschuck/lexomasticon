@@ -26,6 +26,10 @@ abstract final class MarkdownText {
       text.replaceAll(imageArtifact, '').replaceAll('`', '');
   static final RegExp _space = RegExp(r'\s+');
 
+  /// An unmatched `**` the parser left as text (benford’s-law.md ends lines
+  /// with one); a `**` between two word characters (`2**3`) is literal.
+  static final RegExp _strayBold = RegExp(r'(?<!\w)\*\*|\*\*(?!\w)');
+
   /// The links in [text], in order, de-duplicated.
   static List<LinkRef> links(String text) => <LinkRef>{
     for (final m in wikiLink.allMatches(text))
@@ -45,7 +49,10 @@ abstract final class MarkdownText {
     final List<md.Node> nodes = md.Document(
       encodeHtml: false,
     ).parseInline(unmarked);
-    final String plain = nodes.map((n) => n.textContent).join();
+    final String plain = nodes
+        .map((n) => n.textContent)
+        .join()
+        .replaceAll(_strayBold, '');
     return fixCase(
       plain.replaceAll(_htmlTag, '').replaceAll(_space, ' ').trim(),
     );
