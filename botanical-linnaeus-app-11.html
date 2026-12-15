@@ -22,7 +22,6 @@
     .svg-box { background:#060c0a; border:1px solid var(--border); border-radius:12px; padding:0.75rem; display:grid; place-items:center; margin-bottom:0.8rem; min-height:140px; }
     .backdrop { position:fixed; inset:0; background:rgba(4,9,7,0.82); backdrop-filter:blur(6px); z-index:50; opacity:0; pointer-events:none; transition:opacity 0.24s ease; }
     .backdrop.open { opacity:1; pointer-events:
-html
     .drawer { position:fixed; top:0; right:0; width:min(860px,100vw); height:100vh; background:var(--bg); border-left:1px solid var(--border); z-index:60; transform:translateX(100%); transition:transform 0.26s ease; overflow-y:auto; padding:1.4rem 1.4rem 4rem; }
     .drawer.open { transform:translateX(0); }
     .close-btn { background:var(--surface2); border:1px solid var(--border); color:var(--text); width:44px; height:44px; border-radius:12px; font-size:1.3rem; font-weight:800; cursor:pointer; display:grid; place-items:center; }
@@ -31,11 +30,6 @@ html
     .tax-row { display:flex; justify-content:space-between; padding:0.32rem 0; border-bottom:1px dashed var(--border); font-size:0.86rem; }
     @keyframes leafBreathe { 0%,100% { transform:scale(1); opacity:0.92; } 50% { transform:scale(1.04); opacity:1; } }
     .anim-leaf svg { animation:leafBreathe 3.2s ease-in-out infinite; transform-origin:center; }
-      .drawer { position:fixed; top:0; right:0; width:min(860px,100vw); height:100vh; background:#08100d; border-left:1px solid #274236; z-index:60; transform:translateX(100%); transition:transform 0.26s ease; overflow-y:auto; padding:1.4rem 1.4rem 4rem; }
-    .drawer.open { transform:translateX(0); }
-    .close-btn { background:#172821; border:1px solid #274236; color:#eef7f2; width:44px; height:44px; border-radius:12px; font-size:1.3rem; font-weight:800; cursor:pointer; display:grid; place-items:center; }
-    .sec { margin-top:1.1rem; background:#101c17; border:1px solid #274236; border-radius:14px; padding:1rem; }
-    .tax-row { display:flex; justify-content:space-between; padding:0.32rem 0; border-bottom:1px dashed #274236; font-size:0.86rem; }
   </style>
 </head>
 <body>
