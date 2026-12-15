@@ -231,6 +231,8 @@ void main() {
       MarkdownText.toPlain('made-up numbers!** (*probability*).'),
       'made-up numbers! (probability).',
     );
+    // A literal ** between two characters (code, maths) is kept.
+    expect(MarkdownText.toPlain('`2**3`'), '2**3');
   });
 
   test('tags lose a leading #; "true" counts as a proper noun', () {
