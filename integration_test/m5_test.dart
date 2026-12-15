@@ -13,6 +13,7 @@ import 'package:lexomasticon/features/corpus/domain/corpus_import.dart';
 import 'package:lexomasticon/features/corpus/imported_corpus_store.dart';
 import 'package:lexomasticon/features/images/built_in_image_key.dart';
 import 'package:lexomasticon/features/images/image_search.dart';
+import 'package:lexomasticon/features/poetry/data/apple_poem_writer.dart';
 import 'package:path_provider/path_provider.dart';
 
 void main() {
@@ -55,6 +56,16 @@ void main() {
     for (final id in plan.writes.keys) {
       File('$dir/$id.md').deleteSync();
     }
+  });
+
+  testWidgets('Poetry Corner details come from the real Swift side', (
+    tester,
+  ) async {
+    final String? line = await const AppleOnDevicePoemWriter().details();
+    expect(
+      line,
+      matches(RegExp(r'^Apple status: \S.* · iPadOS \d+(\.\d+)* · \S+')),
+    );
   });
 
   testWidgets('Brave answers over the network (a bad key is refused)', (

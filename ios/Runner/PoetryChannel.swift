@@ -1,5 +1,6 @@
 import Flutter
 import Foundation
+import UIKit
 
 #if canImport(FoundationModels)
   import FoundationModels
@@ -12,6 +13,8 @@ import Foundation
 /// Methods on `lexomasticon/poetry`:
 /// - `availability` → available | deviceNotEligible |
 ///   appleIntelligenceNotEnabled | modelNotReady | unsupported
+/// - `details` → one line for support: Apple's raw status, iPadOS version,
+///   and whether the iPad's language is one the model supports
 /// - `respond` {instructions, prompt} → text, or a FlutterError with code
 ///   guardrail | tooLong | failed
 enum PoetryChannel {
@@ -22,6 +25,8 @@ enum PoetryChannel {
       switch call.method {
       case "availability":
         result(availability())
+      case "details":
+        result(details())
       case "respond":
         guard let args = call.arguments as? [String: Any],
           let instructions = args["instructions"] as? String,
@@ -55,6 +60,22 @@ enum PoetryChannel {
       }
     #endif
     return "unsupported"
+  }
+
+  static func details() -> String {
+    let os = "iPadOS \(UIDevice.current.systemVersion)"
+    let locale = Locale.current.identifier
+    #if canImport(FoundationModels)
+      if #available(iOS 26.0, *) {
+        let model = SystemLanguageModel.default
+        let raw = String(describing: model.availability)
+          .replacingOccurrences(of: "FoundationModels.SystemLanguageModel.Availability.", with: "")
+          .replacingOccurrences(of: "UnavailableReason.", with: "")
+        let language = model.supportsLocale(Locale.current) ? "supported" : "not supported"
+        return "Apple status: \(raw) · \(os) · \(locale) \(language)"
+      }
+    #endif
+    return "Apple status: no Foundation Models · \(os) · \(locale)"
   }
 
   #if canImport(FoundationModels)
