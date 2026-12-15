@@ -27,6 +27,17 @@ class AppleOnDevicePoemWriter implements PoemWriter {
   }
 
   @override
+  Future<String?> details() async {
+    try {
+      return await _channel.invokeMethod<String>('details');
+    } on PlatformException {
+      return null;
+    } on MissingPluginException {
+      return null;
+    }
+  }
+
+  @override
   Future<String> respond(PoemPrompt prompt) async {
     try {
       final String? text = await _channel.invokeMethod<String>(

@@ -42,6 +42,7 @@ abstract final class UiKeys {
   static const Key poetryNoteRetry = ValueKey<String>('poetryNoteRetry');
   static const Key poetryUnavailable = ValueKey<String>('poetryUnavailable');
   static const Key poetryCheckAgain = ValueKey<String>('poetryCheckAgain');
+  static const Key poetryDetails = ValueKey<String>('poetryDetails');
   static const Key poetryError = ValueKey<String>('poetryError');
   static Key poetryTone(String name) => ValueKey<String>('poetryTone.$name');
   static Key poetryStyleOption(String name) =>

@@ -100,6 +100,28 @@ void main() {
     );
   });
 
+  testWidgets(
+    'not ready: Apple status details under the note, gone when ready',
+    (tester) async {
+      final ScriptedWriter w = ScriptedWriter(
+        <Object>[],
+        available: PoemAvailability.modelNotReady,
+        detailText: 'modelNotReady · iPadOS 27.2.1 · en_AU supported',
+      );
+      await openPoetry(tester, writer: w);
+      expect(find.text(copy.unavailableNotReady), findsOneWidget);
+      expect(
+        find.text('modelNotReady · iPadOS 27.2.1 · en_AU supported'),
+        findsOneWidget,
+      );
+      w.available = PoemAvailability.available;
+      await tester.ensureVisible(find.byKey(UiKeys.poetryCheckAgain));
+      await tester.tap(find.byKey(UiKeys.poetryCheckAgain));
+      await tester.pumpAndSettle();
+      expect(find.byKey(UiKeys.poetryDetails), findsNothing);
+    },
+  );
+
   testWidgets('not supported iPad shows the device note', (tester) async {
     await openPoetry(tester);
     expect(find.text(copy.unavailableDevice), findsOneWidget);

@@ -30,6 +30,13 @@ void main() {
     expect(await writer.availability(), PoemAvailability.unsupported);
   });
 
+  test('details returns the native line; null when missing', () async {
+    answer((MethodCall call) => call.method == 'details' ? 'raw line' : null);
+    expect(await writer.details(), 'raw line');
+    messenger.setMockMethodCallHandler(channel, null);
+    expect(await writer.details(), isNull);
+  });
+
   test('no native side (older build): unsupported, never a crash', () async {
     expect(await writer.availability(), PoemAvailability.unsupported);
     expect(

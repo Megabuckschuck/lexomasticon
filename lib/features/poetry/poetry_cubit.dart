@@ -52,6 +52,7 @@ class PoetryState {
   const PoetryState({
     this.request = const PoemRequest(theme: ''),
     this.availability,
+    this.availabilityDetails,
     this.status = PoetryStatus.idle,
     this.error,
     this.result,
@@ -63,6 +64,9 @@ class PoetryState {
 
   /// Null while the first check is running.
   final PoemAvailability? availability;
+
+  /// Apple's raw status while the model can't run, else null.
+  final String? availabilityDetails;
   final PoetryStatus status;
   final PoetryError? error;
   final PoemResult? result;
@@ -81,6 +85,7 @@ class PoetryState {
   PoetryState copyWith({
     PoemRequest? request,
     PoemAvailability? availability,
+    String? Function()? availabilityDetails,
     PoetryStatus? status,
     PoetryError? Function()? error,
     PoemResult? Function()? result,
@@ -88,6 +93,9 @@ class PoetryState {
   }) => PoetryState(
     request: request ?? this.request,
     availability: availability ?? this.availability,
+    availabilityDetails: availabilityDetails == null
+        ? this.availabilityDetails
+        : availabilityDetails(),
     status: status ?? this.status,
     error: error == null ? this.error : error(),
     result: result == null ? this.result : result(),
@@ -123,20 +131,28 @@ class PoetryCubit extends Cubit<PoetryState> {
 
   Future<void> checkAvailability() async {
     final int token = ++_availabilityToken;
-    final PoemAvailability a;
+    PoemAvailability a;
     try {
       a = await _writer.availability();
     } on Object {
-      return _applyAvailability(token, PoemAvailability.unsupported);
+      a = PoemAvailability.unsupported;
     }
-    _applyAvailability(token, a);
+    String? details;
+    if (a != PoemAvailability.available) {
+      try {
+        details = await _writer.details();
+      } on Object {
+        details = null;
+      }
+    }
+    _applyAvailability(token, a, details);
   }
 
-  void _applyAvailability(int token, PoemAvailability a) {
+  void _applyAvailability(int token, PoemAvailability a, String? details) {
     if (isClosed || token != _availabilityToken) {
       return;
     }
-    emit(state.copyWith(availability: a));
+    emit(state.copyWith(availability: a, availabilityDetails: () => details));
   }
 
   void _edit(PoemRequest request) {

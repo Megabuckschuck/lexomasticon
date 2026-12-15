@@ -26,6 +26,10 @@ class PoemWriterException implements Exception {
 abstract interface class PoemWriter {
   Future<PoemAvailability> availability();
 
+  /// Apple's own status, iPadOS version and language, shown under a "not
+  /// available" note so a screenshot tells us what the iPad reports.
+  Future<String?> details();
+
   /// One answer from a fresh session. Throws [PoemWriterException].
   Future<String> respond(PoemPrompt prompt);
 }
@@ -36,6 +40,9 @@ class NoPoemWriter implements PoemWriter {
 
   @override
   Future<PoemAvailability> availability() async => PoemAvailability.unsupported;
+
+  @override
+  Future<String?> details() async => null;
 
   @override
   Future<String> respond(PoemPrompt prompt) =>

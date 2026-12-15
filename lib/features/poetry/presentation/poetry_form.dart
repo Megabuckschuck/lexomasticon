@@ -261,6 +261,12 @@ class _WriteRow extends StatelessWidget {
             key: UiKeys.poetryUnavailable,
             style: context.styles.entryMeta,
           ),
+          if (state.availabilityDetails case final String details)
+            Text(
+              details,
+              key: UiKeys.poetryDetails,
+              style: context.styles.counter,
+            ),
           TextButton(
             key: UiKeys.poetryCheckAgain,
             onPressed: cubit.checkAvailability,

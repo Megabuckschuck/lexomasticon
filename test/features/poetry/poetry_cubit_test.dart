@@ -12,16 +12,24 @@ const String note = 'It holds the tide well. The calm tone lands.';
 
 /// Plays back scripted replies; a [Completer] reply waits until completed.
 class ScriptedWriter implements PoemWriter {
-  ScriptedWriter(this.replies, {this.available = PoemAvailability.available});
+  ScriptedWriter(
+    this.replies, {
+    this.available = PoemAvailability.available,
+    this.detailText,
+  });
 
   final List<Object> replies;
   PoemAvailability available;
+  String? detailText;
   final List<PoemPrompt> prompts = <PoemPrompt>[];
   int inFlight = 0;
   int maxInFlight = 0;
 
   @override
   Future<PoemAvailability> availability() async => available;
+
+  @override
+  Future<String?> details() async => detailText;
 
   @override
   Future<String> respond(PoemPrompt prompt) async {
