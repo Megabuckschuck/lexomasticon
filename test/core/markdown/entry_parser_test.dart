@@ -226,6 +226,13 @@ void main() {
     expect(MarkdownText.toPlain('1. First item'), 'First item');
   });
 
+  test('a stray closing ** (benford’s-law.md) never reaches the screen', () {
+    expect(
+      MarkdownText.toPlain('made-up numbers!** (*probability*).'),
+      'made-up numbers! (probability).',
+    );
+  });
+
   test('tags lose a leading #; "true" counts as a proper noun', () {
     final e = parseEntry(
       '---\ntype: Encyclopedia\ntags: "#Geo, #adage"\n'

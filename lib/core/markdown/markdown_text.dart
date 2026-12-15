@@ -45,7 +45,11 @@ abstract final class MarkdownText {
     final List<md.Node> nodes = md.Document(
       encodeHtml: false,
     ).parseInline(unmarked);
-    final String plain = nodes.map((n) => n.textContent).join();
+    // An unmatched `**` (e.g. a closing one with no opener) stays as text.
+    final String plain = nodes
+        .map((n) => n.textContent)
+        .join()
+        .replaceAll('**', '');
     return fixCase(
       plain.replaceAll(_htmlTag, '').replaceAll(_space, ' ').trim(),
     );
