@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lexomasticon — App 7: Solar System Kinetic Engine</title>
+  <style>
+    :root {
+      --bg-void: #0b0c10;
+      --bg-panel: #1f2833;
+      --bg-panel-hover: #26313f;
+      --cyan-bright: #66fcf1;
+      --teal-mid: #45a29e;
+      --text-white: #ffffff;
+      --text-muted: #9aa5b1;
+      --accent-red: #e05a47;
+      --border-subtle: #2e3b4b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-void);
+      color: var(--text-white);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 16px;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 720px;
+      background-color: var(--bg-void);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 18px 22px 22px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65);
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .app-badge {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal-mid);
+    }
+
+    .appendix-loader {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .file-btn {
+      background: transparent;
+      color: var(--text-muted);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 11px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .file-btn:hover {
+      color: var(--cyan-bright);
+      border-color: var(--teal-mid);
+    }
+
+    .status-dot {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--bg-void);
+      border-radius: 8px;
+      cursor: pointer;
+      margin-bottom: 14px;
+    }
+
+    .display-frame {
+      background-color: var(--bg-panel);
+      border: 2px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 22px 26px 24px;
+      min-height: 245px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+      user-select: none;
+    }
+
+    .display-frame:hover {
+      border-color: var(--teal-mid);
+      background-color: var(--bg-panel-hover);
+    }
+
+    .planet-title {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--cyan-bright);
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+
+    .metric-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--teal-mid);
+      margin-bottom: 18px;
+    }
+
+    .metric-value {
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text-white);
+      max-width: 580px;
+      margin: 0 auto 18px;
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .progress-strip {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .pip {
+      width: 18px;
+      height: 4px;
+      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.14);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .pip.active {
+      background: var(--cyan-bright);
+      transform: scaleY(1.35);
+    }
+
+    .control-panel {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    button.ctrl-btn {
+      padding: 10px 8px;
+      border-radius: 7px;
+      border: 1px solid var(--teal-mid);
+      font-size: 13px;
+      cursor: pointer;
+      transition: transform 0.08s ease, opacity 0.15s ease, background 0.15s ease;
+    }
+
+    button.ctrl-btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-planet {
+      background-color: var(--teal-mid);
+      color: var(--bg-void);
+      font-weight: 800;
+    }
+
+    .btn-planet:hover {
+      background-color: var(--cyan-bright);
+      border-color: var(--cyan-bright);
+    }
+
+    .btn-fact {
+      background-color: var(--bg-panel);
+      color: var(--cyan-bright);
+      font-weight: 600;
+    }
+
+    .btn-fact:hover {
+      background-color: var(--bg-panel-hover);
+    }
+
+    .hint-footer {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 540px) {
+      .control-panel {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .planet-title {
+        font-size: 24px;
+      }
+      .metric-value {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <div class="top-bar">
+      <span class="app-badge">App 7 · Lexomasticon Axial Tilt Kinetic Engine</span>
+      <div class="appendix-loader">
+        <span class="status-dot" id="matrixStatus">Built-in 8×12 Matrix</span>
+        <label class="file-btn" for="mdInput">Load .md Appendix</label>
+        <input type="file" id="mdInput" accept=".md,.txt" hidden />
+      </div>
+    </div>
+
+    <canvas id="kineticCanvas" width="680" height="145" title="Click any planet to jump directly to it"></canvas>
+
+    <div class="display-frame" id="displayFrame" title="Click card or press Down Arrow for next fact">
+      <div>
+        <div class="planet-title" id="lblPlanet">Mercury</div>
+        <div class="metric-label" id="lblMetric">Light Travel Time</div>
+      </div>
+      <div class="metric-value" id="lblValue"></div>
+      <div class="progress-strip" id="progressStrip"></div>
+    </div>
+
+    <div class="control-panel">
+      <button class="ctrl-btn btn-planet" id="btnPrevPlanet">◁ Planet</button>
+      <button class="ctrl-btn btn-fact" id="btnPrevMetric">⌥ Prev Fact</button>
+      <button class="ctrl-btn btn-fact" id="btnNextMetric">⌘ Next Fact</button>
+      <button class="ctrl-btn btn-planet" id="btnNextPlanet">Planet ▷</button>
+    </div>
+
+    <div class="hint-footer">
+      Click any planet on the orbital bar · Click card for next fact · Keys: ← / → Planet, ↑ / ↓ Fact
+    </div>
+  </div>
+
+  <script>
+    const PLANETS = ["Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"];
+
+    const METRICS = [
+      "Light Travel Time",
+      "Orbit Duration",
+      "Surface Temperature",
+      "Radius & Circumference",
+      "Speed of Rotation",
+      "Axial Tilt Angle",
+      "Moons",
+      "Distance to Earth",
+      "Gravitational Pull",
+      "Discovery",
+      "Flybys",
+      "Factoid"
+    ];
+
+    const ROTATION_SPEEDS = {
+      Mercury: 0.5,
+      Venus: -0.1,
+      Earth: 5.0,
+      Mars: 4.8,
+      Jupiter: 12.0,
+      Saturn: 11.0,
+      Uranus: -7.0,
+      Neptune: 10.0
+    };
+
+    const AXIAL_TILTS = {
+      Mercury: (0.03 * Math.PI) / 180,
+      Venus: (177.3 * Math.PI) / 180,
+      Earth: (23.4 * Math.PI) / 180,
+      Mars: (25.2 * Math.PI) / 180,
+      Jupiter: (3.1 * Math.PI) / 180,
+      Saturn: (26.7 * Math.PI) / 180,
+      Uranus: (97.8 * Math.PI) / 180,
+      Neptune: (28.3 * Math.PI) / 180
+    };
+
+    const P_COLORS = ["#aaaaaa", "#e3bb76", "#2b82c9", "#e05a47", "#d4a373", "#e2bf7d", "#4b9cd3", "#3a6073"];
+    const P_SIZES = new Array(8, 12, 13, 10, 20, 17, 15, 14);
+
+    let dataMatrix = {
+      Mercury: {
+        "Light Travel Time": "3.2 minutes from the Sun (average 57.9 million km).",
+        "Orbit Duration": "87.97 Earth days — racing around the Sun at 47.4 km/s.",
+        "Surface Temperature": "-180 °C at night to +430 °C by day (widest temperature swing of any planet).",
+        "Radius & Circumference": "Mean radius: 2,439.7 km · Equatorial circumference: 15,329 km.",
+        "Speed of Rotation": "10.89 km/h at the equator (one sidereal spin takes 58.65 Earth days).",
+        "Axial Tilt Angle": "0.034° — virtually upright, leaving polar craters in permanent shadow.",
+        "Moons": "0 known natural satellites.",
+        "Distance to Earth": "77 million km (closest approach) to 222 million km (far side of Sun).",
+        "Gravitational Pull": "3.7 m/s² (~38% of Earth's surface gravity).",
+        "Discovery": "Known since antiquity; observed by Babylonian astronomers as early as the 14th century BCE.",
+        "Flybys": "Mariner 10 (1974–75), MESSENGER (2008–15), and BepiColombo (2021–25).",
+        "Factoid": "Mercury lacks a thick atmosphere, trapping no heat despite closeness to the Sun."
+      },
+      Venus: {
+        "Light Travel Time": "6.0 minutes from the Sun (average 108.2 million km).",
+        "Orbit Duration": "224.7 Earth days in a nearly circular orbit.",
+        "Surface Temperature": "+465 °C average — hotter than Mercury due to a runaway CO₂ greenhouse.",
+        "Radius & Circumference": "Mean radius: 6,051.8 km · Equatorial circumference: 38,025 km.",
+        "Speed of Rotation": "6.52 km/h retrograde (backward) — one sidereal rotation takes 243 Earth days.",
+        "Axial Tilt Angle": "177.3° — spun virtually upside down relative to its orbital plane.",
+        "Moons": "0 known natural satellites.",
+        "Distance to Earth": "38 million km at inferior conjunction — Earth's closest planetary neighbour.",
+        "Gravitational Pull": "8.87 m/s² (~90.4% of Earth's surface gravity).",
+        "Discovery": "Known since prehistoric antiquity as both the Morning Star and Evening Star.",
+        "Flybys": "Venera series, Mariner 2 (first successful planetary flyby, 1962), Magellan, and Akatsuki.",
+        "Factoid": "Venus spins so backward and slowly that its day is longer than its entire orbital year."
+    },
+    };
+
+    dataMatrix.Earth = {
+      "Light Travel Time": "8.3 minutes (1 Astronomical Unit = 149.6 million km).",
+      "Orbit Duration": "365.256 days — driving the leap-year calendar cycle.",
+      "Surface Temperature": "+15 °C global mean (ranging from -89.2 °C in Antarctica to +56.7 °C in Death Valley).",
+      "Radius & Circumference": "Mean radius: 6,371 km · Equatorial circumference: 40,075 km.",
+      "Speed of Rotation": "1,674 km/h at the equator (23 hours, 56 minutes, 4 seconds sidereal day).",
+      "Axial Tilt Angle": "23.44° — the obliquity responsible for Earth's four seasons.",
+      "Moons": "1 large natural satellite (Luna), stabilising Earth's axial tilt.",
+      "Distance to Earth": "0 km — our home vantage point in the habitable Goldilocks zone.",
+      "Gravitational Pull": "9.807 m/s² (1.00 g standard reference).",
+      "Discovery": "Recognised as a planet orbiting the Sun following the Copernican revolution (1543).",
+      "Flybys": "Continuously observed by thousands of orbital satellites and deep-space departing probes.",
+      "Factoid": "Earth is the only known planet in the celestial universe capable of harboring organic life."
+    };
+
+    dataMatrix.Mars = {
+      "Light Travel Time": "12.7 minutes from the Sun (average 227.9 million km).",
+      "Orbit Duration": "687 Earth days (1.88 Earth years).",
+      "Surface Temperature": "-65 °C average (ranging from -140 °C at winter poles to +20 °C at midday equator).",
+      "Radius & Circumference": "Mean radius: 3,389.5 km · Equatorial circumference: 21,344 km.",
+      "Speed of Rotation": "868 km/h at the equator (a Martian sol lasts 24 hours, 39 minutes).",
+      "Axial Tilt Angle": "25.19° — remarkably close to Earth's tilt, producing Earth-like seasons.",
+      "Moons": "2 small captured-asteroid moons: Phobos and Deimos.",
+      "Distance to Earth": "54.6 million km (closest opposition) to 401 million km.",
+      "Gravitational Pull": "3.72 m/s² (~38% of Earth's surface gravity).",
+      "Discovery": "Recorded by ancient Egyptian, Babylonian, and Chinese skywatchers for millennia.",
+      "Flybys": "Mariner 4 (1965), Viking 1 & 2, Curiosity, Perseverance, Ingenuity, and Mars Reconnaissance Orbiter.",
+      "Factoid": "Mars is home to Olympus Mons, the tallest volcano structure in the Solar System (~21.9 km high)."
+    };
+
+    dataMatrix.Jupiter = {
+      "Light Travel Time": "43.2 minutes from the Sun (average 778.5 million km).",
+      "Orbit Duration": "11.86 Earth years.",
+      "Surface Temperature": "-110 °C at the 1-bar cloud tops (intensifying to tens of thousands of degrees at the core).",
+      "Radius & Circumference": "Mean radius: 69,911 km · Equatorial circumference: 439,264 km.",
+      "Speed of Rotation": "45,300 km/h at the equator — fastest spin in the Solar System (9 hours, 55 minutes).",
+      "Axial Tilt Angle": "3.13° — minimal axial tilt, resulting in virtually no seasonal variation.",
+      "Moons": "95 confirmed moons, led by the four Galilean worlds: Io, Europa, Ganymede, and Callisto.",
+      "Distance to Earth": "588 million km (closest) to 968 million km.",
+      "Gravitational Pull": "24.79 m/s² (~2.53 times Earth's gravity at cloud tops).",
+      "Discovery": "Known since antiquity; Galileo's 1610 observation of its four largest moons overturned geocentrism.",
+      "Flybys": "Pioneer 10 & 11, Voyager 1 & 2, Galileo, Cassini, New Horizons, and Juno.",
+      "Factoid": "Jupiter's total physical mass is more than twice all other planets combined."
+    };
+
+    dataMatrix.Saturn = {
+      "Light Travel Time": "79.3 minutes from the Sun (average 1.43 billion km).",
+      "Orbit Duration": "29.45 Earth years.",
+      "Surface Temperature": "-140 °C average at the upper ammonia cloud deck.",
+      "Radius & Circumference": "Mean radius: 58,232 km · Equatorial circumference: 365,882 km (excluding rings).",
+      "Speed of Rotation": "35,500 km/h at the equator (10 hours, 33 minutes per rotation).",
+      "Axial Tilt Angle": "26.73° — displaying its iconic ring system at dramatic angles over a 29-year cycle.",
+      "Moons": "146+ confirmed moons, including Titan (with thick atmosphere & methane lakes) and Enceladus.",
+      "Distance to Earth": "1.2 billion km (closest) to 1.67 billion km.",
+      "Gravitational Pull": "10.44 m/s² (~1.06 times Earth's gravity despite its immense volume).",
+      "Discovery": "Known since antiquity; rings first glimpsed by Galileo (1610) and resolved by Huygens (1655).",
+      "Flybys": "Pioneer 11 (1979), Voyager 1 & 2 (1980–81), and the Cassini–Huygens orbiter (2004–17).",
+      "Factoid": "Saturn has a mean density lower than water (0.687 g/cm³) and would float inside a massive ocean tank."
+    };
+
+    dataMatrix.Uranus = {
+      "Light Travel Time": "159.6 minutes from the Sun (average 2.87 billion km).",
+      "Orbit Duration": "84.02 Earth years.",
+      "Surface Temperature": "-195 °C average — holding the coldest planetary atmosphere minimum (-224 °C).",
+      "Radius & Circumference": "Mean radius: 25,362 km · Equatorial circumference: 159,354 km.",
+      "Speed of Rotation": "9,320 km/h retrograde (17 hours, 14 minutes interior rotation).",
+      "Axial Tilt Angle": "97.77° — knocked onto its side, producing 42-year-long polar summers and winters.",
+      "Moons": "28 known moons, named after characters from Shakespeare and Alexander Pope (Titania, Oberon, Miranda).",
+      "Distance to Earth": "2.57 billion km (closest) to 3.15 billion km.",
+      "Gravitational Pull": "8.69 m/s² (~88.6% of Earth's surface gravity).",
+      "Discovery": "First planet discovered with a telescope, by William Herschel on 13 March 1781.",
+      "Flybys": "Voyager 2 remains the sole spacecraft to visit Uranus (January 1986).",
+      "Factoid": "Uranus rotates completely tilted on its side, rolling around its solar path over 84 years."
+    };
+
+    dataMatrix.Neptune = {
+      "Light Travel Time": "249.9 minutes (4.16 hours) from the Sun (average 4.50 billion km).",
+      "Orbit Duration": "164.8 Earth years — completed only one full orbit since its 1846 discovery (in 2011).",
+      "Surface Temperature": "-200 °C average at the upper methane cloud tops.",
+      "Radius & Circumference": "Mean radius: 24,622 km · Equatorial circumference: 154,705 km.",
+      "Speed of Rotation": "9,660 km/h (16 hours, 6 minutes per rotation).",
+      "Axial Tilt Angle": "28.32° — experiencing 40-year-long seasons.",
+      "Moons": "16 known moons, dominated by Triton (a captured Kuiper Belt object orbiting backward).",
+      "Distance to Earth": "4.3 billion km (closest) to 4.7 billion km.",
+      "Gravitational Pull": "11.15 m/s² (~1.14 times Earth's surface gravity).",
+      "Discovery": "First planet located via mathematical prediction (Le Verrier & Adams), observed by Galle in 1846.",
+      "Flybys": "Voyager 2 remains the only spacecraft to fly past Neptune (August 1989).",
+      "Factoid": "Neptune experiences ultra-violent supersonic wind storms reaching speeds up to 2,100 km/h."
+    };
+
+    const angles = {};
+    PLANETS.forEach((p) => { angles[p] = 0.0; });
+
+    let currentPlanetIdx = 0;
+    let currentMetricIdx = 0;
+
+    const canvas = document.getElementById("kineticCanvas");
+    const ctx = canvas.getContext("2d");
+    const lblPlanet = document.getElementById("lblPlanet");
+    const lblMetric = document.getElementById("lblMetric");
+    const lblValue = document.getElementById("lblValue");
+    const progressStrip = document.getElementById("progressStrip");
+    const matrixStatus = document.getElementById("matrixStatus");
+
+    function renderPips() {
+      progressStrip.innerHTML = "";
+      METRICS.forEach((_, idx) => {
+        const pip = document.createElement("span");
+        pip.className = "pip" + (idx === currentMetricIdx ? " active" : "");
+        progressStrip.appendChild(pip);
+      });
+    }
+
+    function updateSlideshowView() {
+      const planet = PLANETS.at(currentPlanetIdx);
+      const metric = METRICS.at(currentMetricIdx);
+      const value =
+        (dataMatrix[planet] && dataMatrix[planet][metric]) ||
+        "Data metric profile configured in companion markdown file.";
+
+      lblPlanet.textContent = planet;
+      lblMetric.textContent = metric;
+      lblValue.textContent = value;
+      renderPips();
+    }
+
+    function nextMetric() {
+      currentMetricIdx = (currentMetricIdx + 1) % METRICS.length;
+      updateSlideshowView();
+    }
+
+    function prevMetric() {
+      currentMetricIdx = (currentMetricIdx - 1 + METRICS.length) % METRICS.length;
+      updateSlideshowView();
+    }
+
+    function nextPlanet() {
+      currentPlanetIdx = (currentPlanetIdx + 1) % PLANETS.length;
+      currentMetricIdx = 0;
+      updateSlideshowView();
+    }
+
+    function prevPlanet() {
+      currentPlanetIdx = (currentPlanetIdx - 1 + PLANETS.length) % PLANETS.length;
+      currentMetricIdx = 0;
+      updateSlideshowView();
+    }
+
+    function parseMarkdownAppendix(content) {
+      const parsed = {};
+      const blocks = content.split("### ");
+      for (let i = 1; i < blocks.length; i++) {
+        const lines = blocks.at(i).trim().split("\n");
+        if (!lines.length) continue;
+        const planetName = lines.at(0).trim();
+        parsed[planetName] = {};
+        for (let j = 1; j < lines.length; j++) {
+          const line = lines.at(j).trim();
+          const match = line.match(/^-\s*\*\*(.*?)\*\*:\s*(.*)/);
+          if (match) {
+            parsed[planetName][match.at(1).trim()] = match.at(2).trim();
+          }
+        }
+      }
+      if (Object.keys(parsed).length > 0) {
+        PLANETS.forEach((p) => {
+          if (parsed[p]) {
+            dataMatrix[p] = Object.assign({}, dataMatrix[p], parsed[p]);
+          }
+        });
+        matrixStatus.textContent = "Appendix .md Loaded";
+        matrixStatus.style.color = "#66fcf1";
+        updateSlideshowView();
+      }
+    }
+
+      document.getElementById("mdInput").addEventListener("change", (e) => {
+      const file = e.target.files.item(0);
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => parseMarkdownAppendix(ev.target.result);
+      reader.readAsText(file);
+    });
+
+    canvas.addEventListener("click", (e) => {
+      const rect = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / rect.width;
+      const clickX = (e.clientX - rect.left) * scaleX;
+
+      let closestIdx = -1;
+      let minDist = 34;
+      PLANETS.forEach((_, i) => {
+        const cx = 75 + i * 75;
+        const dist = Math.abs(clickX - cx);
+        if (dist < minDist) {
+          minDist = dist;
+          closestIdx = i;
+        }
+      });
+
+      if (closestIdx !== -1) {
+        currentPlanetIdx = closestIdx;
+        currentMetricIdx = 0;
+        updateSlideshowView();
+      }
+    });
+
+    document.getElementById("btnPrevPlanet").addEventListener("click", prevPlanet);
+    document.getElementById("btnNextPlanet").addEventListener("click", nextPlanet);
+    document.getElementById("btnPrevMetric").addEventListener("click", prevMetric);
+    document.getElementById("btnNextMetric").addEventListener("click", nextMetric);
+    document.getElementById("displayFrame").addEventListener("click", nextMetric);
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") nextPlanet();
+      else if (e.key === "ArrowLeft") prevPlanet();
+      else if (e.key === "ArrowDown" || e.key === " ") {
+        e.preventDefault();
+        nextMetric();
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        prevMetric();
+      }
+    });
+
+    function animateRotation() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.ellipse(20, 62, 15, 20, 0, 0, Math.PI * 2);
+      ctx.fillStyle = "#ffcc00";
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = "#ff6600";
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.setLineDash(new Array(2, 4));
+      ctx.moveTo(35, 62);
+      ctx.lineTo(660, 62);
+      ctx.strokeStyle = "#222629";
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      ctx.setLineDash(new Array());
+
+      ctx.fillStyle = "#45a29e";
+      ctx.font = "bold 10px Arial, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("LEXOMASTICON AXIAL TILT KINETIC ENGINE", 340, 16);
+      ctx.restore();
+
+      PLANETS.forEach((p, i) => {
+        const cx = 75 + i * 75;
+        const cy = 62;
+        const r = P_SIZES.at(i);
+        const tilt = AXIAL_TILTS[p];
+        const isSelected = i === currentPlanetIdx;
+
+        angles[p] += ROTATION_SPEEDS[p] * 0.05;
+
+        if (isSelected) {
+          ctx.save();
+          ctx.beginPath();
+          ctx.setLineDash(new Array(2, 2));
+          ctx.arc(cx, cy, r + 6, 0, Math.PI * 2);
+          ctx.strokeStyle = "#66fcf1";
+          ctx.lineWidth = 1.2;
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.fillStyle = P_COLORS.at(i);
+        ctx.fill();
+        ctx.lineWidth = 1;
+        ctx.strokeStyle = "#ffffff";
+        ctx.stroke();
+
+        const axisLen = r + 5;
+        const x1 = cx - axisLen * Math.sin(tilt);
+        const y1 = cy - axisLen * Math.cos(tilt);
+        const x2 = cx + axisLen * Math.sin(tilt);
+        const y2 = cy + axisLen * Math.cos(tilt);
+
+        ctx.beginPath();
+        ctx.moveTo(x1, y1);
+        ctx.lineTo(x2, y2);
+        ctx.strokeStyle = isSelected ? "#e05a47" : "#555555";
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        const rawX = (r - 3) * Math.cos(angles[p]);
+        const rawY = (r - 5) * Math.sin(angles[p]) * 0.4;
+        const tiltedX = cx + (rawX * Math.cos(tilt) - rawY * Math.sin(tilt));
+        const tiltedY = cy + (rawX * Math.sin(tilt) + rawY * Math.cos(tilt));
+
+        ctx.beginPath();
+        ctx.arc(tiltedX, tiltedY, 2.2, 0, Math.PI * 2);
+        ctx.fillStyle = "#ffffff";
+        ctx.fill();
+        ctx.lineWidth = 0.8;
+        ctx.strokeStyle = "#111111";
+        ctx.stroke();
+
+        if (p === "Saturn") {
+          const rx1 = cx - (r + 14) * Math.cos(tilt);
+          const ry1 = cy - (r + 14) * Math.sin(tilt);
+          const rx2 = cx + (r + 14) * Math.cos(tilt);
+          const ry2 = cy + (r + 14) * Math.sin(tilt);
+
+          ctx.beginPath();
+          ctx.moveTo(rx1, ry1);
+          ctx.lineTo(rx2, ry2);
+          ctx.strokeStyle = "#ddba82";
+          ctx.lineWidth = 3;
+          ctx.stroke();
+        }
+
+        ctx.fillStyle = isSelected ? "#ffffff" : "#888888";
+        ctx.font = (isSelected ? "bold " : "") + "11px Arial, sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText(p, cx, 118);
+      });
+
+      requestAnimationFrame(animateRotation);
+    }
+
+    updateSlideshowView();
+    requestAnimationFrame(animateRotation);
+  </script>
+</body>
+</html>

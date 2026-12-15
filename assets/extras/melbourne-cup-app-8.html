@@ -1,0 +1,1010 @@
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lexomasticon — App 8: Melbourne Cup Chronicles &amp; Benford Matrix</title>
+  <style>
+    :root {
+      --bg-void: #0b0c10;
+      --bg-panel: #151b23;
+      --bg-card: #1f2833;
+      --bg-hover: #273342;
+      --cyan: #66fcf1;
+      --teal: #45a29e;
+      --gold: #fbbf24;
+      --emerald: #34d399;
+      --rose: #fb7185;
+      --violet: #a78bfa;
+      --text-main: #f1f5f9;
+      --text-dim: #94a3b8;
+      --border: #2e3b4b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg-void);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 14px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 780px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px 22px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
+    }
+
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .app-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+
+    .sub-badge {
+      font-size: 11px;
+      color: var(--gold);
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .h-scroll {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      scrollbar-width: thin;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .chip {
+      flex: 0 0 auto;
+      background: var(--bg-card);
+      color: var(--text-dim);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .chip.active {
+      background: var(--teal);
+      color: var(--bg-void);
+      border-color: var(--cyan);
+    }
+
+    .year-pill {
+      flex: 0 0 auto;
+      min-width: 56px;
+      text-align: center;
+      background: var(--bg-void);
+      color: var(--text-dim);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .year-pill.active {
+      background: var(--cyan);
+      color: var(--bg-void);
+      border-color: var(--cyan);
+      transform: translateY(-1px);
+    }
+
+    .year-pill.vacant {
+      border-style: dashed;
+      color: var(--gold);
+    .year-pill.active.vacant { color: var(--bg-void); }
+    }
+    
+
+    .winner-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+    }
+
+    .wc-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    .wc-year {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--teal);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .wc-horse {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--cyan);
+      line-height: 1.15;
+    }
+
+    .wc-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 6px;
+    }
+
+    .tag-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 5px;
+      background: rgba(102, 252, 241, 0.12);
+      color: var(--cyan);
+      border: 1px solid rgba(102, 252, 241, 0.3);
+    }
+
+    .tag-badge.gold { background: rgba(251, 191, 36, 0.14); color: var(--gold); border-color: rgba(251, 191, 36, 0.35); }
+    .tag-badge.rose { background: rgba(251, 113, 133, 0.14); color: var(--rose); border-color: rgba(251, 113, 133, 0.35); }
+
+    .podium-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .pod-box {
+      background: var(--bg-void);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+
+    .pod-rank {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-bottom: 2px;
+    }
+
+    .pod-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .stat-item {
+      background: rgba(11, 12, 16, 0.55);
+      border-radius: 7px;
+      padding: 7px 10px;
+      font-size: 12px;
+    }
+
+    .stat-lbl {
+      display: block;
+      font-size: 10px;
+      text-transform: uppercase;
+      color: var(--teal);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .note-box {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #cbd5e1;
+      background: rgba(11, 12, 16, 0.7);
+      border-left: 3px solid var(--gold);
+      padding: 9px 12px;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .nav-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .nav-btn {
+      background: var(--teal);
+      color: var(--bg-void);
+      border: none;
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .nav-btn.alt {
+      background: var(--bg-card);
+      color: var(--cyan);
+      border: 1px solid var(--teal);
+    }
+
+    .section-hdr {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+
+    .drawer-grid {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .fact-pill {
+      flex: 0 0 auto;
+      background: linear-gradient(135deg, #1f2833, #151b23);
+      border: 1px solid var(--teal);
+      color: var(--text-main);
+      border-radius: 10px;
+      padding: 10px 13px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: left;
+      min-width: 155px;
+    }
+
+    .fact-pill span {
+      display: block;
+      font-size: 10px;
+      color: var(--cyan);
+      margin-bottom: 2px;
+      text-transform: uppercase;
+    }
+
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      width: 100%;
+      max-width: 600px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: #0f172a;
+      border: 1.5px solid var(--cyan);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.9);
+    }
+
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+
+    .modal-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--cyan);
+    }
+
+    .close-btn {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .modal-body {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #e2e8f0;
+    }
+
+    .benford-row {
+      display: grid;
+      grid-template-columns: 44px 1fr 115px;
+      align-items: center;
+      gap: 8px;
+      margin: 6px 0;
+      font-size: 12px;
+    }
+
+    .bar-track {
+      height: 12px;
+      background: #1e293b;
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bar-actual {
+      height: 100%;
+      background: var(--cyan);
+      border-radius: 6px;
+    }
+
+    .bar-theory {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 2.5px;
+      background: var(--gold);
+    }
+
+    @media (max-width: 600px) {
+      .podium-grid { grid-template-columns: repeat(2, 1fr); }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <div class="header-row">
+      <div class="app-title">🏇 App 8 · Melbourne Cup Chronicles (1861–2026)</div>
+      <div class="sub-badge" id="countBadge">166 Editions · Flemington 3200m</div>
+    </div>
+
+    <div class="h-scroll" id="filterStrip"></div>
+    <div class="h-scroll" id="yearStrip"></div>
+
+    <div class="winner-card" id="winnerCard"></div>
+
+    <div class="nav-bar">
+      <button class="nav-btn" id="btnPrevYear">◁ Prev Year</button>
+      <button class="nav-btn alt" id="btnAddYear">+ Edit / Add Year</button>
+      <button class="nav-btn" id="btnNextYear">Next Year ▷</button>
+    </div>
+
+    <div class="section-hdr">Finger-Tap Record &amp; Anomaly Drawers (Scroll Across ➔)</div>
+    <div class="drawer-grid" id="drawerStrip"></div>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-title" id="modalTitle">Record Factoid</div>
+        <button class="close-btn" id="modalClose">✕ Close</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+      // =========================================================================
+    // VACANT SLOTS FOR 2025, 2026 & FUTURE YEARS — EDIT ANY TIME!
+    // Fields: y(year), w(1st), s(2nd), t(3rd), l(last), j(jockey), tr(trainer),
+    // ow(owner), wt(weight kg), b(barrier), o(odds), m(margin), tm(time),
+    // sex("M"|"F"|"G"|"C"), tags(array), note(text)
+    // =========================================================================
+    const FUTURE_ENTRIES = new Array(
+      {
+        y: 2026, w: "VACANT — Tap '+ Edit / Add Year' to enter 2026 Winner",
+        s: "—", t: "—", l: "—", j: "—", tr: "—", ow: "—",
+        wt: "—", b: 0, o: "—", m: "—", tm: "—", sex: "G",
+        tags: new Array("Vacant 2026"),
+        note: "2026 Melbourne Cup slot left blank as requested — ready for full trifecta, barrier draw, weight, margin & time."
+      },
+      {
+        y: 2025, w: "VACANT — Tap '+ Edit / Add Year' to enter 2025 Winner",
+        s: "—", t: "—", l: "—", j: "—", tr: "—", ow: "—",
+        wt: "—", b: 0, o: "—", m: "—", tm: "—", sex: "G",
+        tags: new Array("Vacant 2025"),
+        note: "2025 Melbourne Cup slot left blank as requested — ready for full trifecta, barrier draw, weight, margin & time."
+      }
+    );
+
+    const CUP_HISTORY = new Array();
+
+    function addCup(y, w, s, t, l, j, tr, ow, wt, b, o, m, tm, sex, tags, note) {
+      CUP_HISTORY.push({ y, w, s, t, l, j, tr, ow, wt, b, o, m, tm, sex, tags, note });
+    }
+
+    // 3200m Metric Era (2024 down to 1972)
+    addCup(2024, "Knight's Choice", "Warp Speed", "Okita Soushi", "Trust In You", "Robbie Dolan", "John Symons & Sheila Laxon", "C A Bain et al.", "51.5 kg", 6, "91.00", "0.1L (Short Head)", "3:19.53", "G", ["Close Finish", "Roughie"], "91-1 outsider trained by Sunshine Coast duo; Sheila Laxon became first female trainer to win two Cups (2001 & 2024).");
+    addCup(2023, "Without A Fight", "Soulcombe", "Sheraz", "Right You Are", "Mark Zahra", "Anthony & Sam Freedman", "Sheikh Mohammed Obaid al Maktoum", "56.5 kg", 16, "8.00", "2.25L", "3:18.37", "G", ["Caulfield Double", "Back-to-Back Jockey"], "Completed the 12th Caulfield–Melbourne Cup double; Mark Zahra won consecutive Cups on different horses (2022 & 2023).");
+    addCup(2022, "Gold Trip", "Emissary", "High Emocean", "Lunar Flare (SCR)", "Mark Zahra", "Ciaron Maher & David Eustace", "Australian Bloodstock", "57.5 kg", 13, "21.00", "2.0L", "3:24.04", "H", ["Heavyweight", "Stallion"], "Carried topweight 57.5 kg on soft ground; first entire/stallion winner since Fiorente in 2013.");
+    addCup(2021, "Verry Elleegant", "Incentivise", "Spanish Mission", "Grand Promenade", "James McDonald", "Chris Waller", "Jomara Bloodstock et al.", "57.0 kg", 19, "18.00", "4.0L", "3:17.43", "M", ["Mare", "Outside Barrier"], "Star mare stormed down the outside from barrier 19 carrying 57 kg to beat odds-on favourite Incentivise.");
+    addCup(2020, "Twilight Payment", "Tiger Moth", "Prince Of Arran", "King Of Leogrance", "Jye McNeil", "Joseph O'Brien", "Lloyd Williams", "55.5 kg", 12, "26.00", "0.4L (Long Neck)", "3:17.34", "G", ["Foreign Winner", "Protest / Inquiry", "COVID Empty"], "Led throughout behind closed doors; runner-up Tiger Moth jockey fined & suspended for whip breaches after stewards inquiry.");
+    addCup(2019, "Vow And Declare", "Prince Of Arran", "Il Paradiso", "Rostropovich", "Craig Williams", "Danny O'Brien", "G Corrigan et al.", "52.0 kg", 21, "11.00", "0.2L (Head)", "3:24.76", "G", ["Outside Barrier", "Protest / Inquiry", "Close Finish"], "Won from wide barrier 21; Master Of Reality finished 2nd past the post before being relegated to 4th on protest.");
+    addCup(2018, "Cross Counter", "Marmelo", "Prince Of Arran", "The Cliffsofmoher (DNF)", "Kerrin McEvoy", "Charlie Appleby", "Godolphin", "51.0 kg", 19, "12.00", "1.0L", "3:21.17", "G", ["Foreign Winner", "Outside Barrier"], "First British-trained winner in Cup history; surged from near last at the 400m from barrier 19.");
+    addCup(2017, "Rekindling", "Johannes Vermeer", "Max Dynamite", "Gallante", "Corey Brown", "Joseph O'Brien", "Lloyd Williams", "51.5 kg", 4, "15.00", "0.4L (Long Neck)", "3:21.19", "C", ["Foreign Winner"], "At 24, Joseph O'Brien became youngest winning trainer, edging out his father Aidan O'Brien's runner-up.");
+    addCup(2016, "Almandin", "Heartbreak City", "Hartnell", "Rose Of Virginia", "Kerrin McEvoy", "Robert Hickmott", "Lloyd Williams", "52.0 kg", 17, "11.00", "0.2L (Head)", "3:20.58", "G", ["Outside Barrier", "Close Finish"], "Won from barrier 17 in a two-horse war down the Flemington straight.");
+    addCup(2015, "Prince Of Penzance", "Max Dynamite", "Criterion", "Kingfisher", "Michelle Payne", "Darren Weir", "McGregor et al.", "53.0 kg", 1, "101.00", "0.5L", "3:23.15", "G", ["Female Jockey", "Inside Barrier", "Roughie"], "Michelle Payne became the first female jockey to win the Melbourne Cup, riding from barrier 1 at 100-1.");
+    addCup(2014, "Protectionist", "Red Cadeaux", "Who Shot Thebarman", "Admire Rakti (DNF)", "Ryan Moore", "Andreas Wohler", "Australian Bloodstock", "56.5 kg", 11, "8.00", "4.0L", "3:17.71", "H", ["Foreign Winner", "Stallion"], "First German-trained winner; dominant 4-length surge over three-time runner-up Red Cadeaux.");
+    addCup(2013, "Fiorente", "Red Cadeaux", "Mount Athos", "Verema (DNF)", "Damien Oliver", "Gai Waterhouse", "A T Roberts et al.", "55.0 kg", 5, "7.00", "0.75L", "3:20.30", "H", ["Stallion"], "Gai Waterhouse became the first Australian woman to train a Melbourne Cup winner.");
+    addCup(2012, "Green Moon", "Fiorente", "Jakkalberry", "Sanagas", "Brett Prebble", "Robert Hickmott", "Lloyd Williams", "53.5 kg", 5, "20.00", "1.0L", "3:20.45", "H", ["Stallion"], "Delivered owner Lloyd Williams his fourth Melbourne Cup victory.");
+    addCup(2011, "Dunaden", "Red Cadeaux", "Lucas Cranach", "Hawk Island", "Christophe Lemaire", "Mikel Delzangles", "Pearl Bloodstock", "54.5 kg", 13, "8.50", "0.02L (Nose)", "3:20.84", "H", ["Foreign Winner", "Close Finish", "Stallion"], "Closest photo finish in Cup history — French raider Dunaden edged Red Cadeaux by a whisker.");
+    addCup(2010, "Americain", "Maluckyday", "So You Think", "Illustrious Blue", "Gerald Mosse", "Alain de Royer-Dupre", "G Ryan & K Bamford", "54.5 kg", 11, "13.00", "2.75L", "3:26.87", "H", ["Foreign Winner", "Stallion"], "First French-trained winner of the Melbourne Cup.");
+    addCup(2009, "Shocking", "Crime Scene", "Mourilyan", "Changingoftheguard", "Corey Brown", "Mark Kavanagh", "Eales Racing", "51.0 kg", 21, "10.00", "0.75L", "3:23.87", "H", ["Outside Barrier", "Stallion"], "Overcame wide barrier 21 after qualifying only three days earlier in the Lexus Stakes.");
+    addCup(2008, "Viewed", "Bauer", "C'est La Guerre", "Barbaricus", "Blake Shinn", "Bart Cummings", "Dato Tan Chin Nam", "53.0 kg", 8, "41.00", "0.02L (Nose)", "3:20.40", "H", ["Bart Cummings", "Close Finish", "Stallion"], "Gave Bart Cummings his record 12th Melbourne Cup in a whisker photo over British stayer Bauer.");
+    addCup(2007, "Efficient", "Purple Moon", "Mahler", "Eskimo Queen", "Michael Rodd", "Graeme Rogerson", "Lloyd Williams", "54.5 kg", 9, "17.00", "0.5L", "3:23.34", "G", [], "Sprinted from near the rear of the field to defeat British runner-up Purple Moon.");
+    addCup(2006, "Delta Blues", "Pop Rock", "Maybe Better", "Land 'n Stars", "Yasunari Iwata", "Katsuhiko Sumii", "Sunday Racing", "56.0 kg", 10, "17.00", "0.1L (Short Head)", "3:21.47", "H", ["Foreign Winner", "Close Finish", "Stallion"], "Historic Japanese 1–2 quinella led by Delta Blues and Pop Rock.");
+    addCup(2005, "Makybe Diva", "On A Jeune", "Xcellent", "Vinnie Roe", "Glen Boss", "Lee Freedman", "Tony Santic", "58.0 kg", 14, "4.40", "1.25L", "3:19.17", "M", ["3-Peat", "Mare", "Heavyweight"], "Immortal 3-peat — only horse to win three Melbourne Cups, carrying a modern mare record 58 kg.");
+    addCup(2004, "Makybe Diva", "Vinnie Roe", "Zazzman", "Another Warrior", "Glen Boss", "Lee Freedman", "Tony Santic", "55.5 kg", 7, "3.60", "1.25L", "3:28.55", "M", ["3-Peat", "Mare"], "First mare to win two Melbourne Cups, defeating Irish stayer Vinnie Roe.");
+    addCup(2003, "Makybe Diva", "She's Archie", "Jardines Lookout", "Grey Song", "Glen Boss", "David Hall", "Tony Santic", "51.0 kg", 14, "8.00", "1.5L", "3:19.90", "M", ["3-Peat", "Mare"], "First leg of Makybe Diva's historic 2003–2005 Cup treble.");
+    addCup(2002, "Media Puzzle", "Mr Prudent", "Beekeeper", "Rain Gauge", "Damien Oliver", "Dermot Weld", "M Smurfit & L Mulryan", "52.5 kg", 3, "6.50", "2.0L", "3:16.97", "G", ["Foreign Winner"], "Emotional triumph days after Damien Oliver lost his brother Jason in a race fall.");
+    addCup(2001, "Ethereal", "Give The Slip", "Persian Punch", "Universal Prince", "Scott Seamer", "Sheila Laxon", "P & P Vela", "52.0 kg", 11, "9.00", "0.75L", "3:21.08", "M", ["Caulfield Double", "Mare"], "New Zealand mare completed the 11th Caulfield–Melbourne Cup double.");
+    addCup(2000, "Brew", "Yippyio", "Second Coming", "Sky Heights", "Kerrin McEvoy", "Mike Moroney", "Gurner's Bloodstock", "49.0 kg", 22, "15.00", "2.25L", "3:18.68", "G", ["Outside Barrier"], "20-year-old Kerrin McEvoy won from wide barrier 22 carrying featherweight 49 kg.");
+    addCup(1999, "Rogan Josh", "Central Park", "Lahiri", "Tie The Knot", "John Marshall", "Bart Cummings", "W Green et al.", "50.0 kg", 9, "6.00", "0.75L", "3:19.64", "G", ["Bart Cummings"], "Bart Cummings's 11th Cup, defeating Godolphin's Central Park.");
+    addCup(1998, "Jezabeel", "Champagne", "Persian Punch", "The Hind", "Chris Munce", "Brian Jenkins", "A K Burr et al.", "51.0 kg", 16, "17.00", "0.2L (Head)", "3:18.59", "M", ["Mare", "Close Finish"], "New Zealand mare edged fellow mare Champagne in a driving finish.");
+    addCup(1997, "Might And Power", "Doriemus", "Markham", "Aerosmith", "Jim Cassidy", "Jack Denham", "Nick Moraitis", "56.0 kg", 1, "4.50", "0.05L (Short Half-Head)", "3:18.33", "G", ["Caulfield Double", "Inside Barrier", "Close Finish"], "Led all the way from barrier 1 to complete the 10th Caulfield–Melbourne Cup double.");
+    addCup(1996, "Saintly", "Count Chivas", "Skybeau", "Peep On The Sly", "Darren Beadman", "Bart Cummings", "Dato Tan Chin Nam", "55.5 kg", 3, "9.00", "2.5L", "3:18.80", "G", ["Bart Cummings"], "Completed the Cox Plate–Melbourne Cup double for Bart Cummings.");
+    addCup(1995, "Doriemus", "Nothin' Leica Dane", "Vintage Crop", "Quick Ransom", "Damien Oliver", "Lee Freedman", "Pacers Australia", "54.5 kg", 17, "11.00", "0.75L", "3:27.60", "G", ["Caulfield Double", "Outside Barrier"], "9th Caulfield–Melbourne Cup double winner from barrier 17.");
+    addCup(1994, "Jeune", "Paris Lane", "Oompala", "Bullwinkle", "Wayne Harris", "David Hayes", "Sheikh Hamdan al Maktoum", "56.5 kg", 17, "17.00", "2.0L", "3:19.80", "H", ["Outside Barrier", "Stallion"], "Won from barrier 17 for Lindsay Park and Sheikh Hamdan.");
+    addCup(1993, "Vintage Crop", "Te Akau Nick", "Mercator", "Sirros", "Michael Kinane", "Dermot Weld", "Dr M Smurfit", "55.5 kg", 16, "15.00", "3.0L", "3:23.40", "G", ["Foreign Winner"], "Game-changing first European-trained winner to travel to Australia and win.");
+    addCup(1992, "Subzero", "Veandercross", "Castletown", "Fraar", "Greg Hall", "Lee Freedman", "D H K Investments", "54.5 kg", 13, "11.00", "2.0L", "3:24.70", "G", new Array(), "Beloved grey gelding who later became Australia's famous Cup ambassador.");
+    addCup(1991, "Let's Elope", "Shiva's Revenge", "Magnificent Jug", "Dr Grace", "Steven King", "Bart Cummings", "D & S Judd", "51.0 kg", 10, "4.00", "2.5L", "3:18.90", "M", ["Bart Cummings", "Caulfield Double", "Mare"], "8th Caulfield–Melbourne Cup double winner and Bart Cummings's 9th Cup.");
+    addCup(1990, "Kingston Rule", "The Phantom", "Mr Brooker", "Sydeston", "Darren Beadman", "Bart Cummings", "R Sangster et al.", "53.0 kg", 1, "8.00", "1.0L", "3:16.30", "H", ["Bart Cummings", "Course Record", "Inside Barrier", "Stallion"], "Smashed the 3200m course record in 3:16.30 from barrier 1 — record still stands.");
+    addCup(1989, "Tawrrific", "Super Impose", "Kudzam", "Trissama", "Shane Dye", "Lee Freedman", "K Biggs", "54.0 kg", 5, "31.00", "1.25L", "3:17.10", "H", ["Stallion"], "First of Lee Freedman's five Melbourne Cup triumphs.");
+    addCup(1988, "Empire Rose", "Natski", "Na Botto", "Dandy Andy", "Tony Allan", "Laurie Laxon", "F & E Bodle", "53.5 kg", 16, "5.50", "0.2L (Head)", "3:18.90", "M", ["Mare", "Close Finish"], "Towering 17-hand New Zealand mare prevailed in a tight finish.");
+    addCup(1987, "Kensei", "Empire Rose", "Rosedale", "Mr Lomondy", "Larry Olsen", "Les Bridge", "W & K Jones", "51.5 kg", 15, "26.00", "0.5L", "3:22.00", "G", new Array(), "Held off future 1988 winner Empire Rose.");
+    addCup(1986, "At Talaq", "Sea Legend", "Rising Fear", "My Sir Avon", "Michael Clarke", "Colin Hayes", "Sheikh Hamdan al Maktoum", "53.5 kg", 16, "9.00", "0.75L", "3:21.70", "H", ["Stallion"], "Delivered legendary trainer Colin Hayes his second Cup.");
+    addCup(1985, "What A Nuisance", "Koiro Corrie May", "Duc De La Roche", "Lacka Reason", "Pat Hyland", "John Meagher", "Lloyd Williams", "52.5 kg", 18, "15.00", "0.2L (Head)", "3:23.80", "G", ["Outside Barrier", "Close Finish"], "Lloyd Williams's first Melbourne Cup win, from barrier 18.");
+    addCup(1984, "Black Knight", "Chagemar", "Foxseal", "Mapperley Heights", "Peter Cook", "George Hanlon", "Robert Holmes a Court", "50.0 kg", 18, "9.00", "1.25L", "3:18.90", "G", ["Outside Barrier"], "Third Cup victory for master trainer George Hanlon.");
+    addCup(1983, "Kiwi", "Noble Comment", "Fountaincourt", "Triumphal March", "Jim Cassidy", "Snow Lupton", "E & N Lupton", "52.5 kg", 10, "11.00", "1.5L", "3:18.90", "G", ["Came From Last"], "Iconic come-from-last surge — dead last on the turn before weaving past the entire 24-horse field.");
+    addCup(1982, "Gurner's Lane", "Kingston Town", "Noble Comment", "Triumphal March", "Mick Dittman", "Geoff Murphy", "Gurner's Bloodstock", "56.0 kg", 17, "8.00", "0.15L (Neck)", "3:21.20", "G", ["Caulfield Double", "Outside Barrier", "Close Finish"], "7th Caulfield–Melbourne Cup double, narrowly denying champion Kingston Town.");
+    addCup(1981, "Just A Dash", "El Laurena", "Gala Mascot", "Silver Bounty", "Peter Cook", "Tommy Smith", "Lloyd Williams & R Sangster", "53.5 kg", 4, "8.00", "3.5L", "3:21.20", "G", new Array(), "Second Cup for legendary Sydney trainer Tommy Smith.");
+    addCup(1980, "Beldale Ball", "My Brown Jug", "Ming Dynasty", "Hyperno", "John Duggan", "Colin Hayes", "Robert Sangster", "49.5 kg", 20, "11.00", "2.0L", "3:19.80", "H", ["Outside Barrier", "Stallion"], "Won from wide barrier 20 for Colin Hayes and Robert Sangster.");
+    addCup(1979, "Hyperno", "Salamander", "Panamint", "Noellin", "Harry White", "Bart Cummings", "A & G Shaw", "56.0 kg", 4, "7.00", "0.15L (Neck)", "3:21.80", "G", ["Bart Cummings", "Close Finish"], "Gave jockey Harry White his fourth Melbourne Cup and Bart Cummings his seventh.");
+    addCup(1978, "Arwon", "Dandaleith", "Karaman", "Ming Dynasty", "Harry White", "George Hanlon", "B Waldron et al.", "50.5 kg", 15, "5.50", "1.0L", "3:24.30", "G", new Array(), "Third Cup for Harry White and second for George Hanlon.");
+    addCup(1977, "Gold And Black", "Reckless", "Hyperno", "Unaware", "John Duggan", "Bart Cummings", "J & V Harris", "57.0 kg", 4, "4.00", "1.5L", "3:18.40", "G", ["Bart Cummings", "Heavyweight"], "Carried 57 kg to victory for Bart Cummings.");
+    addCup(1976, "Van Der Hum", "Gold And Black", "Kythera", "Gala Supreme", "Bob Skelton", "Len Robinson", "L & R Robinson", "54.5 kg", 6, "13.00", "2.0L", "3:34.10", "G", ["Slow Modern Time"], "Won in torrential rain and heavy mud; slowest time of the 3200m metric era.");
+    addCup(1975, "Think Big", "Holiday Waggon", "Oopik", "Fury's Order", "Harry White", "Bart Cummings", "Dato Tan Chin Nam", "58.5 kg", 8, "33.00", "0.75L", "3:29.60", "G", ["2x Winner", "Bart Cummings", "Heavyweight"], "Back-to-back winner carrying 58.5 kg at 33-1.");
+    addCup(1974, "Think Big", "Leilani", "Captain Peri", "Taras Bulba", "Harry White", "Bart Cummings", "Dato Tan Chin Nam", "53.0 kg", 11, "12.00", "0.2L (Head)", "3:23.20", "G", ["2x Winner", "Bart Cummings", "Close Finish"], "First leg of Think Big's back-to-back Cups for Bart Cummings.");
+    addCup(1973, "Gala Supreme", "Glengowan", "Daneson", "Dayana", "Frank Reys", "Ray Hutchins", "I & M McDonald", "49.0 kg", 23, "13.00", "1.25L", "3:19.50", "G", ["Outside Barrier"], "Frank Reys became the first Indigenous Australian jockey to win the Melbourne Cup, from barrier 23.");
+    addCup(1972, "Piping Lane", "Magnifique", "Gunsynd", "Ballycastle", "John Letts", "George Hanlon", "L & R Trigg", "48.0 kg", 2, "41.00", "0.75L", "3:19.30", "G", ["Metric Transition"], "First Melbourne Cup run at 3200 metres (shortened by 18.69 m from 2 miles).");
+  // 2-Mile Imperial Era (1971 back to 1920)
+    addCup(1971, "Silver Knight", "Igloo", "Classic Mission", "Big Philou", "Bruce Marsh", "Eric Temperton", "Sir W Norwood", "53.5 kg", 10, "11.00", "1.25L", "3:19.50", "H", ["Stallion"], "Final Melbourne Cup run over the traditional 2-mile (3218.7m) distance.");
+    addCup(1970, "Baghdad Note", "Vansittart", "Clear Springs", "Gay Icarus", "Midge Didham", "Bob Heagney", "E C & Mrs R Spratt", "54.0 kg", 12, "10.00", "0.75L", "3:19.70", "G", [], "New Zealand stayer prevailed by three-quarters of a length.");
+    addCup(1969, "Rain Lover", "Alsop", "Ben Lomond", "Fileur", "Jim Johnson", "Mick Robins", "C A Reid", "60.5 kg", 13, "9.00", "0.2L (Head)", "3:21.50", "H", ["2x Winner", "Heavyweight", "Protest / Inquiry", "Stallion"], "Won back-to-back Cups carrying 60.5 kg and survived a runner-up protest from Alsop.");
+    addCup(1968, "Rain Lover", "Fileur", "Fans", "General Command", "Jim Johnson", "Mick Robins", "C A Reid", "52.0 kg", 4, "7.00", "8.0L", "3:19.10", "H", ["2x Winner", "Course Record", "Stallion"], "Smashed the 2-mile course record by winning by a staggering 8 lengths in 3:19.10.");
+    addCup(1967, "Red Handed", "Red Crest", "Midlander", "Craftsman", "Roy Higgins", "Bart Cummings", "A & Mrs A Rumbold", "56.0 kg", 16, "12.00", "0.15L (Neck)", "3:20.40", "G", ["Bart Cummings", "Close Finish"], "Bart Cummings's third straight Melbourne Cup win (1965–1967) and Roy Higgins's first.");
+    addCup(1966, "Galilee", "Light Fingers", "Duo", "Apa", "John Miller", "Bart Cummings", "M & Mrs M Clarke", "56.5 kg", 11, "3.25", "2.0L", "3:21.90", "G", ["Bart Cummings", "Caulfield Double"], "6th Caulfield–Melbourne Cup double winner, beating 1965 Cup winner Light Fingers.");
+    addCup(1965, "Light Fingers", "Ziema", "Midlander", "Terrific", "Roy Higgins", "Bart Cummings", "W J Broderick", "52.5 kg", 6, "16.00", "0.05L (Half-Head)", "3:21.10", "M", ["Bart Cummings", "Mare", "Close Finish"], "Bart Cummings's very first Melbourne Cup victory — quinellaed with stablemate Ziema.");
+    addCup(1964, "Polo Prince", "Elkinstan", "Welltown", "Tatua", "Ron Taylor", "John Carter", "L W & Mrs Davis", "51.5 kg", 16, "13.00", "1.25L", "3:19.60", "G", [], "New Zealand four-year-old led throughout in slick 2-mile time.");
+    addCup(1963, "Gatum Gatum", "Ilumquh", "Grand Print", "Summer Fair", "Jim Johnson", "H G Heagney", "M P Reid", "49.5 kg", 11, "9.00", "0.75L", "3:21.10", "G", [], "First of jockey Jim Johnson's three Melbourne Cup wins.");
+    addCup(1962, "Even Stevens", "Comicquita", "Ripa", "Sky High", "Les Coles", "Arch McGregor", "J Wattie", "53.5 kg", 14, "4.00", "4.0L", "3:21.40", "H", ["Caulfield Double", "Stallion"], "5th Caulfield–Melbourne Cup double winner, surging away by 4 lengths.");
+    addCup(1961, "Lord Fury", "Grand Print", "Dhaulagiri", "Mamburdi", "Ray Selkrig", "Frank Dalton", "N S Cohen", "48.0 kg", 12, "21.00", "1.5L", "3:19.50", "H", ["Stallion"], "Won at 20-1 carrying lightweight 48 kg.");
+    addCup(1960, "Hi Jinx", "Howsie", "Ilumquh", "Tulloch", "W A Smith", "Trevor Knowles", "T H Knowles & K G Wells", "49.0 kg", 6, "51.00", "0.5L", "3:23.75", "M", ["Mare", "Roughie"], "Centenary 100th Melbourne Cup won by 50-1 New Zealand mare Hi Jinx.");
+    addCup(1959, "Macdougal", "Nilarco", "Trellis", "Lord", "Pat Glennon", "R W Roden", "R N & Mrs Roden", "56.5 kg", 7, "9.00", "3.0L", "3:23.00", "G", [], "Decisive 3-length victory at 8-1.");
+    addCup(1958, "Baystone", "Monte Carlo", "Sir Blink", "Tulloch (SCR)", "Mel Schumacher", "Jack Green", "L & Mrs A Benson", "56.5 kg", 23, "15.00", "1.5L", "3:21.25", "G", ["Outside Barrier"], "Overcame outside barrier 23 to win comfortably.");
+    addCup(1957, "Straight Draw", "Prince Darius", "Pandie Sun", "Redcraze", "Noel McGrowdie", "Jack Mitchell", "E R Williams", "53.5 kg", 16, "14.00", "0.15L (Neck)", "3:24.50", "G", ["Close Finish"], "Won by a neck from Sydney three-year-old Prince Darius.");
+    addCup(1956, "Evening Peal", "Redcraze", "Caranna", "Sailor's Guide", "George Podmore", "Eddie Hush", "Mr & Mrs R White", "51.0 kg", 19, "10.00", "0.15L (Neck)", "3:19.50", "M", ["Mare", "Outside Barrier", "Close Finish"], "Won from barrier 19 during Melbourne's Olympic year.");
+    addCup(1955, "Toparoa", "Rising Fast", "Sir William", "Electro", "Neville Sellwood", "Jack Green", "N H McDonald", "48.5 kg", 15, "7.00", "0.75L", "3:28.20", "G", [], "Denied Rising Fast a back-to-back Cup while Rising Fast carried 63.5 kg.");
+    addCup(1954, "Rising Fast", "Hellion", "Gay Helios", "Aldershot", "Jack Purtell", "Ivan Tucker", "L R Spring", "59.5 kg", 10, "3.50", "1.25L", "3:23.00", "G", ["Caulfield Double", "Heavyweight"], "Only horse to sweep the Caulfield Cup, Cox Plate & Melbourne Cup in the same spring.");
+    addCup(1953, "Wodalla", "Most Regal", "My Hero", "Hydrogen", "Jack Purtell", "Bob Sinclair", "E A Underwood", "52.5 kg", 18, "15.00", "0.75L", "3:23.75", "H", ["Outside Barrier", "Stallion"], "Won from barrier 18 for trainer Bob Sinclair.");
+    addCup(1952, "Dalray", "Reformed", "Morse Code", "Aldershot", "Bill Williamson", "C C McCarthy", "C Neville", "61.0 kg", 7, "5.00", "0.5L", "3:23.75", "H", ["Heavyweight", "Stallion"], "New Zealand four-year-old carried a hefty 61 kg to victory.");
+    addCup(1951, "Delta", "Akbar", "Double Blank", "Comic Court", "Neville Sellwood", "Maurice McCarten", "A Basser", "59.5 kg", 10, "11.00", "0.75L", "3:24.25", "H", ["Heavyweight", "Stallion"], "Champion stayer carried 59.5 kg for legendary jockey Neville Sellwood.");
+    addCup(1950, "Comic Court", "Chicquita", "Morse Code", "Playboy", "Pat Glennon", "Jim Cummings", "R A, J D & A J Lee", "59.5 kg", 10, "9.00", "3.0L", "3:19.50", "H", ["Heavyweight", "Stallion"], "Trained by Jim Cummings (father of Bart Cummings); broke 2-mile record in 3:19.50.");
+    addCup(1949, "Foxzami", "Hoyle", "Benvolo", "Carbon Copy", "Billy Fellows", "Dan Lewis", "L G Robinson", "55.0 kg", 23, "17.00", "1.5L", "3:28.50", "H", ["Outside Barrier", "Stallion"], "Won from wide barrier 23 at 16-1.");
+    addCup(1948, "Rimfire", "Dark Marne", "Saxony", "Russia", "Ray Neville", "Stan Boyden", "H G Raymond", "45.5 kg", 16, "81.00", "0.5L", "3:21.00", "G", ["Roughie"], "First Melbourne Cup decided by photo-finish camera, at 80-1 odds.");
+    addCup(1947, "Hiraji", "Fresh Boy", "Red Fury", "Columnist", "Jack Purtell", "J W McCurley", "F W Hughes", "49.5 kg", 24, "16.00", "0.5L", "3:28.00", "G", ["Outside Barrier"], "Famous grey gelding overcame widest barrier 24.");
+    addCup(1946, "Russia", "On Target", "Carey", "Bernborough", "Darby Munro", "Ted Hush", "J G Leeds & E Hush", "57.0 kg", 20, "17.00", "5.0L", "3:21.25", "H", ["Heavyweight", "Outside Barrier", "Stallion"], "Surged clear by 5 lengths from barrier 20.");
+    addCup(1945, "Rainbird", "Silver Link", "Leonard", "Lawrence", "Billy Cook", "Stan Lamond Jr", "C A Reid", "49.0 kg", 11, "13.00", "0.75L", "3:24.25", "M", ["Mare"], "Won by South Australian mare Rainbird right after WWII.");
+    addCup(1944, "Sirius", "Peter", "Cellini", "Lawrence", "Darby Munro", "Ernest Fisher", "R Turnbull", "53.0 kg", 9, "7.00", "0.5L", "3:24.50", "H", ["Stallion"], "Run on a Saturday during wartime restrictions.");
+    addCup(1943, "Dark Felt", "Counsel", "Claudette", "Skipton", "Vic Hartney", "Ray Webster", "J A Cain", "52.5 kg", 11, "8.00", "0.75L", "3:23.25", "H", ["Stallion"], "Also run on a Saturday during WWII.");
+    addCup(1942, "Colonus", "Phocion", "Heart's Desire", "Pandect", "Harry McCloud", "Frank Manning", "L O Menck", "45.5 kg", 21, "33.00", "7.0L", "3:33.25", "H", ["Outside Barrier", "Stallion"], "Ran away by 7 lengths on heavy wartime track from barrier 21.");
+    addCup(1941, "Skipton", "Son Of Aurous", "Beau Vite", "Lucrative", "Billy Cook", "Jack Fryer", "Mrs J J Kitson", "48.0 kg", 17, "8.00", "0.15L (Neck)", "3:23.75", "C", ["3YO Winner", "Outside Barrier"], "Three-year-old colt won both the Victoria Derby and Melbourne Cup.");
+    addCup(1940, "Old Rowley", "Maikai", "Tidal Wave", "Beau Vite", "Andy Knox", "Jack Scully", "J A Scully", "50.5 kg", 19, "101.00", "1.0L", "3:26.00", "G", ["Roughie", "Outside Barrier"], "100-1 boilover victory from barrier 19.");
+    addCup(1939, "Rivette", "Maikai", "Pantler", "Mosaic", "Teddy Preston", "Harry Bamber", "H Bamber", "44.0 kg", 11, "6.00", "0.5L", "3:27.00", "M", ["Caulfield Double", "Mare"], "3rd Caulfield–Melbourne Cup double winner, carrying lightweight 44 kg.");
+    addCup(1938, "Catalogue", "Bourbon", "Ortelle's Star", "Royal Chief", "Fred Shean", "Allan McDonald", "Mrs A Jamieson", "53.5 kg", 13, "26.00", "3.0L", "3:26.25", "G", [], "Eight-year-old New Zealand gelding — oldest horse to win the Melbourne Cup.");
+    addCup(1937, "The Trump", "Willie Win", "Sarcherie", "Allunga", "Ashley Reed", "Stan Reid", "E Eccles", "53.0 kg", 12, "12.00", "0.5L", "3:21.50", "G", ["Caulfield Double"], "2nd Caulfield–Melbourne Cup double winner.");
+    addCup(1936, "Wotan", "Silver Standard", "Balkan Prince", "Young Idea", "Ossie Phillips", "Jack Fryer", "T A, W & R Smith", "50.0 kg", 13, "101.00", "0.15L (Neck)", "3:21.25", "H", ["Roughie", "Stallion"], "100-1 New Zealand outsider broke the 2-mile record in 3:21.25.");
+    addCup(1935, "Marabou", "Sarcherie", "Sylvandale", "Contact", "Keith Voitre", "Lou Robertson", "J Fell & T Hogan", "49.5 kg", 17, "5.50", "2.5L", "3:23.75", "H", ["Outside Barrier", "Stallion"], "Won decisively for legendary trainer Lou Robertson.");
+    addCup(1934, "Peter Pan", "Sarcherie", "La Trobe", "Nightly", "Darby Munro", "Frank McGrath", "R R Dangar", "61.0 kg", 18, "15.00", "0.75L", "3:40.50", "H", ["2x Winner", "Heavyweight", "Outside Barrier", "Stallion"], "Won his second Cup carrying 61 kg in a torrential downpour from wide barrier 18.");
+    addCup(1933, "Hall Mark", "Shadow King", "Gaine Carrington", "Flail", "Jack O'Sullivan", "Jack Holt", "C B Kellow", "48.0 kg", 4, "8.00", "0.2L (Head)", "3:27.50", "C", ["3YO Winner", "Protest / Inquiry"], "3YO colt survived a dramatic protest from runner-up Shadow King.");
+    addCup(1932, "Peter Pan", "Yarramba", "Shadow King", "Lough Neagh", "Bill Duncan", "Frank McGrath", "R R Dangar", "47.5 kg", 23, "5.00", "0.15L (Neck)", "3:23.25", "C", ["2x Winner", "3YO Winner", "Outside Barrier"], "First of Peter Pan's two Melbourne Cups, overcoming barrier 23.");
+    addCup(1931, "White Nose", "Shadow King", "Concentrate", "Phar Lap", "Neville Percival", "E J Hatwell", "H P McLachlan", "43.5 kg", 8, "9.00", "2.0L", "3:26.00", "H", ["Stallion"], "Defeated Phar Lap who carried a crushing 68 kg (10 st 10 lb) and finished 8th.");
+    addCup(1930, "Phar Lap", "Second Wind", "Shadow King", "Carry On", "Jim Pike", "Harry Telford", "H R Telford & D J Davis", "62.5 kg", 14, "1.73", "3.0L", "3:27.75", "G", ["Odds-On Fav", "Heavyweight"], "Shortest-priced favourite ever (8-11 on), carrying 62.5 kg after surviving a shooting attempt days earlier.");
+    addCup(1929, "Nightmarch", "Paquito", "Phar Lap", "High Syce", "Roy Reed", "A McAulay", "A Louisson", "58.0 kg", 4, "10.00", "3.0L", "3:26.50", "H", ["Heavyweight", "Stallion"], "Cox Plate winner carried 58 kg to beat 3YO Phar Lap (who ran 3rd).");
+    addCup(1928, "Statesman", "Strephon", "Demost", "Oatendale", "Jimmy Munro", "W Kelso", "W Kelso", "51.0 kg", 14, "15.00", "4.0L", "3:23.50", "H", ["Stallion"], "Swept clear by 4 lengths for owner-trainer W Kelso.");
+    addCup(1927, "Trivalve", "Silvius", "Son O' Mine", "Pilliewinkie", "Bobbie Lewis", "James Scobie", "E E D Clarke", "47.5 kg", 13, "6.00", "1.0L", "3:24.00", "C", ["3YO Winner"], "4th Cup for both jockey Bobbie Lewis and trainer James Scobie.");
+    addCup(1926, "Spearfelt", "Naos", "Pantheon", "Royal Charter", "Hugh Cairns", "V O'Neill", "D Grant", "58.5 kg", 14, "11.00", "0.5L", "3:22.75", "H", ["Heavyweight", "Stallion"], "Carried 58.5 kg to victory in 3:22.75.");
+    addCup(1925, "Windbag", "Manfred", "Pilliewinkie", "Tookarby", "Jimmy Munro", "George Price", "R Miller", "58.0 kg", 4, "8.00", "0.5L", "3:22.75", "H", ["Heavyweight", "Stallion"], "Epic straight duel defeating brilliant 3YO Manfred.");
+    addCup(1924, "Backwood", "Stand By", "Spearfelt", "Lilypond", "P Brown", "R Bradfield", "E L Baillieu & Constable", "51.5 kg", 8, "7.00", "0.2L (Head)", "3:26.50", "H", ["Stallion"], "British-bred entire won by a head.");
+    addCup(1923, "Bitalli", "Rivoli", "Accarak", "Rapine", "A Wilson", "James Scobie", "A T Craig", "44.5 kg", 12, "5.00", "0.75L", "3:24.25", "G", new Array(), "Third Cup victory for master trainer James Scobie.");
+    addCup(1922, "King Ingoda", "The Cypher", "Mufti", "Tangalooma", "A Wilson", "James Scobie", "C L Dubois & R W Bennett", "45.0 kg", 19, "9.00", "0.5L", "3:28.25", "H", ["Outside Barrier", "Stallion"], "Won from barrier 19 for trainer James Scobie.");
+    addCup(1921, "Sister Olive", "The Rover", "Amazonia", "Eurythmic", "Ted O'Sullivan", "J Williams", "F W Norman", "43.0 kg", 16, "17.00", "1.5L", "3:27.75", "M", ["3YO Winner", "Mare"], "Three-year-old filly won carrying lightweight 43 kg.");
+    addCup(1920, "Poitrel", "Erasmus", "Queen Comedy", "Salitros", "Ken Bracken", "H J Robinson", "W & F A Moses", "63.5 kg", 23, "9.00", "0.5L", "3:25.75", "H", ["Heavyweight", "Outside Barrier", "Stallion"], "Carried a massive 63.5 kg (10 st) from barrier 23 to defeat Erasmus.");
+    addCup(1919, "Artilleryman", "Richmond Main", "Two Blues", "Lucknow", "Bobbie Lewis", "P T Heywood", "Sir S Hordern & A D Murphy", "47.5 kg", 10, "8.00", "6.0L", "3:24.50", "C", ["3YO Winner"], "Won by 6 lengths in 3:24.50 for Bobbie Lewis's third Cup.");
+    addCup(1918, "Night Watch", "Kennaquhair", "Gadabout", "Desert Gold", "W Duncan", "R Bradfield", "C L Macdonald", "42.0 kg", 13, "5.50", "0.5L", "3:25.75", "G", new Array(), "Lightweight 42 kg winner in 3:25.75.");
+    addCup(1917, "Westcourt", "Lingle", "Wallace Isinglass", "Lavendo", "W H McLachlan", "J Burton", "D U Seaton", "53.0 kg", 7, "11.00", "0.05L (Short Half-Head)", "3:26.75", "H", ["Close Finish", "Stallion"], "Third Cup victory for jockey W H McLachlan.");
+    addCup(1916, "Sasanof", "Shepherd King", "St Spasa", "Cyklon", "Foley", "M Hobbs", "W G Stead & E S Luttrell", "43.5 kg", 21, "13.00", "2.5L", "3:27.75", "G", ["3YO Winner", "Outside Barrier"], "3YO New Zealand gelding won from wide barrier 21.");
+    addCup(1915, "Patrobas", "Westcourt", "Carlita", "Mountain Knight", "Bobbie Lewis", "C Wheeler", "Mrs E A Widdis", "47.5 kg", 12, "15.00", "0.5L", "3:28.50", "C", ["3YO Winner"], "First Melbourne Cup won by a female owner (Mrs E A Widdis).");
+    addCup(1914, "Kingsburgh", "Sir Alwynton", "Moonbria", "Posinatus", "G Meddick", "I Foulsham", "L K S Mackinnon", "43.5 kg", 11, "21.00", "0.75L", "3:26.00", "H", ["Stallion"], "Owned by VRC chairman L K S Mackinnon.");
+    addCup(1913, "Posinatus", "Belove", "Ulva's Isle", "Beragoon", "A Shanahan", "J Chambers", "J Chambers", "48.0 kg", 14, "16.00", "0.75L", "3:31.00", "G", new Array(), "Led all the way at 15-1.");
+    addCup(1912, "Piastre", "Hallowmas", "Uncle Sam", "Duke Foote", "A Shanahan", "R O'Connor", "W Brown", "50.0 kg", 10, "8.00", "1.5L", "3:27.50", "H", ["Stallion"], "First of jockey A Shanahan's back-to-back Cups.");
+    addCup(1911, "The Parisian", "Flavian", "Didus", "Trafalgar", "R Cameron", "C Wheeler", "J F Kirby", "55.5 kg", 9, "7.00", "2.0L", "3:27.75", "G", new Array(), "Defeated champion stayer Trafalgar.");
+    addCup(1910, "Comedy King", "Trafalgar", "Apple Pie", "Aborigine", "W H McLachlan", "J Lynch", "Sol Green", "49.5 kg", 5, "11.00", "0.15L (Neck)", "3:27.75", "H", ["Foreign Winner", "Close Finish", "Stallion"], "First Northern Hemisphere-bred horse to win the Melbourne Cup.");
+    addCup(1909, "Prince Foote", "Alawa", "Aberdeen", "Trafalgar", "W H McLachlan", "Frank McGrath", "J Baron", "48.5 kg", 12, "5.00", "3.0L", "3:27.50", "C", ["3YO Winner"], "3YO colt swept the AJC Derby, VRC Derby & Melbourne Cup.");
+    addCup(1908, "Lord Nolan", "Tulkeroo", "Delaware", "Mooltan", "J R Flynn", "E A Mayo", "J Mayo", "42.5 kg", 17, "17.00", "0.15L (Neck)", "3:28.75", "C", ["3YO Winner", "Outside Barrier", "Close Finish"], "3YO colt won by a neck from barrier 17.");
+    addCup(1907, "Apologue", "Mooltan", "Mountain King", "Poseidon", "W Evans", "I Earnshaw", "R L Cleland", "48.5 kg", 13, "4.00", "0.75L", "3:27.50", "H", ["Stallion"], "Well-backed 3-1 favourite won for trainer Ike Earnshaw.");
+    addCup(1906, "Poseidon", "Antonius", "Proceed", "Dividend", "T Clayton", "I Earnshaw", "H R Denison", "47.5 kg", 11, "3.25", "3.0L", "3:31.50", "C", ["Caulfield Double", "3YO Winner"], "First horse to win the Caulfield–Melbourne Cup double (and as a 3YO!).");
+    addCup(1905, "Blue Spec", "Scot Free", "Tartan", "Marvel Loch", "F Bullock", "Walter Hickenbotham", "P A Connolly", "51.0 kg", 15, "11.00", "0.75L", "3:27.50", "H", ["Stallion"], "Fourth Cup for legendary trainer Walter Hickenbotham.");
+    addCup(1904, "Acrasia", "Lord Cardigan", "Blinker", "Wairiki", "T Clayton", "A E Wills", "H Oxenham", "47.5 kg", 8, "15.00", "0.75L", "3:28.25", "M", ["Mare"], "Denied 1903 winner Lord Cardigan a repeat victory.");
+    addCup(1903, "Lord Cardigan", "Wakeful", "Seaport", "Abundance", "N Godby", "A E Cornwell", "J Mayo", "41.5 kg", 14, "6.00", "0.75L", "3:29.25", "C", ["3YO Winner"], "3YO carrying 41.5 kg edged great mare Wakeful (who carried 63.5 kg!).");
+    addCup(1902, "The Victory", "Vanity Fair", "Abundance", "Wakeful", "Bobbie Lewis", "R Bradfield", "Clark & Robinson", "56.5 kg", 12, "26.00", "1.0L", "3:29.00", "H", ["Stallion"], "Bobbie Lewis's first of four Melbourne Cup victories.");
+    addCup(1901, "Revenue", "San Fran", "Khaki", "Hymettus", "F Dunn", "H Munro", "C L Macdonald", "49.0 kg", 6, "2.75", "0.5L", "3:30.50", "G", ["Odds-On Fav"], "Started at 7-4 favourite to take the first Cup after Australian Federation.");
+    addCup(1900, "Clean Sweep", "Malster", "Alix", "La Carabine", "A Richardson", "J Scobie", "F T Forrest", "44.5 kg", 9, "21.00", "0.5L", "3:29.00", "C", ["3YO Winner"], "James Scobie's first of four Melbourne Cup wins as trainer.");
+  // Foundational Era (1899 back to 1861)
+    addCup(1899, "Merriwee", "Voyou", "Dewey", "Wait-A-Bit", "V Turner", "Walter Hickenbotham", "H Power", "47.5 kg", 12, "13.00", "1.5L", "3:36.25", "C", ["3YO Winner"], "3YO colt won both the Victoria Derby and Melbourne Cup.");
+    addCup(1898, "The Grafter", "Wait-A-Bit", "Cocos", "Amberite", "J Gough", "W Forrester", "W Forrester", "58.0 kg", 15, "8.00", "0.15L (Neck)", "3:29.75", "G", ["Heavyweight", "Close Finish"], "Full brother to 1897 winner Gaulus — unique full-sibling back-to-back Cup winners.");
+    addCup(1897, "Gaulus", "The Grafter", "Aurum", "Battalion", "S Callinan", "W Forrester", "W Forrester", "49.0 kg", 10, "15.00", "0.05L (Half-Head)", "3:31.00", "H", ["Close Finish", "Stallion"], "Edged his full brother The Grafter by half a head in a famous family quinella.");
+    addCup(1896, "Newhaven", "Bloodshot", "The Skipper", "Resolute", "H J Gardiner", "Walter Hickenbotham", "W T Jones & S Cooper", "50.5 kg", 8, "5.00", "6.0L", "3:28.50", "C", ["3YO Winner"], "Brilliant 3YO colt won by 6 lengths for Walter Hickenbotham.");
+    addCup(1895, "Auraria", "Hova", "Burrabari", "Wallace", "J Stevenson", "J H Hill", "D James", "46.5 kg", 14, "33.00", "0.15L (Neck)", "3:29.00", "M", ["3YO Winner", "Mare", "Close Finish"], "3YO filly won at 33-1 by a neck.");
+    addCup(1894, "Patron", "Devon", "Nada", "Ruenalf", "H Dawes", "R Bradfield", "F W Purches", "58.5 kg", 9, "33.00", "0.75L", "3:31.00", "H", ["Heavyweight", "Stallion"], "33-1 winner carrying 58.5 kg.");
+    addCup(1893, "Tarcoola", "Carnage", "Jeweller", "Camoola", "H Cripps", "J Cripps", "J D Lewis", "52.5 kg", 11, "41.00", "0.5L", "3:30.50", "H", ["Roughie", "Stallion"], "Won at 40-1 over 3YO Derby winner Carnage.");
+    addCup(1892, "Glenloth", "Ronda", "Penance", "Malvolio", "G Robson", "M Carmody", "M Carmody", "50.5 kg", 16, "51.00", "3.0L", "3:36.25", "H", ["Roughie", "Stallion"], "50-1 outsider won in heavy rain and boggy ground.");
+    addCup(1891, "Malvolio", "Sir William", "Strathmore", "Carbine (SCR)", "G Redfearn", "J Redfearn", "J Redfearn", "52.5 kg", 7, "11.00", "0.15L (Neck)", "3:29.25", "H", ["Stallion", "Close Finish"], "Father-and-son owner-trainer-jockey triumph for the Redfearn family.");
+    addCup(1890, "Carbine", "Highborn", "Correze", "Chintz", "Mick O'Brien", "Walter Hickenbotham", "D S Wallace", "66.0 kg", 1, "5.00", "2.5L", "3:28.25", "H", ["Heavyweight", "Course Record", "Inside Barrier", "Stallion"], "All-time weight-carrying record — 66 kg (10 st 5 lb) in a record 39-horse field, breaking the 2-mile record.");
+    addCup(1889, "Bravo", "Carbine", "Melos", "Dreadnought", "J Anwin", "T Wilson", "W T Jones", "54.0 kg", 10, "9.00", "1.0L", "3:32.50", "H", ["Stallion"], "Defeated Carbine (who carried 63.5 kg into 2nd before his historic 1890 triumph).");
+    addCup(1888, "Mentor", "Tradition", "The Yeoman", "Cyclops", "Mick O'Brien", "Walter Hickenbotham", "D S Wallace", "52.0 kg", 8, "8.00", "1.5L", "3:30.75", "H", ["Stallion"], "First of Walter Hickenbotham's four Melbourne Cup wins as trainer.");
+    addCup(1887, "Dunlop", "Silvermine", "The Australian Peer", "Trident", "T Sanders", "J Nicholson", "R Donovan", "52.0 kg", 5, "21.00", "1.0L", "3:28.50", "H", ["Stallion"], "Set a new 2-mile race record of 3:28.50.");
+    addCup(1886, "Arsenal", "Trenton", "Silvermine", "Sheet Anchor", "W English", "H Raynor", "W Gannon", "47.0 kg", 6, "21.00", "0.2L (Head)", "3:31.00", "H", ["Close Finish", "Stallion"], "Edged great stallion Trenton by a head.");
+    addCup(1885, "Sheet Anchor", "Grace Darling", "Trenton", "Nordenfeldt", "Mick O'Brien", "T Wilson", "M Loughlin", "49.5 kg", 14, "15.00", "0.2L (Head)", "3:29.50", "H", ["Close Finish", "Stallion"], "First of three Cup wins for jockey Mick O'Brien.");
+    addCup(1884, "Malua", "Commotion", "Plausible", "Off Colour", "Alec Robertson", "I Foulsham", "J O Inglis", "61.5 kg", 9, "7.00", "0.75L", "3:31.75", "H", ["Heavyweight", "Stallion"], "Versatile champion who won the Newmarket Handicap, Oakleigh Plate, Melbourne Cup & Grand National Hurdle.");
+    addCup(1883, "Martini-Henry", "First Water", "Commotion", "Le Grand", "J Williamson", "M Fennelly", "Hon J White", "47.0 kg", 4, "6.00", "2.0L", "3:30.50", "C", ["3YO Winner"], "New Zealand-bred 3YO won the Victoria Derby–Melbourne Cup double at his first two starts.");
+    addCup(1882, "The Assyrian", "Stockwell", "Gudarz", "Sweet William", "C Hutchins", "J E Savill", "J E Savill", "49.5 kg", 12, "33.00", "0.5L", "3:40.00", "H", ["Stallion"], "33-1 winner on heavy, rain-soaked Flemington turf.");
+    addCup(1881, "Zulu", "The Czar", "Sweet William", "Waxy", "J Gough", "T Lamond", "C McDonnell", "36.5 kg", 15, "51.00", "0.75L", "3:32.50", "H", ["Came From Last", "Roughie", "Stallion"], "50-1 outsider came from last place in a 33-horse field carrying lightweight 36.5 kg.");
+    addCup(1880, "Grand Flaneur", "Progress", "Lord Burghley", "Mata", "T Hales", "T Brown", "W A Long", "43.5 kg", 7, "5.00", "0.75L", "3:34.75", "C", ["3YO Winner"], "Retired undefeated in 9 career starts, sweeping the AJC Derby, VRC Derby & Melbourne Cup.");
+    addCup(1879, "Darriwell", "Sweetmeat", "Suwarrow", "First King", "S Cracknell", "W E Dakin", "W A Long", "46.5 kg", 10, "33.00", "1.0L", "3:30.75", "H", ["Stallion"], "Broke the 2-mile record in 3:30.75 at 33-1.");
+    addCup(1878, "Calamia", "Tom Kirk", "Waxy", "Chester", "T Brown", "E De Mestre", "E De Mestre", "51.5 kg", 8, "11.00", "1.5L", "3:35.75", "H", ["Stallion"], "Fifth and final Melbourne Cup triumph for pioneer trainer Etienne de Mestre.");
+    addCup(1877, "Chester", "Savanaka", "The Vagabond", "Robinson Crusoe", "P Pigott", "E De Mestre", "Hon J White", "43.5 kg", 5, "6.00", "0.2L (Head)", "3:33.50", "C", ["3YO Winner", "Close Finish"], "3YO Derby winner edged Savanaka by a head for Etienne de Mestre.");
+    addCup(1876, "Briseis", "Sibyl", "Timothy", "Imperial", "P St Albans", "J Wilson", "J Wilson", "39.5 kg", 11, "8.00", "2.0L", "3:36.25", "M", ["3YO Winner", "Mare"], "3YO filly ridden by 13-year-old Peter St Albans (youngest winning jockey) won Derby, Cup & Oaks in 6 days.");
+    addCup(1875, "Wollomai", "Richmond", "Goldsbrough", "Imperial", "R Batty", "S Mahon", "J Sharp", "48.5 kg", 9, "15.00", "2.0L", "3:38.00", "H", ["Stallion"], "First Tuesday in November tradition firmly established in the 1875 spring carnival.");
+    addCup(1874, "Haricot", "Protos", "The Diver", "Lurline", "P Pigott", "S Harding", "A Chirnside", "42.0 kg", 6, "17.00", "4.0L", "3:37.50", "G", new Array(), "Won comfortably by 4 lengths at 16-1.");
+    addCup(1873, "Don Juan", "Dagworth", "Horatio", "Lapdog", "W Wilson", "J Wilson", "W Johnson", "43.5 kg", 4, "4.00", "1.5L", "3:36.00", "H", ["Stallion"], "Started 3-1 favourite and broke the 2-mile Cup record in 3:36.00.");
+    addCup(1872, "The Quack", "The Ace", "Dagworth", "Contessa", "W Enderson", "J Tait", "J Tait", "49.5 kg", 7, "11.00", "2.0L", "3:39.00", "H", ["Stallion"], "Fourth and final Cup victory for pioneering trainer John Tait.");
+    addCup(1871, "The Pearl", "Romula", "Irish King", "Nimblefoot", "J Cavanagh", "J Tait", "J Tait", "46.0 kg", 12, "101.00", "2.0L", "3:39.00", "H", ["Roughie", "Stallion"], "First 100-1 outsider to win the Melbourne Cup.");
+    addCup(1870, "Nimblefoot", "Lapdog", "Valentine", "Trump Card", "J Day", "W Lang", "W Craig", "40.0 kg", 8, "13.00", "0.2L (Head)", "3:37.00", "G", ["Close Finish"], "Won for owner Walter Craig, who famously dreamed of his own death and Nimblefoot's victory months earlier.");
+    addCup(1869, "Warrior", "The Monk", "Phoebe", "Circassian", "J Morrison", "R Sevior", "A Saqui", "50.5 kg", 6, "11.00", "2.0L", "3:40.00", "G", new Array(), "Won by 2 lengths in 3:40.00.");
+    addCup(1868, "Glencoe", "Strop", "Shenandoah", "Tim Whiffler", "C Stanley", "J Tait", "J Tait", "57.5 kg", 5, "13.00", "3.0L", "3:42.00", "H", ["Heavyweight", "Stallion"], "Second consecutive Cup for trainer John Tait.");
+    addCup(1867, "Tim Whiffler", "Queen Of Hearts", "Exile", "The Barb", "J Driscoll", "E De Mestre", "E De Mestre", "55.5 kg", 7, "6.00", "2.0L", "3:39.00", "H", ["Stallion"], "Third Cup victory for Etienne de Mestre.");
+    addCup(1866, "The Barb", "Exile", "Falcon", "Volunteer", "W Davis", "J Tait", "J Tait", "43.5 kg", 9, "7.00", "0.2L (Head)", "3:43.00", "H", ["3YO Winner", "Close Finish", "Stallion"], "Known as 'The Black Demon'; first 3YO to win the Melbourne Cup.");
+    addCup(1865, "Toryboy", "Panic", "Riverina", "Lantern", "E Kavanagh", "P Miley", "B Marshall", "44.5 kg", 5, "21.00", "2.0L", "3:44.00", "G", new Array(), "First gelding to win the Melbourne Cup.");
+    addCup(1864, "Lantern", "Poet", "Rose Of Denmark", "Musidora", "S Davis", "S Mahon", "H Fisher", "39.5 kg", 4, "16.00", "1.5L", "3:52.00", "H", ["Slowest Time", "Stallion"], "Slowest winning time in Melbourne Cup history (3:52.00) on heavy, waterlogged ground.");
+    addCup(1863, "Banker", "Musidora", "Rose Of Denmark", "Archer (SCR)", "H Chifney", "S Waldock", "J Harper", "33.5 kg", 3, "11.00", "0.5L", "3:44.00", "C", ["3YO Winner"], "Lightest winning weight in Cup history — 33.5 kg (5 st 4 lb) in a tiny 7-horse field.");
+    addCup(1862, "Archer", "Mormon", "Camden", "Talleyrand", "J Cutts", "E De Mestre", "E De Mestre", "64.5 kg", 4, "3.00", "8.0L", "3:47.00", "H", ["2x Winner", "Heavyweight", "Stallion"], "Back-to-back winner carrying 64.5 kg (10 st 2 lb) by 8 lengths.");
+    addCup(1861, "Archer", "Mormon", "Prince", "Despatch", "J Cutts", "E De Mestre", "E De Mestre", "60.5 kg", 2, "7.00", "6.0L", "3:52.00", "H", ["2x Winner", "Heavyweight", "Slowest Time", "Stallion"], "Inaugural Melbourne Cup before 4,000 spectators; Archer won by 6 lengths in 3:52.00.");
+    // Combine future vacant slots (2026, 2025) + 1861–2024 archive
+    let allEditions = FUTURE_ENTRIES.concat(CUP_HISTORY);
+    try {
+      const savedCustom = JSON.parse(localStorage.getItem("lexo_melb_cup_custom") || "{}");
+      allEditions = allEditions.map((item) => savedCustom[item.y] ? Object.assign({}, item, savedCustom[item.y]) : item);
+      Object.keys(savedCustom).forEach((yrKey) => {
+        const yrNum = parseInt(yrKey, 10);
+        if (!allEditions.some((e) => e.y === yrNum)) {
+          allEditions.unshift(savedCustom[yrKey]);
+        }
+      });
+    } catch (e) {}
+
+    allEditions.sort((a, b) => b.y - a.y);
+
+    const FILTERS = new Array(
+      "All Years",
+      "3-Peat & 2x",
+      "Foreign Winner",
+      "Female Jockey",
+      "Caulfield Double",
+      "Odds-On Fav",
+      "Came From Last",
+      "Protest / Inquiry",
+      "Outside Barrier",
+      "Inside Barrier",
+      "Mare",
+      "Heavyweight",
+      "Close Finish"
+    );
+
+    let activeFilter = "All Years";
+    let filteredList = allEditions.slice();
+    let currentIdx = 0;
+
+    function matchesFilter(ed, flt) {
+      if (flt === "All Years") return true;
+      if (flt === "3-Peat & 2x") return ed.tags.includes("3-Peat") || ed.tags.includes("2x Winner");
+      return ed.tags.includes(flt);
+    }
+
+    function applyFilter(flt) {
+      activeFilter = flt;
+      filteredList = allEditions.filter((ed) => matchesFilter(ed, flt));
+      if (!filteredList.length) filteredList = allEditions.slice();
+      currentIdx = 0;
+      renderFilters();
+      renderYearStrip();
+      renderCard();
+    }
+    function renderFilters() {
+      const strip = document.getElementById("filterStrip");
+      strip.innerHTML = "";
+      FILTERS.forEach((flt) => {
+        const btn = document.createElement("button");
+        btn.className = "chip" + (flt === activeFilter ? " active" : "");
+        btn.textContent = flt;
+        btn.onclick = () => applyFilter(flt);
+        strip.appendChild(btn);
+      });
+    }
+
+    function renderYearStrip() {
+      const strip = document.getElementById("yearStrip");
+      strip.innerHTML = "";
+      filteredList.forEach((ed, idx) => {
+        const pill = document.createElement("button");
+        const isVacant = ed.w.startsWith("VACANT");
+        pill.className = "year-pill" + (idx === currentIdx ? " active" : "") + (isVacant ? " vacant" : "");
+        pill.textContent = ed.y;
+        pill.onclick = () => {
+          currentIdx = idx;
+          renderYearStrip();
+          renderCard();
+        };
+        strip.appendChild(pill);
+      });
+      const activeEl = strip.querySelector(".year-pill.active");
+      if (activeEl) activeEl.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      document.getElementById("countBadge").textContent = filteredList.length + " Shown · 1861–2026";
+    }
+
+    function sexLabel(code) {
+      if (code === "M") return "Mare / Filly";
+      if (code === "H") return "Stallion / Entire";
+      if (code === "C") return "Colt (3YO)";
+      return "Gelding";
+    }
+
+    function renderCard() {
+      const ed = filteredList.at(currentIdx);
+      if (!ed) return;
+      const distNote = ed.y >= 1972 ? "3200m (Metric)" : "2 Miles (3218.7m)";
+      const tagsHtml = ed.tags.map((tg) => {
+        const cls = tg.includes("3-Peat") || tg.includes("2x") || tg.includes("Double") ? "gold" :
+                    tg.includes("Protest") || tg.includes("Vacant") || tg.includes("Last") ? "rose" : "";
+        return '<span class="tag-badge ' + cls + '">' + tg + "</span>";
+      }).join("");
+
+      document.getElementById("winnerCard").innerHTML =
+        '<div class="wc-top"><div>' +
+          '<div class="wc-year">' + ed.y + " Melbourne Cup · " + distNote + "</div>" +
+          '<div class="wc-horse">' + ed.w + "</div>" +
+          '<div class="wc-tags">' + tagsHtml + "</div>" +
+        "</div></div>" +
+        '<div class="podium-grid">' +
+          '<div class="pod-box"><div class="pod-rank">🥇 1st Winner</div><div class="pod-name">' + ed.w + "</div></div>" +
+          '<div class="pod-box"><div class="pod-rank">🥈 2nd Runner-Up</div><div class="pod-name">' + ed.s + "</div></div>" +
+          '<div class="pod-box"><div class="pod-rank">🥉 3rd Place</div><div class="pod-name">' + ed.t + "</div></div>" +
+          '<div class="pod-box"><div class="pod-rank">🏁 Last / Field Note</div><div class="pod-name">' + ed.l + "</div></div>" +
+        "</div>" +
+        '<div class="stats-grid">' +
+          '<div class="stat-item"><span class="stat-lbl">Jockey</span>' + ed.j + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Trainer</span>' + ed.tr + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Owner</span>' + ed.ow + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Weight · Barrier</span>' + ed.wt + " · Gate " + (ed.b || "—") + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Odds · Margin</span>$' + ed.o + " · " + ed.m + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Time · Category</span>' + ed.tm + " · " + sexLabel(ed.sex) + "</div>" +
+        "</div>" +
+        '<div class="note-box">' + ed.note + "</div>";
+    }
+    function renderFilters() {
+      const strip = document.getElementById("filterStrip");
+      strip.innerHTML = "";
+      FILTERS.forEach((flt) => {
+        const btn = document.createElement("button");
+        btn.className = "chip" + (flt === activeFilter ? " active" : "");
+        btn.textContent = flt;
+        btn.onclick = () => applyFilter(flt);
+        strip.appendChild(btn);
+      });
+    }
+
+    function renderYearStrip() {
+      const strip = document.getElementById("yearStrip");
+      strip.innerHTML = "";
+      filteredList.forEach((ed, idx) => {
+        const pill = document.createElement("button");
+        const isVacant = ed.w.startsWith("VACANT");
+        pill.className = "year-pill" + (idx === currentIdx ? " active" : "") + (isVacant ? " vacant" : "");
+        pill.textContent = ed.y;
+        pill.onclick = () => {
+          currentIdx = idx;
+          renderYearStrip();
+          renderCard();
+        };
+        strip.appendChild(pill);
+      });
+      const activeEl = strip.querySelector(".year-pill.active");
+      if (activeEl) activeEl.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      document.getElementById("countBadge").textContent = filteredList.length + " Shown · 1861–2026";
+    }
+
+    function sexLabel(code) {
+      if (code === "M") return "Mare / Filly";
+      if (code === "H") return "Stallion / Entire";
+      if (code === "C") return "Colt (3YO)";
+      return "Gelding";
+    }
+
+    function renderCard() {
+      const ed = filteredList.at(currentIdx);
+      if (!ed) return;
+      const distNote = ed.y >= 1972 ? "3200m (Metric)" : "2 Miles (3218.7m)";
+      const tagsHtml = ed.tags.map((tg) => {
+        const cls = tg.includes("3-Peat") || tg.includes("2x") || tg.includes("Double") ? "gold" :
+                    tg.includes("Protest") || tg.includes("Vacant") || tg.includes("Last") ? "rose" : "";
+        return '<span class="tag-badge ' + cls + '">' + tg + "</span>";
+      }).join("");
+
+      document.getElementById("winnerCard").innerHTML =
+        '<div class="wc-top"><div>' +
+          '<div class="wc-year">' + ed.y + " Melbourne Cup · " + distNote + "</div>" +
+          '<div class="wc-horse">' + ed.w + "</div>" +
+          '<div class="wc-tags">' + tagsHtml + "</div>" +
+        "</div></div>" +
+        '<div class="podium-grid">' +
+          '<div class="pod-box"><div class="pod-rank">🥇 1st Winner</div><div class="pod-name">' + ed.w + "</div></div>" +
+          '<div class="pod-box"><div class="pod-rank">🥈 2nd Runner-Up</div><div class="pod-name">' + ed.s + "</div></div>" +
+          '<div class="pod-box"><div class="pod-rank">🥉 3rd Place</div><div class="pod-name">' + ed.t + "</div></div>" +
+          '<div class="pod-box"><div class="pod-rank">🏁 Last / Field Note</div><div class="pod-name">' + ed.l + "</div></div>" +
+        "</div>" +
+        '<div class="stats-grid">' +
+          '<div class="stat-item"><span class="stat-lbl">Jockey</span>' + ed.j + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Trainer</span>' + ed.tr + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Owner</span>' + ed.ow + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Weight · Barrier</span>' + ed.wt + " · Gate " + (ed.b || "—") + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Odds · Margin</span>$' + ed.o + " · " + ed.m + "</div>" +
+          '<div class="stat-item"><span class="stat-lbl">Time · Category</span>' + ed.tm + " · " + sexLabel(ed.sex) + "</div>" +
+        "</div>" +
+        '<div class="note-box">' + ed.note + "</div>";
+    }
+    function renderFilters() {
+      const strip = document.getElementById("filterStrip");
+      strip.innerHTML = "";
+      FILTERS.forEach((flt) => {
+        const btn = document.createElement("button");
+        btn.className = "chip" + (flt === activeFilter ? " active" : "");
+        btn.textContent = flt;
+        btn.onclick = () => applyFilter(flt);
+        strip.appendChild(btn);
+      });
+    }
+
+    function renderYearStrip() {
+      const strip = document.getElementById("yearStrip");
+      strip.innerHTML = "";
+      filteredList.forEach((ed, idx) => {
+        const pill = document.createElement("button");
+        const isVacant = ed.w.startsWith("VACANT");
+        pill.className = "year-pill" + (idx === currentIdx ? " active" : "") + (isVacant ? " vacant" : "");
+        pill.textContent = ed.y;
+        pill.onclick = () => {
+          currentIdx = idx;
+          renderYearStrip();
+          renderCard();
+        };
+        strip.appendChild(pill);
+      });
+      const activeEl = strip.querySelector(".year-pill.active");
+      if (activeEl) activeEl.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      document.getElementById("countBadge").textContent = filteredList.length + " Shown · 1861–2026";
+    }
+
+    function buildBenfordHtml() {
+      const counts = { 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0 };
+      const gateMap = {
+        1: "Gates 1 & 10–19",
+        2: "Gates 2 & 20–24",
+        3: "Gate 3 only",
+        4: "Gate 4 only",
+        5: "Gate 5 only",
+        6: "Gate 6 only",
+        7: "Gate 7 only",
+        8: "Gate 8 only",
+        9: "Gate 9 only"
+      };
+      let total = 0;
+      allEditions.forEach((ed) => {
+        if (ed.b >= 1) {
+          const d = parseInt(String(ed.b).charAt(0), 10);
+          if (counts[d] !== undefined) { counts[d]++; total++; }
+        }
+      });
+      let html =
+        "<p><strong>How to Read Leading Digits:</strong> Benford's Law <code>P(d) = log₁₀(1 + 1/d)</code> checks the <em>first</em> digit of each winning barrier number (so Barrier 14 counts under Digit 1):</p><br>";
+      for (let d = 1; d !== 10; d++) {
+        const actualPct = total ? ((counts[d] / total) * 100) : 0;
+        const benfordPct = Math.log10(1 + 1 / d) * 100;
+        html +=
+          '<div class="benford-row" style="grid-template-columns:125px 1fr 110px;">' +
+            "<div><strong>Digit " + d + "</strong> <span style='display:block;font-size:10px;color:#94a3b8;'>" + gateMap[d] + "</span></div>" +
+            '<div class="bar-track">' +
+              '<div class="bar-actual" style="width:' + Math.min(actualPct * 2, 100).toFixed(1) + '%;"></div>' +
+              '<div class="bar-theory" style="left:' + Math.min(benfordPct * 2, 98).toFixed(1) + '%;"></div>' +
+            "</div>" +
+            "<div>" + actualPct.toFixed(1) + "% vs " + benfordPct.toFixed(1) + "%</div>" +
+          "</div>";
+      }
+      html +=
+        "<br><p style='font-size:12px;color:#94a3b8;line-height:1.5;'>" +
+        "<strong style='color:#66fcf1;'>Cyan Bar = Actual Cup Winners</strong> · " +
+        "<strong style='color:#fbbf24;'>Gold Tick = Benford Theory</strong><br>" +
+        "<em>Verdict:</em> Because barriers cap at 24 (not infinite scale), Digits 1–2 cluster higher (~43% &amp; ~23%) while Digits 3–9 flatten near ~4–6% each—confirming a fair bounded draw rather than an unbounded logarithmic dataset." +
+        "</p>";
+      return html;
+    }
+
+    const DRAWERS = new Array(
+      { tag: "Trainer / Jockey / Owner", title: "All-Time Legends", body: () => "<strong>Most Wins — Trainer:</strong> Bart Cummings (12 wins: 1965, 1966, 1967, 1974, 1975, 1977, 1979, 1990, 1991, 1996, 1999, 2008). Lee Freedman &amp; Etienne de Mestre share 2nd with 5 each.<br><br><strong>Most Wins — Jockey:</strong> Bobbie Lewis (4: 1902, 1915, 1919, 1927) &amp; Harry White (4: 1974, 1975, 1978, 1979).<br><br><strong>Most Wins — Owner:</strong> Lloyd Williams (7 wins: 1981, 1985, 2007, 2012, 2016, 2017, 2020), ahead of Etienne de Mestre (5) and Dato Tan Chin Nam (4)." },
+      { tag: "3-Peat & 2x Winners", title: "Multiple Cup Winners", body: () => "<strong>3-Peat (Only Horse):</strong> Makybe Diva (2003, 2004, 2005 — carrying 51 kg, 55.5 kg, then 58 kg).<br><br><strong>Two-Time Winners (4 Horses):</strong> Archer (1861, 1862), Peter Pan (1932, 1934), Rain Lover (1968, 1969), and Think Big (1974, 1975)." },
+      { tag: "Handicap vs WFA", title: "Weights & Heavy Champions", body: () => "<strong>Never Weight-for-Age:</strong> The Melbourne Cup has <em>always</em> been a Quality Handicap since 1861, deliberately weighting champions to give lighter horses a chance.<br><br><strong>Heaviest Winning Weights:</strong> Carbine (1890) won carrying <strong>66.0 kg (10 st 5 lb)</strong>; Poitrel (1920) carried <strong>63.5 kg</strong>; Phar Lap (1930) carried <strong>62.5 kg</strong> (and ran 8th carrying 68 kg in 1931).<br><br><strong>Lightest Winner:</strong> Banker (1863) carried <strong>33.5 kg</strong>." },
+      { tag: "2-Mile vs 3200m", title: "1972 Metric Transition & Times", body: () => "<strong>1861–1971 (2 Miles = 3,218.69 m):</strong> Fastest was Rain Lover (1968) in <strong>3:19.10</strong>. Slowest ever were Archer (1861) and Lantern (1864) in <strong>3:52.00</strong>.<br><br><strong>1972–Present (3,200 m):</strong> Shortened by 18.69 metres (~1.1 seconds). Course record is <strong>Kingston Rule (1990) in 3:16.30</strong>. Slowest metric Cup was Van Der Hum (1976) in <strong>3:34.10</strong> on a flooded track." },
+      { tag: "Benford's Law", title: "Barrier Draw Validator", body: () => buildBenfordHtml() },
+      { tag: "Mares vs Stallions", title: "Sex & Age Breakdown", body: () => "<strong>Stallions / Entires &amp; Colts:</strong> Historically dominated early Cups (including 22 three-year-old winners, though no 3YO has won since Skipton in 1941).<br><br><strong>Mares &amp; Fillies:</strong> Have won 16 editions — highlighted by Briseis (1876), Auraria (1895), Sister Olive (1921), Rivette (1939), Light Fingers (1965), Let's Elope (1991), Ethereal (2001), Makybe Diva (2003–05), and Verry Elleegant (2021)." },
+      { tag: "Caulfield Double", title: "Caulfield–Melbourne Double", body: () => "<strong>12 Horses Have Completed the Spring Double:</strong> Poseidon (1906), The Trump (1937), Rivette (1939), Rising Fast (1954 — also won Cox Plate), Even Stevens (1962), Galilee (1966), Gurner's Lane (1982), Let's Elope (1991), Doriemus (1995), Might And Power (1997), Ethereal (2001), and Without A Fight (2023)." },
+      { tag: "Protests & Last-to-1st", title: "Anomalies, Protests & Odds-On", body: () => "<strong>Closest Finishes:</strong> Dunaden over Red Cadeaux (2011) and Viewed over Bauer (2008) — both won by a microscopic nose (~0.02L).<br><br><strong>Came From Last:</strong> Kiwi (1983) was dead last rounding the home turn before flying past all 23 rivals; Zulu (1881) also stormed from last in a 33-horse field.<br><br><strong>Protests &amp; Relegations:</strong> No first-past-the-post winner has ever been stripped of 1st on protest, though Hall Mark (1933) and Rain Lover (1969) survived runner-up protests, and in 2019 Master Of Reality was relegated from 2nd to 4th.<br><br><strong>Odds-On Favourites:</strong> Only Phar Lap (1930, 8-11 on) and Revenue (1901, 7-4 on) won as odds-on favourites; 100-1 roughies won five times (1871, 1936, 1940, 2015)." },
+      { tag: "Female Pilots & Raiders", title: "Historic Trailblazers", body: () => "<strong>Female Jockeys:</strong> Michelle Payne broke a 154-year barrier winning on 100-1 outsider Prince Of Penzance (2015) from barrier 1.<br><br><strong>Foreign Raiders:</strong> Ireland's Vintage Crop (1993) opened the international era, followed by Media Puzzle (2002), Delta Blues (2006, Japan), Americain (2010, France), Dunaden (2011, France), Protectionist (2014, Germany), Rekindling (2017, Ireland), Cross Counter (2018, UK), and Twilight Payment (2020, Ireland)." }
+    );
+
+    function openModal(title, html) {
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalBody").innerHTML = html;
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function openEditorModal() {
+      const ed = filteredList.at(currentIdx) || FUTURE_ENTRIES.at(0);
+      openModal("Edit / Add Melbourne Cup Year (" + ed.y + ")",
+        '<div style="display:grid;gap:8px;font-size:12px;">' +
+          '<label>Year: <input id="inY" type="number" value="' + ed.y + '" style="width:90px;padding:4px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>1st Winner: <input id="inW" value="' + (ed.w.startsWith("VACANT") ? "" : ed.w) + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>2nd Runner-Up: <input id="inS" value="' + ed.s + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>3rd Place: <input id="inT" value="' + ed.t + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>Last Horse: <input id="inL" value="' + ed.l + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>Jockey / Trainer / Owner: <input id="inJTO" value="' + ed.j + " | " + ed.tr + " | " + ed.ow + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>Weight · Barrier · Odds · Margin · Time: <input id="inStats" value="' + ed.wt + " | " + ed.b + " | " + ed.o + " | " + ed.m + " | " + ed.tm + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<label>Factoid Note: <input id="inNote" value="' + ed.note + '" style="width:100%;padding:5px;background:#1e293b;color:#fff;border:1px solid #45a29e;border-radius:5px;"></label>' +
+          '<button id="saveYearBtn" style="margin-top:6px;padding:9px;background:#66fcf1;color:#0b0c10;font-weight:800;border:none;border-radius:7px;cursor:pointer;">Save Year to Browser</button>' +
+        "</div>"
+      );
+      document.getElementById("saveYearBtn").onclick = () => {
+        const yVal = parseInt(document.getElementById("inY").value, 10) || ed.y;
+        const jto = document.getElementById("inJTO").value.split("|");
+        const st = document.getElementById("inStats").value.split("|");
+        const updated = {
+          y: yVal,
+          w: document.getElementById("inW").value.trim() || "TBD",
+          s: (document.getElementById("inS").value || "—").trim(),
+          t: (document.getElementById("inT").value || "—").trim(),
+          l: (document.getElementById("inL").value || "—").trim(),
+          j: (jto.at(0) || "—").trim(),
+          tr: (jto.at(1) || "—").trim(),
+          ow: (jto.at(2) || "—").trim(),
+          wt: (st.at(0) || "—").trim(),
+          b: parseInt((st.at(1) || "0").trim(), 10) || 0,
+          o: (st.at(2) || "—").trim(),
+          m: (st.at(3) || "—").trim(),
+          tm: (st.at(4) || "—").trim(),
+          sex: ed.sex || "G",
+          tags: new Array("Updated Entry"),
+          note: document.getElementById("inNote").value.trim()
+        };
+        try {
+          const store = JSON.parse(localStorage.getItem("lexo_melb_cup_custom") || "{}");
+          store[yVal] = updated;
+          localStorage.setItem("lexo_melb_cup_custom", JSON.stringify(store));
+        } catch (err) {}
+        const idxAll = allEditions.findIndex((x) => x.y === yVal);
+        if (idxAll !== -1) allEditions[idxAll] = updated;
+        else allEditions.unshift(updated);
+        allEditions.sort((a, b) => b.y - a.y);
+        applyFilter(activeFilter);
+        document.getElementById("modalBackdrop").classList.remove("open");
+      };
+    }
+    function renderDrawers() {
+      const strip = document.getElementById("drawerStrip");
+      strip.innerHTML = "";
+      DRAWERS.forEach((d) => {
+        const btn = document.createElement("button");
+        btn.className = "fact-pill";
+        const tagSpan = document.createElement("span");
+        tagSpan.textContent = d.tag;
+        btn.appendChild(tagSpan);
+        btn.appendChild(document.createTextNode(d.title));
+        btn.onclick = () => openModal(d.title, d.body());
+        strip.appendChild(btn);
+      });
+    }
+
+    document.getElementById("btnPrevYear").onclick = () => {
+      currentIdx = (currentIdx - 1) % filteredList.length;
+      renderYearStrip();
+      renderCard();
+    };
+    document.getElementById("btnNextYear").onclick = () => {
+      currentIdx = (currentIdx + 1 + filteredList.length) % filteredList.length;
+      renderYearStrip();
+      renderCard();
+    };
+    document.getElementById("btnAddYear").onclick = openEditorModal;
+    document.getElementById("modalClose").onclick = () => document.getElementById("modalBackdrop").classList.remove("open");
+    document.getElementById("modalBackdrop").onclick = (e) => {
+      if (e.target.id === "modalBackdrop") document.getElementById("modalBackdrop").classList.remove("open");
+    };
+
+    renderFilters();
+    renderYearStrip();
+    renderCard();
+    renderDrawers();
+  </script>
+</body>
+</html>
+
+
+
+    
+    
+    
+    

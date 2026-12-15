@@ -1,6 +1,6 @@
 ## pragmatics
 
-noun · /præɡˈmæt.ɪks/ · 10 letters · Linguistics, Philosophy of Language & Semiotics / Study of Context-Dependent Meaning and Language in Action · Continuum Seed
+noun · /præɡˈmæt.ɪks/ · 10 letters · Linguistics, Philosophy of Language & Semiotics / Study of Context-Dependent Meaning and Language in Actio
 
 ### etymology
 Formed in the 1930s by American philosopher and semiotician **Charles W. Morris** (*Foundations of the Theory of Signs*, 1938) from *pragmatic* (via Latin *pragmaticus* from Ancient Greek *pragmatikós*, "skilled in business, active, practical, versed in affairs," derived from *prâgma*, genitive *prágmatos*, "deed, act, matter, affair," from *prássein*, "to do, act, accomplish") + *-ics* (noun suffix of sciences). Morris divided semiotics into *syntactics* (relations among signs), *semantics* (relations between signs and objects), and *pragmatics* (relations between signs and their human users in lived context)—a field later revolutionised by **J. L. Austin**, **John Searle**, and **H. P. Grice**.
@@ -105,7 +105,7 @@ pragmatics vs semantics linguistics, H. P. Grice cooperative principle implicatu
 High Linguistic & AI Keystone — Explains the gap between what words say in a dictionary and what human beings actually accomplish when speaking together.
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: P–R Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition: 1.4 (Streamlined Architecture)
+* **Entry Status: Unified Blueprint Seed Operational
+* **Corpus Location: P–R Series
+* **Revision State: Dense Obsidian Unified bʰeyd

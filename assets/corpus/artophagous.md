@@ -1,6 +1,6 @@
 ## artophagous
 
-adjective · /ɑːˈtɒf.ə.ɡəs/ · 11 letters · Scientific & Literary / Classical-Greek · Continuum Seed
+adjective · /ɑːˈtɒf.ə.ɡəs/ · 11 letters · Scientific & Literary / Classical-Greek 
 
 ### etymology
 Coined in 19th-century learned English (attested in dietary, anthropological, and lexical writing from the 1840s onward) from Ancient Greek *ártos* (ἄρτος "bread, loaf of wheat bread", cognate with *Artocarpus* = breadfruit) + *-phagous* (from Ancient Greek *phageîn* φαγεῖν "to eat, devour", root *bhag-* "to share out, apportion, eat", cognate with *phagocyte*, *esophagus*, *sarcophagus*, and *anthropophagous*). Literally means **"bread-eating, feeding on bread"**—a classical Homeric-style dietary epithet (*sitophágos / artophágos* = "bread-eating mortals", Homer's timeless phrase distinguishing human beings from the ambrosia-fed gods!).
