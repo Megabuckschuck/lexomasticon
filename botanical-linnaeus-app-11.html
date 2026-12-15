@@ -1,0 +1,100 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Phrontistery · App 11: Linnaeus &amp; Botanical Leaf Key</title>
+  <style>
+    :root { --bg:#08100d; --surface:#101c17; --surface2:#172821; --border:#274236; --text:#eef7f2; --muted:#95b3a4; --accent:#34d399; --gold:#fbbf24; --sky:#38bdf8; --rose:#fb7185; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; padding-bottom:4rem; }
+    header { position:sticky; top:0; z-index:20; background:rgba(8,16,13,0.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:0.95rem 1.2rem; }
+    .head-in { max-width:1100px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; }
+    .badge { font-size:0.68rem; text-transform:uppercase; letter-spacing:0.08em; background:rgba(52,211,153,0.15); color:var(--accent); border:1px solid rgba(52,211,153,0.35); padding:0.18rem 0.55rem; border-radius:999px; }
+    main { max-width:1100px; margin:1.25rem auto 0; padding:0 1.2rem; }
+    .crumbs { display:flex; flex-wrap:wrap; align-items:center; gap:0.45rem; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:0.75rem 1rem; margin-bottom:1.15rem; font-size:0.84rem; }
+    .crumb-pill { background:var(--surface2); border:1px solid var(--border); color:var(--accent); padding:0.2rem 0.6rem; border-radius:999px; font-weight:700; cursor:pointer; }
+    .btn { background:var(--surface2); border:1px solid var(--border); color:var(--text); padding:0.42rem 0.78rem; border-radius:10px; font-size:0.82rem; font-weight:700; cursor:pointer; }
+    .btn:hover { border-color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:0.95rem; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:1.15rem; cursor:pointer; transition:transform 0.15s ease,border-color 0.15s ease; display:flex; flex-direction:column; justify-content:space-between; }
+    .card:hover { transform:translateY(-3px); border-color:var(--accent); }
+    .svg-box { background:#060c0a; border:1px solid var(--border); border-radius:12px; padding:0.75rem; display:grid; place-items:center; margin-bottom:0.8rem; min-height:140px; }
+    .backdrop { position:fixed; inset:0; background:rgba(4,9,7,0.82); backdrop-filter:blur(6px); z-index:50; opacity:0; pointer-events:none; transition:opacity 0.24s ease; }
+    .backdrop.open { opacity:1; pointer-events:
+html
+    .drawer { position:fixed; top:0; right:0; width:min(860px,100vw); height:100vh; background:var(--bg); border-left:1px solid var(--border); z-index:60; transform:translateX(100%); transition:transform 0.26s ease; overflow-y:auto; padding:1.4rem 1.4rem 4rem; }
+    .drawer.open { transform:translateX(0); }
+    .close-btn { background:var(--surface2); border:1px solid var(--border); color:var(--text); width:44px; height:44px; border-radius:12px; font-size:1.3rem; font-weight:800; cursor:pointer; display:grid; place-items:center; }
+    .sec { margin-top:1.1rem; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:1rem; }
+    .sec h3 { font-size:0.78rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent); margin-bottom:0.55rem; }
+    .tax-row { display:flex; justify-content:space-between; padding:0.32rem 0; border-bottom:1px dashed var(--border); font-size:0.86rem; }
+    @keyframes leafBreathe { 0%,100% { transform:scale(1); opacity:0.92; } 50% { transform:scale(1.04); opacity:1; } }
+    .anim-leaf svg { animation:leafBreathe 3.2s ease-in-out infinite; transform-origin:center; }
+  </style>
+</head>
+<body>
+  <header><div class="head-in"><div><h1 style="font-size:1.2rem;font-weight:800;">The Phrontistery <span class="badge">App 11 · Linnaeus Botanical Key</span></h1><p style="font-size:0.8rem;color:var(--muted);">Visual Follow-the-Crumbs Leaf Identifier &amp; Linnaean Taxonomy</p></div><button class="btn" id="resetBtn">↺ Start Over</button></div></header>
+  <main><div class="crumbs" id="crumbBar"></div><h2 id="stepPrompt" style="font-size:1.05rem;margin-bottom:0.9rem;color:var(--gold);"></h2><div class="grid" id="choiceGrid"></div></main>
+  <div class="backdrop" id="backdrop"></div>
+  <aside class="drawer" id="drawer"><div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:0.9rem;border-bottom:1px solid var(--border);"><div><span class="badge" id="dFamily">Linnaean Record</span><h2 id="dTitle" style="font-size:1.45rem;margin-top:0.35rem;">Leaf</h2></div><button class="close-btn" id="closeBtn">✕</button></div><div id="drawerBody"></div></aside>
+  <script>
+    const SVGS = {
+      simple: `<svg viewBox="0 0 120 120" width="110" height="110"><path d="M60 108 L60 18" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round"/><path d="M60 18 C26 36 24 82 60 96 C96 82 94 36 60 18 Z" fill="rgba(52,211,153,0.22)" stroke="#34d399" stroke-width="2.5"/><path d="M60 40 L42 54 M60 56 L78 44 M60 70 L40 80 M60 74 L80 64" stroke="#6ee7b7" stroke-width="1.6"/></svg>`,
+      divided: `<svg viewBox="0 0 120 120" width="110" height="110"><path d="M60 110 L60 16" stroke="#6ee7b7" stroke-width="3"/><g fill="rgba(52,211,153,0.25)" stroke="#34d399" stroke-width="2"><ellipse cx="42" cy="34" rx="14" ry="7" transform="rotate(-25 42 34)"/><ellipse cx="78" cy="34" rx="14" ry="7" transform="rotate(25 78 34)"/><ellipse cx="38" cy="58" rx="17" ry="8" transform="rotate(-20 38 58)"/><ellipse cx="82" cy="58" rx="17" ry="8" transform="rotate(20 82 58)"/><ellipse cx="40" cy="82" rx="15" ry="7" transform="rotate(-15 40 82)"/><ellipse cx="80" cy="82" rx="15" ry="7" transform="rotate(15 80 82)"/></g></svg>`,
+      needle: `<svg viewBox="0 0 120 120" width="110" height="110"><path d="M60 108 L60 22" stroke="#92400e" stroke-width="4" stroke-linecap="round"/><path d="M60 88 L26 62 M60 88 L94 62 M60 68 L22 40 M60 68 L98 40 M60 48 L32 22 M60 48 L88 22 M60 32 L60 12" stroke="#34d399" stroke-width="3" stroke-linecap="round"/></svg>`,
+      pinnate: `<svg viewBox="0 0 120 120" width="110" height="110"><path d="M60 110 L60 14" stroke="#fbbf24" stroke-width="2.6"/><g fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="1.8"><path d="M60 26 L32 18 L42 32 Z M60 26 L88 18 L78 32 Z M60 46 L26 38 L38 54 Z M60 46 L94 38 L82 54 Z M60 66 L28 58 L40 74 Z M60 66 L92 58 L80 74 Z M60 86 L34 80 L44 92 Z M60 86 L86 80 L76 92 Z"/></g></svg>`,
+      bipinnatisect: `<svg viewBox="0 0 120 120" width="110" height="110"><path d="M60 112 L60 12" stroke="#38bdf8" stroke-width="2.5"/><path d="M60 32 L24 22 M60 32 L96 22 M60 56 L20 46 M60 56 L100 46 M60 80 L26 70 M60 80 L94 70" stroke="#38bdf8" stroke-width="1.8"/><g stroke="#34d399" stroke-width="2" stroke-linecap="round"><path d="M34 25 L30 16 M44 28 L41 18 M52 30 L50 20 M86 25 L90 16 M76 28 L79 18 M68 30 L70 20 M30 49 L25 39 M40 51 L36 41 M50 54 L47 44 M90 49 L95 39 M80 51 L84 41 M70 54 L73 44 M36 73 L32 63 M48 76 L45 66 M84 73 L88 63 M72 76 L75 66"/></g></svg>`,
+      palmate: `<svg viewBox="0 0 120 120" width="110" height="110"><path d="M60 112 L60 68" stroke="#c084fc" stroke-width="3"/><path d="M60 68 L22 58 L38 48 L24 30 L48 38 L60 14 L72 38 L96 30 L82 48 L98 58 Z" fill="rgba(192,132,252,0.22)" stroke="#c084fc" stroke-width="2.2" stroke-linejoin="round"/></svg>`
+    };
+    const TREE = {
+      root: { prompt: "Step 1 · Look at the overall leaf silhouette — what is its basic shape?", choices: [
+        { label: "Divided, Fern-Like, or Multi-Part Leaf", desc: "Split into feathers, fingers, or deeply cut lacy segments", svg: "divided", next: "div_shape" },
+        { label: "Single Undivided Leaf Blade (Simple)", desc: "One continuous leaf blade on a single stalk (petiole)", svg: "simple", next: "simple_habit" },
+        { label: "Spindly Needle, Cladode, or Scale", desc: "Thin pine-like needles, weeping strands, or flattened stems", svg: "needle", next: "needle_habit" }
+      ]},
+      div_shape: { prompt: "Step 2 · How are the divided segments arranged along the stalk?", choices: [
+        { label: "Bipinnatisect (Twice-Cut & Fern-Like)", desc: "Main ribs branch into side ribs, each cut almost to the midrib into fine feathery teeth", svg: "bipinnatisect", next: "bipin_habit" },
+        { label: "Pinnate (Single Feather Rows)", desc: "Pairs of distinct leaflets arranged neatly along both sides of one central stalk", svg: "pinnate", next: "pin_habit" },
+        { label: "Palmate (Hand- & Finger-Shaped)", desc: "Lobes or leaflets radiate outward from one central palm point like fingers", svg: "palmate", next: "palm_habit" }
+      ]},
+      bipin_habit: { prompt: "Step 3 · Does this bipinnatisect plant keep its foliage year-round or drop leaves seasonally?", choices: [
+        { label: "Evergreen Perennial (Flowering Tree / Fern)", desc: "Holds lacy bipinnatisect foliage all year with golden brush flowers or spore fronds", svg: "bipinnatisect", leaf: { name: "Bipinnatisect Evergreen (Silky Oak & Tree Fern)", etym: "bi- ('twice') + pinna ('feather') + sectus ('cut') — twice-pinnately cut nearly to the midrib.", tax: ["Plantae","Tracheophyta","Magnoliopsida","Proteales","Proteaceae","Grevillea","Grevillea robusta (Southern Silky Oak)"], local: "Iconic across Kingaroy & South Burnett ridges—fern-like bipinnatisect leaves that flash silver underneath before bursting into golden-orange nectar combs.", cue: "Each primary feather lobe is cut a second time almost all the way to the central rib, creating airy, double-feathered lace." } },
+        { label: "Deciduous 'Leaf-Dropper' (Seasonal Blossom)", desc: "Sheds its fern-like bipinnatisect leaves in late winter/spring before erupting in violet blooms", svg: "bipinnatisect", leaf: { name: "Bipinnatisect Deciduous (Jacaranda & Poinciana)", etym: "bi- ('twice') + pinna ('feather') + sectus ('cut') — compound lacy canopy built to shed cleanly before spring flowering.", tax: ["Plantae","Tracheophyta","Magnoliopsida","Lamiales","Bignoniaceae","Jacaranda","Jacaranda mimosifolia"], local: "Beloved across Queensland towns—drops its delicate twice-divided fern leaves in spring to carpet streets in violet-blue trumpets.", cue: "Count the levels of branching: main central stalk → side pinnae → tiny paired pinnules cut cleanly to the rib." } }
+      ]},
+      pin_habit: { prompt: "Step 3 · Single-Feather (Pinnate) Growth Habit:", choices: [
+        { label: "Evergreen Flowering Shrub / Tree", desc: "Glossy paired leaflets retained year-round with scented blossoms", svg: "pinnate", leaf: { name: "Pinnate Evergreen (Tuckeroo & Murraya)", etym: "Latin pinnatus ('feathered, winged', from pinna, 'feather') — leaflets arranged like barbs on a bird's feather.", tax: ["Plantae","Tracheophyta","Magnoliopsida","Sapindales","Sapindaceae","Cupaniopsis","Cupaniopsis anacardioides"], local: "Native Australian Tuckeroo—leathery, neatly paired pinnate leaflets that stay glossy through dry Queensland winters.", cue: "Leaflets attach along a central rachis like a single feather, without a second level of fern-like sub-division." } }
+      ]},
+      palm_habit: { prompt: "Step 3 · Hand-Shaped (Palmate) Growth Habit:", choices: [
+        { label: "Deciduous Leaf-Dropper (Showy Flowering Tree)", desc: "Drops broad 5- to 7-lobed palmate leaves before blazing scarlet or golden flowers", svg: "palmate", leaf: { name: "Palmate Deciduous (Illawarra Flame Tree)", etym: "Latin palmatus ('shaped like an open hand', from palma, 'palm of the hand').", tax: ["Plantae","Tracheophyta","Magnoliopsida","Malvales","Malvaceae","Brachychiton","Brachychiton acerifolius"], local: "Spectacular Eastern Australian native—sheds its maple-like palmate leaves in bursts to reveal vivid scarlet bell flowers.", cue: "Main veins radiate from one single point at the top of the leaf stalk like fingers spreading from a palm." } }
+      ]},
+      simple_habit: { prompt: "Step 2 · Simple Single-Blade Growth Habit:", choices: [
+        { label: "Evergreen Aromatic Tree (Vertical Hanging Blade)", desc: "Leathery lance-shaped simple leaves hanging vertically to beat midday sun", svg: "simple", leaf: { name: "Simple Entire Evergreen (Eucalyptus / Ironbark)", etym: "Latin integer ('whole, untouched') + Greek eu- ('well') + kalyptos ('covered', referring to the bud cap).", tax: ["Plantae","Tracheophyta","Magnoliopsida","Myrtales","Myrtaceae","Eucalyptus","Eucalyptus crebra (Narrow-leaved Ironbark)"], local: "Defines the South Burnett bushland—single undivided oil-gland leaves hanging edge-on to conserve moisture.", cue: "One smooth, uncut leaf blade with a single central midrib and fine lateral veins." } }
+      ]},
+      needle_habit: { prompt: "Step 2 · Spindly Needle or Weeping Strand Habit:", choices: [
+        { label: "Evergreen Wind-Whispering Tree (She-Oak / Pine)", desc: "Jointed green branchlets or slender needles built for dry winds", svg: "needle", leaf: { name: "Reduced Scale / Needle Evergreen (Casuarina She-Oak)", etym: "Named after the cassowary bird (Malay kasuari) whose drooping feathers resemble She-Oak branchlets.", tax: ["Plantae","Tracheophyta","Magnoliopsida","Fagales","Casuarinaceae","Casuarina","Casuarina cunninghamiana (River She-Oak)"], local: "Lines Queensland creeks and ridges—what look like pine needles are actually jointed green stems with tiny toothed leaf-rings.", cue: "Look closely at the 'needles': tiny rings of microscopic teeth encircle each joint along the slender green strand." } }
+      ]}
+    };
+    let trail = [{ id: "root", title: "Start: Leaf Shape" }];
+    const RANKS = ["Kingdom", "Phylum", "Class", "Order", "Family", "Genus", "Species"];
+    function render() {
+      const cur = TREE[trail[trail.length - 1].id];
+      document.getElementById("crumbBar").innerHTML = `<span style="color:var(--muted);font-weight:700;">Breadcrumbs:</span>` + trail.map((t, i) => `<button class="crumb-pill" onclick="jumpTo(${i})">${i + 1}. ${t.title}</button>`).join(`<span style="color:var(--muted);">›</span>`);
+      document.getElementById("stepPrompt").textContent = cur.prompt;
+      document.getElementById("choiceGrid").innerHTML = cur.choices.map((c, idx) => `<div class="card" onclick="pick(${idx})"><div class="svg-box">${SVGS[c.svg]}</div><div><h3 style="font-size:1.05rem;margin-bottom:0.3rem;">${c.label}</h3><p style="font-size:0.83rem;color:var(--muted);">${c.desc}</p></div><div style="margin-top:0.8rem;font-size:0.78rem;font-weight:800;color:var(--accent);">${c.leaf ? "✨ Open Linnaean Factoid Card →" : "Follow Crumb →"}</div></div>`).join("");
+    }
+    window.jumpTo = (i) => { trail = trail.slice(0, i + 1); render(); };
+    window.pick = (idx) => { const c = TREE[trail[trail.length - 1].id].choices[idx]; if (c.next) { trail.push({ id: c.next, title: c.label.split("(")[0].trim() }); render(); } else if (c.leaf) { openLeaf(c.leaf, c.svg); } };
+    function openLeaf(L, svgKey) {
+      document.getElementById("dFamily").textContent = `Family: ${L.tax[4]}`; document.getElementById("dTitle").textContent = L.name;
+      document.getElementById("drawerBody").innerHTML = `<div class="sec anim-leaf" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;"><div class="svg-box" style="margin:0;min-width:140px;">${SVGS[svgKey]}</div><div style="flex:1;min-width:220px;"><h3>Visual Identification Cue</h3><p style="font-size:0.9rem;">${L.cue}</p><p style="font-size:0.84rem;color:var(--gold);margin-top:0.5rem;"><strong>Etymology:</strong> ${L.etym}</p></div></div><div class="sec"><h3>Carl Linnaeus Taxonomic Hierarchy (Systema Naturae)</h3>${L.tax.map((v, i) => `<div class="tax-row"><span style="color:var(--muted);">${RANKS[i]}</span><strong>${v}</strong></div>`).join("")}</div><div class="sec"><h3>Australian &amp; Queensland Field Note</h3><p style="font-size:0.9rem;">${L.local}</p></div>`;
+      document.getElementById("drawer").classList.add("open"); document.getElementById("backdrop").classList.add("open");
+    }
+    function closeDrawer() { document.getElementById("drawer").classList.remove("open"); document.getElementById("backdrop").classList.remove("open"); }
+    document.getElementById("closeBtn").addEventListener("click", closeDrawer); document.getElementById("backdrop").addEventListener("click", closeDrawer); document.getElementById("resetBtn").addEventListener("click", () => { trail = [{ id: "root", title: "Start: Leaf Shape" }]; render(); }); render();
+  </script>
+</body>
+</html>
+
+
+    
