@@ -42,10 +42,21 @@
     <ul id="factoidExemplars"></ul>
   </section>
 </div>
+<script>
 const backdrop = document.getElementById('factoidBackdrop');
 const closeBtn = document.getElementById('closeFactoidBtn');
 function openFactoid(item, idx) {
   document.getElementById('factoidMeta').textContent = `SYMBOL #${idx + 1} OF ${SYMBOLS.length}`;
+  function renderList(alts = [], exemplars = []) {
+  const altBox = document.getElementById('factoidAlts');
+  const exList = document.getElementById('factoidExemplars');
+  if (altBox) {
+    altBox.innerHTML = alts.map(a => `<span class="alt-pill">${a}</span>`).join('');
+  }
+  if (exList) {
+    exList.innerHTML = exemplars.map(e => `<li>${e}</li>`).join('');
+  }
+}
   document.getElementById('factoidTitle').textContent = `${item.glyph} (${item.name})`;
   document.getElementById('factoidKiss').textContent = item.kiss;
   document.getElementById('factoidLanguage').textContent = item.language;
