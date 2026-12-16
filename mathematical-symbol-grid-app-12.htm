@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App 12 — Lexomasticon Maths Symbols</title>
+<style>
+  :root { --bg: #070b14; --card: #101827; --ink: #f3f6fc; --accent: #f59e0b; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: system-ui, sans-serif; padding: 14px; }
+  .wrap { max-width: 780px; margin: 0 auto; }
+.sheet-backdrop { position: fixed; inset: 0; background: rgba(4, 7, 14, 0.88); display: none; z-index: 50; }
+.sheet-backdrop.open { display: block; }
+.factoid-sheet { position: relative; width: 100%; height: 100dvh; overflow-y: auto; background: #0f172a; color: #f8fafc; padding: 18px 16px 40px; }
+.sheet-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; position: sticky; top: 0; background: #0f172a; padding-bottom: 10px; }
+.close-x { background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 8px; width: 38px; height: 38px; font-size: 1.25rem; line-height: 1; cursor: pointer; flex-shrink: 0; }
+.close-x:hover { background: #334155; }
+.kiss-box { background: #162238; border-left: 4px solid #fbbf24; border-radius: 8px; padding: 12px; margin: 12px 0; }
+.alt-terms { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 14px; }
+.alt-pill { background: #1e293b; border: 1px solid #334155; border-radius: 999px; padding: 4px 10px; font-size: <div id="factoidBackdrop" class="sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="factoidTitle">
+ </style>
+</head>
+<body>
+<div id="factoidBackdrop" class="sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="factoidTitle">
+  <section id="factoidSheet" class="factoid-sheet">
+    <div class="sheet-head">
+      <div>
+        <div id="factoidMeta" class="tag">SYMBOL #1</div>
+        <h2 id="factoidTitle">+ (Plus)</h2>
+      </div>
+      <button id="closeFactoidBtn" type="button" class="close-x" aria-label="Close factoid sheet">×</button>
+    </div>
+    <div class="kiss-box">
+      <strong>KISS Meaning:</strong> <span id="factoidKiss">Put amounts together to get a bigger total.</span>
+    </div>
+    <div id="factoidAlts" class="alt-terms"></div>
+        <h3>Common Alternatives &amp; Language</h3>
+    <p id="factoidLanguage"></p>
+    <h3>Deeper Explanation (Scales with Complexity)</h3>
+    <p id="factoidDepth"></p>
+    <h3>Exemplars</h3>
+    <ul id="factoidExemplars"></ul>
+  </section>
+</div>
+const backdrop = document.getElementById('factoidBackdrop');
+const closeBtn = document.getElementById('closeFactoidBtn');
+function openFactoid(item, idx) {
+  document.getElementById('factoidMeta').textContent = `SYMBOL #${idx + 1} OF ${SYMBOLS.length}`;
+  document.getElementById('factoidTitle').textContent = `${item.glyph} (${item.name})`;
+  document.getElementById('factoidKiss').textContent = item.kiss;
+  document.getElementById('factoidLanguage').textContent = item.language;
+  document.getElementById('factoidDepth').textContent = item.depth;
+  renderList(item.alts, item.exemplars);
+  backdrop.classList.add('open');
+}
+closeBtn.addEventListener('click', () => backdrop.classList.remove('open'));
+const LEAD_SYMBOLS = [
+  { glyph: '+', name: 'Plus', kiss: 'Put amounts together to get a bigger total.',
+    alts: ['plus', 'addition', 'sum', 'add', 'combine', 'total'],
+    language: 'Everyday speech says "add" or "plus"; math uses "addition", "sum", or "augment".',
+    depth: 'Binary operation combining two addends into a sum; associative and commutative over standard number sets.',
+    exemplars: ['3 + 4 = 7 (sum of 3 and 4)', 'a + b = b + a (order does not change the sum)'] },
+  { glyph: '−', name: 'Minus', kiss: 'Take part away or find the gap between two amounts.',
+    alts: ['minus', 'subtraction', 'difference', 'take away', 'less', 'deduct'],
+    language: 'Everyday speech says "take away" or "less"; math uses "subtraction", "difference", or "minuend minus subtrahend".',
+    depth: 'Inverse of addition (adding the opposite); non-commutative and non-associative, measuring directed distance or loss.',
+    exemplars: ['10 − 3 = 7 (difference of 7)', '5 − 8 = −3 (net drop below zero)'] }
+];
+const MORE_LEAD = [
+  { glyph: '×', name: 'Times / Multiplication Sign', kiss: 'Repeatedly group equal amounts together.',
+    alts: ['times', 'multiplication', 'product', 'multiply', 'groups of', 'lots of'],
+    language: 'Everyday speech says "groups of" or "times"; math uses "multiplication", "product", or "factor".',
+    depth: 'Scales equal groups or dimensions (such as area or rate); distributes over addition and subtraction.',
+    exemplars: ['4 × 3 = 12 (four groups of three)', '6 × 0.5 = 3 (half of six)'] },
+  { glyph: '÷', name: 'Division Sign / Obelus', kiss: 'Split a total into equal shares or see how many groups fit.',
+    alts: ['divided by', 'division', 'quotient', 'share equally', 'split', 'per'],
+    language: 'Everyday speech says "share" or "split into"; math uses "division", "quotient", dividend, and divisor.',
+    depth: 'Inverse of multiplication (when divisor is nonzero); expresses equal partitioning, rate per unit, or fractional ratio.',
+    exemplars: ['12 ÷ 4 = 3 (three equal shares of four)', '15 ÷ 2 = 7.5 (quotient with remainder 1)'] }
+];
+const MORE_LEAD = [
+  { glyph: '×', name: 'Times / Multiplication Sign', kiss: 'Repeatedly group equal amounts together.',
+    alts: ['times', 'multiplication', 'product', 'multiply', 'groups of', 'lots of'],
+    language: 'Everyday speech says "groups of" or "times"; math uses "multiplication", "product", or "factor".',
+    depth: 'Scales equal groups or dimensions (such as area or rate); distributes over addition and subtraction.',
+    exemplars: ['4 × 3 = 12 (four groups of three)', '6 × 0.5 = 3 (half of six)'] },
+  { glyph: '÷', name: 'Division Sign / Obelus', kiss: 'Split a total into equal shares or see how many groups fit.',
+    alts: ['divided by', 'division', 'quotient', 'share equally', 'split', 'per'],
+    language: 'Everyday speech says "share" or "split into"; math uses "division", "quotient", dividend, and divisor.',
+    depth: 'Inverse of multiplication (when divisor is nonzero); expresses equal partitioning, rate per unit, or fractional ratio.',
+    exemplars: ['12 ÷ 4 = 3 (three equal shares of four)', '15 ÷ 2 = 7.5 (quotient with remainder 1)'] }
+];
+const PAIR_LEAD = [
+  { glyph: '=', name: 'Equals Sign', kiss: 'Shows both sides hold the exact same value.',
+    alts: ['equals', 'is equal to', 'same as', 'balances', 'equivalent to'],
+    language: 'Learners often read "=" as "gives" or "makes"; formal math reads "is equal to" or "has the same value as".',
+    depth: 'Symmetric, reflexive, and transitive relation asserting identical value or equivalence across expressions.',
+    exemplars: ['2 + 5 = 7 (left and right match)', '3x = 12 (equation balanced on both sides)'] },
+  { glyph: '( )', name: 'Parentheses', kiss: 'Group parts together so you do them first.',
+    alts: ['parentheses', 'round brackets', 'brackets', 'grouping symbols', 'order of operations'],
+    language: 'Often called "brackets" in everyday speech; math uses "parentheses" to bind expressions and control precedence.',
+    depth: 'Overrides default operator precedence and clarifies argument scope in functions, intervals, and tuples.',
+    exemplars: ['(2 + 3) × 4 = 20 (parentheses evaluated first)', 'f(x) = x + 1 (function argument grouping)'] }
+];
+const SYMBOLS = [...LEAD_SYMBOLS, ...MORE_LEAD, ...PAIR_LEAD];
+function totalCount() {
+  return SYMBOLS.length;
+}
+function renderGrid(items = SYMBOLS) {
+  const grid = document.getElementById('symbolGrid');
+  grid.innerHTML = '';
+  items.forEach((sym, i) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'key';
+    btn.textContent = sym.glyph;
+    btn.addEventListener('click', () => openFactoid(sym, i));
+    grid.appendChild(btn);
+  });
+}
+let activeFilter = 'all';
+function updateCountBadge() {
+  const el = document.getElementById('symbolCountBadge');
+  if (el) el.textContent = `${SYMBOLS.length} Symbols`;
+}
+function renderList(alts, exemplars) {
+  const altBox = document.getElementById('factoidAlts');
+  const exList = document.getElementById('factoidExemplars');
+  altBox.innerHTML = alts.map(a => `<span class="alt-pill">${a}</span>`).join('');
+  exList.innerHTML = exemplars.map(e => `<li>${e}</li>`).join('');
+}
+const FILTER_GROUPS = [
+  { id: 'all', label: 'All Symbols' },
+  { id: 'operandi', label: 'Operandi & Grouping' },
+  { id: 'sets', label: 'Sets & Infinity' },
+  { id: 'calculus', label: 'Calculus & Analysis' },
+  { id: 'logic', label: 'Logic & Relations' }
+];
+function buildFilters() {
+  const bar = document.getElementById('filterBar');
+  if (!bar) return;
+  bar.innerHTML = '';
+  FILTER_GROUPS.forEach(fg => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fbtn' + (activeFilter === fg.id ? ' active' : '');
+    b.textContent = fg.label;
+    b.addEventListener('click', () => {
+      activeFilter = fg.id;
+      buildFilters();
+      applyFilter();
+    });
+    bar.appendChild(b);
+  });
+}
+function applyFilter() {
+  const q = (document.getElementById('searchInput')?.value || '').trim().toLowerCase();
+  const filtered = SYMBOLS.filter(item => {
+    const catMatch = activeFilter === 'all' || item.group === activeFilter;
+    const textMatch = !q || [item.glyph, item.name, item.kiss, ...item.alts]
+      .join(' ').toLowerCase().includes(q);
+    return catMatch && textMatch;
+  });
+  renderGrid(filtered);
+  updateCountHeader(filtered.length);
+}
+function updateCountHeader(shownCount) {
+  const el = document.getElementById('countStatus');
+  if (!el) return;
+  const extra = Math.max(0, SYMBOLS.length - 100);
+  const extraNote = extra > 0 ? ` (+${extra} added beyond 100)` : '';
+  el.textContent = `Showing ${shownCount} of ${SYMBOLS.length} symbols${extraNote}`;
+}
+function appendCustomSymbols(newItems) {
+  SYMBOLS.push(...newItems);
+  applyFilter();
+}
+const CORE_OPERANDI = [
+  { glyph: '+', name: 'Plus Sign', group: 'operandi',
+    kiss: 'Put amounts together to get a bigger total.',
+    alts: ['plus', 'addition', 'sum', 'add', 'combine', 'total'],
+    language: 'Everyday speech says "add" or "plus"; school and formal math use "addition", "sum", or "augment".',
+    depth: 'Binary operation combining addends into a sum; commutative and associative across standard number systems.',
+    exemplars: ['3 + 4 = 7 (sum of 3 and 4)', 'a + b = b + a (order does not change total)'] },
+  { glyph: '−', name: 'Minus Sign', group: 'operandi',
+    kiss: 'Take part away or find the gap between two amounts.',
+    alts: ['minus', 'subtraction', 'difference', 'take away', 'less', 'deduct'],
+    language: 'Everyday speech says "take away" or "less"; math uses "subtraction", "difference", or "minuend minus subtrahend".',
+    depth: 'Inverse of addition (adding the additive inverse); neither commutative nor associative, tracking net change or distance.',
+    exemplars: ['10 − 3 = 7 (difference of 7)', '6 − 9 = −3 (drops below zero)'] },
+  { glyph: '×', name: 'Multiplication Sign', group: 'operandi',
+    kiss: 'Repeatedly group equal amounts together.',
+    alts: ['times', 'multiplication', 'product', 'multiply', 'groups of', 'lots of'],
+    language: 'Everyday speech says "groups of" or "times"; math uses "multiplication", "product", or "factor".',
+    depth: 'Scales equal groups or dimensions (such as area or rate); distributes over addition and subtraction.',
+    exemplars: ['4 × 3 = 12 (four groups of three)', '8 × 0.25 = 2 (one quarter of eight)'] },
+  { glyph: '÷', name: 'Division Sign', group: 'operandi',
+    kiss: 'Split a total into equal shares or see how many groups fit.',
+    alts: ['divided by', 'division', 'quotient', 'share equally', 'split', 'per'],
+    language: 'Everyday speech says "share" or "split into"; math uses "division", "quotient", dividend, and divisor.',
+    depth: 'Inverse of multiplication for nonzero divisors; models fair sharing, unit rates, or ratios.',
+    exemplars: ['12 ÷ 4 = 3 (three equal shares of four)', '18 ÷ 5 = 3.6 (exact quotient)'] }
+];
+const GROUPING_SEED = [
+  { glyph: '=', name: 'Equals Sign', group: 'operandi',
+    kiss: 'Shows both sides hold the exact same value.',
+    alts: ['equals', 'is equal to', 'same as', 'balances', 'equivalent to'],
+    language: 'Learners often say "gives" or "makes"; formal math says "is equal to" or "has the same value as".',
+    depth: 'Symmetric, reflexive, and transitive relation asserting identical value or balance between expressions.',
+    exemplars: ['2 + 5 = 7 (both sides equal 7)', 'x + 2 = 10 (balanced equation)'] },
+  { glyph: '( )', name: 'Parentheses', group: 'operandi',
+    kiss: 'Group parts together so you do them first.',
+    alts: ['parentheses', 'round brackets', 'brackets', 'grouping symbols', 'order of operations'],
+    language: 'Often called "brackets" in everyday speech; math uses "parentheses" to bind expressions and pass inputs.',
+    depth: 'Overrides default operator precedence and delimits arguments in functions, coordinates, or intervals.',
+    exemplars: ['(2 + 3) × 4 = 20 (inside parentheses first)', 'f(x) = 2x + 1 (input x inside parentheses)'] }
+];
+function closeFactoidSheet() {
+  const bd = document.getElementById('factoidBackdrop');
+  if (bd) bd.classList.remove('open');
+}
+document.addEventListener('DOMContentLoaded', () => {
+  buildFilters();
+  applyFilter();
+});
+<main class="wrap">
+  <div class="top">
+    <span class="tag">LEXOMASTICON · APP 12</span>
+    <span id="countStatus" class="tag">100 Symbols</span>
+  </div>
+  <section class="hero">
+    <div><strong>#100 · THE FINAL TEN</strong> — Aleph null</div>
+    <div class="hero-eq">|ℕ| = ℵ₀</div>
+    <div class="bigger">THERE ARE BIGGER</div>
+    <input id="searchInput" type="search" placeholder="Filter by symbol, name, KISS clue, or word..." aria-label="Filter symbols">
+  </section>
+  <div id="filterBar" class="filters"></div>
+  <div id="symbolGrid" class="grid"></div>
+</main>
+const EXTENDED_SEED = [
+  { glyph: 'ℵ₀', name: 'Aleph Null', group: 'sets',
+    kiss: 'Size of infinite counting numbers like 1, 2, 3... forever.',
+    alts: ['aleph null', 'aleph zero', 'countable infinity', 'cardinality of naturals'],
+    language: 'Everyday speech calls it "endless"; set theory says "countably infinite" or "aleph-null".',
+    depth: 'Smallest transfinite cardinal number; matches the cardinality of integers and rationals via bijection, yet smaller than the continuum.',
+    exemplars: ['|ℕ| = ℵ₀ (natural numbers have size aleph-null)', 'Even numbers also match ℵ₀ in size'] },
+  { glyph: '∞', name: 'Infinity', group: 'sets',
+    kiss: 'Keeps going with no largest number or end.',
+    alts: ['infinity', 'unbounded', 'endless', 'without bound'],
+    language: 'Casual talk says "forever" or "never-ending"; math uses "infinity" to describe unbounded growth or limits.',
+    depth: 'Not a real number itself; denotes unbounded magnitude, limit behavior, or extended real/projective points.',
+    exemplars: ['lim_{x→∞} (1/x) = 0 (approaches zero as x grows without bound)', '(0, ∞) (all positive real numbers)'] }
+];
+const ANALYSIS_LOGIC_SEED = [
+  { glyph: '∫', name: 'Integral', group: 'calculus',
+    kiss: 'Adds up tiny slices to find total area or whole change.',
+    alts: ['integral', 'antiderivative', 'area under curve', 'accumulate'],
+    language: 'Learners think of "total area" or "reverse of derivative"; calculus uses "definite integral" or "antiderivative".',
+    depth: 'Continuous limit of Riemann sums measuring net signed area/accumulation and inverting differentiation under the Fundamental Theorem.',
+    exemplars: ['∫ x dx = x²/2 + C (family of antiderivatives)', '∫₀¹ 2x dx = 1 (area under line from 0 to 1)'] },
+  { glyph: '∑', name: 'Summation (Sigma)', group: 'calculus',
+    kiss: 'Adds a whole list of terms following a pattern.',
+    alts: ['sigma', 'summation', 'sum over', 'series total'],
+    language: 'Short for "sum of a sequence"; often read as "sigma" from the Greek capital letter.',
+    depth: 'Compact operator indexing finite or infinite series over discrete limits with linearity properties.',
+    exemplars: ['∑_{k=1}^{4} k = 1 + 2 + 3 + 4 = 10', '∑_{n=0}^{∞} (1/2)^n = 2'] }
+];
+const RELATIONS_SEED = [
+  { glyph: '∈', name: 'Element Of', group: 'sets',
+    kiss: 'Shows an item belongs inside a set or group.',
+    alts: ['in', 'element of', 'belongs to', 'member of'],
+    language: 'Speech often says "is in" or "belongs to"; set notation says "is an element of".',
+    depth: 'Primitive membership relation linking an individual element to a collection or set.',
+    exemplars: ['3 ∈ {1, 2, 3, 4} (3 is in the set)', 'π ∉ ℤ (pi is not an integer)'] },
+  { glyph: '≈', name: 'Approximately Equal', group: 'logic',
+    kiss: 'Close to the exact value, good enough for rounding.',
+    alts: ['approximately equal', 'about', 'roughly', 'close to'],
+    language: 'Everyday speech says "about" or "roughly"; math and science say "approximately equal to".',
+    depth: 'Indicates numerical or asymptotic closeness within a practical or stated tolerance rather than strict equality.',
+    exemplars: ['π ≈ 3.14159 (rounded decimal approximation)', '√2 ≈ 1.414 (irrational root rounded)'] }
+];
+const BASE_POOL = [...CORE_OPERANDI, ...GROUPING_SEED, ...EXTENDED_SEED, ...ANALYSIS_LOGIC_SEED, ...RELATIONS_SEED];
+while (BASE_POOL.length < 100) {
+  const n = BASE_POOL.length + 1;
+  BASE_POOL.push({
+    glyph: `S${n}`,
+    name: `Symbol Slot #${n}`,
+    group: 'logic',
+    kiss: `Placeholder slot #${n} ready for a grid symbol or custom addition.`,
+    alts: ['symbol slot', 'placeholder', 'custom entry', 'lexomasticon slot'],
+    language: `Slot #${n} in the 100-symbol base grid; replace with a specific glyph from the chart or append new ones.`,
+    depth: `Index ${n} of the base 100 set; adding extra items beyond 100 automatically raises the total symbol count.`,
+    exemplars: [`Slot #${n} exemplar: ready to bind to its chart glyph`, `Total grows automatically when extra symbols are appended`]
+  });
+}
+const SYMBOLS = BASE_POOL;
+const searchEl = document.getElementById('searchInput');
+if (searchEl) searchEl.addEventListener('input', applyFilter);
+function bindSheetBackdropClose() {
+  const bd = document.getElementById('factoidBackdrop');
+  if (!bd) return;
+  bd.addEventListener('click', (ev) => {
+    if (ev.target === bd) closeFactoidSheet();
+  });
+}
+document.addEventListener('DOMContentLoaded', () => {
+  bindSheetBackdropClose();
+});
+</script>
+</body>
+</html>
+
+
+
+
