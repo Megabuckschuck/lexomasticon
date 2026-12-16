@@ -1,5 +1,4 @@
 
-html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -135,140 +134,154 @@ const EXTENDED_SEED = [
     exemplars: ['lim_{x→∞} (1/x) = 0 (approaches zero as x grows without bound)', '(0, ∞) (all positive real numbers)'] }
 ];
 
+html
 const ANALYSIS_LOGIC_SEED = [
   { glyph: '∫', name: 'Integral', group: 'calculus',
     kiss: 'Adds up tiny slices to find total area or whole change.',
     alts: ['integral', 'antiderivative', 'area under curve', 'accumulate'],
-Use code with caution.
-language: 'Learners think of "total area" or "reverse of derivative"; calculus uses "definite integral" or "antiderivative".',
-depth: 'Continuous limit of Riemann sums measuring net signed area/accumulation and inverting differentiation under the Fundamental Theorem.',
-exemplars: ['∫ x dx = x²/2 + C (family of antiderivatives)', '∫₀¹ 2x dx = 1 (area under line from 0 to 1)'] },
-{ glyph: '∑', name: 'Summation (Sigma)', group: 'calculus',
-kiss: 'Adds a whole list of terms following a pattern.',
-alts: ['sigma', 'summation', 'sum over', 'series total'],
-language: 'Short for "sum of a sequence"; often read as "sigma" from the Greek capital letter.',
-depth: 'Compact operator indexing finite or infinite series over discrete limits with linearity properties.',
-exemplars: ['∑{k=1}^{4} k = 1 + 2 + 3 + 4 = 10', '∑{n=0}^{∞} (1/2)^n = 2'] }
+    language: 'Learners think of "total area" or "reverse of derivative"; calculus uses "definite integral" or "antiderivative".',
+    depth: 'Continuous limit of Riemann sums measuring net signed area/accumulation and inverting differentiation under the Fundamental Theorem.',
+    exemplars: ['∫ x dx = x²/2 + C (family of antiderivatives)', '∫₀¹ 2x dx = 1 (area under line from 0 to 1)'] },
+  { glyph: '∑', name: 'Summation (Sigma)', group: 'calculus',
+    kiss: 'Adds a whole list of terms following a pattern.',
+    alts: ['sigma', 'summation', 'sum over', 'series total'],
+    language: 'Short for "sum of a sequence"; often read as "sigma" from the Greek capital letter.',
+    depth: 'Compact operator indexing finite or infinite series over discrete limits with linearity properties.',
+    exemplars: ['∑_{k=1}^{4} k = 1 + 2 + 3 + 4 = 10', '∑_{n=0}^{∞} (1/2)^n = 2'] }
 ];
+
 const RELATIONS_SEED = [
-{ glyph: '∈', name: 'Element Of', group: 'sets',
-kiss: 'Shows an item belongs inside a set or group.',
-alts: ['in', 'element of', 'belongs to', 'member of'],
-language: 'Speech often says "is in" or "belongs to"; set notation says "is an element of".',
-depth: 'Primitive membership relation linking an individual element to a collection or set.',
-exemplars: ['3 ∈ {1, 2, 3, 4} (3 is in the set)', 'π ∉ ℤ (pi is not an integer)'] },
-{ glyph: '≈', name: 'Approximately Equal', group: 'logic',
-kiss: 'Close to the exact value, good enough for rounding.',
-alts: ['approximately equal', 'about', 'roughly', 'close to'],
-language: 'Everyday speech says "about" or "roughly"; math and science say "approximately equal to".',
-depth: 'Indicates numerical or asymptotic closeness within a practical or stated tolerance rather than strict equality.',
-exemplars: ['π ≈ 3.14159 (rounded decimal approximation)', '√2 ≈ 1.414 (irrational root rounded)'] }
+  { glyph: '∈', name: 'Element Of', group: 'sets',
+    kiss: 'Shows an item belongs inside a set or group.',
+    alts: ['in', 'element of', 'belongs to', 'member of'],
+    language: 'Speech often says "is in" or "belongs to"; set notation says "is an element of".',
+    depth: 'Primitive membership relation linking an individual element to a collection or set.',
+    exemplars: ['3 ∈ {1, 2, 3, 4} (3 is in the set)', 'π ∉ ℤ (pi is not an integer)'] },
+  { glyph: '≈', name: 'Approximately Equal', group: 'logic',
+    kiss: 'Close to the exact value, good enough for rounding.',
+    alts: ['approximately equal', 'about', 'roughly', 'close to'],
+    language: 'Everyday speech says "about" or "roughly"; math and science say "approximately equal to".',
+    depth: 'Indicates numerical or asymptotic closeness within a practical or stated tolerance rather than strict equality.',
+    exemplars: ['π ≈ 3.14159 (rounded decimal approximation)', '√2 ≈ 1.414 (irrational root rounded)'] }
 ];
+
 const SYMBOLS = [...CORE_OPERANDI, ...GROUPING_SEED, ...EXTENDED_SEED, ...ANALYSIS_LOGIC_SEED, ...RELATIONS_SEED];
 while (SYMBOLS.length < 100) {
-const n = SYMBOLS.length + 1;
-SYMBOLS.push({
-glyph: S${n},
-name: Symbol Slot #${n},
-group: 'logic',
-kiss: Placeholder slot #${n} ready for a grid symbol or custom addition.,
-alts: ['symbol slot', 'placeholder', 'custom entry', 'lexomasticon slot'],
-language: Slot #${n} in the 100-symbol base grid; replace with a specific glyph from the chart or append new ones.,
-depth: Index ${n} of the base 100 set; adding extra items beyond 100 automatically raises the total symbol count.,
-exemplars: [Slot #${n} exemplar: ready to bind to its chart glyph, Total grows automatically when extra symbols are appended]
-});
+  const n = SYMBOLS.length + 1;
+  SYMBOLS.push({
+    glyph: `S${n}`,
+    name: `Symbol Slot #${n}`,
+    group: 'logic',
+    kiss: `Placeholder slot #${n} ready for a grid symbol or custom addition.`,
+    alts: ['symbol slot', 'placeholder', 'custom entry', 'lexomasticon slot'],
+    language: `Slot #${n} in the 100-symbol base grid; replace with a specific glyph from the chart or append new ones.`,
+    depth: `Index ${n} of the base 100 set; adding extra items beyond 100 automatically raises the total symbol count.`,
+    exemplars: [`Slot #${n} exemplar: ready to bind to its chart glyph`, `Total grows automatically when extra symbols are appended`]
+  });
 }
+
 const backdrop = document.getElementById('factoidBackdrop');
 const closeBtn = document.getElementById('closeFactoidBtn');
+
 function renderList(alts = [], exemplars = []) {
-const altBox = document.getElementById('factoidAlts');
-const exList = document.getElementById('factoidExemplars');
-if (altBox) altBox.innerHTML = alts.map(a => <span class="alt-pill">${a}</span>).join('');
-if (exList) exList.innerHTML = exemplars.map(e => <li>${e}</li>).join('');
+  const altBox = document.getElementById('factoidAlts');
+  const exList = document.getElementById('factoidExemplars');
+  if (altBox) altBox.innerHTML = alts.map(a => `<span class="alt-pill">${a}</span>`).join('');
+  if (exList) exList.innerHTML = exemplars.map(e => `<li>${e}</li>`).join('');
 }
+
 function openFactoid(item) {
-const realIdx = SYMBOLS.indexOf(item);
-document.getElementById('factoidMeta').textContent = SYMBOL #${realIdx + 1} OF ${SYMBOLS.length};
-document.getElementById('factoidTitle').textContent = ${item.glyph} (${item.name});
-document.getElementById('factoidKiss').textContent = item.kiss;
-document.getElementById('factoidLanguage').textContent = item.language;
-document.getElementById('factoidDepth').textContent = item.depth;
-renderList(item.alts, item.exemplars);
-backdrop.classList.add('open');
+  const realIdx = SYMBOLS.indexOf(item);
+  document.getElementById('factoidMeta').textContent = `SYMBOL #${realIdx + 1} OF ${SYMBOLS.length}`;
+  document.getElementById('factoidTitle').textContent = `${item.glyph} (${item.name})`;
+  document.getElementById('factoidKiss').textContent = item.kiss;
+  document.getElementById('factoidLanguage').textContent = item.language;
+  document.getElementById('factoidDepth').textContent = item.depth;
+  renderList(item.alts, item.exemplars);
+  backdrop.classList.add('open');
 }
+
 function closeFactoidSheet() {
-if (backdrop) backdrop.classList.remove('open');
+  if (backdrop) backdrop.classList.remove('open');
 }
+
 closeBtn.addEventListener('click', closeFactoidSheet);
 backdrop.addEventListener('click', (ev) => {
-if (ev.target === backdrop) closeFactoidSheet();
+  if (ev.target === backdrop) closeFactoidSheet();
 });
+
 function renderGrid(items = SYMBOLS) {
-const grid = document.getElementById('symbolGrid');
-grid.innerHTML = '';
-items.forEach((sym) => {
-const btn = document.createElement('button');
-btn.type = 'button';
-btn.className = 'key';
-btn.textContent = sym.glyph;
-btn.addEventListener('click', () => openFactoid(sym));
-grid.appendChild(btn);
-});
+  const grid = document.getElementById('symbolGrid');
+  grid.innerHTML = '';
+  items.forEach((sym) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'key';
+    btn.textContent = sym.glyph;
+    btn.addEventListener('click', () => openFactoid(sym));
+    grid.appendChild(btn);
+  });
 }
+
 let activeFilter = 'all';
 const FILTER_GROUPS = [
-{ id: 'all', label: 'All Symbols' },
-{ id: 'operandi', label: 'Operandi & Grouping' },
-{ id: 'sets', label: 'Sets & Infinity' },
-{ id: 'calculus', label: 'Calculus & Analysis' },
-{ id: 'logic', label: 'Logic & Relations' }
+  { id: 'all', label: 'All Symbols' },
+  { id: 'operandi', label: 'Operandi & Grouping' },
+  { id: 'sets', label: 'Sets & Infinity' },
+  { id: 'calculus', label: 'Calculus & Analysis' },
+  { id: 'logic', label: 'Logic & Relations' }
 ];
+
 function buildFilters() {
-const bar = document.getElementById('filterBar');
-if (!bar) return;
-bar.innerHTML = '';
-FILTER_GROUPS.forEach(fg => {
-const b = document.createElement('button');
-b.type = 'button';
-b.className = 'fbtn' + (activeFilter === fg.id ? ' active' : '');
-b.textContent = fg.label;
-b.addEventListener('click', () => {
-activeFilter = fg.id;
-buildFilters();
-applyFilter();
-});
-bar.appendChild(b);
-});
+  const bar = document.getElementById('filterBar');
+  if (!bar) return;
+  bar.innerHTML = '';
+  FILTER_GROUPS.forEach(fg => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fbtn' + (activeFilter === fg.id ? ' active' : '');
+    b.textContent = fg.label;
+    b.addEventListener('click', () => {
+      activeFilter = fg.id;
+      buildFilters();
+      applyFilter();
+    });
+    bar.appendChild(b);
+  });
 }
+
 function updateCountHeader(shownCount) {
-const el = document.getElementById('countStatus');
-if (!el) return;
-const extra = Math.max(0, SYMBOLS.length - 100);
-const extraNote = extra > 0 ?  (+${extra} added beyond 100) : '';
-el.textContent = Showing ${shownCount} of ${SYMBOLS.length} symbols${extraNote};
+  const el = document.getElementById('countStatus');
+  if (!el) return;
+  const extra = Math.max(0, SYMBOLS.length - 100);
+  const extraNote = extra > 0 ? ` (+${extra} added beyond 100)` : '';
+  el.textContent = `Showing ${shownCount} of ${SYMBOLS.length} symbols${extraNote}`;
 }
+
 function applyFilter() {
-const q = (document.getElementById('searchInput')?.value || '').trim().toLowerCase();
-const filtered = SYMBOLS.filter(item => {
-const catMatch = activeFilter === 'all' || item.group === activeFilter;
-const textMatch = !q || [item.glyph, item.name, item.kiss, ...item.alts]
-.join(' ').toLowerCase().includes(q);
-return catMatch && textMatch;
-});
-renderGrid(filtered);
-updateCountHeader(filtered.length);
+  const q = (document.getElementById('searchInput')?.value || '').trim().toLowerCase();
+  const filtered = SYMBOLS.filter(item => {
+    const catMatch = activeFilter === 'all' || item.group === activeFilter;
+    const textMatch = !q || [item.glyph, item.name, item.kiss, ...item.alts]
+      .join(' ').toLowerCase().includes(q);
+    return catMatch && textMatch;
+  });
+  renderGrid(filtered);
+  updateCountHeader(filtered.length);
 }
+
 function appendCustomSymbols(newItems) {
-SYMBOLS.push(...newItems);
-applyFilter();
+  SYMBOLS.push(...newItems);
+  applyFilter();
 }
+
 document.getElementById('searchInput')?.addEventListener('input', applyFilter);
+
 document.addEventListener('DOMContentLoaded', () => {
-buildFilters();
-applyFilter();
+  buildFilters();
+  applyFilter();
 });
+</script>
+</body>
+</html>
 
-
-<FollowUp>
-Once you replace the App 12 file with this clean version and confirm the 100-symbol grid loads, let me know if you want to **fill in slots #13–#100** with real mathematical symbols (or **append extra symbols past 100**).
-</FollowUp>
