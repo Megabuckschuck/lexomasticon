@@ -276,11 +276,8 @@ function appendCustomSymbols(newItems) {
 }
 
 document.getElementById('searchInput')?.addEventListener('input', applyFilter);
-
-document.addEventListener('DOMContentLoaded', () => {
-  buildFilters();
-  applyFilter();
-});
+buildFilters();
+applyFilter();
 </script>
 </body>
 </html>
