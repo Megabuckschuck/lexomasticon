@@ -75,7 +75,14 @@
     <ul id="factoidExemplars"></ul>
   </section>
 </div>
-
+<div id="errBox" style="display:none;background:#7f1d1d;color:#fecaca;padding:12px;border-radius:8px;margin-bottom:12px;font-family:monospace;font-size:13px;"></div>
+<script>
+window.onerror = function(msg, url, line, col) {
+  const b = document.getElementById('errBox');
+  b.style.display = 'block';
+  b.textContent = 'JS ERROR on line ' + line + ':' + col + ' — ' + msg;
+};
+</script>
 <script>
 const CORE_OPERANDI = [
   { glyph: '+', name: 'Plus Sign', group: 'operandi',
