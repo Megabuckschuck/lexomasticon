@@ -19,12 +19,12 @@ class WebExtraView extends StatefulWidget {
 
 class _WebExtraViewState extends State<WebExtraView> {
   // His pages may use scripts for their taps; the policy keeps them local.
-  final WebViewController _controller = WebViewController()
+  late final String _url = extraPageUrl(widget.asset);
+  late final WebViewController _controller = WebViewController()
     ..setJavaScriptMode(JavaScriptMode.unrestricted)
     ..setNavigationDelegate(
       NavigationDelegate(
-        // The page itself is about:blank; in-page anchors stay on it.
-        onNavigationRequest: (NavigationRequest r) => r.url.startsWith('about:')
+        onNavigationRequest: (NavigationRequest r) => staysOnPage(r.url, _url)
             ? NavigationDecision.navigate
             : NavigationDecision.prevent,
       ),
@@ -39,7 +39,10 @@ class _WebExtraViewState extends State<WebExtraView> {
       _loaded = true;
       DefaultAssetBundle.of(context)
           .loadString(widget.asset)
-          .then((String html) => _controller.loadHtmlString(offlineHtml(html)));
+          .then(
+            (String html) =>
+                _controller.loadHtmlString(offlineHtml(html), baseUrl: _url),
+          );
     }
   }
 

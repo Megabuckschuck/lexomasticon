@@ -6,6 +6,18 @@ import 'package:lexomasticon/core/design/json_readers.dart';
 /// Where `tool/sync_corpus.dart` puts his root `.html` pages.
 const String extrasAssetDir = 'assets/extras/';
 
+/// The address his pages are shown under. Without one a page has no origin,
+/// so `localStorage` throws and e.g. Sudoku's Start does nothing. `.invalid`
+/// never resolves, and [offlineHtml] blocks the network anyway.
+const String extrasOrigin = 'https://extras.lexomasticon.invalid/';
+
+/// [asset]'s own address under [extrasOrigin].
+String extraPageUrl(String asset) => '$extrasOrigin${asset.split('/').last}';
+
+/// Only the page itself (and its in-page anchors) may load in the viewer.
+bool staysOnPage(String url, String pageUrl) =>
+    url.startsWith('about:') || url == pageUrl || url.startsWith('$pageUrl#');
+
 /// Shows one bundled page; the app uses the iPad's web view, tests a fake.
 typedef ExtraViewer = Widget Function(String asset);
 
