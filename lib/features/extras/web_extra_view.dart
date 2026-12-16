@@ -8,6 +8,11 @@ import 'package:webview_flutter/webview_flutter.dart';
 /// refusing every navigation away from it.
 Widget webExtraViewer(String asset) => WebExtraView(asset: asset);
 
+/// Loads [asset]'s [html] offline under its own address, so the page can
+/// save (localStorage). The viewer and `integration_test/m5_test.dart` share it.
+Future<void> loadExtra(WebViewController c, String asset, String html) =>
+    c.loadHtmlString(offlineHtml(html), baseUrl: extraPageUrl(asset));
+
 class WebExtraView extends StatefulWidget {
   const WebExtraView({super.key, required this.asset});
 
@@ -39,10 +44,7 @@ class _WebExtraViewState extends State<WebExtraView> {
       _loaded = true;
       DefaultAssetBundle.of(context)
           .loadString(widget.asset)
-          .then(
-            (String html) =>
-                _controller.loadHtmlString(offlineHtml(html), baseUrl: _url),
-          );
+          .then((String html) => loadExtra(_controller, widget.asset, html));
     }
   }
 
