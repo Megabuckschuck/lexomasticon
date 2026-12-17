@@ -29,6 +29,22 @@ void main() {
     });
   });
 
+  group('page address', () {
+    const String url = 'https://extras.lexomasticon.invalid/sudoku.html';
+
+    test('each page gets its own address under the extras origin', () {
+      expect(extraPageUrl('${extrasAssetDir}sudoku.html'), url);
+    });
+
+    test('only the page itself and its anchors may load', () {
+      expect(staysOnPage(url, url), isTrue);
+      expect(staysOnPage('$url#top', url), isTrue);
+      expect(staysOnPage('about:blank', url), isTrue);
+      expect(staysOnPage('${extrasOrigin}other.html', url), isFalse);
+      expect(staysOnPage('https://example.com/', url), isFalse);
+    });
+  });
+
   group('offlineHtml', () {
     test('puts the no-network policy first in the head', () {
       final String out = offlineHtml(
