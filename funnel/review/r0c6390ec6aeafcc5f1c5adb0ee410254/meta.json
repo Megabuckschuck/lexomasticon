@@ -1,0 +1,25 @@
+{
+  "id": "r0c6390ec6aeafcc5f1c5adb0ee410254",
+  "slug": "fellowship",
+  "title": "fellowship",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fellowship"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fellow, community, fee, law, companionship, guild, scholarship, sociology"
+    }
+  ]
+}

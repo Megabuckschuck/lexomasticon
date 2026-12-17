@@ -1,0 +1,25 @@
+{
+  "id": "r2e5a722bd3e314f30066822d02817c2e",
+  "slug": "eloquence",
+  "title": "eloquence",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 202,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "eloquence"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "eloquent, elocution, soliloquy, clarity, Cicero, literature"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Cicero"
+    }
+  ]
+}

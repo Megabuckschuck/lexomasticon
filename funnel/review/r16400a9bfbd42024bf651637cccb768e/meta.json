@@ -1,0 +1,25 @@
+{
+  "id": "r16400a9bfbd42024bf651637cccb768e",
+  "slug": "eponym",
+  "title": "eponym",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 85,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "eponym"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "eponymous, synonym, pseudonym, onomastics, antonym, anonymous, name, biography, Stigler's law, lexicology, history"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Van Loon's law, Stigler's law"
+    }
+  ]
+}

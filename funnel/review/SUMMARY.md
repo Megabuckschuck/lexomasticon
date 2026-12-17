@@ -124,12 +124,6 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 132.
 - Already in the library as "genuine": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: genuinely, genuineness, ingenuous, genus, authentic, sincere, honest, candid, sterling, truth.
 
-## humility (r1162dc23801ed36c64a7fc9897d77ef4)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 12.md`, entry 158.
-- Already in the library as "humility": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: humble, humbly, human, humanity, grounding, curiosity.
-
 ## integrity (re7ed23ba23abbac50d8c2069d86b00f0)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 12.md`, entry 165.
@@ -330,7 +324,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 13.md`, entry 127.
 - Already in the library as "yawl": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Missing sections: part of speech.
-- Links to words with no entry yet: rudder, navigation, circumnavigation, maritime.
+- Links to words with no entry yet: rudder, navigation, circumnavigation.
 
 ## yelp (raabff5258bd3df1ce053dded0b7c7b37)
 Ready to tick.
@@ -368,13 +362,6 @@ From `funnel/inbox/Funnel-Inbox 13.md`, entry 187.
 - Already in the library as "icebox": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: koelkast, pantry, cold, preservation, ijskrist, insulation, thaw.
 - American spelling: galvanized → galvanised.
-
-## fidelity (ra3645ec672f7867e6d28fc7fac2c822d)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 13.md`, entry 203.
-- Already in the library as "fidelity": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: loyalty, faith, constancy, accuracy, perfidy, trust.
-- American spelling: symbolize → symbolise.
 
 ## banter (r1fe7d4f4cb42d624e851b8c5d9d195c3)
 Ready to tick.
@@ -631,7 +618,125 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 17.md`, entry 146.
 - Already in the library as "wyrd": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (4).
-- Links to words with no entry yet: weird, worth, vertex, universe, revert, courage, destiny, agency, fortitude.
+- Links to words with no entry yet: weird, worth, vertex, universe, revert, courage, destiny, agency.
+
+## fribble (r6ff7d8b4233085a321a29da098cef1b1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 15.
+- Already in the library as "fribble": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: frivolous, fop, dandy, coxcomb, theatre.
+
+## ameliorate (rb9acc3c5f35dc72498e5103c9022ea90)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 21.
+- Already in the library as "ameliorate": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: meliorate, meliorism, alleviate, mitigate, improve, reform, medicine.
+
+## fellowship (r0c6390ec6aeafcc5f1c5adb0ee410254)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 36.
+- Already in the library as "fellowship": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: fellow, community, fee, law, companionship, guild, scholarship, sociology.
+
+## neophyte (r1869aa2f439357d8052868037c8e45dd)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 45.
+- Already in the library as "neophyte": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: beginner, epiphyte, initiate, convert, education.
+
+## gregarious (r692d413e9f5e948e28e1661d5dbc6c21)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 49.
+- Already in the library as "gregarious": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: congregation, aggregate, egregious, extrovert, flock, community, psychology.
+
+## fidelity (r9c2700b22cb38aa1371cd6051ea24dd2)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 63.
+- Already in the library as "fidelity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: faith, confide, bona fide, loyalty, constancy, trust, accuracy, ethics.
+
+## Ucalegon (rd30d06274c73236037b30611a9612bff)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 66.
+- Already in the library as "ucalegon": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: Virgil, Aeneid, Trojan, antonomasia, allusion, Homer, neighbour, contagion, classic, literature.
+- Capitals that are not names (make them lowercase): Virgil, Aeneid, Trojan, Homer, Ucalegon.
+
+## anadiplosis (r086c14b62ad320780c8ca3f80c5bab5d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 67.
+- Already in the library as "anadiplosis": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: anaphora, epistrophe, gradatio, diploma, repetition, figure of speech, stylistics, climax, poetics.
+
+## eponym (r16400a9bfbd42024bf651637cccb768e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 86.
+- Already in the library as "eponym": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: eponymous, synonym, pseudonym, onomastics, antonym, anonymous, name, biography, Stigler's law, lexicology, history.
+- Capitals that are not names (make them lowercase): Van Loon's law, Stigler's law.
+
+## waltz (r09da0aa1eefc0c658fc852789297b20f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 114.
+- Already in the library as "waltz": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: revolve, volume, vault, dance, music, Strauss, aesthetics.
+- Capitals that are not names (make them lowercase): Ländler, Strauss, Ravel.
+
+## arbitrage (r1fb6ea091933e4a651468dbd30b3f109)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 124.
+- Already in the library as "arbitrage": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: arbiter, arbitrate, arbitrary, exchange, finance, currency, economics.
+
+## vanguard (rc2758d44a9da28626b7e2b0341f0da6f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 161.
+- Already in the library as "vanguard": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: guard, advance, ward, forefront, art, history.
+
+## ornithology (r7fe6cf60daaa539be6c65da4c97c59eb)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 178.
+- Already in the library as "ornithology": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: ornithologist, ornithopter, eagle, bird.
+
+## chiaroscuro (rec018c7f223bd01585d41204ae8de038)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 184.
+- Already in the library as "chiaroscuro": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: clear, obscure, shadow, painting, cinematography, art, portrait, film noir.
+- Capitals that are not names (make them lowercase): Baroque.
+
+## eloquence (r2e5a722bd3e314f30066822d02817c2e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 203.
+- Already in the library as "eloquence": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: eloquent, elocution, soliloquy, clarity, Cicero, literature.
+- Capitals that are not names (make them lowercase): Cicero.
+
+## humility (rfc9f3a490ed19f9c3d5f3b41999b95d0)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 209.
+- Already in the library as "humility": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: humble, human, gratitude, ethics.
+
+## metallurgy (rbdd9a363fa38a18731d4e204b3a923c7)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 212.
+- Already in the library as "metallurgy": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: metallurgist, metal, medal, alloy, energy, smelting, mining, engineering.
+
+## gravity (r7bb959933b6dc9d64a26e7968d4a8da2)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 19.md`, entry 214.
+- Already in the library as "gravity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: gravitation, grave, aggravate, barometer, guru, mass, orbit, Newton, physics, astronomy.
+- Capitals that are not names (make them lowercase): Newton.
 
 ## ataraxia (re5c2cb3f33c79884d75c06b0b634ab90)
 Ready to tick.
@@ -695,7 +800,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Index 16.md`, entry 160.
 - Already in the library as "convalescence": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (6).
-- Links to words with no entry yet: convalesce, convalescent, valour, regimen, healing, restoration, stamina, illness.
+- Links to words with no entry yet: convalescent, valour, regimen, healing, stamina, illness.
 
 ## aporia (r418afc2832ebcfcc5ebe208c0f6e82d3)
 Ready to tick.

@@ -1,0 +1,20 @@
+{
+  "id": "r692d413e9f5e948e28e1661d5dbc6c21",
+  "slug": "gregarious",
+  "title": "gregarious",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 48,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gregarious"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "congregation, aggregate, egregious, extrovert, flock, community, psychology"
+    }
+  ]
+}

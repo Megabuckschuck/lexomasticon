@@ -1,0 +1,20 @@
+{
+  "id": "r086c14b62ad320780c8ca3f80c5bab5d",
+  "slug": "anadiplosis",
+  "title": "anadiplosis",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 66,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "anadiplosis"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anaphora, epistrophe, gradatio, diploma, repetition, figure of speech, stylistics, climax, poetics"
+    }
+  ]
+}

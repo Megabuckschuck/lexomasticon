@@ -1,0 +1,25 @@
+{
+  "id": "r7bb959933b6dc9d64a26e7968d4a8da2",
+  "slug": "gravity",
+  "title": "gravity",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 213,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gravity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gravitation, grave, aggravate, barometer, guru, mass, orbit, Newton, physics, astronomy"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Newton"
+    }
+  ]
+}

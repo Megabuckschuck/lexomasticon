@@ -1,0 +1,20 @@
+{
+  "id": "r9c2700b22cb38aa1371cd6051ea24dd2",
+  "slug": "fidelity",
+  "title": "fidelity",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 62,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fidelity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "faith, confide, bona fide, loyalty, constancy, trust, accuracy, ethics"
+    }
+  ]
+}

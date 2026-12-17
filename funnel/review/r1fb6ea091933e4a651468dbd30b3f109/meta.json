@@ -1,0 +1,25 @@
+{
+  "id": "r1fb6ea091933e4a651468dbd30b3f109",
+  "slug": "arbitrage",
+  "title": "arbitrage",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 123,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "arbitrage"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "arbiter, arbitrate, arbitrary, exchange, finance, currency, economics"
+    }
+  ]
+}

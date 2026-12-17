@@ -1,0 +1,20 @@
+{
+  "id": "r7fe6cf60daaa539be6c65da4c97c59eb",
+  "slug": "ornithology",
+  "title": "ornithology",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 177,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ornithology"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ornithologist, ornithopter, eagle, bird"
+    }
+  ]
+}

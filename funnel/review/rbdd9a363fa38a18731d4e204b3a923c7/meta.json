@@ -1,0 +1,20 @@
+{
+  "id": "rbdd9a363fa38a18731d4e204b3a923c7",
+  "slug": "metallurgy",
+  "title": "metallurgy",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 211,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "metallurgy"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "metallurgist, metal, medal, alloy, energy, smelting, mining, engineering"
+    }
+  ]
+}

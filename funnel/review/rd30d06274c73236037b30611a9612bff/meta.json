@@ -1,0 +1,25 @@
+{
+  "id": "rd30d06274c73236037b30611a9612bff",
+  "slug": "ucalegon",
+  "title": "Ucalegon",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 65,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ucalegon"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "Virgil, Aeneid, Trojan, antonomasia, allusion, Homer, neighbour, contagion, classic, literature"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Virgil, Aeneid, Trojan, Homer, Ucalegon"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rb9acc3c5f35dc72498e5103c9022ea90",
+  "slug": "ameliorate",
+  "title": "ameliorate",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ameliorate"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "meliorate, meliorism, alleviate, mitigate, improve, reform, medicine"
+    }
+  ]
+}

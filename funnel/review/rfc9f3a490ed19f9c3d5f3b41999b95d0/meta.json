@@ -1,0 +1,20 @@
+{
+  "id": "rfc9f3a490ed19f9c3d5f3b41999b95d0",
+  "slug": "humility",
+  "title": "humility",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 208,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "humility"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "humble, human, gratitude, ethics"
+    }
+  ]
+}

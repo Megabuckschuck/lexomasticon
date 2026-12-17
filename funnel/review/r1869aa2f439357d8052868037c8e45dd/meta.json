@@ -1,0 +1,20 @@
+{
+  "id": "r1869aa2f439357d8052868037c8e45dd",
+  "slug": "neophyte",
+  "title": "neophyte",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 44,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "neophyte"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "beginner, epiphyte, initiate, convert, education"
+    }
+  ]
+}

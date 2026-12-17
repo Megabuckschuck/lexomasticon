@@ -1,0 +1,25 @@
+{
+  "id": "r6ff7d8b4233085a321a29da098cef1b1",
+  "slug": "fribble",
+  "title": "fribble",
+  "source": "funnel/inbox/Funnel-Inbox 19.md",
+  "piece": 14,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fribble"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "frivolous, fop, dandy, coxcomb, theatre"
+    }
+  ]
+}
