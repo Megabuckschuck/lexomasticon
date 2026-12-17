@@ -1,69 +1,68 @@
 
-```
-capitonym
+## capitonym
 
-noun · /ˈkæp.ɪ.tə.nɪm/ · 9 letters · Orthography / Semantics & Wordplay · Continuum Seed
+*noun* · /ˈkæp.ɪ.tə.nɪm/ · 9 letters · Orthography / Semantics & Wordplay · Continuum Seed
 
-etymology
+### etymology
 
 Coined in twentieth-century English wordplay and lexicography, blending capital (from Latin capitālis, "of the head, chief", from caput, "head", cognate with chapter and captain) + Greek -ōnymon ("name, word", from onoma, "name", cognate with homonym and synonym). Names a word whose meaning—and often pronunciation—changes completely when its initial letter is capitalised, such as polish ("shoe wax") vs. Polish ("of Poland"), march ("walk in step") vs. March ("third month"), or august ("majestic") vs. August ("eighth month").
 
-definitions
+### definitions
 
 Elementary Definition: A word that changes its meaning—and often its sound—when you start it with a capital letter, like "march" (to walk) and "March" (the month).
 Standard Definition: (Orthography & Lexicology) A word that changes its meaning (and sometimes pronunciation) when it is capitalised.
 Advanced Definition: A grapheme-case-sensitive homograph pair (Latin caput, "head" + Greek onoma, "name") where orthographic capitalisation encodes distinct lexical entries—frequently producing heteronyms (pairs differing in both sound and meaning, such as job vs. Job or herb vs. Herb).
 Lexomasticon Definition: A single word wearing two completely different hats depending on whether its first letter stands tall—proving that in English, a capital letter can transform a shoe-shine into a nation or a stroll into a calendar month.
 
-usage examples
+### usage examples
 
 Historical Usage: Classic English crossword setters and recreational linguists popularized *capitonyms* in the late twentieth century to spotlight quirks created when proper names entered common vocabulary.
 Commercial Usage: Copyeditors, legal proofreaders, and automated title-case software engineers guard against capitonym collisions where title capitalisation accidentally alters meaning.
 Academic Usage: Orthographic theorists cite capitonyms (*polish/Polish*, *turkey/Turkey*, *china/China*) to demonstrate how English capitalisation carries genuine lexical-semantic load beyond mere sentence boundaries.
 Lexomasticon Usage: Anchoring position 5 on its orthography-and-wordplay continuum, capitonym links homograph, heteronym, and pun.
 
-pronunciation
+### pronunciation
 
 Phonetic: KAP-ih-tuh-nim
 IPA: /ˈkæp.ɪ.tə.nɪm/
 Syllables: cap-i-to-nym (4 syllables)
 Primary Stress: First syllable (KAP)
 
-lexical family
+### lexical family
 
 Root: Latin caput / capitālis (head, chief) + Greek onoma (name)
 Family Group: [[capital]], [[homonym]], [[homograph]], [[heteronym]], [[synonym]], [[antonym]]
 Related Entries: [[orthography]], [[pun]], [[grapheme]], [[semantics]], [[wit]], [[lexicon]]
 Family Theme: Case-sensitive meaning shifts, *polish/Polish*, and orthographic wordplay.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (4-syllable *-onym* coinage)
 Near Rhymes: synonym, homonym, pseudonym, acronym (final-syllable rhyme)
 
-synonyms
+### synonyms
 
 case-sensitive-homograph, capitalisation-heteronym
 
-antonyms
+### antonyms
 
 case-invariant-word, monosemous-term
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: Capitonyms are orthographically identical apart from initial letter case (e.g., *august* / *August*)
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Precision, Attentiveness, Wordplay-Wit, Proofreading-Care, Curiosity
 Associated Archetypes: The Lexicographer, The Copyeditor, The Cruciverbalist
 
-search matches
+### search matches
 
 capitonym etymology capital onym, capitonym examples polish Polish march March august August, capitonym vs heteronym homograph
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 15 points (letters only: C-A-P-I-T-O-N-Y-M)
 Letter Count: 9
@@ -103,96 +102,94 @@ Anagrams: None (exact 9-letter isogram!)
 * **Esperanto:** kapitonimo (vorto kies signifo kaj ofte prononco ŝanĝiĝas per komenca majusklo)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[orthography]]  
-(2) [[homograph]]  
-4. [[heteronym]]  
-5. capitonym  
-6. [[pun]]  
-(8) [[semantics]]  
-7. [[grapheme]]  
-8. [[wit]]  
-9. [[precision]]  
-(15) [[lexicon]]
+* (1) [[orthography]]
+* (2) [[homograph]]
+* (4) [[heteronym]]
+* (5) capitonym
+* (6) [[pun]]
+* (8) [[semantics]]
+* (7) [[grapheme]]
+* (8) [[wit]]
+* (9) [[precision]]
+* (15) [[lexicon]]
 
-discovery value
+### discovery value
 
 15-Point 9-Letter Isogram — Explains why capitalising a single initial letter turns *polish* into *Polish* and *august* into *August*.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: C-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-conjunctive adverb
+## conjunctive adverb
 
-noun · /kənˈdʒʌŋk.tɪv ˈæd.vɜːb/ · 17 letters (18 chars with space) · Grammar / Rhetoric & Discourse Architecture · Continuum Seed
+*noun* · /kənˈdʒʌŋk.tɪv ˈæd.vɜːb/ · 17 letters (18 chars with space) · Grammar / Rhetoric & Discourse Architecture · Continuum Seed
 
-etymology
+### etymology
 
 Combines conjunctive (from Latin conjūnctīvus, "serving to connect or join together", from conjungere, "to yoke together, unite", combining com-, "together" + jungere, "to yoke, join", cognate with junction and yoga) + adverb (from Latin adverbium, translating Ancient Greek epirrhēma, "added to a verb"). Names transitional adverbs such as however, therefore, nevertheless, consequently, moreover, and meanwhile that bridge two independent clauses—showing logical contrast, cause, sequence, or amplification while requiring a semicolon or period rather than a bare comma.
 
-definitions
+### definitions
 
 Elementary Definition: A linking adverb—like "however," "therefore," or "meanwhile"—that connects two complete sentences and shows how the second idea contrasts with or follows from the first.
 Standard Definition: (Grammar) An adverb used to connect two independent clauses and show a logical relationship such as contrast, cause and effect, or sequence (e.g., however, consequently, furthermore).
 Advanced Definition: A discourse-connective adverbial (Latin conjungere, "to yoke together") distinct from coordinating conjunctions (FANBOYS)—retaining syntactic mobility inside the second clause while punctuating formal prose via semicolon + conjunctive adverb + comma.
 Lexomasticon Definition: Heavy brass hinges joining two oak doors—words like *nevertheless* and *consequently* that let a speaker pivot an argument cleanly from evidence to verdict without losing momentum.
 
-usage examples
+### usage examples
 
 Historical Usage: Eighteenth-century English prose stylists Samuel Johnson and Edward Gibbon elevated *however*, *moreover*, and *nevertheless* into signature architectural pivots of balanced periodic prose.
 Commercial Usage: Appellate brief writers, speechwriters, and technical editors deploy conjunctive adverbs to make complex reasoning unmistakable on a single read.
 Academic Usage: Discourse linguists classify conjunctive adverbs as "cohesive devices" that signal explicit rhetorical relations (adversative, causal, additive, temporal) across clause boundaries.
 Lexomasticon Usage: Anchoring position 4 on its grammar-and-rhetoric continuum, conjunctive adverb links syntax, comma splice, and eloquence.
 
-pronunciation
+### pronunciation
 
 Phonetic: kuhn-JUNK-tiv AD-vurb
 IPA: /kənˈdʒʌŋk.tɪv ˈæd.vɜːb/
 Syllables: con-junc-tive ad-verb (5 syllables)
 Primary Stress: Second syllable of first word (JUNK) and first of second (AD)
 
-lexical family
+### lexical family
 
 Root: Latin com- (together) + jungere (to join) + ad- + verbum (word/verb)
 Family Group: [[conjunction]], [[adverb]], [[junction]], [[subjunctive]], [[syntax]]
 Related Entries: [[comma splice]], [[cleft sentence]], [[eloquence]], [[cohesion]], [[prose]], [[rhetoric]]
 Family Theme: Logical hinges between clauses, semicolon punctuation, and Edward Gibbon's prose architecture.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (compound grammatical term)
 Near Rhymes: none
 
-synonyms
+### synonyms
 
 transitional-adverb, linking-adverb, discourse-connective, adverbial-conjunction
 
-antonyms
+### antonyms
 
 coordinating-conjunction, subordinating-conjunction, asyndeton
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Logic, Coherence, Clarity, Architectural-Mind, Poise
 Associated Archetypes: The Essayist, The Jurist, The Speechwriter
 
-search matches
+### search matches
 
 conjunctive adverb semicolon punctuation rules, conjunctive adverb vs coordinating conjunction, discourse connectives cohesion linguistics
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 33 points (letters only: C-O-N-J-U-N-C-T-I-V-E-A-D-V-E-R-B)
 Letter Count: 17 (18 characters with space)
@@ -232,96 +229,94 @@ Anagrams: None
 * **Esperanto:** konjunkcia adverbo (adverbo kiel «tamen» aŭ «sekve» liganta du sendependajn frazojn)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[syntax]]  
-(2) [[comma splice]]  
-4. conjunctive adverb  
-5. [[cleft sentence]]  
-6. [[eloquence]]  
-(8) [[rhetoric]]  
-7. [[cohesion]]  
-8. [[clarity]]  
-9. [[logic]]  
-(15) [[grammar]]
+* (1) [[syntax]]
+* (2) [[comma splice]]
+* (4) conjunctive adverb
+* (5) [[cleft sentence]]
+* (6) [[eloquence]]
+* (8) [[rhetoric]]
+* (7) [[cohesion]]
+* (8) [[clarity]]
+* (9) [[logic]]
+* (15) [[grammar]]
 
-discovery value
+### discovery value
 
 33-Point High-Value J/V Grammatical Powerhouse — Separates genuine semicolon transitions (*; however,*) from accidental comma splices.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: C-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-malapropism
+## malapropism
 
-noun · /ˈmæl.ə.prɒp.ɪz.əm/ · 11 letters · Comedy / Drama & Eponymous Rhetoric · Continuum Seed
+*noun* · /ˈmæl.ə.prɒp.ɪz.əm/ · 11 letters · Comedy / Drama & Eponymous Rhetoric · Continuum Seed
 
-etymology
+### etymology
 
 Coined in English from the unforgettable character Mrs. Malaprop in Irish playwright Richard Brinsley Sheridan's 1775 comedy The Rivals—whose name Sheridan fashioned from French mal à propos ("ill-suited, inappropriate, out of place", combining Latin malus, "bad, ill" + ad prōpositum, "to the purpose") + -ism. Mrs. Malaprop famously mangled learned words into hilarious near-soundalikes (such as calling someone "the very pineapple of politeness" instead of "pinnacle," or praising "an allegory on the banks of the Nile" instead of "alligator"), immortalising a comic tradition already pioneered by Shakespeare's Constable Dogberry ("Comparisons are odorous").
 
-definitions
+### definitions
 
 Elementary Definition: A funny mistake where someone accidentally uses a word that sounds similar to the word they meant, creating a ridiculous new meaning—like saying "the pineapple of politeness" instead of "pinnacle."
 Standard Definition: (Literature & Rhetoric) The mistaken use of a word in place of a similar-sounding one, often with an unintentionally amusing effect (e.g., dance a flamingo instead of flamenco).
 Advanced Definition: A phonological-lexical substitution error (eponymous from Sheridan's Mrs. Malaprop, 1775; French mal à propos) distinct from a spoonerism (consonant transposition) and an eggcorn (plausible folk-etymological reinterpretation)—deployed intentionally by dramatists for comedic characterisation.
 Lexomasticon Definition: Stepping proudly onto a polished marble staircase and slipping on a stray banana peel of vocabulary—where a single sideways syllable turns solemn grandeur into instant theatre.
 
-usage examples
+### usage examples
 
 Historical Usage: On January 17, 1775, Richard Brinsley Sheridan's *The Rivals* premiered at Covent Garden, making Mrs. Malaprop's verbal blunders so famous that *malapropism* entered the English dictionary as a permanent eponym.
 Commercial Usage: Sitcom scriptwriters, stand-up comedians, and theatrical character actors craft memorable malapropisms to reveal endearing vanity or nervous haste.
 Academic Usage: Psycholinguists analyse real-world malapropisms as evidence that human mental lexicons store words in phonological neighbourhoods clustered by initial sound and syllable stress.
 Lexomasticon Usage: Anchoring position 5 on its comedy-and-rhetoric continuum, malapropism pairs theatrical word-mangling with paraprosdokian and pun.
 
-pronunciation
+### pronunciation
 
 Phonetic: MAL-uh-prop-iz-uhm
 IPA: /ˈmæl.ə.prɒp.ɪz.əm/
 Syllables: mal-a-prop-ism (4 syllables)
 Primary Stress: First syllable (MAL), secondary on third (PROP)
 
-lexical family
+### lexical family
 
 Root: French mal à propos (ill to the purpose) → Sheridan's Mrs. Malaprop (1775) + -ism
 Family Group: [[malaprop]], [[apropos]], [[eponym]], [[spoonerism]], [[eggcorn]]
 Related Entries: [[paraprosdokian]], [[pun]], [[satire]], [[humour]], [[wit]], [[comedy]]
 Family Theme: Mrs. Malaprop's 1775 stage blunders, *mal à propos*, and phonological neighbourhood slips.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (4-syllable *-ism* eponym)
 Near Rhymes: anachronism, mechanism, optimism (final-syllable rhyme)
 
-synonyms
+### synonyms
 
 dogberryism, verbal-blunder, catachresis (related misuse), solecism (broader error)
 
-antonyms
+### antonyms
 
 mot-juste, precision, eloquence, felicity-of-phrasing
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Comedic-Timing, Playfulness, Character-Voice, Humility, Theatricality
 Associated Archetypes: The Comedic-Dramatist, Mrs. Malaprop, Constable-Dogberry
 
-search matches
+### search matches
 
 malapropism Mrs Malaprop Sheridan The Rivals 1775, malapropism vs spoonerism vs eggcorn, Constable Dogberry Shakespeare malapropisms
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 19 points (letters only: M-A-L-A-P-R-O-P-I-S-M)
 Letter Count: 11
@@ -361,96 +356,94 @@ Anagrams: None
 * **Esperanto:** malapropismo (komika konfuzo de vorto kun alia similsona vorto)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[pun]]  
-(2) [[spoonerism]]  
-4. [[eggcorn]]  
-5. malapropism  
-6. [[paraprosdokian]]  
-(8) [[satire]]  
-7. [[comedy]]  
-8. [[wit]]  
-9. [[humour]]  
-(15) [[drama]]
+* (1) [[pun]]
+* (2) [[spoonerism]]
+* (4) [[eggcorn]]
+* (5) malapropism
+* (6) [[paraprosdokian]]
+* (8) [[satire]]
+* (7) [[comedy]]
+* (8) [[wit]]
+* (9) [[humour]]
+* (15) [[drama]]
 
-discovery value
+### discovery value
 
 Eponymous From Mrs. Malaprop in Sheridan's 1775 Comedy *The Rivals* (French *mal à propos*) — Turns a single sideways syllable into immortal stage comedy.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: M-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-foreshadowing
+## foreshadowing
 
-noun · /fɔːˈʃæd.əʊ.ɪŋ/ · 13 letters · Narrative Craft / Drama & Symbolism · Continuum Seed
+*noun* · /fɔːˈʃæd.əʊ.ɪŋ/ · 13 letters · Narrative Craft / Drama & Symbolism · Continuum Seed
 
-etymology
+### etymology
 
 Formed from Old English fore- ("before, ahead, in front", from Proto-Germanic *fura, cognate with before and foremost) + shadow (from Old English sceadu, "shadow, shade", the exact same root as Beowulf's sceadugenga!) + -ing. Literally means "casting a shadow ahead of an approaching figure"—picturing how a tall traveller walking toward low sunlight sends a dark silhouette across the ground moments before stepping around the corner into view.
 
-definitions
+### definitions
 
 Elementary Definition: A storytelling clue—like a strange symbol, a storm cloud, or a passing remark—that hints early on at something important that will happen later in the story.
 Standard Definition: (Literature & Drama) A literary device in which a writer gives an advance hint of what is to come later in the story.
 Advanced Definition: A proleptic narrative-structuring technique (Old English fore- + sceadu, "ahead-shadowing") operating across explicit verbal prophecy, symbolic motifs (Chekhov's gun), and ironic structural mirroring to generate dramatic tension and retrospective inevitability.
 Lexomasticon Definition: A long twilight shadow stretching across the cobblestones seconds before footsteps round the bend—a storyteller's quiet promise that every detail planted in Act I will bloom in Act III.
 
-usage examples
+### usage examples
 
 Historical Usage: In Sophocles' *Oedipus Rex* and Shakespeare's *Romeo and Juliet* ("Some consequence yet hanging in the stars"), early omens and dialogue cast an unmistakable tragic shadow across every scene that follows.
 Commercial Usage: Screenwriters, mystery novelists, and video-game narrative designers plant subtle visual and verbal foreshadowing so plot twists feel earned rather than arbitrary.
 Academic Usage: Narratologists pair *foreshadowing* (implicit proleptic hints) with Anton Chekhov's famous dramatic maxim that a rifle hung on the wall in Act I must fire by Act III.
 Lexomasticon Usage: Anchoring position 4 on its dramatic-craft continuum, foreshadowing links sceadugenga, cliffhanger, and anagnorisis.
 
-pronunciation
+### pronunciation
 
 Phonetic: for-SHAD-oh-ing
 IPA: /fɔːˈʃæd.əʊ.ɪŋ/
 Syllables: fore-shad-ow-ing (4 syllables)
 Primary Stress: Second syllable (SHAD), secondary on first (FOR)
 
-lexical family
+### lexical family
 
 Root: Old English fore- (before, ahead) + sceadu (shadow) + -ing
 Family Group: [[foreshadow]], [[shadow]], [[sceadugenga]], [[foremost]], [[foresight]]
 Related Entries: [[cliffhanger]], [[anagnorisis]], [[peripeteia]], [[irony]], [[symbolism]], [[drama]]
 Family Theme: Casting a shadow ahead, Chekhov's gun, and retrospective inevitability in storytelling.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: overshadowing
 Near Rhymes: bellowing, mellowing, yellowing (slant)
 
-synonyms
+### synonyms
 
 prefiguring, adumbration, omen, augury, prolepsis, harbinger, portending
 
-antonyms
+### antonyms
 
 flashback, analepsis, retrospection, deus-ex-machina (unprepared twist)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Foresight, Craftsmanship, Patience, Structural-Vision, Subtlety
 Associated Archetypes: The Playwright, The Oracle, The Architect-of-Plot
 
-search matches
+### search matches
 
 foreshadowing etymology fore shadow, Chekhov gun dramatic foreshadowing principle, foreshadowing vs flashforward prolepsis
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 21 points (letters only: F-O-R-E-S-H-A-D-O-W-I-N-G)
 Letter Count: 13
@@ -490,96 +483,94 @@ Anagrams: None
 * **Esperanto:** antaŭsigno / antaŭombro (subtila indiko frue en rakonto kiu aludas al estontaj okazaĵoj)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[sceadugenga]]  
-(2) [[symbolism]]  
-4. foreshadowing  
-5. [[cliffhanger]]  
-6. [[anagnorisis]]  
-(8) [[peripeteia]]  
-7. [[foresight]]  
-8. [[irony]]  
-9. [[subtlety]]  
-(15) [[drama]]
+* (1) [[sceadugenga]]
+* (2) [[symbolism]]
+* (4) foreshadowing
+* (5) [[cliffhanger]]
+* (6) [[anagnorisis]]
+* (8) [[peripeteia]]
+* (7) [[foresight]]
+* (8) [[irony]]
+* (9) [[subtlety]]
+* (15) [[drama]]
 
-discovery value
+### discovery value
 
 21-Point Image of a Traveller's Shadow Reaching Around a Corner Before Footsteps Arrive — Shares Old English *sceadu* ("shadow") with *sceadugenga*.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: F-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-paraprosdokian
+## paraprosdokian
 
-noun · /ˌpær.ə.prɒsˈdəʊ.ki.ən/ · 14 letters · Rhetoric / Comedy & Garden-Path Wit · Continuum Seed
+*noun* · /ˌpær.ə.prɒsˈdəʊ.ki.ən/ · 14 letters · Rhetoric / Comedy & Garden-Path Wit · Continuum Seed
 
-etymology
+### etymology
 
 From Ancient Greek paraprosdokian ("contrary to expectation"), combining para- ("beside, against, contrary to", cognate with paradox and parallel) + prosdokia ("expectation, anticipation", from prosdokan, "to expect, look for", combining pros-, "toward" + dokein, "to think, seem, expect"). Names the razor-sharp figure of speech in which the second half of a sentence twists in a completely unexpected direction, forcing the listener's brain to re-parse the first half—immortalised by Groucho Marx, Oscar Wilde, Mitch Hedberg, and Winston Churchill.
 
-definitions
+### definitions
 
 Elementary Definition: A clever sentence with a surprise twist at the very end that makes you rethink the whole beginning—like Groucho Marx's "I've had a perfectly wonderful evening, but this wasn't it."
 Standard Definition: (Rhetoric & Comedy) A figure of speech in which the latter part of a sentence, phrase, or larger discourse is surprising or unexpected in a way that causes the reader or listener to reframe or reinterpret the first part.
 Advanced Definition: A garden-path syntactic-pragmatic reversal (Greek para-, "against" + prosdokia, "expectation") exploiting predictive language processing—luring the listener down a conventional semantic track before snapping the switch at the terminal word.
 Lexomasticon Definition: Walking smoothly down a moonlit garden path only to discover at the very last stepping-stone that the path has turned into a trampoline—the supreme art of the comedic rug-pull.
 
-usage examples
+### usage examples
 
 Historical Usage: Classical Greek rhetoricians catalogued *paraprosdokian* in ancient comedy (Aristophanes), and twentieth-century wits like Groucho Marx ("Outside of a dog, a book is a man's best friend. Inside of a dog it's too dark to read") elevated it into an art form.
 Commercial Usage: Late-night monologue writers, advertising headline creators, and after-dinner speakers use paraprosdokians to turn predictable setups into unforgettable applause lines.
 Academic Usage: Neurolinguists study paraprosdokians via "N400/P600" brain-wave spikes—measuring the exact millisecond the brain re-evaluates an entire sentence upon hitting the surprise final word.
 Lexomasticon Usage: Anchoring position 6 on its comedy-and-rhetoric continuum, paraprosdokian sits beside malapropism, pun, and irony.
 
-pronunciation
+### pronunciation
 
 Phonetic: par-uh-pross-DOH-kee-uhn
 IPA: /ˌpær.ə.prɒsˈdəʊ.ki.ən/
 Syllables: par-a-pros-do-ki-an (6 syllables)
 Primary Stress: Fourth syllable (DOH), secondary on first (PAR)
 
-lexical family
+### lexical family
 
 Root: Greek para- (against, contrary to) + prosdokia (expectation)
 Family Group: [[paradox]], [[parallel]], [[paradigm]], [[dogma]]
 Related Entries: [[malapropism]], [[pun]], [[irony]], [[satire]], [[wit]], [[comedy]]
 Family Theme: "Contrary to expectation," Groucho Marx's garden-path twists, and comedic reframing.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (6-syllable Greek rhetorical noun)
 Near Rhymes: Cambodian, custodian, melodion (final-three-syllable slant)
 
-synonyms
+### synonyms
 
 garden-path-twist, surprise-reversal, comic-anti-climax, rug-pull-epigram
 
-antonyms
+### antonyms
 
 cliché, truism, platitude, predictable-ending
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Razor-Wit, Surprise, Subversion, Timing, Playfulness
 Associated Archetypes: The Epigrammatist, The Stand-Up-Philosopher, Oscar-Wilde
 
-search matches
+### search matches
 
 paraprosdokian etymology Greek para prosdokia expectation, Groucho Marx Churchill Oscar Wilde paraprosdokian examples, paraprosdokian neurolinguistics garden path
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 23 points (letters only: P-A-R-A-P-R-O-S-D-O-K-I-A-N)
 Letter Count: 14
@@ -619,97 +610,95 @@ Anagrams: None
 * **Esperanto:** paraprosdokiano (retorika figuro kies neatendita fino devigas reinterpreti la komencon)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[pun]]  
-(2) [[malapropism]]  
-4. [[irony]]  
-5. paraprosdokian  
-6. [[satire]]  
-(8) [[wit]]  
-7. [[comedy]]  
-8. [[surprise]]  
-9. [[humour]]  
-(15) [[rhetoric]]
+* (1) [[pun]]
+* (2) [[malapropism]]
+* (4) [[irony]]
+* (5) paraprosdokian
+* (6) [[satire]]
+* (8) [[wit]]
+* (7) [[comedy]]
+* (8) [[surprise]]
+* (9) [[humour]]
+* (15) [[rhetoric]]
 
-discovery value
+### discovery value
 
 23-Point Greek Word Meaning "Contrary to Expectation" — The exact neurolinguistic engine behind Groucho Marx and Oscar Wilde one-liners.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: P-Series
 Revision State: Dense Obsidian Unified Format
-```
 
 
-```
-cliffhanger
+## cliffhanger
 
-noun · /ˈklɪfˌhæŋ.ər/ · 11 letters · Narrative Craft / Serialized Drama & Suspense · Continuum Seed
+*noun* · /ˈklɪfˌhæŋ.ər/ · 11 letters · Narrative Craft / Serialized Drama & Suspense · Continuum Seed
 
-etymology
+### etymology
 
 Coined in late nineteenth- and early twentieth-century English (popularized in the 1920s–1930s during the golden age of Saturday matinee film serials), combining cliff (from Old English clif, "steep rock face, precipice", from Proto-Germanic *klibą, cognate with cleave) + hanger (agent noun of hang, from Old English hōn / hangian). Literally pictures a hero left dangling by their fingertips from a sheer cliff edge at the end of a weekly episode—a technique mastered in print by Charles Dickens (The Old Curiosity Shop, 1841) and Thomas Hardy (A Pair of Blue Eyes, 1873, whose hero Henry Knight literally hangs from a Cornish cliff!).
 
-definitions
+### definitions
 
 Elementary Definition: Ending a chapter, show, or scene right at an exciting, dangerous, or surprising moment so the audience cannot wait to find out what happens next.
 Standard Definition: (Literature, Drama & Media) A dramatic and exciting ending to an episode of a serial, leaving the audience in suspense and anxious not to miss the next episode.
 Advanced Definition: A structural suspense-interruption device (Old English clif + hangian) that arrests narrative resolution at peak dramatic tension—leveraging the psychological Zeigarnik effect (humans remember and crave closure for interrupted tasks far longer than completed ones).
 Lexomasticon Definition: Fingertips gripping the edge of a windy Cornish sea-cliff as the chapter page turns blank—the storyteller's deliberate pause that turns tomorrow morning's instalment into an irresistible appointment.
 
-usage examples
+### usage examples
 
 Historical Usage: In 1841, thousands of New York readers crowded the harbour pier shouting to incoming ships from England to ask whether Little Nell had survived the latest *cliffhanger* instalment of Charles Dickens's *The Old Curiosity Shop*.
 Commercial Usage: Television showrunners, serialized podcast producers, and courtroom orators use cliffhanger pauses right before key revelations to hold audience attention.
 Academic Usage: Media psychologists link the gripping pull of *cliffhangers* to Bluma Zeigarnik's 1927 discovery that uncompleted events stay active in working memory.
 Lexomasticon Usage: Anchoring position 5 on its dramatic-craft continuum, cliffhanger pairs directly with foreshadowing, peripeteia, and anagnorisis.
 
-pronunciation
+### pronunciation
 
 Phonetic: KLIF-hang-uhr (UK/AU) / KLIF-hang-er (US)
 IPA: /ˈklɪfˌhæŋ.ər/ (UK/AU) · /ˈklɪfˌhæŋ.ɚ/ (US)
 Syllables: cliff-hang-er (3 syllables)
 Primary Stress: First syllable (KLIF), secondary on second (HANG)
 
-lexical family
+### lexical family
 
 Root: Old English clif (steep rock) + hangian (to hang) + -er
 Family Group: [[cliff]], [[hang]], [[suspense]], [[serial]], [[foreshadowing]]
 Related Entries: [[anagnorisis]], [[peripeteia]], [[drama]], [[tension]], [[curiosity]], [[rhetoric]]
 Family Theme: Dangling on a precipice, Dickens's serialized novels, and the Zeigarnik suspense effect.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (3-syllable compound noun)
 Near Rhymes: banger, hanger, clangour (final-two-syllable slant)
 
-synonyms
+### synonyms
 
 suspense-ending, nail-biter, unresolved-climax, serial-hook, precipice-ending
 
-antonyms
+### antonyms
 
 denouement, resolution, closure, tie-up, epilogue
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Suspense, Timing, Curiosity-Sparking, Boldness, Pacing-Mastery
 Associated Archetypes: The Serial-Storyteller, The Dramatist, Charles-Dickens
 
-search matches
+### search matches
 
 cliffhanger etymology Thomas Hardy Pair of Blue Eyes 1873, Charles Dickens Old Curiosity Shop 1841 pier crowd, Zeigarnik effect cliffhanger suspense psychology
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 20 points (letters only: C-L-I-F-F-H-A-N-G-E-R)
 Letter Count: 11
@@ -749,96 +738,94 @@ Anagrams: None
 * **Esperanto:** streĉa ĉesigo (drameca fino ĉe la pinto de danĝero por veki scivolon pri la sekvo)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[foreshadowing]]  
-(2) [[suspense]]  
-4. [[peripeteia]]  
-5. cliffhanger  
-6. [[anagnorisis]]  
-(8) [[drama]]  
-7. [[curiosity]]  
-8. [[pacing]]  
-9. [[tension]]  
-(15) [[narrative]]
+* (1) [[foreshadowing]]
+* (2) [[suspense]]
+* (4) [[peripeteia]]
+* (5) cliffhanger
+* (6) [[anagnorisis]]
+* (8) [[drama]]
+* (7) [[curiosity]]
+* (8) [[pacing]]
+* (9) [[tension]]
+* (15) [[narrative]]
 
-discovery value
+### discovery value
 
 Inspired by Thomas Hardy's 1873 Hero Hanging Off a Cornish Cliff — Powered psychologically by the *Zeigarnik effect* of unfinished tension.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: C-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-cleft sentence
+## cleft sentence
 
-noun · /ˌklɛft ˈsɛn.təns/ · 13 letters (14 chars with space) · Syntax / Information Structure & Rhetoric · Continuum Seed
+*noun* · /ˌklɛft ˈsɛn.təns/ · 13 letters (14 chars with space) · Syntax / Information Structure & Rhetoric · Continuum Seed
 
-etymology
+### etymology
 
 Coined in twentieth-century syntax (introduced by Danish linguist Otto Jespersen in 1937), combining cleft (past participle/adjective of cleave, "to split, divide cleanly in two", from Old English clēofan, from Proto-Germanic *kleubaną, cognate with cleavage and clover) + sentence (from Latin sententia, "thought, opinion, maxim"). Literally means "a sentence split cleanly in two"—taking a single plain clause ("Maya solved the riddle") and cleaving it into a focal spotlight clause plus a background clause ("It was Maya who solved the riddle" or "What we need is courage").
 
-definitions
+### definitions
 
 Elementary Definition: A sentence split into two parts—starting with "It was..." or "What..."—to shine a bright spotlight on the single most important person, thing, or reason.
 Standard Definition: (Grammar & Linguistics) A complex sentence in which a simple sentence is expressed using a main clause and a subordinate clause in order to focus attention on a particular constituent (e.g., It was John who broke the window).
 Advanced Definition: A syntactic focus-fronting construction (Otto Jespersen, 1937; Old English clēofan, "to split") partitioned into It-clefts ("It is the spirit that quickeneth"), Wh-clefts / pseudo-clefts ("What we have to fear is fear itself"), and Reverse-wh clefts—altering information structure (topic vs. focus) without changing truth conditions.
 Lexomasticon Definition: Splitting a plain wooden log cleanly down the grain with one wedge-strike—turning a flat report into a theatre spotlight that points squarely at the culprit, the hero, or the heart of the matter.
 
-usage examples
+### usage examples
 
 Historical Usage: In 1937, great Danish grammarian Otto Jespersen named *cleft sentences* in his *Analytic Syntax*, explaining how English compensates for relatively fixed word order by splitting clauses to spotlight new or contrastive information.
 Commercial Usage: Trial attorneys in closing arguments, investigative journalists, and keynote speechwriters use cleft sentences to eliminate ambiguity about who acted and why.
 Academic Usage: Information-structure linguists classify clefts as "exhaustive focus" constructions—implying not merely that X did Y, but that X *and nobody else* did Y.
 Lexomasticon Usage: Anchoring position 5 on its grammar-and-rhetoric continuum, cleft sentence sits beside conjunctive adverb, tricolon, and syntax.
 
-pronunciation
+### pronunciation
 
 Phonetic: KLEFT SEN-tuhnss
 IPA: /ˌklɛft ˈsɛn.təns/
 Syllables: cleft sen-tence (3 syllables)
 Primary Stress: First syllable of both words (KLEFT SEN)
 
-lexical family
+### lexical family
 
 Root: Old English clēofan (to split, cleave) + Latin sententia (thought, sentence) — Otto Jespersen (1937)
 Family Group: [[cleave]], [[cleft]], [[syntax]], [[clause]], [[sentence]]
 Related Entries: [[conjunctive adverb]], [[tricolon]], [[anthypophora]], [[emphasis]], [[rhetoric]], [[eloquence]]
 Family Theme: Splitting a sentence in two, Otto Jespersen's 1937 coinage, and syntactic spotlighting.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (compound grammatical term)
 Near Rhymes: none
 
-synonyms
+### synonyms
 
 focus-construction, it-cleft, pseudo-cleft, topicalized-clause
 
-antonyms
+### antonyms
 
 canonical-clause, unmarked-syntax, flat-declarative
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Focus, Precision, Clarity, Dramatic-Spotlight, Conviction
 Associated Archetypes: The Advocate, The Grammarian, The Speechwriter
 
-search matches
+### search matches
 
 cleft sentence Otto Jespersen 1937 Analytic Syntax, it-cleft vs wh-cleft pseudo-cleft examples, information structure focus syntax linguistics
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 20 points (letters only: C-L-E-F-T-S-E-N-T-E-N-C-E)
 Letter Count: 13 (14 characters with space)
@@ -878,96 +865,94 @@ Anagrams: None
 * **Esperanto:** fendita frazo (sintaksa konstruo «Estis Maja kiu...» por fokusigi unu elementon)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[syntax]]  
-(2) [[conjunctive adverb]]  
-4. [[clause]]  
-5. cleft sentence  
-6. [[tricolon]]  
-(8) [[rhetoric]]  
-7. [[emphasis]]  
-8. [[clarity]]  
-9. [[focus]]  
-(15) [[grammar]]
+* (1) [[syntax]]
+* (2) [[conjunctive adverb]]
+* (4) [[clause]]
+* (5) cleft sentence
+* (6) [[tricolon]]
+* (8) [[rhetoric]]
+* (7) [[emphasis]]
+* (8) [[clarity]]
+* (9) [[focus]]
+* (15) [[grammar]]
 
-discovery value
+### discovery value
 
 20-Point Syntax Spotlight Coined by Otto Jespersen (1937) — Splits a flat sentence cleanly down the grain (*It was X who...*) to aim a laser at truth.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: C-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-tricolon
+## tricolon
 
-noun · /ˈtraɪˌkəʊ.lɒn/ · 8 letters · Classical Rhetoric / Statesmanship & Rule of Three · Continuum Seed
+*noun* · /ˈtraɪˌkəʊ.lɒn/ · 8 letters · Classical Rhetoric / Statesmanship & Rule of Three · Continuum Seed
 
-etymology
+### etymology
 
 From Ancient Greek trikōlon ("having three members or clauses"), combining tri- ("three", from Proto-Indo-European *treyes, "three", cognate with triad, triangle, and triple) + kōlon ("limb, member, clause of a sentence", cognate with colon punctuation). Names the timeless rhetorical "Rule of Three"—arranging three parallel words, phrases, or clauses of matched rhythm (and often rising intensity, known as tricolon crescens) to create symmetry, completeness, and unforgettable cadence across speeches, drama, and comedy.
 
-definitions
+### definitions
 
 Elementary Definition: Grouping three parallel words, phrases, or short sentences together—like "Faster, higher, stronger" or "I came, I saw, I conquered"—because the human brain loves patterns of three.
 Standard Definition: (Rhetoric) A rhetorical term for a series of three parallel words, phrases, or clauses.
 Advanced Definition: A classical triadic period-structure (Greek tri- + kōlon, "three-limbed")—frequently engineered as tricolon crescens (ascending syllable/weight climax, as in "Life, Liberty, and the pursuit of Happiness") or comedic bathos (two noble items followed by a sudden absurd drop).
 Lexomasticon Definition: Three tuned bells rung in ascending harmony—the golden symmetry of statesmanship and storytelling where one example feels lonely, two feel like a tug-of-war, and three feel complete and inevitable.
 
-usage examples
+### usage examples
 
 Historical Usage: From Julius Caesar's *Veni, vidi, vici* (47 BCE) and Thomas Jefferson's "Life, Liberty, and the pursuit of Happiness" (1776) to Abraham Lincoln's "of the people, by the people, for the people" (1863), *tricolon* has anchored history's most quoted speeches.
 Commercial Usage: Brand architects ("Stop, Look, and Listen"; "Location, location, location"), stand-up comedians, and keynote speechwriters rely on tricolon cadence for instant recall.
 Academic Usage: Cognitive psychologists note that three items represent the sweet spot for pattern induction—establishing a rule on items 1 and 2, then fulfilling (or humorously subverting) it on item 3.
 Lexomasticon Usage: Anchoring position 2 on its statesmanship-rhetoric continuum, tricolon unites epistrophe, asyndeton, and anthypophora.
 
-pronunciation
+### pronunciation
 
 Phonetic: TRY-koh-lon
 IPA: /ˈtraɪˌkəʊ.lɒn/
 Syllables: tri-co-lon (3 syllables)
 Primary Stress: First syllable (TRY), secondary on second (KOH)
 
-lexical family
+### lexical family
 
 Root: PIE *treyes (three) → Greek tri- + kōlon (limb, clause) → trikōlon
 Family Group: [[colon]], [[triad]], [[triangle]], [[trilogy]], [[tetracolon]]
 Related Entries: [[epistrophe]], [[asyndeton]], [[anthypophora]], [[chiasmus]], [[eloquence]], [[rhetoric]]
 Family Theme: The Rule of Three, *Veni, vidi, vici*, and *tricolon crescens* in statesmanship.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (3-syllable classical term)
 Near Rhymes: colon, semicolon, stolon (final-two-syllable rhyme)
 
-synonyms
+### synonyms
 
 rule-of-three, triad, triadic-parallelism, tricolon-crescens
 
-antonyms
+### antonyms
 
 monocolon, rambling-catalogue, asymmetry
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Balance, Statesmanship, Cadence, Completeness, Memorability
 Associated Archetypes: The Statesman, The Rhetorician, The Comedian
 
-search matches
+### search matches
 
 tricolon etymology Greek tri kolon three limbs, tricolon crescens examples Lincoln Jefferson Caesar, rule of three rhetoric comedy psychology
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 10 points (letters only: T-R-I-C-O-L-O-N)
 Letter Count: 8
@@ -1007,96 +992,94 @@ Anagrams: None
 * **Esperanto:** trikolono (retorika figuro kun tri paralelaj membroj de kreskanta forto)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[epistrophe]]  
-(2) tricolon  
-4. [[asyndeton]]  
-5. [[anthypophora]]  
-6. [[chiasmus]]  
-(8) [[eloquence]]  
-7. [[cadence]]  
-8. [[balance]]  
-9. [[statesmanship]]  
-(15) [[rhetoric]]
+* (1) [[epistrophe]]
+* (2) tricolon
+* (4) [[asyndeton]]
+* (5) [[anthypophora]]
+* (6) [[chiasmus]]
+* (8) [[eloquence]]
+* (7) [[cadence]]
+* (8) [[balance]]
+* (9) [[statesmanship]]
+* (15) [[rhetoric]]
 
-discovery value
+### discovery value
 
 Literally "Three Limbs" (Greek *tri-* + *kōlon*) — The golden acoustic symmetry linking Julius Caesar, Thomas Jefferson, Abraham Lincoln, and stand-up comedy.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: T-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-anthypophora
+## anthypophora
 
-noun · /ˌæn.θɪˈpɒf.ə.rə/ · 12 letters · Classical Rhetoric / Debate & Socratic Oratory · Continuum Seed
+*noun* · /ˌæn.θɪˈpɒf.ə.rə/ · 12 letters · Classical Rhetoric / Debate & Socratic Oratory · Continuum Seed
 
-etymology
+### etymology
 
 From Late Latin anthypophora, from Ancient Greek anthypophora ("objection in reply, counter-proposal, answering one's own question"), combining anti- ("against, in reply", cognate with antithesis) + hypo- ("under, beneath") + pherein ("to carry, bring forward", from Proto-Indo-European *bher-, "to bear, carry", cognate with metaphor and ferry). Names the persuasive rhetorical figure in which a speaker poses a sharp question—often anticipating the audience's unspoken doubt—and immediately answers it themselves, turning a one-way lecture into a compelling Socratic dialogue.
 
-definitions
+### definitions
 
 Elementary Definition: Asking a clear, pointed question during a speech or essay and immediately answering it yourself—like "Why do we climb the mountain? Because it is there."
 Standard Definition: (Rhetoric) A figure of reasoning in which one asks and then immediately answers one's own questions (or raises and refutes an anticipated objection).
 Advanced Definition: A dialogic-erotematic rhetorical figure (Greek anti- + hypo- + pherein, "bringing forward a counter-reply") distinct from a purely rhetorical question (erotema, which expects no explicit spoken answer)—creating forward narrative propulsion and preemptive dialectical inoculation.
 Lexomasticon Definition: Stepping across the aisle to voice the listener's quietest doubt aloud, then answering it with calm clarity—transforming a solitary speech into a living conversation where skepticism becomes a stepping-stone.
 
-usage examples
+### usage examples
 
 Historical Usage: In Shakespeare's *Henry IV, Part 1*, Falstaff's famous catechism (*"What is honour? A word. What is in that word honour? Air."*) and JFK's 1962 Moon Speech (*"But why, some say, the moon? ... Because that challenge is one that we are willing to accept"*) showcase *anthypophora* at peak dramatic and civic power.
 Commercial Usage: Trial lawyers in opening statements, keynote presenters, and educational writers use anthypophora to guide audiences step-by-step through complex reasoning.
 Academic Usage: Classical rhetoricians (Quintilian's *Institutio Oratoria*) classified *anthypophora* as *subiectio*—one of the strongest tools for maintaining listener engagement during long expositions.
 Lexomasticon Usage: Anchoring position 5 on its statesmanship-rhetoric continuum, anthypophora pairs directly with tricolon, chiasmus, and dialectic.
 
-pronunciation
+### pronunciation
 
 Phonetic: an-thih-POF-uh-ruh
 IPA: /ˌæn.θɪˈpɒf.ə.rə/
 Syllables: an-thy-poph-o-ra (5 syllables)
 Primary Stress: Third syllable (POF), secondary on first (AN)
 
-lexical family
+### lexical family
 
 Root: PIE *bher- (to carry) → Greek anti- (in reply) + hypo- (under) + pherein (to bring) → anthypophora
 Family Group: [[metaphor]], [[anaphora]], [[epiphora]], [[antithesis]], [[hypothesis]]
 Related Entries: [[tricolon]], [[chiasmus]], [[dialectic]], [[eloquence]], [[persuasion]], [[rhetoric]]
 Family Theme: Asking and immediately answering one's own question, Quintilian's *subiectio*, and JFK's Moon Speech.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (5-syllable Greek rhetorical noun)
 Near Rhymes: anaphora, diaspora, metaphor (final-two-syllable slant)
 
-synonyms
+### synonyms
 
 hypophora, subiectio (Latin), self-answered-question, rogatio
 
-antonyms
+### antonyms
 
 erotema (unanswered rhetorical question), evasion, stonewalling
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Empathy-for-Audience, Dialectic-Skill, Transparency, Persuasion, Leadership
 Associated Archetypes: The Orator, The Socratic-Teacher, The Trial-Advocate
 
-search matches
+### search matches
 
 anthypophora etymology Greek anti hypo pherein, anthypophora vs hypophora vs rhetorical question, JFK moon speech Falstaff honour anthypophora examples
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 25 points (letters only: A-N-T-H-Y-P-O-P-H-O-R-A)
 Letter Count: 12
@@ -1136,96 +1119,94 @@ Anagrams: None
 * **Esperanto:** antipoforo (retorika figuro en kiu la parolanto starigas demandon kaj tuj mem respondas ĝin)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[tricolon]]  
-(2) [[chiasmus]]  
-4. [[dialectic]]  
-5. anthypophora  
-6. [[eloquence]]  
-(8) [[persuasion]]  
-7. [[clarity]]  
-8. [[empathy]]  
-9. [[statesmanship]]  
-(15) [[rhetoric]]
+* (1) [[tricolon]]
+* (2) [[chiasmus]]
+* (4) [[dialectic]]
+* (5) anthypophora
+* (6) [[eloquence]]
+* (8) [[persuasion]]
+* (7) [[clarity]]
+* (8) [[empathy]]
+* (9) [[statesmanship]]
+* (15) [[rhetoric]]
 
-discovery value
+### discovery value
 
 25-Point High-Value Double-H/Double-P Greek Rhetorical Powerhouse — Distinguished from a silent rhetorical question by immediately delivering the answer.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: A-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-hyponymy
+## hyponymy
 
-noun · /haɪˈpɒn.ɪ.mi/ · 8 letters · Semantics / Taxonomy & Lexical Hierarchy · Continuum Seed
+*noun* · /haɪˈpɒn.ɪ.mi/ · 8 letters · Semantics / Taxonomy & Lexical Hierarchy · Continuum Seed
 
-etymology
+### etymology
 
 Coined in twentieth-century structural semantics (systematized by British linguist John Lyons in 1963), combining Ancient Greek hypo- ("under, beneath, subordinate to", cognate with hypothesis and hypothermia) + -ōnymon ("name, word", from onoma, "name", cognate with synonym and capitonym) + -y. Names the vertical "type-of" semantic hierarchy linking specific subordinate terms (hyponyms: eucalypt, wattle, waratah, banksia) beneath a broader umbrella term (hypernym: plant or tree)—giving writers surgical control over zooming from sweeping principle down to vivid sensory detail.
 
-definitions
+### definitions
 
 Elementary Definition: The "type-of" family tree of words—where specific words like "wattle," "waratah," and "ironbark" sit underneath a broader umbrella word like "plant" or "tree."
 Standard Definition: (Semantics & Linguistics) The relation of inclusion between a more specific term (hyponym) and a more general term (hypernym) that encompasses it.
 Advanced Definition: A transitive asymmetric entailment relation in lexical semantics (John Lyons, 1963; Greek hypo-, "under" + onoma, "name")—where X is a hyponym of Y iff "This is an X" entails "This is a Y" (e.g., "This is a sonnet" entails "This is a poem"), structuring WordNet ontologies and biological/legal taxonomies.
 Lexomasticon Definition: Stepping down from a high mountain lookout into the fragrant eucalypt forest below—where a blurry "tree" sharpens into ironbark, spotted gum, and ghost gum, and ordinary prose suddenly comes alive with texture.
 
-usage examples
+### usage examples
 
 Historical Usage: In his 1963 *Structural Semantics*, Cambridge linguist John Lyons established *hyponymy* alongside synonymy and antonymy as one of the core organizing axes of human vocabulary.
 Commercial Usage: Information architects, e-commerce taxonomy designers, and knowledge-graph engineers build navigable category trees directly on hyponymy.
 Academic Usage: Computational linguists rely on hyponymy hierarchies inside Princeton WordNet to power semantic search and automated reasoning.
 Lexomasticon Usage: Anchoring position 4 on its semantics-and-lexicology continuum, hyponymy pairs directly with capitonym, semantics, and taxonomy.
 
-pronunciation
+### pronunciation
 
 Phonetic: hy-PON-uh-mee
 IPA: /haɪˈpɒn.ɪ.mi/
 Syllables: hy-pon-y-my (4 syllables)
 Primary Stress: Second syllable (PON), secondary on first (HY)
 
-lexical family
+### lexical family
 
 Root: Greek hypo- (under, beneath) + onoma (name) + -y — John Lyons (1963)
 Family Group: [[hyponym]], [[hypernym]], [[co-hyponym]], [[meronymy]], [[synonymy]]
 Related Entries: [[capitonym]], [[semantics]], [[taxonomy]], [[lexicon]], [[precision]], [[imagery]]
 Family Theme: Vertical "type-of" word trees, John Lyons's 1963 semantics, and zooming from umbrella to detail.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: synonymy, antonymy, homonymy, metonymy, eponymy
 Near Rhymes: autonomy, economy, astronomy (final-two-syllable rhyme)
 
-synonyms
+### synonyms
 
 subordination, type-of-relation, lexical-inclusion, taxonomic-nesting
 
-antonyms
+### antonyms
 
 hypernymy (superordinate umbrella relation), meronymy (part-of rather than type-of relation)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Precision, Taxonomic-Clarity, Sensory-Specificity, Order, Zoom-Vision
 Associated Archetypes: The Taxonomist, The Naturalist-Poet, The Lexicographer
 
-search matches
+### search matches
 
 hyponymy John Lyons 1963 Structural Semantics, hyponymy vs hypernymy vs meronymy, hyponymy WordNet lexical semantics
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 19 points (letters only: H-Y-P-O-N-Y-M-Y)
 Letter Count: 8
@@ -1265,97 +1246,95 @@ Anagrams: None
 * **Esperanto:** hiponimio (semantika rilato de subordigo inter specifa vorto kaj pli ĝenerala supertermino)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[capitonym]]  
-(2) [[semantics]]  
-4. hyponymy  
-5. [[taxonomy]]  
-6. [[meronymy]]  
-(8) [[lexicon]]  
-7. [[precision]]  
-8. [[imagery]]  
-9. [[clarity]]  
-(15) [[language]]
+* (1) [[capitonym]]
+* (2) [[semantics]]
+* (4) hyponymy
+* (5) [[taxonomy]]
+* (6) [[meronymy]]
+* (8) [[lexicon]]
+* (7) [[precision]]
+* (8) [[imagery]]
+* (9) [[clarity]]
+* (15) [[language]]
 
-discovery value
+### discovery value
 
 19-Point Triple-Y Semantic Powerhouse (John Lyons, 1963) — Turns blurry "trees" into ironbark, spotted gum, and ghost gum.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: H-Series
 Revision State: Dense Obsidian Unified Format
-```
 
 
-```
-caesura
+## caesura
 
-noun · /sɪˈzjʊə.rə/ · 7 letters · Poetics / Prosody & Dramatic Timing · Continuum Seed
+*noun* · /sɪˈzjʊə.rə/ · 7 letters · Poetics / Prosody & Dramatic Timing · Continuum Seed
 
-etymology
+### etymology
 
 From Latin caesūra ("a cutting, hewing, pause, rhythmic break in a verse line"), from caesus, past participle of caedere ("to cut, strike, hew, sever", from Proto-Indo-European *kae-id-, "to strike", cognate with incision, concise, scissors, and chisel). Originally pictured a clean chisel-cut dividing a long poetic line into two balanced halves—serving as the structural keystone of Anglo-Saxon alliterative verse (*Beowulf*, where every line splits across a central pause bridged by alliteration) as well as Shakespearean soliloquies and oratorical timing.
 
-definitions
+### definitions
 
 Elementary Definition: A deliberate dramatic pause or breathing space in the middle of a line of poetry or a speech—like the silence right after "To be, or not to be || that is the question."
 Standard Definition: (Poetics & Prosody) A pause near the middle of a metrical line, usually dictated by natural speech rhythm rather than strict syllable count (marked in scansion by double vertical bars `||`).
 Advanced Definition: A prosodic-syntactic boundary (Latin caedere, "to cut") categorized as masculine (following a stressed syllable) or feminine (following an unstressed syllable)—functioning as the mandatory half-line hinge (*a-verse || b-verse*) in Germanic alliterative metre and an expressive rhythmic counterpoint in blank verse.
 Lexomasticon Definition: A quiet intake of breath suspended in mid-air between two halves of a thought—the chisel-cut of silence that lets a heavy truth sink into the listener's bones before the next words fall.
 
-usage examples
+### usage examples
 
 Historical Usage: In Old English epics like *Beowulf* and *The Wanderer*, every single line is divided by a pronounced central *caesura* into two rhythmic half-lines bound together across the gap by alliteration.
 Commercial Usage: Stage directors, speechwriters, and voice actors mark caesuras in scripts to prevent rushed delivery and give punchlines or revelations room to land.
 Academic Usage: Prosodists analyse how Shakespeare shifted from predictable mid-line caesuras in early plays to restless, varied caesuras in *Hamlet* and *Macbeth* to mirror psychological turmoil.
 Lexomasticon Usage: Anchoring position 5 on its prosody-and-rhetoric continuum, caesura pairs rhythmic stillness with pyrrhic, alliteration, and cadence.
 
-pronunciation
+### pronunciation
 
 Phonetic: sih-ZYOOR-uh (UK/AU) / sih-ZHOOR-uh (US)
 IPA: /sɪˈzjʊə.rə/ (UK/AU) · /sɪˈʒʊr.ə/ (US)
 Syllables: cae-su-ra (3 syllables)
 Primary Stress: Second syllable (ZYOOR / ZHOOR)
 
-lexical family
+### lexical family
 
 Root: PIE *kae-id- (to strike, cut) → Latin caedere → caesus → caesūra
 Family Group: [[incision]], [[concise]], [[chisel]], [[scissors]], [[caesarean]]
 Related Entries: [[pyrrhic]], [[alliteration]], [[cadence]], [[meter]], [[drama]], [[poetry]]
 Family Theme: A clean chisel-cut of silence, *Beowulf*'s half-line hinge, and theatrical breath timing.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (3-syllable Latin prosodic noun)
 Near Rhymes: aura, flora, pleura (final-two-syllable slant)
 
-synonyms
+### synonyms
 
 pause, break, breath-stop, half-line-hinge, rest, interval
 
-antonyms
+### antonyms
 
 enjambment (run-on line without pause), unbroken-flow, torrent
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Poise, Timing, Restraint, Breath-Control, Dramatic-Presence
 Associated Archetypes: The Orator, The Tragedian, The Anglo-Saxon-Scop
 
-search matches
+### search matches
 
 caesura etymology Latin caedere cut, masculine vs feminine caesura prosody, Beowulf caesura alliterative meter, Shakespeare caesura Hamlet
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 9 points (letters only: C-A-E-S-U-R-A)
 Letter Count: 7
@@ -1395,96 +1374,94 @@ Anagrams: None
 * **Esperanto:** cezuro (ritma paŭzo meze de verso dividanta ĝin en du duonversojn)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[alliteration]]  
-(2) [[meter]]  
-4. [[pyrrhic]]  
-5. caesura  
-6. [[cadence]]  
-(8) [[drama]]  
-7. [[restraint]]  
-8. [[timing]]  
-9. [[poetry]]  
-(15) [[eloquence]]
+* (1) [[alliteration]]
+* (2) [[meter]]
+* (4) [[pyrrhic]]
+* (5) caesura
+* (6) [[cadence]]
+* (8) [[drama]]
+* (7) [[restraint]]
+* (8) [[timing]]
+* (9) [[poetry]]
+* (15) [[eloquence]]
 
-discovery value
+### discovery value
 
 Born From Latin *caedere* ("To Cut Like a Chisel") — The silent hinge dividing every line of *Beowulf* and giving stage soliloquies room to breathe.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: C-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-comma splice
+## comma splice
 
-noun · /ˈkɒm.ə ˌsplaɪs/ · 11 letters (12 chars with space) · Punctuation / Syntax & Stylistic Craft · Continuum Seed
+*noun* · /ˈkɒm.ə ˌsplaɪs/ · 11 letters (12 chars with space) · Punctuation / Syntax & Stylistic Craft · Continuum Seed
 
-etymology
+### etymology
 
 Combines comma (from Ancient Greek komma, "short clause, piece cut off, stamp", from koptein, "to strike, cut off", cognate with syncope) + splice (from Middle Dutch splissen, "to join two rope ends together by interweaving strands", cognate with split). Literally pictures trying to splice two heavy mooring ropes together with a single thin thread—joining two complete, independent sentences with only a comma instead of a period, semicolon, or coordinating conjunction, which is an error in formal prose yet an intentional stylistic accelerator ("I came, I saw, I conquered") in brisk narrative and fevered dialogue.
 
-definitions
+### definitions
 
 Elementary Definition: Joining two complete sentences together with only a comma—usually a punctuation mistake in essays, though sometimes used on purpose in fast, breathless storytelling.
 Standard Definition: (Grammar & Punctuation) An instance of using a comma to link two independent clauses (which should instead be linked by a colon, semicolon, or conjunction, or separated into two sentences).
 Advanced Definition: A paratactic punctuation boundary fault (Greek komma, "cut-off clause" + Middle Dutch splissen, "interweave ropes")—proscribed in prescriptive copyediting yet analysed in stylistics as intentional asyndetic parataxis when deployed for rapid temporal compression or stream-of-consciousness velocity.
 Lexomasticon Definition: Tying two ocean-going hawsers together with a piece of cotton thread—clumsy when done by accident in a formal letter, yet electric when a master storyteller snaps clauses end-to-end like firecrackers.
 
-usage examples
+### usage examples
 
 Historical Usage: Classical translations of Julius Caesar's *Veni, vidi, vici* ("I came, I saw, I conquered") illustrate the rare exception where short, balanced, asyndetic clauses justify comma-spliced speed.
 Commercial Usage: Legal editors, publishing proofreaders, and university writing tutors flag accidental comma splices to keep complex arguments structurally sound.
 Academic Usage: Stylisticians contrast accidental student comma splices against intentional literary parataxis in Charles Dickens, Virginia Woolf, and Ernest Hemingway.
 Lexomasticon Usage: Anchoring position 2 on its grammar-and-punctuation continuum, comma splice pairs directly with conjunctive adverb, cleft sentence, and syntax.
 
-pronunciation
+### pronunciation
 
 Phonetic: KOM-uh splyss
 IPA: /ˈkɒm.ə ˌsplaɪs/ (UK/AU) · /ˈkɑː.mə ˌsplaɪs/ (US)
 Syllables: com-ma splice (3 syllables)
 Primary Stress: First syllable of first word (KOM), secondary on second word (SPLYSS)
 
-lexical family
+### lexical family
 
 Root: Greek komma (cut-off clause) + Middle Dutch splissen (join rope strands)
 Family Group: [[comma]], [[splice]], [[semicolon]], [[asyndeton]], [[parataxis]]
 Related Entries: [[conjunctive adverb]], [[cleft sentence]], [[split infinitive]], [[syntax]], [[punctuation]], [[grammar]]
 Family Theme: Joining two mooring ropes with thin thread, semicolon repair, and intentional asyndetic speed.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (compound grammatical term)
 Near Rhymes: none
 
-synonyms
+### synonyms
 
 comma-fault, run-on-comma, asyndetic-parataxis (when intentional)
 
-antonyms
+### antonyms
 
 semicolon-join, periodic-separation, coordinated-clause
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Precision, Editorial-Care, Pacing-Control, Craftsmanship, Structural-Sense
 Associated Archetypes: The Copyeditor, The Grammarian, The Stylist
 
-search matches
+### search matches
 
 comma splice etymology splice rope comma, how to fix a comma splice semicolon conjunctive adverb, intentional comma splice literary parataxis
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 19 points (letters only: C-O-M-M-A-S-P-L-I-C-E)
 Letter Count: 11 (12 characters with space)
@@ -1524,96 +1501,94 @@ Anagrams: None
 * **Esperanto:** koma kunligaĵo (kunigo de du sendependaj frazoj per nura komo sen konjunkcio)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[syntax]]  
-(2) comma splice  
-4. [[conjunctive adverb]]  
-5. [[asyndeton]]  
-6. [[cleft sentence]]  
-(8) [[grammar]]  
-7. [[punctuation]]  
-8. [[precision]]  
-9. [[cadence]]  
-(15) [[clarity]]
+* (1) [[syntax]]
+* (2) comma splice
+* (4) [[conjunctive adverb]]
+* (5) [[asyndeton]]
+* (6) [[cleft sentence]]
+* (8) [[grammar]]
+* (7) [[punctuation]]
+* (8) [[precision]]
+* (9) [[cadence]]
+* (15) [[clarity]]
 
-discovery value
+### discovery value
 
 19-Point Metaphor From Nautical Rope-Splicing — Shows why joining two independent clauses with a bare comma snaps in essays yet sizzles in *Veni, vidi, vici*.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: C-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-split infinitive
+## split infinitive
 
-noun · /ˌsplɪt ɪnˈfɪn.ɪ.tɪv/ · 15 letters (16 chars with space) · Grammar / Style & Rhythmic Emphasis · Continuum Seed
+*noun* · /ˌsplɪt ɪnˈfɪn.ɪ.tɪv/ · 15 letters (16 chars with space) · Grammar / Style & Rhythmic Emphasis · Continuum Seed
 
-etymology
+### etymology
 
 Combines split (from Middle Dutch splitten, "to divide, cleave lengthwise", cognate with splinter) + infinitive (from Late Latin īnfīnītīvus, "unlimited, indefinite", from Latin in-, "not" + fīnītus, "bounded, limited by person or number", cognate with finite and define). Names the English construction in which an adverb or modifier steps directly between the particle to and the base verb—such as Star Trek's iconic "to boldly go where no one has gone before"—a natural, centuries-old English rhythm championed by Lord Byron, Robert Burns, and George Bernard Shaw against nineteenth-century grammarians who tried to force English into Latin rules (where infinitives are single indivisible words like īre, "to go").
 
-definitions
+### definitions
 
 Elementary Definition: Putting a descriptive word (an adverb) right between "to" and an action verb—like "to boldly go" or "to really understand"—which often makes a sentence sound stronger and clearer.
 Standard Definition: (Grammar) A construction consisting of an infinitive with an adverb or other word inserted between to and the verb (e.g., she seems to really like it).
 Advanced Definition: A Germanic analytic-infinitive modification pattern (Late Latin īnfīnītīvus, "unbounded by person/tense")—historically stigmatized by nineteenth-century Latinate prescriptivism (Henry Alford, 1864) yet defended by Fowler's Modern English Usage and modern corpus linguistics as often essential for avoiding scope ambiguity (e.g., "to further reduce" vs. "further to reduce").
 Lexomasticon Definition: Slipping a sharp silver wedge right between *to* and *go*—proving that living English music belongs to its own native cadence rather than an ancient Roman rulebook.
 
-usage examples
+### usage examples
 
 Historical Usage: In 1892, George Bernard Shaw wrote a famously witty letter to *The Times* of London defending a journalist's split infinitive against pedants, urging the editor to let writers "split infinitives whenever it improves the rhythm and sense."
 Commercial Usage: Brand tagline writers, speechwriters, and screenwriters routinely split infinitives ("to boldly go," "to truly listen") when rhythmic punch matters most.
 Academic Usage: Historical linguists point out that English infinitives have been split cleanly since at least the thirteenth-century *Layamon's Brut* and John Wycliffe's Bible translations.
 Lexomasticon Usage: Anchoring position 6 on its grammar-and-style continuum, split infinitive pairs with cleft sentence, comma splice, and eloquence.
 
-pronunciation
+### pronunciation
 
 Phonetic: SPLIT in-FIN-ih-tiv
 IPA: /ˌsplɪt ɪnˈfɪn.ɪ.tɪv/
 Syllables: split in-fin-i-tive (5 syllables)
 Primary Stress: First syllable of first word (SPLIT) and second of second (FIN)
 
-lexical family
+### lexical family
 
 Root: Middle Dutch splitten (to cleave) + Latin in- (not) + fīnītus (bounded)
 Family Group: [[infinitive]], [[finite]], [[infinite]], [[define]], [[split]]
 Related Entries: [[comma splice]], [[cleft sentence]], [[conjunctive adverb]], [[syntax]], [[cadence]], [[grammar]]
 Family Theme: "To boldly go," George Bernard Shaw vs. Latinate pedants, and scope clarity.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (compound grammatical term)
 Near Rhymes: none
 
-synonyms
+### synonyms
 
 cleft-infinitive, adverb-interposed-infinitive
 
-antonyms
+### antonyms
 
 unsplit-infinitive, Latinate-infinitive
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Rhythmic-Ear, Independence, Clarity, Boldness, Idiomatic-Fluency
 Associated Archetypes: The Stylist, George-Bernard-Shaw, The Star-Voyager
 
-search matches
+### search matches
 
 split infinitive etymology to boldly go Star Trek, George Bernard Shaw Times letter split infinitive 1892, Fowler Modern English Usage split infinitive
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 23 points (letters only: S-P-L-I-T-I-N-F-I-N-I-T-I-V-E)
 Letter Count: 15 (16 characters with space)
@@ -1653,96 +1628,94 @@ Anagrams: None
 * **Esperanto:** fendita infinitivo (angla konstruo kun adverbo metita inter «to» kaj la verbo)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[syntax]]  
-(2) [[comma splice]]  
-4. [[cleft sentence]]  
-5. split infinitive  
-6. [[cadence]]  
-(8) [[eloquence]]  
-7. [[grammar]]  
-8. [[clarity]]  
-9. [[boldness]]  
-(15) [[style]]
+* (1) [[syntax]]
+* (2) [[comma splice]]
+* (4) [[cleft sentence]]
+* (5) split infinitive
+* (6) [[cadence]]
+* (8) [[eloquence]]
+* (7) [[grammar]]
+* (8) [[clarity]]
+* (9) [[boldness]]
+* (15) [[style]]
 
-discovery value
+### discovery value
 
 23-Point Five-I Grammatical Rebel — Defended by George Bernard Shaw in 1892 and immortalised in *Star Trek*'s "to boldly go."
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: S-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-pyrrhic
+## pyrrhic
 
-noun / adjective · /ˈpɪr.ɪk/ · 7 letters · Poetics / Classical Prosody & Double-Meaning Etymology · Continuum Seed
+*noun / adjective* · /ˈpɪr.ɪk/ · 7 letters · Poetics / Classical Prosody & Double-Meaning Etymology · Continuum Seed
 
-etymology
+### etymology
 
 From Latin pyrrhichius, from Ancient Greek pyrrhikhios ("of or pertaining to the pyrrhikhe, a rapid ancient Greek war-dance in armour", probably named after its legendary Spartan or Cretan inventor Pyrrhichos—and homonymous with King Pyrrhus of Epirus, whose costly 279 BCE victory over Rome gave English "Pyrrhic victory"!). In classical prosody, a pyrrhic foot consists of two consecutive short or unstressed syllables (`˘ ˘`), accelerating poetic lines with light, rippling speed—like quick dance steps between heavy stressed beats.
 
-definitions
+### definitions
 
 Elementary Definition: A light, fast poetic rhythm made of two soft, unstressed syllables in a row—making a line of poetry ripple like running water or quick footsteps.
 Standard Definition: (Poetics & Prosody) A metrical foot consisting of two short or unstressed syllables (`˘ ˘`); also (capitalised as Pyrrhic) describing a victory won at too great a cost.
 Advanced Definition: A bisyllabic unstressed metrical unit (Greek pyrrhikhios, "war-dance foot") functioning as a rhythmic substitution inside iambic and trochaic verse—preventing mechanical sing-song regularity and creating kinetic acceleration before a spondee (`¯ ¯`) or stressed downbeat.
 Lexomasticon Definition: Two feather-light stepping-stones skipped across a rushing brook before landing squarely on solid granite—the secret pulse that keeps great poetry breathing like live speech instead of ticking like a metronome.
 
-usage examples
+### usage examples
 
 Historical Usage: In Ancient Greece, youths danced the rapid *pyrrhikhe* war-dance in full bronze armour to quick double-short flute beats, giving prosodists the name for the two-unstressed-syllable foot (`˘ ˘`).
 Commercial Usage: Lyricists, rap and spoken-word artists, and theatrical verse coaches use pyrrhic substitutions to make dialogue feel nimble and conversational.
 Academic Usage: Prosodists scan Tennyson's *"Myriads of rivulets hurrying through the lawn"* as cascading pyrrhic feet mimicking quick mountain streams.
 Lexomasticon Usage: Anchoring position 4 on its prosody-and-rhetoric continuum, pyrrhic pairs directly with caesura, meter, and capitonym (via *pyrrhic* foot vs. *Pyrrhic* victory!).
 
-pronunciation
+### pronunciation
 
 Phonetic: PIR-ik
 IPA: /ˈpɪr.ɪk/
 Syllables: pyr-rhic (2 syllables)
 Primary Stress: First syllable (PIR)
 
-lexical family
+### lexical family
 
 Root: Greek pyrrhikhios (of the *pyrrhikhe* rapid war-dance) · Twin capitonym: King Pyrrhus of Epirus (279 BCE)
 Family Group: [[meter]], [[spondee]], [[iamb]], [[trochee]], [[capitonym]]
 Related Entries: [[caesura]], [[cadence]], [[alliteration]], [[poetry]], [[rhythm]], [[agility]]
 Family Theme: Two unstressed syllables (`˘ ˘`), ancient Greek war-dance rhythm, and Tennyson's rippling streams.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: lyric, empiric, satiric, panegyric
 Near Rhymes: spirit, merit (consonant-cluster slant)
 
-synonyms
+### synonyms
 
 dibrach (classical synonym), double-unstressed-foot, light-foot
 
-antonyms
+### antonyms
 
 spondee (two heavy stressed syllables `¯ ¯`), molossus (three heavy stressed syllables)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: pyrrhic (two-unstressed-syllable poetic foot) / Pyrrhic (victory won at ruinous cost, named after King Pyrrhus) — also a true **capitonym**!
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Agility, Lightness, Nimbleness, Musical-Ear, Momentum
 Associated Archetypes: The Lyricist, The Prosodist, The Dancer
 
-search matches
+### search matches
 
 pyrrhic metrical foot etymology Greek war dance, pyrrhic vs spondee prosody examples, Tennyson myriads of rivulets pyrrhic foot
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 14 points (letters only: P-Y-R-R-H-I-C)
 Letter Count: 7
@@ -1782,96 +1755,94 @@ Anagrams: None
 * **Esperanto:** pirihio (metrika piedo el du senakcentaj silaboj donanta malpezecon al verso)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[meter]]  
-(2) [[capitonym]]  
-4. pyrrhic  
-5. [[caesura]]  
-6. [[spondee]]  
-(8) [[cadence]]  
-7. [[agility]]  
-8. [[poetry]]  
-9. [[rhythm]]  
-(15) [[music]]
+* (1) [[meter]]
+* (2) [[capitonym]]
+* (4) pyrrhic
+* (5) [[caesura]]
+* (6) [[spondee]]
+* (8) [[cadence]]
+* (7) [[agility]]
+* (8) [[poetry]]
+* (9) [[rhythm]]
+* (15) [[music]]
 
-discovery value
+### discovery value
 
 14-Point Double-Duty Gem — Both a two-unstressed-syllable poetic foot (`˘ ˘`) AND a living **capitonym** (*pyrrhic* rhythm vs. *Pyrrhic* victory)!
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: P-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-apanthropy
+## apanthropy
 
-noun · /əˈpæn.θrə.pi/ · 10 letters · Rare Lexicon / Psychology & Literary Solitude · Continuum Seed
+*noun* · /əˈpæn.θrə.pi/ · 10 letters · Rare Lexicon / Psychology & Literary Solitude · Continuum Seed
 
-etymology
+### etymology
 
 From Ancient Greek apanthrōpia ("inhumanity, aversion to human company, withdrawal from society"), combining apo- ("away from, off, apart", cognate with apostrophe and apogee) + anthrōpos ("human being, humankind", from Proto-Indo-European *h₂ner-, "man, vital force", cognate with anthropology, philanthropy, and misanthropy) + -y. Recorded in English from the seventeenth century to describe a deliberate retreat from crowds and social bustle into solitary reflection—spanning the peaceful hermit's love of quiet nature (Henry David Thoreau at Walden Pond) as well as bitter Timon-like withdrawal from human company.
 
-definitions
+### definitions
 
 Elementary Definition: A rare word from Greek roots meaning a strong preference for being completely alone away from crowds and society—like a hermit living peacefully in a quiet forest cabin.
 Standard Definition: (Rare & Literary) Aversion to human company; a love of solitude and withdrawal from society.
 Advanced Definition: A classical-compound dispositional noun (Greek apo-, "away from" + anthrōpos, "humanity") occupying the nuanced spectrum between contemplative eremitic solitude (solitude chosen for inner clarity) and pathological misanthropy (active hatred of humankind).
 Lexomasticon Definition: Closing the garden gate behind the last departing guest as evening mist settles over a quiet mountain lake—not hatred of neighbours, but the deep, restorative hunger to hear one's own thoughts in unbroken stillness.
 
-usage examples
+### usage examples
 
 Historical Usage: In Shakespeare's *Timon of Athens* (c. 1606), the disillusioned nobleman abandons Athens for a seaside cave in fierce *apanthropy*, whereas Henry David Thoreau's *Walden* (1854) celebrated peaceful, philosophical *apanthropy* beside a Massachusetts pond.
 Commercial Usage: Wilderness retreat designers, silent-monastery curators, and rare-word collectors preserve *apanthropy* as the exact counterpart to *philanthropy*.
 Academic Usage: Personality psychologists distinguish restorative *apanthropy* (introverted solitude-seeking without malice) from *misanthropy* (hostile cynicism toward humanity).
 Lexomasticon Usage: Anchoring position 6 on its solitude-and-contemplation continuum, apanthropy pairs directly with exile, solitude, and equanimity.
 
-pronunciation
+### pronunciation
 
 Phonetic: uh-PAN-thruh-pee
 IPA: /əˈpæn.θrə.pi/
 Syllables: a-pan-thro-py (4 syllables)
 Primary Stress: Second syllable (PAN)
 
-lexical family
+### lexical family
 
 Root: Greek apo- (away from) + anthrōpos (human being) + -y
 Family Group: [[philanthropy]], [[misanthropy]], [[anthropology]], [[anthropomorphic]]
 Related Entries: [[solitude]], [[exile]], [[equanimity]], [[sanctuary]], [[contemplation]], [[fygophobia]]
 Family Theme: Withdrawal from crowds, Thoreau's *Walden*, and *apanthropy* vs. *misanthropy* vs. *philanthropy*.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: philanthropy, misanthropy, lycanthropy
 Near Rhymes: canopy, therapy (unstressed-syllable slant)
 
-synonyms
+### synonyms
 
 solitude-seeking, reclusiveness, eremitism, hermitude, social-withdrawal
 
-antonyms
+### antonyms
 
 philanthropy, gregariousness, conviviality, sociability
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Solitude, Self-Reliance, Contemplation, Stillness, Independence
 Associated Archetypes: The Hermit-Philosopher, The Lighthouse-Keeper, Henry-David-Thoreau
 
-search matches
+### search matches
 
 apanthropy etymology Greek apo anthropos, apanthropy vs misanthropy vs philanthropy, Thoreau Walden solitude apanthropy
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 17 points (letters only: A-P-A-N-T-H-R-O-P-Y)
 Letter Count: 10
@@ -1911,97 +1882,95 @@ Anagrams: None
 * **Esperanto:** apantropio (amo al soleco kaj retiriĝo el homa kompanio)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[solitude]]  
-(2) [[exile]]  
-4. [[sanctuary]]  
-5. apanthropy  
-6. [[equanimity]]  
-(8) [[contemplation]]  
-7. [[independence]]  
-8. [[stillness]]  
-9. [[philanthropy]]  
-(15) [[wisdom]]
+* (1) [[solitude]]
+* (2) [[exile]]
+* (4) [[sanctuary]]
+* (5) apanthropy
+* (6) [[equanimity]]
+* (8) [[contemplation]]
+* (7) [[independence]]
+* (8) [[stillness]]
+* (9) [[philanthropy]]
+* (15) [[wisdom]]
 
-discovery value
+### discovery value
 
 17-Point Rare Greek Triad Partner to *Philanthropy* and *Misanthropy* (*apo-* + *anthrōpos*) — Captures Thoreauvian solitude without malice.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: A-Series
 Revision State: Dense Obsidian Unified Format
-```
 
 
-```
-heteronym
+## heteronym
 
-noun · /ˈhɛt.ər.ə.nɪm/ · 9 letters · Orthography / Phonetics & Semantics · Continuum Seed
+*noun* · /ˈhɛt.ər.ə.nɪm/ · 9 letters · Orthography / Phonetics & Semantics · Continuum Seed
 
-etymology
+### etymology
 
 Coined in nineteenth-century English lexicography from Ancient Greek hetero- ("other, different", from heteros, "the other of two", cognate with heterogeneous and heterodox) + -ōnymon ("name, word", from onoma, "name", cognate with capitonym, homonym, and synonym). Names a pair of words that are spelled identically on the page yet pronounced differently and carry completely different meanings—such as lead (the heavy metal, /lɛd/) vs. lead (to guide, /liːd/), wind (moving air, /wɪnd/) vs. wind (to coil a clock, /waɪnd/), or tear (a drop from the eye, /tɪər/) vs. tear (to rip fabric, /tɛər/).
 
-definitions
+### definitions
 
 Elementary Definition: Two words spelled the exact same way on paper that sound different when spoken aloud and have different meanings—like "a bass fisherman playing a bass guitar."
 Standard Definition: (Linguistics & Orthography) Each of two or more words that are spelled identically but have different sounds and meanings, such as tear (rip) and tear (drop of liquid).
 Advanced Definition: A non-homophonous homograph pair (Greek hetero-, "different" + onoma, "name") revealing the deep morphophonemic layer of English orthography—where spelling preserves shared visual identity or historical roots across distinct spoken pronunciations (frequently intersecting with capitonyms such as polish / Polish).
 Lexomasticon Definition: Identical twins dressed in matching suits who speak in completely different voices the moment they open their mouths—proof that English spelling often honours history over simple phonics.
 
-usage examples
+### usage examples
 
 Historical Usage: Classic English verse grammarians and Victorian pronunciation dictionaries catalogued *heteronyms* (*bow*, *row*, *sow*, *dove*, *minute*, *refuse*) to warn public speakers against stumbling when sight-reading unfamiliar texts aloud.
 Commercial Usage: Text-to-speech voice engineers, audiobook narrators, and screenwriters train on heteronyms so vocal inflection matches exact context.
 Academic Usage: Psycholinguists use heteronym reading tasks to prove that skilled readers access semantic context before finalizing phonological pronunciation.
 Lexomasticon Usage: Anchoring position 4 on its orthography-and-wordplay continuum, heteronym sits right beside capitonym and homograph.
 
-pronunciation
+### pronunciation
 
 Phonetic: HET-uh-ruh-nim
 IPA: /ˈhɛt.ər.ə.nɪm/
 Syllables: het-er-o-nym (4 syllables)
 Primary Stress: First syllable (HET)
 
-lexical family
+### lexical family
 
 Root: Greek hetero- (different, other) + onoma (name)
 Family Group: [[capitonym]], [[homograph]], [[homonym]], [[homophone]], [[synonym]], [[antonym]]
 Related Entries: [[orthography]], [[phonetics]], [[grapheme]], [[semantics]], [[pun]], [[lexicon]]
 Family Theme: Identical spelling with different sound and meaning (*wind*, *lead*, *tear*, *polish/Polish*).
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (4-syllable *-onym* coinage)
 Near Rhymes: synonym, homonym, capitonym, acronym (final-syllable rhyme)
 
-synonyms
+### synonyms
 
 non-homophonous-homograph, heterophone
 
-antonyms
+### antonyms
 
 homophone (same sound, different spelling), homonym (same spelling and same sound)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: Heteronyms are homographs that are NOT homophones
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Attentiveness, Context-Sensitivity, Vocal-Precision, Proofreading-Care, Wit
 Associated Archetypes: The Voice-Actor, The Lexicographer, The Orator
 
-search matches
+### search matches
 
 heteronym etymology Greek hetero onoma, heteronym vs homograph vs homophone examples, psycholinguistics heteronym reading context
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 14 points (letters only: H-E-T-E-R-O-N-Y-M)
 Letter Count: 9
@@ -2041,96 +2010,94 @@ Anagrams: None
 * **Esperanto:** heteronimo (vorto skribita same kiel alia sed kun malsama prononco kaj signifo)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[orthography]]  
-(2) [[homograph]]  
-4. heteronym  
-5. [[capitonym]]  
-6. [[phonetics]]  
-(8) [[semantics]]  
-7. [[grapheme]]  
-8. [[wit]]  
-9. [[precision]]  
-(15) [[lexicon]]
+* (1) [[orthography]]
+* (2) [[homograph]]
+* (4) heteronym
+* (5) [[capitonym]]
+* (6) [[phonetics]]
+* (8) [[semantics]]
+* (7) [[grapheme]]
+* (8) [[wit]]
+* (9) [[precision]]
+* (15) [[lexicon]]
 
-discovery value
+### discovery value
 
 14-Point Sibling to *Capitonym* — Explains why sight-readers pause at *"I shed a tear over the tear in my coat."*
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: H-Series (Continuum Expansion: Capitonym)
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-eggcorn
+## eggcorn
 
-noun · /ˈɛɡ.kɔːn/ · 7 letters · Folk Etymology / Psycholinguistics & Wordplay · Continuum Seed
+*noun* · /ˈɛɡ.kɔːn/ · 7 letters · Folk Etymology / Psycholinguistics & Wordplay · Continuum Seed
 
-etymology
+### etymology
 
 Coined in September 2003 by American linguist Geoffrey Pullum (on the linguistics blog Language Log, following an observation by Mark Liberman) from a speaker who wrote "egg corn" instead of acorn—because an acorn is shaped roughly like an egg and falls like a seed/corn! Names a plausible, creative mishearing or folk-etymological reinterpretation of an unfamiliar word or phrase that still makes vivid metaphorical sense—such as "old-timers' disease" (for Alzheimer's disease), "for all intensive purposes" (for for all intents and purposes), or "free rein" spelled "free reign."
 
-definitions
+### definitions
 
 Elementary Definition: A clever, logical mishearing of a word or phrase that turns an unfamiliar expression into one that still makes colourful sense—like writing "egg corn" instead of "acorn."
 Standard Definition: (Linguistics) An alteration of a phrase through the mishearing or reinterpretation of one or more of its elements as a similar-sounding word, creating a new phrase that is plausible in the same context.
 Advanced Definition: A semantically motivated phonological reanalysis (Geoffrey Pullum, 2003)—sharply distinguished from a malapropism (which produces comical nonsense, like "pineapple of politeness") because an eggcorn constructs a coherent, image-rich folk etymology.
 Lexomasticon Definition: Planting an unfamiliar word in ordinary soil and watching the human imagination sprout a brand-new folk metaphor—proving that even when the ear slips, the mind insists on making poetic sense.
 
-usage examples
+### usage examples
 
 Historical Usage: Centuries before Geoffrey Pullum named *eggcorns* in 2003, English speakers reshaped Anglo-Norman *escrevisse* into *crayfish* and Algonquian *otchek* into *woodchuck* through the exact same folk-etymological instinct.
 Commercial Usage: Copyeditors, audiobook producers, and branding researchers track common eggcorns ("baited breath" vs. "bated breath") to understand how everyday speakers naturally interpret idioms.
 Academic Usage: Historical linguists value *eggcorns* as living, real-time laboratories showing how folk etymology permanently reshaped older English words like *bridegroom* and *sparrowgrass*.
 Lexomasticon Usage: Anchoring position 4 on its comedy-and-lexicology continuum, eggcorn sits directly beside malapropism, pun, and folk etymology.
 
-pronunciation
+### pronunciation
 
 Phonetic: EG-korn
 IPA: /ˈɛɡ.kɔːn/
 Syllables: egg-corn (2 syllables)
 Primary Stress: First syllable (EG)
 
-lexical family
+### lexical family
 
 Root: Coined by Geoffrey Pullum (2003) from *egg + corn* (reanalysis of *acorn*)
 Family Group: [[malapropism]], [[spoonerism]], [[mondegreen]], [[folk etymology]], [[idiom]]
 Related Entries: [[pun]], [[paraprosdokian]], [[etymology]], [[semantics]], [[humour]], [[lexicon]]
 Family Theme: Logical mishearings (*egg corn* for *acorn*), Geoffrey Pullum's 2003 coinage, and living folk etymology.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (2-syllable compound coinage)
 Near Rhymes: acorn, foghorn, hawthorn, newborn (final-syllable rhyme)
 
-synonyms
+### synonyms
 
 folk-etymology, logical-mishearing, semantic-reanalysis, mondegreen (song-lyric cousin)
 
-antonyms
+### antonyms
 
 malapropism (nonsensical blunder), standard-orthography, etymological-literalism
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Associative-Imagination, Sense-Making, Playfulness, Linguistic-Curiosity, Humour
 Associated Archetypes: The Folk-Poet, The Descriptive-Linguist, The Word-Collector
 
-search matches
+### search matches
 
 eggcorn Geoffrey Pullum Mark Liberman 2003 Language Log, eggcorn vs malapropism vs mondegreen difference, folk etymology crayfish woodchuck bridegroom
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 10 points (letters only: E-G-G-C-O-R-N)
 Letter Count: 7
@@ -2170,96 +2137,94 @@ Anagrams: None
 * **Esperanto:** popoletimologia misaŭdo (logika reinterpreto de misaŭdita vorto konservanta bildan sencon)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[pun]]  
-(2) [[spoonerism]]  
-4. eggcorn  
-5. [[malapropism]]  
-6. [[idiom]]  
-(8) [[etymology]]  
-7. [[imagination]]  
-8. [[humour]]  
-9. [[semantics]]  
-(15) [[lexicon]]
+* (1) [[pun]]
+* (2) [[spoonerism]]
+* (4) eggcorn
+* (5) [[malapropism]]
+* (6) [[idiom]]
+* (8) [[etymology]]
+* (7) [[imagination]]
+* (8) [[humour]]
+* (9) [[semantics]]
+* (15) [[lexicon]]
 
-discovery value
+### discovery value
 
 Coined by Linguist Geoffrey Pullum (2003) From *Egg Corn* for *Acorn* — Separated from a *malapropism* because the mistake actually makes poetic sense!
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: E-Series (Continuum Expansion: Malapropism)
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-meronymy
+## meronymy
 
-noun · /məˈrɒn.ɪ.mi/ · 8 letters · Semantics / Part-Whole Structure & Ontology · Continuum Seed
+*noun* · /məˈrɒn.ɪ.mi/ · 8 letters · Semantics / Part-Whole Structure & Ontology · Continuum Seed
 
-etymology
+### etymology
 
 Coined in twentieth-century lexical semantics from Ancient Greek meros ("part, share, portion, division", from Proto-Indo-European *(s)mer-, "to get a share of something", cognate with merit, polymer, and isomer) + -ōnymon ("name, word", from onoma, "name", cognate with hyponymy and synonymy) + -y. Names the fundamental "part-of" semantic relationship linking constituent components (meronyms: keel, mast, rudder, prow) to the whole object they compose (holonym: ship)—working alongside hyponymy ("type-of") to give writers total precision when describing machines, landscapes, and bodies.
 
-definitions
+### definitions
 
 Elementary Definition: The "part-of" relationship between pieces and a whole thing—like "keel, mast, and rudder" being parts of a "ship," or "petal, stem, and root" being parts of a "plant."
 Standard Definition: (Semantics & Linguistics) The semantic relation that holds between a constituent part (meronym) and the whole of which it is a part (holonym).
 Advanced Definition: A part-whole lexical relation (Greek meros, "part" + onoma, "name"; analysed systematically by D. Alan Cruse, 1986) contrasted with hyponymy ("is-a-kind-of" taxonymy)—governed by distinct logical transitivity constraints ("a handle is part of a door, a door is part of a house" vs. non-transitive functional parts).
 Lexomasticon Definition: Laying every brass gear, spring, and jewel of a pocket watch cleanly across green baize—the craft of naming each working part so the whole creation comes vividly alive in the reader's hands.
 
-usage examples
+### usage examples
 
 Historical Usage: In his landmark 1986 treatise *Lexical Semantics*, British linguist D. Alan Cruse mapped *meronymy* (part-whole) and *hyponymy* (kind-of) as the two perpendicular axes of human conceptual organization.
 Commercial Usage: Aerospace bill-of-materials engineers, anatomical illustrators, and technical writers structure manuals around strict meronymic part-whole trees.
 Academic Usage: Ontological engineers building medical databases (SNOMED CT) and knowledge graphs distinguish *meronymy* ("heart valve is part of heart") from *hyponymy* ("cardiology is a branch of medicine").
 Lexomasticon Usage: Anchoring position 6 on its semantics-and-lexicology continuum, meronymy pairs directly with hyponymy, synecdoche, and taxonomy.
 
-pronunciation
+### pronunciation
 
 Phonetic: muh-RON-uh-mee
 IPA: /məˈrɒn.ɪ.mi/
 Syllables: me-ron-y-my (4 syllables)
 Primary Stress: Second syllable (RON)
 
-lexical family
+### lexical family
 
 Root: PIE *(s)mer- (share, part) → Greek meros (part) + onoma (name) + -y
 Family Group: [[meronym]], [[holonym]], [[hyponymy]], [[polymer]], [[isomer]]
 Related Entries: [[synecdoche]], [[taxonomy]], [[semantics]], [[precision]], [[lexicon]], [[craftsmanship]]
 Family Theme: "Part-of" vs. "type-of" semantics, D. Alan Cruse's 1986 *Lexical Semantics*, and synecdoche.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: hyponymy, synonymy, antonymy, homonymy, metonymy
 Near Rhymes: autonomy, economy, astronomy (final-two-syllable rhyme)
 
-synonyms
+### synonyms
 
 part-whole-relation, partonymy, structural-decomposition
 
-antonyms
+### antonyms
 
 holonymy (whole-to-part inverse relation), hyponymy (type-of rather than part-of relation)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Precision, Structural-Insight, Attention-to-Detail, Analytical-Order, Craft
 Associated Archetypes: The Engineer, The Anatomist, The Taxonomist
 
-search matches
+### search matches
 
 meronymy etymology Greek meros part onoma, meronymy vs hyponymy D Alan Cruse 1986, meronym holonym examples linguistics
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 15 points (letters only: M-E-R-O-N-Y-M-Y)
 Letter Count: 8
@@ -2299,96 +2264,94 @@ Anagrams: None
 * **Esperanto:** meronimio (semantika rilato inter konsistiga parto kaj la tuta objekto)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[hyponymy]]  
-(2) [[taxonomy]]  
-4. [[synecdoche]]  
-5. meronymy  
-6. [[semantics]]  
-(8) [[lexicon]]  
-7. [[precision]]  
-8. [[craftsmanship]]  
-9. [[structure]]  
-(15) [[language]]
+* (1) [[hyponymy]]
+* (2) [[taxonomy]]
+* (4) [[synecdoche]]
+* (5) meronymy
+* (6) [[semantics]]
+* (8) [[lexicon]]
+* (7) [[precision]]
+* (8) [[craftsmanship]]
+* (9) [[structure]]
+* (15) [[language]]
 
-discovery value
+### discovery value
 
 15-Point Twin to *Hyponymy* (Greek *meros*, "Part" + *onoma*, "Name") — Powers *synecdoche* in poetry and bills-of-materials in engineering.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: M-Series (Continuum Expansion: Hyponymy)
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-spondee
+## spondee
 
-noun · /ˈspɒn.diː/ · 7 letters · Poetics / Classical Prosody & Thunderous Cadence · Continuum Seed
+*noun* · /ˈspɒn.diː/ · 7 letters · Poetics / Classical Prosody & Thunderous Cadence · Continuum Seed
 
-etymology
+### etymology
 
 From Latin spondēus, from Ancient Greek spondeios ("of or belonging to a libation, solemn ceremonial foot", from spondē, "solemn drink-offering, libation poured to the gods, truce/treaty sealed by libation", from spendein, "to pour a libation", from Proto-Indo-European *spend-, "to make an offering, perform a rite", cognate with sponsor and spouse). Originally named the slow, dignified two-long-syllable chant (`¯ ¯`) sung while pouring solemn libations at Greek altars—giving English poetry and oratory its heaviest, most thunderous rhythmic hammer-blow, the exact opposite of the light, tripping pyrrhic (`˘ ˘`)!
 
-definitions
+### definitions
 
 Elementary Definition: A heavy, slow, powerful poetic rhythm made of two strong, stressed syllables in a row—like "HEART-BREAK," "STORM-CLOUD," or "STAND FAST!"
 Standard Definition: (Poetics & Prosody) A metrical foot consisting of two long (or stressed) syllables (`¯ ¯`).
 Advanced Definition: A bisyllabic heavy metrical foot (Greek spondeios, "libation-chant foot") deployed as an emphatic rhythmic substitution in English accentual-syllabic verse—halting forward speed with double downbeats (such as Milton's "Rocks, caves, lakes, fens, bogs, dens" or Shakespeare's "Blow, winds, and crack your cheeks!").
 Lexomasticon Definition: Two heavy oak-mallet strokes rung one right after the other upon a bronze bell—slowing swift verse to a solemn halt so every syllable lands like granite.
 
-usage examples
+### usage examples
 
 Historical Usage: In Ancient Greece, priests chanted slow *spondeios* rhythms while pouring wine libations during solemn treaties (*spondai*)—and John Milton packed consecutive spondees into *Paradise Lost* (*"Rocks, caves, lakes, fens, bogs, dens, and shades of death"*) to make hellish terrain feel physically heavy.
 Commercial Usage: Film-trailer voiceover directors, sports-anthem lyricists ("We Will Rock You"), and keynote speechwriters land on twin spondees for unmistakable authority.
 Academic Usage: Prosodists contrast the rapid, unstressed *pyrrhic* (`˘ ˘`) against the weighty, double-stressed *spondee* (`¯ ¯`) as the two rhythmic poles of English metrical substitution.
 Lexomasticon Usage: Anchoring position 6 on its prosody-and-rhetoric continuum, spondee forms the exact rhythmic counterweight to pyrrhic and caesura.
 
-pronunciation
+### pronunciation
 
 Phonetic: SPON-dee
 IPA: /ˈspɒn.diː/ (UK/AU) · /ˈspɑːn.diː/ (US)
 Syllables: spon-dee (2 syllables)
 Primary Stress: First syllable (SPON), with strong secondary weight on second (DEE)
 
-lexical family
+### lexical family
 
 Root: PIE *spend- (to make a solemn offering) → Greek spondē (libation, treaty) → spondeios
 Family Group: [[pyrrhic]], [[meter]], [[iamb]], [[trochee]], [[sponsor]]
 Related Entries: [[caesura]], [[cadence]], [[alliteration]], [[gravitas]], [[poetry]], [[rhythm]]
 Family Theme: Two heavy stressed syllables (`¯ ¯`), ancient Greek libation chants, and Milton's thunderous cadence.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (2-syllable classical prosodic noun)
 Near Rhymes: Dundee, grandee, banshee (final-syllable rhyme)
 
-synonyms
+### synonyms
 
 double-stressed-foot, heavy-foot, libation-foot
 
-antonyms
+### antonyms
 
 pyrrhic (two unstressed syllables `˘ ˘`), tribrach (three short syllables)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Gravitas, Solemnity, Resolve, Weight, Authority
 Associated Archetypes: The Tragedian, The Orator, John-Milton
 
-search matches
+### search matches
 
 spondee etymology Greek sponde libation sponsor, spondee vs pyrrhic meter examples, Milton Rocks caves lakes fens spondees Paradise Lost
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 10 points (letters only: S-P-O-N-D-E-E)
 Letter Count: 7
@@ -2428,97 +2391,95 @@ Anagrams: depends (7-letter anagram!)
 * **Esperanto:** spondeo (metrika piedo el du longaj aŭ akcentataj silaboj kun solena pezo)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[meter]]  
-(2) [[pyrrhic]]  
-4. [[caesura]]  
-5. spondee  
-6. [[gravitas]]  
-(8) [[cadence]]  
-7. [[solemnity]]  
-8. [[poetry]]  
-9. [[authority]]  
-(15) [[rhetoric]]
+* (1) [[meter]]
+* (2) [[pyrrhic]]
+* (4) [[caesura]]
+* (5) spondee
+* (6) [[gravitas]]
+* (8) [[cadence]]
+* (7) [[solemnity]]
+* (8) [[poetry]]
+* (9) [[authority]]
+* (15) [[rhetoric]]
 
-discovery value
+### discovery value
 
 7-Letter Anagram of *Depends* From Greek *spondē* ("Solemn Libation Chant," Sharing Its Root With *Sponsor*) — The double-stressed rhythmic hammer (`¯ ¯`) balancing *pyrrhic*.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: S-Series (Continuum Expansion: Pyrrhic)
 Revision State: Dense Obsidian Unified Format
-```
 
 
-```
-Llivia
+## Llivia
 
-proper noun · /ˈlɪv.i.ə/ (Catalan: /ˈʎi.βi.ə/) · 6 letters · Geopolitics / Pyrenean Exclaves & Treaty History · Continuum Seed
+*proper noun* · /ˈlɪv.i.ə/ (Catalan: /ˈʎi.βi.ə/) · 6 letters · Geopolitics / Pyrenean Exclaves & Treaty History · Continuum Seed
 
-etymology
+### etymology
 
 From Latin Julia Libica (or Iulia Lybica), an ancient Roman oppidum (fortified hilltop town) in the Cerdanya valley of the eastern Pyrenees—named in honour of Julius Caesar and the Roman gens Livia (later evolving through Catalan Llívia and Spanish Llivia). When the Treaty of the Pyrenees (7 November 1659) ceded thirty-three Cerdanya "villages" (*villages*) from Spain to France, sharp-eyed Spanish diplomats pointed out that Llívia held the ancient royal charter of a *town* (*villa*, granted by Emperor Charles V in 1528), not a mere village—leaving Llívia permanently as a sovereign Spanish exclave completely surrounded by French territory!
 
-definitions
+### definitions
 
 Elementary Definition: A historic Spanish town high in the Pyrenees mountains that is completely surrounded by France—created in 1659 because a peace treaty handed over "villages," and Llívia was legally a "town."
 Standard Definition: (Geography & International Law) A Spanish municipality and true exclave (12.84 km²) located in the French department of Pyrénées-Orientales, separated from mainland Spain by a 1.6-kilometre corridor of French soil since the Treaty of the Pyrenees (1659).
 Advanced Definition: A textbook geopolitical exclave–enclave anomaly (Latin Iulia Libica → Catalan Llívia) illustrating how early-modern legal taxonomy (*villa* vs. *pagus/village*) carved enduring sovereign geometry across the Cerdanya plateau—today linked to Puigcerdà in Spain by a neutral cross-border road (Route Neutre / N-154).
 Lexomasticon Definition: A single word on a seventeenth-century parchment (*town* instead of *village*) holding an entire Pyrenean valley inside Spain's orbit for nearly four hundred years—proof that the sharp eye of a lexicographer can redraw the map of Europe without firing a single shot.
 
-usage examples
+### usage examples
 
 Historical Usage: Following the 1659 Treaty of the Pyrenees and the 1660 Treaty of Llívia, Spanish negotiators saved *Llívia* from transfer to France on the strict legal distinction that Charles V had elevated it to a *villa* ("town") in 1528.
 Commercial Usage: European cross-border transport planners, customs historians, and Pyrenean cultural-heritage guides cite *Llívia* (home to Europe's oldest surviving pharmacy, the fifteenth-century Farmàcia Esteva) as a premier geopolitical curiosity.
 Academic Usage: Political geographers pair *Llívia* with Baarle-Hertog/Baarle-Nassau and Campione d'Italia as classic European sovereign exclaves.
 Lexomasticon Usage: Anchoring position 4 on its geopolitical-boundaries continuum, Llivia pairs directly with exclave, enclave, and mearcstapa.
 
-pronunciation
+### pronunciation
 
 Phonetic: LIV-ee-uh (Catalan: LYEE-vyuh · Spanish: LEE-vyah)
 IPA: /ˈlɪv.i.ə/ (English) · /ˈʎi.βi.ə/ (Catalan) · /ˈli.βja/ (Spanish)
 Syllables: Lli-vi-a (3 syllables)
 Primary Stress: First syllable (LIV / LYEE)
 
-lexical family
+### lexical family
 
 Root: Latin Iulia Libica (Roman Pyrenean town) → Catalan Llívia · Treaty of the Pyrenees (1659)
 Family Group: [[exclave]], [[enclave]], [[Cerdanya]], [[Pyrenees]], [[sovereignty]]
 Related Entries: [[mearcstapa]], [[frontier]], [[jurisdiction]], [[diplomacy]], [[cartography]], [[precision]]
 Family Theme: The 1659 "town vs. village" treaty loophole, Route Neutre, and Europe's oldest pharmacy.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: trivia, Bolivia, Olivia
 Near Rhymes: Lydia, media, encyclopedia (unstressed-syllable slant)
 
-synonyms
+### synonyms
 
 Iulia-Libica, Spanish-Cerdanya-exclave, Pyrenean-enclave
 
-antonyms
+### antonyms
 
 mainland-contiguity, heartland, hinterland
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Precision, Diplomatic-Acumen, Heritage-Pride, Legal-Vigilance, Endurance
 Associated Archetypes: The Treaty-Negotiator, The Cartographer, The Border-Keeper
 
-search matches
+### search matches
 
 Llivia Treaty of the Pyrenees 1659 town vs village exclave, Iulia Libica Roman etymology Llivia, Farmacia Esteva Llivia oldest pharmacy Europe
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 9 points (letters only: L-L-I-V-I-A)
 Letter Count: 6
@@ -2558,96 +2519,94 @@ Anagrams: None
 * **Esperanto:** Llívia (hispana eksklavo en Pireneoj tute ĉirkaŭita de Francio ekde 1659)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[frontier]]  
-(2) [[mearcstapa]]  
-4. Llivia  
-5. [[exclave]]  
-6. [[enclave]]  
-(8) [[sovereignty]]  
-7. [[diplomacy]]  
-8. [[precision]]  
-9. [[cartography]]  
-(15) [[jurisdiction]]
+* (1) [[frontier]]
+* (2) [[mearcstapa]]
+* (4) Llivia
+* (5) [[exclave]]
+* (6) [[enclave]]
+* (8) [[sovereignty]]
+* (7) [[diplomacy]]
+* (8) [[precision]]
+* (9) [[cartography]]
+* (15) [[jurisdiction]]
 
-discovery value
+### discovery value
 
 Saved for Spain in 1659 by One Word (*Villa* "Town" vs. *Village*) — Directly bridges your **Global Land Borders Matrix (App 1)** and **Lexomasticon**!
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: L-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-pleccative numbers
+## pleccative numbers
 
-noun · /ˈplɛk.ə.tɪv ˈnʌm.bərz/ · 17 letters (18 chars with space) · Mathematics / Latinate Multiplication & Suffix Morphology · Continuum Seed
+*noun* · /ˈplɛk.ə.tɪv ˈnʌm.bərz/ · 17 letters (18 chars with space) · Mathematics / Latinate Multiplication & Suffix Morphology · Continuum Seed
 
-etymology
+### etymology
 
 From Latin plicāre ("to fold, plait, weave together", from Proto-Indo-European *plek-, "to plait, fold", cognate with duplex, triplex, complex, multiply, ply, and implicate) + -ative + numbers—naming the classical "multiplicative / fold-series" of numbers (`1×` single/simplex, `2×` double/duplex, `3×` triple/triplex, `4×` quadruple/quadruplex, `5×` quintuple, `6×` sextuple, `7×` septuple, `8×` octuple, `9×` nonuple, `10×` decuple, `12×` duodecuple, `100×` centuple)! Built by pairing Latin numerical roots with *-plex* ("folded") or *-plus* ("times-fold"), contrasted with cardinal numbers (`1, 2, 3`), ordinal numbers (`1st, 2nd, 3rd`), and adverbial multiplicatives (`once, twice, thrice`).
 
-definitions
+### definitions
 
 Elementary Definition: Words that tell how many times something is multiplied or folded together—like single (`1×`), double (`2×`), triple (`3×`), quadruple (`4×`), quintuple (`5×`), sextuple (`6×`), and septuple (`7×`).
 Standard Definition: (Grammar & Mathematics) Multiplicative numeral forms built on the Latin *plicāre* ("to fold") root (*-plex*, *-plus*, *-tuple*) expressing how manyfold a quantity, layer, or event occurs.
 Advanced Definition: The morphological paradigm of multiplicative numerals (PIE *\*plek-*, "to fold" → Latin *-plex* / *-plus* → English *-tuple* and Germanic *-fold*)—systematically distinguishing cardinal count (*seven*), ordinal rank (*seventh*), adverbial frequency (*seven times*), and multiplicative multiplicity (*septuple* / *sevenfold*).
 Lexomasticon Definition: Folding a crisp sheet of linen cleanly over upon itself—once for *duplex*, twice for *quadruplex*, seven times for *septuple*—until a single mathematical root unfolds an entire staircase of precision.
 
-usage examples
+### usage examples
 
 Historical Usage: Roman engineers, medieval music theorists (who named polyphonic vocal parts *duplum*, *triplum*, and *quadruplum*), and Renaissance mathematicians standardized the Latin *-plex* / *-plus* series across European scholarship.
 Commercial Usage: Telecommunications engineers (*duplex* vs. *simplex* channels), real-estate architects (*duplex* and *triplex* residences), and computing scientists (ordered *n-tuples* in Python and relational databases) use pleccative/multiplicative terms daily.
 Academic Usage: Comparative grammarians classify numerals into four cross-linguistic families: Cardinals (*one, two, three*), Ordinals (*first, second, third*), Distributives (*one each, binary*), and Multiplicatives/Pleccatives (*simplex, duplex, triplex, septuple*).
 Lexomasticon Usage: Anchoring position 4 on its mathematical-lexicon continuum, pleccative numbers links septuple, coprime, and morphology.
 
-pronunciation
+### pronunciation
 
 Phonetic: PLEK-uh-tiv NUM-buhrz
 IPA: /ˈplɛk.ə.tɪv ˈnʌm.bərz/
 Syllables: plec-ca-tive num-bers (5 syllables)
 Primary Stress: First syllable of both words (PLEK NUM)
 
-lexical family
+### lexical family
 
 Root: PIE *plek- (to fold, plait) → Latin plicāre → -plex / -plus → -tuple / -fold
 Family Group: [[septuple]], [[duplex]], [[triplex]], [[complex]], [[multiply]], [[tuple]]
 Related Entries: [[coprime]], [[morphology]], [[precision]], [[symmetry]], [[mathematics]], [[lexicon]]
 Family Theme: Folding numbers (*simplex, duplex, triplex, quadruple, quintuple, sextuple, septuple, octuple, nonuple, decuple, centuple*).
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (compound mathematical/grammatical term)
 Near Rhymes: none
 
-synonyms
+### synonyms
 
 multiplicative-numbers, fold-numbers, tuple-series, plex-numerals
 
-antonyms
+### antonyms
 
 cardinal-numbers (count: 1, 2, 3), ordinal-numbers (rank: 1st, 2nd, 3rd), fractional-partitives (half, third, quarter)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Mathematical-Order, Precision, Structural-Clarity, Pattern-Mastery, Eloquence
 Associated Archetypes: The Mathematician, The Grammarian, The Architect
 
-search matches
+### search matches
 
 multiplicative numbers Latin plicare duplex triplex septuple, cardinal ordinal multiplicative distributive numerals linguistics, tuple etymology quintuple sextuple septuple octuple
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 30 points (letters only: P-L-E-C-C-A-T-I-V-E-N-U-M-B-E-R-S)
 Letter Count: 17 (18 characters with space)
@@ -2687,96 +2646,94 @@ Anagrams: None
 * **Esperanto:** multobligaj numeraloj (vortoj kiel unuobla, duobla, triobla, sepobla)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[morphology]]  
-(2) [[duplex]]  
-4. pleccative numbers  
-5. [[septuple]]  
-6. [[coprime]]  
-(8) [[precision]]  
-7. [[symmetry]]  
-8. [[mathematics]]  
-9. [[order]]  
-(15) [[lexicon]]
+* (1) [[morphology]]
+* (2) [[duplex]]
+* (4) pleccative numbers
+* (5) [[septuple]]
+* (6) [[coprime]]
+* (8) [[precision]]
+* (7) [[symmetry]]
+* (8) [[mathematics]]
+* (9) [[order]]
+* (15) [[lexicon]]
 
-discovery value
+### discovery value
 
 30-Point Root Family From Latin *plicāre* ("To Fold") — Unlocks the complete ladder from *simplex* (`1×`) and *septuple* (`7×`) to *centuple* (`100×`) and computing *tuples*.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: P-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-exclave
+## exclave
 
-noun · /ˈɛks.kleɪv/ · 7 letters · Political Geography / Sovereignty & Enclave Geometry · Continuum Seed
+*noun* · /ˈɛks.kleɪv/ · 7 letters · Political Geography / Sovereignty & Enclave Geometry · Continuum Seed
 
-etymology
+### etymology
 
 Coined in nineteenth-century political geography (modelled directly on French enclave), combining Latin ex- ("out of, outside, detached from") + clāvis ("key", from Proto-Indo-European *kleh₂u-, "hook, peg, key", cognate with clavicle, clef, and conclude). Literally means "a territory locked outside"—naming a portion of one state or region that is completely separated from its main territory by surrounding foreign soil (viewed from the home country's perspective, such as Spain's Llívia inside France, Alaska separated from the contiguous US by Canada, or Kaliningrad on the Baltic).
 
-definitions
+### definitions
 
 Elementary Definition: A piece of a country or state that is separated from the main part and surrounded by another country's land—like the Spanish town of Llívia sitting inside France.
 Standard Definition: (Geography) A portion of territory of one state completely surrounded by territory of another or others, as viewed by the home territory.
 Advanced Definition: A topological-sovereign boundary category (Latin ex- + clāvis, "locked outside") distinguished strictly from an enclave by perspective: Llívia is an exclave of Spain and simultaneously an enclave within France, whereas landlocked Vatican City and Lesotho are true enclaves without being exclaves.
 Lexomasticon Definition: An island of home soil anchored inside a sea of foreign hills—linked to its motherland not by contiguous earth, but by treaty parchment, neutral roads, and shared memory.
 
-usage examples
+### usage examples
 
 Historical Usage: When the 1659 Treaty of the Pyrenees transferred surrounding Cerdanya villages to France while leaving the chartered town of *Llívia* to Spain, it created one of Europe's most famous sovereign *exclaves*.
 Commercial Usage: Customs logistics specialists, cross-border telecom engineers, and international law firms navigate special transit corridors (such as Llívia's *Route Neutre*) built for exclaves.
 Academic Usage: Political geographers classify exclaves into "true exclaves" (completely surrounded by a single foreign state, like Llívia or Campione d'Italia) and "pene-exclaves" (accessible only through another country's roads, like Point Roberts, Washington).
 Lexomasticon Usage: Anchoring position 5 on its geopolitical-boundaries continuum, exclave pairs directly with Llivia, enclave, and mearcstapa.
 
-pronunciation
+### pronunciation
 
 Phonetic: EKS-klayv
 IPA: /ˈɛks.kleɪv/
 Syllables: ex-clave (2 syllables)
 Primary Stress: First syllable (EKS)
 
-lexical family
+### lexical family
 
 Root: Latin ex- (out of) + clāvis (key — locked outside)
 Family Group: [[enclave]], [[Llivia]], [[clavicle]], [[clef]], [[conclude]]
 Related Entries: [[mearcstapa]], [[frontier]], [[sovereignty]], [[jurisdiction]], [[cartography]], [[diplomacy]]
 Family Theme: Territory locked outside its mainland, *Llivia*, and *exclave* vs. *enclave* perspective.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: enclave
 Near Rhymes: brave, wave, save, gave, cave (final-syllable rhyme)
 
-synonyms
+### synonyms
 
 detached-territory, sovereign-outlier, foreign-surrounded-domain
 
-antonyms
+### antonyms
 
 contiguous-mainland, heartland, hinterland
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Resilience, Identity-Preservation, Diplomatic-Poise, Distinctiveness, Adaptability
 Associated Archetypes: The Cartographer, The Border-Diplomat, The Islander-on-Land
 
-search matches
+### search matches
 
 exclave etymology Latin ex clavis key, exclave vs enclave difference Llivia Lesotho Vatican, pene-exclave political geography
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 19 points (letters only: E-X-C-L-A-V-E)
 Letter Count: 7
@@ -2816,96 +2773,94 @@ Anagrams: None
 * **Esperanto:** eksklavo (parto de ŝtato apartigita de la ĉeflando kaj ĉirkaŭita de fremda teritorio)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[frontier]]  
-(2) [[Llivia]]  
-4. exclave  
-5. [[enclave]]  
-6. [[mearcstapa]]  
-(8) [[sovereignty]]  
-7. [[cartography]]  
-8. [[diplomacy]]  
-9. [[jurisdiction]]  
-(15) [[geography]]
+* (1) [[frontier]]
+* (2) [[Llivia]]
+* (4) exclave
+* (5) [[enclave]]
+* (6) [[mearcstapa]]
+* (8) [[sovereignty]]
+* (7) [[cartography]]
+* (8) [[diplomacy]]
+* (9) [[jurisdiction]]
+* (15) [[geography]]
 
-discovery value
+### discovery value
 
 19-Point X/V Geopolitical Gem From Latin *ex- + clāvis* ("Locked Outside") — Links directly to your **Global Land Borders Matrix (App 1)**.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: E-Series (Continuum Expansion: Llivia)
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-enclave
+## enclave
 
-noun · /ˈɛn.kleɪv/ · 7 letters · Political Geography / Sociology & Cultural Islands · Continuum Seed
+*noun* · /ˈɛn.kleɪv/ · 7 letters · Political Geography / Sociology & Cultural Islands · Continuum Seed
 
-etymology
+### etymology
 
 From Old French enclaver ("to enclose, lock in, shut up within"), from Vulgar Latin *inclāvāre ("to lock with a key"), combining Latin in- ("in, inside") + clāvis ("key", from Proto-Indo-European *kleh₂u-, "key, peg", cognate with exclave, conclave, and clavicle). Literally means "a territory locked inside"—naming both a sovereign territory completely surrounded by a foreign state (such as Lesotho inside South Africa, San Marino and Vatican City inside Italy, or Spanish Llívia inside France) and, by rich metaphorical extension, any distinct cultural, linguistic, or artistic neighbourhood thriving inside a larger city.
 
-definitions
+### definitions
 
 Elementary Definition: A territory—or a close-knit cultural neighbourhood—completely surrounded by different land or people around it, like Lesotho inside South Africa or Llívia inside France.
 Standard Definition: (Geography & Sociology) A portion of territory within or surrounded by a larger territory whose inhabitants are culturally or ethnically distinct; a place or group that is different in character from those surrounding it.
 Advanced Definition: A sovereign-spatial and sociolinguistic enclosure (Vulgar Latin *inclāvāre, "to lock inside with a key")—classified in political geography into three pure sovereign enclaves worldwide (Lesotho, San Marino, Vatican City) plus sub-national/exclave enclaves (such as Llívia), and in urban sociology into vibrant cultural-linguistic enclaves.
 Lexomasticon Definition: A quiet courtyard garden sheltered behind high stone walls in the middle of a bustling metropolis—preserving its own language, music, and memory intact inside a surrounding sea.
 
-usage examples
+### usage examples
 
 Historical Usage: In 1868, Basutoland (modern Lesotho) became a sovereign protectorate completely enclosed within South Africa, making it the world's largest pure *enclave* state.
 Commercial Usage: Urban planners, cultural heritage curators, and diplomatic geographers study both sovereign enclaves and thriving linguistic-culinary enclaves across global cities.
 Academic Usage: Sociolinguists observe that geographic or social *enclaves* often preserve archaic idioms and heritage vocabulary long after surrounding regions have standardized.
 Lexomasticon Usage: Anchoring position 6 on its geopolitical-boundaries continuum, enclave completes the twin perspective pair alongside Llivia and exclave.
 
-pronunciation
+### pronunciation
 
 Phonetic: EN-klayv (or ON-klayv)
 IPA: /ˈɛn.kleɪv/ (or /ˈɒn.kleɪv/)
 Syllables: en-clave (2 syllables)
 Primary Stress: First syllable (EN)
 
-lexical family
+### lexical family
 
 Root: Latin in- (in, inside) + clāvis (key — locked inside) → Old French enclaver
 Family Group: [[exclave]], [[conclave]], [[Llivia]], [[clavicle]], [[clef]]
 Related Entries: [[sanctuary]], [[sovereignty]], [[diaspora]], [[cartography]], [[dialect]], [[heritage]]
 Family Theme: Territory locked inside with a key, Lesotho/San Marino/Vatican City, and cultural sanctuaries.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: exclave
 Near Rhymes: brave, wave, save, gave, cave (final-syllable rhyme)
 
-synonyms
+### synonyms
 
 enclosed-territory, cultural-island, pocket, sanctuary, preserve
 
-antonyms
+### antonyms
 
 exclave (from home-country view), open-frontier, expanse
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Cohesion, Preservation, Sanctuary, Cultural-Memory, Distinctiveness
 Associated Archetypes: The Sanctuary-Keeper, The Cultural-Preserver, The Cartographer
 
-search matches
+### search matches
 
 enclave etymology Latin inclavare clavis key, three sovereign enclaves Lesotho San Marino Vatican City, sociolinguistics linguistic enclaves preservation
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 12 points (letters only: E-N-C-L-A-V-E)
 Letter Count: 7
@@ -2945,96 +2900,94 @@ Anagrams: valence (7-letter anagram!)
 * **Esperanto:** enklavo (teritorio tute ĉirkaŭita de alia ŝtato, aŭ aparta kultura komunumo)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Llivia]]  
-(2) [[exclave]]  
-4. enclave  
-5. [[sanctuary]]  
-6. [[diaspora]]  
-(8) [[sovereignty]]  
-7. [[heritage]]  
-8. [[cartography]]  
-9. [[dialect]]  
-(15) [[geography]]
+* (1) [[Llivia]]
+* (2) [[exclave]]
+* (4) enclave
+* (5) [[sanctuary]]
+* (6) [[diaspora]]
+* (8) [[sovereignty]]
+* (7) [[heritage]]
+* (8) [[cartography]]
+* (9) [[dialect]]
+* (15) [[geography]]
 
-discovery value
+### discovery value
 
 7-Letter Anagram of *Valence* From Latin *in- + clāvis* ("Locked Inside") — Connects Lesotho, San Marino, Vatican City, and *Llívia*.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: E-Series (Continuum Expansion: Llivia)
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-septuple
+## septuple
 
-adjective / noun / verb · /ˈsɛp.tjʊ.pəl/ · 8 letters · Mathematics / Pleccative Numbers & Sevenfold Symmetry · Continuum Seed
+*adjective / noun / verb* · /ˈsɛp.tjʊ.pəl/ · 8 letters · Mathematics / Pleccative Numbers & Sevenfold Symmetry · Continuum Seed
 
-etymology
+### etymology
 
 From Late Latin septuplus ("sevenfold, seven times as great"), combining Latin septem ("seven", from Proto-Indo-European *septḿ̥, cognate with September, septet, and heptagon) + -plus ("fold, times", from Proto-Indo-European *plek-, "to fold", the exact root of pleccative numbers, duplex, and multiply). Sits at the seventh rung of the classical Latinate multiplicative ladder (*simplex, duplex, triplex, quadruple, quintuple, sextuple, septuple, octuple, nonuple, decuple*)—and names one of the rarest triumphs in competitive sport: winning seven championships, medals, or trophies in a single season or career!
 
-definitions
+### definitions
 
 Elementary Definition: Seven times as much or having seven parts—such as winning seven championships in one year or dividing a musical beat into seven equal notes.
 Standard Definition: (Mathematics, Music & General) Consisting of seven parts or things; seven times as much or as many; (Noun) a set of seven; (Verb) to multiply by seven.
 Advanced Definition: The seventh-order Latinate multiplicative/pleccative numeral (Latin septem + -plus, "seven-folded")—occurring in music theory as septuple metre (`7/4` or `7/8` time, famous in Pink Floyd's "Money" and Dave Brubeck's "Unsquare Dance") and in combinatorics as ordered 7-tuples.
 Lexomasticon Definition: Folding a silver ribbon seven clean times until seven matched layers gleam in unison—the rare sevenfold harmony uniting `7/8` musical pulse, seven-star constellations, and a historic seven-trophy sweep.
 
-usage examples
+### usage examples
 
 Historical Usage: In classical astronomy and medieval liberal arts, the *septuple* order governed the seven classical wandering lights of the sky and the seven liberal arts (*trivium* + *quadrivium*).
 Commercial Usage: Sports historians, music composers writing in `7/8` septuple time, and database engineers working with 7-tuples use *septuple* for exact sevenfold structure.
 Academic Usage: Musicologists analyse *septuple* meter (`3 + 2 + 2` or `2 + 2 + 3` subdivisions) as the rhythmic signature giving Balkan folk dances and progressive rock their buoyant, forward-leaning pulse.
 Lexomasticon Usage: Anchoring position 5 on its mathematical-lexicon continuum, septuple exemplifies pleccative numbers in action.
 
-pronunciation
+### pronunciation
 
 Phonetic: SEP-tyoo-puhl (UK/AU) / sep-TOO-puhl (US)
 IPA: /ˈsɛp.tjʊ.pəl/ (UK/AU) · /sɛpˈtuː.pəl/ (US)
 Syllables: sep-tu-ple (3 syllables)
 Primary Stress: First syllable in UK/AU (SEP), second in US (TOO)
 
-lexical family
+### lexical family
 
 Root: PIE *septḿ̥ (seven) + PIE *plek- (to fold) → Latin septem + -plus → septuplus
 Family Group: [[pleccative numbers]], [[septet]], [[September]], [[heptagon]], [[tuple]], [[duplex]]
 Related Entries: [[coprime]], [[symmetry]], [[rhythm]], [[precision]], [[mathematics]], [[harmony]]
 Family Theme: Sevenfold multiplication, `7/8` septuple musical meter, and the *pleccative* ladder.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (3-syllable Latinate multiplicative)
 Near Rhymes: quadruple, quintuple, sextuple, octuple (final-two-syllable rhyme)
 
-synonyms
+### synonyms
 
 sevenfold, heptadic, seven-part, septenary
 
-antonyms
+### antonyms
 
 one-seventh, septimal-fraction, simplex (onefold)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Completeness, Rhythmic-Mastery, Ambition, Symmetry, Precision
 Associated Archetypes: The Composer, The Mathematician, The Champion
 
-search matches
+### search matches
 
 septuple etymology Latin septuplus septem plus, septuple meter 7/8 time music examples, multiplicative numbers simplex duplex septuple
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 12 points (letters only: S-E-P-T-U-P-L-E)
 Letter Count: 8
@@ -3074,96 +3027,94 @@ Anagrams: None
 * **Esperanto:** sepobla (sep fojojn pli granda aŭ konsistanta el sep partoj)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[pleccative numbers]]  
-(2) [[duplex]]  
-4. [[tuple]]  
-5. septuple  
-6. [[coprime]]  
-(8) [[harmony]]  
-7. [[symmetry]]  
-8. [[rhythm]]  
-9. [[precision]]  
-(15) [[mathematics]]
+* (1) [[pleccative numbers]]
+* (2) [[duplex]]
+* (4) [[tuple]]
+* (5) septuple
+* (6) [[coprime]]
+* (8) [[harmony]]
+* (7) [[symmetry]]
+* (8) [[rhythm]]
+* (9) [[precision]]
+* (15) [[mathematics]]
 
-discovery value
+### discovery value
 
 The 7th Rung of the *Pleccative* Ladder (*Latin septem + -plus*) — Unites `7/8` musical meter, ordered 7-tuples, and a historic seven-trophy sweep.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: S-Series (Continuum Expansion: Pleccative Numbers)
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-coprime
+## coprime
 
-adjective / noun · /ˈkəʊ.praɪm/ · 7 letters · Number Theory / Gear Ratios & Cryptography · Continuum Seed
+*adjective / noun* · /ˈkəʊ.praɪm/ · 7 letters · Number Theory / Gear Ratios & Cryptography · Continuum Seed
 
-etymology
+### etymology
 
 Coined in modern number theory from co- ("together, mutually, jointly", from Latin cum, "with") + prime (from Latin prīmus, "first, foremost", from Proto-Indo-European *per-, "forward, first", cognate with primary, primitive, and frumsceaft). Two integers are coprime (also called relatively prime or mutually prime) when they share no common positive divisor other than `1`—that is, their greatest common divisor is `gcd(a, b) = 1` (such as `8` and `15`, or `14` and `25`), even though neither number needs to be prime by itself!
 
-definitions
+### definitions
 
 Elementary Definition: Two whole numbers that share no common factor except `1`—like `8` and `15`—meaning their fraction (`8/15`) is already simplified as far as it can go.
 Standard Definition: (Mathematics) Describing two or more integers that have no common positive factor other than `1` (i.e., whose greatest common divisor is `1`).
 Advanced Definition: A fundamental arithmetic relation (gcd(a, b) = 1; denoted a ⊥ b) governing irreducible rational fractions, Euler's totient function φ(n) (counting integers ≤ n coprime to n), RSA public-key encryption, and mechanical gear-tooth wear optimization.
 Lexomasticon Definition: Two brass clockwork gears with `14` and `25` teeth meshing smoothly together—because they share no common factor, every single tooth eventually meets every single opposing tooth, spreading wear evenly across decades of silent timekeeping.
 
-usage examples
+### usage examples
 
 Historical Usage: In Book VII of Euclid's *Elements* (c. 300 BCE), the Euclidean algorithm was invented specifically to test whether two numbers are *coprime* (*prōtoi pros allēlous*, "prime to one another").
 Commercial Usage: Mechanical clockmakers and automotive transmission engineers deliberately choose *coprime* gear-tooth counts (such as `17` and `43`) so no single pair of teeth strikes repeatedly on every turn, preventing uneven wear.
 Academic Usage: Cryptographers rely on Euler's totient function φ(n)—which counts how many integers are *coprime* to *n*—to secure RSA digital encryption across the internet.
 Lexomasticon Usage: Anchoring position 6 on its mathematical-lexicon continuum, coprime pairs directly with pleccative numbers, septuple, and precision.
 
-pronunciation
+### pronunciation
 
 Phonetic: KOH-pryme
 IPA: /ˈkəʊ.praɪm/ (UK/AU) · /ˈkoʊ.praɪm/ (US)
 Syllables: co-prime (2 syllables)
 Primary Stress: First syllable (KOH)
 
-lexical family
+### lexical family
 
 Root: Latin co- (mutually, together) + prīmus (first) — Euclid's *Elements* Book VII
 Family Group: [[prime]], [[primary]], [[primitive]], [[totient]], [[fraction]]
 Related Entries: [[pleccative numbers]], [[septuple]], [[phi]], [[symmetry]], [[precision]], [[mathematics]]
 Family Theme: Greatest common divisor `gcd(a, b) = 1`, clockwork gear teeth, and RSA cryptography.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (2-syllable mathematical compound)
 Near Rhymes: sublime, time, chime, rhyme, prime (final-syllable rhyme)
 
-synonyms
+### synonyms
 
 relatively-prime, mutually-prime, irreducible (for fractions)
 
-antonyms
+### antonyms
 
 common-factor, reducible, composite-multiple
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Harmony-Through-Difference, Longevity, Precision, Independence, Structural-Balance
 Associated Archetypes: The Clockmaker, The Cryptographer, Euclid
 
-search matches
+### search matches
 
 coprime relatively prime gcd 1 Euclid Elements Book VII, coprime gear teeth wear engineering clockwork, Euler totient function coprime RSA
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 11 points (letters only: C-O-P-R-I-M-E)
 Letter Count: 7
@@ -3203,97 +3154,95 @@ Anagrams: None (exact 7-letter isogram!)
 * **Esperanto:** reciproke prima (du entjeroj kies plej granda komuna divizoro estas 1)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[pleccative numbers]]  
-(2) [[septuple]]  
-4. [[phi]]  
-5. coprime  
-6. [[symmetry]]  
-(8) [[precision]]  
-7. [[longevity]]  
-8. [[harmony]]  
-9. [[cryptography]]  
-(15) [[mathematics]]
+* (1) [[pleccative numbers]]
+* (2) [[septuple]]
+* (4) [[phi]]
+* (5) coprime
+* (6) [[symmetry]]
+* (8) [[precision]]
+* (7) [[longevity]]
+* (8) [[harmony]]
+* (9) [[cryptography]]
+* (15) [[mathematics]]
 
-discovery value
+### discovery value
 
 7-Letter Isogram (`gcd(a, b) = 1`) — Explains why mechanical clockmakers pair *coprime* gear-tooth counts (`14` & `25`) so gears wear evenly for decades!
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: C-Series (Continuum Expansion: Pleccative Numbers)
 Revision State: Dense Obsidian Unified Format
-```
 
 
-```
-Brooks's law
+## Brooks's law
 
-noun · /ˈbrʊks.ɪz lɔː/ · 10 letters (12 chars with punctuation/space) · Software Engineering / Systems & Project Management · Continuum Seed
+*noun* · /ˈbrʊks.ɪz lɔː/ · 10 letters (12 chars with punctuation/space) · Software Engineering / Systems & Project Management · Continuum Seed
 
-etymology
+### etymology
 
 Coined by American computer scientist and Turing Award laureate Fred Brooks in his landmark 1975 book *The Mythical Man-Month*, formulated from Brooks (a patronymic surname from Old English *brōc*, "brook, stream") + law (from Old English *lagu*, "something laid down or fixed", from Old Norse *lǫg*, from Proto-Indo-European *legh-*, "to lie, lay"). Summarized in Brooks's famous aphorism: *"Adding manpower to a late software project makes it later"*—demonstrating that human communication channels grow quadratically (`n(n − 1) / 2`) while onboarding new teammates drains veteran productivity.
 
-definitions
+### definitions
 
 Elementary Definition: Adding more workers to a project that is already behind schedule actually slows it down even further, because everyone has to stop working to train the newcomers and coordinate more meetings.
 Standard Definition: (Software Engineering & Management) An observation that adding human resources to a late software development project delays it further due to ramp-up time and combinatorial communication overhead.
 Advanced Definition: A non-linear systems-coordination law (`C = n(n − 1) / 2` pairwise communication links) proving that complex cognitive tasks are non-fungible—unlike harvesting wheat, where ten workers finish ten times faster, nine women cannot produce a baby in one month.
 Lexomasticon Definition: Pouring ten extra cooks into a cramped galley five minutes before dinner—where elbows collide, pots boil over, and the time spent explaining the recipe costs twice as much as cooking the meal.
 
-usage examples
+### usage examples
 
 Historical Usage: After managing IBM's massive OS/360 operating system project in the 1960s, Fred Brooks distilled his hard-won lessons into *The Mythical Man-Month* (1975), permanently changing engineering management.
 Commercial Usage: Agile product leads, aviation maintenance chiefs, and surgery teams protect small, cohesive "two-pizza" units against panic overstaffing.
 Academic Usage: Organizational network theorists model *Brooks's law* via Metcalfe-style quadratic edge growth (`n(n − 1)/2`), showing how coordination overhead overtakes marginal output past a critical team size.
 Lexomasticon Usage: Anchoring position 1 on its systems-and-heuristics continuum, Brooks's law pairs directly with Parkinson's law, Hofstadter's law, and Chesterton's fence.
 
-pronunciation
+### pronunciation
 
 Phonetic: BROOKS-iz law
 IPA: /ˈbrʊks.ɪz lɔː/
 Syllables: Brooks's law (3 syllables)
 Primary Stress: First syllable (BROOKS)
 
-lexical family
+### lexical family
 
 Root: Fred Brooks (*The Mythical Man-Month*, 1975) + Old English *lagu* (law)
 Family Group: [[Parkinson's law]], [[Hofstadter's law]], [[Peter principle]], [[Goodhart's law]], [[Pareto principle]]
 Related Entries: [[systems thinking]], [[coordination]], [[complexity]], [[heuristics]], [[management]], [[efficiency]]
 Family Theme: Quadratic communication overhead, *The Mythical Man-Month*, and why nine women can't make a baby in one month.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous law)
 Near Rhymes: Parkinson's law, Hofstadter's law, Goodhart's law (terminal word rhyme)
 
-synonyms
+### synonyms
 
 mythical-man-month-principle, quadratic-communication-drag, late-staffing-paradox
 
-antonyms
+### antonyms
 
 linear-scalability, embarrassingly-parallel-work, modular-decoupling
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Systems-Foresight, Restraint, Architectural-Clarity, Realism, Team-Stewardship
 Associated Archetypes: The Systems-Architect, Fred-Brooks, The Engineering-Lead
 
-search matches
+### search matches
 
 Brooks's law Mythical Man-Month 1975 Fred Brooks, quadratic communication channels n(n-1)/2 Brooks law, Brooks law vs Parkinson law
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 18 points (letters only: B-R-O-O-K-S-S-L-A-W)
 Letter Count: 10 (12 characters with apostrophe and space)
@@ -3333,96 +3282,94 @@ Anagrams: None
 * **Esperanto:** leĝo de Brooks (principo ke aldoni laborantojn al malfrua projekto plue malfruigas ĝin)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) Brooks's law  
-(2) [[Parkinson's law]]  
-4. [[Hofstadter's law]]  
-5. [[Chesterton's fence]]  
-6. [[Peter principle]]  
-(8) [[Goodhart's law]]  
-7. [[systems thinking]]  
-8. [[coordination]]  
-9. [[restraint]]  
-(15) [[heuristics]]
+* (1) Brooks's law
+* (2) [[Parkinson's law]]
+* (4) [[Hofstadter's law]]
+* (5) [[Chesterton's fence]]
+* (6) [[Peter principle]]
+* (8) [[Goodhart's law]]
+* (7) [[systems thinking]]
+* (8) [[coordination]]
+* (9) [[restraint]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 Coined by Turing Laureate Fred Brooks (1975) — Explains mathematically via `n(n − 1)/2` channels why panic-hiring slows late projects down.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: B-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-Parkinson's law
+## Parkinson's law
 
-noun · /ˈpɑː.kɪn.sənz lɔː/ · 13 letters (15 chars with punctuation/space) · Economics / Bureaucracy & Time Psychology · Continuum Seed
+*noun* · /ˈpɑː.kɪn.sənz lɔː/ · 13 letters (15 chars with punctuation/space) · Economics / Bureaucracy & Time Psychology · Continuum Seed
 
-etymology
+### etymology
 
 Coined by British naval historian and humorist C. Northcote Parkinson in the opening sentence of a famous satirical essay published in *The Economist* on 19 November 1955: *"Work expands so as to fill the time available for its completion."* Named from Parkinson (English patronymic surname meaning "son of little Peter", from *Perkin* + *-son*) + law (Old English *lagu*). Grounded in Parkinson's dry observation of British Colonial Office staffing statistics—where the number of administrators steadily multiplied even as the overseas empire shrank!
 
-definitions
+### definitions
 
 Elementary Definition: The funny but true rule that a task will stretch out to take up all the time you give it—give yourself a whole weekend to write a short letter, and it will take all weekend.
 Standard Definition: (Economics & Management) The adage that "work expands so as to fill the time available for its completion," often accompanied by bureaucratic self-multiplication of staff.
 Advanced Definition: A behavioral-organizational elasticity law (C. Northcote Parkinson, 1955) comprising two linked mechanisms: (1) temporal task-expansion under slack deadlines, and (2) bureaucratic empire-building ("officials multiply subordinates, not rivals" and "officials make work for each other").
 Lexomasticon Definition: Soft afternoon dough left uncovered on a warm kitchen bench—given an eight-hour bowl, a twenty-minute chore puffs up quietly until it touches every single wall of the clock.
 
-usage examples
+### usage examples
 
 Historical Usage: In his November 1955 *Economist* essay, C. Northcote Parkinson showed that British Admiralty officials increased by 78% between 1914 and 1928 while active warships fell by two-thirds.
 Commercial Usage: Agile sprint planners, Pomodoro time-boxers, and lean startup founders pair *Parkinson's law* with the *Pareto principle* (`80-20`) to set tight, crisp deadlines that strip away busywork.
 Academic Usage: Behavioral economists cite *Parkinson's law* to explain why un-constrained budgets and open-ended schedules erode marginal productivity.
 Lexomasticon Usage: Anchoring position 2 on its systems-and-heuristics continuum, Parkinson's law bridges Brooks's law, Hofstadter's law, and your existing [[Pareto principle]].
 
-pronunciation
+### pronunciation
 
 Phonetic: PAR-kin-suhnz law
 IPA: /ˈpɑː.kɪn.sənz lɔː/ (UK/AU) · /ˈpɑːr.kɪn.sənz lɔː/ (US)
 Syllables: Par-kin-son's law (4 syllables)
 Primary Stress: First syllable (PAR)
 
-lexical family
+### lexical family
 
 Root: C. Northcote Parkinson (*The Economist*, 19 November 1955) + Old English *lagu*
 Family Group: [[Brooks's law]], [[Hofstadter's law]], [[Peter principle]], [[Goodhart's law]], [[Pareto principle]]
 Related Entries: [[bureaucracy]], [[time-boxing]], [[efficiency]], [[satire]], [[heuristics]], [[discipline]]
 Family Theme: "Work expands so as to fill the time available," Colonial Office satire, and time-boxing against the [[Pareto principle]].
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous law)
 Near Rhymes: Brooks's law, Hofstadter's law, Goodhart's law (terminal word rhyme)
 
-synonyms
+### synonyms
 
 temporal-expansion-effect, bureaucratic-bloat-law, deadline-elasticity
 
-antonyms
+### antonyms
 
 Pareto principle, time-boxing, Parkinson-inversion, lean-execution
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Self-Discipline, Focus, Crisp-Deadlines, Satirical-Insight, Efficiency
 Associated Archetypes: The Time-Boxer, The Satirist-Historian, C-Northcote-Parkinson
 
-search matches
+### search matches
 
 Parkinson's law The Economist November 19 1955, C Northcote Parkinson work expands fill time, Parkinson's law vs Pareto principle 80 20
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 22 points (letters only: P-A-R-K-I-N-S-O-N-S-L-A-W)
 Letter Count: 13 (15 characters with apostrophe and space)
@@ -3462,96 +3409,94 @@ Anagrams: None
 * **Esperanto:** leĝo de Parkinson (principo ke laboro vastiĝas por plenigi la tutan disponeblan tempon)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Brooks's law]]  
-(2) Parkinson's law  
-4. [[Hofstadter's law]]  
-5. [[Pareto principle]]  
-6. [[Goodhart's law]]  
-(8) [[Peter principle]]  
-7. [[discipline]]  
-8. [[satire]]  
-9. [[efficiency]]  
-(15) [[heuristics]]
+* (1) [[Brooks's law]]
+* (2) Parkinson's law
+* (4) [[Hofstadter's law]]
+* (5) [[Pareto principle]]
+* (6) [[Goodhart's law]]
+* (8) [[Peter principle]]
+* (7) [[discipline]]
+* (8) [[satire]]
+* (9) [[efficiency]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 Born in *The Economist* (19 November 1955) — Pairs as the natural counterweight to your [[Pareto principle]] (`80-20`) whenever deadlines lack crisp time-boxes.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: P-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-Hofstadter's law
+## Hofstadter's law
 
-noun · /ˈhɒf.stæt.ərz lɔː/ · 14 letters (16 chars with punctuation/space) · Cognitive Science / Recursion & Planning Fallacy · Continuum Seed
+*noun* · /ˈhɒf.stæt.ərz lɔː/ · 14 letters (16 chars with punctuation/space) · Cognitive Science / Recursion & Planning Fallacy · Continuum Seed
 
-etymology
+### etymology
 
 Coined by American cognitive scientist and Pulitzer Prize-winning author Douglas Hofstadter in his 1979 classic *Gödel, Escher, Bach: An Eternal Golden Braid*, formed from Hofstadter (German topographic surname meaning "dweller at a farmstead/homestead", from *Hof*, "court, farm" + *Stätte*, "place") + law (Old English *lagu*). States with delightfully recursive self-reference: *"It always takes longer than you expect, even when you take into account Hofstadter's Law."*
 
-definitions
+### definitions
 
 Elementary Definition: The clever rule that any tricky project always takes longer than you expect—even when you deliberately add extra buffer time because you already know it will take longer!
 Standard Definition: (Cognitive Science & Planning) A self-referential adage stating that complex tasks always take longer than anticipated, even when Hofstadter's law itself is factored into the estimate.
 Advanced Definition: A recursive epistemic heuristic (Douglas Hofstadter, 1979) capturing the stubborn persistence of Kahneman and Tversky's "planning fallacy"—showing how optimistic inside-view estimation resists even second-order meta-correction.
 Lexomasticon Definition: Adding a generous extra hour to a mountain hike because you know the ridge is steep—only to pause at sunset admiring a hidden waterfall that steals that extra hour too.
 
-usage examples
+### usage examples
 
 Historical Usage: Douglas Hofstadter introduced *Hofstadter's law* in Chapter 5 ("Recursive Structures and Processes") of *Gödel, Escher, Bach* (1979) while describing early computer chess programs struggling to estimate search depth.
 Commercial Usage: Construction estimators, software release managers, and aerospace mission planners treat *Hofstadter's law* as an essential humility check against optimistic schedules.
 Academic Usage: Behavioral decision theorists link *Hofstadter's law* directly to Daniel Kahneman and Amos Tversky's "planning fallacy" (1979)—where humans underestimate future task duration despite remembering past overruns.
 Lexomasticon Usage: Anchoring position 4 on its systems-and-heuristics continuum, Hofstadter's law forms an unbeatable triad with Brooks's law and Parkinson's law.
 
-pronunciation
+### pronunciation
 
 Phonetic: HOF-stat-uhrz law
 IPA: /ˈhɒf.stæt.ərz lɔː/ (UK/AU) · /ˈhɑːf.stæt.ɚz lɔː/ (US)
 Syllables: Hof-stad-ter's law (4 syllables)
 Primary Stress: First syllable (HOF)
 
-lexical family
+### lexical family
 
 Root: Douglas Hofstadter (*Gödel, Escher, Bach*, 1979) + Old English *lagu*
 Family Group: [[Brooks's law]], [[Parkinson's law]], [[Goodhart's law]], [[Peter principle]], [[recursion]]
 Related Entries: [[humility]], [[planning fallacy]], [[estimation]], [[complexity]], [[heuristics]], [[metacognition]]
 Family Theme: Recursive self-reference, *Gödel, Escher, Bach* (1979), and the planning fallacy.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous law)
 Near Rhymes: Brooks's law, Parkinson's law, Goodhart's law (terminal word rhyme)
 
-synonyms
+### synonyms
 
 recursive-planning-fallacy, schedule-optimism-bias, Hofstadter-recursion
 
-antonyms
+### antonyms
 
 punctual-precision, under-promise-over-deliver, Parkinson's law (slack expansion)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Humility, Metacognition, Foresight, Realism, Self-Awareness
 Associated Archetypes: The Cognitive-Scientist, Douglas-Hofstadter, The Estimator
 
-search matches
+### search matches
 
 Hofstadter's law Godel Escher Bach 1979 recursive, Hofstadter's law vs planning fallacy Kahneman Tversky, Hofstadter's law Parkinson's law Brooks's law
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 24 points (letters only: H-O-F-S-T-A-D-T-E-R-S-L-A-W)
 Letter Count: 14 (16 characters with apostrophe and space)
@@ -3591,96 +3536,94 @@ Anagrams: None
 * **Esperanto:** leĝo de Hofstadter (rikura regulo ke ĉio ĉiam daŭras pli longe ol atendite, eĉ kiam oni enkalkulas tiun leĝon)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Brooks's law]]  
-(2) [[Parkinson's law]]  
-4. Hofstadter's law  
-5. [[Dunning-Kruger effect]]  
-6. [[Goodhart's law]]  
-(8) [[recursion]]  
-7. [[humility]]  
-8. [[metacognition]]  
-9. [[foresight]]  
-(15) [[heuristics]]
+* (1) [[Brooks's law]]
+* (2) [[Parkinson's law]]
+* (4) Hofstadter's law
+* (5) [[Dunning-Kruger effect]]
+* (6) [[Goodhart's law]]
+* (8) [[recursion]]
+* (7) [[humility]]
+* (8) [[metacognition]]
+* (9) [[foresight]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 24-Point Self-Referential Gem From *Gödel, Escher, Bach* (1979) — The only law that explicitly predicts you will still underestimate time even after reading it.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: H-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-Hanlon's razor
+## Hanlon's razor
 
-noun · /ˈhæn.lənz ˈreɪ.zər/ · 12 letters (14 chars with punctuation/space) · Epistemology / Decision Heuristics & Charitable Attribution · Continuum Seed
+*noun* · /ˈhæn.lənz ˈreɪ.zər/ · 12 letters (14 chars with punctuation/space) · Epistemology / Decision Heuristics & Charitable Attribution · Continuum Seed
 
-etymology
+### etymology
 
 Coined in 1980 by computer programmer Robert J. Hanlon of Scranton, Pennsylvania (submitted to Arthur Bloch's *Murphy's Law Book Two*, and echoing earlier formulations by Robert A. Heinlein in 1941 and Johann Wolfgang von Goethe in 1774), combining Hanlon (from Irish Ó hAnluain, "descendant of Anluan", meaning "great champion") + razor (from Old French *rasor*, "shaving blade", from Latin *rādere*, "to scrape, shave"—used in philosophy for any "shaving" rule that slices away unlikely explanations, alongside [[Occam's razor]]). States: *"Never attribute to malice that which is adequately explained by stupidity (or oversight, distraction, or lack of information)."*
 
-definitions
+### definitions
 
 Elementary Definition: Never jump to the conclusion that someone meant to hurt or sabotage you when a simple honest mistake, rush, or misunderstanding explains what happened.
 Standard Definition: (Philosophy & Psychology) A philosophical razor and mental heuristic advising against assuming malicious intent when carelessness, error, or incompetence sufficiently explains an outcome.
 Advanced Definition: An anti-paranoia epistemological heuristic (Robert J. Hanlon, 1980; structurally paired with [[Occam's razor]]) that counters the human "hostile attribution bias" and "fundamental attribution error"—reducing unnecessary interpersonal escalation and conspiratorial over-interpretation.
 Lexomasticon Definition: Laying down a heavy iron sword in favour of a cool glass of water and a deep breath—recognizing that nine times out of ten, a slammed door was caught by a sudden gust of wind rather than an enemy's hand.
 
-usage examples
+### usage examples
 
 Historical Usage: Two centuries before Robert Hanlon's 1980 epigram, Johann Wolfgang von Goethe wrote in *The Sorrows of Young Werther* (1774) that misunderstandings and neglect cause far more confusion in the world than malice and wickedness.
 Commercial Usage: Customer-resolution mediators, cybersecurity incident commanders (distinguishing accidental misconfigurations from hostile attacks), and diplomatic negotiators apply *Hanlon's razor* daily.
 Academic Usage: Social psychologists link *Hanlon's razor* to overcoming "hostile attribution bias"—the cognitive tendency to read ambiguous actions as deliberate slights.
 Lexomasticon Usage: Anchoring position 5 on its systems-and-heuristics continuum, Hanlon's razor pairs directly with Occam's razor, Dunning-Kruger effect, and equanimity.
 
-pronunciation
+### pronunciation
 
 Phonetic: HAN-luhnz RAY-zuhr (UK/AU) / HAN-luhnz RAY-zer (US)
 IPA: /ˈhæn.lənz ˈreɪ.zər/ (UK/AU) · /ˈhæn.lənz ˈreɪ.zɚ/ (US)
 Syllables: Han-lon's ra-zor (4 syllables)
 Primary Stress: First syllable of both words (HAN RAY)
 
-lexical family
+### lexical family
 
 Root: Robert J. Hanlon (1980) + Old French *rasor* / Latin *rādere* ("to shave away" unlikely hypotheses)
 Family Group: [[Occam's razor]], [[Dunning-Kruger effect]], [[Chesterton's fence]], [[Goodhart's law]]
 Related Entries: [[equanimity]], [[charity]], [[discernment]], [[epistemology]], [[heuristics]], [[grace]]
 Family Theme: "Never attribute to malice what is adequately explained by oversight," charitable attribution, and philosophical razors.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous heuristic)
 Near Rhymes: Occam's razor, laser, blazer, stargazer (terminal word rhyme)
 
-synonyms
+### synonyms
 
 charitable-attribution-heuristic, anti-malice-razor, Heinlein-razor
 
-antonyms
+### antonyms
 
 hostile-attribution-bias, paranoia, conspiracism, cynicism
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Equanimity, Generosity-of-Spirit, Discernment, Calmness, Emotional-Maturity
 Associated Archetypes: The Peacemaker, The Mediator, The Stoic-Observer
 
-search matches
+### search matches
 
 Hanlon's razor Robert J Hanlon 1980 Murphy's Law Book Two, Goethe Werther 1774 Heinlein 1941 Hanlon's razor, Hanlon's razor vs Occam's razor
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 21 points (letters only: H-A-N-L-O-N-S-R-A-Z-O-R)
 Letter Count: 12 (14 characters with apostrophe and space)
@@ -3720,96 +3663,94 @@ Anagrams: None
 * **Esperanto:** razilo de Hanlon (regulo neniam atribui al malico tion, kion nekompetenteco aŭ eraro sufiĉe klarigas)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Occam's razor]]  
-(2) [[equanimity]]  
-4. [[Dunning-Kruger effect]]  
-5. Hanlon's razor  
-6. [[Chesterton's fence]]  
-(8) [[charity]]  
-7. [[discernment]]  
-8. [[epistemology]]  
-9. [[grace]]  
-(15) [[heuristics]]
+* (1) [[Occam's razor]]
+* (2) [[equanimity]]
+* (4) [[Dunning-Kruger effect]]
+* (5) Hanlon's razor
+* (6) [[Chesterton's fence]]
+* (8) [[charity]]
+* (7) [[discernment]]
+* (8) [[epistemology]]
+* (9) [[grace]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 21-Point Z-Scoring Epistemological Razor (1980) — Defuses paranoia and hostile attribution bias by pairing with [[Occam's razor]].
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: H-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-Peter principle
+## Peter principle
 
-noun · /ˈpiː.tər ˈprɪn.sɪ.pəl/ · 14 letters (15 chars with space) · Organizational Sociology / Management & Promotion Dynamics · Continuum Seed
+*noun* · /ˈpiː.tər ˈprɪn.sɪ.pəl/ · 14 letters (15 chars with space) · Organizational Sociology / Management & Promotion Dynamics · Continuum Seed
 
-etymology
+### etymology
 
 Formulated in 1969 by Canadian educator and hierarchiologist Laurence J. Peter (with satirical co-author Raymond Hull) in their international bestseller *The Peter Principle*, combining Peter (from Ancient Greek *Petros*, "rock, stone", cognate with petrify) + principle (from Latin *prīncipium*, "beginning, foundation, fundamental truth", from *prīmus*, "first" + *capere*, "to take"). States that in any hierarchical organization, *"every employee tends to rise to his level of incompetence"*—because promotions reward past success in a current role rather than aptitude for the entirely different skills required at the next rung up!
 
-definitions
+### definitions
 
 Elementary Definition: The organizational rule that people keep getting promoted for doing their current job well until they finally reach a job they aren't suited for—and then they stay stuck there.
 Standard Definition: (Management & Sociology) The principle that members of a hierarchical organization eventually get promoted to their highest level of competence and then one step further, remaining at a level at which they are no longer competent.
 Advanced Definition: A structural promotion-selection paradox (Laurence J. Peter, 1969; empirically validated in 2018 by Benson, Li, and Shue studying 53,000 sales workers) arising when organizations treat promotion as a retrospective reward for current-role metrics rather than a prospective match for managerial/strategic competencies.
 Lexomasticon Definition: Promoting a brilliant violin soloist to conduct the entire symphony orchestra without ever checking if they enjoy reading a full score—leaving the concert hall poorer by one great violinist and one bewildered conductor.
 
-usage examples
+### usage examples
 
 Historical Usage: Published in 1969, Laurence J. Peter's *The Peter Principle* coined the mock-academic discipline of "hierarchiology" and became one of the twentieth century's most quoted organizational truths.
 Commercial Usage: Modern engineering firms create parallel "Individual Contributor / Distinguished Fellow" tracks so master builders can advance in pay and honour without being forced into middle management.
 Academic Usage: In 2018, economists Alan Benson, Danielle Li, and Kelly Shue published empirical proof of the *Peter principle* in the *Quarterly Journal of Economics*, confirming that top sales performers often make weaker sales managers.
 Lexomasticon Usage: Anchoring position 6 on its systems-and-heuristics continuum, Peter principle pairs directly with Parkinson's law, Goodhart's law, and Dunning-Kruger effect.
 
-pronunciation
+### pronunciation
 
 Phonetic: PEE-tuhr PRIN-suh-puhl (UK/AU) / PEE-ter PRIN-suh-puhl (US)
 IPA: /ˈpiː.tər ˈprɪn.sɪ.pəl/ (UK/AU) · /ˈpiː.tɚ ˈprɪn.sɪ.pəl/ (US)
 Syllables: Pe-ter prin-ci-ple (5 syllables)
 Primary Stress: First syllable of both words (PEE PRIN)
 
-lexical family
+### lexical family
 
 Root: Laurence J. Peter (*The Peter Principle*, 1969) + Latin *prīncipium* (first principle)
 Family Group: [[Parkinson's law]], [[Goodhart's law]], [[Brooks's law]], [[Dunning-Kruger effect]], [[Pareto principle]]
 Related Entries: [[hierarchy]], [[competence]], [[stewardship]], [[satire]], [[leadership]], [[heuristics]]
 Family Theme: "Rising to one's level of incompetence," dual career tracks, and Laurence J. Peter's 1969 hierarchiology.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous principle)
 Near Rhymes: Pareto principle, uncertainty principle (terminal word rhyme)
 
-synonyms
+### synonyms
 
 incompetence-plateau, promotion-paradox, hierarchiology-law
 
-antonyms
+### antonyms
 
 dual-track-advancement, meritocratic-fit, role-alignment
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Self-Awareness, Role-Wisdom, Humility, Craft-Pride, Organizational-Insight
 Associated Archetypes: The Master-Craftsman, The Hierarchiologist, Laurence-J-Peter
 
-search matches
+### search matches
 
 Peter principle Laurence J Peter 1969 hierarchiology, Benson Li Shue 2018 empirical proof Peter principle, Peter principle vs Parkinson's law vs Goodhart's law
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 20 points (letters only: P-E-T-E-R-P-R-I-N-C-I-P-L-E)
 Letter Count: 14 (15 characters with space)
@@ -3849,97 +3790,95 @@ Anagrams: None
 * **Esperanto:** principo de Peter (principo ke en hierarkio ĉiu avancas ĝis sia nivelo de nekompetenteco)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Parkinson's law]]  
-(2) [[Goodhart's law]]  
-4. Peter principle  
-5. [[Dunning-Kruger effect]]  
-6. [[Brooks's law]]  
-(8) [[Pareto principle]]  
-7. [[humility]]  
-8. [[leadership]]  
-9. [[satire]]  
-(15) [[heuristics]]
+* (1) [[Parkinson's law]]
+* (2) [[Goodhart's law]]
+* (4) Peter principle
+* (5) [[Dunning-Kruger effect]]
+* (6) [[Brooks's law]]
+* (8) [[Pareto principle]]
+* (7) [[humility]]
+* (8) [[leadership]]
+* (9) [[satire]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 Empirically Confirmed in 2018 Across 53,000 Workers — Shows why great organizations build parallel "Master Craftsman" tracks alongside management.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: P-Series
 Revision State: Dense Obsidian Unified Format
-```
 
 
-```
-Hick's law
+## Hick's law
 
-noun · /ˈhɪks lɔː/ · 8 letters (10 chars with punctuation/space) · Cognitive Psychology / UX Design & Decision Speed · Continuum Seed
+*noun* · /ˈhɪks lɔː/ · 8 letters (10 chars with punctuation/space) · Cognitive Psychology / UX Design & Decision Speed · Continuum Seed
 
-etymology
+### etymology
 
 Formulated in 1952 by British psychologist William Edmund Hick and American psychologist Ray Hyman (also known as the Hick–Hyman law), combining Hick (from Middle English *Hicke*, a medieval pet form of *Richard*, meaning "powerful ruler") + law (from Old English *lagu*, "something laid down or fixed"). Expressed mathematically as `RT = a + b · log₂(n + 1)`, proving that the time it takes a person to make a decision increases logarithmically with the number and complexity of choices available—making it the mathematical cousin of your **[[Pareto principle]]** (`80-20`) in simplifying menus, cockpits, and user interfaces!
 
-definitions
+### definitions
 
 Elementary Definition: The psychology rule that the more choices you put in front of someone, the longer it takes them to pick one—so a clean menu of 4 options feels effortless while a wall of 40 options freezes the brain.
 Standard Definition: (Psychology & Interface Design) A principle stating that the time required for a person to make a decision increases logarithmically as the number of choices increases.
 Advanced Definition: An information-theoretic reaction-time law (`RT = a + b · log₂(n + 1)`, Hick 1952 & Hyman 1953) modelling human choice reaction time as a channel transmitting Shannon bits of uncertainty (`log₂(n)`), directly governing cockpit ergonomics, emergency controls, and minimalist software design.
 Lexomasticon Definition: Offering a hungry traveller three freshly baked loaves instead of an overwhelming warehouse of eighty-four varieties—pruning clutter so clarity arrives in a single calm heartbeat.
 
-usage examples
+### usage examples
 
 Historical Usage: In 1952, William Edmund Hick published *"On the Rate of Gain of Information"* in the *Quarterly Journal of Experimental Psychology*, proving that reaction time scales with the base-2 logarithm of stimulus alternatives.
 Commercial Usage: Aircraft cockpit designers, emergency medical cart builders, and minimalist product teams apply *Hick's law* alongside the *Pareto principle* (`80-20`) to surface the vital 20% of actions first.
 Academic Usage: Human-computer interaction (HCI) researchers pair *Hick's law* (decision time) with *Fitts's law* (target-pointing movement time) as the two foundational equations of ergonomic design.
 Lexomasticon Usage: Anchoring position 4 on its systems-and-heuristics continuum, Hick's law pairs directly with your existing [[Pareto principle]], Occam's razor, and Parkinson's law.
 
-pronunciation
+### pronunciation
 
 Phonetic: HIKS law
 IPA: /ˈhɪks lɔː/
 Syllables: Hick's law (2 syllables)
 Primary Stress: First syllable (HIKS)
 
-lexical family
+### lexical family
 
 Root: William Edmund Hick & Ray Hyman (1952–1953) + Old English *lagu*
 Family Group: [[Pareto principle]], [[Occam's razor]], [[Parkinson's law]], [[Goodhart's law]], [[Brooks's law]]
 Related Entries: [[simplicity]], [[clarity]], [[ergonomics]], [[decision-making]], [[heuristics]], [[restraint]]
 Family Theme: Logarithmic choice reaction time `RT = a + b log₂(n + 1)`, cockpit clarity, and pruning clutter via the [[Pareto principle]].
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous law)
 Near Rhymes: Brooks's law, Parkinson's law, Goodhart's law (terminal word rhyme)
 
-synonyms
+### synonyms
 
 Hick-Hyman-law, logarithmic-choice-law, choice-overload-principle
 
-antonyms
+### antonyms
 
 choice-paralysis, feature-bloat, combinatorial-explosion
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Simplicity, Clarity, Restraint, Empathy-for-User, Decisiveness
 Associated Archetypes: The Ergonomist, The Minimalist-Designer, William-Edmund-Hick
 
-search matches
+### search matches
 
 Hick's law 1952 Ray Hyman logarithmic decision time, Hick's law vs Pareto principle UX design, RT = a + b log2(n+1) Hick Hyman law
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 18 points (letters only: H-I-C-K-S-L-A-W)
 Letter Count: 8 (10 characters with apostrophe and space)
@@ -3979,96 +3918,94 @@ Anagrams: None (exact 8-letter isogram!)
 * **Esperanto:** leĝo de Hick (psikologia leĝo ke decida tempo kreskas logaritme laŭ la nombro de elektoj)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Pareto principle]]  
-(2) [[Occam's razor]]  
-4. Hick's law  
-5. [[Parkinson's law]]  
-6. [[Goodhart's law]]  
-(8) [[simplicity]]  
-7. [[clarity]]  
-8. [[ergonomics]]  
-9. [[restraint]]  
-(15) [[heuristics]]
+* (1) [[Pareto principle]]
+* (2) [[Occam's razor]]
+* (4) Hick's law
+* (5) [[Parkinson's law]]
+* (6) [[Goodhart's law]]
+* (8) [[simplicity]]
+* (7) [[clarity]]
+* (8) [[ergonomics]]
+* (9) [[restraint]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 18-Point 8-Letter Isogram (`RT = a + b · log₂(n + 1)`) — Partners directly with your existing [[Pareto principle]] (`80-20`) to turn overwhelming clutter into calm clarity.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: H-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-faro shuffle
+## faro shuffle
 
-noun · /ˈfɛə.rəʊ ˈʃʌf.əl/ · 11 letters (12 chars with space) · Mathematics / Card Magic & Group Theory · Continuum Seed
+*noun* · /ˈfɛə.rəʊ ˈʃʌf.əl/ · 11 letters (12 chars with space) · Mathematics / Card Magic & Group Theory · Continuum Seed
 
-etymology
+### etymology
 
 Named after the nineteenth-century frontier gambling card game *faro* (itself derived from *Pharaoh*, whose royal likeness adorned early French playing-card kings—specifically the King of Hearts—before spreading across Mississippi riverboats and American Western saloons) + *shuffle* (from Low German *schuffeln*, "to shove clumsily, mix cards", cognate with *shove* and *shovel*). In mathematics and sleight-of-hand magic, a faro shuffle—also called a *riffle weave* or *perfect shuffle*—splits a standard 52-card deck into two exact halves of 26 cards and interleaves them strictly one-for-one (`A1, B1, A2, B2...`), generating deterministic cyclic permutations governed by modular arithmetic (`2^k ≡ 1 mod 51`)!
 
-definitions
+### definitions
 
 Elementary Definition: Splitting a 52-card deck into two exact halves of 26 cards and weaving them together perfectly one card after another—so neatly that doing eight "out-faro" shuffles in a row puts the entire deck back into its exact original order!
 Standard Definition: (Card Magic & Mathematics) A method of shuffling playing cards in which the deck is split into two equal halves of 26 cards that are then interwoven strictly one by one; classified into an *out-shuffle* (leaving the top and bottom cards unchanged) and an *in-shuffle* (moving the original top card to second position).
 Advanced Definition: A deterministic permutation operator on a finite sequence of `2n` elements (`n = 26`), rigorously analysed by Persi Diaconis, Ronald Graham, and William Kantor (1983)—where an out-faro maps position `x` to `2x (mod 51)` (returning a 52-card deck to identity in exactly `8` shuffles because `2^8 = 256 ≡ 1 mod 51`), whereas an in-faro maps `x` to `2x + 1 (mod 53)` (requiring `52` shuffles to restore original order!).
 Lexomasticon Definition: Two rivers of twenty-six silver-edged cards zippering together in flawless alternating rhythm—proving that beneath apparent randomness lies crystalline mathematical symmetry where eight disciplined weaves restore total order.
 
-usage examples
+### usage examples
 
 Historical Usage: Frontier faro dealers and nineteenth-century card sharps perfected the table faro weave to control card placement without visible sleight, before twentieth-century sleight-of-hand masters (Edward Marlo, Dai Vernon) transformed it into an art of mathematical card magic.
 Commercial Usage: Casino shuffling-machine engineers, parallel-computing network architects (Stone's "perfect shuffle" interconnection routing for Fast Fourier Transforms), and sleight-of-hand illusionists rely directly on faro permutation geometry.
 Academic Usage: Mathematicians Persi Diaconis, Ronald Graham, and William Kantor published *"The Mathematics of Perfect Shuffles"* (1983), proving that the group generated by in- and out-faro shuffles on `2n` cards has rich algebraic structure determined by `2n − 1` and `2n + 1`.
 Lexomasticon Usage: Anchoring position 5 on its mathematical-symmetry-and-precision continuum, faro shuffle bridges coprime, permutation, and elegance.
 
-pronunciation
+### pronunciation
 
 Phonetic: FAIR-oh SHUF-uhl (UK/AU) / FER-oh SHUF-uhl (US)
 IPA: /ˈfɛə.rəʊ ˈʃʌf.əl/ (UK/AU) · /ˈfɛr.oʊ ˈʃʌf.əl/ (US)
 Syllables: fa-ro shuf-fle (4 syllables)
 Primary Stress: First syllable of both words (FAIR SHUF)
 
-lexical family
+### lexical family
 
 Root: French *Pharaon* (King of Hearts in faro) + Low German *schuffeln* (to shove/mix)
 Family Group: [[permutation]], [[riffle]], [[interleave]], [[symmetry]], [[parity]]
 Related Entries: [[coprime]], [[pleccative numbers]], [[elegance]], [[precision]], [[mathematics]], [[dexterity]]
 Family Theme: Perfect 26-26 card interleaving, `2^8 ≡ 1 (mod 51)`, and Persi Diaconis's shuffle group theory.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (compound noun)
 Near Rhymes: muffle, ruffle, scuffle, truffle (final-word rhyme)
 
-synonyms
+### synonyms
 
 perfect-shuffle, weave-shuffle, straddle-faro, exact-interleave
 
-antonyms
+### antonyms
 
 riffle-randomization, wash-shuffle, overhand-scatter, entropy
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: *faro* is homophonous with *pharaoh* (/ˈfɛə.rəʊ/)
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Dexterity, Precision, Symmetry-Sense, Patience, Mathematical-Elegance
 Associated Archetypes: The Illusionist, The Combinatorialist, Persi-Diaconis
 
-search matches
+### search matches
 
 faro shuffle 8 out shuffles 52 in shuffles math, Persi Diaconis Ronald Graham mathematics of perfect shuffles 1983, faro shuffle etymology Pharaoh King of Hearts
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 22 points (letters only: F-A-R-O-S-H-U-F-F-L-E)
 Letter Count: 11 (12 characters with space)
@@ -4108,97 +4045,95 @@ Anagrams: None
 * **Esperanto:** faro-miksado (perfekta kartmiksado en kiu du ekzaktaj duonoj de 26 kartoj interplektiĝas unu post unu)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[coprime]]  
-(2) [[pleccative numbers]]  
-4. [[permutation]]  
-5. faro shuffle  
-6. [[symmetry]]  
-(8) [[precision]]  
-7. [[elegance]]  
-8. [[dexterity]]  
-9. [[parity]]  
-(15) [[mathematics]]
+* (1) [[coprime]]
+* (2) [[pleccative numbers]]
+* (4) [[permutation]]
+* (5) faro shuffle
+* (6) [[symmetry]]
+* (8) [[precision]]
+* (7) [[elegance]]
+* (8) [[dexterity]]
+* (9) [[parity]]
+* (15) [[mathematics]]
 
-discovery value
+### discovery value
 
 22-Point Triple-F Masterpiece — `8` out-faro shuffles restore a 52-card deck (`2^8 ≡ 1 mod 51`), while `52` in-faro shuffles restore it (`2^52 ≡ 1 mod 53`).
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: F-Series
 Revision State: Dense Obsidian Unified Format
-```
 
 
-```
-Hick's law
+## Hick's law
 
-noun · /ˈhɪks lɔː/ · 8 letters (10 chars with punctuation/space) · Cognitive Psychology / Decision Time & Interface Design · Continuum Seed
+*noun* · /ˈhɪks lɔː/ · 8 letters (10 chars with punctuation/space) · Cognitive Psychology / Decision Time & Interface Design · Continuum Seed
 
-etymology
+### etymology
 
 Formulated in 1952 by British psychologist William Edmund Hick and American psychologist Ray Hyman (also called the Hick–Hyman law), combining Hick (an English patronymic pet-form of Richard, from Old Germanic *Rīkaharduz*, "brave ruler") + law (Old English *lagu*, "something laid down or fixed"). Expressed mathematically as `RT = a + b · log₂(n + 1)`—proving that the time (`RT`) required to make a choice grows logarithmically as the number of equally probable options (`n`) increases, because the brain subdivides choices rather than scanning them blindly one by one.
 
-definitions
+### definitions
 
 Elementary Definition: The psychological rule that the more choices you put in front of someone, the longer it takes them to pick—so a clean menu with 5 clear buttons feels fast and calm, while 40 buttons cause hesitation.
 Standard Definition: (Psychology & Ergonomics) A principle stating that the time it takes for a person to make a decision increases logarithmically with the number and complexity of choices available.
 Advanced Definition: An information-theoretic reaction-time law (`RT = a + b · log₂(n + 1)`, Hick 1952; Hyman 1953) grounding choice latency in Shannon bit-entropy—demonstrating that human sensorimotor decision-making behaves like a binary-tree information processor whose speed degrades sharply when menus bloat or choices lack clear hierarchy.
 Lexomasticon Definition: Standing before a tidy timber signpost with three carved arrows versus a cluttered crossroads bristling with forty crooked boards—the quiet wisdom that fewer, sharper choices set both mind and action free.
 
-usage examples
+### usage examples
 
 Historical Usage: In 1952, William Edmund Hick published *"On the Rate of Gain of Information"* in the *Quarterly Journal of Experimental Psychology*, applying Claude Shannon's brand-new information theory to human reaction times.
 Commercial Usage: Cockpit instrument designers, emergency-room triage teams, and minimalist UI architects apply *Hick's law* alongside the *Pareto principle* (`80-20`) to surface the vital 20% of controls first.
 Academic Usage: Human-computer interaction researchers pair *Hick's law* (choice latency) with *Fitts's law* (target-pointing speed) as the twin quantitative pillars of ergonomic interface engineering.
 Lexomasticon Usage: Anchoring position 4 on its systems-and-heuristics continuum, Hick's law pairs directly with Pareto principle, Occam's razor, and clarity.
 
-pronunciation
+### pronunciation
 
 Phonetic: HIKS law
 IPA: /ˈhɪks lɔː/
 Syllables: Hick's law (2 syllables)
 Primary Stress: First syllable (HIKS)
 
-lexical family
+### lexical family
 
 Root: William Edmund Hick & Ray Hyman (1952–1953) + Old English *lagu*
 Family Group: [[Pareto principle]], [[Occam's razor]], [[Fitts's law]], [[Goodhart's law]], [[heuristics]]
 Related Entries: [[simplicity]], [[clarity]], [[ergonomics]], [[entropy]], [[discernment]], [[focus]]
 Family Theme: Logarithmic choice latency `RT = a + b · log₂(n + 1)`, Shannon bits, and clean interface signposts.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous law)
 Near Rhymes: Brooks's law, Parkinson's law, Goodhart's law (terminal word rhyme)
 
-synonyms
+### synonyms
 
 Hick-Hyman-law, choice-latency-principle, decision-entropy-rule
 
-antonyms
+### antonyms
 
 choice-overload, decision-paralysis, menu-bloat
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Simplicity, Clarity, Restraint, User-Empathy, Decisiveness
 Associated Archetypes: The Interface-Architect, William-Edmund-Hick, The Minimalist
 
-search matches
+### search matches
 
 Hick's law 1952 William Edmund Hick Ray Hyman, Hick's law formula log2(n+1) information theory, Hick's law vs Fitts's law UX design
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 18 points (letters only: H-I-C-K-S-L-A-W)
 Letter Count: 8 (10 characters with apostrophe and space)
@@ -4238,96 +4173,94 @@ Anagrams: None (exact 8-letter isogram!)
 * **Esperanto:** leĝo de Hick (psikologia regulo ke decida tempo kreskas logaritme laŭ la nombro de elektoj)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Pareto principle]]  
-(2) [[Occam's razor]]  
-4. Hick's law  
-5. [[Goodhart's law]]  
-6. [[clarity]]  
-(8) [[simplicity]]  
-7. [[ergonomics]]  
-8. [[restraint]]  
-9. [[discernment]]  
-(15) [[heuristics]]
+* (1) [[Pareto principle]]
+* (2) [[Occam's razor]]
+* (4) Hick's law
+* (5) [[Goodhart's law]]
+* (6) [[clarity]]
+* (8) [[simplicity]]
+* (7) [[ergonomics]]
+* (8) [[restraint]]
+* (9) [[discernment]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 18-Point 8-Letter Isogram (`RT = a + b · log₂(n + 1)`) — Pairs with your [[Pareto principle]] (`80-20`) to turn cluttered menus into effortless signposts.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: H-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-Goodhart's law
+## Goodhart's law
 
-noun · /ˈɡʊd.hɑːts lɔː/ · 13 letters (15 chars with punctuation/space) · Economics / Metrics & Institutional Integrity · Continuum Seed
+*noun* · /ˈɡʊd.hɑːts lɔː/ · 13 letters (15 chars with punctuation/space) · Economics / Metrics & Institutional Integrity · Continuum Seed
 
-etymology
+### etymology
 
 Formulated in 1975 by British monetary economist Charles Goodhart (advisor to the Bank of England and professor at the London School of Economics) and famously distilled by anthropologist Marilyn Strathern in 1997 into its crispest aphorism: *"When a measure becomes a target, it ceases to be a good measure."* Combines Goodhart (an Old English personal name *Gōdheort*, meaning "good-hearted, brave, generous", from *gōd*, "good" + *heorte*, "heart") + law (Old English *lagu*).
 
-definitions
+### definitions
 
 Elementary Definition: When people care only about hitting a number or test score instead of doing the real job well, the number stops telling the truth—like a factory paid by the number of nails making thousands of tiny, useless pins.
 Standard Definition: (Economics & Sociology) The principle that when a statistical measure becomes an explicit target for policy or reward, people optimize for the metric itself and corrupt its diagnostic reliability.
 Advanced Definition: A reflexive incentive-distortion law (Charles Goodhart, 1975; Marilyn Strathern, 1997; closely allied with Campbell's law, 1976) demonstrating that statistical regularities observed under passive measurement collapse once institutional agents game the proxy indicator—directly motivating anti-cherry-picking safeguards like the completion-rate multiplier in your own Lexomasticon Sudoku rating algorithm!
 Lexomasticon Definition: Turning a ship's brass barometer into a target by tapping the glass with a hammer—the needle swings to "Fair Weather" on command, while the real storm gathers unseen on the horizon.
 
-usage examples
+### usage examples
 
 Historical Usage: In his 1975 paper *"Problems of Monetary Management: The U.K. Experience,"* Charles Goodhart warned central bankers that any monetary aggregate chosen as a strict policy target rapidly loses its historical correlation with inflation.
 Commercial Usage: Software engineering leaders, hospital administrators, and game designers guard against *Goodhart's law* whenever lines-of-code, wait-time targets, or win-streak metrics tempt people to game the scoreboard.
 Academic Usage: Social scientists pair *Goodhart's law* with Donald T. Campbell's 1976 *Campbell's law* ("The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures").
 Lexomasticon Usage: Anchoring position 5 on its systems-and-heuristics continuum, Goodhart's law pairs directly with Peter principle, Parkinson's law, and Pareto principle.
 
-pronunciation
+### pronunciation
 
 Phonetic: GOOD-harts law
 IPA: /ˈɡʊd.hɑːts lɔː/ (UK/AU) · /ˈɡʊd.hɑːrts lɔː/ (US)
 Syllables: Good-hart's law (3 syllables)
 Primary Stress: First syllable (GOOD)
 
-lexical family
+### lexical family
 
 Root: Charles Goodhart (1975) & Marilyn Strathern (1997) + Old English *lagu*
 Family Group: [[Peter principle]], [[Parkinson's law]], [[Brooks's law]], [[Pareto principle]], [[Campbell's law]]
 Related Entries: [[integrity]], [[discernment]], [[metrics]], [[incentives]], [[stewardship]], [[heuristics]]
 Family Theme: "When a measure becomes a target, it ceases to be a good measure," Marilyn Strathern, and anti-gaming design.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous law)
 Near Rhymes: Brooks's law, Parkinson's law, Hofstadter's law (terminal word rhyme)
 
-synonyms
+### synonyms
 
 Strathern-formulation, Campbell's-law-cousin, metric-gaming-paradox, proxy-corruption
 
-antonyms
+### antonyms
 
 holistic-stewardship, uncorrupted-diagnostic, intrinsic-mastery
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Integrity, Systems-Wisdom, Discernment, Realism, Stewardship
 Associated Archetypes: The Economist, Charles-Goodhart, The Watchful-Designer
 
-search matches
+### search matches
 
 Goodhart's law 1975 Charles Goodhart monetary management, Marilyn Strathern 1997 measure becomes a target, Goodhart's law vs Campbell's law examples
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 20 points (letters only: G-O-O-D-H-A-R-T-S-L-A-W)
 Letter Count: 13 (15 characters with apostrophe and space)
@@ -4367,96 +4300,94 @@ Anagrams: None
 * **Esperanto:** leĝo de Goodhart (principo ke kiam mezuro fariĝas celo, ĝi ĉesas esti bona mezuro)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Peter principle]]  
-(2) [[Parkinson's law]]  
-4. [[Pareto principle]]  
-5. Goodhart's law  
-6. [[Hick's law]]  
-(8) [[Brooks's law]]  
-7. [[integrity]]  
-8. [[discernment]]  
-9. [[stewardship]]  
-(15) [[heuristics]]
+* (1) [[Peter principle]]
+* (2) [[Parkinson's law]]
+* (4) [[Pareto principle]]
+* (5) Goodhart's law
+* (6) [[Hick's law]]
+* (8) [[Brooks's law]]
+* (7) [[integrity]]
+* (8) [[discernment]]
+* (9) [[stewardship]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 20-Point Rule From Old English *Gōdheort* ("Good-Hearted") — The exact reason your Sudoku rating algorithm penalises cherry-picked restarts!
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: G-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-Dunning-Kruger effect
+## Dunning-Kruger effect
 
-noun · /ˈdʌn.ɪŋ ˈkruː.ɡər ɪˈfɛkt/ · 19 letters (21 chars with hyphen/spaces) · Cognitive Psychology / Metacognition & Humility · Continuum Seed
+*noun* · /ˈdʌn.ɪŋ ˈkruː.ɡər ɪˈfɛkt/ · 19 letters (21 chars with hyphen/spaces) · Cognitive Psychology / Metacognition & Humility · Continuum Seed
 
-etymology
+### etymology
 
 Named after American social psychologists David Dunning and Justin Kruger of Cornell University, who published their famous 1999 paper *"Unskilled and Unaware of It: How Difficulties in Recognizing One's Own Incompetence Lead to Inflated Self-Assessments."* Combines Dunning (from Old English *Dunning*, patronymic of *Dunn*, "dark-haired, swarthy") + Kruger (from Low German *Kröger*, "tavern-keeper, potter") + effect (from Latin *effectus*, "accomplishment, performance"). Shows a dual metacognitive asymmetry: beginners lack the very diagnostic skill needed to spot their own errors (producing overconfidence), whereas seasoned experts recognize vast horizons of complexity and often underestimate how rare their own mastery is!
 
-definitions
+### definitions
 
 Elementary Definition: When someone knows only a tiny bit about a subject, they often feel overly confident because they don't yet see what they are missing—whereas true experts realize how much more there is to learn and stay humble.
 Standard Definition: (Psychology) A cognitive bias whereby people with low ability, expertise, or experience regarding a certain type of task or area of knowledge tend to overestimate their ability or knowledge, while highly competent individuals may underestimate theirs.
 Advanced Definition: A dual-burden metacognitive deficit (Dunning & Kruger, 1999)—wherein the domain knowledge required to produce a correct answer is identical to the knowledge required to evaluate correctness, creating both unskilled miscalibration and the "false-consensus" underestimation among top-quartile performers.
 Lexomasticon Definition: Standing on a small foothill on a misty morning and mistaking it for the highest peak in the range—until the clouds lift to reveal the towering snow-crowned alps rising miles beyond.
 
-usage examples
+### usage examples
 
 Historical Usage: Long before Dunning and Kruger's 1999 Cornell experiments, Charles Darwin observed in *The Descent of Man* (1871) that *"ignorance more frequently begets confidence than does knowledge,"* echoing Socrates' wisdom in Plato's *Apology*.
 Commercial Usage: Aviation crew-resource-management trainers, surgical safety teams, and master craft guilds cultivate structured feedback checklists to counter early overconfidence.
 Academic Usage: Educational psychologists pair the *Dunning-Kruger effect* with "calibration training"—teaching novices explicit rubrics so they can accurately audit their own blind spots.
 Lexomasticon Usage: Anchoring position 5 on its systems-and-heuristics continuum, Dunning-Kruger effect pairs directly with Peter principle, Hanlon's razor, and humility.
 
-pronunciation
+### pronunciation
 
 Phonetic: DUN-ing KROO-guhr ih-FEKT (UK/AU) / DUN-ing KROO-ger ih-FEKT (US)
 IPA: /ˈdʌn.ɪŋ ˈkruː.ɡər ɪˈfɛkt/
 Syllables: Dun-ning Kru-ger ef-fect (6 syllables)
 Primary Stress: First syllable of first two words and second of third (DUN KROO FEKT)
 
-lexical family
+### lexical family
 
 Root: David Dunning & Justin Kruger (Cornell University, 1999) + Latin *effectus*
 Family Group: [[Peter principle]], [[Hanlon's razor]], [[Hofstadter's law]], [[Chesterton's fence]]
 Related Entries: [[humility]], [[metacognition]], [[wisdom]], [[discernment]], [[calibration]], [[heuristics]]
 Family Theme: "Unskilled and unaware of it," Socratic epistemic humility, and expert underestimation.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous psychological term)
 Near Rhymes: observer effect, placebo effect, Zeigarnik effect (terminal word rhyme)
 
-synonyms
+### synonyms
 
 unskilled-and-unaware-bias, metacognitive-miscalibration, beginner-overconfidence
 
-antonyms
+### antonyms
 
 Socratic-humility, epistemic-calibration, imposter-phenomenon (inverse asymmetry)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Humility, Metacognition, Self-Awareness, Intellectual-Honesty, Lifelong-Curiosity
 Associated Archetypes: The Socratic-Learner, David-Dunning, The Master-Craftsman
 
-search matches
+### search matches
 
 Dunning-Kruger effect 1999 Unskilled and Unaware of It Cornell, Charles Darwin ignorance more frequently begets confidence 1871, Dunning Kruger vs imposter syndrome
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 32 points (letters only: D-U-N-N-I-N-G-K-R-U-G-E-R-E-F-F-E-C-T)
 Letter Count: 19 (21 characters with hyphen and space)
@@ -4496,96 +4427,94 @@ Anagrams: None
 * **Esperanto:** efiko de Dunning-Kruger (kogna biaso pro kiu malpli spertaj homoj supertaksas siajn kapablojn)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Peter principle]]  
-(2) [[Hanlon's razor]]  
-4. [[Hofstadter's law]]  
-5. Dunning-Kruger effect  
-6. [[Chesterton's fence]]  
-(8) [[humility]]  
-7. [[metacognition]]  
-8. [[wisdom]]  
-9. [[discernment]]  
-(15) [[heuristics]]
+* (1) [[Peter principle]]
+* (2) [[Hanlon's razor]]
+* (4) [[Hofstadter's law]]
+* (5) Dunning-Kruger effect
+* (6) [[Chesterton's fence]]
+* (8) [[humility]]
+* (7) [[metacognition]]
+* (8) [[wisdom]]
+* (9) [[discernment]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 32-Point Metacognitive Mirror (1999) — Validates Charles Darwin's 1871 insight that genuine expertise breeds quiet humility rather than noise.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: D-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-Occam's razor
+## Occam's razor
 
-noun · /ˈɒk.əmz ˈreɪ.zər/ · 11 letters (13 chars with punctuation/space) · Philosophy of Science / Parsimony & Logic · Continuum Seed
+*noun* · /ˈɒk.əmz ˈreɪ.zər/ · 11 letters (13 chars with punctuation/space) · Philosophy of Science / Parsimony & Logic · Continuum Seed
 
-etymology
+### etymology
 
 Named after fourteenth-century English Franciscan friar, logician, and philosopher William of Ockham (c. 1287–1347, born in the Surrey village of Ockham, whose name derives from Old English *Āc-hām*, "oak-homestead") + razor (Old French *rasor* / Latin *rādere*, "to scrape, shave"). Formulated in Latin as *Entia non sunt multiplicanda praeter necessitatem* ("Entities must not be multiplied beyond necessity") and *Frustra fit per plura quod potest fieri per pauciora* ("It is futile to do with more things that which can be done with fewer")—functioning as science's sharpest philosophical "shaving blade" to slice away unnecessary assumptions!
 
-definitions
+### definitions
 
 Elementary Definition: When two explanations both fit the facts, the simpler one with fewer extra guesses is usually the right one—like hearing hoofbeats and thinking of horses before zebras.
 Standard Definition: (Philosophy & Science) The principle that in explaining a thing no more assumptions should be made than are necessary (also called the law of parsimony).
 Advanced Definition: A methodological-epistemic parsimony criterion (William of Ockham, 14th c.) formalised in modern statistics and machine learning through Solomonoff induction, Minimum Description Length (MDL), and Bayesian model selection—penalizing overfitted, high-parameter hypotheses in favour of compact explanatory power.
 Lexomasticon Definition: Stepping up to a knotted tangle of cords with a single keen Sheffield blade—not cutting corners on truth, but shaving away every unnecessary assumption until the clean structure shines through.
 
-usage examples
+### usage examples
 
 Historical Usage: In 1543, Nicolaus Copernicus invoked parsimony when replacing Ptolemy's tangled epicycles with a heliocentric solar system, and Isaac Newton echoed *Occam's razor* directly in Rule I of his *Principia Mathematica* (1687).
 Commercial Usage: Diagnostic physicians ("When you hear hoofbeats, think horses, not zebras"), aerospace reliability engineers, and software architects apply *Occam's razor* to isolate root faults fast.
 Academic Usage: Bayesian statisticians treat *Occam's razor* not as mere aesthetic taste, but as a mathematical consequence of probability theory—since simpler models concentrate probability mass on sharper predictions.
 Lexomasticon Usage: Anchoring position 1 on its systems-and-heuristics continuum, Occam's razor pairs directly with Hanlon's razor, Hick's law, and Chesterton's fence.
 
-pronunciation
+### pronunciation
 
 Phonetic: OK-uhmz RAY-zuhr (UK/AU) / AH-kuhmz RAY-zer (US)
 IPA: /ˈɒk.əmz ˈreɪ.zər/ (UK/AU) · /ˈɑː.kəmz ˈreɪ.zɚ/ (US)
 Syllables: Oc-cam's ra-zor (4 syllables)
 Primary Stress: First syllable of both words (OK RAY)
 
-lexical family
+### lexical family
 
 Root: William of Ockham (Surrey *Āc-hām*, "oak-homestead", c. 1320) + Old French *rasor* / Latin *rādere*
 Family Group: [[Hanlon's razor]], [[Hick's law]], [[Chesterton's fence]], [[parsimony]], [[epistemology]]
 Related Entries: [[simplicity]], [[clarity]], [[logic]], [[discernment]], [[science]], [[heuristics]]
 Family Theme: "Entities must not be multiplied beyond necessity," law of parsimony, and William of Ockham.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous razor)
 Near Rhymes: Hanlon's razor, laser, blazer, stargazer (terminal word rhyme)
 
-synonyms
+### synonyms
 
 law-of-parsimony, Ockham's-razor, principle-of-simplicity, lex-parsimoniae
 
-antonyms
+### antonyms
 
 Rube-Goldberg-complexity, epicycle-bloat, overfitting, conspiracism
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None (often spelled *Ockham's razor* after the Surrey village)
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Clarity, Parsimony, Logical-Discipline, Intellectual-Honesty, Simplicity
 Associated Archetypes: The Logician, William-of-Ockham, The Diagnostician
 
-search matches
+### search matches
 
 Occam's razor William of Ockham entities multiplied beyond necessity, Occam's razor Bayesian statistics minimum description length, Occam's razor vs Hanlon's razor
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 26 points (letters only: O-C-C-A-M-S-R-A-Z-O-R)
 Letter Count: 11 (13 characters with apostrophe and space)
@@ -4625,96 +4554,94 @@ Anagrams: None
 * **Esperanto:** razilo de Ockham (principo ne multipligi entojn sen neceso kaj preferi la plej simplan klarigon)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) Occam's razor  
-(2) [[Hanlon's razor]]  
-4. [[Hick's law]]  
-5. [[Chesterton's fence]]  
-6. [[simplicity]]  
-(8) [[parsimony]]  
-7. [[logic]]  
-8. [[clarity]]  
-9. [[epistemology]]  
-(15) [[heuristics]]
+* (1) Occam's razor
+* (2) [[Hanlon's razor]]
+* (4) [[Hick's law]]
+* (5) [[Chesterton's fence]]
+* (6) [[simplicity]]
+* (8) [[parsimony]]
+* (7) [[logic]]
+* (8) [[clarity]]
+* (9) [[epistemology]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 26-Point Z-Scoring Blade From 14th-Century Surrey (*Āc-hām*, "Oak-Homestead") — Anchors Bayesian statistics, medical diagnosis, and clean systems design.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: O-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-Chesterton's fence
+## Chesterton's fence
 
-noun · /ˈtʃɛs.tə.tənz fɛns/ · 16 letters (18 chars with punctuation/space) · Philosophy / Institutional Wisdom & Second-Order Thinking · Continuum Seed
+*noun* · /ˈtʃɛs.tə.tənz fɛns/ · 16 letters (18 chars with punctuation/space) · Philosophy / Institutional Wisdom & Second-Order Thinking · Continuum Seed
 
-etymology
+### etymology
 
 Coined from a celebrated parable by English writer, critic, and philosopher G. K. Chesterton in his 1929 book *The Thing* (Chapter IV, "The Drift from Domesticity"), combining Chesterton (from Old English *ceaster*, "Roman walled town", + *tūn*, "enclosure, homestead") + fence (shortened from *defence*, from Latin *dēfēnsiō*, "warding off, protection"). Chesterton writes of a reformer who sees a fence across a road and says, *"I don't see the use of this; let us clear it away"*—to which the wise guardian replies: *"If you don't see the use of it, I certainly won't let you clear it away. Go away and think. Then, when you can come back and tell me that you do see the use of it, I may allow you to destroy it."*
 
-definitions
+### definitions
 
 Elementary Definition: Never tear down an old rule, tradition, or fence until you first understand why someone went to the trouble of building it—otherwise you may accidentally let out the very danger it was keeping back.
 Standard Definition: (Philosophy & Governance) The principle that reforms should not be made until the reasoning behind the existing state of affairs is understood.
 Advanced Definition: A second-order epistemic-institutional heuristic (G. K. Chesterton, 1929) guarding against "unintended-consequence blindness" in complex systems—demanding historical and functional legibility before deleting legacy code, constitutional norms, or ecological buffers.
 Lexomasticon Definition: Pausing with your hand on the iron latch of an old mossy gate across a country lane—listening for the quiet river gorge hidden just beyond the fog before unbolting the timbers.
 
-usage examples
+### usage examples
 
 Historical Usage: In *The Thing* (1929), G. K. Chesterton formulated his famous parable of the road-fence to argue that enduring institutions rarely appear by accident, even when later generations forget their original safeguard.
 Commercial Usage: Senior software architects (before deleting mysterious "legacy" safety checks), civil engineers, and constitutional jurists invoke *Chesterton's fence* daily.
 Academic Usage: Complex-systems theorists pair *Chesterton's fence* with Nassim Nicholas Taleb's *Lindy effect*—recognizing that rules surviving across generations often encode hard-won lessons against rare tail risks.
 Lexomasticon Usage: Anchoring position 6 on its systems-and-heuristics continuum, Chesterton's fence unites Brooks's law, Hanlon's razor, and Occam's razor.
 
-pronunciation
+### pronunciation
 
 Phonetic: CHES-tuh-tuhnz fenss (UK/AU) / CHES-ter-tuhnz fenss (US)
 IPA: /ˈtʃɛs.tə.tənz fɛns/ (UK/AU) · /ˈtʃɛs.tɚ.tənz fɛns/ (US)
 Syllables: Ches-ter-ton's fence (4 syllables)
 Primary Stress: First syllable of first word (CHES) and second word (FENSS)
 
-lexical family
+### lexical family
 
 Root: G. K. Chesterton (*The Thing*, 1929) + Latin *dēfēnsiō* (defence → fence)
 Family Group: [[Occam's razor]], [[Hanlon's razor]], [[Brooks's law]], [[Goodhart's law]], [[Dunning-Kruger effect]]
 Related Entries: [[stewardship]], [[prudence]], [[humility]], [[foresight]], [[wisdom]], [[heuristics]]
 Family Theme: Understanding why an old fence was built before tearing it down, G. K. Chesterton (1929), and second-order thinking.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (proper-noun eponymous parable)
 Near Rhymes: defence, sense, immense, whence (terminal word rhyme)
 
-synonyms
+### synonyms
 
 second-order-prudence, legacy-understanding-rule, Chestertonian-reform-principle
 
-antonyms
+### antonyms
 
 reckless-iconoclasm, naive-deletion, first-order-hubris
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Prudence, Historical-Humility, Second-Order-Foresight, Stewardship, Patience
 Associated Archetypes: The Steward, G-K-Chesterton, The Systems-Guardian
 
-search matches
+### search matches
 
 Chesterton's fence G K Chesterton The Thing 1929 quote, Chesterton's fence second order thinking software legacy code, Chesterton's fence vs Lindy effect
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 24 points (letters only: C-H-E-S-T-E-R-T-O-N-S-F-E-N-C-E)
 Letter Count: 16 (18 characters with apostrophe and space)
@@ -4754,97 +4681,95 @@ Anagrams: None
 * **Esperanto:** barilo de Chesterton (principo ne malkonstrui ekzistantan regulon antaŭ ol kompreni kial ĝi estis starigita)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[Occam's razor]]  
-(2) [[Hanlon's razor]]  
-4. [[Brooks's law]]  
-5. Chesterton's fence  
-6. [[Dunning-Kruger effect]]  
-(8) [[stewardship]]  
-7. [[prudence]]  
-8. [[humility]]  
-9. [[foresight]]  
-(15) [[heuristics]]
+* (1) [[Occam's razor]]
+* (2) [[Hanlon's razor]]
+* (4) [[Brooks's law]]
+* (5) Chesterton's fence
+* (6) [[Dunning-Kruger effect]]
+* (8) [[stewardship]]
+* (7) [[prudence]]
+* (8) [[humility]]
+* (9) [[foresight]]
+* (15) [[heuristics]]
 
-discovery value
+### discovery value
 
 24-Point Parable From G. K. Chesterton (*The Thing*, 1929) — The golden guardrail against deleting legacy wisdom before understanding why it stands.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: C-Series
 Revision State: Dense Obsidian Unified Format
-```
 
 
-```
-lordosis
+## lordosis
 
-noun · /lɔːˈdəʊ.sɪs/ · 8 letters · Anatomy / Orthopaedics & Classical Greek Roots · Continuum Seed
+*noun* · /lɔːˈdəʊ.sɪs/ · 8 letters · Anatomy / Orthopaedics & Classical Greek Roots · Continuum Seed
 
-etymology
+### etymology
 
 From Modern Latin lordōsis, from Ancient Greek lordōsis ("a bending backward, hollow-backed curvature of the spine", attested in Hippocrates' Corpus Hippocraticum), derived from lordos ("bent backward, curved inward, hollow-backed", of uncertain pre-Greek origin, possibly linked to Proto-Indo-European *lerd-, "to bend, twist") + -ōsis ("condition, state, process"). Forms the classical anatomical triad of spinal geometry alongside [[kyphosis]] (outward thoracic curve) and [[scoliosis]] (lateral S- or C-curve)—noting that a gentle cervical and lumbar lordosis is the natural shock-absorbing spring of upright human posture, while hyperlordosis ("swayback") denotes an exaggerated inward arch.
 
-definitions
+### definitions
 
 Elementary Definition: The gentle inward curve of the lower back and neck that helps the human spine act like a spring when we walk—or, when overly deep, an exaggerated "swayback" arch.
 Standard Definition: (Anatomy & Medicine) The normal inward curvature of the lumbar and cervical regions of the human spine; also an excessive inward curvature of the spine (hyperlordosis).
 Advanced Definition: A sagittal-plane spinal curvature (Greek lordos, "bent backward" + -ōsis) providing biomechanical elastic recoil and centre-of-gravity alignment over the pelvis during bipedal locomotion—contrasted clinically with cervical/lumbar hypolordosis (flattening) and hyperlordosis.
 Lexomasticon Definition: The graceful archer's bow carved into the lower human spine—the hidden mechanical spring that lets a walker carry skyward poise without jarring every step into bone.
 
-usage examples
+### usage examples
 
 Historical Usage: Fifth-century BCE Hippocratic medical treatises (*On Joints*) systematically paired *lordōsis* (inward/backward bending) with *kyphōsis* (outward hump-bending) to classify spinal geometry.
 Commercial Usage: Ergonomic seating engineers, physiotherapists, and Olympic weightlifting coaches design lumbar supports and core-bracing cues to protect healthy *lordosis*.
 Academic Usage: Evolutionary paleoanthropologists point to lumbar *lordosis* as one of the defining skeletal adaptations separating upright bipedal hominins from quadrupedal apes.
 Lexomasticon Usage: Anchoring position 4 on its anatomical-and-Greek-roots continuum, lordosis forms a tight triad with kyphosis and scoliosis.
 
-pronunciation
+### pronunciation
 
 Phonetic: lor-DOH-sis (sounds like "law-DOH-sis" in non-rhotic Australian/British speech)
 IPA: /lɔːˈdəʊ.sɪs/ (UK/AU) · /lɔːrˈdoʊ.sɪs/ (US)
 Syllables: lor-do-sis (3 syllables)
 Primary Stress: Second syllable (DOH)
 
-lexical family
+### lexical family
 
 Root: Greek lordos (bent backward, inward curve) + -ōsis (condition) — Hippocrates
 Family Group: [[lordotic]], [[hyperlordosis]], [[hypolordosis]], [[kyphosis]], [[scoliosis]]
 Related Entries: [[anatomy]], [[ergonomics]], [[posture]], [[biomechanics]], [[orthopaedics]], [[equilibrium]]
 Family Theme: Inward lumbar/cervical curvature, Hippocratic spinal triad, and bipedal spring mechanics.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: kyphosis, scoliosis, osmosis, diagnosis, prognosis, hypnosis, symbiosis
 Near Rhymes: doses, roses, closes (unstressed-syllable slant)
 
-synonyms
+### synonyms
 
 inward-spinal-curve, lumbar-arch, swayback (hyperlordosis), hollow-back
 
-antonyms
+### antonyms
 
 kyphosis (outward sagittal curve), flat-back (hypolordosis)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None (in non-rhotic accents, the first syllable *lor-* sounds identical to *law-* / *laud-*)
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Uprightness, Resilience, Balance, Spring-Poise, Structural-Grace
 Associated Archetypes: The Anatomist, Hippocrates, The Ergonomist
 
-search matches
+### search matches
 
 lordosis etymology Greek lordos Hippocrates, lordosis kyphosis scoliosis spinal curves, lumbar lordosis bipedal evolution biomechanics
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 9 points (letters only: L-O-R-D-O-S-I-S)
 Letter Count: 8
@@ -4884,96 +4809,94 @@ Anagrams: None
 * **Esperanto:** lordozo (antaŭen direktita kurbiĝo de la kola kaj lumba spino)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[anatomy]]  
-(2) [[kyphosis]]  
-4. lordosis  
-5. [[scoliosis]]  
-6. [[biomechanics]]  
-(8) [[ergonomics]]  
-7. [[posture]]  
-8. [[equilibrium]]  
-9. [[resilience]]  
-(15) [[medicine]]
+* (1) [[anatomy]]
+* (2) [[kyphosis]]
+* (4) lordosis
+* (5) [[scoliosis]]
+* (6) [[biomechanics]]
+* (8) [[ergonomics]]
+* (7) [[posture]]
+* (8) [[equilibrium]]
+* (9) [[resilience]]
+* (15) [[medicine]]
 
-discovery value
+### discovery value
 
 Hippocratic Partner to *Kyphosis* and *Scoliosis* (Greek *lordos*, "Bent Backward") — The natural shock-absorbing bow enabling upright human posture.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: L-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-kyphosis
+## kyphosis
 
-noun · /kaɪˈfəʊ.sɪs/ · 8 letters · Anatomy / Orthopaedics & Classical Greek Roots · Continuum Seed
+*noun* · /kaɪˈfəʊ.sɪs/ · 8 letters · Anatomy / Orthopaedics & Classical Greek Roots · Continuum Seed
 
-etymology
+### etymology
 
 From Modern Latin kyphōsis, from Ancient Greek kyphōsis ("a being humpbacked, outward convex bowing of the upper spine", recorded in Hippocrates and Galen), from kyphos ("bent forward, stooping, humpbacked", from Proto-Indo-European *keu-bh-, extended root of *keu-, "to bend, curve, vault", cognate with cup, cupola, and cubicle) + -ōsis ("condition, state"). Forms the sagittal-plane partner to [[lordosis]]—where a gentle thoracic kyphosis (`20°–40°`) protects the heart and lungs inside the ribcage, while excessive thoracic rounding (hyperkyphosis) creates a pronounced forward stoop.
 
-definitions
+### definitions
 
 Elementary Definition: The gentle outward curve of the upper back that gives the ribcage room for the heart and lungs—or, when overly rounded, a noticeable forward stoop of the shoulders.
 Standard Definition: (Anatomy & Medicine) The normal outward (convex) curvature of the thoracic spine; also an excessive outward curvature of the upper spine causing rounding of the back.
 Advanced Definition: A sagittal-plane thoracic spinal curvature (Greek kyphos, "bent/vaulted" + -ōsis; sharing its PIE *\*keu-* vaulting root with *cupola*) balancing cervical and lumbar [[lordosis]] to keep the human head aligned vertically over the sacrum.
 Lexomasticon Definition: The protective stone-vault arch of the upper ribs—sheltering heart and breath beneath a gentle curve that balances the lower spine's inward spring.
 
-usage examples
+### usage examples
 
 Historical Usage: In fifth-century BCE Greece, Hippocratic physicians mapped *kyphōsis* (outward thoracic vaulting) alongside *lordōsis* (inward lumbar curve) to understand how the spine bears weight.
 Commercial Usage: Ergonomic workstation designers, thoracic mobility coaches, and orthopaedic specialists design exercises and seating to maintain healthy thoracic *kyphosis* without screen-slouch rounding.
 Academic Usage: Biomechanical engineers model the human spine as an alternating S-curve (*lordosis–kyphosis–lordosis*) whose coupled arches absorb up to ten times more compressive shock than a straight rod.
 Lexomasticon Usage: Anchoring position 2 on its anatomical-and-Greek-roots continuum, kyphosis pairs directly with lordosis and scoliosis.
 
-pronunciation
+### pronunciation
 
 Phonetic: ky-FOH-sis
 IPA: /kaɪˈfəʊ.sɪs/ (UK/AU) · /kaɪˈfoʊ.sɪs/ (US)
 Syllables: ky-pho-sis (3 syllables)
 Primary Stress: Second syllable (FOH)
 
-lexical family
+### lexical family
 
 Root: PIE *keu- (to bend, vault) → Greek kyphos (bent, vaulted) + -ōsis — Hippocrates
 Family Group: [[kyphotic]], [[hyperkyphosis]], [[lordosis]], [[scoliosis]], [[cupola]]
 Related Entries: [[anatomy]], [[ergonomics]], [[posture]], [[biomechanics]], [[orthopaedics]], [[symmetry]]
 Family Theme: Outward thoracic vaulting, PIE *\*keu-* ("cupola/vault"), and S-curve shock absorption.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: lordosis, scoliosis, osmosis, diagnosis, prognosis, hypnosis, psychosis
 Near Rhymes: doses, roses, closes (unstressed-syllable slant)
 
-synonyms
+### synonyms
 
 thoracic-curve, dorsal-convexity, round-back (hyperkyphosis)
 
-antonyms
+### antonyms
 
 lordosis (inward sagittal curve), thoracic-lordosis
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Protection, Structural-Vaulting, Counterbalance, Endurance, Anatomical-Harmony
 Associated Archetypes: The Architect-of-Form, Hippocrates, The Physiotherapist
 
-search matches
+### search matches
 
 kyphosis etymology Greek kyphos PIE keu cupola, kyphosis lordosis scoliosis S-curve shock absorption, Hippocrates Galen kyphosis
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 17 points (letters only: K-Y-P-H-O-S-I-S)
 Letter Count: 8
@@ -5013,96 +4936,94 @@ Anagrams: None
 * **Esperanto:** kifozo (malantaŭen direktita kurbiĝo de la toraka spino)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[anatomy]]  
-(2) kyphosis  
-4. [[lordosis]]  
-5. [[scoliosis]]  
-6. [[biomechanics]]  
-(8) [[ergonomics]]  
-7. [[posture]]  
-8. [[symmetry]]  
-9. [[protection]]  
-(15) [[medicine]]
+* (1) [[anatomy]]
+* (2) kyphosis
+* (4) [[lordosis]]
+* (5) [[scoliosis]]
+* (6) [[biomechanics]]
+* (8) [[ergonomics]]
+* (7) [[posture]]
+* (8) [[symmetry]]
+* (9) [[protection]]
+* (15) [[medicine]]
 
-discovery value
+### discovery value
 
 17-Point K/Y Greek Gem Sharing Its PIE Root (*\*keu-*, "Vault") With *Cupola* — Completes the spine's shock-absorbing S-curve alongside *lordosis*.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: K-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-scoliosis
+## scoliosis
 
-noun · /ˌskəʊ.liˈəʊ.sɪs/ · 9 letters · Anatomy / Orthopaedics & Classical Greek Roots · Continuum Seed
+*noun* · /ˌskəʊ.liˈəʊ.sɪs/ · 9 letters · Anatomy / Orthopaedics & Classical Greek Roots · Continuum Seed
 
-etymology
+### etymology
 
 From Modern Latin scoliōsis, from Ancient Greek skoliōsis ("a crookedness, sideways bending, oblique curvature", coined by Greek physician Galen in the second century CE), from skolios ("curved, crooked, winding, oblique", from Proto-Indo-European *(s)kel-, "to bend, crook", cognate with scalene triangle and oblique) + -ōsis ("condition, state"). Completes the classical Hippocratic-Galenic spinal triad alongside [[lordosis]] (inward front-back curve) and [[kyphosis]] (outward front-back curve) by naming a three-dimensional sideways (coronal-plane) S- or C-shaped curvature of the spine.
 
-definitions
+### definitions
 
 Elementary Definition: A sideways curve of the spine—shaped like a gentle "C" or "S" when viewed from behind, rather than running straight down the middle of the back.
 Standard Definition: (Anatomy & Medicine) Abnormal lateral (sideways) curvature of the spine, often accompanied by vertebral rotation.
 Advanced Definition: A three-dimensional coronal-and-axial spinal curvature (Galen's Greek skoliōsis, from skolios, "crooked/oblique"—sharing its root with geometric *scalene* triangles) measured clinically via the Cobb angle (`≥ 10°`), completing the classical triad of spinal geometry alongside sagittal [[lordosis]] and [[kyphosis]].
 Lexomasticon Definition: A winding mountain river traced down the centre of the back—teaching anatomists and physicians how three-dimensional balance, early screening, and gentle structural support restore vertical harmony.
 
-usage examples
+### usage examples
 
 Historical Usage: Second-century CE physician Galen of Pergamon coined *skoliōsis* alongside Hippocrates' *lordōsis* and *kyphōsis* to distinguish sideways spinal curves from front-to-back curves.
 Commercial Usage: Orthopaedic brace designers, school health-screening clinicians, and Schroth-method physiotherapists use Cobb-angle imaging and targeted core symmetry to guide growing spines.
 Academic Usage: Developmental biologists and biomechanical researchers study *scoliosis* as a coupled coronal-lateral bend and axial vertebral rotation.
 Lexomasticon Usage: Anchoring position 5 on its anatomical-and-Greek-roots continuum, scoliosis completes the spinal triad alongside lordosis and kyphosis.
 
-pronunciation
+### pronunciation
 
 Phonetic: skoh-lee-OH-sis
 IPA: /ˌskəʊ.liˈəʊ.sɪs/ (UK/AU) · /ˌskoʊ.liˈoʊ.sɪs/ (US)
 Syllables: sco-li-o-sis (4 syllables)
 Primary Stress: Third syllable (OH), secondary on first (SKOH)
 
-lexical family
+### lexical family
 
 Root: PIE *(s)kel- (to bend, crook) → Greek skolios (curved, oblique) + -ōsis — Galen (2nd c. CE)
 Family Group: [[scoliotic]], [[scalene]], [[lordosis]], [[kyphosis]], [[kyphoscoliosis]]
 Related Entries: [[anatomy]], [[orthopaedics]], [[biomechanics]], [[symmetry]], [[posture]], [[medicine]]
 Family Theme: Sideways S/C spinal curvature, Galen's coinage, and shared Greek root with *scalene* triangles.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: lordosis, kyphosis, osmosis, diagnosis, prognosis, hypnosis, symbiosis
 Near Rhymes: doses, roses, closes (unstressed-syllable slant)
 
-synonyms
+### synonyms
 
 lateral-spinal-curvature, sideways-curvature, S-curve-spine
 
-antonyms
+### antonyms
 
 spinal-rectitude, coronal-alignment, orthorachia
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Balance, Early-Vigilance, Structural-Harmony, Care, Resilience
 Associated Archetypes: The Physician, Galen, The Orthopaedic-Specialist
 
-search matches
+### search matches
 
 scoliosis etymology Greek skolios Galen scalene triangle, scoliosis Cobb angle lateral curvature, lordosis kyphosis scoliosis triad
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 11 points (letters only: S-C-O-L-I-O-S-I-S)
 Letter Count: 9
@@ -5142,96 +5063,94 @@ Anagrams: None
 * **Esperanto:** skoliozo (flanka kurbiĝo de la spino en formo de C aŭ S)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[anatomy]]  
-(2) [[kyphosis]]  
-4. [[lordosis]]  
-5. scoliosis  
-6. [[scalene]]  
-(8) [[biomechanics]]  
-7. [[symmetry]]  
-8. [[posture]]  
-9. [[orthopaedics]]  
-(15) [[medicine]]
+* (1) [[anatomy]]
+* (2) [[kyphosis]]
+* (4) [[lordosis]]
+* (5) scoliosis
+* (6) [[scalene]]
+* (8) [[biomechanics]]
+* (7) [[symmetry]]
+* (8) [[posture]]
+* (9) [[orthopaedics]]
+* (15) [[medicine]]
 
-discovery value
+### discovery value
 
 Coined by Galen From Greek *skolios* ("Crooked/Oblique," Sharing Its Root With *Scalene* Triangles) — Completes the spine's three-plane geometric triad alongside *lordosis* and *kyphosis*.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: S-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-scalene
+## scalene
 
-adjective / noun · /ˈskeɪ.liːn/ · 7 letters · Geometry / Anatomy & Classical Greek Roots · Continuum Seed
+*adjective / noun* · /ˈskeɪ.liːn/ · 7 letters · Geometry / Anatomy & Classical Greek Roots · Continuum Seed
 
-etymology
+### etymology
 
 From Late Latin scalēnus, from Ancient Greek skalēnos ("uneven, unequal, sloping, oblique, limping", from Proto-Indo-European *(s)kel-, "to bend, crook, lean", the exact same root as [[scoliosis]]!). Originally named an asymmetric triangle whose three sides and three angles are all unequal—and extended by Renaissance anatomists to the three **scalene muscles** (*scalenus anterior, medius, posterior*) on each side of the human neck, whose unequal triangular lengths lift the upper ribs during deep breathing and tilt the cervical spine.
 
-definitions
+### definitions
 
 Elementary Definition: In geometry, a triangle whose three sides are all different lengths; in anatomy, a group of three unequal triangular muscles on each side of the neck that help turn the head and lift the top ribs when you breathe deeply.
 Standard Definition: (Geometry & Anatomy) Having three unequal sides (of a triangle); relating to or denoting the scalene muscles of the neck.
 Advanced Definition: A dual geometric-anatomical descriptor (Greek skalēnos, "unequal/sloping", PIE *\*skel-*) linking Euclid's *Elements* Book I (asymmetric polygons) with cervical myofascial anatomy—where asymmetrical tension in the anterior and middle scalenes can subtly influence cervical [[lordosis]] and thoracic-outlet mechanics.
 Lexomasticon Definition: Three mountain trails of unequal length meeting at a windswept ridge—uniting Euclid's asymmetric triangle with the three quiet neck muscles that lift our ribs with every deep breath.
 
-usage examples
+### usage examples
 
 Historical Usage: In Book I of Euclid's *Elements* (c. 300 BCE), triangles are classified by side symmetry into equilateral, isosceles, and *skalēnos* (*scalene*)—a term later adopted by seventeenth-century anatomists for the asymmetric neck muscles.
 Commercial Usage: Structural engineers (designing non-symmetric truss spans), CAD software developers, and respiratory physiotherapists use *scalene* daily.
 Academic Usage: Comparative etymologists pair *scalene* with *scoliosis* as sister descendants of Greek *skolios / skalēnos* ("curved, oblique, unequal").
 Lexomasticon Usage: Anchoring position 6 on its anatomical-and-Greek-roots continuum, scalene pairs directly with scoliosis, biomechanics, and symmetry.
 
-pronunciation
+### pronunciation
 
 Phonetic: SKAY-leen
 IPA: /ˈskeɪ.liːn/
 Syllables: sca-lene (2 syllables)
 Primary Stress: First syllable (SKAY)
 
-lexical family
+### lexical family
 
 Root: PIE *(s)kel- (to bend, crook, lean) → Greek skalēnos (unequal, oblique) — cognate with [[scoliosis]]
 Family Group: [[scoliosis]], [[isosceles]], [[equilateral]], [[triangle]], [[anatomy]]
 Related Entries: [[biomechanics]], [[lordosis]], [[kyphosis]], [[symmetry]], [[geometry]], [[equilibrium]]
 Family Theme: Three unequal sides, Euclid's *Elements*, and the three scalene neck muscles.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: baleen, saline, praline, ravine, serene, between
 Near Rhymes: clean, green, scene (final-syllable rhyme)
 
-synonyms
+### synonyms
 
 unequal-sided, asymmetric, oblique-triangular
 
-antonyms
+### antonyms
 
 equilateral (three equal sides), isosceles (two equal sides), symmetric
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: scalene (geometric adjective for an unequal-sided triangle) / scalene (anatomical noun/adjective for the neck muscles)
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Balance-Through-Asymmetry, Adaptability, Precision, Structural-Awareness, Breath-Support
 Associated Archetypes: The Geometer, Euclid, The Anatomist
 
-search matches
+### search matches
 
 scalene etymology Greek skalenos scoliosis PIE skel, scalene triangle Euclid Elements Book I, scalene muscles anatomy neck breathing
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 9 points (letters only: S-C-A-L-E-N-E)
 Letter Count: 7
@@ -5271,96 +5190,94 @@ Anagrams: cleanse (7-letter anagram!)
 * **Esperanto:** skalena (triangulo kun tri malegalaj lateroj; ankaŭ flanka kolmuskolo)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[scoliosis]]  
-(2) [[geometry]]  
-4. [[symmetry]]  
-5. scalene  
-6. [[biomechanics]]  
-(8) [[anatomy]]  
-7. [[equilibrium]]  
-8. [[precision]]  
-9. [[posture]]  
-(15) [[mathematics]]
+* (1) [[scoliosis]]
+* (2) [[geometry]]
+* (4) [[symmetry]]
+* (5) scalene
+* (6) [[biomechanics]]
+* (8) [[anatomy]]
+* (7) [[equilibrium]]
+* (8) [[precision]]
+* (9) [[posture]]
+* (15) [[mathematics]]
 
-discovery value
+### discovery value
 
 7-Letter Anagram of *Cleanse* Sharing Its Greek Root (*skalēnos / skolios*) With *Scoliosis* — Connects Euclid's triangles to the neck muscles of breath.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: S-Series (Continuum Expansion: Scoliosis)
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-biomechanics
+## biomechanics
 
-noun · /ˌbaɪ.əʊ.mɪˈkæn.ɪks/ · 12 letters · Science / Kinesiology & Living Engineering · Continuum Seed
+*noun* · /ˌbaɪ.əʊ.mɪˈkæn.ɪks/ · 12 letters · Science / Kinesiology & Living Engineering · Continuum Seed
 
-etymology
+### etymology
 
 Coined in late nineteenth- and twentieth-century interdisciplinary science from Ancient Greek bios ("life, living organism", from Proto-Indo-European *gʷei-, "to live", cognate with biology, biography, and vivid) + mēkhanikē ("mechanics, engineering of machines and forces", from mēkhanē, "device, contrivance, lever", cognate with machine and mechanism). Studies how the classical laws of physics—levers, torque, elasticity, fluid dynamics, and stress-strain curves—operate inside living bodies, from the S-curve shock absorption of human [[lordosis]] and [[kyphosis]] to a falcon's wing-tip feathers and an athlete's sprint stride.
 
-definitions
+### definitions
 
 Elementary Definition: The science of how living bodies move like clever, natural machines—studying how bones act as levers, muscles pull like cables, and curved spines absorb shock when we run or jump.
 Standard Definition: (Science & Medicine) The study of the mechanical laws relating to the movement or structure of living organisms.
 Advanced Definition: A quantitative bio-physical discipline applying Newtonian mechanics, continuum elasticity, and tribology to biological tissues—encompassing musculoskeletal kinesiology, spinal load distribution ([[lordosis]]/[[kyphosis]]/[[scoliosis]]), hemodynamics, and biomimetic robotics.
 Lexomasticon Definition: Reading a living skeleton, tendon, and beating heart as nature's masterwork of architectural engineering—where ivory levers, braided collagen cables, and curved spinal springs turn physics into effortless grace.
 
-usage examples
+### usage examples
 
 Historical Usage: Leonardo da Vinci pioneered *biomechanics* in his fifteenth-century anatomical notebooks—analyzing human shoulder joints as mechanical pulleys and bird wings as aerodynamic levers centuries before the formal term was coined.
 Commercial Usage: Olympic sprint coaches, prosthetic limb engineers, ergonomic seating designers, and orthopaedic surgeons rely directly on biomechanical motion-capture analysis.
 Academic Usage: Evolutionary biomechanists measure how the human spine's coupled *lordosis–kyphosis* S-curve dissipates vertical impact energy far better than a rigid column.
 Lexomasticon Usage: Anchoring position 6 on its anatomical-and-Greek-roots continuum, biomechanics unites lordosis, kyphosis, scoliosis, and orthopaedics.
 
-pronunciation
+### pronunciation
 
 Phonetic: by-oh-mih-KAN-iks
 IPA: /ˌbaɪ.əʊ.mɪˈkæn.ɪks/ (UK/AU) · /ˌbaɪ.oʊ.məˈkæn.ɪks/ (US)
 Syllables: bi-o-me-chan-ics (5 syllables)
 Primary Stress: Fourth syllable (KAN), secondary on first (BY)
 
-lexical family
+### lexical family
 
 Root: PIE *gʷei- (to live) → Greek bios (life) + mēkhanikē (mechanics, levers)
 Family Group: [[biomechanical]], [[biology]], [[mechanics]], [[kinesiology]], [[biomimicry]]
 Related Entries: [[lordosis]], [[kyphosis]], [[scoliosis]], [[orthopaedics]], [[anatomy]], [[ergonomics]]
 Family Theme: Physics of living bodies, Leonardo da Vinci's pulley sketches, and spinal S-curve springs.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: mechanics, organics, volcanics, ceramics
 Near Rhymes: dynamics, hydraulics, panics (unstressed-syllable slant)
 
-synonyms
+### synonyms
 
 kinesiology (human movement focus), bioengineering-mechanics, living-physics
 
-antonyms
+### antonyms
 
 vitalism (historical non-mechanical view), static-anatomy
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Precision, Kinesthetic-Intelligence, Engineering-Wonder, Efficiency, Balance
 Associated Archetypes: The Bio-Engineer, Leonardo-da-Vinci, The Movement-Scientist
 
-search matches
+### search matches
 
 biomechanics etymology Greek bios mekhanike, Leonardo da Vinci biomechanics anatomical notebooks, spine S curve shock absorption biomechanics
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 22 points (letters only: B-I-O-M-E-C-H-A-N-I-C-S)
 Letter Count: 12
@@ -5400,96 +5317,94 @@ Anagrams: None
 * **Esperanto:** biomekaniko (scienco pri mekanikaj leĝoj de moviĝo kaj strukturo de vivantaj organismoj)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[anatomy]]  
-(2) [[lordosis]]  
-4. [[kyphosis]]  
-5. [[scoliosis]]  
-6. biomechanics  
-(8) [[orthopaedics]]  
-7. [[ergonomics]]  
-8. [[equilibrium]]  
-9. [[precision]]  
-(15) [[physics]]
+* (1) [[anatomy]]
+* (2) [[lordosis]]
+* (4) [[kyphosis]]
+* (5) [[scoliosis]]
+* (6) biomechanics
+* (8) [[orthopaedics]]
+* (7) [[ergonomics]]
+* (8) [[equilibrium]]
+* (9) [[precision]]
+* (15) [[physics]]
 
-discovery value
+### discovery value
 
 22-Point Bridge Between Greek *Bios* ("Life") and *Mēkhanē* ("Lever") — Explains why an S-curved spine absorbs 10× more impact than a straight rod.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: B-Series (Continuum Expansion: Spinal Triad)
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-orthopaedics
+## orthopaedics
 
-noun · /ˌɔː.θəˈpiː.dɪks/ · 12 letters · Medicine / Musculoskeletal Craft & Classical Greek Roots · Continuum Seed
+*noun* · /ˌɔː.θəˈpiː.dɪks/ · 12 letters · Medicine / Musculoskeletal Craft & Classical Greek Roots · Continuum Seed
 
-etymology
+### etymology
 
 Coined in 1741 by French physician Nicolas Andry in his landmark treatise *Orthopédie: ou l'Art de prévenir et corriger dans les enfans, les difformités du corps*, combining Ancient Greek orthos ("straight, upright, true, correct", from Proto-Indo-European *eredh-, "high, upright", cognate with orthodox, orthography, and orthogonal) + paideia ("rearing of children, education, training", from pais, genitive paidos, "child", cognate with pedagogy and paediatric). Originally meant "the art of guiding growing children straight and upright"—illustrated by Andry's famous engraving of a crooked young sapling gently bound to a straight wooden stake, which remains the universal emblem of orthopaedic medicine today!
 
-definitions
+### definitions
 
 Elementary Definition: The branch of medicine that cares for bones, joints, muscles, and the spine—named from Greek words meaning "raising children straight and strong," symbolized by a young tree tied gently to a straight stake.
 Standard Definition: (Medicine) The branch of medicine dealing with the correction of deformities or functional impairments of the skeletal system, especially the extremities and the spine (spelled *orthopaedics* in UK/Australian English and *orthopedics* in US English).
 Advanced Definition: A surgical and rehabilitative medical specialty (Nicolas Andry, 1741; Greek orthos, "upright" + paideia, "child-rearing") encompassing spinal deformity care ([[scoliosis]], [[kyphosis]], [[lordosis]]), joint arthroplasty, sports traumatology, and biomechanical reconstruction.
 Lexomasticon Definition: Binding a young wind-bent sapling gently to a seasoned timber stake so its roots grow deep and its crown reaches straight toward the sun—the patient art of restoring upright grace to human bone and sinew.
 
-usage examples
+### usage examples
 
 Historical Usage: When Paris medical dean Nicolas Andry published *Orthopédie* in 1741, he created both the word *orthopaedics* and its enduring emblem—the *Tree of Andry*, showing a curved young tree supported by a straight stake.
 Commercial Usage: Joint-replacement implant designers, sports-medicine surgeons, and paediatric spinal clinics operate under the *orthopaedics* banner worldwide.
 Academic Usage: Medical historians note that *orthopaedics* contains Greek *pais* ("child"), not Latin *pēs* ("foot")—a classic etymological surprise!
 Lexomasticon Usage: Anchoring position 9 on its anatomical-and-Greek-roots continuum, orthopaedics unites lordosis, kyphosis, scoliosis, and biomechanics.
 
-pronunciation
+### pronunciation
 
 Phonetic: or-thuh-PEE-diks
 IPA: /ˌɔː.θəˈpiː.dɪks/ (UK/AU) · /ˌɔːr.θəˈpiː.dɪks/ (US)
 Syllables: or-tho-pae-dics (4 syllables)
 Primary Stress: Third syllable (PEE), secondary on first (OR)
 
-lexical family
+### lexical family
 
 Root: Greek orthos (straight, upright) + paideia / pais (child-rearing, child — NOT Latin *pēs*, foot!) — Nicolas Andry (1741)
 Family Group: [[orthopaedic]], [[orthodox]], [[orthography]], [[orthogonal]], [[paediatric]], [[pedagogy]]
 Related Entries: [[scoliosis]], [[lordosis]], [[kyphosis]], [[biomechanics]], [[anatomy]], [[stewardship]]
 Family Theme: Nicolas Andry's 1741 *Tree of Andry*, Greek *orthos + pais* ("upright child"), and spinal care.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: encyclopaedics
 Near Rhymes: paediatrics, medics, aesthetics (unstressed-syllable slant)
 
-synonyms
+### synonyms
 
 musculoskeletal-medicine, orthopaedic-surgery, skeletal-rehabilitation
 
-antonyms
+### antonyms
 
 (no direct antonym; specialty branch of medicine)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None (variant Commonwealth/UK/AU spelling *orthopaedics* vs. US *orthopedics*)
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Uprightness, Patient-Stewardship, Structural-Restoration, Precision, Care
 Associated Archetypes: The Healer-Craftsman, Nicolas-Andry, The Surgeon
 
-search matches
+### search matches
 
 orthopaedics Nicolas Andry 1741 Tree of Andry etymology, orthopaedics Greek orthos paideia child not foot, orthopaedics scoliosis kyphosis lordosis
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 20 points (letters only: O-R-T-H-O-P-A-E-D-I-C-S)
 Letter Count: 12
@@ -5529,96 +5444,94 @@ Anagrams: None
 * **Esperanto:** ortopedio (medicina fako pri korektado de misformaĵoj de ostoj, artikoj kaj spino)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[anatomy]]  
-(2) [[scoliosis]]  
-4. [[lordosis]]  
-5. [[kyphosis]]  
-6. [[biomechanics]]  
-(8) orthopaedics  
-7. [[orthography]]  
-8. [[stewardship]]  
-9. [[precision]]  
-(15) [[medicine]]
+* (1) [[anatomy]]
+* (2) [[scoliosis]]
+* (4) [[lordosis]]
+* (5) [[kyphosis]]
+* (6) [[biomechanics]]
+* (8) orthopaedics
+* (7) [[orthography]]
+* (8) [[stewardship]]
+* (9) [[precision]]
+* (15) [[medicine]]
 
-discovery value
+### discovery value
 
 Etymological Surprise: Built From Greek *orthos* ("Upright") + *paideia* ("Child-Rearing," NOT Latin *pēs* "Foot") — Coined by Nicolas Andry in 1741.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: O-Series (Continuum Expansion: Spinal Triad)
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-cupola
+## cupola
 
-noun · /ˈkjuː.pə.lə/ · 6 letters · Architecture / Engineering & Shared PIE Vaulting Root · Continuum Seed
+*noun* · /ˈkjuː.pə.lə/ · 6 letters · Architecture / Engineering & Shared PIE Vaulting Root · Continuum Seed
 
-etymology
+### etymology
 
 From Italian cupola ("dome, vaulted roof", from Late Latin cūpula, "small cask, tub, little vault", diminutive of Latin cūpa, "tub, cask, barrel", from Proto-Indo-European *keu-p-, extended root of *keu-, "to bend, curve, vault"—the exact same Indo-European vaulting root as [[kyphosis]]!). Names a rounded dome or small lantern-crowned vault rising atop a roof, observatory, cathedral, or train caboose—turning simple geometry into structural strength that distributes weight outward across every stone in compression.
 
-definitions
+### definitions
 
 Elementary Definition: A small, rounded dome or lantern-like lookout perched on top of a building's roof, an astronomical observatory, or the roof of an old railway caboose.
 Standard Definition: (Architecture & Engineering) A small dome, especially a small dome on a drum on top of a larger dome, adorning a roof or ceiling; a rotating armoured gun turret or observation dome.
 Advanced Definition: A doubly-curved shell vault (Latin cūpula, "little cask/vault", sharing PIE *\*keu-* with [[kyphosis]]) functioning structurally through meridional and hoop compression—enabling vast unreinforced spans such as Filippo Brunelleschi's double-shell brick cupola crowning Florence Cathedral (1436).
 Lexomasticon Definition: A curved stone sky-lantern lifted above a cathedral roof or hillside observatory—proving that a graceful arch carries immense weight effortlessly when every stone leans inward in shared balance.
 
-usage examples
+### usage examples
 
 Historical Usage: In 1436, Florentine architect Filippo Brunelleschi completed the breathtaking octagonal brick *cupola* of Santa Maria del Fiore without wooden centring—an engineering triumph still towering over Florence today.
 Commercial Usage: Astronomical observatory builders, heritage lighthouse architects, and classic railway historians preserve *cupolas* for panoramic visibility and natural ventilation.
 Academic Usage: Comparative etymologists link architectural *cupola* with anatomical *kyphosis* via Proto-Indo-European *\*keu-* ("to bend, curve, vault").
 Lexomasticon Usage: Anchoring position 5 on its architectural-and-Greek-roots continuum, cupola bridges kyphosis, symmetry, and craftsmanship.
 
-pronunciation
+### pronunciation
 
 Phonetic: KYOO-puh-luh
 IPA: /ˈkjuː.pə.lə/
 Syllables: cu-po-la (3 syllables)
 Primary Stress: First syllable (KYOO)
 
-lexical family
+### lexical family
 
 Root: PIE *keu- (to bend, curve, vault) → Latin cūpa → cūpula → Italian cupola — cognate with [[kyphosis]]
 Family Group: [[kyphosis]], [[cup]], [[dome]], [[vault]], [[rotunda]]
 Related Entries: [[symmetry]], [[craftsmanship]], [[architecture]], [[equilibrium]], [[geometry]], [[wonder]]
 Family Theme: Brunelleschi's 1436 Florence dome, observatory sky-domes, and PIE *\*keu-* ("vaulting curve").
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (3-syllable Italian architectural loanword)
 Near Rhymes: scapula, formula, nebula, peninsula (unstressed-syllable slant)
 
-synonyms
+### synonyms
 
 dome, lantern-dome, vault, belvedere-turret, observatory-shell
 
-antonyms
+### antonyms
 
 flat-roof, cellar, pit, abyss
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Vision, Structural-Grace, Craftsmanship, Elevation, Balance
 Associated Archetypes: The Master-Architect, Filippo-Brunelleschi, The Astronomer
 
-search matches
+### search matches
 
 cupola etymology Latin cupula PIE keu kyphosis, Filippo Brunelleschi Florence Cathedral cupola 1436, cupola architecture observatory caboose
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 10 points (letters only: C-U-P-O-L-A)
 Letter Count: 6
@@ -5658,97 +5571,95 @@ Anagrams: None (exact 6-letter isogram!)
 * **Esperanto:** kupolo (duonsfera volbo kronanta konstruaĵon aŭ observatorion)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[kyphosis]]  
-(2) [[architecture]]  
-4. [[symmetry]]  
-5. cupola  
-6. [[craftsmanship]]  
-(8) [[geometry]]  
-7. [[equilibrium]]  
-8. [[vision]]  
-9. [[wonder]]  
-(15) [[engineering]]
+* (1) [[kyphosis]]
+* (2) [[architecture]]
+* (4) [[symmetry]]
+* (5) cupola
+* (6) [[craftsmanship]]
+* (8) [[geometry]]
+* (7) [[equilibrium]]
+* (8) [[vision]]
+* (9) [[wonder]]
+* (15) [[engineering]]
 
-discovery value
+### discovery value
 
 6-Letter Isogram Sharing Its PIE Vaulting Root (*\*keu-*) With *Kyphosis* — Connects Brunelleschi's 1436 Florence dome with the spine's protective thoracic arch.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: C-Series (Continuum Expansion: Kyphosis)
 Revision State: Dense Obsidian Unified Format
-```
 
 
-```
-Brunelleschi
+## Brunelleschi
 
-proper noun · /ˌbruː.nəˈlɛs.ki/ · 12 letters · Renaissance Architecture / Linear Perspective & Engineering Genius · Continuum Seed
+*proper noun* · /ˌbruː.nəˈlɛs.ki/ · 12 letters · Renaissance Architecture / Linear Perspective & Engineering Genius · Continuum Seed
 
-etymology
+### etymology
 
 Surname of Florentine master architect, goldsmith, and engineer Filippo Brunelleschi (1377–1446), derived from Italian *brunello* ("brownish, dark-haired", diminutive of *bruno*, "brown", from Proto-Germanic *brūnaz*, cognate with *brown* and *burnish*) + the Tuscan patronymic/diminutive plural suffix *-eschi* ("descendants of little Bruno"). Forever synonymous with two world-altering breakthroughs: inventing **linear geometric perspective** in painting (c. 1415) and engineering the colossal double-shell brick **cupola** of Florence Cathedral (*Santa Maria del Fiore*, 1420–1436) without temporary wooden scaffolding!
 
-definitions
+### definitions
 
 Elementary Definition: Filippo Brunelleschi (1377–1446), the brilliant Italian Renaissance architect and engineer who solved the "impossible" puzzle of building the giant brick dome of Florence Cathedral and discovered how to draw realistic 3D perspective.
 Standard Definition: (Art History & Architecture) Relating to or characteristic of Filippo Brunelleschi, founding father of Renaissance architecture, pioneer of mathematical linear perspective, and designer of the dome of Florence Cathedral.
 Advanced Definition: A landmark historical eponym uniting structural shell engineering (herringbone masonry *spina di pesce*, self-supporting double-shell octagonal vaulting, and custom three-speed ox-driven hoists) with projective geometry—demonstrating how mathematical proportion transforms art and engineering simultaneously.
 Lexomasticon Definition: Standing beneath a vast open Florentine sky with a compass, a plumb-line, and interlocking bricks—proving that when geometry and daring craftsmanship join hands, an "impossible" dome can soar without a single timber prop beneath it.
 
-usage examples
+### usage examples
 
 Historical Usage: In 1418, *Brunelleschi* won the Florence Cathedral dome competition by proposing a self-supporting double-shell masonry vault—and famously challenged rival builders to stand an egg upright on marble, gently tapping its tip flat when they failed.
 Commercial Usage: Structural shell engineers, CAD 3D-perspective software architects, and architectural historians invoke *Brunelleschi* as the gold standard of first-principles design.
 Academic Usage: Art historians credit *Brunelleschi's* 1415 Baptistery mirror experiment with inaugurating mathematical single-point perspective across Western visual art.
 Lexomasticon Usage: Anchoring position 4 on its Renaissance-and-geometry continuum, Brunelleschi pairs directly with cupola, perspective, and craftsmanship.
 
-pronunciation
+### pronunciation
 
 Phonetic: broo-nuh-LES-kee
 IPA: /ˌbruː.nəˈlɛs.ki/
 Syllables: Bru-nel-les-chi (4 syllables)
 Primary Stress: Third syllable (LES), secondary on first (BROO)
 
-lexical family
+### lexical family
 
 Root: Italian *brunello* (little brown-haired one) + *-eschi* · Filippo Brunelleschi (1377–1446)
 Family Group: [[cupola]], [[Brunelleschian]], [[perspective]], [[Renaissance]], [[engineering]]
 Related Entries: [[symmetry]], [[geometry]], [[craftsmanship]], [[ingenuity]], [[vision]], [[architecture]]
 Family Theme: Florence Cathedral's 1436 self-supporting dome, linear perspective, and the *egg of Brunelleschi*.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (4-syllable Italian surname)
 Near Rhymes: frescoes, al fresco (unstressed-syllable slant)
 
-synonyms
+### synonyms
 
 Florentine-dome-master, father-of-linear-perspective, Brunelleschian
 
-antonyms
+### antonyms
 
 (no direct antonym; proper eponymous figure)
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Ingenuity, Geometric-Vision, Daring, First-Principles-Mastery, Craftsmanship
 Associated Archetypes: The Master-Architect, The Polymath-Engineer, The Renaissance-Pioneer
 
-search matches
+### search matches
 
 Filippo Brunelleschi Florence Cathedral cupola 1436 herringbone masonry, Brunelleschi linear perspective 1415 Baptistery experiment, egg of Brunelleschi story Vasari
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 19 points (letters only: B-R-U-N-E-L-L-E-S-C-H-I)
 Letter Count: 12
@@ -5788,96 +5699,94 @@ Anagrams: None
 * **Esperanto:** Brunelleschi (florenca renesanca arkitekto kaj inĝeniero, kreinto de la kupolo de Florenco)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[cupola]]  
-(2) [[architecture]]  
-4. Brunelleschi  
-5. [[perspective]]  
-6. [[geometry]]  
-(8) [[craftsmanship]]  
-7. [[ingenuity]]  
-8. [[symmetry]]  
-9. [[vision]]  
-(15) [[engineering]]
+* (1) [[cupola]]
+* (2) [[architecture]]
+* (4) Brunelleschi
+* (5) [[perspective]]
+* (6) [[geometry]]
+* (8) [[craftsmanship]]
+* (7) [[ingenuity]]
+* (8) [[symmetry]]
+* (9) [[vision]]
+* (15) [[engineering]]
 
-discovery value
+### discovery value
 
 19-Point Master of Florence Cathedral's 1436 Self-Supporting Brick *Cupola* — Unites projective geometry, linear perspective, and fearless craftsmanship.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: B-Series
 Revision State: Dense Obsidian Unified Format
-```
 
-```
-paideia
+## paideia
 
-noun · /paɪˈdeɪ.ə/ · 7 letters · Classical Philosophy / Holistic Education & Civic Culture · Continuum Seed
+*noun* · /paɪˈdeɪ.ə/ · 7 letters · Classical Philosophy / Holistic Education & Civic Culture · Continuum Seed
 
-etymology
+### etymology
 
 From Ancient Greek paideia ("rearing and education of a child, cultivation of mind and character, culture, humanistic learning"), from paideuein ("to bring up a child, educate, train"), from pais, genitive paidos ("child, boy, girl", from Proto-Indo-European *pau-, "few, little", cognate with pedagogy, paediatric, and [[orthopaedics]]!). In classical Athens, paideia meant far more than narrow job training: it was the lifelong sculpting of a complete, virtuous, articulate human being—blending literature, rhetoric, mathematics, music, ethics, and physical grace into civic excellence (*aretē*).
 
-definitions
+### definitions
 
 Elementary Definition: An ancient Greek word meaning whole-person education—training not just the memory for tests, but shaping character, curiosity, music, fitness, and clear speaking for a full life.
 Standard Definition: (Classical History & Philosophy) Education or upbringing, especially in ancient Greece, viewed as the cultivation of the whole person—intellectual, moral, physical, and civic.
 Advanced Definition: The foundational Greco-Roman educational ideal (Greek pais, "child"; immortalised in Werner Jaeger's three-volume *Paideia: The Ideals of Greek Culture*, 1933–1944, and translated into Latin by Cicero as *hūmānitās*)—anchoring the liberal arts (*trivium* + *quadrivium*) and giving rise directly to *encyclopaedia* (*enkyklios paideia*, "circle of general learning") and [[orthopaedics]].
 Lexomasticon Definition: Tending an orchard where wisdom, music, clear speech, and physical poise ripen on the same branch—the ancient conviction that true learning is never mere cramming, but the lifelong sculpting of a whole human soul.
 
-usage examples
+### usage examples
 
 Historical Usage: In fourth-century BCE Athens, Plato's Academy and Isocrates' school debated how *paideia*—harmonizing philosophy, rhetoric, geometry, and gymnastics—formed wise citizens capable of self-government.
 Commercial Usage: Liberal-arts curriculum architects, classical academy founders, and holistic leadership educators invoke *paideia* (such as Mortimer Adler's 1982 *Paideia Proposal*) to champion active Socratic learning over rote memorization.
 Academic Usage: Classical philologist Werner Jaeger demonstrated in *Paideia* (1933) that Greek *paideia* is the direct ancestor of both Western *humanitas* and modern *encyclopaedia* (*enkyklios paideia*).
 Lexomasticon Usage: Anchoring position 4 on its education-and-classical-roots continuum, paideia links orthopaedics, encyclopaedia, and wisdom.
 
-pronunciation
+### pronunciation
 
 Phonetic: py-DAY-uh (or py-DEE-uh)
 IPA: /paɪˈdeɪ.ə/ (or /paɪˈdiː.ə/)
 Syllables: pai-dei-a (3 syllables)
 Primary Stress: Second syllable (DAY / DEE)
 
-lexical family
+### lexical family
 
 Root: PIE *pau- (little, child) → Greek pais / paidos (child) → paideia · Cicero's Latin *hūmānitās*
 Family Group: [[encyclopaedia]], [[pedagogy]], [[paediatric]], [[orthopaedics]], [[propaedeutic]]
 Related Entries: [[humanitas]], [[arete]], [[wisdom]], [[rhetoric]], [[eloquence]], [[philosophy]]
 Family Theme: Holistic cultivation of mind and character, *enkyklios paideia* ("encyclopaedia"), and Werner Jaeger.
 
-rhyming words
+### rhyming words
 
 Exact Rhymes: none (3-syllable Greek philosophical noun)
 Near Rhymes: idea, Medea, Cassiopeia (final-syllable slant)
 
-synonyms
+### synonyms
 
 holistic-education, humanitas (Cicero's Latin equivalent), liberal-cultivation, Bildung (German philosophical twin)
 
-antonyms
+### antonyms
 
 rote-cramming, narrow-vocationalism, philistinism, ignorance
 
-homophones / homonyms
+### homophones / homonyms
 
 Homophones: None
 Homonyms: None
 
-human quality mapping
+### human quality mapping
 
 Associated Traits: Holistic-Wisdom, Curiosity, Civic-Virtue, Articulateness, Lifelong-Growth
 Associated Archetypes: The Philosopher-Educator, Isocrates, The Renaissance-Humanist
 
-search matches
+### search matches
 
 paideia etymology Greek pais child education, enkyklios paideia encyclopaedia origin, Werner Jaeger Paideia humanitas Cicero
 
-word-game metadata
+### word-game metadata
 
 Scrabble Score: 10 points (letters only: P-A-I-D-E-I-A)
 Letter Count: 7
@@ -5917,30 +5826,29 @@ Anagrams: None
 * **Esperanto:** pajdeo (antikva greka idealo de tuteca edukado kaj kultivado de menso kaj karaktero)
 </details>
 
-lexomasticon continuum
+### lexomasticon continuum
 
-(1) [[orthopaedics]]  
-(2) [[encyclopaedia]]  
-4. paideia  
-5. [[humanitas]]  
-6. [[arete]]  
-(8) [[wisdom]]  
-7. [[rhetoric]]  
-8. [[eloquence]]  
-9. [[curiosity]]  
-(15) [[philosophy]]
+* (1) [[orthopaedics]]
+* (2) [[encyclopaedia]]
+* (4) paideia
+* (5) [[humanitas]]
+* (6) [[arete]]
+* (8) [[wisdom]]
+* (7) [[rhetoric]]
+* (8) [[eloquence]]
+* (9) [[curiosity]]
+* (15) [[philosophy]]
 
-discovery value
+### discovery value
 
 The Hidden Greek Root Inside Both *Encyclopaedia* (*enkyklios paideia*) and *Orthopaedics* — Cicero translated it into Latin as *hūmānitās*.
 
-versioning
+### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: P-Series
 Revision State: Dense Obsidian Unified Format
-```
 
 ## rebarbative
 
@@ -6094,7 +6002,6 @@ This section maps the strict 15-point progressive winsome-magnetic-warmth-to-vis
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: R-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 
 ## ironclad
@@ -6249,7 +6156,6 @@ This section maps the strict 15-point progressive fragile-paper-thin-vulnerabili
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: I-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 
 
@@ -6405,7 +6311,6 @@ This section maps the strict 15-point progressive jarring-structural-collision-t
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: C-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 ## ensorcell
 
@@ -6559,7 +6464,6 @@ This section maps the strict 15-point progressive cold-disenchanted-prose-to-cos
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: E-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 
 
@@ -6715,7 +6619,6 @@ This section maps the strict 15-point progressive rigid-verbatim-teleprompter-sc
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: E-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 
 
@@ -6871,7 +6774,6 @@ This section maps the strict 15-point progressive serene-albertian-concinnitas-t
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: I-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 
 ## dissipate
@@ -7026,7 +6928,6 @@ This section maps the strict 15-point progressive coherent-laser-concentration-t
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: D-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 ## pervicacious
 
@@ -7180,7 +7081,6 @@ This section maps the strict 15-point progressive pliant-docile-compliance-to-im
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: P-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 
 ## concordant
@@ -7335,7 +7235,6 @@ This section maps the strict 15-point progressive cacophonous-dissonance-to-eter
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: C-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 ## mageirocophobia
 
@@ -7489,7 +7388,6 @@ This section maps the strict 15-point progressive serene-culinary-mastery-to-tot
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: M-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
 
 ## nomatophobia
@@ -7800,7 +7698,6 @@ This section maps the strict 15-point progressive serene-epicurean-ataraxia-to-t
 * **Corpus Location**: P-Series
 * **Revision State**: Dense Obsidian Unified Format
 
-```
 
 Use code with caution.
 
@@ -7810,7 +7707,6 @@ Use code with caution.
 
 markdown
 
-```
 ---
 type: dictionary-seed
 word: pogonophobia
@@ -9972,12 +9868,10 @@ This section maps the strict 15-point progressive smug-dogmatic-certainty-to-lum
 * **Entry Status**: Unified Blueprint Seed Operational
 * **Corpus Location**: A-Series
 * **Revision State**: Dense Obsidian Unified Format
-```
 
-```
-four-colour theorem
+## four-colour theorem
 
-noun phrase (graph theory, planar topology & mathematical proof · Francis Guthrie, Kenneth Appel & Wolfgang Haken) · /ˌfɔː ˈkʌl.ə ˌθɪə.rəm/ · 17 letters (18 chars) · Graph Theory, Planar Topology & Computational Proof / Minimum Four-Pigment Map Colouring Principle · Standalone Theorem Seed
+*noun phrase* · (graph theory, planar topology & mathematical proof · Francis Guthrie, Kenneth Appel & Wolfgang Haken) · /ˌfɔː ˈkʌl.ə ˌθɪə.rəm/ · 17 letters (18 chars) · Graph Theory, Planar Topology & Computational Proof / Minimum Four-Pigment Map Colouring Principle · Standalone Theorem Seed
 
 ### etymology
 First conjectured in **October 1852** by South African-born mathematician and botanist **Francis Guthrie** while colouring a map of the counties of **England**, communicated via his brother **Frederick Guthrie** to **Augustus De Morgan**, and famously publicised by **Arthur Cayley** in **1878**. After false proofs by **Alfred Kempe** (**1879**) and **Peter Guthrie Tait** (**1880**), it was definitively proved in **1976** by **Kenneth Appel** and **Wolfgang Haken** (with **John Koch**) at the University of Illinois using **1,200 hours** of IBM 360/370 computer time to verify **1,834 reducible configurations** (streamlined to **633** by **Robertson, Sanders, Seymour, and Thomas** in **1997**), marking the **first major mathematical theorem proved by computer assistance**!
@@ -10067,16 +9961,16 @@ four-colour theorem four colour theorem Francis Guthrie Appel Haken planar graph
 </details>
 
 ### lexomasticon continuum
-(1) [[cartography]]
-(2) [[topology]]
-(4) [[planar graph]]
-(5) [[chromatic number]]
-(7) **four-colour theorem**
-(8) [[five-colour theorem]]
-(10) [[Kempe chain]]
-(11) [[combinatorics]]
-(13) [[graph theory]]
-(15) [[algorithm]]
+* (1) [[cartography]]
+* (2) [[topology]]
+* (4) [[planar graph]]
+* (5) [[chromatic number]]
+* (7) **four-colour theorem**
+* (8) [[five-colour theorem]]
+* (10) [[Kempe chain]]
+* (11) [[combinatorics]]
+* (13) [[graph theory]]
+* (15) [[algorithm]]
 
 ### discovery value
 Landmark Topological & Computational Proof Milestone — Unpacks the **four-colour theorem** (conjectured by **Francis Guthrie** in **1852**, proved by **Appel & Haken** in **1976** via computer-assisted discharging and reducibility, and formally verified in Coq in **2005**), delivered as a **1-for-1 standalone theorem seed** with strictly Australian/British orthography!
@@ -10086,12 +9980,10 @@ Landmark Topological & Computational Proof Milestone — Unpacks the **four-colo
 * **Entry Status:** Standalone Theorem Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Fermat's Last Theorem
+## Fermat's Last Theorem
 
-noun phrase (Diophantine number theory, arithmetic geometry & mathematical proof · Pierre de Fermat & Andrew Wiles) · /ˌfɜː.mæts ˈlɑːst ˌθɪə.rəm/ · 18 letters (21 chars) · Number Theory, Arithmetic Geometry & Diophantine Equations / No Positive Integer Solutions to aⁿ + bⁿ = cⁿ for n > 2 · Standalone Theorem Seed
+*noun phrase* · (Diophantine number theory, arithmetic geometry & mathematical proof · Pierre de Fermat & Andrew Wiles) · /ˌfɜː.mæts ˈlɑːst ˌθɪə.rəm/ · 18 letters (21 chars) · Number Theory, Arithmetic Geometry & Diophantine Equations / No Positive Integer Solutions to aⁿ + bⁿ = cⁿ for n > 2 · Standalone Theorem Seed
 
 ### etymology
 Jotted down around **1637** by French jurist and amateur mathematician **Pierre de Fermat** in the margin of his copy of **Claude Gaspard Bachet's** Latin translation of **Diophantus's *Arithmetica*** (next to Problem II.8 on Pythagorean triples), accompanied by his immortal Latin boast: *"Cuius rei demonstrationem mirabilem sane detexi. Hanc marginis exiguitas non caperet"* ("I have discovered a truly marvellous demonstration of this proposition which this margin is too narrow to contain"). For **358 years** it stood as mathematics' most famous unsolved problem—sparking advances in **algebraic number theory**, **ideal theory** (**Ernst Kummer**), and **elliptic curves**—until British mathematician **Sir Andrew Wiles** (assisted by **Richard Taylor**) proved the **modularity theorem** for semistable elliptic curves in **1994** (published **1995**), clinching **Fermat's Last Theorem** via **Ken Ribet's** **1986** proof of **Gerhard Frey's** epsilon conjecture!
@@ -10181,16 +10073,16 @@ Fermat's Last Theorem Fermats Last Theorem Pierre de Fermat Andrew Wiles Richard
 </details>
 
 ### lexomasticon continuum
-(1) [[Pythagorean triple]]
-(2) [[Diophantine equation]]
-(4) [[elliptic curve]]
-(5) [[modularity theorem]]
-(7) **Fermat's Last Theorem**
-(8) [[Galois representation]]
-(10) [[modular form]]
-(11) [[infinite descent]]
-(13) [[arithmetic geometry]]
-(15) [[number theory]]
+* (1) [[Pythagorean triple]]
+* (2) [[Diophantine equation]]
+* (4) [[elliptic curve]]
+* (5) [[modularity theorem]]
+* (7) **Fermat's Last Theorem**
+* (8) [[Galois representation]]
+* (10) [[modular form]]
+* (11) [[infinite descent]]
+* (13) [[arithmetic geometry]]
+* (15) [[number theory]]
 
 ### discovery value
 Monumental 358-Year Mathematical Triumph — Unpacks **Fermat's Last Theorem** (conjectured by **Pierre de Fermat** in **1637** and proved by **Sir Andrew Wiles** and **Richard Taylor** in **1994/1995** via the modularity of elliptic curves), delivered as a **1-for-1 standalone theorem seed** with strictly Australian/British orthography!
@@ -10200,12 +10092,10 @@ Monumental 358-Year Mathematical Triumph — Unpacks **Fermat's Last Theorem** (
 * **Entry Status:** Standalone Theorem Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-elliptic curve theorem
+## elliptic curve theorem
 
-noun phrase (arithmetic geometry, modular forms & algebraic number theory · Taniyama, Shimura, Weil, Wiles & Mordell) · /ɪˌlɪp.tɪk ˈkɜːv ˌθɪə.rəm/ · 20 letters (22 chars) · Arithmetic Geometry, Modular Forms & Number Theory / Modularity & Finite Rational-Group Structure of Elliptic Curves · Standalone Theorem Seed
+*noun phrase* · (arithmetic geometry, modular forms & algebraic number theory · Taniyama, Shimura, Weil, Wiles & Mordell) · /ɪˌlɪp.tɪk ˈkɜːv ˌθɪə.rəm/ · 20 letters (22 chars) · Arithmetic Geometry, Modular Forms & Number Theory / Modularity & Finite Rational-Group Structure of Elliptic Curves · Standalone Theorem Seed
 
 ### etymology
 Anchored in **19th-century** studies of **elliptic integrals** (arc lengths of ellipses, investigated by **Legendre**, **Abel**, and **Jacobi**), which inverse-mapped onto doubly periodic functions on a complex torus (**genus-1 algebraic curves** of the Weierstrass form y² = x³ + ax + b). In the **20th century**, two landmark theorems revolutionised arithmetic geometry: **Mordell's theorem** (**1922**, generalised by **André Weil** in **1928**), proving that the rational points on an elliptic curve form a **finitely generated abelian group**, and the **modularity theorem** (conjectured by **Yutaka Taniyama** and **Goro Shimura** in **1955–1957** and refined by **André Weil** in **1967**), proved for semistable curves by **Andrew Wiles** (**1994**) and in full generality by **Breuil, Conrad, Diamond, and Taylor** (**2001**), establishing that every elliptic curve over the rational numbers arises from a **modular form**!
@@ -10295,16 +10185,16 @@ elliptic curve theorem modularity theorem Mordell-Weil theorem Taniyama Shimura 
 </details>
 
 ### lexomasticon continuum
-(1) [[algebraic curve]]
-(2) [[torus]]
-(4) [[Mordell–Weil theorem]]
-(5) [[modular form]]
-(7) **elliptic curve theorem**
-(8) [[modularity theorem]]
-(10) [[Fermat's Last Theorem]]
-(11) [[Galois representation]]
-(13) [[elliptic-curve cryptography]]
-(15) [[arithmetic geometry]]
+* (1) [[algebraic curve]]
+* (2) [[torus]]
+* (4) [[Mordell–Weil theorem]]
+* (5) [[modular form]]
+* (7) **elliptic curve theorem**
+* (8) [[modularity theorem]]
+* (10) [[Fermat's Last Theorem]]
+* (11) [[Galois representation]]
+* (13) [[elliptic-curve cryptography]]
+* (15) [[arithmetic geometry]]
 
 ### discovery value
 Rosetta Stone of Modern Number Theory — Unpacks the **elliptic curve theorem** (encompassing the **Mordell–Weil theorem** and the **Taniyama–Shimura–Weil modularity theorem** proved by **Wiles** and **Breuil–Conrad–Diamond–Taylor**), delivered as a **1-for-1 standalone theorem seed** with strictly Australian/British orthography!
@@ -10314,12 +10204,10 @@ Rosetta Stone of Modern Number Theory — Unpacks the **elliptic curve theorem**
 * **Entry Status:** Standalone Theorem Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Galois theorem
+## Galois theorem
 
-noun phrase (abstract algebra, field theory & polynomial solvability · Évariste Galois) · /ˈɡæl.wɑː ˌθɪə.rəm/ · 13 letters (14 chars) · Abstract Algebra, Field Theory & Group Theory / Correspondence Between Intermediate Fields & Normal Subgroups · Standalone Theorem Seed
+*noun phrase* · (abstract algebra, field theory & polynomial solvability · Évariste Galois) · /ˈɡæl.wɑː ˌθɪə.rəm/ · 13 letters (14 chars) · Abstract Algebra, Field Theory & Group Theory / Correspondence Between Intermediate Fields & Normal Subgroups · Standalone Theorem Seed
 
 ### etymology
 Formulated between **1829** and **May 1832** by brilliant young French mathematician and republican firebrand **Évariste Galois** (who frantically revised his manuscripts on the night before the fatal duel that claimed his life at age **20** on **31 May 1832**), and finally published in **1846** by **Joseph Liouville**. Extending the permutation ideas of **Joseph-Louis Lagrange** and **Paolo Ruffini**, **Galois's fundamental theorem** establishes an **order-reversing one-to-one correspondence** between the **intermediate fields** of a Galois field extension and the **subgroups** of its **Galois group** of field automorphisms—transforming ancient polynomial root-finding problems into pure **group theory** and proving that a polynomial is **solvable by radicals** if and only if its Galois group is a **solvable group**!
@@ -10409,16 +10297,16 @@ Galois theorem fundamental theorem of Galois theory Evariste Galois Galois group
 </details>
 
 ### lexomasticon continuum
-(1) [[polynomial]]
-(2) [[field extension]]
-(4) [[automorphism]]
-(5) [[Galois group]]
-(7) **Galois theorem**
-(8) [[solvable group]]
-(10) [[Abel–Ruffini theorem]]
-(11) [[normal subgroup]]
-(13) [[finite field]]
-(15) [[abstract algebra]]
+* (1) [[polynomial]]
+* (2) [[field extension]]
+* (4) [[automorphism]]
+* (5) [[Galois group]]
+* (7) **Galois theorem**
+* (8) [[solvable group]]
+* (10) [[Abel–Ruffini theorem]]
+* (11) [[normal subgroup]]
+* (13) [[finite field]]
+* (15) [[abstract algebra]]
 
 ### discovery value
 Birthplace of Modern Group & Field Theory — Unpacks the **Galois theorem** (**fundamental theorem of Galois theory**, conceived by **Évariste Galois** in **1832** and published by **Liouville** in **1846**), revealing the mirror lattice between field extensions and symmetry groups as a **1-for-1 standalone theorem seed**!
@@ -10428,12 +10316,10 @@ Birthplace of Modern Group & Field Theory — Unpacks the **Galois theorem** (**
 * **Entry Status:** Standalone Theorem Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-quintic polynomial theorem
+## quintic polynomial theorem
 
-noun phrase (algebraic equations, Abel–Ruffini impossibility & ultraradicals · Paolo Ruffini, Niels Henrik Abel & Évariste Galois) · /ˈkwɪn.tɪk ˌpɒl.ɪˈnəʊ.mi.əl ˌθɪə.rəm/ · 24 letters (26 chars) · Algebra, Equation Theory & Special Functions / Unsolvability of General Degree-Five Equations by Radicals · Standalone Theorem Seed
+*noun phrase* · (algebraic equations, Abel–Ruffini impossibility & ultraradicals · Paolo Ruffini, Niels Henrik Abel & Évariste Galois) · /ˈkwɪn.tɪk ˌpɒl.ɪˈnəʊ.mi.əl ˌθɪə.rəm/ · 24 letters (26 chars) · Algebra, Equation Theory & Special Functions / Unsolvability of General Degree-Five Equations by Radicals · Standalone Theorem Seed
 
 ### etymology
 Blending **quintic** (from Latin *quintus* = *"fifth"*, denoting a degree-five polynomial ax⁵ + bx⁴ + cx³ + dx² + ex + f = 0), **polynomial** (coined in the **17th century** from Greek *poly-* *"many"* + Latin *nomen* *"name, term"*), and **theorem**. Following Renaissance triumphs solving quadratic (Babylonian/al-Khwarizmi), cubic (**del Ferro, Tartaglia, Cardano**, **1545**), and quartic (**Lodovico Ferrari**, **1545**) equations by radicals, **Paolo Ruffini** published a nearly complete impossibility proof in **1799**, **Niels Henrik Abel** gave the first rigorous, universally accepted proof in **1824** (**Abel–Ruffini theorem**), and **Évariste Galois** (**1832**) pinpointed the exact structural cause: the **alternating group A₅** of order **60** is the smallest **non-abelian simple group**, making the symmetric group **S₅** unsolvable by radicals—though **Charles Hermite** (**1858**) famously solved the general quintic using **elliptic modular functions** and **Bring radicals**!
@@ -10523,16 +10409,16 @@ quintic polynomial theorem Abel-Ruffini theorem Niels Henrik Abel Paolo Ruffini 
 </details>
 
 ### lexomasticon continuum
-(1) [[quadratic formula]]
-(2) [[cubic equation]]
-(4) [[quartic equation]]
-(5) [[Abel–Ruffini theorem]]
-(7) **quintic polynomial theorem**
-(8) [[Galois theorem]]
-(10) [[alternating group]]
-(11) [[Bring radical]]
-(13) [[icosahedral symmetry]]
-(15) [[elliptic modular function]]
+* (1) [[quadratic formula]]
+* (2) [[cubic equation]]
+* (4) [[quartic equation]]
+* (5) [[Abel–Ruffini theorem]]
+* (7) **quintic polynomial theorem**
+* (8) [[Galois theorem]]
+* (10) [[alternating group]]
+* (11) [[Bring radical]]
+* (13) [[icosahedral symmetry]]
+* (15) [[elliptic modular function]]
 
 ### discovery value
 Algebra's Great Degree-Five Threshold — Unpacks the **quintic polynomial theorem** (**Abel–Ruffini theorem**, proved by **Paolo Ruffini** in **1799** and **Niels Henrik Abel** in **1824**, and illuminated by **Galois** and **Hermite**), delivered as a **1-for-1 standalone theorem seed** with strictly Australian/British orthography!
@@ -10542,12 +10428,10 @@ Algebra's Great Degree-Five Threshold — Unpacks the **quintic polynomial theor
 * **Entry Status:** Standalone Theorem Seed Operational
 * **Corpus Location:** Q-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-collocation
+## collocation
 
-noun (corpus linguistics, lexicography & syntax · Latin *collocātiō*) · /ˌkɒl.əˈkeɪ.ʃən/ · 11 letters · Corpus Linguistics, Lexicography & Idiomatic Syntax / Habitual Co-Occurrence of Words & Natural Lexical Pairing · Primary Seed (Continuum Set 1/2)
+*noun* · (corpus linguistics, lexicography & syntax · Latin *collocātiō*) · /ˌkɒl.əˈkeɪ.ʃən/ · 11 letters · Corpus Linguistics, Lexicography & Idiomatic Syntax / Habitual Co-Occurrence of Words & Natural Lexical Pairing · Primary Seed (Continuum Set 1/2)
 
 ### etymology
 Borrowed in the **early 16th century** (attested **1510s–1530s**) from **Latin *collocātiō*** = **"a placing together, arrangement, marshalling in order"** (derived from **collocāre** = *"to place together, arrange, station"*, built from assimilating prefix **com-** *"together"* + **locāre** *"to place, locate"* < **locus** *"place"*, exact cousin to **locate**, **local**, **allocate**, **dislocate**, and **colloquium**!). Initially denoting physical arrangement in rhetoric and astronomy, **collocation** was revolutionised in the **1950s** by British linguist **J. R. Firth** (*"You shall know a word by the company it keeps!"*) to describe the **habitual, non-random co-occurrence of words** in natural language!
@@ -10637,16 +10521,16 @@ collocation J R Firth corpus linguistics Latin collocare word co-occurrence etym
 </details>
 
 ### lexomasticon continuum
-(1) [[lexeme]]
-(2) [[syntax]]
-(4) [[juxtaposition]]
-(5) [[concordance]]
-(7) **collocation**
-(8) [[phraseology]]
-(10) [[idiom]]
-(11) [[lexicography]]
-(13) [[corpus linguistics]]
-(15) [[semantics]]
+* (1) [[lexeme]]
+* (2) [[syntax]]
+* (4) [[juxtaposition]]
+* (5) [[concordance]]
+* (7) **collocation**
+* (8) [[phraseology]]
+* (10) [[idiom]]
+* (11) [[lexicography]]
+* (13) [[corpus linguistics]]
+* (15) [[semantics]]
 
 ### discovery value
 Cornerstone of Idiomatic Fluency & Corpus Linguistics — Unpacks **collocation** (attested **1510s** from Latin *collocātiō* "a placing together", and immortalised by **J. R. Firth** in **1957**), illuminating how words naturally keep company at **central fulcrum `(7)`**!
@@ -10656,12 +10540,10 @@ Cornerstone of Idiomatic Fluency & Corpus Linguistics — Unpacks **collocation*
 * **Entry Status:** Unified Blueprint Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Tawrah
+## Tawrah
 
-proper noun (Islamic theology, comparative scripture, Arabic *Tawrāh* & Hebrew *Tōrāh*) · /ˈtɔː.rə/ · 6 letters · Islamic Theology, Comparative Scripture & Semitic Philology / Revealed Law Given to Prophet Mūsā (Moses) in the Qurʾān · Continuum Seed (1 of 4 for injeel)
+*proper noun* · (Islamic theology, comparative scripture, Arabic *Tawrāh* & Hebrew *Tōrāh*) · /ˈtɔː.rə/ · 6 letters · Islamic Theology, Comparative Scripture & Semitic Philology / Revealed Law Given to Prophet Mūsā (Moses) in the Qurʾān · Continuum Seed (1 of 4 for injeel)
 
 ### etymology
 Borrowed into English from **Classical Arabic *Tawrāh* (تَوْرَاة)**, the Qurʾānic name for the **divine revelation bestowed upon Prophet Mūsā (Moses)**, attested **eighteen times** in the **Qurʾān** (including *Sūrat Āl ʿImrān* 3:3, *Sūrat al-Māʾidah* 5:44, and *Sūrat al-Ṣaff* 61:6). Transmitted via **Jewish Palestinian Aramaic *ʾōraytā*** or directly adapted from **Biblical Hebrew *Tōrāh* (תּוֹרָה)** = **"instruction, teaching, law, direction"** (from verbal root **y-r-h (י-ר-ה)** = *"to throw, point out, guide, teach"*, exact cognate of English **Torah**), while classical Arabic lexicographers also connected *Tawrāh* to verbal root **w-r-y (و-ر-ي)** = *"to kindle fire, strike a spark of light"*.
@@ -10751,16 +10633,16 @@ Tawrah Tawrat Quran etymology Hebrew Torah Aramaic Musa Islamic scripture Injeel
 </details>
 
 ### lexomasticon continuum
-(1) [[Abrahamic]]
-(2) [[scripture]]
-(4) [[revelation]]
-(5) [[Torah]]
-(7) **Tawrah**
-(8) [[Zabur]]
-(10) [[injeel]]
-(11) [[Quran]]
-(13) [[prophethood]]
-(15) [[philology]]
+* (1) [[Abrahamic]]
+* (2) [[scripture]]
+* (4) [[revelation]]
+* (5) [[Torah]]
+* (7) **Tawrah**
+* (8) [[Zabur]]
+* (10) [[injeel]]
+* (11) [[Quran]]
+* (13) [[prophethood]]
+* (15) [[philology]]
 
 ### discovery value
 Primary Abrahamic Scriptural Pillar — Unpacks **Tawrah** (Arabic *Tawrāh*, attested 18 times in the Qurʾān as the revelation to Mūsā and direct Semitic cousin to Hebrew *Tōrāh*), standing as Continuum Seed **1 of 4** for **injeel** at central fulcrum `(7)`!
@@ -10770,12 +10652,10 @@ Primary Abrahamic Scriptural Pillar — Unpacks **Tawrah** (Arabic *Tawrāh*, at
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** T-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Zabur
+## Zabur
 
-proper noun (Islamic theology, comparative scripture, Arabic *Zabūr* & Hebrew *Mizmōr*) · /zəˈbʊə/ · 5 letters · Islamic Theology, Sacred Hymnody & Semitic Philology / Revealed Psalms Given to Prophet Dāwūd (David) in the Qurʾān · Continuum Seed (2 of 4 for injeel)
+*proper noun* · (Islamic theology, comparative scripture, Arabic *Zabūr* & Hebrew *Mizmōr*) · /zəˈbʊə/ · 5 letters · Islamic Theology, Sacred Hymnody & Semitic Philology / Revealed Psalms Given to Prophet Dāwūd (David) in the Qurʾān · Continuum Seed (2 of 4 for injeel)
 
 ### etymology
 Borrowed into English from **Classical Arabic *Zabūr* (زَبُور)**, the Qurʾānic name for the **divine scripture bestowed upon Prophet Dāwūd (David)**, attested **three times** in the **Qurʾān** (*Sūrat al-Nisāʾ* 4:163, *Sūrat al-Isrāʾ* 17:55, and *Sūrat al-Anbiyāʾ* 21:105, which famously echoes Psalm 37:29: *"My righteous servants shall inherit the earth"*). Derived from the **Semitic root z-b-r (ز-ب-ر)** = **"to write, inscribe on stone or palm-leaf, engrave firmly"** (attested in pre-Islamic **Ancient South Arabian *zbr*** = *"inscribed document, wooden stick inscription"* and carrying phonological resonance with Hebrew **mizmōr** = *"psalm, song accompanied by strings"*, from *zāmar* = *"to pluck strings, sing praise"*).
@@ -10865,16 +10745,16 @@ Zabur Quran etymology Psalms Dawud Semitic root zbr Islamic scripture Injeel
 </details>
 
 ### lexomasticon continuum
-(1) [[epigraphy]]
-(2) [[hymnody]]
-(4) [[Tawrah]]
-(5) [[Psalms]]
-(7) **Zabur**
-(8) [[injeel]]
-(10) [[Quran]]
-(11) [[scripture]]
-(13) [[revelation]]
-(15) [[Abrahamic]]
+* (1) [[epigraphy]]
+* (2) [[hymnody]]
+* (4) [[Tawrah]]
+* (5) [[Psalms]]
+* (7) **Zabur**
+* (8) [[injeel]]
+* (10) [[Quran]]
+* (11) [[scripture]]
+* (13) [[revelation]]
+* (15) [[Abrahamic]]
 
 ### discovery value
 High-Scoring Semitic Epigraphic & Devotional Jewel — Unpacks **Zabur** (**16 Scrabble points** with **Z**, attested in the Qurʾān as the Davidic Psalter and rooted in ancient Arabian *z-b-r* "to inscribe"), standing as Continuum Seed **2 of 4** for **injeel** at central fulcrum `(7)`!
@@ -10884,12 +10764,10 @@ High-Scoring Semitic Epigraphic & Devotional Jewel — Unpacks **Zabur** (**16 S
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** Z-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-revelation
+## revelation
 
-noun (theology, epistemology, disclosure & Latin *revēlātiō*) · /ˌrev.əˈleɪ.ʃən/ · 10 letters · Theology, Epistemology & Literary Discovery / Act of Uncovering Hidden Truth or Divine Disclosure · Continuum Seed (3 of 4 for injeel)
+*noun* · (theology, epistemology, disclosure & Latin *revēlātiō*) · /ˌrev.əˈleɪ.ʃən/ · 10 letters · Theology, Epistemology & Literary Discovery / Act of Uncovering Hidden Truth or Divine Disclosure · Continuum Seed (3 of 4 for injeel)
 
 ### etymology
 Borrowed into English in the **14th century** (attested **c. 1300** in Middle English) via **Old French *revelacion*** from **Late Latin *revēlātiō, revēlātiōnis*** = **"an uncovering, unveiling, disclosure"** (noun of action from **Latin *revēlāre*** = *"to unveil, uncover, lay bare"*, formed from **re-** = *"back, opposite, un-"* + **vēlāre** = *"to cover, veil"*, from **vēlum** = *"veil, curtain, sail"*, exact cousin to **veil**, **reveal**, **velum**, and **velour**, and translating Ancient Greek **apokálypsis** = *"uncovering"*). Capturing the dramatic drawing back of a curtain to expose truth, **revelation** unites sacred theology with sudden intellectual epiphany!
@@ -10979,16 +10857,16 @@ revelation etymology Latin revelare velum apocalypse theology epiphany
 </details>
 
 ### lexomasticon continuum
-(1) [[concealment]]
-(2) [[veil]]
-(4) [[disclosure]]
-(5) [[epiphany]]
-(7) **revelation**
-(8) [[scripture]]
-(10) [[injeel]]
-(11) [[prophethood]]
-(13) [[apocalypse]]
-(15) [[epistemology]]
+* (1) [[concealment]]
+* (2) [[veil]]
+* (4) [[disclosure]]
+* (5) [[epiphany]]
+* (7) **revelation**
+* (8) [[scripture]]
+* (10) [[injeel]]
+* (11) [[prophethood]]
+* (13) [[apocalypse]]
+* (15) [[epistemology]]
 
 ### discovery value
 Core Theological & Epistemological Bridge — Unpacks **revelation** (attested **c. 1300** from Latin *revēlātiō* "an unveiling", calquing Greek *apokálypsis*), illuminating both sacred scripture and sudden discovery as Continuum Seed **3 of 4** for **injeel** at central fulcrum `(7)`!
@@ -10998,12 +10876,10 @@ Core Theological & Epistemological Bridge — Unpacks **revelation** (attested *
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** R-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-gospel
+## gospel
 
-noun (Old English philology, biblical history, music & *gōdspel*) · /ˈɡɒs.pəl/ · 6 letters · Old English Philology, Biblical History & Cultural Idiom / Good Tidings and the Core Narrative of Jesus's Life and Teachings · Continuum Seed (4 of 4 for injeel)
+*noun* · (Old English philology, biblical history, music & *gōdspel*) · /ˈɡɒs.pəl/ · 6 letters · Old English Philology, Biblical History & Cultural Idiom / Good Tidings and the Core Narrative of Jesus's Life and Teachings · Continuum Seed (4 of 4 for injeel)
 
 ### etymology
 Inherited directly from **Old English *gōdspel*** (attested **c. 900s** in the Lindisfarne and West Saxon Gospels), a **loan-translation (calque)** of **Ecclesiastical Latin *bona adnūntiātiō* / *evangelium*** and **Ancient Greek *euangélion*** = **"good news, glad tidings"**! Formed from **Old English *gōd*** = *"good"* + **spel** = *"story, news, tidings, discourse"* (cousin to **spell**, **spellbound**, and **spiel**), the long *ō* shortened before the consonant cluster *dsp*, shifting the sense from "good story" to "God-story" in folk etymology—making **gospel** the direct Germanic twin of both Greek **evangel** and Arabic **Injeel**!
@@ -11093,16 +10969,16 @@ gospel etymology Old English godspel calque Greek euangelion Injeel evangel
 </details>
 
 ### lexomasticon continuum
-(1) [[calque]]
-(2) [[philology]]
-(4) [[evangel]]
-(5) [[injeel]]
-(7) **gospel**
-(8) [[scripture]]
-(10) [[testament]]
-(11) [[revelation]]
-(13) [[parable]]
-(15) [[hymnody]]
+* (1) [[calque]]
+* (2) [[philology]]
+* (4) [[evangel]]
+* (5) [[injeel]]
+* (7) **gospel**
+* (8) [[scripture]]
+* (10) [[testament]]
+* (11) [[revelation]]
+* (13) [[parable]]
+* (15) [[hymnody]]
 
 ### discovery value
 Germanic Calque Twin of *Injeel* & *Evangel* — Unpacks **gospel** (from Old English *gōdspel* "good story", a 6-letter isogrammatic loan-translation of Greek *euangélion*), closing the 4-card continuum for **injeel** at central fulcrum `(7)`!
@@ -11112,12 +10988,10 @@ Germanic Calque Twin of *Injeel* & *Evangel* — Unpacks **gospel** (from Old En
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-polyhedron
+## polyhedron
 
-noun (solid geometry, Euler's formula & Greek *polýedros*) · /ˌpɒl.iˈhiː.drən/ · 10 letters · Solid Geometry, Crystallography & Topology / Three-Dimensional Solid Bounded by Flat Polygonal Faces · Continuum Seed (1 of 4 for noperthedron)
+*noun* · (solid geometry, Euler's formula & Greek *polýedros*) · /ˌpɒl.iˈhiː.drən/ · 10 letters · Solid Geometry, Crystallography & Topology / Three-Dimensional Solid Bounded by Flat Polygonal Faces · Continuum Seed (1 of 4 for noperthedron)
 
 ### etymology
 Borrowed into English in the **late 16th century** (attested **1570** in **Henry Billingsley's** landmark first English translation of **Euclid's *Elements***, with preface by **John Dee**) from **Late Greek *polýedron*** = **"solid with many bases or faces"** (neuter of **Ancient Greek *polýedros*** = *"many-seated, having many faces"*, formed from **polýs** = *"many"* + **hédra** = *"seat, base, geometric face"*, exact root sibling to **tetrahedron**, **cube/hexahedron**, **octahedron**, **dodecahedron**, **icosahedron**, and **noperthedron**!). Governed by **Leonhard Euler's** celebrated topological invariant $V - E + F = 2$ for convex solids, **polyhedron** is the foundational genus of three-dimensional faceted geometry!
@@ -11207,16 +11081,16 @@ polyhedron etymology Greek polyedros Euclid Henry Billingsley Euler formula soli
 </details>
 
 ### lexomasticon continuum
-(1) [[polygon]]
-(2) [[geometry]]
-(4) [[tetrahedron]]
-(5) [[dodecahedron]]
-(7) **polyhedron**
-(8) [[noperthedron]]
-(10) [[polytope]]
-(11) [[convexity]]
-(13) [[crystallography]]
-(15) [[topology]]
+* (1) [[polygon]]
+* (2) [[geometry]]
+* (4) [[tetrahedron]]
+* (5) [[dodecahedron]]
+* (7) **polyhedron**
+* (8) [[noperthedron]]
+* (10) [[polytope]]
+* (11) [[convexity]]
+* (13) [[crystallography]]
+* (15) [[topology]]
 
 ### discovery value
 Foundational 3D Geometric Genus — Unpacks **polyhedron** (introduced into English in **1570** via Henry Billingsley's translation of Euclid from Greek *polýedros*), providing the overarching structural class for **noperthedron** as Continuum Seed **1 of 4** at central fulcrum `(7)`!
@@ -11226,12 +11100,10 @@ Foundational 3D Geometric Genus — Unpacks **polyhedron** (introduced into Engl
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-convexity
+## convexity
 
-noun (geometry, optimisation theory, optics & Latin *convexitās*) · /kənˈvek.sɪ.ti/ · 9 letters · Geometry, Optimisation Theory & Optics / Outward Curvature or Line-Segment Containment Property · Continuum Seed (2 of 4 for noperthedron)
+*noun* · (geometry, optimisation theory, optics & Latin *convexitās*) · /kənˈvek.sɪ.ti/ · 9 letters · Geometry, Optimisation Theory & Optics / Outward Curvature or Line-Segment Containment Property · Continuum Seed (2 of 4 for noperthedron)
 
 ### etymology
 Borrowed into English in the **late 16th century** (attested **1570s**, alongside **convex** in **1571**) from **Late Latin *convexitās, convexitātis*** = **"vaultedness, arching outward curvature"** (from **Latin *convexus*** = *"vaulted, arched, rounded outward"*, formed from **com-** = *"together"* + **vehere** = *"to carry, draw together"*, cousin to **vehicle**, **vector**, **convey**, and **convection**!). In modern mathematics, **convexity** defines any set containing the entire straight line segment between any two of its points—the exact geometric condition under which the **noperthedron** broke Rupert's conjecture!
@@ -11321,16 +11193,16 @@ convexity etymology Latin convexus geometry optimization convex hull Rupert's pr
 </details>
 
 ### lexomasticon continuum
-(1) [[concavity]]
-(2) [[optics]]
-(4) [[hull]]
-(5) [[polyhedron]]
-(7) **convexity**
-(8) [[noperthedron]]
-(10) [[polytope]]
-(11) [[optimisation]]
-(13) [[geometry]]
-(15) [[analysis]]
+* (1) [[concavity]]
+* (2) [[optics]]
+* (4) [[hull]]
+* (5) [[polyhedron]]
+* (7) **convexity**
+* (8) [[noperthedron]]
+* (10) [[polytope]]
+* (11) [[optimisation]]
+* (13) [[geometry]]
+* (15) [[analysis]]
 
 ### discovery value
 High-Scoring Isogrammatic Geometry Anchor — Unpacks **convexity** (**21 Scrabble points** across 9 unique letters including **V, X, Y**, attested **1570s** from Latin *convexus*), illuminating the exact condition tested by **noperthedron** as Continuum Seed **2 of 4** at central fulcrum `(7)`!
@@ -11340,12 +11212,10 @@ High-Scoring Isogrammatic Geometry Anchor — Unpacks **convexity** (**21 Scrabb
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-counterexample
+## counterexample
 
-noun (logic, mathematics, philosophy & Latin *contrā* + *exemplum*) · /ˌkaʊn.tər.ɪɡˈzɑːm.pəl/ · 14 letters · Logic, Mathematics & Philosophy of Science / Single Valid Instance That Refutes a Universal Claim · Continuum Seed (3 of 4 for noperthedron)
+*noun* · (logic, mathematics, philosophy & Latin *contrā* + *exemplum*) · /ˌkaʊn.tər.ɪɡˈzɑːm.pəl/ · 14 letters · Logic, Mathematics & Philosophy of Science / Single Valid Instance That Refutes a Universal Claim · Continuum Seed (3 of 4 for noperthedron)
 
 ### etymology
 Compounded in English in the **mid-19th century** (attested **1850s** in formal logic and mathematics) from **counter-** (via Anglo-Norman *countre-* from **Latin *contrā*** = *"against, opposite, in return"*) + **example** (via Old French *example* from **Latin *exemplum*** = *"sample, pattern, specimen, model"*, from *eximere* = *"to take out, select"*, cousin to **exemplar**, **exempt**, and **sample**). Demonstrating the supreme logical asymmetry of proof—where a million confirming cases never prove a universal law, yet **one single counterexample refutes it forever**—**counterexample** is the decisive scalpel of deductive science!
@@ -11435,16 +11305,16 @@ counterexample etymology logic falsification black swan noperthedron conjecture 
 </details>
 
 ### lexomasticon continuum
-(1) [[conjecture]]
-(2) [[logic]]
-(4) [[anomaly]]
-(5) [[falsification]]
-(7) **counterexample**
-(8) [[noperthedron]]
-(10) [[refutation]]
-(11) [[paradox]]
-(13) [[proof]]
-(15) [[epistemology]]
+* (1) [[conjecture]]
+* (2) [[logic]]
+* (4) [[anomaly]]
+* (5) [[falsification]]
+* (7) **counterexample**
+* (8) [[noperthedron]]
+* (10) [[refutation]]
+* (11) [[paradox]]
+* (13) [[proof]]
+* (15) [[epistemology]]
 
 ### discovery value
 Decisive Logical & Scientific Scalpel — Unpacks **counterexample** (**25 Scrabble points** with **X**, attested **1850s** from Latin *contrā* + *exemplum*, famously embodied in Western Australia's black swans and the 2025 **noperthedron**), standing as Continuum Seed **3 of 4** at central fulcrum `(7)`!
@@ -11454,12 +11324,10 @@ Decisive Logical & Scientific Scalpel — Unpacks **counterexample** (**25 Scrab
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-dodecahedron
+## dodecahedron
 
-noun (Platonic solids, cosmology, Rupert's property & Greek *dōdekáedron*) · /ˌdəʊ.dek.əˈhiː.drən/ · 12 letters · Solid Geometry, Classical Cosmology & Group Theory / Regular Twelve-Faced Polyhedron of Pentagonal Faces · Continuum Seed (4 of 4 for noperthedron)
+*noun* · (Platonic solids, cosmology, Rupert's property & Greek *dōdekáedron*) · /ˌdəʊ.dek.əˈhiː.drən/ · 12 letters · Solid Geometry, Classical Cosmology & Group Theory / Regular Twelve-Faced Polyhedron of Pentagonal Faces · Continuum Seed (4 of 4 for noperthedron)
 
 ### etymology
 Borrowed into English in the **late 16th century** (attested **1570** in **Henry Billingsley's** translation of **Euclid's *Elements***) from **Ancient Greek *dōdekáedron*** (δωδεκάεδρον) = **"twelve-faced solid"** (formed from **dōdeka** = *"twelve"*, from *dúo* "two" + *déka* "ten" + **hédra** = *"seat, base, geometric face"*). Celebrated in **Plato's *Timaeus*** as the geometric emblem of the **cosmos itself** (the fifth element, *aether*, adorning the twelve constellations of the zodiac), the regular **dodecahedron** has **12 regular pentagonal faces**, **30 edges**, **20 vertices**, **icosahedral symmetry of order 120**, and was **rigorously proved to possess Rupert's property**—forming the direct positive foil to the 2025 **noperthedron**!
@@ -11549,16 +11417,16 @@ dodecahedron etymology Greek dodekaedron Platonic solid Timaeus Rupert's propert
 </details>
 
 ### lexomasticon continuum
-(1) [[pentagon]]
-(2) [[Plato]]
-(4) [[icosahedron]]
-(5) [[polyhedron]]
-(7) **dodecahedron**
-(8) [[noperthedron]]
-(10) [[symmetry]]
-(11) [[quasicrystal]]
-(13) [[geometry]]
-(15) [[cosmology]]
+* (1) [[pentagon]]
+* (2) [[Plato]]
+* (4) [[icosahedron]]
+* (5) [[polyhedron]]
+* (7) **dodecahedron**
+* (8) [[noperthedron]]
+* (10) [[symmetry]]
+* (11) [[quasicrystal]]
+* (13) [[geometry]]
+* (15) [[cosmology]]
 
 ### discovery value
 Cosmic Platonic Solid & Rupert-Positive Foil — Unpacks **dodecahedron** (attested **1570** from Greek *dōdekáedron* "twelve-faced solid", Plato's emblem of the universe and a proved Rupert-positive solid), closing the 4-card continuum for **noperthedron** at central fulcrum `(7)`!
@@ -11568,12 +11436,10 @@ Cosmic Platonic Solid & Rupert-Positive Foil — Unpacks **dodecahedron** (attes
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Conway's circle theorem
+## Conway's circle theorem
 
-noun phrase (plane geometry, triangle centres & John Horton Conway) · /ˈkɒn.weɪz ˈsɜː.kəl ˌθɪə.rəm/ · 20 letters (22 chars) · Plane Geometry, Triangle Centres & Classical Euclidean Proofs / Concyclicity of Six Side-Extension Endpoints Around the Incentre · Standalone Theorem Seed
+*noun phrase* · (plane geometry, triangle centres & John Horton Conway) · /ˈkɒn.weɪz ˈsɜː.kəl ˌθɪə.rəm/ · 20 letters (22 chars) · Plane Geometry, Triangle Centres & Classical Euclidean Proofs / Concyclicity of Six Side-Extension Endpoints Around the Incentre · Standalone Theorem Seed
 
 ### etymology
 Named after British-born mathematician **John Horton Conway** (**1937–2020**), who popularised and playfully proved this jewel of **Euclidean plane geometry** (earlier noted in nineteenth-century triangle-geometry literature and generalised by **Michael de Villiers** and **Burkard Polster** as the *side-divider* or *windscreen-wiper theorem*). Extending each of the three sides of any triangle $ABC$ past both endpoints by the length of the **opposite side** produces **six points** that always lie on a **single common circle** whose centre is the **incentre $I$** of the triangle—a result Conway famously demonstrated by sliding equal-length chords around the incircle!
@@ -11663,16 +11529,16 @@ Conway's circle theorem John Horton Conway incentre radius r^2 + s^2 concyclic g
 </details>
 
 ### lexomasticon continuum
-(1) [[Euclidean geometry]]
-(2) [[triangle]]
-(4) [[incircle]]
-(5) [[incentre]]
-(7) **Conway's circle theorem**
-(8) [[concyclic]]
-(10) [[nine-point circle]]
-(11) [[circle of Apollonius]]
-(13) [[semiperimeter]]
-(15) [[topology]]
+* (1) [[Euclidean geometry]]
+* (2) [[triangle]]
+* (4) [[incircle]]
+* (5) [[incentre]]
+* (7) **Conway's circle theorem**
+* (8) [[concyclic]]
+* (10) [[nine-point circle]]
+* (11) [[circle of Apollonius]]
+* (13) [[semiperimeter]]
+* (15) [[topology]]
 
 ### discovery value
 Playful Euclidean Triangle Jewel — Unpacks **Conway's circle theorem** (championed by **John Horton Conway**, proving that extending a triangle's sides by opposite side lengths yields six concyclic points around the incentre with radius $\sqrt{r^2+s^2}$), delivered as a **1-for-1 standalone theorem seed**!
@@ -11682,12 +11548,10 @@ Playful Euclidean Triangle Jewel — Unpacks **Conway's circle theorem** (champi
 * **Entry Status:** Standalone Theorem Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-mellisonant
+## mellisonant
 
-adjective (literary aesthetics, acoustics & Latin *mel* + *sonāns*) · /mɛˈlɪs.ə.nənt/ · 11 letters · Literary Aesthetics, Phonetics & Musicality / Sweet-Sounding, Honey-Toned and Smoothly Melodious · Primary Seed
+*adjective* · (literary aesthetics, acoustics & Latin *mel* + *sonāns*) · /mɛˈlɪs.ə.nənt/ · 11 letters · Literary Aesthetics, Phonetics & Musicality / Sweet-Sounding, Honey-Toned and Smoothly Melodious · Primary Seed
 
 ### etymology
 Coined in English in the **early 17th century** (attested **1623** in **Henry Cockeram's *The English Dictionarie***) from **Latin *mel, mellis*** = **"honey"** (cousin to **mellifluous**, **marmalade**, **melissa**, and **molasses**) + **Latin *sonāns, sonantis*** = **"sounding, resounding"** (present participle of **sonāre** = *"to sound, resound"*, cousin to **resonant**, **consonant**, **dissonant**, **sonata**, and **sonnet**). Combining the golden sweetness of *mel* with the ringing resonance of *sonāns*, **mellisonant** is a rare, musical treasure for voices, instruments, and verse!
@@ -11777,16 +11641,16 @@ mellisonant etymology Henry Cockeram 1623 Latin mel sonans mellifluous euphony
 </details>
 
 ### lexomasticon continuum
-(1) [[timbre]]
-(2) [[prosody]]
-(4) [[euphony]]
-(5) [[dulcet]]
-(7) **mellisonant**
-(8) [[mellifluous]]
-(10) [[sonorous]]
-(11) [[cadence]]
-(13) [[lyrical]]
-(15) [[cacophony]]
+* (1) [[timbre]]
+* (2) [[prosody]]
+* (4) [[euphony]]
+* (5) [[dulcet]]
+* (7) **mellisonant**
+* (8) [[mellifluous]]
+* (10) [[sonorous]]
+* (11) [[cadence]]
+* (13) [[lyrical]]
+* (15) [[cacophony]]
 
 ### discovery value
 Rare 1623 Euphonic Jewel — Unpacks **mellisonant** (first recorded in **Henry Cockeram's** 1623 *English Dictionarie* from Latin *mel* "honey" + *sonāns* "sounding"), anchoring **central fulcrum `(7)`** of your euphony and poetic-acoustics continuum!
@@ -11796,12 +11660,10 @@ Rare 1623 Euphonic Jewel — Unpacks **mellisonant** (first recorded in **Henry 
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-mellifluous
+## mellifluous
 
-adjective (rhetoric, vocal aesthetics, music & Latin *mel* + *fluere*) · /mɛˈlɪf.lu.əs/ · 11 letters · Rhetoric, Vocal Aesthetics & Musicality / Flowing Smoothly with Honeyed Sweetness · Continuum Seed (1 of 4 for mellisonant)
+*adjective* · (rhetoric, vocal aesthetics, music & Latin *mel* + *fluere*) · /mɛˈlɪf.lu.əs/ · 11 letters · Rhetoric, Vocal Aesthetics & Musicality / Flowing Smoothly with Honeyed Sweetness · Continuum Seed (1 of 4 for mellisonant)
 
 ### etymology
 Borrowed into English in the **late 15th century** (attested **c. 1480s**, alongside **mellifluent** in the early 15th century) from **Late Latin *mellifluus*** = **"flowing with honey, honey-sweet"** (formed from **Latin *mel, mellis*** = *"honey"* + **fluere** = *"to flow"*, cousin to **fluent**, **fluid**, **affluent**, **confluence**, and **mellisonant**). Whereas **mellisonant** emphasises *ringing sweetness of sound*, **mellifluous** captures **unbroken, liquid smoothness of flow** in voice, prose, or melody!
@@ -11891,16 +11753,16 @@ mellifluous etymology Late Latin mellifluus mel fluere Doctor Mellifluus melliso
 </details>
 
 ### lexomasticon continuum
-(1) [[fluent]]
-(2) [[legato]]
-(4) [[dulcet]]
-(5) [[mellisonant]]
-(7) **mellifluous**
-(8) [[euphony]]
-(10) [[eloquence]]
-(11) [[sonorous]]
-(13) [[cadence]]
-(15) [[rhetoric]]
+* (1) [[fluent]]
+* (2) [[legato]]
+* (4) [[dulcet]]
+* (5) [[mellisonant]]
+* (7) **mellifluous**
+* (8) [[euphony]]
+* (10) [[eloquence]]
+* (11) [[sonorous]]
+* (13) [[cadence]]
+* (15) [[rhetoric]]
 
 ### discovery value
 Direct Etymological Twin of *Mellisonant* — Unpacks **mellifluous** (attested **1480s** from Late Latin *mellifluus* "flowing with honey", triple-L **16-point** Scrabble gem), standing as Continuum Seed **1 of 4** for **mellisonant** at central fulcrum `(7)`!
@@ -11910,12 +11772,10 @@ Direct Etymological Twin of *Mellisonant* — Unpacks **mellifluous** (attested 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-dulcet
+## dulcet
 
-adjective (sensory aesthetics, music, Shakespearean diction & Latin *dulcis*) · /ˈdʌl.sɪt/ · 6 letters · Sensory Aesthetics, Music & Poetic Diction / Sweet, Soothing and Gently Melodious · Continuum Seed (2 of 4 for mellisonant)
+*adjective* · (sensory aesthetics, music, Shakespearean diction & Latin *dulcis*) · /ˈdʌl.sɪt/ · 6 letters · Sensory Aesthetics, Music & Poetic Diction / Sweet, Soothing and Gently Melodious · Continuum Seed (2 of 4 for mellisonant)
 
 ### etymology
 Borrowed into English in the **late 14th century** (attested **c. 1380s** as *doucet* via **Old French *doucet***, diminutive of *douz* = *"sweet"*, and respelled in the **16th century** after **Latin *dulcis*** = *"sweet, pleasant, charming"*, exact cousin to **dulcimer**, **dulcify**, **billet-doux**, and **dolce**). Immortalised in Shakespeare's *A Midsummer Night's Dream* (*"uttering such dulcet and harmonious breath"*), **dulcet** captures gentle, soothing sweetness—often heard in the affectionate phrase *dulcet tones*!
@@ -12005,16 +11865,16 @@ dulcet etymology Latin dulcis Old French doucet Shakespeare dulcimer mellisonant
 </details>
 
 ### lexomasticon continuum
-(1) [[harmony]]
-(2) [[dulcimer]]
-(4) [[soothing]]
-(5) [[mellifluous]]
-(7) **dulcet**
-(8) [[mellisonant]]
-(10) [[euphony]]
-(11) [[lyrical]]
-(13) [[cadence]]
-(15) [[consonance]]
+* (1) [[harmony]]
+* (2) [[dulcimer]]
+* (4) [[soothing]]
+* (5) [[mellifluous]]
+* (7) **dulcet**
+* (8) [[mellisonant]]
+* (10) [[euphony]]
+* (11) [[lyrical]]
+* (13) [[cadence]]
+* (15) [[consonance]]
 
 ### discovery value
 Shakespearean & Isogrammatic Euphony Gem — Unpacks **dulcet** (from Middle English *doucet* / Latin *dulcis* "sweet", 6 unique letters), standing as Continuum Seed **2 of 4** for **mellisonant** at central fulcrum `(7)`!
@@ -12024,12 +11884,10 @@ Shakespearean & Isogrammatic Euphony Gem — Unpacks **dulcet** (from Middle Eng
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-euphony
+## euphony
 
-noun (phonetics, poetry, rhetoric & Greek *euphōnía*) · /ˈjuː.fə.ni/ · 7 letters · Phonetics, Poetics & Rhetoric / Pleasing, Harmonious Combination of Spoken Sounds · Continuum Seed (3 of 4 for mellisonant)
+*noun* · (phonetics, poetry, rhetoric & Greek *euphōnía*) · /ˈjuː.fə.ni/ · 7 letters · Phonetics, Poetics & Rhetoric / Pleasing, Harmonious Combination of Spoken Sounds · Continuum Seed (3 of 4 for mellisonant)
 
 ### etymology
 Borrowed into English in the **early 17th century** (attested **1620s**) via **Late Latin *euphōnia*** from **Ancient Greek *euphōnía* (εὐφωνία)** = **"sweetness of voice, pleasantness of sound, harmonious pronunciation"** (formed from **eu-** = *"good, well, pleasing"* + **phōnḗ** = *"voice, sound"*, exact root sibling to **phonetic**, **symphony**, **polyphony**, **telephone**, and **euphonium**, and direct antonym of **cacophony**!). Governing why certain lines of poetry or brand names roll effortlessly off the tongue, **euphony** is the structural science behind every **mellisonant** phrase!
@@ -12119,16 +11977,16 @@ euphony etymology Greek euphonia phonetics cacophony prosody mellisonant
 </details>
 
 ### lexomasticon continuum
-(1) [[phonetics]]
-(2) [[assonance]]
-(4) [[cadence]]
-(5) [[mellisonant]]
-(7) **euphony**
-(8) [[mellifluous]]
-(10) [[dulcet]]
-(11) [[symphony]]
-(13) [[prosody]]
-(15) [[cacophony]]
+* (1) [[phonetics]]
+* (2) [[assonance]]
+* (4) [[cadence]]
+* (5) [[mellisonant]]
+* (7) **euphony**
+* (8) [[mellifluous]]
+* (10) [[dulcet]]
+* (11) [[symphony]]
+* (13) [[prosody]]
+* (15) [[cacophony]]
 
 ### discovery value
 Isogrammatic Phonostylistic Pillar — Unpacks **euphony** (attested **1620s** from Greek *euphōnía* "good voice", 7 unique letters, direct foil to *cacophony*), standing as Continuum Seed **3 of 4** for **mellisonant** at central fulcrum `(7)`!
@@ -12138,12 +11996,10 @@ Isogrammatic Phonostylistic Pillar — Unpacks **euphony** (attested **1620s** f
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-sonorous
+## sonorous
 
-adjective (acoustics, vocal resonance, orchestration & Latin *sonōrus*) · /ˈsɒn.ər.əs/ · 8 letters · Acoustics, Vocal Resonance & Orchestration / Deep, Full, Richly Resonant and Imposing in Sound · Continuum Seed (4 of 4 for mellisonant)
+*adjective* · (acoustics, vocal resonance, orchestration & Latin *sonōrus*) · /ˈsɒn.ər.əs/ · 8 letters · Acoustics, Vocal Resonance & Orchestration / Deep, Full, Richly Resonant and Imposing in Sound · Continuum Seed (4 of 4 for mellisonant)
 
 ### etymology
 Borrowed into English in the **early 17th century** (attested **1610s**, alongside **sonority** in the **1620s**) from **Latin *sonōrus*** = **"loud, deep-sounding, resonant, ringing"** (from **sonor, sonōris** = *"sound, noise, resonance"*, derived from **sonāre** = *"to sound, resound"*, exact root sibling to **mellisonant**, **resonant**, **sonata**, **sonic**, and **unison**). Whereas **dulcet** and **mellisonant** highlight sweetness, **sonorous** adds **cathedral-like depth, fullness, and carrying power**!
@@ -12233,16 +12089,16 @@ sonorous etymology Latin sonorus sonority hierarchy vocal acoustics mellisonant
 </details>
 
 ### lexomasticon continuum
-(1) [[acoustics]]
-(2) [[baritone]]
-(4) [[timbre]]
-(5) [[resonant]]
-(7) **sonorous**
-(8) [[mellisonant]]
-(10) [[euphony]]
-(11) [[cadence]]
-(13) [[oratory]]
-(15) [[prosody]]
+* (1) [[acoustics]]
+* (2) [[baritone]]
+* (4) [[timbre]]
+* (5) [[resonant]]
+* (7) **sonorous**
+* (8) [[mellisonant]]
+* (10) [[euphony]]
+* (11) [[cadence]]
+* (13) [[oratory]]
+* (15) [[prosody]]
 
 ### discovery value
 Cathedral-Resonance Acoustic Anchor — Unpacks **sonorous** (attested **1610s** from Latin *sonōrus* "deep-sounding", direct root cousin of **mellisonant**), closing the 4-card continuum for **mellisonant** at central fulcrum `(7)`!
@@ -12252,12 +12108,10 @@ Cathedral-Resonance Acoustic Anchor — Unpacks **sonorous** (attested **1610s**
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Stoic laws and the five principles
+## Stoic laws and the five principles
 
-noun phrase (Hellenistic philosophy, ethics, Marcus Aurelius & Zeno of Citium) · /ˈstəʊ.ɪk lɔːz ænd ðə faɪv ˈprɪn.sə.pəlz/ · 29 letters (34 chars) · Hellenistic Philosophy, Virtue Ethics & Rational Cosmology / Universal Logos and the Five Core Tenets of Stoic Living · Standalone Philosophical System Seed
+*noun phrase* · (Hellenistic philosophy, ethics, Marcus Aurelius & Zeno of Citium) · /ˈstəʊ.ɪk lɔːz ænd ðə faɪv ˈprɪn.sə.pəlz/ · 29 letters (34 chars) · Hellenistic Philosophy, Virtue Ethics & Rational Cosmology / Universal Logos and the Five Core Tenets of Stoic Living · Standalone Philosophical System Seed
 
 ### etymology
 Named after the **Stoa Poikilē** (*Painted Porch*) in the ancient **Athenian Agora**, where **Zeno of Citium** (**c. 300 BCE**) founded **Stoicism**—later developed by **Cleanthes**, **Chrysippus**, **Seneca**, **Epictetus**, and Roman Emperor **Marcus Aurelius**. In Stoic philosophy, **Stoic Laws** refer to the rational cosmic order (**Logos** / *koinos nomos*, the "common law" of nature and reason) and are operationalised through **five foundational principles**: **(1) Dichotomy of Control** (*prohairesis*—separating what is up to us from externals), **(2) Virtue as the Sole Good** (wisdom, courage, justice, temperance), **(3) Living in Accordance with Nature and Reason** (*homologoumenōs tē physei zēn*), **(4) Amor Fati & Voluntary Endurance** (welcoming fate with equanimity), and **(5) Cosmopolitanism & Sympatheia** (universal human kinship and cosmic interconnectedness).
@@ -12347,16 +12201,16 @@ Stoic laws five principles Zeno of Citium Epictetus Marcus Aurelius Logos dichot
 </details>
 
 ### lexomasticon continuum
-(1) [[ethics]]
-(2) [[Logos]]
-(4) [[prohairesis]]
-(5) [[virtue]]
-(7) **Stoic laws and the five principles**
-(8) [[ataraxia]]
-(10) [[oikeiosis]]
-(11) [[cosmopolitanism]]
-(13) [[eudaimonia]]
-(15) [[Stoicism]]
+* (1) [[ethics]]
+* (2) [[Logos]]
+* (4) [[prohairesis]]
+* (5) [[virtue]]
+* (7) **Stoic laws and the five principles**
+* (8) [[ataraxia]]
+* (10) [[oikeiosis]]
+* (11) [[cosmopolitanism]]
+* (13) [[eudaimonia]]
+* (15) [[Stoicism]]
 
 ### discovery value
 Timeless Ethical & Cognitive Compass — Unpacks **Stoic laws and the five principles** (uniting cosmic **Logos** with the **Dichotomy of Control**, **Virtue as Sole Good**, **Living According to Nature**, **Amor Fati**, and **Cosmopolitanism**), delivered as a **1-for-1 standalone philosophical seed**!
@@ -12366,9 +12220,7 @@ Timeless Ethical & Cognitive Compass — Unpacks **Stoic laws and the five princ
 * **Entry Status:** Standalone Philosophical Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
 Taumata Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu
 
 proper noun (Māori toponymy, Hawke's Bay geography & Guinness World Record · *Taumata Hill*) · /ˌtɑː.ʊˈmɑː.tɑːˌfɑː.kɑːˌtɑː.ŋɪˌhɑː.ŋɑːˌkɔː.ɑː.ʊˌɑː.ʊˌɔː.tɑːˌmɑː.tɛ.ɑːˌtʊ.ɾɪˌpʊ.kɑːˌkɑː.pɪ.kɪˌmɑː.ʊ.ŋɑːˌhɔ.ɾɔˌnʊ.kʊˌpɔː.kɑː.ɪˌfɛ.nʊ.ɑːˌkɪ.tɑː.nɑːˌtɑː.hʊ/ · 85 letters · Māori Toponymy, New Zealand Geophysical Landmarks & Oral Legend / Eighty-Five-Letter Summit Name Near Pōrangahau, Hawke's Bay · Standalone Geophysical Seed
@@ -12461,16 +12313,16 @@ Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitan
 </details>
 
 ### lexomasticon continuum
-(1) [[New Zealand]]
-(2) [[cartography]]
-(4) [[Maori]]
-(5) [[toponymy]]
-(7) **Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu**
-(8) [[Taumata Hill]]
-(10) [[koauau]]
-(11) [[folklore]]
-(13) [[lexicon]]
-(15) [[geography]]
+* (1) [[New Zealand]]
+* (2) [[cartography]]
+* (4) [[Maori]]
+* (5) [[toponymy]]
+* (7) **Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu**
+* (8) [[Taumata Hill]]
+* (10) [[koauau]]
+* (11) [[folklore]]
+* (13) [[lexicon]]
+* (15) [[geography]]
 
 ### discovery value
 Guinness World Record Toponymic Monument — Unpacks **Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu** (**85 letters**, **36 syllables**, located near Pōrangahau in Hawke's Bay, New Zealand), delivered as a **1-for-1 standalone geophysical seed**!
@@ -12480,9 +12332,7 @@ Guinness World Record Toponymic Monument — Unpacks **Taumatawhakatangihangakoa
 * **Entry Status:** Standalone Geophysical Seed Operational
 * **Corpus Location:** T-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
 Monowi, Nebraska
 
 proper noun (United States geography, demographic anomaly & Boyd County · *Population 1*) · /ˈmɒn.ə.waɪ nəˈbræs.kə/ · 14 letters (16 chars) · Geopolitical & Demographic Anomalies, Great Plains Geography & Civic Resilience / Only Incorporated Municipality in the United States with a Population of One · Standalone Geopolitical Seed
@@ -12575,16 +12425,16 @@ Monowi Nebraska population 1 Elsie Eiler Boyd County Rudy's Library incorporated
 </details>
 
 ### lexomasticon continuum
-(1) [[geography]]
-(2) [[Great Plains]]
-(4) [[Nebraska]]
-(5) [[municipality]]
-(7) **Monowi, Nebraska**
-(8) [[demography]]
-(10) [[census]]
-(11) [[toponymy]]
-(13) [[civics]]
-(15) [[enclave]]
+* (1) [[geography]]
+* (2) [[Great Plains]]
+* (4) [[Nebraska]]
+* (5) [[municipality]]
+* (7) **Monowi, Nebraska**
+* (8) [[demography]]
+* (10) [[census]]
+* (11) [[toponymy]]
+* (13) [[civics]]
+* (15) [[enclave]]
 
 ### discovery value
 Sole-Citizen Municipal & Demographic Marvel — Unpacks **Monowi, Nebraska** (meaning *"many flowers"*, official **population 1** under mayor-librarian-bartender **Elsie Eiler**), delivered as a **1-for-1 standalone geopolitical seed**!
@@ -12594,12 +12444,10 @@ Sole-Citizen Municipal & Demographic Marvel — Unpacks **Monowi, Nebraska** (me
 * **Entry Status:** Standalone Geopolitical Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-hyphae
+## hyphae
 
-plural noun (mycology, fungal anatomy & Greek *hyphḗ* "web") · /ˈhaɪ.fiː/ · 6 letters · Mycology, Soil Ecology & Cellular Biology / Microscopic Branching Filaments That Form the Body of a Fungus · Primary Seed
+*plural noun* · (mycology, fungal anatomy & Greek *hyphḗ* "web") · /ˈhaɪ.fiː/ · 6 letters · Mycology, Soil Ecology & Cellular Biology / Microscopic Branching Filaments That Form the Body of a Fungus · Primary Seed
 
 ### etymology
 Introduced into botanical and mycological Latin in **1810** (and borrowed into English in **1866**, singular **hypha**) from **Ancient Greek *hyphḗ*** (ὑφή) = **"web, woven fabric, fine thread"** (from **hyphaínō** = *"to weave, warp, contrive"*, tracing back to the **Proto-Indo-European root *webh-** = *"to weave, braid"*, making **hyphae** a direct ancient cousin of English **weave**, **web**, and **weft**!). Measuring just **4–6 micrometres** across and bound by walls of **chitin**, microscopic **hyphae** weave together underground to build the vast living network of **mycelium**!
@@ -12689,16 +12537,16 @@ hyphae hypha mycology etymology Greek hyphe weave mycelium chitin septum
 </details>
 
 ### lexomasticon continuum
-(1) [[mycology]]
-(2) [[spore]]
-(4) [[chitin]]
-(5) [[septum]]
-(7) **hyphae**
-(8) [[mycelium]]
-(10) [[mycorrhiza]]
-(11) [[symbiosis]]
-(13) [[rhizosphere]]
-(15) [[ecology]]
+* (1) [[mycology]]
+* (2) [[spore]]
+* (4) [[chitin]]
+* (5) [[septum]]
+* (7) **hyphae**
+* (8) [[mycelium]]
+* (10) [[mycorrhiza]]
+* (11) [[symbiosis]]
+* (13) [[rhizosphere]]
+* (15) [[ecology]]
 
 ### discovery value
 Foundational Cellular Unit of Kingdom Fungi — Unpacks **hyphae** (attested **1866** from Greek *hyphḗ* "web", cognate with English *weave* and *web*, corrected cleanly from *hycae*), locking **central fulcrum `(7)`** of your mycology continuum!
@@ -12708,12 +12556,10 @@ Foundational Cellular Unit of Kingdom Fungi — Unpacks **hyphae** (attested **1
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** H-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-chitin
+## chitin
 
-noun (biochemistry, entomology, mycology & Greek *khitṓn* "tunic") · /ˈkaɪ.tɪn/ · 6 letters · Biochemistry, Mycology & Entomology / Tough Fibrous Polysaccharide Forming Fungal Cell Walls and Arthropod Exoskeletons · Continuum Seed (1 of 4 for hyphae)
+*noun* · (biochemistry, entomology, mycology & Greek *khitṓn* "tunic") · /ˈkaɪ.tɪn/ · 6 letters · Biochemistry, Mycology & Entomology / Tough Fibrous Polysaccharide Forming Fungal Cell Walls and Arthropod Exoskeletons · Continuum Seed (1 of 4 for hyphae)
 
 ### etymology
 Coined in **1823** by French chemist and pharmacist **Auguste Odier** (as French *chitine*, borrowed into English in **1836**) from **Ancient Greek *khitṓn*** (χιτών) = **"tunic, outer garment, protective coat of mail"** (a Semitic loanword akin to Hebrew *kuttōneth* and Arabic *kattān* = *"linen, flax"*, cousin to **chiton**—both the ancient Greek tunic and the armoured marine mollusc!). A long-chain polymer of **N-acetylglucosamine**, **chitin** is the **second most abundant biopolymer on Earth after cellulose**, giving fungal **hyphae** their tensile resilience and beetles their iridescent armour!
@@ -12803,16 +12649,16 @@ chitin etymology Auguste Odier Henri Braconnot Greek khiton fungi hyphae exoskel
 </details>
 
 ### lexomasticon continuum
-(1) [[biochemistry]]
-(2) [[polymer]]
-(4) [[cellulose]]
-(5) [[exoskeleton]]
-(7) **chitin**
-(8) [[hyphae]]
-(10) [[chitosan]]
-(11) [[mycology]]
-(13) [[arthropod]]
-(15) [[symbiosis]]
+* (1) [[biochemistry]]
+* (2) [[polymer]]
+* (4) [[cellulose]]
+* (5) [[exoskeleton]]
+* (7) **chitin**
+* (8) [[hyphae]]
+* (10) [[chitosan]]
+* (11) [[mycology]]
+* (13) [[arthropod]]
+* (15) [[symbiosis]]
 
 ### discovery value
 Dual-Kingdom Structural Biopolymer — Unpacks **chitin** (coined **1823** by **Auguste Odier** from Greek *khitṓn* "tunic", uniting fungi and arthropods), standing as Continuum Seed **1 of 4** for **hyphae** at central fulcrum `(7)`!
@@ -12822,12 +12668,10 @@ Dual-Kingdom Structural Biopolymer — Unpacks **chitin** (coined **1823** by **
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-septum
+## septum
 
-noun (mycology, anatomy, botany & Latin *saeptum* "enclosure") · /ˈsep.təm/ · 6 letters · Mycology, Anatomy & Structural Biology / Dividing Wall or Partition Separating Cavities or Fungal Cells · Continuum Seed (2 of 4 for hyphae)
+*noun* · (mycology, anatomy, botany & Latin *saeptum* "enclosure") · /ˈsep.təm/ · 6 letters · Mycology, Anatomy & Structural Biology / Dividing Wall or Partition Separating Cavities or Fungal Cells · Continuum Seed (2 of 4 for hyphae)
 
 ### etymology
 Borrowed into English in the **early 18th century** (attested **1726** in anatomy and botany) directly from **Latin *saeptum*** = **"fence, enclosure, partition, dividing wall"** (neuter past participle of **saepīre** = *"to hedge in, fence, enclose"*, from **saepēs** = *"hedge, fence"*, cousin to **septate**, **transept**, and **aseptate**!). In mycology, internal cross-walls called **septa** divide fungal **hyphae** into cellular compartments pierced by central pores—and guarded by emergency plug-like **Woronin bodies** that seal any ruptured cell within seconds!
@@ -12917,16 +12761,16 @@ septum septa etymology Latin saeptum hyphae Woronin body mycology anatomy
 </details>
 
 ### lexomasticon continuum
-(1) [[anatomy]]
-(2) [[membrane]]
-(4) [[transept]]
-(5) [[partition]]
-(7) **septum**
-(8) [[hyphae]]
-(10) [[pore]]
-(11) [[mycology]]
-(13) [[chamber]]
-(15) [[mycelium]]
+* (1) [[anatomy]]
+* (2) [[membrane]]
+* (4) [[transept]]
+* (5) [[partition]]
+* (7) **septum**
+* (8) [[hyphae]]
+* (10) [[pore]]
+* (11) [[mycology]]
+* (13) [[chamber]]
+* (15) [[mycelium]]
 
 ### discovery value
 Isogrammatic Cellular & Anatomical Partition — Unpacks **septum** (attested **1726** from Latin *saeptum* "enclosure", featuring gated fungal pores and Woronin-body plugs), standing as Continuum Seed **2 of 4** for **hyphae** at central fulcrum `(7)`!
@@ -12936,12 +12780,10 @@ Isogrammatic Cellular & Anatomical Partition — Unpacks **septum** (attested **
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-mycorrhiza
+## mycorrhiza
 
-noun (forest ecology, symbiosis, botany & Greek *mýkēs* + *rhíza*) · /ˌmaɪ.kəˈraɪ.zə/ · 10 letters · Forest Ecology, Botany & Symbiotic Biology / Mutualistic Association Between Fungal Hyphae and Plant Roots · Continuum Seed (3 of 4 for hyphae)
+*noun* · (forest ecology, symbiosis, botany & Greek *mýkēs* + *rhíza*) · /ˌmaɪ.kəˈraɪ.zə/ · 10 letters · Forest Ecology, Botany & Symbiotic Biology / Mutualistic Association Between Fungal Hyphae and Plant Roots · Continuum Seed (3 of 4 for hyphae)
 
 ### etymology
 Coined in **1885** by German forest botanist **Albert Bernhard Frank** (as German *Mykorrhiza*, borrowed into English in **1886**) by fusing **Ancient Greek *mýkēs*** (μύκης) = **"fungus, mushroom"** (cousin to **mycology** and **mycelium**) + **rhíza** (ῥίζα) = **"root"** (cousin to **rhizome**, **rhizosphere**, and **licorice**!). Describing the ancient evolutionary pact—over **450 million years old**—in which fungal **hyphae** colonise plant roots to exchange soil water and phosphorus for photosynthetic sugars, **mycorrhiza** powers the underground **"Wood Wide Web"**!
@@ -13031,16 +12873,16 @@ mycorrhiza etymology Albert Bernhard Frank Greek mykes rhiza hyphae symbiosis Wo
 </details>
 
 ### lexomasticon continuum
-(1) [[ecology]]
-(2) [[rhizome]]
-(4) [[symbiosis]]
-(5) [[hyphae]]
-(7) **mycorrhiza**
-(8) [[mycelium]]
-(10) [[rhizosphere]]
-(11) [[mutualism]]
-(13) [[mycology]]
-(15) [[forest]]
+* (1) [[ecology]]
+* (2) [[rhizome]]
+* (4) [[symbiosis]]
+* (5) [[hyphae]]
+* (7) **mycorrhiza**
+* (8) [[mycelium]]
+* (10) [[rhizosphere]]
+* (11) [[mutualism]]
+* (13) [[mycology]]
+* (15) [[forest]]
 
 ### discovery value
 High-Scoring Ecological Symbiosis Cornerstone — Unpacks **mycorrhiza** (**26 Scrabble points** with **Z, Y, H**, coined **1885** by **Albert Bernhard Frank** from Greek *mýkēs* + *rhíza*), standing as Continuum Seed **3 of 4** for **hyphae** at central fulcrum `(7)`!
@@ -13050,12 +12892,10 @@ High-Scoring Ecological Symbiosis Cornerstone — Unpacks **mycorrhiza** (**26 S
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-rhizosphere
+## rhizosphere
 
-noun (soil science, microbiology, botany & Greek *rhíza* + *sphaîra*) · /ˈraɪ.zə.sfɪə/ · 11 letters · Soil Science, Microbiology & Plant Physiology / Narrow Zone of Soil Directly Influenced by Plant Roots and Fungal Hyphae · Continuum Seed (4 of 4 for hyphae)
+*noun* · (soil science, microbiology, botany & Greek *rhíza* + *sphaîra*) · /ˈraɪ.zə.sfɪə/ · 11 letters · Soil Science, Microbiology & Plant Physiology / Narrow Zone of Soil Directly Influenced by Plant Roots and Fungal Hyphae · Continuum Seed (4 of 4 for hyphae)
 
 ### etymology
 Coined in **1904** by German agronomist and soil bacteriologist **Lorenz Hiltner** (as German *Rhizosphäre*, borrowed into English in **1905**) from **Ancient Greek *rhíza*** (ῥίζα) = **"root"** (cousin to **rhizome** and **mycorrhiza**) + **sphaîra** (σφαῖρα) = **"sphere, globe, zone of influence"** (cousin to **atmosphere**, **biosphere**, and **hemisphere**!). Defining the **millimetre-thin biological hotspot** where root exudates, bacterial colonies, and fungal **hyphae** interact intensely, **rhizosphere** is the **metabolic engine room of terrestrial life**!
@@ -13145,16 +12985,16 @@ rhizosphere etymology Lorenz Hiltner Greek rhiza sphaira soil microbiome hyphae 
 </details>
 
 ### lexomasticon continuum
-(1) [[pedology]]
-(2) [[biosphere]]
-(4) [[microbiome]]
-(5) [[mycorrhiza]]
-(7) **rhizosphere**
-(8) [[hyphae]]
-(10) [[mycelium]]
-(11) [[symbiosis]]
-(13) [[ecology]]
-(15) [[phyllosphere]]
+* (1) [[pedology]]
+* (2) [[biosphere]]
+* (4) [[microbiome]]
+* (5) [[mycorrhiza]]
+* (7) **rhizosphere**
+* (8) [[hyphae]]
+* (10) [[mycelium]]
+* (11) [[symbiosis]]
+* (13) [[ecology]]
+* (15) [[phyllosphere]]
 
 ### discovery value
 High-Scoring Subterranean Micro-Biome Anchor — Unpacks **rhizosphere** (**25 Scrabble points** with **Z**, coined **1904** by **Lorenz Hiltner** from Greek *rhíza* + *sphaîra*), closing the 4-card continuum for **hyphae** at central fulcrum `(7)`!
@@ -13164,12 +13004,10 @@ High-Scoring Subterranean Micro-Biome Anchor — Unpacks **rhizosphere** (**25 S
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** R-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-mycelium
+## mycelium
 
-noun (mycology, network science, materials & Greek *mýkēs* + *hêlos*) · /maɪˈsiː.li.əm/ · 8 letters · Mycology, Network Ecology & Biomaterials / Vegetative Subterranean Network of Interwoven Fungal Hyphae · Primary Seed
+*noun* · (mycology, network science, materials & Greek *mýkēs* + *hêlos*) · /maɪˈsiː.li.əm/ · 8 letters · Mycology, Network Ecology & Biomaterials / Vegetative Subterranean Network of Interwoven Fungal Hyphae · Primary Seed
 
 ### etymology
 Coined in **1836** by German mycologist **Heinrich Anton de Bary** / **Christian Gottfried Nees von Esenbeck** (attested in English in **1840**) from **Ancient Greek *mýkēs*** (μύκης) = **"fungus, mushroom"** (cousin to **mycology** and **mycorrhiza**) + **hêlos** (ἧλος) = **"nail, stud, wart-like excrescence"** (or formed by analogy with **epithelium**). Representing the **true, perennial vegetative body of a fungus**—of which visible mushrooms are merely transient reproductive fruits—a single **mycelium** of *Armillaria ostoyae* in Oregon's Malheur National Forest spans **965 hectares** and weighs thousands of tonnes, making it **Earth's largest known living organism**!
@@ -13259,16 +13097,16 @@ mycelium etymology Greek mykes hyphae Armillaria ostoyae network science mycolog
 </details>
 
 ### lexomasticon continuum
-(1) [[mycology]]
-(2) [[chitin]]
-(4) [[hyphae]]
-(5) [[sporocarp]]
-(7) **mycelium**
-(8) [[anastomosis]]
-(10) [[mycorrhiza]]
-(11) [[saprotroph]]
-(13) [[network]]
-(15) [[ecology]]
+* (1) [[mycology]]
+* (2) [[chitin]]
+* (4) [[hyphae]]
+* (5) [[sporocarp]]
+* (7) **mycelium**
+* (8) [[anastomosis]]
+* (10) [[mycorrhiza]]
+* (11) [[saprotroph]]
+* (13) [[network]]
+* (15) [[ecology]]
 
 ### discovery value
 Subterranean Network & Giant-Organism Anchor — Unpacks **mycelium** (attested **1836** from Greek *mýkēs* "fungus", encompassing Earth's largest living organism in Oregon and inspiring fault-tolerant network design), locked strictly at **central fulcrum `(7)`**!
@@ -13278,12 +13116,10 @@ Subterranean Network & Giant-Organism Anchor — Unpacks **mycelium** (attested 
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-sporocarp
+## sporocarp
 
-noun (mycology, botany, fungal reproduction & Greek *sporá* + *karpós*) · /ˈspɔː.rə.kɑːp/ · 9 letters · Mycology, Fungal Anatomy & Reproductive Biology / Multicellular Fruiting Body That Produces and Disperses Fungal Spores · Continuum Seed (1 of 4 for mycelium)
+*noun* · (mycology, botany, fungal reproduction & Greek *sporá* + *karpós*) · /ˈspɔː.rə.kɑːp/ · 9 letters · Mycology, Fungal Anatomy & Reproductive Biology / Multicellular Fruiting Body That Produces and Disperses Fungal Spores · Continuum Seed (1 of 4 for mycelium)
 
 ### etymology
 Coined in **1875** by German botanist **Julius von Sachs** / **Heinrich Anton de Bary** (borrowed into English in **1880**) from **Ancient Greek *sporá*** (σπορά) = **"seed, sowing, spore"** (from *speírein* = *"to sow"*, cousin to **spore**, **sporadic**, and **diaspora**) + **karpós** (καρπός) = **"fruit, harvest, produce"** (cousin to **carpel**, **pericarp**, and **endocarp**!). Representing the **visible reproductive "fruit" of a fungus**—whether a gilled toadstool, bracket polypore, truffle, or cup-shaped apothecium—**sporocarp** is the architectural bloom that crowns an invisible underground **mycelium**!
@@ -13373,16 +13209,16 @@ sporocarp etymology Greek spora karpos fruiting body mycology mycelium basidioca
 </details>
 
 ### lexomasticon continuum
-(1) [[mycology]]
-(2) [[spore]]
-(4) [[hyphae]]
-(5) [[mycelium]]
-(7) **sporocarp**
-(8) [[basidiocarp]]
-(10) [[pericarp]]
-(11) [[truffle]]
-(13) [[diaspora]]
-(15) [[botany]]
+* (1) [[mycology]]
+* (2) [[spore]]
+* (4) [[hyphae]]
+* (5) [[mycelium]]
+* (7) **sporocarp**
+* (8) [[basidiocarp]]
+* (10) [[pericarp]]
+* (11) [[truffle]]
+* (13) [[diaspora]]
+* (15) [[botany]]
 
 ### discovery value
 Visible Culmination of Hidden Mycelial Growth — Unpacks **sporocarp** (coined **1875** from Greek *sporá* "seed" + *karpós* "fruit"), naming the macroscopic fruiting body born of underground **mycelium** as Continuum Seed **1 of 4** at central fulcrum `(7)`!
@@ -13392,12 +13228,10 @@ Visible Culmination of Hidden Mycelial Growth — Unpacks **sporocarp** (coined 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-anastomosis
+## anastomosis
 
-noun (mycology, vascular surgery, river geography & Greek *anastómōsis*) · /əˌnæs.təˈməʊ.sɪs/ · 11 letters · Mycology, Anatomy & Fluvial Geomorphology / Cross-Connection or Fusion Between Branching Filaments, Vessels, or Channels · Continuum Seed (2 of 4 for mycelium)
+*noun* · (mycology, vascular surgery, river geography & Greek *anastómōsis*) · /əˌnæs.təˈməʊ.sɪs/ · 11 letters · Mycology, Anatomy & Fluvial Geomorphology / Cross-Connection or Fusion Between Branching Filaments, Vessels, or Channels · Continuum Seed (2 of 4 for mycelium)
 
 ### etymology
 Borrowed into English in the **early 17th century** (attested **1615** in anatomy) via **Neo-Latin *anastomōsis*** from **Ancient Greek *anastómōsis*** (ἀναστόμωσις) = **"opening, outlet, mouth-to-mouth junction"** (from **anastomoûn** = *"to furnish with a mouth, open up, join two vessels"*, formed from **aná** = *"up, again, back"* + **stóma** = *"mouth, opening"*, cousin to **stoma**, **stomach**, **stomatology**, and **anastomotic**!). In mycology, **anastomosis** is the remarkable process by which separate fungal **hyphae** fuse laterally to weave a single self-healing, redundant **mycelium** network!
@@ -13487,16 +13321,16 @@ anastomosis etymology Greek anastoma stoma hyphae mycelium vascular surgery brai
 </details>
 
 ### lexomasticon continuum
-(1) [[stoma]]
-(2) [[bifurcation]]
-(4) [[hyphae]]
-(5) [[venation]]
-(7) **anastomosis**
-(8) [[mycelium]]
-(10) [[vasculature]]
-(11) [[network]]
-(13) [[topology]]
-(15) [[geomorphology]]
+* (1) [[stoma]]
+* (2) [[bifurcation]]
+* (4) [[hyphae]]
+* (5) [[venation]]
+* (7) **anastomosis**
+* (8) [[mycelium]]
+* (10) [[vasculature]]
+* (11) [[network]]
+* (13) [[topology]]
+* (15) [[geomorphology]]
 
 ### discovery value
 Cross-Disciplinary Network Fusion Jewel — Unpacks **anastomosis** (attested **1615** from Greek *anastómōsis* "mouth-to-mouth junction", uniting mycology, microsurgery, leaf venation, and outback Queensland river channels), standing as Continuum Seed **2 of 4** for **mycelium** at central fulcrum `(7)`!
@@ -13506,12 +13340,10 @@ Cross-Disciplinary Network Fusion Jewel — Unpacks **anastomosis** (attested **
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-saprotroph
+## saprotroph
 
-noun (ecology, mycology, nutrient cycling & Greek *saprós* + *trophḗ*) · /ˈsæp.rə.trɒf/ · 10 letters · Ecology, Mycology & Biogeochemistry / Organism That Feeds by Secreting Enzymes to Digest Dead Organic Matter · Continuum Seed (3 of 4 for mycelium)
+*noun* · (ecology, mycology, nutrient cycling & Greek *saprós* + *trophḗ*) · /ˈsæp.rə.trɒf/ · 10 letters · Ecology, Mycology & Biogeochemistry / Organism That Feeds by Secreting Enzymes to Digest Dead Organic Matter · Continuum Seed (3 of 4 for mycelium)
 
 ### etymology
 Formed in modern ecological nomenclature (alongside **saprophyte**, coined **1850s**, and **saprotrophic**) from **Ancient Greek *saprós*** (σαπρός) = **"rotten, decayed, putrid, decomposed"** (from *sḗpein* = *"to rot, make decay"*, cousin to **saprogenic**, **sapropel**, and **sepsis**) + **trophḗ** (τροφή) = **"nourishment, food, sustenance"** (from *tréphein* = *"to nourish, feed"*, cousin to **autotroph**, **heterotroph**, **trophic**, and **atrophy**!). Replacing the outdated botanical misnomer *saprophyte* (since fungi are not plants), **saprotroph** honours the **mycelial recyclers** that unlock carbon and minerals from fallen timber and leaf litter!
@@ -13601,16 +13433,16 @@ saprotroph etymology Greek sapros trophe decomposer mycelium white-rot lignin ec
 </details>
 
 ### lexomasticon continuum
-(1) [[autotroph]]
-(2) [[heterotroph]]
-(4) [[lignin]]
-(5) [[decomposer]]
-(7) **saprotroph**
-(8) [[mycelium]]
-(10) [[humus]]
-(11) [[mycoremediation]]
-(13) [[mycology]]
-(15) [[ecology]]
+* (1) [[autotroph]]
+* (2) [[heterotroph]]
+* (4) [[lignin]]
+* (5) [[decomposer]]
+* (7) **saprotroph**
+* (8) [[mycelium]]
+* (10) [[humus]]
+* (11) [[mycoremediation]]
+* (13) [[mycology]]
+* (15) [[ecology]]
 
 ### discovery value
 Planetary Carbon & Nutrient Recycler — Unpacks **saprotroph** (from Greek *saprós* "decayed" + *trophḗ* "nourishment", replacing dated *saprophyte*), illuminating how **mycelium** turns dead wood into living soil as Continuum Seed **3 of 4** at central fulcrum `(7)`!
@@ -13620,12 +13452,10 @@ Planetary Carbon & Nutrient Recycler — Unpacks **saprotroph** (from Greek *sap
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-sclerotium
+## sclerotium
 
-noun (mycology, fungal dormancy, agriculture & Greek *sklērós* "hard") · /skləˈrəʊ.ʃəm/ · 10 letters · Mycology, Plant Pathology & Fungal Survival / Compact Hardened Mass of Dormant Mycelium Built to Endure Harsh Seasons · Continuum Seed (4 of 4 for mycelium)
+*noun* · (mycology, fungal dormancy, agriculture & Greek *sklērós* "hard") · /skləˈrəʊ.ʃəm/ · 10 letters · Mycology, Plant Pathology & Fungal Survival / Compact Hardened Mass of Dormant Mycelium Built to Endure Harsh Seasons · Continuum Seed (4 of 4 for mycelium)
 
 ### etymology
 Coined in **1790** by German botanist and mycologist **Heinrich Julius Tode** (borrowed into English in **1836**, plural **sclerotia**) from **Ancient Greek *sklērós*** (σκληρός) = **"hard, tough, dry, rigid"** (from *skéllein* = *"to dry up, parch"*, exact root sibling to **sclerosis**, **sclera**, **sclerenchyma**, and **atherosclerosis**!). Packing dense interwoven **mycelium** inside a thick, melanised rind rich in reserve glycogen and trehalose, a **sclerotium** acts as a **subterranean survival capsule** capable of lying dormant in frozen or parched soil for years before germinating into mushrooms!
@@ -13715,16 +13545,16 @@ sclerotium sclerotia etymology Greek skleros Heinrich Julius Tode mycelium dorma
 </details>
 
 ### lexomasticon continuum
-(1) [[dormancy]]
-(2) [[sclera]]
-(4) [[spore]]
-(5) [[mycelium]]
-(7) **sclerotium**
-(8) [[sporocarp]]
-(10) [[ergot]]
-(11) [[mycology]]
-(13) [[perennation]]
-(15) [[botany]]
+* (1) [[dormancy]]
+* (2) [[sclera]]
+* (4) [[spore]]
+* (5) [[mycelium]]
+* (7) **sclerotium**
+* (8) [[sporocarp]]
+* (10) [[ergot]]
+* (11) [[mycology]]
+* (13) [[perennation]]
+* (15) [[botany]]
 
 ### discovery value
 Ten-Letter Isogrammatic Survival Capsule — Unpacks **sclerotium** (all 10 letters unique, coined **1790** by **H. J. Tode** from Greek *sklērós* "hard"), closing the 4-card continuum for **mycelium** at central fulcrum `(7)`!
@@ -13734,9 +13564,7 @@ Ten-Letter Isogrammatic Survival Capsule — Unpacks **sclerotium** (all 10 lett
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
 Supai, Arizona
 
 proper noun (Grand Canyon geography, Havasupai Nation, remote logistics & *Havasuw `Baaja*) · /ˈsuː.paɪ ˌær.ɪˈzəʊ.nə/ · 12 letters (14 chars) · Geopolitical & Geophysical Anomalies, Indigenous Sovereignty & Remote Logistics / Only Community in the United States Where Mail Is Still Delivered by Mule Train · Standalone Geopolitical & Geophysical Seed
@@ -13829,16 +13657,16 @@ Supai Arizona Havasupai mule train mail Grand Canyon Havasu Falls travertine
 </details>
 
 ### lexomasticon continuum
-(1) [[geography]]
-(2) [[canyon]]
-(4) [[Arizona]]
-(5) [[Grand Canyon]]
-(7) **Supai, Arizona**
-(8) [[travertine]]
-(10) [[enclave]]
-(11) [[logistics]]
-(13) [[sovereignty]]
-(15) [[toponymy]]
+* (1) [[geography]]
+* (2) [[canyon]]
+* (4) [[Arizona]]
+* (5) [[Grand Canyon]]
+* (7) **Supai, Arizona**
+* (8) [[travertine]]
+* (10) [[enclave]]
+* (11) [[logistics]]
+* (13) [[sovereignty]]
+* (15) [[toponymy]]
 
 ### discovery value
 America's Last Mule-Train Post Office & Canyon Enclave — Unpacks **Supai, Arizona** (home of the *Havasuw `Baaja* "people of the blue-green waters", 915 m below the Grand Canyon rim with zero roads and **Z**-bearing **23 Scrabble points**, corrected from California to **Arizona**), delivered as a **1-for-1 standalone geopolitical & geophysical seed**!
@@ -13848,12 +13676,10 @@ America's Last Mule-Train Post Office & Canyon Enclave — Unpacks **Supai, Ariz
 * **Entry Status:** Standalone Geopolitical & Geophysical Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-The Third Triangle
+## The Third Triangle
 
-noun phrase (Euclidean geometry, triangle centres & J. H. Conway / Clark Kimberling) · /ðə θɜːd ˈtraɪ.æŋ.ɡəl/ · 16 letters (18 chars) · Euclidean Geometry, Triangle Centres & Classical Construction / Dual Companion Triangle Formed by Reflecting or Inverting Reference Triangle Vertices Across Symmetric Centres · Standalone Theorem & Geometry Seed
+*noun phrase* · (Euclidean geometry, triangle centres & J. H. Conway / Clark Kimberling) · /ðə θɜːd ˈtraɪ.æŋ.ɡəl/ · 16 letters (18 chars) · Euclidean Geometry, Triangle Centres & Classical Construction / Dual Companion Triangle Formed by Reflecting or Inverting Reference Triangle Vertices Across Symmetric Centres · Standalone Theorem & Geometry Seed
 
 ### etymology
 Rooted in modern **synthetic Euclidean geometry** and **triangle-centre theory** (systematised in **Clark Kimberling's *Encyclopedia of Triangle Centers*** and explored alongside **John Horton Conway's** triangle geometry), **The Third Triangle** refers to a canonical **derived triangle** constructed from a reference triangle $\triangle ABC$ and a distinguished companion triangle—most famously the **medial triangle** (connecting side midpoints, which partitions $\triangle ABC$ into **four congruent sub-triangles** where the central inverted core acts as **the third triangle** balancing the outer triad) or the **anticevian / Brocard / Morley inner equilateral triangle** arising at the intersection of classical angle trisectors (**Frank Morley, 1899**). Blending **triangle** (from Latin *triangulum* = *"three-cornered"*) with ordinal **third**, it exemplifies how hidden geometric order emerges from elementary polygons!
@@ -13943,16 +13769,16 @@ The Third Triangle Euclidean geometry Morley's theorem medial triangle triangle 
 </details>
 
 ### lexomasticon continuum
-(1) [[geometry]]
-(2) [[triangle]]
-(4) [[centroid]]
-(5) [[medial triangle]]
-(7) **The Third Triangle**
-(8) [[Morley's theorem]]
-(10) [[nine-point circle]]
-(11) [[circumcircle]]
-(13) [[symmetry]]
-(15) [[topology]]
+* (1) [[geometry]]
+* (2) [[triangle]]
+* (4) [[centroid]]
+* (5) [[medial triangle]]
+* (7) **The Third Triangle**
+* (8) [[Morley's theorem]]
+* (10) [[nine-point circle]]
+* (11) [[circumcircle]]
+* (13) [[symmetry]]
+* (15) [[topology]]
 
 ### discovery value
 Hidden Euclidean Symmetry & Trisector Jewel — Unpacks **The Third Triangle** (from medial midpoint subdivision to **Frank Morley's 1899** hidden equilateral trisector triangle), delivered as a **1-for-1 standalone geometry/theorem seed**!
@@ -13962,12 +13788,10 @@ Hidden Euclidean Symmetry & Trisector Jewel — Unpacks **The Third Triangle** (
 * **Entry Status:** Standalone Geometry Seed Operational
 * **Corpus Location:** T-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-nine-point circle
+## nine-point circle
 
-noun phrase (Euclidean geometry, Feuerbach's theorem & Euler / Brianchon / Poncelet) · /ˈnaɪn pɔɪnt ˈsɜː.kəl/ · 15 letters (17 chars) · Euclidean Geometry, Triangle Centres & Classical Theorems / Circle Passing Through Nine Significant Points of Any Triangle · Standalone Theorem & Geometry Seed
+*noun phrase* · (Euclidean geometry, Feuerbach's theorem & Euler / Brianchon / Poncelet) · /ˈnaɪn pɔɪnt ˈsɜː.kəl/ · 15 letters (17 chars) · Euclidean Geometry, Triangle Centres & Classical Theorems / Circle Passing Through Nine Significant Points of Any Triangle · Standalone Theorem & Geometry Seed
 
 ### etymology
 Discovered progressively in the **early 19th century**—first identified in **1820–1821** by French geometers **Charles Julien Brianchon** and **Jean-Victor Poncelet** (who proved the six-point midpoint/altitude-foot property), independently rediscovered in **1822** by German geometer **Karl Wilhelm Feuerbach** (who added the three **Euler points** mid-way between each vertex and the orthocentre and proved his celebrated **Feuerbach's theorem** that this circle is tangent to the incircle and all three excircles!), and later named **the nine-point circle** (le *cercle des neuf points* / **Euler's circle** / **Feuerbach's circle**) by **Olry Terquem** in **1842**. For *any* triangle $\triangle ABC$, this single magical circle passes through:
@@ -14060,16 +13884,16 @@ nine-point circle Feuerbach's circle Euler line Brianchon Poncelet Olry Terquem 
 </details>
 
 ### lexomasticon continuum
-(1) [[geometry]]
-(2) [[triangle]]
-(4) [[centroid]]
-(5) [[orthocentre]]
-(7) **nine-point circle**
-(8) [[Euler line]]
-(10) [[incircle]]
-(11) [[circumcircle]]
-(13) [[The Third Triangle]]
-(15) [[symmetry]]
+* (1) [[geometry]]
+* (2) [[triangle]]
+* (4) [[centroid]]
+* (5) [[orthocentre]]
+* (7) **nine-point circle**
+* (8) [[Euler line]]
+* (10) [[incircle]]
+* (11) [[circumcircle]]
+* (13) [[The Third Triangle]]
+* (15) [[symmetry]]
 
 ### discovery value
 Crown Jewel of Classical Euclidean Triangle Geometry — Unpacks the **nine-point circle** (**Brianchon & Poncelet 1821**, **Feuerbach 1822**, **Terquem 1842**, passing through 9 canonical triangle landmarks at half the circumradius), delivered as a **1-for-1 standalone theorem & geometry seed**!
@@ -14079,12 +13903,10 @@ Crown Jewel of Classical Euclidean Triangle Geometry — Unpacks the **nine-poin
 * **Entry Status:** Standalone Theorem & Geometry Seed Operational
 * **Corpus Location:** N-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Wallis product
+## Wallis product
 
-noun phrase (infinite products, calculus, number theory & John Wallis 1656) · /ˈwɒl.ɪs ˈprɒd.ʌkt/ · 13 letters (14 chars) · Calculus, Analytic Number Theory & Mathematical History / Infinite Product Formula Expressing $\pi/2$ Through Paired Even and Odd Integers · Standalone Theorem & Formula Seed
+*noun phrase* · (infinite products, calculus, number theory & John Wallis 1656) · /ˈwɒl.ɪs ˈprɒd.ʌkt/ · 13 letters (14 chars) · Calculus, Analytic Number Theory & Mathematical History / Infinite Product Formula Expressing $\pi/2$ Through Paired Even and Odd Integers · Standalone Theorem & Formula Seed
 
 ### etymology
 Discovered in **1655** and published in **1656** in ***Arithmetica Infinitorum*** by English mathematician **John Wallis** (1616–1703, Savilian Professor of Geometry at Oxford and pioneer of the infinity symbol $\infty$), combining **Wallis** (from Anglo-Norman/Middle English *Waleys* = *"Welshman"*, ultimately Proto-Germanic *Walhaz*) + **product** (from **Latin *prōductum*** = *"something brought forth, mathematical result of multiplication"*, from *prōdūcere* = *"to lead forward"*). Using daring interpolation of integrals before Newton and Leibniz had even invented formal calculus, Wallis proved that $\pi/2$ equals the infinite ratio of paired even squares to adjacent odd integers:
@@ -14176,16 +13998,16 @@ Wallis product John Wallis 1656 Arithmetica Infinitorum infinite product pi hydr
 </details>
 
 ### lexomasticon continuum
-(1) [[infinity]]
-(2) [[factorial]]
-(4) [[series]]
-(5) [[infinite product]]
-(7) **Wallis product**
-(8) [[pi]]
-(10) [[Stirling's approximation]]
-(11) [[calculus]]
-(13) [[Euler's formula]]
-(15) [[analysis]]
+* (1) [[infinity]]
+* (2) [[factorial]]
+* (4) [[series]]
+* (5) [[infinite product]]
+* (7) **Wallis product**
+* (8) [[pi]]
+* (10) [[Stirling's approximation]]
+* (11) [[calculus]]
+* (13) [[Euler's formula]]
+* (15) [[analysis]]
 
 ### discovery value
 Pre-Calculus Infinite-Product Milestone — Unpacks the **Wallis product** (**John Wallis, 1656**, expressing $\pi/2$ as an infinite fraction of even and odd integers and resurfacing in 2015 quantum hydrogen physics), delivered as a **1-for-1 standalone theorem & formula seed**!
@@ -14195,12 +14017,10 @@ Pre-Calculus Infinite-Product Milestone — Unpacks the **Wallis product** (**Jo
 * **Entry Status:** Standalone Formula Seed Operational
 * **Corpus Location:** W-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-apragmatism
+## apragmatism
 
-noun (philosophy, quietism, non-action & Greek *a-* + *prâgma*) · /eɪˈpræɡ.mə.tɪ.zəm/ · 11 letters · Philosophy, Classical Scepticism & Quietist Ethics / Deliberate Refusal of Busy Activism, Dogmatic Utility, or Worldly Meddling · Primary Seed
+*noun* · (philosophy, quietism, non-action & Greek *a-* + *prâgma*) · /eɪˈpræɡ.mə.tɪ.zəm/ · 11 letters · Philosophy, Classical Scepticism & Quietist Ethics / Deliberate Refusal of Busy Activism, Dogmatic Utility, or Worldly Meddling · Primary Seed
 
 ### etymology
 Formed from **Ancient Greek *a-* / *an-*** (ἀ-) = **"not, without"** (privative alpha, cousin to **apathy**, **ataraxia**, and **anarchy**) + **prâgma, prāgmatos** (πρᾶγμα) = **"deed, act, affair, business, practical matter"** (from **prássein** = *"to do, act, achieve"*, exact root sibling of **pragmatic**, **pragmatism**, **practice**, and **praxis**!) + **-ism** (from Greek *-ismós* = *"system, doctrine, disposition"*). Contrasting directly with **pragmatism** (the philosophy that truth and value are measured by practical action and utility), **apragmatism** denotes either **philosophical detachment from restless busyness** (echoing Epicurean *lathe biōsas* "live unnoticed", Pyrrhonian *ataraxia*, and Daoist *wu wei*) or, in clinical neuropsychiatry, **an inability to sustain purposeful goal-directed action**!
@@ -14290,16 +14110,16 @@ apragmatism etymology Greek apragmosyne pragma pragmatism quietism ataraxia phil
 </details>
 
 ### lexomasticon continuum
-(1) [[contemplation]]
-(2) [[otium]]
-(4) [[ataraxia]]
-(5) [[quietism]]
-(7) **apragmatism**
-(8) [[wu wei]]
-(10) [[praxis]]
-(11) [[pragmatism]]
-(13) [[stoicism]]
-(15) [[ethics]]
+* (1) [[contemplation]]
+* (2) [[otium]]
+* (4) [[ataraxia]]
+* (5) [[quietism]]
+* (7) **apragmatism**
+* (8) [[wu wei]]
+* (10) [[praxis]]
+* (11) [[pragmatism]]
+* (13) [[stoicism]]
+* (15) [[ethics]]
 
 ### discovery value
 Rare Philosophical Counterweight to Hustle & Hyper-Instrumentalism — Unpacks **apragmatism** (from Greek *a-* "without" + *prâgma* "deed", echoing Athenian *apragmosynē* and contrasting with *pragmatism*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -14309,12 +14129,10 @@ Rare Philosophical Counterweight to Hustle & Hyper-Instrumentalism — Unpacks *
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-ataraxia
+## ataraxia
 
-noun (Hellenistic philosophy, Epicureanism, Pyrrhonism & Greek *ataraxía*) · /ˌæt.əˈræk.si.ə/ · 8 letters · Hellenistic Philosophy, Scepticism & Ethics / Untroubled Serenity and Lucid Equanimity Free from Mental Agitation · Continuum Seed (1 of 4 for apragmatism)
+*noun* · (Hellenistic philosophy, Epicureanism, Pyrrhonism & Greek *ataraxía*) · /ˌæt.əˈræk.si.ə/ · 8 letters · Hellenistic Philosophy, Scepticism & Ethics / Untroubled Serenity and Lucid Equanimity Free from Mental Agitation · Continuum Seed (1 of 4 for apragmatism)
 
 ### etymology
 Borrowed into English in the **early 17th century** (attested **1603**) directly from **Ancient Greek *ataraxía*** (ἀταραξία) = **"imperturbability, untroubled calmness, freedom from anxiety or mental turmoil"** (formed from privative **a-** = *"not, without"* + **tarássein** = *"to stir up, agitate, disturb, trouble"*, cousin to **tarantula** via Italian *Taranto* and **ataractic**!). Adopted as the supreme ethical goal by **Democritus**, **Epicurus** (who paired bodily *aponía* with mental *ataraxía*), and **Pyrrho of Elis** (who showed how suspending dogmatic judgement releases the mind into effortless calm), **ataraxia** is the **crown jewel of Hellenistic inner peace**!
@@ -14404,16 +14222,16 @@ ataraxia etymology Greek ataraxos Epicurus Pyrrhonism Sextus Empiricus equanimit
 </details>
 
 ### lexomasticon continuum
-(1) [[epoche]]
-(2) [[Pyrrhonism]]
-(4) [[Epicureanism]]
-(5) [[apragmatism]]
-(7) **ataraxia**
-(8) [[equanimity]]
-(10) [[quietism]]
-(11) [[apatheia]]
-(13) [[otium]]
-(15) [[ethics]]
+* (1) [[epoche]]
+* (2) [[Pyrrhonism]]
+* (4) [[Epicureanism]]
+* (5) [[apragmatism]]
+* (7) **ataraxia**
+* (8) [[equanimity]]
+* (10) [[quietism]]
+* (11) [[apatheia]]
+* (13) [[otium]]
+* (15) [[ethics]]
 
 ### discovery value
 Supreme Hellenistic Ideal of Inner Calm — Unpacks **ataraxia** (**15 Scrabble points** with **X**, attested **1603** from Greek *ataraxía* "imperturbability"), illuminating the serene core behind **apragmatism** as Continuum Seed **1 of 4** at central fulcrum `(7)`!
@@ -14423,12 +14241,10 @@ Supreme Hellenistic Ideal of Inner Calm — Unpacks **ataraxia** (**15 Scrabble 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-otium
+## otium
 
-noun (Roman philosophy, creative leisure, Cicero & Latin *ōtium*) · /ˈəʊ.ʃi.əm/ · 5 letters · Roman Philosophy, Literary Culture & Leisure Studies / Cultivated, Reflective Leisure Freed from Civic Hustle and Business · Continuum Seed (2 of 4 for apragmatism)
+*noun* · (Roman philosophy, creative leisure, Cicero & Latin *ōtium*) · /ˈəʊ.ʃi.əm/ · 5 letters · Roman Philosophy, Literary Culture & Leisure Studies / Cultivated, Reflective Leisure Freed from Civic Hustle and Business · Continuum Seed (2 of 4 for apragmatism)
 
 ### etymology
 Borrowed directly from **Classical Latin *ōtium*** = **"leisure, peaceful ease, freedom from public business, time for study and reflection"** (of uncertain archaic Latin origin, famously defined by its negative compound **negōtium** = *nec* "not" + *ōtium* "leisure" → *"business, occupation, trouble"*, the direct ancestor of English **negotiate** and **negotiation**!). Celebrated by **Cicero** (*otium cum dignitate* = *"leisure with dignity"*), **Horace**, **Seneca**, and **Pliny the Younger**, **otium** was never mere laziness—it was **creative, philosophical freedom** away from the noise of the Roman Forum!
@@ -14518,16 +14334,16 @@ otium etymology Latin negotium Cicero otium cum dignitate Seneca leisure philoso
 </details>
 
 ### lexomasticon continuum
-(1) [[negotiate]]
-(2) [[villa]]
-(4) [[solitude]]
-(5) [[apragmatism]]
-(7) **otium**
-(8) [[contemplation]]
-(10) [[ataraxia]]
-(11) [[quietism]]
-(13) [[humanism]]
-(15) [[philosophy]]
+* (1) [[negotiate]]
+* (2) [[villa]]
+* (4) [[solitude]]
+* (5) [[apragmatism]]
+* (7) **otium**
+* (8) [[contemplation]]
+* (10) [[ataraxia]]
+* (11) [[quietism]]
+* (13) [[humanism]]
+* (15) [[philosophy]]
 
 ### discovery value
 Five-Letter Isogrammatic Classical Gem — Unpacks **otium** (all 5 letters unique, root opposite of *negotium* → *negotiate*, immortalised in Cicero's *otium cum dignitate*), standing as Continuum Seed **2 of 4** for **apragmatism** at central fulcrum `(7)`!
@@ -14537,12 +14353,10 @@ Five-Letter Isogrammatic Classical Gem — Unpacks **otium** (all 5 letters uniq
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** O-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-praxis
+## praxis
 
-noun (philosophy, Aristotelian ethics, Marxism & Greek *prâxis*) · /ˈpræk.sɪs/ · 6 letters · Philosophy, Pedagogy & Social Theory / Practical Action and Embodiment of Theory in Real-World Deeds · Continuum Seed (3 of 4 for apragmatism)
+*noun* · (philosophy, Aristotelian ethics, Marxism & Greek *prâxis*) · /ˈpræk.sɪs/ · 6 letters · Philosophy, Pedagogy & Social Theory / Practical Action and Embodiment of Theory in Real-World Deeds · Continuum Seed (3 of 4 for apragmatism)
 
 ### etymology
 Borrowed into English in the **late 16th century** (attested **1581**) directly from **Ancient Greek *prâxis*** (πρᾶξις) = **"doing, action, deed, practice, exercise"** (from **prássein** = *"to do, act, accomplish, pass through"*, exact root sibling of **pragmatic**, **pragmatism**, **apragmatism**, **practical**, and **chiropractic**!). Distinguished by **Aristotle** from *theōría* (contemplative truth) and *poíēsis* (technical making), and revitalised by **Karl Marx**, **Antonio Gramsci**, and **Paulo Freire**, **praxis** represents **reflective, theory-informed action in the world**—the vital active foil to **apragmatism**!
@@ -14632,16 +14446,16 @@ praxis etymology Greek prassein Aristotle theoria poiesis Paulo Freire philosoph
 </details>
 
 ### lexomasticon continuum
-(1) [[theory]]
-(2) [[apragmatism]]
-(4) [[agency]]
-(5) [[practice]]
-(7) **praxis**
-(8) [[pragmatism]]
-(10) [[pedagogy]]
-(11) [[empiricism]]
-(13) [[ethics]]
-(15) [[Aristotle]]
+* (1) [[theory]]
+* (2) [[apragmatism]]
+* (4) [[agency]]
+* (5) [[practice]]
+* (7) **praxis**
+* (8) [[pragmatism]]
+* (10) [[pedagogy]]
+* (11) [[empiricism]]
+* (13) [[ethics]]
+* (15) [[Aristotle]]
 
 ### discovery value
 High-Scoring X-Isogram & Philosophical Foil — Unpacks **praxis** (**15 Scrabble points** across 6 unique letters including **X**, attested **1581** from Greek *prâxis*), standing as Continuum Seed **3 of 4** for **apragmatism** at central fulcrum `(7)`!
@@ -14651,12 +14465,10 @@ High-Scoring X-Isogram & Philosophical Foil — Unpacks **praxis** (**15 Scrabbl
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-pragmatism
+## pragmatism
 
-noun (American philosophy, Peirce, James, Dewey & Greek *prâgma*) · /ˈpræɡ.mə.tɪ.zəm/ · 10 letters · Philosophy, Epistemology & Practical Decision-Making / Doctrine Evaluating Ideas by Their Practical Consequences and Workability · Continuum Seed (4 of 4 for apragmatism)
+*noun* · (American philosophy, Peirce, James, Dewey & Greek *prâgma*) · /ˈpræɡ.mə.tɪ.zəm/ · 10 letters · Philosophy, Epistemology & Practical Decision-Making / Doctrine Evaluating Ideas by Their Practical Consequences and Workability · Continuum Seed (4 of 4 for apragmatism)
 
 ### etymology
 Introduced into modern philosophy in **1878** (and named in print in **1898** by **William James**, crediting **Charles Sanders Peirce's** Metaphysical Club discussions in Cambridge, Massachusetts) from **Ancient Greek *prâgma, prāgmatos*** (πρᾶγμα) = **"deed, act, practical affair, fact"** (from **prássein** = *"to do, act"*, exact root sibling of **pragmatic**, **praxis**, **practice**, and **apragmatism**!) + **-ism**. Anchored by **Peirce's pragmatic maxim**—that our entire conception of an object consists in the conceivable practical effects it produces—**pragmatism** serves as the direct doctrinal antonym to **apragmatism**!
@@ -14746,16 +14558,16 @@ pragmatism etymology Greek pragma Charles Sanders Peirce William James John Dewe
 </details>
 
 ### lexomasticon continuum
-(1) [[apragmatism]]
-(2) [[fallibilism]]
-(4) [[empiricism]]
-(5) [[praxis]]
-(7) **pragmatism**
-(8) [[instrumentalism]]
-(10) [[inquiry]]
-(11) [[utility]]
-(13) [[epistemology]]
-(15) [[philosophy]]
+* (1) [[apragmatism]]
+* (2) [[fallibilism]]
+* (4) [[empiricism]]
+* (5) [[praxis]]
+* (7) **pragmatism**
+* (8) [[instrumentalism]]
+* (10) [[inquiry]]
+* (11) [[utility]]
+* (13) [[epistemology]]
+* (15) [[philosophy]]
 
 ### discovery value
 Direct Doctrinal Antonym to *Apragmatism* — Unpacks **pragmatism** (formulated by **C. S. Peirce** and **William James** from Greek *prâgma* "practical deed"), closing the 4-card continuum for **apragmatism** at central fulcrum `(7)`!
@@ -14765,12 +14577,10 @@ Direct Doctrinal Antonym to *Apragmatism* — Unpacks **pragmatism** (formulated
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-ecdysiast
+## ecdysiast
 
-noun (zoology, burlesque history, H. L. Mencken & Greek *ékdysis*) · /ɪkˈdɪz.i.æst/ · 9 letters · Zoology, Lexical Coinages & Performing Arts History / Organism That Sheds Its Outer Skin or a Burlesque Striptease Performer · Primary Seed
+*noun* · (zoology, burlesque history, H. L. Mencken & Greek *ékdysis*) · /ɪkˈdɪz.i.æst/ · 9 letters · Zoology, Lexical Coinages & Performing Arts History / Organism That Sheds Its Outer Skin or a Burlesque Striptease Performer · Primary Seed
 
 ### etymology
 Coined in **1940** by famed American journalist, satirist, and lexicographer **H. L. Mencken** (author of *The American Language*) at the playful request of renowned burlesque artist **Georgia Sothern**, who wanted a dignified, scholarly title for her profession! Mencken formed **ecdysiast** by combining **Ancient Greek *ékdysis*** (ἔκδυσις) = **"a getting out, stripping off, shedding of skin or garments"** (from **ekdýein** = *"to strip off, put off, emerge from"*, formed from **ek-** = *"out"* + **dýein** = *"to enter, put on, sink"*, exact root of zoological **ecdysis** = moulting!) + agent noun suffix **-ast** (as in *enthusiast* and *gymnast*). Delightfully uniting **entomological moulting** with **theatrical artistry**, **ecdysiast** is one of the twentieth century's wittiest Greek-rooted coinages!
@@ -14860,16 +14670,16 @@ ecdysiast etymology H L Mencken 1940 Georgia Sothern Greek ekdysis moulting burl
 </details>
 
 ### lexomasticon continuum
-(1) [[arthropod]]
-(2) [[moult]]
-(4) [[ecdysis]]
-(5) [[exuviae]]
-(7) **ecdysiast**
-(8) [[burlesque]]
-(10) [[euphemism]]
-(11) [[neologism]]
-(13) [[metamorphosis]]
-(15) [[lexicon]]
+* (1) [[arthropod]]
+* (2) [[moult]]
+* (4) [[ecdysis]]
+* (5) [[exuviae]]
+* (7) **ecdysiast**
+* (8) [[burlesque]]
+* (10) [[euphemism]]
+* (11) [[neologism]]
+* (13) [[metamorphosis]]
+* (15) [[lexicon]]
 
 ### discovery value
 Mencken's Witty Neoclassical Coinage — Unpacks **ecdysiast** (coined **1940** by **H. L. Mencken** from Greek *ékdysis* "shedding of skin"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -14879,12 +14689,10 @@ Mencken's Witty Neoclassical Coinage — Unpacks **ecdysiast** (coined **1940** 
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-ecdysis
+## ecdysis
 
-noun (zoology, entomology, herpetology & Greek *ékdysis*) · /ˈek.dɪ.sɪs/ · 7 letters · Zoology, Entomology & Developmental Biology / Periodic Shedding of an Outer Cuticle or Skin by Arthropods and Reptiles · Continuum Seed (1 of 4 for ecdysiast)
+*noun* · (zoology, entomology, herpetology & Greek *ékdysis*) · /ˈek.dɪ.sɪs/ · 7 letters · Zoology, Entomology & Developmental Biology / Periodic Shedding of an Outer Cuticle or Skin by Arthropods and Reptiles · Continuum Seed (1 of 4 for ecdysiast)
 
 ### etymology
 Borrowed into English in the **early 19th century** (attested **1826** in zoology) directly from **Ancient Greek *ékdysis*** (ἔκδυσις) = **"a getting out, stripping off, shedding, emergence"** (noun of action from **ekdýein** = *"to strip off, put off, emerge from"*, formed from **ek-** = *"out"* + **dýein** = *"to enter, put on, sink"*, giving its name to the entire biological superphylum **Ecdysozoa**—which unites insects, spiders, crustaceans, and nematodes!). Driven by pulses of the steroid hormone **ecdysone**, **ecdysis** is the vital biological escape act that allows armoured creatures to grow!
@@ -14974,16 +14782,16 @@ ecdysis etymology Greek ekdysis moulting Ecdysozoa ecdysone arthropods reptiles
 </details>
 
 ### lexomasticon continuum
-(1) [[chitin]]
-(2) [[cuticle]]
-(4) [[arthropod]]
-(5) [[moult]]
-(7) **ecdysis**
-(8) [[exuviae]]
-(10) [[ecdysiast]]
-(11) [[ecdysone]]
-(13) [[metamorphosis]]
-(15) [[zoology]]
+* (1) [[chitin]]
+* (2) [[cuticle]]
+* (4) [[arthropod]]
+* (5) [[moult]]
+* (7) **ecdysis**
+* (8) [[exuviae]]
+* (10) [[ecdysiast]]
+* (11) [[ecdysone]]
+* (13) [[metamorphosis]]
+* (15) [[zoology]]
 
 ### discovery value
 Superphylum-Defining Zoological Process — Unpacks **ecdysis** (attested **1826** from Greek *ékdysis* "slipping out", naming clade *Ecdysozoa* and inspiring Mencken's **ecdysiast**), standing as Continuum Seed **1 of 4** at central fulcrum `(7)`!
@@ -14993,12 +14801,10 @@ Superphylum-Defining Zoological Process — Unpacks **ecdysis** (attested **1826
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-exuviae
+## exuviae
 
-plural noun (entomology, herpetology, archaeology & Latin *exuviae*) · /ɪɡˈzjuː.vi.iː/ · 7 letters · Entomology, Herpetology & Classical Philology / Cast-Off Outer Skin or Shell Left Behind After Moulting · Continuum Seed (2 of 4 for ecdysiast)
+*plural noun* · (entomology, herpetology, archaeology & Latin *exuviae*) · /ɪɡˈzjuː.vi.iː/ · 7 letters · Entomology, Herpetology & Classical Philology / Cast-Off Outer Skin or Shell Left Behind After Moulting · Continuum Seed (2 of 4 for ecdysiast)
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1646** in Sir Thomas Browne) directly from **Classical Latin *exuviae*** (plural-only noun, *plurale tantum*) = **"things stripped off, cast-off clothing, spoils stripped from an enemy, shed animal skin"** (derived from **Latin *exuere*** = *"to strip off, put off, divest, shed"*, formed from **ex-** = *"off, out"* + **-uere** = *"to put on"*, exact root opposite of **induere** = *"to put on"* → **endue / indue**!). Naming the **ghostly, empty chitinous shell** left clinging to a tree trunk after a cicada or dragonfly completes **ecdysis**, **exuviae** is one of natural history's most evocative words!
@@ -15088,16 +14894,16 @@ exuviae etymology Latin exuere Sir Thomas Browne ecdysis shed insect skin cicada
 </details>
 
 ### lexomasticon continuum
-(1) [[vestige]]
-(2) [[chitin]]
-(4) [[slough]]
-(5) [[ecdysis]]
-(7) **exuviae**
-(8) [[ecdysiast]]
-(10) [[entomology]]
-(11) [[fossil]]
-(13) [[metamorphosis]]
-(15) [[zoology]]
+* (1) [[vestige]]
+* (2) [[chitin]]
+* (4) [[slough]]
+* (5) [[ecdysis]]
+* (7) **exuviae**
+* (8) [[ecdysiast]]
+* (10) [[entomology]]
+* (11) [[fossil]]
+* (13) [[metamorphosis]]
+* (15) [[zoology]]
 
 ### discovery value
 High-Scoring X+V Latinate Natural-History Gem — Unpacks **exuviae** (**17 Scrabble points** with **X** and **V**, introduced by **Sir Thomas Browne** in **1646** from Latin *exuere* "to strip off"), standing as Continuum Seed **2 of 4** for **ecdysiast** at central fulcrum `(7)`!
@@ -15107,12 +14913,10 @@ High-Scoring X+V Latinate Natural-History Gem — Unpacks **exuviae** (**17 Scra
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-neologism
+## neologism
 
-noun (lexicography, word-formation, H. L. Mencken & Greek *néos* + *lógos*) · /niˈɒl.ə.dʒɪ.zəm/ · 9 letters · Lexicography, Historical Linguistics & Creative Word-Craft / Newly Coined Word, Expression, or Sense Entering a Language · Continuum Seed (3 of 4 for ecdysiast)
+*noun* · (lexicography, word-formation, H. L. Mencken & Greek *néos* + *lógos*) · /niˈɒl.ə.dʒɪ.zəm/ · 9 letters · Lexicography, Historical Linguistics & Creative Word-Craft / Newly Coined Word, Expression, or Sense Entering a Language · Continuum Seed (3 of 4 for ecdysiast)
 
 ### etymology
 Borrowed into English in the **late 18th century** (attested **1772**, arriving from **French *néologisme***, coined **1734** by French grammarian **Pierre-François Guyot Desfontaines**) from **Ancient Greek *néos*** (νέος) = **"new, fresh, young, recent"** (cousin to **neo-**, **neophyte**, **neon**, and **new**) + **lógos** (λόγος) = **"word, speech, reason, discourse"** (cousin to **logic**, **lexicon**, and **etymology**) + **-ism**. Whether minted through classical Greek compounding (like H. L. Mencken's **ecdysiast** in 1940), blending (*smog*, *brunch*), or eponymous tribute, **neologism** is the lifeblood of lexical evolution!
@@ -15202,16 +15006,16 @@ neologism etymology Greek neos logos coinage H L Mencken Shakespeare lexicograph
 </details>
 
 ### lexomasticon continuum
-(1) [[archaism]]
-(2) [[hapax]]
-(4) [[morphology]]
-(5) [[coinage]]
-(7) **neologism**
-(8) [[ecdysiast]]
-(10) [[portmanteau]]
-(11) [[euphemism]]
-(13) [[etymology]]
-(15) [[lexicon]]
+* (1) [[archaism]]
+* (2) [[hapax]]
+* (4) [[morphology]]
+* (5) [[coinage]]
+* (7) **neologism**
+* (8) [[ecdysiast]]
+* (10) [[portmanteau]]
+* (11) [[euphemism]]
+* (13) [[etymology]]
+* (15) [[lexicon]]
 
 ### discovery value
 Engine of Living Lexical Evolution — Unpacks **neologism** (attested **1772** via French *néologisme* from Greek *néos* + *lógos*), celebrating the art of word-minting embodied by **ecdysiast** as Continuum Seed **3 of 4** at central fulcrum `(7)`!
@@ -15221,12 +15025,10 @@ Engine of Living Lexical Evolution — Unpacks **neologism** (attested **1772** 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** N-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-euphemism
+## euphemism
 
-noun (rhetoric, pragmatics, politeness theory & Greek *euphēmismós*) · /ˈjuː.fə.mɪ.zəm/ · 9 letters · Rhetoric, Pragmatics & Sociolinguistics / Mild, Polite, or Elevated Expression Substituted for a Blunt or Taboo Term · Continuum Seed (4 of 4 for ecdysiast)
+*noun* · (rhetoric, pragmatics, politeness theory & Greek *euphēmismós*) · /ˈjuː.fə.mɪ.zəm/ · 9 letters · Rhetoric, Pragmatics & Sociolinguistics / Mild, Polite, or Elevated Expression Substituted for a Blunt or Taboo Term · Continuum Seed (4 of 4 for ecdysiast)
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1656** in **Thomas Blount's *Glossographia***) from **Ancient Greek *euphēmismós*** (εὐφημισμός) = **"use of words of good omen, auspicious speech, polite circumlocution"** (from **euphēmízein** = *"to speak fair, use words of good omen"*, formed from **eu-** = *"good, well"* + **phḗmē** = *"speech, voice, utterance, fame"*, from *phánai* = *"to speak"*, cousin to **fame**, **blasphemy**, **prophecy**, and **eulogy**!). Spanning ancient Greek religious taboos, diplomatic understatement, and H. L. Mencken's tongue-in-cheek **ecdysiast**, **euphemism** is the **velvet glove of social pragmatics**!
@@ -15316,23 +15118,21 @@ euphemism etymology Greek euphemismos Thomas Blount Glossographia dysphemism eup
 </details>
 
 ### lexomasticon continuum
-(1) [[taboo]]
-(2) [[dysphemism]]
-(4) [[orthophemism]]
-(5) [[periphrasis]]
-(7) **euphemism**
-(8) [[ecdysiast]]
-(10) [[litotes]]
-(11) [[neologism]]
-(13) [[pragmatics]]
-(15) [[rhetoric]]
+* (1) [[taboo]]
+* (2) [[dysphemism]]
+* (4) [[orthophemism]]
+* (5) [[periphrasis]]
+* (7) **euphemism**
+* (8) [[ecdysiast]]
+* (10) [[litotes]]
+* (11) [[neologism]]
+* (13) [[pragmatics]]
+* (15) [[rhetoric]]
 
 ### discovery value
 Auspicious Speech & Pragmatic Velvet Glove — Unpacks **euphemism** (attested **1656** in Thomas Blount's *Glossographia* from Greek *euphēmismós*), closing the 4-card continuum for **ecdysiast** at central fulcrum `(7)`!
-```
 
-```
-bourgeois
+## bourgeois
 
 adjective & noun (sociology, political economy, French history & Old French *burgeis*) · /ˈbʊə.ʒwɑː/ · 9 letters · Sociology, Political Economy & Cultural History / Characteristic of the Property-Owning Urban Middle Class or Conventional Materialistic Values · Primary Seed
 
@@ -15424,16 +15224,16 @@ bourgeois etymology French burgeis burgus Karl Marx bourgeoisie middle class soc
 </details>
 
 ### lexomasticon continuum
-(1) [[borough]]
-(2) [[mercantile]]
-(4) [[burgher]]
-(5) [[gentrification]]
-(7) **bourgeois**
-(8) [[bourgeoisie]]
-(10) [[bohemian]]
-(11) [[proletariat]]
-(13) [[capitalism]]
-(15) [[sociology]]
+* (1) [[borough]]
+* (2) [[mercantile]]
+* (4) [[burgher]]
+* (5) [[gentrification]]
+* (7) **bourgeois**
+* (8) [[bourgeoisie]]
+* (10) [[bohemian]]
+* (11) [[proletariat]]
+* (13) [[capitalism]]
+* (15) [[sociology]]
 
 ### discovery value
 Core Socio-Historical & Cultural Class Anchor — Unpacks **bourgeois** (attested **1564** via French *bourgeois* < Late Latin *burgus* "fortified town", corrected from *Bergeois*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -15443,12 +15243,10 @@ Core Socio-Historical & Cultural Class Anchor — Unpacks **bourgeois** (atteste
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-burgher
+## burgher
 
-noun (mediaeval European history, civic law & Dutch/German *burger*) · /ˈbɜː.ɡə/ · 7 letters · Mediaeval History, Civic Law & Urban Sociology / Freeman or Prosperous Citizen of a Chartered Town or Borough · Continuum Seed (1 of 4 for bourgeois)
+*noun* · (mediaeval European history, civic law & Dutch/German *burger*) · /ˈbɜː.ɡə/ · 7 letters · Mediaeval History, Civic Law & Urban Sociology / Freeman or Prosperous Citizen of a Chartered Town or Borough · Continuum Seed (1 of 4 for bourgeois)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1568**, alongside earlier Middle English *burgeis*) from **Dutch *burger*** and **Middle Low German *borger*** = **"citizen of a fortified town or borough"** (derived from **burg** = *"walled town, stronghold"*, from **Proto-Germanic *burgz*** = *"fortress"*, exact cognate of English **borough**, **bourgeois**, **burgess**, and **hamburger**!). Naming the **self-governing guild masters, merchants, and civic councillors** of Hanseatic and Dutch Golden Age cities—immortalised in Rembrandt's *Night Watch*—**burgher** is the Germanic root sibling of **bourgeois**!
@@ -15538,16 +15336,16 @@ burgher etymology Dutch burger German Burger borough bourgeois Hanseatic civic h
 </details>
 
 ### lexomasticon continuum
-(1) [[charter]]
-(2) [[guild]]
-(4) [[borough]]
-(5) [[mercantile]]
-(7) **burgher**
-(8) [[bourgeois]]
-(10) [[bourgeoisie]]
-(11) [[citizenship]]
-(13) [[Hanseatic]]
-(15) [[sociology]]
+* (1) [[charter]]
+* (2) [[guild]]
+* (4) [[borough]]
+* (5) [[mercantile]]
+* (7) **burgher**
+* (8) [[bourgeois]]
+* (10) [[bourgeoisie]]
+* (11) [[citizenship]]
+* (13) [[Hanseatic]]
+* (15) [[sociology]]
 
 ### discovery value
 Germanic Civic Twin of *Bourgeois* — Unpacks **burgher** (attested **1568** from Dutch *burger* < *burg* "walled town", homophone of *burger*), standing as Continuum Seed **1 of 4** for **bourgeois** at central fulcrum `(7)`!
@@ -15557,12 +15355,10 @@ Germanic Civic Twin of *Bourgeois* — Unpacks **burgher** (attested **1568** fr
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-bourgeoisie
+## bourgeoisie
 
-noun (sociology, political economy, Karl Marx & French *bourgeoisie*) · /ˌbʊə.ʒwɑːˈziː/ · 11 letters · Sociology, Political Economy & Modern History / Capitalist Middle Class Owning Property and Means of Production · Continuum Seed (2 of 4 for bourgeois)
+*noun* · (sociology, political economy, Karl Marx & French *bourgeoisie*) · /ˌbʊə.ʒwɑːˈziː/ · 11 letters · Sociology, Political Economy & Modern History / Capitalist Middle Class Owning Property and Means of Production · Continuum Seed (2 of 4 for bourgeois)
 
 ### etymology
 Borrowed into English in the **early 18th century** (attested **1707** in general French usage, and elevated into a cornerstone of modern political economy in **1848** by **Karl Marx** and **Friedrich Engels** in *The Communist Manifesto*) from **French *bourgeoisie*** = **"the body of town citizens, middle class, merchant and capitalist class"** (collective noun formed from **bourgeois** + **-ie** = *"-y, collective body"*). Tracing the structural transformation of European society from feudal aristocracy to industrial capitalism, **bourgeoisie** denotes the class that turned commerce, banking, and industry into the dominant engine of the modern world!
@@ -15652,16 +15448,16 @@ bourgeoisie etymology French Marx Engels Communist Manifesto middle class sociol
 </details>
 
 ### lexomasticon continuum
-(1) [[burgher]]
-(2) [[mercantile]]
-(4) [[capitalism]]
-(5) [[bourgeois]]
-(7) **bourgeoisie**
-(8) [[proletariat]]
-(10) [[bohemian]]
-(11) [[industrialisation]]
-(13) [[revolution]]
-(15) [[sociology]]
+* (1) [[burgher]]
+* (2) [[mercantile]]
+* (4) [[capitalism]]
+* (5) [[bourgeois]]
+* (7) **bourgeoisie**
+* (8) [[proletariat]]
+* (10) [[bohemian]]
+* (11) [[industrialisation]]
+* (13) [[revolution]]
+* (15) [[sociology]]
 
 ### discovery value
 Defining Collective Class Concept of Modern History — Unpacks **bourgeoisie** (**21 Scrabble points**, attested **1707** from French *bourgeois* + *-ie*), standing as Continuum Seed **2 of 4** for **bourgeois** at central fulcrum `(7)`!
@@ -15671,12 +15467,10 @@ Defining Collective Class Concept of Modern History — Unpacks **bourgeoisie** 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-proletariat
+## proletariat
 
-noun (Roman history, political economy, Karl Marx & Latin *prōlētārius*) · /ˌprəʊ.lɪˈteə.ri.ət/ · 11 letters · Political Economy, Roman History & Sociology / Wage-Earning Working Class Dependent on Selling Its Labour · Continuum Seed (3 of 4 for bourgeois)
+*noun* · (Roman history, political economy, Karl Marx & Latin *prōlētārius*) · /ˌprəʊ.lɪˈteə.ri.ət/ · 11 letters · Political Economy, Roman History & Sociology / Wage-Earning Working Class Dependent on Selling Its Labour · Continuum Seed (3 of 4 for bourgeois)
 
 ### etymology
 Borrowed into English in the **mid-19th century** (attested **1847–1853**, alongside **proletarian** in **1658**) via **French *prolétariat*** from **Classical Latin *prōlētārius*** = **"Roman citizen of the lowest property census class, who served the state not with taxes or armour, but solely by raising children (*prōlēs*)"** (derived from **Latin *prōlēs*** = *"offspring, progeny, lineage"*, formed from *prō-* = *"forth"* + *olēscere* = *"to grow"*, cousin to **prolific**, **adolescent**, and **adult**!). Revived in nineteenth-century political economy as the direct structural counterpart to the **bourgeoisie**, **proletariat** links ancient Roman census law to modern industrial labour history!
@@ -15766,16 +15560,16 @@ proletariat etymology Latin proletarius proles Marx bourgeoisie working class Ro
 </details>
 
 ### lexomasticon continuum
-(1) [[labour]]
-(2) [[prolific]]
-(4) [[union]]
-(5) [[bourgeoisie]]
-(7) **proletariat**
-(8) [[bourgeois]]
-(10) [[capitalism]]
-(11) [[industrialisation]]
-(13) [[sociology]]
-(15) [[history]]
+* (1) [[labour]]
+* (2) [[prolific]]
+* (4) [[union]]
+* (5) [[bourgeoisie]]
+* (7) **proletariat**
+* (8) [[bourgeois]]
+* (10) [[capitalism]]
+* (11) [[industrialisation]]
+* (13) [[sociology]]
+* (15) [[history]]
 
 ### discovery value
 Roman Census Root & Essential Class Counterpart — Unpacks **proletariat** (attested **1847** via French from Latin *prōlētārius* < *prōlēs* "offspring"), standing as Continuum Seed **3 of 4** for **bourgeois** at central fulcrum `(7)`!
@@ -15785,10 +15579,8 @@ Roman Census Root & Essential Class Counterpart — Unpacks **proletariat** (att
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-bohemian
+## bohemian
 
 noun & adjective (cultural history, counterculture, Romani/Czech geography & French *bohémien*) · /bəʊˈhiː.mi.ən/ · 8 letters · Cultural History, Art Movements & Sociolinguistics / Unconventional Artist, Writer, or Free Spirit Rejecting Bourgeois Convention · Continuum Seed (4 of 4 for bourgeois)
 
@@ -15880,16 +15672,16 @@ bohemian etymology French bohemien Henri Murger La Boheme bourgeois countercultu
 </details>
 
 ### lexomasticon continuum
-(1) [[nonconformist]]
-(2) [[eclectic]]
-(4) [[counterculture]]
-(5) [[avant-garde]]
-(7) **bohemian**
-(8) [[bourgeois]]
-(10) [[modernism]]
-(11) [[aesthetics]]
-(13) [[bourgeoisie]]
-(15) [[sociology]]
+* (1) [[nonconformist]]
+* (2) [[eclectic]]
+* (4) [[counterculture]]
+* (5) [[avant-garde]]
+* (7) **bohemian**
+* (8) [[bourgeois]]
+* (10) [[modernism]]
+* (11) [[aesthetics]]
+* (13) [[bourgeoisie]]
+* (15) [[sociology]]
 
 ### discovery value
 Eight-Letter Isogram & Artistic Foil to *Bourgeois* — Unpacks **bohemian** (all 8 letters unique, artistic sense popularised in **1848** via Henri Murger and Thackeray), closing the 4-card continuum for **bourgeois** at central fulcrum `(7)`!
@@ -15899,9 +15691,7 @@ Eight-Letter Isogram & Artistic Foil to *Bourgeois* — Unpacks **bohemian** (al
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
 Flatland (1884)
 
 proper noun (mathematical fiction, fourth dimension, Victorian satire & Edwin Abbott Abbott) · /ˈflæt.lænd/ · 8 letters (15 chars) · Mathematical Fiction, Dimensional Geometry & Victorian Social Satire / 1884 Novella by Edwin A. Abbott Exploring Two-Dimensional Space and Higher Dimensions · Standalone Literary & Geometry Seed
@@ -15994,16 +15784,16 @@ Flatland 1884 Edwin Abbott Abbott A Square dimensions geometry Victorian satire
 </details>
 
 ### lexomasticon continuum
-(1) [[allegory]]
-(2) [[satire]]
-(4) [[geometry]]
-(5) [[cross-section]]
-(7) **Flatland (1884)**
-(8) [[dimension]]
-(10) [[hypersphere]]
-(11) [[Calabi-Yau manifold]]
-(13) [[topology]]
-(15) [[spacetime]]
+* (1) [[allegory]]
+* (2) [[satire]]
+* (4) [[geometry]]
+* (5) [[cross-section]]
+* (7) **Flatland (1884)**
+* (8) [[dimension]]
+* (10) [[hypersphere]]
+* (11) [[Calabi-Yau manifold]]
+* (13) [[topology]]
+* (15) [[spacetime]]
 
 ### discovery value
 Timeless Bridge Between Victorian Satire & Higher Dimensions — Unpacks **Flatland (1884)** (by **Edwin A. Abbott** as "A Square"), delivered as a **1-for-1 standalone literary & geometry seed** complete with full **versioning**!
@@ -16013,12 +15803,10 @@ Timeless Bridge Between Victorian Satire & Higher Dimensions — Unpacks **Flatl
 * **Entry Status:** Standalone Literary & Geometry Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Calabi-Yau manifold
+## Calabi-Yau manifold
 
-noun phrase (differential geometry, string theory & Eugenio Calabi / Shing-Tung Yau) · /kəˌlɑː.bi ˈjaʊ ˈmæn.ɪ.fəʊld/ · 17 letters (19 chars) · Differential Geometry, Algebraic Topology & Superstring Theory / Compact Ricci-Flat Kähler Manifold Curled into Six Extra Spatial Dimensions · Standalone Geometry & Physics Seed
+*noun phrase* · (differential geometry, string theory & Eugenio Calabi / Shing-Tung Yau) · /kəˌlɑː.bi ˈjaʊ ˈmæn.ɪ.fəʊld/ · 17 letters (19 chars) · Differential Geometry, Algebraic Topology & Superstring Theory / Compact Ricci-Flat Kähler Manifold Curled into Six Extra Spatial Dimensions · Standalone Geometry & Physics Seed
 
 ### etymology
 Named after Italian-American mathematician **Eugenio Calabi** (1923–2023), who conjectured the existence of these Ricci-flat spaces in **1954–1957**, and Chinese-American mathematician **Shing-Tung Yau** (born 1949), who proved the **Calabi conjecture** in **1976–1977** (winning the **1982 Fields Medal**), paired with **manifold** (from **Old English *manigfeald*** = *"many-folded, varied, complex"*, used by **Bernhard Riemann** in **1854** via German *Mannigfaltigkeit* for higher-dimensional curved spaces!). In **1985**, physicists **Candelas, Horowitz, Strominger, and Witten** showed that compactifying **10-dimensional superstring theory** onto a **6-dimensional Calabi-Yau manifold** preserves $N=1$ supersymmetry and determines the fundamental particles and forces of our 4D universe!
@@ -16108,16 +15896,16 @@ Calabi-Yau manifold Eugenio Calabi Shing-Tung Yau string theory extra dimensions
 </details>
 
 ### lexomasticon continuum
-(1) [[Flatland (1884)]]
-(2) [[dimension]]
-(4) [[topology]]
-(5) [[manifold]]
-(7) **Calabi-Yau manifold**
-(8) [[string theory]]
-(10) [[brane]]
-(11) [[mirror symmetry]]
-(13) [[supersymmetry]]
-(15) [[geometry]]
+* (1) [[Flatland (1884)]]
+* (2) [[dimension]]
+* (4) [[topology]]
+* (5) [[manifold]]
+* (7) **Calabi-Yau manifold**
+* (8) [[string theory]]
+* (10) [[brane]]
+* (11) [[mirror symmetry]]
+* (13) [[supersymmetry]]
+* (15) [[geometry]]
 
 ### discovery value
 Thirty-Point Geometric Heart of Superstring Theory — Unpacks **Calabi-Yau manifold** (**30 Scrabble points**, conjectured by **Eugenio Calabi** 1954 and proved by Fields Medallist **Shing-Tung Yau** 1977), delivered as a **1-for-1 standalone geometry & physics seed** with full **versioning**!
@@ -16127,12 +15915,10 @@ Thirty-Point Geometric Heart of Superstring Theory — Unpacks **Calabi-Yau mani
 * **Entry Status:** Standalone Geometry & Physics Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-quaternions
+## quaternions
 
-plural noun (hypercomplex algebra, 3D rotations & Sir William Rowan Hamilton 1843) · /kwəˈtɜː.ni.ənz/ · 11 letters · Hypercomplex Algebra, 3D Graphics & Theoretical Physics / Four-Dimensional Number System Extending Complex Numbers with $i^2 = j^2 = k^2 = ijk = -1$ · Standalone Mathematical System Seed
+*plural noun* · (hypercomplex algebra, 3D rotations & Sir William Rowan Hamilton 1843) · /kwəˈtɜː.ni.ənz/ · 11 letters · Hypercomplex Algebra, 3D Graphics & Theoretical Physics / Four-Dimensional Number System Extending Complex Numbers with $i^2 = j^2 = k^2 = ijk = -1$ · Standalone Mathematical System Seed
 
 ### etymology
 Coined on **16 October 1843** by Irish mathematician, physicist, and Royal Astronomer **Sir William Rowan Hamilton** (1805–1865) during his legendary walk along Dublin's **Royal Canal**—where in a flash of inspiration he carved the defining equations **$i^2 = j^2 = k^2 = ijk = -1$** into the stone of **Brougham (Broom) Bridge**! Derived from **Latin *quaterniō, quaterniōnis*** = **"a group of four, quaternion, set of four soldiers"** (from **quater** = *"four times"*, akin to **quattuor** = *"four"*, cousin to **quartet**, **quarter**, **quadrant**, and **quaternary**), **quaternions** were the **first non-commutative division algebra** in mathematics ($ij = k$ while $ji = -k$), unlocking effortless, gimbal-lock-free **3D rotations** across spacecraft, robotics, and video games!
@@ -16222,16 +16008,16 @@ quaternions William Rowan Hamilton 1843 Broom Bridge ijk -1 3D rotations algebra
 </details>
 
 ### lexomasticon continuum
-(1) [[complex numbers]]
-(2) [[vector]]
-(4) [[non-commutative]]
-(5) [[rotation]]
-(7) **quaternions**
-(8) [[octonion]]
-(10) [[division algebra]]
-(11) [[Lie group]]
-(13) [[algebra]]
-(15) [[physics]]
+* (1) [[complex numbers]]
+* (2) [[vector]]
+* (4) [[non-commutative]]
+* (5) [[rotation]]
+* (7) **quaternions**
+* (8) [[octonion]]
+* (10) [[division algebra]]
+* (11) [[Lie group]]
+* (13) [[algebra]]
+* (15) [[physics]]
 
 ### discovery value
 Broom Bridge's Immortal Hypercomplex Discovery — Unpacks **quaternions** (**20 Scrabble points** with **Q**, carved by **Sir William Rowan Hamilton** on **16 October 1843**), delivered as a **1-for-1 standalone mathematical system seed** with full **versioning**!
@@ -16241,12 +16027,10 @@ Broom Bridge's Immortal Hypercomplex Discovery — Unpacks **quaternions** (**20
 * **Entry Status:** Standalone Mathematical System Seed Operational
 * **Corpus Location:** Q-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-brane
+## brane
 
-noun (string theory, M-theory, cosmology & clipped from *membrane*) · /breɪn/ · 5 letters · Theoretical Physics, M-Theory & Higher-Dimensional Cosmology / Extended Spatially Dimensional Object on Which Open Strings Terminate · Standalone Physics Seed
+*noun* · (string theory, M-theory, cosmology & clipped from *membrane*) · /breɪn/ · 5 letters · Theoretical Physics, M-Theory & Higher-Dimensional Cosmology / Extended Spatially Dimensional Object on Which Open Strings Terminate · Standalone Physics Seed
 
 ### etymology
 Coined in **1987** by British theoretical physicists **Michael Duff**, **Paul Howe**, **Takeo Inami**, and **Kellogg Stelle** (and elevated into a cornerstone of modern physics in **1995** by **Joseph Polchinski's** discovery of **D-branes** and **Edward Witten's** formulation of **11-dimensional M-theory**) by clipping the second syllable of **membrane** (from **Latin *membrāna*** = *"parchment, thin skin covering a limb"*, from *membrum* = *"limb, member"*). Generalising a **0-dimensional point particle** (*0-brane*), a **1-dimensional string** (*1-brane*), and a **2-dimensional membrane** (*2-brane*) to **$p$-dimensional spatial sheets** (**$p$-branes**) sweeping out $(p+1)$-dimensional worldvolumes through higher-dimensional spacetime, **brane** reshaped twenty-first-century cosmology!
@@ -16336,16 +16120,16 @@ brane M-theory D-brane p-brane Joseph Polchinski Michael Duff string theory cosm
 </details>
 
 ### lexomasticon continuum
-(1) [[dimension]]
-(2) [[manifold]]
-(4) [[Calabi-Yau manifold]]
-(5) [[string theory]]
-(7) **brane**
-(8) [[M-theory]]
-(10) [[spacetime]]
-(11) [[supersymmetry]]
-(13) [[quantum gravity]]
-(15) [[cosmology]]
+* (1) [[dimension]]
+* (2) [[manifold]]
+* (4) [[Calabi-Yau manifold]]
+* (5) [[string theory]]
+* (7) **brane**
+* (8) [[M-theory]]
+* (10) [[spacetime]]
+* (11) [[supersymmetry]]
+* (13) [[quantum gravity]]
+* (15) [[cosmology]]
 
 ### discovery value
 Homophonic Portal to 11-Dimensional M-Theory — Unpacks **brane** (5-letter isogram, homophone of *brain*, coined **1987** by **Duff et al.** from *membrane*), delivered as a **1-for-1 standalone physics seed**!
@@ -16355,12 +16139,10 @@ Homophonic Portal to 11-Dimensional M-Theory — Unpacks **brane** (5-letter iso
 * **Entry Status:** Standalone Physics Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-octonion
+## octonion
 
-noun (abstract algebra, exceptional Lie groups, Fano plane & John T. Graves 1843) · /ɒkˈtəʊ.ni.ən/ · 8 letters · Abstract Algebra, Exceptional Lie Groups & Theoretical Physics / Eight-Dimensional Non-Associative Normed Division Algebra $\mathbb{O}$ · Standalone Mathematical System Seed
+*noun* · (abstract algebra, exceptional Lie groups, Fano plane & John T. Graves 1843) · /ɒkˈtəʊ.ni.ən/ · 8 letters · Abstract Algebra, Exceptional Lie Groups & Theoretical Physics / Eight-Dimensional Non-Associative Normed Division Algebra $\mathbb{O}$ · Standalone Mathematical System Seed
 
 ### etymology
 Discovered in **December 1843**—just **two months after** Sir William Rowan Hamilton invented **quaternions**—by Hamilton's close friend, Irish jurist and mathematician **John Thomas Graves** (1806–1870, who initially called them *octaves*), and independently rediscovered in **1845** by **Arthur Cayley** (leading to their alternate name **Cayley numbers**)! Formed from **Latin *octō*** = **"eight"** (cousin to **octagon**, **octave**, **october**, and **octet**) + **-onion** (by direct morphological analogy with **quaternion**). Completing **Hurwitz's celebrated 1898 theorem**—which proved that **only four normed division algebras exist over the real numbers**: the **real numbers** $\mathbb{R}$ (1D), **complex numbers** $\mathbb{C}$ (2D), **quaternions** $\mathbb{H}$ (4D), and **octonions** $\mathbb{O}$ (8D)—the **octonion** algebra sacrifices **associativity** ($(ab)c \neq a(bc)$) while unlocking all five **exceptional Lie groups** ($G_2, F_4, E_6, E_7, E_8$)!
@@ -16450,16 +16232,16 @@ octonion octonions John T Graves Arthur Cayley Hurwitz theorem Fano plane Lie gr
 </details>
 
 ### lexomasticon continuum
-(1) [[complex numbers]]
-(2) [[quaternions]]
-(4) [[division algebra]]
-(5) [[Fano plane]]
-(7) **octonion**
-(8) [[non-associative]]
-(10) [[Lie group]]
-(11) [[E8 lattice]]
-(13) [[M-theory]]
-(15) [[algebra]]
+* (1) [[complex numbers]]
+* (2) [[quaternions]]
+* (4) [[division algebra]]
+* (5) [[Fano plane]]
+* (7) **octonion**
+* (8) [[non-associative]]
+* (10) [[Lie group]]
+* (11) [[E8 lattice]]
+* (13) [[M-theory]]
+* (15) [[algebra]]
 
 ### discovery value
 Summit of Hurwitz's Normed Division Algebras — Unpacks **octonion** (discovered **December 1843** by **John T. Graves** and **1845** by **Arthur Cayley**, corrected cleanly from *Octonian*), delivered as a **1-for-1 standalone mathematical system seed**!
@@ -16469,12 +16251,10 @@ Summit of Hurwitz's Normed Division Algebras — Unpacks **octonion** (discovere
 * **Entry Status:** Standalone Mathematical System Seed Operational
 * **Corpus Location:** O-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Arago spot
+## Arago spot
 
-noun phrase (wave optics, diffraction, François Arago & Siméon Denis Poisson 1818) · /ˈær.ə.ɡəʊ spɒt/ · 9 letters (10 chars) · Wave Optics, Electromagnetic Diffraction & History of Science / Bright Point of Constructive Interference at the Exact Centre of a Circular Object's Shadow · Standalone Physics Phenomenon Seed
+*noun phrase* · (wave optics, diffraction, François Arago & Siméon Denis Poisson 1818) · /ˈær.ə.ɡəʊ spɒt/ · 9 letters (10 chars) · Wave Optics, Electromagnetic Diffraction & History of Science / Bright Point of Constructive Interference at the Exact Centre of a Circular Object's Shadow · Standalone Physics Phenomenon Seed
 
 ### etymology
 Named after French physicist and astronomer **François Arago** (1786–1853) and French mathematician **Siméon Denis Poisson** (1781–1840)—and also widely known as the **Poisson spot** or **Fresnel bright spot**—following a famous **1818 Paris Academy of Sciences** prize competition! Poisson, a staunch champion of Isaac Newton's **corpuscular (particle) theory of light**, calculated from **Augustin-Jean Fresnel's** new wave-diffraction equations that a **bright spot of light would have to appear right in the dead centre of the dark shadow cast by a small circular disc**—an outcome Poisson believed was so absurd it would demolish wave theory. Instead, committee chair **François Arago** promptly performed the experiment in his laboratory and **observed the exact bright spot glowing in the middle of the shadow**, vindicating the **wave nature of light**!
@@ -16564,16 +16344,16 @@ Arago spot Poisson spot Fresnel diffraction 1818 wave theory of light optics
 </details>
 
 ### lexomasticon continuum
-(1) [[light]]
-(2) [[shadow]]
-(4) [[Huygens' principle]]
-(5) [[diffraction]]
-(7) **Arago spot**
-(8) [[interference]]
-(10) [[wave optics]]
-(11) [[Fresnel]]
-(13) [[laser]]
-(15) [[physics]]
+* (1) [[light]]
+* (2) [[shadow]]
+* (4) [[Huygens' principle]]
+* (5) [[diffraction]]
+* (7) **Arago spot**
+* (8) [[interference]]
+* (10) [[wave optics]]
+* (11) [[Fresnel]]
+* (13) [[laser]]
+* (15) [[physics]]
 
 ### discovery value
 Physics' Greatest Irony & Experimental Triumph — Unpacks the **Arago spot** (also **Poisson spot**, verified **1818** by **François Arago** after **Siméon Denis Poisson** tried to refute **Fresnel's** wave optics), delivered as a **1-for-1 standalone physics phenomenon seed**!
@@ -16583,12 +16363,10 @@ Physics' Greatest Irony & Experimental Triumph — Unpacks the **Arago spot** (a
 * **Entry Status:** Standalone Physics Phenomenon Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-galimatias
+## galimatias
 
-noun (rhetoric, literary history, French satire & *galimatias*) · /ˌɡæl.ɪˈmeɪ.ʃi.əs/ · 10 letters · Rhetoric, Literary Satire & Etymological Curiosities / Confused, Pretentious Nonsense or Meaningless Gibberish · Primary Seed
+*noun* · (rhetoric, literary history, French satire & *galimatias*) · /ˌɡæl.ɪˈmeɪ.ʃi.əs/ · 10 letters · Rhetoric, Literary Satire & Etymological Curiosities / Confused, Pretentious Nonsense or Meaningless Gibberish · Primary Seed
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1653** in **Sir Thomas Urquhart's** famously exuberant translation of **François Rabelais**, and used by **Jonathan Swift** and **Samuel Taylor Coleridge**) directly from **French *galimatias*** (attested **1578** in **Michel de Montaigne's *Essais***) = **"confused chatter, pompous nonsense, muddled jargon"**! Its playful origin is celebrated in French etymological lore: either a macaronic student pun on **Latin *gallus Matthiae*** = *"Matthias's rooster"* (from a bungling sixteenth-century Parisian lawyer arguing a case about a stolen rooster belonging to a client named Matthias who kept confusing *gallus Matthiae* with *galli Matthias* = *"the rooster's Matthias"*!), or from **Greek *kata Matthaiou*** (*"according to Matthew"*, referring to the notoriously long genealogy opening Matthew's Gospel)!
@@ -16678,16 +16456,16 @@ galimatias etymology French Montaigne Urquhart Rabelais gallus Matthiae nonsense
 </details>
 
 ### lexomasticon continuum
-(1) [[lucidity]]
-(2) [[rhetoric]]
-(4) [[fustian]]
-(5) [[amphigory]]
-(7) **galimatias**
-(8) [[gibberish]]
-(10) [[logorrhoea]]
-(11) [[bombast]]
-(13) [[jargon]]
-(15) [[satire]]
+* (1) [[lucidity]]
+* (2) [[rhetoric]]
+* (4) [[fustian]]
+* (5) [[amphigory]]
+* (7) **galimatias**
+* (8) [[gibberish]]
+* (10) [[logorrhoea]]
+* (11) [[bombast]]
+* (13) [[jargon]]
+* (15) [[satire]]
 
 ### discovery value
 Rabelaisian & Montaignean Verbal-Nonsense Treasure — Unpacks **galimatias** (attested **1578** in Montaigne and **1653** in Urquhart's Rabelais, famously linked to *"Matthias's rooster"*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -16697,12 +16475,10 @@ Rabelaisian & Montaignean Verbal-Nonsense Treasure — Unpacks **galimatias** (a
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-amphigory
+## amphigory
 
-noun (poetics, comic verse, literary nonsense & Greek *amphí* + *agoreúein*) · /ˈæm.fɪ.ɡə.ri/ · 9 letters · Poetics, Comic Verse & Literary Nonsense / Piece of Verse or Prose That Sounds Meaningful but Is Deliberately Absurd · Continuum Seed (1 of 4 for galimatias)
+*noun* · (poetics, comic verse, literary nonsense & Greek *amphí* + *agoreúein*) · /ˈæm.fɪ.ɡə.ri/ · 9 letters · Poetics, Comic Verse & Literary Nonsense / Piece of Verse or Prose That Sounds Meaningful but Is Deliberately Absurd · Continuum Seed (1 of 4 for galimatias)
 
 ### etymology
 Borrowed into English in the **early 19th century** (attested **1812**, via **French *amphigouri***, coined **c. 1730s** in Parisian literary salons) from **Ancient Greek *amphí*** (ἀμφί) = **"around, on both sides, ambiguous"** (cousin to **amphitheatre**, **amphibian**, and **amphibology**) + **agoreúein** (ἀγορεύειν) = **"to speak in the assembly, harangue, declaim"** (from **agorá** = *"public assembly, marketplace"*, cousin to **allegory** and **panegyric**!). Unlike accidental **galimatias**, an **amphigory** is a **crafty, artfully rhymed parody**—such as Lewis Carroll's *Jabberwocky* or Edward Lear's nonsense ballads—whose stately metre fools the ear before the mind spots the absurdity!
@@ -16792,16 +16568,16 @@ amphigory amphigouri etymology French Greek amphi agoreuein nonsense verse galim
 </details>
 
 ### lexomasticon continuum
-(1) [[allegory]]
-(2) [[prosody]]
-(4) [[parody]]
-(5) [[nonsense]]
-(7) **amphigory**
-(8) [[galimatias]]
-(10) [[fustian]]
-(11) [[gibberish]]
-(13) [[satire]]
-(15) [[poetics]]
+* (1) [[allegory]]
+* (2) [[prosody]]
+* (4) [[parody]]
+* (5) [[nonsense]]
+* (7) **amphigory**
+* (8) [[galimatias]]
+* (10) [[fustian]]
+* (11) [[gibberish]]
+* (13) [[satire]]
+* (15) [[poetics]]
 
 ### discovery value
 Nine-Letter Isogram of Artful Nonsense Verse — Unpacks **amphigory** (all 9 letters unique, attested **1812** via French *amphigouri* from Greek *amphí* + *agoreúein*), standing as Continuum Seed **1 of 4** for **galimatias** at central fulcrum `(7)`!
@@ -16811,10 +16587,8 @@ Nine-Letter Isogram of Artful Nonsense Verse — Unpacks **amphigory** (all 9 le
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-fustian
+## fustian
 
 noun & adjective (rhetoric, textile history, Renaissance drama & Latin *fūstāneum*) · /ˈfʌs.ti.ən/ · 7 letters · Rhetoric, Textile History & Literary Criticism / Pompous, Inflated Language or Coarse Twilled Cotton-Linen Cloth · Continuum Seed (2 of 4 for galimatias)
 
@@ -16906,16 +16680,16 @@ fustian etymology Medieval Latin fustaneum Fustat Cairo bombast rhetoric textile
 </details>
 
 ### lexomasticon continuum
-(1) [[conciseness]]
-(2) [[textile]]
-(4) [[bombast]]
-(5) [[galimatias]]
-(7) **fustian**
-(8) [[amphigory]]
-(10) [[grandiloquence]]
-(11) [[gibberish]]
-(13) [[rhetoric]]
-(15) [[semantics]]
+* (1) [[conciseness]]
+* (2) [[textile]]
+* (4) [[bombast]]
+* (5) [[galimatias]]
+* (7) **fustian**
+* (8) [[amphigory]]
+* (10) [[grandiloquence]]
+* (11) [[gibberish]]
+* (13) [[rhetoric]]
+* (15) [[semantics]]
 
 ### discovery value
 Twin Semantic Cousin of *Bombast* — Unpacks **fustian** (7-letter pure isogram, attested **c. 1200** for Cairo/Fustat cloth and **1589** for overstuffed speech), standing as Continuum Seed **2 of 4** for **galimatias** at central fulcrum `(7)`!
@@ -16925,12 +16699,10 @@ Twin Semantic Cousin of *Bombast* — Unpacks **fustian** (7-letter pure isogram
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-gibberish
+## gibberish
 
-noun (etymology, phonosemantics, onomatopoeia & Jabir ibn Hayyan lore) · /ˈdʒɪb.ər.ɪʃ/ · 9 letters · Etymology, Phonosemantics & Everyday Speech / Unintelligible, Rapid, or Meaningless Chatter and Jargon · Continuum Seed (3 of 4 for galimatias)
+*noun* · (etymology, phonosemantics, onomatopoeia & Jabir ibn Hayyan lore) · /ˈdʒɪb.ər.ɪʃ/ · 9 letters · Etymology, Phonosemantics & Everyday Speech / Unintelligible, Rapid, or Meaningless Chatter and Jargon · Continuum Seed (3 of 4 for galimatias)
 
 ### etymology
 Appeared in English in the **mid-16th century** (attested **c. 1545–1550**, alongside dialectal **gibber** = *"to chatter rapidly and incoherently"* and **jabber**) as an **onomatopoeic / phonosemantic formation** imitating rapid, babbling speech—reinforced by a celebrated **folk-etymological legend** linking it to **Geber**, the Latinised name of the great eighth-century Arab polymath and alchemist **Jābir ibn Ḥayyān**, whose cryptic alchemical treatises baffled mediaeval European readers! Standing as the **everyday vernacular anchor** beside learned **galimatias** and poetic **amphigory**, **gibberish** captures raw vocal unintelligibility!
@@ -17020,16 +16792,16 @@ gibberish etymology gibber jabber Geber Jabir ibn Hayyan Samuel Johnson dictiona
 </details>
 
 ### lexomasticon continuum
-(1) [[clarity]]
-(2) [[onomatopoeia]]
-(4) [[babble]]
-(5) [[jargon]]
-(7) **gibberish**
-(8) [[galimatias]]
-(10) [[amphigory]]
-(11) [[fustian]]
-(13) [[logorrhoea]]
-(15) [[semantics]]
+* (1) [[clarity]]
+* (2) [[onomatopoeia]]
+* (4) [[babble]]
+* (5) [[jargon]]
+* (7) **gibberish**
+* (8) [[galimatias]]
+* (10) [[amphigory]]
+* (11) [[fustian]]
+* (13) [[logorrhoea]]
+* (15) [[semantics]]
 
 ### discovery value
 Everyday Phonosemantic Foil & Geber Legend — Unpacks **gibberish** (attested **1540s**, linked in Samuel Johnson's *Dictionary* to alchemist *Geber*), standing as Continuum Seed **3 of 4** for **galimatias** at central fulcrum `(7)`!
@@ -17039,12 +16811,10 @@ Everyday Phonosemantic Foil & Geber Legend — Unpacks **gibberish** (attested *
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-logorrhoea
+## logorrhoea
 
-noun (rhetoric, psychiatry, linguistics & Greek *lógos* + *rhoía*) · /ˌlɒɡ.əˈriː.ə/ · 10 letters · Rhetoric, Psychiatry & Sociolinguistics / Excessive, Uncontrollable Flow of Words and Incoherent Loquacity · Continuum Seed (4 of 4 for galimatias)
+*noun* · (rhetoric, psychiatry, linguistics & Greek *lógos* + *rhoía*) · /ˌlɒɡ.əˈriː.ə/ · 10 letters · Rhetoric, Psychiatry & Sociolinguistics / Excessive, Uncontrollable Flow of Words and Incoherent Loquacity · Continuum Seed (4 of 4 for galimatias)
 
 ### etymology
 Formed in the **late 19th century** (attested **1880s** in clinical neurology and literary criticism; American spelling *logorrhea*, Australian/British **logorrhoea**) from **Ancient Greek *lógos*** (λόγος) = **"word, speech, discourse, reason"** (cousin to **logic**, **lexicon**, and **monologue**) + **rhoía** (ῥοία) = **"flow, stream, flux"** (from **rheîn** = *"to flow, stream"*, exact root sibling of **rhythm**, **rhetoric**, **rheology**, and **diarrhoea**!). Describing an **unstoppable flood of words** that drowns meaning in sheer volume, **logorrhoea** completes the quartet of verbal excess around **galimatias**!
@@ -17134,16 +16904,16 @@ logorrhoea logorrhea etymology Greek logos rhoia Wernicke aphasia verbosity gali
 </details>
 
 ### lexomasticon continuum
-(1) [[laconic]]
-(2) [[taciturnity]]
-(4) [[aphasia]]
-(5) [[verbosity]]
-(7) **logorrhoea**
-(8) [[galimatias]]
-(10) [[fustian]]
-(11) [[gibberish]]
-(13) [[rhetoric]]
-(15) [[linguistics]]
+* (1) [[laconic]]
+* (2) [[taciturnity]]
+* (4) [[aphasia]]
+* (5) [[verbosity]]
+* (7) **logorrhoea**
+* (8) [[galimatias]]
+* (10) [[fustian]]
+* (11) [[gibberish]]
+* (13) [[rhetoric]]
+* (15) [[linguistics]]
 
 ### discovery value
 Australian/British Greek-Rooted Cap on Verbal Excess — Unpacks **logorrhoea** (spelled strictly with **-rhoea**, from Greek *lógos* + *rhoía*), closing the 4-card continuum for **galimatias** at central fulcrum `(7)` with full **versioning**!
@@ -17153,12 +16923,10 @@ Australian/British Greek-Rooted Cap on Verbal Excess — Unpacks **logorrhoea** 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** L-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-epiplexis
+## epiplexis
 
-noun (classical rhetoric, erotema, persuasion & Greek *epíplēxis*) · /ˌep.ɪˈplek.sɪs/ · 9 letters · Classical Rhetoric, Persuasion & Literary Craft / Asking Piercing Rhetorical Questions to Reproach, Convict, or Stir Conscience Rather Than Seek Information · Primary Seed
+*noun* · (classical rhetoric, erotema, persuasion & Greek *epíplēxis*) · /ˌep.ɪˈplek.sɪs/ · 9 letters · Classical Rhetoric, Persuasion & Literary Craft / Asking Piercing Rhetorical Questions to Reproach, Convict, or Stir Conscience Rather Than Seek Information · Primary Seed
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1550** in **Richard Sherry's *Treatise of Schemes and Tropes*** and **1577** in **Henry Peacham's *Garden of Eloquence***) via **Late Latin *epiplēxis*** from **Ancient Greek *epíplēxis*** (ἐπίπληξις) = **"rebuke, reproof, striking at with words, chastisement"** (from **epiplḗssein** = *"to strike upon, reprove, upbraid"*, formed from **epí** = *"upon, at"* + **plḗssein** = *"to strike, beat"*, exact root sibling of **apoplexy**, **hemiplegia**, **plectrum**, and **plague**!). Classically distinguished from neutral **erotema** (ordinary rhetorical questioning), **epiplexis** uses a **volley of pointed questions to shame, awaken, or morally move an audience**—epitomised by Cicero's *"Quo usque tandem abutere, Catilina, patientia nostra?"* ("How long, Catiline, will you abuse our patience?")!
@@ -17248,16 +17016,16 @@ epiplexis etymology Greek epiplexis Richard Sherry Henry Peacham Cicero rhetoric
 </details>
 
 ### lexomasticon continuum
-(1) [[rhetoric]]
-(2) [[oratory]]
-(4) [[aporia]]
-(5) [[erotema]]
-(7) **epiplexis**
-(8) [[anthypophora]]
-(10) [[invective]]
-(11) [[reproof]]
-(13) [[persuasion]]
-(15) [[pragmatics]]
+* (1) [[rhetoric]]
+* (2) [[oratory]]
+* (4) [[aporia]]
+* (5) [[erotema]]
+* (7) **epiplexis**
+* (8) [[anthypophora]]
+* (10) [[invective]]
+* (11) [[reproof]]
+* (13) [[persuasion]]
+* (15) [[pragmatics]]
 
 ### discovery value
 High-Scoring Classical Oratorical Scalpel — Unpacks **epiplexis** (**20 Scrabble points** with **X**, attested **1550** from Greek *epíplēxis* "striking upon with words"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -17267,12 +17035,10 @@ High-Scoring Classical Oratorical Scalpel — Unpacks **epiplexis** (**20 Scrabb
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-erotema
+## erotema
 
-noun (classical rhetoric, interrogative tropes & Greek *erṓtēma*) · /ˌer.əˈtiː.mə/ · 7 letters · Classical Rhetoric, Poetics & Discourse Analysis / Rhetorical Question Posed to Affirm or Deny a Point Without Expecting an Answer · Continuum Seed (1 of 4 for epiplexis)
+*noun* · (classical rhetoric, interrogative tropes & Greek *erṓtēma*) · /ˌer.əˈtiː.mə/ · 7 letters · Classical Rhetoric, Poetics & Discourse Analysis / Rhetorical Question Posed to Affirm or Deny a Point Without Expecting an Answer · Continuum Seed (1 of 4 for epiplexis)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1550** in **Richard Sherry** and **1589** in **George Puttenham's *Arte of English Poesie***, which Englished it as *"the Questioner"*) via **Late Latin *erōtēma*** from **Ancient Greek *erṓtēma*** (ἐρώτημα) = **"question, inquiry, interrogation"** (from **erōtân** = *"to ask, question, inquire"*, exact root sibling of **erotetic** = pertaining to questioning!). Forming the **master genus of all rhetorical questions**—under which sharper species like **epiplexis** (reproachful questioning) and **aporia** (feigned doubt) sit—**erotema** turns the listener's own mind into the speaker's co-author!
@@ -17362,16 +17128,16 @@ erotema etymology Greek erotema George Puttenham rhetorical question epiplexis r
 </details>
 
 ### lexomasticon continuum
-(1) [[pragmatics]]
-(2) [[persuasion]]
-(4) [[rhetoric]]
-(5) [[aporia]]
-(7) **erotema**
-(8) [[epiplexis]]
-(10) [[anthypophora]]
-(11) [[oratory]]
-(13) [[dialectic]]
-(15) [[logic]]
+* (1) [[pragmatics]]
+* (2) [[persuasion]]
+* (4) [[rhetoric]]
+* (5) [[aporia]]
+* (7) **erotema**
+* (8) [[epiplexis]]
+* (10) [[anthypophora]]
+* (11) [[oratory]]
+* (13) [[dialectic]]
+* (15) [[logic]]
 
 ### discovery value
 Master Genus of Rhetorical Questioning — Unpacks **erotema** (attested **1550**, Englished by **George Puttenham** in **1589** as *"the Questioner"* from Greek *erṓtēma*), standing as Continuum Seed **1 of 4** for **epiplexis** at central fulcrum `(7)`!
@@ -17381,12 +17147,10 @@ Master Genus of Rhetorical Questioning — Unpacks **erotema** (attested **1550*
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-anthypophora
+## anthypophora
 
-noun (classical rhetoric, dialogue figures, persuasion & Greek *anthypophorá*) · /ˌæn.θaɪˈpɒf.ər.ə/ · 12 letters · Classical Rhetoric, Debate & Socratic Method / Figure of Reasoning in Which a Speaker Poses a Question and Immediately Answers It · Continuum Seed (2 of 4 for epiplexis)
+*noun* · (classical rhetoric, dialogue figures, persuasion & Greek *anthypophorá*) · /ˌæn.θaɪˈpɒf.ər.ə/ · 12 letters · Classical Rhetoric, Debate & Socratic Method / Figure of Reasoning in Which a Speaker Poses a Question and Immediately Answers It · Continuum Seed (2 of 4 for epiplexis)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1550** in **Richard Sherry** and **1589** in **George Puttenham**, who charmingly called it *"the Figure of Response"*) via **Late Latin *anthypophora*** from **Ancient Greek *anthypophorá*** (ἀνθυποφορά) = **"a counter-objection, reply to an opponent's anticipated question"** (formed from **antí** = *"against, in return"* + **hypophorá** = *"a putting under, objection, rejoinder"*, from *hypo-* "under" + *phérein* "to bring, bear", cousin to **metaphor**, **periphery**, and **euphoria**!). Whereas **epiplexis** leaves its piercing question hanging in the air to rebuke, **anthypophora** turns a monologue into a **brisk self-contained dialogue** by asking and answering in one breath!
@@ -17476,16 +17240,16 @@ anthypophora hypophora etymology Greek Puttenham Figure of Response rhetoric epi
 </details>
 
 ### lexomasticon continuum
-(1) [[dialectic]]
-(2) [[prolepsis]]
-(4) [[erotema]]
-(5) [[epiplexis]]
-(7) **anthypophora**
-(8) [[aporia]]
-(10) [[rebuttal]]
-(11) [[oratory]]
-(13) [[persuasion]]
-(15) [[rhetoric]]
+* (1) [[dialectic]]
+* (2) [[prolepsis]]
+* (4) [[erotema]]
+* (5) [[epiplexis]]
+* (7) **anthypophora**
+* (8) [[aporia]]
+* (10) [[rebuttal]]
+* (11) [[oratory]]
+* (13) [[persuasion]]
+* (15) [[rhetoric]]
 
 ### discovery value
 Puttenham's "Figure of Response" & Socratic Self-Dialogue — Unpacks **anthypophora** (**22 Scrabble points**, attested **1550** from Greek *anthypophorá*), standing as Continuum Seed **2 of 4** for **epiplexis** at central fulcrum `(7)`!
@@ -17495,12 +17259,10 @@ Puttenham's "Figure of Response" & Socratic Self-Dialogue — Unpacks **anthypop
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-aporia
+## aporia
 
-noun (philosophy, Socratic dialectic, rhetoric & Greek *aporía*) · /əˈpɔː.ri.ə/ · 6 letters · Philosophy, Socratic Dialectic & Classical Rhetoric / Productive Perplexity, Logical Impasse, or Expression of Feigned Doubt · Continuum Seed (3 of 4 for epiplexis)
+*noun* · (philosophy, Socratic dialectic, rhetoric & Greek *aporía*) · /əˈpɔː.ri.ə/ · 6 letters · Philosophy, Socratic Dialectic & Classical Rhetoric / Productive Perplexity, Logical Impasse, or Expression of Feigned Doubt · Continuum Seed (3 of 4 for epiplexis)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1550** in **Richard Sherry** and **1589** in **George Puttenham**, who named it *"the Doubtful"*) directly from **Ancient Greek *aporía*** (ἀπορία) = **"difficulty of passing, impassable path, perplexity, puzzlement, being at a loss"** (formed from privative **a-** = *"without"* + **póros** = *"passage, ford, way through, resource"*, exact root sibling of **pore**, **porous**, **emporium**, and **Bosphorus**!). Celebrated in **Plato's early Socratic dialogues**—where Socrates leads confident interlocutors into constructive **aporia** so genuine wisdom can begin—and deployed in rhetoric as **artful expression of doubt about where to begin**, **aporia** turns puzzlement into a gateway to truth!
@@ -17590,16 +17352,16 @@ aporia etymology Greek aporos Socrates Plato Meno rhetoric dubitatio Puttenham
 </details>
 
 ### lexomasticon continuum
-(1) [[Socrates]]
-(2) [[paradox]]
-(4) [[dialectic]]
-(5) [[erotema]]
-(7) **aporia**
-(8) [[epiplexis]]
-(10) [[anthypophora]]
-(11) [[perplexity]]
-(13) [[philosophy]]
-(15) [[rhetoric]]
+* (1) [[Socrates]]
+* (2) [[paradox]]
+* (4) [[dialectic]]
+* (5) [[erotema]]
+* (7) **aporia**
+* (8) [[epiplexis]]
+* (10) [[anthypophora]]
+* (11) [[perplexity]]
+* (13) [[philosophy]]
+* (15) [[rhetoric]]
 
 ### discovery value
 Socratic Gateway to Genuine Wisdom — Unpacks **aporia** (attested **1550** from Greek *aporía* "without passage", Englished by **George Puttenham** in **1589** as *"the Doubtful"*), standing as Continuum Seed **3 of 4** for **epiplexis** at central fulcrum `(7)`!
@@ -17609,10 +17371,8 @@ Socratic Gateway to Genuine Wisdom — Unpacks **aporia** (attested **1550** fro
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-invective
+## invective
 
 noun & adjective (rhetoric, literary history, Juvenal & Latin *invectīvus*) · /ɪnˈvek.tɪv/ · 9 letters · Rhetoric, Literary Satire & Forensic Oratory / Abusive, Vehemently Critical, or Denunciatory Language · Continuum Seed (4 of 4 for epiplexis)
 
@@ -17704,16 +17464,16 @@ invective etymology Latin invehere inveigh Cicero Philippics vituperatio rhetori
 </details>
 
 ### lexomasticon continuum
-(1) [[panegyric]]
-(2) [[satire]]
-(4) [[philippic]]
-(5) [[diatribe]]
-(7) **invective**
-(8) [[epiplexis]]
-(10) [[vituperation]]
-(11) [[polemic]]
-(13) [[oratory]]
-(15) [[rhetoric]]
+* (1) [[panegyric]]
+* (2) [[satire]]
+* (4) [[philippic]]
+* (5) [[diatribe]]
+* (7) **invective**
+* (8) [[epiplexis]]
+* (10) [[vituperation]]
+* (11) [[polemic]]
+* (13) [[oratory]]
+* (15) [[rhetoric]]
 
 ### discovery value
 Double-V Classical Denunciation Anchor — Unpacks **invective** (**17 Scrabble points** with two **V**s, attested **1386/1533** from Latin *invehere*), closing the 4-card continuum for **epiplexis** at central fulcrum `(7)`!
@@ -17723,10 +17483,8 @@ Double-V Classical Denunciation Anchor — Unpacks **invective** (**17 Scrabble 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** I-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-deponent
+## deponent
 
 adjective & noun (classical Latin & Greek grammar, morphology & Latin *dēpōnēns*) · /dɪˈpəʊ.nənt/ · 8 letters · Classical Grammar, Latin & Greek Philology / Verb Passive in Form but Active in Meaning · Primary Seed
 
@@ -17818,16 +17576,16 @@ deponent verb etymology Latin deponere Aelius Donatus grammar passive form activ
 </details>
 
 ### lexomasticon continuum
-(1) [[grammar]]
-(2) [[Latin]]
-(4) [[conjugation]]
-(5) [[middle voice]]
-(7) **deponent**
-(8) [[inflection]]
-(10) [[morphology]]
-(11) [[paradigm]]
-(13) [[syntax]]
-(15) [[philology]]
+* (1) [[grammar]]
+* (2) [[Latin]]
+* (4) [[conjugation]]
+* (5) [[middle voice]]
+* (7) **deponent**
+* (8) [[inflection]]
+* (10) [[morphology]]
+* (11) [[paradigm]]
+* (13) [[syntax]]
+* (15) [[philology]]
 
 ### discovery value
 Classical Grammar's Form-vs-Meaning Jewel — Unpacks **deponent** (attested **1520** from Latin *dēpōnēns* "laying aside" passive meaning while keeping passive endings), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -17837,12 +17595,10 @@ Classical Grammar's Form-vs-Meaning Jewel — Unpacks **deponent** (attested **1
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-middle voice
+## middle voice
 
-noun phrase (Greek & Sanskrit grammar, linguistics & *mésē diáthesis*) · /ˈmɪd.əl vɔɪs/ · 11 letters (12 chars) · Classical Grammar, Indo-European Linguistics & Syntax / Grammatical Voice Showing the Subject Acting Upon or for Itself · Continuum Seed (1 of 4 for deponent)
+*noun phrase* · (Greek & Sanskrit grammar, linguistics & *mésē diáthesis*) · /ˈmɪd.əl vɔɪs/ · 11 letters (12 chars) · Classical Grammar, Indo-European Linguistics & Syntax / Grammatical Voice Showing the Subject Acting Upon or for Itself · Continuum Seed (1 of 4 for deponent)
 
 ### etymology
 Translating **Ancient Greek *mésē diáthesis*** (μέση διάθεσις) = **"middle disposition / middle voice"** (paired with **Sanskrit *ātmanepada*** = *"word for oneself"*, from *ātman* = *"self"*), combining **Old English *middel*** = **"intermediate, between two extremes"** + **Old French *voiz*** / **Latin *vōx*** = **"utterance, grammatical voice"**. Representing the **ancestral Proto-Indo-European voice** standing between **active** (*"I wash the cloak"*) and **passive** (*"I am washed"*), the **middle voice** (*"I wash myself"* or *"I get something done for my own benefit"*) is the **exact historical parent from which Latin deponent verbs evolved**!
@@ -17932,16 +17688,16 @@ middle voice Greek mese diathesis Sanskrit atmanepada deponent verb Indo-Europea
 </details>
 
 ### lexomasticon continuum
-(1) [[Sanskrit]]
-(2) [[Greek]]
-(4) [[grammar]]
-(5) [[conjugation]]
-(7) **middle voice**
-(8) [[deponent]]
-(10) [[inflection]]
-(11) [[morphology]]
-(13) [[syntax]]
-(15) [[philology]]
+* (1) [[Sanskrit]]
+* (2) [[Greek]]
+* (4) [[grammar]]
+* (5) [[conjugation]]
+* (7) **middle voice**
+* (8) [[deponent]]
+* (10) [[inflection]]
+* (11) [[morphology]]
+* (13) [[syntax]]
+* (15) [[philology]]
 
 ### discovery value
 Indo-European Ancestor of Latin Deponent Verbs — Unpacks **middle voice** (Greek *mésē diáthesis*, Sanskrit *ātmanepada* "word for oneself"), standing as Continuum Seed **1 of 4** for **deponent** at central fulcrum `(7)`!
@@ -17951,12 +17707,10 @@ Indo-European Ancestor of Latin Deponent Verbs — Unpacks **middle voice** (Gre
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-inflection
+## inflection
 
-noun (grammar, morphology, phonology & Latin *īnflexiō*) · /ɪnˈflek.ʃən/ · 10 letters · Grammar, Morphology & Phonology / Change in Word Form to Express Tense, Case, Number, Voice, or Pitch Modulation · Continuum Seed (2 of 4 for deponent)
+*noun* · (grammar, morphology, phonology & Latin *īnflexiō*) · /ɪnˈflek.ʃən/ · 10 letters · Grammar, Morphology & Phonology / Change in Word Form to Express Tense, Case, Number, Voice, or Pitch Modulation · Continuum Seed (2 of 4 for deponent)
 
 ### etymology
 Borrowed into English in the **late 14th / 15th century** (attested **c. 1425** in geometry/optics and **1530** in grammar) from **Latin *īnflexiō, īnflexiōnis*** = **"a bending, curving, modulation of voice, grammatical ending change"** (noun of action from **Latin *īnflectere*** = *"to bend, curve, inflect, modulate"*, formed from **in-** = *"in, into"* + **flectere** = *"to bend"*, exact root sibling of **flex**, **flexible**, **reflect**, **deflect**, and **genuflect**!). In classical grammar, **inflection** is the system of suffixes and stem alternations (such as the passive *-r* endings on **deponent** verbs) that "bend" a root word into different grammatical roles!
@@ -18046,16 +17800,16 @@ inflection inflexion etymology Latin inflectere flectere morphology conjugation 
 </details>
 
 ### lexomasticon continuum
-(1) [[lemma]]
-(2) [[grammar]]
-(4) [[declension]]
-(5) [[conjugation]]
-(7) **inflection**
-(8) [[deponent]]
-(10) [[morphology]]
-(11) [[paradigm]]
-(13) [[intonation]]
-(15) [[linguistics]]
+* (1) [[lemma]]
+* (2) [[grammar]]
+* (4) [[declension]]
+* (5) [[conjugation]]
+* (7) **inflection**
+* (8) [[deponent]]
+* (10) [[morphology]]
+* (11) [[paradigm]]
+* (13) [[intonation]]
+* (15) [[linguistics]]
 
 ### discovery value
 Core Engine of Grammatical Word-Bending — Unpacks **inflection** (attested **1425/1530** from Latin *īnflexiō* < *flectere* "to bend"), standing as Continuum Seed **2 of 4** for **deponent** at central fulcrum `(7)`!
@@ -18065,12 +17819,10 @@ Core Engine of Grammatical Word-Bending — Unpacks **inflection** (attested **1
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** I-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-conjugation
+## conjugation
 
-noun (classical grammar, verbal inflection, chemistry & Latin *coniugātiō*) · /ˌkɒn.dʒʊˈɡeɪ.ʃən/ · 11 letters · Classical Grammar, Linguistics & Organic Chemistry / Systematic Inflectional Paradigm of a Verb Across Person, Number, Tense, Mood, and Voice · Continuum Seed (3 of 4 for deponent)
+*noun* · (classical grammar, verbal inflection, chemistry & Latin *coniugātiō*) · /ˌkɒn.dʒʊˈɡeɪ.ʃən/ · 11 letters · Classical Grammar, Linguistics & Organic Chemistry / Systematic Inflectional Paradigm of a Verb Across Person, Number, Tense, Mood, and Voice · Continuum Seed (3 of 4 for deponent)
 
 ### etymology
 Borrowed into English in the **early 16th century** (attested **1528** in Renaissance Latin school grammars, and earlier **c. 1425** in the sense of yoking or joining together) from **Latin *coniugātiō, coniugātiōnis*** = **"a yoking together, joining, grammatical grouping of verbs"** (noun of action from **Latin *coniugāre*** = *"to yoke together, join in pairs, inflect a verb"*, formed from **com-** = *"together"* + **iugāre** = *"to yoke"*, from **iugum** = *"yoke"*, exact root sibling of **conjugal**, **subjugate**, **junction**, **juxtaposition**, and **yoke**!). Classically grouping Latin verbs into **four conjugations** (*-āre, -ēre, -ere, -īre*) alongside **deponent** paradigms (*-ārī, -ērī, -ī, -īrī*), **conjugation** yokes every verb form to its grammatical subject!
@@ -18160,16 +17912,16 @@ conjugation etymology Latin coniugatio iugum grammar verb paradigm declension de
 </details>
 
 ### lexomasticon continuum
-(1) [[yoke]]
-(2) [[Latin]]
-(4) [[declension]]
-(5) [[inflection]]
-(7) **conjugation**
-(8) [[deponent]]
-(10) [[paradigm]]
-(11) [[morphology]]
-(13) [[grammar]]
-(15) [[linguistics]]
+* (1) [[yoke]]
+* (2) [[Latin]]
+* (4) [[declension]]
+* (5) [[inflection]]
+* (7) **conjugation**
+* (8) [[deponent]]
+* (10) [[paradigm]]
+* (11) [[morphology]]
+* (13) [[grammar]]
+* (15) [[linguistics]]
 
 ### discovery value
 High-Scoring J-Bearing Classical Grammar Pillar — Unpacks **conjugation** (**21 Scrabble points** with **J**, attested **1528** from Latin *coniugātiō* < *iugum* "yoke"), standing as Continuum Seed **3 of 4** for **deponent** at central fulcrum `(7)`!
@@ -18179,12 +17931,10 @@ High-Scoring J-Bearing Classical Grammar Pillar — Unpacks **conjugation** (**2
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-paradigm
+## paradigm
 
-noun (grammar, philosophy of science, Thomas Kuhn & Greek *parádeigma*) · /ˈpær.ə.daɪm/ · 8 letters · Classical Grammar, Philosophy of Science & Cognitive Models / Complete Set of Inflected Word Forms or Fundamental Conceptual Framework · Continuum Seed (4 of 4 for deponent)
+*noun* · (grammar, philosophy of science, Thomas Kuhn & Greek *parádeigma*) · /ˈpær.ə.daɪm/ · 8 letters · Classical Grammar, Philosophy of Science & Cognitive Models / Complete Set of Inflected Word Forms or Fundamental Conceptual Framework · Continuum Seed (4 of 4 for deponent)
 
 ### etymology
 Borrowed into English in the **late 15th century** (attested **1483** in William Caxton as a rhetorical/grammatical model) via **Late Latin *paradīgma*** from **Ancient Greek *parádeigma*** (παράδειγμα) = **"pattern, model, example, precedent, architectural plan"** (from **paradeiknýnai** = *"to show side by side, exhibit, compare"*, formed from **pará** = *"beside, alongside"* + **deiknýnai** = *"to show, point out"*, exact root sibling of **deictic**, **index**, **indicate**, **teach**, and **token**!). Starting as a **grammar table showing every inflected form of a model noun or deponent verb**, **paradigm** was famously elevated in **1962** by **Thomas Kuhn** (*The Structure of Scientific Revolutions*) to describe the overarching **worldview governing normal science**!
@@ -18274,16 +18024,16 @@ paradigm etymology Greek paradeigma Thomas Kuhn Scientific Revolutions grammar i
 </details>
 
 ### lexomasticon continuum
-(1) [[archetype]]
-(2) [[grammar]]
-(4) [[conjugation]]
-(5) [[inflection]]
-(7) **paradigm**
-(8) [[deponent]]
-(10) [[exemplar]]
-(11) [[syntax]]
-(13) [[Thomas Kuhn]]
-(15) [[epistemology]]
+* (1) [[archetype]]
+* (2) [[grammar]]
+* (4) [[conjugation]]
+* (5) [[inflection]]
+* (7) **paradigm**
+* (8) [[deponent]]
+* (10) [[exemplar]]
+* (11) [[syntax]]
+* (13) [[Thomas Kuhn]]
+* (15) [[epistemology]]
 
 ### discovery value
 Dual Pillar of Classical Grammar & Scientific Revolutions — Unpacks **paradigm** (attested **1483** from Greek *parádeigma* "side-by-side pattern", featuring silent *g* and bridging Latin verb tables with Thomas Kuhn's 1962 masterpiece), closing the 4-card continuum for **deponent** at central fulcrum `(7)`!
@@ -18293,12 +18043,10 @@ Dual Pillar of Classical Grammar & Scientific Revolutions — Unpacks **paradigm
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-animus nocendi
+## animus nocendi
 
-noun phrase (criminal law, Roman jurisprudence, *mens rea* & Latin *animus nocendī*) · /ˈæn.ɪ.məs nəʊˈsen.daɪ/ · 13 letters (14 chars) · Criminal Law, Roman Jurisprudence & Legal Latin / Malicious Intention to Inflict Harm or Injury · Standalone Legal Maxim Seed
+*noun phrase* · (criminal law, Roman jurisprudence, *mens rea* & Latin *animus nocendī*) · /ˈæn.ɪ.məs nəʊˈsen.daɪ/ · 13 letters (14 chars) · Criminal Law, Roman Jurisprudence & Legal Latin / Malicious Intention to Inflict Harm or Injury · Standalone Legal Maxim Seed
 
 ### etymology
 Derived directly from **Classical and Mediaeval Roman jurisprudence** (codified in Justinian's *Digest* and civilian criminal-law treatises), pairing **Latin *animus*** = **"mind, spirit, intention, will, purposeful resolve"** (from **Proto-Indo-European *h₂enh₁-** = *"to breathe, blow"*, exact root sibling of **animate**, **animal**, **unanimous**, **magnanimous**, and Greek **ánemos** = *"wind"*) + **nocendī** = **"of harming, of injuring"** (genitive singular of the gerund of **Latin *nocēre*** = *"to harm, injure, hurt"*, exact root sibling of **innocent**, **noxious**, **innocuous**, **nuisance**, and **obnoxious**!). Functioning alongside *mens rea* ("guilty mind") and *dolus malus* ("evil deceit"), **animus nocendi** isolates the specific **deliberate intent to cause harm** that separates culpable malice from mere accident or negligence!
@@ -18388,16 +18136,16 @@ animus nocendi etymology Latin jurisprudence mens rea dolus malus criminal law
 </details>
 
 ### lexomasticon continuum
-(1) [[Roman law]]
-(2) [[jurisprudence]]
-(4) [[actus reus]]
-(5) [[mens rea]]
-(7) **animus nocendi**
-(8) [[culpability]]
-(10) [[malice]]
-(11) [[tort]]
-(13) [[innocent]]
-(15) [[ethics]]
+* (1) [[Roman law]]
+* (2) [[jurisprudence]]
+* (4) [[actus reus]]
+* (5) [[mens rea]]
+* (7) **animus nocendi**
+* (8) [[culpability]]
+* (10) [[malice]]
+* (11) [[tort]]
+* (13) [[innocent]]
+* (15) [[ethics]]
 
 ### discovery value
 Cornerstone of Criminal Intent & Roman Jurisprudence — Unpacks **animus nocendi** (from Latin *animus* "intention" + *nocendī* "of harming", root sibling of *innocent* and *noxious*), delivered as a **1-for-1 standalone legal maxim seed**!
@@ -18407,12 +18155,10 @@ Cornerstone of Criminal Intent & Roman Jurisprudence — Unpacks **animus nocend
 * **Entry Status:** Standalone Legal Maxim Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Helms-Burton Act
+## Helms-Burton Act
 
-proper noun (US foreign policy, international law, Cuba embargo & 1996 legislation) · /ˌhɛlmz ˈbɜː.tən ækt/ · 14 letters (16 chars) · Geopolitics, International Trade Law & Cold War Diplomacy / 1996 United States Statute Tightening the Economic Embargo Against Cuba and Extraterritorial Property Claims · Standalone Geopolitical & Legal Seed
+*proper noun* · (US foreign policy, international law, Cuba embargo & 1996 legislation) · /ˌhɛlmz ˈbɜː.tən ækt/ · 14 letters (16 chars) · Geopolitics, International Trade Law & Cold War Diplomacy / 1996 United States Statute Tightening the Economic Embargo Against Cuba and Extraterritorial Property Claims · Standalone Geopolitical & Legal Seed
 
 ### etymology
 Enacted into United States federal law on **12 March 1996** (officially titled the **Cuban Liberty and Democratic Solidarity (Libertad) Act of 1996**, Pub. L. 104–114) and named after its principal congressional sponsors: Republican Senator **Jesse Helms** of North Carolina (1921–2008) and Republican Representative **Dan Burton** of Indiana (born 1938). Signed by President **Bill Clinton** weeks after Cuban fighter jets shot down two civilian *Brothers to the Rescue* aircraft over the Straits of Florida, the **Helms-Burton Act** codified the US embargo into statutory law—removing unilateral presidential authority to lift it—and sparked fierce international disputes over **Title III**, which permits US nationals to sue foreign companies "trafficking" in property confiscated after the **1959 Cuban Revolution**!
@@ -18502,16 +18248,16 @@ Helms-Burton Act 1996 Libertad Act Cuba embargo Title III extraterritorial sanct
 </details>
 
 ### lexomasticon continuum
-(1) [[Cuba]]
-(2) [[diplomacy]]
-(4) [[embargo]]
-(5) [[sanctions]]
-(7) **Helms-Burton Act**
-(8) [[extraterritoriality]]
-(10) [[sovereignty]]
-(11) [[jurisdiction]]
-(13) [[international law]]
-(15) [[geopolitics]]
+* (1) [[Cuba]]
+* (2) [[diplomacy]]
+* (4) [[embargo]]
+* (5) [[sanctions]]
+* (7) **Helms-Burton Act**
+* (8) [[extraterritoriality]]
+* (10) [[sovereignty]]
+* (11) [[jurisdiction]]
+* (13) [[international law]]
+* (15) [[geopolitics]]
 
 ### discovery value
 Landmark Clash of Extraterritorial Sanctions & Sovereignty — Unpacks the **Helms-Burton Act** (enacted **12 March 1996**, featuring 13 unique letters across 14 characters), delivered as a **1-for-1 standalone geopolitical & legal seed**!
@@ -18521,12 +18267,10 @@ Landmark Clash of Extraterritorial Sanctions & Sovereignty — Unpacks the **Hel
 * **Entry Status:** Standalone Geopolitical & Legal Seed Operational
 * **Corpus Location:** H-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-lansquenet
+## lansquenet
 
-noun (Renaissance military history, card games & German *Landsknecht*) · /ˈlæn.skə.net/ · 10 letters · Renaissance Military History, Card Games & German-French Philology / Sixteenth-Century German Mercenary Pikeman or an Old Gambling Card Game Named After Them · Primary Seed
+*noun* · (Renaissance military history, card games & German *Landsknecht*) · /ˈlæn.skə.net/ · 10 letters · Renaissance Military History, Card Games & German-French Philology / Sixteenth-Century German Mercenary Pikeman or an Old Gambling Card Game Named After Them · Primary Seed
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1546** for the soldier, and **1687** for the card game) via **Middle French *lansquenet*** from **Early New High German *Landsknecht*** = **"servant/foot-soldier of the countryside or lowlands"** (formed from **Land** = *"land, country, lowland region"*, contrasted with Swiss mountain troops + **Knecht** = *"servant, lad, man-at-arms"*, exact cognate of English **knight**!). Raised in **1486** by Holy Roman Emperor **Maximilian I** to rival the famous Swiss pike squares, the **lansquenets** became legendary across Renaissance Europe for their **flamboyant slashed-silk attire**, **giant two-handed *Zweihänder* swords**, and camp-fire **gambling card games** that carried their name into aristocratic salons!
@@ -18616,16 +18360,16 @@ lansquenet etymology German Landsknecht Maximilian I mercenary pikeman card game
 </details>
 
 ### lexomasticon continuum
-(1) [[knight]]
-(2) [[Renaissance]]
-(4) [[pikeman]]
-(5) [[mercenary]]
-(7) **lansquenet**
-(8) [[condottiere]]
-(10) [[halberdier]]
-(11) [[freebooter]]
-(13) [[infantry]]
-(15) [[history]]
+* (1) [[knight]]
+* (2) [[Renaissance]]
+* (4) [[pikeman]]
+* (5) [[mercenary]]
+* (7) **lansquenet**
+* (8) [[condottiere]]
+* (10) [[halberdier]]
+* (11) [[freebooter]]
+* (13) [[infantry]]
+* (15) [[history]]
 
 ### discovery value
 High-Scoring Q-Bearing Renaissance Pageantry & Card-Game Gem — Unpacks **lansquenet** (**21 Scrabble points** with **Q**, attested **1546** via French from German *Landsknecht*, cognate with English *knight*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -18635,12 +18379,10 @@ High-Scoring Q-Bearing Renaissance Pageantry & Card-Game Gem — Unpacks **lansq
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** L-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-condottiere
+## condottiere
 
-noun (Italian Renaissance history, military contracts & Italian *condotta*) · /ˌkɒn.dɒtˈtjeə.reɪ/ · 11 letters · Italian Renaissance History, Diplomacy & Military Strategy / Leader of a Contracted Mercenary Company in Mediaeval and Renaissance Italy · Continuum Seed (1 of 4 for lansquenet)
+*noun* · (Italian Renaissance history, military contracts & Italian *condotta*) · /ˌkɒn.dɒtˈtjeə.reɪ/ · 11 letters · Italian Renaissance History, Diplomacy & Military Strategy / Leader of a Contracted Mercenary Company in Mediaeval and Renaissance Italy · Continuum Seed (1 of 4 for lansquenet)
 
 ### etymology
 Borrowed into English in the **mid-18th century** (attested **1765**, plural **condottieri**) directly from **Italian *condottiere*** = **"leader, contractor, captain of mercenaries"** (derived from **Italian *condotta*** = *"contract, agreement under which a mercenary captain hired out troops to an Italian city-state"*, from **Latin *conductus***, past participle of **condūcere** = *"to bring together, hire, contract, lead"*, formed from **com-** = *"together"* + **dūcere** = *"to lead"*, exact root sibling of **conduct**, **conductor**, **duke**, **conduit**, and **educate**!). From **Sir John Hawkwood** (*Giovanni Acuto*) to **Bartolomeo Colleoni** and **Federigo da Montefeltro**, Renaissance **condottieri** turned warfare into a calculated art of manoeuvre, patronage, and high-stakes diplomacy!
@@ -18730,16 +18472,16 @@ condottiere condottieri etymology Italian condotta Machiavelli Renaissance merce
 </details>
 
 ### lexomasticon continuum
-(1) [[Machiavelli]]
-(2) [[Renaissance]]
-(4) [[duke]]
-(5) [[mercenary]]
-(7) **condottiere**
-(8) [[lansquenet]]
-(10) [[strategy]]
-(11) [[freebooter]]
-(13) [[patronage]]
-(15) [[history]]
+* (1) [[Machiavelli]]
+* (2) [[Renaissance]]
+* (4) [[duke]]
+* (5) [[mercenary]]
+* (7) **condottiere**
+* (8) [[lansquenet]]
+* (10) [[strategy]]
+* (11) [[freebooter]]
+* (13) [[patronage]]
+* (15) [[history]]
 
 ### discovery value
 Italian Renaissance Captain & Statecraft Foil — Unpacks **condottiere** (attested **1765** from Italian *condotta* "contract" < Latin *condūcere*), standing as Continuum Seed **1 of 4** for **lansquenet** at central fulcrum `(7)`!
@@ -18749,10 +18491,8 @@ Italian Renaissance Captain & Statecraft Foil — Unpacks **condottiere** (attes
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-mercenary
+## mercenary
 
 noun & adjective (military history, economics, ethics & Latin *mercēnārius*) · /ˈmɜː.sən.ər.i/ · 9 letters · Military History, Economics & Moral Philosophy / Professional Soldier Hired to Serve in a Foreign Army or Motivated Solely by Pay · Continuum Seed (2 of 4 for lansquenet)
 
@@ -18844,16 +18584,16 @@ mercenary etymology Latin mercenarius merces merchant lansquenet condottiere Gen
 </details>
 
 ### lexomasticon continuum
-(1) [[merchant]]
-(2) [[commerce]]
-(4) [[contract]]
-(5) [[condottiere]]
-(7) **mercenary**
-(8) [[lansquenet]]
-(10) [[freebooter]]
-(11) [[venal]]
-(13) [[soldier]]
-(15) [[history]]
+* (1) [[merchant]]
+* (2) [[commerce]]
+* (4) [[contract]]
+* (5) [[condottiere]]
+* (7) **mercenary**
+* (8) [[lansquenet]]
+* (10) [[freebooter]]
+* (11) [[venal]]
+* (13) [[soldier]]
+* (15) [[history]]
 
 ### discovery value
 Core Economic & Martial Genus — Unpacks **mercenary** (attested **c. 1380** from Latin *mercēnārius* < *mercēs* "wages", root sibling of *merchant* and *market*), standing as Continuum Seed **2 of 4** for **lansquenet** at central fulcrum `(7)`!
@@ -18863,12 +18603,10 @@ Core Economic & Martial Genus — Unpacks **mercenary** (attested **c. 1380** fr
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-turncoat
+## turncoat
 
-noun (Tudor political history, civil war, loyalty & garment metaphor) · /ˈtɜːn.kəʊt/ · 8 letters · Political History, Idiomatic Etymology & Moral Psychology / Person Who Deserts One Party, Cause, or Side to Join the Opposing Side · Continuum Seed (1 of 4 for ratfink)
+*noun* · (Tudor political history, civil war, loyalty & garment metaphor) · /ˈtɜːn.kəʊt/ · 8 letters · Political History, Idiomatic Etymology & Moral Psychology / Person Who Deserts One Party, Cause, or Side to Join the Opposing Side · Continuum Seed (1 of 4 for ratfink)
 
 ### etymology
 Coined in English in the **mid-16th century** (attested **1557** in Tudor political polemics during the reigns of Edward VI and Mary I, and memorably used by **William Shakespeare** in *Much Ado About Nothing*, 1599: *"Courtesy itself must convert to disdain, if you come in her presence... Is it possible Disdain should die while she hath such meet food to feed it as Signior Benedick? Courtesy itself must convert to disdain / Well, then you are a rare parrot-teacher / A bird of my tongue is better than a beast of yours / I would my horse had the speed of your tongue, and so good a continuer... Courtesy itself must convert to disdain"*, and *"a courteous turncoat"*!) by compounding **turn** (Old English *turnian* / Latin *tornāre* = *"to turn on a lathe"*) + **coat** (Old French *cote* = *"tunic, outer garment, heraldic surcoat"*). Referring directly to **soldiers, retainers, or partisans who literally turned their reversible livery coats inside out**—or swapped the coloured badge on their coat—as soon as the tide of battle shifted, **turncoat** captures instant visual opportunism!
@@ -18958,16 +18696,16 @@ turncoat etymology 1557 Tudor livery Shakespeare Vicar of Bray defector renegade
 </details>
 
 ### lexomasticon continuum
-(1) [[allegiance]]
-(2) [[weathervane]]
-(4) [[defector]]
-(5) [[ratfink]]
-(7) **turncoat**
-(8) [[quisling]]
-(10) [[renegade]]
-(11) [[apostate]]
-(13) [[betrayal]]
-(15) [[history]]
+* (1) [[allegiance]]
+* (2) [[weathervane]]
+* (4) [[defector]]
+* (5) [[ratfink]]
+* (7) **turncoat**
+* (8) [[quisling]]
+* (10) [[renegade]]
+* (11) [[apostate]]
+* (13) [[betrayal]]
+* (15) [[history]]
 
 ### discovery value
 Sartorial Metaphor from Tudor England — Unpacks **turncoat** (attested **1557**, literally flipping a reversible livery doublet inside out, echoed in Spanish *chaquetero* and Italian *voltagabbana*), standing as Continuum Seed **1 of 4** for **ratfink** at central fulcrum `(7)`!
@@ -18977,12 +18715,10 @@ Sartorial Metaphor from Tudor England — Unpacks **turncoat** (attested **1557*
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** T-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-quisling
+## quisling
 
-noun (World War II history, Vidkun Quisling 1940, collaboration & eponym) · /ˈkwɪz.lɪŋ/ · 8 letters · Twentieth-Century History, International Politics & Eponyms / Traitor Who Collaborates with an Invading Enemy Occupying Their Country · Continuum Seed (2 of 4 for ratfink)
+*noun* · (World War II history, Vidkun Quisling 1940, collaboration & eponym) · /ˈkwɪz.lɪŋ/ · 8 letters · Twentieth-Century History, International Politics & Eponyms / Traitor Who Collaborates with an Invading Enemy Occupying Their Country · Continuum Seed (2 of 4 for ratfink)
 
 ### etymology
 Entered English in **April 1940**—within days of Nazi Germany's invasion of **Norway** on **9 April 1940**—from the surname of Norwegian army officer and fascist politician **Vidkun Quisling** (1887–1945), who staged a coup broadcast over Oslo radio and headed the collaborationist puppet regime during the German occupation! On **15 April 1940**, **The Times** of London published a famous editorial titled *"Quislings Everywhere"* (*"To writers, the word Quisling is a gift from the gods. If they had been ordered to invent a new word for traitor... they could hardly have hit upon a more brilliant combination of letters"*), and Winston Churchill immediately amplified it in speeches to Parliament and the Allied press, turning a personal surname into the **universal twentieth-century byword for treasonous collaboration**!
@@ -19072,16 +18808,16 @@ quisling etymology Vidkun Quisling April 1940 The Times Norway World War II coll
 </details>
 
 ### lexomasticon continuum
-(1) [[eponym]]
-(2) [[treason]]
-(4) [[collaborator]]
-(5) [[turncoat]]
-(7) **quisling**
-(8) [[ratfink]]
-(10) [[fifth columnist]]
-(11) [[betrayal]]
-(13) [[espionage]]
-(15) [[history]]
+* (1) [[eponym]]
+* (2) [[treason]]
+* (4) [[collaborator]]
+* (5) [[turncoat]]
+* (7) **quisling**
+* (8) [[ratfink]]
+* (10) [[fifth columnist]]
+* (11) [[betrayal]]
+* (13) [[espionage]]
+* (15) [[history]]
 
 ### discovery value
 High-Scoring Q-Initial World War II Eponym — Unpacks **quisling** (**21 Scrabble points** with **Q**, coined **15 April 1940** in *The Times* after Vidkun Quisling), standing as Continuum Seed **2 of 4** for **ratfink** at central fulcrum `(7)`!
@@ -19091,12 +18827,10 @@ High-Scoring Q-Initial World War II Eponym — Unpacks **quisling** (**21 Scrabb
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** Q-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-sycophant
+## sycophant
 
-noun (ancient Athenian law, flattery, figs & Greek *sykophántēs*) · /ˈsɪk.ə.fænt/ · 9 letters · Classical Athenian Law, Social Psychology & Etymology / Obsequious Flatterer Who Fawns on Powerful People for Personal Advantage · Continuum Seed (3 of 4 for ratfink)
+*noun* · (ancient Athenian law, flattery, figs & Greek *sykophántēs*) · /ˈsɪk.ə.fænt/ · 9 letters · Classical Athenian Law, Social Psychology & Etymology / Obsequious Flatterer Who Fawns on Powerful People for Personal Advantage · Continuum Seed (3 of 4 for ratfink)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1530s–1575**) via **Latin *sȳcophanta*** from **Ancient Greek *sykophántēs*** (συκοφάντης) = **"informer, false accuser, slanderer, common barrator"** (formed from **sŷkon** = *"fig"* + **phaínein** = *"to show, bring to light, reveal, denounce"*, exact root sibling of **sycamore**, **phantom**, **phenomenon**, **phase**, and **emphasis**!). In **classical Athens**—where there was no public prosecutor and any citizen could bring charges for a share of the fine—a **sykophántēs** was a **professional informer and blackmailer** who denounced wealthy citizens (allegedly starting with informers who exposed illegal fig smuggling out of Attica!), before the meaning shifted in Roman and Renaissance usage from **"sneaky informer"** to **"servile flatterer"**—making **sycophant** the exact ancient Greek ancestor of **ratfink**!
@@ -19186,16 +18920,16 @@ sycophant etymology Greek sykophantes fig informer Athens flatterer semantic shi
 </details>
 
 ### lexomasticon continuum
-(1) [[Athens]]
-(2) [[informer]]
-(4) [[obsequious]]
-(5) [[ratfink]]
-(7) **sycophant**
-(8) [[toady]]
-(10) [[parasite]]
-(11) [[flatterer]]
-(13) [[semantics]]
-(15) [[ethics]]
+* (1) [[Athens]]
+* (2) [[informer]]
+* (4) [[obsequious]]
+* (5) [[ratfink]]
+* (7) **sycophant**
+* (8) [[toady]]
+* (10) [[parasite]]
+* (11) [[flatterer]]
+* (13) [[semantics]]
+* (15) [[ethics]]
 
 ### discovery value
 Nine-Letter Isogram & Ancient Athenian "Fig-Revealer" — Unpacks **sycophant** (**19 Scrabble points** across 9 unique letters, from Greek *sykophántēs* "informer" → "flatterer"), standing as Continuum Seed **3 of 4** for **ratfink** at central fulcrum `(7)`!
@@ -19205,10 +18939,8 @@ Nine-Letter Isogram & Ancient Athenian "Fig-Revealer" — Unpacks **sycophant** 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-renegade
+## renegade
 
 noun & adjective (Spanish history, religious & political apostasy & Spanish *renegado*) · /ˈren.ɪ.ɡeɪd/ · 8 letters · Early Modern History, Political Science & Etymology / Person Who Deserts and Betrays an Organisation, Country, or Set of Principles · Continuum Seed (4 of 4 for ratfink)
 
@@ -19300,16 +19032,16 @@ renegade etymology Spanish renegado Medieval Latin renegare renege apostate outl
 </details>
 
 ### lexomasticon continuum
-(1) [[deny]]
-(2) [[renege]]
-(4) [[apostate]]
-(5) [[turncoat]]
-(7) **renegade**
-(8) [[ratfink]]
-(10) [[maverick]]
-(11) [[outlaw]]
-(13) [[betrayal]]
-(15) [[history]]
+* (1) [[deny]]
+* (2) [[renege]]
+* (4) [[apostate]]
+* (5) [[turncoat]]
+* (7) **renegade**
+* (8) [[ratfink]]
+* (10) [[maverick]]
+* (11) [[outlaw]]
+* (13) [[betrayal]]
+* (15) [[history]]
 
 ### discovery value
 Sibling of *Renege* & *Negate* Across Mediterranean & Frontier History — Unpacks **renegade** (attested **1583** from Spanish *renegado* < Latin *renegāre*), closing the 4-card continuum for **ratfink** at central fulcrum `(7)`!
@@ -19319,12 +19051,10 @@ Sibling of *Renege* & *Negate* Across Mediterranean & Frontier History — Unpac
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** R-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-runagate
+## runagate
 
-noun (archaic English, Book of Common Prayer, vagabondage & folk etymology) · /ˈrʌn.ə.ɡeɪt/ · 8 letters · Archaic English Lexicon, Tudor Bible Translations & Etymology / Fugitive, Vagabond, or Renegade Deserter · Primary Seed
+*noun* · (archaic English, Book of Common Prayer, vagabondage & folk etymology) · /ˈrʌn.ə.ɡeɪt/ · 8 letters · Archaic English Lexicon, Tudor Bible Translations & Etymology / Fugitive, Vagabond, or Renegade Deserter · Primary Seed
 
 ### etymology
 Emerged in **early 16th-century English** (attested **1529** in Sir Thomas More and immortalised in **Miles Coverdale's 1535 Bible** and the **1549/1662 Book of Common Prayer** translation of Psalm 68:6: *"God maketh men to be of one mind in an house, and bringeth the prisoners out of captivity: but letteth the **runagates** continue in scarceness"*) as a **brilliant English folk-etymological alteration of *renegade* (*renegado*)**! Early Tudor speakers heard unfamiliar Spanish/Latin *renegado* through familiar native English words—blending **run** (Old English *rinnan* = *"to run, flee"*) + **agate** (*a-gate*, northern English dialect for *"on the road, away, on the move"*, from Old Norse *gata* = *"way, street, path"*)—transforming "one who denies" into **"one who runs away down the road"**!
@@ -19414,16 +19144,16 @@ runagate etymology Coverdale Psalter Psalm 68 renegade folk etymology fugitive v
 </details>
 
 ### lexomasticon continuum
-(1) [[folk etymology]]
-(2) [[Psalter]]
-(4) [[fugitive]]
-(5) [[vagabond]]
-(7) **runagate**
-(8) [[renegade]]
-(10) [[abscond]]
-(11) [[truant]]
-(13) [[wanderer]]
-(15) [[lexicon]]
+* (1) [[folk etymology]]
+* (2) [[Psalter]]
+* (4) [[fugitive]]
+* (5) [[vagabond]]
+* (7) **runagate**
+* (8) [[renegade]]
+* (10) [[abscond]]
+* (11) [[truant]]
+* (13) [[wanderer]]
+* (15) [[lexicon]]
 
 ### discovery value
 Tudor Folk-Etymological Jewel from Coverdale's Psalter — Unpacks **runagate** (attested **1529**, reshaping *renegade* into "run-on-the-road" and preserved for four centuries in Anglican Evensong), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -19433,10 +19163,8 @@ Tudor Folk-Etymological Jewel from Coverdale's Psalter — Unpacks **runagate** 
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** R-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-vagabond
+## vagabond
 
 noun & adjective (social history, literature, wandering & Latin *vagābundus*) · /ˈvæɡ.ə.bɒnd/ · 8 letters · Social History, Literature & Latin Philology / Person Who Wanders from Place to Place Without a Settled Home or Job · Continuum Seed (1 of 4 for runagate)
 
@@ -19528,16 +19256,16 @@ vagabond etymology Late Latin vagabundus vagari vagrant extravagant social histo
 </details>
 
 ### lexomasticon continuum
-(1) [[vague]]
-(2) [[extravagant]]
-(4) [[itinerant]]
-(5) [[vagrant]]
-(7) **vagabond**
-(8) [[runagate]]
-(10) [[wayfarer]]
-(11) [[picaresque]]
-(13) [[nomad]]
-(15) [[history]]
+* (1) [[vague]]
+* (2) [[extravagant]]
+* (4) [[itinerant]]
+* (5) [[vagrant]]
+* (7) **vagabond**
+* (8) [[runagate]]
+* (10) [[wayfarer]]
+* (11) [[picaresque]]
+* (13) [[nomad]]
+* (15) [[history]]
 
 ### discovery value
 Root Sibling of *Vague* & *Extravagant* — Unpacks **vagabond** (attested **c. 1425** from Late Latin *vagābundus* < *vagārī* "to roam"), standing as Continuum Seed **1 of 4** for **runagate** at central fulcrum `(7)`!
@@ -19547,10 +19275,8 @@ Root Sibling of *Vague* & *Extravagant* — Unpacks **vagabond** (attested **c. 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** V-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-fugitive
+## fugitive
 
 noun & adjective (law, history, fleeting time & Latin *fugitīvus*) · /ˈfjuː.dʒə.tɪv/ · 8 letters · Criminal Law, History & Poetics / Person Fleeing from Custody, Danger, or Justice — or Anything Fleeting and Short-Lived · Continuum Seed (2 of 4 for runagate)
 
@@ -19642,16 +19368,16 @@ fugitive etymology Latin fugitivus fugere refuge centrifugal underground railroa
 </details>
 
 ### lexomasticon continuum
-(1) [[refuge]]
-(2) [[centrifugal]]
-(4) [[subterfuge]]
-(5) [[ephemeral]]
-(7) **fugitive**
-(8) [[runagate]]
-(10) [[abscond]]
-(11) [[extradition]]
-(13) [[transience]]
-(15) [[law]]
+* (1) [[refuge]]
+* (2) [[centrifugal]]
+* (4) [[subterfuge]]
+* (5) [[ephemeral]]
+* (7) **fugitive**
+* (8) [[runagate]]
+* (10) [[abscond]]
+* (11) [[extradition]]
+* (13) [[transience]]
+* (15) [[law]]
 
 ### discovery value
 Dual Pillar of Jurisprudence & Fleeting Aesthetics — Unpacks **fugitive** (**15 Scrabble points**, attested **c. 1380** from Latin *fugitīvus* < *fugere* "to flee"), standing as Continuum Seed **2 of 4** for **runagate** at central fulcrum `(7)`!
@@ -19661,12 +19387,10 @@ Dual Pillar of Jurisprudence & Fleeting Aesthetics — Unpacks **fugitive** (**1
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-abscond
+## abscond
 
-verb (criminal law, secret departure, concealment & Latin *abscondere*) · /əbˈskɒnd/ · 7 letters · Criminal Law, Finance & Classical Latin / To Leave Hurriedly and Secretly, Typically to Escape Custody or Hide with Stolen Funds · Continuum Seed (3 of 4 for runagate)
+*verb* · (criminal law, secret departure, concealment & Latin *abscondere*) · /əbˈskɒnd/ · 7 letters · Criminal Law, Finance & Classical Latin / To Leave Hurriedly and Secretly, Typically to Escape Custody or Hide with Stolen Funds · Continuum Seed (3 of 4 for runagate)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1560s**, initially in the literal Latin sense *"to hide away, conceal oneself"*) directly from **Latin *abscondere*** = **"to hide away, stow out of sight, conceal, leave behind"** (formed from **ab- / abs-** = *"away, off, from"* + **condere** = *"to put together, store up, hide, found"*, formed from *com-* + *-dere* "to put", exact root sibling of **recondite** ["hidden away, obscure"] and **condiment** ["seasoning stored up"]!). Shifting from **"hide oneself"** to **"slip away secretly to evade arrest or creditors"**, **abscond** is the stealthy verb behind every **runagate** escape!
@@ -19756,16 +19480,16 @@ abscond etymology Latin abscondere condere recondite fugitive flee law
 </details>
 
 ### lexomasticon continuum
-(1) [[recondite]]
-(2) [[clandestine]]
-(4) [[decamp]]
-(5) [[fugitive]]
-(7) **abscond**
-(8) [[runagate]]
-(10) [[evade]]
-(11) [[bail]]
-(13) [[extradition]]
-(15) [[law]]
+* (1) [[recondite]]
+* (2) [[clandestine]]
+* (4) [[decamp]]
+* (5) [[fugitive]]
+* (7) **abscond**
+* (8) [[runagate]]
+* (10) [[evade]]
+* (11) [[bail]]
+* (13) [[extradition]]
+* (15) [[law]]
 
 ### discovery value
 Seven-Letter Isogram & Secret Twin of *Recondite* — Unpacks **abscond** (all 7 letters unique, attested **1560s** from Latin *abscondere* "to hide away"), standing as Continuum Seed **3 of 4** for **runagate** at central fulcrum `(7)`!
@@ -19775,10 +19499,8 @@ Seven-Letter Isogram & Secret Twin of *Recondite* — Unpacks **abscond** (all 7
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-truant
+## truant
 
 noun, adjective & verb (education, social history, Celtic/Old French *truant* & Mark Twain) · /ˈtruː.ənt/ · 6 letters · Education, Social History & Celtic-French Philology / Pupil Who Stays Away from School Without Leave or Anyone Shirking Duty · Continuum Seed (4 of 4 for runagate)
 
@@ -19870,16 +19592,16 @@ truant etymology Old French truant Gaulish trougantos play truant vagabond educa
 </details>
 
 ### lexomasticon continuum
-(1) [[education]]
-(2) [[idler]]
-(4) [[absentee]]
-(5) [[vagabond]]
-(7) **truant**
-(8) [[runagate]]
-(10) [[shirker]]
-(11) [[fugitive]]
-(13) [[wanderer]]
-(15) [[sociology]]
+* (1) [[education]]
+* (2) [[idler]]
+* (4) [[absentee]]
+* (5) [[vagabond]]
+* (7) **truant**
+* (8) [[runagate]]
+* (10) [[shirker]]
+* (11) [[fugitive]]
+* (13) [[wanderer]]
+* (15) [[sociology]]
 
 ### discovery value
 Gaulish Survivor in Modern Schoolrooms — Unpacks **truant** (attested **c. 1225** via Old French from Gaulish *trougantos*, root of Australian *"wagging school"*), closing the 4-card continuum for **runagate** at central fulcrum `(7)`!
@@ -19889,12 +19611,10 @@ Gaulish Survivor in Modern Schoolrooms — Unpacks **truant** (attested **c. 122
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** T-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-aggravators
+## aggravators
 
-plural noun (jurisprudence, criminal sentencing, linguistics & Latin *aggravāre*) · /ˈæɡ.rə.veɪ.təz/ · 11 letters · Criminal Law, Rhetoric & Latin Philology / Factors, Provocations, or Agents That Make an Offence, Injury, or Condition Worse · Primary Seed
+*plural noun* · (jurisprudence, criminal sentencing, linguistics & Latin *aggravāre*) · /ˈæɡ.rə.veɪ.təz/ · 11 letters · Criminal Law, Rhetoric & Latin Philology / Factors, Provocations, or Agents That Make an Offence, Injury, or Condition Worse · Primary Seed
 
 ### etymology
 Derived from **aggravate** (borrowed into English in the **early 16th century**, attested **1530** in Sir Thomas More) from **Latin *aggravātus***, past participle of **Latin *aggravāre*** = **"to make heavier, weigh down, burden, worsen, increase the gravity of"** (formed from assimilated **ad-** = *"to, upon"* + **gravāre** = *"to load, weigh down, oppress"*, from **gravis** = *"heavy, weighty, serious"*, exact root sibling of **grave**, **gravity**, **gravitas**, **grief**, **grievance**, and **aggrandize**!). Originally meaning **"to make a burden heavier or an offence more serious"** (its strict classical sense in criminal law, where **aggravators**—aggravating factors—increase culpability, as opposed to **mitigators**), **aggravate** also developed the everyday conversational sense *"to annoy or exasperate"* by **1611**!
@@ -19984,16 +19704,16 @@ aggravators aggravate etymology Latin aggravare gravis sentencing aggravating fa
 </details>
 
 ### lexomasticon continuum
-(1) [[gravity]]
-(2) [[gravitas]]
-(4) [[provocation]]
-(5) [[exacerbate]]
-(7) **aggravators**
-(8) [[mitigator]]
-(10) [[extenuate]]
-(11) [[culpability]]
-(13) [[sentencing]]
-(15) [[jurisprudence]]
+* (1) [[gravity]]
+* (2) [[gravitas]]
+* (4) [[provocation]]
+* (5) [[exacerbate]]
+* (7) **aggravators**
+* (8) [[mitigator]]
+* (10) [[extenuate]]
+* (11) [[culpability]]
+* (13) [[sentencing]]
+* (15) [[jurisprudence]]
 
 ### discovery value
 Core Sentencing & Pathophysiological Weight Anchor — Unpacks **aggravators** (from Latin *aggravāre* < *gravis* "heavy", root sibling of *gravity* and *gravitas*, corrected cleanly from *Aggeravators*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -20003,12 +19723,10 @@ Core Sentencing & Pathophysiological Weight Anchor — Unpacks **aggravators** (
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-exacerbate
+## exacerbate
 
-verb (medicine, diplomacy, rhetoric & Latin *exacerbāre*) · /ɪɡˈzæs.ə.beɪt/ · 10 letters · Medicine, Diplomacy & Classical Latin / To Make a Problem, Bad Situation, or Negative Feeling Worse and More Bitter · Continuum Seed (1 of 4 for aggravators)
+*verb* · (medicine, diplomacy, rhetoric & Latin *exacerbāre*) · /ɪɡˈzæs.ə.beɪt/ · 10 letters · Medicine, Diplomacy & Classical Latin / To Make a Problem, Bad Situation, or Negative Feeling Worse and More Bitter · Continuum Seed (1 of 4 for aggravators)
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1660**) from **Latin *exacerbātus***, past participle of **Latin *exacerbāre*** = **"to embitter, provoke, irritate, make harsh or worse"** (formed from **ex-** = *"thoroughly, out"* + **acerbāre** = *"to make harsh or bitter"*, derived from **acerbus** = *"harsh, bitter, sour, unripe"*, akin to **ācer** = *"sharp, keen, pungent"*, exact root sibling of **acerbic**, **acrid**, **acrimony**, **acid**, **vinegar** [*vin aigre* = sour wine], and **eager**!). While **aggravate** adds physical *weight* (*gravis*), **exacerbate** adds *bitterness and sharpness* (*acerbus*)—making it the premier verb in medicine and international diplomacy for worsening an existing crisis!
@@ -20098,16 +19816,16 @@ exacerbate etymology Latin exacerbare acerbus acerbic aggravate medicine diploma
 </details>
 
 ### lexomasticon continuum
-(1) [[alleviate]]
-(2) [[acid]]
-(4) [[acrimony]]
-(5) [[acerbic]]
-(7) **exacerbate**
-(8) [[aggravators]]
-(10) [[escalate]]
-(11) [[mitigator]]
-(13) [[pathology]]
-(15) [[diplomacy]]
+* (1) [[alleviate]]
+* (2) [[acid]]
+* (4) [[acrimony]]
+* (5) [[acerbic]]
+* (7) **exacerbate**
+* (8) [[aggravators]]
+* (10) [[escalate]]
+* (11) [[mitigator]]
+* (13) [[pathology]]
+* (15) [[diplomacy]]
 
 ### discovery value
 High-Scoring X-Bearing Clinical & Diplomatic Verb — Unpacks **exacerbate** (**21 Scrabble points** with **X**, attested **1660** from Latin *exacerbāre* < *acerbus* "bitter, sharp"), standing as Continuum Seed **1 of 4** for **aggravators** at central fulcrum `(7)`!
@@ -20117,12 +19835,10 @@ High-Scoring X-Bearing Clinical & Diplomatic Verb — Unpacks **exacerbate** (**
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-gravitas
+## gravitas
 
-noun (Roman virtue, dignity, physics, leadership & Latin *gravitās*) · /ˈɡræv.ɪ.tæs/ · 8 letters · Roman Cultural History, Leadership & Latin Philology / Seriousness, Moral Weight, Dignified Solemnity, and Quiet Authority · Continuum Seed (2 of 4 for aggravators)
+*noun* · (Roman virtue, dignity, physics, leadership & Latin *gravitās*) · /ˈɡræv.ɪ.tæs/ · 8 letters · Roman Cultural History, Leadership & Latin Philology / Seriousness, Moral Weight, Dignified Solemnity, and Quiet Authority · Continuum Seed (2 of 4 for aggravators)
 
 ### etymology
 Borrowed directly from **Classical Latin *gravitās*** = **"weight, heaviness, dignity, seriousness, moral authority, earnestness"** (derived from **Latin *gravis*** = *"heavy, weighty, serious, important"*, from **Proto-Indo-European *gʷréh₂us*** = *"heavy"*, exact root sibling of **gravity**, **grave**, **aggravate**, **aggravators**, **grief**, and Sanskrit **guru** = *"weighty, venerable teacher"*!). Ranked among the **supreme ancestral Roman civic virtues** (*virtūtes Rōmānae*) alongside *pietās* (duty), *fīdēs* (faithfulness), and *auctōritās* (moral prestige), **gravitas** embodies the positive, dignified side of Latin weightiness!
@@ -20212,16 +19928,16 @@ gravitas etymology Latin gravis Roman virtues auctoritas levitas guru PIE
 </details>
 
 ### lexomasticon continuum
-(1) [[guru]]
-(2) [[levity]]
-(4) [[pietas]]
-(5) [[gravity]]
-(7) **gravitas**
-(8) [[aggravators]]
-(10) [[auctoritas]]
-(11) [[dignity]]
-(13) [[solemnity]]
-(15) [[ethics]]
+* (1) [[guru]]
+* (2) [[levity]]
+* (4) [[pietas]]
+* (5) [[gravity]]
+* (7) **gravitas**
+* (8) [[aggravators]]
+* (10) [[auctoritas]]
+* (11) [[dignity]]
+* (13) [[solemnity]]
+* (15) [[ethics]]
 
 ### discovery value
 Supreme Roman Virtue & Cousin of Sanskrit *Guru* — Unpacks **gravitas** (from Latin *gravis* "weighty" < PIE *gʷréh₂us*), revealing the dignified root behind **aggravators** as Continuum Seed **2 of 4** at central fulcrum `(7)`!
@@ -20231,12 +19947,10 @@ Supreme Roman Virtue & Cousin of Sanskrit *Guru* — Unpacks **gravitas** (from 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-mitigator
+## mitigator
 
-noun (law, risk management, ecology & Latin *mītigātor*) · /ˈmɪt.ɪ.ɡeɪ.tə/ · 9 letters · Criminal Law, Risk Management & Classical Latin / Person, Factor, or Measure That Softens, Lightens, or Reduces Severity · Continuum Seed (3 of 4 for aggravators)
+*noun* · (law, risk management, ecology & Latin *mītigātor*) · /ˈmɪt.ɪ.ɡeɪ.tə/ · 9 letters · Criminal Law, Risk Management & Classical Latin / Person, Factor, or Measure That Softens, Lightens, or Reduces Severity · Continuum Seed (3 of 4 for aggravators)
 
 ### etymology
 Borrowed into English in the **early 16th century** (attested **1526**, alongside **mitigate** in **c. 1425**) directly from **Late Latin *mītigātor*** = **"one who softens, soothes, appeases, or lightens"** (agent noun from **Latin *mītigāre*** = *"to soften, make mild, tame, moderate, alleviate"*, formed from **mītis** = *"mild, soft, gentle, ripe"* + **agere** = *"to drive, make, do"*, exact root sibling of **mitigate**, **mitigation**, **mild** [via Germanic cognates], and **agent**!). Functioning in criminal sentencing and risk engineering as the **direct counterweight to *aggravators***, a **mitigator** lightens the scale that an *aggravator* weighs down!
@@ -20326,16 +20040,16 @@ mitigator mitigate etymology Latin mitis agere sentencing mitigating factors agg
 </details>
 
 ### lexomasticon continuum
-(1) [[mercy]]
-(2) [[equity]]
-(4) [[alleviate]]
-(5) [[extenuate]]
-(7) **mitigator**
-(8) [[aggravators]]
-(10) [[buffer]]
-(11) [[palliate]]
-(13) [[sentencing]]
-(15) [[jurisprudence]]
+* (1) [[mercy]]
+* (2) [[equity]]
+* (4) [[alleviate]]
+* (5) [[extenuate]]
+* (7) **mitigator**
+* (8) [[aggravators]]
+* (10) [[buffer]]
+* (11) [[palliate]]
+* (13) [[sentencing]]
+* (15) [[jurisprudence]]
 
 ### discovery value
 Direct Legal & Risk Counterweight to *Aggravators* — Unpacks **mitigator** (attested **1526** from Latin *mītigātor* < *mītis* "mild" + *agere*), standing as Continuum Seed **3 of 4** for **aggravators** at central fulcrum `(7)`!
@@ -20345,12 +20059,10 @@ Direct Legal & Risk Counterweight to *Aggravators* — Unpacks **mitigator** (at
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-extenuate
+## extenuate
 
-verb (law, ethics, rhetoric & Latin *extenuāre*) · /ɪkˈsten.ju.eɪt/ · 9 letters · Criminal Law, Ethics & Classical Latin / To Make Guilt or an Offence Seem Less Serious by Partial Excuse or Context · Continuum Seed (4 of 4 for aggravators)
+*verb* · (law, ethics, rhetoric & Latin *extenuāre*) · /ɪkˈsten.ju.eɪt/ · 9 letters · Criminal Law, Ethics & Classical Latin / To Make Guilt or an Offence Seem Less Serious by Partial Excuse or Context · Continuum Seed (4 of 4 for aggravators)
 
 ### etymology
 Borrowed into English in the **early 16th century** (attested **1528**, and immortalised in **William Shakespeare's *Othello***, 1604: *"Speak of me as I am; nothing extenuate, / Nor set down aught in malice"*) from **Latin *extenuātus***, past participle of **Latin *extenuāre*** = **"to thin out, make slender, diminish, weaken, lessen the gravity of"** (formed from **ex-** = *"out, thoroughly"* + **tenuāre** = *"to make thin"*, derived from **tenuis** = *"thin, slender, fine"*, exact root sibling of **tenuous**, **attenuate**, **tenuity**, **tendon**, and **thin**!). Whereas **aggravators** add *weight* (*gravis*) to an offence, to **extenuate** literally **"thins out"** its severity through understandable human context (*extenuating circumstances*)!
@@ -20440,16 +20152,16 @@ extenuate etymology Latin extenuare tenuis Shakespeare Othello extenuating circu
 </details>
 
 ### lexomasticon continuum
-(1) [[thin]]
-(2) [[tenuous]]
-(4) [[attenuate]]
-(5) [[mitigator]]
-(7) **extenuate**
-(8) [[aggravators]]
-(10) [[palliate]]
-(11) [[culpability]]
-(13) [[rhetoric]]
-(15) [[jurisprudence]]
+* (1) [[thin]]
+* (2) [[tenuous]]
+* (4) [[attenuate]]
+* (5) [[mitigator]]
+* (7) **extenuate**
+* (8) [[aggravators]]
+* (10) [[palliate]]
+* (11) [[culpability]]
+* (13) [[rhetoric]]
+* (15) [[jurisprudence]]
 
 ### discovery value
 Shakespearean & Forensic Foil to *Aggravate* — Unpacks **extenuate** (**16 Scrabble points** with **X**, attested **1528** from Latin *extenuāre* < *tenuis* "thin", immortalised in *Othello*), closing the 4-card continuum for **aggravators** at central fulcrum `(7)`!
@@ -20459,12 +20171,10 @@ Shakespearean & Forensic Foil to *Aggravate* — Unpacks **extenuate** (**16 Scr
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-affigraphy
+## affigraphy
 
-noun (neoclassical coinage, relational cartography, identity & Latin *affīnis* + Greek *-graphía*) · /əˈfɪɡ.rə.fi/ · 10 letters · Neoclassical Lexicon, Relational Cartography & Kinship Studies / Systematic Mapping or Recording of Affinities, Kinship Bonds, and Shared Attachments · Primary Seed
+*noun* · (neoclassical coinage, relational cartography, identity & Latin *affīnis* + Greek *-graphía*) · /əˈfɪɡ.rə.fi/ · 10 letters · Neoclassical Lexicon, Relational Cartography & Kinship Studies / Systematic Mapping or Recording of Affinities, Kinship Bonds, and Shared Attachments · Primary Seed
 
 ### etymology
 Coined as a scholarly neoclassical hybrid combining **Latin *affīnis*** = **"bordering on, related by marriage, connected by kinship or natural likeness, akin"** (formed from assimilated **ad-** = *"to, toward"* + **fīnis** = *"border, boundary, end"*, exact root sibling of **affinity**, **affine**, **define**, **finite**, and **final**!) + **Ancient Greek *-graphía*** (-γραφία) = **"writing, description, mapping, systematic recording"** (from **gráphein** = *"to scratch, draw, write"*, exact root sibling of **biography**, **geography**, **cartography**, **calligraphy**, and **cryptography**!). Parallel to **biography** (writing a life) and **ethnography** (mapping a culture), **affigraphy** denotes **the deliberate charting of elective affinities, relational ties, and shared intellectual or personal bonds**!
@@ -20554,16 +20264,16 @@ affigraphy affinity etymology Latin affinis finis Greek graphia relational mappi
 </details>
 
 ### lexomasticon continuum
-(1) [[genealogy]]
-(2) [[taxonomy]]
-(4) [[cartography]]
-(5) [[affinity]]
-(7) **affigraphy**
-(8) [[prosopography]]
-(10) [[kinship]]
-(11) [[network]]
-(13) [[biography]]
-(15) [[lexicon]]
+* (1) [[genealogy]]
+* (2) [[taxonomy]]
+* (4) [[cartography]]
+* (5) [[affinity]]
+* (7) **affigraphy**
+* (8) [[prosopography]]
+* (10) [[kinship]]
+* (11) [[network]]
+* (13) [[biography]]
+* (15) [[lexicon]]
 
 ### discovery value
 High-Scoring Greco-Latin Relational Cartography Gem — Unpacks **affigraphy** (**20 Scrabble points** with double **F** + **G, P, H, Y**, blending Latin *affīnis* "bordering/akin" + Greek *-graphía* "mapping"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -20573,12 +20283,10 @@ High-Scoring Greco-Latin Relational Cartography Gem — Unpacks **affigraphy** (
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-affinity
+## affinity
 
-noun (chemistry, anthropology, law, mathematics & Latin *affīnitās*) · /əˈfɪn.ə.ti/ · 8 letters · Chemistry, Kinship Anthropology & Projective Geometry / Natural Liking, Structural Likeness, or Relationship by Marriage Rather Than Blood · Continuum Seed (1 of 4 for affigraphy)
+*noun* · (chemistry, anthropology, law, mathematics & Latin *affīnitās*) · /əˈfɪn.ə.ti/ · 8 letters · Chemistry, Kinship Anthropology & Projective Geometry / Natural Liking, Structural Likeness, or Relationship by Marriage Rather Than Blood · Continuum Seed (1 of 4 for affigraphy)
 
 ### etymology
 Borrowed into English in the **early 14th century** (attested **c. 1303** in Robert Mannyng's *Handlyng Synne* in canon marriage law) via **Old French *afinité*** from **Latin *affīnitās, affīnitātis*** = **"relationship by marriage, border adjacency, nearness, kinship, natural connection"** (derived from **Latin *affīnis*** = *"bordering on, adjacent, related by marriage"*, formed from assimilated **ad-** = *"to"* + **fīnis** = *"border, boundary"*, exact root sibling of **affigraphy**, **affine**, **define**, **finite**, and **final**!). From **mediaeval canon law** (marriage-created kinship) and **eighteenth-century chemical attraction** (*elective affinities*) to **Leonhard Euler's affine geometry** (transformations preserving parallel lines), **affinity** celebrates **shared borders that unite distinct worlds**!
@@ -20668,16 +20376,16 @@ affinity etymology Latin affinitas finis chemistry anthropology affine geometry 
 </details>
 
 ### lexomasticon continuum
-(1) [[finite]]
-(2) [[consanguinity]]
-(4) [[affine]]
-(5) [[rapport]]
-(7) **affinity**
-(8) [[affigraphy]]
-(10) [[kinship]]
-(11) [[chemistry]]
-(13) [[geometry]]
-(15) [[anthropology]]
+* (1) [[finite]]
+* (2) [[consanguinity]]
+* (4) [[affine]]
+* (5) [[rapport]]
+* (7) **affinity**
+* (8) [[affigraphy]]
+* (10) [[kinship]]
+* (11) [[chemistry]]
+* (13) [[geometry]]
+* (15) [[anthropology]]
 
 ### discovery value
 Tri-Disciplinary Anchor Across Anthropology, Chemistry & Geometry — Unpacks **affinity** (attested **c. 1303** from Latin *affīnitās* < *ad-* + *fīnis* "border"), standing as Continuum Seed **1 of 4** for **affigraphy** at central fulcrum `(7)`!
@@ -20687,12 +20395,10 @@ Tri-Disciplinary Anchor Across Anthropology, Chemistry & Geometry — Unpacks **
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-prosopography
+## prosopography
 
-noun (historiography, biography, sociology & Greek *prósōpon* + *-graphía*) · /ˌprɒs.əˈpɒɡ.rə.fi/ · 13 letters · Historiography, Classical Scholarship & Relational Sociology / Collective Biography Investigating Shared Ties, Careers, and Alliances Within a Historical Group · Continuum Seed (2 of 4 for affigraphy)
+*noun* · (historiography, biography, sociology & Greek *prósōpon* + *-graphía*) · /ˌprɒs.əˈpɒɡ.rə.fi/ · 13 letters · Historiography, Classical Scholarship & Relational Sociology / Collective Biography Investigating Shared Ties, Careers, and Alliances Within a Historical Group · Continuum Seed (2 of 4 for affigraphy)
 
 ### etymology
 Borrowed into English in the **mid-18th century** (attested **1743**, though earlier **prosopographia** appeared in **1577** in Renaissance rhetoric for vivid physical character description) from **Ancient Greek *prósōpon*** (πρόσωπον) = **"face, visage, dramatic mask, person, social role"** (formed from **prós** = *"toward, facing"* + **ṓps** = *"eye, face"*, exact root sibling of **prosopopoeia**, **optics**, **myopia**, and **cyclops**) + **-graphía** (-γραφία) = **"writing, description, systematic recording"**. Revolutionised in twentieth-century Roman and parliamentary historiography by **Matthias Gelzer**, **Sir Ronald Syme** (*The Roman Revolution*, 1939), and **Sir Lewis Namier**, **prosopography** reconstructs the hidden web of marriages, patronages, and **affinities** binding an entire historical cohort together!
@@ -20782,16 +20488,16 @@ prosopography etymology Greek prosopon graphia Ronald Syme Lewis Namier collecti
 </details>
 
 ### lexomasticon continuum
-(1) [[biography]]
-(2) [[genealogy]]
-(4) [[patronage]]
-(5) [[affigraphy]]
-(7) **prosopography**
-(8) [[affinity]]
-(10) [[historiography]]
-(11) [[network]]
-(13) [[kinship]]
-(15) [[history]]
+* (1) [[biography]]
+* (2) [[genealogy]]
+* (4) [[patronage]]
+* (5) [[affigraphy]]
+* (7) **prosopography**
+* (8) [[affinity]]
+* (10) [[historiography]]
+* (11) [[network]]
+* (13) [[kinship]]
+* (15) [[history]]
 
 ### discovery value
 Collective-Biography Master Key — Unpacks **prosopography** (**24 Scrabble points** with triple **P** and triple **O**, from Greek *prósōpon* "person/mask" + *-graphía*), standing as Continuum Seed **2 of 4** for **affigraphy** at central fulcrum `(7)`!
@@ -20801,12 +20507,10 @@ Collective-Biography Master Key — Unpacks **prosopography** (**24 Scrabble poi
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-consanguinity
+## consanguinity
 
-noun (anthropology, family law, genetics & Latin *cōnsanguinitās*) · /ˌkɒn.sæŋˈɡwɪn.ə.ti/ · 13 letters · Kinship Anthropology, Family Law & Genetics / Blood Relationship or Descent from a Common Ancestor · Continuum Seed (3 of 4 for affigraphy)
+*noun* · (anthropology, family law, genetics & Latin *cōnsanguinitās*) · /ˌkɒn.sæŋˈɡwɪn.ə.ti/ · 13 letters · Kinship Anthropology, Family Law & Genetics / Blood Relationship or Descent from a Common Ancestor · Continuum Seed (3 of 4 for affigraphy)
 
 ### etymology
 Borrowed into English in the **mid-14th century** (attested **c. 1340** in Ayenbite of Inwyt and Chaucer) via **Old French *consanguinite*** from **Latin *cōnsanguinitās, cōnsanguinitātis*** = **"blood relationship, kinship by common blood"** (derived from **Latin *cōnsanguineus*** = *"of the same blood, related by birth"*, formed from **com-** = *"together, shared"* + **sanguis, sanguinis** = *"blood"*, exact root sibling of **sanguine**, **sanguinary**, **exsanguinate**, and **sangfroid**!). Paired classically in anthropology and law with **affinity** (*affīnitās* = kinship by marriage or shared border), **consanguinity** defines the **biological and genealogical axis** that **affigraphy** complements!
@@ -20896,16 +20600,16 @@ consanguinity etymology Latin consanguinitas sanguis affinity kinship anthropolo
 </details>
 
 ### lexomasticon continuum
-(1) [[ancestry]]
-(2) [[genealogy]]
-(4) [[sanguine]]
-(5) [[kinship]]
-(7) **consanguinity**
-(8) [[affinity]]
-(10) [[affigraphy]]
-(11) [[lineage]]
-(13) [[genetics]]
-(15) [[anthropology]]
+* (1) [[ancestry]]
+* (2) [[genealogy]]
+* (4) [[sanguine]]
+* (5) [[kinship]]
+* (7) **consanguinity**
+* (8) [[affinity]]
+* (10) [[affigraphy]]
+* (11) [[lineage]]
+* (13) [[genetics]]
+* (15) [[anthropology]]
 
 ### discovery value
 Structural Counterpart to *Affinity* in Law & Anthropology — Unpacks **consanguinity** (**20 Scrabble points**, attested **c. 1340** from Latin *cōnsanguinitās* < *sanguis* "blood"), standing as Continuum Seed **3 of 4** for **affigraphy** at central fulcrum `(7)`!
@@ -20915,12 +20619,10 @@ Structural Counterpart to *Affinity* in Law & Anthropology — Unpacks **consang
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-cartography
+## cartography
 
-noun (geography, map-making, navigation & Latin *charta* + Greek *-graphía*) · /kɑːˈtɒɡ.rə.fi/ · 11 letters · Geography, Navigation & Visual Knowledge Design / Science and Art of Drawing, Projecting, and Interpreting Maps · Continuum Seed (4 of 4 for affigraphy)
+*noun* · (geography, map-making, navigation & Latin *charta* + Greek *-graphía*) · /kɑːˈtɒɡ.rə.fi/ · 11 letters · Geography, Navigation & Visual Knowledge Design / Science and Art of Drawing, Projecting, and Interpreting Maps · Continuum Seed (4 of 4 for affigraphy)
 
 ### etymology
 Coined in **1839** by Portuguese historian and diplomat **Manuel Francisco de Barros e Sousa, Viscount of Santarém** (as French *cartographie*, borrowed into English in **1859**) by uniting **Medieval Latin *charta*** = **"map, chart, sheet of papyrus/paper"** (from **Ancient Greek *khártēs*** = *"papyrus leaf, scroll"*, exact root sibling of **chart**, **charter**, **card**, and **cartoon**) + **Ancient Greek *-graphía*** (-γραφία) = **"writing, drawing, description"** (from **gráphein** = *"to draw, write"*). Supplying the **structural *-graphy* mapping half** of **affigraphy**—just as it governs terrestrial **geography** and conceptual knowledge graphs—**cartography** turns invisible relationships into navigable visual terrain!
@@ -21010,16 +20712,16 @@ cartography etymology Viscount of Santarem 1839 charta graphia Mercator map-maki
 </details>
 
 ### lexomasticon continuum
-(1) [[atlas]]
-(2) [[compass]]
-(4) [[navigation]]
-(5) [[geography]]
-(7) **cartography**
-(8) [[affigraphy]]
-(10) [[topography]]
-(11) [[projection]]
-(13) [[geodesy]]
-(15) [[history]]
+* (1) [[atlas]]
+* (2) [[compass]]
+* (4) [[navigation]]
+* (5) [[geography]]
+* (7) **cartography**
+* (8) [[affigraphy]]
+* (10) [[topography]]
+* (11) [[projection]]
+* (13) [[geodesy]]
+* (15) [[history]]
 
 ### discovery value
 Visual & Geodetic Pillar of Map-Making — Unpacks **cartography** (**19 Scrabble points**, coined **1839** by the **Viscount of Santarém** from Latin *charta* + Greek *-graphía*), closing the 4-card continuum for **affigraphy** at central fulcrum `(7)`!
@@ -21029,12 +20731,10 @@ Visual & Geodetic Pillar of Map-Making — Unpacks **cartography** (**19 Scrabbl
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Circle of Apollonius
+## Circle of Apollonius
 
-noun phrase (Euclidean & inversive geometry, locus curves & Apollonius of Perga) · /ˈsɜː.kəl əv ˌæp.əˈləʊ.ni.əs/ · 18 letters (20 chars) · Classical Geometry, Inversive Geometry & Optics / Locus of All Points Whose Distances to Two Fixed Foci Maintain a Constant Ratio $k \neq 1$ · Standalone Theorem & Geometry Seed
+*noun phrase* · (Euclidean & inversive geometry, locus curves & Apollonius of Perga) · /ˈsɜː.kəl əv ˌæp.əˈləʊ.ni.əs/ · 18 letters (20 chars) · Classical Geometry, Inversive Geometry & Optics / Locus of All Points Whose Distances to Two Fixed Foci Maintain a Constant Ratio $k \neq 1$ · Standalone Theorem & Geometry Seed
 
 ### etymology
 Named after the great Hellenistic mathematician **Apollonius of Perga** (*c.* 240 – *c.* 190 BCE, famed as *"The Great Geometer"* for his monumental treatise *Conics*, in which he named the ellipse, parabola, and hyperbola!), combining **circle** (from **Latin *circulus*** = *"small ring"*, diminutive of *circus*, cousin to **circus**, **cycle**, and **circumference**) + **Apollonius** (from Ancient Greek *Apollṓnios* = *"of Apollo"*). Proved in Book II of Apollonius's lost treatise ***Plane Loci*** (*Tópoi Epípedoi*, preserved via Pappus of Alexandria), the **Circle of Apollonius** reveals a stunning geometric surprise: whereas the set of points at **equal distance** ($k = 1$) from two fixed points $A$ and $B$ is a **straight line** (the perpendicular bisector), the set of points whose distances satisfy a **constant non-unit ratio** $\frac{PA}{PB} = k$ ($k > 0, k \neq 1$) forms a **perfect circle**!
@@ -21124,16 +20824,16 @@ Circle of Apollonius Apollonius of Perga locus constant ratio geometry inversion
 </details>
 
 ### lexomasticon continuum
-(1) [[geometry]]
-(2) [[locus]]
-(4) [[harmonic division]]
-(5) [[inversion]]
-(7) **Circle of Apollonius**
-(8) [[bipolar coordinates]]
-(10) [[nine-point circle]]
-(11) [[conic section]]
-(13) [[triangle]]
-(15) [[symmetry]]
+* (1) [[geometry]]
+* (2) [[locus]]
+* (4) [[harmonic division]]
+* (5) [[inversion]]
+* (7) **Circle of Apollonius**
+* (8) [[bipolar coordinates]]
+* (10) [[nine-point circle]]
+* (11) [[conic section]]
+* (13) [[triangle]]
+* (15) [[symmetry]]
 
 ### discovery value
 Hellenistic Locus Masterpiece & 24-Point Geometric Jewel — Unpacks the **Circle of Apollonius** (**Apollonius of Perga**, *c.* 200 BCE, corrected cleanly from *Circle of Apolonias*), delivered as a **1-for-1 standalone theorem & geometry seed**!
@@ -21143,12 +20843,10 @@ Hellenistic Locus Masterpiece & 24-Point Geometric Jewel — Unpacks the **Circl
 * **Entry Status:** Standalone Theorem & Geometry Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-benjo
+## benjo
 
-noun (Japanese architecture, sanitation history, Edo culture & *benjo* 便所) · /ˈben.dʒəʊ/ · 5 letters · Japanese Cultural History, Architecture & Sociolinguistics / Traditional Japanese Toilet, Washroom, or Restroom — Literally "Place of Convenience" · Primary Seed
+*noun* · (Japanese architecture, sanitation history, Edo culture & *benjo* 便所) · /ˈben.dʒəʊ/ · 5 letters · Japanese Cultural History, Architecture & Sociolinguistics / Traditional Japanese Toilet, Washroom, or Restroom — Literally "Place of Convenience" · Primary Seed
 
 ### etymology
 Borrowed into English from **Japanese *benjo*** (**便所** / べんじょ) = **"lavatory, toilet, restroom, place of convenience"** (compounded from Sino-Japanese **ben** [便] = *"convenience, ease, bodily relief, letter/post"* + **jo / sho** [所] = *"place, location, spot"*, exact root sibling of **bento** [*bentō* 弁当 = "convenient boxed meal"] and **benri** [便利 = "convenient"]!). Documented across **Edo-period** (1603–1867) urban sanitation engineering—when cities like Edo (Tokyo) pioneered circular agricultural nutrient recovery by paying households for night-soil (*shimogoe*)—**benjo** evolved into modern Japan's world-renowned **washlet** hygiene culture alongside polite synonyms like **otearai** (お手洗い = *"hand-washing place"*) and **toire** (トイレ)!
@@ -21238,16 +20936,16 @@ benjo Japanese etymology 便所 otearai Edo sanitation washlet architecture
 </details>
 
 ### lexomasticon continuum
-(1) [[Japan]]
-(2) [[hygiene]]
-(4) [[sanitation]]
-(5) [[otearai]]
-(7) **benjo**
-(8) [[washlet]]
-(10) [[privy]]
-(11) [[lavatory]]
-(13) [[architecture]]
-(15) [[euphemism]]
+* (1) [[Japan]]
+* (2) [[hygiene]]
+* (4) [[sanitation]]
+* (5) [[otearai]]
+* (7) **benjo**
+* (8) [[washlet]]
+* (10) [[privy]]
+* (11) [[lavatory]]
+* (13) [[architecture]]
+* (15) [[euphemism]]
 
 ### discovery value
 Five-Letter J-Isogram & Edo Sanitation Window — Unpacks **benjo** (all 5 letters unique, **14 Scrabble points** with **J**, from Sino-Japanese 便所 *"place of convenience"*, cousin to *bento*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -21257,12 +20955,10 @@ Five-Letter J-Isogram & Edo Sanitation Window — Unpacks **benjo** (all 5 lette
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-lavatory
+## lavatory
 
-noun (architecture, monastic history, hygiene & Latin *lavātōrium*) · /ˈlæv.ə.tər.i/ · 8 letters · Architecture, Monastic History & Latin Philology / Room or Building Equipped with Washing and Toilet Facilities · Continuum Seed (1 of 4 for benjo)
+*noun* · (architecture, monastic history, hygiene & Latin *lavātōrium*) · /ˈlæv.ə.tər.i/ · 8 letters · Architecture, Monastic History & Latin Philology / Room or Building Equipped with Washing and Toilet Facilities · Continuum Seed (1 of 4 for benjo)
 
 ### etymology
 Borrowed into English in the **late 14th century** (attested **c. 1380** in John Wycliffe for a **washing basin or monastic wash-trough**, and **1656** for a washroom/toilet) from **Late Latin *lavātōrium*** = **"a washing-place, bathing room, wash-basin"** (derived from **Latin *lavāre*** = *"to wash, bathe, cleanse"*, from **Proto-Indo-European *lewh₃-** = *"to wash"*, exact root sibling of **lave**, **lather**, **laundry**, **lavish**, **ablution**, and **deluge**!). Originally naming the **cloister washing-trough** where mediaeval monks washed their hands before entering the refectory—and then shifting politely via euphemism to encompass the entire restroom—**lavatory** mirrors the exact semantic evolution of Japanese **benjo** and **otearai**!
@@ -21352,16 +21048,16 @@ lavatory etymology Late Latin lavatorium lavare monastery washing euphemism benj
 </details>
 
 ### lexomasticon continuum
-(1) [[ablution]]
-(2) [[laundry]]
-(4) [[euphemism]]
-(5) [[sanitation]]
-(7) **lavatory**
-(8) [[benjo]]
-(10) [[privy]]
-(11) [[hygiene]]
-(13) [[architecture]]
-(15) [[semantics]]
+* (1) [[ablution]]
+* (2) [[laundry]]
+* (4) [[euphemism]]
+* (5) [[sanitation]]
+* (7) **lavatory**
+* (8) [[benjo]]
+* (10) [[privy]]
+* (11) [[hygiene]]
+* (13) [[architecture]]
+* (15) [[semantics]]
 
 ### discovery value
 Monastic Cloister Origin & Polite Euphemism Twin — Unpacks **lavatory** (**14 Scrabble points** with **V** and **Y**, attested **c. 1380** from Late Latin *lavātōrium* "washing place"), standing as Continuum Seed **1 of 4** for **benjo** at central fulcrum `(7)`!
@@ -21371,10 +21067,8 @@ Monastic Cloister Origin & Polite Euphemism Twin — Unpacks **lavatory** (**14 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** L-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-privy
+## privy
 
 noun & adjective (constitutional history, sanitation, privacy & Latin *prīvātus*) · /ˈprɪv.i/ · 5 letters · Constitutional History, Sanitation Architecture & Latin Philology / Outhouse Toilet or Private, Secret, and Shared in Confidence · Continuum Seed (2 of 4 for benjo)
 
@@ -21466,16 +21160,16 @@ privy etymology Old French prive Latin privatus Privy Council outhouse sanitatio
 </details>
 
 ### lexomasticon continuum
-(1) [[privacy]]
-(2) [[privilege]]
-(4) [[garderobe]]
-(5) [[lavatory]]
-(7) **privy**
-(8) [[benjo]]
-(10) [[sanitation]]
-(11) [[architecture]]
-(13) [[council]]
-(15) [[history]]
+* (1) [[privacy]]
+* (2) [[privilege]]
+* (4) [[garderobe]]
+* (5) [[lavatory]]
+* (7) **privy**
+* (8) [[benjo]]
+* (10) [[sanitation]]
+* (11) [[architecture]]
+* (13) [[council]]
+* (15) [[history]]
 
 ### discovery value
 Five-Letter V+Y Isogram Spanning Royal Councils & Backyard Outhouses — Unpacks **privy** (all 5 letters unique, attested **c. 1225** from Latin *prīvātus*), standing as Continuum Seed **2 of 4** for **benjo** at central fulcrum `(7)`!
@@ -21485,12 +21179,10 @@ Five-Letter V+Y Isogram Spanning Royal Councils & Backyard Outhouses — Unpacks
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-sanitation
+## sanitation
 
-noun (public health, civil engineering, Roman & Edo infrastructure & Latin *sānitās*) · /ˌsæn.ɪˈteɪ.ʃən/ · 10 letters · Public Health, Civil Engineering & Urban History / Provision of Clean Drinking Water and Safe Disposal of Sewage and Waste · Continuum Seed (3 of 4 for benjo)
+*noun* · (public health, civil engineering, Roman & Edo infrastructure & Latin *sānitās*) · /ˌsæn.ɪˈteɪ.ʃən/ · 10 letters · Public Health, Civil Engineering & Urban History / Provision of Clean Drinking Water and Safe Disposal of Sewage and Waste · Continuum Seed (3 of 4 for benjo)
 
 ### etymology
 Coined in the **mid-19th century** (attested **1848**, right at the height of **Edwin Chadwick's** British Public Health Act and **John Snow's** cholera discoveries!) from **Latin *sānitās*** = **"health, soundness of body and mind"** (derived from **Latin *sānus*** = *"healthy, sound, whole, sane"*, exact root sibling of **sane**, **sanity**, **sanitary**, **sanatorium**, and **insane**!) + noun suffix **-ation**. Celebrated by the *British Medical Journal* as **the single greatest medical milestone since 1840**—ahead of antibiotics, anaesthesia, and vaccines—**sanitation** connects ancient Roman aqueducts, Edo-period **benjo** nutrient recycling, and modern cities!
@@ -21580,16 +21272,16 @@ sanitation etymology 1848 Latin sanitas sanus Joseph Bazalgette John Snow public
 </details>
 
 ### lexomasticon continuum
-(1) [[sane]]
-(2) [[public health]]
-(4) [[sewerage]]
-(5) [[hygiene]]
-(7) **sanitation**
-(8) [[benjo]]
-(10) [[lavatory]]
-(11) [[infrastructure]]
-(13) [[engineering]]
-(15) [[history]]
+* (1) [[sane]]
+* (2) [[public health]]
+* (4) [[sewerage]]
+* (5) [[hygiene]]
+* (7) **sanitation**
+* (8) [[benjo]]
+* (10) [[lavatory]]
+* (11) [[infrastructure]]
+* (13) [[engineering]]
+* (15) [[history]]
 
 ### discovery value
 Medicine's Greatest Unsung Lifesaver — Unpacks **sanitation** (coined **1848** from Latin *sānitās* "health", sibling of *sane*), standing as Continuum Seed **3 of 4** for **benjo** at central fulcrum `(7)`!
@@ -21599,12 +21291,10 @@ Medicine's Greatest Unsung Lifesaver — Unpacks **sanitation** (coined **1848**
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-hygiene
+## hygiene
 
-noun (medicine, public health, Greek mythology & *Hygieía*) · /ˈhaɪ.dʒiːn/ · 7 letters · Medicine, Public Health & Greek Mythology / Practices and Conditions Conducive to Preserving Health and Preventing Disease · Continuum Seed (4 of 4 for benjo)
+*noun* · (medicine, public health, Greek mythology & *Hygieía*) · /ˈhaɪ.dʒiːn/ · 7 letters · Medicine, Public Health & Greek Mythology / Practices and Conditions Conducive to Preserving Health and Preventing Disease · Continuum Seed (4 of 4 for benjo)
 
 ### etymology
 Borrowed into English in the **late 16th / late 17th century** (attested **1597** via French *hygiène* and **1670s** in medical treatises) from **Ancient Greek *hygieinḗ (tékhnē)*** (ὑγιεινὴ τέχνη) = **"the art of health, healthful art"** (feminine of **hygieinós** = *"wholesome, sound, healthy"*, derived from **hygiḗs** = *"healthy, sound, whole"*, and personified by **Hygieia** [Ὑγιεία], the Greek goddess of health, cleanliness, and sanitation—daughter of **Asclepius** and sister of **Panacea**, whose sacred bowl and serpent still adorn pharmacy signs worldwide!). Closing the 4-card continuum around Japanese **benjo**, **hygiene** unites ancient Greek reverence for bodily cleanliness with modern preventative medicine!
@@ -21694,16 +21384,16 @@ hygiene etymology Greek Hygieia Asclepius Ignaz Semmelweis sanitation benjo
 </details>
 
 ### lexomasticon continuum
-(1) [[Asclepius]]
-(2) [[panacea]]
-(4) [[antisepsis]]
-(5) [[sanitation]]
-(7) **hygiene**
-(8) [[benjo]]
-(10) [[lavatory]]
-(11) [[cleanliness]]
-(13) [[public health]]
-(15) [[medicine]]
+* (1) [[Asclepius]]
+* (2) [[panacea]]
+* (4) [[antisepsis]]
+* (5) [[sanitation]]
+* (7) **hygiene**
+* (8) [[benjo]]
+* (10) [[lavatory]]
+* (11) [[cleanliness]]
+* (13) [[public health]]
+* (15) [[medicine]]
 
 ### discovery value
 Born from Greek Goddess Hygieia — Unpacks **hygiene** (attested **1597** via French *hygiène* from Greek *Hygieía*, daughter of Asclepius), closing the 4-card continuum for **benjo** at central fulcrum `(7)`!
@@ -21713,12 +21403,10 @@ Born from Greek Goddess Hygieia — Unpacks **hygiene** (attested **1597** via F
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** H-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-shandrydan
+## shandrydan
 
-noun (Anglo-Irish & Scottish transport history, Charles Dickens & horse-drawn carriages) · /ˈʃæn.drɪ.dæn/ · 10 letters · Transport History, Anglo-Irish & Scottish Lexicon / Rickety Old Horse-Drawn Carriage or Two-Wheeled Irish Chaise · Primary Seed
+*noun* · (Anglo-Irish & Scottish transport history, Charles Dickens & horse-drawn carriages) · /ˈʃæn.drɪ.dæn/ · 10 letters · Transport History, Anglo-Irish & Scottish Lexicon / Rickety Old Horse-Drawn Carriage or Two-Wheeled Irish Chaise · Primary Seed
 
 ### etymology
 Emerged in **Anglo-Irish, Scottish, and Northern English dialect** in the **early 19th century** (attested **1820s–1830s** in Lancashire, Scottish, and Irish writing, and memorably deployed by **Charles Dickens** in *The Old Curiosity Shop* and *Martin Chuzzlewit*!) as a **playful vernacular blend / whimsical coinage** (earlier also *shandry*, attested **1790s** in Lancashire for a light spring-cart, humorously extended with *-dan* on the model of **sedan** chair!). Naming an **ancient, creaking, ramshackle horse-drawn gig or two-wheeled Irish jaunting-car** that rattled merrily down country lanes, **shandrydan** is one of the most evocative, musical transport words in British, Irish, and Australian colonial literature!
@@ -21808,16 +21496,16 @@ shandrydan etymology Irish Scottish Lancashire shandry sedan Dickens horse carri
 </details>
 
 ### lexomasticon continuum
-(1) [[dialect]]
-(2) [[sedan]]
-(4) [[gig]]
-(5) [[chaise]]
-(7) **shandrydan**
-(8) [[phaeton]]
-(10) [[brougham]]
-(11) [[jalopy]]
-(13) [[carriage]]
-(15) [[transport]]
+* (1) [[dialect]]
+* (2) [[sedan]]
+* (4) [[gig]]
+* (5) [[chaise]]
+* (7) **shandrydan**
+* (8) [[phaeton]]
+* (10) [[brougham]]
+* (11) [[jalopy]]
+* (13) [[carriage]]
+* (15) [[transport]]
 
 ### discovery value
 Musical Anglo-Irish & Dickensian Carriage Gem — Unpacks **shandrydan** (**15 Scrabble points** with **Y** and **H**, attested **1820s** from Lancashire *shandry* + *sedan* and celebrated in Charles Dickens), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -21827,12 +21515,10 @@ Musical Anglo-Irish & Dickensian Carriage Gem — Unpacks **shandrydan** (**15 S
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-chaise
+## chaise
 
-noun (transport history, French carriages, *chaise longue* & Old French *chaise*) · /ʃeɪz/ · 6 letters · Transport History, Furniture Design & French Philology / Light Two- or Four-Wheeled Horse-Drawn Pleasure Carriage for One or Two Passengers · Continuum Seed (1 of 4 for shandrydan)
+*noun* · (transport history, French carriages, *chaise longue* & Old French *chaise*) · /ʃeɪz/ · 6 letters · Transport History, Furniture Design & French Philology / Light Two- or Four-Wheeled Horse-Drawn Pleasure Carriage for One or Two Passengers · Continuum Seed (1 of 4 for shandrydan)
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1660s** in Samuel Pepys's *Diary*, and immortalised in Oliver Wendell Holmes's comic poem *"The Deacon's Masterpiece, or The Wonderful 'One-Hoss Shay'"*, where **shay** is a back-formation from people mistaking *chaise* for a plural!) directly from **French *chaise*** = **"chair, seat, light wheeled chair-carriage"** (a **15th-century Parisian dialectal variant of French *chaire*** = *"seat, pulpit, throne"*, from **Latin *cathedra*** = *"armchair, professor's chair"*, from **Ancient Greek *kathédra*** = *"seat"*, exact root sibling of **chair**, **cathedral**, **catheter**, and **chaise longue**!). Originally describing a **wheeled sedan chair** pulled by a single horse, **chaise** defines the exact vehicle class to which the Irish **shandrydan** belongs!
@@ -21922,16 +21608,16 @@ chaise etymology French chaire cathedra chair one-hoss shay carriage transport h
 </details>
 
 ### lexomasticon continuum
-(1) [[cathedral]]
-(2) [[chair]]
-(4) [[sedan]]
-(5) [[gig]]
-(7) **chaise**
-(8) [[shandrydan]]
-(10) [[phaeton]]
-(11) [[brougham]]
-(13) [[carriage]]
-(15) [[transport]]
+* (1) [[cathedral]]
+* (2) [[chair]]
+* (4) [[sedan]]
+* (5) [[gig]]
+* (7) **chaise**
+* (8) [[shandrydan]]
+* (10) [[phaeton]]
+* (11) [[brougham]]
+* (13) [[carriage]]
+* (15) [[transport]]
 
 ### discovery value
 Six-Letter Isogram & Root Sibling of *Chair* and *Cathedral* — Unpacks **chaise** (all 6 letters unique, attested **1660s** from French *chaise* < Greek *kathédra*), standing as Continuum Seed **1 of 4** for **shandrydan** at central fulcrum `(7)`!
@@ -21941,12 +21627,10 @@ Six-Letter Isogram & Root Sibling of *Chair* and *Cathedral* — Unpacks **chais
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-phaeton
+## phaeton
 
-noun (Regency/Victorian carriages, Greek mythology & *Phaéthōn*) · /ˈfeɪ.tən/ · 7 letters · Transport History, Classical Mythology & Automotive Etymology / Light, Fast Four-Wheeled Open Horse-Drawn Carriage Driven by Its Owner · Continuum Seed (2 of 4 for shandrydan)
+*noun* · (Regency/Victorian carriages, Greek mythology & *Phaéthōn*) · /ˈfeɪ.tən/ · 7 letters · Transport History, Classical Mythology & Automotive Etymology / Light, Fast Four-Wheeled Open Horse-Drawn Carriage Driven by Its Owner · Continuum Seed (2 of 4 for shandrydan)
 
 ### etymology
 Borrowed into English in the **mid-18th century** (attested **1742** for the dashing open carriage, and **1590s** in Shakespeare's *Richard II* and *Romeo and Juliet* for the mythical charioteer) from **Ancient Greek *Phaéthōn*** (Φαέθων) = **"shining, radiant, beaming"** (present participle of **phaéthein** = *"to shine, give light"*, akin to **pháos / phôs** = *"light"*, exact root sibling of **photon**, **photograph**, **phosphorus**, **phase**, and **phenomenon**!). Named after **Phaethon**, the daring son of sun-god **Helios** who borrowed his father's blazing solar chariot and nearly scorched the Earth, the **phaeton** became the **Regency sports car of horse-drawn carriages**—light, high-wheeled, owner-driven, and thrillingly fast—later giving its name to open touring automobiles!
@@ -22036,16 +21720,16 @@ phaeton etymology Greek Phaethon Helios carriage Jane Austen automotive touring 
 </details>
 
 ### lexomasticon continuum
-(1) [[Helios]]
-(2) [[chariot]]
-(4) [[cabriolet]]
-(5) [[chaise]]
-(7) **phaeton**
-(8) [[shandrydan]]
-(10) [[brougham]]
-(11) [[landau]]
-(13) [[carriage]]
-(15) [[transport]]
+* (1) [[Helios]]
+* (2) [[chariot]]
+* (4) [[cabriolet]]
+* (5) [[chaise]]
+* (7) **phaeton**
+* (8) [[shandrydan]]
+* (10) [[brougham]]
+* (11) [[landau]]
+* (13) [[carriage]]
+* (15) [[transport]]
 
 ### discovery value
 Seven-Letter Isogram Bridging Greek Sun-Myth & Regency Speed — Unpacks **phaeton** (all 7 letters unique, attested **1742** from Greek *Phaéthōn* "shining"), standing as Continuum Seed **2 of 4** for **shandrydan** at central fulcrum `(7)`!
@@ -22055,12 +21739,10 @@ Seven-Letter Isogram Bridging Greek Sun-Myth & Regency Speed — Unpacks **phaet
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-brougham
+## brougham
 
-noun (Victorian transport history, Lord Brougham 1838 & eponym) · /ˈbruː.əm/ · 8 letters · Victorian Transport History, Eponyms & Automotive Design / Closed Four-Wheeled One-Horse Carriage with an Open Driver's Box in Front · Continuum Seed (3 of 4 for shandrydan)
+*noun* · (Victorian transport history, Lord Brougham 1838 & eponym) · /ˈbruː.əm/ · 8 letters · Victorian Transport History, Eponyms & Automotive Design / Closed Four-Wheeled One-Horse Carriage with an Open Driver's Box in Front · Continuum Seed (3 of 4 for shandrydan)
 
 ### etymology
 Commissioned in **1838** by Scottish-born jurist, abolitionist, and former Lord Chancellor of Great Britain **Henry Peter Brougham, 1st Baron Brougham and Vaux** (1778–1868, pronounced *BROOM*, who also gave his name to the French Riviera resort **Cannes**, which he popularised!), and built to his exact specifications by London coachbuilders **Robinson & Cook**. Designed as a **compact, weather-tight, one-horse urban coupé** with a sharply cut-away body, low entry step, and an elevated outside driver's seat—replacing heavy, expensive two-horse coaches for Victorian city travel—the **brougham** became the **model T of Victorian London** and later named luxury enclosed-cabin automobiles!
@@ -22150,16 +21832,16 @@ brougham etymology Lord Brougham 1838 carriage Robinson Cook automotive body sty
 </details>
 
 ### lexomasticon continuum
-(1) [[eponym]]
-(2) [[coach]]
-(4) [[coupé]]
-(5) [[phaeton]]
-(7) **brougham**
-(8) [[shandrydan]]
-(10) [[chaise]]
-(11) [[landau]]
-(13) [[carriage]]
-(15) [[transport]]
+* (1) [[eponym]]
+* (2) [[coach]]
+* (4) [[coupé]]
+* (5) [[phaeton]]
+* (7) **brougham**
+* (8) [[shandrydan]]
+* (10) [[chaise]]
+* (11) [[landau]]
+* (13) [[carriage]]
+* (15) [[transport]]
 
 ### discovery value
 Eight-Letter Isogram & Victorian Urban Mobility Revolution — Unpacks **brougham** (all 8 letters unique, commissioned **1838** by **Lord Henry Brougham**, pronounced *BROOM*), standing as Continuum Seed **3 of 4** for **shandrydan** at central fulcrum `(7)`!
@@ -22169,12 +21851,10 @@ Eight-Letter Isogram & Victorian Urban Mobility Revolution — Unpacks **brougha
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-jalopy
+## jalopy
 
-noun (20th-century slang, vintage automobiles, mystery etymology & *jalopy*) · /dʒəˈlɒp.i/ · 6 letters · Twentieth-Century Slang, Automotive History & Etymological Mysteries / Dilapidated, Rattling, Old Motor Vehicle — Direct Motorised Heir to the *Shandrydan* · Continuum Seed (4 of 4 for shandrydan)
+*noun* · (20th-century slang, vintage automobiles, mystery etymology & *jalopy*) · /dʒəˈlɒp.i/ · 6 letters · Twentieth-Century Slang, Automotive History & Etymological Mysteries / Dilapidated, Rattling, Old Motor Vehicle — Direct Motorised Heir to the *Shandrydan* · Continuum Seed (4 of 4 for shandrydan)
 
 ### etymology
 Emerged in **American slang in the 1920s** (attested **1924** in *Variety* and college humour magazines, spelled variously *jalopy*, *jaloppy*, and *gillopy*) as one of the twentieth century's most celebrated **etymological mysteries**! Leading theories trace it either to **Xalapa (Jalapa)**, the Mexican city in Veracruz to which worn-out US automobiles were shipped for scrap or resale in the 1920s, or to **French *chaloupe*** = *"shallop, small coastal boat"* (via New Orleans dockworker slang for a lumbering, rattling vehicle!). Naming a **battered, sputtering, affectionately kept old motor car** held together by wire and optimism, **jalopy** is the **exact twentieth-century motorised successor to the nineteenth-century horse-drawn *shandrydan***!
@@ -22264,16 +21944,16 @@ jalopy etymology 1924 slang Jalapa Mexico chaloupe rattletrap shandrydan
 </details>
 
 ### lexomasticon continuum
-(1) [[slang]]
-(2) [[automobile]]
-(4) [[rattletrap]]
-(5) [[shandrydan]]
-(7) **jalopy**
-(8) [[chaise]]
-(10) [[phaeton]]
-(11) [[brougham]]
-(13) [[clunker]]
-(15) [[transport]]
+* (1) [[slang]]
+* (2) [[automobile]]
+* (4) [[rattletrap]]
+* (5) [[shandrydan]]
+* (7) **jalopy**
+* (8) [[chaise]]
+* (10) [[phaeton]]
+* (11) [[brougham]]
+* (13) [[clunker]]
+* (15) [[transport]]
 
 ### discovery value
 High-Scoring J+Y Isogram & Motorised Heir to *Shandrydan* — Unpacks **jalopy** (**18 Scrabble points** across 6 unique letters including **J** and **Y**, attested **1924**), closing the 4-card continuum for **shandrydan** at central fulcrum `(7)` and completing your entire 34-entry master list!
@@ -22283,10 +21963,8 @@ High-Scoring J+Y Isogram & Motorised Heir to *Shandrydan* — Unpacks **jalopy**
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** J-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-sapiosexual
+## sapiosexual
 
 adjective & noun (contemporary psychology, attraction, neologism & Latin *sapere* + *sexuālis*) · /ˌseɪ.pi.əʊˈsek.ʃu.əl/ · 11 letters · Contemporary Psychology, Interpersonal Attraction & Neoclassical Coinages / Experiencing Romantic or Aesthetic Attraction Primarily Toward Intelligence and Wit · Primary Seed
 
@@ -22378,16 +22056,16 @@ sapiosexual etymology Darren Stalder 1998 LiveJournal Latin sapere attraction in
 </details>
 
 ### lexomasticon continuum
-(1) [[curiosity]]
-(2) [[sapience]]
-(4) [[noetic]]
-(5) [[erudition]]
-(7) **sapiosexual**
-(8) [[logophile]]
-(10) [[epistemophilia]]
-(11) [[wit]]
-(13) [[intellect]]
-(15) [[psychology]]
+* (1) [[curiosity]]
+* (2) [[sapience]]
+* (4) [[noetic]]
+* (5) [[erudition]]
+* (7) **sapiosexual**
+* (8) [[logophile]]
+* (10) [[epistemophilia]]
+* (11) [[wit]]
+* (13) [[intellect]]
+* (15) [[psychology]]
 
 ### discovery value
 Modern Neoclassical Magnetism Word — Unpacks **sapiosexual** (**22 Scrabble points** with **X**, coined **1998** by **Darren Stalder** from Latin *sapere* "to be wise"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -22397,12 +22075,10 @@ Modern Neoclassical Magnetism Word — Unpacks **sapiosexual** (**22 Scrabble po
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-noetic
+## noetic
 
-adjective (philosophy, consciousness studies, phenomenology & Greek *noētikós*) · /nəʊˈet.ɪk/ · 6 letters · Philosophy, Phenomenology & Cognitive Science / Relating to Pure Intellect, Reason, Direct Insight, or Inner Knowing · Continuum Seed (1 of 4 for sapiosexual)
+*adjective* · (philosophy, consciousness studies, phenomenology & Greek *noētikós*) · /nəʊˈet.ɪk/ · 6 letters · Philosophy, Phenomenology & Cognitive Science / Relating to Pure Intellect, Reason, Direct Insight, or Inner Knowing · Continuum Seed (1 of 4 for sapiosexual)
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1653** in Cambridge Platonist philosophy) directly from **Ancient Greek *noētikós*** (νοητικός) = **"intellectual, perceptive, quick of comprehension, relating to the mind"** (derived from **noētós** = *"thinkable, intelligible, apprehended by the mind"*, from **noeîn** = *"to perceive by the mind, apprehend, think"*, rooted in **noûs** [νοῦς] = *"mind, intellect, intuitive reason"*, exact root sibling of **nous**, **noosphere**, **paranoia**, and **noema**!). Distinguished by **Plato** (who placed the *noētós* realm of intelligible truth above the *aisthētós* realm of senses) and **William James** (who identified the *noetic quality* of profound insights), **noetic** celebrates **the beauty of pure thought**!
@@ -22492,16 +22168,16 @@ noetic etymology Greek nous noetikos Plato Husserl William James intellect philo
 </details>
 
 ### lexomasticon continuum
-(1) [[nous]]
-(2) [[intuition]]
-(4) [[phenomenology]]
-(5) [[intellect]]
-(7) **noetic**
-(8) [[sapiosexual]]
-(10) [[noosphere]]
-(11) [[cognition]]
-(13) [[reason]]
-(15) [[philosophy]]
+* (1) [[nous]]
+* (2) [[intuition]]
+* (4) [[phenomenology]]
+* (5) [[intellect]]
+* (7) **noetic**
+* (8) [[sapiosexual]]
+* (10) [[noosphere]]
+* (11) [[cognition]]
+* (13) [[reason]]
+* (15) [[philosophy]]
 
 ### discovery value
 Six-Letter Isogram & Anagram of *Notice* — Unpacks **noetic** (all 6 letters unique, attested **1653** from Greek *noētikós* < *noûs* "mind"), standing as Continuum Seed **1 of 4** for **sapiosexual** at central fulcrum `(7)`!
@@ -22511,12 +22187,10 @@ Six-Letter Isogram & Anagram of *Notice* — Unpacks **noetic** (all 6 letters u
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** N-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-erudition
+## erudition
 
-noun (scholarship, learning, literature & Latin *ērūdītiō*) · /ˌer.ʊˈdɪʃ.ən/ · 9 letters · Scholarship, Humanities & Classical Latin / Deep, Extensive Knowledge Acquired Through Wide Reading and Study · Continuum Seed (2 of 4 for sapiosexual)
+*noun* · (scholarship, learning, literature & Latin *ērūdītiō*) · /ˌer.ʊˈdɪʃ.ən/ · 9 letters · Scholarship, Humanities & Classical Latin / Deep, Extensive Knowledge Acquired Through Wide Reading and Study · Continuum Seed (2 of 4 for sapiosexual)
 
 ### etymology
 Borrowed into English in the **early 15th century** (attested **c. 1425**) via **Old French *erudicion*** from **Latin *ērūdītiō, ērūdītiōnis*** = **"instruction, learning, scholarly polish, refinement"** (noun of action from **Latin *ērūdīre*** = *"to polish, educate, instruct, free from roughness"*, formed from **ex-** = *"out of, away from"* + **rudis** = *"rough, raw, unwrought, uncultivated"*, exact root sibling of **erudite**, **rude**, **rudiment**, and **rudimentary**!). Literally meaning **"the polishing away of rawness"** through books, reflection, and dialogue, **erudition** embodies the deep, well-read charm celebrated by **sapiosexual**!
@@ -22606,16 +22280,16 @@ erudition erudite etymology Latin erudire rudis scholarship humanism Borges
 </details>
 
 ### lexomasticon continuum
-(1) [[rudiment]]
-(2) [[humanism]]
-(4) [[polymath]]
-(5) [[scholarship]]
-(7) **erudition**
-(8) [[sapiosexual]]
-(10) [[erudite]]
-(11) [[literature]]
-(13) [[wisdom]]
-(15) [[lexicon]]
+* (1) [[rudiment]]
+* (2) [[humanism]]
+* (4) [[polymath]]
+* (5) [[scholarship]]
+* (7) **erudition**
+* (8) [[sapiosexual]]
+* (10) [[erudite]]
+* (11) [[literature]]
+* (13) [[wisdom]]
+* (15) [[lexicon]]
 
 ### discovery value
 "Polishing Away Rawness" Through Reading — Unpacks **erudition** (attested **c. 1425** from Latin *ērūdītiō* < *ex-* + *rudis* "rough/raw"), standing as Continuum Seed **2 of 4** for **sapiosexual** at central fulcrum `(7)`!
@@ -22625,12 +22299,10 @@ erudition erudite etymology Latin erudire rudis scholarship humanism Borges
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-logophile
+## logophile
 
-noun (lexicography, word-lovers, language & Greek *lógos* + *-phílos*) · /ˈlɒɡ.ə.faɪl/ · 9 letters · Lexicography, Etymology & Verbal Craft / Lover of Words, Etymologies, and Expressive Language · Continuum Seed (3 of 4 for sapiosexual)
+*noun* · (lexicography, word-lovers, language & Greek *lógos* + *-phílos*) · /ˈlɒɡ.ə.faɪl/ · 9 letters · Lexicography, Etymology & Verbal Craft / Lover of Words, Etymologies, and Expressive Language · Continuum Seed (3 of 4 for sapiosexual)
 
 ### etymology
 Formed in modern English (attested **20th century**, alongside **logophilia** and **philologist**) from **Ancient Greek *lógos*** (λόγος) = **"word, speech, discourse, reason"** (from **légein** = *"to gather, choose, speak"*, exact root sibling of **lexicon**, **logic**, **etymology**, and **dialogue**) + **-phílos** (-φίλος) = **"loving, fond of, friend to"** (from **phileîn** = *"to love, cherish"*, exact root sibling of **philosophy**, **bibliophile**, **philanthropy**, and **philology**!). Naming anyone whose heart leaps at a crisp etymology, a rare isogram, or a well-turned sentence—and literally describing the architect of a **Lexomasticon**—**logophile** is the quintessential **sapiosexual** trait!
@@ -22720,16 +22392,16 @@ logophile etymology Greek logos philos word lover lexicon philology
 </details>
 
 ### lexomasticon continuum
-(1) [[diction]]
-(2) [[wordplay]]
-(4) [[bibliophile]]
-(5) [[philology]]
-(7) **logophile**
-(8) [[sapiosexual]]
-(10) [[etymology]]
-(11) [[epistemophilia]]
-(13) [[lexicon]]
-(15) [[linguistics]]
+* (1) [[diction]]
+* (2) [[wordplay]]
+* (4) [[bibliophile]]
+* (5) [[philology]]
+* (7) **logophile**
+* (8) [[sapiosexual]]
+* (10) [[etymology]]
+* (11) [[epistemophilia]]
+* (13) [[lexicon]]
+* (15) [[linguistics]]
 
 ### discovery value
 Name of Every *Lexomasticon* Architect — Unpacks **logophile** (**15 Scrabble points**, from Greek *lógos* "word" + *-phílos* "loving"), standing as Continuum Seed **3 of 4** for **sapiosexual** at central fulcrum `(7)`!
@@ -22739,12 +22411,10 @@ Name of Every *Lexomasticon* Architect — Unpacks **logophile** (**15 Scrabble 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** L-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-epistemophilia
+## epistemophilia
 
-noun (psychology, epistemology, curiosity & Greek *epistḗmē* + *-philía*) · /ɪˌpɪs.tə.məˈfɪl.i.ə/ · 14 letters · Psychology, Epistemology & Philosophy of Learning / Deep, Passionate Love of Knowledge, Discovery, and Understanding · Continuum Seed (4 of 4 for sapiosexual)
+*noun* · (psychology, epistemology, curiosity & Greek *epistḗmē* + *-philía*) · /ɪˌpɪs.tə.məˈfɪl.i.ə/ · 14 letters · Psychology, Epistemology & Philosophy of Learning / Deep, Passionate Love of Knowledge, Discovery, and Understanding · Continuum Seed (4 of 4 for sapiosexual)
 
 ### etymology
 Coined in **early 20th-century psychology** (introduced by **Sigmund Freud** and **Melanie Klein** as German *Wisstrieb* / English **epistemophilia** in the **1920s** to describe the child's innate, joyful drive to explore and understand the world!) by uniting **Ancient Greek *epistḗmē*** (ἐπιστήμη) = **"knowledge, scientific understanding, skill, mastery"** (from **epístasthai** = *"to know how, understand, stand over"*, formed from *epí* = *"upon"* + *hístasthai* = *"to stand"*, exact root sibling of **epistemology** and **epistemic**) + **-philía** (-φιλία) = **"affection, fondness, deep love"** (from **phileîn** = *"to love"*). Expanding beyond clinical psychoanalysis into contemporary philosophy of education, **epistemophilia** names **pure intellectual passion**—completing the 4-card continuum around **sapiosexual**!
@@ -22834,16 +22504,16 @@ epistemophilia etymology Greek episteme philia Melanie Klein Freud love of knowl
 </details>
 
 ### lexomasticon continuum
-(1) [[wonder]]
-(2) [[curiosity]]
-(4) [[inquiry]]
-(5) [[epistemology]]
-(7) **epistemophilia**
-(8) [[sapiosexual]]
-(10) [[logophile]]
-(11) [[erudition]]
-(13) [[noetic]]
-(15) [[philosophy]]
+* (1) [[wonder]]
+* (2) [[curiosity]]
+* (4) [[inquiry]]
+* (5) [[epistemology]]
+* (7) **epistemophilia**
+* (8) [[sapiosexual]]
+* (10) [[logophile]]
+* (11) [[erudition]]
+* (13) [[noetic]]
+* (15) [[philosophy]]
 
 ### discovery value
 Fourteen-Letter Anthem of Lifelong Curiosity — Unpacks **epistemophilia** (**23 Scrabble points**, from Greek *epistḗmē* "knowledge" + *-philía* "love"), closing the 4-card continuum for **sapiosexual** at central fulcrum `(7)`!
@@ -22853,12 +22523,10 @@ Fourteen-Letter Anthem of Lifelong Curiosity — Unpacks **epistemophilia** (**2
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-nimblewit
+## nimblewit
 
-noun (literary & archaic English, quick intelligence, wordplay & *nimble* + *wit*) · /ˈnɪm.bəl.wɪt/ · 9 letters · Literary English, Renaissance Compounding & Cognitive Agility / Person of Quick, Agile Intelligence, Ready Repartee, and Lively Inventiveness · Primary Seed
+*noun* · (literary & archaic English, quick intelligence, wordplay & *nimble* + *wit*) · /ˈnɪm.bəl.wɪt/ · 9 letters · Literary English, Renaissance Compounding & Cognitive Agility / Person of Quick, Agile Intelligence, Ready Repartee, and Lively Inventiveness · Primary Seed
 
 ### etymology
 Compounded in English on the classic **Elizabethan and Restoration verb-noun / adjective-noun model** (alongside **dimwit**, **halfwit**, **nitwit**, **lackwit**, and **mother-wit**) from **nimble** (Middle English *nimel / nemel* = *"quick to seize, agile, swift of mind or foot"*, derived from **Old English *niman*** = *"to take, seize, grasp"*, exact cognate of German *nehmen* = *"to take"* and English **numb** = *"taken/seized by cold"*!) + **wit** (Old English *witt* = *"mind, intelligence, quickness of fancy, understanding"*, from **witan** = *"to know"*, exact root sibling of **wise**, **wisdom**, **witness**, and **witty**!). Literally meaning **"one whose mind is swift to grasp ideas"**, **nimblewit** is the sparkling, positive counterpart to *dimwit*!
@@ -22948,16 +22616,16 @@ nimblewit nimble wit etymology Old English niman witt quick-witted repartee
 </details>
 
 ### lexomasticon continuum
-(1) [[nimble]]
-(2) [[wit]]
-(4) [[acumen]]
-(5) [[repartee]]
-(7) **nimblewit**
-(8) [[perspicacity]]
-(10) [[sagacity]]
-(11) [[ingenuity]]
-(13) [[sapiosexual]]
-(15) [[cognition]]
+* (1) [[nimble]]
+* (2) [[wit]]
+* (4) [[acumen]]
+* (5) [[repartee]]
+* (7) **nimblewit**
+* (8) [[perspicacity]]
+* (10) [[sagacity]]
+* (11) [[ingenuity]]
+* (13) [[sapiosexual]]
+* (15) [[cognition]]
 
 ### discovery value
 Celebratory Counterweight to *Dimwit* & *Nitwit* — Unpacks **nimblewit** (**16 Scrabble points**, uniting Old English *niman* "to seize" + *witt* "mind"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -22967,12 +22635,10 @@ Celebratory Counterweight to *Dimwit* & *Nitwit* — Unpacks **nimblewit** (**16
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** N-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-perspicacity
+## perspicacity
 
-noun (discernment, insight, optics metaphor & Latin *perspicācitās*) · /ˌpɜː.spɪˈkæs.ə.ti/ · 12 letters · Epistemology, Psychology & Classical Latin / Keenness of Mental Perception, Discernment, and Understanding · Continuum Seed (1 of 4 for nimblewit)
+*noun* · (discernment, insight, optics metaphor & Latin *perspicācitās*) · /ˌpɜː.spɪˈkæs.ə.ti/ · 12 letters · Epistemology, Psychology & Classical Latin / Keenness of Mental Perception, Discernment, and Understanding · Continuum Seed (1 of 4 for nimblewit)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1548**) via **Middle French *perspicacité*** from **Late Latin *perspicācitās*** = **"sharp-sightedness, keenness of vision or intellect"** (derived from **Latin *perspicāx, perspicācis*** = *"sharp-sighted, penetrating, discerning"*, from **Latin *perspicere*** = *"to look through, see clearly, examine thoroughly"*, formed from **per-** = *"through"* + **specere** = *"to look at, observe"*, exact root sibling of **perspicacious**, **perspective**, **spectacle**, **inspect**, and **speculate**!). Literally meaning **"the power to see right through complexity"**, **perspicacity** supplies the X-ray clarity behind a **nimblewit**!
@@ -23062,16 +22728,16 @@ perspicacity perspicacious etymology Latin perspicere specere perspicuity discer
 </details>
 
 ### lexomasticon continuum
-(1) [[perspective]]
-(2) [[perspicuity]]
-(4) [[discernment]]
-(5) [[acumen]]
-(7) **perspicacity**
-(8) [[nimblewit]]
-(10) [[sagacity]]
-(11) [[insight]]
-(13) [[wit]]
-(15) [[epistemology]]
+* (1) [[perspective]]
+* (2) [[perspicuity]]
+* (4) [[discernment]]
+* (5) [[acumen]]
+* (7) **perspicacity**
+* (8) [[nimblewit]]
+* (10) [[sagacity]]
+* (11) [[insight]]
+* (13) [[wit]]
+* (15) [[epistemology]]
 
 ### discovery value
 Optical-Metaphor Crown of Sharp Discernment — Unpacks **perspicacity** (**20 Scrabble points**, attested **1548** from Latin *perspicācitās* < *per-* + *specere* "to look through"), standing as Continuum Seed **1 of 4** for **nimblewit** at central fulcrum `(7)`!
@@ -23081,12 +22747,10 @@ Optical-Metaphor Crown of Sharp Discernment — Unpacks **perspicacity** (**20 S
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-sagacity
+## sagacity
 
-noun (practical wisdom, keen scent metaphor & Latin *sagācitās*) · /səˈɡæs.ə.ti/ · 8 letters · Practical Wisdom, Judgement & Classical Latin / Acuteness of Mental Discernment and Sound, Seasoned Practical Judgement · Continuum Seed (2 of 4 for nimblewit)
+*noun* · (practical wisdom, keen scent metaphor & Latin *sagācitās*) · /səˈɡæs.ə.ti/ · 8 letters · Practical Wisdom, Judgement & Classical Latin / Acuteness of Mental Discernment and Sound, Seasoned Practical Judgement · Continuum Seed (2 of 4 for nimblewit)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1548**) via **Middle French *sagacité*** from **Latin *sagācitās, sagācitātis*** = **"keenness of sense (especially smell in hounds), shrewdness, quick perception, practical wisdom"** (derived from **Latin *sagāx, sagācis*** = *"having a keen sense of smell, quick-scented, perceptive, wise"*, from **Latin *sagīre*** = *"to perceive keenly by scent, track down, presage"*, exact root sibling of **sagacious**, **presage**, **ransack** [via Germanic cognates *sōkjan*], and **seek**!). Whereas **perspicacity** borrows its metaphor from **sharp eyesight**, **sagacity** borrows its metaphor from a **tracker hound's unerring nose**—grounding swift **nimblewit** in seasoned practical wisdom!
@@ -23176,16 +22840,16 @@ sagacity sagacious etymology Latin sagire presage seek practical wisdom perspica
 </details>
 
 ### lexomasticon continuum
-(1) [[seek]]
-(2) [[presage]]
-(4) [[prudence]]
-(5) [[perspicacity]]
-(7) **sagacity**
-(8) [[nimblewit]]
-(10) [[acumen]]
-(11) [[wisdom]]
-(13) [[judgement]]
-(15) [[ethics]]
+* (1) [[seek]]
+* (2) [[presage]]
+* (4) [[prudence]]
+* (5) [[perspicacity]]
+* (7) **sagacity**
+* (8) [[nimblewit]]
+* (10) [[acumen]]
+* (11) [[wisdom]]
+* (13) [[judgement]]
+* (15) [[ethics]]
 
 ### discovery value
 Tracker-Hound Metaphor & Kin to English *Seek* — Unpacks **sagacity** (attested **1548** from Latin *sagācitās* < *sagīre* "to perceive by scent" < PIE *seh₂g-*), standing as Continuum Seed **2 of 4** for **nimblewit** at central fulcrum `(7)`!
@@ -23195,12 +22859,10 @@ Tracker-Hound Metaphor & Kin to English *Seek* — Unpacks **sagacity** (atteste
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-repartee
+## repartee
 
-noun (wit, conversation, fencing metaphor & French *repartie*) · /ˌrep.ɑːˈtiː/ · 8 letters · Conversation, Poetics & Fencing Etymology / Conversation or Speech Characterised by Quick, Witty Comments or Replies · Continuum Seed (3 of 4 for nimblewit)
+*noun* · (wit, conversation, fencing metaphor & French *repartie*) · /ˌrep.ɑːˈtiː/ · 8 letters · Conversation, Poetics & Fencing Etymology / Conversation or Speech Characterised by Quick, Witty Comments or Replies · Continuum Seed (3 of 4 for nimblewit)
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1645** in John Evelyn and Restoration drama) from **French *repartie*** = **"a quick reply, counter-thrust, retort"** (feminine past participle of **Old French *repartir*** = *"to set out again, divide again, reply promptly, parry and thrust back"*, formed from **re-** = *"back, again"* + **partir** = *"to divide, set out, part"*, from **Latin *partīre*** = *"to share, divide"*, exact root sibling of **part**, **depart**, **party**, and **partition**!). Originating in **Renaissance fencing terminology**—where a *repartie* was a **lightning-fast counter-thrust delivered the instant an opponent's blade was parried**—**repartee** captures the exact verbal athleticism of a **nimblewit**!
@@ -23290,16 +22952,16 @@ repartee etymology French repartie fencing riposte banter Restoration comedy wit
 </details>
 
 ### lexomasticon continuum
-(1) [[part]]
-(2) [[epigram]]
-(4) [[badinage]]
-(5) [[banter]]
-(7) **repartee**
-(8) [[nimblewit]]
-(10) [[riposte]]
-(11) [[wit]]
-(13) [[humour]]
-(15) [[rhetoric]]
+* (1) [[part]]
+* (2) [[epigram]]
+* (4) [[badinage]]
+* (5) [[banter]]
+* (7) **repartee**
+* (8) [[nimblewit]]
+* (10) [[riposte]]
+* (11) [[wit]]
+* (13) [[humour]]
+* (15) [[rhetoric]]
 
 ### discovery value
 Fencing-Blade Metaphor & Antidote to *Esprit de l'Escalier* — Unpacks **repartee** (attested **1645** from French *repartie* "fencing counter-thrust"), standing as Continuum Seed **3 of 4** for **nimblewit** at central fulcrum `(7)`!
@@ -23309,12 +22971,10 @@ Fencing-Blade Metaphor & Antidote to *Esprit de l'Escalier* — Unpacks **repart
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** R-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-acumen
+## acumen
 
-noun (decision-making, sharpness metaphor & Latin *acūmen*) · /ˈæk.jʊ.mən/ · 6 letters · Decision-Making, Strategy & Classical Latin / Ability to Make Good Judgements and Quick, Incisive Decisions · Continuum Seed (4 of 4 for nimblewit)
+*noun* · (decision-making, sharpness metaphor & Latin *acūmen*) · /ˈæk.jʊ.mən/ · 6 letters · Decision-Making, Strategy & Classical Latin / Ability to Make Good Judgements and Quick, Incisive Decisions · Continuum Seed (4 of 4 for nimblewit)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1531** in Sir Thomas Elyot) directly from **Classical Latin *acūmen, acūminis*** = **"sharp point, sting, peak, keenness of mind, mental sharpness"** (derived from **Latin *acuere*** = *"to sharpen, whet, hone"*, from **acus** = *"needle, pin"*, rooted in **Proto-Indo-European *h₂eḱ-** = *"sharp, pointed"*, exact root sibling of **acute**, **acupuncture**, **acid**, **acrid**, **acme**, **edge**, and **eager**!). Combining **needle-sharp analytical focus** with **decisive action**, **acumen** closes the 4-card continuum around **nimblewit**!
@@ -23404,16 +23064,16 @@ acumen etymology Latin acumen acuere acus acute perspicacity sagacity
 </details>
 
 ### lexomasticon continuum
-(1) [[edge]]
-(2) [[acute]]
-(4) [[strategy]]
-(5) [[sagacity]]
-(7) **acumen**
-(8) [[nimblewit]]
-(10) [[perspicacity]]
-(11) [[repartee]]
-(13) [[judgement]]
-(15) [[cognition]]
+* (1) [[edge]]
+* (2) [[acute]]
+* (4) [[strategy]]
+* (5) [[sagacity]]
+* (7) **acumen**
+* (8) [[nimblewit]]
+* (10) [[perspicacity]]
+* (11) [[repartee]]
+* (13) [[judgement]]
+* (15) [[cognition]]
 
 ### discovery value
 Six-Letter Isogram & Cutting Edge of Decision-Making — Unpacks **acumen** (all 6 letters unique, attested **1531** from Latin *acūmen* "needle point" < PIE *h₂eḱ-*), closing the 4-card continuum for **nimblewit** at central fulcrum `(7)`!
@@ -23423,12 +23083,10 @@ Six-Letter Isogram & Cutting Edge of Decision-Making — Unpacks **acumen** (all
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-eccedentesiast
+## eccedentesiast
 
-noun (neologism, emotional psychology, Florence King & Latin *ecce* + *dentēs*) · /ˌek.sɪ.denˈtiː.zi.æst/ · 14 letters · Neoclassical Coinages, Emotional Psychology & Poetics / Person Who Hides Deep Sadness or Pain Behind a Bright, Convincing Smile · Primary Seed
+*noun* · (neologism, emotional psychology, Florence King & Latin *ecce* + *dentēs*) · /ˌek.sɪ.denˈtiː.zi.æst/ · 14 letters · Neoclassical Coinages, Emotional Psychology & Poetics / Person Who Hides Deep Sadness or Pain Behind a Bright, Convincing Smile · Primary Seed
 
 ### etymology
 Coined in **1975** by sharp-witted American essayist and satirist **Florence King** (1936–2016) in her book *Southern Ladies and Gentlemen* (and celebrated in John Koenig's *Dictionary of Obscure Sorrows* and modern lexical anthologies) by combining **Latin *ecce*** = **"behold! look here!"** (familiar from *ecce homo* = *"behold the man"*) + **Latin *dentēs*** = **"teeth"** (plural of *dēns, dentis* = *"tooth"*, exact root sibling of **dental**, **dentist**, **indent**, and **trident**) + agent noun suffix **-iast** (modeled directly on H. L. Mencken's **ecdysiast**!). Literally meaning **"one who flashes their teeth on cue ('Behold—teeth!')"**, **eccedentesiast** captures the poignant social mask of **smiling bravely while aching inside**!
@@ -23518,16 +23176,16 @@ eccedentesiast etymology Florence King 1975 ecce dentes smile hiding pain
 </details>
 
 ### lexomasticon continuum
-(1) [[ecdysiast]]
-(2) [[vulnerability]]
-(4) [[persona]]
-(5) [[dissimulation]]
-(7) **eccedentesiast**
-(8) [[stoicism]]
-(10) [[facade]]
-(11) [[empathy]]
-(13) [[psychology]]
-(15) [[neologism]]
+* (1) [[ecdysiast]]
+* (2) [[vulnerability]]
+* (4) [[persona]]
+* (5) [[dissimulation]]
+* (7) **eccedentesiast**
+* (8) [[stoicism]]
+* (10) [[facade]]
+* (11) [[empathy]]
+* (13) [[psychology]]
+* (15) [[neologism]]
 
 ### discovery value
 Florence King's Poignant Latinate Coinage ("Behold—Teeth!") — Unpacks **eccedentesiast** (**17 Scrabble points**, coined **1975** on the model of Mencken's *ecdysiast*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -23537,12 +23195,10 @@ Florence King's Poignant Latinate Coinage ("Behold—Teeth!") — Unpacks **ecce
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-persona
+## persona
 
-noun (Jungian psychology, drama, social roles & Latin *persōna*) · /pəˈsəʊ.nə/ · 7 letters · Psychology, Classical Drama & Latin Philology / Social Role, Public Mask, or Outward Character Adopted by an Individual · Continuum Seed (1 of 4 for eccedentesiast)
+*noun* · (Jungian psychology, drama, social roles & Latin *persōna*) · /pəˈsəʊ.nə/ · 7 letters · Psychology, Classical Drama & Latin Philology / Social Role, Public Mask, or Outward Character Adopted by an Individual · Continuum Seed (1 of 4 for eccedentesiast)
 
 ### etymology
 Borrowed into English in the **mid-18th century** (attested **1753** in literary criticism, and canonised in **1916–1921** by Swiss psychiatrist **Carl Gustav Jung**) directly from **Classical Latin *persōna*** = **"theatrical mask worn by an actor, character, role, person"** (famously folk-etymologised by Roman grammarian Gavius Bassus as **per-** = *"through"* + **sonāre** = *"to sound"*—because the actor's voice "sounded through" the wide mouth-opening of the wooden mask—and traced by modern linguists to **Etruscan *φersu*** = *"masked figure"*! Exact root sibling of **person**, **personal**, **personality**, **personify**, and **impersonate**!). Explaining the **protective public face** worn by an **eccedentesiast**, **persona** bridges ancient amphitheatres and depth psychology!
@@ -23632,16 +23288,16 @@ persona etymology Latin persona Etruscan phersu Carl Jung mask psychology Goffma
 </details>
 
 ### lexomasticon continuum
-(1) [[theatre]]
-(2) [[mask]]
-(4) [[archetype]]
-(5) [[facade]]
-(7) **persona**
-(8) [[eccedentesiast]]
-(10) [[dissimulation]]
-(11) [[personality]]
-(13) [[psychology]]
-(15) [[sociology]]
+* (1) [[theatre]]
+* (2) [[mask]]
+* (4) [[archetype]]
+* (5) [[facade]]
+* (7) **persona**
+* (8) [[eccedentesiast]]
+* (10) [[dissimulation]]
+* (11) [[personality]]
+* (13) [[psychology]]
+* (15) [[sociology]]
 
 ### discovery value
 Seven-Letter Isogram & Root of Every Human *Person* — Unpacks **persona** (all 7 letters unique, from Latin *persōna* "theatre mask" < Etruscan *φersu*, canonised by **Carl Jung**), standing as Continuum Seed **1 of 4** for **eccedentesiast** at central fulcrum `(7)`!
@@ -23651,12 +23307,10 @@ Seven-Letter Isogram & Root of Every Human *Person* — Unpacks **persona** (all
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-dissimulation
+## dissimulation
 
-noun (ethics, Renaissance statecraft, psychology & Latin *dissimulātiō*) · /dɪˌsɪm.jʊˈleɪ.ʃən/ · 13 letters · Ethics, Renaissance Statecraft & Psychology / Concealment of One's True Thoughts, Feelings, or Character Behind a Feigned Appearance · Continuum Seed (2 of 4 for eccedentesiast)
+*noun* · (ethics, Renaissance statecraft, psychology & Latin *dissimulātiō*) · /dɪˌsɪm.jʊˈleɪ.ʃən/ · 13 letters · Ethics, Renaissance Statecraft & Psychology / Concealment of One's True Thoughts, Feelings, or Character Behind a Feigned Appearance · Continuum Seed (2 of 4 for eccedentesiast)
 
 ### etymology
 Borrowed into English in the **early 15th century** (attested **c. 1425**, and famously analysed in **Francis Bacon's** 1625 essay *"Of Simulation and Dissimulation"*) from **Latin *dissimulātiō, dissimulātiōnis*** = **"concealing, disguising, hiding one's real feelings or intentions"** (noun of action from **Latin *dissimulāre*** = *"to disguise, hide, pretend that something is not"*, formed from **dis-** = *"un-, apart, reversal"* + **simulāre** = *"to make like, feign, imitate"*, from **similis** = *"like, similar"*, exact root sibling of **dissimulate**, **dissemble**, **simulate**, **similar**, and **semblance**!). Classically distinguished by **Francis Bacon**—where **simulation** pretends to be what one is *not*, while **dissimulation** hides what one *is*—**dissimulation** captures the exact protective concealment of an **eccedentesiast**!
@@ -23746,16 +23400,16 @@ dissimulation dissemble etymology Latin dissimulare Francis Bacon simulation hon
 </details>
 
 ### lexomasticon continuum
-(1) [[candour]]
-(2) [[reticence]]
-(4) [[simulation]]
-(5) [[persona]]
-(7) **dissimulation**
-(8) [[eccedentesiast]]
-(10) [[facade]]
-(11) [[stoicism]]
-(13) [[psychology]]
-(15) [[ethics]]
+* (1) [[candour]]
+* (2) [[reticence]]
+* (4) [[simulation]]
+* (5) [[persona]]
+* (7) **dissimulation**
+* (8) [[eccedentesiast]]
+* (10) [[facade]]
+* (11) [[stoicism]]
+* (13) [[psychology]]
+* (15) [[ethics]]
 
 ### discovery value
 Francis Bacon's Classic Distinction ("Hiding What One Is") — Unpacks **dissimulation** (attested **c. 1425** from Latin *dissimulātiō*, distinguished from *simulation* by Bacon 1625 and Accetto 1641), standing as Continuum Seed **2 of 4** for **eccedentesiast** at central fulcrum `(7)`!
@@ -23765,12 +23419,10 @@ Francis Bacon's Classic Distinction ("Hiding What One Is") — Unpacks **dissimu
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-facade
+## facade
 
-noun (architecture, psychology, social masking & French *façade*) · /fəˈsɑːd/ · 6 letters · Architecture, Psychology & Romance Philology / Principal Front of a Building or a Deceptive Outward Appearance Maintained to Hide Inner Distress · Continuum Seed (3 of 4 for eccedentesiast)
+*noun* · (architecture, psychology, social masking & French *façade*) · /fəˈsɑːd/ · 6 letters · Architecture, Psychology & Romance Philology / Principal Front of a Building or a Deceptive Outward Appearance Maintained to Hide Inner Distress · Continuum Seed (3 of 4 for eccedentesiast)
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1656**) from **French *façade*** = **"front of a building, frontage, outward show"** (borrowed from **Italian *facciata*** = *"front face of an edifice"*, derived from **Italian *faccia*** = *"face, countenance"*, from **Vulgar Latin *facia*** / **Classical Latin *faciēs*** = *"appearance, form, face"*, exact root sibling of **face**, **surface**, **efface**, **deface**, and **superficial**!). Moving seamlessly from **Palladian stone palace frontages** to **the brave, polished expression an *eccedentesiast* presents to the world**, **facade** captures both architectural grandeur and emotional concealment!
@@ -23860,16 +23512,16 @@ facade façade etymology French Italian facciata Latin facies architecture psych
 </details>
 
 ### lexomasticon continuum
-(1) [[architecture]]
-(2) [[surface]]
-(4) [[veneer]]
-(5) [[persona]]
-(7) **facade**
-(8) [[eccedentesiast]]
-(10) [[dissimulation]]
-(11) [[stoicism]]
-(13) [[appearance]]
-(15) [[psychology]]
+* (1) [[architecture]]
+* (2) [[surface]]
+* (4) [[veneer]]
+* (5) [[persona]]
+* (7) **facade**
+* (8) [[eccedentesiast]]
+* (10) [[dissimulation]]
+* (11) [[stoicism]]
+* (13) [[appearance]]
+* (15) [[psychology]]
 
 ### discovery value
 Architectural-to-Psychological Frontage Metaphor — Unpacks **facade** (attested **1656** via French *façade* < Italian *facciata* < Latin *faciēs* "face"), standing as Continuum Seed **3 of 4** for **eccedentesiast** at central fulcrum `(7)`!
@@ -23879,12 +23531,10 @@ Architectural-to-Psychological Frontage Metaphor — Unpacks **facade** (atteste
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-stoicism
+## stoicism
 
-noun (Hellenistic philosophy, endurance, Zeno of Citium & Greek *Stoá*) · /ˈstəʊ.ɪ.sɪ.zəm/ · 8 letters · Hellenistic Philosophy, Virtue Ethics & Resilience Psychology / Endurance of Pain or Hardship Without Display of Feelings and Mastery of Inner Judgement · Continuum Seed (4 of 4 for eccedentesiast)
+*noun* · (Hellenistic philosophy, endurance, Zeno of Citium & Greek *Stoá*) · /ˈstəʊ.ɪ.sɪ.zəm/ · 8 letters · Hellenistic Philosophy, Virtue Ethics & Resilience Psychology / Endurance of Pain or Hardship Without Display of Feelings and Mastery of Inner Judgement · Continuum Seed (4 of 4 for eccedentesiast)
 
 ### etymology
 Named after the **Stoa Poikile** (Στοὰ Ποικίλη = *"Painted Porch"*), the colonnaded public walkway on the north side of the **Athenian Agora** where Phoenician-born philosopher **Zeno of Citium** (*c.* 334 – *c.* 262 BCE) gathered his students around **300 BCE** (derived from **Ancient Greek *stoá*** [στοά] = *"colonnade, roofed porch, portico"*, exact root of **stoa** and **stoic**!). Flourishing through **Chrysippus**, **Seneca**, **Epictetus**, and Roman Emperor **Marcus Aurelius**, **stoicism** teaches that **virtue is the sole good** and that calm endurance amid hardship springs from distinguishing what lies within our control from what does not—closing the 4-card continuum around **eccedentesiast**!
@@ -23974,16 +23624,16 @@ stoicism etymology Greek Stoa Poikile Zeno of Citium Epictetus Marcus Aurelius f
 </details>
 
 ### lexomasticon continuum
-(1) [[virtue]]
-(2) [[apatheia]]
-(4) [[resilience]]
-(5) [[fortitude]]
-(7) **stoicism**
-(8) [[eccedentesiast]]
-(10) [[facade]]
-(11) [[equanimity]]
-(13) [[philosophy]]
-(15) [[psychology]]
+* (1) [[virtue]]
+* (2) [[apatheia]]
+* (4) [[resilience]]
+* (5) [[fortitude]]
+* (7) **stoicism**
+* (8) [[eccedentesiast]]
+* (10) [[facade]]
+* (11) [[equanimity]]
+* (13) [[philosophy]]
+* (15) [[psychology]]
 
 ### discovery value
 From Athens' Painted Porch to Uncomplaining Fortitude — Unpacks **stoicism** (from Greek *Stoá Poikílē*, founded **c. 300 BCE** by Zeno of Citium), closing the 4-card continuum for **eccedentesiast** at central fulcrum `(7)`!
@@ -23993,12 +23643,10 @@ From Athens' Painted Porch to Uncomplaining Fortitude — Unpacks **stoicism** (
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-basorexia
+## basorexia
 
-noun (neologism, affection, romance & Latin *bāsium* + Greek *órexis*) · /ˌbeɪ.zəˈrek.si.ə/ · 9 letters · Contemporary Coinages, Romance & Affective Lexicon / Sudden, Overwhelming Urge or Craving to Kiss Someone · Primary Seed
+*noun* · (neologism, affection, romance & Latin *bāsium* + Greek *órexis*) · /ˌbeɪ.zəˈrek.si.ə/ · 9 letters · Contemporary Coinages, Romance & Affective Lexicon / Sudden, Overwhelming Urge or Craving to Kiss Someone · Primary Seed
 
 ### etymology
 Coined in modern English lexical anthologies (popularised across contemporary word-lover collections and *Dictionary of Obscure Sorrows*-adjacent lexicons) by uniting **Latin *bāsium*** = **"a kiss"** (immortalised in Roman poet **Catullus's** famous *Carmen 5*: *"Da mi basia mille, deinde centum"* = *"Give me a thousand kisses, then a hundred"*, exact root of Italian *bacio*, Spanish *beso*, and French *baiser*!) + **Ancient Greek *órexis*** (ὄρεξις) = **"appetite, longing, yearning, strong desire"** (from **orégein** = *"to reach out for, stretch toward, yearn"*, exact root sibling of **orectic** and **anorexia**!). Capturing that breathless, magnetic wave of affection—and paired as a playful sensory foil to **pissapointed**—**basorexia** blends Catullan Latin poetry with Greek psychological longing!
@@ -24088,16 +23736,16 @@ basorexia etymology Latin basium Catullus Greek orexis urge to kiss neologism
 </details>
 
 ### lexomasticon continuum
-(1) [[romance]]
-(2) [[tenderness]]
-(4) [[basiate]]
-(5) [[osculation]]
-(7) **basorexia**
-(8) [[desiderium]]
-(10) [[yearning]]
-(11) [[affection]]
-(13) [[Catullus]]
-(15) [[neologism]]
+* (1) [[romance]]
+* (2) [[tenderness]]
+* (4) [[basiate]]
+* (5) [[osculation]]
+* (7) **basorexia**
+* (8) [[desiderium]]
+* (10) [[yearning]]
+* (11) [[affection]]
+* (13) [[Catullus]]
+* (15) [[neologism]]
 
 ### discovery value
 High-Scoring X-Bearing Catullan Romance Gem — Unpacks **basorexia** (**18 Scrabble points** with **X**, blending Catullus's Latin *bāsium* "kiss" + Greek *órexis* "longing"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -24107,12 +23755,10 @@ High-Scoring X-Bearing Catullan Romance Gem — Unpacks **basorexia** (**18 Scra
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-osculation
+## osculation
 
-noun (geometry, mathematics, kissing, Catullus & Latin *ōsculātiō*) · /ˌɒs.kjʊˈleɪ.ʃən/ · 10 letters · Differential Geometry, Classical Latin & Biology / Act of Kissing or the Mathematical Touching of Two Curves Sharing a Common Tangent and Curvature · Continuum Seed (1 of 4 for basorexia)
+*noun* · (geometry, mathematics, kissing, Catullus & Latin *ōsculātiō*) · /ˌɒs.kjʊˈleɪ.ʃən/ · 10 letters · Differential Geometry, Classical Latin & Biology / Act of Kissing or the Mathematical Touching of Two Curves Sharing a Common Tangent and Curvature · Continuum Seed (1 of 4 for basorexia)
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1650s** for kissing, and **1686** in **Gottfried Wilhelm Leibniz's** *Acta Eruditorum* for the **osculating circle** in calculus!) from **Latin *ōsculātiō, ōsculātiōnis*** = **"a kissing, affectionate embrace"** (noun of action from **Latin *ōsculārī*** = *"to kiss, cherish"*, derived from **ōsculum** = *"little mouth, sweet kiss"*, diminutive of **ōs, ōris** = *"mouth, opening, face"*, exact root sibling of **oral**, **orifice**, **oscillate**, **osculate**, and **osculating circle**!). Uniting **human affection** with **differential geometry** (where an **osculating circle** "kisses" a curve so intimately at a point $P$ that they share position, tangent slope, *and* second-derivative curvature!), **osculation** is a crown jewel of cross-disciplinary etymology!
@@ -24202,16 +23848,16 @@ osculation osculating circle etymology Latin osculum Leibniz calculus kissing ba
 </details>
 
 ### lexomasticon continuum
-(1) [[oral]]
-(2) [[tangent]]
-(4) [[curvature]]
-(5) [[basiate]]
-(7) **osculation**
-(8) [[basorexia]]
-(10) [[Leibniz]]
-(11) [[geometry]]
-(13) [[affection]]
-(15) [[calculus]]
+* (1) [[oral]]
+* (2) [[tangent]]
+* (4) [[curvature]]
+* (5) [[basiate]]
+* (7) **osculation**
+* (8) [[basorexia]]
+* (10) [[Leibniz]]
+* (11) [[geometry]]
+* (13) [[affection]]
+* (15) [[calculus]]
 
 ### discovery value
 Leibniz's "Kissing Circle" & Latin *Osculum* Bridge — Unpacks **osculation** (attested **1650s** for kissing and **1686** in Leibniz's calculus for the *osculating circle*), standing as Continuum Seed **1 of 4** for **basorexia** at central fulcrum `(7)`!
@@ -24221,12 +23867,10 @@ Leibniz's "Kissing Circle" & Latin *Osculum* Bridge — Unpacks **osculation** (
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** O-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-desiderium
+## desiderium
 
-noun (psychology, nostalgia, classical Latin & *dēsīderium*) · /ˌdɛz.ɪˈdɪə.ri.əm/ · 10 letters · Classical Latin, Affective Psychology & Literature / Ardent Longing, Deep Nostalgic Yearning, or Grief for Something Lost or Absent · Continuum Seed (2 of 4 for basorexia)
+*noun* · (psychology, nostalgia, classical Latin & *dēsīderium*) · /ˌdɛz.ɪˈdɪə.ri.əm/ · 10 letters · Classical Latin, Affective Psychology & Literature / Ardent Longing, Deep Nostalgic Yearning, or Grief for Something Lost or Absent · Continuum Seed (2 of 4 for basorexia)
 
 ### etymology
 Borrowed directly from **Classical Latin *dēsīderium*** = **"ardent longing, yearning, desire, grief for the loss or absence of someone or something loved"** (derived from **Latin *dēsīderāre*** = *"to long for, miss, feel the lack of, desire"*, traditionally linked to **sīdus, sīderis** = *"star, constellation"*—literally *"to look eagerly toward the stars for a sign, or miss a guiding star from the sky"*, exact root sibling of **desire**, **desideratum**, **sidereal**, and **consider** ["to examine the stars carefully"]!). Supplying the **classical Latin counterpart to Greek *órexis* (longing)** in **basorexia**, **desiderium** elevates everyday desire into star-gazing poetic ache!
@@ -24316,16 +23960,16 @@ desiderium etymology Latin desiderare sidus star desire desiderata longing basor
 </details>
 
 ### lexomasticon continuum
-(1) [[sidereal]]
-(2) [[consider]]
-(4) [[desire]]
-(5) [[saudade]]
-(7) **desiderium**
-(8) [[basorexia]]
-(10) [[yearning]]
-(11) [[nostalgia]]
-(13) [[affection]]
-(15) [[literature]]
+* (1) [[sidereal]]
+* (2) [[consider]]
+* (4) [[desire]]
+* (5) [[saudade]]
+* (7) **desiderium**
+* (8) [[basorexia]]
+* (10) [[yearning]]
+* (11) [[nostalgia]]
+* (13) [[affection]]
+* (15) [[literature]]
 
 ### discovery value
 Star-Rooted Latin Twin of *Desire* & *Saudade* — Unpacks **desiderium** (from Latin *dēsīderāre* < *sīdus* "star", root of *desire* and *desiderata*), standing as Continuum Seed **2 of 4** for **basorexia** at central fulcrum `(7)`!
@@ -24335,12 +23979,10 @@ Star-Rooted Latin Twin of *Desire* & *Saudade* — Unpacks **desiderium** (from 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-basiate
+## basiate
 
-verb (archaic & literary English, Roman poetry, Catullus & Latin *bāsiāre*) · /ˈbeɪ.zi.eɪt/ · 7 letters · Classical Latin Lexicon, Roman Love Poetry & Rare Verbs / To Kiss Affectionately — Direct Latinate Verb Root of *Basorexia* · Continuum Seed (3 of 4 for basorexia)
+*verb* · (archaic & literary English, Roman poetry, Catullus & Latin *bāsiāre*) · /ˈbeɪ.zi.eɪt/ · 7 letters · Classical Latin Lexicon, Roman Love Poetry & Rare Verbs / To Kiss Affectionately — Direct Latinate Verb Root of *Basorexia* · Continuum Seed (3 of 4 for basorexia)
 
 ### etymology
 Borrowed into early modern English (attested **1623** in Henry Cockeram's *English Dictionarie*, alongside **basiation**) directly from **Latin *bāsiātus***, past participle of **Latin *bāsiāre*** = **"to kiss affectionately"** (derived from **Latin *bāsium*** = *"a kiss"*, likely borrowed into Roman colloquial Latin from **Cisalpine Gaulish / Celtic** in northern Italy—Catullus's homeland of Verona!—and immortalised in Catullus's *Carmina 5* and *7*). Supplying the **exact Latin verb** from which **basorexia** (*bāsium* + *órexis*) takes its first half, **basiate** preserves the playful musicality of Roman lyric verse!
@@ -24430,16 +24072,16 @@ basiate basiation etymology Latin basiare basium Catullus Henry Cockeram 1623
 </details>
 
 ### lexomasticon continuum
-(1) [[Catullus]]
-(2) [[romance]]
-(4) [[osculation]]
-(5) [[basiation]]
-(7) **basiate**
-(8) [[basorexia]]
-(10) [[tenderness]]
-(11) [[affection]]
-(13) [[desiderium]]
-(15) [[lexicon]]
+* (1) [[Catullus]]
+* (2) [[romance]]
+* (4) [[osculation]]
+* (5) [[basiation]]
+* (7) **basiate**
+* (8) [[basorexia]]
+* (10) [[tenderness]]
+* (11) [[affection]]
+* (13) [[desiderium]]
+* (15) [[lexicon]]
 
 ### discovery value
 Direct Latin Verb Parent of *Basorexia* — Unpacks **basiate** (attested **1623** in Henry Cockeram's *English Dictionarie* from Latin *bāsiāre*), standing as Continuum Seed **3 of 4** for **basorexia** at central fulcrum `(7)`!
@@ -24449,10 +24091,8 @@ Direct Latin Verb Parent of *Basorexia* — Unpacks **basiate** (attested **1623
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-yearning
+## yearning
 
 noun & adjective (emotion, Germanic etymology, *yearn* & deep longing) · /ˈjɜː.nɪŋ/ · 8 letters · Affective Psychology, Poetics & Germanic Philology / Intense, Tender Longing or Wistful Desire for Someone or Something Distant · Continuum Seed (4 of 4 for basorexia)
 
@@ -24544,16 +24184,16 @@ yearning yearn etymology Old English giernan georn PIE gher longing desiderium
 </details>
 
 ### lexomasticon continuum
-(1) [[wistfulness]]
-(2) [[nostalgia]]
-(4) [[longing]]
-(5) [[desiderium]]
-(7) **yearning**
-(8) [[basorexia]]
-(10) [[affection]]
-(11) [[tenderness]]
-(13) [[aspiration]]
-(15) [[psychology]]
+* (1) [[wistfulness]]
+* (2) [[nostalgia]]
+* (4) [[longing]]
+* (5) [[desiderium]]
+* (7) **yearning**
+* (8) [[basorexia]]
+* (10) [[affection]]
+* (11) [[tenderness]]
+* (13) [[aspiration]]
+* (15) [[psychology]]
 
 ### discovery value
 Old English Heart-Root Shared with Greek *Charis* ("Grace") — Unpacks **yearning** (from Old English *gierning* < *georn* "eager" < PIE *ǵher-*), closing the 4-card continuum for **basorexia** at central fulcrum `(7)`!
@@ -24563,12 +24203,10 @@ Old English Heart-Root Shared with Greek *Charis* ("Grace") — Unpacks **yearni
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** Y-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-pissapointed
+## pissapointed
 
-adjective (colloquial portmanteau, British/Australian vernacular, anger & disappointment) · /ˌpɪs.əˈpɔɪn.tɪd/ · 12 letters · Colloquial Slang, Portmanteau Morphology & Affective Pragmatics / Simultaneously Angry ("Pissed Off") and Deeply Let Down ("Disappointed") · Primary Seed
+*adjective* · (colloquial portmanteau, British/Australian vernacular, anger & disappointment) · /ˌpɪs.əˈpɔɪn.tɪd/ · 12 letters · Colloquial Slang, Portmanteau Morphology & Affective Pragmatics / Simultaneously Angry ("Pissed Off") and Deeply Let Down ("Disappointed") · Primary Seed
 
 ### etymology
 Coined in **contemporary British, Australian, and Commonwealth vernacular slang** (attested **2000s–2010s** across pub banter, sports commentary, and social media) as a **witty, razor-sharp portmanteau blend** fusing **pissed (off)** (colloquial for *"annoyed, angry, exasperated"*, attested in that sense since the **1940s** in Allied military slang) + **disappointed** (from **Old French *desapointer*** = *"to undo the appointment of, frustrate expectation"*, formed from *des-* "un-" + *apointer* "to arrange/appoint", exact root sibling of **appoint**, **point**, and **punctual**!). Capturing that **uniquely human hybrid emotion** when a letdown stings so sharply that **sorrow and irritation fuse into one word**, **pissapointed** is a masterclass in expressive English blending!
@@ -24658,16 +24296,16 @@ pissapointed portmanteau etymology pissed disappointed slang blend emotion
 </details>
 
 ### lexomasticon continuum
-(1) [[slang]]
-(2) [[hangry]]
-(4) [[portmanteau]]
-(5) [[chagrin]]
-(7) **pissapointed**
-(8) [[vexation]]
-(10) [[disenchantment]]
-(11) [[exasperation]]
-(13) [[frustration]]
-(15) [[linguistics]]
+* (1) [[slang]]
+* (2) [[hangry]]
+* (4) [[portmanteau]]
+* (5) [[chagrin]]
+* (7) **pissapointed**
+* (8) [[vexation]]
+* (10) [[disenchantment]]
+* (11) [[exasperation]]
+* (13) [[frustration]]
+* (15) [[linguistics]]
 
 ### discovery value
 Expressive Commonwealth Portmanteau of Anger + Letdown — Unpacks **pissapointed** (**17 Scrabble points**, fusing *pissed [off]* + *disappointed*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -24677,12 +24315,10 @@ Expressive Commonwealth Portmanteau of Anger + Letdown — Unpacks **pissapointe
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-portmanteau
+## portmanteau
 
-noun (morphology, Lewis Carroll 1871, luggage & French *portemanteau*) · /pɔːtˈmæn.təʊ/ · 11 letters · Morphology, Literary History & French Philology / Word Blending Sounds and Meanings of Two Words — Originally a Hinged Two-Compartment Suitcase · Continuum Seed (1 of 4 for pissapointed)
+*noun* · (morphology, Lewis Carroll 1871, luggage & French *portemanteau*) · /pɔːtˈmæn.təʊ/ · 11 letters · Morphology, Literary History & French Philology / Word Blending Sounds and Meanings of Two Words — Originally a Hinged Two-Compartment Suitcase · Continuum Seed (1 of 4 for pissapointed)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1565** for a travelling cloak-bag) from **French *portemanteau*** = **"coat-carrier, travelling valise opening into two equal halves"** (compounded from **porter** = *"to carry"*, from Latin *portāre* + **manteau** = *"cloak, mantle"*, from Latin *mantellum*, exact root sibling of **portable**, **transport**, **mantle**, and **dismantle**!). Immortalised in **1871** by **Lewis Carroll** in *Through the Looking-Glass*—where **Humpty Dumpty** explains *"slithy"* (*lithe* + *slimy*) to Alice: *"You see it's like a portmanteau—there are two meanings packed up into one word"*—**portmanteau** names the exact morphological engine behind **pissapointed**, *brunch*, *smog*, and *hangry*!
@@ -24772,16 +24408,16 @@ portmanteau etymology Lewis Carroll Through the Looking-Glass 1871 lexical blend
 </details>
 
 ### lexomasticon continuum
-(1) [[mantle]]
-(2) [[coinage]]
-(4) [[neologism]]
-(5) [[blend]]
-(7) **portmanteau**
-(8) [[pissapointed]]
-(10) [[hangry]]
-(11) [[wordplay]]
-(13) [[morphology]]
-(15) [[linguistics]]
+* (1) [[mantle]]
+* (2) [[coinage]]
+* (4) [[neologism]]
+* (5) [[blend]]
+* (7) **portmanteau**
+* (8) [[pissapointed]]
+* (10) [[hangry]]
+* (11) [[wordplay]]
+* (13) [[morphology]]
+* (15) [[linguistics]]
 
 ### discovery value
 Humpty Dumpty's Linguistic Suitcase — Unpacks **portmanteau** (**15 Scrabble points**, coined in linguistics by **Lewis Carroll** in **1871** from French *portemanteau* "cloak-carrier"), standing as Continuum Seed **1 of 4** for **pissapointed** at central fulcrum `(7)`!
@@ -24791,10 +24427,8 @@ Humpty Dumpty's Linguistic Suitcase — Unpacks **portmanteau** (**15 Scrabble p
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-chagrin
+## chagrin
 
 noun & verb (mortification, annoyance, Balzac & French *chagrin*) · /ˈʃæɡ.rɪn/ · 7 letters · Affective Psychology, Literature & French Philology / Acute Distress, Humiliation, or Annoyance Caused by Failure or Disappointment · Continuum Seed (2 of 4 for pissapointed)
 
@@ -24886,16 +24520,16 @@ chagrin etymology French chagrin shagreen Turkish sagri Balzac annoyance disappo
 </details>
 
 ### lexomasticon continuum
-(1) [[shagreen]]
-(2) [[Balzac]]
-(4) [[mortification]]
-(5) [[vexation]]
-(7) **chagrin**
-(8) [[pissapointed]]
-(10) [[disenchantment]]
-(11) [[disappointment]]
-(13) [[frustration]]
-(15) [[psychology]]
+* (1) [[shagreen]]
+* (2) [[Balzac]]
+* (4) [[mortification]]
+* (5) [[vexation]]
+* (7) **chagrin**
+* (8) [[pissapointed]]
+* (10) [[disenchantment]]
+* (11) [[disappointment]]
+* (13) [[frustration]]
+* (15) [[psychology]]
 
 ### discovery value
 Seven-Letter Isogram, Anagram of *Arching* & Doublet of *Shagreen* — Unpacks **chagrin** (all 7 letters unique, attested **1656** from French *chagrin*), standing as Continuum Seed **2 of 4** for **pissapointed** at central fulcrum `(7)`!
@@ -24905,12 +24539,10 @@ Seven-Letter Isogram, Anagram of *Arching* & Doublet of *Shagreen* — Unpacks *
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-vexation
+## vexation
 
-noun (annoyance, agitation, legal history & Latin *vexātiō*) · /vekˈseɪ.ʃən/ · 8 letters · Affective Psychology, Jurisprudence & Classical Latin / State of Being Annoyed, Frustrated, or Worried by Recurring Troubles · Continuum Seed (3 of 4 for pissapointed)
+*noun* · (annoyance, agitation, legal history & Latin *vexātiō*) · /vekˈseɪ.ʃən/ · 8 letters · Affective Psychology, Jurisprudence & Classical Latin / State of Being Annoyed, Frustrated, or Worried by Recurring Troubles · Continuum Seed (3 of 4 for pissapointed)
 
 ### etymology
 Borrowed into English in the **late 14th century** (attested **c. 1386** in Geoffrey Chaucer) via **Old French *vexacion*** from **Latin *vexātiō, vexātiōnis*** = **"a violent shaking, tossing, jolting, harassment, distress"** (noun of action from **Latin *vexāre*** = *"to shake, jolt, toss violently, harass, annoy"*, frequentative verb derived from **Latin *vehere*** = *"to carry, convey, drag"*, exact root sibling of **vex**, **vexatious**, **vehicle**, **vector**, **invective**, and **convection**!). Literally meaning **"being rattled and jolted around like a cart on cobblestones"**, **vexation** captures the agitated, rattled half of **pissapointed**!
@@ -25000,16 +24632,16 @@ vexation vex etymology Latin vexatio vexare vehere Chaucer Ecclesiastes frustrat
 </details>
 
 ### lexomasticon continuum
-(1) [[vehicle]]
-(2) [[irritation]]
-(4) [[exasperation]]
-(5) [[chagrin]]
-(7) **vexation**
-(8) [[pissapointed]]
-(10) [[frustration]]
-(11) [[disenchantment]]
-(13) [[jurisprudence]]
-(15) [[psychology]]
+* (1) [[vehicle]]
+* (2) [[irritation]]
+* (4) [[exasperation]]
+* (5) [[chagrin]]
+* (7) **vexation**
+* (8) [[pissapointed]]
+* (10) [[frustration]]
+* (11) [[disenchantment]]
+* (13) [[jurisprudence]]
+* (15) [[psychology]]
 
 ### discovery value
 Eight-Letter V+X Pure Isogram ("Shaken Like a Wagon") — Unpacks **vexation** (**18 Scrabble points** across 8 unique letters including **V** and **X**, attested **c. 1386** from Latin *vexātiō*), standing as Continuum Seed **3 of 4** for **pissapointed** at central fulcrum `(7)`!
@@ -25019,12 +24651,10 @@ Eight-Letter V+X Pure Isogram ("Shaken Like a Wagon") — Unpacks **vexation** (
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** V-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-disenchantment
+## disenchantment
 
-noun (sociology, Max Weber 1917, disillusionment & Old French *desenchanter*) · /ˌdɪs.ɪnˈtʃɑːnt.mənt/ · 14 letters · Sociology, Philosophy & Literary History / Feeling of Disappointment Upon Discovering Something Is Not as Good as Believed, or Weberian Rationalisation of the World · Continuum Seed (4 of 4 for pissapointed)
+*noun* · (sociology, Max Weber 1917, disillusionment & Old French *desenchanter*) · /ˌdɪs.ɪnˈtʃɑːnt.mənt/ · 14 letters · Sociology, Philosophy & Literary History / Feeling of Disappointment Upon Discovering Something Is Not as Good as Believed, or Weberian Rationalisation of the World · Continuum Seed (4 of 4 for pissapointed)
 
 ### etymology
 Formed in English in the **late 17th century** (attested **1677**, alongside **disenchant** in **1588**) from **dis-** = *"reversal, removal, undoing"* + **enchantment** (from **Old French *enchanter*** = *"to cast a magical spell, sing incantations"*, from **Latin *incantāre*** = *"to chant a magic formula over"*, formed from *in-* + *cantāre* = *"to sing"*, exact root sibling of **chant**, **cantata**, **incantation**, and **accent**!). Literally meaning **"having the magic spell broken"**—and canonised in **1917** by German sociologist **Max Weber** as *Entzauberung der Welt* (*"the disenchantment of the world"*)—**disenchantment** supplies the **sobering letdown half** of **pissapointed**!
@@ -25114,16 +24744,16 @@ disenchantment etymology Latin incantare cantare Max Weber Entzauberung disillus
 </details>
 
 ### lexomasticon continuum
-(1) [[chant]]
-(2) [[enchantment]]
-(4) [[Weber]]
-(5) [[disillusionment]]
-(7) **disenchantment**
-(8) [[pissapointed]]
-(10) [[chagrin]]
-(11) [[vexation]]
-(13) [[sociology]]
-(15) [[psychology]]
+* (1) [[chant]]
+* (2) [[enchantment]]
+* (4) [[Weber]]
+* (5) [[disillusionment]]
+* (7) **disenchantment**
+* (8) [[pissapointed]]
+* (10) [[chagrin]]
+* (11) [[vexation]]
+* (13) [[sociology]]
+* (15) [[psychology]]
 
 ### discovery value
 From Broken Magic Spells to Max Weber's *Entzauberung* — Unpacks **disenchantment** (**22 Scrabble points**, attested **1677** from *dis-* + *enchantment* < Latin *incantāre*), closing the 4-card continuum for **pissapointed** at central fulcrum `(7)`!
@@ -25133,12 +24763,10 @@ From Broken Magic Spells to Max Weber's *Entzauberung* — Unpacks **disenchantm
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Schanuel's conjecture
+## Schanuel's conjecture
 
-proper noun (transcendental number theory, algebraic independence & Stephen Schanuel 1960s) · /ˈʃɑː.njuː.əlz kənˈdʒɛk.tʃə/ · 19 letters (21 chars) · Transcendental Number Theory, Diophantine Approximation & Pure Mathematics / Central Open Conjecture Bounding the Transcendence Degree of Complex Numbers and Their Exponentials · Standalone Theorem & Mathematics Seed
+*proper noun* · (transcendental number theory, algebraic independence & Stephen Schanuel 1960s) · /ˈʃɑː.njuː.əlz kənˈdʒɛk.tʃə/ · 19 letters (21 chars) · Transcendental Number Theory, Diophantine Approximation & Pure Mathematics / Central Open Conjecture Bounding the Transcendence Degree of Complex Numbers and Their Exponentials · Standalone Theorem & Mathematics Seed
 
 ### etymology
 Formulated in the **1960s** by American mathematician **Stephen Hoel Schanuel** (born 1933, while studying under Serge Lang at Columbia University and published in Lang's 1966 monograph *Introduction to Transcendental Numbers*), pairing his surname **Schanuel** with **conjecture** (from **Latin *coniectūra*** = *"a casting together of facts, inference, guess"*, formed from *com-* = *"together"* + *iacere* = *"to throw"*, exact root sibling of **trajectory**, **project**, and **eject**!). Standing as the **single grand unifying conjecture of classical transcendental number theory**, **Schanuel's conjecture** would—if proved—immediately imply almost every major open algebraic-independence theorem in mathematics, including the algebraic independence of $e$ and $\pi$!
@@ -25228,16 +24856,16 @@ Schanuel's conjecture Stephen Schanuel Serge Lang transcendental number theory e
 </details>
 
 ### lexomasticon continuum
-(1) [[number theory]]
-(2) [[pi]]
-(4) [[Euler's identity]]
-(5) [[transcendental number]]
-(7) **Schanuel's conjecture**
-(8) [[algebraic independence]]
-(10) [[exponential]]
-(11) [[conjecture]]
-(13) [[proof]]
-(15) [[mathematics]]
+* (1) [[number theory]]
+* (2) [[pi]]
+* (4) [[Euler's identity]]
+* (5) [[transcendental number]]
+* (7) **Schanuel's conjecture**
+* (8) [[algebraic independence]]
+* (10) [[exponential]]
+* (11) [[conjecture]]
+* (13) [[proof]]
+* (15) [[mathematics]]
 
 ### discovery value
 Thirty-One-Point Crown Jewel of Transcendental Number Theory — Unpacks **Schanuel's conjecture** (**31 Scrabble points** with **J**, proposed in the **1960s** by **Stephen Schanuel**, holding the key to proving $e$ and $\pi$ algebraically independent), delivered as a **1-for-1 standalone theorem & mathematics seed**!
@@ -25247,12 +24875,10 @@ Thirty-One-Point Crown Jewel of Transcendental Number Theory — Unpacks **Schan
 * **Entry Status:** Standalone Theorem & Mathematics Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-disciple
+## disciple
 
-noun (education, religious history, mentorship & Latin *discipulus*) · /dɪˈsaɪ.pəl/ · 8 letters · Education, Religious History & Classical Latin / Dedicated Learner, Pupil, or Devoted Adherent of a Teacher, Philosopher, or Movement · Primary Seed
+*noun* · (education, religious history, mentorship & Latin *discipulus*) · /dɪˈsaɪ.pəl/ · 8 letters · Education, Religious History & Classical Latin / Dedicated Learner, Pupil, or Devoted Adherent of a Teacher, Philosopher, or Movement · Primary Seed
 
 ### etymology
 Inherited into Old English (**c. 950**, *discipul*, reinforced by Old French *deciple*) directly from **Classical Latin *discipulus*** = **"learner, pupil, apprentice, student, follower"** (derived from **Latin *discere*** = *"to learn, become acquainted with"*, from **Proto-Indo-European *deḱ-*** = *"to take, accept, receive [teaching]"*, exact root sibling of **discipline**, **docile**, **doctor**, **doctrine**, **document**, and **dogma**!). Literally meaning **"one who takes in teaching"** (contrasting with **apostle** = *"one who is sent out"*), **disciple** anchors the student-mentor bond across philosophy, art, and sacred traditions!
@@ -25342,16 +24968,16 @@ disciple etymology Latin discipulus discere discipline apostle follower educatio
 </details>
 
 ### lexomasticon continuum
-(1) [[education]]
-(2) [[mentor]]
-(4) [[apprentice]]
-(5) [[discipline]]
-(7) **disciple**
-(8) [[apostle]]
-(10) [[follower]]
-(11) [[acolyte]]
-(13) [[doctrine]]
-(15) [[history]]
+* (1) [[education]]
+* (2) [[mentor]]
+* (4) [[apprentice]]
+* (5) [[discipline]]
+* (7) **disciple**
+* (8) [[apostle]]
+* (10) [[follower]]
+* (11) [[acolyte]]
+* (13) [[doctrine]]
+* (15) [[history]]
 
 ### discovery value
 Root Sibling of *Discipline*, *Doctor* & *Doctrine* — Unpacks **disciple** (attested **c. 950** from Latin *discipulus* < *discere* "to learn"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -25361,10 +24987,8 @@ Root Sibling of *Discipline*, *Doctor* & *Doctrine* — Unpacks **disciple** (at
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-apprentice
+## apprentice
 
 noun & verb (craft guilds, vocational training & Old French *aprentis*) · /əˈpren.tɪs/ · 10 letters · Craft Guilds, Trade History & Vocational Education / Learner Bound to a Skilled Master to Acquire a Trade or Art · Continuum Seed (1 of 4 for disciple)
 
@@ -25456,16 +25080,16 @@ apprentice etymology Old French aprentis Latin apprehendere guild journeyman mas
 </details>
 
 ### lexomasticon continuum
-(1) [[skill]]
-(2) [[guild]]
-(4) [[comprehend]]
-(5) [[mentor]]
-(7) **apprentice**
-(8) [[disciple]]
-(10) [[journeyman]]
-(11) [[acolyte]]
-(13) [[craft]]
-(15) [[education]]
+* (1) [[skill]]
+* (2) [[guild]]
+* (4) [[comprehend]]
+* (5) [[mentor]]
+* (7) **apprentice**
+* (8) [[disciple]]
+* (10) [[journeyman]]
+* (11) [[acolyte]]
+* (13) [[craft]]
+* (15) [[education]]
 
 ### discovery value
 Root Sibling of *Comprehend* & Pillar of Craft Guilds — Unpacks **apprentice** (**16 Scrabble points**, attested **c. 1360** from Old French *aprentis* < Latin *apprehendere* "to grasp"), standing as Continuum Seed **1 of 4** for **disciple** at central fulcrum `(7)`!
@@ -25475,12 +25099,10 @@ Root Sibling of *Comprehend* & Pillar of Craft Guilds — Unpacks **apprentice**
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-doctrine
+## doctrine
 
-noun (philosophy, law, theology & Latin *doctrīna*) · /ˈdɒk.trɪn/ · 8 letters · Philosophy, Law, Theology & Classical Latin / Set of Principles, Teachings, or Beliefs Held and Taught by a School, Church, or Legal System · Continuum Seed (2 of 4 for disciple)
+*noun* · (philosophy, law, theology & Latin *doctrīna*) · /ˈdɒk.trɪn/ · 8 letters · Philosophy, Law, Theology & Classical Latin / Set of Principles, Teachings, or Beliefs Held and Taught by a School, Church, or Legal System · Continuum Seed (2 of 4 for disciple)
 
 ### etymology
 Borrowed into English in the **late 14th century** (attested **c. 1380** in Geoffrey Chaucer) via **Old French *doctrine*** from **Classical Latin *doctrīna*** = **"teaching, instruction, learning, body of knowledge, science"** (derived from **Latin *doctor*** = *"teacher, instructor"*, from **docēre** = *"to teach, show, instruct"*, rooted in **Proto-Indo-European *deḱ-** = *"to take, accept, cause to receive"*, exact root sibling of **disciple**, **discipline**, **docile**, **document**, and **dogma**!). Naming the **actual body of teaching passed from master to *disciple***, **doctrine** completes the active-passive Latin loop (*docēre* "to teach" $\leftrightarrow$ *discere* "to learn")!
@@ -25570,16 +25192,16 @@ doctrine etymology Latin doctrina docere doctor disciple discipline law theology
 </details>
 
 ### lexomasticon continuum
-(1) [[document]]
-(2) [[doctor]]
-(4) [[tenet]]
-(5) [[discipline]]
-(7) **doctrine**
-(8) [[disciple]]
-(10) [[dogma]]
-(11) [[jurisprudence]]
-(13) [[principle]]
-(15) [[philosophy]]
+* (1) [[document]]
+* (2) [[doctor]]
+* (4) [[tenet]]
+* (5) [[discipline]]
+* (7) **doctrine**
+* (8) [[disciple]]
+* (10) [[dogma]]
+* (11) [[jurisprudence]]
+* (13) [[principle]]
+* (15) [[philosophy]]
 
 ### discovery value
 Eight-Letter Isogram & Teaching Twin of *Disciple* — Unpacks **doctrine** (all 8 letters unique, attested **c. 1380** from Latin *doctrīna* < *docēre* "to teach"), standing as Continuum Seed **2 of 4** for **disciple** at central fulcrum `(7)`!
@@ -25589,12 +25211,10 @@ Eight-Letter Isogram & Teaching Twin of *Disciple* — Unpacks **doctrine** (all
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-votary
+## votary
 
-noun (devotion, vows, classical religion & Latin *vōtum*) · /ˈvəʊ.tər.i/ · 6 letters · Comparative Religion, Literary English & Classical Latin / Devoted Follower, Adherent, or Person Bound by a Solemn Vow to a Cause, Art, or Faith · Continuum Seed (3 of 4 for disciple)
+*noun* · (devotion, vows, classical religion & Latin *vōtum*) · /ˈvəʊ.tər.i/ · 6 letters · Comparative Religion, Literary English & Classical Latin / Devoted Follower, Adherent, or Person Bound by a Solemn Vow to a Cause, Art, or Faith · Continuum Seed (3 of 4 for disciple)
 
 ### etymology
 Formed in English in the **late 16th century** (attested **1593** in William Shakespeare's *Richard III* and *Timon of Athens*) from **Latin *vōtum*** = **"a solemn promise, vow, wish, dedication to a deity"** (neuter past participle of **Latin *vovēre*** = *"to promise solemnly, dedicate, vow"*, exact root sibling of **vow**, **vote**, **devote**, **devout**, and **votive**!) + agent suffix **-ary**. Originally naming a **monk, nun, or temple devotee bound by sacred vows**, **votary** broadened gracefully into **any passionate, wholehearted devotee of music, science, liberty, or truth**!
@@ -25684,16 +25304,16 @@ votary etymology Latin votum vovere vow devote Shakespeare adherent disciple
 </details>
 
 ### lexomasticon continuum
-(1) [[vote]]
-(2) [[votive]]
-(4) [[vow]]
-(5) [[devout]]
-(7) **votary**
-(8) [[disciple]]
-(10) [[acolyte]]
-(11) [[follower]]
-(13) [[adherent]]
-(15) [[religion]]
+* (1) [[vote]]
+* (2) [[votive]]
+* (4) [[vow]]
+* (5) [[devout]]
+* (7) **votary**
+* (8) [[disciple]]
+* (10) [[acolyte]]
+* (11) [[follower]]
+* (13) [[adherent]]
+* (15) [[religion]]
 
 ### discovery value
 Six-Letter V+Y Isogram & Root Sibling of *Vow* and *Vote* — Unpacks **votary** (all 6 letters unique, attested **1593** in Shakespeare from Latin *vōtum*), standing as Continuum Seed **3 of 4** for **disciple** at central fulcrum `(7)`!
@@ -25703,10 +25323,8 @@ Six-Letter V+Y Isogram & Root Sibling of *Vow* and *Vote* — Unpacks **votary**
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** V-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-mentor
+## mentor
 
 noun & verb (Homeric epic, education, guidance & Greek *Méntōr*) · /ˈmen.tɔː/ · 6 letters · Classical Mythology, Education & Leadership / Wise, Trusted Counsellor, Teacher, and Guide to a Younger Learner · Continuum Seed (4 of 4 for disciple)
 
@@ -25798,16 +25416,16 @@ mentor etymology Greek Mentor Homer Odyssey Telemachus Athena Fénelon adviser
 </details>
 
 ### lexomasticon continuum
-(1) [[mind]]
-(2) [[memory]]
-(4) [[counsel]]
-(5) [[protégé]]
-(7) **mentor**
-(8) [[disciple]]
-(10) [[apprentice]]
-(11) [[teacher]]
-(13) [[guidance]]
-(15) [[education]]
+* (1) [[mind]]
+* (2) [[memory]]
+* (4) [[counsel]]
+* (5) [[protégé]]
+* (7) **mentor**
+* (8) [[disciple]]
+* (10) [[apprentice]]
+* (11) [[teacher]]
+* (13) [[guidance]]
+* (15) [[education]]
 
 ### discovery value
 Six-Letter Isogram & Homeric Counterpart to *Disciple* — Unpacks **mentor** (all 6 letters unique, from Homer's *Odyssey* < PIE *men-* "to think/remember"), closing the 4-card continuum for **disciple** at central fulcrum `(7)`!
@@ -25817,12 +25435,10 @@ Six-Letter Isogram & Homeric Counterpart to *Disciple* — Unpacks **mentor** (a
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-apostle
+## apostle
 
-noun (early Christianity, Greek *apóstolos*, envoy & mission) · /əˈpɒs.əl/ · 7 letters · Religious History, Classical Greek & Diplomacy / Commissioned Envoy, Messenger, or Pioneering Advocate Sent Out to Spread a Teaching · Primary Seed
+*noun* · (early Christianity, Greek *apóstolos*, envoy & mission) · /əˈpɒs.əl/ · 7 letters · Religious History, Classical Greek & Diplomacy / Commissioned Envoy, Messenger, or Pioneering Advocate Sent Out to Spread a Teaching · Primary Seed
 
 ### etymology
 Inherited into Old English (**c. 950**, *apostol*, reinforced by Old French *apostle*) via **Late Latin *apostolus*** from **Ancient Greek *apóstolos*** (ἀπόστολος) = **"one who is sent off, messenger, ambassador, envoy, naval expedition"** (derived from **apostéllein** = *"to send off, dispatch on a mission"*, formed from **apó** = *"away, off, from"* + **stéllein** = *"to send, equip, dispatch"*, exact root sibling of **epistle** ["letter sent"], **systole**, **diastole**, and **peristalsis**!). Forming the **dynamic outward complement to *disciple***—a *disciple* sits at the teacher's feet to learn, whereas an **apostle** is **commissioned and sent forth into the world**—**apostle** also names any **pioneering reformer or champion** (such as an *"apostle of free trade"* or *"apostle of non-violence"*)!
@@ -25912,16 +25528,16 @@ apostle etymology Greek apostolos stellein epistle disciple emissary pioneer
 </details>
 
 ### lexomasticon continuum
-(1) [[herald]]
-(2) [[epistle]]
-(4) [[envoy]]
-(5) [[emissary]]
-(7) **apostle**
-(8) [[disciple]]
-(10) [[evangelist]]
-(11) [[harbinger]]
-(13) [[advocate]]
-(15) [[history]]
+* (1) [[herald]]
+* (2) [[epistle]]
+* (4) [[envoy]]
+* (5) [[emissary]]
+* (7) **apostle**
+* (8) [[disciple]]
+* (10) [[evangelist]]
+* (11) [[harbinger]]
+* (13) [[advocate]]
+* (15) [[history]]
 
 ### discovery value
 Seven-Letter Silent-T Isogram & Outward Counterpart to *Disciple* — Unpacks **apostle** (all 7 letters unique, attested **c. 950** from Greek *apóstolos* "sent-out envoy"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -25931,12 +25547,10 @@ Seven-Letter Silent-T Isogram & Outward Counterpart to *Disciple* — Unpacks **
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-emissary
+## emissary
 
-noun (diplomacy, espionage, missions & Latin *ēmissārius*) · /ˈem.ɪ.sər.i/ · 8 letters · Diplomacy, International Relations & Classical Latin / Person Sent on a Special Mission, Especially as a Diplomatic Representative or Secret Agent · Continuum Seed (1 of 4 for apostle)
+*noun* · (diplomacy, espionage, missions & Latin *ēmissārius*) · /ˈem.ɪ.sər.i/ · 8 letters · Diplomacy, International Relations & Classical Latin / Person Sent on a Special Mission, Especially as a Diplomatic Representative or Secret Agent · Continuum Seed (1 of 4 for apostle)
 
 ### etymology
 Borrowed into English in the **early 17th century** (attested **1626**) directly from **Latin *ēmissārius*** = **"scout, spy, messenger sent out, emissary, drainage outlet"** (derived from **Latin *ēmittere*** = *"to send out, let go, dispatch, utter"*, formed from **ex- / ē-** = *"out"* + **mittere** = *"to send"*, exact root sibling of **emit**, **emission**, **mission**, **missionary**, **transmit**, and **permit**!). Supplying the **exact Latin semantic equivalent of Greek *apóstolos*** (*ē-mittere* = *"to send out"* $\leftrightarrow$ *apo-stéllein* = *"to send off"*), **emissary** illuminates the diplomatic core of **apostle**!
@@ -26026,16 +25640,16 @@ emissary etymology Latin emissarius emittere mittere envoy diplomat apostle
 </details>
 
 ### lexomasticon continuum
-(1) [[mission]]
-(2) [[legate]]
-(4) [[diplomat]]
-(5) [[envoy]]
-(7) **emissary**
-(8) [[apostle]]
-(10) [[epistle]]
-(11) [[harbinger]]
-(13) [[ambassador]]
-(15) [[diplomacy]]
+* (1) [[mission]]
+* (2) [[legate]]
+* (4) [[diplomat]]
+* (5) [[envoy]]
+* (7) **emissary**
+* (8) [[apostle]]
+* (10) [[epistle]]
+* (11) [[harbinger]]
+* (13) [[ambassador]]
+* (15) [[diplomacy]]
 
 ### discovery value
 Exact Latin Twin of Greek *Apóstolos* ("Sent Out") — Unpacks **emissary** (attested **1626** from Latin *ēmissārius* < *ē-* + *mittere* "to send"), standing as Continuum Seed **1 of 4** for **apostle** at central fulcrum `(7)`!
@@ -26045,12 +25659,10 @@ Exact Latin Twin of Greek *Apóstolos* ("Sent Out") — Unpacks **emissary** (at
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-epistle
+## epistle
 
-noun (literature, classical letters, New Testament & Greek *epistolḗ*) · /ɪˈpɪs.əl/ · 7 letters · Literature, Classical Antiquity & Epistolary History / Formal, Didactic, or Literary Letter — Direct Root Sibling of *Apostle* · Continuum Seed (2 of 4 for apostle)
+*noun* · (literature, classical letters, New Testament & Greek *epistolḗ*) · /ɪˈpɪs.əl/ · 7 letters · Literature, Classical Antiquity & Epistolary History / Formal, Didactic, or Literary Letter — Direct Root Sibling of *Apostle* · Continuum Seed (2 of 4 for apostle)
 
 ### etymology
 Inherited into Old English (**c. 1000**, *epistol*, reinforced by Old French *epistle*) via **Latin *epistula / epistola*** from **Ancient Greek *epistolḗ*** (ἐπιστολή) = **"message, letter, written command, dispatch"** (derived from **epistéllein** = *"to send to, dispatch a message"*, formed from **epí** = *"to, upon"* + **stéllein** = *"to send, equip"*, exact root sibling of **apostle** [*apó* + *stéllein*] and **epistolary**!). Whereas an **apostle** is a **living messenger sent out**, an **epistle** is a **written message sent to a distant community**—giving rise to **epistolary novels** (such as *Pamela* and *Frankenstein*) and Horace's poetic *Epistles*!
@@ -26140,16 +25752,16 @@ epistle epistolary etymology Greek epistole stellein apostle Horace literature l
 </details>
 
 ### lexomasticon continuum
-(1) [[scroll]]
-(2) [[Horace]]
-(4) [[missive]]
-(5) [[epistolary]]
-(7) **epistle**
-(8) [[apostle]]
-(10) [[emissary]]
-(11) [[correspondence]]
-(13) [[literature]]
-(15) [[history]]
+* (1) [[scroll]]
+* (2) [[Horace]]
+* (4) [[missive]]
+* (5) [[epistolary]]
+* (7) **epistle**
+* (8) [[apostle]]
+* (10) [[emissary]]
+* (11) [[correspondence]]
+* (13) [[literature]]
+* (15) [[history]]
 
 ### discovery value
 Silent-T Root Twin of *Apostle* & Pillar of Epistolary Art — Unpacks **epistle** (attested **c. 1000** from Greek *epistolḗ* < *epí* + *stéllein* "to send"), standing as Continuum Seed **2 of 4** for **apostle** at central fulcrum `(7)`!
@@ -26159,12 +25771,10 @@ Silent-T Root Twin of *Apostle* & Pillar of Epistolary Art — Unpacks **epistle
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-evangelist
+## evangelist
 
-noun (early Christianity, Greek *euangelistḗs*, advocacy & technology) · /ɪˈvæn.dʒə.lɪst/ · 10 letters · Religious History, Classical Greek & Modern Advocacy / Bringer of Good News, Gospel Writer, or Passionate Champion of a Cause or Innovation · Continuum Seed (3 of 4 for apostle)
+*noun* · (early Christianity, Greek *euangelistḗs*, advocacy & technology) · /ɪˈvæn.dʒə.lɪst/ · 10 letters · Religious History, Classical Greek & Modern Advocacy / Bringer of Good News, Gospel Writer, or Passionate Champion of a Cause or Innovation · Continuum Seed (3 of 4 for apostle)
 
 ### etymology
 Inherited into Old English (**c. 1000**, *ewangelista*, reinforced by Old French *evangeliste*) via **Late Latin *ēvangelista*** from **Ancient Greek *euangelistḗs*** (εὐαγγελιστής) = **"bringer of good tidings, messenger of good news"** (derived from **euangelízesthai** = *"to bring good news"*, from **euangélion** = *"good news, reward for good tidings"*, formed from **eû** = *"good, well"* + **ángelos** = *"messenger"*, exact root sibling of **angel**, **evangelical**, **gospel** [Old English *gōd-spel* = "good news", a direct calque of *euangélion*!], and **euphoria**!). Broadening in the **late 20th century** (popularised by Apple's **Guy Kawasaki** in **1984**) into **technology evangelist**—someone who passionately champions a breakthrough tool or idea—**evangelist** shares the exact persuasive mission of **apostle**!
@@ -26254,16 +25864,16 @@ evangelist etymology Greek euangelistes angelos gospel Guy Kawasaki apostle advo
 </details>
 
 ### lexomasticon continuum
-(1) [[angel]]
-(2) [[gospel]]
-(4) [[herald]]
-(5) [[emissary]]
-(7) **evangelist**
-(8) [[apostle]]
-(10) [[harbinger]]
-(11) [[advocate]]
-(13) [[champion]]
-(15) [[history]]
+* (1) [[angel]]
+* (2) [[gospel]]
+* (4) [[herald]]
+* (5) [[emissary]]
+* (7) **evangelist**
+* (8) [[apostle]]
+* (10) [[harbinger]]
+* (11) [[advocate]]
+* (13) [[champion]]
+* (15) [[history]]
 
 ### discovery value
 Greek "Good-Messenger" Twin of *Gospel* & Tech Advocacy — Unpacks **evangelist** (**14 Scrabble points** with **V**, attested **c. 1000** from Greek *euangelistḗs* < *eû* + *ángelos*), standing as Continuum Seed **3 of 4** for **apostle** at central fulcrum `(7)`!
@@ -26273,10 +25883,8 @@ Greek "Good-Messenger" Twin of *Gospel* & Tech Advocacy — Unpacks **evangelist
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-harbinger
+## harbinger
 
 noun & verb (historical logistics, poetry, meteorology & Old French *herbergeor*) · /ˈhɑː.bɪn.dʒə/ · 9 letters · Historical Logistics, Poetics & Germanic-French Philology / Person or Sign That Foreshadows and Announces the Approach of Something to Come · Continuum Seed (4 of 4 for apostle)
 
@@ -26368,16 +25976,16 @@ harbinger etymology Old French herbergeor Frankish hariberga harbour forerunner 
 </details>
 
 ### lexomasticon continuum
-(1) [[harbour]]
-(2) [[vanguard]]
-(4) [[precursor]]
-(5) [[herald]]
-(7) **harbinger**
-(8) [[apostle]]
-(10) [[evangelist]]
-(11) [[forerunner]]
-(13) [[omen]]
-(15) [[poetics]]
+* (1) [[harbour]]
+* (2) [[vanguard]]
+* (4) [[precursor]]
+* (5) [[herald]]
+* (7) **harbinger**
+* (8) [[apostle]]
+* (10) [[evangelist]]
+* (11) [[forerunner]]
+* (13) [[omen]]
+* (15) [[poetics]]
 
 ### discovery value
 Sibling of *Harbour* & Royal Quartermaster Turned Poetic Sign — Unpacks **harbinger** (**15 Scrabble points**, attested **c. 1175** via Old French *herbergeor* from Frankish *haribergōn* "to shelter an army"), closing the 4-card continuum for **apostle** at central fulcrum `(7)`!
@@ -26387,12 +25995,10 @@ Sibling of *Harbour* & Royal Quartermaster Turned Poetic Sign — Unpacks **harb
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** H-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-follower
+## follower
 
-noun (sociology, leadership, Old English *folgere* & digital culture) · /ˈfɒl.əʊ.ə/ · 8 letters · Sociology, Leadership Studies & Digital Culture / Adherent, Supporter, Companion, or Subscriber Who Walks Behind or Supports a Leader, Idea, or Creator · Primary Seed
+*noun* · (sociology, leadership, Old English *folgere* & digital culture) · /ˈfɒl.əʊ.ə/ · 8 letters · Sociology, Leadership Studies & Digital Culture / Adherent, Supporter, Companion, or Subscriber Who Walks Behind or Supports a Leader, Idea, or Creator · Primary Seed
 
 ### etymology
 Inherited directly from **Old English *folgere*** = **"attendant, retainer, companion, successor, disciple"** (agent noun from **Old English *folgian / fylgan*** = *"to follow, accompany, attend, obey, pursue"*, rooted in **Proto-Germanic *fulgēną*** = *"to follow"*, possibly originally *"to go with full steps"*, exact cognate of German **Folger / folgen**, Dutch **volger / volgen**, and Swedish **följare**!). Spanning **mediaeval feudal retainers**, **philosophical and artistic schools**, and **twenty-first-century social-media subscribers**, **follower** is the **broadest, most democratic Germanic noun** in your belonging suite—contrasting with learned **disciple**, commissioned **apostle**, and liturgical **acolyte**!
@@ -26482,16 +26088,16 @@ follower followership etymology Old English folgere folgian leadership sociology
 </details>
 
 ### lexomasticon continuum
-(1) [[companion]]
-(2) [[leadership]]
-(4) [[retinue]]
-(5) [[adherent]]
-(7) **follower**
-(8) [[disciple]]
-(10) [[acolyte]]
-(11) [[partisan]]
-(13) [[devotee]]
-(15) [[sociology]]
+* (1) [[companion]]
+* (2) [[leadership]]
+* (4) [[retinue]]
+* (5) [[adherent]]
+* (7) **follower**
+* (8) [[disciple]]
+* (10) [[acolyte]]
+* (11) [[partisan]]
+* (13) [[devotee]]
+* (15) [[sociology]]
 
 ### discovery value
 Old English Backbone of the *Leader–Follower* Dyad — Unpacks **follower** (from Old English *folgere* < *folgian* "to accompany"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -26501,10 +26107,8 @@ Old English Backbone of the *Leader–Follower* Dyad — Unpacks **follower** (f
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-adherent
+## adherent
 
 noun & adjective (politics, philosophy, physics & Latin *adhaerēre*) · /ədˈhɪə.rənt/ · 8 letters · Political Science, Philosophy & Surface Physics / Person Who Firmly Supports a Party, Principle, or Cause — or Sticking Fast to a Surface · Continuum Seed (1 of 4 for follower)
 
@@ -26596,16 +26200,16 @@ adherent adhere etymology Latin adhaerere haerere adhesion coherent follower
 </details>
 
 ### lexomasticon continuum
-(1) [[adhesion]]
-(2) [[coherent]]
-(4) [[loyalty]]
-(5) [[doctrine]]
-(7) **adherent**
-(8) [[follower]]
-(10) [[partisan]]
-(11) [[devotee]]
-(13) [[advocate]]
-(15) [[sociology]]
+* (1) [[adhesion]]
+* (2) [[coherent]]
+* (4) [[loyalty]]
+* (5) [[doctrine]]
+* (7) **adherent**
+* (8) [[follower]]
+* (10) [[partisan]]
+* (11) [[devotee]]
+* (13) [[advocate]]
+* (15) [[sociology]]
 
 ### discovery value
 Root Sibling of *Adhesive* & *Coherent* — Unpacks **adherent** (attested **c. 1380** from Latin *adhaerēns* < *ad-* + *haerēre* "to stick fast"), standing as Continuum Seed **1 of 4** for **follower** at central fulcrum `(7)`!
@@ -26615,12 +26219,10 @@ Root Sibling of *Adhesive* & *Coherent* — Unpacks **adherent** (attested **c. 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-retinue
+## retinue
 
-noun (feudal history, diplomacy, royal courts & Old French *retenue*) · /ˈret.ɪ.njuː/ · 7 letters · Mediaeval History, Diplomacy & Romance Philology / Group of Advisers, Assistants, or Attendants Accompanying an Important Person · Continuum Seed (2 of 4 for follower)
+*noun* · (feudal history, diplomacy, royal courts & Old French *retenue*) · /ˈret.ɪ.njuː/ · 7 letters · Mediaeval History, Diplomacy & Romance Philology / Group of Advisers, Assistants, or Attendants Accompanying an Important Person · Continuum Seed (2 of 4 for follower)
 
 ### etymology
 Borrowed into English in the **late 14th century** (attested **c. 1375** in John Barbour's *Bruce* and Geoffrey Chaucer) directly from **Old French *retenue*** = **"body of retainers, following, train of attendants, reserve"** (feminine past participle of **Old French *retenir*** = *"to hold back, keep in one's service, retain"*, from **Latin *retinēre*** = *"to hold back, keep, maintain"*, formed from **re-** = *"back"* + **tenēre** = *"to hold"*, exact root sibling of **retain**, **retainer**, **tenacious**, **tenant**, **tenure**, and **maintain**!). Naming the **collective entourage of *followers* travelling together** around a monarch, ambassador, or scholar, **retinue** scales individual followership into an organised escort!
@@ -26710,16 +26312,16 @@ retinue etymology Old French retenue Latin retinere retainer entourage feudalism
 </details>
 
 ### lexomasticon continuum
-(1) [[tenant]]
-(2) [[retain]]
-(4) [[escort]]
-(5) [[entourage]]
-(7) **retinue**
-(8) [[follower]]
-(10) [[cortege]]
-(11) [[adherent]]
-(13) [[diplomacy]]
-(15) [[history]]
+* (1) [[tenant]]
+* (2) [[retain]]
+* (4) [[escort]]
+* (5) [[entourage]]
+* (7) **retinue**
+* (8) [[follower]]
+* (10) [[cortege]]
+* (11) [[adherent]]
+* (13) [[diplomacy]]
+* (15) [[history]]
 
 ### discovery value
 Anagram of *Reunite* & Collective Entourage Noun — Unpacks **retinue** (attested **c. 1375** from Old French *retenue* < Latin *retinēre* "to keep in service"), standing as Continuum Seed **2 of 4** for **follower** at central fulcrum `(7)`!
@@ -26729,10 +26331,8 @@ Anagram of *Reunite* & Collective Entourage Noun — Unpacks **retinue** (attest
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** R-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-partisan
+## partisan
 
 noun & adjective (politics, guerrilla resistance, polearms & Italian *partigiano*) · /ˌpɑː.tɪˈzæn/ · 8 letters · Political Science, Resistance History & Romance Philology / Fervent, Uncompromising Supporter of a Party or Cause — or Irregular Resistance Fighter · Continuum Seed (3 of 4 for follower)
 
@@ -26824,16 +26424,16 @@ partisan etymology Italian partigiano Latin pars World War II resistance politic
 </details>
 
 ### lexomasticon continuum
-(1) [[part]]
-(2) [[partial]]
-(4) [[faction]]
-(5) [[adherent]]
-(7) **partisan**
-(8) [[follower]]
-(10) [[participant]]
-(11) [[guerrilla]]
-(13) [[politics]]
-(15) [[history]]
+* (1) [[part]]
+* (2) [[partial]]
+* (4) [[faction]]
+* (5) [[adherent]]
+* (7) **partisan**
+* (8) [[follower]]
+* (10) [[participant]]
+* (11) [[guerrilla]]
+* (13) [[politics]]
+* (15) [[history]]
 
 ### discovery value
 Anagram of *Artisan* & *Tsarina* Bridging Politics & Resistance — Unpacks **partisan** (attested **1555** from Italian *partigiano* < Latin *pars* "part/side"), standing as Continuum Seed **3 of 4** for **follower** at central fulcrum `(7)`!
@@ -26843,12 +26443,10 @@ Anagram of *Artisan* & *Tsarina* Bridging Politics & Resistance — Unpacks **pa
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-devotee
+## devotee
 
-noun (ardent enthusiasm, arts, religion & Latin *dēvōtus*) · /ˌdev.əˈtiː/ · 7 letters · Cultural History, Religion & Classical Latin / Very Enthusiastic, Dedicated Admirer or Believer in a Particular Subject, Art, or Faith · Continuum Seed (4 of 4 for follower)
+*noun* · (ardent enthusiasm, arts, religion & Latin *dēvōtus*) · /ˌdev.əˈtiː/ · 7 letters · Cultural History, Religion & Classical Latin / Very Enthusiastic, Dedicated Admirer or Believer in a Particular Subject, Art, or Faith · Continuum Seed (4 of 4 for follower)
 
 ### etymology
 Formed in English in the **mid-17th century** (attested **1645** in James Howell's *Familiar Letters*) from **devote** (from **Latin *dēvōtus*** = *"consecrated, dedicated, faithful, loyal"*, past participle of **Latin *dēvovēre*** = *"to dedicate by a vow, consecrate"*, formed from **dē-** = *"thoroughly, away"* + **vovēre** = *"to vow, promise solemnly"*, exact root sibling of **votary**, **vow**, **devout**, and **vote**!) + French-modeled agent suffix **-ee** (signalling someone who is "devoted" to an activity). Warm, joyful, and free of **partisan** hostility, **devotee** closes the 4-card continuum around **follower**!
@@ -26938,16 +26536,16 @@ devotee etymology Latin devotus devovere vow votary enthusiast follower
 </details>
 
 ### lexomasticon continuum
-(1) [[vow]]
-(2) [[devout]]
-(4) [[aficionado]]
-(5) [[votary]]
-(7) **devotee**
-(8) [[follower]]
-(10) [[enthusiast]]
-(11) [[adherent]]
-(13) [[connoisseur]]
-(15) [[culture]]
+* (1) [[vow]]
+* (2) [[devout]]
+* (4) [[aficionado]]
+* (5) [[votary]]
+* (7) **devotee**
+* (8) [[follower]]
+* (10) [[enthusiast]]
+* (11) [[adherent]]
+* (13) [[connoisseur]]
+* (15) [[culture]]
 
 ### discovery value
 Joyful Triple-E Champion of Arts & Craft — Unpacks **devotee** (attested **1645** from Latin *dēvōtus* + *-ee*, root sibling of *votary* and *vow*), closing the 4-card continuum for **follower** at central fulcrum `(7)`!
@@ -26957,12 +26555,10 @@ Joyful Triple-E Champion of Arts & Craft — Unpacks **devotee** (attested **164
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-acolyte
+## acolyte
 
-noun (liturgical history, astronomy, mentorship & Greek *akólouthos*) · /ˈæk.ə.laɪt/ · 7 letters · Liturgical History, Astronomy & Classical Greek / Assistant or Attendant Helping a Priest or Leader — or a Devoted Apprentice Companion · Primary Seed
+*noun* · (liturgical history, astronomy, mentorship & Greek *akólouthos*) · /ˈæk.ə.laɪt/ · 7 letters · Liturgical History, Astronomy & Classical Greek / Assistant or Attendant Helping a Priest or Leader — or a Devoted Apprentice Companion · Primary Seed
 
 ### etymology
 Borrowed into English in the **14th century** (attested **c. 1300** in Middle English ecclesiastical texts) via **Old French *acolite*** and **Late Latin *acolūthus*** from **Ancient Greek *akólouthos*** (ἀκόλουθος) = **"following, attending on, companion, servant, follower"** (formed from copulative **a-** = *"together, with"* + **kéleuthos** = *"road, path, journey"*—literally **"one who walks the same road alongside"**! Exact root sibling of **anacoluthon** ["not following the grammatical road"]). From **altar assistants lighting candles** and **devoted junior apprentices shadowing a master** to **astronomy's "acolyte stars"** (fainter companion stars orbiting a bright primary!), **acolyte** radiates shared journeying!
@@ -27052,16 +26648,16 @@ acolyte etymology Greek akolouthos keleuthos path liturgical server protégé as
 </details>
 
 ### lexomasticon continuum
-(1) [[companion]]
-(2) [[attendant]]
-(4) [[neophyte]]
-(5) [[protégé]]
-(7) **acolyte**
-(8) [[disciple]]
-(10) [[follower]]
-(11) [[apprentice]]
-(13) [[astronomy]]
-(15) [[liturgy]]
+* (1) [[companion]]
+* (2) [[attendant]]
+* (4) [[neophyte]]
+* (5) [[protégé]]
+* (7) **acolyte**
+* (8) [[disciple]]
+* (10) [[follower]]
+* (11) [[apprentice]]
+* (13) [[astronomy]]
+* (15) [[liturgy]]
 
 ### discovery value
 Seven-Letter Isogram Meaning "Walking the Same Road Together" — Unpacks **acolyte** (all 7 letters unique, attested **c. 1300** from Greek *akólouthos* < *a-* + *kéleuthos* "path"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -27071,12 +26667,10 @@ Seven-Letter Isogram Meaning "Walking the Same Road Together" — Unpacks **acol
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-protégé
+## protégé
 
-noun (mentorship, patronage, arts & French *protégé*) · /ˈprəʊ.tə.ʒeɪ/ · 7 letters · Mentorship, Arts Patronage & French Philology / Person Guided, Supported, and Protected by an Older, Experienced Mentor · Continuum Seed (1 of 4 for acolyte)
+*noun* · (mentorship, patronage, arts & French *protégé*) · /ˈprəʊ.tə.ʒeɪ/ · 7 letters · Mentorship, Arts Patronage & French Philology / Person Guided, Supported, and Protected by an Older, Experienced Mentor · Continuum Seed (1 of 4 for acolyte)
 
 ### etymology
 Borrowed into English in the **late 18th century** (attested **1778**, feminine **protégée**) directly from **French *protégé*** = **"protected, sheltered, under a patron's wing"** (past participle of **French *protéger*** = *"to protect, shield, cover"*, from **Latin *prōtegere*** = *"to cover in front, shield, guard"*, formed from **prō-** = *"before, in front of"* + **tegere** = *"to cover, roof over"*, exact root sibling of **protect**, **protection**, **toga**, **tile**, **thatch**, and **detect**!). Supplying the **secular artistic and professional counterpart to liturgical *acolyte***—a promising junior talent sheltered and championed by an experienced mentor—**protégé** celebrates intergenerational generosity!
@@ -27166,16 +26760,16 @@ protege etymology French proteger Latin protegere mentor sponsorship
 </details>
 
 ### lexomasticon continuum
-(1) [[toga]]
-(2) [[protect]]
-(4) [[patronage]]
-(5) [[mentor]]
-(7) **protégé**
-(8) [[acolyte]]
-(10) [[neophyte]]
-(11) [[apprentice]]
-(13) [[disciple]]
-(15) [[education]]
+* (1) [[toga]]
+* (2) [[protect]]
+* (4) [[patronage]]
+* (5) [[mentor]]
+* (7) **protégé**
+* (8) [[acolyte]]
+* (10) [[neophyte]]
+* (11) [[apprentice]]
+* (13) [[disciple]]
+* (15) [[education]]
 
 ### discovery value
 Root Sibling of *Protect* & *Toga* in Arts & Leadership — Unpacks **protégé** (attested **1778** from French *protégé* < Latin *prōtegere* "to shield in front"), standing as Continuum Seed **1 of 4** for **acolyte** at central fulcrum `(7)`!
@@ -27185,12 +26779,10 @@ Root Sibling of *Protect* & *Toga* in Arts & Leadership — Unpacks **protégé*
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-neophyte
+## neophyte
 
-noun (early Christianity, botany, beginners & Greek *neóphytos*) · /ˈniː.ə.faɪt/ · 8 letters · Religious History, Botany & Classical Greek / Beginner, Novice, or Newly Initiated Convert — Literally "Newly Planted" · Continuum Seed (2 of 4 for acolyte)
+*noun* · (early Christianity, botany, beginners & Greek *neóphytos*) · /ˈniː.ə.faɪt/ · 8 letters · Religious History, Botany & Classical Greek / Beginner, Novice, or Newly Initiated Convert — Literally "Newly Planted" · Continuum Seed (2 of 4 for acolyte)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1548** in Tudor biblical translations) via **Late Latin *neophytus*** from **Ancient Greek *neóphytos*** (νεόφυτος) = **"newly planted, freshly grafted, newly converted"** (formed from **néos** = *"new, young, fresh"* + **phytón** = *"plant, sprout, growth"*, from **phýein** = *"to grow, bring forth, sprout"*, exact root sibling of **neo-**, **botany** [via *phytón* analogues], **phylum**, **physics**, and **epiphyte**!). Painting a vivid **botanical portrait of every beginner**—like a young sapling just transplanted into rich garden soil—**neophyte** captures the fresh, hopeful start of an **acolyte**!
@@ -27280,16 +26872,16 @@ neophyte etymology Greek neophytos neos phyton newly planted novice beginner aco
 </details>
 
 ### lexomasticon continuum
-(1) [[epiphyte]]
-(2) [[tyro]]
-(4) [[initiate]]
-(5) [[novice]]
-(7) **neophyte**
-(8) [[acolyte]]
-(10) [[protégé]]
-(11) [[apprentice]]
-(13) [[botany]]
-(15) [[education]]
+* (1) [[epiphyte]]
+* (2) [[tyro]]
+* (4) [[initiate]]
+* (5) [[novice]]
+* (7) **neophyte**
+* (8) [[acolyte]]
+* (10) [[protégé]]
+* (11) [[apprentice]]
+* (13) [[botany]]
+* (15) [[education]]
 
 ### discovery value
 "Newly Planted Seedling" & Beginner's Mind — Unpacks **neophyte** (**16 Scrabble points** with **Y, P, H**, attested **1548** from Greek *neóphytos* "newly planted"), standing as Continuum Seed **2 of 4** for **acolyte** at central fulcrum `(7)`!
@@ -27299,12 +26891,10 @@ neophyte etymology Greek neophytos neos phyton newly planted novice beginner aco
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** N-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-coadjutor
+## coadjutor
 
-noun (ecclesiastical & civil law, Latin *coadiūtor* & shared leadership) · /ˌkəʊ.əˈdʒuː.tə/ · 9 letters · Ecclesiastical History, Governance & Classical Latin / Assistant, Colleague, or Assistant Bishop Appointed to Help and Succeed an Office-Holder · Continuum Seed (3 of 4 for acolyte)
+*noun* · (ecclesiastical & civil law, Latin *coadiūtor* & shared leadership) · /ˌkəʊ.əˈdʒuː.tə/ · 9 letters · Ecclesiastical History, Governance & Classical Latin / Assistant, Colleague, or Assistant Bishop Appointed to Help and Succeed an Office-Holder · Continuum Seed (3 of 4 for acolyte)
 
 ### etymology
 Borrowed into English in the **late 14th century** (attested **c. 1380** in John Wycliffe) via **Old French *coadjuteur*** from **Late Latin *coadiūtor*** = **"fellow helper, assistant, colleague"** (derived from **Latin *coadiuvāre*** = *"to help together, assist mutually"*, formed from **co-** = *"together, with"* + **adiuvāre** = *"to help, aid, support"*, formed from *ad-* + *iuvāre* = *"to help"*, exact root sibling of **aid**, **adjutant**, **adjuvant**, and **jocund**!). Whereas an **acolyte** assists in a junior or minor capacity, a **coadjutor** is a **senior colleague and designated successor**—elevating the theme of helpful assistance to shared governance!
@@ -27394,16 +26984,16 @@ coadjutor etymology Late Latin coadiutor adjuvare aid adjutant bishop succession
 </details>
 
 ### lexomasticon continuum
-(1) [[aid]]
-(2) [[adjuvant]]
-(4) [[adjutant]]
-(5) [[deputy]]
-(7) **coadjutor**
-(8) [[acolyte]]
-(10) [[colleague]]
-(11) [[successor]]
-(13) [[governance]]
-(15) [[history]]
+* (1) [[aid]]
+* (2) [[adjuvant]]
+* (4) [[adjutant]]
+* (5) [[deputy]]
+* (7) **coadjutor**
+* (8) [[acolyte]]
+* (10) [[colleague]]
+* (11) [[successor]]
+* (13) [[governance]]
+* (15) [[history]]
 
 ### discovery value
 High-Scoring J-Bearing Latin Noun of Shared Stewardship — Unpacks **coadjutor** (**19 Scrabble points** with **J**, attested **c. 1380** from Late Latin *coadiūtor* < *co-* + *adiuvāre* "to help"), standing as Continuum Seed **3 of 4** for **acolyte** at central fulcrum `(7)`!
@@ -27413,10 +27003,8 @@ High-Scoring J-Bearing Latin Noun of Shared Stewardship — Unpacks **coadjutor*
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-attendant
+## attendant
 
 noun & adjective (hospitality, service, history & Latin *attendere*) · /əˈten.dənt/ · 9 letters · Hospitality, History & Classical Latin / Person Employed to Wait on or Assist Others — or Accompanying as a Consequence · Continuum Seed (4 of 4 for acolyte)
 
@@ -27508,16 +27096,16 @@ attendant attend etymology Latin attendere tendere attention hospitality acolyte
 </details>
 
 ### lexomasticon continuum
-(1) [[tend]]
-(2) [[attention]]
-(4) [[steward]]
-(5) [[escort]]
-(7) **attendant**
-(8) [[acolyte]]
-(10) [[retinue]]
-(11) [[concomitant]]
-(13) [[hospitality]]
-(15) [[sociology]]
+* (1) [[tend]]
+* (2) [[attention]]
+* (4) [[steward]]
+* (5) [[escort]]
+* (7) **attendant**
+* (8) [[acolyte]]
+* (10) [[retinue]]
+* (11) [[concomitant]]
+* (13) [[hospitality]]
+* (15) [[sociology]]
 
 ### discovery value
 "Stretching Attention Toward Another" — Unpacks **attendant** (attested **c. 1366** from Latin *attendere* < *ad-* + *tendere* "to stretch"), closing the 4-card continuum for **acolyte** at central fulcrum `(7)`!
@@ -27527,12 +27115,10 @@ attendant attend etymology Latin attendere tendere attention hospitality acolyte
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-congregant
+## congregant
 
-noun (worship communities, gathering, sociology & Latin *congregāre*) · /ˈkɒŋ.ɡrɪ.ɡənt/ · 10 letters · Sociology of Religion, Community Life & Classical Latin / Member of a Religious Congregation Gathered Together for Worship and Fellowship · Primary Seed
+*noun* · (worship communities, gathering, sociology & Latin *congregāre*) · /ˈkɒŋ.ɡrɪ.ɡənt/ · 10 letters · Sociology of Religion, Community Life & Classical Latin / Member of a Religious Congregation Gathered Together for Worship and Fellowship · Primary Seed
 
 ### etymology
 Formed in English in the **mid-17th century** (attested **1640s**, alongside **congregate** in **c. 1425** and **congregation** in **c. 1380**) from **Latin *congregāns, congregantis*** = **"gathering together into a flock, assembling"** (present participle of **Latin *congregāre*** = *"to collect into a flock, assemble, gather together"*, formed from **com-** = *"together"* + **gregāre** = *"to herd, gather"*, derived from **grex, gregis** = *"flock, herd, company, group"*, exact root sibling of **gregarious** ["fond of company"], **aggregate**, **segregate**, and **egregious** ["standing out from the flock"]!). Celebrating **voluntary gathering into shared community**, **congregant** anchors the communal-worship half of your list alongside **parishioner**!
@@ -27622,16 +27208,16 @@ congregant congregation etymology Latin congregare grex gregarious parishioner s
 </details>
 
 ### lexomasticon continuum
-(1) [[egregious]]
-(2) [[aggregate]]
-(4) [[gregarious]]
-(5) [[congregation]]
-(7) **congregant**
-(8) [[parishioner]]
-(10) [[laity]]
-(11) [[fellowship]]
-(13) [[community]]
-(15) [[sociology]]
+* (1) [[egregious]]
+* (2) [[aggregate]]
+* (4) [[gregarious]]
+* (5) [[congregation]]
+* (7) **congregant**
+* (8) [[parishioner]]
+* (10) [[laity]]
+* (11) [[fellowship]]
+* (13) [[community]]
+* (15) [[sociology]]
 
 ### discovery value
 Root Sibling of *Gregarious*, *Aggregate* & *Egregious* — Unpacks **congregant** (**14 Scrabble points**, attested **1640s** from Latin *congregāre* < *com-* + *grex* "flock"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -27641,12 +27227,10 @@ Root Sibling of *Gregarious*, *Aggregate* & *Egregious* — Unpacks **congregant
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-gregarious
+## gregarious
 
-adjective (zoology, sociology, temperament & Latin *gregārius*) · /ɡrɪˈɡeə.ri.əs/ · 10 letters · Zoology, Personality Psychology & Classical Latin / Fond of Company, Sociable — Originally Living in Flocks or Herds · Continuum Seed (1 of 4 for congregant)
+*adjective* · (zoology, sociology, temperament & Latin *gregārius*) · /ɡrɪˈɡeə.ri.əs/ · 10 letters · Zoology, Personality Psychology & Classical Latin / Fond of Company, Sociable — Originally Living in Flocks or Herds · Continuum Seed (1 of 4 for congregant)
 
 ### etymology
 Borrowed into English in the **mid-17th century** (attested **1668** in natural history for animals living in herds/flocks, and **1789** for **sociable, people-loving humans**!) directly from **Latin *gregārius*** = **"belonging to a flock or herd, living in companies, common"** (derived from **Latin *grex, gregis*** = *"flock, herd, troop, company"*, exact root sibling of **congregant**, **congregation**, **aggregate**, and **egregious** ["chosen out of the flock"]!). Moving gracefully from **flocks of wheeling starlings and woolly merino sheep** to **warm, convivial humans who love gathering together**, **gregarious** reveals the natural social instinct powering every **congregant**!
@@ -27736,16 +27320,16 @@ gregarious etymology Latin gregarius grex flock sociable congregant aggregate eg
 </details>
 
 ### lexomasticon continuum
-(1) [[flock]]
-(2) [[egregious]]
-(4) [[aggregate]]
-(5) [[convivial]]
-(7) **gregarious**
-(8) [[congregant]]
-(10) [[sociable]]
-(11) [[fellowship]]
-(13) [[zoology]]
-(15) [[psychology]]
+* (1) [[flock]]
+* (2) [[egregious]]
+* (4) [[aggregate]]
+* (5) [[convivial]]
+* (7) **gregarious**
+* (8) [[congregant]]
+* (10) [[sociable]]
+* (11) [[fellowship]]
+* (13) [[zoology]]
+* (15) [[psychology]]
 
 ### discovery value
 From Wheeling Starling Flocks to Convivial Humans — Unpacks **gregarious** (attested **1668/1789** from Latin *gregārius* < *grex* "flock", exact root sibling of *congregant*), standing as Continuum Seed **1 of 4** for **congregant** at central fulcrum `(7)`!
@@ -27755,12 +27339,10 @@ From Wheeling Starling Flocks to Convivial Humans — Unpacks **gregarious** (at
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-laity
+## laity
 
-noun (ecclesiastical history, professions & Greek *laïkós*) · /ˈleɪ.ə.ti/ · 5 letters · Religious History, Sociology of Professions & Classical Greek / Ordinary Members of a Religious Community as Distinct from the Clergy — or Non-Specialists Outside a Profession · Continuum Seed (2 of 4 for congregant)
+*noun* · (ecclesiastical history, professions & Greek *laïkós*) · /ˈleɪ.ə.ti/ · 5 letters · Religious History, Sociology of Professions & Classical Greek / Ordinary Members of a Religious Community as Distinct from the Clergy — or Non-Specialists Outside a Profession · Continuum Seed (2 of 4 for congregant)
 
 ### etymology
 Borrowed into English in the **late 14th century** (attested **c. 1380** in John Wycliffe) via **Old French *laite*** from **Ecclesiastical Latin *lāicus*** = **"belonging to the people, non-clerical"** + collective noun suffix **-ty** (from **Ancient Greek *laïkós*** [λαϊκός] = *"of the people, popular, ordinary"*, derived from **laós** [λαός] = *"the people, assembled multitude, populace"*, exact root sibling of **lay**, **layman**, **laicise**, **liturgy** [*leitourgía* = "public work for the people"], and **Nicholas** [*níkē* + *laós* = "victory of the people"]!). Naming the **entire body of *congregants* and *parishioners*** who form "the people" of a community—and broadened today to mean **everyday citizens outside a specialised profession** (such as medical or legal **laity**)—**laity** honours the voice of the whole assembly!
@@ -27850,16 +27432,16 @@ laity lay layman etymology Greek laos laikos clergy congregant parishioner
 </details>
 
 ### lexomasticon continuum
-(1) [[clergy]]
-(2) [[liturgy]]
-(4) [[layman]]
-(5) [[parishioner]]
-(7) **laity**
-(8) [[congregant]]
-(10) [[populace]]
-(11) [[community]]
-(13) [[fellowship]]
-(15) [[sociology]]
+* (1) [[clergy]]
+* (2) [[liturgy]]
+* (4) [[layman]]
+* (5) [[parishioner]]
+* (7) **laity**
+* (8) [[congregant]]
+* (10) [[populace]]
+* (11) [[community]]
+* (13) [[fellowship]]
+* (15) [[sociology]]
 
 ### discovery value
 Five-Letter Isogram, Anagram of *Italy* & Greek *Laós* ("The People") — Unpacks **laity** (all 5 letters unique, attested **c. 1380** from Greek *laïkós* < *laós*), standing as Continuum Seed **2 of 4** for **congregant** at central fulcrum `(7)`!
@@ -27869,12 +27451,10 @@ Five-Letter Isogram, Anagram of *Italy* & Greek *Laós* ("The People") — Unpac
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** L-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-communicant
+## communicant
 
-noun (liturgical history, fellowship, sharing & Latin *commūnicāre*) · /kəˈmjuː.nɪ.kənt/ · 11 letters · Liturgical History, Community & Classical Latin / Member Receiving Holy Communion or Someone Who Imparts Information and Shares Fellowship · Continuum Seed (3 of 4 for congregant)
+*noun* · (liturgical history, fellowship, sharing & Latin *commūnicāre*) · /kəˈmjuː.nɪ.kənt/ · 11 letters · Liturgical History, Community & Classical Latin / Member Receiving Holy Communion or Someone Who Imparts Information and Shares Fellowship · Continuum Seed (3 of 4 for congregant)
 
 ### etymology
 Borrowed into English in the **mid-16th century** (attested **1548** in Edward VI's *Order of the Communion*) directly from **Latin *commūnicāns, commūnicantis*** = **"sharing in common, participating, imparting, taking communion"** (present participle of **Latin *commūnicāre*** = *"to share, divide out, impart, make common"*, derived from **Latin *commūnis*** = *"shared by all, public, common"*, formed from **com-** = *"together"* + **mūnus** = *"service, duty, gift"*, exact root sibling of **communicate**, **community**, **common**, **communion**, **immune**, and **municipal**!). Highlighting **active sacramental and relational participation** within a **congregant** assembly, **communicant** binds *sharing gifts* (*mūnus*) directly to community!
@@ -27964,16 +27544,16 @@ communicant communion etymology Latin communicare communis munus congregant pari
 </details>
 
 ### lexomasticon continuum
-(1) [[common]]
-(2) [[communicate]]
-(4) [[communion]]
-(5) [[community]]
-(7) **communicant**
-(8) [[congregant]]
-(10) [[parishioner]]
-(11) [[fellowship]]
-(13) [[participant]]
-(15) [[sociology]]
+* (1) [[common]]
+* (2) [[communicate]]
+* (4) [[communion]]
+* (5) [[community]]
+* (7) **communicant**
+* (8) [[congregant]]
+* (10) [[parishioner]]
+* (11) [[fellowship]]
+* (13) [[participant]]
+* (15) [[sociology]]
 
 ### discovery value
 Root Sibling of *Community* & *Communicate* — Unpacks **communicant** (**17 Scrabble points**, attested **1548** from Latin *commūnicāns* < *com-* + *mūnus* "public gift/duty"), standing as Continuum Seed **3 of 4** for **congregant** at central fulcrum `(7)`!
@@ -27983,10 +27563,8 @@ Root Sibling of *Community* & *Communicate* — Unpacks **communicant** (**17 Sc
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-fellowship
+## fellowship
 
 noun & verb (community, camaraderie, Old Norse *félagi* & academia) · /ˈfel.əʊ.ʃɪp/ · 10 letters · Sociology, Academic Institutions & Old Norse Philology / Friendly Association with People Who Share One's Interests, Goals, or Worship — or a Funded Research Grant · Continuum Seed (4 of 4 for congregant)
 
@@ -28078,16 +27656,16 @@ fellowship fellow etymology Old Norse felagi fe lag congregant camaraderie
 </details>
 
 ### lexomasticon continuum
-(1) [[fee]]
-(2) [[guild]]
-(4) [[companionship]]
-(5) [[camaraderie]]
-(7) **fellowship**
-(8) [[congregant]]
-(10) [[community]]
-(11) [[solidarity]]
-(13) [[scholarship]]
-(15) [[sociology]]
+* (1) [[fee]]
+* (2) [[guild]]
+* (4) [[companionship]]
+* (5) [[camaraderie]]
+* (7) **fellowship**
+* (8) [[congregant]]
+* (10) [[community]]
+* (11) [[solidarity]]
+* (13) [[scholarship]]
+* (15) [[sociology]]
 
 ### discovery value
 From Viking-Age *Félagi* Partnerships to Collegiate Community — Unpacks **fellowship** (**18 Scrabble points** with **W, F, H, P**, attested **c. 1000** from Old Norse *fé* + *lag*), closing the 4-card continuum for **congregant** at central fulcrum `(7)`!
@@ -28097,12 +27675,10 @@ From Viking-Age *Félagi* Partnerships to Collegiate Community — Unpacks **fel
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-parishioner
+## parishioner
 
-noun (civic & ecclesiastical history, geography & Greek *paroikía*) · /pəˈrɪʃ.ən.ə/ · 11 letters · Civic & Ecclesiastical History, Local Geography & Classical Greek / Inhabitant of a Specific Parish Territory — Literally "Dwelling Beside" · Primary Seed
+*noun* · (civic & ecclesiastical history, geography & Greek *paroikía*) · /pəˈrɪʃ.ən.ə/ · 11 letters · Civic & Ecclesiastical History, Local Geography & Classical Greek / Inhabitant of a Specific Parish Territory — Literally "Dwelling Beside" · Primary Seed
 
 ### etymology
 Formed in English in the **mid-15th century** (attested **1458**, derived from **parish**, attested **c. 1300** via Old French *paroisse* and Late Latin *parochia*) from **Ancient Greek *paroikía*** (παροικία) = **"a sojourning in a foreign land, neighbourhood, district, diocese/parish"** (derived from **pároikos** = *"dwelling beside, neighbouring, sojourning"*, formed from **pará** = *"beside, near"* + **oîkos** = *"house, home, dwelling"*, exact root sibling of **economy** [*oikonomía* = "household management"], **ecology** [*oîkos* + *lógos*], and **ecumenical**!). Whereas a **congregant** is defined by **voluntary assembly**, a **parishioner** is defined by **shared neighbourhood geography**—literally **"one who dwells in the houses beside the local church or civic parish"**!
@@ -28192,16 +27768,16 @@ parishioner parish etymology Greek paroikia oikos economy ecology vestry history
 </details>
 
 ### lexomasticon continuum
-(1) [[ecology]]
-(2) [[economy]]
-(4) [[vestry]]
-(5) [[parish]]
-(7) **parishioner**
-(8) [[congregant]]
-(10) [[diocese]]
-(11) [[denizen]]
-(13) [[neighbour]]
-(15) [[geography]]
+* (1) [[ecology]]
+* (2) [[economy]]
+* (4) [[vestry]]
+* (5) [[parish]]
+* (7) **parishioner**
+* (8) [[congregant]]
+* (10) [[diocese]]
+* (11) [[denizen]]
+* (13) [[neighbour]]
+* (15) [[geography]]
 
 ### discovery value
 Root Sibling of *Ecology* & *Economy* ("Dwelling Beside") — Unpacks **parishioner** (**16 Scrabble points**, attested **1458** from Greek *paroikía* < *pará* + *oîkos* "house"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -28211,12 +27787,10 @@ Root Sibling of *Ecology* & *Economy* ("Dwelling Beside") — Unpacks **parishio
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-parish
+## parish
 
-noun (local governance, geography, Louisiana & Greek *paroikía*) · /ˈpær.ɪʃ/ · 6 letters · Local Governance, Historical Geography & Classical Greek / Small Administrative or Ecclesiastical District Having Its Own Church and Local Care · Continuum Seed (1 of 4 for parishioner)
+*noun* · (local governance, geography, Louisiana & Greek *paroikía*) · /ˈpær.ɪʃ/ · 6 letters · Local Governance, Historical Geography & Classical Greek / Small Administrative or Ecclesiastical District Having Its Own Church and Local Care · Continuum Seed (1 of 4 for parishioner)
 
 ### etymology
 Borrowed into English in the **late 13th / early 14th century** (attested **c. 1300**, *parosche*) via **Old French *paroisse*** and **Late Latin *parochia / paroecia*** from **Ancient Greek *paroikía*** (παροικία) = **"neighbourhood, district, community of sojourners living beside one another"** (formed from **pará** = *"beside, near"* + **oîkos** = *"house, home"*, exact root sibling of **parishioner**, **economy**, **ecology**, and **ecumenical**!). Serving for centuries as the **fundamental building block of local self-government** across England, Scotland, Ireland, colonial Australia (Cumberland County parishes), and the **U.S. state of Louisiana** (where counties are still called **parishes**!), **parish** grounds human belonging in walkable neighbourhood scale!
@@ -28306,16 +27880,16 @@ parish etymology Greek paroikia oikos Louisiana parish beating the bounds geogra
 </details>
 
 ### lexomasticon continuum
-(1) [[ecology]]
-(2) [[economy]]
-(4) [[county]]
-(5) [[vestry]]
-(7) **parish**
-(8) [[parishioner]]
-(10) [[diocese]]
-(11) [[denizen]]
-(13) [[neighbourhood]]
-(15) [[geography]]
+* (1) [[ecology]]
+* (2) [[economy]]
+* (4) [[county]]
+* (5) [[vestry]]
+* (7) **parish**
+* (8) [[parishioner]]
+* (10) [[diocese]]
+* (11) [[denizen]]
+* (13) [[neighbourhood]]
+* (15) [[geography]]
 
 ### discovery value
 Six-Letter Isogram & Cornerstone of Local Geography — Unpacks **parish** (all 6 letters unique, attested **c. 1300** from Greek *paroikía* < *pará* + *oîkos* "house"), standing as Continuum Seed **1 of 4** for **parishioner** at central fulcrum `(7)`!
@@ -28325,12 +27899,10 @@ Six-Letter Isogram & Cornerstone of Local Geography — Unpacks **parish** (all 
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-vestry
+## vestry
 
-noun (civic democracy, parish governance, robes & Latin *vestiārium*) · /ˈves.tri/ · 6 letters · Local Civic History, Architecture & Classical Latin / Room in a Church for Robes and Vessels — or the Elected Committee of Parishioners Governing Local Affairs · Continuum Seed (2 of 4 for parishioner)
+*noun* · (civic democracy, parish governance, robes & Latin *vestiārium*) · /ˈves.tri/ · 6 letters · Local Civic History, Architecture & Classical Latin / Room in a Church for Robes and Vessels — or the Elected Committee of Parishioners Governing Local Affairs · Continuum Seed (2 of 4 for parishioner)
 
 ### etymology
 Borrowed into English in the **mid-14th century** (attested **c. 1350**) via **Old French *vestiaire*** from **Latin *vestiārium*** = **"wardrobe, clothes-chest, room where garments are kept"** (neuter noun from **Latin *vestiārius*** = *"pertaining to clothing"*, derived from **Latin *vestis*** = *"garment, robe, clothing"*, rooted in **Proto-Indo-European *wes-** = *"to clothe"*, exact root sibling of **vest**, **vestment**, **invest**, **divest**, **travesty**, and **wear**!). Because **parishioners met in the church's robing room (*vestry*) to debate local taxes, poor relief, and road repairs**, **vestry** evolved into **one of the earliest cradles of grassroots representative democracy** in the English-speaking world!
@@ -28420,16 +27992,16 @@ vestry etymology Latin vestiarium vestis parish council local democracy history
 </details>
 
 ### lexomasticon continuum
-(1) [[vest]]
-(2) [[invest]]
-(4) [[sacristy]]
-(5) [[parish]]
-(7) **vestry**
-(8) [[parishioner]]
-(10) [[council]]
-(11) [[governance]]
-(13) [[democracy]]
-(15) [[history]]
+* (1) [[vest]]
+* (2) [[invest]]
+* (4) [[sacristy]]
+* (5) [[parish]]
+* (7) **vestry**
+* (8) [[parishioner]]
+* (10) [[council]]
+* (11) [[governance]]
+* (13) [[democracy]]
+* (15) [[history]]
 
 ### discovery value
 Six-Letter V+Y Isogram Turning a Robe-Room into Local Democracy — Unpacks **vestry** (all 6 letters unique, attested **c. 1350** from Latin *vestiārium* < *vestis* "garment"), standing as Continuum Seed **2 of 4** for **parishioner** at central fulcrum `(7)`!
@@ -28439,12 +28011,10 @@ Six-Letter V+Y Isogram Turning a Robe-Room into Local Democracy — Unpacks **ve
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** V-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-diocese
+## diocese
 
-noun (Roman imperial administration, geography & Greek *dioíkēsis*) · /ˈdaɪ.ə.sɪs/ · 7 letters · Roman Imperial History, Ecclesiology & Classical Greek / Regional District Under the Pastoral Care of a Bishop — Comprising Multiple Parishes · Continuum Seed (3 of 4 for parishioner)
+*noun* · (Roman imperial administration, geography & Greek *dioíkēsis*) · /ˈdaɪ.ə.sɪs/ · 7 letters · Roman Imperial History, Ecclesiology & Classical Greek / Regional District Under the Pastoral Care of a Bishop — Comprising Multiple Parishes · Continuum Seed (3 of 4 for parishioner)
 
 ### etymology
 Borrowed into English in the **mid-14th century** (attested **c. 1360**) via **Old French *diocese*** and **Late Latin *dioecēsis*** from **Ancient Greek *dioíkēsis*** (διοίκησις) = **"administration, housekeeping, governance, provincial district"** (derived from **dioikeîn** = *"to manage a household, govern, administer"*, formed from **diá** = *"through, throughout"* + **oikeîn** = *"to inhabit, manage a house"*, from **oîkos** = *"house, home"*, exact root sibling of **parish** [*pará* + *oîkos*], **parishioner**, **economy** [*oikonomía*], and **ecology**!). Originally a **secular Roman imperial administrative province** reorganised by Emperor **Diocletian** around **293 CE** before being adopted by the Christian church, **diocese** scales the Greek *oîkos* ("house") metaphor from a single **parish** neighbourhood to an entire region!
@@ -28534,16 +28104,16 @@ diocese etymology Greek dioikesis oikos Diocletian Roman Empire parish bishopric
 </details>
 
 ### lexomasticon continuum
-(1) [[economy]]
-(2) [[province]]
-(4) [[parish]]
-(5) [[parishioner]]
-(7) **diocese**
-(8) [[bishopric]]
-(10) [[administration]]
-(11) [[see]]
-(13) [[geography]]
-(15) [[history]]
+* (1) [[economy]]
+* (2) [[province]]
+* (4) [[parish]]
+* (5) [[parishioner]]
+* (7) **diocese**
+* (8) [[bishopric]]
+* (10) [[administration]]
+* (11) [[see]]
+* (13) [[geography]]
+* (15) [[history]]
 
 ### discovery value
 Diocletian's Roman Province Turned Regional See — Unpacks **diocese** (attested **c. 1360** from Greek *dioíkēsis* < *diá* + *oîkos* "house", sharing its root with *parish* and *economy*), standing as Continuum Seed **3 of 4** for **parishioner** at central fulcrum `(7)`!
@@ -28553,10 +28123,8 @@ Diocletian's Roman Province Turned Regional See — Unpacks **diocese** (atteste
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-denizen
+## denizen
 
 noun & verb (law, ecology, citizenship & Old French *deinz*) · /ˈden.ɪ.zən/ · 7 letters · Legal History, Ecology & Anglo-Norman Philology / Inhabitant or Occupant of a Particular Place — Originally an Insider Granted Resident Rights · Continuum Seed (4 of 4 for parishioner)
 
@@ -28648,16 +28216,16 @@ denizen etymology Anglo-Norman deinzein de intus citizen foreigner inhabitant ec
 </details>
 
 ### lexomasticon continuum
-(1) [[interior]]
-(2) [[citizen]]
-(4) [[resident]]
-(5) [[parish]]
-(7) **denizen**
-(8) [[parishioner]]
-(10) [[inhabitant]]
-(11) [[native]]
-(13) [[ecology]]
-(15) [[history]]
+* (1) [[interior]]
+* (2) [[citizen]]
+* (4) [[resident]]
+* (5) [[parish]]
+* (7) **denizen**
+* (8) [[parishioner]]
+* (10) [[inhabitant]]
+* (11) [[native]]
+* (13) [[ecology]]
+* (15) [[history]]
 
 ### discovery value
 Seventeen-Point Z-Bearing Spatial Pair to *Foreigner* — Unpacks **denizen** (**17 Scrabble points** with **Z**, attested **1455** from Anglo-Norman *deinzein* < Late Latin *dē intus* "from within"), closing the 4-card continuum for **parishioner** at central fulcrum `(7)`!
@@ -28667,12 +28235,10 @@ Seventeen-Point Z-Bearing Spatial Pair to *Foreigner* — Unpacks **denizen** (*
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Pharisee
+## Pharisee
 
-noun (Second Temple Jewish history, Hebrew *Pĕrūšīm*, oral Torah & historical semantics) · /ˈfær.ɪ.siː/ · 8 letters · Second Temple Jewish History, Rabbinic Judaism & Historical Semantics / Member of an Ancient Jewish School Devoted to Oral Torah and Lay Holiness — Also a Literary Term for Self-Righteous Formalism · Primary Seed
+*noun* · (Second Temple Jewish history, Hebrew *Pĕrūšīm*, oral Torah & historical semantics) · /ˈfær.ɪ.siː/ · 8 letters · Second Temple Jewish History, Rabbinic Judaism & Historical Semantics / Member of an Ancient Jewish School Devoted to Oral Torah and Lay Holiness — Also a Literary Term for Self-Righteous Formalism · Primary Seed
 
 ### etymology
 Inherited into Old English (**c. 950**, *Fariseus*) via **Late Latin *Pharisaeus*** and **Ancient Greek *Pharisaîos*** (Φαρισαῖος) from **Aramaic *pĕrīšayyā*** / **Hebrew *Pĕrūšīm*** (פְּרוּשִׁים) = **"those set apart, separated ones, interpreters"** (passive participle of **Hebrew *pāraš*** = *"to separate, set apart, distinguish, expound clearly"*!). Historically, the **Pharisees** were a **progressive, lay-led reform movement in Second Temple Judea** (2nd century BCE – 1st century CE) who democratised priestly purity for everyday artisans, championed the **Oral Torah** (*Mishnah*), resurrection, and free will, and laid the direct foundations of **Rabbinic Judaism**—even as New Testament polemics later gave lowercase **pharisee** the secondary literary sense of **"sanctimonious formalist"**!
@@ -28762,16 +28328,16 @@ Pharisee etymology Hebrew Perushim parash Second Temple Hillel Sadducee Essene
 </details>
 
 ### lexomasticon continuum
-(1) [[Torah]]
-(2) [[Mishnah]]
-(4) [[Essene]]
-(5) [[Sadducee]]
-(7) **Pharisee**
-(8) [[rabbi]]
-(10) [[sanctimonious]]
-(11) [[legalism]]
-(13) [[semantics]]
-(15) [[history]]
+* (1) [[Torah]]
+* (2) [[Mishnah]]
+* (4) [[Essene]]
+* (5) [[Sadducee]]
+* (7) **Pharisee**
+* (8) [[rabbi]]
+* (10) [[sanctimonious]]
+* (11) [[legalism]]
+* (13) [[semantics]]
+* (15) [[history]]
 
 ### discovery value
 Second Temple Bridge to Rabbinic Judaism & Semantic Nuance — Unpacks **Pharisee** (attested **c. 950** from Hebrew *Pĕrūšīm* "those set apart/expounded"), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
@@ -28781,12 +28347,10 @@ Second Temple Bridge to Rabbinic Judaism & Semantic Nuance — Unpacks **Pharise
 * **Entry Status:** Primary Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
-```
-Sadducee
+## Sadducee
 
-noun (Second Temple Jewish history, Zadokite priesthood & Hebrew *Ṣĕdūqīm*) · /ˈsæd.jʊ.siː/ · 8 letters · Second Temple Jewish History & Biblical Philology / Member of the Aristocratic Temple-Priestly Party in Ancient Judea — Chief Historical Counterpart to the Pharisees · Continuum Seed (1 of 4 for Pharisee)
+*noun* · (Second Temple Jewish history, Zadokite priesthood & Hebrew *Ṣĕdūqīm*) · /ˈsæd.jʊ.siː/ · 8 letters · Second Temple Jewish History & Biblical Philology / Member of the Aristocratic Temple-Priestly Party in Ancient Judea — Chief Historical Counterpart to the Pharisees · Continuum Seed (1 of 4 for Pharisee)
 
 ### etymology
 Inherited into Old English (**c. 950**, *Sadduceus*) via **Late Latin *Sadducaeus*** and **Ancient Greek *Saddoukaîos*** (Σαδδουκαῖος) from **Hebrew *Ṣĕdūqīm*** (צְדוּקִים) = **"descendants or adherents of Zadok"** (derived from **Ṣādōq** [צָדוֹק] = *"righteous, just"*, the high priest anointed by King David and King Solomon in 1 Kings 1:39, whose priestly lineage—the **Zadokites**—administered the Jerusalem Temple!). Forming the **classic historical foil to the *Pharisees*** in Second Temple Judea, the **Sadducees** were conservative priestly aristocrats who accepted only the written Torah (Pentateuch), rejected Pharisaic Oral Law and belief in resurrection, and vanished as an institution after the Temple's destruction in 70 CE!
@@ -28876,16 +28440,16 @@ Sadducee etymology Hebrew Tseduqim Zadok high priest Pharisee Essene Josephus
 </details>
 
 ### lexomasticon continuum
-(1) [[Zadok]]
-(2) [[priesthood]]
-(4) [[Torah]]
-(5) [[Essene]]
-(7) **Sadducee**
-(8) [[Pharisee]]
-(10) [[rabbi]]
-(11) [[Josephus]]
-(13) [[scripture]]
-(15) [[history]]
+* (1) [[Zadok]]
+* (2) [[priesthood]]
+* (4) [[Torah]]
+* (5) [[Essene]]
+* (7) **Sadducee**
+* (8) [[Pharisee]]
+* (10) [[rabbi]]
+* (11) [[Josephus]]
+* (13) [[scripture]]
+* (15) [[history]]
 
 ### discovery value
 Zadokite Foil to the *Pharisees* in Second Temple Judea — Unpacks **Sadducee** (attested **c. 950** from Hebrew *Ṣĕdūqīm* < High Priest *Zadok*), standing as Continuum Seed **1 of 4** for **Pharisee** at central fulcrum `(7)`!
@@ -28895,5 +28459,4 @@ Zadokite Foil to the *Pharisees* in Second Temple Judea — Unpacks **Sadducee**
 * **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format
-```
 
