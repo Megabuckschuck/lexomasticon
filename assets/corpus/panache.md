@@ -8,10 +8,10 @@ Borrowed into English from French panache ("tuft of feathers on a helmet, flambo
 
 ### definitions
 
-Elementary Definition: Dashing confidence, lively flair, and unmistakable style—doing something difficult with effortless grace and a flourish.
-Standard Definition: (Style & Character) Flamboyant confidence of style or manner; verve; originally, a tuft or plume of feathers worn on a helmet or hat.
-Advanced Definition: A literary-aesthetic ethos (from Henry IV of France's rallying cry "Ralliez-vous à mon panache blanc!" to Rostand's Cyrano) uniting fearless wit, moral integrity, and effortless stylistic flourish under pressure.
-Lexomasticon Definition: A white plume riding high through the storm—the rare alchemy of courage, humour, and effortless grace that turns mere competence into unforgettable style.
+* **Elementary Definition: Dashing confidence, lively flair, and unmistakable style—doing something difficult with effortless grace and a flourish.
+* **Standard Definition: (Style & Character) Flamboyant confidence of style or manner; verve; originally, a tuft or plume of feathers worn on a helmet or hat.
+* **Advanced Definition: A literary-aesthetic ethos (from Henry IV of France's rallying cry "Ralliez-vous à mon panache blanc!" to Rostand's Cyrano) uniting fearless wit, moral integrity, and effortless stylistic flourish under pressure.
+* **Lexomasticon Definition: A white plume riding high through the storm—the rare alchemy of courage, humour, and effortless grace that turns mere competence into unforgettable style.
 
 ### usage examples
 
