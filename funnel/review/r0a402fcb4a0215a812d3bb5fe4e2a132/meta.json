@@ -1,0 +1,30 @@
+{
+  "id": "r0a402fcb4a0215a812d3bb5fe4e2a132",
+  "slug": "southwick-jog",
+  "title": "Southwick Jog",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "Southwick Jog"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "salient, panhandle, notch, exclave, border, cartography, survey, enclave, parallel, straight-border, survey-line, boundary-kink, corridor"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Southwick Jog"
+    }
+  ]
+}

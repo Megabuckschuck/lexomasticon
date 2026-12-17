@@ -1,0 +1,25 @@
+{
+  "id": "r8c276768d136e3f7eb3c2405a549f69e",
+  "slug": "apotheosis",
+  "title": "apotheosis",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 181,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "apotheosis"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "apotheosise, theology, pantheon, enthusiasm, pinnacle, deification, transcendence, nadir, foundation, ascent, milestone, paragon"
+    }
+  ]
+}

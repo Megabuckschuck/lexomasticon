@@ -1,0 +1,25 @@
+{
+  "id": "r1878bf072dd2965f2c6909b29bf71aff",
+  "slug": "assuage",
+  "title": "assuage",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 57,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "assuage"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "assuagement, assuager, suave, mitigate, soothe, aggravate, inflame, tranquillise"
+    }
+  ]
+}

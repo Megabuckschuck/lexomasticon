@@ -1,0 +1,30 @@
+{
+  "id": "rf8f5b3492e524eca762985b096c71f63",
+  "slug": "cabinda",
+  "title": "Cabinda",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 6,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "Cabinda"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exclave, corridor, estuary, Angola, Congo-River, enclave, coastline, border, contiguous-coast, peninsula, salient, coastal-corridor, pene-exclave, kaliningrad, overseas-territory, island-province, archipelago"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Angola, Congo-River, Cabinda"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rd3f052a0bcbfccbb26412919ef9eed64",
+  "slug": "gravitas",
+  "title": "gravitas",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 25,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gravitas"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "grave, gravitate, authenticity, affectation, clout-chasing, cringe"
+    }
+  ]
+}

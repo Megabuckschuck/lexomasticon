@@ -1,0 +1,25 @@
+{
+  "id": "rab9941d808333acb5751bc7c6c1bddcd",
+  "slug": "apricity",
+  "title": "apricity",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 155,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "apricity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "aprication, sunbeam, insolation, solstice, bask, balmy, permafrost, springtime, heatwave"
+    }
+  ]
+}

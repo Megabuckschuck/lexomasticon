@@ -1,0 +1,25 @@
+{
+  "id": "r9d93265675ec2023678ab11a434955cf",
+  "slug": "callipygian",
+  "title": "callipygian",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 158,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "callipygian"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "calligraphy, kaleidoscope, steatopygia, callipygous, sculpture, Aphrodite, proportion, classical, euphemism, plain, symmetrical, graceful, sculptural, idealised, sublime"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Aphrodite"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r9e98fed17b108f2e2365b4c0042d4d2f",
+  "slug": "palaeography",
+  "title": "palaeography",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 88,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "palaeography"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "palaeographer, palaeographic, palaeographical, codicology, manuscript, parchment, papyrus, quill, decipherment"
+    }
+  ]
+}

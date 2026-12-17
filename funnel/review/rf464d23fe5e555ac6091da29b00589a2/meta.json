@@ -1,0 +1,25 @@
+{
+  "id": "rf464d23fe5e555ac6091da29b00589a2",
+  "slug": "chiaroscuro",
+  "title": "chiaroscuro",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 171,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "chiaroscuro"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "clarify, obscure, contrast, shadow, luminance, Caravaggio, silhouette, highlight, glare, daylight, shading, nocturne, pitch-black"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Caravaggio"
+    }
+  ]
+}

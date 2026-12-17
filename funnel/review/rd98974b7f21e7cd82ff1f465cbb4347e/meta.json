@@ -1,0 +1,20 @@
+{
+  "id": "rd98974b7f21e7cd82ff1f465cbb4347e",
+  "slug": "perspicacious",
+  "title": "perspicacious",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 179,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "perspicacious"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "perspicacity, perspicaciously, inspect, spectacle, shrewd, discerning, incisive, sagacious, acute, obtuse, observant, perceptive, clairvoyant"
+    }
+  ]
+}

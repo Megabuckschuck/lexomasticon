@@ -1,0 +1,30 @@
+{
+  "id": "r724ffefc80910bba1940ac0a1b8e24b7",
+  "slug": "ubiquitous",
+  "title": "ubiquitous",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 175,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ubiquitous"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ubiquity, ubiquitously, ubiquitousness, ubiquitin, omnipresent, pervasive, universal, rife, widespread, epidemic, nonexistent, unique, rare, sporadic, common, infinite"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "localized → localised"
+    }
+  ]
+}

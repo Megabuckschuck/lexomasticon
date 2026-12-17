@@ -1,0 +1,25 @@
+{
+  "id": "rb41616ac27655fd1bda3aa110729e8d2",
+  "slug": "liminal",
+  "title": "liminal",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 162,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "liminal"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "subliminal, preliminary, eliminate, interstice, cusp, borderland, origin, departure, metamorphosis, arrival, destination"
+    }
+  ]
+}

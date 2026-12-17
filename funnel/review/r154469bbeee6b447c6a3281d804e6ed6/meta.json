@@ -1,0 +1,25 @@
+{
+  "id": "r154469bbeee6b447c6a3281d804e6ed6",
+  "slug": "sprezzatura",
+  "title": "sprezzatura",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 23,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sprezzatura"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sprezzatura-style, artifice, authenticity, affectation, clout-chasing, cringe"
+    }
+  ]
+}

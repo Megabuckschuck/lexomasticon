@@ -1,0 +1,25 @@
+{
+  "id": "rc50eb60b6b85d8cf527be1ff496c0c1b",
+  "slug": "bafflegab",
+  "title": "bafflegab",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 86,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "bafflegab"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "baffle, gab, jargon, officialese, verbiage, bureaucratese, candour, clarity, plain-English"
+    }
+  ]
+}

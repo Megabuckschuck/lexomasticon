@@ -1,0 +1,25 @@
+{
+  "id": "r17f95f33a5463b9312f212b22a4562ec",
+  "slug": "serendipity",
+  "title": "serendipity",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 173,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "serendipity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "serendipitous, serendipitously, Serendip, fortuity, windfall, discovery, chance, providence, misfortune, coincidence, luck, eureka"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Serendip"
+    }
+  ]
+}

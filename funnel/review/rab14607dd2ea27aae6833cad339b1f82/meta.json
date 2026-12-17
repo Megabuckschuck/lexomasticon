@@ -1,0 +1,30 @@
+{
+  "id": "rab14607dd2ea27aae6833cad339b1f82",
+  "slug": "epigraphy",
+  "title": "epigraphy",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 87,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "epigraphy"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "epigraph, epigraphic, epigraphist, epigram, inscription, archaeology, stele, pictogram, Rosetta-Stone, decipherment"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Rosetta-Stone"
+    }
+  ]
+}

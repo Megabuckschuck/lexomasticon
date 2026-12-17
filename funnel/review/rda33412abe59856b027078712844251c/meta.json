@@ -1,0 +1,25 @@
+{
+  "id": "rda33412abe59856b027078712844251c",
+  "slug": "petrichor",
+  "title": "petrichor",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 154,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "petrichor"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "petrify, petroleum, ichor, geosmin, ozone, downpour, aroma, drought, dust, monsoon"
+    }
+  ]
+}

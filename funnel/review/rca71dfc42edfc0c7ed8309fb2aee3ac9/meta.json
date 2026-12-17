@@ -1,0 +1,30 @@
+{
+  "id": "rca71dfc42edfc0c7ed8309fb2aee3ac9",
+  "slug": "tessellation",
+  "title": "tessellation",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 152,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "tessellation"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tessellate, tessellated, tessera, mosaic, polygon, lattice, parquetry, scatter, grid, Penrose-tiling, quasicrystal, aperiodicity"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Einstein-tile, Spectre, Penrose-tiling"
+    }
+  ]
+}

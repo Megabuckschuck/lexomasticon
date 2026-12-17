@@ -1,0 +1,25 @@
+{
+  "id": "ree98db0511368438aaa1d129ae31233e",
+  "slug": "chinch",
+  "title": "chinch",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 148,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "chinch"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "chinch-bug, cinch, cimicosis, bedbug, aphid, weevil, hemiptera, blight, infestation, pollinator, ladybird, mite, beetle, locust"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r3234f4dc69db18217059329bcb8a7857",
+  "slug": "adjacent",
+  "title": "adjacent",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "adjacent"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "adjacency, adjacently, juxtaposed, neighbouring, remote, detached, coalescent, seamless"
+    }
+  ]
+}

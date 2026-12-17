@@ -1,0 +1,25 @@
+{
+  "id": "r6f5a456d5f2444050a1de906ef065e41",
+  "slug": "phantasmagoria",
+  "title": "phantasmagoria",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 174,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "phantasmagoria"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "phantasmagoric, phantasmagorical, phantasm, phantom, fantasy, illusion, hallucination, kaleidoscope, apparition, spectacle, clarity, glimpse, daydream, mirage, delirium"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r42a1b7baaf73f1e8444c67102182ba8d",
+  "slug": "gamp",
+  "title": "gamp",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 135,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gamp"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gamps, umbrella, Dickensian, raincoat, shelter, parachute"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Dickensian"
+    }
+  ]
+}

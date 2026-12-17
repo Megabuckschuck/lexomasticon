@@ -1,0 +1,20 @@
+{
+  "id": "rd09b5223b3ea5d39d7f12c5b0f928cf2",
+  "slug": "sonder",
+  "title": "sonder",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 163,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sonder"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sonderful, obscure-sorrows, empathy, subjectivity, humanity, solipsism, egocentrism, curiosity, compassion, oneness"
+    }
+  ]
+}

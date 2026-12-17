@@ -1,0 +1,30 @@
+{
+  "id": "rde90caa5c3c53e35c758597fd6980a77",
+  "slug": "valence",
+  "title": "valence",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 77,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "Use code with caution."
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "valence"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "valency, valent, covalent, ambivalent, bond, atom, electron, syntax, inertness, molecule, polymer"
+    }
+  ]
+}

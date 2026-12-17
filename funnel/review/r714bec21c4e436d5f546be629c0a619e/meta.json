@@ -1,0 +1,25 @@
+{
+  "id": "r714bec21c4e436d5f546be629c0a619e",
+  "slug": "taciturn",
+  "title": "taciturn",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 10,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "taciturn"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "taciturnly, tacit, mute, silence, garrulous, chatty"
+    }
+  ]
+}

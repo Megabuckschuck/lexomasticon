@@ -1,0 +1,25 @@
+{
+  "id": "ra10e45d20ee8eb05eba23fbc290d6aae",
+  "slug": "defenestrate",
+  "title": "defenestrate",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 157,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "defenestrate"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fenestration, fenestral, oust, depose, expel, casement, resign, retire, dismiss, unseat, overthrow"
+    }
+  ]
+}

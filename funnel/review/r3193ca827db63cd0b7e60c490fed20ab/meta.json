@@ -1,0 +1,25 @@
+{
+  "id": "r3193ca827db63cd0b7e60c490fed20ab",
+  "slug": "utopia",
+  "title": "utopia",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 108,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "utopia"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "utopian, utopianism, dystopia, eutopia, paradise, ideal, republic, reform, perfection"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Arcadia, Elysium"
+    }
+  ]
+}

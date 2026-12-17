@@ -1,0 +1,25 @@
+{
+  "id": "r15e7f687ebe620771b025678b329a6d1",
+  "slug": "psithurism",
+  "title": "psithurism",
+  "source": "funnel/inbox/Funnel Inbox 15.md",
+  "piece": 164,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "psithurism"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "psithurisma, psithurous, rustle, breeze, foliage, whisper, dead-calm, stillness, sough, wind, gust, gale"
+    }
+  ]
+}
