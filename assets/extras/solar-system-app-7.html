@@ -226,6 +226,318 @@
         font-size: 15px;
       }
     }
+    .geo-mode-btn.active { background: #66fcf1 !important; color: #0b0c10 !important; }
+<style>
+ :root {
+  --lex-bg: #0b0c10;
+  --lex-card: #1f2833;
+  --lex-card-alt: #16202c;
+  --lex-border: #2e3b4b;
+  --lex-cyan: #66fcf1;
+  --lex-cyan-glow: rgba(102, 252, 241, 0.22);
+  --lex-text: #ffffff;
+  --lex-muted: #9aa5b1;
+}
+
+  /* Trigger Button (Place inside your Earth fact card or control bar) */
+  .earth-geo-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(56, 189, 248, 0.12);
+    color: var(--lex-cyan);
+    border: 1px solid var(--lex-cyan);
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 0 12px var(--lex-cyan-glow);
+  }
+  .earth-geo-trigger:hover {
+    background: var(--lex-cyan);
+    color: #06101c;
+  }
+
+  /* Backdrop & Slide-Out Drawer */
+  .geo-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 9, 15, 0.72);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 998;
+  }
+  .geo-backdrop.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .geo-drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: min(520px, 100vw);
+    height: 100dvh;
+    background: var(--lex-bg);
+    border-left: 1px solid var(--lex-border);
+    box-shadow: -16px 0 40px rgba(0, 0, 0, 0.65);
+    transform: translateX(100%);
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    color: var(--lex-text);
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  .geo-drawer.open {
+    transform: translateX(0);
+  }
+
+  .geo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--lex-border);
+    background: var(--lex-card);
+  }
+  .geo-header h2 {
+    margin: 0;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--lex-cyan);
+  }
+  .geo-close {
+    background: transparent;
+    border: 1px solid var(--lex-border);
+    color: var(--lex-muted);
+    border-radius: 6px;
+    width: 32px;
+    height: 32px;
+    font-size: 1.1rem;
+    cursor: pointer;
+  }
+  .geo-close:hover {
+    color: #fff;
+    border-color: var(--lex-cyan);
+  }
+
+  .geo-body {
+    padding: 18px 20px 28px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* Mode Tabs */
+  .geo-modes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    background: var(--lex-card);
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid var(--lex-border);
+  }
+  .geo-mode-btn {
+    background: transparent;
+    border: none;
+    color: var(--lex-muted);
+    padding: 8px 6px;
+    border-radius: 7px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .geo-mode-btn.active {
+    background: var(--lex-cyan);
+    color: #07121e;
+  }
+
+  /* Portal Cards */
+  .portal-card {
+    background: var(--lex-card);
+    border: 1px solid var(--lex-border);
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .portal-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--lex-cyan);
+  }
+  .portal-badge {
+    font-size: 0.72rem;
+    color: var(--lex-muted);
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  .portal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .portal-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .portal-field.full {
+    grid-column: 1 / -1;
+  }
+  .portal-field label {
+    font-size: 0.72rem;
+    color: var(--lex-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .portal-field input,
+  .portal-field select {
+    background: var(--lex-bg);
+    border: 1px solid var(--lex-border);
+    color: var(--lex-text);
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 0.88rem;
+    outline: none;
+  }
+  .portal-field input:focus,
+  .portal-field select:focus {
+    border-color: var(--lex-cyan);
+    box-shadow: 0 0 0 2px var(--lex-cyan-glow);
+  }
+  .portal-field input:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  /* Mini Map */
+  .geo-map-wrap {
+    background: var(--lex-card);
+    border: 1px solid var(--lex-border);
+    border-radius: 12px;
+    padding: 10px;
+  }
+  .geo-map-svg {
+    width: 100%;
+    height: 130px;
+    display: block;
+    background: #080d14;
+    border-radius: 8px;
+  }
+
+  /* Results Grid */
+  .geo-results {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .result-box {
+    background: var(--lex-card-alt);
+    border: 1px solid var(--lex-border);
+    border-radius: 10px;
+    padding: 12px;
+  }
+  .result-box.wide {
+    grid-column: 1 / -1;
+  }
+  .result-label {
+    font-size: 0.72rem;
+    color: var(--lex-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 4px;
+  }
+  .result-value {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #fff;
+  }
+  .result-sub {
+    font-size: 0.78rem;
+    color: var(--lex-cyan);
+    margin-top: 3px;
+  }
+    /* === PILL BUBBLE INPUTS & MULTI-TOWN DROPDOWN === */
+.city-bubble-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #0b0c10;
+  border: 1px solid #66fcf1;
+  border-radius: 999px;
+  padding: 2px 10px 2px 14px;
+  box-shadow: 0 0 12px rgba(102, 252, 241, 0.18);
+}
+.city-bubble-wrap:focus-within {
+  box-shadow: 0 0 0 2px rgba(102, 252, 241, 0.35);
+}
+.city-bubble-input {
+  flex: 1;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #ffffff !important;
+  font-size: 0.9rem;
+  padding: 6px 4px !important;
+  outline: none;
+}
+.city-clear-btn {
+  background: rgba(102, 252, 241, 0.16);
+  color: #66fcf1;
+  border: none;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 0.72rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.city-clear-btn:hover { background: #66fcf1; color: #0b0c10; }
+.city-dropdown {
+  display: none;
+  width: 100%;
+  margin-top: 6px;
+  max-height: 210px;
+  overflow-y: auto;
+  background: #131a24;
+  border: 1px solid #66fcf1;
+  border-radius: 10px;
+  z-index: 1005;
+}
+.city-dropdown.open { display: block; }
+.city-option {
+  padding: 9px 12px;
+  border-bottom: 1px solid #222e3d;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.city-option:last-child { border-bottom: none; }
+.city-option:hover { background: rgba(102, 252, 241, 0.14); }
+.city-opt-main { font-size: 0.84rem; font-weight: 600; color: #fff; }
+.city-opt-sub { font-size: 0.72rem; color: #9aa5b1; }
+.city-opt-coords { font-size: 0.72rem; color: #66fcf1; white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -233,10 +545,13 @@
     <div class="top-bar">
       <span class="app-badge">App 7 · Lexomasticon Axial Tilt Kinetic Engine</span>
       <div class="appendix-loader">
-        <span class="status-dot" id="matrixStatus">Built-in 8×12 Matrix</span>
+     <span class="status-dot" id="matrixStatus">Built-in 9x12 Matrix</span>
         <label class="file-btn" for="mdInput">Load .md Appendix</label>
         <input type="file" id="mdInput" accept=".md,.txt" hidden />
       </div>
+       <button id="earthGeoTrigger" class="earth-geo-trigger" type="button">
+      🌍 Earth Geodesic &amp; Time
+    </button>
     </div>
 
     <canvas id="kineticCanvas" width="680" height="145" title="Click any planet to jump directly to it"></canvas>
@@ -263,7 +578,7 @@
   </div>
 
   <script>
-    const PLANETS = ["Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"];
+    const PLANETS = ["Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto*"];
 
     const METRICS = [
       "Light Travel Time",
@@ -288,7 +603,8 @@
       Jupiter: 12.0,
       Saturn: 11.0,
       Uranus: -7.0,
-      Neptune: 10.0
+          Neptune: 10.0,
+    "Pluto*": -2.5
     };
 
     const AXIAL_TILTS = {
@@ -299,11 +615,12 @@
       Jupiter: (3.1 * Math.PI) / 180,
       Saturn: (26.7 * Math.PI) / 180,
       Uranus: (97.8 * Math.PI) / 180,
-      Neptune: (28.3 * Math.PI) / 180
+         Neptune: (28.3 * Math.PI) / 180,
+    "Pluto*": (122.53 * Math.PI) / 180
     };
 
-    const P_COLORS = ["#aaaaaa", "#e3bb76", "#2b82c9", "#e05a47", "#d4a373", "#e2bf7d", "#4b9cd3", "#3a6073"];
-    const P_SIZES = new Array(8, 12, 13, 10, 20, 17, 15, 14);
+  const P_COLORS = ["#aaaaaa", "#e3bb76", "#2b82c9", "#e05a47", "#d4a373", "#e2bf7d", "#4b9cd3", "#3f54ba", "#c9b39b"];
+  const P_SIZES = new Array(8, 12, 13, 10, 20, 17, 15, 14, 7);
 
     let dataMatrix = {
       Mercury: {
@@ -425,7 +742,20 @@
       "Flybys": "Voyager 2 remains the only spacecraft to fly past Neptune (August 1989).",
       "Factoid": "Neptune experiences ultra-violent supersonic wind storms reaching speeds up to 2,100 km/h."
     };
-
+dataMatrix["Pluto*"] = {
+    "Light Travel Time": "328.0 minutes (5.47 hours) from the Sun (average 5.91 billion km).",
+    "Orbit Duration": "247.9 Earth years — highly eccentric 17°-inclined Kuiper Belt orbit.",
+    "Surface Temperature": "-229 °C average — frozen nitrogen, methane, and carbon monoxide ices.",
+    "Radius & Circumference": "Mean radius: 1,188.3 km · Equatorial circumference: 7,466 km (smaller than Earth's Moon).",
+    "Speed of Rotation": "47.18 km/h retrograde (backward) — one sidereal day takes 6.387 Earth days.",
+    "Axial Tilt Angle": "122.53° — tipped onto its side with extreme retrograde rotation.",
+    "Moons": "5 known moons, led by Charon (half Pluto's size — mutually tidally locked binary system).",
+    "Distance to Earth": "4.28 billion km (closest) to 7.52 billion km.",
+    "Gravitational Pull": "0.62 m/s² (~6.3% of Earth's surface gravity).",
+    "Discovery": "Discovered 18 February 1930 by Clyde Tombaugh at Lowell Observatory; *reclassified by the IAU as a dwarf planet on 24 August 2006 after 76 years as the ninth planet.",
+    "Flybys": "NASA's New Horizons spacecraft flew past on 14 July 2015, revealing Sputnik Planitia's vast nitrogen-ice heart.",
+    "Factoid": "*Sent to the IAU 'detention room' on 24 August 2006 under Resolution B5, yet forever treasured as the ninth planet for over 76 years."
+  };
     const angles = {};
     PLANETS.forEach((p) => { angles[p] = 0.0; });
 
@@ -528,7 +858,7 @@
       let closestIdx = -1;
       let minDist = 34;
       PLANETS.forEach((_, i) => {
-        const cx = 75 + i * 75;
+        const cx = 68 + i * 66;
         const dist = Math.abs(clickX - cx);
         if (dist < minDist) {
           minDist = dist;
@@ -589,7 +919,7 @@
       ctx.restore();
 
       PLANETS.forEach((p, i) => {
-        const cx = 75 + i * 75;
+       const cx = 68 + i * 66;
         const cy = 62;
         const r = P_SIZES.at(i);
         const tilt = AXIAL_TILTS[p];
@@ -668,5 +998,546 @@
     updateSlideshowView();
     requestAnimationFrame(animateRotation);
   </script>
+
+<!-- ==================== 3. SLIDE-OUT DRAWER & DATALIST ==================== -->
+<div id="geoBackdrop" class="geo-backdrop"></div>
+
+<aside id="geoDrawer" class="geo-drawer" aria-label="Earth Geodesic Calculator">
+
+  <div class="geo-header">
+    <h2>🌍 Earth · Distance &amp; Time Engine</h2>
+    <button id="geoCloseBtn" class="geo-close" type="button" title="Close">✕</button>
+  </div>
+
+  <div class="geo-body">
+    <!-- Mode Selector -->
+    <div class="geo-modes" role="tablist">
+      <button class="geo-mode-btn active" data-mode="any" type="button">Any Two Places</button>
+      <button class="geo-mode-btn" data-mode="latitude" type="button">Along Latitude</button>
+      <button class="geo-mode-btn" data-mode="longitude" type="button">Prime Meridian / Long</button>
+    </div>
+
+    <!-- Extremity A Portal -->
+    <div class="portal-card">
+      <div class="portal-title">
+        <span>Extremity A · Origin</span>
+        <span id="utcBadgeA" class="portal-badge">UTC+10:00</span>
+      </div>
+      <div class="portal-grid">
+          <div class="portal-field full">
+          <label for="cityA">City / Town Search (Tap ✕ to clear)</label>
+          <div class="city-bubble-wrap">
+            <input id="cityA" class="city-bubble-input" type="text" autocomplete="off" placeholder="Type any town (e.g. Brighton)..." value="Brisbane, Australia" />
+            <button type="button" class="city-clear-btn" data-clear="A" title="Clear">✕</button>
+           </div>
+          <div id="dropA" class="city-dropdown"></div>
+
+        </div>
+        <div class="portal-field">
+          <label for="latA">Latitude (°N / -°S)</label>
+          <input id="latA" type="number" step="0.01" min="-90" max="90" value="-27.47" />
+        </div>
+        <div class="portal-field">
+          <label for="lonA">Longitude (°E / -°W)</label>
+          <input id="lonA" type="number" step="0.01" min="-180" max="180" value="153.03" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Extremity B Portal -->
+    <div class="portal-card">
+      <div class="portal-title">
+        <span>Extremity B · Destination</span>
+        <span id="utcBadgeB" class="portal-badge">UTC+00:00</span>
+      </div>
+      <div class="portal-grid">
+          <div class="portal-field full">
+          <label for="cityB">City / Town Search (Tap ✕ to clear)</label>
+          <div class="city-bubble-wrap">
+            <input id="cityB" class="city-bubble-input" type="text" autocomplete="off" placeholder="Type any town (e.g. Brighton)..." value="London (Greenwich), UK" />
+            <button type="button" class="city-clear-btn" data-clear="B" title="Clear">✕</button>
+                      </div>
+          <div id="dropB" class="city-dropdown"></div>
+
+        </div>
+        <div class="portal-field">
+          <label for="latB">Latitude (°N / -°S)</label>
+          <input id="latB" type="number" step="0.01" min="-90" max="90" value="51.48" />
+        </div>
+        <div class="portal-field">
+          <label for="lonB">Longitude (°E / -°W)</label>
+          <input id="lonB" type="number" step="0.01" min="-180" max="180" value="0.00" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Travel Speed Selector -->
+    <div class="portal-field">
+      <label for="travelMode">Transit Speed Reference</label>
+      <select id="travelMode">
+        <option value="850">Commercial Jetliner (~850 km/h)</option>
+        <option value="300">High-Speed Rail (~300 km/h)</option>
+        <option value="95">Highway Motor Vehicle (~95 km/h)</option>
+        <option value="28">Ocean Clipper / Liner (~28 km/h / 15 kn)</option>
+        <option value="5">Walking Pace (~5 km/h)</option>
+        <option value="1079252848">Light / Radio Signal (299,792 km/s)</option>
+      </select>
+    </div>
+
+    <!-- Equirectangular Mini-Map Preview -->
+    <div class="geo-map-wrap">
+      <svg id="geoMapSvg" class="geo-map-svg" viewBox="0 0 360 180" preserveAspectRatio="none">
+        <!-- Equator & Prime Meridian -->
+        <line x1="0" y1="90" x2="360" y2="90" stroke="#26384d" stroke-width="1" stroke-dasharray="3,3" />
+        <line x1="180" y1="0" x2="180" y2="180" stroke="#26384d" stroke-width="1" stroke-dasharray="3,3" />
+        <!-- Tropics -->
+        <line x1="0" y1="66.5" x2="360" y2="66.5" stroke="#1b2838" stroke-width="0.7" />
+        <line x1="0" y1="113.5" x2="360" y2="113.5" stroke="#1b2838" stroke-width="0.7" />
+        <!-- Path & Endpoints -->
+        <path id="geoArcPath" d="" fill="none" stroke="#38bdf8" stroke-width="2" />
+        <circle id="dotA" cx="333" cy="117" r="4.5" fill="#38bdf8" />
+        <circle id="dotB" cx="180" cy="38" r="4.5" fill="#f59e0b" />
+      </svg>
+    </div>
+
+   <!-- Computed Outputs -->
+    <div class="geo-results">
+      <div class="result-box">
+        <div id="distLabel" class="result-label">Great-Circle Distance</div>
+        <div id="distKm" class="result-value">— km</div>
+        <div id="distMi" class="result-sub">— miles</div>
+      </div>
+      <div class="result-box">
+        <div class="result-label">Time Zone Difference</div>
+        <div id="tzDiff" class="result-value">— hrs</div>
+        <div id="tzDetail" class="result-sub">A vs B offset</div>
+      </div>
+      <div class="result-box wide">
+        <div class="result-label">Estimated Travel Time</div>
+        <div id="travelTime" class="result-value">—</div>
+        <div id="arcNote" class="result-sub">Mean Earth radius: 6,371 km · Equatorial circumference: 40,075 km</div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<datalist id="lexCities"></datalist>
+
+<script>
+(() => {
+  const EARTH_RADIUS_KM = 6371;
+  const CITIES = [
+    { name: "Kingaroy, QLD, Australia", lat: -26.54, lon: 151.84, tz: 10 },
+    { name: "Brisbane, Australia", lat: -27.47, lon: 153.03, tz: 10 },
+    { name: "Sydney, Australia", lat: -33.87, lon: 151.21, tz: 10 },
+    { name: "Melbourne, Australia", lat: -37.81, lon: 144.96, tz: 10 },
+    { name: "Perth, Australia", lat: -31.95, lon: 115.86, tz: 8 },
+    { name: "Adelaide, Australia", lat: -34.93, lon: 138.60, tz: 9.5 },
+    { name: "Darwin, Australia", lat: -12.46, lon: 130.84, tz: 9.5 },
+    { name: "Auckland, New Zealand", lat: -36.85, lon: 174.76, tz: 12 },
+    { name: "London (Greenwich), UK", lat: 51.48, lon: 0.00, tz: 0 },
+    { name: "Accra (Prime Meridian), Ghana", lat: 5.56, lon: -0.20, tz: 0 },
+    { name: "Paris, France", lat: 48.86, lon: 2.35, tz: 1 },
+    { name: "Madrid, Spain", lat: 40.42, lon: -3.70, tz: 1 },
+    { name: "Rome, Italy", lat: 41.90, lon: 12.50, tz: 1 },
+    { name: "Reykjavik, Iceland", lat: 64.15, lon: -21.94, tz: 0 },
+    { name: "Cairo, Egypt", lat: 30.04, lon: 31.24, tz: 2 },
+    { name: "Nairobi, Kenya", lat: -1.29, lon: 36.82, tz: 3 },
+    { name: "Cape Town, South Africa", lat: -33.92, lon: 18.42, tz: 2 },
+    { name: "Tokyo, Japan", lat: 35.68, lon: 139.69, tz: 9 },
+    { name: "Singapore", lat: 1.35, lon: 103.82, tz: 8 },
+    { name: "Beijing, China", lat: 39.90, lon: 116.41, tz: 8 },
+    { name: "New Delhi, India", lat: 28.61, lon: 77.21, tz: 5.5 },
+    { name: "Dubai, UAE", lat: 25.20, lon: 55.27, tz: 4 },
+    { name: "New York, USA", lat: 40.71, lon: -74.01, tz: -5 },
+    { name: "Los Angeles, USA", lat: 34.05, lon: -118.24, tz: -8 },
+    { name: "Honolulu, Hawaii", lat: 21.31, lon: -157.86, tz: -10 },
+    { name: "Quito (Equator), Ecuador", lat: -0.18, lon: -78.47, tz: -5 },
+    { name: "São Paulo, Brazil", lat: -23.55, lon: -46.63, tz: -3 },
+    { name: "Ushuaia, Argentina", lat: -54.80, lon: -68.30, tz: -3 },
+    { name: "Longyearbyen, Svalbard", lat: 78.22, lon: 15.63, tz: 1 }
+  ];
+
+  const datalist = document.getElementById("lexCities");
+  CITIES.forEach(c => {
+    const opt = document.createElement("option");
+    opt.value = c.name;
+    datalist.appendChild(opt);
+  });
+
+  const drawer = document.getElementById("geoDrawer");
+  const backdrop = document.getElementById("geoBackdrop");
+  const trigger = document.getElementById("earthGeoTrigger");
+  const closeBtn = document.getElementById("geoCloseBtn");
+  const modeBtns = document.querySelectorAll(".geo-mode-btn");
+
+  const cityA = document.getElementById("cityA");
+  const latA = document.getElementById("latA");
+  const lonA = document.getElementById("lonA");
+  const utcBadgeA = document.getElementById("utcBadgeA");
+
+  const cityB = document.getElementById("cityB");
+  const latB = document.getElementById("latB");
+  const lonB = document.getElementById("lonB");
+  const utcBadgeB = document.getElementById("utcBadgeB");
+
+  const travelMode = document.getElementById("travelMode");
+  let activeMode = "any";
+  let tzA = 10;
+  let tzB = 0;
+
+  const toggleDrawer = (open) => {
+    drawer.classList.toggle("open", open);
+    backdrop.classList.toggle("open", open);
+  };
+  trigger.addEventListener("click", () => toggleDrawer(true));
+  closeBtn.addEventListener("click", () => toggleDrawer(false));
+  backdrop.addEventListener("click", () => toggleDrawer(false));
+
+  const toRad = d => (d * Math.PI) / 180;
+  const haversineKm = (la1, lo1, la2, lo2) => {
+    const dLat = toRad(la2 - la1);
+    const dLon = toRad(lo2 - lo1);
+    const a =
+      Math.sin(dLat / 2) ** 2 +
+      Math.cos(toRad(la1)) * Math.cos(toRad(la2)) * Math.sin(dLon / 2) ** 2;
+    return 2 * EARTH_RADIUS_KM * Math.asin(Math.min(1, Math.sqrt(a)));
+  };
+
+    const findNearestCity = (lat, lon) => {
+    const extra = typeof BUILTIN_PLACES !== "undefined"
+      ? BUILTIN_PLACES.map(p => ({
+          name: [p.name, p.admin1, p.country].filter(Boolean).join(", "),
+          lat: p.lat,
+          lon: p.lon,
+          tz: Math.round((p.utc_offset_seconds / 3600) * 2) / 2
+        }))
+      : [];
+    const pool = [...CITIES, ...extra];
+    let best = pool[0];
+    let minD = Infinity;
+    for (const c of pool) {
+      const d = haversineKm(lat, lon, c.lat, c.lon);
+      if (d < minD) {
+        minD = d;
+        best = c;
+      }
+    }
+    return { city: best, distKm: Math.round(minD) };
+  };
+
+  const formatUtc = (offset) => {
+    const sign = offset >= 0 ? "+" : "-";
+    const abs = Math.abs(offset);
+    const hrs = Math.floor(abs);
+    const mins = Math.round((abs - hrs) * 60);
+    return `UTC${sign}${String(hrs).padStart(2, "0")}:${String(mins).padStart(2, "0")}`;
+  };
+
+  const formatDuration = (hours) => {
+    if (hours < 1 / 60) return `${(hours * 3600).toFixed(3)} seconds`;
+    if (hours < 1) return `${Math.round(hours * 60)} mins`;
+    const d = Math.floor(hours / 24);
+    const h = Math.floor(hours % 24);
+    const m = Math.round((hours - Math.floor(hours)) * 60);
+    return d > 0 ? `${d}d ${h}h ${m}m` : `${h}h ${m}m`;
+  };
+
+  modeBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      modeBtns.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeMode = btn.dataset.mode;
+
+      latB.disabled = activeMode === "latitude";
+      lonB.disabled = activeMode === "longitude";
+
+      if (activeMode === "latitude") {
+        latB.value = latA.value;
+        syncFromCoords("B");
+      } else if (activeMode === "longitude") {
+        lonA.value = "0.00";
+        lonB.value = "0.00";
+        syncFromCoords("A");
+        syncFromCoords("B");
+      }
+      compute();
+    });
+  });
+
+  const syncFromCity = (which) => {
+    const input = which === "A" ? cityA : cityB;
+    const match = CITIES.find(c => c.name.toLowerCase() === input.value.trim().toLowerCase());
+    if (!match) return;
+
+    if (which === "A") {
+      latA.value = match.lat.toFixed(2);
+      if (activeMode !== "longitude") lonA.value = match.lon.toFixed(2);
+      tzA = match.tz;
+      if (activeMode === "latitude") {
+        latB.value = latA.value;
+        syncFromCoords("B");
+      }
+    } else {
+      if (activeMode !== "latitude") latB.value = match.lat.toFixed(2);
+      if (activeMode !== "longitude") lonB.value = match.lon.toFixed(2);
+      tzB = match.tz;
+    }
+    compute();
+  };
+
+  const syncFromCoords = (which) => {
+    if (which === "A" && activeMode === "latitude") {
+      latB.value = latA.value;
+    }
+    if (which === "A" && activeMode === "longitude") {
+      lonB.value = lonA.value;
+    }
+
+    const la = parseFloat(which === "A" ? latA.value : latB.value) || 0;
+    const lo = parseFloat(which === "A" ? lonA.value : lonB.value) || 0;
+    const { city, distKm } = findNearestCity(la, lo);
+    const label = distKm <= 25 ? city.name : `Near ${city.name} (${distKm} km)`;
+
+    if (which === "A") {
+      cityA.value = label;
+      tzA = distKm <= 50 ? city.tz : Math.round((lo / 15) * 2) / 2;
+    } else {
+      cityB.value = label;
+      tzB = distKm <= 50 ? city.tz : Math.round((lo / 15) * 2) / 2;
+    }
+    compute();
+  };
+
+  cityA.addEventListener("input", () => syncFromCity("A"));
+  cityB.addEventListener("input", () => syncFromCity("B"));
+
+  [latA, lonA].forEach(el => el.addEventListener("input", () => {
+    syncFromCoords("A");
+    if (activeMode === "latitude" || activeMode === "longitude") syncFromCoords("B");
+  }));
+  [latB, lonB].forEach(el => el.addEventListener("input", () => syncFromCoords("B")));
+  travelMode.addEventListener("change", compute);
+
+  function compute() {
+    const la1 = Math.max(-90, Math.min(90, parseFloat(latA.value) || 0));
+    const lo1 = Math.max(-180, Math.min(180, parseFloat(lonA.value) || 0));
+    const la2 = Math.max(-90, Math.min(90, parseFloat(latB.value) || 0));
+    const lo2 = Math.max(-180, Math.min(180, parseFloat(lonB.value) || 0));
+
+    let distanceKm = 0;
+    const distLabel = document.getElementById("distLabel");
+    const arcNote = document.getElementById("arcNote");
+
+    if (activeMode === "latitude") {
+      let dLon = Math.abs(lo2 - lo1);
+      if (dLon > 180) dLon = 360 - dLon;
+      distanceKm = EARTH_RADIUS_KM * Math.cos(toRad(la1)) * toRad(dLon);
+      const parallelCircumference = 2 * Math.PI * EARTH_RADIUS_KM * Math.cos(toRad(la1));
+      distLabel.textContent = `Parallel Arc (${la1.toFixed(1)}° Lat)`;
+      arcNote.textContent = `Parallel circumference at ${la1.toFixed(1)}°: ${Math.round(parallelCircumference).toLocaleString()} km`;
+    } else if (activeMode === "longitude") {
+      const dLat = Math.abs(la2 - la1);
+      distanceKm = EARTH_RADIUS_KM * toRad(dLat);
+      distLabel.textContent = `Meridian Arc (${lo1.toFixed(1)}° Lon)`;
+      arcNote.textContent = `1° of latitude along a meridian ≈ 111.19 km`;
+    } else {
+      distanceKm = haversineKm(la1, lo1, la2, lo2);
+      distLabel.textContent = "Great-Circle Distance";
+      arcNote.textContent = "Shortest geodesic path across Earth's surface (R = 6,371 km)";
+    }
+
+    const distanceMi = distanceKm * 0.621371;
+    document.getElementById("distKm").textContent = `${Math.round(distanceKm).toLocaleString()} km`;
+    document.getElementById("distMi").textContent = `${Math.round(distanceMi).toLocaleString()} miles`;
+
+    utcBadgeA.textContent = formatUtc(tzA);
+    utcBadgeB.textContent = formatUtc(tzB);
+    const diff = tzB - tzA;
+    const diffSign = diff >= 0 ? "+" : "";
+  document.getElementById("tzDiff").textContent = `${diffSign}${diff} hrs`;
+    document.getElementById("tzDetail").textContent = `${formatUtc(tzA)} → ${formatUtc(tzB)}`;
+
+    const speedKmh = parseFloat(travelMode.value) || 850;
+    document.getElementById("travelTime").textContent = formatDuration(distanceKm / speedKmh);
+
+    const x1 = lo1 + 180;
+    const y1 = 90 - la1;
+    const x2 = lo2 + 180;
+    const y2 = 90 - la2;
+
+    document.getElementById("dotA").setAttribute("cx", x1);
+    document.getElementById("dotA").setAttribute("cy", y1);
+    document.getElementById("dotB").setAttribute("cx", x2);
+    document.getElementById("dotB").setAttribute("cy", y2);
+
+    const midX = (x1 + x2) / 2;
+    const midY = activeMode === "any" ? Math.min(y1, y2) - Math.abs(x2 - x1) * 0.12 : (y1 + y2) / 2;
+    document.getElementById("geoArcPath").setAttribute("d", `M ${x1} ${y1} Q ${midX} ${midY} ${x2} ${y2}`);
+  }
+  const syncEarthBtn = () => {
+    const lbl = document.getElementById("lblPlanet");
+    const isEarth = lbl && lbl.textContent.trim().toLowerCase() === "earth";
+    trigger.style.display = isEarth ? "inline-flex" : "none";
+  };
+  setInterval(syncEarthBtn, 250);
+  syncEarthBtn();
+  const dropA = document.getElementById("dropA");
+  const dropB = document.getElementById("dropB");
+  const applyPlace = (which, place) => {
+    const label = [place.name, place.admin1, place.country].filter(Boolean).join(", ");
+
+    const tzHrs = typeof place.utc_offset_seconds === "number"
+      ? Math.round((place.utc_offset_seconds / 3600) * 2) / 2
+      : (typeof place.tz === "number" ? place.tz : Math.round(place.lon / 15));
+    if (which === "A") {
+      cityA.value = label;
+      latA.value = Number(place.lat).toFixed(2);
+      if (activeMode !== "longitude") lonA.value = Number(place.lon).toFixed(2);
+      tzA = tzHrs;
+      dropA.classList.remove("open");
+      if (activeMode === "latitude") { latB.value = latA.value; syncFromCoords("B"); }
+    } else {
+      cityB.value = label;
+      if (activeMode !== "latitude") latB.value = Number(place.lat).toFixed(2);
+      if (activeMode !== "longitude") lonB.value = Number(place.lon).toFixed(2);
+      tzB = tzHrs;
+      dropB.classList.remove("open");
+    }
+    compute();
+  };
+
+  const renderMatches = (which, list) => {
+    const drop = which === "A" ? dropA : dropB;
+    drop.innerHTML = "";
+    if (!list.length) { drop.classList.remove("open"); return; }
+    list.forEach(item => {
+      const row = document.createElement("div");
+      row.className = "city-option";
+      const sub = [item.admin1, item.country].filter(Boolean).join(" · ") || "Saved Gazetteer";
+      row.innerHTML = `<div><div class="city-opt-main">${item.name}</div><div class="city-opt-sub">${sub}</div></div><div class="city-opt-coords">${Number(item.lat).toFixed(2)}°, ${Number(item.lon).toFixed(2)}°</div>`;
+      row.addEventListener("click", () => applyPlace(which, item));
+      drop.appendChild(row);
+    });
+    drop.classList.add("open");
+  };
+
+  const flashFields = (which) => {
+    const els = which === "A" ? [latA, lonA, utcBadgeA] : [latB, lonB, utcBadgeB];
+    els.forEach(el => {
+      el.style.transition = "background 0.25s, color 0.25s";
+      el.style.background = "rgba(102, 252, 241, 0.28)";
+      el.style.color = "#66fcf1";
+      setTimeout(() => { el.style.background = ""; el.style.color = ""; }, 900);
+    });
+  };
+
+  let lastHits = { A: [], B: [] };
+  let geoTimers = { A: null, B: null };
+
+  const fetchMatches = async (rawQuery) => {
+    const parts = rawQuery.split(/[\/,]/).map(s => s.trim()).filter(Boolean);
+    const town = parts[0] || "";
+    const hint = (parts[1] || "").toLowerCase();
+    if (town.length < 2) return [];
+
+    const localHits = CITIES
+      .filter(c => c.name.toLowerCase().includes(town.toLowerCase()))
+      .map(c => ({ name: c.name, lat: c.lat, lon: c.lon, tz: c.tz }));
+
+    try {
+   const apiHost = ["https://", "geocoding-api.", "open-meteo.com"].join("");
+      const apiPath = ["/v1/", "search?name="].join("");
+      const apiUrl = apiHost + apiPath + encodeURIComponent(town) + "&count=25&language=en&format=json";
+      const res = await fetch(apiUrl);
+      const data = await res.json();
+      let apiHits = (data.results || []).map(r => ({
+        name: r.name,
+        admin1: r.admin1 || "",
+        country: r.country || "",
+        lat: r.latitude,
+        lon: r.longitude,
+        utc_offset_seconds: r.utc_offset_seconds
+      }));
+      if (hint && apiHits.length) {
+        apiHits.sort((a, b) => {
+          const aMatch = (a.admin1 + " " + a.country).toLowerCase().includes(hint) ? -1 : 0;
+          const bMatch = (b.admin1 + " " + b.country).toLowerCase().includes(hint) ? -1 : 0;
+          return aMatch - bMatch;
+        });
+      }
+      return apiHits.length ? apiHits : localHits;
+    } catch {
+      return localHits;
+    }
+  };
+
+  const BUILTIN_PLACES = [
+    { name: "Tallinn", admin1: "Harjumaa", country: "Estonia", lat: 59.44, lon: 24.75, utc_offset_seconds: 7200 },
+    { name: "Brighton", admin1: "Victoria (Melbourne)", country: "Australia", lat: -37.91, lon: 145.00, utc_offset_seconds: 36000 },
+    { name: "Brighton", admin1: "Queensland (Brisbane)", country: "Australia", lat: -27.29, lon: 153.06, utc_offset_seconds: 36000 },
+    { name: "Brighton", admin1: "South Australia (Adelaide)", country: "Australia", lat: -35.02, lon: 138.52, utc_offset_seconds: 34200 },
+    { name: "Brighton", admin1: "Tasmania (Hobart)", country: "Australia", lat: -42.70, lon: 147.26, utc_offset_seconds: 36000 },
+    { name: "Brighton", admin1: "East Sussex", country: "United Kingdom", lat: 50.82, lon: -0.14, utc_offset_seconds: 0 },
+    { name: "Brighton", admin1: "Colorado", country: "United States", lat: 39.99, lon: -104.82, utc_offset_seconds: -25200 },
+    { name: "Brighton", admin1: "Michigan", country: "United States", lat: 42.53, lon: -83.78, utc_offset_seconds: -18000 },
+    { name: "Brighton", admin1: "Massachusetts (Boston)", country: "United States", lat: 42.35, lon: -71.16, utc_offset_seconds: -18000 },
+    { name: "Brighton", admin1: "New York", country: "United States", lat: 43.13, lon: -77.57, utc_offset_seconds: -18000 },
+    { name: "Brighton", admin1: "Ontario", country: "Canada", lat: 44.04, lon: -77.74, utc_offset_seconds: -18000 },
+    { name: "Brighton", admin1: "Otago (Dunedin)", country: "New Zealand", lat: -45.95, lon: 170.33, utc_offset_seconds: 43200 }
+  ];
+
+  const searchTowns = (which, rawQuery, autoPick = false) => {
+    clearTimeout(geoTimers[which]);
+    const q = rawQuery.trim();
+    const drop = which === "A" ? dropA : dropB;
+    if (q.length < 2) { drop.classList.remove("open"); return; }
+
+    const townPrefix = q.split(/[\/,]/)[0].trim().toLowerCase();
+    const instantHits = BUILTIN_PLACES.filter(p => p.name.toLowerCase().startsWith(townPrefix));
+
+    if (instantHits.length === 1 && townPrefix.length >= 4) {
+      applyPlace(which, instantHits[0]);
+      flashFields(which);
+      return;
+    }
+    if (instantHits.length > 1) {
+      renderMatches(which, instantHits);
+    }
+
+    geoTimers[which] = setTimeout(async () => {
+      const apiHits = await fetchMatches(q);
+      const seen = new Set(instantHits.map(p => `${p.name}|${p.admin1}|${p.country}`));
+      const merged = [...instantHits, ...apiHits.filter(p => !seen.has(`${p.name}|${p.admin1}|${p.country}`))];
+      if (!merged.length) return;
+      if (merged.length === 1 && townPrefix.length >= 4) {
+        applyPlace(which, merged[0]);
+        flashFields(which);
+      } else if (autoPick) {
+        applyPlace(which, merged[0]);
+        flashFields(which);
+      } else {
+        renderMatches(which, merged);
+      }
+      }, 150)
+  };
+
+  cityA.addEventListener("input", e => searchTowns("A", e.target.value, false));
+  cityB.addEventListener("input", e => searchTowns("B", e.target.value, false));
+  cityA.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); searchTowns("A", e.target.value, true); } });
+  cityB.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); searchTowns("B", e.target.value, true); } });
+  document.querySelectorAll(".city-clear-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const w = btn.dataset.clear;
+      const inp = w === "A" ? cityA : cityB;
+      const drp = w === "A" ? dropA : dropB;
+      inp.value = "";
+      drp.classList.remove("open");
+      inp.focus();
+    });
+  });
+  compute();
+})();
+</script>
 </body>
 </html>
