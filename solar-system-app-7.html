@@ -475,6 +475,71 @@
     color: var(--lex-cyan);
     margin-top: 3px;
   }
+    /* === PILL BUBBLE INPUTS & MULTI-TOWN DROPDOWN === */
+.city-bubble-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #0b0c10;
+  border: 1px solid #66fcf1;
+  border-radius: 999px;
+  padding: 2px 10px 2px 14px;
+  box-shadow: 0 0 12px rgba(102, 252, 241, 0.18);
+}
+.city-bubble-wrap:focus-within {
+  box-shadow: 0 0 0 2px rgba(102, 252, 241, 0.35);
+}
+.city-bubble-input {
+  flex: 1;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #ffffff !important;
+  font-size: 0.9rem;
+  padding: 6px 4px !important;
+  outline: none;
+}
+.city-clear-btn {
+  background: rgba(102, 252, 241, 0.16);
+  color: #66fcf1;
+  border: none;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 0.72rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.city-clear-btn:hover { background: #66fcf1; color: #0b0c10; }
+.city-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  max-height: 210px;
+  overflow-y: auto;
+  background: #131a24;
+  border: 1px solid #66fcf1;
+  border-radius: 12px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.85);
+  z-index: 1005;
+}
+.city-dropdown.open { display: block; }
+.city-option {
+  padding: 9px 12px;
+  border-bottom: 1px solid #222e3d;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.city-option:last-child { border-bottom: none; }
+.city-option:hover { background: rgba(102, 252, 241, 0.14); }
+.city-opt-main { font-size: 0.84rem; font-weight: 600; color: #fff; }
+.city-opt-sub { font-size: 0.72rem; color: #9aa5b1; }
+.city-opt-coords { font-size: 0.72rem; color: #66fcf1; white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -1292,6 +1357,88 @@
   };
   setInterval(syncEarthBtn, 250);
   syncEarthBtn();
+  const dropA = document.getElementById("dropA");
+  const dropB = document.getElementById("dropB");
+
+  const applyPlace = (which, place) => {
+    const label = [place.name, place.admin1, place.country].filter(Boolean).join(", ");
+    const tzHrs = typeof place.utc_offset_seconds === "number"
+      ? Math.round((place.utc_offset_seconds / 3600) * 2) / 2
+      : (typeof place.tz === "number" ? place.tz : Math.round((place.lon / 15) * 2) / 2);
+
+    if (which === "A") {
+      cityA.value = label;
+      latA.value = Number(place.lat).toFixed(2);
+      if (activeMode !== "longitude") lonA.value = Number(place.lon).toFixed(2);
+      tzA = tzHrs;
+      dropA.classList.remove("open");
+      if (activeMode === "latitude") { latB.value = latA.value; syncFromCoords("B"); }
+    } else {
+      cityB.value = label;
+      if (activeMode !== "latitude") latB.value = Number(place.lat).toFixed(2);
+      if (activeMode !== "longitude") lonB.value = Number(place.lon).toFixed(2);
+      tzB = tzHrs;
+      dropB.classList.remove("open");
+    }
+    compute();
+  };
+
+  const renderMatches = (which, list) => {
+    const drop = which === "A" ? dropA : dropB;
+    drop.innerHTML = "";
+    if (!list.length) { drop.classList.remove("open"); return; }
+    list.forEach(item => {
+      const row = document.createElement("div");
+      row.className = "city-option";
+      const sub = [item.admin1, item.country].filter(Boolean).join(" · ") || "Saved Gazetteer";
+      row.innerHTML = `<div><div class="city-opt-main">${item.name}</div><div class="city-opt-sub">${sub}</div></div><div class="city-opt-coords">${Number(item.lat).toFixed(2)}°, ${Number(item.lon).toFixed(2)}°</div>`;
+      row.addEventListener("click", () => applyPlace(which, item));
+      drop.appendChild(row);
+    });
+    drop.classList.add("open");
+  };
+
+  let geoTimers = { A: null, B: null };
+  const searchTowns = (which, query) => {
+    clearTimeout(geoTimers[which]);
+    const q = query.trim();
+    if (q.length < 2) { (which === "A" ? dropA : dropB).classList.remove("open"); return; }
+
+    geoTimers[which] = setTimeout(async () => {
+      const localHits = CITIES
+        .filter(c => c.name.toLowerCase().includes(q.toLowerCase()))
+        .map(c => ({ name: c.name, lat: c.lat, lon: c.lon, tz: c.tz }));
+      try {
+        const res = await fetch(`https://open-meteo.com{encodeURIComponent(q)}&count=15&language=en&format=json`);
+        const data = await res.json();
+        const apiHits = (data.results || []).map(r => ({
+          name: r.name,
+          admin1: r.admin1 || "",
+          country: r.country || "",
+          lat: r.latitude,
+          lon: r.longitude,
+          utc_offset_seconds: r.utc_offset_seconds
+        }));
+        renderMatches(which, apiHits.length ? apiHits : localHits);
+      } catch {
+        renderMatches(which, localHits);
+      }
+    }, 220);
+  };
+
+  cityA.addEventListener("input", e => searchTowns("A", e.target.value));
+  cityB.addEventListener("input", e => searchTowns("B", e.target.value));
+
+  document.querySelectorAll(".city-clear-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const w = btn.dataset.clear;
+      const inp = w === "A" ? cityA : cityB;
+      const drp = w === "A" ? dropA : dropB;
+      inp.value = "";
+      drp.classList.remove("open");
+      inp.focus();
+    });
+  });
   compute();
 })();
 </script>
