@@ -1,13 +1,11 @@
 // Every word in the library with its one-line meaning, so Gerard can build
 // his own Extras pages from it (e.g. all words ending in -phobia). Pure Dart.
 
+import 'package:lexomasticon/core/markdown/markdown_text.dart';
 import 'package:lexomasticon/core/markdown/section_aliases.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
-
-/// Longest meaning kept on a line; a longer one is cut at a word boundary.
-const int kLibraryMeaningMax = 140;
 
 /// `* **Elementary Definition:** text` (also unbulleted, unbolded, `Simple`).
 final RegExp _elementary = RegExp(
@@ -22,8 +20,6 @@ final RegExp _nextLevel = RegExp(
   caseSensitive: false,
 );
 
-final RegExp _marks = RegExp(r'\*\*|__|(?<!\w)[*_]|[*_](?!\w)');
-
 /// The Elementary line of the definitions section (Gerard's four-level
 /// layout), else the parser's Surface definition.
 String? _elementaryOf(Entry e) {
@@ -31,7 +27,7 @@ String? _elementaryOf(Entry e) {
     if (definitionAliases.contains(normalizeHeading(s.heading))) {
       final String? line = _elementary.firstMatch(s.rawBody)?.group(1);
       if (line != null) {
-        return line.replaceAll(_marks, '');
+        return MarkdownText.toPlain(line);
       }
     }
   }
@@ -43,13 +39,9 @@ String _meaning(String? definition) {
       .replaceAll(RegExp(r'\s+'), ' ')
       .replaceFirst(_nextLevel, '')
       .trim();
-  // Whole definition, not the first sentence: abbreviations like "Mrs." would
-  // cut it short (gamp → "named after Mrs.", Codex F1).
-  if (d.length <= kLibraryMeaningMax) {
-    return d;
-  }
-  final int cut = d.lastIndexOf(' ', kLibraryMeaningMax);
-  return '${d.substring(0, cut > 0 ? cut : kLibraryMeaningMax)}…';
+  // The whole meaning on one line: a first-sentence or length cut drops it
+  // for entries that open with background (gamp, hooliganism; Codex).
+  return d;
 }
 
 /// `funnel/library-words.md`: each library word once (by [normalizeKey]),

@@ -11,60 +11,55 @@ Entry _e(String word, String definition) => parseEntry(
   fileName: '${word.toLowerCase()}.md',
 );
 
+List<String> _rows(Iterable<Entry> entries) => libraryWordsMarkdown(
+  entries,
+).split('\n').where((String l) => l.startsWith('- ')).toList();
+
 void main() {
-  test('every word once, A to Z, with its one-line meaning', () {
-    final String md = libraryWordsMarkdown(<Entry>[
-      _e('Zoophobia', 'An abnormal fear of animals.'),
-      _e('altruism', 'Selfless concern for others. Often praised.'),
-      _e('bibliophile', 'A lover of books.'),
-      _e('Altruism', 'A duplicate title.'),
-    ]);
-    final List<String> rows = md
-        .split('\n')
-        .where((String l) => l.startsWith('- '))
-        .toList();
-    expect(rows, <String>[
-      '- altruism: Selfless concern for others. Often praised.',
-      '- bibliophile: A lover of books.',
-      '- Zoophobia: An abnormal fear of animals.',
-    ]);
-    expect(md, contains('3 words'));
+  test('every word once, A to Z, with its whole meaning', () {
+    expect(
+      _rows(<Entry>[
+        _e('Zoophobia', 'An abnormal fear of animals.'),
+        _e('altruism', 'Selfless concern for others. Often praised.'),
+        _e('bibliophile', 'A lover of books.'),
+        _e('Altruism', 'A duplicate title.'),
+      ]),
+      <String>[
+        '- altruism: Selfless concern for others. Often praised.',
+        '- bibliophile: A lover of books.',
+        '- Zoophobia: An abnormal fear of animals.',
+      ],
+    );
+    expect(libraryWordsMarkdown(<Entry>[_e('a', 'b.')]), contains('1 words'));
   });
 
-  test('an abbreviation does not cut the meaning short (gamp, 18 Dec)', () {
-    final String row = libraryWordsMarkdown(<Entry>[
-      _e(
-        'gamp',
-        'A charming British word (named after Mrs. Sarah Gamp) for an umbrella.',
-      ),
-    ]).split('\n').firstWhere((String l) => l.startsWith('- gamp'));
-    expect(row, endsWith('for an umbrella.'));
+  test('an abbreviation does not cut the meaning short (gamp)', () {
+    expect(
+      _rows(<Entry>[
+        _e('gamp', 'A word (named after Mrs. Sarah Gamp) for an umbrella.'),
+      ]).single,
+      endsWith('for an umbrella.'),
+    );
+  });
+
+  test('a long meaning stays whole on one line', () {
+    final String long = List<String>.filled(40, 'word').join(' ');
+    expect(_rows(<Entry>[_e('long', long)]).single, '- long: $long');
+  });
+
+  test('levels on one line: only the Elementary one', () {
+    final Entry e = parseEntry(
+      '## duo\n\n### definitions\n'
+      'Elementary Definition: Two people. Standard Definition: A pair.\n',
+      fileName: 'duo.md',
+    );
+    expect(_rows(<Entry>[e]).single, '- duo: Two people.');
   });
 
   test('a word with no definition still gets its line', () {
-    final Entry bare = parseEntry(
-      '## Lone\n\nJust prose.',
-      fileName: 'lone.md',
-    );
-    expect(libraryWordsMarkdown(<Entry>[bare]), contains('- Lone'));
-  });
-
-  test('a long meaning is cut at a word boundary', () {
-    // 140th character falls inside a 10-letter word.
-    final String long = List<String>.filled(16, 'abcdefghij').join(' ');
-    final String row = libraryWordsMarkdown(<Entry>[
-      _e('long', long),
-    ]).split('\n').firstWhere((String l) => l.startsWith('- long'));
-    final String kept = List<String>.filled(12, 'abcdefghij').join(' ');
-    expect(row, '- long: $kept…');
-  });
-
-  test('one long unbroken token is cut at the limit', () {
-    final String token = 'x' * (kLibraryMeaningMax + 20);
-    final String row = libraryWordsMarkdown(<Entry>[
-      _e('token', token),
-    ]).split('\n').firstWhere((String l) => l.startsWith('- token'));
-    expect(row, '- token: ${'x' * kLibraryMeaningMax}…');
+    final Entry bare = parseEntry('## Lone\n', fileName: 'lone.md');
+    expect(bare.definition, isNull);
+    expect(_rows(<Entry>[bare]), <String>['- Lone']);
   });
 
   test('a title with a line break stays one row', () {
@@ -73,22 +68,16 @@ void main() {
       '### definitions\n* **Elementary Definition:** A first letter.\n',
       fileName: 'alpha.md',
     );
-    final List<String> rows = libraryWordsMarkdown(<Entry>[
-      e,
-    ]).split('\n').where((String l) => l.startsWith('- ')).toList();
-    expect(rows, hasLength(1));
+    expect(_rows(<Entry>[e]), hasLength(1));
   });
 
-  group('Gerard\'s real layouts (Codex review, 18 Dec)', () {
-    String rowFor(String file) {
-      final Entry e = parseEntry(
-        File('assets/corpus/$file').readAsStringSync(),
+  group("Gerard's real layouts (test/fixtures/corpus, 18 Dec)", () {
+    String rowFor(String file) => _rows(<Entry>[
+      parseEntry(
+        File('test/fixtures/corpus/$file').readAsStringSync(),
         fileName: file,
-      );
-      return libraryWordsMarkdown(<Entry>[
-        e,
-      ]).split('\n').firstWhere((String l) => l.startsWith('- '));
-    }
+      ),
+    ]).single;
 
     test('no H2 title: the Elementary line, not the title', () {
       expect(
@@ -103,8 +92,19 @@ void main() {
       expect(row, isNot(contains('Standard')));
     });
 
-    test('word_core title: the Elementary line, not the pronunciation', () {
-      expect(rowFor('arfarfan-arf.md'), isNot(contains('/')));
+    test('word_core title: its title and meaning', () {
+      expect(
+        rowFor('arfarfan-arf.md'),
+        startsWith("- arfarfan'arf: An old Victorian slang word for a drunk"),
+      );
+    });
+
+    test('background first: the meaning survives (hooliganism)', () {
+      expect(rowFor('hooliganism.md'), contains('naming loud, destructive'));
+    });
+
+    test(r'escaped stars stay as written (renewal: \*néwos)', () {
+      expect(rowFor('renewal.md'), isNot(contains(r'\néwos')));
     });
   });
 }
