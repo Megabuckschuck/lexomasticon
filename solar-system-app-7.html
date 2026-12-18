@@ -1369,12 +1369,9 @@
   const dropA = document.getElementById("dropA");
   const dropB = document.getElementById("dropB");
 
-  const applyPlace = (which, place) => {
-    const label = [place.name, place.admin1, place.country].filter(Boolean).join(", ");
     const tzHrs = typeof place.utc_offset_seconds === "number"
       ? Math.round((place.utc_offset_seconds / 3600) * 2) / 2
-      : (typeof place.tz === "number" ? place.tz : Math.round((place.lon / 15) * 2) / 2);
-
+      : (typeof place.tz === "number" ? place.tz : Math.round(place.lon / 15));
     if (which === "A") {
       cityA.value = label;
       latA.value = Number(place.lat).toFixed(2);
