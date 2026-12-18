@@ -476,383 +476,6 @@
     color: var(--lex-cyan);
     margin-top: 3px;
   }
-</style>
-
-<!-- ==================== 2. TRIGGER BUTTON (SHOW ON EARTH) ==================== -->
-<button id="earthGeoTrigger" class="earth-geo-trigger" type="button">
-  🌍 Earth Geodesic &amp; Time-Zone Explorer
-</button>
-
-<!-- ==================== 3. SLIDE-OUT DRAWER & DATALIST ==================== -->
-<div id="geoBackdrop" class="geo-backdrop"></div>
-
-<aside id="geoDrawer" class="geo-drawer" aria-label="Earth Geodesic Calculator">
-  <div class="geo-header">
-    <h2>🌍 Earth · Distance &amp; Time Engine</h2>
-    <button id="geoCloseBtn" class="geo-close" type="button" title="Close">✕</button>
-  </div>
-
-  <div class="geo-body">
-    <!-- Mode Selector -->
-    <div class="geo-modes" role="tablist">
-      <button class="geo-mode-btn active" data-mode="any" type="button">Any Two Places</button>
-      <button class="geo-mode-btn" data-mode="latitude" type="button">Along Latitude</button>
-      <button class="geo-mode-btn" data-mode="longitude" type="button">Prime Meridian / Long</button>
-    </div>
-
-    <!-- Extremity A Portal -->
-    <div class="portal-card">
-      <div class="portal-title">
-        <span>Extremity A · Origin</span>
-        <span id="utcBadgeA" class="portal-badge">UTC+10:00</span>
-      </div>
-      <div class="portal-grid">
-        <div class="portal-field full">
-          <label for="cityA">City / Place (Auto-fills Coordinates)</label>
-          <input id="cityA" list="lexCities" placeholder="Type a city (e.g. Brisbane, London)..." value="Brisbane, Australia" />
-        </div>
-        <div class="portal-field">
-          <label for="latA">Latitude (°N / -°S)</label>
-          <input id="latA" type="number" step="0.01" min="-90" max="90" value="-27.47" />
-        </div>
-        <div class="portal-field">
-          <label for="lonA">Longitude (°E / -°W)</label>
-          <input id="lonA" type="number" step="0.01" min="-180" max="180" value="153.03" />
-        </div>
-      </div>
-    </div>
-
-    <!-- Extremity B Portal -->
-    <div class="portal-card">
-      <div class="portal-title">
-        <span>Extremity B · Destination</span>
-        <span id="utcBadgeB" class="portal-badge">UTC+00:00</span>
-      </div>
-      <div class="portal-grid">
-        <div class="portal-field full">
-          <label for="cityB">City / Place (Auto-fills Coordinates)</label>
-          <input id="cityB" list="lexCities" placeholder="Type a city or enter Lat/Lon below..." value="London (Greenwich), UK" />
-        </div>
-        <div class="portal-field">
-          <label for="latB">Latitude (°N / -°S)</label>
-          <input id="latB" type="number" step="0.01" min="-90" max="90" value="51.48" />
-        </div>
-        <div class="portal-field">
-          <label for="lonB">Longitude (°E / -°W)</label>
-          <input id="lonB" type="number" step="0.01" min="-180" max="180" value="0.00" />
-        </div>
-      </div>
-    </div>
-
-    <!-- Travel Speed Selector -->
-    <div class="portal-field">
-      <label for="travelMode">Transit Speed Reference</label>
-      <select id="travelMode">
-        <option value="850">Commercial Jetliner (~850 km/h)</option>
-        <option value="300">High-Speed Rail (~300 km/h)</option>
-        <option value="95">Highway Motor Vehicle (~95 km/h)</option>
-        <option value="28">Ocean Clipper / Liner (~28 km/h / 15 kn)</option>
-        <option value="5">Walking Pace (~5 km/h)</option>
-        <option value="1079252848">Light / Radio Signal (299,792 km/s)</option>
-      </select>
-    </div>
-
-    <!-- Equirectangular Mini-Map Preview -->
-    <div class="geo-map-wrap">
-      <svg id="geoMapSvg" class="geo-map-svg" viewBox="0 0 360 180" preserveAspectRatio="none">
-        <!-- Equator & Prime Meridian -->
-        <line x1="0" y1="90" x2="360" y2="90" stroke="#26384d" stroke-width="1" stroke-dasharray="3,3" />
-        <line x1="180" y1="0" x2="180" y2="180" stroke="#26384d" stroke-width="1" stroke-dasharray="3,3" />
-        <!-- Tropics -->
-        <line x1="0" y1="66.5" x2="360" y2="66.5" stroke="#1b2838" stroke-width="0.7" />
-        <line x1="0" y1="113.5" x2="360" y2="113.5" stroke="#1b2838" stroke-width="0.7" />
-        <!-- Path & Endpoints -->
-        <path id="geoArcPath" d="" fill="none" stroke="#38bdf8" stroke-width="2" />
-        <circle id="dotA" cx="333" cy="117" r="4.5" fill="#38bdf8" />
-        <circle id="dotB" cx="180" cy="38" r="4.5" fill="#f59e0b" />
-      </svg>
-    </div>
-
-    <!-- Computed Outputs -->
-    <div class="geo-results">
-      <div class="result-box">
-   <!-- Computed Outputs -->
-    <div class="geo-results">
-      <div class="result-box">
-        <div id="distLabel" class="result-label">Great-Circle Distance</div>
-        <div id="distKm" class="result-value">— km</div>
-        <div id="distMi" class="result-sub">— miles</div>
-      </div>
-      <div class="result-box">
-        <div class="result-label">Time Zone Difference</div>
-        <div id="tzDiff" class="result-value">— hrs</div>
-        <div id="tzDetail" class="result-sub">A vs B offset</div>
-      </div>
-      <div class="result-box wide">
-        <div class="result-label">Estimated Travel Time</div>
-        <div id="travelTime" class="result-value">—</div>
-        <div id="arcNote" class="result-sub">Mean Earth radius: 6,371 km · Equatorial circumference: 40,075 km</div>
-      </div>
-    </div>
-  </div>
-</aside>
-
-<datalist id="lexCities"></datalist>
-
-<script>
-(() => {
-  const EARTH_RADIUS_KM = 6371;
-  const CITIES = [
-    { name: "Kingaroy, QLD, Australia", lat: -26.54, lon: 151.84, tz: 10 },
-    { name: "Brisbane, Australia", lat: -27.47, lon: 153.03, tz: 10 },
-    { name: "Sydney, Australia", lat: -33.87, lon: 151.21, tz: 10 },
-    { name: "Melbourne, Australia", lat: -37.81, lon: 144.96, tz: 10 },
-    { name: "Perth, Australia", lat: -31.95, lon: 115.86, tz: 8 },
-    { name: "Adelaide, Australia", lat: -34.93, lon: 138.60, tz: 9.5 },
-    { name: "Darwin, Australia", lat: -12.46, lon: 130.84, tz: 9.5 },
-    { name: "Auckland, New Zealand", lat: -36.85, lon: 174.76, tz: 12 },
-    { name: "London (Greenwich), UK", lat: 51.48, lon: 0.00, tz: 0 },
-    { name: "Accra (Prime Meridian), Ghana", lat: 5.56, lon: -0.20, tz: 0 },
-    { name: "Paris, France", lat: 48.86, lon: 2.35, tz: 1 },
-    { name: "Madrid, Spain", lat: 40.42, lon: -3.70, tz: 1 },
-    { name: "Rome, Italy", lat: 41.90, lon: 12.50, tz: 1 },
-    { name: "Reykjavik, Iceland", lat: 64.15, lon: -21.94, tz: 0 },
-    { name: "Cairo, Egypt", lat: 30.04, lon: 31.24, tz: 2 },
-    { name: "Nairobi, Kenya", lat: -1.29, lon: 36.82, tz: 3 },
-    { name: "Cape Town, South Africa", lat: -33.92, lon: 18.42, tz: 2 },
-    { name: "Tokyo, Japan", lat: 35.68, lon: 139.69, tz: 9 },
-    { name: "Singapore", lat: 1.35, lon: 103.82, tz: 8 },
-    { name: "Beijing, China", lat: 39.90, lon: 116.41, tz: 8 },
-    { name: "New Delhi, India", lat: 28.61, lon: 77.21, tz: 5.5 },
-    { name: "Dubai, UAE", lat: 25.20, lon: 55.27, tz: 4 },
-    { name: "New York, USA", lat: 40.71, lon: -74.01, tz: -5 },
-    { name: "Los Angeles, USA", lat: 34.05, lon: -118.24, tz: -8 },
-    { name: "Honolulu, Hawaii", lat: 21.31, lon: -157.86, tz: -10 },
-    { name: "Quito (Equator), Ecuador", lat: -0.18, lon: -78.47, tz: -5 },
-    { name: "São Paulo, Brazil", lat: -23.55, lon: -46.63, tz: -3 },
-    { name: "Ushuaia, Argentina", lat: -54.80, lon: -68.30, tz: -3 },
-    { name: "Longyearbyen, Svalbard", lat: 78.22, lon: 15.63, tz: 1 }
-  ];
-
-  const datalist = document.getElementById("lexCities");
-  CITIES.forEach(c => {
-    const opt = document.createElement("option");
-    opt.value = c.name;
-    datalist.appendChild(opt);
-  });
-
-  const drawer = document.getElementById("geoDrawer");
-  const backdrop = document.getElementById("geoBackdrop");
-  const trigger = document.getElementById("earthGeoTrigger");
-  const closeBtn = document.getElementById("geoCloseBtn");
-  const modeBtns = document.querySelectorAll(".geo-mode-btn");
-
-  const cityA = document.getElementById("cityA");
-  const latA = document.getElementById("latA");
-  const lonA = document.getElementById("lonA");
-  const utcBadgeA = document.getElementById("utcBadgeA");
-
-  const cityB = document.getElementById("cityB");
-  const latB = document.getElementById("latB");
-  const lonB = document.getElementById("lonB");
-  const utcBadgeB = document.getElementById("utcBadgeB");
-
-  const travelMode = document.getElementById("travelMode");
-  let activeMode = "any";
-  let tzA = 10;
-  let tzB = 0;
-
-  const toggleDrawer = (open) => {
-    drawer.classList.toggle("open", open);
-    backdrop.classList.toggle("open", open);
-  };
-  trigger.addEventListener("click", () => toggleDrawer(true));
-  closeBtn.addEventListener("click", () => toggleDrawer(false));
-  backdrop.addEventListener("click", () => toggleDrawer(false));
-
-  const toRad = d => (d * Math.PI) / 180;
-  const haversineKm = (la1, lo1, la2, lo2) => {
-    const dLat = toRad(la2 - la1);
-    const dLon = toRad(lo2 - lo1);
-    const a =
-      Math.sin(dLat / 2) ** 2 +
-      Math.cos(toRad(la1)) * Math.cos(toRad(la2)) * Math.sin(dLon / 2) ** 2;
-    return 2 * EARTH_RADIUS_KM * Math.asin(Math.min(1, Math.sqrt(a)));
-  };
-
-  const findNearestCity = (lat, lon) => {
-    let best = CITIES[0];
-    let minD = Infinity;
-    for (const c of CITIES) {
-      const d = haversineKm(lat, lon, c.lat, c.lon);
-      if (d < minD) {
-        minD = d;
-        best = c;
-      }
-    }
-    return { city: best, distKm: Math.round(minD) };
-  };
-
-  const formatUtc = (offset) => {
-    const sign = offset >= 0 ? "+" : "-";
-    const abs = Math.abs(offset);
-    const hrs = Math.floor(abs);
-    const mins = Math.round((abs - hrs) * 60);
-    return `UTC${sign}${String(hrs).padStart(2, "0")}:${String(mins).padStart(2, "0")}`;
-  };
-
-  const formatDuration = (hours) => {
-    if (hours < 1 / 60) return `${(hours * 3600).toFixed(3)} seconds`;
-    if (hours < 1) return `${Math.round(hours * 60)} mins`;
-    const d = Math.floor(hours / 24);
-    const h = Math.floor(hours % 24);
-    const m = Math.round((hours - Math.floor(hours)) * 60);
-    return d > 0 ? `${d}d ${h}h ${m}m` : `${h}h ${m}m`;
-  };
-
-  modeBtns.forEach(btn => {
-    btn.addEventListener("click", () => {
-      modeBtns.forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      activeMode = btn.dataset.mode;
-
-      latB.disabled = activeMode === "latitude";
-      lonB.disabled = activeMode === "longitude";
-
-      if (activeMode === "latitude") {
-        latB.value = latA.value;
-        syncFromCoords("B");
-      } else if (activeMode === "longitude") {
-        lonA.value = "0.00";
-        lonB.value = "0.00";
-        syncFromCoords("A");
-        syncFromCoords("B");
-      }
-      compute();
-    });
-  });
-
-  const syncFromCity = (which) => {
-    const input = which === "A" ? cityA : cityB;
-    const match = CITIES.find(c => c.name.toLowerCase() === input.value.trim().toLowerCase());
-    if (!match) return;
-
-    if (which === "A") {
-      latA.value = match.lat.toFixed(2);
-      if (activeMode !== "longitude") lonA.value = match.lon.toFixed(2);
-      tzA = match.tz;
-      if (activeMode === "latitude") {
-        latB.value = latA.value;
-        syncFromCoords("B");
-      }
-    } else {
-      if (activeMode !== "latitude") latB.value = match.lat.toFixed(2);
-      if (activeMode !== "longitude") lonB.value = match.lon.toFixed(2);
-      tzB = match.tz;
-    }
-    compute();
-  };
-
-  const syncFromCoords = (which) => {
-    if (which === "A" && activeMode === "latitude") {
-      latB.value = latA.value;
-    }
-    if (which === "A" && activeMode === "longitude") {
-      lonB.value = lonA.value;
-    }
-
-    const la = parseFloat(which === "A" ? latA.value : latB.value) || 0;
-    const lo = parseFloat(which === "A" ? lonA.value : lonB.value) || 0;
-    const { city, distKm } = findNearestCity(la, lo);
-    const label = distKm <= 25 ? city.name : `Near ${city.name} (${distKm} km)`;
-
-    if (which === "A") {
-      cityA.value = label;
-      tzA = distKm <= 50 ? city.tz : Math.round((lo / 15) * 2) / 2;
-    } else {
-      cityB.value = label;
-      tzB = distKm <= 50 ? city.tz : Math.round((lo / 15) * 2) / 2;
-    }
-    compute();
-  };
-
-  cityA.addEventListener("input", () => syncFromCity("A"));
-  cityB.addEventListener("input", () => syncFromCity("B"));
-
-  [latA, lonA].forEach(el => el.addEventListener("input", () => {
-    syncFromCoords("A");
-    if (activeMode === "latitude" || activeMode === "longitude") syncFromCoords("B");
-  }));
-  [latB, lonB].forEach(el => el.addEventListener("input", () => syncFromCoords("B")));
-  travelMode.addEventListener("change", compute);
-
-  function compute() {
-    const la1 = Math.max(-90, Math.min(90, parseFloat(latA.value) || 0));
-    const lo1 = Math.max(-180, Math.min(180, parseFloat(lonA.value) || 0));
-    const la2 = Math.max(-90, Math.min(90, parseFloat(latB.value) || 0));
-    const lo2 = Math.max(-180, Math.min(180, parseFloat(lonB.value) || 0));
-
-    let distanceKm = 0;
-    const distLabel = document.getElementById("distLabel");
-    const arcNote = document.getElementById("arcNote");
-
-    if (activeMode === "latitude") {
-      let dLon = Math.abs(lo2 - lo1);
-      if (dLon > 180) dLon = 360 - dLon;
-      distanceKm = EARTH_RADIUS_KM * Math.cos(toRad(la1)) * toRad(dLon);
-      const parallelCircumference = 2 * Math.PI * EARTH_RADIUS_KM * Math.cos(toRad(la1));
-      distLabel.textContent = `Parallel Arc (${la1.toFixed(1)}° Lat)`;
-      arcNote.textContent = `Parallel circumference at ${la1.toFixed(1)}°: ${Math.round(parallelCircumference).toLocaleString()} km`;
-    } else if (activeMode === "longitude") {
-      const dLat = Math.abs(la2 - la1);
-      distanceKm = EARTH_RADIUS_KM * toRad(dLat);
-      distLabel.textContent = `Meridian Arc (${lo1.toFixed(1)}° Lon)`;
-      arcNote.textContent = `1° of latitude along a meridian ≈ 111.19 km`;
-    } else {
-      distanceKm = haversineKm(la1, lo1, la2, lo2);
-      distLabel.textContent = "Great-Circle Distance";
-      arcNote.textContent = "Shortest geodesic path across Earth's surface (R = 6,371 km)";
-    }
-
-    const distanceMi = distanceKm * 0.621371;
-    document.getElementById("distKm").textContent = `${Math.round(distanceKm).toLocaleString()} km`;
-    document.getElementById("distMi").textContent = `${Math.round(distanceMi).toLocaleString()} miles`;
-
-    utcBadgeA.textContent = formatUtc(tzA);
-    utcBadgeB.textContent = formatUtc(tzB);
-    const diff = tzB - tzA;
-    const diffSign = diff >= 0 ? "+" : "";
-  document.getElementById("tzDiff").textContent = `${diffSign}${diff} hrs`;
-    document.getElementById("tzDetail").textContent = `${formatUtc(tzA)} → ${formatUtc(tzB)}`;
-
-    const speedKmh = parseFloat(travelMode.value) || 850;
-    document.getElementById("travelTime").textContent = formatDuration(distanceKm / speedKmh);
-
-    const x1 = lo1 + 180;
-    const y1 = 90 - la1;
-    const x2 = lo2 + 180;
-    const y2 = 90 - la2;
-
-    document.getElementById("dotA").setAttribute("cx", x1);
-    document.getElementById("dotA").setAttribute("cy", y1);
-    document.getElementById("dotB").setAttribute("cx", x2);
-    document.getElementById("dotB").setAttribute("cy", y2);
-
-    const midX = (x1 + x2) / 2;
-    const midY = activeMode === "any" ? Math.min(y1, y2) - Math.abs(x2 - x1) * 0.12 : (y1 + y2) / 2;
-    document.getElementById("geoArcPath").setAttribute("d", `M ${x1} ${y1} Q ${midX} ${midY} ${x2} ${y2}`);
-  }
-const syncEarthBtn = () => {
-    const lbl = document.getElementById("lblPlanet");
-    trigger.style.display = (lbl && lbl.textContent.trim() === "Earth") ? "inline-flex" : "none";
-  };
-  const lblEl = document.getElementById("lblPlanet");
-  if (lblEl) new MutationObserver(syncEarthBtn).observe(lblEl, { childList: true, subtree: true, characterData: true });
-  syncEarthBtn();
-  compute();
-})();
-</script>
-
   </style>
 </head>
 <body>
@@ -1298,5 +921,379 @@ const syncEarthBtn = () => {
     updateSlideshowView();
     requestAnimationFrame(animateRotation);
   </script>
+  <!-- ==================== 2. TRIGGER BUTTON (SHOW ON EARTH) ==================== -->
+<button id="earthGeoTrigger" class="earth-geo-trigger" type="button">
+  🌍 Earth Geodesic &amp; Time-Zone Explorer
+</button>
+
+<!-- ==================== 3. SLIDE-OUT DRAWER & DATALIST ==================== -->
+<div id="geoBackdrop" class="geo-backdrop"></div>
+
+<aside id="geoDrawer" class="geo-drawer" aria-label="Earth Geodesic Calculator">
+  <div class="geo-header">
+    <h2>🌍 Earth · Distance &amp; Time Engine</h2>
+    <button id="geoCloseBtn" class="geo-close" type="button" title="Close">✕</button>
+  </div>
+
+  <div class="geo-body">
+    <!-- Mode Selector -->
+    <div class="geo-modes" role="tablist">
+      <button class="geo-mode-btn active" data-mode="any" type="button">Any Two Places</button>
+      <button class="geo-mode-btn" data-mode="latitude" type="button">Along Latitude</button>
+      <button class="geo-mode-btn" data-mode="longitude" type="button">Prime Meridian / Long</button>
+    </div>
+
+    <!-- Extremity A Portal -->
+    <div class="portal-card">
+      <div class="portal-title">
+        <span>Extremity A · Origin</span>
+        <span id="utcBadgeA" class="portal-badge">UTC+10:00</span>
+      </div>
+      <div class="portal-grid">
+        <div class="portal-field full">
+          <label for="cityA">City / Place (Auto-fills Coordinates)</label>
+          <input id="cityA" list="lexCities" placeholder="Type a city (e.g. Brisbane, London)..." value="Brisbane, Australia" />
+        </div>
+        <div class="portal-field">
+          <label for="latA">Latitude (°N / -°S)</label>
+          <input id="latA" type="number" step="0.01" min="-90" max="90" value="-27.47" />
+        </div>
+        <div class="portal-field">
+          <label for="lonA">Longitude (°E / -°W)</label>
+          <input id="lonA" type="number" step="0.01" min="-180" max="180" value="153.03" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Extremity B Portal -->
+    <div class="portal-card">
+      <div class="portal-title">
+        <span>Extremity B · Destination</span>
+        <span id="utcBadgeB" class="portal-badge">UTC+00:00</span>
+      </div>
+      <div class="portal-grid">
+        <div class="portal-field full">
+          <label for="cityB">City / Place (Auto-fills Coordinates)</label>
+          <input id="cityB" list="lexCities" placeholder="Type a city or enter Lat/Lon below..." value="London (Greenwich), UK" />
+        </div>
+        <div class="portal-field">
+          <label for="latB">Latitude (°N / -°S)</label>
+          <input id="latB" type="number" step="0.01" min="-90" max="90" value="51.48" />
+        </div>
+        <div class="portal-field">
+          <label for="lonB">Longitude (°E / -°W)</label>
+          <input id="lonB" type="number" step="0.01" min="-180" max="180" value="0.00" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Travel Speed Selector -->
+    <div class="portal-field">
+      <label for="travelMode">Transit Speed Reference</label>
+      <select id="travelMode">
+        <option value="850">Commercial Jetliner (~850 km/h)</option>
+        <option value="300">High-Speed Rail (~300 km/h)</option>
+        <option value="95">Highway Motor Vehicle (~95 km/h)</option>
+        <option value="28">Ocean Clipper / Liner (~28 km/h / 15 kn)</option>
+        <option value="5">Walking Pace (~5 km/h)</option>
+        <option value="1079252848">Light / Radio Signal (299,792 km/s)</option>
+      </select>
+    </div>
+
+    <!-- Equirectangular Mini-Map Preview -->
+    <div class="geo-map-wrap">
+      <svg id="geoMapSvg" class="geo-map-svg" viewBox="0 0 360 180" preserveAspectRatio="none">
+        <!-- Equator & Prime Meridian -->
+        <line x1="0" y1="90" x2="360" y2="90" stroke="#26384d" stroke-width="1" stroke-dasharray="3,3" />
+        <line x1="180" y1="0" x2="180" y2="180" stroke="#26384d" stroke-width="1" stroke-dasharray="3,3" />
+        <!-- Tropics -->
+        <line x1="0" y1="66.5" x2="360" y2="66.5" stroke="#1b2838" stroke-width="0.7" />
+        <line x1="0" y1="113.5" x2="360" y2="113.5" stroke="#1b2838" stroke-width="0.7" />
+        <!-- Path & Endpoints -->
+        <path id="geoArcPath" d="" fill="none" stroke="#38bdf8" stroke-width="2" />
+        <circle id="dotA" cx="333" cy="117" r="4.5" fill="#38bdf8" />
+        <circle id="dotB" cx="180" cy="38" r="4.5" fill="#f59e0b" />
+      </svg>
+    </div>
+
+    <!-- Computed Outputs -->
+    <div class="geo-results">
+      <div class="result-box">
+   <!-- Computed Outputs -->
+    <div class="geo-results">
+      <div class="result-box">
+        <div id="distLabel" class="result-label">Great-Circle Distance</div>
+        <div id="distKm" class="result-value">— km</div>
+        <div id="distMi" class="result-sub">— miles</div>
+      </div>
+      <div class="result-box">
+        <div class="result-label">Time Zone Difference</div>
+        <div id="tzDiff" class="result-value">— hrs</div>
+        <div id="tzDetail" class="result-sub">A vs B offset</div>
+      </div>
+      <div class="result-box wide">
+        <div class="result-label">Estimated Travel Time</div>
+        <div id="travelTime" class="result-value">—</div>
+        <div id="arcNote" class="result-sub">Mean Earth radius: 6,371 km · Equatorial circumference: 40,075 km</div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<datalist id="lexCities"></datalist>
+
+<script>
+(() => {
+  const EARTH_RADIUS_KM = 6371;
+  const CITIES = [
+    { name: "Kingaroy, QLD, Australia", lat: -26.54, lon: 151.84, tz: 10 },
+    { name: "Brisbane, Australia", lat: -27.47, lon: 153.03, tz: 10 },
+    { name: "Sydney, Australia", lat: -33.87, lon: 151.21, tz: 10 },
+    { name: "Melbourne, Australia", lat: -37.81, lon: 144.96, tz: 10 },
+    { name: "Perth, Australia", lat: -31.95, lon: 115.86, tz: 8 },
+    { name: "Adelaide, Australia", lat: -34.93, lon: 138.60, tz: 9.5 },
+    { name: "Darwin, Australia", lat: -12.46, lon: 130.84, tz: 9.5 },
+    { name: "Auckland, New Zealand", lat: -36.85, lon: 174.76, tz: 12 },
+    { name: "London (Greenwich), UK", lat: 51.48, lon: 0.00, tz: 0 },
+    { name: "Accra (Prime Meridian), Ghana", lat: 5.56, lon: -0.20, tz: 0 },
+    { name: "Paris, France", lat: 48.86, lon: 2.35, tz: 1 },
+    { name: "Madrid, Spain", lat: 40.42, lon: -3.70, tz: 1 },
+    { name: "Rome, Italy", lat: 41.90, lon: 12.50, tz: 1 },
+    { name: "Reykjavik, Iceland", lat: 64.15, lon: -21.94, tz: 0 },
+    { name: "Cairo, Egypt", lat: 30.04, lon: 31.24, tz: 2 },
+    { name: "Nairobi, Kenya", lat: -1.29, lon: 36.82, tz: 3 },
+    { name: "Cape Town, South Africa", lat: -33.92, lon: 18.42, tz: 2 },
+    { name: "Tokyo, Japan", lat: 35.68, lon: 139.69, tz: 9 },
+    { name: "Singapore", lat: 1.35, lon: 103.82, tz: 8 },
+    { name: "Beijing, China", lat: 39.90, lon: 116.41, tz: 8 },
+    { name: "New Delhi, India", lat: 28.61, lon: 77.21, tz: 5.5 },
+    { name: "Dubai, UAE", lat: 25.20, lon: 55.27, tz: 4 },
+    { name: "New York, USA", lat: 40.71, lon: -74.01, tz: -5 },
+    { name: "Los Angeles, USA", lat: 34.05, lon: -118.24, tz: -8 },
+    { name: "Honolulu, Hawaii", lat: 21.31, lon: -157.86, tz: -10 },
+    { name: "Quito (Equator), Ecuador", lat: -0.18, lon: -78.47, tz: -5 },
+    { name: "São Paulo, Brazil", lat: -23.55, lon: -46.63, tz: -3 },
+    { name: "Ushuaia, Argentina", lat: -54.80, lon: -68.30, tz: -3 },
+    { name: "Longyearbyen, Svalbard", lat: 78.22, lon: 15.63, tz: 1 }
+  ];
+
+  const datalist = document.getElementById("lexCities");
+  CITIES.forEach(c => {
+    const opt = document.createElement("option");
+    opt.value = c.name;
+    datalist.appendChild(opt);
+  });
+
+  const drawer = document.getElementById("geoDrawer");
+  const backdrop = document.getElementById("geoBackdrop");
+  const trigger = document.getElementById("earthGeoTrigger");
+  const closeBtn = document.getElementById("geoCloseBtn");
+  const modeBtns = document.querySelectorAll(".geo-mode-btn");
+
+  const cityA = document.getElementById("cityA");
+  const latA = document.getElementById("latA");
+  const lonA = document.getElementById("lonA");
+  const utcBadgeA = document.getElementById("utcBadgeA");
+
+  const cityB = document.getElementById("cityB");
+  const latB = document.getElementById("latB");
+  const lonB = document.getElementById("lonB");
+  const utcBadgeB = document.getElementById("utcBadgeB");
+
+  const travelMode = document.getElementById("travelMode");
+  let activeMode = "any";
+  let tzA = 10;
+  let tzB = 0;
+
+  const toggleDrawer = (open) => {
+    drawer.classList.toggle("open", open);
+    backdrop.classList.toggle("open", open);
+  };
+  trigger.addEventListener("click", () => toggleDrawer(true));
+  closeBtn.addEventListener("click", () => toggleDrawer(false));
+  backdrop.addEventListener("click", () => toggleDrawer(false));
+
+  const toRad = d => (d * Math.PI) / 180;
+  const haversineKm = (la1, lo1, la2, lo2) => {
+    const dLat = toRad(la2 - la1);
+    const dLon = toRad(lo2 - lo1);
+    const a =
+      Math.sin(dLat / 2) ** 2 +
+      Math.cos(toRad(la1)) * Math.cos(toRad(la2)) * Math.sin(dLon / 2) ** 2;
+    return 2 * EARTH_RADIUS_KM * Math.asin(Math.min(1, Math.sqrt(a)));
+  };
+
+  const findNearestCity = (lat, lon) => {
+    let best = CITIES[0];
+    let minD = Infinity;
+    for (const c of CITIES) {
+      const d = haversineKm(lat, lon, c.lat, c.lon);
+      if (d < minD) {
+        minD = d;
+        best = c;
+      }
+    }
+    return { city: best, distKm: Math.round(minD) };
+  };
+
+  const formatUtc = (offset) => {
+    const sign = offset >= 0 ? "+" : "-";
+    const abs = Math.abs(offset);
+    const hrs = Math.floor(abs);
+    const mins = Math.round((abs - hrs) * 60);
+    return `UTC${sign}${String(hrs).padStart(2, "0")}:${String(mins).padStart(2, "0")}`;
+  };
+
+  const formatDuration = (hours) => {
+    if (hours < 1 / 60) return `${(hours * 3600).toFixed(3)} seconds`;
+    if (hours < 1) return `${Math.round(hours * 60)} mins`;
+    const d = Math.floor(hours / 24);
+    const h = Math.floor(hours % 24);
+    const m = Math.round((hours - Math.floor(hours)) * 60);
+    return d > 0 ? `${d}d ${h}h ${m}m` : `${h}h ${m}m`;
+  };
+
+  modeBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      modeBtns.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeMode = btn.dataset.mode;
+
+      latB.disabled = activeMode === "latitude";
+      lonB.disabled = activeMode === "longitude";
+
+      if (activeMode === "latitude") {
+        latB.value = latA.value;
+        syncFromCoords("B");
+      } else if (activeMode === "longitude") {
+        lonA.value = "0.00";
+        lonB.value = "0.00";
+        syncFromCoords("A");
+        syncFromCoords("B");
+      }
+      compute();
+    });
+  });
+
+  const syncFromCity = (which) => {
+    const input = which === "A" ? cityA : cityB;
+    const match = CITIES.find(c => c.name.toLowerCase() === input.value.trim().toLowerCase());
+    if (!match) return;
+
+    if (which === "A") {
+      latA.value = match.lat.toFixed(2);
+      if (activeMode !== "longitude") lonA.value = match.lon.toFixed(2);
+      tzA = match.tz;
+      if (activeMode === "latitude") {
+        latB.value = latA.value;
+        syncFromCoords("B");
+      }
+    } else {
+      if (activeMode !== "latitude") latB.value = match.lat.toFixed(2);
+      if (activeMode !== "longitude") lonB.value = match.lon.toFixed(2);
+      tzB = match.tz;
+    }
+    compute();
+  };
+
+  const syncFromCoords = (which) => {
+    if (which === "A" && activeMode === "latitude") {
+      latB.value = latA.value;
+    }
+    if (which === "A" && activeMode === "longitude") {
+      lonB.value = lonA.value;
+    }
+
+    const la = parseFloat(which === "A" ? latA.value : latB.value) || 0;
+    const lo = parseFloat(which === "A" ? lonA.value : lonB.value) || 0;
+    const { city, distKm } = findNearestCity(la, lo);
+    const label = distKm <= 25 ? city.name : `Near ${city.name} (${distKm} km)`;
+
+    if (which === "A") {
+      cityA.value = label;
+      tzA = distKm <= 50 ? city.tz : Math.round((lo / 15) * 2) / 2;
+    } else {
+      cityB.value = label;
+      tzB = distKm <= 50 ? city.tz : Math.round((lo / 15) * 2) / 2;
+    }
+    compute();
+  };
+
+  cityA.addEventListener("input", () => syncFromCity("A"));
+  cityB.addEventListener("input", () => syncFromCity("B"));
+
+  [latA, lonA].forEach(el => el.addEventListener("input", () => {
+    syncFromCoords("A");
+    if (activeMode === "latitude" || activeMode === "longitude") syncFromCoords("B");
+  }));
+  [latB, lonB].forEach(el => el.addEventListener("input", () => syncFromCoords("B")));
+  travelMode.addEventListener("change", compute);
+
+  function compute() {
+    const la1 = Math.max(-90, Math.min(90, parseFloat(latA.value) || 0));
+    const lo1 = Math.max(-180, Math.min(180, parseFloat(lonA.value) || 0));
+    const la2 = Math.max(-90, Math.min(90, parseFloat(latB.value) || 0));
+    const lo2 = Math.max(-180, Math.min(180, parseFloat(lonB.value) || 0));
+
+    let distanceKm = 0;
+    const distLabel = document.getElementById("distLabel");
+    const arcNote = document.getElementById("arcNote");
+
+    if (activeMode === "latitude") {
+      let dLon = Math.abs(lo2 - lo1);
+      if (dLon > 180) dLon = 360 - dLon;
+      distanceKm = EARTH_RADIUS_KM * Math.cos(toRad(la1)) * toRad(dLon);
+      const parallelCircumference = 2 * Math.PI * EARTH_RADIUS_KM * Math.cos(toRad(la1));
+      distLabel.textContent = `Parallel Arc (${la1.toFixed(1)}° Lat)`;
+      arcNote.textContent = `Parallel circumference at ${la1.toFixed(1)}°: ${Math.round(parallelCircumference).toLocaleString()} km`;
+    } else if (activeMode === "longitude") {
+      const dLat = Math.abs(la2 - la1);
+      distanceKm = EARTH_RADIUS_KM * toRad(dLat);
+      distLabel.textContent = `Meridian Arc (${lo1.toFixed(1)}° Lon)`;
+      arcNote.textContent = `1° of latitude along a meridian ≈ 111.19 km`;
+    } else {
+      distanceKm = haversineKm(la1, lo1, la2, lo2);
+      distLabel.textContent = "Great-Circle Distance";
+      arcNote.textContent = "Shortest geodesic path across Earth's surface (R = 6,371 km)";
+    }
+
+    const distanceMi = distanceKm * 0.621371;
+    document.getElementById("distKm").textContent = `${Math.round(distanceKm).toLocaleString()} km`;
+    document.getElementById("distMi").textContent = `${Math.round(distanceMi).toLocaleString()} miles`;
+
+    utcBadgeA.textContent = formatUtc(tzA);
+    utcBadgeB.textContent = formatUtc(tzB);
+    const diff = tzB - tzA;
+    const diffSign = diff >= 0 ? "+" : "";
+  document.getElementById("tzDiff").textContent = `${diffSign}${diff} hrs`;
+    document.getElementById("tzDetail").textContent = `${formatUtc(tzA)} → ${formatUtc(tzB)}`;
+
+    const speedKmh = parseFloat(travelMode.value) || 850;
+    document.getElementById("travelTime").textContent = formatDuration(distanceKm / speedKmh);
+
+    const x1 = lo1 + 180;
+    const y1 = 90 - la1;
+    const x2 = lo2 + 180;
+    const y2 = 90 - la2;
+
+    document.getElementById("dotA").setAttribute("cx", x1);
+    document.getElementById("dotA").setAttribute("cy", y1);
+    document.getElementById("dotB").setAttribute("cx", x2);
+    document.getElementById("dotB").setAttribute("cy", y2);
+
+    const midX = (x1 + x2) / 2;
+    const midY = activeMode === "any" ? Math.min(y1, y2) - Math.abs(x2 - x1) * 0.12 : (y1 + y2) / 2;
+    document.getElementById("geoArcPath").setAttribute("d", `M ${x1} ${y1} Q ${midX} ${midY} ${x2} ${y2}`);
+  }
+const syncEarthBtn = () => {
+    const lbl = document.getElementById("lblPlanet");
+    trigger.style.display = (lbl && lbl.textContent.trim() === "Earth") ? "inline-flex" : "none";
+  };
+  const lblEl = document.getElementById("lblPlanet");
+  if (lblEl) new MutationObserver(syncEarthBtn).observe(lblEl, { childList: true, subtree: true, characterData: true });
+  syncEarthBtn();
+  compute();
+})();
+</script>
 </body>
 </html>
