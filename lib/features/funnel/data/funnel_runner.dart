@@ -14,6 +14,7 @@ import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/corpus/domain/versioning_trim.dart';
 import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
+import 'package:lexomasticon/features/funnel/domain/library_words.dart';
 import 'package:lexomasticon/features/funnel/domain/next_words.dart';
 import 'package:lexomasticon/features/funnel/domain/review_list.dart';
 
@@ -355,6 +356,7 @@ class FunnelRunner {
       nextListLimit(_settings),
     );
     _write('$_funnel/next-words.md', nextWordsMarkdown(next));
+    _write('$_funnel/library-words.md', libraryWordsMarkdown(library));
     _write('$_funnel/review/SUMMARY.md', reviewSummary(waiting));
     return report;
   }

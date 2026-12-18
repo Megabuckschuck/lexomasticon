@@ -88,6 +88,11 @@ void main() {
       File('${root.path}/funnel/next-words.md').readAsStringSync(),
       contains('- alike'),
     );
+    // Gerard's list for his own Extras pages (18 Dec): the library, A to Z.
+    expect(
+      File('${root.path}/funnel/library-words.md').readAsStringSync(),
+      contains('# Library words'),
+    );
   });
 
   test('the same word twice in one file: one review item, the later one', () {
@@ -360,6 +365,7 @@ void main() {
     expect(reviewDirs(), isEmpty);
     expect(File('${root.path}/funnel/inbox/alpha.md').existsSync(), isTrue);
     expect(File('${root.path}/funnel/next-words.md').existsSync(), isFalse);
+    expect(File('${root.path}/funnel/library-words.md').existsSync(), isFalse);
   });
 
   test('a newer upload of a waiting word replaces it on the list', () {
