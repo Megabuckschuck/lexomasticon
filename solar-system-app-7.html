@@ -1368,6 +1368,8 @@
   syncEarthBtn();
   const dropA = document.getElementById("dropA");
   const dropB = document.getElementById("dropB");
+  const applyPlace = (which, place) => {
+    const label = [place.name, place.admin1, place.country].filter(Boolean).join(", ");
 
     const tzHrs = typeof place.utc_offset_seconds === "number"
       ? Math.round((place.utc_offset_seconds / 3600) * 2) / 2
