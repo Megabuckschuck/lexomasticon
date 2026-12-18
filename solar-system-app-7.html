@@ -1399,36 +1399,76 @@
     drop.classList.add("open");
   };
 
-let geoTimers = { A: null, B: null };
-  const searchTowns = (which, rawQuery) => {
-    clearTimeout(geoTimers[which]);
-    const cleanQ = rawQuery.split(/[\/,]/)[0].trim();
-    if (cleanQ.length < 2) { (which === "A" ? dropA : dropB).classList.remove("open"); return; }
-
-    geoTimers[which] = setTimeout(async () => {
-      const localHits = CITIES
-        .filter(c => c.name.toLowerCase().includes(cleanQ.toLowerCase()))
-        .map(c => ({ name: c.name, lat: c.lat, lon: c.lon, tz: c.tz }));
-      try {
-        const res = await fetch(`https://open-meteo.com{encodeURIComponent(cleanQ)}&count=20&language=en&format=json`);
-        const data = await res.json();
-        const apiHits = (data.results || []).map(r => ({
-          name: r.name,
-          admin1: r.admin1 || "",
-          country: r.country || "",
-          lat: r.latitude,
-          lon: r.longitude,
-          utc_offset_seconds: r.utc_offset_seconds
-        }));
-        renderMatches(which, apiHits.length ? apiHits : localHits);
-      } catch {
-        renderMatches(which, localHits);
-      }
-    }, 180);
+  const flashFields = (which) => {
+    const els = which === "A" ? [latA, lonA, utcBadgeA] : [latB, lonB, utcBadgeB];
+    els.forEach(el => {
+      el.style.transition = "background 0.25s, color 0.25s";
+      el.style.background = "rgba(102, 252, 241, 0.28)";
+      el.style.color = "#66fcf1";
+      setTimeout(() => { el.style.background = ""; el.style.color = ""; }, 900);
+    });
   };
 
-  cityA.addEventListener("input", e => searchTowns("A", e.target.value));
-  cityB.addEventListener("input", e => searchTowns("B", e.target.value));
+  let lastHits = { A: [], B: [] };
+  let geoTimers = { A: null, B: null };
+
+  const fetchMatches = async (rawQuery) => {
+    const parts = rawQuery.split(/[\/,]/).map(s => s.trim()).filter(Boolean);
+    const town = parts[0] || "";
+    const hint = (parts[1] || "").toLowerCase();
+    if (town.length < 2) return [];
+
+    const localHits = CITIES
+      .filter(c => c.name.toLowerCase().includes(town.toLowerCase()))
+      .map(c => ({ name: c.name, lat: c.lat, lon: c.lon, tz: c.tz }));
+
+    try {
+      const apiUrl = "https://open-meteo.com" + encodeURIComponent(town) + "&count=25&language=en&format=json";
+      const res = await fetch(apiUrl);
+      const data = await res.json();
+      let apiHits = (data.results || []).map(r => ({
+        name: r.name,
+        admin1: r.admin1 || "",
+        country: r.country || "",
+        lat: r.latitude,
+        lon: r.longitude,
+        utc_offset_seconds: r.utc_offset_seconds
+      }));
+      if (hint && apiHits.length) {
+        apiHits.sort((a, b) => {
+          const aMatch = (a.admin1 + " " + a.country).toLowerCase().includes(hint) ? -1 : 0;
+          const bMatch = (b.admin1 + " " + b.country).toLowerCase().includes(hint) ? -1 : 0;
+          return aMatch - bMatch;
+        });
+      }
+      return apiHits.length ? apiHits : localHits;
+    } catch {
+      return localHits;
+    }
+  };
+
+  const searchTowns = (which, rawQuery, autoPick = false) => {
+    clearTimeout(geoTimers[which]);
+    if (rawQuery.trim().length < 2) { (which === "A" ? dropA : dropB).classList.remove("open"); return; }
+
+    geoTimers[which] = setTimeout(async () => {
+      const hits = await fetchMatches(rawQuery);
+      lastHits[which] = hits;
+      if (autoPick && hits.length) {
+        applyPlace(which, hits[0]);
+        flashFields(which);
+      } else {
+        renderMatches(which, hits);
+      }
+    }, autoPick ? 10 : 180);
+  };
+
+  cityA.addEventListener("input", e => searchTowns("A", e.target.value, false));
+  cityB.addEventListener("input", e => searchTowns("B", e.target.value, false));
+  cityA.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); searchTowns("A", e.target.value, true); } });
+  cityB.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); searchTowns("B", e.target.value, true); } });
+  cityA.addEventListener("change", e => searchTowns("A", e.target.value, true));
+  cityB.addEventListener("change", e => searchTowns("B", e.target.value, true));
 
   document.querySelectorAll(".city-clear-btn").forEach(btn => {
     btn.addEventListener("click", () => {
