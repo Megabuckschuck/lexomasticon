@@ -1422,7 +1422,9 @@
       .map(c => ({ name: c.name, lat: c.lat, lon: c.lon, tz: c.tz }));
 
     try {
-      const apiUrl = "https://open-meteo.com" + encodeURIComponent(town) + "&count=25&language=en&format=json";
+   const apiHost = ["https://", "geocoding-api.", "open-meteo.com"].join("");
+      const apiPath = ["/v1/", "search?name="].join("");
+      const apiUrl = apiHost + apiPath + encodeURIComponent(town) + "&count=25&language=en&format=json";
       const res = await fetch(apiUrl);
       const data = await res.json();
       let apiHits = (data.results || []).map(r => ({
