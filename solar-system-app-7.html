@@ -1501,15 +1501,13 @@
       } else {
         renderMatches(which, merged);
       }
-    }, 150);
+    }, 150); FG
   };
 
   cityA.addEventListener("input", e => searchTowns("A", e.target.value, false));
   cityB.addEventListener("input", e => searchTowns("B", e.target.value, false));
   cityA.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); searchTowns("A", e.target.value, true); } });
   cityB.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); searchTowns("B", e.target.value, true); } });
-  cityA.addEventListener("change", e => searchTowns("A", e.target.value, true));
-  cityB.addEventListener("change", e => searchTowns("B", e.target.value, true));
   document.querySelectorAll(".city-clear-btn").forEach(btn => {
     btn.addEventListener("click", () => {
       const w = btn.dataset.clear;
