@@ -88,6 +88,12 @@ void main() {
       File('${root.path}/funnel/next-words.md').readAsStringSync(),
       contains('- alike'),
     );
+    // Gerard's list for his own Extras pages (18 Dec): the library only,
+    // not words still waiting for a tick.
+    final List<String> listed = File(
+      '${root.path}/funnel/library-words.md',
+    ).readAsLinesSync().where((String l) => l.startsWith('- ')).toList();
+    expect(listed, <String>['- library: a library.']);
   });
 
   test('the same word twice in one file: one review item, the later one', () {
@@ -142,6 +148,24 @@ void main() {
     expect(second.issues.single.number, 1);
     expect(second.issues.single.body, isNot(contains(alpha)));
     expect(second.issues.single.body, contains('· beta'));
+    // The word list follows the tick: alpha joins, beta still waits.
+    final List<String> listed = File(
+      '${root.path}/funnel/library-words.md',
+    ).readAsLinesSync().where((String l) => l.startsWith('- ')).toList();
+    expect(listed, <String>['- alpha: a alpha.', '- library: a library.']);
+  });
+
+  test('a linked report is replaced, its target left alone', () {
+    final File target = File('${root.path}/library.md');
+    final String before = target.readAsStringSync();
+    Directory('${root.path}/funnel').createSync(recursive: true);
+    Link('${root.path}/funnel/library-words.md').createSync(target.path);
+    FunnelRunner(root).run();
+    expect(target.readAsStringSync(), before);
+    expect(
+      FileSystemEntity.isLinkSync('${root.path}/funnel/library-words.md'),
+      isFalse,
+    );
   });
 
   test('the tick in the event body counts even if the issue was redrawn', () {
@@ -360,6 +384,7 @@ void main() {
     expect(reviewDirs(), isEmpty);
     expect(File('${root.path}/funnel/inbox/alpha.md').existsSync(), isTrue);
     expect(File('${root.path}/funnel/next-words.md').existsSync(), isFalse);
+    expect(File('${root.path}/funnel/library-words.md').existsSync(), isFalse);
   });
 
   test('a newer upload of a waiting word replaces it on the list', () {

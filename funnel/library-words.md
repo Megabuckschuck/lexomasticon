@@ -1,0 +1,2837 @@
+# Library words
+
+Every word in your Lexomasticon (2833 words), A to Z, with its one-line meaning. The funnel updates this list each time it runs. Give it to Copilot to build an Extras page, for example: "make an Extras page that lists every word ending in -phobia from this list, sorted into a grid".
+
+- 100-kilometre altitude: (Aerospace & Measurement) The height of 100 kilometres (about 62 miles) above sea level, used internationally as the official starting height of outer space (the Kármán line).
+- 7 deadly sins: (History, Literature & Ethics) The seven classic human vices or moral failings identified in medieval Christian tradition—Pride, Greed, Wrath, Envy, Lust, Gluttony, and Sloth—each paired with a healing opposite virtue.
+- 7 hills of Rome: (History & Geography) The seven famous hills east of the Tiber River around which the ancient city of Rome was built—the Aventine, Caelian, Capitoline, Esquiline, Palatine, Quirinal, and Viminal hills (giving English the words palace from Palatine and Capitol from Capitoline!).
+- abacus: A wooden or metal counting frame with rows of sliding beads used for adding, subtracting, multiplying, and dividing numbers by hand.
+- abdomalgia: Pain or discomfort felt inside the belly or stomach area.
+- abdominal pain: (Health & Medicine) The standard medical term for pain felt anywhere in the belly or abdomen (the area between the chest and the pelvis)—covering everything from mild indigestion to serious internal conditions.
+- abdormition: The act of falling asleep or a limb falling asleep with a numb sensation.
+- abecedarian: A beginner or novice who is just starting to learn the basic fundamentals (the "ABCs") of a subject or skill.
+- aberration: A sudden, unusual departure from what normally happens—or a slight blur or distortion in a camera or telescope lens.
+- abeyance: A temporary pause or state of waiting—when a rule, project, or title is put on hold until a later time.
+- abhorrent: (Ethics, Feelings & Word Roots) A strong 9-letter conscience word (from Latin abhorrere = ab- "away" + horrere "to bristle/shudder", cousin to horror and urchin) describing cruelty, cheating, or unfairness so deeply wrong that our sense of kindness and fairness immediately pulls back and says "no!"
+- abiogenesis: The natural scientific process by which the very first living cells arose from non-living water, minerals, and gases on early Earth billions of years ago.
+- abisselfa: A rare, charming 19th-century Suffolk dialect word meaning alone, by oneself, or solitary—born from old schoolroom alphabet chants of "A by itself, A!" (the same tradition that gave us ampersand).
+- abisselfas: (History of Reading & Schools) An amazing, forgotten old schoolhouse word for the letter "A" when it stands all by itself as a word—formed by running together the old classroom reading chant "A, by itself, A" (the exact twin of how "And, per se, and" became ampersand)!
+- abject: (Formal & Literary) Utterly hopeless, miserable, and completely without pride or dignity—like extreme, crushing poverty (abject poverty) or grovelling submissiveness (an abject apology).
+- abjection: A state of extreme misery, shame, or feeling completely worthless.
+- abjectly: (Manner & Literature) In a completely defeated, submissive, humiliated, or hopeless way—such as apologizing with total, grovelling regret or failing completely.
+- abjectness: (Formal & Literary) The state of extreme misery, hopelessness, or complete loss of pride and self-respect—being cast down to the lowest point of hardship or submission.
+- abjunctive: Tending to separate, disconnect, or set things apart rather than join them together.
+- ablution: The act of washing your hands or body—especially as a respectful ritual before prayer, or as part of a daily cleansing routine.
+- abnegate: To deliberately give up or refuse something you want or have a right to.
+- abnegation: Voluntarily giving up your own comfort, wishes, or privileges for the sake of a bigger principle or to help others.
+- abolition: The act of officially ending or stopping a system, practice, or institution completely.
+- abrasive: (Science, Tools & Feelings) An 8-letter friction word (from Latin abradere "to scrape or rub away", cousin to erase, razor, and rodent) with two super-clear meanings: in workshops and science, a rough material like sandpaper or pumice stone used to smooth wood or polish glass; and in people, a sharp, rough way of talking that rubs others the wrong way!
+- abrogation: (Law, History & Word Roots) A 10-letter law-making word (from Latin abrogatio = ab- "away" + rogare "to ask/propose a law", cousin to interrogate, right, and rule) naming the official cancellation or repeal of an outdated law or treaty—the formal opposite of letting an old rule quietly fade away by desuetude!
+- abscond: (Stories, Law & Words) A 7-letter secret-escape word (from Latin abs- "away" and condere "to hide or stow", cousin to recondite and vamoose) for slipping away quickly and secretly—like a storybook rascal sneaking out the back gate before anyone notices!
+- absquatulate: To leave suddenly and secretly—running off or slipping away without telling anyone.
+- abstergent: Having a strong cleansing or purifying power; a cleansing medicine or lotion.
+- abstruse: Very hard to understand because the ideas are deep, complex, or hidden far below everyday thinking.
+- aburaage: Thin slices of Japanese tofu deep-fried until they puff into golden, airy pockets used in sushi pouches and noodle soups.
+- abuse: Cruel, violent, or unfair treatment of someone, or using something in a harmful or wrong way.
+- abutting: Resting directly against or touching the edge or boundary of something else.
+- abysmal: Extremely bad, terrible, or disappointing—or so deep that it seems to have no bottom at all.
+- abyssal: Relating to the deepest, darkest parts of the ocean floor, or as deep as a bottomless pit.
+- abyssal plain: (Oceanography & Geography) A vast, super-flat stretch of the deep ocean floor, typically 3,000 to 6,000 metres (10,000 to 20,000 feet) below sea level, smoothed out by millions of years of drifting marine mud and silt.
+- acacia: (Plants, Science & Australia) A sunny 6-letter botany word (from Greek akakía "sharp point or thorn") naming the huge family of trees and shrubs that includes gum-arabic trees in Africa and over a thousand golden-blossomed Australian wattle trees!
+- acarologist: A scientist who studies mites and ticks.
+- acatalepsy: The philosophical belief that human beings can never grasp or know anything with complete, absolute certainty.
+- acathexis: A psychological state where memories, people, or things that should matter trigger no emotional feeling at all.
+- accede: To agree to a request, suggestion, or treaty—or to officially step into a high role such as king, queen, or president.
+- accidented: Subject to unexpected events, surprises, or sudden twists of fate—and in geography, describing uneven, hilly, rugged terrain broken by ridges and valleys.
+- accountability: Being responsible for your actions and decisions, and willing to explain and answer for their results.
+- accrual: The steady, gradual building up of something over time—like interest growing in a savings account, snow layering onto a glacier, or knowledge gathering page by page.
+- acedia: A deep state of spiritual or emotional listlessness, apathy, boredom, and weariness where nothing feels worth caring about or doing.
+- aceldama: A solemn literary and biblical word meaning "field of blood"—referring to a place stained by terrible bloodshed, betrayal, or slaughter.
+- achrous: Completely without colour; transparent, clear, or plain white.
+- acme: The very highest point of success, skill, or perfection that someone or something reaches.
+- acnestis: (Body & Nature) A terrific, one-of-a-kind word for that exact spot on your back right between your shoulder blades that your own fingers can never quite reach to scratch!
+- acolyte: (History, Space & Words) A 7-letter companion word (from Greek akolouthos "walking the same path together") for a helpful assistant who works closely beside a leader, priest, or mentor—and in astronomy, a smaller companion star orbiting right beside a bright star!
+- acoustics: (Sound, Science & Music) A resonant 9-letter science word (from Greek akoúein "to hear", related to hear!) naming the science of sound—how vibrations travel through air and water, why a concert hall sounds rich and clear, and how musical instruments make their notes!
+- acquaintance: Someone you know slightly, or slight knowledge of someone or something, before becoming close friends.
+- acrasial: (Rare & Literary) Ill-tempered, irritable, or lacking self-control—unable to hold back sudden bursts of anger or impulse (from Greek a- + krátos = "without self-mastery").
+- acridulous: (Rare & Culinary/Sensory) Slightly sharp, tangy, or mildly pungent to the taste or smell—like green apple peel, sharp aged cheddar, or fresh lemon zest (diminutive of acrid, from Latin ācer = "sharp").
+- acrimonious: (Emotion & Communication) Angry, bitter, and sharp in words or feelings—describing a nasty argument, split, or debate where people say stinging, hurtful things (sharing its Latin root ācer = "sharp" with acrid and acute).
+- actinide: One of the 15 heavy, radioactive metals in the very bottom row of the periodic table, including uranium and plutonium.
+- action-potential: The tiny, lightning-fast electrical spark that races along a nerve cell to carry messages from your senses to your brain and from your brain to your muscles.
+- acumen: Quick, sharp intelligence and good judgment—being able to understand complex situations fast and make smart decisions.
+- adamant: Completely firm and determined—refusing to change your mind or give in no matter how hard others try to persuade you.
+- adept: Very skilled and good at doing something—able to handle complex tasks smoothly and easily.
+- adherent: (Ideas, Science & Words) An 8-letter sticking-together word (from Latin adhaerere "to stick fast to", cousin to adhesive and coherent) for someone who loyally sticks to a set of principles, a club, or a belief—and in science, something sticky that clings tightly to a surface!
+- adieu: Goodbye—especially a heartfelt or final farewell when parting for a long time or forever.
+- adimpleate: (Rare & Literary) To fill up completely to the brim or make whole and full (from Latin ad- + implēre, sharing its root with complete and plenty).
+- adjacent: Right next to or touching something else—such as two neighbouring rooms sharing a wall or two sides of a triangle meeting at a corner.
+- adjunct: Something added or attached to another thing as a helpful extra part rather than the main part.
+- admirable: (Character, Wonder & Word Roots) A bright 9-letter praise word (from Latin admirabilis "worthy of wonder", cousin to admire, miracle, mirror, and smile!) describing someone's honesty, courage, kindness, or hard work that makes you look up to them with genuine respect and a warm smile!
+- adroit: Quick, clever, and nimble with your hands or your mind—able to handle tricky situations smoothly.
+- adscititious: A refined formal word meaning added, borrowed, or acquired from an outside source rather than being an original or built-in part of something.
+- adumbrate: To give a rough outline of an idea or to hint faintly at something that will happen later.
+- advanced-access-protocols: Advanced access protocols define the explicit technical constraints, verification gateways, and local-first memory rules that protect a user's data vault while managing transitions between minimalist displays and deep context layers.
+- advanced-continuum-frameworks: Advanced continuum frameworks chart the relational trajectories and sequential transitions that link individual semantic nodes into a living, interconnected map of human knowledge and behaviour.
+- advanced-continuum-stress-test-suite: the diagnostic validation framework for testing continuum stability
+- aegilops: (Medicine) A small sore or ulcer at the inner corner of the eye near the tear duct—and in botany, a genus of wild Mediterranean grasses (goatgrass) that helped give rise to modern bread wheat.
+- aeipathy: (Rare & Literary) An enduring, unyielding passion or deep feeling that never fades—literally meaning "ever-lasting passion" (from Greek aeí = "always" + páthos = "feeling/passion").
+- aerospace: (Engineering & Science) The combined field of aviation (flight within Earth's atmosphere) and spaceflight (flight beyond Earth's atmosphere)—treating air and space as one continuous frontier.
+- aerospace threshold: (Aerospace) The engineering dividing line—set at 100 kilometres above Earth—where airplanes relying on air and wings can no longer fly and rockets/spacecraft take over.
+- aesthetic: Connected with beauty, art, and how things look, sound, or feel—or a particular style and visual mood.
+- aestivation: (Nature, Flowers & Animals) An 11-letter summer-and-blossom word (spelled aestivation in Australia/Britain, from Latin aestas "summer") with two amazing nature meanings: (1) how neatly a flower bud packs its petals edge-to-edge (valvar aestivation) before opening in warm weather, and (2) how desert frogs, snails, and lungfish take a cool underground summer nap during dry heat!
+- affable: Friendly, warm, pleasant, and very easy to talk to.
+- affect: (Psychology, Feelings & Word Roots) A 6-letter feeling-science word (from Latin afficere "to move or touch emotionally", cousin to affection and factor) meaning the basic pleasant or unpleasant feeling inside you—or the way your face and voice show how you feel on the outside!
+- affictitious: (Rare & Literary) Fake, pretended, artificial, or counterfeit—made up to look real when it is actually false (sharing its root with fiction and fictitious).
+- affinity: A natural feeling of closeness, liking, and easy understanding with a person, idea, or activity—or (in science) how strongly two substances attract and bond with each other.
+- afternoonified: A charmingly witty Victorian word meaning dressed up, polished, or made fashionable and elegant enough for polite afternoon society (such as afternoon tea or carriage calls).
+- agape: The highest, purest form of selfless, unconditional love and goodwill toward all people, asking nothing in return.
+- agathology: The philosophical study of goodness—exploring what makes something truly good, noble, and worth striving for in human life.
+- agedashi: A classic Japanese dish of lightly dusted cubes of silken or firm tofu deep-fried until crisp and golden, then served in warm savoury dashi broth with grated radish and scallions.
+- agelast: (Literature & Rare Words) A person who never laughs—someone completely solemn and humourless (from Ancient Greek a- = "not" + gelân = "to laugh", made famous by François Rabelais and George Meredith)!
+- agger: (History, Roads & Words) A 5-letter Roman-builder word (pronounced AJ-uh, from Latin aggerere "to heap earth together", cousin to exaggerate and gesture) for the raised bank of packed earth and stones that Roman engineers heaped up to support straight Roman roads and defensive vallum walls!
+- agio: (Money, History & Scrabble Gems) A 4-letter merchant-bank word (pronounced AJ-ee-oh, from Italian aggio "convenience fee", cousin to ease and adjacent) for the small extra percentage fee charged when swapping worn old coins or one country's money (valuta) into shiny, trusted bank money!
+- agorasia: A rare medical and psychological word for an intense fear or anxiety of crowded public places, open squares, or situations that feel hard to leave.
+- aieu: A rare, regional, or poetic four-letter form of "goodbye" or "farewell".
+- Akapana: The largest stepped stone pyramid at the ancient high-altitude city of Tiwanaku in Bolivia, built in the shape of a sacred Andean cross with hidden stone water channels running through its seven tiers.
+- Akashic omniscience: (Philosophy, Spirituality & Metaphysics) The idea of infinite, all-knowing cosmic memory—combining Sanskrit ākāśa ("sky/space") and omniscience ("knowing everything"), referring to the mystical belief that the universe itself holds a complete, timeless library of every thought, event, and truth across all of time!
+- akrasia: Weakness of will—acting against your own better judgement even when you know what the right or wise choice is.
+- alacrity: Brisk, cheerful eagerness and quick readiness to do something right away.
+- albatross: (Ocean Birds, Poetry & Words) A 9-letter giant-wingspan word (from Arabic al-ghattas "the sea-diver" and Portuguese alcatraz, blended with Latin albus "white", cousin to Alcatraz and vandelas!) for the largest flying seabird on Earth—whose snow-white wings stretch wider than a small car, letting it glide for thousands of miles over Southern Ocean waves without flapping!
+- albeit: Although; even though; used to add a small exception or contrast to what you just said.
+- albertine: (Historical Victorian Slang) A specialised 19th-century social term for a shrewd, calculating, and business-minded mistress—and also a classic feminine given name (famously Marcel Proust's heroine Albertine).
+- alchemy: An ancient forerunner of chemistry that tried to turn ordinary metals like lead into gold and find a magical potion for eternal life—now also used for any seemingly magical transformation.
+- algate: An old-fashioned literary word meaning "in every way", "by all means", "always", or "at any rate".
+- algorithm: A clear, step-by-step set of rules or instructions designed to solve a problem, perform a calculation, or complete a task.
+- Alhazen's problem: A famous thousand-year-old puzzle in optics solved by scientist Ibn al-Haytham: finding the exact spot on a curved round mirror where a beam of light bounces from a candle straight into your eye.
+- alkali metal: One of the six soft, shiny metals in Column 1 (Li, Na, K, Rb, Cs, Fr) that has just 1 lonely electron on its outer ring—making it fizz or explode in water to get rid of it.
+- alkaline-earth-metal: One of the six reactive, silvery-white metals in the second column of the periodic table, including magnesium and calcium.
+- all-overish: (Health & Everyday Idiom) A handy, down-to-earth expression meaning "feeling slightly unwell, out of sorts, or uneasy all over"—not sick enough to pinpoint one sharp pain, just that vague, unsettled "coming down with something" feeling!
+- allay: To calm or reduce fear, worry, doubt, or suspicion so someone feels safe and reassured.
+- allegory: A story, poem, or painting in which characters and events stand as symbols for deeper moral, political, or life lessons.
+- alleviate: To make pain, suffering, or a difficult problem less severe and easier to handle.
+- alliteration: The repetition of the same consonant sound at the beginning of nearby words, such as "wild and woolly".
+- allure: (Art, Nature & Word Roots) A graceful 6-letter word (from Old French aleurer "to call with a falconer's lure", connecting straight back to falcon and peregrine!) naming a mysterious, magnetic charm or beauty that draws people's curiosity and admiration!
+- alpine: Relating to high snowy mountains like the Alps—describing the crisp air, wildflowers, and rocky slopes above where trees can grow, as well as winter mountain sports.
+- alps: Europe's highest and most famous snowy mountain range—stretching across France, Switzerland, Italy, Austria, and neighbouring countries—or any towering, snow-capped mountain peaks like the Australian Alps.
+- altar: (Religion, History & Architecture) A special sacred table or raised stone structure in a church or temple where prayers, offerings, or Holy Communion (bread and wine) are celebrated (literally meaning "the high place", from Latin altus = "high").
+- altercation: A noisy, heated argument or public disagreement between two sides.
+- altruism: Caring deeply about other people's happiness and helping them willingly, even when you get nothing in return.
+- altruistic: (Kindness, Science & Word Roots) A 10-letter caring-for-others word (coined in 1851 from Latin alter "other person", cousin to alternate and else) describing someone who helps others purely out of kindness without expecting a prize, praise, or payback—like sharing lunch with a friend who forgot theirs or planting shade trees for future generations!
+- amalgam: A mixture or blend of different things combined into one unified whole—or (in chemistry) a soft metallic alloy made with mercury.
+- amarulence: (Rare & Literary) Deep bitterness, spite, or sour resentment held inside the heart or spoken with sharp hostility (sharing its Latin root amārus = "bitter" with amaretto).
+- amatorculist: (Literature & Samuel Johnson) A petty, shallow, or insignificant lover—someone who only pretends at romance or flirts superficially (famous from Dr. Samuel Johnson's 1755 Dictionary as "a little insignificant lover; a pretender to affection")!
+- ambergris: A rare, waxy substance produced in the stomachs of sperm whales that washes up on beaches and is prized for making perfumes last longer.
+- ambiance: (Atmosphere, Design & Word Roots) An 8-letter atmosphere word (from Latin ambire "to go around", cousin to ambient and orbit) describing the special mood, lighting, sounds, and feeling that surround you when you walk into a room, café, or forest!
+- ambiguous: Having more than one possible meaning or interpretation, so it is not completely clear which one is intended.
+- ameliorate: To make a bad, painful, or difficult situation noticeably better and easier to bear.
+- amenable: Willing to listen, cooperate, and agree to reasonable suggestions without being stubborn.
+- amenorrhea: The absence of menstrual periods in a woman of reproductive age.
+- amicus: (Law, History & Latin) A friendly 6-letter Latin word (amīcus, meaning "friend" — the exact cousin of Spanish amigo and French ami!) used in law courts for an independent expert helper called an amicus curiae ("friend of the court"), who isn't on either competing team in a lawsuit but gives the judge helpful expert information to reach a fair decision!
+- amity: Peaceful friendship, warm goodwill, and harmonious understanding between people or nations.
+- Amity Point: (Geography) A peaceful, picturesque fishing village on the northwestern tip of North Stradbroke Island, Queensland—traditionally named Pulan by the Quandamooka people, named in 1824 after explorer John Oxley's ship Amity ("friendship"), and famous for sunsets over Moreton Bay and friendly wild dolphins.
+- amnesty: An official act of forgiveness by a government or authority that wipes clean past offences or debts so people and communities can make a fresh start.
+- amniotic: Relating to the protective sac and fluid that surround and cushion an unborn baby inside the womb.
+- ampersand: (Writing, Symbols & History) The famous curly symbol & that means "and"—created over 2,000 years ago by squishing together the Latin letters e + t (et = "and"), and named from the old schoolhouse alphabet chant "And, per se, and" (once taught right after Z as the 27th letter of the alphabet)!
+- anadiplosis: (Writing & Rhetoric) A rhythmic, memorable storytelling and speechwriting trick where the last word (or short phrase) of one sentence or clause is repeated right at the start of the next—linking ideas like chain links: "Fear leads to anger; anger leads to hate; hate leads to suffering"!
+- anagnorisis: (Storytelling & Drama) A classic Greek storytelling word (defined by Aristotle!) for that jaw-dropping "Aha!" moment in a play, book, or movie when a character suddenly discovers a hidden secret or realizes who someone truly is—changing the entire story forever!
+- analogous: Similar or comparable in some important way, so comparing the two helps explain how one of them works.
+- anarchy: A state of disorder and lawlessness when there is no government or rules—or a political philosophy advocating voluntary cooperation without rulers.
+- ancillary: Providing helpful, necessary support to a main job, system, or activity—like hospital lab tests that support a doctor's diagnosis.
+- andenes: Giant, stair-stepped stone terraces carved into steep Andean mountainsides by the Incas—complete with built-in drainage and irrigation—that turn rocky slopes into warm, fertile farmland.
+- andiron: One of a pair of metal stands with decorative upright fronts that hold logs up off the floor of a fireplace so air can flow underneath.
+- andouille: A heavily smoked, spicy pork sausage prominent in French and Louisiana Cajun cooking.
+- anecdote: A short, interesting, or funny true story about a real person or event.
+- anemoia: A bittersweet feeling of homesickness or nostalgia for a past era, place, or world you never actually lived in.
+- anhedonia: A psychological state in which a person is unable to feel joy, delight, or pleasure from things they normally enjoy.
+- anhydrobiosis: A state of suspended animation in which tiny creatures like water bears (tardigrades) survive drying out completely and come back to life when water returns.
+- anicular: Relating to or characteristic of an elderly woman; very old or grandmotherly.
+- anigh: An old-fashioned poetic word meaning "near" or "close to" something or someone.
+- annihilated: (Physics, History & Literature) Completely destroyed, wiped out, or overwhelmed—literally meaning "reduced to nothing" (from Latin ad + nihil).
+- anomalous: Different from what is normal, standard, or expected; unusual or irregular.
+- anomaly: Something unusual or unexpected that breaks the normal pattern or rule.
+- anopisthograph: A manuscript scroll, parchment sheet, or early printed page that has writing or printing on only one side, leaving the back completely blank (the opposite of an opisthograph).
+- antanaclasis: (Writing & Wordplay) A clever, memorable writing and speaking trick where you repeat the exact same word twice in one sentence, changing its meaning the second time—like "Time flies like an arrow; fruit flies like a banana" or "If you aren't fired with enthusiasm, you will be fired with enthusiasm"!
+- anthology: A published book or collection of selected poems, short stories, essays, or songs gathered together from different writers.
+- antipelargy: (Rare & Literary) Reciprocal love and kindness—especially the devoted care that grown children give back to their elderly parents in gratitude for being raised (literally "returning the stork's kindness", from Greek antí + pelargós).
+- anupras alankar: A poetic figure of speech in Sanskrit and Indian literature where the same consonant sounds are repeated to create musical rhythm.
+- anuria: A serious medical condition in which the kidneys stop producing urine, or almost no urine is passed.
+- apanthropy: A strong love of being alone and staying away from other people.
+- apatheia: (Philosophy & Calm) A deep ancient Greek Stoic word meaning "freedom from stormy, destructive emotions"—not coldness or not caring, but having a calm, clear, unshakeable mind that isn't knocked off balance by anger, panic, or drama!
+- apathy: A lack of interest, enthusiasm, energy, or emotional concern about things that usually matter.
+- apex: The sharp pointed tip or highest corner of something—like the top point of a triangle, a mountain peak, or the innermost turning point of a racetrack corner.
+- apnea: A temporary pause or cessation of breathing, especially during sleep.
+- apocryphate: A rare, old-fashioned word for a fake, counterfeit, or sham gentleman—or something spurious, fictitious, and of doubtful authenticity.
+- apodictical: Clearly and undeniably proved; so completely certain that it cannot possibly be false.
+- aporetic: Marked by deep puzzlement, doubt, or an apparent logical dead-end—asking searching questions that expose contradictions without offering an easy answer.
+- aporia: A state of deep puzzlement, impasse, or logical deadlock where two equally strong arguments contradict each other and there seems to be no clear way forward.
+- aposematism: Bright warning colours or patterns on an animal—like a wasp's yellow-and-black stripes—that tell predators "stay away, I am dangerous or poisonous".
+- aposiopesis: (Writing, Drama & Speech) A dramatic storytelling and speaking device where a speaker suddenly stops mid-sentence—usually marked by a dash (—) or ellipsis (…)—because they are too angry, emotional, shy, or threatening to finish what they were about to say ("If you touch that again, I'll—!")!
+- aposiopetic: Breaking off suddenly in the middle of a sentence because you are too emotional, shocked, or hesitant to finish speaking.
+- apotheosis: (History, Art & Literature) The highest possible point, climax, or crowning glory of something—originally the ancient Greek and Roman ceremony of elevating a hero or emperor to the status of a god (from Greek apó = "up/into" + theós = "god", sharing its root with theology and enthusiasm)!
+- appeal: (Law, Fairness & Feelings) A 6-letter word (from Latin appellare "to call upon", exact cousin to interpellate and repeal) with three important meanings: first, to make an earnest request for help or fairness; second, asking a higher judge or referee to review a decision; and third, the special charm or interest that makes something attractive to people!
+- appertain: To belong to something as a natural part, right, or duty.
+- apple-catcher: A humorous old Herefordshire dialect euphemism for baggy undergarments, drawers, or breeches (named after Britain's famous apple-orchard county!).
+- apportionment: (Fairness, Civics & Word Roots) A 13-letter fairness word (from Latin ad- "to" + portio "share", cousin to portion and proportion) meaning dividing something up and handing out fair, measured shares to each person or group!
+- apposite: (Writing, Thinking & Words) A polished 8-letter word (from Latin appositus "placed right beside") describing a remark, quote, or comparison that fits the exact moment so neatly it clicks into place like the final jigsaw piece!
+- apposition: Placing two nouns or phrases right next to each other in a sentence so the second one explains or renames the first—like "Melbourne, the sporting capital of Australia."
+- appositive: (Grammar & Writing) A handy grammar term for a noun or short noun phrase placed right beside another noun to rename it or give extra detail—like "a skilled musician" in "My brother, a skilled musician, plays the violin", or "Maya Angelou" in "The poet Maya Angelou inspired many readers"!
+- appraisal: (Art, Value & Words) A 9-letter value-checking word (from Latin pretium "price or worth", cousin to prize, precious, and appreciate) for carefully examining a painting, antique, house, or piece of work to figure out its true quality and fair worth!
+- apprentice: (Work, Craft & Learning) Someone who learns a skilled trade, craft, or art by working closely alongside an experienced master—getting real hands-on practice step by step (from Latin apprehendere = "to grasp/take hold of")!
+- apricate: To bask or sunbathe happily in the warmth of the sun.
+- apricity: The pleasant warmth of the sun felt on a cold winter day.
+- apropos: (Speaking, Writing & Thinking) A graceful 7-letter French-derived word (literally "to the purpose") meaning right on target for the moment—used both as an adjective for a remark that fits the situation perfectly and as a handy connector meaning "speaking of..." or "regarding..."!
+- arbitrage: The practice of buying something in one market where the price is slightly lower and immediately selling it in another market where the price is slightly higher—locking in a risk-free profit while bringing both prices into balance.
+- Arcadia: A peaceful, unspoiled countryside paradise where people live simply and happily in harmony with nature.
+- architecture: (Buildings, Design & Computers) A grand 12-letter word (from Greek arkhitéktōn "master builder", related to textile and technology!) naming both the art and science of designing safe, inspiring buildings and spaces—and the master blueprint showing how all the parts of a computer or software system fit together!
+- arenicolous: Living, growing, or burrowing in sand or sandy habitats.
+- aretaloger: A storyteller or writer who recounts tales of heroic virtue, moral excellence, or miraculous deeds.
+- arfarfan'arf: An old Victorian slang word for a drunk person, named after a pub drink made by mixing two beers half-and-half.
+- argentanginy: A historical medical term describing throat inflammation or soreness caused by silver-based treatments.
+- armillary sphere: (Astronomy & History) A famous ancient astronomical instrument made of interlocking brass rings arranged like a hollow globe around a central ball (representing Earth or the Sun)—used by astronomers and navigators for over 2,000 years to track the Sun, stars, seasons, and equator across the sky!
+- armstrong-limit: (Aerospace Medicine) The critical altitude of 18 to 19 kilometres (about 60,000 feet) above sea level where air pressure is so low that water and exposed body fluids begin to boil at normal human body temperature ($37,^\circ\text{C}$), making a pressurized cabin or full pressure suit essential for survival.
+- arousal: (Psychology & Biology) The state of waking up or becoming physically and mentally alert, energized, and responsive to the world around you.
+- aroused: (Psychology & General) Awakened from sleep or rest, stirred up, and energized into active alertness or strong feeling.
+- arsenalotti: (History & Craft) The legendary master shipbuilders and craftsmen of Venice's great naval shipyard (the Venetian Arsenal)—so skilled at working together on an early assembly line along Venice's canals that they could build and launch a complete wooden warship in just one day, and so trusted that they served as the personal bodyguards of Venice's rulers!
+- artophagous: A wonderfully scholarly Greek-derived word meaning bread-eating or feeding on bread.
+- ashlar: Smoothly cut, rectangular blocks of stone shaped with such precision that they stack together in neat, tight rows—often without needing any mortar at all.
+- aspersion: A false, unfair, or damaging remark meant to hurt someone's good reputation.
+- assertiric: Stating something plainly as a simple fact—neither merely a guess nor an absolute logical necessity.
+- association: A group of people joined together for a shared purpose, interest, or activity, or a mental connection between ideas.
+- assuage: To make an unpleasant feeling—such as pain, grief, anger, or hunger—less intense and easier to bear.
+- astacopsis: The giant freshwater crayfish of Tasmania, the largest freshwater shellfish in the world.
+- astraphobia: An intense fear or anxiety caused by thunder and lightning storms.
+- astravore: (Science Fiction, Space & Wordplay) A "star-eater"—an imaginative classical-root word (from Greek ástron = "star" + Latin -vore = "eater") describing a hungry black hole swallowing stars, a giant star-harvesting alien megastructure, or someone with a boundless appetite for stargazing!
+- astronautics: (Science & Engineering) The science and technology of space travel and spacecraft—literally meaning "star-sailing" from the Greek words for star (ástron) and sailor/navigation (nautikós).
+- astute: Clever, sharp-minded, and practical—able to size up a situation quickly and make a smart move.
+- asymptote: A straight line or curve that another curve gets closer and closer to forever, narrowing the gap toward zero without ever quite touching it.
+- ataraxia: (Philosophy, Feelings & Word Roots) A fascinating 8-letter Ancient Greek philosophy word (from a- "not" + tarassein "to stir up mud", cousin to trouble and turbulent!) naming a mind that stays crystal-clear and calm—just like a pond where the water settles until you can see every smooth pebble on the bottom clearly!
+- atomic number: The exact number of protons inside an atom's centre—the permanent ID number (1 for Hydrogen up to 118 for Oganesson) that gives every element its spot on the Periodic Table.
+- atomic weight: How heavy an element's atoms are on average—found by adding up the heavy protons and neutrons in the middle (since buzzing electrons weigh practically nothing).
+- atomisation: The breaking down of a society or group into isolated, disconnected individuals with weak social bonds.
+- atrabilious: (Literature & Psychology) Gloomy, irritable, and persistently cranky or downcast—feeling dark and sour toward the world (from Latin ātra bīlis = "black bile", the exact Latin twin of Greek melancholy).
+- attendant: (Service, History & Words) A 9-letter helping word (from Latin attendere "to stretch your attention toward someone", cousin to attention and attend) for a polite, helpful person whose job is to look after visitors, passengers, or museum artworks—like a flight attendant or gallery attendant!
+- attention: Careful notice, focus, and mental concentration given to someone or something.
+- attest: (Truth, Evidence & Word Roots) A 6-letter truth-and-evidence word (from Latin attestari "to bear witness to", cousin to testify, obtest, and protest) meaning to confirm that something is real and true, or to serve as clear proof—like a fossil attesting to ancient life or a signature attesting that a document is genuine!
+- attired: Dressed in neat, formal, or special clothing—such as guests attired in evening gowns and tuxedos for a gala night.
+- audacious: Showing a fearless willingness to take bold, surprising risks, or behaving with shocking impudence.
+- audition: A short performance or tryout given by an actor, musician, or dancer to show their skill for a role or place.
+- augend and addend: (Mathematics) The official names for the two numbers being added together—in 5 + 3 = 8, 5 is the augend (the starting number being increased, from Latin augēre = "to increase") and 3 is the addend (the number being added on)!
+- aura farming: Purposefully acting cool, mysterious, or dramatic—like posing in cool lighting or staying silent after doing something impressive—just to make people think you have an amazing vibe.
+- aurochs: A giant, extinct wild ox of Europe, Asia, and North Africa that was the ancestor of all modern domestic cattle.
+- aurora: Shimmering curtains of green, pink, and violet light dancing across the night sky near Earth's North and South Poles when solar particles meet the upper atmosphere.
+- autarky: Complete self-sufficiency, especially when a country produces everything it needs without relying on imports or outside help.
+- authority: The moral or legal right to give orders, make decisions, and enforce rules, or deep, trusted expertise in a subject.
+- autocatalysis: A chemical reaction that speeds itself up because the very thing it produces acts as a helper (catalyst) to make even more of itself—like a snowball rolling downhill and growing faster as it gathers snow.
+- autochthonous: Native to and originating from the exact place where it is found, rather than brought in from somewhere else.
+- autodidact: A person who teaches themselves a subject or skill without formal teachers or school instruction.
+- autonoetic: "Self-knowing" awareness—the special feeling that lets you not just remember a fact, but actually picture yourself there in your own past memories or future plans.
+- autonomy: The freedom and right to govern yourself, make your own choices, and act independently without outside control.
+- autopoiesis: The amazing ability of a living thing—like a single cell—to constantly rebuild, repair, and maintain itself from the inside out.
+- auturgy: (Rare & Literary) Self-action, working with one's own hands, or independent effort—doing things directly by your own energy and initiative rather than relying on others (from Greek autós = "self" + érgon = "work").
+- avant-garde: (Art, Music & Ideas) A 10-letter bold-ideas word (avant-garde, pronounced av-on-GAHD, French for "front guard", exact twin cousin of vanguard!) for artists, musicians, writers, and inventors who love trying brand-new, imaginative styles that have never been seen or heard before!
+- aversion: A strong dislike or deep unwillingness to do, face, or be near something.
+- avulse: To tear away, pull off, or wrench apart forcibly—used in medicine (for torn tissue or tendons), geography (when a river suddenly carves a brand-new channel), and property law.
+- awakening: (Everyday & Metaphorical) The act of waking up from sleep—and figuratively, a sudden moment of fresh awareness, insight, or new life (like flowers opening in spring or a mind discovering a new truth).
+- aware: Conscious, awake, and noticing or knowing what is happening around you or inside your own mind.
+- awareness: Knowledge, understanding, and conscious notice of what is happening around you or inside yourself.
+- awork: An old-fashioned literary word meaning "at work, working, or actively in motion" ("set the gears awork").
+- axiological: Relating to the study of values—what makes things good, worthwhile, meaningful, or important in ethics and beauty.
+- axiology: (Philosophy, Ideas & Words) An 8-letter big-questions word (from Greek axios "worthy or balanced on a scale" and -logia "study", cousin to axiom and agent) for the branch of philosophy that asks "What makes something truly good, fair, beautiful, or worthwhile?"!
+- axiom: A basic statement or truth that is so clear and obvious it is accepted without needing proof.
+- azure: A bright, clear blue colour, like the sky on a cloudless sunny day.
+- Baarle: A famous town straddling the border between Belgium and the Netherlands (Baarle-Hertog and Baarle-Nassau), famous for having dozens of tiny, interlocking border enclaves that cut right through streets, gardens, and even individual houses.
+- babble: To talk rapidly and continuously in a foolish, excited, or incomprehensible way; the soft, continuous sound of flowing water over stones.
+- Bacchus: The ancient Roman god of wine, grape harvests, festivity, theatre, and joyful ecstasy (known to the Greeks as Dionysus)—also used poetically to mean wine itself.
+- backfriend: (Relationships & Character) A sharp, unmistakable old word meaning "a false friend"—someone who smiles to your face while gossiping, scheming, or betraying you behind your back!
+- bafflegab: Confusing, overly complicated official language or jargon that makes simple ideas impossible to understand.
+- bailiwick: (History, Jobs & Words) A 9-letter specialty-and-district word (combining bailiff "local officer" with old English wick "town or district", cousin to vicinity and Greenwich) that once meant the town district looked after by a local officer—and today means a person's own special area of talent, knowledge, or responsibility!
+- balcony: (Architecture & Theatre) A raised outdoor platform with a railing sticking out from an upper floor of a building—as well as the upper level of seats overlooking the stage in a theatre or concert hall.
+- balderdash: Silly, senseless talk or writing; complete nonsense.
+- balfour-declaration: A famous 1917 letter from the British government stating support for creating a national home for the Jewish people in Palestine while calling for the rights of existing non-Jewish communities there to be protected.
+- banalise: To make something important, moving, or original seem dull, ordinary, trivial, and unremarkable through overuse or shallow treatment.
+- banality: The quality of being dull, ordinary, predictable, and lacking any freshness or originality; a trite, overused remark.
+- banjo: (Music, History & Words) A 5-letter joyful-rhythm word (brought across the Atlantic from West and Central African mbanza and bania gourd lutes, and blended in name with Portuguese bandola and vandola!) for a lively stringed instrument with a round drum-head body and a crisp, bright, ringing sound!
+- banquet: A large, elaborate, celebratory meal prepared for many guests on a special occasion.
+- banter: (Speaking, Friendship & Humour) A lively 6-letter word (from 1670s London slang) naming playful, witty, back-and-forth teasing between friends who know each other well and enjoy trading jokes without hurting anyone's feelings!
+- barbarian: An uncivilised, savage, or violently destructive person who shows no respect for culture, art, or gentle manners.
+- bare thrum: An old textile-craft phrase meaning "the barest remnant, the stripped-down thread-end, or the naked core of something after everything else has been cut away".
+- barn: A large farm building used for storing hay, grain, and farm tools, and for sheltering livestock such as cattle, horses, and winter yaks.
+- Baroque: (Art, Music & Words) A 7-letter treasure-art word (pronounced buh-ROK, from Portuguese barroco "an unusual, bumpy natural pearl") for the grand, dramatic, swirling style of painting, palace architecture, and orchestra music from the 1600s and early 1700s—the era of painter Anthony van Dyck and composer Johann Sebastian Bach!
+- barren: Too poor or dry to produce plants or crops; unable to produce children, fruit, or new ideas.
+- barro-colorado-island: A famous forested island in the middle of Panama's Gatún Lake—formed when the Panama Canal flooded the valley around a hilltop—now serving as one of the world's greatest living laboratories for studying rainforest plants and animals.
+- basaltic-ridge: (Geology) A long, narrow, elevated crest or spine of dark, dense volcanic rock (basalt) formed from cooled lava flows or tectonic rifting.
+- bastion: (Castles, History & Words) A 7-letter stronghold word (from Italian bastione and Old French bastir "to build", cousin to bastille) for a pointed stone corner jutting out from a star-shaped fort so defenders can see all along the walls—and also a proud word for any place or group that faithfully protects an important idea, art, or freedom!
+- bathythermic: Relating to the measurement or distribution of water temperature deep beneath the surface of an ocean or lake.
+- Battle of Hastings: (History) The famous battle fought on 14 October 1066 near Hastings in southern England, in which William the Conqueror defeated King Harold II, beginning the Norman Conquest of England.
+- battler: (Australian Culture, Character & History) A warm, proud 7-letter Australian word (from battle + -er) describing an everyday, hard-working person who keeps going bravely through tough times and money worries without complaining or giving up!
+- battology: Wearisome, needless, or tedious repetition of the exact same words, phrases, or ideas over and over again.
+- Bayeux Tapestry: (History & Art) A famous, 70-metre-long medieval embroidered cloth preserved in Bayeux, France, telling the story of the Norman Conquest of England and the Battle of Hastings in 1066 like a giant visual comic strip.
+- bdellium: A rare, sweet-smelling natural tree resin used since ancient times in perfume, incense, and medicine, and mentioned in the Bible.
+- beadoleoma: An Old English poetic word (a kenning) for a sword—literally meaning "battle-light," describing the bright flash of sunlight or torchlight glinting off polished steel.
+- beaggyfa: An Old English word literally meaning "ring-giver"—a generous leader who rewards loyal friends and helpers with gold arm-rings and gifts instead of hoarding treasure.
+- bealing: An old Scottish and northern English dialect word for a painful boil, abscess, or festering sore—or the process of festering and coming to a head.
+- Beaufort's Dyke: (Geography & History) A deep underwater canyon (over 300 metres deep) on the seabed of the North Channel between Scotland and Northern Ireland, named after Sir Francis Beaufort (inventor of the Beaufort wind scale)—famous both as the deepest trench in the Irish Sea and as the resting place of over a million tonnes of dumped World War I and World War II bombs and munitions!
+- bedight: A rich, poetic old English word meaning adorned, dressed, or decorated splendidly (or as a verb, to adorn or array richly, formed by adding be- to dight).
+- bedswerver: A vivid word coined by William Shakespeare in The Winter's Tale meaning an unfaithful spouse or adulterer (literally someone who "swerves" away from the marriage bed).
+- beefalo: A hardy hybrid animal bred from domestic cattle and the American bison (buffalo), raised for lean, nutritious meat.
+- beguiler: A person who misleads, charms, or deceives others through magnetic charm, fascination, or clever cunning.
+- behavioural-continuum-map-1-to-15: the calibration index for human behaviour across intensity metrics
+- behemoth: (Mythology, Nature & Everyday) A gigantic, powerful creature or anything of enormous, towering size and strength—originally a legendary land monster described in the Book of Job ("The Beast of Beasts" in Hebrew), and today used for giant ships, machines, or huge corporations.
+- belief: A strong feeling or conviction that something is true, real, or trustworthy, even when you cannot physically prove it.
+- bellyache: (Informal) A pain in the belly or stomach—and as an informal verb, to complain, whine, or grumble loudly about something.
+- bellytimber: An old, humorous English word for food, provisions, and hearty nourishment—literally "building timber" for the stomach.
+- benediction: (Kindness, Rituals & Word Roots) A warm 11-letter word (from Latin benedictio = bene "well/kindly" + dictio "speaking", exact opposite of malediction "evil speaking"!) naming a heartfelt blessing or spoken wish for peace, safety, and happiness—often shared at the end of a gathering, meal, or celebration!
+- benevolence: The quality of being genuinely kind, generous, and wishing good things for other people.
+- Benford’s Law: (Maths, Detectives & Number Patterns) An 11-letter maths law (named after physicist Frank Benford in 1938 and astronomer Simon Newcomb in 1881) showing that in real-world lists of numbers—like river lengths, city populations, and electricity bills—numbers starting with the digit 1 appear almost one-third of the time (30.1%), while numbers starting with 9 appear less than one-twentieth of the time (4.6%), helping maths detectives spot fake or made-up numbers!
+- benighted: Lacking knowledge, education, or modern understanding; caught in the dark.
+- benign: Gentle, kind, and harmless—or, in medicine, a growth or condition that is not cancerous and not dangerous.
+- bereft: Completely lacking something important, or feeling deeply sad and lonely because someone or something loved is gone.
+- beseech: (Speaking, Feelings & Word Roots) A heartfelt 7-letter action word (from Old English be- "deeply" + sēcan "to seek") meaning to ask or beg someone with deep sincerity and urgency—like pleading earnestly for help, mercy, or a second chance!
+- beseem: A graceful old literary word meaning to be fitting, suitable, or appropriate for someone or something (as in "such kindness well beseems a leader").
+- beta decay: A type of radioactive change inside the centre (nucleus) of an unstable atom where a neutron turns into a proton and shoots out a fast-moving electron (a beta particle) and a tiny ghostly neutrino.
+- bezonian: (Shakespeare & History) A colourful Elizabethan insult made famous by Shakespeare for a low, penniless rascal, scoundrel, or raw rookie soldier—originally from Italian bisogno ("need/needy recruit")!
+- biblioklept: (Books & Words) A colourful, unforgettable word meaning "a book thief"—someone who steals books (whether a careless borrower who never returns a loaned novel or a notorious rare-book collector raiding library shelves)!
+- bibliophobe: A person who fears, dislikes, or strongly avoids books and reading.
+- bibliotaph: A person who hoards books and locks them away so that no one else can read or enjoy them—literally "burying" books in a tomb.
+- bidiurnal-seismic-pulse: A faint, rhythmic vibration or tremor in Earth's crust that repeats twice every day.
+- bifilar-coil: A coil wound with two parallel wires side by side, famously patented by Nikola Tesla to store extra electrical energy and boost resonance.
+- Big Lost River: (Geography & Nature) A famous $135\text{-mile}$ ($217\text{-kilometre}$) river in Idaho, USA, that mysteriously disappears straight into the ground—soaking into cracked volcanic basalt rock in the desert instead of flowing into the ocean or another river on the surface!
+- bilge pump: (Ships, Safety & Words) A 9-letter ship-safety phrase (bilge pump, from bilge "the bottom belly of a boat" and Middle Dutch pompe "water pump") for the essential pump at the bottom of a boat or ship that lifts out seawater and rain so the vessel stays dry and floating high—worked on old wooden ships with a vangee lever!
+- billabong: (Australian Geography, Nature & Songs) A beloved 9-letter Australian word (from the Wiradjuri language bilabaŋ "river channel") naming a calm, crescent-shaped pool or backwater left behind when a winding outback river shifts its path—providing a shady oasis for waterbirds, frogs, and coolibah trees!
+- billet-doux: A sweet, short love note or romantic letter tucked into an envelope or slipped quietly to someone you adore.
+- bindu: In Indian philosophy and sacred geometry, the tiny central dot or point at the very heart of a yantra or mandala from which all patterns radiate.
+- biology: (Life, Science & Nature) A foundational 7-letter science word (coined around 1800 from Greek bíos "life" + -logía "study of") naming the science of all living things—from microscopic bacteria and mossy peatlands to towering karri trees, galloping equines, and the beating human heart!
+- bioluminescence: The natural glow produced by living creatures such as fireflies, jellyfish, and glowing forest fungi.
+- bipedal: Walking on two legs instead of four—like human beings, ostriches, penguins, and kangaroos.
+- bivalve: (Ocean, Animals & Words) A 7-letter ocean-shell word (from Latin bi- "two" and valva "folding door", cousin to bicycle and valvar) for sea and river creatures like clams, oysters, scallops, and mussels that live safely inside a pair of hinged shells that open and snap shut like tiny double doors!
+- blabber: To talk foolishly, carelessly, or too much, especially giving away secrets that should be kept quiet.
+- blandiloquent: (Rare & Literary) Smooth-talking, flattering, and coaxing—using sweet, soothing, or complimentary words to win someone over (from Latin blandus = "smooth/flattering" + loquī = "to speak").
+- blateration: (Rare & Literary) Noisy, empty chattering, babbling, or talking nonsense—an ornate classical word for blather (from Latin blaterāre = "to babble/bleat").
+- blatherskite: A lively Scottish and American word for a person who talks foolishly or boasts at excessive length—or the nonsense talk itself.
+- blossoming: (Nature, Growth & Word Roots) A cheerful 10-letter growth word (from Old English blōstma "flower", cousin to bloom, flora, and flourish) naming the magical moment when tight green tree buds open into colourful petals—or when a person discovers a new skill, confidence, or kindness and begins to shine!
+- blowhole: (Animals, Geography & Science) The breathing hole on top of a whale's or dolphin's head—as well as an opening in a seaside cliff where ocean waves force tall spouts of seawater shooting into the air (like Australia's famous Kiama Blowhole!).
+- bluster: To blow in loud, noisy gusts like a storm wind—or to talk loudly and aggressively in order to bully or impress people when you have no real strength behind your words.
+- bobbin: (Crafts, Machines & Science) A handy 6-letter word (from French bobine "spool") naming the small wooden, plastic, or metal spool that holds thread inside a sewing machine or weaving shuttle—and also the cylinder around which copper wire is wrapped to make an electromagnet!
+- boketto: Staring blankly into the distance without thinking about anything at all.
+- bombast: (Speaking, History & Words) A 7-letter puffy-words gem (from Old French bombace "fluffy cotton stuffing" used to puff out Tudor sleeves!) for grand, booming, puffed-up talk that sounds dramatic on the outside while being mostly air and cotton stuffing on the inside—cousin to vaniloquence!
+- boom: (Sailing, Sound & Words) A 4-letter triple-power word (from Dutch boom "tree or wooden beam", exact cousin of beam, plus the echoing sound word boom!) for (1) the horizontal pole at the bottom of a sailboat's mainsail held down by a boom vang, (2) a deep, rumbling drum or thunder sound, and (3) a burst of fast, exciting growth!
+- boor: A rude, rough, insensitive person with bad manners and no respect for others' feelings.
+- borderline: A line or boundary separating two areas, countries, or categories—or something that sits right on the edge between two states, such as acceptable and unacceptable.
+- Borromean surface: (Mathematics & Shapes) A fascinating 3D geometric surface stretched across the famous "Borromean rings"—three rings woven together so tightly that all three stay locked as one, yet if you snip or remove ANY single ring, the other two fall completely apart!
+- bossloper: (Colonial American History) An old Dutch-American word for a rugged woodsman, forest-runner, or frontiersman who roamed deep through wild wooded country—literally meaning "forest-runner" (from Dutch bos = "woods" + loper = "runner")!
+- botany: (Plants, Science & Nature) A foundational 6-letter science word (from Greek botánē "herb, grass, plant") naming the branch of biology all about plants—how tiny seeds sprout, how leaves make food from sunlight, and how thousands of trees, wildflowers, and mosses live together across Earth!
+- boundary: (Geography, Science & Relationships) An 8-letter limit word (from Old French bonde "boundary stone") naming the line or edge that shows where one space, country, yard, or personal comfort zone ends and another begins—like a garden fence, a riverbank, or a clear rule that keeps everyone safe and respected!
+- boundary of space: (Aerospace & Space Law) The dividing line—conventionally set at 100 kilometres above sea level—where Earth's national airspace ends and outer space begins.
+- boustrophedon: An ancient way of writing where one line goes left-to-right and the next line goes right-to-left, like an ox ploughing back and forth across a field.
+- boustrophedonic: Written in alternating lines—one line reading from left to right and the next line reading backwards from right to left, like an ox ploughing a field.
+- Bouvet Island: The most isolated uninhabited island on Earth—a freezing, glacier-covered volcanic rock in the stormy South Atlantic Ocean thousands of kilometres from any town.
+- bovarism: Having an exaggerated, overly romantic, or glamorised view of yourself and your life that does not match reality.
+- brabble: To argue loudly and noisily over petty, unimportant things; a noisy petty quarrel.
+- brank: An old Scottish and Northern English word meaning to prance, strut, or walk about proudly in fine clothes or high spirits.
+- brazier: Either a skilled metalworker who crafts pots, pans, and ornaments out of brass, or a sturdy metal bowl or stand used to hold glowing hot coals for warmth and cooking.
+- bressummer: (Architecture) A thick, heavy horizontal beam of timber or stone that spans across a wide opening (like a fireplace, bay window, or shopfront) to hold up the wall above it.
+- brevity: Concise, crisp shortness—saying a lot in very few words, or something lasting only a short time.
+- bridge: (Engineering, Maths & Connection) A 6-letter builder-and-friendship word (from Old English brycg "wooden beam", cousin to brow!) naming a strong structure—made of arches, steel cables, or timber beams—that carries people, trains, and animals safely across a wide river or yawning gap, and also any kind word or shared idea that connects two people together!
+- brief: (Law, Writing & Time) A crisp 5-letter word (from Latin brevis, "short" — the exact root of brevity!) with three everyday uses: short in time or length ("a brief rain shower"), a written summary of facts and arguments given to a lawyer or judge (like an amicus brief), and giving someone quick instructions before a task!
+- brigalow: (Australian Trees, Nature & Queensland) A distinctive 8-letter Australian nature word (from the Gamilaraay and Yuwaalaraay languages) naming a silvery-blue wattle tree (Acacia harpophylla) with curved sickle-shaped leaves that forms famous inland forests across Queensland and northern New South Wales!
+- Brihadeeswarar Temple: A magnificent 1,000-year-old granite Hindu temple in Thanjavur, southern India, famous for its towering 66-metre stepped pyramidal tower (vimana) crowned by a single 80-ton carved granite stone.
+- broligarchy: A small, powerful, tightly connected group of wealthy men—especially tech billionaires and executives—who hold huge political and economic influence.
+- brolly: An informal British and Australian word for an umbrella.
+- brontide: (Earth Science & Weather) A deep, low, mysterious rumbling sound like distant thunder—even when the sky is completely clear—heard near coasts, lakes, and fault lines around the world (from Greek brontḗ = "thunder", sharing its root with Brontosaurus)!
+- brophilia: (Contemporary / Playful) A strong fondness for male camaraderie, brotherly bonding, and "bro" culture.
+- browbeat: To bully or scare someone into agreeing with you by glaring fiercely, raising your voice, and refusing to let them think calmly.
+- brown-study: A state of deep, serious daydreaming where someone stares blankly and does not notice what is happening around them.
+- brumby: (Australian Animals, History & Culture) A spirited 6-letter Australian word (named either after early horse-breeder James Brumby or the Queensland Aboriginal word baroomby "wild") for a wild, free-roaming horse living in the Australian bush and high country!
+- bumbledom: A sharp satirical word (named after Mr. Bumble in Oliver Twist) for petty, self-important officialdom—meddlesome bureaucracy and bossy rules enforced without common sense.
+- bumbleshoot: A humorous, old-fashioned word for an umbrella, especially a big, clumsy one that blows inside out in the wind.
+- bummock: An old Scottish and Northern English dialect word for a small rounded hill, grassy mound, or hillock.
+- bunya: (Australian Trees, History & Queensland) A famous 5-letter Queensland word (from the Wakka Wakka and Gubbi Gubbi languages bonyi) naming an ancient, dome-topped evergreen tree (Araucaria bidwillii) whose huge spiky cones hold dozens of delicious, chestnut-like seeds—bringing First Nations families together for great gatherings in the Bunya Mountains for thousands of years!
+- bushel: A traditional unit of dry volume used by farmers and markets to measure grain, apples, and potatoes—equal to eight gallons, or about four pecks.
+- bushland: (Australian Nature, Ecology & Words) A living 8-letter Australian nature word (combining bush + land) naming natural, unspoiled Australian forest and scrubland filled with gum trees, golden wattles, banksias, kookaburras, and wallabies!
+- bustle: Energetic, noisy, cheerful activity and lively movement of many people in a busy place; to move around briskly and energetically.
+- bycocket: A stylish medieval peaked hat with a brim turned up at the back and pointed at the front—famous as the real hat behind the fake dictionary word "abacot."
+- bæl: An Old English word meaning "a great funeral fire or blazing pyre"—the tall wooden bonfire built on a cliff in ancient stories to honour a fallen hero.
+- Cabinda: An oil-rich coastal province of Angola that is completely separated from the rest of Angola by a narrow strip of the Democratic Republic of the Congo along the Atlantic Ocean.
+- cacafuego: A colourful 16th-century English and Spanish word for a loud-mouthed braggart, spitfire, or blustering bully who boasts aggressively like a roaring cannon (originally the nickname of a famous Spanish galleon captured by Sir Francis Drake!).
+- cachexia: Extreme physical weakness and severe weight and muscle loss caused by a serious, long-term illness.
+- cachinnatory: Full of loud, hearty, uncontrollable belly laughter.
+- cacozelous: (Writing & Style) A sharp word from ancient Greek and Roman writing teachers for "badly copying someone else's style"—trying so hard to sound fancy, clever, or cool like someone you admire that it comes out clumsy, fake, or over-the-top!
+- cadence: (Music, Movement & Speaking) A rhythmic 7-letter word (from Latin cadere "to fall") describing a smooth, steady beat or musical flow—like the rise and fall of a storyteller's voice, the steady step-per-minute rhythm of a runner's gait, or the final chords that bring a song peacefully home!
+- caesura: A natural pause or break in the middle of a line of poetry or a piece of music.
+- caitiff: A contemptible, cowardly, or morally despicable person—an archaic literary word originally meaning a wretched captive before coming to mean a base coward or villain.
+- Calf of Man: (Geography & Nature) A small, rocky, 250-hectare (618-acre) nature-reserve island (the physical land area of the Calf of Man: 250 hectares, or 618 acres!) in the Irish Sea—named "Calf" from an old Viking word for a little baby island sitting right beside a larger mother island!
+- calibration: Checking and adjusting a measuring tool—like a scale, thermometer, or clock—against a trusted standard so its readings are accurate and honest.
+- caliphate: A historic Islamic state or system of government led by a caliph, regarded as a political and religious successor to the Prophet Muhammad.
+- calligram: A poem or piece of writing arranged on the page so the words form a picture of what the poem is about.
+- calliopean: Relating to epic poetry, eloquent speech, or a richly musical, captivating voice.
+- callipygian: Having well-shaped, attractive, or finely proportioned buttocks.
+- calumet: A sacred, richly decorated ceremonial pipe smoked by Indigenous North American peoples during councils to seal peace treaties, alliances, and friendship (peace pipe).
+- calumniate: To tell deliberate, harmful lies about someone to ruin their reputation.
+- camaraderie: Warm, easy friendship, trust, and good spirits among people who spend time or work together.
+- camhansich: Crooked, twisted, awkward, or difficult to deal with.
+- canaille: An old French and literary English word for a noisy, unruly crowd or rabble—originally meaning a "pack of dogs," and later reclaimed by revolutionaries as a badge of pride.
+- candoluminescence: A special kind of glowing where certain white minerals—like quicklime in old stage spotlights or gas-lantern mantles—shine far brighter in a flame than ordinary heated metal ever could.
+- canine: (Animals, Teeth & Word Roots) A 6-letter dog-and-tooth word (from Latin canis "dog", cousin to hound, Dutch hond, and kennel) describing anything related to dogs, wolves, and foxes—or the four sharp, pointed "eye teeth" in your mouth!
+- canopy: (Trees, Nature & Buildings) A sheltering 6-letter word (from Greek kōnōpeîon "mosquito curtain") with two vivid meanings: the high, leafy green roof formed where the tops of tall forest trees meet overhead, and any roof-like fabric or architectural cover hung above a bed, porch, or stage!
+- canorous: Melodious, tuneful, rich, and pleasantly resonant in sound (like clear church bells or a songbird's ringing voice).
+- cant: Secret slang spoken by a tight-knit group so outsiders cannot understand—or hollow, insincere talk where someone repeats grand moral phrases they do not truly mean.
+- Cape Agulhas: The rocky headland in South Africa that is the true southernmost tip of the entire African continent and the official meeting point of the Atlantic and Indian Oceans.
+- capitation: A tax, fee, or payment charged or paid at a fixed equal amount for every single person ("per head").
+- Caprivi Strip: A long, narrow panhandle of land stretching east from northeastern Namibia between Angola, Zambia, and Botswana to touch the Zambezi River.
+- capstan: (Ships, Music & Words) A 7-letter sea-shanty word (from Old Provençal cabestan and Latin capere "to hold fast", cousin to cable and capable) for the giant upright wooden or iron drum on a ship's deck that sailors pushed around in a circle—singing rhythmic sea shanties—to lift heavy anchors and hoist big sails!
+- captions: Short titles, brief explanations printed beneath pictures or illustrations, or on-screen text displaying spoken dialogue and sound cues in videos and broadcasts.
+- caracole: (Horses, Architecture & Word Roots) An 8-letter spiral-and-riding word (from Spanish caracol "snail shell", cousin to spiral staircases) naming a graceful half-turn performed by a trained horse and rider in dressage—or a winding spiral staircase in an old stone tower!
+- Caral: The oldest known ancient city in the Americas (located in Peru's Supe Valley, dating back 5,000 years to ~3000 BCE), famous for its six massive terraced stone pyramids and peaceful, trade-based society.
+- caraphora: (Writing & Speeches) A classical rhetoric word for repeating the same opening word or short phrase at the start of several sentences in a row—like a steady drumbeat ("We shall… We shall… We shall…") that gives a speech rhythm, power, and emotion!
+- carcanet: An old-fashioned literary word for an ornate, jewelled necklace, collar, or circlet worn around the neck or head.
+- Carthage: (History, Cities & Words) An 8-letter ancient-city name (Carthage, pronounced KAH-thij, from Phoenician Qart-hadasht meaning "New City") for the famous seaside city in Tunisia built by Queen Dido in 814 BCE, home of General Hannibal and his elephants, and later the sunny coastal capital of the Vandal kingdom!
+- cassiterite: (Rocks, History & Words) An 11-letter shiny-crystal word (named in 1832 from ancient Greek kassiteros "tin", cousin to the Bronze Age Tin Islands of Cornwall!) for the heavy, dark-brown sparkly crystal mineral that contains pure tin—so heavy that a shaking vanner belt easily separates it from lighter sand to make bronze!
+- catachrestic: (Language, Poetry & Rhetoric) Using a word in a strained, unusual, or mixed-up metaphorical way—either as a surprising poetic mash-up (like "the eye of a needle" or "the leg of a table") or as a funny mixed metaphor!
+- catalyst: Something that speeds up a chemical reaction—or a big change in life—without getting used up itself.
+- caudal: (Anatomy, Animals & Word Roots) A 6-letter body-map word (from Latin cauda "tail", cousin to a musical coda) meaning located at or near an animal's tail or the lower tailbone end of the spine!
+- causality: The relationship between cause and effect—how one event or action directly makes another happen.
+- celoricate: (History & Nature) A rare, vivid classical word meaning "wearing a breastplate or armoured shell"—describing either a Roman soldier strapped into a heavy metal chest-plate (lorica) or an animal like a turtle, armadillo, or beetle protected by natural armour!
+- cenobitarch: The leader or head of a community of monks living together in a monastery.
+- cephalocaudal: Growing or developing in order from head to toe—like how a baby learns to lift its head first, then sit up with its back, and finally stand and walk on its legs.
+- ceraunophilia: A deep love, fascination, and feeling of calm joy experienced during thunder and lightning storms.
+- cerebellum: (Brain, Movement & Words) A 10-letter brain-power word (from Latin cerebellum "little brain", cousin to cerebral and cranium) for the densely folded part at the lower back of your brain that acts like a master orchestra conductor for balance, sports, piano playing, and smooth everyday movement!
+- cespitate: Growing in dense, low, turf-like tufts or cushions; forming a thick mat of grass or moss.
+- chamber: (Rooms, Government & Word Roots) A 7-letter room-and-arch word (from Latin camera "vaulted room", direct cousin to camera, camaraderie, and Dutch kamer in woonkamer) naming a private bedroom or study, a hall where lawmakers meet, or a hollow space inside a heart or musical instrument!
+- chamois: A small, agile mountain antelope of Europe, or a piece of very soft, flexible leather used for gentle cleaning and polishing.
+- Champs-Élysées: (Geography & Culture) The world-famous, tree-lined grand avenue in Paris, France, stretching nearly two kilometres from the Place de la Concorde to the Arc de Triomphe—celebrated in France as "la plus belle avenue du monde" ("the most beautiful avenue in the world") and whose name literally means "Elysian Fields".
+- charisma: (People, Leadership & Word Roots) A warm 8-letter Greek word (from kharisma "a gift of grace and kindness", cousin to cherish and yearn) naming a special, uplifting warmth and energy in someone's voice, smile, and listening that makes people feel inspired, included, and glad to work together!
+- charlatan: A fraud or impostor who falsely pretends to have expert knowledge, medical skill, or special abilities in order to trick people.
+- charm: (Regional & Collective Noun) A loud, continuous, blended noise of many voices chattering or birds singing together (as in "a charm of goldfinches")—separate in origin from the usual word charm meaning magic or delight.
+- charming: (Feelings, Manners & Word Roots) An 8-letter delight word (from Latin carmen "song or magic spell", cousin to chant and enchant) describing a person, smile, cottage, or story that is so warm, pleasant, and delightful that it feels almost magical!
+- chasm: (Canyons, Volcanoes & Word Roots) A 5-letter earth-and-language word (from Ancient Greek khásma "yawning open space", exact Greek twin of English yawn!) naming a super-deep, steep-sided crack or canyon in rock or glacier ice—and also a big gap in understanding between two groups that thoughtful listening can help bridge!
+- chastened: (Character & Feelings) Made quieter, wiser, and more modest after a mistake, setback, or gentle correction—having excess pride trimmed away so you think more carefully next time (from Latin castīgāre = "to prune/purify", sharing its root with chaste and castigate)!
+- chatoyant: Shining with a silky, shifting band of light that moves across the surface like a glowing cat's eye.
+- chatterbox: (Speaking, Everyday Words & Humour) A cheerful 10-letter word (combining chatter "rapid chirping talk" + box) naming someone who loves talking non-stop about everything on their mind—like a friendly bird chirping happily from morning till night!
+- cherophobia: A fear of feeling too happy or celebrating—when someone holds back from enjoying good moments because they worry something bad will happen right afterward.
+- chiaroscuro: The dramatic use of strong light and deep shadow in a painting, photograph, or film to create depth, mood, and three-dimensional shape.
+- chiller: (Cooling Tech, Science & Word Roots) A 7-letter cooling word (from Old English cele "coldness", cousin to cool, cold, and Dutch koel in koelkast) naming a rapid-cooling machine or special cold drawer that brings drinks, food, or industrial liquids down to a crisp chill without freezing them solid!
+- chimera: In mythology, a fire-breathing creature made of parts from different animals; in biology, a single living organism whose body contains cells with two completely different sets of DNA; in everyday speech, a wild dream or illusion.
+- chiminage: A toll or fee paid in medieval times for travelling or carrying goods through a forest.
+- chinch: (Word History & Insects) A crisp 6-letter old word (from Spanish chinche and Latin cimex) meaning "a bedbug"—widely used in seventeenth- and eighteenth-century Britain and early America before bedbug took over, and still heard today in the name of the crop-eating chinch bug!
+- Chinese Exclusion and Asiatic Barred Zone Acts: (History & Civil Rights) The famous U.S. laws of 1882 and 1917 that banned people from China and across most of Asia from immigrating to the United States or becoming U.S. citizens—restrictions that lasted for decades until finally overturned in the 1940s and 1952!
+- chiral: Having a left-handed or right-handed shape that looks like its mirror reflection—yet cannot be laid straight on top of that reflection, just like your left and right hands.
+- chirality: The quality of "handedness" in shapes, crystals, and molecules—when a left-handed version and a right-handed version exist as mirror twins that cannot be turned to match each other.
+- chiroptera: (Animals, Science & Words) A 10-letter flying-mammal word (coined by Carl Linnaeus in 1758 from Greek cheir "hand" and pteron "wing", cousin to pterodactyl and helicopter) for the entire scientific group of bats—whose wings are actually stretched across four super-long finger bones just like webbed hands!
+- chivalry: (Knights, Horses & Manners) An 8-letter knightly-kindness word (from Old French chevalier "a knight on horseback" and Latin caballus "horse", twin cousin to cavalry!) for the mediaeval knights' code of honour—being brave, keeping promises, helping people in need, and treating everyone with warm politeness and respect!
+- choplogic: Overly clever, hair-splitting, quibbling argument that chops words into tiny pieces to win a point while ignoring plain sense—or a person who argues this way.
+- chore: (Everyday Life & Word History) A familiar 5-letter word for a regular, everyday job around the house or farm (like feeding the animals, washing up, or sweeping the floor)—born from an Old English word (cierr / char) meaning "your turn to do a piece of work"!
+- chortle: To laugh in a joyful, breathy, slightly snorting way—mixing a warm chuckle with a happy snort.
+- chrestomathy: A carefully chosen collection of useful literary passages compiled to help students learn a language, style, or subject.
+- chronesthesia: The brain's built-in "mental time travel"—our ability to remember yesterday and imagine tomorrow instead of being trapped only in the present second.
+- chthonic: Relating to or living deep beneath the surface of the earth or in the mythological underworld.
+- chuchotage: Whispered simultaneous interpreting—when a translator sits beside one or two listeners and softly whispers a translation in real time.
+- cimbalom: A large Central and Eastern European hammered dulcimer with a heavy wooden frame, damper pedal, and metal strings played with two padded mallets.
+- circadian: (Body Clocks, Science & Word Roots) A 9-letter internal-clock word (coined in 1959 from Latin circa "about" + dies "day", cousin to diary and journal!) naming the built-in 24-hour body clock inside humans, animals, and even plants—telling flowers when to open at sunrise and telling your brain when to feel yawny at bedtime!
+- circumbendibus: (Humour & Rhetoric) A fun, tongue-in-cheek mock-Latin word for a needlessly roundabout, long-winded way of saying or doing something—literally meaning "going around in bends" (combining Latin circum = "around" + English bend + -ibus)!
+- circumlocution: Using many roundabout words instead of saying something simply and directly.
+- circumnavigator: A sailor or explorer who sails completely around the entire world.
+- circumvallate: Surrounded completely by a wall or raised ring—used both for ancient armies building ring-walls around a besieged city and for the large, ring-walled taste buds at the back of your tongue.
+- circumvallation: (History, Castles & Words) A 15-letter siege-craft word (from Latin circum- "all around" and vallum "earthen rampart and stakes", cousin to vallation and wall) for a complete ring of protective earthen walls and ditches built all the way around a fort or town during an ancient siege!
+- cislunar: Located in the region of space between Earth and the Moon's orbit—the busy "near-Moon neighbourhood" where satellites, lunar gateways, and spacecraft travel.
+- cislunar-space: (Astronautics & Astronomy) The vast region of outer space between Earth and the Moon's orbit (stretching roughly 384,400 kilometres outward)—literally meaning "on this side of the Moon".
+- clackart: A lively old Scottish and Northern English word for an incessant chatterbox or nonstop talker (someone whose tongue clacks like a watermill hopper).
+- clad: Dressed or covered in something—whether a knight clad in shining armour, a hiker clad in warm wool, or a building clad in gleaming stone.
+- cladding: A protective outer skin or layer wrapped around something—like stone, wood, or metal panels covering the outside of a building, or copper bonded inside a stainless-steel frying pan.
+- clamour: A loud, confused, continuous noise or shouting, especially made by a large crowd protesting or demanding something.
+- clandestine: Kept secret or done secretly, especially because something is forbidden, sensitive, or meant to stay hidden.
+- classy: (People, Kindness & Character) A 6-letter people word (built from class + -y, from Latin classis "excellence and order") describing a person who acts with genuine kindness, respect, good manners, and calm dignity—someone who lifts others up, stays fair whether winning or losing, and never shows off!
+- clemency: (Law, Kindness & Weather) An 8-letter mercy-and-kindness word (from Latin clemens "gentle, mild, and calm", cousin to inclement weather!) for choosing kindness and forgiveness over harsh punishment—like a judge or leader reducing a heavy penalty to a gentler one!
+- clerissy: (History, Books & Scotland) An 8-letter Scottish history word (from Old French clergie "book-learning and scholarship", cousin to clergy, clerk, and clerisy) for deep reading, writing, and scholarly knowledge—back in the Middle Ages when being able to read and write books was considered a rare, treasured art!
+- clerisy: (History, Books & Ideas) A 7-letter culture word (coined in 1817 by poet Samuel Taylor Coleridge, exact sound-twin to Scottish clerissy) for the whole community of writers, teachers, scientists, and thinkers who keep knowledge, art, and good ideas alive for everyone!
+- clerk: (History, Books & Work) A 5-letter history-and-office word (pronounced KLAHK in Australia/Britain, from Greek klerikos, exact cousin to clerissy and clergy) that meant "a scholar or university student" in the Middle Ages (when reading and writing were rare skills!) and today means someone who keeps records, accounts, or files in an office, bank, or court!
+- cliff-sanctuary: (Geography, Architecture & Travel) A clear, vivid term for a temple, walkway, lift, or mountain refuge built right onto the edge or sheer wall of a towering cliff—combining ancient human devotion and daring engineering with dramatic vertical landscapes!
+- climacophobe: A person who has a strong fear of climbing stairs or falling down them.
+- clinquant: Glittering and sparkling like gold or tinsel—often used for flashy, showy brilliance that looks precious on the surface but lacks real substance.
+- clish-ma-claver: A wonderfully musical Scottish word for idle talk, friendly gossip, or lighthearted, pointless chatter (popularised by Robert Burns and Sir Walter Scott).
+- coadjutor: (History, Teamwork & Words) A 9-letter helper word (from Latin co- "together" and adiuvare "to help", cousin to aid and adjutant) for a trusted senior assistant or co-leader who shares heavy responsibilities with a leader and is ready to step in when needed!
+- cobble: (Craft, Streets & Words) A 6-letter shoes-and-stones word (cousin to cobbler and cobblestone, directly linked to vamp "the front leather part of a shoe"!) that means either patching a shoe or putting something together quickly from spare pieces ("cobble together a treehouse"), or the smooth round river stones used to pave charming old streets!
+- cockaigne: An imaginary medieval paradise where nobody has to work and delicious food and drink appear everywhere effortlessly.
+- cockalorum: A wonderfully expressive word for a boastful, self-important person who struts and crows about their own importance like a bantam rooster.
+- cockshut: (Shakespeare & Nature) A poetic old English word for evening twilight (dusk)—named after "cockshut time", the dusk hour when Tudor woodland hunters stretched wide nets across forest clearings to catch low-flying woodcocks (immortalized in Shakespeare's Richard III)!
+- cocoyam: (Plants, Africa, Caribbean & Word Roots) A 7-letter double-African-word root name (blending Twi kòkó "taro" + Wolof nyam "yam/to eat"!) used across West Africa and the Caribbean for both giant "elephant-ear" root crops—old cocoyam (taro) and new cocoyam (yautia / tannia)!
+- coercion: Forcing or pressuring someone to do something against their free will by using threats, intimidation, or physical power.
+- coffer: A strong, heavy box or chest, often bound with iron straps and fitted with a lock, used for storing money, treasures, or important supplies.
+- Cold War ideological screening: (History & Civil Liberties) The strict Cold War political background checks built into the 1952 McCarran–Walter Act, which allowed the U.S. government to deny visas or deport people based on their political beliefs or communist/radical associations—a controversial policy that sparked decades of free-speech debates until reformed in 1990!
+- cold welding: (Physics & Space) A process where two clean pieces of solid metal instantly fuse into one single piece simply by touching—with zero heat or melting—which happens naturally in the airless vacuum of outer space!
+- colic: (Medicine) Sharp, wave-like stomach or belly pain caused by muscle spasms in the intestines, gallbladder, or kidneys—and in babies, frequent, hard-to-soothe crying spells in an otherwise healthy infant.
+- Collatz Conjecture: (Maths, Puzzles & Number Patterns) A famous 17-letter maths mystery (proposed by Lothar Collatz in 1937, also called the hailstone numbers) where you pick any whole number: if it is even, cut it in half ($n \div 2$); if it is odd, triple it and add 1 ($3n + 1$). Every single number ever tested—over a quintillion of them!—eventually bounces down to $4 \to 2 \to 1$, yet nobody has proven why it works for every number forever!
+- collywobbles: A wonderfully expressive, humorous British word for a rumbling, queasy stomachache—or nervous "butterflies" and uneasiness in your tummy.
+- comatose: (Medicine & General) In a coma—a state of profound, deep unconsciousness from which a person cannot be woken up by voice or touch (or, informally, dead asleep from sheer exhaustion).
+- comfort: A state of physical ease, warmth, and freedom from pain or hardship—as well as soothing encouragement and emotional care given to someone who is hurting or sad.
+- commemoration: A ceremony, monument, or special observance held to remember and honour a person or important event.
+- commendable: (Kindness, Effort & Word Roots) An 11-letter encouragement word (from Latin commendabilis = com- + manus "hand" + dare "to give", cousin to recommend and donate) describing honest effort, teamwork, or helpfulness that deserves warm praise and recognition—even before everything turns out perfectly!
+- commensality: The warm, timeless habit of sitting down to eat and drink together at the same table with family, friends, or neighbours.
+- commensurable: (Maths, Measurement & Science) A 12-letter maths-and-science word (from Latin commensurabilis = com- "together" + mensura "measure", twin to commensurate and cousin to measure) describing two lengths, numbers, or ideas that can be measured fairly using the exact same ruler or unit—like 15 centimetres and 25 centimetres both being measured cleanly in 5-centimetre steps!
+- commensurate: (Maths, Fairness & Word Roots) A 12-letter fairness-and-maths word (from Latin commensuratus = com- "together" + mensura "measure", cousin to measure, dimension, and moon) meaning matching fairly in size, effort, or degree—like earning a reward commensurate with your hard work, or two lengths that can be measured evenly with the same ruler!
+- commiseration: Sympathy and sorrow expressed for someone who is experiencing bad luck, sadness, or disappointment.
+- commodify: (Economics, Art & Words) A 9-letter market-and-culture word (from Latin commodus "convenient and measured", cousin to commodity and accommodate) for turning something special—like a traditional folk song, a quiet forest trail, or a creative hobby—into an everyday product packaged and sold in shops!
+- commonplace-book: A personal notebook in which a reader writes down favourite quotes, poems, ideas, and memorable passages gathered from books and daily life.
+- communicant: (Community, History & Words) An 11-letter sharing word (from Latin communicare "to share in common", cousin to community and communicate) for an active member of a church who takes part in the shared meal of Communion—or anyone who clearly shares news and ideas with others!
+- communion: The sharing of intimate thoughts and feelings, especially on a deep mental or spiritual level.
+- commute: (Travel, Maths & Words) A 7-letter everyday-and-maths word (from Latin commutare "to swap or exchange", cousin to mutual and mutate) meaning either your daily trip between home and school or work—or in maths, swapping the order of two numbers (like $3 + 5 = 5 + 3$) and still getting the exact same answer!
+- companion: (Friendship, Travel & Word Roots) A 9-letter friendship word (from Latin com- "together" + panis "bread", cousin to company and pantry) meaning a trusted friend, partner, or loyal pet who shares your journeys, meals, and everyday life!
+- companionable: (Friendship, Food & Word Roots) A warm 13-letter friendship word (built from companion, from Latin companio = com- "together" + panis "bread"—literally "someone you share bread with"!) describing a friendly, easygoing person or loyal pet who is wonderful to walk, talk, or simply sit quietly beside!
+- compassionate: (Kindness, Feelings & Word Roots) A heartwarming 13-letter kindness word (from Latin compati = com- "together" + pati "to feel/suffer", cousin to patient, sympathy, and empathy) describing someone who notices when another person or animal is hurting or sad, feels gentle care for them, and steps forward to help!
+- compathy: Shared feelings—such as joy, grief, or excitement—experienced together with other people.
+- compendium: A concise, well-organised book or collection that gathers together all the essential knowledge, facts, or works on a subject.
+- Complete Pronoun List in English Language: The complete set of traditional English words used in place of a person or thing—organised across feminine, neutral object, and masculine forms.
+- conception: The forming of a new idea or plan in the mind, or the biological moment when a new life begins in the womb.
+- conciliate: (Friendship, Peace & Word Roots) A gentle 10-letter peacemaking word (from Latin conciliare "to call together in friendship", parent of reconcile and cousin to council) meaning to calm down angry feelings, build goodwill, and help people who disagree find common ground!
+- concision: (Writing, Clarity & Words) A 9-letter clear-writing word (from Latin concidere "to trim neatly", cousin to concise, precision, and decision) for saying something helpful and true in just a few well-chosen words—without any messy filler or vaniloquence!
+- concupiscent: (Psychology & Literature) A rich, classic word meaning "filled with intense longing or strong desire"—built from the exact same Latin root as Cupid, describing a powerful urge or craving that pulls strongly at human appetite!
+- condign: Fitting, appropriate, and thoroughly deserved—used especially for a punishment that matches the seriousness of a crime or wrongdoing.
+- condiment: A substance—such as salt, pepper, mustard, soy sauce, wasabi, or grated ginger—used to add flavour to food.
+- confelicity: The warm happiness you feel because someone else is happy or has succeeded.
+- congregant: (Community, History & Words) A 10-letter gathering word (from Latin com- "together" and grex "flock or friendly group", cousin to gregarious and aggregate) for a member of a church, synagogue, mosque, or temple community who comes together regularly with neighbours to pray, sing, and help others!
+- conjubilant: (Joy & Community) A bright, uplifting word meaning "rejoicing together"—when friends, a team, a family, or a whole classroom celebrate a shared victory or happy moment at the exact same time!
+- conniver: A person who secretly cooperates in dishonest, underhand, or manipulative schemes—or quietly looks the other way while wrongdoing happens.
+- connoisseur: (Food, Art & Learning) A refined 11-letter French-derived word (from Latin cognōscere "to get to know well") naming someone who has studied and practised tasting or observing something—like cheese, tea, music, or paintings—so carefully that they can spot subtle quality and craftsmanship right away!
+- consciousness: The state of being awake, aware of your surroundings, and able to experience thoughts, feelings, and sensations.
+- consecration: The solemn ceremony of making or declaring a place, object, or person sacred and dedicated to a holy purpose.
+- consent: Permission or voluntary agreement for something to happen or to do something, given freely without pressure.
+- consequential: Important and having real, noticeable results—something that truly matters and changes what happens next.
+- conservation: (Nature, Art & Science) A 12-letter care-and-protection word (from Latin conservare "to watch over and keep safe", cousin to preserve and observe) for carefully protecting forests, wildlife, clean water, and historic paintings or monuments so future generations can enjoy them too—the exact opposite of vandalising!
+- consuetude: (Tradition, Community & Word Roots) A rare 10-letter tradition word (from Latin consuetudo "shared custom and habit", parent of custom and exact opposite of desuetude!) naming the friendly habits, greetings, and shared traditions that communities keep alive together over many years—like waving to neighbours on a country road or baking hot cross buns every Easter!
+- contemplation: Deep, quiet, unhurried thinking—looking closely at an idea, a starry sky, or a question until you truly understand it.
+- contentment: A peaceful, warm feeling of quiet happiness and satisfaction with what one has and where one is.
+- conterminous: Sharing the exact same outer boundaries or limits, or meeting along a common border.
+- contiguous: Touching or sharing a border directly with something else, with no gap in between.
+- contrarian: Someone who thinks independently and takes the opposite view from the crowd—especially when everyone else is rushing in the same direction without questioning why.
+- controvert: To argue against a statement or idea and try to prove it wrong.
+- convalesce: (Health, Rest & Words) A 10-letter healing word (from Latin convalescere "to gradually grow strong again", cousin to valiant and value) for resting comfortably after being sick or having an operation while your body slowly rebuilds its energy and strength!
+- convalescence: The gradual period of rest and recovery as your body regains its strength after an illness, injury, or operation.
+- convertibility: (Money, History & Words) A 14-letter money-freedom word (from Latin convertere "to turn or swap smoothly", cousin to convert and verse) for how easily one country's money can be swapped at a bank into gold or into any other country's currency without special permission!
+- convince: (Thinking, Talking & Words) An 8-letter gentle-proof word (from Latin com- "thoroughly" and vincere "to overcome", exact cousin of vanquish and victory!) for helping someone see that an idea is true by sharing clear, honest facts and kind reasoning—winning over doubt with understanding instead of force!
+- convivial: (Celebrations, Food & Word Roots) A festive 9-letter togetherness word (from Latin convivialis = con- "together" + vivere "to live", cousin to vivid, vital, and survive) describing a warm, cheerful meal, party, or person full of laughter, stories, good food, and friendly spirit!
+- conviviality: (Friendship, Celebrations & Word Roots) A 12-letter togetherness word (from Latin com- "together" + vivere "to live", cousin to vivid, vital, and revive) meaning the warm, cheerful, welcoming joy of sharing food, stories, and laughter with good company!
+- coolibah: (Australian Trees, Songs & Nature) A famous 8-letter Australian outback word (from the Yuwaalaraay and Gamilaraay languages gulabaa) naming a spreading, shady gum tree (Eucalyptus coolabah) that grows along dry riverbeds and billabongs—famous around the world from the song "Waltzing Matilda"!
+- copacetic: A cool, jazz-era way to say everything is completely fine, harmonious, and working out smoothly.
+- copal: A sweet-smelling natural tree resin from Central and South America, burned as ceremonial incense and used in varnishes.
+- corinc: A crisp six-letter technical and lexical term combining cor- ("heart, core, essence") and -inc ("incorporated, inscribed, unified")—denoting core integration, central essence, or an incorporated core unit.
+- cornucopian: Overflowing with endless abundance, wealth, and rich supplies of good things.
+- corundum: An extremely hard natural mineral crystal (aluminium oxide) that forms rubies and sapphires and is also used for grinding and polishing.
+- corybantic: Wildly excited, frenzied, tumultuous, and uninhibited—like the ecstatic drum-and-cymbal dances of ancient Greek priests.
+- counsel: (Law, Wisdom & Spelling Pair) A thoughtful 7-letter word (from Latin cōnsilium, "wise advice" — spelled -sel, unlike council -cil which means a committee!) with two clear meanings: careful, wise advice given to help someone make a good choice, and the lawyers (barristers) who speak and argue legal points in a courtroom!
+- counterexample: (Maths, Logic & Detective Thinking) A 14-letter proof word (combining counter- "against" + example) naming one single true example that proves a general rule or guess is wrong—like finding just one black swan to prove that "all swans are white" is false, or finding $n = 906{,}150{,}257$ to disprove Pólya’s Conjecture!
+- countershading: A pattern of camouflage where an animal is dark on top and light underneath, which cancels out shadows from the sun and makes it harder to spot.
+- couter: (Knights, History & Words) A 6-letter knight-armour word (pronounced KOO-tuh, from Old French coute "elbow" and Latin cubitus, cousin to cubit) for the curved, wing-shaped steel elbow pad that connected a mediaeval knight's forearm vambrace to the upper-arm rerebrace!
+- covalent-bond: A strong chemical link formed when two atoms share a pair of electrons so both can feel complete.
+- cozen: (Literature & History) To trick, cheat, or swindle someone using smooth, charming, or persuasive words—made famous by William Shakespeare (possibly from pretending to be someone's friendly "cousin" to rip them off!)!
+- cozener: An old-fashioned Shakespearean word for a cheat, swindler, con artist, or smooth-talking trickster.
+- crag-fast: (British Upland & Shepherding) Stuck or stranded on a steep, rocky cliff ledge—used especially for mountain sheep that climb down onto a narrow crag for fresh grass and cannot get back up or down.
+- crayfish: A small freshwater shellfish that looks like a miniature lobster and lives in rivers, streams, and dams.
+- creel: A woven wicker basket used by anglers to carry freshly caught fish or to trap fish and lobsters in rivers and coastal waters.
+- crescive: Growing steadily and naturally little by little—like a tree putting out new rings each spring or a skill quietly deepening over time.
+- crest: The top ridge of a hill or mountain, the curling white foam at the top of an ocean wave, or a special family or school emblem on a shield.
+- cringing: (Feelings & Behaviour) Shrinking or flinching backward in fear, embarrassment, or overly timid submissiveness—curling inward when something feels painful, scary, or deeply awkward (from Old English cringan = "to bend/curl inward", sharing its ancient root with crinkle and crank)!
+- cryostat: A high-tech scientific cooling vessel used to keep instruments, superconductors, or quantum processors at ultra-cold temperatures near absolute zero.
+- crypsis: The ability of an animal or plant to blend into its surroundings so predators or prey cannot see it.
+- cryptozoological: Relating to the search for and study of hidden, legendary, or unconfirmed animals such as Bigfoot, the Loch Ness Monster, or the Yeti.
+- crystal: (Science, Rocks & Word Roots) A 7-letter geometry-and-nature word (from Greek krystallos "clear ice", cousin to cryogenics and Dutch ijskrist) naming a clear, sparkling solid—like a snowflake, quartz gem, or grain of salt—whose tiny atoms are stacked in a repeating geometric pattern!
+- cuddy-wifter: A lively Scottish and Northumbrian dialect word for a left-handed person (or a left-handed swipe).
+- culch: A colourful New England and Maritime dialect word for rubbish, clutter, junk, or miscellaneous odds and ends (and in oyster farming, the shell-and-stone bed where young oysters attach).
+- cullion: An archaic literary insult (used by Shakespeare) meaning a base, vile, mean-spirited, or contemptible fellow.
+- culmination: The highest or most exciting point reached after a long build-up—like the grand finale of a symphony or the moment years of hard work finally pay off.
+- culpable: (Law, Fairness & Word Roots) An 8-letter fairness-and-law word (from Latin culpabilis "deserving blame", cousin to culprit, inculpate, and exculpate) meaning responsible for a mistake or wrongdoing because someone acted carelessly or broke a rule on purpose—helping judges tell the difference between a true accident and a preventable error!
+- culpatory: (Law, Clues & Word Roots) A 9-letter detective-and-law word (from Latin culpatorius "showing blame or fault", cousin to culprit and culpable) describing a clue or piece of evidence—like a muddy footprint matching a suspect's boot—that points toward someone being responsible for a mistake or rule-breaking, the exact opposite of an exculpatory clue that proves someone is innocent!
+- culprit: (Mysteries, Word History & Law) A 7-letter detective word with a famous courtroom secret (born in the 1600s when two old Anglo-Norman court words cul. prest—"guilty, ready to prove"—got squished together into one word!) naming the person responsible for a prank, mistake, or crime, or the sneaky hidden cause of a problem!
+- cuneiform: (History, Body & Words) A 9-letter wedge-shape word (from Latin cuneus "a triangular wedge", cousin to coin and valviform) with two awesome meanings: (1) the world's oldest writing system from ancient Mesopotamia, pressed into soft clay tablets with a wedge-shaped reed stick, and (2) anything shaped like a neat triangle wedge, including three little bones in your foot!
+- curmudgeon: (Character, History & Word Mysteries) A 10-letter mystery-origin word (first seen in 1577 and famous in Samuel Johnson's 1755 dictionary) naming a grumpy, crusty, hard-to-please person who loves to complain about everything—though sometimes with a secret sense of humour underneath!
+- curse: (Stories, Folklore & Speech) A dramatic 5-letter story word (from Old English curs "a wish for bad luck") naming a solemn wish or spell in fairy tales and myths calling for bad luck or trouble to fall on someone—or any heavy, long-lasting problem that causes people hardship!
+- cursory: (Reading, Attention & Word Roots) A 7-letter speed-and-attention word (from Latin cursorius "done while running", cousin to course, courier, and current) describing a quick, hurried look or check that misses important details—like taking a cursory glance at a map before setting off on a hike!
+- cymatics: (Science, Sound & Art) The study of making sound waves visible—for example, sprinkling fine sand or salt onto a vibrating metal plate so that musical notes automatically arrange the grains into stunning geometric stars, mandalas, rings, and honeycombs (from Greek kŷma = "wave").
+- dactylonomy: The art of counting and doing math using your fingers.
+- dadder: An old Northern English and Scottish dialect word meaning to bewilder, confuse, fluster, or rattle someone (or to tremble and totter).
+- dalton: (Chemistry, Atoms & Word Roots) A 6-letter atomic-weight word (named after English scientist John Dalton, who mapped the first atomic weight chart in 1808) naming the standard unit used to weigh individual atoms and molecules—where 1 dalton equals about $1.66\text{ yoctograms}$, roughly the weight of one hydrogen atom!
+- dander: Anger, temper, or ruffled irritation—especially in the lively expression "to get one's dander up" (to become angry or indignant)—and in Scottish dialect, a leisurely stroll.
+- dandiprat: A small, insignificant, or cheeky young person; historically, a tiny sixteenth-century English silver coin.
+- dardledumdue: A charming, musical old East Anglian dialect word for a daydreamer or absent-minded loiterer drifting happily in thought.
+- dastardly: (Ethics & Literature) Wicked, sneaky, and cowardly—doing cruel, underhanded things behind someone's back when they cannot defend themselves.
+- dauntless: (Heroes, Poetry & Words) A 9-letter unstoppable-spirit word (from daunt "to tame or scare", cousin to tame and indomitable, plus -less "never") for someone whose brave, determined spirit can never be scared off or discouraged, no matter how big the obstacle!
+- deadlong: A haunting, poetic word used by Charles Dickens meaning extending through a long, hushed, seemingly endless stretch of time (as in "half the deadlong night").
+- deasil: A luminous old Scottish and Gaelic word meaning in a clockwise or sunwise direction—moving with the apparent path of the sun (the auspicious opposite of widdershins).
+- debacchate: (History & Literature) A colourful classical verb meaning "to party, rave, or revel wildly"—named after Bacchus, the ancient Roman god of wine and wild festivals!
+- debased: (Ethics & Economics) Lowered in moral dignity, quality, or true value—corrupted, cheapened, or stripped of self-respect (like silver coins watered down with lead, or speech stripped of decency).
+- debasement: (Ethics, History & Economics) The lowering of someone's dignity, moral character, or self-worth—and historically in economics, watering down gold or silver coins with cheaper metals so they lose real value.
+- debilitate: To make someone or something very weak, drained of energy, or unable to function properly.
+- debride: In medicine, to carefully remove dead, damaged, or infected tissue from a wound so healthy tissue can heal.
+- decafhect: A rare experimental term describing something stripped of heavy stimulation or multiplied cleanly into tenfold structural order.
+- decamp: (Camping, Stories & Words) A 6-letter pack-up-and-go word (from French décamper "to take down camp", cousin to camp, campus, and vamoose) for rolling up your tent and heading off quickly—or leaving a party or place in a sudden hurry!
+- decant: To pour wine or another liquid slowly and carefully from one container into another so the sediment stays behind.
+- deceitful: Guilty of or involving dishonesty; deliberately misleading others and hiding the truth.
+- deception: The act of tricking or misleading someone into believing something that is not true.
+- decorum: (Manners, Respect & Word Roots) A graceful 7-letter manners word (from Latin decorum "that which is fitting and graceful", cousin to decent and dignity) naming polite, respectful, well-mannered behaviour that helps everyone in a shared space—like a classroom, courtroom, or assembly—feel heard and valued!
+- deep-space: (Astronomy & Spaceflight) The vast, distant regions of outer space far beyond Earth and the Moon—stretching out among the planets, stars, and distant galaxies (formally defined in space communications as beyond 2 million kilometres from Earth).
+- deface: (Civics, Books & Words) A 6-letter care-and-respect word (from Old French des- "undo" and face "front surface", cousin to face and efface) for spoiling the clean surface of a library book, park sign, or artwork by scribbling or scratching on it!
+- defeasible: (Law & Logic) Capable of being cancelled, undone, or overturned if a certain condition occurs or new evidence comes to light.
+- defenestrate: To throw someone or something out of a window, or to swiftly remove someone from a position of power.
+- defenestration: The act of throwing someone or something out of a window, or suddenly kicking someone out of an important job.
+- defiant: (Character & Courage) Boldly refusing to obey, surrender, or back down in the face of pressure, danger, or unfair authority—standing tall with chin up (sharing its ancient root fīdus = "trust/faith" with fidelity and fiduciary, plus dis- = "undoing allegiance")!
+- deflagratory: Causing or relating to a sudden, intense burst of burning or rapid fire that spreads quickly without a supersonic explosion.
+- degradation: (Ethics & Science) The process or condition of being humiliated, stripped of dignity and self-respect, or lowered in rank—and in science and ecology, the breaking down or wearing away of land, materials, or quality.
+- degraded: (Dignity, Ethics & Nature) Lowered in dignity, self-respect, rank, or quality—treated as beneath human worth, OR in nature/science, worn down, broken apart, or polluted (literally "stepped down", from Latin dē- = "down" + gradus = "step/rank", the exact opposite of elevated and progress)!
+- dehiscence: (Nature, Seeds & Words) A 10-letter nature-magic word (pronounced dih-HIS-uhns, from Latin dehiscere "to gape or split open", cousin to hiatus and yawn) for the way a ripe pea pod, wattleseed pod, or eucalyptus gum-nut neatly splits open along its built-in seams (valvar dehiscence) to scatter seeds into the sunshine!
+- deipnosophist: A person who is a master of witty, learned, and fascinating dinner-table conversation (literally a "dinner-philosopher" in Ancient Greek, named after Athenaeus's 3rd-century banquet classic).
+- deipnosophistic: Relating to smart, lively, wide-ranging conversation shared around the dinner table over good food and drink.
+- delectable: (Food, Senses & Word Roots) A yummy 10-letter joy word (from Latin delectabilis "full of charm and pleasure", cousin to delightful, delicious, and delicate) describing food, music, stories, or scenery that feels wonderfully pleasing to your senses and imagination—like warm homemade apple pie or a golden sunset over rolling hills!
+- deleteriate: (Rare & Formal) To wipe out, ruin, or completely erase something—inflicting thorough destruction (sharing its root with deleterious and delete).
+- delightful: (Feelings, Joy & Word Roots) A sunny 10-letter feeling word (built from delight + -ful, from Latin delectare "to please and charm", cousin to delicious and delectable) describing something or someone that fills your heart with pure happiness, smiles, and pleasant surprise—like a playful puppy, a kind friend, or a crisp spring morning!
+- delineate: To describe, portray, or outline something clearly and precisely in words, drawings, or boundaries.
+- deltiologist: A person who collects and studies picture postcards.
+- demeanour: (Manners, Feelings & Word Roots) A graceful 9-letter people word (from Old French demener "how one leads or conducts oneself", parent of misdemeanour!) naming the calm, kind, or confident way a person carries themselves, speaks, and treats others—your outward bearing and manner!
+- demur: (Law & Everyday) To raise doubts, hesitate, or politely object to a suggestion or plan—not wanting to agree right away (from Latin dēmorārī = "to linger/pause").
+- denarius: (History, Coins & Words) An 8-letter treasure-coin word (from Latin deni "ten each", because it was originally worth ten smaller bronze coins!) for the famous shiny silver coin of ancient Rome that paid Roman soldiers and left its initial "d." in old Australian and British pence right up until 1971!
+- dendrite: (Winter Science, Brain Science & Word Roots) An 8-letter branching word (from Greek dendron "tree", cousin to tree and dendrophile) naming both a classic six-branched fern-like snowflake crystal and the tiny tree-like branches on a brain cell that receive messages!
+- dendrochronologist: A scientist who dates historical events and studies past climates by counting and examining tree rings.
+- denizen: (Nature, History & Words) A 7-letter belonging word (from Old French deinz "within or inside", cousin to interior and enter) for a creature or person who truly lives in and belongs to a particular place—like sea turtles being denizens of the coral reef, or neighbours being denizens of a quiet country town!
+- deontological: (Philosophy, Fairness & Words) A 13-letter duty-and-fairness word (from Greek deon "what is right and binding", cousin to diadem) used in philosophy for rules and promises that are always right to keep—like telling the truth and being fair—no matter how convenient it might be to break them!
+- deprecate: (Speaking, Technology & Word Roots) A 9-letter word (from Latin deprecari "to pray away harm", exact cousin to imprecate and pray) with two big uses: in everyday speaking, to strongly disapprove of something; and in computer programming, to mark an older feature as outdated so builders know to switch to a newer, safer one!
+- deride: To laugh at or talk about someone or something in a mean, mocking way that shows zero respect.
+- derive: An unplanned, playful walk through a city where you let curiosity, mood, and interesting streets guide your steps instead of a map or schedule.
+- dermatitis: A general medical term for inflammation of the skin, usually causing redness, dryness, swelling, and itching.
+- descry: To manage to see or spot something that is far away or hard to make out.
+- desolate: (Landscape & Emotion) Barren, empty, and windswept with no people or shelter (like a lonely desert or ruined village)—and when describing a person, feeling utterly heartbroken, lonely, and abandoned.
+- desolation: (Landscape & Emotion) A state of complete emptiness, ruin, and loneliness—either a barren, deserted place where everything has been wiped away, or a deep feeling of heartbreak, grief, and being all alone.
+- despair: (Emotion & Literature) The complete loss or absence of hope—a heavy, dark feeling of helplessness when it seems nothing can get better.
+- desuetude: A state of no longer being used, practised, or enforced.
+- detaching: (Everyday, Engineering & Psychology) Unfastening, separating, or disconnecting one thing from another (like a rocket booster separating in flight or a sticker peeling off)—as well as stepping back emotionally to view a situation calmly and fairly.
+- deterge: To cleanse or wash away dirt, impurities, or dead tissue from a surface or wound.
+- detergent: A liquid or powder cleaning substance used to wash clothes, dishes, or surfaces.
+- determinism: The principle that every event or computer step is completely fixed by prior causes and rules, with no element of chance or coin-flipping.
+- devoted leman: (Poetry, History & Words) A 12-letter storybook-treasure phrase (devoted leman, combining devoted "loyal by vow" and old English leman from leof "dear" + mann "person") for a deeply loyal, cherished sweetheart or beloved partner in classic ballads and mediaeval tales!
+- devotee: (Hobbies, Arts & Words) A 7-letter enthusiasm word (from Latin devotus "dedicated by a vow", cousin to vow and votary) for a super-keen fan or hobbyist who loves spending time learning, practising, or enjoying something—like a chess devotee, a gardening devotee, or a classical music devotee!
+- dew: Tiny drops of clear water that form overnight on cool grass, leaves, and spiderwebs when warm air cools down.
+- dextrorse: Moving, turning, or spiralling toward the right, or written from left to right across a page.
+- dialectic: (Thinking, Speaking & Philosophy) A thoughtful 9-letter word (from Greek dialégesthai "to reason together in conversation") naming the art of discovering truth by asking careful questions, testing ideas from opposite sides, and talking things through respectfully until a clearer answer emerges!
+- diamond: A precious, transparent gemstone made of pure carbon crystals—the hardest natural substance on Earth.
+- diaphragm: (Human Body, Cameras & Sound) A fascinating 9-letter Greek word (with a silent G!, from dia- "across" + phrássō "to fence/partition") with three clever meanings: the strong dome-shaped breathing muscle under your lungs that pulls air in when it flattens, the adjustable ring inside a camera lens that controls light, and the thin vibrating disc inside a microphone or speaker!
+- dichotomy: (Logic, Science & Word Roots) A 9-letter Greek thinking word (from Greek dikha "in two" + temnein "to cut", cousin to anatomy and atom) meaning a sharp split between two completely separate or opposite things—like night and day, or theory and practice!
+- diffeomorphism: A smooth, crease-free version of a topological transformation—stretching or bending one curved shape into another without tearing, gluing, or adding any sharp corners.
+- dight: An old poetic English word meaning to dress, adorn, decorate, or equip (used by Chaucer, Spenser, and Milton, as in "richly dight").
+- dignified: (Character & Ethics) Showing calm, serious self-respect, poise, and good manners that naturally earn respect from others.
+- dignity: (Character & Rights) Quiet, calm self-respect and composed, honourable behaviour—plus the built-in human worth that every single person possesses simply by being human (from Latin dignus = "worthy", sharing its root with decent and decorum)!
+- diligent: (Effort, Character & Word Roots) An 8-letter character word (from Latin diligens "caring deeply and picking out every detail", cousin to collect, select, and legend) describing someone who works steadily, carefully, and patiently without giving up—doing a job properly even when nobody is watching!
+- dingbat: (Typography, Design & Slang) A decorative printer's symbol or little ornament used on a page—such as a pointing finger (☞), star (★), snowflake (❄), or floral swirl (❦)—as well as an informal humorous word for a silly, scatterbrained person!
+- diocese: (History, Maps & Words) A 7-letter geography-and-history word (from Greek dia- "throughout" and oikos "house", cousin to parish and economy) for a larger regional district made up of many local parishes grouped together under one bishop's care!
+- dipole: A basic radio antenna made of two straight metal rods pointing in opposite directions, or a pair of equal and opposite electrical or magnetic poles.
+- discourse: (Speaking, Thinking & Writing) A thoughtful 9-letter word (from Latin discurrere "to run back and forth across a topic") naming a serious, extended conversation, speech, or piece of writing where people explore an important subject thoroughly from many sides!
+- discriminant: (Mathematics & Algebra) A clever 12-letter maths word (coined in 1851 by James Sylvester from Latin discrīmināre "to sift apart, distinguish") naming a special formula—like b² − 4ac inside the quadratic formula—that acts like a detective clue, telling you right away how many real solutions an equation has without even solving the whole thing!
+- disenfranchise: (Civics, Fairness & Word Roots) A 14-letter fairness-and-civics word (built from dis- "take away" + enfranchise "give the right to vote") meaning to take away someone's right to vote or leave people out so their voice is not heard in decisions that affect them—helping us spot and fix unfair rules!
+- disjunctive: (Grammar, Logic & Formal) Separating or presenting an "either–or" choice between alternatives (like the conjunctions or and either ... or), or disconnected and lacking a link (literally "unyoking", from Latin dis- + iungere).
+- dislimn: A poetic Shakespearean word meaning "to fade away, blur, dissolve, or lose clear shape" (like clouds melting into evening sky).
+- disparity: (Fairness, Maths & Word Roots) A 9-letter fairness-and-numbers word (from Latin disparitas = dis- "not" + par "equal", cousin to pair, peer, and compare!) naming a big, noticeable difference between two numbers, scores, or opportunities—like comparing how many books two schools have so everyone can make things fairer!
+- disple: An old-fashioned literary and religious word meaning "to discipline, correct, chasten, or punish" (especially as part of spiritual training or penance).
+- disposition: (Character, Order & Word Roots) An 11-letter attitude-and-order word (from Latin disponere "to arrange or place in order", cousin to position and compose) meaning a person's usual cheerful or calm attitude toward life, or the neat arrangement and final transfer of property!
+- disquiet: A lingering feeling of worry, nervousness, or unease that stops you from relaxing.
+- dissemble: To hide your real feelings, motives, or intentions behind a false appearance.
+- dissembler: A person who hides their true feelings, intentions, or character behind a convincing mask or false outward appearance.
+- dissuade: (Speaking, Persuasion & Choices) An 8-letter speaking word (from Latin dissuadere "to advise away from", cousin to persuade and sweet) meaning to talk someone out of doing something—helping a friend change their mind away from a bad or risky choice!
+- disuse: (History, Health & Word Roots) A clear 6-letter non-use word (built from dis- "not" + use, from Latin usus "practice/custom", cousin to useful and utensil) naming what happens when a path, tool, word, or muscle is left unused for a long time—like a garden trail that grows over with grass when nobody walks along it!
+- division: (Maths, Boundaries & Word Roots) An 8-letter separating word (from Latin dividere "to force apart or share out", cousin to divide and individual) meaning splitting a whole thing into separate parts, sharing a number into equal groups, or a boundary line between two sides!
+- dizzard: An old Elizabethan word for a fool, buffoon, jester, or ridiculous, scatter-brained person (literally "a dizzy-head").
+- doe: (Animals, Nature & Word Roots) A 3-letter wildlife word (from Old English dā "female deer") naming a female deer—or a female rabbit, hare, or kangaroo!
+- dogfall: A vivid Southern and Appalachian American word for a tie or draw in a wrestling match where both wrestlers hit the ground at the same moment—or any dead-even tie in a game or contest.
+- dolour: Deep sadness, sorrow, or heavy emotional pain.
+- domesticity: (Home & Everyday Life) A warm, classic word meaning "home and family life"—all the comforting everyday rhythms of tending a house, cooking, gardening, sharing meals, and enjoying peaceful time at home!
+- dord: A famous "ghost word" that snuck into a major dictionary by accident when a printer misread the abbreviation note "D or d" (meaning density) as a single four-letter word.
+- dormancy: (Biology & General) A state of quiet sleep or temporary inactivity—like seeds waiting underground through winter, deciduous trees resting bare until spring, or a sleeping volcano that is not currently erupting.
+- dosh: An informal British and Australian slang word for money or cash.
+- doublespeak: Language that deliberately disguises, distorts, or reverses the meaning of words to hide the truth.
+- dougong: Amazing wooden puzzle-piece brackets used in traditional Chinese, Japanese, and Korean temples and palaces that lock beams together without a single nail—and flex safely during earthquakes.
+- doxa: Common popular opinion or widespread, unexamined belief—as opposed to proven scientific or philosophical knowledge.
+- doyen: (Professions, Diplomacy & Culture) The most respected, experienced, and senior member of a profession, art, or group—like the elder statesperson everyone looks up to for guidance (an exact French cousin of dean, originally meaning "leader of ten" in Latin)!
+- drastic: (Everyday & Action) Extreme, sudden, and very powerful—taking a big, bold step or making a major change that produces a strong effect right away (from Greek drastikós = "active/forceful", sharing its root with drama).
+- dreigh: (Scottish & Northern English) Tedious, slow-moving, dull, and seemingly endless—used for a long, boring task, a slow speaker, or dreary, drizzly grey weather (sharing its ancient root with the proverb "to dree one's weird [wyrd]" = "to endure one's fate")!
+- dressage: (Horses, Sports & Word Roots) An 8-letter horse-training word (from French dresser "to train and straighten", cousin to direct and dress) naming the graceful Olympic equestrian sport where horse and rider perform precise, dance-like steps, turns, and caracoles together!
+- drizzle: Light, gentle rain falling in very small, fine drops; to rain lightly in tiny drops.
+- droll: Amusing and funny in a dry, quirky, unexpected, or deadpan way.
+- dromomania: (Psychology & Travel) A vivid Greek-rooted word meaning "an uncontrollable urge to wander or travel"—built from drómos ("running/road") + manía ("overwhelming compulsion"), describing someone who feels an irresistible pull to keep moving down the open road!
+- drover: (Australian History, Animals & Work) A classic 6-letter word (from Old English drāf "herd on the move" + -er) naming a skilled rider or herder who guides huge mobs of cattle or sheep across long outback tracks to fresh pastures or market!
+- drowsy: (Safety, Health & Word Roots) A 6-letter slow-down word (from Old English drusian "to sink down/grow sluggish" + -y!) describing that heavy, nodding-off feeling when your eyelids droop like little curtains—a helpful signal to take a rest break, especially for drivers on long road trips or after taking allergy medicine!
+- drudgery: Hard, dull, repetitive, and tiring work that feels boring and thankless.
+- dryshite: (Vernacular, Humour & Word Roots) An 8-letter Irish-English slang word (combining dry "dull and humorless" + shite "nonsense") used in playful or exasperated banter to describe a dreary, overly serious killjoy who ruins the fun and refuses to crack a smile!
+- duguþ (dugup): (Anglo-Saxon History & Beowulf) The honoured, battle-tested veteran warriors and trusted advisors of an Anglo-Saxon king—literally meaning "the proven and valiant ones" (sharing its root with doughty = "brave and strong")!
+- dulcimer: A musical instrument with metal strings stretched across a flat, trapezoid-shaped wooden soundbox, played by striking the strings with two light wooden hammers (or a plucked Appalachian lap instrument).
+- dunter: An old Scottish and Northern English dialect word for a heavy, dull blow, thump, or resounding thud (or the act of striking heavily).
+- Dunwich: (Geography) The historic main port town and ferry gateway on the western shore of North Stradbroke Island, Queensland—traditionally named Gumpi by the Quandamooka people, named in 1827 after Dunwich in Suffolk, England, and the second-oldest European settlement in Queensland.
+- duplicitous: Deceitful and two-faced; pretending to feel or believe one thing while secretly doing the opposite.
+- duration: The length of time that something lasts or continues from beginning to end.
+- duties: The moral, legal, or work responsibilities you are required to carry out, or government taxes charged on imported goods.
+- dyscatastrophe: A sudden, sorrowful turn for the worse in a story—the dark shadow of loss and failure that makes a later happy rescue feel real and hard-won.
+- dyspepsia: Indigestion; pain, burning, bloating, or discomfort in the upper abdomen after eating.
+- dysphemism: (Language & Communication) A sharp, memorable word for the exact opposite of a euphemism—instead of softening a harsh truth with polite words, a dysphemism deliberately swaps a normal, neutral word for a blunter, uglier, or funny-harsh nickname (like calling a hospital a "slaughterhouse" or junk food "artery-clogger")!
+- dysuria: Pain, burning, or discomfort felt when passing urine.
+- earache: Someone who talks endlessly and exhaustingly, or a physical pain inside the ear.
+- ease: Freedom from pain, worry, difficulty, or effort—a peaceful state of physical comfort, relaxation, and effortless grace (also a verb meaning to soothe or relieve pain).
+- eccentric: Unconventional, delightfully unusual, and marching to the beat of your own drum—or in geometry and astronomy, an orbit or wheel whose centre is shifted slightly off to one side.
+- ecdysis: (Zoology) The process by which an insect, crab, spider, or snake sheds its old outer shell or skin so a larger new one can grow.
+- ecology: (Nature, Science & Earth) A vital 7-letter science word (coined in 1866 from Greek oîkos "house, home" + -logía "study of") naming the science that studies how all living things—plants, animals, fungi, microbes—and their non-living surroundings like water, soil, and sunlight work together as one big planetary home!
+- edge of space: (Aerospace & Science) The high-altitude boundary—conventionally set at 100 kilometres (62 miles) above Earth (the Kármán line)—where Earth's atmosphere fades into the near-vacuum of outer space.
+- eerie: Strange, mysterious, and slightly frightening in a quiet, uncanny way.
+- egret: (Birds & Nature) A graceful, slender wading bird with long legs, a long S-curved neck, and snow-white feathers—often seen hunting quietly in shallow rivers, wetlands, and coastal lagoons.
+- eidetic memory: (Brain Science & Psychology) The extraordinary ability to remember images, scenes, numbers, or details in crystal-clear, almost camera-like detail after seeing or hearing them—famous in real-life prodigies like architectural artist Stephen Wiltshire, mathematical-linguistic savant Daniel Tammet, and Kim Peek (the inspiration for the film Rain Man)!
+- Eiffel Tower: (Landmark & Architecture) The iconic 330-metre-tall wrought-iron lattice tower on the Champ de Mars in Paris, France, built for the 1889 World's Fair by engineer Gustave Eiffel and affectionately nicknamed "La Dame de Fer" ("The Iron Lady").
+- Einstein tile: A single 13-sided puzzle shape ("the hat") discovered in 2023 that can cover an infinite floor without gaps or overlaps while never repeating its pattern.
+- eject: (Everyday, Aviation & Science) To force, push, or throw something or someone out suddenly—like pressing the eject button on a player, a volcano ejecting ash and lava, or a fighter pilot ejecting safely by parachute.
+- elan: Lively energy, sparkling enthusiasm, and stylish dash—jumping into action with bright spirit and confidence.
+- electron shell: One of the circular energy rings around the middle of an atom where tiny negative electrons travel—holding up to 2 on the first ring, 8 on the second, and 8 on the third for the first 20 elements.
+- electronegativity: An atom's "electron greed"—how strongly it pulls on shared electrons in a chemical tug-of-war (peaking at Fluorine in the top-right corner and lowest at Francium in the bottom-left).
+- elegance: Graceful, simple beauty and refined good taste—when something looks or works effortlessly well without anything extra or cluttered.
+- elegy: A sad, thoughtful poem or piece of music written to mourn and honour someone who has died.
+- eleutheromania: An intense, overwhelming desire and passion for freedom and liberty.
+- elevated: (Places, Ideas & Design) Raised higher off the ground, or lifted up in mood, style, and thinking—such as an elevated railway bridge, an elevated mountain plateau, or elevated poetry and ideals (from Latin ē- = "up" + levāre = "to lift", sharing its root with lever and levitate — the exact opposite of degraded)!
+- elevation: (Geography, Architecture & Ethics) The height of a place above sea level (such as a mountain's elevation)—as well as the act of lifting someone or something up in rank, spirit, or dignity (and in architecture, a flat side-view drawing of a building).
+- ellipsis: The leaving out of words that are understood from context, or a row of three dots (…) showing that words have been omitted or a thought trails off.
+- elliptic-curve: (Mathematics, Computers & Codes) A fascinating 14-character maths landmark (from Greek élleipsis + Latin curvus) naming a special looping curve (y² = x³ + ax + b) where drawing a straight line through any two points on the curve hits a third point—creating a secret "point-addition" clockwork that keeps modern internet banking and messages safe!
+- eloquence: (Speaking, Writing & Ideas) A graceful 9-letter word (from Latin ēloquī "to speak out clearly") naming the gift of expressing thoughts and feelings with beauty, clarity, and warmth so listeners truly understand and feel moved!
+- elucidate: (Teaching, Explaining & Light) A helpful 9-letter teaching word (from Latin elucidare = e- "out" + lucidus "bright/light", cousin to lucidity, luminous, and light!) meaning to shine a bright light on a tricky idea by explaining it step by step with friendly examples until everyone says "Aha, now I get it!"
+- elutiate: To wash out or separate fine particles from heavier material using running water or liquid.
+- elutriate: To separate fine, light particles from heavier ones using a gentle upward flow of water or air.
+- Elysium: In ancient Greek mythology, the blissful paradise where heroes and good people lived forever after death; any place of complete happiness.
+- emancipate: (Freedom, History & Word Roots) A 10-letter freedom word (from Latin emancipare = e- "out of" + manus "hand" + capere "to take", cousin to manual and capture) meaning to set someone completely free from unfair control or bondage so they can make their own choices as an equal person!
+- emancipation: The act of setting someone free from slavery, legal restrictions, or oppressive social and political control.
+- emarginate: Having a small notch, dip, or indentation at the tip or edge (often used to describe leaves, petals, or insect wings).
+- embryonic: (Biology, Ideas & Word Roots) A 9-letter growth-and-ideas word (from Greek en- "inside" + bryein "to swell and sprout", cousin to embryo) describing a tiny organism at its very earliest stage of life—or a brand-new idea or plan still taking shape inside someone's mind!
+- emerging: (Change, Nature & Word Roots) An 8-letter rising-into-view word (from Latin ex- "out" + mergere "to dip or plunge", cousin to submerge and immerse) describing something that is coming out into the open, becoming clear, or growing into a new force—like a butterfly emerging from its chrysalis or a new artist gaining recognition!
+- eminence: (Ethics, History & Geography) High fame, respect, and distinguished achievement in a field (such as a scientist or artist of great eminence)—as well as a high piece of rising ground or hill, and the traditional title Your Eminence for a Catholic cardinal.
+- eminent: (People, Achievement & Geography) Famous, deeply respected, and standing high above others in talent, character, or rank—such as an eminent scientist, judge, or author (from Latin ēminēre = "to stand out/tower above", sharing its root with mountain and prominent)!
+- Emoji & Symbol (Alt+X) Insert Sheet: Usage (Word / Windows Rich Text): Type the Hex Code directly into your document and immediately press Alt + X to convert it into the symbol.
+- Empire State Building: (Landmark & Architecture) The iconic 102-story Art Deco skyscraper in Midtown Manhattan, New York City, opened in 1931 after being built in just over a year—famous for its tiered limestone spire, panoramic observation decks, and nearly 40-year reign as the tallest building in the world.
+- empleomania: An obsessive craze or mania for holding public office, government jobs, or official titles.
+- empty-nester: (Family, Growth & Word Roots) An 11-letter life-stage word (combining empty from Old English ǣmettig "at leisure" + nest from PIE *nisdós "place to sit down", cousin to niche and nestle) naming a parent whose grown-up children have moved out to start their own independent lives—just like young birds leaving the nest!
+- emulsifier: An ingredient that helps oil and water mix smoothly together and stay blended without separating.
+- emunctory: (Anatomy & Medicine) An organ or channel in the body that clears out waste—such as the kidneys, skin, lungs, or nasal passages (or, as an adjective, relating to the nose or excretion).
+- en masse: (Social & Everyday) All together, at the exact same time, or in one big group—such as a crowd cheering en masse or birds taking flight en masse (from French en masse = "in one mass/body")!
+- enantiomer: One of two mirror-image twin molecules that have the exact same atoms connected in the same order, yet differ like a left glove and a right glove.
+- enchant: (Stories, Music & Word Roots) A magical 7-letter word (from Latin incantare = in- "upon" + cantare "to sing", exact musical cousin to charm and chant!) meaning to fill someone with pure wonder, joy, and fascination—like a symphony, a starry night sky, or a wonderful story that holds your whole imagination spellbound!
+- enchanting: (Wonder, Music & Word Roots) A magical 10-letter wonder word (built from enchant + -ing, from Latin incantare "to sing upon", exact musical cousin to charming and chant!) describing something so lovely, musical, or full of wonder that you cannot take your eyes or ears off it—like glowing fireflies at dusk or a soaring violin melody!
+- encomiast: A person who writes or gives a speech full of high praise for someone or something.
+- endonymic: Relating to the native, local name that a group of people uses for their own country, city, tribe, or language (for example, Nippon for Japan or Suomi for Finland).
+- enfranchise: (Civics, History & Word Roots) An 11-letter fairness-and-voting word (from Old French enfranchir "to set free", cousin to frank and franchise) meaning to give people the official right to vote and take part in choosing their leaders—or to set someone free with full rights as a citizen!
+- engawa: (Japanese Architecture, Design & Nature) A peaceful 6-letter Japanese architecture word (縁側 engawa, literally "edge-side") naming the smooth wooden porch or narrow veranda wrapping around a traditional Japanese house under a deep roof overhang, where people sit to enjoy the garden breeze while staying sheltered from rain and sun!
+- Ennedi Massif: (Geography, Geology & World Heritage) A spectacular mountain-like sandstone plateau in the Sahara Desert of northeastern Chad—famous for giant natural stone arches, thousands of ancient cave paintings from when the Sahara was green, and a secret desert canyon pool (Guelta d'Archei) where rare desert crocodiles still live!
+- ennui: A feeling of deep listlessness, weariness, and dissatisfaction caused by a lack of excitement, purpose, or interest.
+- ensiform: (Nature, Flowers & Words) An 8-letter plant-shape word (from Latin ensis "sword" and forma "shape", cousin to valviform and cuneiform) used by plant scientists for tall, straight, pointed leaves shaped just like a knight's sword—like the leaves of garden irises, gladioli, and native flax lilies!
+- entropy: (Science, Time & Information) A 7-letter physics word (coined in 1865 from Ancient Greek en- "inside" + tropē "turning/change", cousin to energy and tropic) measuring how energy spreads out and how tidy patterns naturally mix up over time—like a drop of blue ink spreading evenly through a glass of clear water or a warm mug of cocoa cooling down to room temperature!
+- eode: (Word History & Old English) A fascinating 4-letter Old English word meaning "went"—before English speakers started borrowing went from the verb wend in the 1400s, "I eode" (later spelled "I yede" or "I yode" in Chaucer's day) was the normal way to say "I went"!
+- eorcnanstan: An Old English word meaning "precious gemstone" or "sacred jewel"—the exact historical word J. R. R. Tolkien turned into the famous glowing Arkenstone in The Hobbit.
+- epanalepsis: (Writing, Speeches & Words) An 11-letter circle-sentence word (from Greek epi- "upon", ana- "again", and lambanein "to take", cousin to syllable) for starting and ending a sentence with the exact same word—like wrapping a ribbon bow around a thought: "Joy is the secret of kindness, and kindness brings back joy!"
+- epexegetic: Added right after a word or phrase to explain it more clearly—like saying "the king—that is, the ruler of the realm—spoke."
+- ephemeral: Lasting for only a very short time, like morning dew, soap bubbles, or cherry blossoms.
+- ephemerality: The fleeting, delicate quality of things that last only a brief moment—like cherry blossoms, morning dew, or a sunset—making them feel all the more precious because they pass so quickly.
+- epicheirema: A reasoned argument used to support a conclusion.
+- epigastric: (Anatomy & Health) Located right over the stomach in the upper middle part of your belly—just below your breastbone, where you feel "butterflies", heartburn, or a sudden qualm (from Greek epí = "over" + gastḗr = "stomach")!
+- epiglottis: (Body, Breathing & Words) A 10-letter body-guard word (from Greek epi- "over" and glotta "tongue", cousin to glossary and polyglot) for the clever leaf-shaped flap of flexible cartilage in your throat that folds down like a tiny trapdoor every time you swallow so food goes safely to your tummy instead of your windpipe!
+- epigone: A less talented, unoriginal imitator or follower of a famous writer, artist, musician, or thinker—someone living in the shadow of a greater pioneer.
+- epigraphy: The study of ancient messages carved or engraved into stone monuments, coins, metal tablets, and pottery.
+- epiphany: A sudden, brilliant "aha!" moment when a simple everyday detail suddenly reveals a deep truth or clear solution.
+- episodic-memory: Your mind's personal "video diary"—the kind of memory that lets you replay specific moments from your own life, like your last birthday party or a walk on the beach.
+- epistaxis: Bleeding from the nose; a nosebleed.
+- episteme: Deep, proven, well-grounded knowledge that stands firm on solid reasons—the exact opposite of "doxa" (mere guesswork or popular opinion).
+- epoche: Pressing pause on jumping to conclusions—choosing to hold back judgement when the full truth isn't clear yet.
+- eponym: A person—real or mythical—after whom a word, place, invention, or discovery is named, like Earl Sandwich (the sandwich) or the Trojan hero Hector (the verb hector).
+- equality: The state of being equal, where everyone has the same rights, status, opportunities, and fair treatment.
+- equanimity: (Feelings, Balance & Word Roots) A steady 10-letter balance word (from Latin aequanimitas = aequus "even/level" + animus "mind/breath", cousin to equal and animate) naming a calm, balanced mind that stays steady and fair through both exciting good news and bumpy surprises—like a well-balanced sailboat gliding smoothly over ripples!
+- equatorium: A historical astronomical instrument with rotating discs used to calculate the positions of the planets and Moon.
+- equerry: An officer of a royal or noble household who attends the sovereign and oversees horses or ceremonial duties.
+- equestrians: People who ride horses, especially those skilled in horsemanship or competing in riding sports.
+- equicaloric: Containing or providing the exact same number of calories as another food or diet.
+- equilibrist: An acrobat who performs balancing acts, such as walking a tightrope or balancing on a slack wire.
+- equilibrium: A state of physical balance in which opposing forces or influences are equal and steady.
+- equine: Relating to, affecting, or resembling a horse or horses; a horse.
+- equiparate: To treat, compare, or regard two things as equal; to put on the same level.
+- equiparent: Describing a two-way relationship that works identically in both directions (if A is related to B, then B is related to A in the exact same way).
+- equipluve: A line on a weather or climate map joining places that get the exact same amount of rainfall.
+- equipoise: A state of exact balance between opposing forces, weights, or influences; to hold in equal balance.
+- equipollent: Equal in power, force, effect, or meaning.
+- equiponderate: To be equal in weight to something else; to counterbalance or weigh the same.
+- equison: A musical note or sound that is in unison or an octave apart from another, blending as one tone.
+- equitant: Describing plant leaves that overlap each other at the base in two neat rows, like a rider astride a horse.
+- equitation: The art, skill, or practice of riding horses.
+- equity: Fairness and impartiality in how people are treated; also, the value of ownership in a property or company after debts are subtracted.
+- equivalent: (Maths, Science & Fairness) A 10-letter equality word (from Latin aequivalens = aequus "equal" + valere "to be strong/worth", cousin to equal, equity, and value) meaning having the exact same value, amount, or effect even if it looks different—like two 50-cent coins being equivalent to one dollar, or $\frac{1}{2}$ being equivalent to $\frac{2}{4}$!
+- equivocate: To speak ambiguously or use unclear language on purpose in order to avoid telling the whole truth or making a firm commitment.
+- equivoque: A word or phrase with two different meanings; a clever pun or double meaning.
+- equivorous: Feeding on or eating horsemeat.
+- eradicate: (Health, Nature & Word Roots) A 9-letter science and history word (from Latin eradicare = e- "out" + radix "root", cousin to radical, radish, and root) meaning to wipe out something harmful completely down to its very roots—such as doctors working together worldwide to eradicate a dangerous disease forever!
+- Erdős–Ginzburg–Ziv theorem: (Mathematics) A famous number-theory theorem proved in 1961 stating that out of any $2n - 1$ whole numbers, you can always pick $n$ of them whose sum is evenly divisible by $n$ (for example, among any $5$ integers, some $3$ add up to a multiple of $3$).
+- erect: Standing straight up and vertical—or to build and raise something upright, like putting up a tent, monument, or timber frame.
+- eremophile: A plant, animal, or person that thrives in or deeply loves lonely deserts and silent wilderness.
+- erewhile: A graceful old literary word meaning a short time ago, recently, previously, or formerly (literally "before-while" in Old English).
+- ergasiophobia: An intense, irrational fear or dread of work, performing tasks, or functioning at a job.
+- erratum: A mistake in printing or writing that is spotted after a book is printed—often listed on a special correction page so readers know what went wrong.
+- erudition: Deep, wide-ranging knowledge gained from years of reading, study, and thoughtful curiosity—especially when shared naturally without showing off.
+- eucalyptus: (Australian Trees, Science & Words) A famous 10-letter science word (coined in 1788 from Greek eû "well" + kalyptós "covered") naming Australia's iconic gum trees—whose flower buds wear tiny protective caps that pop off when they bloom, and whose aromatic leaves feed koalas and fill the bush with fresh eucalyptus scent!
+- eucatastrophe: A sudden, joyful, unexpected turn in a story when everything looks completely hopeless—bringing a catch in the breath and tears of happiness.
+- eudiaphoresis: Healthy, natural, and easy sweating that cools the body and helps relieve a mild fever.
+- eunomia: A well-run, peaceful, and fair society where good laws protect everyone and people live together in harmony.
+- euphoria: A feeling of intense, radiant happiness, excitement, and joyful well-being.
+- evaluative: (School, Thinking & Words) A 10-letter check-and-judge word (from French esvaluer "to draw out the worth" and Latin valere "to be worth", twin cousin to valuative and value) for comments, rubrics, or thinking that weigh how well something worked and what its strengths are!
+- evanescent: (Nature, Poetry & Science) A 10-letter shimmering-moment word (from Latin e- "out" and vanus "empty", cousin to vanish, vanity, and vanitarianism!) for beautiful, delicate things that last only a brief, magical moment—like a rainbow soap bubble, morning dew in the sunshine, or a shooting star!
+- evangelist: (History, Words & Ideas) A 10-letter good-news word (from Greek eu- "good" and angelos "messenger", cousin to angel and gospel) for someone who enthusiastically shares exciting news, a helpful new invention, or a heartfelt belief with everyone they meet!
+- evidence: Facts, objects, signs, or testimony that help prove whether something is true or really happened.
+- evident: (Truth, Senses & Word Roots) A clear 7-letter seeing-and-knowing word (from Latin evidens = e- "out" + videre "to see", cousin to vision, video, and wise) meaning easy to see, notice, or understand—like muddy paw prints on a clean floor making it evident where the puppy went!
+- exaltation: (Emotion, Spirituality & Literature) A feeling of supreme, soaring happiness, rapture, and triumph—or the act of lifting someone or something up to the highest level of honour, praise, and dignity (literally "raising high", from Latin ex- + altus).
+- exalted: (Rank, Art & Joy) Lifted up to a very high rank, dignity, or state of noble joy—feeling inspired, honoured, and deeply uplifted (from Latin ex- = "up" + altus = "high", sharing its root with altitude and altar)!
+- exceptional: (Everyday & Logic) Unusually good, outstanding, and far above average—as well as unusual or not following the normal rule (literally "taken out from the ordinary group", from Latin ex- + capere).
+- excise: (Medicine, Writing & Word Roots) A 6-letter word with two clever meanings: as an action word (from Latin excidere "to cut out", cousin to scissors and precise), it means carefully cutting out a damaged part in surgery or trimming extra words from a story; as a naming word, it means a government tax on certain goods made and sold inside a country!
+- excitable: Easily stirred up into strong excitement, enthusiasm, nervousness, or quick emotional reaction.
+- excitation: (Science & General) The state of being stirred up, energized, or switched into high activity—whether a nerve cell firing an electrical signal, an atom jumping to a higher energy level, or a mind full of intense excitement.
+- excoriate: To criticise someone or something very harshly and severely, or to scrape off the top layer of skin.
+- exculpate: (Law, Fairness & Word Roots) A 9-letter justice-and-fairness word (from Latin exculpare = ex- "free from" + culpa "blame", exact opposite of inculpate!) meaning to prove or declare that someone is innocent and completely clear of blame—like finding a missing clue that proves a wrongly blamed friend did nothing wrong!
+- exculpatory: (Law, Fairness & Word Roots) An 11-letter justice-and-truth word (from Latin exculpare = ex- "free from" + culpa "blame", exact opposite of culpatory!) describing a clue, receipt, or witness story that proves an innocent person did not make a mistake or break a rule—like a timestamped train ticket showing someone was miles away when a window broke!
+- exegesis: Careful, step-by-step explanation of a difficult piece of writing—drawing out what the author truly meant rather than guessing.
+- exemplar: (Learning, Role Models & Word Roots) An 8-letter role-model word (from Latin exemplar "a model or pattern to learn from", parent of exemplary and cousin to example) naming a person, artwork, or worked-out problem that shows the very best way to do something so others can learn by following it!
+- exemplary: (Character, Learning & Word Roots) A shining 9-letter excellence word (from Latin exemplaris "serving as a model", cousin to example and exempt) describing someone's kindness, honesty, courage, or work that is so outstanding it inspires everyone else as a role model!
+- exiguous: Very small in size, amount, or supply; scanty and meagre.
+- exile: Being forced to live far away from your home or country—and the deep homesickness, independence, and wisdom that come from surviving far from familiar shelter.
+- exosphere: (Earth & Space Science) The outermost, thinnest fringe of Earth's atmosphere, starting around 500 to 1,000 kilometres up and fading gradually into outer space—where stray hydrogen and helium atoms drift almost without colliding and slowly escape into the solar system.
+- expiation: The act of making amends, paying a penalty, or doing right to cleanse away guilt or wrongdoing (atonement).
+- exploitation: Treating someone unfairly in order to benefit from their work or vulnerability, or making full use of a natural resource.
+- exposition: A clear, thorough explanation and setting forth of an idea, theory, or background story.
+- expostulate: (Formal & Literature) To argue or plead earnestly with someone to try to stop them from doing something unwise or wrong—protesting strongly while still trying to reason together (sharing its Latin root postulāre = "to ask/demand" with postulate and pray).
+- extinction: (Nature, Dinosaurs & Science) A 10-letter science word (from Latin exstinctio "putting out a flame", cousin to extinguish) naming what happens when every single member of a kind of plant or animal disappears from Earth forever—like the non-avian dinosaurs or the dodo—which is why protecting habitats today is so important!
+- extirpate: (Nature, Medicine & Word Roots) A 9-letter science and history word (from Latin exstirpare = ex- "out" + stirps "root/stem") meaning to pull something out completely down to its very roots—used in gardening for removing stubborn invasive weeds, in medicine for removing harmful growths, and in wildlife science when an animal disappears from one local region!
+- fabrication: Something invented or made up in order to deceive others, or the industrial process of building and manufacturing parts from raw materials.
+- facetious: Treating serious issues with deliberately inappropriate humour; joking around when the situation calls for seriousness.
+- facinorous: A rare, old-fashioned Shakespearean word meaning "wicked, criminal, villainous, or atrocious".
+- facta probant: A Latin legal maxim meaning "facts prove"—reminding courts and thinkers that solid, verified facts carry far more weight than empty claims or clever words.
+- falcon: (Birds, Flight & Word Roots) A 6-letter bird word (from Latin falco < falx "sickle", named for its curved sickle-shaped wings!) naming a sleek, fast-flying bird of prey (Falco) with long pointed wings and dark eyes that hunts high in the open sky!
+- fallaciloquence: (Rare & Literary) Deceitful, misleading, or trickily persuasive speech—using smooth words to fool or mislead people (from Latin fallāx = "deceitful" + loquī = "to speak").
+- falling asleep: (Everyday & Biology) The gentle process of drifting from being awake into sleep—as your eyelids grow heavy, your thoughts slow down, and your body relaxes into rest.
+- fallow: Farmland ploughed and harrowed but left unplanted for a season so the soil can rest and recover its richness; a period of quiet rest before new creativity.
+- fang: (Animals, Nature & Words) A 4-letter sharp-tooth word (from Old English fang "to catch and hold", exact twin cousin of sailor's vang and finger!) for the long, pointed canine teeth of dogs, wolves, and big cats—or the hollow teeth that snakes use to deliver venom!
+- fard: (Archaic & Theatre) An old-fashioned word for putting makeup or face-paint on your face—or the makeup and rouge itself (sharing its ancient Germanic root with German Farbe = "colour")!
+- farrago: A crisp literary word for a confused or disorganised mixture, jumble, or hodgepodge (originally a Roman cattle-feed mash made of mixed grains).
+- farsickness: (Feelings & Travel) A poetic, crystal-clear word meaning "the exact opposite of homesickness"—instead of aching to go back home, farsickness is that deep, tugging longing to set off and explore faraway places you have never seen yet!
+- fascia: (Human Body, Building & Science) A clever 6-letter Latin word (fascia, meaning "a strong band or ribbon"!) with two interesting meanings: in your body, the stretchy, silvery web of connective tissue that wraps around muscles and organs like a supportive bodysuit, and on a house, the long flat board running along the edge of a roof where the gutter attaches!
+- fathom: (Sailing, Ocean & Thinking) A unit of water depth equal to 6 feet (1.83 metres)—originally the length of a sailor's two outstretched arms—and as a verb, to understand something deep or puzzling ("I can't fathom why").
+- fecund: Rich, fertile, and capable of producing abundant crops, offspring, or creative ideas.
+- fellowship: Friendly association, companionship, and shared interest among people who belong together.
+- felony: (Law, History & Word Roots) A 6-letter law-and-history word (from Old French felonie "grave breach of trust") naming a very serious crime—far more severe than a minor rule break or misdemeanour—handled in higher courts with solemn legal safeguards!
+- femme fatale: (Movies, Stories & Words) An 11-letter movie-archetype phrase (femme fatale, French for "fateful woman", from Latin femina "woman" and fatum "destiny or fate") for a mysterious, dazzling character in classic detective stories and old black-and-white movies whose charm changes everyone's destiny—the exact character type nicknamed a vamp in 1915 silent films!
+- fen: (Nature, Geography & Science) A crisp 3-letter Earth-science word (from Old English fenn "marsh, wetland") naming a low, soggy wetland fed by mineral-rich streams and underground springs—home to tall reeds, bright marsh marigolds, dragonflies, and wading birds!
+- fernweh: An intense longing to travel and explore faraway, unfamiliar places—the opposite of homesickness.
+- ferule: A long wooden rod or cane pointer used by teachers to point at words on a board or map (and historically to tap desks for attention).
+- feuillemort: The dull brownish-yellow or russet colour of a dead autumn leaf.
+- fidelity: (Ethics, Sound & Science) Faithfulness, loyalty, and keeping your promises—as well as how accurately a recording, picture, or model reproduces the real original (as in high-fidelity audio).
+- fiduciary: (Law, Finance & Ethics) Involving sacred trust and responsibility—describing a person (such as a trustee, guardian, or advisor) who is legally and morally required to put someone else's best interests ahead of their own (sharing its Latin root fīdere = "to trust" with fidelity and faith).
+- fiefdom: (History, Castles & Teamwork) A 7-letter realm-and-teamwork word (combining fief from Frankish fehu "property or cattle" with -dom "territory", cousin to fee, kingdom, and vallidom) that once meant the land and castle looked after by a mediaeval lord—and today describes a department or group that guards its own turf instead of sharing!
+- filament: (Science, Nature & Words) An 8-letter thread word (from Latin filum "fine thread", cousin to filigree and profile) for a super-thin, hair-like strand—like the glowing wire inside an old-fashioned light bulb, the delicate stalk holding pollen inside a flower, or giant webs of stars stretching across deep space!
+- filiopietistic: Showing an exaggerated, uncritical, or overly sentimental reverence for ancestors, founding figures, or family traditions.
+- filipendulous: Suspended or hanging by a slender thread—a wonderfully vivid classical word for anything dangling precariously from a single thread or filament.
+- finesse: (Craft, Diplomacy & Games) Delicate, graceful skill and tact—handling a tricky situation, musical passage, or craft with effortless precision rather than brute force (as well as a clever card-playing move in bridge).
+- firedog: Another name for an andiron—one of a pair of metal stands that hold logs up in a fireplace.
+- firgun: Genuine, unselfish happiness and pride when something good happens to someone else—celebrating another person's success without any jealousy.
+- flamboyant: Bright, bold, colourful, and full of showy confidence—like a peacock fanning its feathers or Gothic stone windows carved like dancing flames.
+- flaneur: A leisurely city stroller who wanders through streets and arcades with no rush, soaking up the sights, faces, and stories of everyday urban life.
+- flay: To strip the skin off a body, or to criticise someone so harshly that it feels like verbal punishment.
+- fledgling: (Birds, Growth & Word Roots) A 9-letter flight-and-growth word (from Old English flycge "ready to fly" + -ling "young one", cousin to flight, duckling, and sapling) naming a baby bird that has just grown its flight feathers and is leaving the nest—or a brand-new beginner or startup taking its very first steps!
+- fleer: To smile, grin, or speak in an open, mocking, and disrespectful way.
+- flingee: (Colloquial) A person who frequently engages in brief, casual, short-term romantic relationships (flings) rather than long-term partnerships.
+- flirt: (Words, Fun & History) A 5-letter playful-movement word (cousin to flick, flit, and flutter, originally describing how a bird darts from branch to branch or how someone snaps a fancy folding fan) for teasing and chatting playfully to show lighthearted interest—or "flirting with an idea" by trying it out just for fun!
+- florilegium: A carefully gathered collection of choice writings, poems, or botanical illustrations—literally a "gathering of flowers".
+- flother: A wonderful Yorkshire and Northern English dialect word for a state of nervous fluster, hurry, or agitated confusion ("all in a flother").
+- flourishing: (Well-Being, Nature & Word Roots) A joyful 11-letter thriving word (from Latin florere "to bloom and prosper", cousin to flora, flower, and blossoming!) describing plants, animals, friendships, or people growing strong, healthy, happy, and full of purpose—like a sunlit garden buzzing with bees and wildflowers!
+- Fluctuat nec mergitur: (History & World Cities) The famous Latin motto of the City of Paris: "She is tossed by the waves, yet does not sink"—inspired by the medieval sailing ship on Paris's coat of arms and celebrating a city that survives storms, wars, and crises without ever going under!
+- flummadiddle: Nonsense, foolish talk, or showy humbug—and historically in New England cooking, a rustic baked pudding made with bread, molasses, and spices.
+- foison: (Literature & Harvest) A poetic, Shakespearean word for overflowing abundance, rich harvest, and plenty—literally meaning "a generous outpouring" (sharing its Latin root fundere = "to pour" with profusion and fusion)!
+- folderol: Silly nonsense, trivial fuss, or showy, useless decoration.
+- folklore: (Culture, Stories & History) A warm 8-letter word (coined in 1846 from Old English folc "people" + lār "learning") naming the traditional stories, songs, proverbs, customs, and legends passed down from grandparents to grandchildren by word of mouth!
+- follower: (History, Teamwork & Modern Life) An 8-letter everyday word (from Old English folgere "companion or helper who walks alongside") for someone who supports a leader, joins a team or movement, or subscribes to a favourite creator or artist!
+- foot: (Body, Measurement & Poetry) The lower part of your leg below the ankle that you stand and walk on—as well as a unit of length equal to 12 inches (30.48 centimetres), the bottom of a hill or stairs, and a beat pattern in poetry.
+- foothill: A low hill at the bottom of a tall mountain or mountain range—where the flat land starts rising toward the high peaks.
+- fopdoodle: A lively 17th-century English word for a foolish, silly, insignificant, or contemptible person.
+- forbearance: Patient self-control, restraint, and tolerance—holding back from anger, punishment, or demanding what you are owed even when you have every right to act.
+- forbidding: (Nature, Places & Word Roots) A dramatic 10-letter describing word (from Old English forbēodan "to command keep-out", cousin to forbid and bid) describing a place, building, or face that looks stern, gloomy, and hard to approach—like towering jagged sea cliffs crashing with dark waves or a grumpy scowl that says "stay away"!
+- forby: A lively Scottish and Northern English word meaning besides, in addition to, or over and above—as well as past, beyond, or close by (closely related to German vorbei).
+- forestry: (Trees, Science & Earth) A vital 8-letter science word (from forest + -ry, rooted in Latin forīs "out of doors") naming the science and craft of caring for forests—planting young trees, protecting wildlife habitats, preventing bushfires, and harvesting wood responsibly so forests stay healthy for centuries!
+- forex: (Money, World Travel & Words) A 5-letter money-swap word (blended from foreign + exchange, cousin to valuta) for the global market and currency counters where dollars, euros, yen, and pounds are traded into one another when people travel or do international business!
+- forging: (Crafts, Science & Machines) A fiery 7-letter craft word (from Latin fabricāre "to make, shape", related to fabric!) naming the ancient and modern art of heating metal in a blazing furnace until it glows red-hot and hammering or pressing it into strong tools, horseshoes, swords, or jet-engine parts!
+- forlorn: Pitifully sad, lonely, abandoned, or seemingly without hope (literally "utterly lost" in Old English, and immortalised in Keats's "Ode to a Nightingale").
+- forsooth: An old-fashioned literary and Shakespearean word meaning "in truth" or "indeed"—often used sarcastically or playfully to express surprise or disbelief ("Oh, really, indeed!").
+- fortitude: (Character, Heroes & Words) A 9-letter inner-strength word (from Latin fortis "strong and brave", cousin to fortress, effort, and comfort) for calm, steady courage that helps someone keep going patiently through a long illness, tough problem, or scary storm without giving up!
+- forwallowed: Completely worn out, overwhelmed, and exhausted from struggling or working too hard.
+- fossa: (Body, Animals & Words) A 5-letter double-meaning word (from Latin fossa "a dug-out hollow", cousin to fossil and bed) used by doctors for a shallow bowl-shaped dip in a bone (like the hollow behind your knee)—and also the name of Madagascar's sleek, cat-like forest mammal (Cryptoprocta ferox)!
+- fox-fire: (Nature & Science) A magical-looking, cold blue-green glow seen on rotting logs and damp tree stumps in dark forests—created not by real heat or flames, but by living glowing mushrooms and fungi (bioluminescence) shining in the dark!
+- foxfire: An eerie blue-green glow seen at night on rotting wood in damp forests, caused by glowing fungi.
+- fracas: A noisy, messy fight or uproar involving several people.
+- fractionate: To separate a mixture into its different parts or ingredients, such as splitting crude oil into petrol, diesel, and jet fuel.
+- franchise: (Civics, Business & Word Roots) A 9-letter rights-and-business word (from Old French franchise "freedom or special charter", cousin to enfranchise and frank) with three big meanings: first, the citizen's right to vote in elections; second, a licence allowing a local owner to run a branch of a wider business; and third, a famous sports team or story series!
+- frankincense: A sweet-smelling natural tree resin burned as incense in ceremonies and used in perfumes.
+- free-verse: (Poetry, Breath & Word Roots) A 10-letter freedom-and-rhythm phrase (combining Old English freo "free/friend" + Latin versus "turning line of poetry"!) naming poems that don't have to follow strict rhyming rules or counting beats—instead, they flow like natural talking, ocean waves, or a joyful "barbaric yawp"!
+- fribble: (History & Literature) A shallow, silly, or frivolous person who wastes time on petty trifles—or as a verb, to trifle and fritter time away (made famous by David Garrick's hit 1747 play Miss in Her Teens)!
+- frippery: Showy, unnecessary decoration, fancy clothing, or silly fuss that looks impressive but has little real value.
+- frontier: The outer edge of explored land or knowledge—where familiar maps end and new discoveries begin, whether in wild mountains or deep space.
+- frost: (Weather, Winter & Word Roots) A 5-letter winter word (from Old English frost, cousin to freeze and frozen) meaning the sparkling white blanket of tiny ice crystals that forms on grass, leaves, and windows when the night air drops below freezing!
+- froward: A classic biblical and Shakespearean word meaning habitually contrary, stubbornly disobedient, wilful, or difficult to deal with (literally "turned away", the exact opposite of toward!).
+- frumsceaft: An Old English word meaning "the very first creation" or "the beginning of everything"—how the world and living things were first shaped into being.
+- fulminate: To speak or protest very angrily and forcefully against something.
+- fulmination: A sudden flash of lightning or loud explosion of thunder; also a fierce, thundering speech of protest or condemnation.
+- funnel: A cone-shaped tube that is wide at the top and narrow at the bottom, used for pouring liquid or powder into a small opening without spilling; also to guide or channel something through a narrow path.
+- furlong: (Horse Racing, Farming & Measurement) A unit of distance equal to one-eighth of a mile (220 yards or 660 feet, about 201 metres)—originally the length of one ploughed furrow in a medieval farm field, and still used today in horse racing (such as the Melbourne Cup and Kentucky Derby!).
+- fyke: A long, tunnel-shaped fishing net held open by hoops that guides fish inside through a narrow funnel so they cannot swim back out.
+- fyle: An old English and Scottish word meaning to dirty, soil, stain, or defile (used by Shakespeare in Macbeth and preserved in Scots).
+- gaff: (Sailing, Fishing & Words) A 4-letter sailor-and-angler word (from Old French gaffe "iron hook") with two sea-side meanings: (1) the long wooden pole sloping up from a sailboat's mast to hold the top edge of a four-sided sail—held steady by vangs—and (2) a strong handled hook used by fishermen to lift heavy fish aboard!
+- gait: The particular way a person or animal walks, runs, or moves on foot.
+- galdor: (Old English & Folklore) The ancient Anglo-Saxon word for a chanted spell, magical song, or solemn incantation—literally meaning "something sung or chanted" (sharing its ancient vocal root with nightingale, yell, and yelp!).
+- gallant: (History, Heroes & Manners) A 7-letter double-style word (from Old French galer "to be lively and full of spirit", cousin to gala and regale) that means either wonderfully brave and heroic in danger (pronounced GAL-uhnt) or extra polite, thoughtful, and courteous toward others (pronounced guh-LANT)!
+- gallimaufry: A wonderful literary word for a confused jumble, medley, or hodgepodge of many different things (originally a 16th-century French spiced stew made from chopped-up leftovers).
+- gallinipper: A colourful traditional American word for an unusually large, fierce-biting mosquito (or large crane fly)—famous in folklore as a giant mosquito whose bite feels like a pair of pliers.
+- gambas al ajillo: A classic Spanish tapas dish of prawns cooked quickly in bubbling olive oil with plenty of sliced garlic and chilli.
+- gambrinous: Full of beer, or cheerfully merry from drinking plenty of ale.
+- gambroon: A strong, twilled fabric woven from wool (worsted) and cotton or linen, historically used for coat linings and durable lightweight garments.
+- game: An activity or sport played according to rules for fun, skill, or competition, or wild animals and birds hunted for food.
+- games-history: The study of how games, sports, and playful pastimes were invented, played, and passed down through human history.
+- gamesmanship: The art of winning a game or argument by using clever psychological tricks and subtle distractions to unsettle your opponent without actually breaking the rules.
+- gametangium: A specialised reproductive sac, capsule, or organ in algae, fungi, mosses, and ferns where reproductive cells (gametes) are produced.
+- gamete: A mature reproductive cell—such as a sperm cell or an egg cell—that joins with another to begin a new living organism.
+- gametogenesis: The biological process by which reproductive cells (sperm and eggs) are formed and matured inside living organisms.
+- gamic: (Biology) Relating to sexual reproduction—involving the joining of fertilised reproductive cells (gametes) rather than asexual reproduction.
+- gamidolatry: An excessive, almost religious obsession with marriage—treating getting married as the ultimate goal or worshipful ideal of life.
+- gamification: Adding fun game-like features—such as points, badges, levels, or challenges—to everyday tasks, apps, or learning to keep people motivated.
+- gamin: A mischievous, cheeky, street-smart boy or child who roams city streets.
+- gamine: A slim, elfin, playfully mischievous young woman or girl with a cheeky, boyish charm.
+- gaminesque: Having a playful, elfin, slim, and slightly boyish charm reminiscent of a Parisian gamine.
+- gamma: The third letter of the Greek alphabet (Γ, γ), often used in science and math as a symbol or label.
+- gammacism: A speech difficulty involving trouble pronouncing hard "g" and "k" sounds—or overusing "g" sounds in speech.
+- gammadion: An ancient geometric cross-shaped symbol formed by four Greek capital gamma (Γ) letters joined together at the centre.
+- gammer: An old-fashioned English rural word for an elderly woman, grandmother, or village dame.
+- gammerstang: An old northern English dialect word for a tall, awkward, clumsy, or overly boisterous girl or woman.
+- gammogenesis: Sexual reproduction—the creation of a new living organism through the joining of male and female reproductive cells (gametes).
+- gammon: Cured or smoked ham from the hind leg of a pig—or, in lively British slang, nonsense, humbug, and deceptive talk.
+- gamomania: An obsessive, overwhelming compulsion or craze for getting married or proposing marriage.
+- gamone: A chemical messenger released by sperm or egg cells that attracts and activates the opposite reproductive cell so fertilisation can happen.
+- gamopetalous: (Botany) Having flower petals joined or fused together into a tube, cup, or bell shape (like a morning glory, foxglove, or bluebell) rather than separate petals.
+- gamophagia: The biological behaviour in which one animal eats its mate before, during, or right after mating (sexual cannibalism).
+- gamophobia: An intense, irrational fear or dread of getting married or entering into a lifelong marriage commitment.
+- gamophyllous: (Botany) Having leaves or leaf-like flower parts joined or fused together at their edges into a single unit.
+- gamp: A charming British word (named after Mrs. Sarah Gamp in Martin Chuzzlewit) for an umbrella—especially a big, sturdy, or slightly battered one.
+- gamut: The complete range, scope, or series of something from one extreme to the other (such as emotions, colours, or musical notes).
+- ganache: A smooth, rich, glossy mixture made by melting chocolate together with warm cream, used as a glaze, filling, or truffle base.
+- gancho de carnicero: Literally Spanish for "butcher's hook"—referring either to an iron hook used for hanging meat or to prickly plants armed with sharp, curved thorns that snag like hooks.
+- gandermooner: An old-fashioned British dialect word for a married man who flirts or wanders around looking for amusement while his wife is recovering after having a baby.
+- ganef: A thief, crooked swindler, or—in affectionate slang—a cheeky, clever little rascal.
+- gangbusters: (Informal) With huge energy, speed, excitement, and roaring success (usually in the phrase like gangbusters); historically, police officers who broke up criminal gangs.
+- gangle: To move or stand in a tall, thin, loose-limbed, and slightly awkward way.
+- gangrel: An old Scottish and northern English word for a wandering traveller, vagabond, or long-legged, lanky person.
+- gangsters: Members of organised criminal gangs who use violence, extortion, and illegal schemes for profit and power.
+- gangue: The commercially worthless rock or stony material mixed in with valuable metal ore inside a mine.
+- gangway: A raised bridge or ramp used to walk on and off a ship, or a narrow passage between rows of seats.
+- ganister: A hard, fine-grained, silica-rich sandstone found beneath coal seams, traditionally crushed to line high-temperature steelmaking furnaces.
+- gannet: A large white seabird with black wingtips that plunges steeply into the ocean to catch fish—or, in lively slang, a very greedy eater.
+- ganoid: (Zoology) Having thick, shiny, diamond-shaped, enamel-coated scales (like a gar or sturgeon), or a fish belonging to this ancient group.
+- ganosis: An ancient Greek art technique of rubbing melted wax and oil onto marble statues to soften harsh glare and give the stone a warm, lifelike glow.
+- gantline: (Nautical) A temporary rope run through a pulley at the top of a ship's mast to hoist rigging, tools, or a sailor aloft.
+- gantry: A tall, bridge-like steel or wooden frame built to hold up heavy cranes, railway signals, road signs, or space rockets before launch.
+- gap: An empty space, opening, or break between two things, or a missing part in knowledge, time, or fairness.
+- gapeseed: An old-fashioned British dialect word for an amazing or unusual sight that makes people stand staring open-mouthed—or an idle bystander who loves to gawk.
+- garden of Gethsemane: (History, Geography & Religion) A famous, ancient grove of gnarled olive trees at the foot of the Mount of Olives in Jerusalem, where Jesus went to pray with his disciples on the night before his crucifixion (literally meaning "The Olive Oil Press" in Aramaic).
+- garnish: A small decorative and flavourful touch—such as fresh herbs, lemon slices, or finely chopped scallions—added to food or drink before serving; to decorate food in this way.
+- gaslighting: A manipulative form of psychological abuse in which someone deliberately makes another person doubt their own memory, perception, reality, or sanity.
+- gastronomy: The art, practice, and study of preparing, cooking, and enjoying fine food.
+- gatun-lake: A huge man-made freshwater lake in the middle of Panama that lifts giant ocean ships up and over the Isthmus of Panama as part of the Panama Canal.
+- gaucherie: Social awkwardness, clumsiness, or a lack of tact and grace when dealing with other people.
+- gauntlet: (Knights, Idioms & Words) An 8-letter knight-glove word (from Old French gantelet "little glove", cousin to vambrace) for the articulated steel-plated glove that protected a knight's hand and wrist—and the source of "throwing down the gauntlet" when someone issues a bold, friendly challenge!
+- gauses-conjecture: (Mathematics, History & Patterns) A famous 17-character maths landmark (named after Carl Friedrich Gauss's 1801 Disquisitiones Arithmeticae) about sorting special quadratic equations into "families" called class numbers—Gauss noticed that as the equations' discriminant numbers get bigger, the number of families keeps growing forever, a puzzle that took mathematicians 185 years to fully prove!
+- Gauss's conjecture: (Mathematics) A famous unsolved maths problem proposed in 1801 by Carl Friedrich Gauss asking whether there is an endless supply of simple number systems built from square roots of positive numbers where unique prime factorisation works cleanly.
+- gaze: (Eyes, Attention & Word Roots) A 4-letter looking word (from Old Norse gasa "to stare intently") meaning to look steadily, thoughtfully, and deeply at someone or something—like gazing up at a starry night sky or locking eyes with a friend!
+- Geiseric: (History, Kings & Words) An 8-letter ancient-king name (Geiseric, pronounced GY-zuh-rik, from East Germanic gaiza- "spear" and -rik "ruler", cousin to garlic and rich) for the clever Vandal king who sailed across the Mediterranean to Carthage in North Africa and famously promised Pope Leo I in 455 CE not to burn Rome or harm its people!
+- gelotology: The science of laughter—studying why humans laugh and how a good laugh helps our brains and bodies stay healthy.
+- gelotophilia: Loving the feeling of making people laugh—even when the joke is on you, and happily leaning into silly moments to share joy with others.
+- gelotophobia: A deep, painful fear of being laughed at—where even friendly chuckles nearby can feel like cruel mocking.
+- genesis: The birth, creation, or very beginning of something—how a story, invention, living creature, or universe first comes to life.
+- genuine: Real, true, and not fake or pretended.
+- geography: (Earth, Maps & Culture) A captivating 9-letter science word (coined in ancient Greece from gê "Earth" + gráphein "to draw/write") naming the study of Earth's landscapes, rivers, mountains, climates, and how people live, farm, travel, and care for places across the globe!
+- gephyrophobe: A person who has an intense fear of crossing bridges.
+- germane: Closely connected and directly helpful or relevant to the topic being discussed.
+- germinate: (Of a seed or spore) to begin to grow and put out tiny shoots after a period of rest.
+- ghost-word: A fake or accidental word that never existed in real speech, but snuck into a dictionary because of a printer's typo, a copyist's messy handwriting, or an editor's mistake—like "dord," "abacot," "morse," or "shope."
+- gibberish: Speech or writing that is completely meaningless, garbled, or impossible to understand.
+- gidyea: (Australian Trees, Sound & Weather) A fascinating 6-letter Australian outback word (from Queensland and NSW Aboriginal languages) naming a tough inland wattle tree (Acacia cambagei) whose super-hard dark wood rings like a bell when tapped—and whose leaves release a strong earthy scent that warns bush travellers rain is on the way!
+- gilgie: A small Australian freshwater crayfish found in streams and wetlands of south-western Australia, smaller than a yabby or marron.
+- ginnel: A classic Northern English word (especially in Yorkshire and Lancashire) for a narrow alleyway or passage between buildings or garden walls.
+- girder: (Engineering & Building) A giant, heavy steel or concrete beam used as the main horizontal backbone holding up bridges, skyscrapers, roofs, and railway viaducts (from Old English gyrdan = "to brace/bind together").
+- glacier: A huge, slow-moving river of packed snow and ice that creeps down a mountain valley over hundreds of years, carving deep U-shaped valleys as it goes.
+- gleg: (Scottish & Northern English) Quick-witted, sharp-eyed, lively, and mentally alert—someone who catches on right away (from Old Norse gløggr = "clear-sighted/clever", sharing its ancient root with gleam, glow, and German klug = "smart")!
+- glen: (Geography, Scotland & Words) A 4-letter Scottish-and-Irish nature word (from Scottish Gaelic gleann "a bright river valley", cousin to gleam and glint) for a narrow, quiet, grassy valley tucked between steep hills with a sparkling stream running through it!
+- gloss: A short, helpful note or translation written right beside a tricky word to explain what it means—or the smooth, shiny surface on polished paint, wood, or paper.
+- glossophobe: A person who has an intense fear of speaking in public.
+- gloze: (Literature & Rhetoric) To explain away, gloss over, or cover up a fault with smooth, flattering, or tricky words—literally "smoothing over with a clever tongue" (sharing its Greek root glôssa = "tongue" with glossary and gloss over)!
+- goatee: (Style, Portraits & Words) A 6-letter beard-style word (from goat + -ee, because it looks like a billy-goat's neat little chin-tuft!) for a small pointed beard grown only on the chin—which becomes a vandyke beard when paired with a curled moustache!
+- gobbledygook: Language that is made meaningless or hard to understand by using too many complicated technical or official words.
+- gobslotch: A vivid Yorkshire dialect word for a greedy, messy eater or a lazy, slouching person (literally a "mouth-sloucher").
+- Goldbach–Euler theorem: A remarkable 1729 mathematical theorem discovered by Christian Goldbach through his letters with Daniel Bernoulli and Leonhard Euler, proving that adding $\frac{1}{3} + \frac{1}{7} + \frac{1}{8} + \frac{1}{15} + \frac{1}{24} + \dots$ (using every number one less than a perfect power) equals exactly $1$.
+- golden ratio: (Mathematics, Art & Nature) The most famous magic number in geometry and nature (φ ≈ 1.618): imagine cutting a ribbon into a longer piece and a shorter piece so that the whole ribbon divided by the long piece equals the long piece divided by the short piece—that exact balance (1.618…) shows up in pentagons, sunflower seed spirals, pinecones, Fibonacci numbers (1, 1, 2, 3, 5, 8, 13, 21…), and classic art!
+- goldwine: An Old English poetic word literally meaning "gold-friend"—a kind, generous leader or protector who treats followers like treasured friends rather than servants.
+- gorget: (Knights, Birds & Words) A 6-letter throat-and-hummingbird word (pronounced GOR-jit, from Old French gorge "throat", cousin to gorge and gorgeous) with two wonderful meanings: (1) the curved steel collar that protected a mediaeval knight's neck and throat during a joust, and (2) the shimmering, jewel-bright patch of feathers on a hummingbird's throat!
+- gosh-bustified: (Old American Slang) Completely flabbergasted, gobsmacked, stunned, or overwhelmed with surprise.
+- gossypiboma: (Medicine) A surgical cotton sponge or gauze pad accidentally left inside a patient's body during surgery, causing a localized lump or inflammatory reaction (also called a textiloma).
+- gourmet: A person who knows a lot about good food and drink and enjoys eating fine meals; also used to describe high-quality, specially prepared food.
+- governance: The system of rules, leadership, and decision-making used to run a country, city, or organisation.
+- grace: Smooth, effortless beauty in the way someone moves or behaves, or kind forgiveness shown to someone who has made a mistake.
+- gracious: (Kindness, Manners & Word Roots) A warm 8-letter character word (from Latin gratiosus "full of kindness and favour", cousin to grace, grateful, and agree) describing a person who is genuinely kind, polite, welcoming, and generous—especially when thanking others, hosting guests, or shaking hands cheerfully after a tough game!
+- graft: Hard physical work and steady practical effort; also a living shoot joined onto another plant so they grow together as one.
+- gramercy: A warm, courtly old English expression of gratitude meaning "many thanks!" or "thank you very much!" (from Old French grant merci = "great thanks").
+- graveolent: Having a very heavy, rank, pungent, or unpleasantly strong smell.
+- gravitas: Deep seriousness, dignity, and quiet authority that make people take someone or something seriously.
+- gravity: The invisible natural force that pulls objects toward each other, keeping our feet on the ground and planets orbiting the Sun; also the extreme seriousness of a situation.
+- Great Stupa at Sanchi: One of the oldest and most famous stone monuments in India—a giant hemispherical Buddhist reliquary dome at Sanchi topped by a stepped stone parasol representing the cosmic axis of the universe.
+- greenhorn: (Everyday & History) A brand-new beginner or newcomer who lacks experience and still has the ropes to learn—originally a young ox whose horns had just started growing (from green = "young/unripe" + horn)!
+- gregarious: (Animals, People & Word Roots) A lively 10-letter nature-and-people word (from Latin gregarius "belonging to a flock or group", cousin to congregate, aggregate, and egregious) describing people who love being around friends and groups—and animals like dolphins, elephants, and galahs that live, travel, and play together in happy flocks or herds!
+- gregariously: (People & Animals) In a friendly, sociable, company-loving way—enjoying being around other people, or living happily together in flocks and herds like dolphins, sheep, or starlings (from Latin grex = "flock/herd", sharing its root with congregate and egregious)!
+- grenadier: Historically, an elite tall infantry soldier originally trained to throw hand grenades and lead heavy front-line assaults.
+- griffin: A legendary mythical creature with the body, tail, and back legs of a lion, and the head, wings, and front talons of an eagle.
+- griffonage: (Language & Writing) Messy, hurried, practically unreadable handwriting—chicken-scratch scribbling across a page (from French griffonner = "to scribble/claw at paper", sharing its root with grip and grasp)!
+- gripe: A sharp, clutching pain or cramp in the stomach or bowels ("the gripes")—and in everyday speech, a petty complaint or grievance (or as a verb, to complain or grumble).
+- grit: Tiny, rough particles of sand or stone; also brave determination and toughness that keep someone going when things are hard.
+- ground zero: (Spatial & General) The exact starting point, centre of activity, or baseline level of an event or measurement—and historically, the point on Earth's surface directly below or at the centre of an explosion.
+- grovelling: (Behaviour & Posture) Crawling or lying face-down on the ground, or begging and apologizing in a humiliating, overly humble way to win forgiveness or favour (from Old Norse á grúfu = "face down on one's belly")!
+- gruff: Having a low, rough, gravelly voice or a blunt, slightly grumpy manner that sounds unfriendly even when the person is kind inside.
+- grumble: To complain or protest quietly in a low, bad-tempered, rumbling voice; a low rumbling sound or quiet complaint.
+- grumbletonian: A funny old-fashioned word for someone who loves to complain and grumble about the government, taxes, or the state of the world no matter who is in charge.
+- guffaw: A loud, unrestrained burst of hearty belly laughter—or to laugh loudly and heartily.
+- gullible: Too quick to believe whatever people tell you, making it easy to be tricked or fooled.
+- guma: (Old English & Etymology) A poetic Anglo-Saxon word for a man, hero, or human being—literally meaning "earthling" (sharing its ancient root with human and humus), and still hiding inside the modern word bridegroom (brȳd-guma = "bride's man")!
+- gunwale: (Boats & Sailing) A classic nautical word (pronounced "GUN-uhl", not "gun-whale"!) for the very top edge of the side of a boat, canoe, or ship—originally built extra-thick on old wooden warships to hold heavy guns along the top plank (wale)!
+- gustation: The scientific word for the sense of taste—how your tongue's taste buds detect sweet, salty, sour, bitter, and umami flavours.
+- guttle: To eat or drink greedily, noisily, and voraciously—stuffing yourself as fast as you can.
+- gynandromorph: A rare living creature—such as a butterfly, bird, or lobster—whose body has both male and female parts, often split right down the middle with male colours on one side and female colours on the other.
+- habituate: (Brain Science, Habits & Word Roots) A 9-letter science and habit word (from Latin habituare "to form a steady habit", cousin to habit and give) meaning to help yourself or a living creature get used to something through gentle, repeated practice—like a puppy getting comfortable with city sounds, or your brain tuning out the steady ticking of a bedroom clock so you can fall asleep!
+- Hadrian's Wall: (History, Castles & Britain) A 12-letter history-wonder name (Hadrian's Wall, built by Roman Emperor Hadrian starting in 122 CE across northern England)—a giant stone wall stretching 117 kilometres from coast to coast with forts, milecastles, watchtowers, and the huge earthen Vallum ditch running right behind it!
+- haemostasis: (Body, Science & Medicine) A life-saving 11-letter science word (spelled haemostasis in British and Australian English, from Greek haîma "blood" + stásis "stopping") naming how your body quickly plugs up a cut—using tiny blood cells called platelets and sticky protein threads—so bleeding stops and healing can begin!
+- Hagia Sophia: A breathtaking 1,500-year-old domed landmark in Istanbul, Turkey—built as a grand cathedral in 537 CE, later converted into an imperial mosque, museum, and mosque again, famous for its huge floating dome.
+- hailstone: (Weather, Maths & Word Roots) A 9-letter weather-and-maths word (from Old English hæglstān = hægl "pebble/hail" + stān "stone") with two cool meanings: in weather, a round ball of ice formed inside tall thunderclouds when wind tosses raindrops up and down through freezing air; and in maths, a Collatz Conjecture number path that bounces high up and drops low down just like a hailstone in a storm cloud before landing at $1$!
+- halcyon: Calm, peaceful, and happy—often used to describe sunny, carefree days remembered from the past.
+- Hale–Bopp: (Astronomy) One of the brightest and most widely observed comets of the twentieth century—the "Great Comet of 1997"—discovered independently in July 1995 by American astronomers Alan Hale and Thomas Bopp, and visible to the naked eye for a record 18 months.
+- Halley's Comet: (Astronomy) The most famous periodic comet visible from Earth without a telescope, returning roughly every 75–76 years (named after English astronomer Edmond Halley, who proved its orbit in 1705).
+- hallowed: Made holy, deeply respected, and honoured through age, tradition, or sacred dedication.
+- halogen: One of the aggressive "salt-maker" elements in Column 17 (F, Cl, Br, I, At) that has 7 outer electrons and desperately grabs 1 more electron to reach a full ring of 8.
+- halophile: An organism or person that thrives in or loves salty environments such as salt marshes, oceans, and salt flats.
+- hamate: (Anatomy) A small, wedge-shaped bone on the little-finger side of the human wrist that has a distinctive curved hook projecting toward the palm.
+- handstand: The acrobatic act of balancing the entire body upside down in a straight vertical line supported only on the hands.
+- hank: (Crafts, Ships & Everyday Words) A crisp 4-letter word (from Old Norse hǫnk "coil, loop", related to hang) naming a neat coiled bundle of yarn, string, or rope—and also the metal rings that clip the front edge of a triangular sailboat sail onto its wire stay!
+- hapax-legomenon: A rare "one-hit wonder" word that appears only a single time in an entire book, an author's collected works, or all surviving records of a language.
+- haptics: The science of touch—how our skin feels texture, pressure, warmth, and vibration, how a gentle handshake or pat on the back communicates care, and how phones or controllers vibrate in your hand.
+- harangue: A long, loud, forceful, and often critical speech lecturing someone or a crowd; to lecture someone aggressively at length.
+- harbinger: (Nature, History & Poetry) A 9-letter forerunner word (originally an old royal scout who rode ahead of a king's travelling party to book warm inns and stables, cousin to harbour!) for an early sign or messenger that lets you know something big is on the way—like golden wattle blooms announcing spring or dark clouds announcing rain!
+- hardiness: Toughness and strength to survive harsh weather, frost, or tough challenges without giving up—whether a mountain wildflower blooming in snow or a hiker enduring biting wind.
+- harmonic-series: The famous never-ending sum of fractions 1 + 1/2 + 1/3 + 1/4 + 1/5 + ..., which shrinks step by step yet still adds up past any number you can imagine if you keep going long enough.
+- harmonise: (Music, Art & Teamwork) A musical 9-letter togetherness word (from Ancient Greek harmozein "to fit together cleanly", cousin to harmony, art, and arm) meaning to sing or play different notes together so they sound sweet and balanced—or to bring different colours, ideas, or people together so they work smoothly as a team!
+- harmony: A pleasing combination of musical notes played or sung together, or a peaceful state where people or parts work together smoothly without conflict.
+- Hart–Celler Immigration Act of 1965: (History & Civil Rights) The landmark 1965 U.S. immigration law signed by President Lyndon B. Johnson at the Statue of Liberty that ended the old country-by-country quota system kept by the 1952 McCarran–Walter Act—opening doors equally to immigrants from every part of the world based on family ties and skills rather than nationality!
+- haste: Moving or acting very quickly, often in such a rush that mistakes happen.
+- haver: A lively Scottish word meaning to talk foolishly, chatter aimlessly, babble nonsense, or waffle on (famously sung in The Proclaimers' hit "500 Miles").
+- healthy: (Health & Everyday) Strong, well, and free from illness or injury in body and mind—or describing food, habits, and environments that keep you strong and well (literally meaning "whole", sharing its root with whole, heal, and holy).
+- hearth: (Homes, History & Word Roots) A 6-letter warmth-and-home word (from Old English heorþ "fireplace", cousin to Dutch haard, carbon, and ceramic) naming the stone or brick floor of a fireplace—and symbolizing the warm, welcoming centre of a family's home!
+- heartwood: (Trees, Science & Carpentry) A strong 9-letter nature word (combining heart + wood) naming the dark, super-hard, inner core at the very centre of a tree trunk that holds the whole tree upright and resists rot and insects—unlike the softer, pale outer sapwood that carries water up to the leaves!
+- hector: To bully, boss around, or loudly lecture someone in an intimidating way—named ironically after the brave Trojan hero Hector.
+- heegner-number: (Mathematics, History & Patterns) A remarkable 14-character maths landmark (named after German mathematician Kurt Heegner's 1952 discovery) naming the nine special whole numbers—1, 2, 3, 7, 11, 19, 43, 67, 163—where imaginary quadratic number systems still obey clean, unique prime factorisation just like ordinary counting numbers!
+- hegemony: (History, Politics & Words) An 8-letter leadership-and-power word (from Greek hegemon "leader or guide", cousin to seek and sagacity) for when one country, team, or group has so much influence that its rules, language, or style become the standard everyone else follows!
+- Heimweh: (Feelings & Home) A deep, expressive German word meaning "homesickness"—literally "home-woe" (Heim = home + Weh = ache/pain), describing that heavy, aching pull in your chest when you are far away and longing for your own home, family, and familiar landscape!
+- helical: Having the spiral, corkscrew shape of a helix, such as a coil spring, DNA strand, or spiral satellite antenna.
+- helix: (Geometry, DNA & Word Roots) A 5-letter spiral word (from Greek helix "coil or twist", cousin to helicopter, revolve, and volume) naming a smooth 3D corkscrew curve that winds steadily around a central pole—like a spiral staircase (caracole), a grapevine tendril, or the famous double helix of human DNA!
+- helm: (Ships, Leadership & Everyday Expressions) A crisp 4-letter word (from Old English helma "rudder handle") naming the wheel or wooden lever used to steer a boat or ship—and also used when someone takes charge as the leader guiding a team or project!
+- hematophagy: (Animals, Science & Words) An 11-letter nature-science word (from Greek haima "blood" and phagein "to eat", cousin to haemoglobin and bacteriophage) for the feeding habit of animals like mosquitoes, leeches, ticks, and real vampire bats that drink blood—and whose special saliva has actually helped scientists discover life-saving heart medicines!
+- hepatitis: Inflammation of the liver, often caused by a viral infection, alcohol, or toxins.
+- herculean: Requiring enormous strength, courage, or superhuman effort to accomplish.
+- heritage: (History, Family & Words) An 8-letter treasure-passed-down word (from Old French heritage and Latin heres "heir", cousin to heir and inherit) for the special buildings, stories, songs, languages, and natural wonders handed down from earlier generations for us to enjoy and care for!
+- hest: A crisp, stately Old English word meaning a command, order, bidding, or solemn decree (the direct parent word of behest, used by Shakespeare and Milton).
+- heterotelic: Done for the sake of an outside goal, reward, or result rather than purely for its own enjoyment.
+- heuristic: A practical shortcut, rule of thumb, or educated guess that helps solve a problem or make a decision quickly when finding a perfect answer would take too long.
+- hexacontakaitetragon: A flat geometric shape with 64 straight sides and 64 corners.
+- hiatus: (Time, Speech Sounds & Word Roots) A 6-letter pause-and-sound word (from Latin hiatus "a wide-open pause", exact Latin cousin of English yawn and Greek chasm!) naming a restful break or pause in a TV show, band tour, or project—and in speech, when two vowel sounds sit right next to each other in separate beats, like co-op or na-ïve!
+- hibachi: A traditional Japanese charcoal fire-bowl or compact portable metal grill used for cooking skewered meats and vegetables over hot embers.
+- hibernal: (Literary & Science) Of or relating to winter; wintry, frosty, or characteristic of winter sleep and hibernation (the seasonal opposite of vernal = spring, aestival = summer, and autumnal = autumn).
+- hibernation: A deep, long winter sleep in which animals like hedgehogs, bats, and ground squirrels slow their heartbeat and breathing to save energy until spring; also a computer mode that saves your open work and turns off power.
+- hierarchy: A system in which people or things are arranged in levels from lowest to highest according to importance, rank, or authority.
+- hierophany: A moment or place where something ordinary in the everyday world—like a stone, a river, a tree, or a quiet dawn—suddenly feels deeply sacred and full of wonder.
+- Higgs boson field: (Quantum Physics & Cosmology) An invisible energy field filling every corner of the universe—like an endless cosmic ocean that slows down tiny elementary particles (such as electrons and quarks) just enough to give them mass, while letting massless photons of light zip through effortlessly at light speed!
+- hightail: (Animals, Nature & Words) An 8-letter wildlife-action word (from high + tail, inspired by how white-tailed deer and wild horses flip their tails straight up like white flags when they bound away!) for dashing off at top speed—like a kangaroo or deer bounding swiftly across an open paddock!
+- hilarious: Extremely funny—making people laugh loudly and uncontrollably.
+- hildeleoma: Another Old English poetic word for a sword, meaning "the gleam of combat"—created so poets could match words starting with H in their verses.
+- hill: A naturally raised area of land that is higher than the surrounding countryside, though lower and more rounded than a mountain.
+- hinny: A hybrid animal that is the offspring of a male horse (stallion) and a female donkey (jenny)—the rarer reciprocal cousin of the mule.
+- hiraeth: A deep, bittersweet homesickness or longing for a place, time, or feeling of home you cannot return to.
+- hirquiticke: (Archaic & Rare Words) A hilarious, hyper-specific 17th-century word for a teenage boy whose voice is cracking and breaking at puberty—literally meaning "sounding like a young goat" (from Latin hircus = "he-goat")!
+- Hizb ut-Tahrir: A global pan-Islamist political organisation founded in 1953 that campaigns to unite Muslim-majority countries under a single restored caliphate.
+- hodophobe: A person who has an intense fear of travelling or going on journeys.
+- hodophobia: (Psychology & Travel) A clear, Greek-rooted word meaning "an intense fear of travelling"—built from hodós ("road/journey") + phóbos ("fear"), describing someone who feels overwhelming anxiety or dread at the thought of leaving home on a trip!
+- holobiont: A living "team organism"—a plant or animal together with all the trillions of helpful microbes living inside and on it that keep it alive and healthy.
+- holobiontic: Relating to a "team organism" (a holobiont)—describing how a plant, coral, or animal and all its trillions of helpful microbes work together as one living partnership.
+- holy communion: (Religion & History) The sacred Christian ceremony (also called the Eucharist or Lord's Supper) in which people share blessed bread and wine at the church altar in remembrance of Jesus's Last Supper and in fellowship with one another (literally "whole, sacred fellowship").
+- homeomorphism: In topology ("rubber-sheet geometry"), when two shapes can be stretched, squished, or bent smoothly into one another without tearing or gluing—like turning a circle into a triangle or a coffee mug into a doughnut.
+- homeostasis: (Biology & Health) Your body's clever built-in balancing act—the automatic way living things keep their internal conditions (like a steady body temperature around 37 °C, blood sugar, and water levels) safe and balanced even when the weather or world outside changes!
+- homespun: (History, Craft & Character) A warm, sturdy word meaning "cloth spun and woven at home"—famously worn by American colonists during the 1760s and 1770s as a proud symbol of making things for themselves instead of buying imported British goods, and also used to describe plain, honest, down-to-earth common sense!
+- homochirality: When every single molecule in a group shares the exact same "handedness"—like all living things on Earth using only left-handed amino acids and right-handed sugars.
+- hond: (Everyday Dutch, Animals & Word Roots) A 4-letter Dutch animal word (cousin to English hound, German Hund, and Latin canine) meaning a dog—humanity's oldest domesticated animal companion!
+- honey-fogle: A charming old American slang word meaning to sweet-talk, flatter, coax, or wheedle someone into giving you what you want (also spelt honeyfuggle).
+- honky-dory: An upbeat, playful way to say everything is completely fine, smooth, and going just as it should.
+- honour: High respect and admiration earned through good character, fairness, and keeping one's promises.
+- hookem-snivey: A colourful 19th-century British dialect and slang word for trickery, sly deceit, humbug, or sneaky, underhand behaviour.
+- hooliganism: (History, Word Origins & Society) An 11-letter eponym word (from Hooligan, an Irish family name popularized by a rowdy 1890s London music-hall song character, + -ism) naming loud, destructive, or violent rowdy behaviour in public places or sports crowds!
+- hopeless: (Feelings & Everyday) Feeling or causing complete despair, as if nothing can get better—OR, informally, completely bad or clumsy at doing something ("I'm hopeless at juggling")!
+- hornbook: (History of Schools & Reading) A paddle-shaped wooden reading board used by children centuries ago, holding a single printed page of the alphabet (ending with &) and the Lord's Prayer protected under a clear sheet of shaved cow horn so messy fingers wouldn't ruin the paper (mentioned by Shakespeare in Love's Labour's Lost)!
+- hornussen: A traditional Swiss alpine team sport—often described as a blend of golf and baseball—where a batter launches a small puck ("hornet") at blazing speed across a field while the opposing team tries to knock it out of the sky with large wooden paddles.
+- horripilation: Goosebumps—the standing up of tiny hairs on your skin caused by cold, fear, shock, or intense excitement.
+- hospitality: The friendly, generous reception and entertainment of guests, visitors, or strangers.
+- hound: (Animals, History & Word Roots) A 5-letter dog-and-tracking word (from Old English hund "dog", direct cousin to Dutch hond and Latin canine) naming a fast, keen-nosed hunting dog—like a beagle, bloodhound, or greyhound—or meaning to chase or follow a trail persistently!
+- houyhnhnm: One of a fictional race of gentle, supremely rational, intelligent horses in Jonathan Swift's Gulliver's Travels who live in peace and truth.
+- howl: A long, loud, mournful cry made by a wolf, dog, or strong wind; to utter such a long, echoing cry.
+- hoyden: A boisterous, lively, and high-spirited girl or young woman who enjoys rough-and-tumble play.
+- hubris: Dangerous overconfidence and extreme pride that make someone ignore warnings and bring about their own downfall.
+- humbled: (Feelings & Character) Brought down from pride—or deeply moved with gratitude, respect, and quiet awe when realizing how big the world is or how generous others are (from Latin humus = "earth/ground", sharing its exact ancient root with human and Old English guma)!
+- humbugger: A person who tricks, hoaxes, or misleads others with pretentious nonsense, false claims, or empty showmanship (a charlatan or hoaxer).
+- humiliation: (Emotion & Ethics) The deep, painful feeling of shame and embarrassment when someone's pride or dignity is wounded—especially in front of other people (literally meaning "being pushed down to the ground", from Latin humus = "earth").
+- humility: A modest, grounded view of one's own importance—knowing your strengths without bragging and staying eager to learn from others.
+- humus: (Earth Science, Gardening & Nature) A rich, earthy 5-letter science word (from Latin humus "earth, soil", the exact same root as human and humble!) naming the dark, crumbly, super-healthy part of topsoil made when fallen leaves and plants break down—acting like a sponge that feeds plant roots and keeps gardens thriving!
+- hungry: Feeling or displaying the physical need and desire to eat food, or having a strong, eager craving for something such as knowledge, success, or adventure.
+- hypengyophobe: A person who has an intense fear of taking on responsibilities, duties, or obligations.
+- hyper-activity: (Health & Behaviour) A state of unusually high, restless energy and constant movement—when the body, brain, or an organ is working in overdrive and finds it hard to sit still or slow down.
+- hypothesis: An educated guess or proposed explanation made as a starting point for scientific testing and investigation.
+- ibex: A wild mountain goat with long, backward-curving ridged horns, famous for climbing steep rocky cliffs.
+- icebox: An insulated cabinet or chest cooled with blocks of natural ice to keep food and drinks cold before electric refrigerators existed.
+- ickle: A playful British dialect and nursery word meaning to tickle (a shortened form of tickle)—and also used affectionately in baby-talk to mean little or tiny ("ickle").
+- iconoclast: (Ideas, History & Words) A 10-letter bold-thinker word (from Greek eikon "picture or statue" and klastes "breaker", cousin to icon) that originally meant people who broke statues in ancient times, and today means an independent thinker who cheerfully questions stale rules or old myths to spark fresh ideas!
+- icterohaematuria: (Medicine & Veterinary Science) A serious medical condition in which a patient or animal develops both jaundice (yellowing of the skin and eyes) and blood or dark pigment in the urine at the same time.
+- idea-hatchery: A creative space, group, or environment where new ideas are nurtured, tested, and grown until they are ready to launch into the real world.
+- idea-nexus: A central meeting point or hub where many different ideas, insights, or fields of knowledge connect and weave together.
+- ideation: The creative process of coming up with, developing, and sharing new ideas.
+- idiom: A common saying or expression whose real meaning is different from the literal dictionary meaning of its individual words—like "piece of cake" or "honky-dory."
+- idiosyncratic: Peculiar or unique to one specific person or thing; pleasantly quirky and distinctively individual.
+- ignivomous: Vomiting, belching, or spitting out fire—a dramatic literary word used for erupting volcanoes, fire-breathing dragons, or blazing cannons.
+- ignominious: (Formal & Literary) Deeply shameful, humiliating, and disgraceful—causing a painful loss of public respect or reputation (such as an ignominious defeat or ignominious retreat).
+- ignominy: (Formal & Literary) Deep public shame, disgrace, and loss of honour—literally meaning "losing your good name" (from Latin in- + nōmen).
+- ill-willed: Unwilling, grudging, spiteful, or harbouring bad intentions and hostility toward someone.
+- illuder: An old-fashioned literary word for someone who deceives, tricks, or misleads others with false appearances or illusions.
+- imbue: (Art, Colours & Word Roots) A rich 5-letter word (from Latin imbuere "to steep in dye or let drink in deeply", cousin to imbibe and beverage) meaning to fill something or someone completely with a wonderful quality, mood, or colour—like white cloth soaking up deep blue dye, or a story filled with warmth and hope!
+- immanent: Existing, living, or operating naturally within something as an inherent part of it—rather than coming from outside (often contrasted with transcendent, which lies above and beyond).
+- immarcescible: Unfading, undying, and incapable of withering away—a poetic word for glory, love, or beauty that stays forever fresh.
+- immerensis: Not deserving punishment, blame, or misfortune; completely innocent.
+- Immigration Act of 1924: (History & Law) The strict 1924 U.S. immigration law (also called the Johnson–Reed Act) that set tight yearly limits (quotas) on how many people could immigrate from each country based on the 1890 U.S. census—heavily favouring Northern and Western Europe while sharply restricting Southern and Eastern Europeans and banning immigration from Asia!
+- impartiality: Treating all people, sides, and opinions fairly and equally without taking favourites.
+- impercipient: Lacking perception, awareness, or sensitivity—unable to notice, feel, or understand subtle signals or surroundings.
+- implacable: (Feelings, Stories & Word Roots) A 10-letter strong-will word (from Latin implacabilis = im- "not" + placare "to calm or soothe", cousin to placate, placid, and please) describing a fierce storm, stubborn rival, or unbending resolve that cannot be calmed down or persuaded to change its mind!
+- implicate: (Law, Logic & Word Roots) A 9-letter detective-and-thinking word (from Latin implicare = im- "into" + plicare "to fold", cousin to imply and complicate) with two big meanings: in detective stories and law, to show that someone was folded into or connected with a rule-breaking act; and in science and logic, when one clue or fact naturally leads to another!
+- importunate: Persistently asking or demanding something in an annoying, relentless way.
+- imprecate: To call down evil, misfortune, or curses upon someone or something.
+- imprecation: A spoken curse or solemn wish that evil, misfortune, or punishment will fall upon someone.
+- imprimatur: An official license, stamp of approval, or endorsement from someone in authority (originally a Latin phrase meaning "let it be printed!" stamped onto early books).
+- improvise: (Music, Drama & Creativity) A 9-letter creative-spark word (from Latin im- "not" and provisus "planned ahead", cousin to provide and vision) for making up music, a story, a joke, or a clever fix right on the spot without a script—just like a jazz musician soloing over a repeating vamp!
+- impugn: (Debate, Fairness & Word Roots) A sharp 6-letter debate-and-law word with a silent g (from Latin impugnare = im- "against" + pugnare "to fight", exact cousin to repugnant and pugnacious!) meaning to challenge or question whether someone is telling the truth or acting honestly—reminding us to question ideas politely without attacking a person's character!
+- impulse: Either a sudden urge to do something without thinking twice, or in physics, a quick push or jolt of force that gets an object moving.
+- in pari delicto: (Law) Equally at fault—a legal rule meaning that when both sides in a dispute are equally guilty of wrongdoing, neither can use the courts to recover damages from the other.
+- inaniloquent: Speaking empty, foolish, or meaningless words—babbling on at great length without saying anything of real substance.
+- inanition: Extreme physical weakness and exhaustion caused by severe lack of food and water, or a state of complete mental and spiritual emptiness.
+- incandescent: Glowing brightly with intense heat (like a white-hot metal filament), or full of dazzling passion, brilliance, or anger.
+- inch: (Measurement & Everyday) A small unit of length equal to 1/12 of a foot (or exactly 2.54 centimetres)—roughly the width of an adult thumb (and as a verb, to move very slowly, bit by bit).
+- inchoate: Just starting to form or develop, and still rough, incomplete, or not yet clearly organised.
+- incipient: (Beginnings, Growth & Word Roots) A 9-letter beginning word (from Latin incipere "to take in hand and start", cousin to inception and capture) describing something that is just starting to happen, grow, or appear—like the very first green sprout poking through soil or the earliest hint of a smile!
+- incivility: (Citizenship, Manners & Word Roots) A 10-letter citizenship-and-manners word (from Latin in- "not" + civis "citizen", cousin to city, civil, and citizen) naming rude, disrespectful words or actions that treat neighbours like strangers instead of fellow citizens!
+- inclination: A natural feeling that makes you want to do something, or a gentle slope or tilt.
+- inclusion: The action or state of welcoming and making someone or something part of a group, list, or whole.
+- incompatible: (Science, Logic & Teamwork) A 12-letter mismatch word (from Latin incompatibilis = in- "not" + com- "together" + pati "to endure/fit", cousin to compatible and compassionate) describing two puzzle pieces, computer plugs, rules, or ideas that cannot fit or work together at the same time—like trying to plug a square peg into a round hole!
+- inconcinnity: A lack of harmony, fit, or proportion—an awkward mismatch where pieces don't go together smoothly.
+- incriminating: (Law, Fairness & Word Roots) A 13-letter clue-and-fairness word (from Latin incriminare = in- "upon" + crimen "accusation/judgment", cousin to crime, criterion, and critic!) describing evidence—like a muddy shoe print or video clip—that makes someone look responsible for breaking a rule, alongside the fair legal rule that nobody should be forced to accuse themselves!
+- inculcate: (Learning, Habits & Word Roots) A 9-letter learning word (from Latin inculcare "to press gently into the soil with the heel", cousin to recalcitrant) meaning to teach a good habit, skill, or value step by step through patient practice until it becomes a natural part of who someone is—like inculcating curiosity, kindness, or daily reading!
+- inculpate: (Law, Fairness & Word Roots) A 9-letter law and justice word (from Latin inculpare = in- "upon" + culpa "blame/fault", exact opposite of exculpate and cousin to culprit) meaning to blame someone or show evidence that connects them to a mistake or wrongdoing!
+- inculpatory: (Law, Clues & Word Roots) An 11-letter detective-and-law word (from Latin inculpare = in- "upon" + culpa "fault/blame", twin to culpatory and cousin to culprit!) describing a clue, fingerprint, or witness statement that points toward someone being responsible for a rule-breaking act—paired opposite exculpatory clues that clear an innocent person!
+- incunabula: Books printed in Europe during the very earliest decades of the printing press—specifically before the year 1501 (from the Latin word for "cradle" or "swaddling clothes", meaning the infancy of printing).
+- incunabular: Relating to the very earliest stage or "cradle" of something—especially books printed in Europe before the year 1501, during the infancy of the printing press.
+- independence: (Growth, Freedom & Word Roots) A 12-letter freedom-and-growth word (from Latin in- "not" + dependere "to hang from", cousin to pendulum and suspend) meaning standing on your own two feet, making your own thoughtful choices, and taking care of yourself—just like young adults launching out from an empty-nester home!
+- indignant: (Feelings, Fairness & Word Roots) A 9-letter fairness-and-feelings word (from Latin in- "not" + dignus "worthy", cousin to dignity and decent) describing strong, proud anger when you or someone else is treated unfairly, falsely accused, or disrespected!
+- individuation: (Growing Up, Psychology & Word Roots) A thoughtful 13-letter self-discovery word (from Latin individuus "an indivisible whole person", cousin to individual and divide) naming the lifelong journey of discovering your own real interests, values, and strengths so you become a whole, genuine person instead of copying everyone else!
+- ineffable: Too great, sacred, or overwhelming to be expressed or described in words.
+- inertia: In physics, the tendency of any object to stay completely still if it is resting, or keep moving in a straight line at the same speed if it is moving, unless an outside push or pull acts on it; in everyday life, stubborn reluctance to get started or change habits.
+- inevitable: (Time, Science & Word Roots) A 10-letter certainty word (from Latin inevitabilis = in- "not" + evitare "to step out of the way/avoid") describing something that is sure to happen and cannot be dodged—like night following day, spring following winter, or an ice cube melting in warm sunshine!
+- inexorable: (Time, Nature & Word Roots) A powerful 10-letter word (from Latin inexorabilis = in- "not" + exorare "to persuade by pleading", cousin to oral and oration) meaning impossible to stop, slow down, or talk out of happening—like the steady march of time, rising ocean tides, or a glacier grinding slowly down a mountain valley!
+- infelicific: Causing unhappiness, pain, or misery; the opposite of making people happy.
+- inference: A conclusion or educated judgement reached by combining clues, facts, and logical reasoning rather than seeing something directly.
+- infinity: The state or quality of having no end, limit, or boundary in space, time, or number.
+- influence: The power to have an important effect on someone's character, thoughts, actions, or decisions without using direct force.
+- infraction: (Rules, Sports & Word Roots) A 10-letter rules-and-fairness word (from Latin infractio "a breaking", cousin to fracture, fragile, and break) naming a small rule break—such as stepping over the line in a race, parking past a time limit, or forgetting a library return rule!
+- ingeminate: To repeat or say something over and over again for strong emphasis.
+- inimitable: So uniquely good, clever, or distinctive that nobody else can copy it.
+- inject: (Medicine, Engineering & Everyday) To put or force a liquid (like medicine or a vaccine) into the body using a syringe and needle—or to introduce new energy, fuel, money, or fresh ideas into a machine, conversation, or system (literally "to throw in", from Latin in- + iacere).
+- inner peace: (Feelings, Mindfulness & Well-Being) A calming two-word feeling phrase (combining Old English inner "deep inside" + peace, from Latin pax "harmony", cousin to pact and pacify) naming a quiet, steady feeling of calm, safety, and kindness inside your heart and mind—like a still mountain lake reflecting clear sky even when breezes blow high in the treetops!
+- innovation: A new idea, method, device, or way of doing things that solves a problem or improves upon what existed before.
+- innuendo: An indirect, veiled hint or suggestion—usually sly, critical, or slightly rude—that implies something without saying it directly.
+- inquiline: (Biology) An animal—such as a beetle, small bird, or shrimp—that lives peacefully inside the nest, burrow, or home of another animal species as a "lodger" without acting as a true parasite.
+- inquiry: A careful search for information or truth by asking questions and investigating closely.
+- insomnia: Difficulty falling asleep, staying asleep, or getting restful sleep, even when given the chance.
+- instil: (Learning, Kindness & Word Roots) A gentle 6-letter teaching word (from Latin instillare "to pour in drop by drop", cousin to distil) meaning to share good values, confidence, or curiosity little by little over time—like watering a young seedling drop by drop so it grows strong and steady!
+- insubordination: Deliberately refusing to obey rules, orders, or instructions from someone in legitimate authority over you.
+- integrity: Being honest and doing the right thing consistently, even when no one is watching; also the state of being whole and unbroken.
+- intelligentsia: (History, Ideas & Words) A 14-letter thinker-community word (from Latin intellegere "to read between and understand", brought into English via Polish and Russian in the 1800s) for the writers, scientists, teachers, and artists in a society who explore big ideas and help guide culture and progress!
+- intercalate: (Calendars, Geology & Science) To insert an extra day, month, or thin layer neatly between existing ones—just like adding February 29 into a leap year, or slipping a thin layer of shale between two beds of sandstone (from Latin inter- = "between" + calāre = "to proclaim/call out").
+- interlope: (Boundaries, History & Everyday Life) A vivid 9-letter action word (from a 1600s Dutch sea-trade word enterloper meaning "one who runs between", built from inter- "between" + lopen "to leap/run") meaning to butt in or meddle uninvited in other people's private business or conversations!
+- interpellate: (Civics, Ideas & Word Roots) A 12-letter civics and philosophy word (from Latin interpellare "to interrupt with a question", cousin to appeal and compel) with two important meanings: in parliament, when lawmakers formally question a government minister about their actions; and in social philosophy, when society calls out to you and shapes the role you step into!
+- interpellation: A formal question or interruption in a parliament demanding that a government minister explain an official policy or action—or, in philosophy, the way society's ideas "call out" to people and shape who they believe they are.
+- interpretation: The action of explaining the meaning of something—such as a text, law, dream, work of art, or foreign language—or a performer's personal way of playing music or acting a role.
+- interrogate: (Questions, Science & Word Roots) An 11-letter questioning word (from Latin interrogare = inter- "between" + rogare "to ask", cousin to prerogative and right) meaning to ask careful, detailed questions to uncover the truth—used in detective stories, science investigations, and computers asking sensors for data!
+- interval: (Music, Time & History) An 8-letter gap-and-music word (from Latin inter- "between" and vallum "earthen fort wall"—originally the clear pathway between two Roman fort fences!) for a pause in time (like a theatre break), the space between two points on a number line, or the musical step between two notes on a piano!
+- intimacy: (Friendship, Feelings & Word Roots) An 8-letter closeness word (from Latin intimus "deepest inside", cousin to interior and internal) meaning deep, trusting closeness between friends or family where you feel safe sharing your real thoughts and feelings!
+- intrepid: (Explorers, Adventure & Words) An 8-letter explorer-courage word (from Latin in- "not" and trepidus "trembling"—so it literally means "not trembling at all", the exact opposite of trepidation!) for a brave, curious adventurer who calmly explores unknown oceans, mountains, or scientific frontiers without letting fear stop them!
+- intriguer: A person who secretly schemes, plots, or weaves tangled behind-the-scenes alliances to gain power, influence, or advantage.
+- intrude: (Boundaries, Earth Science & Everyday Words) A 7-letter action word (from Latin intrudere "to push in", cousin to thrust and protrude) meaning to step or join in where you were not invited—like interrupting a private talk, or hot underground magma pushing up into cracks in Earth's rock layers!
+- intrusive: (Manners, Earth Science & Word Roots) A 9-letter push-in word (from Latin intrudere "to thrust in", cousin to intrude, thrust, and protrude) with two great meanings: in everyday life and computers, interrupting or barging in where you weren't invited—like a noisy pop-up ad while you are reading; and in Earth science, describing rocks like granite that formed when hot melted magma pushed up into underground rock layers and cooled slowly!
+- intuition: Understanding or sensing something immediately without needing to stop and figure it out step by step.
+- intumescence: A swelling, puffing up, or abnormal enlargement of a part of the body, a plant, or a rising wave.
+- inveigler: A clever persuader who talks or tricks other people into doing something through smooth flattery, cunning, or subtle deception (literally "someone who blinds your eyes").
+- inventory: (Organisation, Shops & Word Roots) A 9-letter organising word (from Latin inventorium "a list of things found", cousin to invent and come) naming a complete, careful list of all the items, books, tools, or supplies in a shop, museum, or storeroom—and also the supplies themselves!
+- invincible: (Heroes, Resilience & Words) A 10-letter unstoppable-hope word (from Latin in- "not" and vincere "to conquer", exact cousin of vanquish and victory!) that literally means "unable to be vanquished"—describing quiet inner courage, friendship, and hope that never give up even on stormy days!
+- inviolable: Never to be broken, dishonoured, infringed, or harmed; completely untouchable and protected.
+- ionic bond: A strong magnetic snap between two atoms after one atom gives away an outer electron (becoming +) and the other steals it (becoming -)—just like Sodium (Na⁺) and Chlorine (Cl⁻) forming table salt.
+- irenic: Aiming at peace, reconciliation, and harmony—calm, constructive, and designed to heal division rather than win an argument.
+- irony: Saying the opposite of what you really mean for humorous or pointed effect, or a surprising situation where the outcome is the exact opposite of what was expected.
+- irredentism: A political movement or belief that a country should take back land it believes historically or culturally belongs to it.
+- irrefragable: Impossible to refute, disprove, or argue against—an argument or proof so rock-solid that no objection can break it.
+- ischium: (Anatomy) The lower, rear part of the hipbone—including the curved "sitting bone" that supports your weight when you sit down.
+- island-biogeography: The branch of biology and geography that studies how plants and animals reach, survive, and evolve on islands—or in isolated patches of habitat surrounded by water, cities, or farmland.
+- isobar: A line drawn on a weather map connecting places that have the same air pressure at a given time.
+- isolating: (Science, Medicine & Everyday) Setting something or someone apart from everything else (literally "making into an island", from Latin īnsula)—such as isolating one cause in a science experiment, isolating a sick patient to stop germs spreading, or feeling cut off from others.
+- isomer: Two or more different molecules built from the exact same LEGO-like set of atoms snapped together in different shapes—giving them different smells, boiling points, or properties.
+- isotope: Different versions of the same element that have the exact same number of protons (and identical chemistry) but a different number of neutrons—making some versions slightly heavier or radioactive.
+- iteration: (Computers, Maths & Learning) A 9-letter repeating-step word (from Latin iteratio "doing a step again", cousin to repeat and item) naming the process of repeating a simple rule or improving a design step by step—like applying the Collatz Conjecture rule over and over, or testing and improving a paper aeroplane after every flight!
+- iwis: A crisp old English word meaning certainly, surely, assuredly, or truly (also spelt ywis, and closely related to German gewiss).
+- izakaya: A casual, welcoming Japanese tavern or gastropub where people gather after work to share small plates of grilled food, noodles, and drinks.
+- J'accuse: Literally French for "I accuse"—used as a bold, dramatic public accusation against powerful people or institutions guilty of injustice or cover-ups.
+- jabalí: The Spanish word for a wild boar—a fierce, tusked wild pig native to forests and mountains (and also used in the Americas for the collared peccary).
+- jabber: To talk rapidly, excitedly, and indistinctly in a way that is hard to follow.
+- jabberwock: The fierce, dragon-like imaginary monster with flaming eyes and sharp claws slain in Lewis Carroll's famous poem "Jabberwocky".
+- jabberwocky: Invented, playful, or meaningless speech and writing made up of silly or blended words that still sound like real English sentences.
+- jabiru: A very tall, striking wetland stork with long red legs, a massive black bill, and glossy black-and-white plumage—Australia's only native stork, and also a giant stork of the Americas.
+- jabot: An ornamental cascade of pleated fabric or lace worn down the front of a shirt, blouse, or judge's robe at the neck.
+- jacana: A tropical wetland wading bird (often called a "lily-trotter") with huge, spider-like toes that let it walk right across floating lily pads.
+- jacaranda: A stunning subtropical tree with fern-like leaves that bursts into thick clouds of violet-blue trumpet flowers in late spring.
+- jacent: Lying flat, stretched out, or resting horizontally on a surface.
+- jacinthe: An old-fashioned literary word for a rich, glowing reddish-orange colour (named after the jacinth gemstone), or a variant spelling of the hyacinth flower.
+- jack: A portable device for lifting heavy objects like a car, a playing card with a picture of a young nobleman, a small flag flown at the bow of a ship, or an electrical socket/plug.
+- jack-block: (Nautical) A small pulley block near the top of a sailing ship's mast used to raise and lower the upper sail yards.
+- jack-cross-trees: (Nautical) The light horizontal spreader bars near the very top of a tall sailing ship's mast that hold the highest rigging wires apart.
+- jack-shit: (Vulgar Slang) Absolutely nothing at all; zero; not the slightest bit.
+- jackals: Wild, slender, dog-like animals native to Africa and Asia that hunt small prey and scavenge in packs—or, figuratively, opportunistic people who profit from others' misfortune.
+- jackanapes: An old-fashioned, lively word for an impudent, cheeky, conceited young rascal or show-off (originally a tame monkey).
+- jackaroo: (Australian) A young trainee worker learning the ropes of sheep or cattle farming on a remote Australian outback station.
+- jackboot: A heavy, tall military leather boot reaching up to the knee—or, figuratively, cruel, oppressive military or authoritarian rule.
+- jackdaws: Small, clever black-and-grey birds of the crow family with pale eyes and a sharp call, famous for nesting in church towers and collecting bright objects.
+- jacking: The act or process of lifting a heavy object—such as a car, house, or bridge—using a mechanical or hydraulic jack.
+- jackleg: (Informal) An untrained, dishonest, or shoddy worker, preacher, or lawyer who lacks proper skill or credentials—or, in mining, a handheld rock drill braced on an extendable support leg.
+- jackrabbit: A large, long-eared, long-legged hare of western North America famous for huge leaps and blazing running speed.
+- jackrabbits: More than one jackrabbit; a group of long-eared desert hares leaping quickly.
+- jackstaff: (Nautical) A short vertical flagpole at the front tip (bow) of a ship where a small national flag (called a jack) is flown when the vessel is in port.
+- jactitation: Extreme physical restlessness and tossing about (especially during illness), or loud, arrogant boasting and false public claims.
+- jade: (Gems, Ancient Art & Horse History) A 4-letter double-story word with two totally different meanings: first, a smooth, super-tough green gemstone (jade) carved into dragons and pendants in ancient China and Mesoamerica (named from Spanish piedra de ijada "flank stone"!); and second, an old Chaucerian word meaning a tired, worn-out horse—just like yaud!
+- jalopy: An old, battered, noisy car that looks ready to fall apart yet somehow keeps chugging down the road.
+- jangler: (Archaic & Literature) An old-fashioned word for a noisy chatterbox, idle gossip, or quarrelsome babbler—made famous by Geoffrey Chaucer in The Canterbury Tales!
+- jargonelle: A famous, historic variety of early-ripening summer pear with pale yellow-green skin, a rosy blush, and sweet, juicy, melting flesh.
+- jarrah: (Australian Trees, History & Materials) A 6-letter Western Australian word (from the Noongar language djara) naming a tall gum tree (Eucalyptus marginata) famous for its rich dark-red wood that resists water, rot, and termites—once used to pave London's streets and build sturdy bridges and furniture!
+- jettison: (Maritime, Aerospace & Everyday) To throw or drop heavy goods, fuel, or spent rocket stages overboard from a ship, plane, or spacecraft to make it lighter and safer—and figuratively, to let go of old habits, clutter, or bad plans that weigh you down.
+- jillaroo: (Australian) A young woman working and training on a remote Australian sheep or cattle station to learn stockmanship and station management.
+- jobation: A long, tedious, and tiresome scolding or moralising lecture.
+- jobbernowl: A colourful old Elizabethan word for a stupid, dull-witted, or foolish person (and historically also a humorous word for a person's head).
+- jolly-boat: (Ships, Sailors & Word History) A 10-letter sailing-ship word (born when English sailors turned Dutch jol "little boat"—the twin of yaul and yawl!—into "jolly-boat") naming the sturdy little wooden rowboat carried at the back of a big sailing ship to ferry sailors and supplies safely to shore!
+- jordan-curve-theorem: A famous geometry and topology rule saying that any closed loop drawn on a flat sheet of paper without crossing itself—no matter how wiggly or maze-like—always splits the paper into two completely separate zones: an "inside" and an "outside."
+- joust: (Knights, Sport & Words) A 5-letter tournament-sport word (from Old French joster and Latin iuxta "side by side", cousin to juxtapose and join) for the exciting mediaeval horse-riding contest where two armoured knights rode along opposite sides of a wooden fence trying to tap each other's shields with blunted lances!
+- jubilee: A big, joyful celebration of a special milestone—especially a 50th anniversary—or a historic fresh-start year when heavy debts are forgiven and people are set free.
+- judgement: The ability to make sensible, fair decisions after thinking carefully, or an official decision made by a judge or court.
+- Julia set: (Maths, Fractals & History) A 7-letter fractal-maths term (named after French mathematician Gaston Julia in 1918) naming the dazzling, lace-like fractal pattern created when you repeatedly plug complex numbers into a simple formula and colour the boundary between points that stay trapped and points that fly off to infinity!
+- juncture: A place or moment where two things join together—either the boundary between two words in speech, or an important turning point where a big decision has to be made.
+- jurisprudence: The study, science, and philosophy of law—how laws are made, interpreted, and applied fairly in society.
+- justice: Fair treatment, moral rightness, and the upholding of what is fair and lawful for everyone.
+- K-G-mountains: A specific, localised proper noun denoting a rugged planetary mountain range characterised by unique basaltic rock strata and distinct high-altitude meteorological anomalies.
+- kakistocracy: Government run by the worst, least qualified, or most corrupt people in a country.
+- kanawa-tsugi: A masterwork traditional Japanese interlocking wooden joint that connects two heavy timber beams end-to-end without nails or glue, locked securely in place with a single wooden wedge.
+- kantikoy: (History & World Cultures) A traditional Algonquian word (also spelled cantico) for a ceremonial dance or community gathering held by Lenape and other Eastern Woodland Indigenous peoples of North America to celebrate, give thanks, and dance together!
+- karman-vortex-street: (Physics & Weather) A mesmerizing, repeating zig-zag double trail of swirling whirlpools (vortices) formed when wind or water flows past a blunt obstacle—often seen from satellites as curling corkscrew cloud patterns trailing behind steep ocean islands!
+- karri: (Australian Trees, Nature & Science) A 5-letter Western Australian word (from the Noongar language) naming one of the tallest hardwood trees in the world (Eucalyptus diversicolor), famous for its soaring, smooth, peach-and-silver trunk that reaches up to 90 metres toward the sky!
+- Kata Tjuta: (Australian Geography & Culture) A magnificent group of 36 giant, rounded red-rock domes in the heart of Australia's Red Centre, located just west of Uluṟu—named "Many Heads" (Kata Tjuṯa) in the Pitjantjatjara language of the Aṉangu traditional owners!
+- katagelasticism: Getting a kick out of laughing at other people—actively looking for chances to mock or poke fun at others' mistakes and quirks.
+- Katy Freeway: A famous section of Interstate 10 in Houston, Texas, renowned as the widest highway in the world—measuring up to 26 lanes across—named after the historic "Katy" (Missouri–Kansas–Texas) Railroad.
+- Kazungula: A famous river town in southern Africa where the borders of four countries—Zambia, Botswana, Zimbabwe, and Namibia—meet almost at a single point along the Zambezi River.
+- keck: To retch, gag, or make a sharp throat-heaving sound as if about to throw up from disgust or nausea.
+- keening: (Culture, Sound & Feelings) A haunting 7-letter word (from Irish Gaelic caoineadh "weeping, lament") naming a traditional, deeply emotional wailing song of grief sung to mourn someone who has died—or any high, piercing cry of sorrow like wind howling down a chimney!
+- kenning: A clever two-word poetic riddle used in Viking and Old English poetry—like calling the ocean the "whale-road," a ship "sea-wood," or a sword "battle-light."
+- kenopsia: The strange, eerie feeling of looking at a place that is usually busy with people when it is completely empty and quiet.
+- ketch: (Sailing Ships, Geometry & Word Roots) A 5-letter two-mast sailing word (from Middle English cache "swift chase-boat", cousin to catch and chase!) naming a sturdy ocean-cruising sailboat with a tall main mast in front and a medium-sized second mast stepped in front of the steering rudder—making it the close twin to the yawl, whose tiny back mast stands behind the rudder!
+- keynesian: (Economics) Relating to the influential economic theories of British economist John Maynard Keynes, who argued that government spending and policy can help lift an economy out of recession and support employment.
+- khanjar: (World Culture & Craft) The famous J-shaped curved ceremonial dagger of Oman, decorated with intricate hand-woven silver filigree and worn on a belt at weddings, festivals, and national celebrations—and featured proudly on the national flag and emblem of Oman!
+- khullu: The ultra-soft, warm, downy inner winter wool of the Tibetan yak, gently combed out in spring to spin luxury yarn.
+- kielbasa: A savoury, smoked Polish sausage traditionally seasoned with garlic and marjoram.
+- kilij: (History, Metallurgy & Crafts) A swift 5-letter historical word (from Turkish kılıç "sword") naming a curved Turkish cavalry sabre whose blade widens near the tip so horsemen could deliver powerful, sweeping cuts!
+- killcow: A colourful old Elizabethan word for a butcher (or, figuratively, a loud, swaggering bully or braggart).
+- killjoy: (Feelings, Humour & Word Roots) A 7-letter compound word (combining kill + joy from Latin gaudium "gladness", cousin to rejoice and jewel) naming a gloomy or overly strict person who spoils everyone else's fun and excitement!
+- kime: A rare four-letter "ghost word" and old dialect puzzle created when early copyists misread the looping strokes of words like "kine" (an old word for cows) as "kime."
+- kindred: (Family, Friendship & Word Roots) A warm 7-letter belonging word (from Old English cynrǣden = cynn "family/kind" + rǣden "bond", cousin to kin, kind, and gene) naming your family and relatives—or describing two people, ideas, or languages that share the same origin and spirit, like kindred spirits who instantly understand each other!
+- kine: An old, poetic word for "cows" or cattle—seen in classic poems and old stories, and famous as the real word behind the four-letter ghost-word "kime."
+- kinesics: The study of body language—how gestures, posture, nodding, shrugging, and facial expressions send messages without spoken words.
+- kinkajou: (Animals & Word History) A fascinating 8-letter animal name with a case of mistaken identity: today a kinkajou is a cute, prehensile-tailed rainforest mammal related to the raccoon, but in seventeenth-century North America, kinkajou (from an Algonquian word) was actually the old name for the fierce northern wolverine!
+- kippah: (Culture, Faith & Clothing) A 6-letter Hebrew word (כִּפָּה kippah, literally "dome") naming the round, brimless skullcap worn on top of the head by Jewish men and boys during prayer, study, or daily life as a sign of reverence for God!
+- knot: (Sailing, Aviation & Everyday) A fastening made by tying pieces of rope, string, or ribbon together—as well as a unit of speed used by ships and airplanes equal to $1\text{ nautical mile per hour}$ (about $1.85\text{ kilometres per hour}$), named after actual knots tied in a sailor's measuring rope!
+- knowledge: Facts, information, understanding, and practical skills gained through experience, observation, or education.
+- Koh Ker: A remote, 10th-century royal capital of the Khmer Empire in Cambodia, famous for Prasat Prang—a towering, seven-tiered stepped sandstone pyramid rising 36 metres out of the jungle.
+- koinonia: Deep, warm fellowship and genuine sharing of life, purpose, and spirit within a close community.
+- kokumi: A Japanese culinary word for deep, rich, mouth-filling "body" and lingering harmony in food—the cosy fullness you feel in slow-simmered soup, aged cheddar, or roasted garlic.
+- komorebi: The dappled sunlight that filters through the leaves of trees.
+- kora: A traditional 21-string West African musical instrument with a large gourd body that sounds like a cross between a harp and a lute.
+- ktenology: (Formal & Criminology) The scientific, historical, or forensic study of killing, homicide, and methods of putting to death.
+- kudos: Praise, credit, and admiration given to someone for doing something well.
+- kushiyaki: Any Japanese food—such as meat, seafood, mushrooms, or vegetables—threaded onto bamboo skewers and grilled over hot charcoal.
+- kvell: To feel and show immense, beaming pride and happiness, especially over someone else's achievement.
+- Kármán line: The invisible boundary 100 kilometres (62 miles) above Earth's sea level where our atmosphere ends and outer space officially begins.
+- laal: A warm Northern English dialect word (especially in Cumbria and Yorkshire) meaning little or small (as in "laal lad" or "a laal bit").
+- labyrinth: A complicated network of winding paths or passages; specifically a single continuous winding path leading calmly to a central point and back out for walking meditation.
+- laconic: Using very few words—often in a dry, clever, or serious way—to say something clearly without wasting breath.
+- laconicism: The habit of using very few words to express an idea clearly, powerfully, or wittily.
+- lag: Falling behind in pace or progress, or a noticeable delay between an action and its result (such as a video freezing or controller delay online).
+- lagniappe: A little something extra given for free as a warm thank-you—like a baker tossing a thirteenth doughnut into a dozen, or an unexpected bonus gift from a friendly shopkeeper.
+- lagrange-point: One of five special "gravitational balance spots" in space near two orbiting bodies—like the Earth and the Moon—where a spacecraft can hover with almost no fuel, staying locked in step with both worlds.
+- laity: (History, Community & Words) A 5-letter people-word (from Greek laos "the everyday people", cousin to layman and liturgy) for all the ordinary members of a church or faith community who aren't priests or ministers—and also for everyday people outside a special job like medicine or law!
+- lambent: Glowing, gleaming, or flickering with a soft, gentle radiance—or, when describing humour or writing, softly brilliant and effortlessly witty without cruelty.
+- lamia: (Myths, Poetry & Words) A 5-letter ancient-myth word (pronounced LAY-mee-uh, from Greek Lamia, cousin to lemur "night spirit") for a famous shape-shifting serpent-spirit from ancient Greek stories and poet John Keats's 1819 poem Lamia—one of the oldest ancestors of modern vampire tales!
+- lamina: (Nature, Rocks & Words) A 6-letter thin-sheet word (from Latin lamina "a thin flat plate or leaf", cousin to laminate and omelette!) for a super-thin flat layer or blade—like the wide green blade of a leaf, a paper-thin layer of striped sandstone rock, or a thin sheet of hammered gold!
+- lampyrid: (Zoology) Relating to or belonging to the firefly and glow-worm family of light-producing beetles (Lampyridae).
+- lance: (Knights, History & Words) A 5-letter knight-and-word-history gem (from Latin lancea "long spear", cousin to launch, lancet, and freelance!) for the long wooden spear carried by knights in mediaeval tournaments—with a round steel vamplate cone protecting the knight's hand!
+- landlubber: Someone who is unfamiliar with the sea and sailing, and feels awkward or unsteady aboard a boat.
+- langdysse: A traditional Danish archaeological word for an ancient Neolithic "long dolmen"—a rectangular earthen burial mound bordered by tall standing boulders and enclosing stone burial chambers, especially famous on Denmark's island of Langeland.
+- languorous: Pleasantly lazy, dreamy, slow, and relaxed—like the warm, sleepy stillness of a golden late-summer afternoon.
+- lanthanide: One of the 15 silvery rare-earth metals in the top detached row at the bottom of the periodic table, used in strong magnets and smartphone screens.
+- lanthorn: (History & Everyday) The classic old-fashioned spelling of "lantern"—named lant-horn because before glass became cheap, lantern windows were made out of thin, see-through sheets of scraped animal horn to keep the candle from blowing out in the wind!
+- larder: (Food, Homes & Word Roots) A 6-letter kitchen-history word (from Old French lardier "cool room for storing salted meat", cousin to lard) naming a cool pantry room or ventilated cupboard where food, preserves, and provisions are kept fresh!
+- lark: A small brown songbird famous for flying high into the sky while singing a joyful, continuous morning song; also a playful, lighthearted adventure.
+- lassitude: A state of deep tiredness, low energy, and lack of enthusiasm.
+- latency: The state of existing quietly without showing yet, or the short waiting time between sending a command and seeing something happen.
+- latent: (Science & General) Present and real, but currently hidden, sleeping, or not yet showing itself—like a talent waiting to be discovered, a seed waiting for spring rain, or hidden heat stored inside steam.
+- latitude: Invisible horizontal lines on a globe measuring how far north or south a place is from the Equator; also the freedom to choose how you do something.
+- law-french: The special mixture of Old Norman French and English that lawyers and judges used in English courts for over 600 years after 1066—leaving behind everyday legal words like "jury," "verdict," "attorney," and "tort," as well as tricky old manuscripts that sometimes spawned dictionary ghost words.
+- leadership: The ability to guide, inspire, and organise a group of people toward a shared goal.
+- learner: (Education & Everyday) Anyone who is actively studying, practising, and gaining new knowledge or skills—from a student taking driving lessons to a lifelong curious explorer (literally "one who follows the track", sharing its ancient root with lore)!
+- leasow: An old English rural word for a grassy meadow, open pasture, or grazing field.
+- lectern: A tall stand with a sloping top used to hold a book, scroll, or speech notes for a standing reader or speaker.
+- legitimacy: Being lawful, rightful, and widely accepted as fair and proper by the people affected.
+- leman: (Archaic & Poetry) An old-fashioned, poetic word for a sweetheart, beloved, or lover—literally meaning "dear person" in Old English (lēof + mann, sharing its root with love!).
+- lemman: A tender old English and Scottish ballad word for a beloved person, sweetheart, or lover (literally "dear-person" in Old English, formed from lēof = "dear/lief" + mann = "person").
+- Levent Alpöge: A contemporary number theorist acclaimed for major breakthroughs on elliptic curves and prime-number statistics connected to one of mathematics' million-dollar Millennium Prize conjectures.
+- levigate: To grind a solid into a super-fine, smooth powder mixed with liquid, or to polish a surface smooth.
+- levity: Lightness, humour, and playfulness—especially a cheerful joke or remark that eases a serious or tense moment.
+- lexicon: The complete vocabulary of a language, a special subject, or a person—or a rich, organized dictionary that explains every word's meaning and history.
+- lexom: A single, complete, richly structured word-entry or lexical seed within the Lexomasticon knowledge architecture.
+- Lexomasticon: A sophisticated, multi-layered digital reference environment and word engine designed to liberate complex terminology from standard linear layouts; specifically denoting a fluid workspace where lexical vectors interact via self-propagating hyperlink webs.
+- libation: A drink poured out onto the ground or an altar as a ceremonial offering to a deity or in honour of someone's memory; also a celebratory drink.
+- libel: A false written, printed, or online statement that unfairly damages a person's or company's good reputation.
+- liberty: The state of being free within society from oppressive restrictions, captivity, or arbitrary control over one's life, speech, and choices.
+- lief: An affectionate old English word meaning dear, beloved, or cherished—and in the famous Shakespearean phrase "as lief" ("I would as lief..."), meaning gladly, willingly, or just as soon.
+- liger: A huge hybrid big cat that is the offspring of a male lion and a female tiger, growing larger than either parent.
+- light year: (Astronomy & Space) A giant unit of distance—not time!—equal to how far a beam of light travels in one whole year: about 9.46 trillion kilometres (5.88 trillion miles), used to measure the vast distances between stars and galaxies.
+- lightened: Made lighter in weight, brighter with light, or happier and less worried.
+- lightwood: (Outdoors, Forestry & History) A vivid compound word meaning "resin-soaked pinewood used as instant fire-starting kindling or a natural torch"—found inside old pine stumps and fallen roots where sticky pine pitch concentrates so heavily that a single sliver catches fire even in damp weather!
+- likelihood: How probable or realistic it is that something will happen or be true.
+- limelight: Being the centre of public attention and fame—named after a super-bright nineteenth-century theatre spotlight made by heating a block of white lime with a gas flame.
+- limes: (History, Maths & Words) A 5-letter border-and-maths word (pronounced LY-meez, from Latin limes "boundary path or threshold", exact parent of limit and liminal) for the ancient Roman frontier roads, watchtowers, and earthen vallum walls marking the edge of the Roman Empire!
+- liminal: Relating to a doorway, threshold, or in-between transition state—like twilight between day and night, or an empty hallway between busy hours.
+- liminality: The feeling or state of standing right on a doorway threshold—caught in between what used to be and what is about to begin, like dusk between day and night.
+- limit: A point, line, or level beyond which something does not or may not extend, pass, or continue.
+- limpet: (Seashores, Shells & Materials Science) A 6-letter rocky-shore word (from Old English lempedu < Latin lambere "to lick" + petra "rock" = "rock-licker"!) naming a cone-shaped sea snail that grips wave-splashed coastal rocks so tightly nothing can knock it loose—and its tiny teeth are made of the strongest natural material ever discovered on Earth!
+- lip-worshiper: Someone who expresses devotion, loyalty, or affection only in empty words, without genuine feeling or matching actions (giving mere "lip service").
+- liripoop: A wonderfully funny old English word for a silly, foolish person (or a silly trick)—originally the name for the long, dangling tail of a medieval university scholar's hood!
+- literati: (Books, Writing & History) An 8-letter book-lovers word (pronounced lit-uh-RAH-tee, from Latin litterati "people who know their letters", cousin to literature and literacy) for well-read writers, critics, and book-lovers who delight in great stories, poetry, and ideas!
+- lithography: A printing process in which an image is drawn with greasy ink or crayon onto a flat stone or metal plate so that ink sticks only to the drawn areas.
+- lithosphere: (Earth Science) The rigid, rocky outer shell of planet Earth—made up of the crust and the stiff upper part of the mantle—which is broken into giant tectonic plates that slowly move to form mountains, volcanoes, and ocean basins.
+- littoral: Relating to or situated on the shore of the sea or a lake.
+- liturgy: (Culture, Faith & Community) A meaningful 7-letter word (from Greek leitourgía "public service, work of the people") naming the traditional order of prayers, songs, readings, and shared rituals that a faith community follows together during worship!
+- lobcock: (Archaic & Humorous) An old-fashioned Tudor English insult for a clumsy, slow-witted bumpkin or bumbling oaf (from lob = "heavy/clumsy fellow").
+- logarithm: (Mathematics & History) A game-changing mathematical invention (created by Scottish mathematician John Napier in 1614) that acts as the opposite of powers/exponents—turning giant, exhausting multiplications and divisions into quick, simple additions and subtractions using a lookup table!
+- logic: Clear, valid, step-by-step reasoning that tests whether conclusions truly follow from given facts or premises.
+- longueur: A slow, boring, or overly long section in a book, movie, play, or piece of music.
+- loom: (Crafts, History & Computers) A foundational 4-letter word (from Old English gelōma "tool", the same root inside heirloom!) naming the wooden or metal frame used to weave threads over and under each other into cloth—whose punched-card weaving patterns inspired the very first computers!
+- loquacious: (Speaking, Stories & Words) A 10-letter chatty-friend word (from Latin loquax "fond of talking" and loqui "to speak", cousin to eloquence and vaniloquence) for someone—or even a cheerful chattering kookaburra or bubbling creek!—that loves sharing lots of lively stories and conversation!
+- lotus-land: A dreamy, idyllic place where people live an easy, carefree life and forget all their worries and responsibilities.
+- loupe: A small magnifying glass used by jewellers, watchmakers, and scholars to inspect tiny details up close.
+- lout: An awkward, rude, aggressive, or badly behaved man or youth.
+- loutishness: (Manners, Character & Word Roots) An 11-letter manners word (from lout, linked to Old English lūtan "to slouch or stoop", + -ish + -ness) naming clumsy, rude, noisy, and inconsiderate behaviour that shows no respect for other people!
+- love: A deep feeling of warm affection, care, devotion, and attachment toward another person, living being, or cherished pursuit.
+- low-earth-orbit: (Spaceflight & Astronomy) The closest orbital zone around planet Earth—between roughly 160 and 2,000 kilometres above the ground—where the International Space Station (ISS), the Hubble Space Telescope, and thousands of communication and Earth-observation satellites circle the globe every 90 minutes.
+- lucidity: (Thinking, Writing & Light) A bright 8-letter light-and-thinking word (from Latin luciditas "full of daylight", cousin to light, luminous, and elucidate) naming crystal-clear thinking and explaining—when ideas shine so brightly in your mind that you can explain them clearly to a friend!
+- lucifugous: (Biology & Rare Words) Avoiding bright daylight and preferring darkness or deep shade—describing nocturnal animals (like owls, bats, and cave beetles) or people who love night and dim rooms (from Latin lūx = "light" + fugere = "to flee").
+- Lucin Cutoff: (Engineering, Trains & Geography) A famous 103-mile (166-kilometre) railroad shortcut built in 1904 straight across the middle of Utah's Great Salt Lake—saving transcontinental trains nearly 44 miles of steep mountain climbing!
+- ludification: An old literary word meaning the act of mocking, deceiving, or making playful sport of someone—and also the modern French-derived term for turning an activity into a game (gamification).
+- lugubrious: Looking or sounding very sad, gloomy, and dismal—often in an exaggerated, over-the-top way.
+- luminescence: Light given off without heat ("cold light")—like a firefly glowing on a summer night, glow-in-the-dark stars, or plankton sparkling in ocean waves.
+- lurdan: An old Scottish and literary English word for a lazy, idle, stupid, or worthless person (also spelt lurdane).
+- lute: (Music, History & Words) A 4-letter sweet-music word (from Arabic al-ud "the wood", parent of luthier "instrument maker" and cousin to vandola and guitar!) for a gentle, pear-shaped stringed instrument with a curved striped wooden back and a bent-back tuning head, loved by troubadours and Renaissance musicians!
+- luxuriant: Growing thickly, richly, and abundantly in a healthy, lush way.
+- lygocentrism: A way of seeing and appreciating the world that focuses on twilight, shadows, and quiet evening calm instead of bright daytime glare.
+- lying: Intentionally saying something untrue to deceive others—or resting flat and horizontally on a surface.
+- lyonisation: Nature's way of keeping genetic volume balanced in female mammals—each body cell randomly switches off one of its two X chromosomes early in development, creating charming patchwork patterns like the orange-and-black fur of a tortoiseshell cat.
+- Ländler: (Music, Folk Dance & Mountains) A 7-letter Alpine-music word (pronounced LEND-luh, from German Landl "the friendly countryside of Upper Austria", cousin to land) for a lively, cheerful mountain folk dance in 1-2-3 beat that grew up into the smooth ballroom waltz and valse!
+- macaronic: Writing or speech that playfully mixes words and phrases from two or more different languages together.
+- mach: A speed measurement comparing how fast an aircraft or object is travelling to the speed of sound in the surrounding air (where Mach 1 equals the speed of sound).
+- Mach 2: Twice the speed of sound—more than 2,100 kilometres per hour high in the sky, fast enough to cross the Atlantic Ocean in under three and a half hours.
+- machiavel: A cunning, unscrupulous schemer or political strategist who uses clever deception and ruthless tactics to gain power or achieve their aims (named after Renaissance thinker Niccolò Machiavelli).
+- machinator: A person who secretly devises clever schemes, plots, or behind-the-scenes plans to manipulate events or people.
+- macroscopic: macroscopic — Large enough to be seen clearly with the naked eye without needing a microscope.
+- Madha: A small piece of Oman completely surrounded by the United Arab Emirates, lying halfway between mainland Oman and the Musandam Peninsula.
+- maestro: (Music, Art & Mastery) A distinguished, world-class musician, orchestra conductor, composer, or supreme master of any art—a title of deep respect meaning "Master / Teacher" in Italian (sharing its Latin root magnus = "great" with master and majesty)!
+- Magna Carta: (History & Law) The famous "Great Charter" of rights and liberties sealed by King John of England in 1215 at Runnymede, establishing that the king himself must obey the law and protecting citizens' rights to fair justice.
+- magnetism: The invisible physical force by which magnets attract iron or pull and push against each other; also a person's natural charm that draws people toward them.
+- majestic: (Nature, Beauty & Royalty) Having or showing breathtaking beauty, impressive size, dignity, and grandeur—like a towering snow-capped mountain, a soaring eagle, or a grand symphony (from Latin māiestās = "greatness", sharing its root with major, magnificent, and maestro)!
+- majesty: (Nature, Royalty & Awe) Impressive, awe-inspiring beauty, greatness, or royal power—whether the quiet majesty of towering snow-capped mountains and ancient redwoods or the ceremonial dignity of a king or queen (from Latin māior = "greater", sharing its root with maestro and magnificent)!
+- makebate: A vivid old Elizabethan word for a troublemaker who deliberately stirs up quarrels, arguments, and strife between people.
+- malaise: malaise — A general, vague feeling of discomfort, tiredness, or unease when something feels wrong even if you cannot name the exact cause.
+- malanga: (Food, Plants & African-Caribbean Roots) A 7-letter food-and-history word (from the West-Central African Kikongo language malanga!) naming a hearty, nutty-flavoured tropical root vegetable—the exact same "elephant-ear" root crop called yautia and tannia, mashed creamy with garlic or sliced into crispy golden chips!
+- malediction: (Literature, Word Roots & Speech) An 11-letter classical word (from Latin maledictio = male "badly" + dictio "speaking", exact opposite of benediction "good speaking"!) naming a solemn curse or harsh spoken wish for harm to befall someone!
+- malingerer: A person who pretends to be sick, injured, or incapacitated in order to avoid work, military service, or responsibility.
+- mammothrept: A wonderful, rare classical word for a child who has been thoroughly spoiled and indulged by their grandmother (literally "grandmother-nursed" in Ancient Greek).
+- mandala: A circular, symmetrical sacred design filled with repeating geometric and symbolic patterns representing the universe and used in meditation.
+- Mandelbrot set: (Maths, Art & Fractals) A 13-letter fractal-maths icon (named after mathematician Benoît Mandelbrot, whose surname literally means "almond bread"!) naming the famous, infinitely intricate heart-and-bulb shape in the complex plane where zooming in forever reveals tiny miniature copies of itself hidden along its boundary!
+- mandible: (Anatomy) The lower jawbone—the largest, strongest, and only movable bone of the skull, holding the lower teeth and hinging at the sides of the head so you can chew and speak.
+- mandolin: (Music, Instruments & Words) An 8-letter sparkling-music word (from Italian mandolino "little almond-shaped lute" and ancient Greek pandoura, direct cousin to vandola and banjo!) for a small, pear-shaped stringed instrument with four pairs of metal strings played with a pick to make bright, shimmering tremolos!
+- manifest: (Truth, Transport & Word Roots) A clear 8-letter word (from Latin manifestus "palpable—so real you can touch it with your hand!", cousin to manual) with three super-useful meanings: first, totally obvious and unmistakable; second, to show or reveal a quality clearly through action; and third, the official list of all cargo and passengers aboard a ship, train, or airplane!
+- manifold: In everyday speech, "many and varied"; in geometry and physics, a curved space or surface—like the round Earth—that looks completely flat when you zoom in close on any small patch.
+- manipulation: Controlling or influencing someone cleverly or unfairly so they do what you want.
+- manlily: In a brave, honourable, resolute, and dignified manner.
+- manticore: A legendary Persian and classical monster with the body of a red lion, a human face, and a barbed scorpion tail.
+- mantle: A loose sleeveless cloak worn over clothes—and by extension, an important role or responsibility passed from one person to another, or the thick layer of hot rock beneath Earth's crust.
+- mantology: The formal study, collection, or classification of fortune-telling and methods of predicting the future.
+- manuductive: (Education & Kindness) A warm, vivid word meaning "leading by the hand"—guiding someone step by step through unfamiliar territory or a tricky new skill until they can walk confidently on their own!
+- Marble Rock: (World Geography & Geology) Spectacular 30-metre (100-foot) cliffs of pure white and rose-veined marble rising straight out of the emerald Narmada River at Bhedaghat in central India—named from an ancient Greek word meaning "shining, sparkling stone"!
+- mare: (Animals, Farming & Word Roots) A 4-letter horse-and-history word (from Old English mere "female horse", cousin to marshal!) naming an adult female horse—paired with stallion (adult male), filly (young girl horse), and colt (young boy horse)—and spelled just like the Latin word mare ("sea") that astronomers use for the dark flat "seas" on the Moon!
+- Margaret: (Names, History & Language) A classic, timeless given name meaning "Pearl"—traced back through Latin Margarīta and Ancient Greek margarítēs to Old Persian marwārīd ("pearl"), and also famous in Australian geography (Margaret River, WA)!
+- maricolous: Living or dwelling in the sea or ocean.
+- mariner: A sailor or seaman who works and navigates aboard ships on the open sea.
+- maritime: (Oceans, Ships & Words) An 8-letter sea-and-sailor word (from Latin mare "the sea", cousin to marine, rosemary "sea-dew", and mermaid!) for everything connected with ships, sailing, harbours, sea charts, and ocean adventures!
+- marri: (Australian Trees, Nature & Stories) A wonderful 5-letter Western Australian word (from the Noongar language) naming a mighty bloodwood tree (Corymbia calophylla) famous for ruby-red tree sap, giant woody seed pods called "honkey nuts", and sweet blossoms that feed black cockatoos and produce prized marri honey!
+- marron: A large, prized freshwater crayfish native to south-western Australia, famous for its sweet white meat and large claws.
+- mastaba: An ancient Egyptian rectangular tomb made of mud-brick or stone with sloping sides and a flat roof.
+- mastery: Complete skill, deep understanding, and full control in an art, sport, craft, or subject.
+- mathematics: (Numbers, Shapes & Science) A grand 11-letter science word (from Greek máthēma "that which is learned") naming the universal language of numbers, shapes, patterns, and logic—used to count stars, build bridges, compose music, protect internet codes, and discover hidden truths about the universe!
+- maturity: The state of being fully grown, ripened, or emotionally wise and responsible; in finance, the date when a loan or bond falls due for full repayment.
+- maudlin: Overly emotional, tearful, or self-pitying in a weak, silly, or exaggerated way.
+- maund: An old-fashioned word meaning "to beg or ask persistently"—and also an archaic noun for a woven wicker basket or an old Indian unit of weight.
+- mawkishness: An overly sweet, exaggerated, or fake display of emotion that feels embarrassing or insincere.
+- maxilla: (Anatomy) The upper jawbone—the central bone of the face that holds the upper teeth, forms the roof of the mouth, and supports the nose and lower eye sockets.
+- maxim: A short, memorable saying that expresses a general truth or practical rule for living wisely.
+- McCarran–Walter Act: (History & Law) The famous 1952 U.S. immigration law sponsored by Pat McCarran and Francis Walter that reorganized America's immigration rules into one master code: for the first time in U.S. history, it eliminated racial bans on becoming a U.S. citizen (opening naturalisation to Asian and all non-white immigrants), while still keeping strict country-by-country quota limits until 1965!
+- meacock: An archaic Elizabethan word (used by Shakespeare) for a cowardly, timid, meek, or spiritless person.
+- mearcstapa: An Old English word literally meaning "border-walker"—a lone wanderer or outcast who roams the wild frontier beyond towns and settled lands.
+- meddle: (Manners, Choices & Word Roots) A 6-letter everyday word (from Old French medler "to mix in", cousin to mix and medley) meaning to poke your nose or hands into someone else's business, belongings, or plans when nobody asked for your help!
+- mediate: (Peace, Science & Word Roots) A helpful 7-letter middle-ground word (from Latin mediare "to stand fairly in the middle", cousin to middle, medium, and median) with two super-useful meanings: in friendships and teamwork, helping two people who disagree listen fairly to each other and solve a problem together; and in science, acting as the bridge or messenger that connects one step to the next!
+- meek: (Character & Ethics) Quiet, gentle, patient, and free from arrogance or boastfulness—not easily provoked to anger, showing calm strength under gentle control (standing directly opposite hubris!).
+- meldrop: (Everyday Quirks & Words) A hilariously specific old Scots and English word for a single drop hanging at the tip of your nose on a freezing winter morning!
+- mellifluous: Sweet, smooth, and pleasant to hear—like a warm, golden singing voice or flowing music.
+- memory: The mental power to store, keep, and bring back past experiences, facts, and impressions, or a specific thing remembered from the past.
+- memory metal: (Science & Materials) A clever "smart" metal alloy (like Nitinol) that remembers its original shape—you can bend or crumple it up when cool, and the moment you warm it in hot water or with gentle heat, it springs right back to its exact original form!
+- meniscus: The curved upper surface of a liquid inside a narrow tube or glass, or a crescent-shaped piece of protective cartilage inside the knee joint.
+- meraki: Doing something with wholehearted love, care, and creativity, putting a piece of your soul into the work.
+- Meroë: The ancient royal capital of the Kingdom of Kush in Sudan, famous for having over 200 steep-sided stone pyramids—more pyramids than all of Egypt.
+- mesonoxian: Relating to, happening at, or belonging to midnight and the deepest middle of the night.
+- mesopause: (Meteorology & Earth Science) The upper boundary of the middle atmosphere (mesosphere), sitting about 85 to 90 kilometres above Earth just below the edge of space—famous as the coldest natural place on Earth (dropping to $-100,^\circ\text{C}$), where glowing noctilucent ("night-shining") clouds form.
+- mesosphere: The middle layer of Earth's atmosphere, about 50 to 85 kilometres above the ground—where shooting stars burn up and rare electric-blue noctilucent clouds glow at night.
+- metacognition: Thinking about your own thinking—noticing how you learn, checking whether you truly understand something, and adjusting your strategy when stuck.
+- metalloid: One of the "in-between" elements (B, Si, Ge, As, Sb, Te) sitting along a diagonal staircase on the Periodic Table—looking shiny like a metal, cracking like a non-metal, and acting as the semiconductor switch inside every computer chip.
+- metallurgy: (Science, Machines & History) A sparkling 10-letter science word (from Greek métallon "metal/mine" + érgon "work") naming the science and craft of extracting metals from rocks, mixing them into super-strong alloys like steel and bronze, and shaping them into everything from surgical tools to spacecraft!
+- metanalysis: A word-boundary mix-up where two neighbouring words accidentally trade a letter—the very reason English now has "an apron" instead of "a napron" and "a nickname" instead of "an ekename."
+- meteorology: The scientific study of the Earth's atmosphere, weather patterns, clouds, winds, and storms—and how to forecast them.
+- meticulous: (Craft, Science & Word Roots) A 10-letter precision word (from Latin meticulosus "extra careful not to miss a single tiny detail") describing someone who checks every measurement, letter, and corner with patient accuracy—like a watchmaker placing tiny golden gears or a scientist double-checking every number!
+- metrology: The science of measurement—making sure that a metre, a kilogram, a second, or a litre means the exact same thing everywhere in the world.
+- micawberism: A delightful literary word (named after Wilkins Micawber in David Copperfield) for an attitude of cheerful, unshakeable optimism that "something will turn up" to solve one's money troubles or difficulties.
+- micelle: A tiny microscopic ball formed when soap or detergent molecules group together in water to trap grease inside.
+- midden: A refuse heap or dunghill—and in archaeology, an ancient mound of discarded shells, animal bones, charcoal, and broken tools left behind by prehistoric people that tells scientists how they lived and ate.
+- mile: (Geography & Measurement) A unit of long road distance equal to 5,280 feet or 8 furlongs (about 1.61 kilometres)—originally the distance a Roman soldier marched in 1,000 double-paces (Latin mīlle passūs).
+- milfoil: (Plants, Science & Words) A descriptive 7-letter nature word (from Latin millefolium "thousand-leaf") used as another name for the healing meadow herb yarrow—and for delicate pond plants—because each feathery leaf is divided into hundreds of tiny, lacy leaflets!
+- mimesis: Imitation or representation of the real world in art, literature, speech, or nature—such as a play mirroring human life or an insect mimicking a leaf.
+- minefield: An area of land or sea planted with hidden explosive mines, or a tricky situation full of hidden dangers where one wrong move causes serious trouble.
+- minim-confusion: A classic handwriting and printing mix-up where letters made of short vertical lines—like i, m, n, and u—look like a picket fence and get misread as each other.
+- minimax: A smart strategy in math, chess, and computer science where you choose the move that limits your worst possible loss even if your opponent plays perfectly.
+- minka: (Japanese History, Buildings & Craft) A 5-letter Japanese architecture word (民家 minka, literally "house of the people") naming a traditional Japanese country farmhouse or town dwelling built from interlocking wooden beams, sliding paper screens, and thick thatched or tiled roofs without using metal nails!
+- Mirifici Logarithmorum Canonis Descriptio: (Mathematics & History) John Napier's famous 1614 book (Description of the Wonderful Canon of Logarithms)—the very first book of logarithm tables in history, packed with 7-digit lookup tables so scientists and navigators could multiply huge numbers by doing one simple addition!
+- mirk: Darkness, heavy gloom, or thick shadowy mist (the poetic and Scottish spelling of murk, famously used in Mirkwood).
+- mirth: mirth — Happy amusement, cheerfulness, and gladness, especially shown through laughter.
+- misanthrope: misanthrope — A person who dislikes human society and generally distrusts or avoids other people.
+- misconduct: (Ethics, Rules & Word Roots) A 10-letter responsibility word (built from mis- "wrongly" + conduct "how one leads oneself", cousin to educate and duke) naming improper or dishonest behaviour that breaks trust—such as cheating in a sport, copying someone else's science data, or misusing a position of responsibility!
+- misdemeanour: (Law, Rules & Behaviour) A 12-letter law and manners word (from mis- "badly" + demeanour "behaviour", from Old French demener "to conduct oneself") naming a minor rule-breaking act or lesser legal offence—such as jaywalking or petty trespassing—that is far less serious than a major crime (felony)!
+- miserable: (Feelings & Everyday) Extremely unhappy, gloomy, or uncomfortable—such as feeling miserable in cold, soaking rain or after painful news (from Latin miser = "wretched/pitiable", sharing its root with misery and commiserate)!
+- misoneism: A strong hatred, fear, or stubborn dislike of new ideas, inventions, or change (literally "hatred of the new").
+- mitigation: The action of making something harmful, painful, or serious less severe or damaging.
+- mizzen: (Sailing Ships, Compass Balance & Word Roots) A 6-letter sailing-ship word (from Italian mezzana "middle-sized sail" < Latin medius "middle", cousin to middle and medium!) naming the smaller mast and sail near the back end of a sailing ship—acting like the feathers on the back of an arrow to keep the boat pointed straight and balanced in the wind!
+- mizzle: A very fine, misty rain or light drizzle that feels almost like a soft fog drifting through the air; to rain in very fine misty drops.
+- mnemonics: (Learning & Brain Science) Clever memory tricks—like rhymes, acronyms, songs, or imaginary "memory palaces"—that help your brain remember facts, lists, and spelling easily (named after Mnemosyne, the ancient Greek goddess of memory!).
+- moderation: Avoiding extremes—keeping habits, feelings, and actions balanced, reasonable, and under self-control.
+- modesty: (Character & Ethics) Quiet, unassuming humility and good sense—not boasting, showing off, or demanding the spotlight, while keeping true measure and balance (from Latin modus = "measure/balance", sharing its root with moderate, model, and meditate)!
+- modicum: A small, reasonable, or limited amount of something (especially a good quality like common sense, patience, or comfort).
+- moed: Calm, steady courage and inner strength when facing danger or intimidation.
+- mogging: (Modern Slang) Dramatically outshining, overshadowing, or looking noticeably more impressive than someone standing right next to you—whether in height, style, skill, or sheer presence.
+- moissanite: A rare, brilliant gemstone made of silicon carbide, first discovered in a meteorite and now grown in laboratories as an ultra-sparkling diamond alternative.
+- mokorotlo: (World Culture & Craft) The famous cone-shaped woven grass hat of the Basotho people of Lesotho in southern Africa—woven from mountain grass with a braided loop on top shaped like sacred Mount Qiloane, and displayed proudly right in the middle of the national flag of Lesotho!
+- molendinaceous: Having a shape that looks like a windmill or the rotating sails of a windmill.
+- mollify: To calm someone down when they are angry or upset, making their feelings softer and less harsh.
+- mome: (Literature & Wordplay) A famous, whimsical word made iconic by Lewis Carroll's poem "Jabberwocky" ("And the mome raths outgrabe"), which Humpty Dumpty said meant "from home" (lost)—and in Shakespeare's day, an old-fashioned word for a silly fool or clown!
+- momentum: The force or speed of movement that keeps a heavy moving object going—or the growing energy and progress that keeps a project or team moving forward.
+- monetary legion: (History, Coins & Empires) A 14-letter history-and-coins phrase (monetary legion, combining monetary from Juno Moneta's Roman coin-mint and legion "a Roman army division") for the powerful link between ancient Rome's huge armies and the silver coins minted across the empire to pay soldiers and build roads!
+- monges-theorem: A neat geometry rule saying that if you draw three different-sized circles on a page and draw outer tangent lines touching each pair, the three points where those line pairs cross will always line up in a perfectly straight row.
+- Monks Mound: The largest ancient earthen pyramid in North America north of Mexico—a massive, four-terraced flat-topped mound standing 30 metres tall at Cahokia Mounds in Illinois.
+- monochord: An ancient musical and scientific instrument with a single string stretched over a wooden soundbox, used to study musical notes and ratios.
+- monomaniac: A person who is completely obsessed with one single idea, goal, or subject to the exclusion of everything else.
+- Monty Python's Cheese Shop sketch list of cheeses: (Comedy & Food Culture) The famous, hilarious list of 43 cheeses asked for by John Cleese in Monty Python's classic 1972 "Cheese Shop" comedy sketch—where the shopkeeper doesn't actually have a single piece of cheese in stock!
+- mooncalf: A classic Shakespearean word for a foolish, absent-minded, gullible, or daydreaming person (used in The Tempest, and historically for a calf or child thought to be affected by the moon).
+- morality: Principles concerning the distinction between right and wrong or good and bad behaviour.
+- morphology: (Science, Words & Shapes) A 10-letter shape-and-structure word (coined by German poet-scientist Goethe from Greek morphe "shape or form" and -logia "study", cousin to metamorphosis and Morpheus) for the science of how living things, landscapes, and even words are shaped and put together from smaller pieces!
+- mosaicism: A biological pattern where a single plant, animal, or person is made of two slightly different genetic cell lines that both grew from the very same original fertilised egg—like variegated leaves or patched coat colours.
+- moult: To shed old feathers, fur, skin, or a shell so new ones can grow in their place.
+- mountain: A very high, steep natural elevation of the earth's surface rising dramatically above the surrounding land, often with rocky peaks and snow.
+- mucid: Mouldy, musty, or covered with a damp, slimy film.
+- muck-snipe: An archaic British slang word for a person who has been completely ruined or bankrupted through reckless gambling.
+- muckworm: A vivid old-fashioned word for a greedy, miserly person who is obsessively focused on hoarding money and wealth (literally a worm living in a pile of muck).
+- mucus: A thick, slippery liquid produced inside the nose, throat, and body passages to protect and moisten them.
+- mugwump: A person who stays independent of political parties and votes according to conscience rather than party loyalty (originally an Algonquian word meaning "great chief" that became famous in 1880s US politics).
+- mule: A strong, sure-footed animal that is the hybrid offspring of a male donkey and a female horse, valued for carrying heavy loads on steep mountain trails.
+- mulga: (Australian Trees, Nature & Language) A 5-letter Australian outback word (from New South Wales and South Australian Aboriginal languages meaning "shield") naming a tough, silvery-leaved inland wattle tree (Acacia aneura) whose super-hard dark wood was used to carve shields and boomerangs—and also describing the vast red-earth bush country where it grows!
+- mulligrubs: A wonderfully expressive old British and Southern US word for a fit of sulking, gloominess, low spirits, or bad temper—and historically, a rumbling stomachache.
+- mump: An old English and regional dialect word meaning to sulk, pout, or mope—or to beg and cadge with a pitiful, gloomy face.
+- mund: (Old English & Names) The ancient Anglo-Saxon word for protection, guardianship, and safety—literally meaning "a protective hand", and still living inside the classic names Edmund ("Blessed Protector") and Raymond ("Wise Protector")!
+- munkar: (Islamic Ethics & Law) An act, behaviour, or practice that is morally wrong, reprehensible, and forbidden by Islamic law and conscience (the opposite of maʿrūf, what is good and recognised).
+- Musandam: A dramatic, mountainous peninsula of Oman jutting into the Strait of Hormuz, famous for its steep, fjord-like desert inlets and separated from mainland Oman by the United Arab Emirates.
+- musing: Quiet, thoughtful reflection; a piece of writing or speech sharing someone's personal thoughts on a topic.
+- muslin: (Clothing, History & Materials) A breezy 6-letter fabric word (named after the historic city of Mosul in Iraq!) for a soft, lightweight, breathable cotton cloth used for everything from summer dresses and baby swaddles to theatrical backdrops and chef straining cloths!
+- muss: Untidiness, rumpled hair or clothes, or a small mess and fuss.
+- muster: (Australian History, Animals & Character) A energetic 6-letter word (from Latin mōnstrāre "to show, review") with two great meanings: rounding up mobs of cattle or sheep across a huge outback station on horseback, and gathering up all your courage or energy to tackle a big challenge ("muster your courage")!
+- myrrh: A bitter, sweet-smelling natural tree resin used in ancient times to make perfume, incense, and medicine.
+- mystique: A fascinating aura of mystery, glamour, and secret depth that makes a person or thing seem special and intriguing.
+- mythopoeia: The art of creating rich, believable myths and imaginary worlds—like J. R. R. Tolkien inventing Middle-earth and its languages.
+- nabemono: Traditional Japanese one-pot hot-pot dishes cooked right at the dining table in a clay or iron pot and shared together during cold weather.
+- Nahwa: A tiny village belonging to the United Arab Emirates that sits completely inside Madha, which is itself a piece of Oman surrounded by the UAE.
+- Nakhchivan: (World Geography & History) An ancient, mountainous region in the South Caucasus that belongs to Azerbaijan even though it is completely separated from the rest of Azerbaijan—tucked between Armenia, Iran, and Türkiye, and famous in local legend as the place where Noah first stepped down from Mount Ararat!
+- nankai-trough: A deep underwater valley off the southern coast of Japan where two massive pieces of Earth's crust push against each other and trigger powerful earthquakes and tsunamis.
+- Napier's 7-digit multiplication: (Mathematics & Interactive Practice) A step-by-step 1614 calculation trick invented by John Napier that lets anyone multiply two giant 7-digit numbers together using just one addition—by looking up each 7-digit number in the Forward NapLog Table, adding the two numbers together, and looking up the answer backwards in the Reverse Lookup Table!
+- nascent: (Beginnings, Science & Word Roots) A 7-letter birth-and-beginnings word (from Latin nasci "to be born", cousin to natal, native, and renaissance) describing an idea, movement, or living thing that has just been born and is showing its very first signs of exciting future growth!
+- nastify: (Everyday Language) A punchy, expressive verb meaning "to make something dirty, messy, or nasty"—whether tracking mud across a freshly mopped floor or turning a friendly conversation sour!
+- natter: To chat casually and continuously about everyday things in a friendly, relaxed way; a friendly, unhurried chat.
+- Naturalization Act of 1790: (History & Law) The very first citizenship law passed by the U.S. Congress in 1790, which allowed immigrants to become American citizens after two years—but limited that right strictly to "free white persons", setting up a racial barrier that lasted until 1952!
+- nausea: An unpleasant feeling of sickness in the stomach with an urge to vomit.
+- nauseant: (Medicine & Everyday) Something that makes you feel sick to your stomach or queasy—a medicine, smell, or revolting sight that triggers nausea (from Greek nausía = "seasickness", sharing its root with nautical and astronaut)!
+- nefelibata: Literally a "cloud-walker"—a dreamy, imaginative person who lives in their own world of ideas and daydreams rather than ordinary routine.
+- negligible: So tiny or unimportant that it makes no real difference and can safely be ignored—like the weight of a single feather on a loaded cargo truck.
+- nehrung: A long, narrow strip of sand or barrier beach that separates a coastal lagoon from the open sea.
+- neighborstained: A powerful poetic compound coined by Shakespeare in Romeo and Juliet, meaning stained with the blood of one's own neighbours or fellow citizens through civil feud and violence.
+- nemesis: A powerful, long-standing rival or bitter enemy who is almost impossible to defeat, or the inevitable downfall caused by pride.
+- neologism: A brand-new word or phrase that someone has just invented or started using—like "kenopsia," "zenosyne," or "solastalgia."
+- neomenia: The time of the new moon, marking the very beginning of a month in a lunar calendar.
+- neophyte: (Learning & Language) A brand-new beginner or recent convert to a hobby, belief, or activity—literally meaning "newly planted", like a young sapling just taking root (from Greek néos = "new" + phytón = "plant")!
+- nepenthes: A mythical ancient potion mentioned in Homer's Odyssey that banishes all sorrow and grief—or a tropical carnivorous pitcher plant (Nepenthes).
+- nescience: Complete lack of knowledge or awareness about something.
+- nesh: A wonderfully useful old English regional word (still spoken in the English Midlands and North) meaning unusually sensitive to cold weather or easily chilled.
+- netherward: Downwards; moving toward a lower place or the bottom.
+- neum: (Music & History) A fascinating 4-letter word for the earliest musical symbols in Western history—curved dots, strokes, and swoops drawn above mediaeval choir lyrics over a thousand years ago (before five-line music staves existed!) to show singers when to lift or lower their voices in one breath!
+- neutron: A heavy, zero-charge particle inside the centre of an atom that acts like neutral glue stopping positive protons from pushing each other apart.
+- nexus: A connection or series of connections linking two or more things together, or the central hub where many threads meet.
+- niche: A small hollow carved into a wall for a statue or vase, or a special role, habitat, or corner of the market that fits someone or something perfectly.
+- nidifice: (Rare & Literary) A bird's nest—a carefully woven home made of twigs, moss, and feathers (literally "a built sitting-place", from Latin nīdus = "nest" + facere = "to make").
+- nightingale: A small brown European songbird famous for singing extraordinarily rich, melodious songs at night as well as by day.
+- nikah: The formal Islamic marriage ceremony and sacred contract uniting two spouses before witnesses.
+- niobium-titanium: A special mix of two silvery metals—niobium and titanium—that lets electricity flow with zero resistance when cooled to ultra-cold liquid-helium temperatures, powering hospital MRI machines.
+- nipshick: A rare, expressive British dialect word for a stingy, tight-fisted, penny-pinching person (similar to nipcheese or muckworm).
+- nobility: Greatness of character shown through kindness, courage, and generosity—or the high social class of lords, ladies, and aristocrats in history.
+- noble: (Character, History & Science) Having high moral principles, courage, and generosity of spirit—OR belonging to historic aristocracy, OR in chemistry, elements like gold, platinum, and helium that resist rust and corrosion (from Latin nōbilis = "worthy of being known", sharing its root with know and noscible)!
+- noble gas: One of the six super-chill, unreactive gases on the far right of the Periodic Table (He, Ne, Ar, Kr, Xe, Rn) whose outside electron rings are completely full—so they almost never react with anything.
+- nocake: (Food History & Culture) A clever 6-letter Algonquian word (not "no cake"!) for roasted corn ground into a sweet, nourishing flour—carried in a pouch by Native American travellers so a single spoonful stirred into cold brook water made an instant, filling meal on long journeys!
+- noctilucent: Glowing in the night sky—used especially for rare, electric-blue high-altitude clouds that shimmer after sunset because they sit so high up that the sun still shines on them.
+- nocturia: Waking up one or more times during the night because of the need to pass urine.
+- non-denominational: Not restricted to or affiliated with any single religious sect, church branch, or institutional label.
+- non-domination: A state of freedom in which no person or group holds arbitrary power to control or interfere with another's choices.
+- nonchalance: Cool, relaxed calmness—acting completely unbothered and at ease, as if nothing could rattle you.
+- nonsense: Spoken or written words that have no clear meaning, or silly, foolish behaviour and ideas.
+- normative: (Rules, Fairness & Words) A 9-letter rule-and-standard word (from Latin norma "a carpenter's square used to check straight corners", cousin to normal and gnomon) for ideas or rules about how things should be done to be fair, helpful, or right—rather than just describing how things happen to be!
+- North Stradbroke Island: (Geography) A stunning coastal sand island in Moreton Bay, Queensland, Australia (known affectionately by locals as "Straddie" and traditionally to the Quandamooka people as Minjerribah)—the second-largest sand island in the world, home to Point Lookout, Dunwich, and Amity Point.
+- noscible: (Rare & Philosophical) Capable of being known, understood, or recognized—knowable (sharing its Latin root nōscere = "to know" with cognition and recognize).
+- nosferatu: (Movies, Folklore & Words) A 9-letter classic-cinema word (made famous in Bram Stoker's 1897 Dracula and F. W. Murnau's 1922 silent movie Nosferatu, borrowed from Romanian folklore) used in stories and film history as a dramatic literary name for a vampire!
+- novice: (Learning & Everyday) A beginner—someone who is brand-new to a skill, job, sport, or subject and is just starting to learn (from Latin novus = "new", sharing its root with novel and innovate)!
+- nubivagant: (Rare & Poetic) Wandering, drifting, or roaming high among the clouds—describing soaring birds, towering mountain summits, or dreamy sky-gazers (from Latin nūbēs = "cloud" + vagārī = "to wander").
+- nucleus: The tiny, super-heavy centre of an atom packed tightly with positive protons and neutral neutrons—or the control centre inside a living cell.
+- number-theory: (Mathematics, Patterns & Logic) A grand 13-character maths word (combining number + theory "deep looking") naming the branch of mathematics that explores the hidden patterns and secret rules of whole numbers—like prime numbers, divisibility, and why certain equations have whole-number solutions!
+- numbness: (Health & Emotion) A lack of physical feeling or sensation (like pins-and-needles when your foot falls asleep or after a dentist's anaesthetic)—or a dazed state of emotional shock where you feel temporarily unable to feel anything.
+- numinous: Having a strong spiritual, mysterious, or awe-inspiring quality that fills the mind with quiet wonder and reverence.
+- numismatics: (History, Coins & Science) An 11-letter treasure-detective word (from Greek nomisma "current coin" and nomos "custom or law", cousin to economy and astronomy) for the study and collecting of old coins, banknotes, and medals—which act like tiny metal time capsules telling stories about ancient kings, explorers, and everyday shoppers!
+- numismatist: A person who collects and studies coins, banknotes, medals, and old money.
+- nurture: (Growing, Caring & Word Roots) A warm 7-letter caring word (from Latin nutrire "to feed and help grow", cousin to nourish and nutrition) meaning to care for, protect, feed, and encourage a child, plant, friendship, or talent so it can grow healthy, strong, and happy!
+- nyctophilia: A deep love of darkness and the night, finding peace, comfort, or energy after sundown.
+- nīþ (nip): (Old English & History) The ancient Anglo-Saxon word for deep hostility, malice, spite, and bitter enmity—spelled nīþ with the old "þ" (thorn = th) letter (sharing its root with German Neid = "envy")!
+- obambulatory: Fond of walking or strolling around from place to place without any hurry.
+- obelus: (Mathematics & Symbols) The official name for the division sign (÷)—which started out over 2,200 years ago in the Great Library of Alexandria as a margin mark shaped like a roasting spit (sharing its Greek root with obelisk) before Swiss mathematician Johann Rahn turned it into ÷ in 1659!
+- obfuscate: To deliberately make something confusing, muddy, or hard to understand so people cannot see what is really going on.
+- obfuscation: The act of making something unclear, confusing, or hard to understand on purpose.
+- objectee: (Debate & Everyday Logic) A neat, logical noun meaning "the person or idea that someone is objecting to"—if an objector raises an objection, the objectee is the person or point on the receiving end!
+- oblation: Something—such as bread, wine, grain, incense, or devotion—solemnly offered to God or a deity in worship.
+- oblatrate: A rare, vivid Latin-derived word meaning to bark at, snarl at, or rail loudly and angrily against someone.
+- obligation: Something you are duty-bound or promised to do because of a rule, agreement, or moral responsibility.
+- obliviality: The tendency or likelihood of being completely forgotten over time.
+- oblivion: The state of being completely forgotten, or of being totally unaware of what is happening around you.
+- obmutescent: Becoming silent, speechless, or deliberately refusing to speak.
+- obnubilate: To cloud over, darken, obscure, or make hazy and unclear (like heavy clouds covering the sun or fog dimming clear thought).
+- obsecrate: To beg, plead, or implore someone earnestly—appealing to their deepest sense of honour, mercy, or what is sacred.
+- observation: Watching or noticing someone or something carefully in order to learn information, or a thoughtful remark based on what you noticed.
+- obsolescence: (Technology, History & Word Roots) A 12-letter change-over-time word (from Latin obsolescere "to wear out or go out of use", cousin to desuetude and custom) naming how older tools, machines, or words slowly get replaced by newer ones—like how floppy disks and VHS video tapes were replaced by digital files and streaming!
+- obstetrics: (Medicine, Health & Everyday Life) A caring 10-letter medical word (from Latin obstētrīx, "one who stands beside a mother during birth"!) for the branch of healthcare and medicine that looks after mothers and babies during pregnancy, childbirth, and the weeks right after a baby is born!
+- obstinacy: Stubbornly refusing to change your mind, opinion, or actions even when good reasons or advice are given.
+- obstreperise: (Sounds, Behaviour & Word Roots) A rare 12-letter action word (from Latin obstrepere "to roar against" + -ise, cousin to obstreperous) meaning to act or shout in a loud, rowdy, unruly way that drowns out everyone else—like a noisy crowd making such a racket that nobody can hear the speaker!
+- obstreperous: Noisy, rowdy, unruly, and stubbornly hard to control or quiet down.
+- obtest: (Literature, Persuasion & Word Roots) A 6-letter classical word (from Latin obtestari "to call as a witness", cousin to testify, attest, and protest) meaning to beg or plead very earnestly from the heart—or, in older books, to speak up in solemn protest!
+- octet-rule: A chemistry guideline saying that atoms are happiest and most stable when they have eight electrons in their outer shell.
+- octothorpe: (Symbols, Computing & Everyday) The official, fancy name for the hash symbol (#) on a phone keypad or keyboard—named in the 1960s by Bell Labs engineers from octo- ("eight", for its eight sticking-out points) + -thorpe!
+- ocular: (Eyes, Science & Word Roots) A 6-letter eye-science word (from Latin oculus "eye", cousin to binoculars, monocle, and opia) describing anything connected with the eyes, eyesight, or the eyepiece lens of a microscope or telescope!
+- oculesics: The study of how people communicate silently with their eyes—through eye contact, glances, staring, blinking, or looking away.
+- odious: (Feelings, Fairness & Word Roots) A strong 6-letter dislike word (from Latin odiosus "hateful and offensive", cousin to odium and annoy) describing cruelty, bullying, or unfairness that feels deeply unpleasant and unacceptable to kind, fair-minded people!
+- off-putting: (Manners, Feelings & Everyday Words) An everyday hyphenated describing word (built from off + putting, meaning "pushing someone away") describing a tone of voice, smell, or attitude that makes people feel uncomfortable or want to step back—reminding us how much warmer things feel when we speak with kindness!
+- Ohm’s Law: (Physics & Electricity) One of the most important rules of electricity: the electric current ($I$) flowing through a wire equals the voltage ($V$) pushing it divided by the resistance ($R$) holding it back ($V = I \times R$), named after German physicist Georg Ohm!
+- okonomiyaki: A hearty Japanese savoury pancake grilled on a hot iron plate with shredded cabbage, batter, and your favourite toppings, finished with sweet-savoury sauce and bonito flakes.
+- ollantaytambo: A breathtaking ancient Inca fortress, temple, and living mountain town in Peru's Sacred Valley, famous for giant stone terraces, precision-fitted pink granite blocks, and an Inca victory over Spanish forces in 1537.
+- ombrielle: A small, delicate parasol or decorative sunshade used to shield against bright sunlight.
+- ombrophobe: A person who has an intense fear or strong dislike of rain and getting rained on.
+- omnipotence: Unlimited power and supreme authority over all things.
+- omniscience: The state of knowing everything; complete and unlimited knowledge.
+- omoiyari: (Japanese Culture, Kindness & Empathy) A deeply caring 8-letter Japanese word (思いやり omoiyari, literally "sending your heart/thoughts out") meaning noticing how someone else feels before they even say a word, and gently helping them out without making a fuss!
+- omotenashi: (Japanese Culture, Kindness & Hospitality) A welcoming 10-letter Japanese word (おもてなし omotenashi) naming wholehearted, thoughtful hospitality—where a host notices every tiny detail to make a guest feel comfortable and cared for without showing off or expecting anything back!
+- omphaloskepsis: Contemplating or staring at one's own navel—historically as a meditative focus technique, and humorously today for excessive, self-absorbed daydreaming ("navel-gazing").
+- on-line-encyclopedia-of-integer-sequences: A giant free website that acts like a search engine for number patterns—you type in a list of whole numbers, and it tells you what famous math pattern they belong to.
+- onism: (Philosophy & Travel) A poetic modern word for that wistful feeling of realizing how tiny your corner of the world is compared to the whole Earth—standing in one place and wishing you could see all the millions of cities, forests, and lives you'll never have time to visit in one lifetime!
+- onomatopoeia: (Language, Poetry & Sound Effects) A 12-letter magic-sound word (from Ancient Greek onomatopoiía = ónoma "name" + poieîn "to make", cousin to name and poem!) naming words that actually sound like the noise they describe—like yawp, yelp, whoop, squawk, yowl, splash, buzz, and sizzle!
+- opacarophile: A person who deeply loves watching sunsets and feels drawn to the beauty of dusk.
+- operculum: (Nature, Science & Australia) A clever 9-letter science word (from Latin operculum "lid, cover") naming a natural protective lid—like the little woody cap that covers a Eucalyptus gum-tree flower bud until it pops open to bloom, or the bony gill-flap on the side of a fish's head!
+- ophidian: Relating to, resembling, or characteristic of snakes; a snake or serpent.
+- opia: (Feelings, Eyes & Modern Words) A 4-letter modern feeling word (coined from Greek ops "eye", cousin to optic and ocular) naming that sudden, intense, slightly vulnerable feeling when you lock eyes directly with someone and realize you are both seeing and being seen at the exact same moment!
+- oppression: Prolonged cruel or unjust treatment or control; the state of being subject to unjust treatment.
+- opsimath: A person who begins learning, studying, or developing a new skill late in life.
+- optimism: Hopefulness and confidence about the future or the successful outcome of something—looking on the bright side while believing effort makes a difference.
+- Oracle of Omaha: (Finance & Culture) The famous nickname for legendary American investor Warren Buffett, earned because of his remarkably wise, long-term financial judgment and his lifelong home in Omaha, Nebraska!
+- oratory: (Speaking, History & Leadership) A ringing 7-letter word (from Latin ōrāre "to speak, plead", rooted in ōs "mouth") naming the art of powerful, inspiring public speaking—like great historical speeches that rally people toward justice or hope!
+- orchid: (Flowers, Nature & Words) A 6-letter flower-family word (from Greek orchis, cousin to vanilla—which is actually the only orchid in the whole world that grows an edible fruit!) for a huge family of over 28,000 dazzling, jewel-like flowers with clever trapdoor and landing-pad petals designed to welcome bees, moths, and butterflies!
+- order: A neat, logical arrangement of things; a peaceful, rule-following state; or an official instruction telling someone what to do.
+- ordinary: (History & Everyday) As a noun in Colonial America and 18th-century Britain, a welcoming roadside tavern or inn where travellers stopped for a set-price hot meal, drinks, and a bed for the night—and as an adjective, normal, regular, or everyday (from Latin ōrdō = "order/rule")!
+- organology: (Music, Science & Words) A 10-letter instrument-science word (from Greek organon "tool or musical instrument" and -logia "study", cousin to organ, work, and energy) for the fascinating science of how every musical instrument in the world—from a pear-shaped vandola and wooden lute to a grand piano or didgeridoo—is built, tuned, and makes its special sound!
+- originalism: (Law, History & Words) An 11-letter law-and-history word (from Latin origo "beginning or source", cousin to origin and orient) for the idea that judges should read a country's Constitution according to what its words meant back when it was first written and voted on!
+- origination: The very beginning or starting point where something first comes into existence—like the mountain spring where a great river begins.
+- ornithology: (Science, Birds & Word Roots) An 11-letter science word (from Ancient Greek ornithos "bird", cousin to erne "sea eagle" + -logia "the study of") naming the branch of biology all about birds—how their feathers work, how they fly and migrate across oceans, how they sing, and how we can protect their habitats!
+- orogeny: The slow, powerful geological process of mountain-building—when huge pieces of Earth's crust collide and push rock layers upward into mountain ranges like the Alps or Himalayas.
+- orthography: The standard, accepted system of spelling, punctuation, and writing words correctly in a language.
+- ostentation: (Character, Stories & Words) An 11-letter show-off word (from Latin ostentare "to stretch out and display", cousin to extend and attention) for flashy, noisy showing-off—like wearing ten jingling gold crowns just to make everyone stare instead of simply being helpful and kind!
+- ostinato: (Music, Rhythm & Words) An 8-letter stubborn-music word (pronounced os-tih-NAH-toh, from Italian ostinato "stubbornly repeating", cousin to obstinate and stand) for a catchy short musical pattern or bassline that repeats over and over underneath a melody—like the famous 5-beat rhythm in Holst's Mars or a groovy jazz vamp!
+- ostracism: Deliberate exclusion or rejection of someone from a group, community, or society.
+- otoscopy: A medical examination of the inside of the ear canal and eardrum using a small lighted instrument.
+- otrovert: A state of personal expression focused on external distinctiveness.
+- oubaitori: (Nature, Kindness & Japanese Words) A gentle 9-letter Japanese nature word (written with four tree pictures: cherry 桜, plum 梅, peach 桃, and apricot 李!) reminding us that just as four spring trees bloom in different colours and at different times, every child and grown-up grows, learns, and shines at their own special pace without needing to compare themselves to anyone else!
+- outback: (Australian Geography, Nature & Culture) A famous 7-letter Australian word (combining out + back) naming the vast, sunny, sparsely populated red-earth interior of Australia far away from the coastal cities—home to kangaroos, mulga trees, cattle stations, and starry night skies!
+- outer-space: (Astronomy & Spaceflight) The entire vast universe beyond Earth's atmosphere—starting at 100 kilometres above Earth (the Kármán line) and stretching endlessly across the Moon, planets, stars, and galaxies.
+- outlandish: Weird, wild, and completely unexpected—looking or sounding so unusual that it seems to come from another planet.
+- oversight: Careful supervision to make sure work is done properly—or, with the opposite meaning, an accidental mistake caused by missing a small detail.
+- pacify: To bring peace to a troubled place or calm someone who is angry, upset, or crying.
+- padge: An old English country word for a barn owl.
+- palaeobiology: (Dinosaurs, Fossils & Science) A 13-letter fossil-life word (spelled palaeobiology in Australia/Britain, from Greek palaios "ancient", bios "life", and -logia "study") for the science of studying fossils not just as rocks, but as real living creatures—figuring out how ancient animals grew, ate, moved, and evolved millions of years ago!
+- palaeography: The detective science of reading, dating, and decoding ancient handwriting on old scrolls, parchment, and historical manuscripts.
+- palaeophron: Someone with an "old soul"—a person whose mind loves ancient history, timeless wisdom, and lessons from the distant past.
+- palaeophronic: Having the thoughtful, timeless quality of an "old soul"—deeply appreciative of ancient wisdom, history, and enduring lessons from the past.
+- palate: (Body, Food & Words) A tasty 6-letter word (from Latin palātum "roof of the mouth") with two connected meanings: the smooth arched roof inside the top of your mouth, and your sense of taste and ability to notice delicious flavours in food and drink!
+- palimpsest: An ancient piece of parchment that had its old writing scraped off so it could be written on again, with faint traces of the original words still showing underneath.
+- palingenesis: (Philosophy, Nature & History) A grand classical word meaning "rebirth" or "being born again"—used for everything from a forest springing back to life after a bushfire to a whole civilisation or idea renewing itself from the ground up!
+- palisade: (Forts, Nature & Words) An 8-letter fence-and-cliff word (from Latin palus "wooden stake or pole", cousin to pole and pale) for a strong wall of tall pointed wooden logs driven side by side into the earth to protect an old fort—or a dramatic row of tall, straight rock cliffs rising along a river!
+- Palladium: A rare, silvery-white precious metal (#46 Pd) famous as the Periodic Table's lone structural rule-breaker—pulling its 5th-ring electrons down into its 4th ring (2-8-18-18-0) so its outermost row shell sits completely empty while soaking up hydrogen gas like a sponge.
+- palpable: (Senses, Health & Feelings) A tactile 8-letter word (from Latin palpabilis "able to be felt by touch", cousin to palpitate) with two vivid meanings: first, something real and solid you can feel with your fingers—like a steady heartbeat at your wrist; second, a feeling or mood in a room so strong you can almost touch it, like palpable excitement before a big game!
+- paltry: So small, cheap, or stingy that it feels insulting or hardly worth counting—like offering two cents for a bicycle.
+- pan-nationalism: A political movement that tries to unite all people who share the same culture, language, or heritage across different countries into one big community or state.
+- panache: Dashing confidence, lively flair, and unmistakable style—doing something difficult with effortless grace and a flourish.
+- pandiculation: The instinctive act of stretching your arms and body while yawning when you wake up or feel sleepy.
+- pannier: One of a pair of baskets, bags, or sturdy cases hung over the back of a pack animal (such as a donkey, mule, or yak) or the rear wheel of a bicycle to carry supplies.
+- pantisocrat: A person who believes in and supports a community where everyone shares completely equal power and rights.
+- parabolic: Curved like a bowl or arch (a parabola) so that parallel waves or rays reflect to meet at a single central focus point.
+- paradox: A statement or situation that seems to contradict itself at first glance, yet turns out to hide a surprising truth when you think deeper.
+- paragon of aeipathy: (Words, Myths & Treasures) A 17-letter rare-word crown (paragon of aeipathy, combining paragon "a gold-testing touchstone" and aeipathy from Greek aei "always" + pathos "deep feeling") for the ultimate shining example of someone whose kindness, love, and devotion never fade no matter how many years pass!
+- paraphrase: To express the meaning of something written or spoken using different, often clearer words.
+- parasol: A light umbrella carried or set up outdoors to shade you from the bright sun.
+- pareidolia: Seeing familiar shapes—like faces in clouds, animals in rocks, or the "Man in the Moon"—when nothing is really there.
+- parish: (Geography, History & Towns) A 6-letter neighbourhood word (from Greek para "beside" and oikos "house", cousin to ecology) for a local village or town district with its own church and community helpers—and in the state of Louisiana, the word used instead of "county"!
+- parishioner: (History, Towns & Words) An 11-letter neighbourhood word (from Greek para "beside" and oikos "house or home", cousin to ecology and economy) for a resident who lives in a particular local district or parish and shares in its church and neighbourhood life!
+- parity: Equality or fairness between two things—such as equal pay for equal work, equal status, or whether a whole number is odd or even.
+- parlour: (Homes, History & Word Roots) A 7-letter home-and-talking word (from Old French parler "to speak", cousin to parliament and parley) naming a comfortable sitting room in a house where family and guests gather to talk and relax—the traditional English twin to Dutch woonkamer!
+- paroxysmal: (Medicine & Emotion) Happening in sudden, intense bursts, spasms, or waves—such as a sudden coughing fit, a sharp wave of pain, an uncontrollable burst of laughter, or a violent volcanic eruption (from Greek pará = "beyond" + oxýs = "sharp")!
+- particularism: (Philosophy, History & Words) A 13-letter big-ideas word (from Latin particula "a tiny part or specific detail", cousin to particle and particular) for focusing on the special details and needs of one particular place, culture, or situation rather than treating everything with one-size-fits-all rules!
+- partisan: (History, Politics & Words) An 8-letter side-taking word (from Italian partigiano and Latin pars "a part or side", cousin to party and participant) for a passionate, fiercely loyal supporter of one team or political side—and in World War II history, a brave underground resistance fighter defending their homeland!
+- pass: A lower dip or gap between two high mountain peaks that lets hikers, roads, or railways cross from one side of a mountain range to the other.
+- passito: A rich, sweet Italian wine made from grapes that have been dried in the sun or on straw mats to concentrate their sugars.
+- passivation: Treating a metal or electronic surface so it forms a thin, invisible protective shield that stops it from rusting or reacting with air and chemicals.
+- pathocracy: A society or government taken over by leaders who lack empathy and conscience, turning cruelty and manipulation into the normal rules of power.
+- pauldron: (Knights, Fashion & Words) An 8-letter shoulder-shield word (from Old French espaule "shoulder" and Latin spatula "broad flat blade", cousin to epaulette and spatula) for the sweeping, layered steel shoulder guard that sat at the top of a knight's arm armour above the rerebrace and vambrace!
+- Pauling scale: A simple 0-to-4 scoreboard invented by chemist Linus Pauling that rates every element's pull on electrons—from weak 0.7 (Francium) to unbeatable 3.98 (Fluorine).
+- peag: (History & Culture) A crisp 4-letter early American word (shortened from wampumpeag) for small, polished tube-shaped beads carved from white and purple seashells—used by Northeastern Native American peoples to make woven ceremonial treaty belts, jewellery, and trade currency!
+- peak: The sharp, highest top of a mountain—or the very highest point of a wave, a graph, or someone's best performance.
+- peatland: (Nature, Earth Science & Climate) A vital 8-letter Earth-science word (combining peat + land) naming soggy, mossy wetlands—like bogs and fens—where dead plants build up over thousands of years instead of rotting away, locking up huge amounts of carbon and keeping our planet cool!
+- peccability: (Ethics & Everyday Life) A thoughtful word meaning "being capable of making moral mistakes or sinning"—the exact opposite of impeccable (faultless), reminding us that every human being is fallible and capable of stumbling!
+- pecksniffian: A classic literary word (named after Seth Pecksniff in Martin Chuzzlewit) meaning hypocritically putting on a show of exaggerated moral goodness, piety, or kindness while acting selfishly.
+- pedagogy: The art, science, and profession of teaching—how teachers help students understand, practise, and master new ideas.
+- pedant: (Learning, Rules & Word Roots) A 6-letter school-and-rules word (from Italian pedante "schoolmaster" and Greek pais "child", cousin to pedagogy and encyclopaedia) naming someone who cares way too much about tiny rules, technicalities, and showing off book learning—missing the bigger picture or the joke!
+- pelagic: (Ocean, Science & Words) A 7-letter open-ocean word (from Greek pelagos "the wide open sea", cousin to archipelago and plain) for creatures and birds—like vandelas (storm-petrels), albatrosses, dolphins, and bluefin tuna—that live far out in the deep blue ocean away from beaches and rocks!
+- pelf: (Archaic & Humorous) An old-fashioned, slightly mocking word for money, riches, or wealth—especially greedy or ill-gotten loot (from Old French pelfre = "plunder/spoils").
+- pell-mell: In a confused, headlong, hurried rush; in jumbled, chaotic disorder.
+- pelvis: (Human Body, Science & Movement) A sturdy 6-letter Latin word (pelvis, meaning "a shallow bowl or basin" — related to pail!) for the strong ring of hip bones at the bottom of your spine that connects your upper body to your legs and supports your organs!
+- penetralia: The deepest, most private parts of a building, or a person's most closely guarded secrets.
+- penny farthing: (History & Inventions) A famous Victorian-era bicycle with a giant front wheel and a tiny back wheel—nicknamed after the large British penny coin and the tiny farthing coin rolling side by side!
+- penultimatum: A clever, slightly humorous word for a next-to-last warning or demand—one step shy of a final ultimatum.
+- perception: The ability to see, hear, or become aware of something through the senses; a way of regarding something.
+- percipient: Quick to notice and deeply understand things that other people miss—having sharp eyes, ears, and insight.
+- peregrin: (Birds, History & Word Origins) An 8-letter historic spelling word (from Latin peregrinus "traveller from afar", cousin to pilgrim and acre)—the old-fashioned spelling of peregrine, naming the swift, sharp-eyed peregrine falcon (Falco peregrinus), the fastest diving bird in the world!
+- peregrine: (Birds, Speed & World Geography) A 9-letter science and nature word (from Latin peregrinus "traveller from afar", cousin to pilgrim and acre) naming the famous peregrine falcon (Falco peregrinus)—a sleek slate-grey and cream falcon found on almost every continent that can tuck its wings into a teardrop shape and dive through the sky at over 320 kilometres per hour!
+- perfunctory: (Effort, Habits & Word Roots) An 11-letter effort-and-attention word (from Latin perfunctorius "done just to get it over with", cousin to function) describing something done quickly and carelessly without real thought or enthusiasm—like giving a rushed, half-hearted wave or skimming homework just to finish!
+- perineum: (Human Body, Science & Health) A medical 8-letter Greek word (from peri-"around" + inaínō "outlets"!) for the diamond-shaped area of skin and strong support muscles at the very bottom of the pelvis—helping hold up the bladder and bowel like a sturdy muscular hammock!
+- peripatetic: Walking or travelling around from place to place—either while thinking and teaching, or as part of one's daily work.
+- peripeteia: A sudden, dramatic reversal of fortune or change of circumstances in a story, play, or real life—when everything turns upside down in an instant.
+- peristeronic: (Animals & Rare Words) Relating to or resembling pigeons or doves—from the soft cooing and iridescent neck feathers of a dove to the amazing homing instincts of carrier pigeons (from Ancient Greek peristerá = "pigeon/dove")!
+- permutation: (Maths, Puzzles & Words) An 11-letter ordering-puzzle word (from Latin per- "thoroughly" and mutare "to change", cousin to commute and mutate) for every different way you can line up or rearrange a group of items when order matters—like the $3 \times 2 \times 1 = 6$ ways three friends can sit in a row!
+- pernoctate: (Everyday & Literary Language) A crisp, classical verb meaning "to stay up all night"—whether burning the midnight oil studying, keeping watch under the stars, or talking until sunrise!
+- perpotation: (History & Literature) A grand classical word meaning "a long, heavy drinking session"—built from Latin roots meaning "drinking straight through"!
+- perseverance: Continuing to try hard and never giving up, even when a task takes a long time or feels difficult.
+- persiflage: Light, witty, playful banter or teasing mockery—sparkling, half-serious conversation that pokes fun without heavy malice.
+- persona: The aspect of someone's character that is presented to or perceived by others.
+- perspective: A particular way of looking at or thinking about a situation, or the artistic technique of drawing flat pictures so objects look three-dimensional and distant.
+- perspicacious: Very quick to notice, understand, and judge things accurately that others miss.
+- perspicuity: (Writing, Speaking & Word Roots) A crystal-clear 11-letter communication word (from Latin perspicuitas = per- "through" + specere "to look", cousin to spectacle, inspect, and perspicacious!) naming writing or speaking that is as clear as a freshly cleaned glass window—so anyone reading or listening understands the idea right away without getting confused by fancy jargon!
+- persuade: (Speaking, Thinking & Choices) A helpful 8-letter speaking word (from Latin persuadere "to make agreeable", cousin to sweet and dissuade) meaning to help someone agree with an idea or decide to do something by sharing good reasons, kind words, and clear examples!
+- persuasion: The action or fact of persuading someone or of being persuaded to do or believe something.
+- pertinent: (Thinking, Speaking & Writing) A sharp 9-letter word (from Latin pertinēre "to reach right through to") meaning directly connected and helpful to the exact question or problem being discussed—like asking a pertinent question that unlocks the whole puzzle!
+- pervicacious: A resonant classical word meaning stubborn, headstrong, obstinate, or wilfully persistent—refusing to give in or change one's mind.
+- pessimism: A tendency to see the worst side of things or expect that bad outcomes are most likely to happen.
+- pessomancy: An ancient form of fortune-telling or divination using small pebbles—such as drawing coloured stones from a bag or tossing marked pebbles to read signs of the future (also called psephomancy).
+- petrichor: The pleasant, earthy smell that rises from dry ground when rain begins to fall.
+- petty lover: (Stories, Drama & Words) A 10-letter character-study phrase (petty lover, combining petty from French petit "small and trivial" with lover) for a character in classic plays and stories who treats friendship or romance like a tiny passing game rather than caring deeply and loyally!
+- Peñón de Vélez de la Gomera: A rocky Spanish fortress peninsula on the northern coast of Morocco connected to the mainland by the world's shortest international land border.
+- phantasmagoria: A rapidly shifting, dreamlike parade of strange, colourful, or ghostly images—named after an eighteenth-century magic-lantern ghost show that projected floating apparitions onto smoke in darkened rooms.
+- phantomnation: A poetic word invented by Alexander Pope for a shadowy crowd of ghosts or spirits—and a clever wordplay blend of "phantom" and "nation."
+- Pharisee: (History, Faiths & Words) An 8-letter history word (from Hebrew Perushim "those set apart to study and teach") for a member of a major group of Jewish teachers and scholars in ancient Judea who brought holy traditions into everyday family life—and in later English stories, also used as a warning word for someone who cares more about showing off rules than being genuinely kind!
+- phenology: (Nature, Seasons & Word Roots) A 9-letter nature-calendar word (coined in 1849 from Greek phaínein "to appear/show" + -logía "study of", cousin to phenomenon and phase) naming the science of nature's seasonal timetable—watching when wattle trees bloom, when migrating birds return, and when autumn leaves turn gold!
+- phenomenon: A fact, event, or natural occurrence that can be observed and studied—especially something remarkable or unusual.
+- philanderer: (Words, History & Stories) An 11-letter irony word (from the Renaissance stage name Philander, which actually came from Greek philos "loving" and andros "humanity"!) for a character in stories or history who jumps endlessly from one romance to the next without ever keeping a faithful promise!
+- philistine: A person who is hostile or indifferent to art, culture, beauty, and refined ideas, caring only about material things.
+- philocalist: A lover of beauty—someone who deeply notices, appreciates, and seeks out beauty in art, nature, words, and everyday life.
+- philodox: Someone who loves their own opinions more than finding out what is actually true—a person who enjoys arguing to win rather than learning what is real.
+- philology: The love and study of words, languages, and old texts—discovering where words came from and how languages grew and changed over centuries.
+- philosophy: The deep study of big questions about life, truth, right and wrong, knowledge, and how we ought to live.
+- phonaestheme: (Word Patterns, Sound Clues & Linguistics) A 12-letter secret-pattern word (coined in 1930 from Greek phōnḗ "sound" + aísthēsis "feeling", cousin to phonics and aesthetic!) naming tiny letter-and-sound teams that share a feeling even when they aren't official roots—like gl- in glow, gleam, glitter, glisten (all about light!) or yaw-/yow- in yawp, yowl, yawl (all about loud cries!)!
+- phrontistery: A quiet, cosy place made for deep thinking, reading, and studying—like a personal library, study room, or peaceful thinking nook.
+- phthisis: (Medical History & Words) A famous old medical word (with a tricky silent "ph"!) used by ancient Greek doctors like Hippocrates and nineteenth-century physicians for a disease that slowly wastes the body away—especially tuberculosis of the lungs (once called "consumption")!
+- phyllode: (Plants, Science & Australia) A clever 8-letter botany word (coined in 1813 from Greek phýllon "leaf" + -ōdēs "shaped like") naming the flat, leaf-shaped stem that Australian wattle trees grow instead of regular leaves so they don't lose precious water in hot, dry weather!
+- piacular: Making up for a serious wrong or sin; serving to atone or ask forgiveness.
+- picayune: Originally a tiny old copper coin worth just over six cents in Louisiana; today, an adjective describing something petty, trivial, or too small to fuss over.
+- pickwickian: A famous literary word (named after Mr. Pickwick in The Pickwick Papers) meaning used in a special, humorous, or non-literal sense (so no offence is meant)—or cheerful, kind-hearted, and jovial like Mr. Pickwick.
+- picturesque: (Art, Travel & Word Roots) An 11-letter art-and-travel word (from Italian pittore "painter" + -esque, cousin to picture and paint) describing a place, village, or view so charming and colourful that it looks just like a postcard or a painting!
+- piddling: Tiny, trivial, or barely worth noticing—like a tiny puddle of rain or a few stray coins left in a pocket.
+- pigment: (Art, Science & Nature) A 7-letter colour-magic word (from Latin pingere "to paint", cousin to paint and picture) for the finely ground coloured powders—made from rich earth, minerals, plants, or modern chemistry—that give oil paints, watercolours, flower petals, and human skin their wonderful colours!
+- pioneer: (Explorers, Science & Words) A 7-letter path-maker word (from Old French peonier "foot-soldier who clears roads ahead", exact twin cousin of a chess pawn and pedal!) for a brave, curious person—or even a hardy first plant on bare rock!—that explores a brand-new place or idea and clears the path for others to follow!
+- pirouette: A rapid, graceful full spin of the body performed on the tip of one toe or the ball of the foot in ballet, skating, or gymnastics.
+- pistanthrophobia: (Psychology & Relationships) A clear, insightful word for "the fear of trusting people"—when someone has been badly let down or hurt in the past, so their heart puts up a guard to keep from getting hurt again!
+- pitiable: (Feelings & Ethics) Deserving or arousing deep pity, sorrow, and compassion—such as a shivering stray puppy in the rain or a heartbreakingly small, inadequate effort (from Latin pietās = "compassion/duty", sharing its exact root with piety)!
+- placate: To make someone stop feeling angry or displeased by saying or doing something to please them.
+- plagiarism: Copying someone else's words, ideas, music, or artwork and pretending they are your own without giving credit.
+- Plato's number: (Mathematics & Philosophy) A famous ancient number puzzle (12,960,000) hidden by the Greek philosopher Plato inside his book The Republic—calculated from the classic 3–4–5 right triangle ((3 × 4 × 5)⁴ = 60⁴ = 12,960,000) and tied to the 360 degrees of a circle and the 36,000-year Great Year of the stars!
+- plebicolist: (Rare & Political History) Someone who courts, flatters, or seeks the favour and votes of the ordinary people—either as a champion of the public or a popularity-seeking politician (from Latin plēbs = "common people" + colere = "to cultivate/court").
+- pleonasm: The use of more words than are necessary to express a meaning clearly, such as "free gift" or "true fact".
+- plumb: Perfectly straight up-and-down (vertical)—or a heavy weight hanging on a string used by builders to check that a wall or post stands straight, and also meaning "to measure the depth of" a mystery.
+- pluralism: A society or system in which many different groups, beliefs, and cultures live together peacefully while keeping their own unique identities.
+- pneumatic: Containing or operated by air or gas under pressure—such as pneumatic bicycle tyres, air brakes, or road drills.
+- pneumonia: An infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus.
+- podsnappery: Smug, self-satisfied thinking that ignores inconvenient facts, social problems, or alternative viewpoints with a dismissive wave of the hand (named after Mr. Podsnap in Charles Dickens's Our Mutual Friend).
+- poetry: (Literature, Rhythm & Word Roots) A 6-letter word-crafting art (from Ancient Greek poiētḗs "a maker/creator", cousin to onomatopoeia!) naming writing that sings and paints pictures with rhythm, rhyme, sound-words, and feelings—where a single line can capture a whole sunset, a funny animal, or a "barbaric yawp"!
+- pogonotrophy: A wonderfully scholarly, humorous word for the act of growing or cultivating a beard (literally "beard-nourishing" in Ancient Greek).
+- poignant: poignant — Deeply touching or sad in a quiet, bittersweet way that stays in your heart.
+- Point Lookout: (Geography) The dramatic rocky headland and coastal village on the northeastern tip of North Stradbroke Island, Queensland—traditionally named Mooloomba by the Quandamooka people, named Point Lookout by Captain Cook in 1770, and famous for its North Gorge Walk, surf beaches, and humpback whale watching.
+- poise: Calm, graceful self-control and confidence in the way a person stands, moves, or handles a difficult situation.
+- poised: (Balance, Feelings & Word Roots) A balanced 6-letter word (from Latin pensare "to weigh and balance carefully", cousin to pendulum and ponder) with two great meanings: first, standing or moving with smooth, steady balance—like a gymnast on a beam or a heron beside a pond; and second, staying calm, confident, and ready when it is your turn to speak or perform!
+- polarity: Having two opposite ends or sides—like the north and south poles of a magnet, the positive and negative ends of a battery, or two sharply opposing viewpoints.
+- pollination: (Nature, Bees & Food) An 11-letter flower-to-fruit word (from Latin pollen "fine golden flower-dust", cousin to polenta and powder) for the magical transfer of golden pollen grains from one part of a flower to another—carried out by bees, butterflies, birds, wind, or by hand for every single vanilla bean grown around the world!
+- polymath: (Knowledge & Genius) A person with deep knowledge and remarkable skill across many different subjects—someone who shines in science, art, languages, and philosophy all at once, like Leonardo da Vinci (from Greek polýs = "many" + manthánein = "to learn", sharing its root with mathematics)!
+- pommel: (History, Horses & Sports) A sturdy 6-letter word (from Old French pomel "little apple") naming the rounded counterweight knob at the bottom of a sword handle, the raised front bump on a horse's saddle—or a gymnastic apparatus called the pommel horse!
+- Pommery: (Wine & History) One of the world's most prestigious historic Champagne houses, based in Reims, France, famous for inventing the modern dry (Brut) style of Champagne in 1874 under the pioneering leadership of Madame Pommery.
+- pone: A traditional type of simple cornbread made from cornmeal, water, and salt, originally baked in fireplace ashes.
+- ponerology: The systematic study of evil—exploring why cruelty, corruption, and harmful behaviour happen in people and societies.
+- pooh-pooh: To dismiss an idea, suggestion, or warning as silly, unimportant, or not worth taking seriously.
+- poppycock: Silly nonsense or foolish talk that should not be taken seriously.
+- portmanteau: (Language & Travel) A word made by blending the sounds and meanings of two other words together (like brunch = breakfast + lunch, or smog = smoke + fog)—named by Lewis Carroll after a large leather travelling suitcase that opens into two hinged halves.
+- posterior: (Anatomy, Space & Word Roots) A 9-letter direction word (from Latin posterior "further behind or later", cousin to postpone and postscript) meaning located at the back or rear of a body or object—like a kangaroo's strong posterior hind limbs—or happening later in time!
+- posturing: Behaving or speaking in an exaggerated, fake, or showy way to impress other people.
+- pot-valiant: (Everyday & Literary Language) A colourful old expression meaning "brave only because you've had too much to drink"—the loud, temporary boldness that comes from a drinking mug (pot) rather than real courage, and vanishes the next morning!
+- pot-valor: (History & Everyday) Temporary bravery or boldness that comes from drinking alcohol—also known as "Dutch courage" (literally "courage from a drinking pot", from pot = "tankard" + valor = "bravery")!
+- potation: (Literature & History) A formal or humorous word for a drink (especially an alcoholic beverage) or the act of drinking—sharing its Latin root pōtāre ("to drink") with potion, potable, and symposium!
+- potrero: A Spanish-derived geographical word used in the American Southwest and Latin America for an enclosed horse pasture, grazing meadow, or a tongue-shaped ridge or valley bounded by steep cliffs or water.
+- poule d'eau: A French phrase meaning "water hen"—the common name for the moorhen or coot, a dark marsh bird with a bright red or white forehead shield that swims across ponds and bayous.
+- power: The ability or capacity to do something or act in a particular way; directing or influencing the behaviour of others.
+- pragmatics: The study of how real-world context, tone, and shared understanding change what people actually mean when they speak—beyond just dictionary definitions.
+- prattle: To talk at length in a foolish, childish, or light-hearted way about trivial things; light, continuous chatter.
+- preacher's nose: A humorous British and American culinary name for the fatty, triangular tail-end of a cooked chicken or turkey (also called the parson's nose or pope's nose).
+- precaution: A sensible safety step taken ahead of time to stop something dangerous, unpleasant, or inconvenient from happening.
+- precision: The quality of being exact, careful, and accurate in every small detail.
+- predatory-lending: Unfair, tricky lending practices—such as hidden fees, sky-high usurious interest rates, and confusing loan terms—designed to trap borrowers in debt rather than help them succeed.
+- prejudice: An unfair opinion or dislike formed about a person or group before knowing them or examining the real facts.
+- premise: A basic statement or assumption that an argument, plan, or story is built upon; in the plural (premises), a building and the land around it.
+- prescience: The ability to know or predict what will happen before it actually takes place.
+- prestige: (History, Respect & Words) An 8-letter respect-and-magic word (pronounced pres-TEEZH, from Latin praestringere "to dazzle the eyes"—which originally meant a stage magician's clever trick before coming to mean glowing public admiration!) for the deep respect and high reputation people earn through great skill, quality, or achievement!
+- pretender to affection: (Stories, Character & Feelings) A 20-letter character-study phrase (pretender to affection, from Latin praetendere "to hold something out as a disguise") for someone who only pretends to care warmly about another person—like a storybook villain or false friend who uses sweet words without true kindness!
+- pride: (Emotion, Ethics & Zoology) A warm feeling of deep pleasure and satisfaction in something you or someone you care about has accomplished, together with healthy self-respect—as well as a family group of lions (and, when excessive, arrogance).
+- prime-factor: (Maths, Codes & Building Blocks) An 11-letter maths-atom word (combining prime "first/indivisible" + factor "builder") naming the special indivisible prime numbers ($2, 3, 5, 7, 11, \dots$) that multiply together to make any bigger whole number—like how $12 = 2 \times 2 \times 3$, where $2$ and $3$ are the prime-factors that build $12$!
+- prink: To spend time fussing over your clothes, hair, and appearance in front of a mirror to make yourself look neat or attractive.
+- prisonous: A vivid word coined by Charles Dickens meaning having the oppressive, gloomy, stifling, or trapped feeling of a prison (even when no actual jail bars are present).
+- prithee: (Archaic & Shakespeare) A famous, polite old English word meaning "please" or "I pray you"—formed by squishing together the words "(I) pray thee" (made iconic by William Shakespeare)!
+- probability: How likely an event is to happen, measured on a scale from 0 (impossible) to 1 (completely certain).
+- profane: Not sacred or religious; treating something deeply respected or holy without reverence.
+- progenerative: Having the power to create, bring forth new life, or spark fresh growth and ideas.
+- prognosis: A doctor's or expert's educated forecast of how an illness or complex situation is likely to develop over time.
+- project: (Everyday, Science & Geometry) As a noun, a planned task, piece of work, or creative enterprise with a clear goal; as a verb, to cast light, shadows, or images forward onto a screen, to stick out, or to estimate future results (literally "to throw forward", from Latin prō- + iacere).
+- prolific: Producing a large number of works, results, crops, or offspring.
+- pronk: (Animals & Nature) A joyful, spring-loaded vertical leap that animals like springboks, gazelles, and lambs make with all four legs stiff and straight in the air at once—showing off their energy, joy, or fitness to predators (from Afrikaans pronk = "to show off/prance")!
+- propaganda: Information, especially of a biased or misleading nature, used to promote a political cause or point of view.
+- propinquity: Close nearness to someone or something in space, time, or family relationship.
+- propinquous: (Space, Time & Relationships) A rare 11-letter closeness word (from Latin propinquus "near and neighbouring", cousin to approach, approximate, and propinquity) meaning very close by in space, time, or family connection—like next-door neighbours or two events happening right next to each other!
+- proportionate: (Maths, Fairness & Art) A balanced 13-letter ratio-and-fairness word (from Latin pro portione "according to each part's fair share", cousin to portion, part, and partner) meaning matching fairly in size, amount, or effort—like mixing two parts water to one part cordial or choosing a response that fits the size of a problem!
+- proprioception: Your body's built-in "sixth sense" that tells your brain where your arms, legs, hands, and feet are and how they are moving—even when your eyes are shut tight in the dark.
+- protean: (Mythology, Literature & Science) Able to change shape, style, or role easily and brilliantly—versatile, adaptable, and many-sided (named after Proteus, the shape-shifting sea-god of Greek mythology, who also gave his name to protein!).
+- protest: (Civics, Speaking & Word Roots) A 7-letter voice-and-fairness word (from Latin protestari "to bear witness publicly", cousin to testify, attest, and obtest) meaning to speak up or march peacefully to show strong disagreement when something seems unfair or wrong—or to declare firmly that you object!
+- protodaw: A complete fool or utter idiot.
+- proton: A tiny, positively charged particle (+1) inside the centre of an atom—count the protons and you know which element you are looking at.
+- prototype: A first, early working model of a new invention, product, or design built to test how it works and improve it before making many copies.
+- protégé: (Mentors, Arts & Words) A 7-letter mentorship word (pronounced PROH-tuh-zhay, from French protéger "to shelter and protect", cousin to protect) for a talented younger learner or beginner who is guided, encouraged, and championed by a wise, experienced mentor!
+- proud: (Feelings & Character) Feeling deep happiness and satisfaction from an achievement, quality, or someone you care about ("proud of your hard work"), OR having strong self-respect and refusing to be pushed around—though in excess it can mean being too boastful or arrogant (from Old French prud = "valiant/worthy", sharing its root with prowess)!
+- provenance: The place where something originally came from and the complete history of who has owned or cared for it since it was made.
+- proxemics: The study of personal space—how close or far apart people naturally stand when talking to family, friends, coworkers, or strangers, and how room design affects how comfortable we feel.
+- proximate: (Science, Law & Word Roots) A 9-letter closeness word (from Latin proximus "the very nearest", cousin to proximity and approximate) meaning closest in space, time, or cause—like the immediate trigger that knocks over the first domino in a row!
+- proximodistal: Moving or growing from the centre of the body outward toward the hands and feet—like how babies learn to wave their whole arms before they can pick up a tiny pea with their fingertips.
+- prudence: Careful good sense and wise judgement that help you avoid unnecessary risks and make sound choices for the future.
+- psammophile: A plant, animal, or person that thrives in or deeply loves sandy environments such as beaches and deserts.
+- pshaw: An old-fashioned exclamation used to show mild annoyance, disbelief, or that you think something is silly or unimportant.
+- psithurism: The gentle whispering or rustling sound made by wind blowing through leaves and trees.
+- psychogeography: Exploring how the layout, streets, buildings, and atmosphere of a city make people feel, think, and behave as they walk through it.
+- ptarmigan: A plump northern mountain grouse whose feathers turn from mottled brown in summer to pure white in winter to blend into the snow.
+- pterygium: A benign, triangular, wing-shaped fleshy growth on the clear surface of the eye (conjunctiva and cornea) that commonly appears later in life after years of bright sunlight, wind, and dust exposure—widely known in Australia as "surfer's eye".
+- puffery: Exaggerated praise or flattering advertising that makes something sound better than it really is.
+- pule: (Literature & Sound Words) To whimper, whine, or cry in a thin, weak, plaintive voice—originally imitating the tiny peeping chirp of a baby bird (made famous by William Shakespeare in Romeo and Juliet)!
+- Pulemelei Mound: The largest ancient stone monument in Polynesia—a massive, stepped volcanic-stone platform pyramid hidden in the rainforest of Savai'i island in Samoa.
+- pullulate: To breed, sprout, or multiply very quickly in large numbers.
+- pulpit: (Architecture, Religion & Speaking) A raised, enclosed platform or stand inside a church (often reached by a small staircase) where a minister or speaker stands to preach a sermon or address the congregation (originally the Roman Latin word for a theatre stage or speaker's platform!).
+- pun: A clever joke that plays on words that sound alike or have two different meanings at the same time.
+- purse-master: A historic title for a treasurer, bursar, or trusted steward who manages and controls money and financial resources.
+- Pyramid of Hellenikon: The best-preserved ancient stone pyramid in Greece—a sloping-walled limestone monument standing near Argos in the Peloponnese, mentioned by the ancient Greek traveller Pausanias.
+- pyroclastic-void: An empty space or pocket left behind by an explosive, super-heated volcanic eruption or fragmentation event.
+- Pólya’s Conjecture: (Maths, Prime Numbers & Careful Proof) A famous 16-letter maths lesson (proposed by George Pólya in 1919) guessing that up to any number you pick, at least half the whole numbers have an odd count of prime building-block factors. Amazingly, this guess worked for every single number from 2 all the way up to 906,150,256—and then suddenly broke at 906,150,257, teaching scientists why testing millions of examples still cannot replace a true proof!
+- quaddle: To boil or simmer gently; also, to waddle or walk with a soft, unsteady sway.
+- quadrivoltine: Describing an insect or animal that produces four separate broods or generations of young in a single year.
+- quadrobulary: An old-fashioned historical term for a small ancient coin worth four obols, or something of very tiny monetary value.
+- quadrumane: A four-handed animal—an older scientific name for primates like monkeys, apes, and lemurs whose feet can grasp like hands.
+- quadrumanous: Having all four feet shaped and usable like hands for grasping branches, like monkeys and apes.
+- quaesitum: Something that is being looked for or investigated, especially the exact answer or unknown number sought in a math or science problem.
+- Quai d'Orsay: A famous riverside avenue in Paris used as another name for the French Ministry of Foreign Affairs and French diplomacy.
+- quaich: A traditional shallow Scottish drinking bowl with two flat handles on the sides, shared as a cup of welcome and friendship.
+- quaint: (Architecture, History & Word Roots) A 6-letter heritage word (from Latin cognitus "cleverly made or well-known", cousin to recognize and acquaint) describing an old-fashioned cottage, cobblestone lane, or antique shop that is charmingly unusual and full of character!
+- quaintrelle: A woman who lives with strong passion, personal style, charm, and an appreciation for the finer pleasures of life.
+- quakebuttock: A funny, old-fashioned Tudor slang word for a coward who trembles with fear.
+- qualitative: Relating to the quality, character, texture, or essential nature of something rather than its numerical amount or size.
+- qualm: (Feelings & Health) A sudden wave of stomach uneasiness or faintness, OR a sudden twinge of doubt or worry about whether something is right or wrong ("having no qualms about it" = having zero doubts or guilt)!
+- quaquaversal: Sloping or pointing outward in every direction from a single centre point, like the sides of a dome or inverted bowl.
+- querencia: (Home, Nature & Wellbeing) A warm, soulful Spanish word (from querer, "to love") meaning "your favourite safe haven"—that special spot in your home, garden, workshop, or hometown where your shoulders drop, you feel completely yourself, and your strength comes back!
+- quicklime: A white, powdery mineral made by heating limestone in a very hot kiln; when water touches it, it hisses and heats up as if "alive," turning into builder's lime for mortar and plaster—and glowing brilliantly when heated in old stage spotlights.
+- quiddity: The core essence or exact quality that makes something what it truly is, rather than anything else.
+- quiescence: A serene, formal word for a state of quiet stillness, rest, or calm inactivity—when pain, agitation, or turbulent activity settles down into peaceful repose.
+- quill wheel: A small hand-turned wooden spinning wheel used by weavers to wind thread onto hollow wooden bobbins (quills) that fit inside a loom's shuttle.
+- quingentumvirate: A ruling body, committee, or group consisting of exactly five hundred members or operational entities.
+- quiritant: (Rare & Roman History) Someone who cries out publicly for help and justice, or complains and laments loudly—originally a Roman citizen shouting "Help, fellow citizens!" in the public square (from Latin Quirītēs = "Roman citizens").
+- quisquilian: A rare, playful, scholarly word describing things that are utterly trivial, rubbish-like, worthless, or mere scraps and sweepings.
+- quockerwodger: A brilliant 19th-century British word for a politician or public figure who pretends to be independent, while secretly acting as a puppet controlled by someone else (originally a wooden jumping-jack toy pulled by a string).
+- racemate: An exact 50:50 mix of left-handed and right-handed mirror-image molecules—where both twins cancel each other's light-twisting effect out to zero.
+- radio-telescope: A huge dish-shaped or array instrument that collects invisible radio waves from stars, galaxies, and deep space instead of visible light.
+- radioactivity: The natural energy and tiny particles given off by unstable atoms as they break apart and change into different elements.
+- ragout: A rich, flavourful, slow-cooked stew of seasoned meat, poultry, or vegetables simmered in a thick, savoury sauce.
+- raiker: A person who wanders or travels constantly from place to place without settling down.
+- raise-velvet: Exaggeratedly, showily, and affectedly elegant in manner, speech, or dress.
+- rakehell: A colourful old-fashioned word for a wild, immoral, recklessly wicked, or debauched person (from which the shorter word rake comes).
+- ramen: A famous Japanese noodle soup made with chewy wheat noodles served in a rich, savoury broth topped with egg, meat, scallions, and seaweed.
+- rampart: (Castles, Nature & Words) A 7-letter castle-and-cliff word (from French remparer "to prepare for protection", cousin to prepare and parapet) for a thick, broad wall of earth or stone around a castle or fort where guards could walk and watch—and in nature, a steep ridge of rocks or coral protecting an island shore!
+- ramulose: (Botany & Biology) Having many small branches, twigs, or fine branching subdivisions (from Latin rāmulus = "little branch").
+- rancour: Deep, long-lasting bitterness and anger toward someone that refuses to go away.
+- ranger: A warden who patrols and protects a forest or national park, or a nimble soldier trained for rapid movement across rugged terrain.
+- raptor: (Birds, Dinosaurs & Word Roots) A 6-letter science word (from Latin raptor "seizer", cousin to rapid) naming a sharp-eyed bird of prey—such as a falcon, eagle, hawk, or owl—equipped with hooked beak, strong grasping talons, and keen eyesight for hunting!
+- rare consonant clusters: Two or more consonant letters appearing side-by-side in a word without a vowel between them—including rare starting or ending blends (like -gry in angry, hungry, and puggry, or silent pt- in pterygium, pterodactyl, and ptarmigan) that belong to tiny clubs of fewer than ten English words.
+- rasceta: (Anatomy & Body) The natural horizontal lines or creases across the inside of your wrist where your hand bends—also known as "bracelet lines" (from Medieval Latin rāscēta ← Arabic rusgh = "wrist")!
+- rationality: The quality of thinking clearly, logically, and based on facts and good reasons rather than wild emotion or superstition.
+- Ravel: (Music, Composers & History) A 5-letter composer name (Maurice Ravel, 1875–1937, a French musical genius whose father invented early engines and who loved tiny mechanical wind-up toys!) famous for creating shimmering, colourful orchestra music—including La valse ("The Waltz") and Boléro—with the precision of a master watchmaker!
+- realism: Accepting and dealing with facts and situations as they really are, rather than wishing they were different; also a style of art or writing that shows life accurately without exaggeration.
+- reality: The world as it actually is, not as it is imagined or wished to be.
+- realm: (History, Nature & Stories) A 5-letter kingdom-and-world word (from Old French reaume and Latin rex "king", cousin to royal and region) for a kingdom or country—or any big, exciting world of ideas, stories, or wildlife, like the Australasian biogeographic realm or the realm of imagination!
+- rearguard: (History, Stories & Words) A 9-letter loyal-protector word (from Old French rere "back" and garde "guard", exact opposite twin of vanguard!) for the brave, steady team that stays at the back of a hike or expedition to make sure nobody is left behind and everyone stays safe—like the sweep-walker on a bushwalk!
+- reasoning: The action of thinking about something in a logical, sensible way to form a conclusion.
+- rebarbative: (Feelings, Art & Word Roots) A vivid 11-letter describing word (from French rébarbatif "bristling beard-to-beard", cousin to barber and barb) meaning prickly, harsh, or off-putting—like a grumpy person who pushes visitors away with sharp words, or a thorny hedge that keeps everyone back!
+- recalcitrant: Stubbornly refusing to obey rules, authority, or instructions—like a mule digging in its heels.
+- recamans-19: The famous "hide-and-seek" number 19 in Recamán's hopping sequence—a tiny number that dodges every single jump for nearly a hundred thousand steps before finally getting caught at step 99,734.
+- recamans-852655: The smallest whole number that Recamán's hopping sequence has still never landed on, even after supercomputers calculated far more steps than there are atoms in the observable universe.
+- recamans-sequence: A playful number-line hopping game that starts at zero, takes bigger and bigger steps, jumps backward whenever it lands on a fresh positive number, and jumps forward whenever it cannot.
+- reciprocity: A fair, two-way exchange where people help, respect, or treat each other equally in return.
+- recogitate: (Thinking & Wisdom) A thoughtful, crystal-clear verb meaning "to think something over again"—pausing to weigh an idea a second time with fresh eyes before making up your mind!
+- recognition: Identifying someone or something you have seen or known before, or praising and thanking someone publicly for their good work or status.
+- reconcile: (Friendship, Maths & Word Roots) A healing 9-letter togetherness word (from Latin reconciliare = re- "again" + conciliare "to call together", cousin to council and claim) with three super-useful meanings: first, making up and becoming friends again after an argument; second, checking two sets of numbers or clues so they match up properly; and third, helping your heart accept a difficult truth calmly!
+- recrudesce: To break out again after seeming to be over, like an illness, wound, or conflict returning.
+- recuperate: (Health, Energy & Words) A 10-letter recharge word (from Latin recuperare "to get back again", twin brother to recover and cousin to capture) for resting and getting your strength, energy, or lost things back after a tiring trip, hard workout, or sickness!
+- recurrence: The fact of occurring again; a repetition or return of an event or state after a break.
+- Red Queen hypothesis: (Nature, Books & Science) An 18-letter science-and-storybook name (Red Queen hypothesis, proposed in 1973 by biologist Leigh Van Valen and named after the Red Queen in Through the Looking-Glass) explaining why living things—like cheetahs and gazelles, or plants and insects—keep evolving clever new adaptations just to stay even in nature's endless race!
+- redamancy: The act of loving someone in return when they love you; complete mutual love.
+- reflection: An image seen in a mirror or shiny surface, the bouncing back of light or sound waves, or quiet, serious thought about past actions and ideas.
+- refrigerator: (Everyday Tech, Science & Word Roots) A 12-letter cooling-science word (from Latin re- "again" + frigus "cold", cousin to frigid) naming the insulated kitchen appliance that pumps heat out to keep milk, fruit, and leftovers fresh and cold—the Latinate twin to Dutch koelkast!
+- refulgent: (Light, Sky & Word Roots) A shining 9-letter light word (from Latin refulgere = re- "back" + fulgere "to flash/shine", cousin to effulgent, flame, and flagrant) describing something glowing or gleaming with bright, dazzling light—like a full silver moon shining over ocean waves or golden sunbeams bursting through morning clouds!
+- regalia: Special ceremonial robes, crowns, medals, or formal outfits worn for royal coronations, university graduations, or grand official ceremonies.
+- regulation: An official rule or law made by an authority to control how something is done, or the process of keeping a system balanced and steady.
+- regulatory: Having to do with making or enforcing official rules, laws, or safety standards.
+- rehabilitate: (Health, Buildings & Words) A 12-letter rebuilding word (from Latin re- "again" and habilis "fit and able", cousin to able and ability) for helping a person, an injured wildlife animal, or a grand old building get strong, healthy, and ready for active life again!
+- rehabilitation: The process of helping someone recover health, strength, and independence after an illness, injury, or hard period—or restoring a damaged building or place to good condition.
+- Reims: (Geography & History) A historic city in northeastern France famous both as the "City of Coronations"—where almost all Kings of France were crowned in its magnificent Gothic cathedral—and as the capital of the Champagne region, home to legendary Champagne houses like Pommery.
+- reject: (Everyday, Logic & Medicine) To refuse to accept, agree to, or believe something (like rejecting a bad idea or defective item)—or when the body's immune system pushes away a transplanted organ (literally "to throw back", from Latin re- + iacere).
+- relapse: To slip back into an illness, bad habit, or difficult state after starting to recover or improve.
+- relentless: (Nature, Effort & Word Roots) A strong 10-letter persistence word (built from relent "to soften or slow down" + -less "without", cousin to lithe) describing something that keeps going steadily without stopping, slowing down, or giving up—like relentless ocean waves rolling onto the beach or an athlete's steady training day after day!
+- relief: A welcome feeling of relaxation and comfort when pain, worry, or a heavy burden stops or eases (literally meaning "lifting a weight off", from Latin relevāre).
+- remeant: Coming back or returning to where something started.
+- remonstrate: (Speaking, Fairness & History) An 11-letter speaking word (from Latin remonstrare "to point out clearly", cousin to demonstrate and mind) meaning to speak up firmly and respectfully to point out that something is unfair or wrong—like citizens presenting a peaceful petition to fix an unjust rule!
+- renascent: Being reborn or springing back into fresh life, energy, and growth after a quiet or difficult time.
+- renewal: (Growth, Nature & Word Roots) A 7-letter fresh-start word (from re- "again" + new from PIE *néwos, cousin to novel and innovate) meaning making something fresh, strong, and full of life again—like green leaves sprouting in spring or parents discovering exciting new hobbies as empty-nesters!
+- renormalization: (Physics, Fractals & Word Roots) A 15-letter zoom-and-scale word (from re- "again" + normal from Latin norma "measuring square" + -ization) naming a powerful mathematical "re-zooming" method that rescales self-similar patterns across tiny and giant levels so physicists and fractal mathematicians can tame infinities and uncover universal laws!
+- Repeal of racial bars to naturalisation: (History & Civil Rights) The historic 1952 legal breakthrough inside the McCarran–Walter Act that permanently outlawed denying someone U.S. citizenship because of their race, ancestry, or gender—ending a 162-year barrier that started in 1790!
+- repellent: (Science, Nature & Feelings) A 9-letter push-away word (from Latin repellere = re- "back" + pellere "to drive/push", cousin to propel and pulse) with two useful meanings: in science and outdoors, something that pushes water or biting insects away—like a water-repellent raincoat or lemon-eucalyptus bug spray; and in manners, a harsh or grumpy attitude that pushes people away!
+- reptend: The group of digits that repeats forever in a recurring decimal—such as 142857 in $\frac{1}{7} = 0.\overline{142857}$, or the famous 2,997-digit sequence in $\frac{1}{998001}$ that counts through every three-digit number from 000 to 999 (skipping only 998).
+- repugnant: (Ethics, Law & Word Roots) A strong 9-letter conscience-and-law word (from Latin repugnare = re- "against" + pugnare "to fight", cousin to pugnacious and impugn) with two important meanings: in everyday life, something deeply unfair, cruel, or disgusting that goes against our sense of right and wrong; and in law, a rule that clashes directly with a higher constitutional right!
+- requiem: A solemn musical composition, prayer, or service performed in honour and peaceful remembrance of someone who has died.
+- rerebrace: (Knights, History & Words) A 9-letter knight-armour word (from Old French arrière-bras "back-arm", cousin to rear and vambrace) for the curved steel plate that protected a mediaeval knight's upper arm between the shoulder and the elbow—matching the vambrace on the lower arm!
+- res ipsa loquitur: A Latin legal phrase meaning "the thing speaks for itself"—used when an accident is so clearly caused by carelessness that no extra proof of negligence is needed (such as a surgical sponge left inside a patient).
+- res judicata: A legal rule meaning "a matter already judged"—once a proper court has made a final decision on a case, the same people cannot sue each other over that exact same issue again.
+- resilience: The ability to recover quickly from difficulties, setbacks, or stress—like a flexible branch that bends in the wind without snapping.
+- resolute: (Courage, Effort & Word Roots) A strong 8-letter determination word (from Latin resolutus "having untied all doubts", cousin to resolve and solve) describing someone who makes a thoughtful, fair decision and sticks with it bravely—like practicing a tricky piece of music every day until you master it!
+- resolution: A firm decision to do something, the peaceful solving of a problem or argument, or the sharpness and clarity of a picture or screen.
+- respair: Fresh hope returning after a period of deep hopelessness or despair.
+- respondeat superior: A legal rule meaning "let the superior answer"—holding an employer or principal legally responsible for wrongful acts committed by an employee or agent during the course of their work.
+- responsibility: The state or fact of having a duty to deal with something or of having control over someone.
+- restoration: (Art, Nature & Healing) An 11-letter healing-and-rebuilding word (from Latin restaurare "to set upright again", cousin to restore, restaurant, and stand) for carefully repairing a scratched painting, rebuilding a damaged historic building, or replanting a native forest so it thrives once more!
+- restraint: Calm self-control that stops you from saying or doing something angry, hasty, or excessive; or a rule or device that limits movement.
+- retelegraph: A clever Victorian word coined by Charles Dickens meaning to communicate or signal something again—especially via a silent glance, nod, or subtle gesture across a room (as well as resending a telegraph message).
+- reticent: Quiet and unwilling to share your thoughts, feelings, or personal information with others.
+- retinue: (History, Castles & Travel) A 7-letter history word (from Old French retenir "to keep in service", cousin to retain and retainer) for the whole lively team of helpers, advisers, guards, and companions who travel everywhere alongside a king, queen, ambassador, or famous explorer!
+- retrocognition: Knowing about past events through psychic or extrasensory means rather than normal memory or learning.
+- retrophile: (Culture & Design) Someone who loves vintage styles, music, fashion, cars, and treasures from past decades or eras (from Latin retrō = "backward/past" + Greek -phile = "lover of").
+- reveal: (Discovery, Stories & Word Roots) A 6-letter discovery word (from Latin revelare = re- "back" + velum "veil/curtain", cousin to veil) meaning to pull back the curtain and show something that was hidden or secret—like uncovering a surprise painting, solving a mystery clue, or a sunrise revealing mountain peaks through morning mist!
+- revelation: A surprising and previously unknown fact that is suddenly made clear, or the act of uncovering a hidden secret.
+- reverence: (Character, Culture & Feelings) A thoughtful 9-letter word (from Latin reverentia "deep awe and respect", related to aware) naming a quiet, heartfelt feeling of deep respect and wonder—like whispering inside an ancient library, a sacred temple, or a towering old-growth forest!
+- reverie: A state of being pleasantly lost in dreamy, peaceful thoughts; a gentle daydream.
+- rhetoric: The art of speaking or writing persuasively and powerfully—or, sometimes critically, clever language that sounds impressive without real substance.
+- ridge: A long, narrow hilltop or mountain spine where two slopes meet at the top—or a raised line along a roof or wave.
+- rigging: (Ships, Theatre & Words) A 7-letter ropes-and-pulleys word (from Old Norse rigga "to lash and tie securely", cousin to rig and outrigger) for the whole web of strong ropes, cables, and pulleys that hold up a tall ship's masts and steer its sails—including vangs, sheets, and halyards!
+- rights: Moral or legal entitlements to have or obtain something, or to act in a certain way.
+- rigmarole: A long, complicated, and annoying set of steps or rules, or a rambling, confusing story.
+- rigour: Extreme thoroughness, care, and strict accuracy in thinking, testing, or following high standards.
+- rime: (Weather, Mountains & Word Roots) A 4-letter winter-weather word (from Old English hrīm "hoarfrost", cousin to Dutch rijm) naming thick, feathery white ice feathers that freeze onto tree branches, fences, and mountain peaks when freezing fog blows past!
+- roar: A deep, thunderous, powerful cry or sound made by a lion, ocean surf, storm, or roaring crowd.
+- robatayaki: A lively Japanese style of charcoal hearth-grilling in which chefs grill skewered seafood, chicken, and vegetables over open embers and pass them to diners on long wooden paddles.
+- Rodin Coil: A doughnut-shaped wire coil wound in a striking star pattern based on a repeating number sequence, explored by hobbyists and magnetics researchers.
+- rodomontade: Loud, dramatic boasting and empty big-talk—speaking like a cartoon superhero who claims they can move mountains when they are mostly full of hot air.
+- role: The function assumed or part played by a person or thing in a particular situation.
+- rookie: (Sports & Everyday) A first-year player on a sports team, a new police/military recruit, or anyone brand-new to a job—originally British soldiers' slang for "recruit" made famous by Rudyard Kipling in 1892!
+- rootedness: (Community & Nature) A warm, grounding word meaning "feeling deeply connected and anchored to where you belong"—like a giant gum tree whose deep roots hold steady in the soil through wind and drought, rootedness is the sense of belonging to a home, family, community, or place!
+- rosary beads: (Religion, History & Craft) A necklace-like loop of beads with a cross used by Christians (especially Catholics) to keep count of prayers while quietly thinking about key moments in the life of Jesus (literally "a rose garden of prayers", where the word bead originally meant "prayer"!).
+- Roseline: (Names, History & Geography) A graceful French and English name meaning "Little Rose"—and also the famous "Rose-Line" brass astronomical meridian strip running across the floor of Paris's historic Church of Saint-Sulpice!
+- routineer: (Habits & Thinking) A sharp word for someone stuck in a rigid routine—doing things the exact same mechanical way day after day simply because "that's how we've always done it", without fresh thought or curiosity!
+- rudimentary: Involving only the simplest, most basic first steps or principles—or still in an early, unfinished, and rough stage of development.
+- ruffian: A violent, brutal, lawless person—a street thug, bully, or rowdy outlaw.
+- rufflesome: Somewhat messy, wrinkled, or slightly untidy in appearance or mood.
+- rust: The flaky reddish-brown coating that forms on iron or steel when it gets wet and reacts with oxygen in the air.
+- rusty: Covered with reddish-brown rust, or out of practice at a skill you have not used for a long time.
+- ruth: Deep pity, tender compassion, or sorrow for someone else's suffering—the classic literary parent word behind ruthless ("without ruth") and ruthful ("full of ruth").
+- ruthful: A tender, poetic old word meaning full of pity, compassion, mercy, or sorrow (the direct opposite of ruthless and unruth).
+- SA spelling test: (Education) A well-known standardised spelling quiz created in South Australia that helps teachers find a student's spelling age and spot which letter patterns they need help with.
+- sabaism: The ancient religious practice of worshipping the stars, sun, moon, and planets.
+- sabby: (Early American & Maritime) An old American and sailor's way of saying and spelling "savvy"—meaning to know, understand, or catch on (from Spanish/Portuguese sabe = "do you know?", sharing its Latin root sapere with sage and Homo sapiens)!
+- sable: A small northern mammal valued for its dark, silky fur, or the rich dark brown or black colour of its pelt.
+- sabre: (History, Sports & Words) A sleek 5-letter word (spelled sabre in British and Australian English, from Hungarian szablya "cutting sword") naming a curved, single-edged cavalry sword—and also the fast, exciting Olympic fencing sword where points are scored with both the edge and the tip!
+- sacred pyramid: A monumental stone or earthen structure with a wide base tapering upward in steps or smooth triangular faces toward a summit—built independently by ancient civilisations across Africa, the Americas, Asia, Oceania, and Europe as tombs, temples, observatories, and sacred mountains.
+- sacrosanct: Considered so sacred, important, or deeply respected that it must never be harmed, questioned, or violated.
+- Sadducee: (History, Ancient Worlds & Words) An 8-letter ancient-history word (named after Zadok, the high priest of King Solomon's Temple, from Hebrew tsedeq "justice and righteousness") for a member of the wealthy priestly group in ancient Jerusalem who debated with the Pharisees over how ancient laws should be understood!
+- saeva indignatio: (Literature & Justice) A famous Latin phrase meaning "fierce indignation"—the burning, righteous anger against cruelty, hypocrisy, and injustice made famous by Gulliver's Travels author Jonathan Swift on his own Dublin gravestone!
+- saintly: (Kindness, Character & Word Roots) A gentle 7-letter goodness word (built from saint + -ly, from Latin sanctus "pure and sacred", cousin to sanctuary and sacred) describing a person who is extraordinarily kind, patient, forgiving, and helpful—always putting others' well-being first without ever bragging!
+- salmagundi: A lively literary and culinary word for a miscellaneous collection, medley, or potpourri—originally a 17th-century composed dish of chopped meats, anchovies, boiled eggs, vegetables, and savoury dressing.
+- salto: A clean, hands-free airborne flip or somersault performed in gymnastics, acrobatics, or diving.
+- salubrious: (Health, Nature & Words) A 10-letter healthy-air word (from Latin salus "good health and safety", cousin to salute and salutary) for a fresh, clean, wholesome place or climate—like a breezy mountain valley or sunny beach—that makes you feel healthy, happy, and full of energy!
+- salus populi suprema lex: A famous Latin motto meaning "the welfare of the people is the highest law"—stating that the safety, health, and well-being of citizens must always come first in government and law.
+- salutation: A gesture, word, or phrase used to greet someone warmly or respectfully when meeting or writing to them.
+- same-time ramp: (Traffic & Civil Engineering) A two-lane highway entrance ramp controlled by side-by-side traffic lights that turn green at the exact same moment, letting two cars merge onto the motorway together per cycle to keep traffic moving smoothly!
+- sammy-foozle: To trick, cheat, or make a complete fool out of someone.
+- sanctification: The act or spiritual process of making someone or something pure, holy, and dedicated to goodness and truth.
+- sanctify: sanctify — To make something holy, sacred, or deeply respected by setting it apart for a special purpose.
+- sanctuary: A sacred place of peace and worship, or a protected safe haven where people or wild animals are sheltered from harm.
+- sanitise: To clean and disinfect something thoroughly so germs are killed; also, to remove unpleasant parts from a story or report.
+- santur: A traditional Persian hammered dulcimer with a trapezoidal walnut wood body and dozens of metal strings struck with two light wooden mallets.
+- satiety: The comfortable, full feeling of having had enough food, drink, or pleasure so you no longer want any more.
+- satire: Writing, art, or comedy that uses humour, exaggeration, and irony to poke fun at foolishness, hypocrisy, or corruption in society.
+- saudade: A deep, bittersweet feeling of longing and nostalgia for someone or something you love that is absent or gone.
+- saxicavous: Having the ability to bore into, hollow out, or live inside holes in stone or rock.
+- scaffolding: A temporary framework of metal poles and wooden planks built beside a building so workers can safely reach high places—or temporary hints and support given by a teacher until a student can do a task alone.
+- scale-invariance: (Maths, Nature & Patterns) A clever 15-letter pattern word (combining scale "ladder/ruler" + invariance "not changing") naming a shape or number rule that looks the same even when you zoom way in or change your measuring ruler—like a fern frond whose tiny leaflets look just like the whole branch, or Benford’s Law working whether you measure rivers in kilometres or miles!
+- scatty: Forgetful, disorganised, and easily distracted, often acting in a slightly silly or scattered way.
+- sceadugenga: An Old English poetic word literally meaning "shadow-walker"—a mysterious, silent creature that moves through darkness and mist.
+- scepticism: A questioning attitude that doubts claims until solid proof or good reasons are shown—refusing to believe things blindly.
+- schema: A mental map, outline, or organised blueprint that helps the brain (or a computer database) sort and understand new information.
+- schmatte: An old, torn, or worn-out piece of clothing; a rag.
+- schmick: An Australian word meaning super neat, stylish, smartly dressed, or impressively slick and well put together.
+- schooner: (Sailing Ships, Skipping Stones & Australian Culture) An 8-letter water-skimming word (from a Scots word scoon meaning "to skim across water like a skipping flat pebble"!) naming a graceful, fast two-masted (or multi-masted!) sailing ship whose front mast is shorter than or equal to its main mast—and in Australia, a tall $425\text{ mL}$ glass at the pub!
+- science: (Discovery, Truth & Nature) A bright 7-letter word (from Latin scīre "to know, discern") naming the exciting adventure of asking questions about how the universe works, making careful observations, running fair tests, and updating our understanding whenever new evidence arrives!
+- scilicet: A formal legal and scholarly word meaning "namely" or "to wit", used to specify exact facts or details (often abbreviated sc.).
+- sciolist: Someone who pretends to have deep knowledge or expertise, but actually possesses only a shallow, superficial understanding of a subject.
+- scobberlotcher: A fantastic, rare 17th-century English word for a lazy idler or slacker who avoids work and lounges around when they should be busy.
+- scoff: To speak about someone or something in a scornfully mocking way that shows you think they are ridiculous.
+- scop: An Anglo-Saxon poet and harp-singer who composed and recited heroic stories, history, and songs of creation in great wooden halls before books were common.
+- scour: To scrub a dirty surface hard until it is bright and clean, or to search a place thoroughly from top to bottom.
+- scriptorium: A quiet writing room in an old monastery where monks carefully copied books by hand and painted colourful gold-leaf pictures in the margins before printing presses existed.
+- scurryfunge: To rush around frantically tidying up a messy house right before company arrives.
+- sea level: (Geography & Science) The average level of the surface of Earth's oceans between high and low tide—used worldwide as the zero starting point ($0\text{ metres}$) for measuring mountain heights, airplane altitudes, and ocean depths.
+- seamanship: (Ships, Ocean & Skills) A proud 10-letter word (combining seaman + -ship) naming the all-round skill, knowledge, and calm judgement needed to sail, steer, tie knots, read the weather, and keep a boat or ship safe on the sea!
+- secrecy: The practice of keeping information, plans, or actions hidden so only trusted people know about them.
+- sehnsucht: A deep, bittersweet longing for something far away or unknown that you cannot quite name.
+- seigniorage: (Money, History & Words) An 11-letter money-history word (from Old French seignor "ruler or lord", cousin to senior and senate) for the profit a government makes when it costs less to print a banknote or mint a coin than the dollar value stamped on its face!
+- seismic-isolation: Clever engineering that lets a building "float" or gently sway on flexible bearings during an earthquake—just like ancient Chinese wooden dougong brackets—so shaking ground does not crack the structure above.
+- selenographer: A scientist or mapmaker who studies and maps the surface of the Moon.
+- selenophobe: A person who has an intense, irrational fear of the Moon or moonlight.
+- self: A person's essential being that distinguishes them from others, especially considered as the object of introspection.
+- self-reliance: Relying on your own skills, judgment, and hard work to solve problems and stand on your own two feet—while still being a good neighbour.
+- selfless: (Kindness, Courage & Word Roots) An 8-letter caring word (built from self + -less "free from self-centredness") describing someone who thinks kindly about what others need first—like giving up the biggest slice of cake, helping a classmate carry heavy books, or volunteering to clean up after an event!
+- seminal moment: A hugely important turning point or early event that strongly shapes everything that happens afterward.
+- sentinel: A soldier or guard whose job is to stand and watch a specific area to prevent unauthorised access.
+- separative: (Grammar, Science & Formal) Tending to divide, part, or set things apart—and in grammar, a special word form (the separative case) that shows movement "away from" a place or source.
+- serein: A fine, gentle mist or light drizzle that falls from a clear, cloudless sky just after sunset.
+- seren: A gentle, light rain falling from a clear sky at twilight, or the Welsh word for a star.
+- serendipity: Finding something wonderful, helpful, or true by lucky accident while you were looking for something else.
+- serenity: (Feelings, Nature & Word Roots) A gentle 8-letter calmness word (from Latin serenitas "a clear, bright, cloudless sky") naming a deep, quiet feeling of peace and safety—like watching a still lake at sunrise under a clear blue sky with not a single storm cloud in sight!
+- servile: (Behaviour & History) Overly eager to obey, please, or bow down to powerful people in a way that gives up one's own self-respect—or relating to slavery and forced servitude (from Latin servus = "slave/servant")!
+- servility: (Ethics & Psychology) An overly submissive, fawning, or boot-licking attitude—giving up your own self-respect and independent voice just to please or obey someone powerful.
+- sesquipedalian: (Of a word) very long and multi-syllabled, or (of a person) fond of using big, complicated words.
+- seven circles theorem: (Geometry & Maths) A stunning geometric theorem discovered in 1974: arrange six circles of any sizes in a closed necklace touching a central circle (7 circles altogether), then draw three lines across the central circle connecting opposite touching points—all three lines always cross at one exact point!
+- sexual-dimorphism: The noticeable differences in look, size, or colour between males and females of the same animal or plant species—like a peacock's bright tail compared to a peahen's brown feathers, or a lion's mane.
+- sexy: Physically attractive and alluring—or, informally, sleek, exciting, glamorous, and stylish.
+- sfumato: A soft, dreamy painting technique invented by Leonardo da Vinci where colours and shadows melt together smoothly like drifting smoke, leaving no harsh lines.
+- shahada: (World Religions & Culture) The sacred two-part declaration of faith in Islam—an Arabic statement meaning "There is no god but God, and Muhammad is the Messenger of God", which is the First Pillar of Islam and appears in flowing white Arabic calligraphy on the Flag of Saudi Arabia!
+- shard: (Archaeology, History & Words) A 5-letter treasure-clue word (from Old English sceard "a cut or broken piece", cousin to shear and share) for a sharp piece of broken glass or pottery—which archaeologists love finding underground because ancient clay pottery pieces never rot and tell stories from thousands of years ago!
+- sharpshooter: A person who is exceptionally skilled at shooting accurately at distant targets; an expert marksman.
+- shaver: (Colloquial & History) An old-fashioned, affectionate word for a lively young boy or lad ("a little shaver"), as well as a sharp, shrewd bargainer (and literally, an electric or manual razor)!
+- shipshape: Super neat, tidy, well-organised, and ready for action—like a boat where every rope is coiled and every hatch is battened down.
+- shiro gumi: The "White Team" in Japanese school sports festivals (undōkai) and NHK's famous New Year's Eve Kōhaku Uta Gassen singing competition, paired against the Red Team (aka-gumi).
+- shope: Either the old poetic past tense of "shape" (meaning "shaped" or "created"), or a famous "ghost word" that sneaked into old dictionaries when printers misread a line of medieval poetry.
+- side: (Everyday Language & Shapes) A basic, versatile 4-letter word meaning the left or right part of something (like the side of your body or the side of a road), one of the flat edges of a shape (like the four sides of a square), or one team or viewpoint in a game or debate!
+- siderodromophobe: A person who has an intense fear of travelling by train or being near railways.
+- Sierpinski triangle: A famous mathematical fractal pattern made by taking a triangle, cutting out the middle upside-down triangle, and repeating that exact pattern inside every remaining triangle forever.
+- Siliguri Corridor: (Geography & World Affairs) A famous, super-narrow strip of land in northern India—only about 22 kilometres (14 miles) wide at its tightest point—often called the "Chicken's Neck", which connects the main body of India to its eight northeastern states while squeezed right between Nepal, Bangladesh, Bhutan, and Tibet!
+- silviculture: (Trees, Science & Earth) A thoughtful 12-letter science word (from Latin silva "forest" + cultūra "caring, growing") naming the art and science of growing, tending, and renewing healthy forests—choosing which young trees to plant, how much sunlight they need, and how to care for woodlands over decades!
+- simple layer tier: epistemic — Relating to knowledge. epistemic
+- singularity: The quality of being completely unique and one of a kind, or a point in space or science where normal rules break down.
+- sinistrorse: Moving, turning, or spiralling toward the left, or written from right to left across a page.
+- sistrum: An ancient Egyptian and classical musical rattle made of a U-shaped metal frame with loose jingling bars or rings that shimmer when shaken.
+- sithence: A stately old English word meaning since—either "from that time onward" or "seeing that / because" (the direct historical ancestor of our modern word since).
+- six circles theorem: (Geometry & Maths) A magical geometric rule discovered in 1974: draw any triangle, tuck a circle into one corner, then tuck a second circle next to it in the second corner, and keep going around the triangle—on the sixth circle, it always closes the loop and touches the very first circle perfectly!
+- sixth sense: A keen, fast inner feeling or intuition that helps you notice something without seeing or hearing it—or in science, your body's built-in "sixth sense" (proprioception) that knows where your arms and legs are even with your eyes closed.
+- skedaddle: (Fun Words, Stories & History) A 9-letter bouncy-escape word (made famous in 1861 from Scottish dialect skedaddle "to scatter and dash off", cousin to vamoose) for scrambling away super fast in a playful hurry—like squirrels dashing up an oak tree when a puppy barks!
+- skein: (Crafts, Nature & Poetry) A graceful 5-letter word (from Old French escaigne "coil of thread") with two wonderful meanings: a neat, twisted loop of yarn ready for knitting or dyeing, and a V-shaped flock of wild geese flying high across the sky like a trailing thread!
+- skipper: The captain of a boat, yacht, or small ship, or the person in charge of a vessel on the water.
+- skirmisher: A fast-moving, lightly armed soldier sent ahead of a main army to scout, probe, and fight in small, quick clashes.
+- slander: Saying false, mean things out loud about someone in order to ruin their good name and reputation.
+- slantindicular: A wonderfully playful, humorous word meaning slanting, tilted, crooked, or diagonal—formed by mashing together slanting and perpendicular.
+- sleep-onset: (Sleep Science & Health) The exact moment or transition when you cross from being awake into being asleep (studied in sleep labs as the start of Stage 1 sleep).
+- sleepy: (Rest, Health & Word Roots) A 6-letter cosy-rest word (from Old English slæpig "ready for sleep", cousin to sleep and slumber!) describing that warm, heavy-eyelid feeling when your brain and muscles are ready to curl up under a blanket for a good night's sleep—or a quiet, peaceful little country town where nothing rushes!
+- sliver: (Nature, Crafts & Words) A 6-letter tiny-piece word (from Old English slifan "to split or slice", cousin to slice and slit) for a very thin, narrow strip or tiny piece—like a skinny crescent moon in the night sky, a wafer-thin slice of apple, or a whisper-thin ribbon of wool ready to be spun into yarn!
+- sloop: (Sailing Boats, Ocean Voyages & Word Roots) A 5-letter gliding-boat word (from Dutch sloep "to glide smoothly", cousin to slip!) naming a fast, nimble sailboat with just one tall mast in the middle and two triangular sails—the classic single-masted cousin to the two-masted yawl and ketch!
+- slubberdegullion: A wonderfully dramatic, old-fashioned 17th-century comic insult meaning a filthy, messy, slovenly, or good-for-nothing person.
+- slumgullion: A hearty, rustic, or thin watery stew made by simmering whatever meat, potatoes, and vegetables are on hand—a classic American frontier and camp-cook word.
+- snickersnee: A colourful old nautical and theatrical word for a large knife or short cutlass—and also cut-and-thrust knife fighting (made famous in Gilbert & Sullivan's The Mikado).
+- snod: A crisp Scottish and Northern English word meaning smooth, neat, tidy, trim, or sleek (or as a verb, to tidy up or trim neatly).
+- snollygoster: (American History & Politics) A colourful 19th-century American word for a clever, slick, but untrustworthy politician or person who cares only about personal gain rather than principles—famously loved by President Harry S. Truman!
+- snoose: A regional Upper Midwestern and Pacific Northwest American word for moist powdered snuff or dipping tobacco, borrowed from Swedish and Norwegian snus.
+- soapbox: (Speaking, History & Everyday Expressions) A colourful 7-letter word (originally a sturdy wooden crate used to ship bars of soap!) naming a makeshift platform someone stands on to give a passionate speech in public—or any chance someone takes to share strong opinions aloud!
+- soba: Thin, nutty-flavoured Japanese noodles made from buckwheat flour, served either chilled on a bamboo tray with dipping sauce or in hot broth.
+- sociable: (Friendship, People & Word Roots) A friendly 8-letter people word (from Latin sociabilis "companionable", cousin to social, society, and associate) describing a person or animal that enjoys talking, sharing, playing, and spending warm, welcoming time with others!
+- solastalgia: Sadness and homesickness you feel when the place you love is being damaged or changed around you—even though you have never moved away.
+- solenoid: A cylindrical coil of wire that acts like a magnet when electricity flows through it, often used as an electric switch or valve.
+- soleus: (Anatomy) The broad, powerful flat muscle deep in the back of the lower leg (beneath the upper calf muscle) that connects to the Achilles tendon and keeps you balanced upright when standing, walking, or running.
+- solidarity: Unity and mutual support among people who share common goals, interests, or struggles.
+- solitude: The state of being alone, often in a peaceful and quiet way.
+- solvent: A liquid (such as water, alcohol, or acetone) that dissolves another substance to form a solution; in money matters, able to pay all one's debts.
+- somen: Very thin, delicate white Japanese wheat noodles, usually served ice-cold in summer with a light dipping sauce.
+- somersault: An acrobatic movement in which a person turns their body completely head over heels in mid-air or on the ground and lands on their feet.
+- somnolence: (Formal & Medical) A state of strong sleepiness, drowsiness, or heavy-lidded tiredness—the warm, foggy feeling right before falling asleep.
+- somnolent: (Formal & Literary) Sleepy, drowsy, or heavy-eyed—or describing a quiet, warm place or sound (like the hum of bees on a summer afternoon) that makes you feel sleepy.
+- sonder: The sudden realisation that every random stranger passing by is living a life just as rich, complex, and real as your own.
+- sophrosyne: Healthy balance and self-control—having a calm, clear, sensible mind that avoids extremes and keeps life in harmony.
+- soporific: (Medicine & Formal) Making you feel sleepy or causing deep sleep (such as warm herbal tea, a soothing lullaby, a long monotonous speech, or a sleeping pill)—also used as a noun for a sleep-inducing medicine.
+- soroban: The traditional Japanese counting frame with wooden beads that slide up and down on thin rods, famous for helping people do rapid mental math.
+- sotter: A cosy Cumbrian and Northern English dialect word meaning to simmer, bubble gently, or boil softly (like thick porridge over a low fire)—or to potter about in a slow, unhurried way.
+- soul-mate: (Friendship, Stories & Words) An 8-letter kinship word (coined in 1822 by poet Samuel Taylor Coleridge from soul and mate "companion who shares your meal") for a best friend or life partner who understands your thoughts, jokes, and heart so naturally that being together feels effortless!
+- Southern Cross: (Astronomy & Culture) The famous, brilliant four-star cross constellation of the southern hemisphere sky (officially named Crux)—used to find due south at night and featured on the flags of Australia, New Zealand, and several Southern Hemisphere nations.
+- Southwick Jog: (Geography & History) The famous little square notch sticking down into the otherwise straight northern border of Connecticut around the town of Southwick, Massachusetts—created in 1804 to settle a 162-year-old colonial surveying mistake over the Congamond Lakes!
+- sovereign: (Government, Law & Coins) A supreme ruler (such as a king or queen), OR a country or person that is completely independent and governs itself, OR the famous British solid-gold Sovereign coin first minted in 1489 (from Latin super = "above", with a famous extra g added by Renaissance scribes who thought of reign)!
+- sovereignty: The supreme authority of a country or people to govern themselves independently without outside interference.
+- space-atmosphere boundary: (Earth & Space Science) The high-altitude transition zone where Earth's blanket of air (atmosphere) thins out completely and merges into outer space (conventionally marked at 100 kilometres altitude).
+- spanghew: A vivid old Scottish and Northern English dialect verb meaning to throw, fling, or launch something forcefully high into the air.
+- spasm: (Medicine & General) A sudden, involuntary tightening or cramp of a muscle that you cannot control (such as a leg cramp, eyelid twitch, or stomach cramp)—or a sudden, brief burst of coughing, emotion, or energy.
+- spearhead: (Leadership, History & Words) A 9-letter lead-the-way word (from Old English spere "spear" and heafod "head", cousin to spar and captain) for the sharp, focused tip at the front—or a person or team who leads an exciting community project, charity drive, or scientific discovery from the very front!
+- speciation: (Nature, Animals & Science) A 10-letter evolution word (coined in 1906 from Latin species "a distinct kind or look", cousin to special and specimen) for the gradual natural process by which one group of plants or animals splits over many generations into two separate species that no longer mix!
+- Spectre: A remarkable 13-sided (or curved-edge 14-sided) geometric tile discovered in 2023 that covers an infinite surface without ever repeating its pattern and without ever needing to be flipped upside down.
+- speleologist: A scientist who explores and studies caves and underground cave systems.
+- spice: (Cooking, History & Words) A 5-letter kitchen-treasure word (from Old French espice and Latin species "precious kinds of wares", exact twin cousin of species and special!) for fragrant seeds, bark, roots, and pods—like vanilla, cinnamon, ginger, cardamom, and nutmeg—that fill kitchens and stories with delicious warmth and aroma!
+- spiflicate: A wonderfully dramatic, playful old word meaning to confound, silence, astound, or utterly fluster someone (or humorously, to crush or squash).
+- spindle: (Crafts, Science & Machines) A versatile 7-letter word (from Old English spinel, from spinnan "to spin") naming the slender, pointed wooden rod used for thousands of years to twist fluffy wool or cotton into strong thread—and also a spinning axle in machines or the tiny protein "ropes" inside living cells that separate chromosomes when a cell divides!
+- spiral: (Geometry, Space & Word Roots) A 6-letter winding word (from Greek speira "coil or wreath", cousin to spire) naming a curve that winds round and round a central point while moving steadily outward or upward—like a snail shell (caracol), a whirlpool, or a giant spiral galaxy!
+- splinter: (Nature, Science & Words) An 8-letter sharp-piece word (from Dutch splinter "a thin piece split off", cousin to split and splint) for a tiny, pointy sliver of wood or glass that breaks off when a stick snaps—or when a beam of sunlight splits into rainbow colours through a crystal prism!
+- spontaneity: Doing something naturally and joyfully on the spur of the moment without stiff planning or rehearsal.
+- sportsmanship: (Games, Fairness & Character) A 13-letter fairness word (built from sport "play" + man + -ship "skill/spirit") naming playing fair, following the rules honestly, encouraging teammates, helping up a fallen player, and shaking hands cheerfully whether you win or lose!
+- sprezzatura: Making something really difficult look completely effortless and natural—as if you barely tried at all, even though you practised hard behind the scenes.
+- springald: An old-fashioned literary word for a lively young man or youth—and historically, a medieval catapult-like siege engine that flung heavy bolts and stones.
+- squabble: A noisy argument about something unimportant; to argue noisily over a petty matter.
+- squalor: (Sociology & Literature) Extreme dirtiness, filth, and miserable living conditions caused by severe poverty, abandonment, or neglect.
+- squawk: (Birds, Aeroplanes & Sound Words) A 6-letter sound-blend word (mixing squall + squeak!) naming the loud, raspy "KAAAWK!" a sulfur-crested cockatoo or startled heron lets out from a treetop—and in aeroplane cockpits, the secret 4-digit radio code pilots "squawk" on their radar transponder so air traffic controllers can spot them safely in the sky!
+- stag: (Animals, Myths & Word Roots) A 4-letter woodland word (from Old English stagga "male deer") naming an adult male deer with branching antlers—the proud, crowned partner of the hornless hind!
+- stagnation: A state where water, air, business, or personal growth stops moving or improving and becomes stale and lifeless.
+- stare decisis: A core legal rule meaning "to stand by things decided"—requiring judges to follow earlier court decisions when judging similar cases so the law stays fair, steady, and predictable.
+- stations of the cross: (Religion, Art & History) A series of fourteen pictures, carvings, or plaques found around the walls of churches or along outdoor pilgrimage paths, showing fourteen key moments on Jesus's final walk carrying the cross—where visitors pause to pray and reflect at each stop.
+- Statue of Liberty: (Monument & History) The colossal green copper statue standing on Liberty Island in New York Harbor, gifted by France to the United States in 1886—holding a golden torch above her head and a tablet inscribed JULY IV MDCCLXXVI (4 July 1776) as a universal symbol of freedom and welcome.
+- statuesque: (Art, Poise & Word Roots) A 10-letter art-and-posture word (from Latin statua "standing figure" + -esque, cousin to stand and stature) describing someone who is tall, graceful, and dignified—looking as poised and impressive as a classical marble sculpture!
+- steadfast: (Loyalty, Courage & Word Roots) A sturdy 9-letter loyalty word (from Old English stedefæst = stede "place" + fæst "firm"—literally "standing firm in your place", cousin to stand, homestead, and fasten!) describing a loyal friend, brave helper, or deep-rooted tree that stays steady, trustworthy, and true no matter how hard the wind blows!
+- steadfast lover: (Feelings, Stories & Words) A 14-letter rock-solid phrase (steadfast lover, from Old English stedefæst "standing firmly in place", cousin to homestead and fasten) for a loyal, dependable partner or friend who stands right beside you through sunny days and stormy weather without ever wavering!
+- steed: (Animals, Stories & History) A noble 5-letter word (from Old English stēda "spirited horse", related to stud and stand) naming a fast, strong, spirited riding horse—especially a knight's trusty warhorse or a hero's loyal mount in classic adventure stories!
+- stereotomy: The geometry and craft of cutting solid stone blocks or timber pieces so their angled faces fit together like a three-dimensional jigsaw puzzle—seen in stone arches, Gothic vaults, and Inca walls like Ollantaytambo.
+- stipend: (History, School & Money) A 7-letter pay-and-study word (from Latin stips "small coin" and pendere "to weigh out on a scale", originally the silver and bronze wages paid to Roman soldiers!) for a steady, regular living allowance given to a student researcher, intern, or trainee so they can focus on learning and good work!
+- stoic: stoic — Calm and steady during pain, trouble, or hardship without complaining or showing strong emotion.
+- stoichedon: An ancient Greek style of carving stone inscriptions where every single letter is lined up in neat vertical columns and horizontal rows like a grid.
+- stoicism: The ability to stay calm, brave, and patient during pain or hardship without complaining—also an ancient Greek philosophy teaching self-control and wisdom.
+- stomach-ache: (Health & Everyday) A pain or uncomfortable ache in your stomach or tummy—often caused by indigestion, eating too quickly, mild illness, or nervousness.
+- storm-petrel: (Ocean Birds, Exploration & Words) An 11-letter ocean-explorer word (storm-petrel, named after Saint Peter because they seem to dance right on top of sea waves, and called vandelas by old Portuguese sailors!) for the smallest of all sea birds—tiny, brave ocean travellers that spend nearly their whole lives gliding over wild open seas!
+- stoutherie: An old Scottish word for theft, robbery, or stolen goods and plunder.
+- strategic-ambiguity: The practice by a country or organisation of being intentionally unclear about its intentions to keep rivals guessing.
+- strategy: A careful, big-picture plan designed to achieve a major long-term goal—especially when resources are limited or obstacles exist.
+- stratosphere: (Meteorology & Earth Science) The second layer of Earth's atmosphere, lying above the troposphere from roughly 12 to 50 kilometres high—calm and storm-free, and home to the ozone layer that shields life on Earth from harmful ultraviolet sunlight.
+- stridulation: The rhythmic chirping, buzzing, or sawing sound made by insects like crickets and grasshoppers when they rub two body parts together.
+- stultify: To make someone feel bored, dull, and drained of energy or creativity—or to make an idea or effort look foolish and pointless.
+- stylus: A pointed, pen-shaped tool used for writing on wax tablets, engraving, or tapping cleanly on touchscreens and record grooves.
+- subalpine: The cool mountain forest zone just below the treeline—where hardy trees like snow gums, firs, and larches still grow amid winter snow.
+- subject: (Everyday, Grammar & Law) As a noun, the topic being discussed or studied (like math or history), the person or thing doing the action in a sentence, or a citizen under a king or queen; as a verb, to put someone or something through an experience or rule (literally "placed under", from Latin sub- + iacere).
+- subjugation: The act of bringing a person, group, or nation under complete control and domination, stripping away their freedom.
+- sublunary: Beneath the moon—an old poetic and philosophical word for everything belonging to our changing, everyday earthly world rather than the eternal stars above.
+- suborbital: (Aerospace) Describing a rocket or spacecraft flight that reaches space (above 100 kilometres) on a curved up-and-down arc without going fast enough sideways to circle all the way around Earth in orbit.
+- suborder: (Biology) A major subgrouping within a biological order—for instance, snakes (Serpentes) form a suborder inside the larger order of scaled reptiles (Squamata).
+- subterranean: Existing, occurring, or built beneath the surface of the earth; underground.
+- succinct: Expressed clearly and completely in very few words, with nothing wasted.
+- succulent: A plant with thick, fleshy leaves or stems that store water; as an adjective, juicy and delicious to eat.
+- Suffolk: (Geography & History) A historic coastal county in eastern England (East Anglia)—whose ancient Anglo-Saxon name literally means "the Southern Folk" (Sūþfolc, paired with Norfolk = "Northern Folk"), and home to Dunwich, Suffolk, the English coastal town after which Dunwich on North Stradbroke Island was named in 1827!
+- suffrage: (Civics, History & Word Roots) An 8-letter democracy word (from Latin suffragium "voting tablet or shout of support", cousin to fragment and break) naming the right of grown-up citizens to vote in elections and help choose how their community and country are run!
+- sui generis: Completely unique and one of a kind—so different from everything else that it belongs in a category all by itself.
+- sukiyaki: A famous Japanese hot-pot dish of thinly sliced beef, grilled tofu (yakidofu), noodles, and vegetables simmered together at the table in a sweet-savoury soy broth.
+- sulcus: (Brain, Science & Words) A 6-letter brain-and-earth word (from Latin sulcus "a neat furrow drawn by a farm plough", cousin to vallecula) for one of the winding valleys and grooves folded across the surface of your brain that give your thinking cortex extra room to pack in billions of neurons!
+- summit: The very highest point of a mountain—or an important high-level meeting between world leaders.
+- summon: (Law, Leadership & Word Roots) A 6-letter action word (from Latin submonere "to remind quietly", cousin to mind and remonstrate) meaning to call someone to come—such as a judge calling a witness to court, a leader calling a meeting, or gathering up all your courage and strength inside yourself!
+- sundowner: (Australian History, Culture & Everyday Words) A colourful 9-letter Australian bush word (combining sundown + -er) naming a wandering bushman in the 1800s who cleverly arrived at an outback sheep station right at sunset—just in time for dinner and a bed, but too late to be given work—or a relaxing drink enjoyed as the sun goes down!
+- sundwudu: An Old English poetic word for a ship—literally meaning "sea-wood," picturing a wooden boat gliding across the ocean like a floating tree.
+- sunshower: A brief, light shower of rain that falls while the sun is shining brightly.
+- superficial: (Science, Thinking & Word Roots) An 11-letter surface-and-depth word (from Latin superficialis = super- "above" + facies "face/surface", cousin to surface and face) with two helpful meanings: in science and medicine, located right near the outside skin or top layer (like a tiny superficial paper cut); and in thinking and friendships, staying only on the outside without exploring deeper truths or feelings!
+- superlunary: Above the moon—an old poetic and philosophical word for the starry heavens beyond the Moon, once believed to be eternal, pure, and untouched by earthly change.
+- supersonic: Involving or moving at a speed faster than the speed of sound in air, creating a sharp sonic boom.
+- supervocalic: A logological word for an English word that contains all five vowels (a, e, i, o, u)—most famously the select group of words where a, e, i, o, u appear once each in strict alphabetical order (such as abstemious and facetious).
+- suppletion: (Grammar & Word History) A fascinating grammar word for when a single word builds its different forms out of completely unrelated root words—like go → went (where went originally came from the verb wend!), good → better → best, or am → is → was → been!
+- supplicate: (Speaking, History & Word Roots) A 10-letter classical word (from Latin supplicare "to bend down and ask", cousin to supple and apply) meaning to ask or plead for something very humbly and earnestly—like a citizen presenting an urgent petition for mercy or help!
+- supplication: A humble, deeply earnest prayer or formal request—asking with full sincerity and respect for mercy, help, or justice.
+- suppression: The act of forcibly putting an end to something, or preventing the development or expression of a signal.
+- surfactant: A substance that reduces the surface tension of water so it spreads easily and lifts oil and dirt away.
+- surjectivity: A math property meaning that a rule or number pattern eventually lands on every single target number without leaving any out forever.
+- surreptitious: Done, made, or acquired by stealth; kept secret, especially because it would not be approved of.
+- suspiration: A long, deep sigh or the act of breathing deeply out with emotion.
+- susurrous: Full of soft whispering, murmuring, or gentle rustling sounds.
+- susurrus: A soft whispering, murmuring, or rustling sound, like wind blowing gently through tree leaves.
+- svengali: A person who exercises intense, dominating, or manipulative psychological control over another person, shaping their actions or career from behind the scenes (named after the hypnotist villain in the 1894 novel Trilby).
+- swagman: (Australian History, Songs & Culture) A famous 7-letter Australian history word (combining swag "rolled-up bush bedroll" + man) naming a travelling worker in the 1800s and early 1900s who walked from farm to farm across the Australian outback carrying everything he owned rolled up in a blanket over his shoulder!
+- swain: An old-fashioned poetic word for a young country man, shepherd, or devoted lover and suitor.
+- swankey: A regional Pennsylvania Dutch word for a cool, tangy harvest drink made of water, molasses, vinegar, and ginger (related to switchel)—and in Scottish dialect, a word for thin small beer or being nimble and lively.
+- swingle-tree: (Farming, Horses & Engineering) A clever, traditional farming word for the swinging wooden crossbar attached behind a working horse—it connects the horse's shoulder straps (traces) to a plough, wagon, or harrow, rocking back and forth with each step so the straps never rub the horse's sides sore!
+- swingletree: A pivoted wooden or metal crossbar behind a working horse that balances the pull of its harness straps on a plough or cart.
+- swink: To work very hard or toil strenuously at a difficult task.
+- sybarite: A person who loves luxury, sensual pleasure, fine food, and sumptuous comfort above all else.
+- Sydney Harbour Bridge: (Landmark & Engineering) The iconic, giant steel arch bridge spanning Sydney Harbour (Port Jackson) in Sydney, Australia—opened in 1932, nicknamed "The Coathanger", and forming one half of Sydney's famous harbour duo alongside the Sydney Opera House.
+- Sydney Opera House: (Landmark & Architecture) The world-famous performing arts centre on Bennelong Point in Sydney Harbour, designed by Danish architect Jørn Utzon and opened in 1973, instantly recognisable by its gleaming white sail-shaped roof shells.
+- symbiosis: A close, long-term relationship between two different living things—or two people or groups—living and working together closely, often helping each other survive.
+- symmetry: Balanced, matching proportions—such as two halves of a butterfly's wings or a snowflake that mirror each other identically.
+- sympoiesis: Creating and growing together—how living things like corals, fungi, and forest trees build and sustain life as a team rather than all alone.
+- symposium: A lively gathering where people share food, drink, or thoughtful ideas—or a conference where experts discuss an interesting topic together.
+- synergy: Working together so effectively that the combined result is stronger and better than what each person or part could achieve alone ($1 + 1 > 2$).
+- synthesis: Combining different ideas, parts, or ingredients together to create a single, connected, new whole.
+- synthesise: (Science, Thinking & Music) A creative 10-letter building word (from Ancient Greek sýnthesis = syn- "together" + thesis "placing", cousin to thesis and do) meaning to bring separate pieces, ideas, ingredients, or musical sounds together into a brand-new, working whole—like combining clues from different books into one clear answer or mixing notes on a synthesiser!
+- syzygy: A straight-line lineup of three space bodies—like the Sun, Earth, and Moon during a total eclipse.
+- table-talk: Relaxed, interesting, and lively conversation shared among friends and guests around the dinner table.
+- taciturn: Naturally quiet and inclined to say very little in conversation.
+- taciturnity: The habit of saying very little; natural quietness and reserve in conversation.
+- tackle: (Sailing, Sport & Words) A 6-letter pulley-and-action word (from Middle Low German takel "ship's hoisting gear", cousin to take) for (1) a clever system of ropes and pulley-wheels that lets one person lift a super-heavy anchor or hold down a sailboat's boom (vang and vangee), (2) fishing or rugby gear, and (3) bravely stepping up to solve a tricky problem!
+- tailoring: The skilled craft of cutting, shaping, and sewing fabric so a suit, coat, or dress fits a person's body like a second skin.
+- tallit: (Culture, Faith & Textiles) A meaningful 6-letter Hebrew word (טַלִּית tallit, from a root meaning "to cover or shelter") naming the white-and-striped fringed prayer shawl worn over the shoulders during Jewish morning prayers!
+- tangible: Something real and solid that you can physically touch, see, or clearly measure—not just an idea or wish.
+- tannia: (Plants, Farming & Word Roots) A 6-letter tropical food-and-plant word (from the Indigenous Carib language taya) naming the bumpy, nutty-tasting underground root of an "elephant-ear" plant (Xanthosoma)—the exact same yummy tropical vegetable called yautia in Puerto Rico and malanga in Cuba!
+- tapestry: A thick, heavy wall hanging woven with colourful threads to show detailed pictures or patterns—or a rich combination of many connected stories and parts.
+- taphephobe: A person who has an intense, terrifying fear of being buried alive.
+- Tariq’s Mountain: (Geography & History) The literal English translation of "Gibraltar" (from Arabic Jabal Ṭāriq = "Mountain of Tariq")—the giant $426\text{-metre}$ limestone rock guarding the narrow entrance between the Atlantic Ocean and the Mediterranean Sea, named after General Tariq ibn Ziyad who landed there in 711 CE!
+- taro: (Plants, Pacific Voyages & Word Roots) A 4-letter ocean-voyager plant word (brought into English in 1769 from Tahitian and Māori taro!) naming a giant heart-shaped "elephant-ear" plant (Colocasia esculenta) whose purple-speckled underground root was carried across the Pacific Ocean in ancient Polynesian sailing canoes—and is steamed into delicious Hawaiian poi, Pacific palusami, and creamy taro treats!
+- tatterdemalion: Someone wearing very ragged, torn, and worn-out clothes, or something scruffy and falling apart in shreds.
+- tautology: Saying the exact same thing twice in different words—or a statement that is automatically true no matter what happens (like "either it will rain tomorrow or it won't").
+- taxonomy: (Science, Nature & Organising) An 8-letter sorting-and-naming word (coined in 1813 by Swiss botanist Augustin de Candolle from Greek taxis "neat arrangement" and nomos "rule", cousin to syntax and astronomy) for the science of grouping and naming all living plants, animals, and fungi—or organising any big library of ideas so everything is easy to find!
+- telemetry: Automatically measuring data from far away—like a spacecraft's temperature or a tagged whale's location—and sending it wirelessly to a receiver for monitoring.
+- telluric: Relating to, coming from, or belonging to the physical Earth and its soil or electric currents.
+- temenos: A sacred enclosed space or sanctuary—originally an ancient Greek temple precinct marked off from the everyday world, and in psychology a safe, protected space where a person can be completely themselves without fear.
+- temerity: Reckless boldness or nerve—daring to do or say something risky or disrespectful without worrying about the consequences.
+- temperament: (Personality, Feelings & Word Roots) An 11-letter personality word (from Latin temperamentum "balanced mixture", cousin to temper and temperature) describing the natural, steady way a person or animal behaves, reacts, and feels across time—unlike a passing mood that changes in an hour!
+- tempest: A violent, dramatic storm with howling winds, heavy rain, thunder, and lightning.
+- tenacious: (Nature, Effort & Word Roots) A determined 9-letter holding-on word (from Latin tenax "holding fast", cousin to retain, maintain, and tendon) describing someone or something that keeps a strong, steady grip and never gives up—like a sea limpet clinging tightly to an ocean rock through crashing waves or a curious student sticking with a tricky puzzle until it clicks!
+- tenacity: Firm determination and persistence—holding on tightly to a goal and refusing to give up even when things get tough.
+- tenebrism: A dramatic style of painting where almost the whole picture is wrapped in deep, velvety darkness and one bright beam of light makes the main figures stand out sharply.
+- tenet: An important basic belief or rule that a group, philosophy, or profession holds onto and follows.
+- tenure: The right to hold a job, position, or piece of land—or the total length of time someone stays in an important role.
+- Teotihuacan: The vast, ancient ruined city near Mexico City ("the birthplace of the gods"), famous for the Avenue of the Dead and the monumental stepped Pyramids of the Sun and Moon.
+- tepefaction: The act or process of making something lukewarm, or the state of being lukewarm.
+- tepid: Only slightly warm (lukewarm)—or showing very little excitement, interest, or enthusiasm.
+- teppanyaki: A style of Japanese cooking in which meat, seafood, noodles, and vegetables are grilled right in front of diners on a large, flat iron hotplate.
+- tergiversant: (Formal & Politics) Evasive, slippery, or changing sides and loyalties—turning your back on promises or dodging straight answers (literally "turning one's back repeatedly", from Latin tergum = "back" + vertere = "to turn").
+- teriyaki: A Japanese style of grilling or broiling meat, fish, or chicken brushed with a sweet-savoury soy and mirin glaze that gives it a shiny finish.
+- terrestrial surface: (Earth Science) The solid outer ground and dry land of planet Earth—the interface between the rocky earth beneath our feet (lithosphere) and the air above us (troposphere).
+- terroir: (Food, Nature & Geography) A rich 7-letter French word (from Latin terra "earth, land") naming the special combination of soil, sunshine, rainfall, hillside slope, and local tradition that gives foods and drinks—like apples, cheese, tea, coffee, or wine—a unique flavour you can't copy anywhere else on Earth!
+- terse: Using very few words in a sharp, direct, and sometimes slightly abrupt or impatient way.
+- tessellation: A repeating pattern of geometric shapes—like tiles, triangles, or hexagons—that fit together completely flat with no gaps or overlaps.
+- tessitura: The main range of notes in which most of a song or vocal part is written, where a singer's voice sits most comfortably.
+- Tetragrammaton: The four sacred Hebrew letters (YHWH) forming the personal name of God in the Hebrew Bible.
+- textile: (Crafts, History & Words) A foundational 7-letter word (from Latin texere "to weave", the exact same root as text and architect!) naming any cloth or fabric made by weaving, knitting, or felting threads together—from cozy wool blankets and crisp cotton shirts to high-tech spacesuits!
+- textualism: (Law, Books & Words) A 10-letter reading-closely word (from Latin textus "woven fabric or written text", cousin to textile and texture) for the rule that judges and readers should stick closely to the exact words actually written on the page rather than guessing at secret thoughts behind them!
+- thanatologist: A specialist who studies death, the process of dying, and how people cope with grief and loss.
+- the-shorthand-peaks: (Poetic & Geographical) High, jagged mountain summits standing along the skyline like crisp, compressed strokes of stenographic shorthand—marking Earth's highest terrestrial peaks below the open sky.
+- theodicy: The philosophical effort to explain why bad things and suffering happen in a world created by an all-good, all-powerful God.
+- theophany: A moment in myth or religion when a god or divine presence visibly appears to human beings—such as in a burning bush, a column of cloud, or a sudden shaft of light.
+- thermodynamics: The branch of physics that studies heat, temperature, energy, and how heat turns into useful movement or work.
+- thermosphere: (Earth & Space Science) The fourth layer of Earth's atmosphere, stretching from about 85 kilometres up to 500–1,000 kilometres—home to the Northern and Southern Lights (auroras), the 100-km edge of space, and the International Space Station (where thin gas atoms reach extreme temperatures from solar radiation, though the air is too sparse to feel hot).
+- thewless: Lacking physical strength, mental energy, or courage; weak, spiritless, or timid.
+- thiasos: A joyful, lively group celebrating together with music, dance, and shared festive spirit.
+- thither: An old-fashioned literary word meaning "to or toward that place" (the directional partner of there, just as hither means "to here" and whither means "to where").
+- thole: A noble Old English and Scottish word meaning to endure, bear patiently, suffer, or put up with hardship without breaking (the direct Germanic cousin of Latin tolerate).
+- threshold: The strip of wood or stone at the bottom of a doorway—or the exact level or point at which something starts to happen or change.
+- thrush: A medium-sized woodland songbird with a speckled breast, famous for its loud, clear, flute-like singing.
+- tidal disruption event: A dramatic cosmic event in which a star gets too close to a supermassive black hole and is violently stretched and torn apart by the black hole's immense gravity, producing a brilliant flare of light that can outshine an entire galaxy.
+- tiller: (Ships, Farming & Nature) A versatile 6-letter word (from Old English tyllan "to pull/steer" and tilian "to cultivate") naming the wooden handle attached to a boat's rudder so the sailor can steer—and also a farmer who ploughs the soil, or a fresh side-shoot sprouting from the base of a wheat or grass plant!
+- tilting: (Knights, Idioms & Words) A 7-letter knight-and-idiom word (from Old English tealt "tipping or charging forward", named after the wooden tilt fence between jousting horses!) for the tournament sport of riding with a vamplate-guarded lance—which gave us everyday phrases like "full tilt" (at top speed!) and "tilting at windmills"!
+- time: The indefinite continued progress of existence and events in the past, present, and future regarded as a whole.
+- time delay: A planned or natural pause or interval of time between an action, trigger, or signal and the moment its effect happens (such as a camera self-timer, an audio echo, or a radio signal travelling from space).
+- tingo: To gradually borrow things from a friend's house one at a time until nothing is left.
+- tinker: Historically, a travelling metalworker who went from door to door mending pots, pans, and kettles; today, a verb meaning to playfully adjust, fix, or experiment with machines and ideas.
+- tintinnabulation: The ringing, tinkling, or chiming sound of bells.
+- tirade: A long, angry, critical speech full of bitter complaints and accusations.
+- Title 8 United States Code codification: (Law & Organization) The giant "master rulebook" created in 1952 when the U.S. Congress gathered 162 years of scattered, messy immigration and citizenship laws and organized them into one single, numbered legal volume called Title 8 of the United States Code—the exact rulebook U.S. immigration law still uses today!
+- titman: A charming old New England farm word for the runt of a litter—the smallest, weakest piglet or young animal born in a group (or a very small, undersized person).
+- toil: Hard, tiring, continuous physical work or exhausting effort; to work extremely hard over a long period.
+- tokenism: (Sociology & Ethics) Making only a shallow, "for-show" effort to include people from underrepresented groups—just enough to look fair on the surface without giving them real voice, support, or power.
+- Tollund man: The famous, remarkably preserved 2,400-year-old Iron Age man discovered in 1950 in a peat bog near Tollund, Denmark—so perfectly preserved by the bog's natural acids that his peaceful face, stubble, and pointed sheepskin cap look as though he merely fell asleep yesterday.
+- Tomb of the General: A famous 4th–5th century stepped granite pyramid in northeast Asia built by the ancient Korean Kingdom of Goguryeo—often called the "Pyramid of the East".
+- topology: (Maths, Shapes & Word Roots) An 8-letter rubber-sheet geometry word (from Greek topos "place" + -logia "study", cousin to topography and utopia) naming the branch of mathematics that studies how shapes stay connected even when stretched, twisted, or bent without tearing—showing why a coffee mug and a doughnut are topologically the same!
+- topophilia: A deep, warm love for a particular place—the strong feeling of belonging and affection you feel toward a favourite town, coastline, forest, or childhood street.
+- torment: Severe, intense physical or mental pain and suffering—or as a verb, to cause great pain, anguish, or persistent distress to someone.
+- tormina: (Medicine & Classical Latin) Severe, sharp, twisting or griping pain in the stomach and bowels (literally meaning "twistings" in Latin, sharing its root with torment and torque).
+- toroid: A doughnut-shaped ring or coil used in geometry, electronics, and magnetic machines.
+- torpid: (Biology & Formal) Sluggish, inactive, slow-moving, and low on energy—especially like animals slowing down in winter cold, or a heavy, foggy mind after a huge meal.
+- torpor: (Biology & Formal) A state of deep sluggishness, inactivity, and low energy—especially the energy-saving mini-hibernation used by animals like hummingbirds, bats, and possums to survive cold nights or scarce food.
+- traduce: To speak badly and untruthfully about someone in order to damage their good name.
+- trajectory: The curved path that a thrown ball, rocket, or planet follows through the air or space—or the general direction in which a person's life or a project is heading.
+- tranquillity: (Nature, Space & Feelings) A peaceful 12-letter stillness word (from Latin tranquillitas "smooth, quiet sea", cousin to quiet and quiescent) naming deep quietness and calm—like a forest clearing where you can hear leaves rustling, or the famous Sea of Tranquillity on the Moon!
+- transcendent: (Philosophy, Art & Ideas) Going far beyond ordinary limits, everyday experience, or the physical world—extraordinary, supreme, and awe-inspiring (from Latin trāns- = "across/beyond" + scandere = "to climb", sharing its root with ascend and scale)!
+- transcendental: Rising far above ordinary limits—in math, a special number like π or e that cannot be captured by ordinary algebra equations; in philosophy, looking deeper than everyday surface appearances.
+- transient: Lasting for only a brief moment before fading or moving on—like morning mist, a shooting star, or a passing traveller.
+- transit: (Transport, Space & Words) A 7-letter crossing-over word (from Latin trans- "across" and ire "to go", cousin to exit and transition) meaning either public buses, trains, and ferries carrying commuters across town—or in astronomy, a planet passing right across the bright face of a star like a tiny dark dot!
+- transition: (Change, Life Stages & Word Roots) A 10-letter crossing-over word (from Latin trans- "across" + ire "to go", cousin to transit and exit) naming the bridge or period of change when you move from one chapter, place, or stage of life into a brand-new one—like parents becoming empty-nesters!
+- transition-metal: Any of the tough, shiny metals in the middle block of the periodic table, such as iron, copper, and gold, which often form brightly coloured compounds.
+- transparency: The quality of being clear enough to see right through—like clean window glass—or being completely open, honest, and easy to inspect without hidden secrets.
+- traverse: (Travel, Mountains & Maths) An 8-letter crossing word (from Latin trans- "across" and vertere "to turn", cousin to reverse and vertical) for travelling all the way across a wide landscape, snowy mountain ridge, or busy city—or drawing a straight line that cuts across parallel tracks!
+- trawl: A large, wide-mouthed fishing net dragged behind a boat along the sea floor or through deep water; to fish with such a net or search thoroughly through something.
+- Tree of Ténéré: A famous lone acacia tree that stood for centuries in the middle of the Sahara Desert in Niger—hundreds of kilometres away from any other tree—serving as a living compass for desert caravans.
+- treeline: The invisible line high up on a mountain where trees stop growing because it is too cold and windy—above this line, only low shrubs, grasses, and hardy wildflowers survive.
+- trepidation: A feeling of nervous worry, fear, or hesitation about something that is about to happen.
+- treppenwitz: The clever comeback or witty remark you only think of after an argument is over and you have already walked away.
+- tribulation: Deep trouble, hardship, or suffering—especially a difficult trial that tests someone's strength and patience.
+- trifle: Something very small or unimportant that is not worth worrying about—or a classic layered British dessert made with sponge cake, fruit, custard, and whipped cream.
+- trifler: (Stories, Character & Words) A 7-letter character word (from Old French trufle "a playful jest or tiny thing", cousin to trifle) for someone who treats important promises, time, or friendships like a lighthearted toy instead of taking them seriously!
+- triple metre: (Music, Rhythm & Maths) An 11-letter music-rhythm phrase (triple metre, spelled -re in Australia/Britain, from Latin triplus "threefold" and Greek metron "measure") for music counted in steady groups of three beats—ONE-two-three, ONE-two-three—just like a swinging pendulum or a graceful valse!
+- triumph: (Celebration, Heroes & Words) A 7-letter joy-and-victory word (from Latin triumphus and Greek thriambos "a joyful festival parade", exact parent of trump cards!) for a wonderful, hard-earned achievement—and the huge burst of happiness and celebration you feel when you finally finish a big project or help a team succeed!
+- troposphere: (Meteorology & Earth Science) The lowest layer of Earth's atmosphere, touching the ground and rising about 8 to 18 kilometres high—where we breathe, where airplanes fly, and where all clouds, rain, storms, and weather happen (its Greek name means "sphere of turning/mixing").
+- trowable: An old-fashioned English word meaning "believable, credible, trustworthy, or worthy of belief".
+- truant: (Education & Everyday) A student who stays away from school without permission, or anyone who skips out on their duties or responsibilities ("playing truant").
+- Truman's 1952 veto and congressional override: (History & Government) The dramatic June 1952 showdown between President Harry S. Truman and the U.S. Congress: Truman refused to sign the McCarran–Walter Act (issuing a veto) because he argued its country-by-country quotas treated immigrants unfairly—only for Congress to vote by more than two-thirds two days later to override his veto and make the bill law anyway!
+- trustworthy: (Character & Ethics) Honest, reliable, and dependable—someone you can completely count on to keep promises, tell the truth, and do what is right (rooted in an Old Norse word meaning "firm as a tree").
+- tumult: A loud, confused noise made by a large crowd—or a state of wild confusion, chaos, and strong emotion.
+- tunduk: (World Culture & Architecture) The sacred round wooden wheel at the very top of a traditional Kyrgyz yurt (nomadic tent)—it lets sunlight in and campfire smoke out, holds the entire roof together, and is so treasured in Kyrgyzstan that it sits in gold right in the middle of their national flag!
+- turncoat: A traitor or renegade who abandons their own side, party, or principles to join an opponent—especially when the other side seems to be winning.
+- Tusi couple: A clever mathematical device invented by Persian astronomer Naṣīr al-Dīn al-Ṭūsī in 1247 in which a small circle rolling inside a circle twice its size makes a point on its edge move back and forth in a perfectly straight line.
+- twilight: The soft, glowing half-light in the sky just after sunset or just before sunrise—when day and night meet.
+- twin prime conjecture: One of the most famous unsolved mysteries in mathematics—the belief that prime numbers separated by just $2$ (like $11$ and $13$, or $17$ and $19$) go on forever without ever running out.
+- twinge: A sudden, brief, sharp stab of physical pain (like a quick pinch in a muscle or tooth)—or a fleeting, sudden pang of emotion, such as guilt, regret, or sadness.
+- twitten: A classic Sussex dialect word for a narrow footpath or alleyway running between two walls, hedges, or buildings (the southern English twin to ginnel).
+- typhlology: The scientific, medical, and educational study of blindness and visual impairment, including ways to help blind people read, navigate, and thrive independently.
+- tyranny: Cruel, unfair, and unlimited control over people by a ruler or authority who ignores laws and human rights.
+- tyro: (Learning & History) A crisp, classic word for a beginner or newcomer—originally a brand-new Roman soldier recruit (Latin tīrō) learning how to march and hold a shield!
+- ubermensch: An ideal or superior human being who rises above standard social conventions to establish personal values.
+- ubiquitous: Found, seen, or happening everywhere at the same time—so common that you notice it wherever you go.
+- ucalegon: (Literature & Everyday Life) A wonderful classical word for a neighbour whose house is on fire—or any neighbour in sudden trouble whose emergency reminds you that your own home could be next!
+- udon: Thick, soft, chewy white Japanese noodles made from wheat flour, water, and salt, served in hot soup, chilled dipping sauce, or stir-fried as yakiudon.
+- ugly: (Aesthetics & Everyday) Unpleasant or unattractive to look at—or describing mean, hostile, or nasty behaviour (originally an Old Norse word meaning "fearsome or dreadful").
+- ugsomely: An old Scottish and northern English word meaning "in a horrible, disgusting, frightful, or loathsome manner".
+- uitwaaien: To go for a walk in brisk, windy weather in order to refresh yourself and clear your mind.
+- ultra petita: (Law) Beyond what was asked for—when a court or arbitrator grants more relief or awards a larger remedy than either party actually requested.
+- ultra vires: A Latin legal term meaning "beyond the powers"—describing an action taken by a government body, official, court, or company that goes past the legal authority granted to it.
+- ultraneous: Lying beyond a boundary, limit, or border; situated on the far side or arising from outside a given sphere.
+- ultroneous: A dignified old philosophical and legal word meaning voluntary, spontaneous, or done willingly of one's own free accord without being forced or asked (distinct by one letter from ultraneous = "lying beyond").
+- ululate: (Sounds, Music, Owls & Word Roots) A 7-letter liquid-sound word (from Latin ululare "to howl/hoot", cousin to owl and howl!) naming both the wavering "hoo-hoo-hooo!" call of an owl in the night and the joyful, shimmering, high-pitched "lu-lu-lu-lu!" celebratory trill people sing at weddings and festivals around the world!
+- ululation: (Sound, Culture & Feelings) A musical 9-letter word (from Latin ululāre "to howl, cry out", related to owl) naming a long, wavering, high-pitched trill or wail made with the voice and rapid tongue movement—used across many world cultures to celebrate weddings or express deep sorrow!
+- Uluṟu: (Geography & Culture) The sacred, colossal red sandstone rock formation rising dramatically out of the desert in Central Australia (Northern Territory)—deeply sacred to the traditional Aṉangu Aboriginal custodians and famous for glowing brilliant fiery red at sunrise and sunset.
+- umami: The fifth basic taste (alongside sweet, sour, salty, and bitter)—a deep, rich, savoury deliciousness found in broth, mushrooms, soy sauce, and aged cheese.
+- umbra: The darkest, innermost part of a shadow, especially during an eclipse of the sun or moon.
+- umbrageous: (Nature & Literature) Giving cool, leafy shade or filled with deep shadows (like a giant spreading oak tree)—and in formal writing, quick to take offence or feel slighted (sharing its Latin root umbra = "shade" with umbrella and penumbra).
+- un-swanlike: A vivid word coined by Charles Dickens meaning not resembling a swan in appearance or movement—awkward, ungainly, or lacking gracefulness.
+- unassertive: Not forceful, pushy, or insistent in expressing oneself—quiet, mild-mannered, modest, and self-effacing.
+- uncanny: Strange, eerie, or mysterious in a way that feels surprising or slightly spooky—like an exact coincidence or a lifelike doll.
+- uncolonial: A rare 19th-century word used by Charles Dickens meaning not characteristic of, unsuited to, or out of place in colonial or frontier circumstances.
+- uncoupling: (Engineering, Transport & Systems) Disconnecting or separating two things that were linked together as a pair—like unhooking railway carriages at a station or separating two tightly tied processes so each can move independently.
+- understanding: The ability to understand something; comprehension of a concept, situation, or message.
+- undoffed: Not taken off; still being worn (especially of a hat, helmet, or cloak).
+- undulate: To move smoothly up and down or from side to side in gentle waves—like ocean swells, a ribbon in the breeze, or rolling hills.
+- unequivocal: Completely clear and certain, leaving zero room for doubt or misunderstanding.
+- uninvited: (Manners, Boundaries & Word Roots) A 9-letter boundary word (built from un- "not" + invited, from Latin invitare "to ask as a guest") describing someone or something that arrives without being asked first—like a sudden rain shower at a picnic or someone stepping into a private game without asking "May I join?"!
+- unison: Simultaneous performance or utterance of action or speech; speaking, singing, or moving together as one.
+- universal equal citizenship: (Civics & Human Rights) The foundational principle of modern democracy that every person—regardless of race, background, birthplace, or gender—can belong as a full, equal member of the community with the exact same legal rights, voice, and responsibilities!
+- unpensioning: A sharp social-critique word used by Charles Dickens meaning withholding, taking away, or depriving someone of a deserved pension.
+- unprisoned: Released from imprisonment, set free from captivity, or no longer locked up—the hopeful Dickensian opposite of prisonous.
+- unrequited: (Of love or deep affection) Felt strongly by one person toward another who does not love them back in return.
+- unruth: An old poetic English word meaning a lack of pity, compassion, or mercy—hard-hearted pitilessness (formed by placing un- in front of ruth = "compassion").
+- unshiplike: A colourful nautical word coined by Charles Dickens meaning not resembling a proper ship in form, trim, or qualities—clumsy, awkward, or unseaworthy-looking.
+- unsoaped: Literally not washed or treated with soap—and used humorously by Charles Dickens in The Pickwick Papers as a collective noun ("the Unsoaped") for the rough-and-ready crowd of Ipswich.
+- unsoftening: A poignant word used by Charles Dickens meaning not becoming softer, gentler, or more merciful—remaining emotionally hard, cold, and unyielding.
+- unwelcome: (Manners, Feelings & Word Roots) A 9-letter word (built from un- "not" + welcome, from Old English wilcuma "a wished-for guest"!) describing a visitor, interruption, or piece of news that is not wanted or makes people feel uncomfortable—reminding us how important it is to wait for an invitation and make others feel truly welcome!
+- unyielding: (Materials, Character & Word Roots) A strong 10-letter strength word (built from un- "not" + yielding "giving way", from Old English gieldan "to give up") with two helpful meanings: in science and building, something solid and sturdy that does not bend or cave in under heavy weight—like a thick granite boulder or steel bridge beam; and in people, standing firm on what is right without giving in to unfair pressure!
+- unyoking: (Agriculture & Literature) Taking the heavy wooden yoke off a pair of oxen or horses at the end of work—and figuratively, freeing people or things from a heavy burden, unfair partnership, or bondage (the Anglo-Saxon twin of Latin disjunctive!).
+- upright: Standing straight up on your feet or vertical like a tall tree—and also describing an honest, fair, trustworthy person who always does what is right.
+- uproarious: uproarious — Very loud, wild, and full of roaring laughter or noisy excitement.
+- uproot: (Plants, Gardening & Word Roots) A 6-letter action word (built from up + root, cousin to radical and eradicate) meaning to pull a plant completely out of the soil with all its roots—or to move away from a familiar home and start fresh in a brand-new place!
+- Ursa Major: (Astronomy) A large, famous constellation in the northern sky whose name means "Greater Bear" in Latin—home to the seven bright stars of the Big Dipper / Plough, which point straight to the North Star.
+- usufruct: The legal right to use and enjoy the benefits of something—like living in a house or harvesting apples from an orchard—as long as you take good care of it and do not damage it for the next person.
+- usurious: Charging unfairly high, greedy interest rates on borrowed money that trap borrowers in deeper debt.
+- utopia: An imagined perfect world or community where laws, fairness, and happiness work smoothly for everyone.
+- vacillate: To keep changing your mind back and forth between two choices because you cannot decide what to do.
+- vagary: An unexpected, strange, or unpredictable change in a situation or in how someone behaves.
+- vaginitis: A medical condition involving soreness, swelling, or irritation inside the vagina.
+- vaginula: A tiny, collar-shaped sheath at the base of a moss stalk that protects the growing spore capsule.
+- vagitus: The very first cry a newborn baby makes right after being born.
+- vagrant: A person who has no permanent home or job and wanders from place to place.
+- vague: Not clearly expressed, seen, or understood; fuzzy or uncertain.
+- vagulate: (Rare / Old-fashioned) To wander or roam about with no fixed destination.
+- vahana: In Hindu and Buddhist traditions, the sacred animal or mythical creature that a god or goddess rides as a vehicle.
+- vahine: A Polynesian—especially Tahitian—woman or wife.
+- vainglorious: Excessively proud and boastful about one's own looks, abilities, or achievements.
+- vainglory: Excessive pride and boasting about oneself or one's achievements.
+- vainilla: The original Spanish name for the vanilla orchid and its fragrant seed pods used for flavouring.
+- vaivode: A historical military commander or provincial ruler in Eastern Europe and the Balkans.
+- valance: A short strip of decorative fabric hung across the top of a window or around the base of a bed.
+- vale: A valley, often used in poetry or in the names of specific valleys.
+- valence: The electrons riding on the very outside ring of an atom—the only ones that touch, trade, or link up with other atoms.
+- valentia: A classical Latin name meaning "strength" or "valour", given by the Romans to famous cities like Valencia and to a province in Roman Britain.
+- valentine: A sweetheart or special loved one, or a decorated card and message of love or friendship sent on Valentine's Day (14 February).
+- valetaille: An old French and literary English word for a large group of household servants or attendants—or, figuratively, a crowd of overly eager followers who flatter powerful people.
+- valetudinarian: Someone who is chronically frail or sickly—or a person who worries constantly about their health, symptoms, and catching illnesses.
+- valetudinary: Sickly, delicate, or overly worried about one's health—or, in ancient Rome, a hospital or infirmary for sick soldiers and monks.
+- valgus: A medical and anatomy word describing a joint or bone—like a knee or big toe—that angles outward away from the centre line of the body (such as "knock-knees" or a bunion).
+- valhalla: In Norse mythology, Odin's grand golden hall in Asgard where brave fallen warriors chosen by the Valkyries feast, tell stories, and prepare for Ragnarök.
+- validate: (Science, Feelings & Words) An 8-letter strength-and-proof word (from Latin validus "strong and sound", cousin to valid, value, and valorise) that means checking a scientific measurement to prove it's accurate—or listening kindly to a friend so they know their feelings make real sense!
+- valienton: A vivid Spanish-derived word for a loud, swaggering braggart or bully who puffs out his chest and boasts about how tough he is—more showy bravado than true quiet courage.
+- valkyrian: Having the fierce, noble, awe-inspiring spirit of the Valkyries—the legendary warrior maidens of Norse mythology who rode across battlefields choosing the bravest fallen heroes.
+- vallate: Surrounded by a raised rim or little circular wall—used in biology to describe the large, rimmed taste-bud bumps at the back of your tongue.
+- vallation: (History, Castles & Words) A 9-letter fort-building word (from Latin vallum "earthen wall and wooden stakes", cousin to wall and interval) for a protective earthen wall, ditch, and wooden fence built around an ancient camp or town to keep everyone safe!
+- vallecula: (Body, Nature & Words) A 9-letter tiny-valley word (from Latin vallecula "a little valley", cousin to valley and vale) used by doctors and plant scientists for a neat little groove or dip—like the tiny hollow behind your tongue or the delicate lines on a seed or mushroom!
+- vallidom: (Geography, Scotland & Words) An 8-letter rare-realm word (combining valley with -dom "kingdom or territory", cousin to kingdom and vallecula) for a peaceful green valley region ruled as its own little domain—and in old Scottish history, also a spelling for a town magistrate's district (bailiedom)!
+- vallum: (History, Castles & Rome) A 6-letter Roman-fort word (from Latin vallum "earthen wall and wooden stakes", cousin to wall and vallation) for a strong earthen rampart and deep ditch built by Roman soldiers—especially the giant earthwork running right behind Hadrian's Wall in northern Britain!
+- valorise: (Economics, Stories & Words) An 8-letter worth-and-respect word (spelled valorise in Australia/Britain, from Latin valere "to be strong and worthy", cousin to value and valiant) for recognising how truly valuable and important something is—or in economics, helping keep the fair price of crops or goods steady!
+- valorous: (Heroes, Stories & Words) An 8-letter courage word (from Latin valere "to be strong and worthy", cousin to valour, valiant, and value) for someone who acts with great bravery, kindness, and steady determination when facing a scary challenge or helping others in danger!
+- valse: (Music, Dance & Words) A 5-letter music-and-dance word (pronounced VALS, the French name for a waltz, from German walzen "to spin and turn smoothly", cousin to revolve and waltz) for a graceful three-beat dance or concert piano piece that sweeps in smooth, swirling circles!
+- valuative: (Thinking, Fairness & Words) A 9-letter judgement-and-worth word (from Latin valere "to be worth", cousin to value, valorise, and evaluative) for words, thoughts, or tests that judge how good, fair, helpful, or important something is—rather than just measuring its size or colour!
+- valuta: (Money, World Travel & Words) A 6-letter banking-and-travel word (from Italian valuta "currency or worth" and Latin valere "to be worth", cousin to value and valorise) used in international banking for foreign money and the exchange rate between different countries' currencies!
+- valvar: (Nature, Science & Words) A 6-letter nature-and-science word (from Latin valva "one half of a swinging double door", cousin to valve and revolve) used by plant and ocean scientists for things that open and close with hinged flaps or shells—like a clam's two shells, a gum-nut seed pod, or a tiny heart valve!
+- valve: (Body, Music & Machines) A 5-letter one-way-door word (from Latin valva "one half of a swinging double door", parent of valvar and bivalve, and cousin to revolve) for any clever flap or gate that lets air, water, or blood flow one way and snaps shut so it doesn't go backward—inside your heart, a bicycle tyre, or the shiny buttons on a trumpet!
+- valviform: (Nature, Shapes & Words) A 9-letter shape-detective word (from Latin valva "folding door or shell" and forma "shape", cousin to valvar and uniform) used by plant and animal scientists for a leaf, petal, or body part shaped just like a hinged clamshell or little swinging door!
+- vambrace: (Knights, History & Words) An 8-letter knight-armour word (from Old French avant-bras "front-arm", cousin to advance, brace, and vamplate) for the curved steel or hardened-leather guard that strapped around a mediaeval knight's forearm between the elbow and the wrist!
+- vamoose: (History, Adventure & Words) A 7-letter fast-exit word (from Spanish ¡Vamos! "Let's go!", spelled with a double o just like moose!) for zipping away quickly, making a speedy exit, or heading off in a hurry!
+- vamp: (Music, Shoes & Movies) A 4-letter triple-meaning word (originally from Old French avant-pied "front part of a shoe", cousin to pedal and vambrace) that means (1) the top front part of a boot or shoe, (2) a catchy repeating piano or guitar groove in jazz while musicians wait for a singer to start, and (3) a dramatic, mysterious movie character from silent films!
+- vampires: (Stories, Bats & Words) An 8-letter folklore-and-nature word (borrowed in the 1730s from Serbian vampir and made famous in books like Dracula) for legendary creatures in Gothic stories that sleep by day and avoid sunlight—and in real nature, three tiny species of Central and South American bats (vampire bats) that feed gently on sleeping cattle or birds while sharing food with hungry roost-mates!
+- vamplate: (Knights, Jousting & Words) An 8-letter tournament-armour word (from Old French avant-plat "front metal plate", twin brother to vambrace and cousin to plate) for the shiny cone-shaped steel shield fitted onto a knight's wooden jousting lance right in front of their hand to keep fingers safe!
+- Van Loon's law: (History, Names & Words) An 11-letter scholar-name phrase (Van Loon's law, combining the Dutch surname Van Loon "from the woodland clearing" with law from Old Norse lagu "a fixed rule") celebrating how thinkers, historians, and scientists name big patterns after the people who observe them—from Hendrik Willem van Loon's storytelling of human history to deep-time evolutionary laws!
+- vandal: (History, Heritage & Words) A 6-letter history-and-care word (from the ancient East Germanic Vandali people, whose name meant "wanderers" from the same root as wander, and who looted Rome in 455 CE) for someone who carelessly or deliberately damages art, books, parks, or buildings that belong to everyone!
+- vandalise: (Civics, Art & Words) A 9-letter heritage-care word (spelled vandalise in Australia/Britain, from vandal + -ise "to act like") for purposely scratching, breaking, or ruining art, books, park benches, or buildings that everyone shares—and why communities work together to protect and care for public spaces!
+- vandelas: (Ocean Birds, Sailors & Rare Words) An 8-letter sea-bird mystery word (from old Portuguese and English sailors' logs, cousin to storm-petrel and Mother Carey's chickens) for tiny, brave ocean birds that dance right above the crests of rolling sea waves far out from land!
+- vandola: (Music, Instruments & Words) A 7-letter music-treasure word (pronounced van-DOH-luh, variant of bandola and bandora, from ancient Greek pandoura "three-stringed lute", cousin to mandolin and banjo!) for a pear-shaped, flat-backed stringed instrument played with a pick—cousin to the guitar and mandolin!
+- vandyke: (Art, Fashion & Words) A 7-letter artist-eponym word (named after famous seventeenth-century Flemish painter Sir Anthony van Dyck, whose Dutch name meant "from the dike") for a neat pointed chin-beard, a fancy zig-zag lace collar, or a rich warm chocolate-brown artist's paint!
+- vang: (Sailing, Ships & Words) A 4-letter sailor's-rope word (from Dutch vangen "to catch and hold steady", cousin to fang and finger) for the strong rope or pulley line that holds a sailboat's boom or upper sail spar steady so the sail catches the wind smoothly without flapping wildly!
+- vangee: (Ships, Sailing & Rare Words) A 6-letter old-sailor word (pronounced VAN-jee, cousin to vang and fang from Dutch vangen "to catch and hold") used in historic ship dictionaries for a clever lever-and-rope device that helped sailors work a wooden ship's water pump or steady a sail spar!
+- vanguard: The group of people leading the way in new ideas, art, science, or action—or the front line of an advancing army.
+- vanguardism: The political idea that a small, highly dedicated group of leaders should guide and organise a larger movement toward major change.
+- vanilla: (Food, Plants & Inventors) A 7-letter sweet-spice word (from Spanish vainilla "little seed pod", the only orchid flower in the world that grows delicious fruit!) whose real beans can be grown around the world thanks to Edmond Albius, a 12-year-old boy on Réunion Island who invented a clever bamboo-stick pollination trick in 1841!
+- vanillin: (Chemistry, Food & Words) An 8-letter flavour-molecule word (named in 1858 by French chemist Nicolas-Théodore Gobley from vanilla + -in) for the tiny, sparkling white aroma crystals that form naturally on cured vanilla pods—and give ice cream, custard, and warm cakes their sweet, comforting smell!
+- vaniloquence: (Speaking, Stories & Rare Words) A 12-letter rare-word gem (from Latin vanus "empty" and loqui "to speak", cousin to vain, eloquence, and loquacious) for lots of big, empty, show-off words that sound fancy on the outside without saying anything helpful or true on the inside!
+- vanitarianism: (Character, Stories & Rare Words) A 13-letter rare-philosophy word (from Latin vanitas "emptiness or showing off", cousin to vanity, vanish, and vaniloquence) for caring way too much about flashy showing-off instead of real kindness—or the gloomy idea that nothing people build or care about matters in the end!
+- vanitas: (Art, History & Words) A 7-letter art-and-wisdom word (pronounced VAN-ih-tas, Latin for "emptiness or fleeting show", exact parent of vanity and vanitarianism!) for a famous style of seventeenth-century Dutch still-life painting filled with pocket watches, hourglasses, soap bubbles, musical instruments, and fresh flowers that gently remind us to treasure kindness, learning, and every precious day!
+- vanner: (Mining, Gold Rush & Words) A 6-letter gold-rush word (from Latin vannus "a wide basket for tossing grain in the wind", cousin to winnow, fan, and wind) for a clever shaking belt-machine—and the skilled miner operating it—that uses gentle water ripples and gravity to separate heavy specks of pure gold or tin from crushed rock!
+- vanquish: (Heroes, Stories & Words) An 8-letter triumph word (from Latin vincere "to conquer and overcome", cousin to victory, convince, and invincible) for completely overcoming a tough challenge, a scary fear, or a storybook dragon—turning doubt into shining victory!
+- varus: A medical word describing a joint or bone—like a knee or foot—that angles inward toward the middle line of the body (as in "bow-legs"), the exact opposite of "valgus."
+- vaticinate: To predict, prophesy, or foretell future events (from the ancient Roman word vātēs, meaning an inspired prophet or poet-seer).
+- velleity: A weak wish or desire that is not strong enough to make you actually do anything about it.
+- vellichor: The bittersweet, nostalgic feeling you get inside an old secondhand bookshop surrounded by thousands of unread books.
+- velocity: How fast something is moving AND the exact direction it is going—like 60 kilometres per hour heading north.
+- venetus: A deep sea-blue or greenish-blue colour, especially associated with ancient Rome and Venice.
+- ventifact: A rock or stone that has been smoothed, grooved, and shaped into flat sides by wind-blown sand.
+- veracity: Honest truthfulness and accuracy—telling the facts faithfully without stretching or hiding the truth.
+- verisimilitude: The quality of seeming true, believable, and lifelike—even inside a fictional book, movie, or video game.
+- vernacular: The everyday language spoken by ordinary people in a particular country or region—as opposed to formal, textbook, or literary language.
+- vertigo: A spinning, dizzy feeling that you or the room around you are whirling, often felt when looking down from a very high place.
+- vestry: (History, Democracy & Buildings) A 6-letter history-and-building word (from Latin vestis "robe or clothing", cousin to vest and invest) for the side room in a church where special robes are kept—which became so famous as the cosy meeting room where villagers voted on town repairs and helping neighbours that vestry also means the elected town committee itself!
+- veteran: (History, Sports & Work) Someone with many years of real-world experience and deep know-how in a job, sport, or the armed forces—literally meaning "seasoned by years" (from Latin vetus = "old/of many years", the exact opposite of a rookie or tyro)!
+- vicarious: Felt or experienced indirectly by watching, reading about, or imagining someone else's adventures or feelings.
+- vicinal: Belonging to the immediate local neighbourhood or situated right next door.
+- victory: (Sport, Heroes & Words) A 7-letter celebration word (from Latin vincere "to prevail and overcome", exact cousin of vanquish, convince, and invincible!) for winning a fair game, solving a super-tricky puzzle, or overcoming a tough challenge with teamwork and perseverance!
+- victuals: Food, drink, and essential provisions stored or prepared for eating (pronounced "vittles").
+- videlicet: A formal word meaning "namely" or "that is to say", used to introduce exact details or specific examples (often abbreviated as viz.).
+- vigil: A period of staying awake during the night to keep watch, pray, or honour someone's memory.
+- vigilance: Staying wide awake, alert, and carefully watching out for danger, mistakes, or sudden changes.
+- vigilant: Wide awake, alert, and carefully watching out for possible danger, trouble, or important details.
+- vigintiquinque: The classical Latin word for the number twenty-five (25, or XXV in Roman numerals).
+- vindicate: To prove that someone was right, honest, or innocent after others doubted or blamed them.
+- virtue: Behaviour showing high moral standards; goodness or moral excellence in character.
+- virtuoso: A person with extraordinary, dazzling skill in music, painting, or another art—such as a concert violinist who plays complex pieces effortlessly.
+- virtuous: (Character, Courage & Word Roots) A strong 8-letter character word (from Latin virtuosus "full of moral strength and excellence", cousin to virtue and virtual) describing a person who consistently chooses honesty, kindness, fairness, and courage—even when doing the right thing takes extra effort!
+- vis major: A Latin legal term meaning "superior force"—an overwhelming, unavoidable natural event (such as an earthquake, flood, or hurricane) that no human foresight could prevent.
+- visceral distress: (Medicine & Psychology) Deep, intense discomfort or suffering felt inside the internal organs (especially the gut and abdomen)—and figuratively, a powerful, gut-wrenching feeling of anxiety, dread, or emotional pain.
+- Visigothic Kingdom: (World History) A powerful ancient kingdom ruled by the Visigoths ("West Goths") from 418 to 711 CE, covering modern Spain, Portugal, and southwestern France with its great capital at Toledo—which ended in 711 CE when General Tariq ibn Ziyad crossed the sea to Tariq’s Mountain (Gibraltar)!
+- vitality: Lively energy, strength, and zest for living—feeling bright, active, and full of life.
+- vociferate: (Speaking, Sounds & Word Roots) A big 10-letter speaking word (from Latin vociferari = vox "voice" + ferre "to carry", cousin to voice and ferry) meaning to shout or speak out at the top of your lungs with strong feelings—carrying your voice loudly across a room or crowd!
+- volatile: Likely to change suddenly and unpredictably—or (in science) a liquid like perfume or petrol that quickly evaporates into gas at room temperature.
+- volition: (Philosophy & Psychology) The power of using your own will to make conscious choices and decide what to do—"free will" and purposeful self-control (sharing its Latin root velle = "to wish/will" with voluntary and volunteer).
+- voracious: Having a huge, eager appetite—either for large amounts of food or for reading, learning, and new experiences.
+- vorfreude: The intense, joyful excitement you feel while looking forward to something wonderful that is about to happen.
+- vox-nihili: A Latin phrase meaning "a word of nothing"—the official scholarly label dictionary-makers give to a fake "ghost word" that only exists because of a printing or copying mistake.
+- vulnerability: (Courage, Feelings & Word Roots) A 13-letter openness-and-courage word (from Latin vulnus "wound", cousin to invulnerable) meaning being open, honest, and unguarded even when there is a chance of feeling awkward, misunderstood, or hurt—like holding someone's gaze during a moment of opia!
+- wabbit: A Scottish word meaning completely exhausted, worn out, or drained of energy after hard work or a long walk.
+- wabi sabi: A Japanese way of seeing beauty in things that are imperfect, simple, weathered, or temporary rather than shiny and brand-new.
+- wack: An informal word meaning bad, lame, uncool, unfair, or crazy.
+- waders: High waterproof boots or overalls worn when walking in deep water for fishing, or long-legged birds that walk in shallow water looking for food.
+- wadgula: An Indigenous Australian term used in parts of northern Australia for a non-Indigenous or white person.
+- wadis: Dry rocky riverbeds or desert valleys in North Africa and the Middle East that fill with rushing water only during heavy rainstorms.
+- wadmal: A thick, coarse, heavy woollen cloth traditionally woven in Scandinavia, Iceland, and Scotland for warm winter clothes.
+- waffle: A crisp grid-patterned batter cake cooked in a waffle iron; also (especially in British and Australian English) lengthy, vague, or evasive talk or writing.
+- Wagner's law: An economic rule stating that as a country grows richer and more modern, government spending tends to grow even faster than the economy itself.
+- wagonette: A light, open four-wheeled horse-drawn carriage with a driver's seat in front and two long benches facing each other in the back.
+- wagtail: A small, slender songbird with a long tail that constantly bobs up and down as it walks or runs on the ground.
+- wahine: The Māori and Polynesian word for a woman or wife, also used in surfing culture for a female surfer.
+- waif: A homeless, neglected, or helpless child or young person, or a thin, fragile-looking wanderer.
+- wain: An old-fashioned or poetic word for a large, heavy farm wagon or cart used for hauling hay or crops.
+- wainage: An old English legal term for a farmer's essential wagons, ploughs, and tools needed to farm and earn a living—protected from seizure under Magna Carta.
+- wainscot: Wooden panelling attached to the lower part of an indoor wall to decorate and protect it.
+- wair: An old Scottish word for seaweed washed up on the beach (used as fertiliser), or an archaic Scots verb meaning to spend or bestow money or effort.
+- Waitangi Day (Treaty): New Zealand's national day, celebrated every year on 6 February to mark the 1840 signing of the Treaty of Waitangi between Māori chiefs and the British Crown.
+- waive: To voluntarily give up a right, claim, rule, or fee that you are normally entitled to keep or enforce.
+- waiver: A written document or official agreement in which someone gives up a legal right, claim, or fee.
+- waka taua: A large, elaborately carved traditional Māori ceremonial and war canoe paddled by dozens of warriors in unison.
+- wake: To stop sleeping and become conscious; a gathering of family and friends to remember someone who has died; or the trail of waves left behind a moving boat.
+- wakefulness: The state of being awake and alert rather than asleep, or difficulty falling asleep at night.
+- waken: To stop sleeping or to rouse someone else from sleep; also to stir up a feeling or memory.
+- Wakhan Corridor: A long, narrow strip of high mountain land in northeastern Afghanistan that stretches between Tajikistan and Pakistan to touch China.
+- waldgrave: A historic German noble title ("forest-count") given to a ruler or official in charge of a large forest region in the Holy Roman Empire.
+- wale: A raised ridge or rib in corduroy fabric or knitting; a thick wooden plank along the side of a boat; or a raised red mark on skin from a blow.
+- waler: (Australian History, Animals & Courage) A proud 5-letter Australian history word (short for "New South Wales-er") naming a tough, loyal, long-distance Australian saddle horse bred in New South Wales that carried the Australian Light Horse across the desert in World War I!
+- walima: A joyful celebratory wedding feast or banquet hosted to announce a marriage and share food with family, friends, and the community.
+- walk-on: A very small, non-speaking role in a play, film, or television show; also an athlete who joins a sports team without a prior scholarship or contract.
+- walking on air: Feeling extraordinarily happy, excited, and elated, as though floating effortlessly above the ground.
+- wallaby: An Australian marsupial animal that looks like a smaller cousin of the kangaroo, with strong back legs and a long tail.
+- wallaroo: A stocky, dark-furred Australian marsupial with a bare black nose, sitting in size right between a wallaby and a kangaroo.
+- wallawani: An Indigenous Australian word from New South Wales meaning "farewell," "goodbye," or "safe journey."
+- walleteer: An old-fashioned word for a traveller, wanderer, or pedlar who carries food and belongings in a shoulder bag or knapsack.
+- walleyed: Having eyes that point slightly outward in different directions, having one or both eyes pale whitish-blue (especially in horses and dogs), or staring with wide-eyed surprise.
+- wallfish: An old British regional nickname for a garden snail, so called because snails cling to damp stone walls like shellfish on rocks.
+- wallflower: A shy person at a party or dance who stands near the edge of the room instead of dancing or mingling; also a sweet-smelling garden flower that grows well on stone walls.
+- wallop: To hit or strike something or someone very hard, or a heavy, resounding blow; also British and Australian slang for beer or ale.
+- wallow: To roll about lazily in mud or water (like a hippopotamus or pig), or to indulge deeply in a strong feeling such as sadness or luxury.
+- wally: A mild, playful British and Australian slang word for a silly, clumsy, or foolish person; also an old Scottish word for fine glazed china or porcelain.
+- wallydrag: A Scottish and northern English word for the smallest, weakest animal or bird in a brood (the runt), or a weak, untidy, or lazy person.
+- walm: An old English word for a bubbling spring of water, a sudden surge of waves, or a single boil-up of liquid in a pot.
+- walnut: An edible nut with a wrinkled, light-brown kernel inside a hard round shell, or the dark, valuable wood of the walnut tree used to make fine furniture.
+- Walras's law: An economic rule stating that if every market in an economy except one is balanced between supply and demand, the final remaining market must also be balanced.
+- walruses: Large Arctic sea mammals with thick wrinkled skin, bristly whiskers, flippers, and two long ivory tusks (plural of walrus).
+- walty: A nautical word describing a boat or ship that tips, rolls, or rocks too easily in the water because it lacks enough ballast or stability.
+- waltz: A graceful ballroom dance in triple (1-2-3) time where couples turn and glide smoothly around the floor; also to walk or move effortlessly and confidently.
+- wamble: To walk with a clumsy, unsteady, wobbling step, or to feel a churning, queasy sensation in your stomach.
+- wame: The traditional Scottish and northern English word for the belly or stomach.
+- wampum: Polished white and purple shell beads woven into strings or ceremonial belts by Indigenous peoples of North America to record treaties and history, and formerly used as money.
+- wamus: A thick, warm outer jacket or heavy knitted cardigan buttoned at the neck and wrists, traditionally worn for outdoor work.
+- wan: Looking pale, tired, weak, or lacking healthy colour, often because of illness, worry, or exhaustion.
+- wanchancy: A Scottish word meaning unlucky, ill-fated, dangerous, or uncanny.
+- wand: A thin, straight stick or rod, especially one held by a magician in stories to cast spells, or a handheld electronic scanner.
+- wander: (Nature, Exploring & Words) A 6-letter gentle-roaming word (from Old English wandrian "to turn and stroll", exact root cousin of wind, wend, and Vandal!) for walking slowly and happily through a forest, beach, or new town without rushing—letting your eyes and curiosity lead the way!
+- wanderer: A person who travels from place to place without a permanent home or fixed destination.
+- wanderlust: A strong, restless desire to travel and explore new places around the world.
+- wanderoo: A rare black monkey with a dramatic silver-white mane around its face and a tufted tail, native to the rainforests of southern India (also called the lion-tailed macaque).
+- wandjina: A sacred ancestral rain and creator spirit of the Indigenous peoples of the Kimberley in Western Australia, famously painted on cave walls with large dark eyes, a radiant headdress, and no mouth.
+- wandoo: (Australian Trees, Nature & Honey) A 6-letter Western Australian word (from the Noongar language) naming a graceful white-barked gum tree (Eucalyptus wandoo) famous for ultra-tough, termite-proof wood and sweet golden blossoms that bees turn into delicious wandoo honey!
+- wane: To gradually grow smaller, weaker, or less bright—especially the moon as it shrinks from full moon toward new moon.
+- wang: A dialect word meaning to throw or toss something sharply, a technical printing term for part of a type-casting mould, or a vulgar slang word for the penis.
+- wangle: To manage to get or arrange something difficult through cleverness, charm, or mild trickery.
+- wanhope: A poetic, old-fashioned English word for complete despair or the total absence of hope.
+- wanigan: A North American logging and wilderness term for a wooden supply chest, a portable camp storehouse, or a floating cookhouse raft used during river log drives.
+- wanion: An old-fashioned Tudor exclamation meaning "with a curse," "bad luck to you," or "with a vengeance."
+- wank: A vulgar British and Australian slang word for masturbation, or for pretentious, self-indulgent nonsense and wasted time.
+- wanker: A vulgar British and Australian insult for an arrogant, obnoxious, selfish, or foolish person.
+- wankle: An old northern English and Scottish word meaning shaky, wobbly, unsteady, or fickle and unreliable.
+- wannabe: Someone who tries hard to look, act, or be like a famous person or part of a cool group, even though they have not truly achieved it yet.
+- wantage: A formal or old-fashioned word for a shortage, deficit, or missing amount of goods, money, or supplies.
+- wanton: Deliberate, cruel, and completely unprovoked (such as senseless damage), or playful, reckless, and unrestrained.
+- wantonness: Senseless cruelty or deliberate, unprovoked damage, or wild, unrestrained playfulness and lack of self-control.
+- wantwit: A Shakespearean and old-fashioned word for a foolish, scatterbrained, or unintelligent person who lacks good sense.
+- wanweird: An old Scottish poetic word meaning bad luck, an unhappy fate, or a tragic destiny.
+- wanze: A rare, poetic old English word meaning to waste away, shrink, fade, or gradually grow weaker.
+- wap: A Scottish and northern English dialect word meaning to hit or throw something quickly and sharply, or a quick blow or bundle.
+- wapenshaw: A historic Scottish gathering where townspeople and soldiers brought their weapons to be inspected and took part in shooting or martial contests.
+- wapentake: An old administrative division in northern and eastern England (similar to a county subdivision or "hundred") dating back to Viking rule.
+- wapiti: A very large North American and East Asian deer with branching antlers and a pale rump patch, also known as the American elk.
+- wappenschaw: The traditional Scottish spelling of wapenshaw: a historic gathering where local men displayed their weapons for inspection and competed in shooting contests.
+- wapperjawed: Having a crooked or lopsided jaw, or describing anything that is noticeably twisted, uneven, or out of line.
+- waqf: An Islamic charitable trust in which land, a building, or money is permanently set aside to support schools, hospitals, mosques, or the poor forever.
+- war hawk: A politician, leader, or commentator who strongly favours military action or going to war rather than peaceful compromise.
+- waratah: A famous Australian native shrub or small tree with bold, bright crimson flower heads and tough serrated leaves.
+- warb: A small lump or swelling under the skin on the back of cattle or horses caused by a fly larva (also called a warble).
+- warble: To sing softly with a trembling, trilling, or bubbling sound, especially like a songbird.
+- warbler: A small, active songbird known for its sweet, trilling, rippling woodland song.
+- warby: An old-fashioned Australian slang word meaning unwell, tired, shabby, suspicious, or generally out of sorts.
+- ward heeler: A local political worker who does small tasks, hands out favours, and gathers votes for a powerful political boss in a city neighbourhood.
+- ward off: To stop something bad—such as an illness, attack, or danger—from hitting or affecting you.
+- wardcorn: An old medieval English feudal duty in which a landholder had to stand guard and blow a warning horn if enemies approached.
+- warden: A person whose job is to guard, protect, or take care of a place, such as a prison, nature reserve, university college, or traffic crossing.
+- wardmote: A historic local town or city neighbourhood meeting in England, especially the annual civic assembly held in each ward of the City of London.
+- wasabi: A pungent green Japanese root plant whose freshly grated paste adds a bright, nose-tingling heat to sushi, sashimi, and soba noodles.
+- wasteheart: An old-fashioned exclamation used to show sorrow, pity, sympathy, or deep regret, similar to saying "Alas!"
+- watershed: A high ridge of land where rainwater splits to flow down opposite sides into different rivers—or an important turning point when everything changes direction.
+- wattle: (Australian Nature, History & Science) A sunny 6-letter word (from Old English watul "woven twigs") with two famous meanings: flexible branches woven together to build early huts, and Australia's golden national flower—a tough, sweet-smelling Australian acacia tree covered in fluffy yellow pom-pom blossoms!
+- wattleseed: (Australian Food, Nature & History) A delicious 10-letter Australian food and nature word (combining wattle + seed) naming the nutritious seeds of Australian wattle trees—roasted and ground into a rich, nutty flour that tastes like coffee, hazelnuts, and dark chocolate!
+- Wave Rock: (Australian Geography & Geology) A world-famous 15-metre (49-foot) tall granite cliff near Hyden in Western Australia that looks just like a giant, striped ocean wave frozen in solid rock right before breaking!
+- wavy: (Slang) Effortlessly cool, stylish, creative, and impressive; (standard) moving or shaped in smooth curves like waves.
+- weir: A low dam built across a river or stream to raise the water level, control flow, or guide fish into a trap.
+- welaway: A poignant old English exclamation of sorrow, grief, distress, or regret—meaning "alas!" or "woe is me!" (originally wā lā wā = "woe! lo! woe!" in Old English).
+- welcome: (Kindness, Manners & Word Roots) A sunny 7-letter greeting word (from Old English wilcuma = willa "wished-for/joyful" + cuma "comer/guest"!) used when we greet a friend, visitor, or new idea with genuine gladness—making sure everyone feels safe, included, and glad they came!
+- welkin: An old-fashioned poetic word for the sky, the heavens, or the dome of the upper air.
+- weltschmerz: A deep, heavy sadness felt because the real world falls far short of how ideal, fair, or meaningful it ought to be.
+- wer: (Old English & Etymology) The ancient Anglo-Saxon word for a man or husband—which still lives on today inside werewolf (wer-wulf = "man-wolf"), world (wer-ald = "age of man"), and virile / virtue (via its Latin twin vir)!
+- wheedler: A person who gets what they want by persistently flattering, coaxing, and sweet-talking others until they give in.
+- whiffletree: A pivoted wooden or metal bar behind a horse or team of horses that evens out the pull on a wagon, plough, or carriage.
+- whilom: A classic, atmospheric old English word meaning formerly, once upon a time, or in days long past (used by Chaucer to open The Knight's Tale).
+- whimper: To make a series of low, weak, sad, or frightened crying sounds, like a puppy or a child; a soft, weak cry.
+- whimsy: Playful, lighthearted, and fanciful imagination or humour—like a teapot shaped like a cottage or a delightfully unexpected joke.
+- whist: To hush, silence, or make still; to become quiet; also used as an old-fashioned exclamation meaning "Hush!" or "Be quiet!".
+- whoop: (Celebration, Voice & Health) A joyful 5-letter shout-and-breath word (from Old English hwopan "to cry out") naming a big, happy cheer like "Whoop-ee!" when your team scores or you reach the top of a hill—and in doctors' clinics, the whistling breath sound (whooping cough) that vaccines safely protect children from!
+- widdershins: A magical old Scottish word meaning in an anticlockwise (counterclockwise) direction—moving contrary to the apparent path of the sun (the exact opposite of deasil).
+- wight: An old-fashioned literary word for a human being or living creature—and, in fantasy and folklore, a ghostly or supernatural spirit.
+- will-o'-the-wisp: A ghostly flickering light seen at night over marshy ground, or an elusive goal that keeps slipping out of reach.
+- winnow: (Farming, Wind & Words) A 6-letter breeze-and-harvest word (from Old English windwian "to use the wind", exact cousin of wind, fan, and vanner!) for tossing harvested grain gently into the breeze so light husks float away and heavy, wholesome golden seeds stay behind—or sorting out the very best ideas from a big pile!
+- winsome: (Feelings, Smiles & Word Roots) A sunny 7-letter Old English joy word (from wynsum = wynn "joy" + -sum "full of", cousin to win and wish) describing a sweet, bright, heartwarming smile, personality, or melody that immediately wins people's affection!
+- wire-puller: A person who secretly controls events, politicians, or organisations from behind the scenes—like a puppeteer pulling the strings of a marionette.
+- wisdom: Deep understanding and good judgment gained from experience, careful thinking, and kindness—knowing not just facts, but the right way to use them.
+- wise: (Philosophy & Everyday) Having good judgment, deep understanding, and practical common sense learned from experience—knowing what is true, fair, and right to do (literally "having seen clearly", sharing its root with vision and wisdom).
+- wite: An old English and Scottish word meaning blame, fault, or reproach (as a noun) or to blame or reproach (as a verb)—and in Anglo-Saxon history, a legal fine paid to the king.
+- wittol: (Archaic & Shakespeare) An old-fashioned literary word for a husband who knows his wife is unfaithful and puts up with it—made famous by William Shakespeare in The Merry Wives of Windsor (blending an old bird name with wit = "to know")!
+- wlonk: A magnificent Old and Middle English poetic word meaning proud, stately, noble, splendid, or richly adorned (preserving the ancient WL- spelling from Beowulf and Sir Gawain).
+- wont: Accustomed or used to doing something—or, as a noun, a person's usual habit or custom ("as was her wont").
+- woolgathering: Indulging in aimless daydreaming or letting your mind wander away from what you are doing.
+- woonkamer: (Everyday Dutch, Homes & Word Roots) A 9-letter Dutch home word (combining wonen "to live or dwell", cousin to wont and winsome, + kamer "room", cousin to chamber and camera) meaning the living room or lounge where family and friends relax together!
+- workhorse: (Farming, Machines & Teamwork) A 9-letter strength-and-teamwork word (combining Old English weorc + hors, cousins to energy and course!) naming a strong, gentle heavy horse (like a Clydesdale) that pulls ploughs and wagons all day—and also a dependable tool, truck, or teammate that quietly gets tough jobs done without showing off!
+- wraith: A ghostly, wispy figure or faint curl of mist—like a pale shadow gliding silently across foggy moorland at twilight.
+- wrangle: To have a long, noisy, or complicated argument; also, to round up and herd cattle or horses.
+- wrestpin: (Music & Pianos) One of the 220+ heavy threaded steel tuning pins inside a piano (or harp/harpsichord) that a piano tuner turns with a special wrench (tuning hammer / wrest) to tighten or loosen each string until every note rings perfectly in tune!
+- wretched: (Feelings & Everyday) Deeply unhappy, unfortunate, and miserable—or of very poor, shabby quality (descended directly from Old English wræcca, meaning a lonely exile far from home)!
+- wretchedness: (Literature & Emotion) A state of deep misery, extreme unhappiness, and hardship—feeling utterly worn down, afflicted, or pitiful (rooted in an Old English word for "banished exile").
+- wræcca: (Old English & Literature) The ancient Anglo-Saxon word for an exile, wanderer, or lonely outcast driven far from home—literally meaning "one driven out", and the direct ancestor of the modern English word "wretch" (as well as wreak)!
+- wrāþ (wrap): (Old English & Emotion) The ancient Anglo-Saxon word for fiercely angry, hostile, and wrathful—spelled wrāþ with the old "þ" (thorn = th) letter, literally meaning "twisted with rage" (sharing its twisting root with writhe, wreath, and wrong!), and the direct ancestor of wrath and wroth!
+- wudu: (Old English & Nature) The ancient Anglo-Saxon word for a forest, woodland, grove, or timber—the direct ancestor of the modern English word wood (and preserved in English town names like Woodford and Wootton)!
+- wuldor: (Old English & Poetry) The ancient Anglo-Saxon word for glory, radiant splendour, and magnificence—used in the very oldest surviving English poem (Cædmon's Hymn, c. 670 CE) to celebrate awe-inspiring beauty and majesty!
+- wundor: (Old English & Everyday) The ancient Anglo-Saxon word for an awe-inspiring marvel, miracle, or breathtaking discovery—the direct ancestor of our modern English word wonder (and German Wunder)!
+- wunian: An Old English verb meaning "to dwell, live in a place, remain, or abide peacefully".
+- wynn: (Old English & Runes) The ancient Anglo-Saxon word for pure joy, bliss, and delight—as well as the name of the old runic letter Ƿ ("Wynn") that Anglo-Saxons used to write the "W" sound before the letter W was invented (sharing its root with winsome and win)!
+- wyrd: (History, Mythology & Language) The ancient Anglo-Saxon word for fate, destiny, or how events unfold—literally meaning "that which turns and comes to pass", and the direct ancestor of the modern English word "weird" (via the three Fates, the "Weird Sisters", in Shakespeare's Macbeth)!
+- wyrm: (Mythology, Fantasy & Old English) The ancient Anglo-Saxon word for a giant serpent or fire-breathing dragon—literally meaning "the coiling, twisting creature" (sharing its root with worm and vermilion), and made famous again by J. R. R. Tolkien's dragons!
+- wyvern: A legendary winged dragon with two legs (instead of four) and a barbed serpent tail, often seen on medieval coats of arms.
+- wīte: (Old English & Law) The ancient Anglo-Saxon word for punishment, torment, or a legal fine paid to the king—sharing its root with witness, wisdom, and twit (originally "to reproach"), and still surviving in Scottish English ("to bear the wite" = "to take the blame")!
+- xenia: The ancient Greek sacred rule of hospitality—welcoming strangers and travellers with warmth, food, shelter, and friendship.
+- xeric: Very dry; having very little moisture or rainfall.
+- xerophile: A plant, animal, or person that thrives in or loves very dry, desert-like conditions.
+- xerophily: The ability or preference of certain desert plants and animals to live and thrive in very dry places.
+- xerophyte: A plant, such as a cactus or desert shrub, that has special features allowing it to survive with very little water.
+- xyloglyphy: The fine art and craft of wood carving—chiselling decorative patterns, relief sculptures, or inscriptions into timber.
+- yad: A small decorative pointer shaped like a hand, used when reading from a sacred Torah scroll so fingers do not touch the parchment.
+- yada yada: Used to stand in for boring, predictable, or obvious details when telling a story, similar to saying "blah, blah, blah" or "and so on".
+- yaff: To bark sharply like a small dog, or to talk loudly, noisily, and irritably.
+- yaffingale: An old, poetic English name for the green woodpecker, named for its loud, laughing woodland call.
+- yag: A man-made crystal (yttrium aluminium garnet) used in high-powered lasers and as a sparkling gemstone substitute for diamonds.
+- yager: A historic German or Austrian light infantry soldier and sharpshooter, or a huntsman.
+- yagi: A directional radio or television antenna made of parallel metal rods mounted on a central boom, commonly seen on rooftops.
+- yahoo: A rude, noisy, or uncultured person; also an excited shout of joy or triumph.
+- yahrzeit: The annual anniversary of a loved one's death in Jewish tradition, honoured by lighting a special 24-hour memorial candle and saying prayers.
+- Yahweh: The ancient Hebrew personal and covenantal name of God in the Hebrew Bible (written with the four consonants YHWH).
+- yair: A traditional Scottish stone or wooden fish-trap built in a shallow river or tidal estuary to catch fish when the tide goes out.
+- yajna: A sacred Vedic fire ritual and ceremony of offering, prayer, and devotion in Hindu tradition.
+- yak: A large, long-haired ox with curved horns that lives in the high mountains and cold plateaus of Tibet and Central Asia.
+- yakhdan: A sturdy, iron-bound leather or wooden storage chest historically used on Persian and Himalayan expeditions to carry ice and provisions.
+- yakidofu: Firm blocks of Japanese tofu that have been grilled or seared until golden-brown on the outside while staying soft inside.
+- yakisoba: A popular Japanese street-food dish of stir-fried noodles cooked on a hot griddle with vegetables, meat, and savoury-sweet sauce.
+- yakitori: A Japanese dish of bite-sized pieces of chicken skewered on bamboo sticks and grilled over charcoal.
+- yakiudon: A Japanese dish of thick, chewy white wheat noodles (udon) stir-fried on a hot griddle with vegetables, meat, and savoury soy-based sauce.
+- yakka: Hard physical work, tiring labour, or sustained practical effort (especially in Australian English, "hard yakka").
+- yakow: A hybrid animal bred from a yak and a domestic cow, valued in the Himalayas for strength and milk.
+- yakumi: Freshly grated or finely chopped Japanese garnishes and condiments—such as green onions, ginger, wasabi, or daikon—served alongside noodles, tofu, and sashimi to brighten flavour.
+- yale: A mythical beast from ancient legends and British royal heraldry that looks like an antelope with boar tusks and two long horns it can swivel in any direction.
+- yammer: To complain, whine, or talk loudly and continuously in an annoying, repetitive way.
+- yangqin: A traditional Chinese hammered dulcimer with many metal strings stretched over a trapezoidal wooden soundbox, played with two flexible bamboo mallets.
+- yaniro: A daring gymnastics move on the high bar or parallel bars in which the gymnast releases the bar, performs a somersault with a twist in mid-air, and catches the bar again.
+- Yankee dime: A charming, playful old American idiom meaning a kiss—especially an affectionate kiss given as a reward or in place of a coin (a humorous nod to thrifty "Yankee" generosity).
+- yantra: A sacred geometric diagram of triangles, circles, and lotus petals used in Indian spiritual traditions as a visual focus for meditation.
+- Yao's principle: A famous theorem in computer science proving a deep mathematical link between how fast a coin-flipping (randomised) algorithm runs and how fast a step-by-step (deterministic) algorithm runs on tricky inputs.
+- yapness: The habit or quality of making shrill, repeated yapping sounds or talking endlessly in a noisy, trivial way.
+- yapok: A small, semi-aquatic South American water opossum with webbed back feet and a watertight pouch that keeps its babies dry while swimming.
+- yapp: A soft, flexible leather book cover whose edges overhang and fold slightly inward to protect the pages of a pocket Bible or journal.
+- yarak: (In falconry) The peak, keen, energetic condition in which a trained hawk or falcon is alert, healthy, and ready to hunt.
+- yarborough: A hand of thirteen playing cards in bridge or whist that contains no ace, king, queen, jack, or ten—every card being a nine or lower.
+- yard: A standard unit of length equal to 3 feet (36 inches, or about 0.91 metres); also an enclosed outdoor area next to a house, school, farm, or workshop.
+- yard of ale: A tall, narrow glass measuring about one yard (3 feet) long with a round bulb at the bottom, traditionally used for ceremonial toasts and drinking challenges.
+- yardage: A total distance, length, or amount of material (such as cloth, land, or sports ground) measured in yards.
+- yardang: A long, sharp, streamlined ridge of rock or hard clay carved by relentless desert winds blowing sand in one direction over thousands of years.
+- yare: (Ships, Movement & Literature) A nimble 4-letter word (from Old English gearu "ready, quick", used by Shakespeare in The Tempest) describing a sailboat or ship that is lively, responsive, and quick to turn the instant the sailor moves the rudder—or a person who is alert and ready for action!
+- yarking: The act of producing or dashing off a piece of work very quickly and hastily.
+- yarl: (Sound, Literature & Dialect) A rare 4-letter English dialect word (related to Old English gyrran "to roar or creak") meaning to howl, wail, or snarl loudly—the root word behind D. H. Lawrence's haunting description of a yarling wind or hound!
+- yarling: (Literature, Sound & Dialect) A vivid 7-letter English dialect and literary word (from yarl "to howl or wail", used famously by novelist D. H. Lawrence in 1911) describing a wild, eerie howling or shrieking sound—like a winter gale whistling through bare trees or a hound baying in the dark!
+- yarmulke: (Culture, Faith & Clothing) An 8-letter Yiddish-derived word (יאַרמלקע yarmulke, from Polish jarmułka) naming the round, brimless skullcap worn on the crown of the head by Jewish men and boys during prayer, study, or daily life—the Ashkenazi everyday word for a kippah!
+- yarnwindle: (Crafts, History & Words) A charming 10-letter traditional craft word (combining yarn + windle "winding reel") naming a spinning wooden X-shaped frame that holds a loop of yarn steady and turns smoothly while you wind the thread into a neat ball or skein!
+- yarpha: (Earth Science, Geography & Words) A rare 6-letter Scottish island word (from Old Norse jarðtorfa "earth-turf") naming the crumbly, fibrous, sandy top layer of peat soil found on the windy moors of Orkney and Shetland!
+- yarra-banker: (Australian History, Speaking & Melbourne) A colourful 12-character Australian history word (combining Yarra River + bank + -er) naming a lively Sunday street-corner speaker who stood on a wooden soapbox along Melbourne's Yarra River to debate big ideas in front of huge crowds—and earlier, a wandering drifter camping by the riverbank!
+- yarraman: (Australian History, Animals & Language) A spirited 8-letter Australian word (from the Dharug, Wiradjuri, and Gamilaraay languages meaning "the swift one") used across the Australian bush as a friendly, proud name for a horse!
+- yarran: (Australian Trees, Nature & Crafts) A lovely 6-letter Australian nature word (from the Wiradjuri and Gamilaraay languages) naming a graceful inland wattle tree (Acacia omalophylla) famous for its drooping silvery leaves and dark, rich wood that smells wonderfully like sweet violets when carved!
+- yarrow: (Plants, Science & History) A sunny 6-letter herb word (from Old English gearwe, related to yare "ready") naming a tough, sweet-smelling wildflower (Achillea millefolium) with feathery "thousand-leaf" foliage and flat clusters of tiny white or pink blossoms—famous for centuries as a natural first-aid plant for stopping small cuts from bleeding!
+- yasashii: (Japanese Culture, Kindness & Feelings) A heartwarming 8-letter Japanese word (優しい yasashii) meaning deeply kind, gentle, and thoughtful toward others—and also used when a problem or lesson is clear and easy to understand!
+- yashiki: (Japanese History, Buildings & Culture) A 7-letter Japanese history and architecture word (屋敷 yashiki, literally "spread-out house and grounds") naming a traditional walled Japanese mansion or samurai estate with wooden pavilions, sliding paper doors, and peaceful strolling gardens!
+- yashmak: (Clothing, Culture & History) A 7-letter word (from Turkish yaşmak "to cover, veil") naming a traditional two-part face veil made of fine, lightweight fabric worn in public by some Muslim women in the Ottoman and Middle Eastern world so only their eyes show!
+- yashmak-bearer: (History, Clothing & Culture) A 14-character descriptive word (combining yashmak "two-part Turkish muslin veil" + bearer "wearer") naming a woman wearing the traditional lightweight, two-piece face veil of historic Istanbul and the Near East that left only the eyes uncovered!
+- yataghan: (History, Metallurgy & Crafts) A distinctive 8-letter historical word (from Turkish yatağan) naming a traditional curved Ottoman short sword with a gently S-shaped blade, no hand-guard, and two flared "ears" on the handle to keep the grip secure!
+- yate: A historic Northern English and Scottish dialect word for a gate, doorway, or entrance (preserved in the surname Yates and sharing the exact same origin as gate).
+- yatter: (Speaking, Everyday Words & Sound) A lively 6-letter everyday word (built from sound-imitation + -ter, just like chatter and natter) meaning to talk on and on non-stop about small, unimportant things—like two friends gossiping happily over tea while a movie is trying to start!
+- yatterer: (Speaking, Everyday Words & Humour) A playful 8-letter British and Australian word (from yatter "to chatter non-stop" + -er) naming someone who loves talking endlessly about small, everyday things—a non-stop chatterbox who always has another story ready!
+- yaud: (History, Animals & Scots Words) A 4-letter Scottish word (from Old Norse jalda "mare", cousin to the English word jade) naming an old, tired farm horse or mare that has worked hard in the fields for many years!
+- yaul: (Old Words, Sounds & Sea Lore) A 4-letter historic spelling word (cousin to yowl and yawl) used in older Scottish and English writing either for a loud, echoing howl or cry—or as an old spelling for a nimble two-masted sailing boat (yawl)!
+- yautia: (Plants, World Foods & Taíno Language) A 6-letter Caribbean plant word (from the Indigenous Taíno language yautía) naming a tropical plant (Xanthosoma sagittifolium) with giant arrow-shaped leaves and a nutritious, nutty-flavoured root tuber cooked across Puerto Rico, Cuba, and the Caribbean!
+- yaw: (Ships, Aircraft, Space & Physics) A crisp 3-letter motion word (used by sailors, pilots, and rocket engineers) meaning to twist or swing left or right around an upright vertical axis—the third partner to pitch (tilting nose up or down) and roll (tipping side to side)!
+- yawl: (Boats, Sailing & Sea Lore) A graceful 4-letter sailing word (from Dutch jol "small boat") naming a two-masted sailboat whose shorter back mast (mizzen) sits behind the rudder post—acting like a feathered arrow-tail that helps the boat steer straight across oceans!
+- yawning gap: (Writing, Ideas & Comparisons) A vivid 2-word phrase (combining yawning "wide-open" + gap "opening/space") describing a huge, unmistakable empty space or difference between two things—like a wide canyon between two cliffs or a big difference between a promise and what actually happens!
+- yawny: (Feelings, Sleep & Everyday Words) A sleepy 5-letter describing word (built from yawn + -y) meaning full of yawns and drowsiness—like feeling cozy and yawny right before bedtime, or sitting through a slow, boring speech that makes everyone yawn!
+- yawp: (Poetry, Sounds & Expression) A bold 4-letter sound word (cousin to yelp, made famous by poet Walt Whitman) meaning a loud, raw, unfiltered shout or cry—like a crow calling from a rooftop or a poet cheering wildly at the top of their lungs!
+- yaws: (Medicine History & World Health) A 4-letter medical history word (from Caribbean and West African languages) naming a contagious tropical skin infection caused by spiral-shaped bacteria—one of the very first diseases targeted for worldwide cure using a single dose of antibiotic medicine!
+- yburpananseca: (Australian History, Culture & Mythology) A 13-letter Central Australian word recorded in 1899 by anthropologists studying the Arrernte (Aranda) people, naming a traditional ancestral figure from the Altyerrenge (Dreaming) stories of the red desert heart of Australia!
+- yclept: (Old Books, Poetry & Word History) A 6-letter storybook and poetry word (from Old English geclipod "called", using the ancient prefix y- still seen in German ge-) meaning "called" or "named"—often used playfully when introducing a grand character or funny nickname!
+- ye: (Grammar, History & Printing Lore) A tiny 2-letter history-packed word with two famous jobs: first, it is the old-fashioned plural word for "you" (as in "Hear ye, hear ye!"); second, in signs like "Ye Olde Bookshop," the y was actually a printer's stand-in for the old runic letter thorn (þ), so it was really pronounced "the"!
+- yealing: (People, Community & Scots Words) A warm 7-letter Scottish word (from Old English roots meaning "of the same age") naming someone born in the same year or generation as you—a childhood classmate, age-mate, or lifelong peer!
+- yean: (Farming, Animals & Word History) A gentle 4-letter farming word (from Old English ēanian and an ancient Indo-European root meaning "lamb", cousin to Latin agnus) meaning for a mother sheep (ewe) or mother goat to give birth to a baby lamb or kid!
+- yeanling: (Baby Animals, Farming & Poetry) A sweet 8-letter storybook and farming word (built from yean "to give birth to a lamb" + -ling "little one") naming a brand-new baby lamb or baby goat taking its very first wobbly steps in the spring pasture!
+- year-round: (Time, Seasons & Everyday Life) A steady 2-part describing word (combining year + round "in a full circle") meaning happening, open, or growing all through all four seasons—spring, summer, autumn, and winter—without stopping!
+- yearling: (Animals, Horses & Nature) A lively 8-letter animal word (built from year + -ling) naming a young animal—especially a young horse, calf, or deer—that has reached its first birthday and is between one and two years old!
+- yeasayer: (Ideas, Philosophy & Choices) An expressive 8-letter word (built from yea "yes" + sayer, translated from philosopher Friedrich Nietzsche's German Ja-sager) naming someone who says "yes!"—either an eager crowd-follower who agrees with everything without thinking, or a brave optimist who says "yes" to life, creativity, and bold possibilities!
+- yeast: (Baking, Science & Living Things) A lively 5-letter science and kitchen word (from an ancient root meaning "to bubble and foam", cousin to zeal) naming tiny single-celled living fungi that eat sugar and breathe out tiny bubbles of carbon dioxide—making bread dough rise soft and fluffy!
+- yedder: A traditional English countryside word for a long, flexible hazel or willow rod woven along the top of a newly laid hedge to bind the upright stakes firmly together.
+- yede: The original Old and Middle English past-tense verb meaning went, walked, or travelled (used by Chaucer and Spenser before went took its place).
+- yegg: (Word History, Mystery Stories & Old Slang) A punchy 4-letter early-1900s detective-story word (from old American slang yeggman) naming a travelling safecracker or burglar from the days of steam trains and hard-boiled mystery novels!
+- yeld: (Farming, Animals & Scots Words) A 4-letter Scottish and northern English farming word (from Old English gelde, cousin to Old Norse geldr) describing a farm cow, sheep, or mare that is resting between seasons and is not currently giving milk or raising young!
+- yellowhammer: (Birds, Nature & Songs) A sunny 12-letter bird word (from Old English geolu "yellow" + amore "bunting", NOT a tool!) naming a bright lemon-yellow European hedgerow songbird (Emberiza citrinella) famous for singing a musical rhythm that sounds like "A little bit of bread and no cheese!"
+- yelp: (Sounds & Animals) A short, sharp, high-pitched cry or bark—like the sudden sound a puppy makes when startled, or a quick shout of surprise or pain (sharing its ancient root with yell and nightingale!).
+- yelper: (Animals, Sounds & Nature Craft) A 6-letter sound word (built from yelp + -er, cousin to yawp) naming an excited puppy or young fox that lets out sharp, high-pitched yips—or a traditional wooden or hollow-bone wildlife call that imitates a wild turkey's voice!
+- yen: (Money, World Currencies & Feelings) A famous 3-letter word with two completely different East Asian roots: first, Japan's official money (written with the symbol ¥, from Japanese en meaning "round coin", cousin to China's yuan and Korea's won); second, a strong wish or craving to do something, like having a yen to travel!
+- yenta: (People, Culture & Word History) A lively 5-letter Yiddish word (originally from a sweet old name meaning "gentle and well-born", cousin to gentle) naming a chatty neighbourhood busybody or enthusiastic matchmaker who knows everyone's news and loves sharing advice!
+- yeoman: (History, Farming & Citizenship) A historic 6-letter word (originally from Middle English yongman "young retainer") naming an independent English farmer who owned and cared for his own land, served on local juries, and became famous for both steady hard work and longbow skill!
+- yeomanry: (History, Society & Community) An 8-letter collective history word (built from yeoman + -ry) naming the whole community of independent small-landowning farmers in historic Britain—and later also naming Britain's volunteer horse-mounted citizen regiments formed to help defend the countryside!
+- yes: (Everyday Language, Logic & Choices) One of the most powerful 3-letter words in English (from Old English gēse, literally meaning "Yea, may it be so!")—the bright, clear word we use to agree, say something is true, accept an invitation, or give permission!
+- yester: (Time, Poetry & Word Building) A graceful 6-letter poetic time word (from Old English geostran and an ancient root meaning "yesterday", cousin to German gestern and Latin heri) meaning "of yesterday" or "just past"—most often joined onto other time words to make yesteryear, yestermorn, and yesternight!
+- yesterday: (Time, Calendar & Memory) A familiar 9-letter time word (from Old English geostrandæg = "the day before" + "day") naming the day right before today—and also used to talk warmly about recent memories and things that happened not long ago!
+- yestereve: (Time, Poetry & Twilight) A gentle 9-letter storybook and poetry word (built from yester "of yesterday" + eve "evening") meaning "yesterday evening"—the quiet sunset hours right before last night!
+- yestermorn: (Time, Poetry & Morning) A fresh 10-letter poetry word (built from yester "of yesterday" + morn "morning") meaning "yesterday morning"—the early sunrise hours of the day just before today!
+- yesternight: (Time, Literature & Night) A classic 11-letter storybook and Shakespearean time word (from Old English geostran niht = "yesterday" + "night") meaning "last night"—the starry hours just before this morning!
+- yesteryear: (Time, History & Poetry) A memorable 10-letter word (coined in 1869 by poet Dante Gabriel Rossetti from yester + year to translate French d'antan) meaning "last year" or "bygone years"—the cherished, nostalgic past of stories, old photographs, and history!
+- yet: (Grammar, Time & Thinking) A versatile 3-letter connecting and time word (from Old English gīet "up to now") with two big jobs: showing something hasn't happened so far ("We haven't arrived yet"), or adding a surprising contrast ("The puzzle was small, yet tricky")"!
+- yeti: (Mountains, Folklore & World Languages) A famous 4-letter Himalayan word (from the Sherpa and Tibetan g.ya' dred, literally meaning "rocky-slope bear") naming the legendary giant, furry snow creature said to roam the icy peaks of Mount Everest and the Himalayas!
+- yew: (Trees, History & Science) A remarkable 3-letter tree word (from Old English īw, cousin to German Eibe) naming a slow-growing evergreen tree with dark green needles and bright red berry-like cups—famous for living thousands of years, supplying the springy wood for medieval English longbows, and helping scientists create life-saving cancer medicine!
+- yidaki: (Australian Culture, Music & Sound Science) A 6-letter Indigenous Australian word (from the Yolŋu Matha language of Arnhem Land) naming the traditional hollowed-eucalyptus wind instrument also known as the didgeridoo—played with continuous circular breathing to create deep, rhythmic, resonant musical drones and overtones!
+- yield: (Farming, Science & Everyday Choices) A rich 5-letter action and naming word (from Old English gieldan "to pay or give forth") with two big meanings: first, to produce a helpful result—like an apple orchard yielding baskets of fruit; second, to gently give way—like stepping aside at a Yield traffic sign or bending under pressure!
+- yielding: (Materials, Feelings & Wisdom) A gentle 8-letter describing word (from yield + -ing) meaning soft, bendable, and willing to give way—like a plush feather pillow, a flexible bamboo branch bending in the wind without breaking, or a kind person willing to compromise!
+- yingzao-fashi: A famous 900-year-old Chinese engineering rulebook written in 1103 that showed builders how to construct wooden palaces and temples using modular sizes and nail-free dougong brackets.
+- yip: (Sounds, Animals & Everyday Words) A zippy 3-letter sound word (imitating a quick, tiny squeak or bark) naming the short, high-pitched cry of an excited puppy, baby fox, or songbird—or a quick little yelp of surprise!
+- yippee: (Feelings, Celebrations & Exclamations) A joyful 6-letter celebration word (built from yip! + -ee) shouted out loud when something wonderful happens—like winning a game, spotting snow on Christmas morning, or hearing great news!
+- yird: (Earth, Nature & Scots Words) A 4-letter Scottish word (Scots cousin to English earth and German Erde) meaning soil, ground, or the whole Earth itself—and also used as a farming and gardening action word meaning "to cover seeds or roots with rich soil"!
+- yirr: (Animals, Sounds & Scots Words) A growly 4-letter Scottish sound word (from Old English gyrran "to grate or snarl", cousin to Latin hirrire) meaning for a dog to let out a low, rumbling snarl or sharp warning bark—using the rolling rr sound to imitate the growl itself!
+- ylang-ylang: (Flowers, Scents & World Languages) A musical 2-part flower word (from the Filipino Tagalog language ilang-ilang, meaning "flower of flowers" or "fluttering in the breeze") naming a tropical tree (Cananga odorata) whose drooping, star-shaped yellow flowers smell so sweet and rich they are used in famous perfumes around the world!
+- yob: (Word History, Wordplay & Everyday Speech) A clever 3-letter British and Australian slang word created in the 1800s as secret "back-slang" by spelling boy backward (B-O-Y → Y-O-B)—starting out simply meaning "lad" before coming to mean a loud, rude, or rowdy troublemaker!
+- yobbery: (Word Games, History & Slang) A 7-letter backwards-spelling word (formed from yob, which is boy spelled backwards in 1850s London street slang, + -ery) naming loud, rude, aggressive, or inconsiderate loutish behaviour!
+- Yoccoz parapuzzle: (Advanced Maths, Fractals & Discovery) A 16-letter fractal-maths term (named after Fields Medallist Jean-Christophe Yoccoz + para- "beside" + puzzle) naming an ingenious mathematical "jigsaw-cutting" method that slices complex fractal shapes like the Mandelbrot set into smaller and smaller nested pieces to prove they stay smoothly connected!
+- yoctogram: (Science, Measurement & Word Roots) A 9-letter tiny-measurement word (combining yocto- from Greek oktō "eight", meaning $1000^{-8}$, + gram from Greek gramma "small weight") naming an unimaginably tiny unit of mass—one septillionth of a gram ($0.000000000000000000000001\text{ g}$), about the weight of a single hydrogen atom!
+- yoctosecond: (Physics, Time & Word Roots) An 11-letter ultra-fast time word (combining yocto- from Greek oktō "eight" + second from Latin secundus "following") naming an almost unimaginably brief flash of time—one septillionth of a second ($10^{-24}\text{ s}$), the time it takes light to cross less than the width of a single atomic nucleus!
+- yodel: (Music, Voice Science & Mountains) A musical 5-letter singing word (from German jodeln "to call out jo!") naming a lively singing style where a singer flips their voice rapidly back and forth between a deep, warm chest note and a high, ringing falsetto note—invented by mountain herders in the Alps to echo across wide valleys!
+- yodization: (Sounds, Languages & Word Roots) A 10-letter speech-sound word (from yod, the Hebrew letter for the "y" sound in yes, cousin to iota and jot) naming the sound change where a soft "y" glide (/j/) slips into a word—like pronouncing tune as "tyoon" or turning older nat-i-on into nation!
+- yoga: (Movement, Mindfulness & World Philosophy) A peaceful 4-letter word from ancient India (from Sanskrit yoga, meaning "to join together" or "unite", cousin to the English word yoke) naming a centuries-old practice of gentle body stretches (āsana), calm breathing (prāṇāyāma), and quiet focus that brings body, breath, and mind into harmony!
+- yogh: (Alphabet History, Writing & Word Roots) A 4-letter lost-alphabet word naming the curly medieval English letter ȝ (yogh), which looked a bit like the number 3 and stood for sounds like "y", "g", and the throaty "gh" in night and loch before printing presses replaced it!
+- yoghurt: (Food, Health & Science) A creamy 7-letter food word (from Turkish yoğurt "thickened milk") naming a smooth, tangy dairy food made when friendly, helpful bacteria turn warm milk into thick curds—delicious with fruit and honey and great for healthy digestion!
+- yogi: (People, Mindfulness & World Culture) A calm 4-letter word from India (from Sanskrit yogī, built from yoga + -in "one who practises") naming a dedicated practitioner or wise teacher of yoga—someone who trains patiently in gentle movement, steady breathing, and peaceful focus!
+- yogibogeybox: (Literature, Wordplay & Famous Books) A 12-letter invented word (coined by Irish writer James Joyce in Ulysses in 1922 from yogi + bogey "ghost" + box) naming a magician's or fake fortune-teller's trunk full of spooky crystal balls, incense, and theatrical mystical props!
+- yogic: (Mindfulness, Movement & Word Roots) A 5-letter calm-and-focus word (from Sanskrit yogika "connected to yoga", cousin to yoga, yoke, and join) describing anything connected with yoga—like slow yogic breathing, gentle stretching poses, or a peaceful, focused state of mind!
+- yogini: (Mindfulness, History & Word Roots) A 6-letter contemplative-mastery word (from Sanskrit yoginī "female practitioner of yoga", cousin to yoga, yoke, and join) naming a dedicated woman who practises or teaches yoga and meditation!
+- yoicks: (History, Literature & Exclamations) A 6-letter exclamation word (from 1760s English countryside calls, cousin to hoicks and hike) shouted as a lively cry of surprise, excitement, or "let's go!"—famously used by Mr. Toad in The Wind in the Willows!
+- yok: (Comedy, Theatre & Word Roots) A 3-letter laughter word (from early-1900s comedy and theatre slang, cousin to yuk and yack) naming a loud, hearty burst of laughter—or a punchy joke that makes an audience roar!
+- yoke: (Farming, Engineering & Word History) A strong 4-letter word (from Old English geoc and the ancient Indo-European root *yeug- "to join", exact cousin to Sanskrit yoga!) naming a carved wooden shoulder-bar that teams two oxen together so they can pull a heavy plough side by side—and also any curved bar or control wheel that links two sides into balanced teamwork!
+- yokefellow: (Teamwork, History & Word Roots) A 10-letter partnership word (combining yoke from Old English geoc + fellow from Old Norse félagi "partner", coined in the 1520s) naming a loyal teammate, co-worker, or spouse who pulls steadily right beside you to share a big job or life's journey!
+- yokel: (Word History, Stories & Society) A 5-letter story word from early 1800s England (possibly from an old country name for a bright-plumed woodpecker or a plough-yoker) used by city writers to describe a simple, naive country villager unfamiliar with big-city ways!
+- yokozuna: (Sports, Japanese Culture & Word Roots) An 8-letter Japanese championship word (combining yoko "horizontal" + tsuna "thick rope") naming the highest possible rank in Japanese sumo wrestling—a Grand Champion who wears a heavy braided white ceremonial rope around his waist!
+- yolk: (Biology, Food & Word History) A golden 4-letter word (from Old English geoloca, literally meaning "the yellow part"!) naming the bright yellow-orange round centre inside an egg—packed with vitamins, healthy fats, and proteins that nourish a growing baby chick and make rich custards and sauces smooth and creamy!
+- yon: (Directions, Poetry & Scots Words) A crisp 3-letter pointing word (from Old English geon, cousin to German jener) meaning "over there in the distance" or "yonder"—famous in songs like "yon bonnie banks" and the phrase "hither and yon"!
+- yonder: (Directions, Poetry & Landscapes) A scenic 6-letter pointing word (from Old English geond, cousin to yon and German jenseits) meaning "over there in the distance"—used when pointing toward faraway hills, clouds, or stars on the horizon!
+- yonderly: Mentally or emotionally far away; distracted, dreamy, and lost in thought.
+- yore: (History, Stories & Old Words) A magical 4-letter storybook word (from Old English geāra, literally meaning "of years gone by") meaning "long, long ago"—most often heard in the classic phrase "in days of yore" when telling legends of castles, heroes, and ancient times!
+- you: (Grammar, Communication & People) One of the warmest, most important 3-letter words in English (from Old English ēow, cousin to German euch)—the direct personal pronoun we use whenever we speak, write, or listen directly to another person or group of people!
+- young: (Growth, Nature & People) A bright 5-letter describing word (from Old English geong and an ancient root meaning "full of life energy", cousin to German jung and Latin juvenile) meaning at the beginning of life or growth—like a sprouting green seedling, a playful puppy, or a child learning new things every day!
+- youngster: (People, Growing Up & Everyday Words) A friendly 9-letter people word (built from young + -ster) naming a child, pre-teen, or young person who is still growing up, learning, and exploring the world!
+- your: (Grammar, Ownership & Communication) A helpful 4-letter possessive word (from Old English ēower, cousin to German euer) placed right before a noun to show that something belongs to or is connected with the person being spoken to—such as your book, your voice, or your ideas!
+- yours: (Grammar, Letters & Ownership) A 5-letter standalone possessive pronoun (built from your + -s) used all by itself without a noun after it to show that something belongs to you—such as "This seat is yours" or signing a friendly letter "Yours truly"!
+- yourself: (Grammar, Growth & Responsibility) An 8-letter reflexive pronoun (built from your + self) used when the person doing an action and the person receiving it are the very same "you" ("Treat yourself kindly"), or to celebrate doing something with your own hands and effort ("You solved the puzzle yourself!")!
+- youth: (Growing Up, People & Life Stages) A hopeful 5-letter word (from Old English geoguþ, built from young + -th) naming the exciting bridge years between childhood and adulthood—and also describing bright energy, freshness, and young people everywhere!
+- yowl: (Sounds, Animals & Everyday Words) A howling 4-letter sound word (from Middle English youlen, cousin to German jaulen and howl) naming a long, loud, wailing cry—like a cat calling on a moonlit fence or a wolf howling across a snowy valley!
+- yucca: (Plants, Deserts & Nature Partnerships) A 5-letter desert plant word (borrowed via Spanish from the Indigenous Taíno language yuca) naming a spiky, sun-loving plant with sword-shaped leaves and tall towers of creamy white bell-shaped flowers—famous for its amazing teamwork with the tiny yucca moth, which pollinates the flowers while the plant feeds the moth's caterpillars!
+- yule: (Holidays, Seasons & Word History) A warm, glowing 4-letter winter word (from Old English geōl and Old Norse jól, still the everyday Scandinavian word jul for Christmas!) naming the midwinter solstice festival and Christmas holiday season—celebrated with evergreens, candles, songs, and the traditional Yule log!
+- yuletide: (Holidays, Seasons & Word History) A festive 8-letter holiday word (from Old English geōltīd = "Yule" + "tide/time", where tide is cousin to German Zeit "time"!) naming the whole cosy midwinter and Christmas season filled with songs, candles, evergreens, and family gatherings!
+- yummy: (Food, Senses & Everyday Words) A cheerful 5-letter taste word (built from the happy sound yum! + -y) meaning super tasty, delicious, and wonderful to eat or smell—like warm freshly baked cookies or sweet summer strawberries!
+- yurt: (Architecture, World Cultures & Engineering) A clever 4-letter shelter word (from the Turkic word yurt meaning "homeland" or "dwelling", known in Mongolia as a ger) naming a round, cosy, portable tent-house used for thousands of years by nomadic families across Central Asia—built from a folding wooden criss-cross wall, wooden roof poles, a sunny skylight ring at the top, and thick warm wool felt!
+- yuzu: (Plants, Food & World Culture) A bright, zesty 4-letter citrus word (from Japanese yuzu 柚子) naming a bumpy golden-yellow East Asian citrus fruit—tasting like a fragrant blend of lemon, mandarin, and grapefruit—whose aromatic peel and tangy juice are treasured in Japanese cooking and winter solstice yuzu-yu hot baths!
+- ywis: The classic Middle English y- spelling of iwis, meaning certainly, surely, truly, or assuredly (used by Chaucer and Spenser).
+- z-clipping: (3D Computer Graphics) A rendering technique that cuts away parts of 3D objects that are too close to or too far away from the virtual camera along the depth ($z$) axis so the computer only draws what is visible.
+- zaftig: A warm, affectionate Yiddish-derived word meaning "full-figured, curvaceous, plump, and healthily attractive" (literally "juicy").
+- zaguan: A covered entrance passageway or hallway in traditional Spanish, Mexican, and Southwestern adobe houses that leads from the front street door into an inner courtyard.
+- zaibatsu: A large, powerful family-owned business conglomerate that controlled banking, shipping, mining, and industry in Japan before World War II (such as Mitsubishi or Mitsui).
+- zaitech: A Japanese financial term from the 1980s for companies making money through clever financial trading and investments rather than by making and selling their actual products.
+- zakat: One of the Five Pillars of Islam—an obligatory annual charitable gift (usually 2.5% of savings and wealth) given by Muslims to help the poor and those in need, believed to purify the rest of one's wealth.
+- zakuska: A Russian and Eastern European savoury appetiser or snack—such as pickled vegetables, smoked fish, caviar, or cured meats—served before a meal or alongside drinks.
+- zakuski: The plural form of zakuska—a rich assortment of Russian and Eastern European savoury appetisers, pickles, smoked fish, and small hot dishes served together before a meal.
+- zalambdodont: (Zoology) Having upper molar teeth with a single sharp V-shaped (Greek letter lambda $\Lambda$) ridge for crushing insects—a rare tooth pattern found in golden moles, tenrecs, and solenodons.
+- zamacueca: A lively, graceful 19th-century Peruvian and Chilean courtship dance in which partners circle each other while waving white handkerchiefs to guitar and harp music—the ancestor of Chile's cueca and Argentina's zamba.
+- zamarra: A rugged, traditional Spanish and Basque shepherd's jacket or coat made of warm sheepskin with the fleece turned inward or outward against mountain weather.
+- zambomba: A traditional Spanish percussion instrument—a clay or wooden drum with a reed stick fixed through the centre of its skin head that makes a deep, booming rhythm when rubbed up and down with a wet hand, played especially at Spanish Christmas festivals.
+- zambra: A lively, traditional Spanish-Moorish festival dance and piece of music from Granada, Andalusia, performed with flutes, guitars, castanets, and handclapping.
+- zampogna: A traditional Italian double-piped bagpipe made from sheepskin or goatskin, famously played by shepherds in southern Italy during Christmas celebrations.
+- zampone: A traditional Italian festive dish from Modena made from spiced minced pork stuffed into a hollowed pig's trotter, sliced and served over lentils on New Year's Eve for good luck.
+- zanahoria: The Spanish word for "carrot"—used in Southwestern American English and culinary contexts for the crisp, sweet orange root vegetable (Daucus carota).
+- zander: A large, streamlined European freshwater predator fish—closely related to the perch and North American walleye—highly prized for sport fishing and delicate white fillets.
+- zanella: A smooth, closely woven twilled fabric made from cotton and wool or silk, traditionally used by tailors for coat linings and for durable umbrella covers.
+- zanjero: A historic Southwestern American and Spanish title for a "water-master" or irrigation official responsible for inspecting canals, opening sluice gates, and distributing water fairly to farms and towns.
+- Zanni: The masked, acrobatic comic servant character in traditional Italian Commedia dell'Arte theatre (such as Harlequin or Pulcinella), whose slapstick wit gave English the word zany.
+- Zante currant: Tiny, dark, intensely sweet seedless dried grapes (often called Zante grapes or black Corinth raisins) originally exported from the Greek island of Zakynthos (Zante) and used in cakes, scones, and puddings.
+- zany: Amusingly unconventional, eccentric, wacky, and delightfully unpredictable in a playful or comical way.
+- zanyism: The state, quality, or practice of behaving in a wildly comical, eccentric, clownish, or delightfully absurd way.
+- zanze: A traditional African musical instrument—commonly called a thumb piano, mbira, or kalimba—made of a wooden board or hollow gourd with thin metal or bamboo strips plucked with the thumbs to produce warm, bell-like notes.
+- zapata: A historical and political term derived from Mexican revolutionary hero Emiliano Zapata—associated with peasant land rights ("Land and Liberty"), Zapatista movements, and traditional heavy leather footwear or brake-blocks.
+- zapateado: A dramatic Spanish and flamenco dance style in which the dancer strikes the wooden stage rapidly with heels, toes, and soles to create intricate, fiery rhythmic percussion.
+- zappy: Lively, energetic, snappy, brisk, and full of sparkling pep or punch.
+- zarf: An ornate metal cup-holder (usually made of filigree silver or brass, shaped like a small pedestal cup) used in Middle Eastern and Turkish coffee service to hold a hot handleless porcelain coffee cup so you don't burn your fingers.
+- zari: Fine gold or silver metallic thread used in traditional Indian and Persian weaving and embroidery—especially in rich Banarasi silk saris and zardozi royal garments.
+- zariba: A protective fence or wall made of dense thorny bushes (such as acacia branches) built around a village, cattle pen, or camp in Sudan and East Africa to keep out wild animals and raiders.
+- zarzuela: A traditional Spanish form of musical theatre or light opera that blends spoken dialogue with passionate operatic singing, choral numbers, and lively Spanish folk dancing.
+- zatch: A rare, old-fashioned English dialect word (famous in Scrabble!) meaning a gourd or pumpkin.
+- zati: A small, clever, long-tailed monkey native to southern India (also called the bonnet macaque), named for the neat cap-like swirl of hair on the top of its head.
+- Zawinski's law: A famous, humorous law of computer programming stating that every software program keeps growing until it can read email—and any program that can't gets replaced by one that can.
+- zawn: A traditional Cornish coastal word for a deep, narrow, steep-sided rocky inlet or sea-chasm carved into cliffs by crashing waves.
+- zazen: Seated meditation practiced in Zen Buddhism, usually sitting cross-legged on a cushion with a straight back, steady breathing, and calm, alert mindfulness.
+- zazzle: Sparkling glamour, flashy excitement, or lively pizzazz—or to dazzle and spruce something up with eye-catching style.
+- zazzy: Flashy, stylish, snazzy, and full of eye-catching flair or pizzazz.
+- zeal: Great energy, passion, and eager enthusiasm for a cause, goal, or activity.
+- zealot: A person who is fanatically and uncompromisingly devoted to a religious, political, or ideological cause.
+- zealous: Showing great energy, enthusiasm, and passionate devotion in pursuit of a cause, goal, or duty.
+- zebras: Large wild African horses with striking black-and-white striped coats (each animal having a unique stripe pattern like a human fingerprint), living in social herds across African grasslands.
+- zebrine: Relating to, resembling, or boldly striped like a zebra.
+- zebrinny: A rare hybrid animal whose father is a domestic horse (stallion) and whose mother is a zebra (mare)—often showing faint zebra stripes over a horse-like coat.
+- zebroid: Any hybrid animal bred by crossing a zebra with another member of the horse family, such as a domestic horse or a donkey (an umbrella term covering zorses, zebrules, zebrinnies, and zonkeys).
+- zebrule: A hybrid animal whose father is a male zebra and whose mother is a domestic female horse (mare)—also called a zorse, showing bold zebra stripes across a horse-sized body.
+- zebu: A species of domestic cattle originally from India and South Asia, easily recognised by the prominent hump on its shoulders, large drooping throat fold (dewlap), and ability to thrive in hot climates.
+- zedoary: An aromatic spice and medicinal root from India and Southeast Asia related to ginger and turmeric—also called white turmeric—once prized alongside saffron and cinnamon in medieval European kitchens.
+- Zeeman effect: A famous physics discovery in which a strong magnetic field splits a single glowing line of coloured light from atoms into multiple closely spaced lines—allowing astronomers to measure magnetic fields on the Sun and distant stars.
+- zegedine: A rare, historical English word for a heavy Hungarian battle-axe or halberd, named after the fortress city of Szeged in Hungary.
+- Zeigarnik effect: A psychology discovery showing that people remember unfinished or interrupted tasks much better than tasks they have already completed—like a waiter remembering an unpaid table's order until the bill is paid.
+- zeitgeber: An external natural cue—such as morning sunlight, temperature changes, or regular mealtimes—that resets and keeps your body's internal 24-hour circadian clock on schedule ("time-giver").
+- zeitgeist: The defining mood, spirit, ideas, and cultural climate of a particular period in history ("the spirit of the age").
+- zek: A historical Russian word (made famous by writer Aleksandr Solzhenitsyn) for an inmate or forced-labour prisoner in the Soviet Gulag prison camps.
+- zel: A small brass finger-cymbal (also spelt zill) worn on the thumb and middle finger by Turkish, Persian, and Middle Eastern dancers to chime crisp rhythmic accents.
+- zelator: An ardent, zealous follower or aspirant—historically used in religious orders for someone who encourages devotion and discipline, and in esoteric societies for an entry-level initiate (feminine: zelatrix).
+- zelatrix: The feminine counterpart of zelator—a woman (historically a nun in a religious order) who serves as an ardent follower or encourages devotion and observance of community rules.
+- zelig: A person who behaves like a social chameleon—automatically changing their appearance, opinions, or accent to blend in with whoever they are around, or someone who seems to pop up in every major historical event.
+- zelophobia: An intense, irrational fear of jealousy—either being terrified of feeling jealous yourself or worrying constantly about making other people jealous.
+- zelotic: Characteristic of a zealot—marked by fierce, uncompromising, and fanatical devotion to a cause, faith, or party.
+- zelotypia: Intense, consuming, or morbid jealousy—a painful obsession with rivalry or suspected unfaithfulness (historically also spelt zelotipia).
+- zemblanity: The exact opposite of serendipity—the unhappy knack of making unwelcome, unlucky, or depressing discoveries that you really didn't want to find out.
+- zeme: A sacred ancestral spirit or deity of the indigenous Taíno people of the Caribbean, or a carved stone, wood, or shell sculpture representing that spirit (also spelt zemi or cemi).
+- zemni: A stocky, blind, burrowing mole-rat native to the grasslands of Ukraine and southern Russia that digs long underground tunnels using its large front teeth.
+- zenaida: A graceful American and Caribbean dove of the genus Zenaida—including the Caribbean Zenaida dove and the North American mourning dove—named in 1825 after Princess Zénaïde Bonaparte.
+- zenana: In traditional Indian and Persian households and palaces, the private inner rooms and shaded courtyard reserved exclusively for the women of the family.
+- zend: The ancient Middle Persian (Pahlavi) commentary and explanation of the Avesta, the sacred scriptures of Zoroastrianism—and a historical name for the ancient Avestan language.
+- zendalet: A traditional, lightweight black silk shawl or hooded scarf worn over the head and shoulders by Venetian women in the 17th and 18th centuries.
+- zendik: A historical Arabic- and Persian-derived word for a religious freethinker, sceptic, or heretic—originally someone who followed unorthodox interpretations of sacred scriptures.
+- zendo: A dedicated hall or room in a Zen Buddhist monastery or meditation centre where people sit quietly together to practice zazen meditation.
+- zenith: The exact point in the sky directly above your head—or the highest, most successful peak that someone or something reaches.
+- zenithal: Relating to, situated at, or shining straight down from the overhead zenith (such as the blazing overhead tropical sun or a rare rainbow-like circumzenithal arc high in the sky).
+- zenixation: A rare, inventive neoclassical word meaning the act or process of integrating an unfamiliar, novel, or foreign element (from Greek xénos = "stranger/novel")—or, in playful logophilic usage, reaching peak zenith-like focus.
+- Zeno: The name of two famous Ancient Greek philosophers: Zeno of Elea, famous for brain-bending paradoxes about motion and infinity (like Achilles and the Tortoise), and Zeno of Citium, who founded Stoic philosophy in Athens.
+- Zeno's paradox: Any of the famous ancient brain-teasers invented by the Greek philosopher Zeno of Elea—such as Achilles and the Tortoise—showing that if you divide a distance into infinitely many smaller halves, it seems mathematically impossible to ever finish moving from start to finish.
+- Zenobia: The famous 3rd-century warrior-queen of Palmyra (in modern Syria) who ruled a vast empire stretching from Egypt to Asia Minor and famously defied the Roman Empire—also the name of a fragrant white-flowered shrub.
+- Zenobio: The Italian masculine form of Zenobia (from Greek Zēnóbios, meaning "life of Zeus"), most famous in history and art through Saint Zenobius (San Zanobi), the beloved early patron saint of Florence.
+- zenocentric: (Astronomy) Measured from, orbiting around, or centred on the planet Jupiter (just as geocentric means Earth-centred and heliocentric means Sun-centred).
+- zenocratic: Relating to the supreme rule or authority of Zeus (king of the Greek gods)—or, in philosophy, governed by the principles of Zeno.
+- zenography: (Astronomy) The scientific study and mapping of the planet Jupiter's cloud bands, zones, storms, and surface features (just as geography maps Earth and selenography maps the Moon).
+- zenosyne: The bittersweet feeling that time keeps moving faster and faster as you get older—so that a single year in adulthood feels much shorter than a summer did in childhood.
+- zentner: A traditional Central European unit of weight (a hundredweight), historically equal to 100 local pounds and standardised in modern Germany, Austria, and Switzerland as 50 kilograms (with a Doppelzentner equal to 100 kilograms).
+- zenzic: An obsolete Renaissance mathematics word (from 1557) meaning the square of a number ($x^2$, a number multiplied by itself), used before modern exponent notation ($x^2, x^3, x^8$) was invented.
+- zenzizenzizenzic: A famous 16th-century mathematics word invented by Robert Recorde in 1557 meaning the eighth power of a number ($x^8$, or "the square of the square of a square")—famous today as the word with the most Zs (six!) in the Oxford English Dictionary.
+- zep: A short, informal word for a Zeppelin—a giant, cigar-shaped rigid airship or dirigible from the early 20th century (and in parts of the US, a long submarine sandwich).
+- zephyr: A soft, gentle, refreshing breeze—especially a mild wind blowing from the west.
+- zeppole: Light, airy Italian fried or baked pastry puffs (like golden choux-pastry doughnuts), traditionally dusted with powdered sugar and topped with vanilla custard and a dark cherry for Saint Joseph's Day.
+- zeptogram: (Science, Measurement & Word Roots) A 9-letter tiny-measurement word (combining zepto- from Latin septem "seven", meaning $1000^{-7}$, + gram from Greek gramma "small weight") naming a microscopic unit of mass equal to one sextillionth of a gram ($10^{-21}\text{ g}$)—just right for weighing a single virus particle or protein molecule!
+- zeptomole: An unimaginably tiny SI unit used in chemistry and molecular biology equal to one-sextillionth of a mole ($10^{-21}$ moles)—which equals just 602 individual molecules!
+- zero hour: The exact scheduled moment when a major military operation, mission, or crucial event is set to begin—or any decisive, make-or-break moment of truth.
+- zero tolerance: A strict rule or policy where no exceptions are allowed—every single violation, no matter how small, receives an automatic punishment.
+- zero-sum game: A situation or game (like chess or poker) where whatever one person wins, another person must lose—so the total amount of gain and loss adds up to zero.
+- zeroable: (Technical & Instruments) Able to be reset or calibrated back to zero—such as a kitchen scale, stopwatch, or scientific sensor whose reading can be cleared to 0.00 before measuring.
+- zest: Lively enthusiasm, excitement, and enjoyment for life—or the colourful, fragrant outer peel of an orange, lemon, or lime used to add bright flavour to food.
+- zeta: The sixth letter of the Greek alphabet (Ζ, lowercase ζ), used across mathematics and science (most famously in the Riemann zeta function for studying prime numbers).
+- zeze: A traditional East African stringed musical instrument made with a wooden neck, one or two strings, and a gourd resonator.
+- zho: A strong hybrid animal bred from a yak and a domestic cow or bull, used for farming and carrying loads in the Himalayas.
+- zhuzh: To make something look more stylish, lively, or attractive with a quick, clever touch or adjustment.
+- zibeline: The soft, glossy fur of the sable, or a thick, luxurious woollen cloth with a soft, shiny brushed surface.
+- zibib: Sun-dried grapes (raisins) or a strong, sweet Mediterranean alcoholic drink made from raisins.
+- zig: A sharp, sudden turn in one direction, especially as part of a back-and-forth zigzag path.
+- ziggurat: A giant, rectangular stepped temple tower built in ancient Mesopotamia with flat terraces leading up to a shrine at the top.
+- zills: Tiny metallic finger cymbals worn on the fingers by dancers to click out lively rhythms while dancing.
+- zimocca: A fine, durable type of natural sea sponge from the Mediterranean, prized for bathing and cleaning.
+- zincic: Relating to, containing, or derived from the bluish-white metal zinc.
+- zinciferous: Containing or yielding the metal zinc, especially in rocks, soil, or mineral ores.
+- zincky: Having the bluish-white colour, metallic look, or physical qualities of zinc.
+- zincography: The art or printing process of etching or drawing pictures and maps onto zinc plates for printing.
+- zincoid: Resembling or having the form and qualities of the metal zinc.
+- zincous: Containing, composed of, or having the chemical properties of zinc.
+- zirconia: A hard, brilliant white crystalline oxide (especially cubic zirconia) used as a sparkling diamond-like gemstone and a tough industrial ceramic.
+- zither: A flat wooden stringed musical instrument with many strings stretched across a soundbox, played on a table or lap by plucking with fingers and plectrum.
+- zoology: (Animals, Science & Nature) A lively 7-letter science word (coined in 1669 from Greek zôion "animal, living being" + -logía "study of") naming the branch of biology all about animals—from tiny coral polyps and honeybees to galloping equines, black cockatoos, and blue whales!
+- zounderkite: A wonderfully dramatic, rare 19th-century English word for a foolish, clumsy, or ridiculous person—a complete dunce or blunderer.
+- zygomatic: (Anatomy) The cheekbone (or relating to the cheekbone)—the prominent facial bone beneath your outer eye that forms the curve of the cheek and bridges toward the ear.
+- éclat: Brilliant display, dazzling style, or enthusiastic public applause and success (borrowed from French éclat, literally "a burst of brilliance").

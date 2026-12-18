@@ -14,6 +14,7 @@ import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/corpus/domain/versioning_trim.dart';
 import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
+import 'package:lexomasticon/features/funnel/domain/library_words.dart';
 import 'package:lexomasticon/features/funnel/domain/next_words.dart';
 import 'package:lexomasticon/features/funnel/domain/review_list.dart';
 
@@ -355,6 +356,7 @@ class FunnelRunner {
       nextListLimit(_settings),
     );
     _write('$_funnel/next-words.md', nextWordsMarkdown(next));
+    _write('$_funnel/library-words.md', libraryWordsMarkdown(library));
     _write('$_funnel/review/SUMMARY.md', reviewSummary(waiting));
     return report;
   }
@@ -766,6 +768,10 @@ class FunnelRunner {
   void _write(String path, String text) {
     if (dryRun) {
       return;
+    }
+    // A link here could point at a root entry: replace the link, never its target.
+    if (FileSystemEntity.isLinkSync(path)) {
+      Link(path).deleteSync();
     }
     File(path)
       ..parent.createSync(recursive: true)
