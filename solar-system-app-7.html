@@ -945,9 +945,13 @@
         <span id="utcBadgeA" class="portal-badge">UTC+10:00</span>
       </div>
       <div class="portal-grid">
-        <div class="portal-field full">
-          <label for="cityA">City / Place (Auto-fills Coordinates)</label>
-          <input id="cityA" list="lexCities" placeholder="Type a city (e.g. Brisbane, London)..." value="Brisbane, Australia" />
+          <div class="portal-field full">
+          <label for="cityA">City / Town Search (Tap ✕ to clear)</label>
+          <div class="city-bubble-wrap">
+            <input id="cityA" class="city-bubble-input" type="text" autocomplete="off" placeholder="Type any town (e.g. Brighton)..." value="Brisbane, Australia" />
+            <button type="button" class="city-clear-btn" data-clear="A" title="Clear">✕</button>
+            <div id="dropA" class="city-dropdown"></div>
+          </div>
         </div>
         <div class="portal-field">
           <label for="latA">Latitude (°N / -°S)</label>
@@ -967,9 +971,13 @@
         <span id="utcBadgeB" class="portal-badge">UTC+00:00</span>
       </div>
       <div class="portal-grid">
-        <div class="portal-field full">
-          <label for="cityB">City / Place (Auto-fills Coordinates)</label>
-          <input id="cityB" list="lexCities" placeholder="Type a city or enter Lat/Lon below..." value="London (Greenwich), UK" />
+          <div class="portal-field full">
+          <label for="cityB">City / Town Search (Tap ✕ to clear)</label>
+          <div class="city-bubble-wrap">
+            <input id="cityB" class="city-bubble-input" type="text" autocomplete="off" placeholder="Type any town (e.g. Brighton)..." value="London (Greenwich), UK" />
+            <button type="button" class="city-clear-btn" data-clear="B" title="Clear">✕</button>
+            <div id="dropB" class="city-dropdown"></div>
+          </div>
         </div>
         <div class="portal-field">
           <label for="latB">Latitude (°N / -°S)</label>
@@ -1011,9 +1019,6 @@
       </svg>
     </div>
 
-    <!-- Computed Outputs -->
-    <div class="geo-results">
-      <div class="result-box">
    <!-- Computed Outputs -->
     <div class="geo-results">
       <div class="result-box">
