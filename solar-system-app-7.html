@@ -1188,10 +1188,19 @@
     return 2 * EARTH_RADIUS_KM * Math.asin(Math.min(1, Math.sqrt(a)));
   };
 
-  const findNearestCity = (lat, lon) => {
-    let best = CITIES[0];
+    const findNearestCity = (lat, lon) => {
+    const extra = typeof BUILTIN_PLACES !== "undefined"
+      ? BUILTIN_PLACES.map(p => ({
+          name: [p.name, p.admin1, p.country].filter(Boolean).join(", "),
+          lat: p.lat,
+          lon: p.lon,
+          tz: Math.round((p.utc_offset_seconds / 3600) * 2) / 2
+        }))
+      : [];
+    const pool = [...CITIES, ...extra];
+    let best = pool[0];
     let minD = Infinity;
-    for (const c of CITIES) {
+    for (const c of pool) {
       const d = haversineKm(lat, lon, c.lat, c.lon);
       if (d < minD) {
         minD = d;
