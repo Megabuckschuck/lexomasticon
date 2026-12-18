@@ -859,7 +859,7 @@ dataMatrix["Pluto*"] = {
       let closestIdx = -1;
       let minDist = 34;
       PLANETS.forEach((_, i) => {
-        const cx = 75 + i * 75;
+        const cx = 68 + i * 66;
         const dist = Math.abs(clickX - cx);
         if (dist < minDist) {
           minDist = dist;
@@ -920,7 +920,7 @@ dataMatrix["Pluto*"] = {
       ctx.restore();
 
       PLANETS.forEach((p, i) => {
-        const cx = 75 + i * 75;
+       const cx = 68 + i * 66;
         const cy = 62;
         const r = P_SIZES.at(i);
         const tilt = AXIAL_TILTS[p];
