@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
@@ -48,11 +50,61 @@ void main() {
   });
 
   test('a long meaning is cut at a word boundary', () {
-    final String long = List<String>.filled(40, 'word').join(' ');
+    // 140th character falls inside a 10-letter word.
+    final String long = List<String>.filled(16, 'abcdefghij').join(' ');
     final String row = libraryWordsMarkdown(<Entry>[
       _e('long', long),
     ]).split('\n').firstWhere((String l) => l.startsWith('- long'));
-    expect(row.length, lessThanOrEqualTo(kLibraryMeaningMax + 10));
-    expect(row, endsWith('…'));
+    final String kept = List<String>.filled(12, 'abcdefghij').join(' ');
+    expect(row, '- long: $kept…');
+  });
+
+  test('one long unbroken token is cut at the limit', () {
+    final String token = 'x' * (kLibraryMeaningMax + 20);
+    final String row = libraryWordsMarkdown(<Entry>[
+      _e('token', token),
+    ]).split('\n').firstWhere((String l) => l.startsWith('- token'));
+    expect(row, '- token: ${'x' * kLibraryMeaningMax}…');
+  });
+
+  test('a title with a line break stays one row', () {
+    final Entry e = parseEntry(
+      '---\nword: "alpha\\n- invented"\n---\n## alpha\n\n'
+      '### definitions\n* **Elementary Definition:** A first letter.\n',
+      fileName: 'alpha.md',
+    );
+    final List<String> rows = libraryWordsMarkdown(<Entry>[
+      e,
+    ]).split('\n').where((String l) => l.startsWith('- ')).toList();
+    expect(rows, hasLength(1));
+  });
+
+  group('Gerard\'s real layouts (Codex review, 18 Dec)', () {
+    String rowFor(String file) {
+      final Entry e = parseEntry(
+        File('assets/corpus/$file').readAsStringSync(),
+        fileName: file,
+      );
+      return libraryWordsMarkdown(<Entry>[
+        e,
+      ]).split('\n').firstWhere((String l) => l.startsWith('- '));
+    }
+
+    test('no H2 title: the Elementary line, not the title', () {
+      expect(
+        rowFor('audition.md'),
+        startsWith('- audition: A short performance or tryout'),
+      );
+    });
+
+    test('four levels in one paragraph: only the Elementary one', () {
+      final String row = rowFor('aburaage.md');
+      expect(row, startsWith('- aburaage: Thin slices of Japanese tofu'));
+      expect(row, isNot(contains('Standard')));
+    });
+
+    test('word_core title: the Elementary line, not the pronunciation', () {
+      expect(rowFor('arfarfan-arf.md'), isNot(contains('/')));
+    });
   });
 }

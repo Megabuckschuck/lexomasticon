@@ -1,14 +1,48 @@
 // Every word in the library with its one-line meaning, so Gerard can build
 // his own Extras pages from it (e.g. all words ending in -phobia). Pure Dart.
 
+import 'package:lexomasticon/core/markdown/section_aliases.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
 
 /// Longest meaning kept on a line; a longer one is cut at a word boundary.
 const int kLibraryMeaningMax = 140;
 
+/// `* **Elementary Definition:** text` (also unbulleted, unbolded, `Simple`).
+final RegExp _elementary = RegExp(
+  r'^[\s*\-]*(?:elementary|simple)(?: definition)?\s*[*_]*\s*:\s*[*_]*\s*(.+)$',
+  caseSensitive: false,
+  multiLine: true,
+);
+
+/// The next level's label, glued on when the levels sit in one paragraph.
+final RegExp _nextLevel = RegExp(
+  r'\s*[*_]*\s*(?:standard|advanced|lexomasticon) definition\s*[*_]*\s*:.*$',
+  caseSensitive: false,
+);
+
+final RegExp _marks = RegExp(r'\*\*|__|(?<!\w)[*_]|[*_](?!\w)');
+
+/// The Elementary line of the definitions section (Gerard's four-level
+/// layout), else the parser's Surface definition.
+String? _elementaryOf(Entry e) {
+  for (final s in allSections(e)) {
+    if (definitionAliases.contains(normalizeHeading(s.heading))) {
+      final String? line = _elementary.firstMatch(s.rawBody)?.group(1);
+      if (line != null) {
+        return line.replaceAll(_marks, '');
+      }
+    }
+  }
+  return e.definition;
+}
+
 String _meaning(String? definition) {
-  final String d = (definition ?? '').replaceAll(RegExp(r'\s+'), ' ').trim();
+  final String d = (definition ?? '')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .replaceFirst(_nextLevel, '')
+      .trim();
   // Whole definition, not the first sentence: abbreviations like "Mrs." would
   // cut it short (gamp → "named after Mrs.", Codex F1).
   if (d.length <= kLibraryMeaningMax) {
@@ -39,8 +73,10 @@ String libraryWordsMarkdown(Iterable<Entry> library) {
     '\n\n',
   );
   for (final Entry e in words) {
-    final String m = _meaning(e.definition);
-    b.writeln(m.isEmpty ? '- ${e.title}' : '- ${e.title}: $m');
+    final String m = _meaning(_elementaryOf(e));
+    // A title from front matter may hold a line break; keep one row per word.
+    final String t = e.title.replaceAll(RegExp(r'\s+'), ' ').trim();
+    b.writeln(m.isEmpty ? '- $t' : '- $t: $m');
   }
   return '$b';
 }
