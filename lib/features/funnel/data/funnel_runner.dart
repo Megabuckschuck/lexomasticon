@@ -769,6 +769,10 @@ class FunnelRunner {
     if (dryRun) {
       return;
     }
+    // A link here could point at a root entry: replace the link, never its target.
+    if (FileSystemEntity.isLinkSync(path)) {
+      Link(path).deleteSync();
+    }
     File(path)
       ..parent.createSync(recursive: true)
       ..writeAsStringSync(text);

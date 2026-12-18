@@ -56,6 +56,21 @@ void main() {
     expect(_rows(<Entry>[e]).single, '- duo: Two people.');
   });
 
+  test('a wrapped meaning keeps its second line', () {
+    for (final String bullet in <String>['', '* ']) {
+      final Entry e = parseEntry(
+        '## bibliophile\n\n### definitions\n'
+        '${bullet}Elementary Definition: A person who\ncollects rare books.\n'
+        '${bullet}Standard Definition: A collector.\n',
+        fileName: 'bibliophile.md',
+      );
+      expect(
+        _rows(<Entry>[e]).single,
+        '- bibliophile: A person who collects rare books.',
+      );
+    }
+  });
+
   test('a word with no definition still gets its line', () {
     final Entry bare = parseEntry('## Lone\n', fileName: 'lone.md');
     expect(bare.definition, isNull);

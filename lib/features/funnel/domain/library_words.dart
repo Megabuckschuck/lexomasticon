@@ -7,9 +7,11 @@ import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/funnel/domain/funnel_checks.dart';
 
-/// `* **Elementary Definition:** text` (also unbulleted, unbolded, `Simple`).
+/// `* **Elementary Definition:** text` (also unbulleted, unbolded, `Simple`),
+/// with its wrapped lines, up to a blank line or the next bullet or level.
 final RegExp _elementary = RegExp(
-  r'^[\s*\-]*(?:elementary|simple)(?: definition)?\s*[*_]*\s*:\s*[*_]*\s*(.+)$',
+  r'^[\s*\-]*(?:elementary|simple)(?: definition)?\s*[*_]*\s*:\s*[*_]*\s*'
+  r'([\s\S]+?)(?=\n\s*\n|\n\s*[*\-+]\s|\n[*_\s]*(?:standard|advanced|lexomasticon) definition|$(?![\s\S]))',
   caseSensitive: false,
   multiLine: true,
 );
@@ -59,7 +61,7 @@ String libraryWordsMarkdown(Iterable<Entry> library) {
   final StringBuffer b = StringBuffer(
     '# Library words\n\n'
     'Every word in your Lexomasticon (${words.length} words), A to Z, with '
-    'its one-line meaning. The funnel keeps this list up to date. Give it to '
+    'its one-line meaning. The funnel updates this list each time it runs. Give it to '
     'Copilot to build an Extras page, for example: "make an Extras page that '
     'lists every word ending in -phobia from this list, sorted into a grid".'
     '\n\n',

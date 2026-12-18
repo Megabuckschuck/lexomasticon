@@ -155,6 +155,19 @@ void main() {
     expect(listed, <String>['- alpha: a alpha.', '- library: a library.']);
   });
 
+  test('a linked report is replaced, its target left alone', () {
+    final File target = File('${root.path}/library.md');
+    final String before = target.readAsStringSync();
+    Directory('${root.path}/funnel').createSync(recursive: true);
+    Link('${root.path}/funnel/library-words.md').createSync(target.path);
+    FunnelRunner(root).run();
+    expect(target.readAsStringSync(), before);
+    expect(
+      FileSystemEntity.isLinkSync('${root.path}/funnel/library-words.md'),
+      isFalse,
+    );
+  });
+
   test('the tick in the event body counts even if the issue was redrawn', () {
     inbox('alpha.md', _entry('alpha'));
     final FunnelReport first = FunnelRunner(root).run();

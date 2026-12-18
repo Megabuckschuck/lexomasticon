@@ -1,6 +1,6 @@
 # Library words
 
-Every word in your Lexomasticon (2833 words), A to Z, with its one-line meaning. The funnel keeps this list up to date. Give it to Copilot to build an Extras page, for example: "make an Extras page that lists every word ending in -phobia from this list, sorted into a grid".
+Every word in your Lexomasticon (2833 words), A to Z, with its one-line meaning. The funnel updates this list each time it runs. Give it to Copilot to build an Extras page, for example: "make an Extras page that lists every word ending in -phobia from this list, sorted into a grid".
 
 - 100-kilometre altitude: (Aerospace & Measurement) The height of 100 kilometres (about 62 miles) above sea level, used internationally as the official starting height of outer space (the Kármán line).
 - 7 deadly sins: (History, Literature & Ethics) The seven classic human vices or moral failings identified in medieval Christian tradition—Pride, Greed, Wrath, Envy, Lust, Gluttony, and Sloth—each paired with a healing opposite virtue.
