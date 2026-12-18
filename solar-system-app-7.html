@@ -842,7 +842,13 @@
     const midY = activeMode === "any" ? Math.min(y1, y2) - Math.abs(x2 - x1) * 0.12 : (y1 + y2) / 2;
     document.getElementById("geoArcPath").setAttribute("d", `M ${x1} ${y1} Q ${midX} ${midY} ${x2} ${y2}`);
   }
-
+const syncEarthBtn = () => {
+    const lbl = document.getElementById("lblPlanet");
+    trigger.style.display = (lbl && lbl.textContent.trim() === "Earth") ? "inline-flex" : "none";
+  };
+  const lblEl = document.getElementById("lblPlanet");
+  if (lblEl) new MutationObserver(syncEarthBtn).observe(lblEl, { childList: true, subtree: true, characterData: true });
+  syncEarthBtn();
   compute();
 })();
 </script>
