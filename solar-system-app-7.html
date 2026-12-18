@@ -1399,18 +1399,18 @@
     drop.classList.add("open");
   };
 
-  let geoTimers = { A: null, B: null };
-  const searchTowns = (which, query) => {
+let geoTimers = { A: null, B: null };
+  const searchTowns = (which, rawQuery) => {
     clearTimeout(geoTimers[which]);
-    const q = query.trim();
-    if (q.length < 2) { (which === "A" ? dropA : dropB).classList.remove("open"); return; }
+    const cleanQ = rawQuery.split(/[\/,]/)[0].trim();
+    if (cleanQ.length < 2) { (which === "A" ? dropA : dropB).classList.remove("open"); return; }
 
     geoTimers[which] = setTimeout(async () => {
       const localHits = CITIES
-        .filter(c => c.name.toLowerCase().includes(q.toLowerCase()))
+        .filter(c => c.name.toLowerCase().includes(cleanQ.toLowerCase()))
         .map(c => ({ name: c.name, lat: c.lat, lon: c.lon, tz: c.tz }));
       try {
-        const res = await fetch(`https://open-meteo.com{encodeURIComponent(q)}&count=15&language=en&format=json`);
+        const res = await fetch(`https://open-meteo.com{encodeURIComponent(cleanQ)}&count=20&language=en&format=json`);
         const data = await res.json();
         const apiHits = (data.results || []).map(r => ({
           name: r.name,
@@ -1424,7 +1424,7 @@
       } catch {
         renderMatches(which, localHits);
       }
-    }, 220);
+    }, 180);
   };
 
   cityA.addEventListener("input", e => searchTowns("A", e.target.value));
