@@ -514,16 +514,13 @@
 .city-clear-btn:hover { background: #66fcf1; color: #0b0c10; }
 .city-dropdown {
   display: none;
-  position: absolute;
-  top: calc(100% + 6px);
-  left: 0;
-  right: 0;
+  width: 100%;
+  margin-top: 6px;
   max-height: 210px;
   overflow-y: auto;
   background: #131a24;
   border: 1px solid #66fcf1;
-  border-radius: 12px;
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.85);
+  border-radius: 10px;
   z-index: 1005;
 }
 .city-dropdown.open { display: block; }
@@ -1016,8 +1013,9 @@
           <div class="city-bubble-wrap">
             <input id="cityA" class="city-bubble-input" type="text" autocomplete="off" placeholder="Type any town (e.g. Brighton)..." value="Brisbane, Australia" />
             <button type="button" class="city-clear-btn" data-clear="A" title="Clear">✕</button>
-            <div id="dropA" class="city-dropdown"></div>
-          </div>
+           </div>
+          <div id="dropA" class="city-dropdown"></div>
+
         </div>
         <div class="portal-field">
           <label for="latA">Latitude (°N / -°S)</label>
@@ -1042,8 +1040,9 @@
           <div class="city-bubble-wrap">
             <input id="cityB" class="city-bubble-input" type="text" autocomplete="off" placeholder="Type any town (e.g. Brighton)..." value="London (Greenwich), UK" />
             <button type="button" class="city-clear-btn" data-clear="B" title="Clear">✕</button>
-            <div id="dropB" class="city-dropdown"></div>
-          </div>
+                      </div>
+          <div id="dropB" class="city-dropdown"></div>
+
         </div>
         <div class="portal-field">
           <label for="latB">Latitude (°N / -°S)</label>
@@ -1447,20 +1446,54 @@
     }
   };
 
+  const BUILTIN_PLACES = [
+    { name: "Tallinn", admin1: "Harjumaa", country: "Estonia", lat: 59.44, lon: 24.75, utc_offset_seconds: 7200 },
+    { name: "Brighton", admin1: "Victoria (Melbourne)", country: "Australia", lat: -37.91, lon: 145.00, utc_offset_seconds: 36000 },
+    { name: "Brighton", admin1: "Queensland (Brisbane)", country: "Australia", lat: -27.29, lon: 153.06, utc_offset_seconds: 36000 },
+    { name: "Brighton", admin1: "South Australia (Adelaide)", country: "Australia", lat: -35.02, lon: 138.52, utc_offset_seconds: 34200 },
+    { name: "Brighton", admin1: "Tasmania (Hobart)", country: "Australia", lat: -42.70, lon: 147.26, utc_offset_seconds: 36000 },
+    { name: "Brighton", admin1: "East Sussex", country: "United Kingdom", lat: 50.82, lon: -0.14, utc_offset_seconds: 0 },
+    { name: "Brighton", admin1: "Colorado", country: "United States", lat: 39.99, lon: -104.82, utc_offset_seconds: -25200 },
+    { name: "Brighton", admin1: "Michigan", country: "United States", lat: 42.53, lon: -83.78, utc_offset_seconds: -18000 },
+    { name: "Brighton", admin1: "Massachusetts (Boston)", country: "United States", lat: 42.35, lon: -71.16, utc_offset_seconds: -18000 },
+    { name: "Brighton", admin1: "New York", country: "United States", lat: 43.13, lon: -77.57, utc_offset_seconds: -18000 },
+    { name: "Brighton", admin1: "Ontario", country: "Canada", lat: 44.04, lon: -77.74, utc_offset_seconds: -18000 },
+    { name: "Brighton", admin1: "Otago (Dunedin)", country: "New Zealand", lat: -45.95, lon: 170.33, utc_offset_seconds: 43200 }
+  ];
+
   const searchTowns = (which, rawQuery, autoPick = false) => {
     clearTimeout(geoTimers[which]);
-    if (rawQuery.trim().length < 2) { (which === "A" ? dropA : dropB).classList.remove("open"); return; }
+    const q = rawQuery.trim();
+    const drop = which === "A" ? dropA : dropB;
+    if (q.length < 2) { drop.classList.remove("open"); return; }
+
+    const townPrefix = q.split(/[\/,]/)[0].trim().toLowerCase();
+    const instantHits = BUILTIN_PLACES.filter(p => p.name.toLowerCase().startsWith(townPrefix));
+
+    if (instantHits.length === 1 && townPrefix.length >= 4) {
+      applyPlace(which, instantHits[0]);
+      flashFields(which);
+      return;
+    }
+    if (instantHits.length > 1) {
+      renderMatches(which, instantHits);
+    }
 
     geoTimers[which] = setTimeout(async () => {
-      const hits = await fetchMatches(rawQuery);
-      lastHits[which] = hits;
-      if (autoPick && hits.length) {
-        applyPlace(which, hits[0]);
+      const apiHits = await fetchMatches(q);
+      const seen = new Set(instantHits.map(p => `${p.name}|${p.admin1}|${p.country}`));
+      const merged = [...instantHits, ...apiHits.filter(p => !seen.has(`${p.name}|${p.admin1}|${p.country}`))];
+      if (!merged.length) return;
+      if (merged.length === 1 && townPrefix.length >= 4) {
+        applyPlace(which, merged[0]);
+        flashFields(which);
+      } else if (autoPick) {
+        applyPlace(which, merged[0]);
         flashFields(which);
       } else {
-        renderMatches(which, hits);
+        renderMatches(which, merged);
       }
-    }, autoPick ? 10 : 180);
+    }, 150);
   };
 
   cityA.addEventListener("input", e => searchTowns("A", e.target.value, false));
@@ -1469,7 +1502,6 @@
   cityB.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); searchTowns("B", e.target.value, true); } });
   cityA.addEventListener("change", e => searchTowns("A", e.target.value, true));
   cityB.addEventListener("change", e => searchTowns("B", e.target.value, true));
-
   document.querySelectorAll(".city-clear-btn").forEach(btn => {
     btn.addEventListener("click", () => {
       const w = btn.dataset.clear;
