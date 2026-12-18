@@ -545,7 +545,7 @@
     <div class="top-bar">
       <span class="app-badge">App 7 · Lexomasticon Axial Tilt Kinetic Engine</span>
       <div class="appendix-loader">
-   <span class="status-dot" id="matrixStatus">Built-in 9x12 Matrix</span>
+     <span class="status-dot" id="matrixStatus">Built-in 9x12 Matrix</span>
         <label class="file-btn" for="mdInput">Load .md Appendix</label>
         <input type="file" id="mdInput" accept=".md,.txt" hidden />
       </div>
@@ -578,7 +578,7 @@
   </div>
 
   <script>
-      const PLANETS = ["Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto*"];
+    const PLANETS = ["Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto*"];
 
     const METRICS = [
       "Light Travel Time",
@@ -603,7 +603,8 @@
       Jupiter: 12.0,
       Saturn: 11.0,
       Uranus: -7.0,
-      Neptune: 10.0
+          Neptune: 10.0,
+    "Pluto*": -2.5
     };
 
     const AXIAL_TILTS = {
@@ -614,7 +615,9 @@
       Jupiter: (3.1 * Math.PI) / 180,
       Saturn: (26.7 * Math.PI) / 180,
       Uranus: (97.8 * Math.PI) / 180,
-      Neptune: (28.3 * Math.PI) / 180
+         Neptune: (28.3 * Math.PI) / 180,
+    "Pluto*": (122.53 * Math.PI) / 180
+  const P_SIZES = new Array(8, 12, 13, 10, 20, 17, 15, 14, 7);
     };
 
     const P_COLORS = ["#aaaaaa", "#e3bb76", "#2b82c9", "#e05a47", "#d4a373", "#e2bf7d", "#4b9cd3", "#3a6073"];
