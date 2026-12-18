@@ -7,16 +7,15 @@ import 'package:lexomasticon/features/corpus/domain/entry.dart';
 /// Longest meaning kept on a line; a longer one is cut at a word boundary.
 const int kLibraryMeaningMax = 140;
 
-final RegExp _firstSentence = RegExp(r'^(.+?[.!?])(?:\s|$)');
-
 String _meaning(String? definition) {
   final String d = (definition ?? '').replaceAll(RegExp(r'\s+'), ' ').trim();
-  final String one = _firstSentence.firstMatch(d)?.group(1) ?? d;
-  if (one.length <= kLibraryMeaningMax) {
-    return one;
+  // Whole definition, not the first sentence: abbreviations like "Mrs." would
+  // cut it short (gamp → "named after Mrs.", Codex F1).
+  if (d.length <= kLibraryMeaningMax) {
+    return d;
   }
-  final int cut = one.lastIndexOf(' ', kLibraryMeaningMax);
-  return '${one.substring(0, cut > 0 ? cut : kLibraryMeaningMax)}…';
+  final int cut = d.lastIndexOf(' ', kLibraryMeaningMax);
+  return '${d.substring(0, cut > 0 ? cut : kLibraryMeaningMax)}…';
 }
 
 /// `funnel/library-words.md`: each library word once (by [normalizeKey]),

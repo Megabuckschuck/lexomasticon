@@ -22,11 +22,21 @@ void main() {
         .where((String l) => l.startsWith('- '))
         .toList();
     expect(rows, <String>[
-      '- altruism: Selfless concern for others.',
+      '- altruism: Selfless concern for others. Often praised.',
       '- bibliophile: A lover of books.',
       '- Zoophobia: An abnormal fear of animals.',
     ]);
     expect(md, contains('3 words'));
+  });
+
+  test('an abbreviation does not cut the meaning short (gamp, 18 Dec)', () {
+    final String row = libraryWordsMarkdown(<Entry>[
+      _e(
+        'gamp',
+        'A charming British word (named after Mrs. Sarah Gamp) for an umbrella.',
+      ),
+    ]).split('\n').firstWhere((String l) => l.startsWith('- gamp'));
+    expect(row, endsWith('for an umbrella.'));
   });
 
   test('a word with no definition still gets its line', () {

@@ -88,11 +88,12 @@ void main() {
       File('${root.path}/funnel/next-words.md').readAsStringSync(),
       contains('- alike'),
     );
-    // Gerard's list for his own Extras pages (18 Dec): the library, A to Z.
-    expect(
-      File('${root.path}/funnel/library-words.md').readAsStringSync(),
-      contains('# Library words'),
-    );
+    // Gerard's list for his own Extras pages (18 Dec): the library only,
+    // not words still waiting for a tick.
+    final List<String> listed = File(
+      '${root.path}/funnel/library-words.md',
+    ).readAsLinesSync().where((String l) => l.startsWith('- ')).toList();
+    expect(listed, <String>['- library: a library.']);
   });
 
   test('the same word twice in one file: one review item, the later one', () {
@@ -147,6 +148,11 @@ void main() {
     expect(second.issues.single.number, 1);
     expect(second.issues.single.body, isNot(contains(alpha)));
     expect(second.issues.single.body, contains('· beta'));
+    // The word list follows the tick: alpha joins, beta still waits.
+    final List<String> listed = File(
+      '${root.path}/funnel/library-words.md',
+    ).readAsLinesSync().where((String l) => l.startsWith('- ')).toList();
+    expect(listed, <String>['- alpha: a alpha.', '- library: a library.']);
   });
 
   test('the tick in the event body counts even if the issue was redrawn', () {
