@@ -1,0 +1,25 @@
+{
+  "id": "re81296963688ef8812367342b29d061c",
+  "slug": "ludification",
+  "title": "ludification",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 249,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ludification"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ludificatory, ludicrous, illusion, delusion, prelude, mockery, hoax, jest, subterfuge, seriousness, earnestness, teasing, fraud, duplicity, treachery"
+    }
+  ]
+}

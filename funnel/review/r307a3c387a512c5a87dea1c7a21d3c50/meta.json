@@ -1,0 +1,35 @@
+{
+  "id": "r307a3c387a512c5a87dea1c7a21d3c50",
+  "slug": "sfumato",
+  "title": "sfumato",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 134,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sfumato"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fume, perfume, dust, Leonardo da Vinci, glaze, Italian, art"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "vapor → vapour"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Leonardo da Vinci, Italian"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "r74d3024b7958d5b78f520712799e96cc",
+  "slug": "arousal",
+  "title": "arousal",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 4,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "arousal"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "arouse, rouse, alertness, cognition, psychology"
+    }
+  ]
+}

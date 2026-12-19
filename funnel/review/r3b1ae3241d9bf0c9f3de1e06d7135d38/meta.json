@@ -1,0 +1,20 @@
+{
+  "id": "r3b1ae3241d9bf0c9f3de1e06d7135d38",
+  "slug": "mearcstapa",
+  "title": "mearcstapa",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 373,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "mearcstapa"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "march, mark, step, stepper, outcast, radiance, sunbeam, daylight, dusk, gloom, abyss"
+    }
+  ]
+}

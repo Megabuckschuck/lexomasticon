@@ -1,0 +1,20 @@
+{
+  "id": "r7c6e383249bf7c7bcd1a99bde236e58c",
+  "slug": "vigilance",
+  "title": "vigilance",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 24,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vigilance"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vigour, watch, alertness, safety, psychology"
+    }
+  ]
+}

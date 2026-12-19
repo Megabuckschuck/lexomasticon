@@ -1,0 +1,25 @@
+{
+  "id": "rd5491bf72cf25670bbd82ca5f7ab79ff",
+  "slug": "sesquipedalian",
+  "title": "sesquipedalian",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 229,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sesquipedalian"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sesquipedalianism, sesquicentennial, pedal, pedestrian, polysyllabic, bombastic, monosyllabic, plain-spoken, colloquial, articulate, eloquent"
+    }
+  ]
+}

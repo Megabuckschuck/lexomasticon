@@ -1,0 +1,25 @@
+{
+  "id": "r6cd7451c2b4e62411dce6baa985fe9e9",
+  "slug": "valance",
+  "title": "valance",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 175,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "valance"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "valanced, valancing, avalanche, drapery, curtain, lintel, casement, architrave, baldachin"
+    }
+  ]
+}

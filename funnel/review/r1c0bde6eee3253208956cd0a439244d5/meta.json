@@ -1,0 +1,35 @@
+{
+  "id": "r1c0bde6eee3253208956cd0a439244d5",
+  "slug": "orthography",
+  "title": "orthography",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 328,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "orthography"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "orthographic, orthographical, orthographically, orthographer, orthodox, alphabet, punctuation, cacography, scribal-improvisation, phonetic-spelling, style-guide, dictionary-standard, typography, calligraphy, sacred-script"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "color → colour, center → centre"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Orthography"
+    }
+  ]
+}

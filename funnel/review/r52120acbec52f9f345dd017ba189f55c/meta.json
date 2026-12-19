@@ -1,0 +1,30 @@
+{
+  "id": "r52120acbec52f9f345dd017ba189f55c",
+  "slug": "paradox",
+  "title": "paradox",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 330,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "paradox"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "paradoxical, paradoxically, paradoxist, orthodox, dogma, antinomy, contradiction, enigma, truism, orthodoxy, dilemma, koan, mystery"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Paradox"
+    }
+  ]
+}

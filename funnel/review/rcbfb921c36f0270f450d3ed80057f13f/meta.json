@@ -1,0 +1,25 @@
+{
+  "id": "rcbfb921c36f0270f450d3ed80057f13f",
+  "slug": "sundwudu",
+  "title": "sundwudu",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 376,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sundwudu"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sound, wood, wooden, ship, longship, whale-road, driftwood, coracle, skiff, outtrigger, longboat, caravel, galleon, frigate, armada"
+    }
+  ]
+}

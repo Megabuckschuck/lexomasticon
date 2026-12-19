@@ -1,0 +1,25 @@
+{
+  "id": "ra3bfbf46041af3a63ec41c00eb840374",
+  "slug": "sable",
+  "title": "sable",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 195,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sable"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ebon, argent, ermine, ash-grey, slate, charcoal, dusky"
+    }
+  ]
+}

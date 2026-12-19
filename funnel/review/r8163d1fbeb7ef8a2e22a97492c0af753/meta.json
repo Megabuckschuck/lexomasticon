@@ -1,0 +1,30 @@
+{
+  "id": "r8163d1fbeb7ef8a2e22a97492c0af753",
+  "slug": "metrology",
+  "title": "metrology",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 131,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "metrology"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "metrological, metre, geometry, measure, physics, Moon, engineering"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "vapor → vapour"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Moon"
+    }
+  ]
+}

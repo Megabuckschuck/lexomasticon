@@ -1,0 +1,25 @@
+{
+  "id": "r95ccff24237a352a9a14aa204d937449",
+  "slug": "percipient",
+  "title": "percipient",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 381,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "percipient"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "percipience, percipiency, perceive, perceptive, discerning, observant, oblivious, acuity, obtuse, inattentive, casual-observer, attentive"
+    }
+  ]
+}

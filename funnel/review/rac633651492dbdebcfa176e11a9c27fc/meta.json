@@ -1,0 +1,30 @@
+{
+  "id": "rac633651492dbdebcfa176e11a9c27fc",
+  "slug": "alliteration",
+  "title": "alliteration",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 341,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "alliteration"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "alliterate, alliterated, alliterative, alliteratively, rhyme, metre, euphony, cacophony, internal-rhyme, end-rhyme, alliterative-metre, refrain, symphony"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Alliteration"
+    }
+  ]
+}

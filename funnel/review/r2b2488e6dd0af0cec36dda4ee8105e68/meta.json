@@ -1,0 +1,30 @@
+{
+  "id": "r2b2488e6dd0af0cec36dda4ee8105e68",
+  "slug": "neologism",
+  "title": "neologism",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 325,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "neologism"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "neologistic, neologise, neologist, neonatal, neolithic, etymology, nonce-word, slang-coinage, buzzword, standard-entry, established-lexeme, classic-diction, dated-usage, obsoletism"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Neologism"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "rc182a1e35a11f40d896020e3e97e25dd",
+  "slug": "morphology",
+  "title": "morphology",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 322,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "morphology"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "morphological, morphologically, morphologist, allomorph, etymology, lexicology, stylistics, semiotics"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Morphology"
+    }
+  ]
+}

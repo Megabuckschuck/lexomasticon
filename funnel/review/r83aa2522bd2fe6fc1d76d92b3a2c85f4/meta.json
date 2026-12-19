@@ -1,0 +1,30 @@
+{
+  "id": "r83aa2522bd2fe6fc1d76d92b3a2c85f4",
+  "slug": "laconic",
+  "title": "laconic",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 169,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "laconic"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "laconically, laconism, Laconia, pithy, telegraphic, measured, expansive, circumlocutory"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Laconia"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r8b94348f21bf19400ddd8cf6a72435e3",
+  "slug": "beadoleoma",
+  "title": "beadoleoma",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 374,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "beadoleoma"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "light, sword, blade, shield, olive-branch, ploughshare, dagger, spear, broadsword, excalibur, thunderbolt"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "valor → valour"
+    }
+  ]
+}

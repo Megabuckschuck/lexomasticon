@@ -1,0 +1,25 @@
+{
+  "id": "r9d1425d37aab88e2dfffcbf3a1bbc4ee",
+  "slug": "frumsceaft",
+  "title": "frumsceaft",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 371,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "frumsceaft"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "shape, landscape, first, former, creation, dawn, primordial, cosmos, primordial-age, antiquity, epoch, present-age, waning, apocalypse"
+    }
+  ]
+}

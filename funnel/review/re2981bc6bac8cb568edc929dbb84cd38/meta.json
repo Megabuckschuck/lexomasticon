@@ -1,0 +1,25 @@
+{
+  "id": "re2981bc6bac8cb568edc929dbb84cd38",
+  "slug": "ugsomely",
+  "title": "ugsomely",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 241,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ugsomely"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ugsome, ugsomeness, uglily, macabre, ghastly, frightfully, serenely, calmly, uneasily, eerily, ominously, gruesomely, apocalyptically"
+    }
+  ]
+}

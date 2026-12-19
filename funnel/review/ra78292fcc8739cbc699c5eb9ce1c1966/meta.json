@@ -1,0 +1,25 @@
+{
+  "id": "ra78292fcc8739cbc699c5eb9ce1c1966",
+  "slug": "confelicity",
+  "title": "confelicity",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 153,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "confelicity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "felicity, felicitous, infelicity, felicitate, empathy, envy, politeness"
+    }
+  ]
+}

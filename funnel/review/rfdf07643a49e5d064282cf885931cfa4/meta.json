@@ -1,0 +1,30 @@
+{
+  "id": "rfdf07643a49e5d064282cf885931cfa4",
+  "slug": "res-judicata",
+  "title": "Res judicata",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 257,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "res judicata"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "adjudicate, judicial, real, republic, double-jeopardy, estoppel, finality, verdict, precedent, dispute, filing, hearing, deliberation, perpetual-peace"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Sub judice, Res judicata"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "r6c7365d3c23917c8baaf10292bc3a370",
+  "slug": "placate",
+  "title": "placate",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 16,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "placate"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "please, pleasure, appease, soothe, diplomacy, psychology, ethics"
+    }
+  ]
+}

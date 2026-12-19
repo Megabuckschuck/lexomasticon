@@ -19,7 +19,7 @@
     {
       "code": "linkWithoutEntry",
       "blocking": false,
-      "detail": "exclave, corridor, estuary, Angola, Congo-River, enclave, coastline, border, contiguous-coast, peninsula, salient, coastal-corridor, pene-exclave, kaliningrad, overseas-territory, island-province, archipelago"
+      "detail": "exclave, corridor, Angola, Congo-River, enclave, coastline, border, contiguous-coast, peninsula, salient, coastal-corridor, pene-exclave, kaliningrad, overseas-territory, island-province"
     },
     {
       "code": "capitalNotName",

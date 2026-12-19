@@ -1,0 +1,30 @@
+{
+  "id": "re8929a9367e27ae94b0855eda09c2145",
+  "slug": "irony",
+  "title": "irony",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 311,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "irony"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ironic, ironical, ironically, ironise, ironist, literalism, socratic-irony, dramatic-irony, absurdism"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Irony"
+    }
+  ]
+}

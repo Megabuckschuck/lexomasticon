@@ -24,7 +24,7 @@
     {
       "code": "linkWithoutEntry",
       "blocking": false,
-      "detail": "valency, valent, covalent, ambivalent, bond, atom, electron, syntax, inertness, molecule, polymer"
+      "detail": "valency, valent, covalent, ambivalent, bond, atom, electron, inertness, molecule, polymer"
     }
   ]
 }

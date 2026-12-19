@@ -1,0 +1,30 @@
+{
+  "id": "r71afb0c0beb26351a53bbe2b6fd55aad",
+  "slug": "goldwine",
+  "title": "goldwine",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 378,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "goldwine"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gold, golden, Edwin, Baldwin, benefactor, protector, munificence, kinship, hoarder, miser, stingy, thrifty, fair-dealer, patron"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Edwin, Baldwin"
+    }
+  ]
+}

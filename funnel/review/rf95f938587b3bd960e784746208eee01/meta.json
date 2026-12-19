@@ -1,0 +1,20 @@
+{
+  "id": "rf95f938587b3bd960e784746208eee01",
+  "slug": "impulse",
+  "title": "impulse",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 54,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "impulse"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "impulsive, impel, pulse, propel, neuron, catapult, physics"
+    }
+  ]
+}

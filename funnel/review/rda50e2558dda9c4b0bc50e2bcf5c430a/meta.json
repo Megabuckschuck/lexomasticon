@@ -1,0 +1,25 @@
+{
+  "id": "rda50e2558dda9c4b0bc50e2bcf5c430a",
+  "slug": "undoffed",
+  "title": "undoffed",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 243,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "undoffed"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "doff, doffing, don, donned, armoured, unbuckled, disrobed, hatless, fully-armoured, loosened, unhatted, doffed, unclad, bare"
+    }
+  ]
+}

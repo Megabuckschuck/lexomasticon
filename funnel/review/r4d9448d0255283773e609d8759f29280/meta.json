@@ -1,0 +1,25 @@
+{
+  "id": "r4d9448d0255283773e609d8759f29280",
+  "slug": "atomisation",
+  "title": "atomisation",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 115,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "atomisation"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "atomise, atomiser, atom, anatomy, droplet, spray, nebuliser, physics, engineering"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "atomization → atomisation"
+    }
+  ]
+}

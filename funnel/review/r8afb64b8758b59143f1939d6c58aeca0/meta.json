@@ -1,0 +1,30 @@
+{
+  "id": "r8afb64b8758b59143f1939d6c58aeca0",
+  "slug": "idiom",
+  "title": "idiom",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 305,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "idiom"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "idiomatic, idiomatically, idiosyncrasy, literalism, literal-phrase, phrasal-verb, catchphrase, adage, aphorism, myth"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Idiom"
+    }
+  ]
+}

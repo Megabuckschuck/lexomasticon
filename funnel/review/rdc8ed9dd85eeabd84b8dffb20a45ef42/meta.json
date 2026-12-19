@@ -1,0 +1,30 @@
+{
+  "id": "rdc8ed9dd85eeabd84b8dffb20a45ef42",
+  "slug": "pragmatics",
+  "title": "pragmatics",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 335,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pragmatics"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(6)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pragmatic, pragmatically, pragmatist, pragmatism, practice, discourse-analysis, sociolinguistics, semiotics, hermeneutics"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Pragmatics"
+    }
+  ]
+}

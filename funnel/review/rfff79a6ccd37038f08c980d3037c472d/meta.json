@@ -1,0 +1,20 @@
+{
+  "id": "rfff79a6ccd37038f08c980d3037c472d",
+  "slug": "somnolence",
+  "title": "somnolence",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 25,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "somnolence"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "somnambulism, hypnosis, sleep, drowsiness, literature, physiology"
+    }
+  ]
+}

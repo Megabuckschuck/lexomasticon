@@ -1,0 +1,25 @@
+{
+  "id": "r825e8fe001b64c1b114d42437cb8b896",
+  "slug": "yedder",
+  "title": "yedder",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 247,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yedder"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "yether, bruise, welt, weal, contusion, laceration, scar, unblemished, graze, flush, haematoma, fracture"
+    }
+  ]
+}

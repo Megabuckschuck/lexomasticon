@@ -1,0 +1,35 @@
+{
+  "id": "rc51090ad90ddc340d599d4f7079ceddc",
+  "slug": "cuneiform",
+  "title": "cuneiform",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 107,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "cuneiform"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "coin, quoin, uniform, form, Sumerian, Mesopotamia, tablet, writing, archaeology, vapor, history"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "vapor → vapour"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Sumerian, Mesopotamia"
+    }
+  ]
+}

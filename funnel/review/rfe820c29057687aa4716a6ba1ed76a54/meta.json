@@ -1,0 +1,30 @@
+{
+  "id": "rfe820c29057687aa4716a6ba1ed76a54",
+  "slug": "onomatopoeia",
+  "title": "onomatopoeia",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 327,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "onomatopoeia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "onomatopoeic, onomatopoeically, onomatopoetic, poet, poem, sound-symbolism, mimicry, raw-noise, vocal-mimicry, ideophone, lyrical-diction, arbitrary-lexeme, abstract-symbol"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Onomatopoeia"
+    }
+  ]
+}

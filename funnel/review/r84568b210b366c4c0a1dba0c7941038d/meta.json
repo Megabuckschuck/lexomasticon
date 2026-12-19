@@ -1,0 +1,30 @@
+{
+  "id": "r84568b210b366c4c0a1dba0c7941038d",
+  "slug": "pun",
+  "title": "pun",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 265,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pun"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "punster, punned, punning, paronomasia, double-entendre, wordplay, literal-statement, allusion, malapropism, spoonerism, riddle, enigma"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Pun"
+    }
+  ]
+}

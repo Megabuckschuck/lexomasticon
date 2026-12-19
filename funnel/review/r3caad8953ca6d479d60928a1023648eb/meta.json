@@ -1,0 +1,20 @@
+{
+  "id": "r3caad8953ca6d479d60928a1023648eb",
+  "slug": "exosphere",
+  "title": "exosphere",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "exosphere"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exoskeleton, atmosphere, sphere, ionosphere, satellite, aeronomy, astronomy, physics"
+    }
+  ]
+}

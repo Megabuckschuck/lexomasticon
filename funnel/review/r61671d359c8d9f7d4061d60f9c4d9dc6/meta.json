@@ -1,0 +1,25 @@
+{
+  "id": "r61671d359c8d9f7d4061d60f9c4d9dc6",
+  "slug": "avant-garde",
+  "title": "avant-garde",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 191,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "avant-garde"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "avant-gardism, avant-gardist, advance, guard, atavistic, futuristic, progressive, experimental, innovative, primordial, vestigial, traditional, contemporary, transhuman"
+    }
+  ]
+}

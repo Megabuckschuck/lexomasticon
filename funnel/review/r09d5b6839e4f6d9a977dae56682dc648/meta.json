@@ -1,0 +1,25 @@
+{
+  "id": "r09d5b6839e4f6d9a977dae56682dc648",
+  "slug": "purse-master",
+  "title": "purse-master",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 250,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "purse-master"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "purse, bursar, disburse, reimburse, master, treasurer, steward, exchequer, almoner, spendthrift, cashier, chamberlain, chancellor"
+    }
+  ]
+}

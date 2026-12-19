@@ -1,0 +1,20 @@
+{
+  "id": "r291ddb652f0949f664b1a893219ba339",
+  "slug": "phenology",
+  "title": "phenology",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 66,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "phenology"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "phenological, phase, season, climate, blossom, beacon"
+    }
+  ]
+}

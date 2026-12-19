@@ -1,0 +1,20 @@
+{
+  "id": "r13d5207e177d3c3bb0898a405f5f52d4",
+  "slug": "gastronomy",
+  "title": "gastronomy",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 224,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gastronomy"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gastronome, gastronomic, gastronomical, gastric, epicureanism, culinary, cookery, foraging, sustenance, haute-cuisine, ambrosia"
+    }
+  ]
+}

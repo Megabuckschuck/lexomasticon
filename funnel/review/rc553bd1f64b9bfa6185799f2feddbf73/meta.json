@@ -1,0 +1,35 @@
+{
+  "id": "rc553bd1f64b9bfa6185799f2feddbf73",
+  "slug": "hildeleoma",
+  "title": "hildeleoma",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 375,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "hildeleoma"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "Hilda, light, sword, valour, oath, olive-branch, ploughshare, dagger, spear, shield, broadsword, excalibur, thunderbolt"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "valor → valour"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Hilda"
+    }
+  ]
+}

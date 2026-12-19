@@ -1,0 +1,25 @@
+{
+  "id": "r6961f03f101725e4b0d6251717391776",
+  "slug": "thermodynamics",
+  "title": "thermodynamics",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 100,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "thermodynamics"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "thermodynamic, thermal, thermometer, dynamic, vapor, energy, physics, warm, engineering"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "vapor → vapour, specialization → specialisation"
+    }
+  ]
+}

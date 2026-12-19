@@ -1,0 +1,25 @@
+{
+  "id": "r739d300287ec92962b0603bf627d6ce2",
+  "slug": "sceadugenga",
+  "title": "sceadugenga",
+  "source": "funnel/inbox/Funnel-Inbox 20.md",
+  "piece": 372,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sceadugenga"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "shadow, shade, gang, nocturnal, grendel, sunbeam, radiance, daylight, dusk, gloom, abyss"
+    }
+  ]
+}
