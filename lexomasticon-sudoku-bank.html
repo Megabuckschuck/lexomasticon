@@ -167,6 +167,88 @@
     .bank-card p { font-size: 0.76rem; color: var(--muted); margin-top: 0.15rem; }
   </style>
 </head>
+  <body>
+  <div class="app-shell">
+    <div class="top-bar">
+      <div class="brand">
+        <h1>Lexomasticon Custom Sudoku <span class="badge">The Phrontistery · App 10B</span></h1>
+        <p>Blank Grid Builder · Saved Puzzle Bank · Strict 3-Strike Logic</p>
+      </div>
+      <div class="pill-row">
+        <button class="btn active" id="navPlay">Play</button>
+        <button class="btn gold" id="navCreate">+ New Blank Grid</button>
+        <button class="btn" id="navBank">Puzzle Bank (<span id="bankCount">1</span>)</button>
+        <button class="btn" id="soundToggle">🔊 Sound</button>
+        <button class="btn" id="themeToggle">☀️/🌙</button>
+        <a href="lexomasticon-sudoku-app-9.html" class="btn">← Classic App</a>
+      </div>
+    </div>
+
+    <div id="playView" class="view-panel active" style="padding:0;background:transparent;border:none;">
+      <div class="control-panel" id="playControls">
+        <div class="pill-row">
+          <select id="bankSelect"></select>
+          <button class="btn" id="replayBtn">↻ Replay</button>
+        </div>
+        <div class="pill-row">
+          <button class="btn primary" id="startBtn">▶ Start</button>
+          <button class="btn" id="pauseBtn" disabled>⏸ Pause</button>
+        </div>
+      </div>
+
+      <div class="control-panel" id="builderControls" style="display:none;border-color:var(--gold);">
+        <div class="pill-row" style="width:100%;">
+          <input type="text" id="puzzleNameInput" placeholder="Name this puzzle (e.g., IQ > 150 Cross)..." maxlength="44" />
+          <button class="btn emerald" id="saveAndPlayBtn">Save &amp; Play</button>
+        </div>
+        <div class="pill-row" style="width:100%;justify-content:space-between;">
+          <span id="builderMsg" style="font-size:0.8rem;font-weight:700;color:var(--gold);">Select a digit below, then tap cells to place clues.</span>
+          <div class="pill-row">
+            <button class="btn" id="verifyBtn">Verify Solvable</button>
+            <button class="btn rose" id="clearGridBtn">Clear Grid</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-strip" id="statusStrip">
+        <div><strong>Time:</strong> <span id="timerDisplay">00:00</span></div>
+        <div><strong>Moves:</strong> <span id="movesDisplay">0</span></div>
+        <div><strong>Errors:</strong> <span class="err-dots"><span class="dot" id="d1"></span><span class="dot" id="d2"></span><span class="dot" id="d3"></span></span> <span id="errText">0/3</span></div>
+      </div>
+
+      <div class="celebrate-banner" id="celebrateBanner"></div>
+
+      <div class="board-wrap" id="boardWrap">
+        <div class="sudoku-grid" id="sudokuGrid"></div>
+        <div class="veil show" id="boardVeil">
+          <h3 id="veilTitle">Board Ready</h3>
+          <p id="veilSub" style="color:var(--muted);font-size:0.86rem;">Press <strong>Start</strong> when ready. Digits remain veiled while paused to keep solve times honest.</p>
+          <button class="btn primary" id="veilStartBtn">▶ Start Clock</button>
+        </div>
+      </div>
+
+      <div class="numpad-wrap">
+        <div class="numpad" id="numpad"></div>
+        <div class="tool-row">
+          <button class="btn" id="noteBtn">✏️ Pencil Note: OFF</button>
+          <button class="btn" id="eraseBtn">⌫ Erase Mode</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="bankView" class="view-panel">
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;justify-content:space-between;">
+        <h2 style="font-size:1.1rem;">🗂️ Saved Custom Puzzle Bank</h2>
+        <div class="pill-row">
+          <button class="btn" id="exportBankBtn">Export JSON</button>
+          <button class="btn" id="importBankBtn">Import JSON</button>
+          <input type="file" id="importFileInput" accept=".json" style="display:none;" />
+        </div>
+      </div>
+      <p style="font-size:0.8rem;color:var(--muted);margin-top:0.35rem;">Saved locally in your browser so you can replay or challenge any custom puzzle anytime.</p>
+      <div id="bankListContainer"></div>
+    </div>
+  </div>
   <script>
     const BANK_KEY = "lexomasticon_custom_bank_v10";
     const STARTER_PUZZLES = [
