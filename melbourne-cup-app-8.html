@@ -843,6 +843,8 @@
                     tg.includes("Protest") || tg.includes("Vacant") || tg.includes("Last") ? "rose" : "";
         return '<span class="tag-badge ' + cls + '">' + tg + "</span>";
       }).join("");
+      const trkRaw = (typeof TRACK_RATINGS !== "undefined" && TRACK_RATINGS[ed.y]) ? TRACK_RATINGS[ed.y].split("|")[0] : (ed.y < 1961 ? "Pre-61" : "—");
+      const trkHtml = trkRaw !== "—" ? ' · <span onclick="openTrackModal(' + ed.y + ')" style="color:var(--rose);font-weight:800;cursor:pointer;text-decoration:underline dotted;">' + trkRaw + '</span>' : '';
 
       document.getElementById("winnerCard").innerHTML =
         '<div class="wc-top"><div>' +
@@ -861,7 +863,7 @@
           '<div class="stat-item"><span class="stat-lbl">Trainer</span>' + ed.tr + "</div>" +
           '<div class="stat-item"><span class="stat-lbl">Owner</span>' + ed.ow + "</div>" +
           '<div class="stat-item"><span class="stat-lbl">Weight · Barrier</span>' + ed.wt + " · Gate " + (ed.b || "—") + "</div>" +
-          '<div class="stat-item"><span class="stat-lbl">Odds · Margin</span>$' + ed.o + " · " + ed.m + "</div>" +
+          '<div   class="stat-item"><span class="stat-lbl">Odds · Margin</span>$' + ed.o + ' · ' + ed.m + '</div>' +
           '<div class="stat-item"><span class="stat-lbl">Time · Category</span>' + ed.tm + " · " + sexLabel(ed.sex) + "</div>" +
         "</div>" +
         '<div class="note-box">' + ed.note + "</div>";
