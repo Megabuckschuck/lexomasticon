@@ -512,18 +512,17 @@
         playTone([523.25], 0.08);
         if (state.board.every((v, i) => v === state.solution[i])) finishWin();
       } else {
-        state.errors++;
-        if (state.errors === 2) {
+        if (state.errors === 3) {
           const bw = document.getElementById("boardWrap");
           bw.classList.remove("flash-warn"); void bw.offsetWidth; bw.classList.add("flash-warn");
           playTone([440, 349.23], 0.16);
-        } else if (state.errors >= 3) {
+        } else if (state.errors >= 4) {
           clearInterval(state.timerId);
           state.status = "over";
           document.getElementById("startBtn").disabled = true;
           document.getElementById("pauseBtn").disabled = true;
           playTone([311.13, 233.08], 0.22);
-          showVeil("Game Ended · 3 Errors", "Three mistakes reached. Hit Replay to attempt this saved board again.", false);
+          showVeil("Game Ended · 4 Errors", "Four mistakes reached. Hit Replay to attempt this puzzle again.");
         } else {
           playTone([261.63], 0.14);
         }
