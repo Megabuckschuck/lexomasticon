@@ -3,6 +3,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lexomasticon — App 8: Melbourne Cup Chronicles &amp; Benford Matrix</title>
+     .search-portal { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 14px; }
+    .sp-tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; }
+    .sp-controls { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+    .sp-input {
+      flex: 1; min-width: 150px; background: var(--bg-void); color: var(--text-main);
+      border: 1px solid var(--teal); border-radius: 8px; padding: 8px 11px; font-size: 13px;
+    }
+    .sp-op {
+      background: var(--bg-card); color: var(--gold); border: 1px solid var(--gold);
+      border-radius: 8px; padding: 7px 11px; font-size: 13px; font-weight: 800; cursor: pointer;
+    }
+    .sp-results { max-height: 290px; overflow-y: auto; display: flex; flex-direction: column; gap: 7px; }
+    .wt-banner {
+      background: var(--bg-void); border-left: 3px solid var(--gold);
+      padding: 6px 10px; border-radius: 6px; font-size: 12px; font-weight: 800; color: var(--gold);
+    }
+    .wt-pills { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 2px 6px; }
+    .portal-chip {
+      background: var(--bg-card); border: 1px solid var(--border); color: var(--text-main);
+      border-radius: 7px; padding: 6px 10px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .portal-chip:hover { border-color: var(--cyan); color: var(--cyan); }
+    .portal-chip em { font-style: normal; color: var(--cyan); font-size: 11px; margin-left: 4px; }
   <style>
     :root {
       --bg-void: #0b0c10;
@@ -418,6 +441,21 @@
 
     <div class="section-hdr">Finger-Tap Record &amp; Anomaly Drawers (Scroll Across ➔)</div>
     <div class="drawer-grid" id="drawerStrip"></div>
+      <div class="search-portal">
+      <div class="section-hdr">Search By · 1-Tap Time Portal</div>
+      <div class="sp-tabs" id="spTabs">
+        <button class="chip active" data-mode="horse">Horse</button>
+        <button class="chip" data-mode="jockey">Jockey</button>
+        <button class="chip" data-mode="trainer">Trainer</button>
+        <button class="chip" data-mode="owner">Owner</button>
+        <button class="chip" data-mode="weight">Weight Carried</button>
+      </div>
+      <div class="sp-controls">
+        <button class="sp-op" id="spOpBtn" style="display:none">&le;</button>
+        <input class="sp-input" id="spInput" placeholder="Type horse name (1st, 2nd, 3rd, or Last)..." />
+      </div>
+      <div class="sp-results" id="spResults"></div>
+    </div>
   </div>
 
   <div class="modal-backdrop" id="modalBackdrop">
@@ -998,13 +1036,73 @@
     renderYearStrip();
     renderCard();
     renderDrawers();
+        (function initSearchPortal() {
+      let mode = "horse", op = "<=";
+      const tabs = document.getElementById("spTabs"), inp = document.getElementById("spInput"),
+            opBtn = document.getElementById("spOpBtn"), box = document.getElementById("spResults");
+      const getCups = () => typeof allEditions !== "undefined" ? allEditions : [...FUTURE_ENTRIES, ...CUP_HISTORY];
+      const kg = w => { const m = String(w || "").match(/[\d.]+/); return m ? parseFloat(m[0]) : null; };
+      const clean = s => String(s || "").replace(/\s*\((DNF|SCR|FF|LR)\)/gi, "").trim();
+
+      window.jumpToCupYear = function(y) {
+        if (typeof applyFilter === "function" && typeof filteredList !== "undefined") {
+          if (activeFilter !== "All Years") applyFilter("All Years");
+          const idx = filteredList.findIndex(c => Number(c.y) === Number(y));
+          if (idx !== -1) { currentIdx = idx; renderYearStrip(); renderCard(); }
+        }
+        document.getElementById("winnerCard").scrollIntoView({ behavior: "smooth", block: "nearest" });
+      };
+
+      function renderPortal() {
+        const q = inp.value.trim().toLowerCase(), cups = getCups();
+        if (mode === "weight") {
+          const target = parseFloat(q), groups = {};
+          cups.forEach(c => {
+            const w = kg(c.wt);
+            if (!w || c.w.startsWith("VACANT")) return;
+            if (!isNaN(target) && !((op === "<=" && w <= target) || (op === ">=" && w >= target) || (op === "=" && w === target))) return;
+            (groups[w] = groups[w] || []).push(c);
+          });
+          const weights = Object.keys(groups).map(Number).sort((a, b) => a - b);
+          if (!weights.length) { box.innerHTML = `<div class="wt-banner">No weights match ${op} ${q} kg</div>`; return; }
+          box.innerHTML = weights.map(w => {
+            const list = groups[w].sort((a, b) => a.y - b.y)
+              .map(c => `<button class="portal-chip" onclick="jumpToCupYear(${c.y})">${c.w} <em>(${c.y})</em></button>`).join("");
+            return `<div><div class="wt-banner">${w.toFixed(1)} kg · ${groups[w].length} winner${groups[w].length > 1 ? "s" : ""}</div><div class="wt-pills">${list}</div></div>`;
+          }).join("");
+          return;
+        }
+        if (!q) { box.innerHTML = `<div class="wt-banner">Enter a ${mode} name above to open 1-tap year portals.</div>`; return; }
+        const hits = [];
+        cups.forEach(c => {
+          if (c.w.startsWith("VACANT")) return;
+          if (mode === "horse") {
+            [["1st", c.w], ["2nd", c.s], ["3rd", c.t], ["Last", c.l]].forEach(([pos, nm]) => {
+              if (nm && nm !== "—" && nm.toLowerCase().includes(q)) hits.push({ y: c.y, label: `${clean(nm)} (${c.y})`, tag: pos });
+            });
+          } else {
+            const val = mode === "jockey" ? c.j : mode === "trainer" ? c.tr : c.ow;
+            if (val && val.toLowerCase().includes(q)) hits.push({ y: c.y, label: `${c.w} (${c.y})`, tag: val });
+          }
+        });
+        hits.sort((a, b) => a.y - b.y);
+        box.innerHTML = hits.length
+          ? `<div class="wt-pills">${hits.map(h => `<button class="portal-chip" onclick="jumpToCupYear(${h.y})">${h.label} <em>${h.tag}</em></button>`).join("")}</div>`
+          : `<div class="wt-banner">No ${mode} matches for "${inp.value}".</div>`;
+      }
+
+      tabs.addEventListener("click", e => {
+        const btn = e.target.closest(".chip"); if (!btn) return;
+        tabs.querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active"); mode = btn.dataset.mode; inp.value = "";
+        opBtn.style.display = mode === "weight" ? "inline-block" : "none";
+        inp.placeholder = mode === "weight" ? "All weights (Banker → Carbine), or type kg (e.g. 58)..." : `Type ${mode} name...`;
+        renderPortal();
+      });
+      opBtn.addEventListener("click", () => { op = op === "<=" ? ">=" : op === ">=" ? "=" : "<="; opBtn.innerHTML = op === "<=" ? "&le;" : op === ">=" ? "&ge;" : "="; renderPortal(); });
+      inp.addEventListener("input", renderPortal);
+      renderPortal();
+    })();
   </script>
 </body>
 </html>
-
-
-
-    
-    
-    
-    
