@@ -1,0 +1,25 @@
+{
+  "id": "rfe7b074429994e44e75937041e2f01b5",
+  "slug": "vigilance",
+  "title": "vigilance",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vigilance"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "zealotry, watchful, sobriety, discernment, slumber, activism, mania"
+    }
+  ]
+}

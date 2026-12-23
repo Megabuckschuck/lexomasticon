@@ -1,0 +1,30 @@
+{
+  "id": "r838257c420f43cfde3999761a77db01c",
+  "slug": "poise",
+  "title": "poise",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 50,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "poise"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pendulum, ponder, sublimity"
+    }
+  ]
+}

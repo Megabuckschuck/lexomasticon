@@ -1,0 +1,25 @@
+{
+  "id": "r85fa1002e0797d978e9907f50605529a",
+  "slug": "cadence",
+  "title": "cadence",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 136,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "cadence"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pulse, cadenza, rhythm, tempo, prosody, metre, jamboree, choreography"
+    }
+  ]
+}

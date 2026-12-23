@@ -1,0 +1,25 @@
+{
+  "id": "rddf3f577d13df8c4e1ef377a1d7c47ec",
+  "slug": "prescience",
+  "title": "prescience",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 152,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "prescience"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "prescient, foresight, foreknowledge, clairvoyance, portent, apocalyptic"
+    }
+  ]
+}

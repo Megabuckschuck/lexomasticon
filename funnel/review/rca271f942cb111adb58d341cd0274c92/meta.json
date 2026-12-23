@@ -1,0 +1,30 @@
+{
+  "id": "rca271f942cb111adb58d341cd0274c92",
+  "slug": "vantage",
+  "title": "vantage",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 167,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vantage"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "advantage, vantage-point, deuce, outlook, panoramic, foothold, supremacy, panopticon"
+    }
+  ]
+}

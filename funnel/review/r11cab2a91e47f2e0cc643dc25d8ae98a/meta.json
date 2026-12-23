@@ -1,0 +1,25 @@
+{
+  "id": "r11cab2a91e47f2e0cc643dc25d8ae98a",
+  "slug": "fortitude",
+  "title": "fortitude",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 6,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fortitude"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "force, fortress, rectitude, acquiescence, patience, invincibility, transcendence"
+    }
+  ]
+}

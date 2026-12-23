@@ -1,0 +1,25 @@
+{
+  "id": "rcb1ddad9bed14e53d9305d2c8e3c4b7d",
+  "slug": "sanctuary",
+  "title": "sanctuary",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 72,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sanctuary"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "inviolability, grotto, exposure, shelter, citadel, sacrilege"
+    }
+  ]
+}

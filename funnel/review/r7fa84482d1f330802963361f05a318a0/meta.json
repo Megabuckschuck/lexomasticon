@@ -1,0 +1,20 @@
+{
+  "id": "r7fa84482d1f330802963361f05a318a0",
+  "slug": "elegance",
+  "title": "elegance",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 48,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "elegance"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "elect, parsimony, sublimity"
+    }
+  ]
+}

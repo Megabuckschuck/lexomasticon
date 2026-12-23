@@ -1,0 +1,25 @@
+{
+  "id": "rb1cc171e33180d56a5b6f75c3b165d51",
+  "slug": "eminence",
+  "title": "eminence",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 170,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "eminence"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "supremacy, prominence, distinction, foothold, panopticon"
+    }
+  ]
+}

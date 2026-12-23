@@ -1,0 +1,25 @@
+{
+  "id": "r718cb68dea36ad4c4fe27960a43b6fea",
+  "slug": "eponym",
+  "title": "eponym",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 182,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "eponym"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nomenclature, eponymous, synonym, antonym, pseudonym, toponym, reagent, element"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "rf1c3e053509e7104377f5b2480194460",
+  "slug": "haemostasis",
+  "title": "haemostasis",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 123,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "haemostasis"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "coagulation, platelet, fibrin, haemorrhage, tourniquet, diathermy, anastomosis, microsurgery"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "stabilization → stabilisation"
+    }
+  ]
+}

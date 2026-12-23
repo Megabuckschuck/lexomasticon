@@ -1,0 +1,39 @@
+{
+  "id": "ra029d0599cb74928e9d74cfcccd43530",
+  "slug": "indigenous",
+  "title": "indigenous",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 58,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "indigenous"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "native, endemic, aboriginal, ancestral"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "honors → honours"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Standalone Geopolitical & Ecological Entry — No Continuum Seeding Per Archival Governance Protocol"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rb085dc9fee584e2d5e0c8a21161cfc72",
+  "slug": "clemency",
+  "title": "clemency",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 43,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "clemency"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "inclement, incline, climate, magnanimity"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "rd4a40cda9a27349e0e36402509f29c11",
+  "slug": "banality",
+  "title": "banality",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "banality"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "desecration, cliche, platitude, mundane, trite, tedium, sacrilege, nihilism"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "analyzing → analysing"
+    }
+  ]
+}

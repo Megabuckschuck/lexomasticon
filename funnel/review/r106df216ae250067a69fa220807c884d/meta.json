@@ -1,0 +1,25 @@
+{
+  "id": "r106df216ae250067a69fa220807c884d",
+  "slug": "vitality",
+  "title": "vitality",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 113,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vitality"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vivacity, vital, vivid, vigour, exuberance, splendour, radiance, sublime"
+    }
+  ]
+}

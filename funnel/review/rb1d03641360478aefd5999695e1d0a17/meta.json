@@ -1,0 +1,35 @@
+{
+  "id": "rb1d03641360478aefd5999695e1d0a17",
+  "slug": "finesse",
+  "title": "finesse",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 51,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "finesse"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tact, subtlety, deft, sublimity"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "analyze → analyse"
+    }
+  ]
+}

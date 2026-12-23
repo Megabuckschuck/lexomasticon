@@ -22,7 +22,6 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - Patience
 - Kindness
 - Chastity
-- Temperance
 - Diligence)
 - meekness
 - transcendent-seven-heavenly-virtues
@@ -102,3 +101,4 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - beginner
 - pre-literate-wondering-child
 - diligent-journeyman-apprentice
+- competent-independent-practitioner

@@ -1,0 +1,25 @@
+{
+  "id": "rcbd3dcf948f18c43dbcc430fa4af4fb8",
+  "slug": "perseverance",
+  "title": "perseverance",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "perseverance"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "severe, diligence, constancy, dedication, acquiescence, patience, invincibility, transcendence"
+    }
+  ]
+}

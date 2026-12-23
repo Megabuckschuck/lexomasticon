@@ -1,0 +1,30 @@
+{
+  "id": "r905b18b998b125ba5feba6b264a76568",
+  "slug": "resilience",
+  "title": "resilience",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 16,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "resilience"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "salient, salmon, elasticity, acquiescence, patience, invincibility, transcendence"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "revolutionized → revolutionised"
+    }
+  ]
+}

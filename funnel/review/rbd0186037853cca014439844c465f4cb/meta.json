@@ -1,0 +1,25 @@
+{
+  "id": "rbd0186037853cca014439844c465f4cb",
+  "slug": "decorum",
+  "title": "decorum",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 46,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "decorum"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "decent, magnanimity"
+    }
+  ]
+}

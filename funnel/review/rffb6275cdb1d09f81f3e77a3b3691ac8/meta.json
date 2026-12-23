@@ -1,0 +1,25 @@
+{
+  "id": "rffb6275cdb1d09f81f3e77a3b3691ac8",
+  "slug": "vanguard",
+  "title": "vanguard",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 194,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vanguard"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "van, guard, advance, innovator, trailblazer"
+    }
+  ]
+}

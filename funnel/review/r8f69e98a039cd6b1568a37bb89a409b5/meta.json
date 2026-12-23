@@ -1,0 +1,30 @@
+{
+  "id": "r8f69e98a039cd6b1568a37bb89a409b5",
+  "slug": "gaucherie",
+  "title": "gaucherie",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 31,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gaucherie"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(10)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tactlessness, hesitation, embarrassment, mortification"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "lateralization → lateralisation"
+    }
+  ]
+}

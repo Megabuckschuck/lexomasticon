@@ -1,0 +1,25 @@
+{
+  "id": "r93f95099652c4fcbbd254e5bbc4b897c",
+  "slug": "benediction",
+  "title": "benediction",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 93,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "benediction"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exorcism, diction, apodictic, hex, omen"
+    }
+  ]
+}

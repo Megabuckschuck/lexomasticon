@@ -1,0 +1,25 @@
+{
+  "id": "re303a372f0eef014b035fe4861ec5de0",
+  "slug": "disenchantment",
+  "title": "disenchantment",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 77,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "disenchantment"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "desecration, ensorcell, disillusionment, chant, sacrilege, nihilism"
+    }
+  ]
+}

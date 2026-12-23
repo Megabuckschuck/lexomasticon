@@ -1,0 +1,25 @@
+{
+  "id": "r63f199d20093a13cccc823f132019d65",
+  "slug": "equanimity",
+  "title": "equanimity",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 7,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "equanimity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "magnanimity, acquiescence, patience, invincibility, transcendence"
+    }
+  ]
+}

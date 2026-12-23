@@ -1,0 +1,25 @@
+{
+  "id": "r57b429ece3503cbc5255efb511244d57",
+  "slug": "modesty",
+  "title": "modesty",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 172,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "modesty"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "modest, modus, propriety, megalomania"
+    }
+  ]
+}

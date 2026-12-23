@@ -1,0 +1,25 @@
+{
+  "id": "r63245d419317c6083d9e6729f9bce3aa",
+  "slug": "panache",
+  "title": "panache",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 114,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "panache"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "verve, swagger, bravura, splendour, radiance, sublime"
+    }
+  ]
+}

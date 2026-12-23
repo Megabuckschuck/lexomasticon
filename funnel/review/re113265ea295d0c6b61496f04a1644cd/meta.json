@@ -1,0 +1,30 @@
+{
+  "id": "re113265ea295d0c6b61496f04a1644cd",
+  "slug": "polymath",
+  "title": "polymath",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 104,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "polymath"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "savant, epistemic, apperception, noesis, propaedeutic, ignoramus, specialist"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "rigor → rigour"
+    }
+  ]
+}

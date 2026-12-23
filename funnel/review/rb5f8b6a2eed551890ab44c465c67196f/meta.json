@@ -1,0 +1,25 @@
+{
+  "id": "rb5f8b6a2eed551890ab44c465c67196f",
+  "slug": "sportsmanship",
+  "title": "sportsmanship",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 109,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sportsmanship"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fairness, sport, magnanimity, play, artistry, transcendence"
+    }
+  ]
+}

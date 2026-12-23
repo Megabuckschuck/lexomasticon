@@ -1,0 +1,30 @@
+{
+  "id": "ra3294ffbc4375f6494a020fbfbab8697",
+  "slug": "charm",
+  "title": "charm",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 112,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "charm"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "enchantment, chant, splendour, radiance, sublime"
+    }
+  ]
+}

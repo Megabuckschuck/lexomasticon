@@ -1,0 +1,30 @@
+{
+  "id": "rc1ceb7b8da45e12b4e13831ec91f2046",
+  "slug": "rearguard",
+  "title": "rearguard",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 192,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "rearguard"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "guard, rear, retrograde, defensive, retreat, advance, trailblazer"
+    }
+  ]
+}

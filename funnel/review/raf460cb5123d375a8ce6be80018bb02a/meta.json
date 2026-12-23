@@ -1,0 +1,25 @@
+{
+  "id": "raf460cb5123d375a8ce6be80018bb02a",
+  "slug": "moderation",
+  "title": "moderation",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "moderation"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gorging, modest, model, medicine, ascetic, fasting, debauchery, bacchanal"
+    }
+  ]
+}

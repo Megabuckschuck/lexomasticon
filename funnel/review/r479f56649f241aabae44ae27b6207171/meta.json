@@ -1,0 +1,25 @@
+{
+  "id": "r479f56649f241aabae44ae27b6207171",
+  "slug": "desolation",
+  "title": "desolation",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 132,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "desolation"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "barrenness, ruin, bleakness, bereavement, devastate, abyss, void"
+    }
+  ]
+}

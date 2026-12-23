@@ -1,0 +1,30 @@
+{
+  "id": "r72183ee885327821d5bc40309e16006b",
+  "slug": "zeitgeist",
+  "title": "zeitgeist",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "zeitgeist"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(10)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tide, ghost, epoch, ethos, milieu, glimpse, outlook, metaphysics"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "popularized → popularised, characterizing → characterising, analyze → analyse"
+    }
+  ]
+}

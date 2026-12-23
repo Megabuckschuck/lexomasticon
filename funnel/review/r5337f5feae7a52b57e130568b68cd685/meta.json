@@ -1,0 +1,25 @@
+{
+  "id": "r5337f5feae7a52b57e130568b68cd685",
+  "slug": "sciolist",
+  "title": "sciolist",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 100,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sciolist"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "epistemic, sophophobia, apodictic, eristic, ignoramus, specialist, savant"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "rigor → rigour"
+    }
+  ]
+}

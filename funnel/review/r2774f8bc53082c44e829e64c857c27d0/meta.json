@@ -1,0 +1,30 @@
+{
+  "id": "r2774f8bc53082c44e829e64c857c27d0",
+  "slug": "pedant",
+  "title": "pedant",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 103,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pedant"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "savant, propaedeutic, stickler, purist, scholastic, punctilious, ignoramus, specialist"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "pediatric → paediatric"
+    }
+  ]
+}

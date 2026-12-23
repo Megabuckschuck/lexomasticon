@@ -1,0 +1,25 @@
+{
+  "id": "r106da1e38da1327c72398e9dc4f7ca0a",
+  "slug": "ineffable",
+  "title": "ineffable",
+  "source": "funnel/inbox/Funnel-Inbox 22.md",
+  "piece": 26,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ineffable"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(10)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fable, infant, sublimity, silence, transcendence, literalism, mystery"
+    }
+  ]
+}
