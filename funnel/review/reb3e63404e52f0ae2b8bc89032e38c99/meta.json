@@ -1,0 +1,20 @@
+{
+  "id": "reb3e63404e52f0ae2b8bc89032e38c99",
+  "slug": "battology",
+  "title": "battology",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 50,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "battology"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "battologise, verbosity, redundancy"
+    }
+  ]
+}

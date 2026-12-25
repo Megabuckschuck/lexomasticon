@@ -1,0 +1,24 @@
+{
+  "id": "r2931326c20e652446f91aedd2a84534c",
+  "slug": "hungry",
+  "title": "hungry",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 329,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "hungry"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hunger, appetite, famished, craving, nourishment, ghrelin, riddle, desire"
+    }
+  ]
+}

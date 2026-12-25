@@ -1,0 +1,20 @@
+{
+  "id": "rd2ca57d960b7403e28bb57b37af6a02f",
+  "slug": "misoneism",
+  "title": "misoneism",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 60,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "misoneism"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "misoneist, neophobia, misanthropy, conservatism"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "rf3d80a52b85b3c31aa5949787ad0394a",
+  "slug": "drizzle",
+  "title": "drizzle",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 91,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "drizzle"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rain, sprinkle, spit, stratus, crepuscular, nimbus"
+    }
+  ]
+}

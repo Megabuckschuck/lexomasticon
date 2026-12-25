@@ -1,0 +1,30 @@
+{
+  "id": "r9b7bf3c66e1b546685b77643a1556d8e",
+  "slug": "burlesque",
+  "title": "burlesque",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 19,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "burlesque"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "parody, farce, travesty, caricature, lampoon, antonomasia, pompous"
+    }
+  ]
+}

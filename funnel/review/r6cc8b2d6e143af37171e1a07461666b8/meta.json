@@ -1,0 +1,25 @@
+{
+  "id": "r6cc8b2d6e143af37171e1a07461666b8",
+  "slug": "grandiloquent",
+  "title": "grandiloquent",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 17,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "grandiloquent"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "grandiloquence, eloquent, bombastic, pompous, farce, antonomasia"
+    }
+  ]
+}

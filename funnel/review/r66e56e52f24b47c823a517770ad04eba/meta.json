@@ -1,0 +1,25 @@
+{
+  "id": "r66e56e52f24b47c823a517770ad04eba",
+  "slug": "utopia",
+  "title": "utopia",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 88,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "utopia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dystopia, idealism, commonwealth, eutopia, secondary-world"
+    }
+  ]
+}

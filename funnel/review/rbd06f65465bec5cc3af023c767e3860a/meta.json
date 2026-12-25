@@ -1,0 +1,25 @@
+{
+  "id": "rbd06f65465bec5cc3af023c767e3860a",
+  "slug": "iconoclast",
+  "title": "iconoclast",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 64,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "iconoclast"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "iconoclastic, iconic, clastic, maverick, neophobia"
+    }
+  ]
+}

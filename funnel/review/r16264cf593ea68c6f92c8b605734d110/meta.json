@@ -1,0 +1,30 @@
+{
+  "id": "r16264cf593ea68c6f92c8b605734d110",
+  "slug": "elegy",
+  "title": "elegy",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 7,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "elegy"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pathos, elegiac, lament, dirge, ode, nocturne"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "gray → grey"
+    }
+  ]
+}

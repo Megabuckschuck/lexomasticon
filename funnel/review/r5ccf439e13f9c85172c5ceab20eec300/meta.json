@@ -1,0 +1,25 @@
+{
+  "id": "r5ccf439e13f9c85172c5ceab20eec300",
+  "slug": "agape",
+  "title": "agape",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 264,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "agape"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "charity, eros, philia, brethren, quaker, simplicity"
+    }
+  ]
+}

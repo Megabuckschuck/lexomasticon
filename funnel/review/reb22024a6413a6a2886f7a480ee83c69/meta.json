@@ -1,0 +1,25 @@
+{
+  "id": "reb22024a6413a6a2886f7a480ee83c69",
+  "slug": "novice",
+  "title": "novice",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 44,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "novice"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "new, novel, innovate, novitiate, acrostic, literacy"
+    }
+  ]
+}

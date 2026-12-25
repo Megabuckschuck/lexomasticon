@@ -1,0 +1,25 @@
+{
+  "id": "r8aa53a20312687d14a89f65555fbfbc7",
+  "slug": "corybantic",
+  "title": "corybantic",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 55,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "corybantic"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bacchanalian, Corybant, corybantism, enthusiasm, percussion, rhapsody, ebullient"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Corybant"
+    }
+  ]
+}

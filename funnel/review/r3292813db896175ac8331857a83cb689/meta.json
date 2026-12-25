@@ -1,0 +1,25 @@
+{
+  "id": "r3292813db896175ac8331857a83cb689",
+  "slug": "sunshower",
+  "title": "sunshower",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 92,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sunshower"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rainbow, refraction, albedo, squall, daylight, crepuscular, nimbus"
+    }
+  ]
+}

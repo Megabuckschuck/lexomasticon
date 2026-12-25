@@ -1,0 +1,25 @@
+{
+  "id": "rde6192fa33d9160be009ef4185b14bcd",
+  "slug": "sovereignty",
+  "title": "sovereignty",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 20,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sovereignty"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "supreme, superior, jurisdiction, concordat, montane"
+    }
+  ]
+}

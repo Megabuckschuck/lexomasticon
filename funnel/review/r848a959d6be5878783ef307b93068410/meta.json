@@ -1,0 +1,20 @@
+{
+  "id": "r848a959d6be5878783ef307b93068410",
+  "slug": "equerry",
+  "title": "equerry",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 146,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "equerry"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "squire, mews, protocol, cavalry, equestrian, groom"
+    }
+  ]
+}

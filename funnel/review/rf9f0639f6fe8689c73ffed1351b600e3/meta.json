@@ -1,0 +1,24 @@
+{
+  "id": "rf9f0639f6fe8689c73ffed1351b600e3",
+  "slug": "pterygium",
+  "title": "pterygium",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 364,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pterygium"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "helicopter, feather, cornea, conjunctiva, ophthalmology, ultraviolet, silent-letter, wing"
+    }
+  ]
+}

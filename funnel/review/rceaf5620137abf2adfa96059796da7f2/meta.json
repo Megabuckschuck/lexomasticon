@@ -1,0 +1,20 @@
+{
+  "id": "rceaf5620137abf2adfa96059796da7f2",
+  "slug": "stations-of-the-cross",
+  "title": "stations-of-the-cross",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 216,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "stations of the cross"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "via-dolorosa, pilgrimage, lent, passion, cathedral"
+    }
+  ]
+}

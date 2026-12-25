@@ -1,0 +1,25 @@
+{
+  "id": "r6a3a9067aef68cf0d702fbefee0c4fba",
+  "slug": "litotes",
+  "title": "litotes",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 98,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "litotes"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "meiosis, subtext"
+    }
+  ]
+}

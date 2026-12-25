@@ -1,0 +1,24 @@
+{
+  "id": "rcc328c8b1404ec2815dc10f076b16f76",
+  "slug": "ptarmigan",
+  "title": "ptarmigan",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 366,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ptarmigan"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "grouse, camouflage, gaelic, hypercorrection, silent-letter, arctic"
+    }
+  ]
+}

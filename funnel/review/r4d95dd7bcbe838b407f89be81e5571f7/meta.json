@@ -1,0 +1,25 @@
+{
+  "id": "r4d95dd7bcbe838b407f89be81e5571f7",
+  "slug": "vestry",
+  "title": "vestry",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 244,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vestry"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anglican, vestment, sacristy, churchwarden, choir, benefice"
+    }
+  ]
+}

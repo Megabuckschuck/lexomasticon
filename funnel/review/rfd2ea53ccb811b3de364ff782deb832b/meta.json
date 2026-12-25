@@ -1,0 +1,25 @@
+{
+  "id": "rfd2ea53ccb811b3de364ff782deb832b",
+  "slug": "acedia",
+  "title": "acedia",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 12,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "acedia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "accidie, sloth, burnout, pathos"
+    }
+  ]
+}

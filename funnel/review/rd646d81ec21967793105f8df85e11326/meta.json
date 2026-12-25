@@ -19,7 +19,7 @@
     {
       "code": "linkWithoutEntry",
       "blocking": false,
-      "detail": "stride, pace, step, trot, canter, locomotion, biomechanics, posture, rhythm"
+      "detail": "stride, pace, step, trot, locomotion, biomechanics, posture, rhythm"
     }
   ]
 }

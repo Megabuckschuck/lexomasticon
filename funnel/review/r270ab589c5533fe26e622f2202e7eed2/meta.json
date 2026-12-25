@@ -1,0 +1,25 @@
+{
+  "id": "r270ab589c5533fe26e622f2202e7eed2",
+  "slug": "jubilee",
+  "title": "jubilee",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 313,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "jubilee"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "jubilant, pilgrimage, holy-door, indulgence"
+    }
+  ]
+}

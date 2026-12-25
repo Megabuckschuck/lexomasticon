@@ -1,0 +1,25 @@
+{
+  "id": "rb5ac10a48e42a8c007264e33e84eaad8",
+  "slug": "saudade",
+  "title": "saudade",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 82,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "saudade"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fado, wistfulness, sublime"
+    }
+  ]
+}

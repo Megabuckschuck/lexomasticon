@@ -1,0 +1,25 @@
+{
+  "id": "r7039fcd571382ad5cb3037a16a6a2907",
+  "slug": "charlatan",
+  "title": "charlatan",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 18,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "charlatan"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "charlatanry, quack, mountebank, impostor, humbug, farce, antonomasia, pompous"
+    }
+  ]
+}

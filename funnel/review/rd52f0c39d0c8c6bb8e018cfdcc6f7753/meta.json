@@ -1,0 +1,25 @@
+{
+  "id": "rd52f0c39d0c8c6bb8e018cfdcc6f7753",
+  "slug": "ellipsis",
+  "title": "ellipsis",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 97,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ellipsis"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ellipse, omission, punctuation, silence, subtext"
+    }
+  ]
+}

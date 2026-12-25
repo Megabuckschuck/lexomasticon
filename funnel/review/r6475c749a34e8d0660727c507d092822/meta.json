@@ -1,0 +1,25 @@
+{
+  "id": "r6475c749a34e8d0660727c507d092822",
+  "slug": "vanillin",
+  "title": "vanillin",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 174,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vanillin"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lignin, aroma, phenol, pyrolysis, oak, caramelisation"
+    }
+  ]
+}

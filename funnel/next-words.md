@@ -35,7 +35,6 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - abyssal-infernal-perdition
 - capital-vices
 - seven-heavenly-virtues
-- hamartia
 - Septimontium
 - Seven Hills
 - Eternal City hills (Aventine
@@ -102,3 +101,4 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - pre-literate-wondering-child
 - diligent-journeyman-apprentice
 - competent-independent-practitioner
+- seasoned-scholarly-specialist

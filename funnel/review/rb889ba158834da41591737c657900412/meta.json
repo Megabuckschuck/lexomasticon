@@ -1,0 +1,25 @@
+{
+  "id": "rb889ba158834da41591737c657900412",
+  "slug": "nave",
+  "title": "nave",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 188,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "nave"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "basilica, aisle, clerestory, triforium, vault, navy, ambulatory, cathedral"
+    }
+  ]
+}

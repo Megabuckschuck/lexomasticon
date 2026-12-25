@@ -1,0 +1,25 @@
+{
+  "id": "rfe9264818ef435d8dfab55cde41ff8e3",
+  "slug": "epigraphy",
+  "title": "epigraphy",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 102,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "epigraphy"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "inscription, epigraph, lapidary, stele, archaeology, furrow"
+    }
+  ]
+}

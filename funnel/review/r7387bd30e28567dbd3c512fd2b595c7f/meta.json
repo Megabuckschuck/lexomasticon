@@ -1,0 +1,30 @@
+{
+  "id": "r7387bd30e28567dbd3c512fd2b595c7f",
+  "slug": "pommel",
+  "title": "pommel",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 129,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pommel"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "saddle, gullet, horn, hilt, pummel, tree, breeching"
+    }
+  ]
+}

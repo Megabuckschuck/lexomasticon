@@ -1,0 +1,20 @@
+{
+  "id": "r3ff242fd51e89003470ff8ee682d7004",
+  "slug": "pulpit",
+  "title": "pulpit",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 236,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pulpit"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sermon, preacher, reformed, presbyterian, rostrum"
+    }
+  ]
+}

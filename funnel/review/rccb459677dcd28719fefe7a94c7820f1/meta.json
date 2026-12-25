@@ -1,0 +1,24 @@
+{
+  "id": "rccb459677dcd28719fefe7a94c7820f1",
+  "slug": "oversight",
+  "title": "oversight",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 387,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "oversight"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "supervision, sight, overlook, contronym, omission"
+    }
+  ]
+}

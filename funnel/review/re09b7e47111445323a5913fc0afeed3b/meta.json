@@ -1,0 +1,34 @@
+{
+  "id": "re09b7e47111445323a5913fc0afeed3b",
+  "slug": "abecedarian",
+  "title": "abecedarian",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 409,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "trimmedAfterVersioning",
+      "blocking": false,
+      "detail": "GitHub Funnel link address"
+    },
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "abecedarian"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "almost, abecedary, acrostic, literacy, beginner, lexicography, letter"
+    }
+  ]
+}

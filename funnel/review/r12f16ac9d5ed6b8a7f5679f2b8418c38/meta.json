@@ -1,0 +1,25 @@
+{
+  "id": "r12f16ac9d5ed6b8a7f5679f2b8418c38",
+  "slug": "lectern",
+  "title": "lectern",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 245,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "lectern"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anglican, lecture, lesson, eagle, benefice"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "re73a6b14b648fe46ac16975e35f7176a",
+  "slug": "anopisthograph",
+  "title": "anopisthograph",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 45,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "anopisthograph"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "codex, anopisthographic, verso, volumen, graph, scribe, papyrology"
+    }
+  ]
+}

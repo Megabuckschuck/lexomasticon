@@ -1,0 +1,25 @@
+{
+  "id": "r545d44a5002de95d241dc041fb03a154",
+  "slug": "lexicon",
+  "title": "lexicon",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 26,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "lexicon"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cognition, lexical, lexicography, vocabulary, glossary, thesaurus, amnesia, aletheia, aphasia"
+    }
+  ]
+}

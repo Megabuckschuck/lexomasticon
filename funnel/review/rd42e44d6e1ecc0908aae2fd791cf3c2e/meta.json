@@ -1,0 +1,25 @@
+{
+  "id": "rd42e44d6e1ecc0908aae2fd791cf3c2e",
+  "slug": "innuendo",
+  "title": "innuendo",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 99,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "innuendo"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "subtext, insinuation, allusion, double-entendre"
+    }
+  ]
+}

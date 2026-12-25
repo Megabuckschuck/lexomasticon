@@ -1,0 +1,35 @@
+{
+  "id": "ra4ded26cc181de7e27c2ee38d0749e28",
+  "slug": "caracole",
+  "title": "caracole",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 140,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "caracole"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cavalry, manège, haute-ecole"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "maneuvers → manoeuvres, maneuver → manoeuvre"
+    }
+  ]
+}

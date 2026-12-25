@@ -1,0 +1,25 @@
+{
+  "id": "r8d38a823bd8b73e82cef9e86d417b17b",
+  "slug": "vigil",
+  "title": "vigil",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 1,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vigil"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "folio, vigour, watch, reveille, lumen, scholium, lexicography"
+    }
+  ]
+}

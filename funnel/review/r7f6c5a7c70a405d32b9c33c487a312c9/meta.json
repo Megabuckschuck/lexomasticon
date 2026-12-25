@@ -1,0 +1,30 @@
+{
+  "id": "r7f6c5a7c70a405d32b9c33c487a312c9",
+  "slug": "laconic",
+  "title": "laconic",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 51,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "laconic"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "laconically, Spartan, pithy, aphorism, verbosity"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Spartan"
+    }
+  ]
+}

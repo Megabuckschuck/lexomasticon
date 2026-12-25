@@ -1,0 +1,25 @@
+{
+  "id": "re39fdf0ca99237521ac76e0348d9dc6a",
+  "slug": "dressage",
+  "title": "dressage",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 117,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "dressage"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "collection, haute-ecole, passage, half-halt, ballotade"
+    }
+  ]
+}

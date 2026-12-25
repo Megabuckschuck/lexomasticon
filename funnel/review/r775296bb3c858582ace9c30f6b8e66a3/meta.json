@@ -1,0 +1,20 @@
+{
+  "id": "r775296bb3c858582ace9c30f6b8e66a3",
+  "slug": "sehnsucht",
+  "title": "sehnsucht",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sehnsucht"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sublime, wistfulness"
+    }
+  ]
+}

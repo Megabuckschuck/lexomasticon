@@ -1,0 +1,20 @@
+{
+  "id": "r20e20a4c18d9cb9e265a5419a3ce0fe8",
+  "slug": "peripeteia",
+  "title": "peripeteia",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 65,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "peripeteia"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "peripety, symptom, dramaturgy"
+    }
+  ]
+}

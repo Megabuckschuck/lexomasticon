@@ -1,0 +1,25 @@
+{
+  "id": "r25b0d05fb14b306b405b69026c329c48",
+  "slug": "circadian",
+  "title": "circadian",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 33,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "circadian"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "chronobiology, diurnal, melatonin, rhythm, clock, fjord, equinox"
+    }
+  ]
+}

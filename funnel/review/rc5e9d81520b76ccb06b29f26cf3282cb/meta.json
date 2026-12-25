@@ -1,0 +1,25 @@
+{
+  "id": "rc5e9d81520b76ccb06b29f26cf3282cb",
+  "slug": "boustrophedon",
+  "title": "boustrophedon",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 101,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "boustrophedon"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "calligraphy, inscription, script, furrow"
+    }
+  ]
+}

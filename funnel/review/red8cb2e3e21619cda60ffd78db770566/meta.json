@@ -1,0 +1,24 @@
+{
+  "id": "red8cb2e3e21619cda60ffd78db770566",
+  "slug": "facetious",
+  "title": "facetious",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 320,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "facetious"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "flippant, ironic, tongue-in-cheek, facetiously, wit, humour"
+    }
+  ]
+}

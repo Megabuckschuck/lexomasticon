@@ -1,0 +1,20 @@
+{
+  "id": "rd32a445d6d96316fc70c2ec941edae48",
+  "slug": "lucubrate",
+  "title": "lucubrate",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 0,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "lucubrate"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lumen, lucid, illuminate, midnight, folio, scholium, lexicography"
+    }
+  ]
+}

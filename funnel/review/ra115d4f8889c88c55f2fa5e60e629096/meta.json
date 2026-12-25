@@ -1,0 +1,25 @@
+{
+  "id": "ra115d4f8889c88c55f2fa5e60e629096",
+  "slug": "sanctuary",
+  "title": "sanctuary",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 182,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sanctuary"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "chancel, sacred, eucharist, adoration"
+    }
+  ]
+}

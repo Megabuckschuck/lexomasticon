@@ -1,0 +1,20 @@
+{
+  "id": "rcf9f3e6930fd67abe1f55f14a91e5a57",
+  "slug": "chalice",
+  "title": "chalice",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 201,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "chalice"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "calyx, eucharist, purificator, pall"
+    }
+  ]
+}

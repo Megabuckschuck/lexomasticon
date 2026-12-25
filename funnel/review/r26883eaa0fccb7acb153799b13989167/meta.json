@@ -1,0 +1,25 @@
+{
+  "id": "r26883eaa0fccb7acb153799b13989167",
+  "slug": "archipelago",
+  "title": "archipelago",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 31,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "archipelago"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "atoll, peninsula, architect, fjord, equinox, chronobiology"
+    }
+  ]
+}

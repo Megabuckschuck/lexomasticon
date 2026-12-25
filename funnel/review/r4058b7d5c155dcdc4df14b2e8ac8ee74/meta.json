@@ -1,0 +1,25 @@
+{
+  "id": "r4058b7d5c155dcdc4df14b2e8ac8ee74",
+  "slug": "neologism",
+  "title": "neologism",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 62,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "neologism"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "neologise, coinage, nonce-word, lexicography, neophobia"
+    }
+  ]
+}

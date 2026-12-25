@@ -1,0 +1,25 @@
+{
+  "id": "r58eea9daf29edb092e12ff6a3887da38",
+  "slug": "mythopoeia",
+  "title": "mythopoeia",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 87,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "mythopoeia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "subcreation, archetype, epos, secondary-world"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "rb53856f7682fefe5d0d9d055fd880b78",
+  "slug": "youth",
+  "title": "youth",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 373,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "youth"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "junior, juvenile, rejuvenate, mirror, typography, adolescence"
+    }
+  ]
+}

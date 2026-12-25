@@ -1,0 +1,30 @@
+{
+  "id": "rc61193ae6d8c1a368d7218a089e91908",
+  "slug": "anagnorisis",
+  "title": "anagnorisis",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 37,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "anagnorisis"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "know, gnosis, diagnosis, cognition, euphony"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "realization → realisation"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r6ebbc1029416585b596a199d835c2f53",
+  "slug": "tautology",
+  "title": "tautology",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 54,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "tautology"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "auto, contradiction, truism, verbosity"
+    }
+  ]
+}

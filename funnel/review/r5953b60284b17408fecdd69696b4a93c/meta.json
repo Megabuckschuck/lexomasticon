@@ -1,0 +1,24 @@
+{
+  "id": "r5953b60284b17408fecdd69696b4a93c",
+  "slug": "syzygy",
+  "title": "syzygy",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 325,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "syzygy"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "eclipse, alignment, zygote, conjugate, spring-tide, typography"
+    }
+  ]
+}

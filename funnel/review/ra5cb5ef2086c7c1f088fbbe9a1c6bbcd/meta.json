@@ -1,0 +1,20 @@
+{
+  "id": "ra5cb5ef2086c7c1f088fbbe9a1c6bbcd",
+  "slug": "altar",
+  "title": "altar",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 196,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "altar"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mensa, eucharist, relic, sacrifice"
+    }
+  ]
+}

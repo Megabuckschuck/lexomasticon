@@ -1,0 +1,25 @@
+{
+  "id": "r8fc86d209d76cd0ee270d287c340cf79",
+  "slug": "pleonasm",
+  "title": "pleonasm",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 53,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pleonasm"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "plus, plural, plenty, redundancy, verbosity"
+    }
+  ]
+}

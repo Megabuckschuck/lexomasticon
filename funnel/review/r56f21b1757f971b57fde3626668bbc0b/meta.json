@@ -1,0 +1,25 @@
+{
+  "id": "r56f21b1757f971b57fde3626668bbc0b",
+  "slug": "steed",
+  "title": "steed",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 149,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "steed"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "charger, stud, destrier, courser, stallion, mount, groom"
+    }
+  ]
+}

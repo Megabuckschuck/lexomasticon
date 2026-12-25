@@ -1,0 +1,25 @@
+{
+  "id": "re914d31997424537456f225610d1d1ea",
+  "slug": "vaticinate",
+  "title": "vaticinate",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 70,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vaticinate"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "prophecy, vaticination, divination, omen, portent, auspice"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "skeptical → sceptical"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "raecf80fa554f4e23b02393294217b989",
+  "slug": "palaeography",
+  "title": "palaeography",
+  "source": "funnel/inbox/Funnel-Inbox 24.md",
+  "piece": 103,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "palaeography"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "codicology, manuscript, uncial, ductus, calligraphy, scribe, furrow"
+    }
+  ]
+}
