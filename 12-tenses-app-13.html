@@ -23,7 +23,6 @@
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
-css
   body {
     background: var(--bg);
     color: var(--text);
@@ -46,7 +45,6 @@ css
   header { text-align: center; margin-bottom: 18px; }
   h1 { font-size: clamp(1.45rem, 3.2vw, 2rem); font-weight: 800; letter-spacing: -0.02em; }
   .sub { color: var(--muted); font-size: 0.88rem; margin-top: 4px; }
-css
   .controls {
     background: var(--panel); border: 1px solid var(--border);
     border-radius: 14px; padding: 14px; margin-bottom: 16px;
@@ -68,7 +66,6 @@ css
   .btn-teal { background: var(--teal-dim); color: var(--teal); border-color: rgba(45,212,191,0.4); }
   .pill-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
   .pill-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-right: 4px; }
-css
   .pill {
     background: var(--card); color: var(--muted); border: 1px solid var(--border);
     border-radius: 999px; padding: 5px 12px; font-size: 0.8rem; font-weight: 600;
@@ -93,7 +90,6 @@ css
     padding: 12px; cursor: pointer; transition: 0.15s;
     display: flex; flex-direction: column; justify-content: space-between; min-height: 82px;
   }
-css
   .cell:hover, .cell.selected {
     background: var(--card-hover); border-color: var(--teal);
     box-shadow: 0 0 0 2px var(--teal-dim);
@@ -168,7 +164,6 @@ const STARTERS = [
   "fly","choose","drive","grow","shine","throw","break","steal"
 ];
 
-javascript
 const IRREGULARS = {
   arise:["arose","arisen"], awake:["awoke","awoken"], be:["was","been"],
   bear:["bore","borne"], beat:["beat","beaten"], become:["became","become"],
@@ -190,7 +185,6 @@ const IRREGULARS = {
   go:["went","gone"], grind:["ground","ground"], grow:["grew","grown"],
   hang:["hung","hung"], have:["had","had"], hear:["heard","heard"],
 
-javascript
   hide:["hid","hidden"], hit:["hit","hit"], hold:["held","held"],
   hurt:["hurt","hurt"], keep:["kept","kept"], kneel:["knelt","knelt"],
   knit:["knit","knit"], know:["knew","known"], lay:["laid","laid"],
@@ -212,7 +206,6 @@ javascript
   slide:["slid","slid"], sling:["slung","slung"], slit:["slit","slit"],
   smell:["smelt","smelt"], sow:["sowed","sown"], speak:["spoke","spoken"],
 
-javascript
   speed:["sped","sped"], spell:["spelt","spelt"], spend:["spent","spent"],
   spill:["spilt","spilt"], spin:["spun","spun"], spit:["spat","spat"],
   split:["split","split"], spoil:["spoilt","spoilt"], spread:["spread","spread"],
@@ -236,7 +229,6 @@ function inflect(raw) {
   const isCVC = w => w.length >= 3 && !vowels.includes(w.slice(-1)) && !"wxy".includes(w.slice(-1)) && vowels.includes(w.slice(-2,-1)) && !vowels.includes(w.slice(-3,-2));
   let s3 = v + "s";
 
-javascript
   if (v === "be") s3 = "is";
   else if (v === "have") s3 = "has";
   else if (v === "do") s3 = "does";
@@ -263,7 +255,6 @@ javascript
   return { base: v, s3, ing, past, pp };
 }
 
-javascript
 const TENSES = [
   { id:1, aspect:"Simple", time:"Present", name:"1. Present Simple",
     formula:"Subject + Base Verb (-s / -es)",
@@ -291,7 +282,6 @@ const TENSES = [
     prop:"Unique Property: Chains two auxiliaries (modal will + bare be) ahead of the -ing participle." }
 ];
 
-javascript
 TENSES.push(
   { id:3, aspect:"Perfect", time:"Present", name:"3. Present Perfect",
     formula:"Subject + have/has + Past Participle",
@@ -319,7 +309,6 @@ TENSES.push(
     prop:"Unique Property: The longest verb chain in English—three auxiliaries (will + have + been) plus the -ing participle." }
 );
 
-javascript
 let state = { verb: STARTERS[Math.floor(Math.random()*STARTERS.length)], subj:"I", pol:"aff", aux:true, activeId:1 };
 function buildCell(t, f) {
   const s = state.subj, is3 = s === "She", isI = s === "I", isSg = is3 || isI;
@@ -342,7 +331,6 @@ function buildCell(t, f) {
   };
   return map[t.id];
 }
-javascript
 function render() {
   const f = inflect(state.verb);
   const grid = document.getElementById("matrixGrid");
@@ -366,7 +354,6 @@ function render() {
   document.querySelectorAll("[data-pol]").forEach(b => b.classList.toggle("active", b.dataset.pol === state.pol));
 }
 
-javascript
 const inp = document.getElementById("verbInput");
 inp.value = state.verb;
 inp.addEventListener("input", e => { state.verb = e.target.value; render(); });
