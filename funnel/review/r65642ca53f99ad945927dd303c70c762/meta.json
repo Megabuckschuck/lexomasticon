@@ -1,0 +1,25 @@
+{
+  "id": "r65642ca53f99ad945927dd303c70c762",
+  "slug": "testimony",
+  "title": "testimony",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 312,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "testimony"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "testify, witness, testament, proof, arbitration"
+    }
+  ]
+}

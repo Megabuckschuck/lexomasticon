@@ -1,0 +1,25 @@
+{
+  "id": "rca1d6ec8632f29c4c1b9dcf62f801f54",
+  "slug": "palimpsest",
+  "title": "palimpsest",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 128,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "palimpsest"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "underwriting, stratum, archive, illumination, codicology"
+    }
+  ]
+}

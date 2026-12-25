@@ -1,0 +1,25 @@
+{
+  "id": "r284dd5d1c720a10e30b0a0f7efec6a34",
+  "slug": "resolute",
+  "title": "resolute",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 248,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "resolute"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "solve, determined, valour"
+    }
+  ]
+}

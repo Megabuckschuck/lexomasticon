@@ -1,0 +1,25 @@
+{
+  "id": "rd5584fa17c5dfafd58387a9c558321f2",
+  "slug": "probity",
+  "title": "probity",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 164,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "probity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "prove, honesty, uprightness, scrupulous, bribery"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "r9964b16ae8360458e3eff8ba04e5071e",
+  "slug": "hallowed",
+  "title": "hallowed",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 205,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "hallowed"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "holy, whole, sacred, consecrated, veneration, esteemed, sage"
+    }
+  ]
+}

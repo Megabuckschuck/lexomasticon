@@ -1,0 +1,25 @@
+{
+  "id": "rabe4138d91be337a26d399bf048160f1",
+  "slug": "rancour",
+  "title": "rancour",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 187,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "rancour"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rancid, bitterness, resentment, grudge, spite, truce"
+    }
+  ]
+}

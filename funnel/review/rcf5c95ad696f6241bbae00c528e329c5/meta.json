@@ -1,0 +1,30 @@
+{
+  "id": "rcf5c95ad696f6241bbae00c528e329c5",
+  "slug": "perspective",
+  "title": "perspective",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 56,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "perspective"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "vanishing-point, foreshortening, optics, geometry, view, topography"
+    }
+  ]
+}

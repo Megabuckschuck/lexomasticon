@@ -1,0 +1,25 @@
+{
+  "id": "r388497756341a077e6913729e759e4ef",
+  "slug": "terroir",
+  "title": "terroir",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 307,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "terroir"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "viticulture, terra, terrain, territory, soil, microclimate, fermentation, cellar"
+    }
+  ]
+}

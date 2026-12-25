@@ -1,0 +1,30 @@
+{
+  "id": "r27472e76ce40f3edb1be8452073e28ea",
+  "slug": "sentinel",
+  "title": "sentinel",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 49,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sentinel"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lookout, sentry, watchman, guardian, beacon"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "rfd561c66e8aac52fad9f3d50e31e3bc9",
+  "slug": "gossamer",
+  "title": "gossamer",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 274,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gossamer"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "trichome, cobweb, gauze, filmy, sheer, silk, indumentum"
+    }
+  ]
+}

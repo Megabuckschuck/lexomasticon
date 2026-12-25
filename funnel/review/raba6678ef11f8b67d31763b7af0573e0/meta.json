@@ -1,0 +1,30 @@
+{
+  "id": "raba6678ef11f8b67d31763b7af0573e0",
+  "slug": "amnesty",
+  "title": "amnesty",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 190,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "amnesty"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "amnesia, pardon, truce, reconciliation, grudge"
+    }
+  ]
+}

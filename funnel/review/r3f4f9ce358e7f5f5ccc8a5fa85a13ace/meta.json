@@ -1,0 +1,30 @@
+{
+  "id": "r3f4f9ce358e7f5f5ccc8a5fa85a13ace",
+  "slug": "quarry",
+  "title": "quarry",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 293,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "quarry"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tracking, prey, chase, target, excavate, square, wilderness"
+    }
+  ]
+}

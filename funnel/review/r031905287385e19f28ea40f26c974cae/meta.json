@@ -1,0 +1,25 @@
+{
+  "id": "r031905287385e19f28ea40f26c974cae",
+  "slug": "temerity",
+  "title": "temerity",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 39,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "temerity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "audacity, rashness, gullibility, madness"
+    }
+  ]
+}

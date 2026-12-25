@@ -1,0 +1,30 @@
+{
+  "id": "ra734fef54d237d8f2e5feb4699a6ebd2",
+  "slug": "waltz",
+  "title": "waltz",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 94,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "waltz"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "minuet, triple-time, ballroom, revolve, choreography"
+    }
+  ]
+}

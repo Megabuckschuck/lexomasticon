@@ -1,0 +1,25 @@
+{
+  "id": "rf51e5bca7d3ca6e01e11554aebd97727",
+  "slug": "intrepid",
+  "title": "intrepid",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 247,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "intrepid"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "valour, fearless, undaunted, daring, explorer"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rec1b679e50db0b78065d1b5b916116cf",
+  "slug": "inclination",
+  "title": "inclination",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 118,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "inclination"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "whim, leaning, propensity, bent, slope, tilt, agency"
+    }
+  ]
+}

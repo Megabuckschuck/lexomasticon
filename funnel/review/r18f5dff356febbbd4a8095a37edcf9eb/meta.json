@@ -1,0 +1,25 @@
+{
+  "id": "r18f5dff356febbbd4a8095a37edcf9eb",
+  "slug": "jurisprudence",
+  "title": "jurisprudence",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 315,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "jurisprudence"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "jurist, jury, law, arbitration"
+    }
+  ]
+}

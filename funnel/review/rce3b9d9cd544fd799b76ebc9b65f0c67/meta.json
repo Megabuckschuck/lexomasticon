@@ -1,0 +1,30 @@
+{
+  "id": "rce3b9d9cd544fd799b76ebc9b65f0c67",
+  "slug": "graft",
+  "title": "graft",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 287,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "graft"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bribery, scion, rootstock, transplant, graph, carve"
+    }
+  ]
+}

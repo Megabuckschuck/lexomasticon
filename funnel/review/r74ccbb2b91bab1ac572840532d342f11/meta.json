@@ -14,7 +14,7 @@
     {
       "code": "linkWithoutEntry",
       "blocking": false,
-      "detail": "provenience, venue, advent, origin, lineage, authentic, source, pedigree, custody"
+      "detail": "provenience, advent, origin, lineage, authentic, source, pedigree, custody"
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "id": "r0a481c9db20e0123311372da6dca060f",
+  "slug": "char",
+  "title": "char",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 183,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "char"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "salmonid, trout, salmon, charcoal, relict, loch, ichthyology"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "r939946366169a3c01f35f2ac0d248058",
+  "slug": "velleity",
+  "title": "velleity",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 117,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "velleity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "whim, willpower, agency, desire"
+    }
+  ]
+}

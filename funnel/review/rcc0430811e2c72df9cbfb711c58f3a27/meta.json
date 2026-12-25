@@ -1,0 +1,25 @@
+{
+  "id": "rcc0430811e2c72df9cbfb711c58f3a27",
+  "slug": "catharsis",
+  "title": "catharsis",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 210,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "catharsis"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "convection, cathartic, release, purification, tragedy, aperture, exhaust"
+    }
+  ]
+}

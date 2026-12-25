@@ -1,0 +1,30 @@
+{
+  "id": "r65d5b21941350a8883250827317b7701",
+  "slug": "pneumatic",
+  "title": "pneumatic",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 225,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pneumatic"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "hydraulics, pneuma, compressed-air, tyre, apnoea, pressure, shutter"
+    }
+  ]
+}

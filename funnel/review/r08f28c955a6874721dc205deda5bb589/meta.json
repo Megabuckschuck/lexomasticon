@@ -1,0 +1,25 @@
+{
+  "id": "r08f28c955a6874721dc205deda5bb589",
+  "slug": "vigil",
+  "title": "vigil",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 69,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vigil"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "watch, nocturne, clepsydra, dusk, dawn"
+    }
+  ]
+}

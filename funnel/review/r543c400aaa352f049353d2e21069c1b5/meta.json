@@ -1,0 +1,25 @@
+{
+  "id": "r543c400aaa352f049353d2e21069c1b5",
+  "slug": "pelagic",
+  "title": "pelagic",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 102,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pelagic"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "navigation, benthic, oceanic, marine, aerodynamics"
+    }
+  ]
+}

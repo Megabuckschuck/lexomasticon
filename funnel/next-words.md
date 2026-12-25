@@ -92,7 +92,6 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - severe-griping-tormina
 - unrelenting-somatic-torment
 - abyssal-clinical-agony
-- abdomen
 - abdominal
 - pain
 - visceral-pain
@@ -102,3 +101,4 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - diligent-journeyman-apprentice
 - competent-independent-practitioner
 - seasoned-scholarly-specialist
+- inventive-master-craftsman

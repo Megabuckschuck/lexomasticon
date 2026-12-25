@@ -1,0 +1,25 @@
+{
+  "id": "r6cd473b44d9eeeb88da4777d962663d9",
+  "slug": "revelation",
+  "title": "revelation",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 91,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "revelation"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "veil, disclosure, apocalypse, mystery"
+    }
+  ]
+}

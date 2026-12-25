@@ -1,0 +1,25 @@
+{
+  "id": "re44b4679e6567df2fbb7ec7a8a501af1",
+  "slug": "panorama",
+  "title": "panorama",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 54,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "panorama"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "topography, diorama, horizon, landscape, cityscape, cyclorama, view"
+    }
+  ]
+}

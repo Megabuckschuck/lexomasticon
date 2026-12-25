@@ -1,0 +1,25 @@
+{
+  "id": "r6beaf5535eda7138b766563f39bb3838",
+  "slug": "humus",
+  "title": "humus",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 63,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "humus"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "agroecology, human, humble, loam, topsoil, carbon, mulch, permaculture"
+    }
+  ]
+}

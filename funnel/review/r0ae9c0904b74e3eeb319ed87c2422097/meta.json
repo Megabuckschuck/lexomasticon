@@ -1,0 +1,25 @@
+{
+  "id": "r0ae9c0904b74e3eeb319ed87c2422097",
+  "slug": "loggia",
+  "title": "loggia",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 269,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "loggia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "lodge, lobby, leaf, gallery, arcade, pergola"
+    }
+  ]
+}

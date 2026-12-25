@@ -1,0 +1,25 @@
+{
+  "id": "ra7ccaf927409aa637038d27acfcc7e5c",
+  "slug": "incorruptible",
+  "title": "incorruptible",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 290,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "incorruptible"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bribery, honest, unbribable, imperishable"
+    }
+  ]
+}

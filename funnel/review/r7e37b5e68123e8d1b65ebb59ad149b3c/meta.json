@@ -1,0 +1,25 @@
+{
+  "id": "r7e37b5e68123e8d1b65ebb59ad149b3c",
+  "slug": "audacious",
+  "title": "audacious",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 249,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "audacious"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "valour, audacity, avid, bold, daring, brazen"
+    }
+  ]
+}

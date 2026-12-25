@@ -1,0 +1,25 @@
+{
+  "id": "r84678ead7be785adcd5ae975191550bb",
+  "slug": "cadence",
+  "title": "cadence",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 145,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "cadence"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "slipstream, kinematics, rhythm, cadenza, cascade, tempo, stride, stadium"
+    }
+  ]
+}

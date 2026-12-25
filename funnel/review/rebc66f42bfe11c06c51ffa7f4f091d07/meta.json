@@ -1,0 +1,25 @@
+{
+  "id": "rebc66f42bfe11c06c51ffa7f4f091d07",
+  "slug": "volition",
+  "title": "volition",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 121,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "volition"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "agency, will, voluntary, choice, free-will, whim"
+    }
+  ]
+}

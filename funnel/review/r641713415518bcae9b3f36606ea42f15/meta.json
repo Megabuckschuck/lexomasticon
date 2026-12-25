@@ -1,0 +1,25 @@
+{
+  "id": "r641713415518bcae9b3f36606ea42f15",
+  "slug": "velocity",
+  "title": "velocity",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 134,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "velocity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "kinematics, speed, displacement, escape-velocity, odometer, anemometer"
+    }
+  ]
+}

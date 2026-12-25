@@ -1,0 +1,30 @@
+{
+  "id": "r874a244b983320f09062c0949140e2e5",
+  "slug": "canopy",
+  "title": "canopy",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 84,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "canopy"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pergola, foliage, shelter, crown"
+    }
+  ]
+}

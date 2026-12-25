@@ -1,0 +1,25 @@
+{
+  "id": "r6e93fc9d19bd9466d60bfe0bf3f97252",
+  "slug": "valve",
+  "title": "valve",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 223,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "valve"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(3)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "shutter, regulator, revolve, check-valve, aorta, piston, hydraulics"
+    }
+  ]
+}

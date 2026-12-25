@@ -1,0 +1,30 @@
+{
+  "id": "r282b173abc72e3fac0e7a9170bba16d0",
+  "slug": "reticulate",
+  "title": "reticulate",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 174,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "reticulate"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anastomosis, retina, network, mesh, lattice, web, foliage"
+    }
+  ]
+}

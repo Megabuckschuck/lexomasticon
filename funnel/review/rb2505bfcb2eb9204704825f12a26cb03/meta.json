@@ -1,0 +1,30 @@
+{
+  "id": "rb2505bfcb2eb9204704825f12a26cb03",
+  "slug": "sparring",
+  "title": "sparring",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 109,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sparring"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "foray, spear, feint, parry, debate, polemic"
+    }
+  ]
+}

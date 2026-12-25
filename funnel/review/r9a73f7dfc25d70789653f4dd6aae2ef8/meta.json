@@ -1,0 +1,25 @@
+{
+  "id": "r9a73f7dfc25d70789653f4dd6aae2ef8",
+  "slug": "fascia",
+  "title": "fascia",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 124,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fascia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fasciculation, myology, connective-tissue, collagen, architrave, dashboard, fibre"
+    }
+  ]
+}

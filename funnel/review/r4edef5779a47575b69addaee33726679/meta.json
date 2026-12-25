@@ -1,0 +1,30 @@
+{
+  "id": "r4edef5779a47575b69addaee33726679",
+  "slug": "pioneer",
+  "title": "pioneer",
+  "source": "funnel/inbox/Funnel-Inbox 25.md",
+  "piece": 245,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pioneer"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gambit, pawn, trailblazer, innovator, pathfinder, discovery, horizon"
+    }
+  ]
+}
