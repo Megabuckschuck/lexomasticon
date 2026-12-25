@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App 14 · Lexomasticon Universal Unit Ready-Reckoner</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --panel: #131a26;
+    --card: #192232;
+    --card-lit: #1b283b;
+    --border: #263347;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --teal: #2dd4bf;
+    --teal-dim: rgba(45, 212, 191, 0.14);
+    --amber: #fbbf24;
+    --amber-dim: rgba(251, 191, 36, 0.16);
+    --sky: #38bdf8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.4; padding: 14px 12px 56px;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 8px; font-size: 0.72rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--teal); margin-bottom: 8px;
+  }
+  .badge {
+    background: var(--amber-dim); color: var(--amber);
+    border: 1px solid rgba(251, 191, 36, 0.35);
+    padding: 3px 10px; border-radius: 999px; font-weight: 700;
+  }
+  header { text-align: center; margin-bottom: 14px; }
+  h1 { font-size: clamp(1.4rem, 3vw, 1.95rem); font-weight: 800; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); font-size: 0.85rem; margin-top: 3px; }
+
+  .dock {
+    position: sticky; top: 8px; z-index: 40;
+    background: rgba(19, 26, 38, 0.96); backdrop-filter: blur(8px);
+    border: 1.5px solid var(--border); border-radius: 14px;
+    padding: 12px 14px; margin-bottom: 16px;
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+  }
+  .val-box { flex: 1 1 200px; display: flex; flex-direction: column; gap: 4px; }
+  .lbl { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; }
+  input[type="number"] {
+    width: 100%; background: var(--bg); color: var(--amber);
+    border: 1.5px solid var(--amber); border-radius: 10px;
+    padding: 9px 12px; font-size: 1.15rem; font-weight: 800; outline: none;
+  }
+  input[type="number"]:focus { box-shadow: 0 0 0 3px var(--amber-dim); }
+  .prec-box { display: flex; flex-direction: column; gap: 4px; min-width: 190px; }
+  .prec-row { display: flex; align-items: center; gap: 8px; }
+  input[type="range"] { flex: 1; accent-color: var(--teal); cursor: pointer; }
+  .prec-pill {
+    background: var(--teal-dim); color: var(--teal); border: 1px solid var(--teal);
+    border-radius: 8px; padding: 3px 9px; font-size: 0.82rem; font-weight: 800; min-width: 54px; text-align: center;
+  }
+
+  .active-readout {
+    flex: 1 1 230px; background: var(--bg); border: 1px solid var(--border);
+    border-radius: 10px; padding: 8px 12px; font-size: 0.82rem; color: var(--muted);
+  }
+  .active-readout strong { color: var(--teal); font-size: 0.95rem; }
+  .cat-block {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; padding: 12px; margin-bottom: 14px; transition: 0.2s;
+  }
+  .cat-block.lit {
+    border-color: var(--teal); background: var(--card-lit);
+    box-shadow: 0 0 0 2px var(--teal-dim);
+  }
+  .cat-head {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border);
+  }
+  .cat-title { font-size: 0.92rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--sky); }
+  .cat-block.lit .cat-title { color: var(--teal); }
+  .split-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .side-panel {
+    background: rgba(11, 15, 23, 0.55); border: 1px solid var(--border);
+    border-radius: 11px; padding: 9px;
+  }
+
+  .side-lbl { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; margin-bottom: 8px; }
+  .unit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 7px; }
+  .unit-tile { position: relative; display: flex; flex-direction: column; }
+  .u-btn {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    border-bottom: none; border-radius: 8px 8px 0 0;
+    padding: 7px 4px; font-size: 0.86rem; font-weight: 800;
+    cursor: pointer; transition: 0.15s; text-align: center;
+  }
+  .u-btn:hover { background: #243147; color: var(--amber); }
+  .unit-tile.from .u-btn { background: var(--amber); color: #0b0f17; border-color: var(--amber); }
+  .unit-tile.to .u-btn { background: var(--teal); color: #0b0f17; border-color: var(--teal); }
+  .u-val {
+    background: var(--bg); color: var(--muted); border: 1px solid var(--border);
+    border-radius: 0 0 8px 8px; padding: 5px 4px; font-size: 0.75rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700;
+    text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .cat-block.lit .u-val { color: var(--text); border-color: rgba(45, 212, 191, 0.35); }
+  .unit-tile.from .u-val { color: var(--amber); border-color: var(--amber); }
+  .unit-tile.to .u-val { color: var(--teal); border-color: var(--teal); }
+  .u-tip {
+    position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%);
+    background: #0f172a; color: var(--amber); border: 1px solid var(--amber);
+    padding: 4px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: 700;
+    white-space: nowrap; pointer-events: none; opacity: 0; transition: 0.14s; z-index: 50;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.6);
+  }
+  .unit-tile:hover .u-tip, .unit-tile:focus-within .u-tip { opacity: 1; }
+  @media (max-width: 780px) { .split-panels { grid-template-columns: 1fr; } }
+</style>
+</head>
+
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span>APP 14 · LEXOMASTICON UNIVERSAL UNIT READY-RECKONER</span>
+    <span class="badge">Offline Engine · Metric &amp; Imperial</span>
+  </div>
+  <header>
+    <h1>Universal Unit Ready-Reckoner</h1>
+    <p class="sub">Enter a value, tap any symbol button to illuminate its entire row · Hover/tap symbol for full unit name</p>
+  </header>
+  <section class="dock">
+    <div class="val-box">
+      <label class="lbl" for="numInput">Input Value</label>
+      <input type="number" id="numInput" value="16.7" step="any" inputmode="decimal">
+    </div>
+    <div class="prec-box">
+      <label class="lbl" for="precRange">Decimal Places (0 = Round)</label>
+      <div class="prec-row">
+        <input type="range" id="precRange" min="0" max="15" value="4">
+        <span class="prec-pill" id="precVal">4 dec</span>
+      </div>
+    </div>
+    <div class="active-readout" id="pairReadout">
+      Tap <strong>1st unit [From]</strong> to light row · Tap <strong>2nd unit [To]</strong> to highlight target
+    </div>
+  </section>
+  <main id="matrixHost"></main>
+</div>
+<script>
+
+const CATEGORIES = [
+  {
+    id: "linear", name: "Linear & Distance", base: "m",
+    metric: [
+      { id:"nm", sym:"nm", name:"Nanometres", f:1e-9 },
+      { id:"um", sym:"µm", name:"Micrometres", f:1e-6 },
+      { id:"mm", sym:"mm", name:"Millimetres", f:1e-3 },
+      { id:"cm", sym:"cm", name:"Centimetres", f:1e-2 },
+      { id:"dm", sym:"dm", name:"Decimetres", f:1e-1 },
+      { id:"m",  sym:"m",  name:"Metres", f:1 },
+      { id:"km", sym:"km", name:"Kilometres", f:1e3 }
+    ],
+    imperial: [
+      { id:"thou", sym:"thou", name:"Thou / Mil (1/1000 in)", f:0.0000254 },
+      { id:"in",   sym:"in",   name:"Inches", f:0.0254 },
+      { id:"ft",   sym:"ft",   name:"Feet", f:0.3048 },
+      { id:"yd",   sym:"yd",   name:"Yards", f:0.9144 },
+      { id:"ch",   sym:"ch",   name:"Chains (66 ft)", f:20.1168 },
+      { id:"fur",  sym:"fur",  name:"Furlongs (220 yd)", f:201.168 },
+      { id:"mi",   sym:"mi",   name:"Statute Miles", f:1609.344 },
+      { id:"nmi",  sym:"nmi",  name:"Nautical Miles", f:1852 }
+    ]
+  },
+  {
+    id: "area", name: "Area & Land Measure", base: "m²",
+    metric: [
+      { id:"mm2", sym:"mm²", name:"Square Millimetres", f:1e-6 },
+      { id:"cm2", sym:"cm²", name:"Square Centimetres", f:1e-4 },
+      { id:"m2",  sym:"m²",  name:"Square Metres", f:1 },
+      { id:"a",   sym:"a",   name:"Ares (100 m²)", f:100 },
+      { id:"ha",  sym:"ha",  name:"Hectares", f:10000 },
+      { id:"km2", sym:"km²", name:"Square Kilometres", f:1e6 }
+    ],
+    imperial: [
+      { id:"in2",  sym:"in²",  name:"Square Inches", f:0.00064516 },
+      { id:"ft2",  sym:"ft²",  name:"Square Feet", f:0.09290304 },
+      { id:"yd2",  sym:"yd²",  name:"Square Yards", f:0.83612736 },
+      { id:"per",  sym:"per",  name:"Square Perches / Rods", f:25.29285264 },
+      { id:"rood", sym:"rood", name:"Roods (1/4 Acre)", f:1011.7141056 },
+      { id:"ac",   sym:"ac",   name:"Acres", f:4046.8564224 },
+      { id:"mi2",  sym:"mi²",  name:"Square Miles", f:2589988.110336 }
+    ]
+  },y
+
+  {
+    id: "volume", name: "Volume & Fluid Capacity", base: "L",
+    metric: [
+      { id:"uL",  sym:"µL",  name:"Microlitres", f:1e-6 },
+      { id:"mL",  sym:"mL",  name:"Millilitres (cm³)", f:1e-3 },
+      { id:"cL",  sym:"cL",  name:"Centilitres", f:1e-2 },
+      { id:"dL",  sym:"dL",  name:"Decilitres", f:1e-1 },
+      { id:"L",   sym:"L",   name:"Litres (dm³)", f:1 },
+      { id:"kL",  sym:"kL",  name:"Kilolitres (m³)", f:1e3 },
+      { id:"ML",  sym:"ML",  name:"Megalitres", f:1e6 }
+    ],
+    imperial: [
+      { id:"floz", sym:"fl oz", name:"Imperial Fluid Ounces", f:0.0284130625 },
+      { id:"gi",   sym:"gi",    name:"Imperial Gills (5 fl oz)", f:0.1420653125 },
+      { id:"pt",   sym:"pt",    name:"Imperial Pints (20 fl oz)", f:0.56826125 },
+      { id:"qt",   sym:"qt",    name:"Imperial Quarts", f:1.1365225 },
+      { id:"gal",  sym:"gal",   name:"Imperial Gallons", f:4.54609 },
+      { id:"usgal",sym:"US gal",name:"US Liquid Gallons", f:3.785411784 },
+      { id:"ft3",  sym:"ft³",   name:"Cubic Feet", f:28.316846592 },
+      { id:"yd3",  sym:"yd³",   name:"Cubic Yards", f:764.554857984 }
+    ]
+  },
+
+  {
+    id: "dry", name: "Dry Measure & Granary", base: "L",
+    metric: [
+      { id:"dmL", sym:"mL", name:"Dry Millilitres", f:1e-3 },
+      { id:"dL2", sym:"L",  name:"Dry Litres", f:1 },
+      { id:"daL", sym:"daL",name:"Decalitres", f:10 },
+      { id:"hL",  sym:"hL", name:"Hectolitres", f:100 },
+      { id:"dm3", sym:"m³", name:"Cubic Metres (Stere)", f:1000 }
+    ],
+    imperial: [
+      { id:"dpt",  sym:"dry pt", name:"US Dry Pints", f:0.5506104713575 },
+      { id:"dqt",  sym:"dry qt", name:"US Dry Quarts", f:1.101220942715 },
+      { id:"ipk",  sym:"pk (Imp)",name:"Imperial Pecks (2 Imp gal)", f:9.09218 },
+      { id:"upk",  sym:"pk (US)", name:"US Pecks (8 dry qt)", f:8.80976754172 },
+      { id:"ibu",  sym:"bu (Imp)",name:"Imperial Bushels (4 Imp pk)", f:36.36872 },
+      { id:"ubu",  sym:"bu (US)", name:"US Bushels (4 US pk)", f:35.23907016688 },
+      { id:"qtr",  sym:"qtr",     name:"Imperial Quarters (8 bu)", f:290.94976 }
+    ]
+  },
+
+  {
+    id: "mass", name: "Mass & Weight", base: "g",
+    metric: [
+      { id:"ug", sym:"µg", name:"Micrograms", f:1e-6 },
+      { id:"mg", sym:"mg", name:"Milligrams", f:1e-3 },
+      { id:"g",  sym:"g",  name:"Grams", f:1 },
+      { id:"kg", sym:"kg", name:"Kilograms", f:1e3 },
+      { id:"t",  sym:"t",  name:"Metric Tonnes", f:1e6 }
+    ],
+    imperial: [
+      { id:"gr",   sym:"gr",   name:"Grains", f:0.06479891 },
+      { id:"dr",   sym:"dr",   name:"Avoirdupois Drams", f:1.7718451953125 },
+      { id:"oz",   sym:"oz",   name:"Ounces (oz)", f:28.349523125 },
+      { id:"lb",   sym:"lb",   name:"Pounds (lb)", f:453.59237 },
+      { id:"st",   sym:"st",   name:"Stones (14 lb)", f:6350.29318 },
+      { id:"cwt",  sym:"cwt",  name:"Imperial Hundredweights (112 lb)", f:50802.34544 },
+      { id:"ston", sym:"sh tn",name:"US Short Tons (2000 lb)", f:907184.74 },
+      { id:"lton", sym:"tn",   name:"Imperial Long Tons (2240 lb)", f:1016046.9088 }
+    ]
+  }
+];
+let state = { val: 16.7, dec: 4, catId: "linear", fromId: "in", toId: null };
+
+function fmt(n, dec, isFrom) {
+  if (!isFinite(n)) return "—";
+  if (isFrom) return Number(n.toPrecision(12)).toString();
+  if (n === 0) return "0";
+  const abs = Math.abs(n);
+  if (dec === 0) return Math.round(n).toLocaleString("en-AU");
+  if (abs < Math.pow(10, -dec) || abs >= 1e12) {
+    return Number(n.toPrecision(4)).toExponential(3).replace(/\.?0+e/, "e");
+  }
+  return n.toLocaleString("en-AU", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+}
+function handleUnitClick(catId, unitId) {
+  if (state.catId !== catId || !state.fromId || (state.fromId && state.toId)) {
+    state.catId = catId;
+    state.fromId = unitId;
+    state.toId = null;
+  } else if (state.fromId === unitId) {
+    state.toId = null;
+  } else {
+    state.toId = unitId;
+  }
+  render();
+}
+
+function render() {
+  const host = document.getElementById("matrixHost");
+  host.innerHTML = "";
+  CATEGORIES.forEach(cat => {
+    const isLit = cat.id === state.catId;
+    const allUnits = [...cat.metric, ...cat.imperial];
+    const fromUnit = isLit ? allUnits.find(u => u.id === state.fromId) : null;
+    const baseVal = fromUnit ? state.val * fromUnit.f : null;
+    const block = document.createElement("section");
+    block.className = "cat-block" + (isLit ? " lit" : "");
+    const renderSide = (title, list) => {
+      const tiles = list.map(u => {
+        const isFrom = isLit && u.id === state.fromId;
+        const isTo = isLit && u.id === state.toId;
+        const out = isLit ? fmt(isFrom ? state.val : baseVal / u.f, state.dec, isFrom) : "·";
+        return `<div class="unit-tile${isFrom?" from":""}${isTo?" to":""}">
+          <span class="u-tip">${u.name}</span>
+          <button class="u-btn" onclick="handleUnitClick('${cat.id}','${u.id}')">${u.sym}</button>
+          <div class="u-val" title="${out}">${out}</div>
+        </div>`;
+      }).join("");
+      return `<div class="side-panel"><div class="side-lbl">${title}</div><div class="unit-grid">${tiles}</div></div>`;
+    };
+    block.innerHTML = `<div class="cat-head"><span class="cat-title">${cat.name}</span><span class="lbl">${isLit ? "ACTIVE ROW · ALL UNITS LIVE" : "TAP ANY SYMBOL TO ACTIVATE"}</span></div>
+      <div class="split-panels">${renderSide("Metric (SI)", cat.metric)}${renderSide("Imperial & Archaic", cat.imperial)}</div>`;
+    host.appendChild(block);
+  });
+  const activeCat = CATEGORIES.find(c => c.id === state.catId);
+  const pool = [...activeCat.metric, ...activeCat.imperial];
+  const fU = pool.find(u => u.id === state.fromId);
+  const tU = pool.find(u => u.id === state.toId);
+  const bar = document.getElementById("pairReadout");
+  if (fU && tU) {
+    const res = fmt((state.val * fU.f) / tU.f, state.dec, false);
+    bar.innerHTML = `<strong>${state.val} ${fU.sym}</strong> (${fU.name}) → <strong>${res} ${tU.sym}</strong> (${tU.name})`;
+  } else if (fU) {
+    bar.innerHTML = `From: <strong>${state.val} ${fU.sym}</strong> (${fU.name}) · Whole row live · Tap 2nd unit for [To]`;
+  }
+}
+document.getElementById("numInput").addEventListener("input", e => { state.val = parseFloat(e.target.value) || 0; render(); });
+document.getElementById("precRange").addEventListener("input", e => {
+  state.dec = +e.target.value;
+  document.getElementById("precVal").textContent = state.dec === 0 ? "0 (Round)" : `${state.dec} dec`;
+  render();
+});
+render();
+</script>
+</body>
+</html>
+
+
+  
