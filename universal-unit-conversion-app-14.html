@@ -269,11 +269,11 @@ function fmt(n, dec, isFrom) {
   if (isFrom) return Number(n.toPrecision(12)).toString();
   if (n === 0) return "0";
   const abs = Math.abs(n);
-  if (dec === 0) return Math.round(n).toLocaleString("en-AU");
-  if (abs < Math.pow(10, -dec) || abs >= 1e12) {
+  if (dec === 0) return Math.round(n).toString();
+  if (abs < Math.pow(10, -dec) || abs >= 1e6) {
     return Number(n.toPrecision(4)).toExponential(3).replace(/\.?0+e/, "e");
   }
-  return n.toLocaleString("en-AU", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  return n.toLocaleString("en-AU", { useGrouping: false, minimumFractionDigits: dec, maximumFractionDigits: dec });
 }
 function handleUnitClick(catId, unitId) {
   if (state.catId !== catId || !state.fromId || (state.fromId && state.toId)) {
