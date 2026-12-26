@@ -137,30 +137,16 @@
           <option value="contains">Contains Anywhere</option>
         </select>
       </div>
-      <div class="field">
-        <label class="lbl" for="secSel">Target Template Section</label>
-        <select id="secSel">
-          <option value="__headword__">Headword Only (Seed Title)</option>
-          <option value="__all__">All Sections Combined</option>
-          <option value="etymology">### etymology</option>
-          <option value="definitions">### definitions</option>
-          <option value="usage examples">### usage examples</option>
-          <option value="pronunciation">### pronunciation</option>
-          <option value="lexical family">### lexical family</option>
-          <option value="rhyming words">### rhyming words</option>
-          <option value="synonyms">### synonyms</option>
-          <option value="antonyms">### antonyms</option>
-          <option value="homophones / homonyms">### homophones / homonyms</option>
-          <option value="human quality mapping">### human quality mapping</option>
-          <option value="search matches">### search matches</option>
-          <option value="word-game metadata">### word-game metadata</option>
-          <option value="lexomasticon continuum">### lexomasticon continuum</option>
-          <option value="discovery value">### discovery value</option>
-          <option value="versioning">### versioning</option>
-        </select>
-      </div>
-    </div>
-  </section>
+  <div class="field" style="grid-column: 1 / -1;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+            <span class="lbl">Target Template Sections (Multi-Select)</span>
+            <div style="display:flex; gap:6px;">
+              <button type="button" class="sec-pill sec-pill-util" id="secAllBtn">Select All</button>
+              <button type="button" class="sec-pill sec-pill-util" id="secHeadBtn">Headword Only</button>
+            </div>
+          </div>
+          <div class="sec-bar" id="secPills"></div>
+        </div>
   <div class="split">
     <section class="panel">
       <div class="lbl" style="margin-bottom:8px;" id="hitCount">MATCHING ENTRIES (0)</div>
@@ -183,12 +169,13 @@ let VAULT = [];
 let LAST_HITS = [];
 let EXP_MODE = "alpha";
 function parseSeedMd(filename, raw) {
-  const clean = raw.replace(/\r\n/g, "\n").trim();
-  const lines = clean.split("\n");
-  const head = (lines[0] || filename.replace(/\.md$/i, "")).replace(/^#+\s*/, "").trim().toLowerCase();
-  const sections = { __headword__: head, __all__: clean };
-  let cur = "__preamble__";
-  sections[cur] = "";
+      const clean = raw.replace(/\r\n/g, "\n").trim();
+      const lines = clean.split("\n");
+      const h2Line = lines.find(l => /^##\s+/.test(l));
+      const head = (h2Line ? h2Line.replace(/^##\s+/, "") : filename.replace(/\.md$/i, "")).trim().toLowerCase();
+      const sections = { __headword__: head, __all__: clean };
+      let cur = "__preamble__";
+      sections[cur] = "";
   lines.forEach(line => {
     const m = line.match(/^###\s+(.+)$/i);
     if (m) {
