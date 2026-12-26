@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App 16 · Lexomasticon Corpus Section &amp; Affix Trawl Workbench</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --panel: #131a26;
+    --card: #192232;
+    --border: #263347;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --teal: #2dd4bf;
+    --teal-dim: rgba(45, 212, 191, 0.14);
+    --amber: #fbbf24;
+    --amber-dim: rgba(251, 191, 36, 0.16);
+    --sky: #38bdf8;
+    --rose: #fb7185;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.42; padding: 14px 12px 56px;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 8px; font-size: 0.72rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--amber); margin-bottom: 8px;
+  }
+  .badge {
+    background: var(--amber-dim); color: var(--amber);
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    padding: 3px 10px; border-radius: 999px; font-weight: 700;
+  }
+  header { text-align: center; margin-bottom: 12px; }
+  h1 { font-size: clamp(1.38rem, 3vw, 1.9rem); font-weight: 800; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); font-size: 0.84rem; margin-top: 3px; }
+
+  .panel {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; padding: 12px; margin-bottom: 12px;
+  }
+  .source-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    border-radius: 9px; padding: 8px 13px; font-size: 0.82rem; font-weight: 700;
+    cursor: pointer; transition: 0.14s; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .btn:hover { border-color: var(--teal); color: var(--teal); }
+  .btn-amber { background: var(--amber-dim); color: var(--amber); border-color: var(--amber); }
+  .btn-teal { background: var(--teal-dim); color: var(--teal); border-color: var(--teal); }
+  .prog { font-size: 0.78rem; color: var(--muted); flex: 1 1 240px; }
+  .prog strong { color: var(--teal); }
+  .filter-grid {
+    display: grid; grid-template-columns: 1fr 190px 210px; gap: 10px; align-items: end;
+  }
+  .field { display: flex; flex-direction: column; gap: 4px; }
+  .lbl { font-size: 0.67rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; }
+
+  input[type="text"], select, textarea {
+    width: 100%; background: var(--bg); color: var(--text);
+    border: 1.5px solid var(--border); border-radius: 9px;
+    padding: 8px 11px; font-size: 0.92rem; font-weight: 600; outline: none;
+  }
+  input[type="text"] { border-color: var(--teal); }
+  .split { display: grid; grid-template-columns: 1.25fr 1fr; gap: 12px; }
+  .res-list {
+    max-height: 520px; overflow-y: auto; display: flex; flex-direction: column; gap: 7px;
+    padding-right: 4px;
+  }
+  .hit {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 9px 11px;
+  }
+  .hit-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; }
+  .hit-word { font-weight: 800; font-size: 0.98rem; color: var(--amber); }
+  .hit-sec { font-size: 0.68rem; text-transform: uppercase; color: var(--teal); font-weight: 700; }
+  .hit-snip { font-size: 0.8rem; color: var(--muted); }
+  mark { background: var(--amber-dim); color: var(--amber); padding: 0 3px; border-radius: 4px; font-weight: 800; }
+
+  .export-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  textarea {
+    min-height: 440px; font-family: ui-monospace, Menlo, monospace;
+    font-size: 0.78rem; line-height: 1.45; color: var(--teal); resize: vertical;
+  }
+  @media (max-width: 820px) {
+    .filter-grid, .split { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span>APP 16 · LEXOMASTICON OWNER BUILD WORKBENCH</span>
+    <span class="badge" id="vaultBadge">0 SEEDS INDEXED</span>
+  </div>
+  <header>
+    <h1>Corpus Section &amp; Affix Trawl Workbench</h1>
+    <p class="sub">Intercept any Lexomasticon ### section · Filter by prefix, suffix, or root · Export alphabetical App arrays</p>
+  </header>
+  <section class="panel">
+    <div class="source-row">
+      <button class="btn btn-amber" id="trawlRepoBtn">⚡ Trawl GitHub Seed Repo</button>
+      <label class="btn btn-teal" for="filePick">📂 Load Local .md Files</label>
+      <input type="file" id="filePick" accept=".md,.txt" multiple style="display:none">
+      <button class="btn" id="clearCacheBtn">🗑 Clear Cache</button>
+      <span class="prog" id="progTxt">Ready — Load from GitHub repo or select .md files from Obsidian/iPad</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="filter-grid">
+      <div class="field">
+        <label class="lbl" for="qInput">Affix / Root / Pattern (e.g. ectomy, vel, slīfan)</label>
+        <input type="text" id="qInput" placeholder="Type affix or root (e.g. ectomy)..." autocomplete="off">
+      </div>
+      <div class="field">
+        <label class="lbl" for="modeSel">Match Mode</label>
+        <select id="modeSel">
+          <option value="suffix">Suffix (-query)</option>
+          <option value="prefix">Prefix (query-)</option>
+          <option value="word">Exact Word</option>
+          <option value="contains">Contains Anywhere</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="lbl" for="secSel">Target Template Section</label>
+        <select id="secSel">
+          <option value="__headword__">Headword Only (Seed Title)</option>
+          <option value="__all__">All Sections Combined</option>
+          <option value="etymology">### etymology</option>
+          <option value="definitions">### definitions</option>
+          <option value="usage examples">### usage examples</option>
+          <option value="pronunciation">### pronunciation</option>
+          <option value="lexical family">### lexical family</option>
+          <option value="rhyming words">### rhyming words</option>
+          <option value="synonyms">### synonyms</option>
+          <option value="antonyms">### antonyms</option>
+          <option value="homophones / homonyms">### homophones / homonyms</option>
+          <option value="human quality mapping">### human quality mapping</option>
+          <option value="search matches">### search matches</option>
+          <option value="word-game metadata">### word-game metadata</option>
+          <option value="lexomasticon continuum">### lexomasticon continuum</option>
+          <option value="discovery value">### discovery value</option>
+          <option value="versioning">### versioning</option>
+        </select>
+      </div>
+    </div>
+  </section>
+  <div class="split">
+    <section class="panel">
+      <div class="lbl" style="margin-bottom:8px;" id="hitCount">MATCHING ENTRIES (0)</div>
+      <div class="res-list" id="resList"></div>
+    </section>
+    <section class="panel">
+      <div class="lbl" style="margin-bottom:6px;">ALPHABETICAL EXPORT FOR NEW EXTRAS APP</div>
+      <div class="export-bar">
+        <button class="btn btn-teal" id="expAlphaBtn">A–Z Word List</button>
+        <button class="btn" id="expJsBtn">JS Array [ ]</button>
+        <button class="btn" id="expJsonBtn">JSON + Snippet</button>
+        <button class="btn btn-amber" id="copyBtn">📋 Copy Output</button>
+      </div>
+      <textarea id="exportBox" readonly placeholder="Alphabetical matches appear here ready to copy into a new App..."></textarea>
+    </section>
+  </div>
+</div>
+<script>
+let VAULT = [];
+let LAST_HITS = [];
+let EXP_MODE = "alpha";
+function parseSeedMd(filename, raw) {
+  const clean = raw.replace(/\r\n/g, "\n").trim();
+  const lines = clean.split("\n");
+  const head = (lines[0] || filename.replace(/\.md$/i, "")).replace(/^#+\s*/, "").trim().toLowerCase();
+  const sections = { __headword__: head, __all__: clean };
+  let cur = "__preamble__";
+  sections[cur] = "";
+  lines.forEach(line => {
+    const m = line.match(/^###\s+(.+)$/i);
+    if (m) {
+      cur = m[1].trim().toLowerCase();
+      sections[cur] = "";
+    } else {
+      sections[cur] = (sections[cur] ? sections[cur] + "\n" : "") + line;
+    }
+  });
+  return { word: head, file: filename, sections };
+}
+function saveVault() {
+  try { localStorage.setItem("lexo_corpus_vault_v1", JSON.stringify(VAULT)); } catch (e) {}
+  document.getElementById("vaultBadge").textContent = `${VAULT.length} SEEDS INDEXED`;
+}
+
+async function trawlGitHubRepo() {
+  const prog = document.getElementById("progTxt");
+  prog.innerHTML = "Opening momentary GitHub tree trawl for <strong>megabuckschuck/lexomasticon</strong>...";
+  try {
+    const treeRes = await fetch("https://api.github.com/repos/megabuckschuck/lexomasticon/git/trees/main?recursive=1", { cache: "no-store" });
+    if (!treeRes.ok) throw new Error("GitHub API rate limit or network unreachable");
+    const treeData = await treeRes.json();
+    const skip = new Set(["readme.md", "index.md", "license.md", "summary.md"]);
+    const files = (treeData.tree || [])
+      .filter(n => n.type === "blob" && /^[a-z0-9-]+\.md$/.test(n.path) && !skip.has(n.path))
+      .map(n => n.path);
+    prog.innerHTML = `Found <strong>${files.length}</strong> seed files · Fetching in batches...`;
+    const map = new Map(VAULT.map(item => [item.word, item]));
+    for (let i = 0; i < files.length; i += 25) {
+      const slice = files.slice(i, i + 25);
+      await Promise.all(slice.map(async path => {
+        const r = await fetch(`https://raw.githubusercontent.com/megabuckschuck/lexomasticon/main/${path}`);
+        if (r.ok) { const txt = await r.text(); const p = parseSeedMd(path, txt); map.set(p.word, p); }
+      }));
+      prog.innerHTML = `Indexed <strong>${Math.min(i + 25, files.length)} / ${files.length}</strong> seeds...`;
+    }
+    VAULT = Array.from(map.values()).sort((a, b) => a.word.localeCompare(b.word));
+    saveVault();
+    prog.innerHTML = `Portal sealed · <strong>${VAULT.length}</strong> Lexomasticon seeds indexed &amp; cached offline`;
+    runSearch();
+  } catch (err) {
+    prog.innerHTML = `Trawl notice: <strong>${err.message}</strong> (Use Load Local .md Files if offline)`;
+  }
+}
+
+function buildRegex(q, mode) {
+  const esc = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  if (mode === "prefix") return new RegExp(`(?<![a-zA-ZÀ-ÿ-])${esc}[a-zA-ZÀ-ÿ-]*`, "i");
+  if (mode === "suffix") return new RegExp(`[a-zA-ZÀ-ÿ-]+${esc}(?![a-zA-ZÀ-ÿ-])`, "i");
+  if (mode === "word") return new RegExp(`(?<![a-zA-ZÀ-ÿ-])${esc}(?![a-zA-ZÀ-ÿ-])`, "i");
+  return new RegExp(esc, "i");
+}
+function runSearch() {
+  const q = document.getElementById("qInput").value.trim();
+  const mode = document.getElementById("modeSel").value;
+  const sec = document.getElementById("secSel").value;
+  const rx = q ? buildRegex(q, mode) : null;
+  LAST_HITS = [];
+  VAULT.forEach(entry => {
+    const body = entry.sections[sec] || "";
+    if (!body) return;
+    if (!rx) { LAST_HITS.push({ word: entry.word, snip: body.slice(0, 140) }); return; }
+    const m = body.match(rx);
+    if (m) {
+      const idx = m.index || 0;
+      const start = Math.max(0, idx - 45);
+      const rawSnip = body.slice(start, idx + m[0].length + 75).replace(/\s+/g, " ").trim();
+      const safe = rawSnip.replace(/</g, "&lt;").replace(rx, s => `<mark>${s}</mark>`);
+      LAST_HITS.push({ word: entry.word, match: m[0], snip: safe, plain: rawSnip });
+    }
+  });
+  LAST_HITS.sort((a, b) => a.word.localeCompare(b.word));
+  renderResults(sec);
+}
+
+function renderResults(sec) {
+  document.getElementById("hitCount").textContent = `MATCHING ENTRIES (${LAST_HITS.length} A–Z)`;
+  const list = document.getElementById("resList");
+  list.innerHTML = LAST_HITS.slice(0, 120).map(h =>
+    `<div class="hit"><div class="hit-head"><span class="hit-word">${h.word}</span><span class="hit-sec">${sec}</span></div><div class="hit-snip">${h.snip}</div></div>`
+  ).join("");
+  const box = document.getElementById("exportBox");
+  if (EXP_MODE === "alpha") {
+    box.value = LAST_HITS.map(h => h.word).join("\n");
+  } else if (EXP_MODE === "js") {
+    box.value = `const TRAWL_WORDS = [\n  ${LAST_HITS.map(h => JSON.stringify(h.word)).join(", ")}\n];`;
+  } else {
+    box.value = JSON.stringify(LAST_HITS.map(h => ({ word: h.word, match: h.match || h.word, excerpt: h.plain || h.snip })), null, 2);
+  }
+}
+document.getElementById("filePick").addEventListener("change", async e => {
+  const files = Array.from(e.target.files || []);
+  const map = new Map(VAULT.map(item => [item.word, item]));
+  for (const f of files) { const p = parseSeedMd(f.name, await f.text()); map.set(p.word, p); }
+  VAULT = Array.from(map.values()).sort((a, b) => a.word.localeCompare(b.word));
+  saveVault();
+  document.getElementById("progTxt").innerHTML = `Loaded <strong>${files.length}</strong> local files · Total indexed: <strong>${VAULT.length}</strong>`;
+  runSearch();
+});
+document.getElementById("trawlRepoBtn").onclick = trawlGitHubRepo;
+document.getElementById("clearCacheBtn").onclick = () => { localStorage.removeItem("lexo_corpus_vault_v1"); VAULT = []; saveVault(); runSearch(); };
+["qInput", "modeSel", "secSel"].forEach(id => document.getElementById(id).addEventListener("input", runSearch));
+document.getElementById("expAlphaBtn").onclick = () => { EXP_MODE = "alpha"; renderResults(document.getElementById("secSel").value); };
+document.getElementById("expJsBtn").onclick = () => { EXP_MODE = "js"; renderResults(document.getElementById("secSel").value); };
+document.getElementById("expJsonBtn").onclick = () => { EXP_MODE = "json"; renderResults(document.getElementById("secSel").value); };
+document.getElementById("copyBtn").onclick = () => { navigator.clipboard.writeText(document.getElementById("exportBox").value); };
+try { const saved = JSON.parse(localStorage.getItem("lexo_corpus_vault_v1") || "[]"); if (saved.length) { VAULT = saved; saveVault(); } } catch (e) {}
+runSearch();
+</script>
+</body>
+</html>
+
+  
