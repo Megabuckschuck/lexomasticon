@@ -89,6 +89,14 @@
     min-height: 440px; font-family: ui-monospace, Menlo, monospace;
     font-size: 0.78rem; line-height: 1.45; color: var(--teal); resize: vertical;
   }
+    .sec-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .sec-pill {
+    background: var(--card); color: var(--muted); border: 1px solid var(--border);
+    border-radius: 999px; padding: 4px 11px; font-size: 0.74rem; font-weight: 700;
+    cursor: pointer; transition: 0.14s;
+  }
+  .sec-pill.on { background: var(--teal-dim); color: var(--teal); border-color: var(--teal); }
+  .sec-pill.util { border-color: rgba(251, 191, 36, 0.45); color: var(--amber); }
   @media (max-width: 820px) {
     .filter-grid, .split { grid-template-columns: 1fr; }
   }
@@ -234,64 +242,93 @@ function buildRegex(q, mode) {
   if (mode === "word") return new RegExp(`(?<![a-zA-ZÀ-ÿ-])${esc}(?![a-zA-ZÀ-ÿ-])`, "i");
   return new RegExp(esc, "i");
 }
+ const SEC_LIST = [
+  { id:"__headword__", lbl:"Headword" },
+  { id:"etymology", lbl:"etymology" },
+  { id:"definitions", lbl:"definitions" },
+  { id:"usage examples", lbl:"usage examples" },
+  { id:"pronunciation", lbl:"pronunciation" },
+  { id:"lexical family", lbl:"lexical family" },
+  { id:"rhyming words", lbl:"rhyming words" },
+  { id:"synonyms", lbl:"synonyms" },
+  { id:"antonyms", lbl:"antonyms" },
+  { id:"homophones / homonyms", lbl:"homophones" },
+  { id:"human quality mapping", lbl:"human quality" },
+  { id:"search matches", lbl:"search matches" },
+  { id:"word-game metadata", lbl:"metadata" },
+  { id:"lexomasticon continuum", lbl:"continuum" },
+  { id:"discovery value", lbl:"discovery value" },
+  { id:"versioning", lbl:"versioning" }
+];
+let ACTIVE_SECS = new Set(["__headword__", "etymology", "lexical family"]);
+function renderSecPills() {
+  const host = document.getElementById("secPills");
+  host.innerHTML = SEC_LIST.map(s =>
+    `<button type="button" class="sec-pill${ACTIVE_SECS.has(s.id)?" on":""}" data-sec="${s.id}">${s.lbl}</button>`
+  ).join("");
+  host.querySelectorAll(".sec-pill").forEach(b => b.onclick = () => {
+    const id = b.dataset.sec;
+    if (ACTIVE_SECS.has(id)) { if (ACTIVE_SECS.size > 1) ACTIVE_SECS.delete(id); }
+    else ACTIVE_SECS.add(id);
+    renderSecPills(); runSearch();
+  });
+}
 function runSearch() {
   const q = document.getElementById("qInput").value.trim();
   const mode = document.getElementById("modeSel").value;
-  const sec = document.getElementById("secSel").value;
   const rx = q ? buildRegex(q, mode) : null;
   LAST_HITS = [];
   VAULT.forEach(entry => {
-    const body = entry.sections[sec] || "";
-    if (!body) return;
-    if (!rx) { LAST_HITS.push({ word: entry.word, snip: body.slice(0, 140) }); return; }
-    const m = body.match(rx);
-    if (m) {
-      const idx = m.index || 0;
-      const start = Math.max(0, idx - 45);
-      const rawSnip = body.slice(start, idx + m[0].length + 75).replace(/\s+/g, " ").trim();
-      const safe = rawSnip.replace(/</g, "&lt;").replace(rx, s => `<mark>${s}</mark>`);
-      LAST_HITS.push({ word: entry.word, match: m[0], snip: safe, plain: rawSnip });
-    }
+    const matchedSecs = [];
+    let firstSnip = "", firstPlain = "", firstMatch = "";
+    ACTIVE_SECS.forEach(sec => {
+      const body = entry.sections[sec] || "";
+      if (!body) return;
+      if (!rx) { matchedSecs.push(sec); if (!firstSnip) firstSnip = body.slice(0, 120); return; }
+      const m = body.match(rx);
+      if (m) {
+        matchedSecs.push(sec === "__headword__" ? "HEADWORD" : sec);
+        if (!firstSnip) {
+          const idx = m.index || 0, start = Math.max(0, idx - 40);
+          firstPlain = body.slice(start, idx + m[0].length + 70).replace(/\s+/g, " ").trim();
+          firstSnip = firstPlain.replace(/</g, "&lt;").replace(rx, s => `<mark>${s}</mark>`);
+          firstMatch = m[0];
+        }
+      }
+    });
+    if (matchedSecs.length) LAST_HITS.push({ word: entry.word, secTag: matchedSecs.join(" · "), snip: firstSnip, plain: firstPlain, match: firstMatch });
   });
   LAST_HITS.sort((a, b) => a.word.localeCompare(b.word));
-  renderResults(sec);
+  renderResults();
 }
-
-function renderResults(sec) {
+function renderResults() {
   document.getElementById("hitCount").textContent = `MATCHING ENTRIES (${LAST_HITS.length} A–Z)`;
-  const list = document.getElementById("resList");
-  list.innerHTML = LAST_HITS.slice(0, 120).map(h =>
-    `<div class="hit"><div class="hit-head"><span class="hit-word">${h.word}</span><span class="hit-sec">${sec}</span></div><div class="hit-snip">${h.snip}</div></div>`
+  document.getElementById("resList").innerHTML = LAST_HITS.slice(0, 140).map(h =>
+    `<div class="hit"><div class="hit-head"><span class="hit-word">${h.word}</span><span class="hit-sec">${h.secTag}</span></div><div class="hit-snip">${h.snip}</div></div>`
   ).join("");
   const box = document.getElementById("exportBox");
-  if (EXP_MODE === "alpha") {
-    box.value = LAST_HITS.map(h => h.word).join("\n");
-  } else if (EXP_MODE === "js") {
-    box.value = `const TRAWL_WORDS = [\n  ${LAST_HITS.map(h => JSON.stringify(h.word)).join(", ")}\n];`;
-  } else {
-    box.value = JSON.stringify(LAST_HITS.map(h => ({ word: h.word, match: h.match || h.word, excerpt: h.plain || h.snip })), null, 2);
-  }
+  if (EXP_MODE === "alpha") box.value = LAST_HITS.map(h => h.word).join("\n");
+  else if (EXP_MODE === "js") box.value = `const TRAWL_WORDS = [\n  ${LAST_HITS.map(h => JSON.stringify(h.word)).join(", ")}\n];`;
+  else box.value = JSON.stringify(LAST_HITS.map(h => ({ word: h.word, sections: h.secTag, match: h.match || h.word, excerpt: h.plain || h.snip })), null, 2);
 }
 document.getElementById("filePick").addEventListener("change", async e => {
   const files = Array.from(e.target.files || []);
   const map = new Map(VAULT.map(item => [item.word, item]));
   for (const f of files) { const p = parseSeedMd(f.name, await f.text()); map.set(p.word, p); }
   VAULT = Array.from(map.values()).sort((a, b) => a.word.localeCompare(b.word));
-  saveVault();
-  document.getElementById("progTxt").innerHTML = `Loaded <strong>${files.length}</strong> local files · Total indexed: <strong>${VAULT.length}</strong>`;
-  runSearch();
+  saveVault(); renderSecPills(); runSearch();
 });
 document.getElementById("trawlRepoBtn").onclick = trawlGitHubRepo;
 document.getElementById("clearCacheBtn").onclick = () => { localStorage.removeItem("lexo_corpus_vault_v1"); VAULT = []; saveVault(); runSearch(); };
-["qInput", "modeSel", "secSel"].forEach(id => document.getElementById(id).addEventListener("input", runSearch));
-document.getElementById("expAlphaBtn").onclick = () => { EXP_MODE = "alpha"; renderResults(document.getElementById("secSel").value); };
-document.getElementById("expJsBtn").onclick = () => { EXP_MODE = "js"; renderResults(document.getElementById("secSel").value); };
-document.getElementById("expJsonBtn").onclick = () => { EXP_MODE = "json"; renderResults(document.getElementById("secSel").value); };
+document.getElementById("secAllBtn").onclick = () => { ACTIVE_SECS = new Set(SEC_LIST.map(s => s.id)); renderSecPills(); runSearch(); };
+document.getElementById("secHeadBtn").onclick = () => { ACTIVE_SECS = new Set(["__headword__"]); renderSecPills(); runSearch(); };
+["qInput", "modeSel"].forEach(id => document.getElementById(id).addEventListener("input", runSearch));
+document.getElementById("expAlphaBtn").onclick = () => { EXP_MODE = "alpha"; renderResults(); };
+document.getElementById("expJsBtn").onclick = () => { EXP_MODE = "js"; renderResults(); };
+document.getElementById("expJsonBtn").onclick = () => { EXP_MODE = "json"; renderResults(); };
 document.getElementById("copyBtn").onclick = () => { navigator.clipboard.writeText(document.getElementById("exportBox").value); };
 try { const saved = JSON.parse(localStorage.getItem("lexo_corpus_vault_v1") || "[]"); if (saved.length) { VAULT = saved; saveVault(); } } catch (e) {}
-runSearch();
+renderSecPills(); runSearch();
 </script>
 </body>
 </html>
-
-  
