@@ -179,7 +179,7 @@ behaviour, or how things look on Gerard's physical screen. Report these as
 - **Features that aren't built yet.** Anything in `.client/scope.md` under
   change requests or quotes isn't missing; it's unpaid. Examples: extras A/B/C,
   CR11–CR26, the auto-placing continuum engine, the Elementary view, Trivia,
-  word of the day, online updates, the large library or cloud
+  Colour Search, word of the day, online updates, the large library or cloud
   pipeline, a separate See Images page, the Home image. Flag the opposite:
   any of these built without the developer's OK.
 - **Imported words are this iPad only.** They don't sync to other users. That

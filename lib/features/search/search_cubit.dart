@@ -126,6 +126,13 @@ class SearchCubit extends Cubit<SearchState> {
     emit(_predicting(text, SearchStatus.idle, index, limits));
   }
 
+  /// The library or the drop-down settings changed: redo an open list.
+  Future<void> refresh() async {
+    if (state.isPredicting) {
+      await changed(state.query);
+    }
+  }
+
   static SearchState _predicting(
     String query,
     SearchStatus status,
@@ -195,7 +202,7 @@ class SearchCubit extends Cubit<SearchState> {
     }
     final Entry? entry =
         index.find(query) ??
-        index.find(kAmericanToBritish[query.trim().toLowerCase()] ?? '');
+        index.find(kAmericanToBritish[wordsOnly(query)] ?? '');
     if (entry == null) {
       _missed(query, index);
       return;
@@ -213,10 +220,11 @@ class SearchCubit extends Cubit<SearchState> {
       return;
     }
     final List<Entry> near = index.words.nearMisses(query);
-    final String typed = query.trim().toLowerCase();
+    final String typed = wordsOnly(query);
     final bool real =
         kAmericanToBritish.containsKey(typed) ||
-        (_isEverydayWord?.call(typed) ?? false);
+        (_isEverydayWord?.call(typed) ?? false) ||
+        (_isEverydayWord?.call(query.trim().toLowerCase()) ?? false);
     if (near.length == 1 &&
         !real &&
         WordSearch.isSureSlip(query, near.single)) {
@@ -241,7 +249,9 @@ class SearchCubit extends Cubit<SearchState> {
       SearchState(
         query: query,
         status: SearchStatus.notFound,
-        suggestions: index.suggest(query, offered),
+        suggestions: near.isEmpty
+            ? index.suggest(query, offered)
+            : near.take(offered).toList(),
       ),
     );
   }

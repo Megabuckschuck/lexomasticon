@@ -179,32 +179,51 @@ class SwatchRow {
   }
 
   /// [count] different colours from [seed] (left out) towards [fence] (left
-  /// out). The finest rows have too few whole RGB values between two
-  /// neighbours, so there one channel moves by one each step, which can pass
-  /// the fence (up to about 20 units); the colours stay different and in order.
+  /// out). Close neighbours have few whole RGB values between them: then one
+  /// channel moves by one at a time, spread over the gap. Only when the gap
+  /// holds fewer than [count] colours does the row run on past the fence, by
+  /// the units it is short.
   static List<Rgb> _steps(Rgb seed, Rgb fence, int count, int direction) {
-    final List<Rgb> even = <Rgb>[
-      for (int i = 1; i <= count; i++) seed.towards(fence, i / (count + 1)),
-    ];
-    final bool ahead =
-        (fence.r - seed.r) * direction >= 0 &&
-        (fence.g - seed.g) * direction >= 0 &&
-        (fence.b - seed.b) * direction >= 0;
-    if (ahead && <Rgb>{seed, ...even, fence}.length == count + 2) {
-      return even;
-    }
     final List<int> c = <int>[seed.r, seed.g, seed.b];
-    final List<Rgb> out = <Rgb>[];
-    final int end = direction > 0 ? 255 : 0;
-    for (int channel = 1; out.length < count; channel++) {
-      if (c.every((int v) => v == end)) {
-        break;
-      }
-      if (c[channel % 3] != end) {
-        c[channel % 3] += direction;
-        out.add(Rgb(c[0], c[1], c[2]));
+    final List<int> to = <int>[fence.r, fence.g, fence.b];
+    int left(int channel) => (to[channel] - c[channel]) * direction;
+    if (<int>[0, 1, 2].every((int ch) => left(ch) >= 0)) {
+      final List<Rgb> even = <Rgb>[
+        for (int i = 1; i <= count; i++) seed.towards(fence, i / (count + 1)),
+      ];
+      if (<Rgb>{seed, ...even, fence}.length == count + 2) {
+        return even;
       }
     }
-    return out;
+    final List<Rgb> path = <Rgb>[];
+    void move(int channel) {
+      c[channel] += direction;
+      path.add(Rgb(c[0], c[1], c[2]));
+    }
+
+    // Inside: the channel with the furthest to go moves first.
+    while (left(0) > 0 || left(1) > 0 || left(2) > 0) {
+      int next = 1;
+      for (final int ch in <int>[2, 0]) {
+        if (left(ch) > left(next)) {
+          next = ch;
+        }
+      }
+      move(next);
+    }
+    if (path.length > count) {
+      return <Rgb>[
+        for (int i = 1; i <= count; i++)
+          path[(i * path.length / (count + 1)).round() - 1],
+      ];
+    }
+    // Past it, until white or black.
+    final int end = direction > 0 ? 255 : 0;
+    for (int ch = 1; path.length < count && c.any((int v) => v != end); ch++) {
+      if (c[ch % 3] != end) {
+        move(ch % 3);
+      }
+    }
+    return path;
   }
 }

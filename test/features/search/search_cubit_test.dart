@@ -215,6 +215,30 @@ void main() {
       expect(real.state.entry?.id, 'epicheirema');
     });
 
+    test('punctuation does not lift the guard', () async {
+      await live.search('planet.');
+      expect(live.state.status, SearchStatus.notFound);
+      await live.search('color!');
+      expect(live.state.entry?.id, 'colour');
+    });
+
+    test('near misses are offered whatever the drop-down start is', () async {
+      final late6 = SearchCubit(
+        corpus: () async => CorpusIndex(<Entry>[
+          for (final String t in <String>['acme', 'acne'])
+            Entry(id: t, title: t, type: 'x'),
+        ]),
+        suggestionLimit: () => 5,
+        predict: () => (from: 6, count: 20, before: 3, meanings: 12),
+      );
+      addTearDown(late6.close);
+      await late6.search('acbe');
+      expect(late6.state.suggestions.map((e) => e.id), <String>[
+        'acme',
+        'acne',
+      ]);
+    });
+
     test('an American spelling finds the British title', () async {
       await live.search('color');
       expect(live.state.entry?.id, 'colour');

@@ -47,7 +47,7 @@ class SearchPredictions extends StatelessWidget {
           children: <Widget>[
             Expanded(
               child: _Words(
-                key: ValueKey<(String, bool)>((state.query, true)),
+                key: ObjectKey(state.closestWords),
                 heading: design.copy.closestWords,
                 words: state.closestWords,
                 closest: state.closest,
@@ -58,7 +58,7 @@ class SearchPredictions extends StatelessWidget {
               Expanded(
                 key: UiKeys.predictionsMeaning,
                 child: _Words(
-                  key: ValueKey<(String, bool)>((state.query, false)),
+                  key: ObjectKey(state.meaningMatches),
                   heading: design.copy.meaningMatches,
                   words: state.meaningMatches,
                   itemKey: UiKeys.meaningMatch,
@@ -71,9 +71,9 @@ class SearchPredictions extends StatelessWidget {
   }
 }
 
-/// One column: its heading stays put while the words scroll. Keyed by the
-/// query, so new typing starts from the top.
-class _Words extends StatelessWidget {
+/// One column: its heading stays put while the words scroll. Keyed by its
+/// words, so every new list opens with the closest one in view.
+class _Words extends StatefulWidget {
   const _Words({
     super.key,
     required this.heading,
@@ -90,13 +90,39 @@ class _Words extends StatelessWidget {
   final int? closest;
 
   @override
+  State<_Words> createState() => _WordsState();
+}
+
+class _WordsState extends State<_Words> {
+  /// Made at the first layout, when the list's height is known.
+  ScrollController? _scroll;
+
+  @override
+  void dispose() {
+    _scroll?.dispose();
+    super.dispose();
+  }
+
+  /// Just far enough down to show the closest word (near Z it is the last).
+  ScrollController _controllerFor(double height, double rowHeight) =>
+      _scroll ??= ScrollController(
+        initialScrollOffset: math.max(
+          0,
+          ((widget.closest ?? 0) + 1) * rowHeight - height,
+        ),
+      );
+
+  @override
   Widget build(BuildContext context) {
+    final List<Entry> words = widget.words;
     final design = context.design;
     final styles = context.styles;
     // Larger entry text (Design Panel, iPad text size) makes taller rows.
-    final double line =
-        MediaQuery.textScalerOf(context).scale(styles.entryBody.fontSize!) *
-        styles.entryBody.height!;
+    final double rowHeight = math.max(
+      design.sizes.predictionRowHeight,
+      MediaQuery.textScalerOf(context).scale(styles.entryBody.fontSize!) *
+          styles.entryBody.height!,
+    );
     final EdgeInsets inset = EdgeInsets.symmetric(
       horizontal: design.spacing.familyBoxPadding,
     );
@@ -107,42 +133,46 @@ class _Words extends StatelessWidget {
         Padding(
           padding: inset.copyWith(top: design.spacing.sectionHeadingGap),
           child: Text(
-            heading,
+            widget.heading,
             style: styles.notice,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
           ),
         ),
         Flexible(
-          child: ListView.builder(
-            shrinkWrap: true,
-            padding: EdgeInsets.zero,
-            itemExtent: math.max(design.sizes.predictionRowHeight, line),
-            itemCount: words.length,
-            itemBuilder: (BuildContext context, int i) => Semantics(
-              button: true,
-              child: Material(
-                type: MaterialType.transparency,
-                child: InkWell(
-                  key: itemKey(words[i].id),
-                  onTap: () => context.read<SearchCubit>().open(words[i]),
-                  child: Padding(
-                    padding: inset,
-                    child: Align(
-                      alignment: AlignmentDirectional.centerStart,
-                      child: Text(
-                        words[i].displayTitle,
-                        style: i == closest
-                            ? styles.entryHeadword
-                            : styles.entryBody,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
+          child: LayoutBuilder(
+            builder: (BuildContext context, BoxConstraints box) =>
+                ListView.builder(
+                  controller: _controllerFor(box.maxHeight, rowHeight),
+                  shrinkWrap: true,
+                  padding: EdgeInsets.zero,
+                  itemExtent: rowHeight,
+                  itemCount: words.length,
+                  itemBuilder: (BuildContext context, int i) => Semantics(
+                    button: true,
+                    child: Material(
+                      type: MaterialType.transparency,
+                      child: InkWell(
+                        key: widget.itemKey(words[i].id),
+                        onTap: () => context.read<SearchCubit>().open(words[i]),
+                        child: Padding(
+                          padding: inset,
+                          child: Align(
+                            alignment: AlignmentDirectional.centerStart,
+                            child: Text(
+                              words[i].displayTitle,
+                              style: i == widget.closest
+                                  ? styles.entryHeadword
+                                  : styles.entryBody,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ),
+                        ),
                       ),
                     ),
                   ),
                 ),
-              ),
-            ),
           ),
         ),
       ],

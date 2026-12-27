@@ -5,7 +5,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_config.dart';
 import 'package:lexomasticon/core/design/design_defaults.dart';
+import 'package:lexomasticon/features/corpus/corpus_cubit.dart';
+import 'package:lexomasticon/features/corpus/corpus_repository.dart';
+import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
+import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
+import 'package:lexomasticon/features/search/search_cubit.dart';
 
 import '../../helpers/pump_app.dart';
 
@@ -93,4 +98,50 @@ void main() {
     expect(tester.getSize(row).height, greaterThanOrEqualTo(text.height));
     expect(text.height, greaterThan(40));
   });
+
+  testWidgets('the closest word is in view near Z', (tester) async {
+    for (final double keyboard in <double>[0, 398]) {
+      await pumpLexomasticon(tester, size: kIpadLandscape, keyboard: keyboard);
+      await tester.enterText(find.byKey(UiKeys.searchField), 'zzzz');
+      await tester.pumpAndSettle();
+      final BuildContext context = tester.element(
+        find.byKey(UiKeys.predictions),
+      );
+      final SearchState state = context.read<SearchCubit>().state;
+      final Rect list = tester.getRect(find.byKey(UiKeys.predictions));
+      final Rect row = tester.getRect(
+        find.byKey(UiKeys.prediction(state.closestWords[state.closest].id)),
+      );
+      expect(row.bottom, lessThanOrEqualTo(list.bottom + 1));
+      expect(row.top, greaterThanOrEqualTo(list.top));
+      await tester.pumpWidget(const SizedBox());
+    }
+  });
+
+  testWidgets('a reloaded library refreshes an open list', (tester) async {
+    CorpusIndex withMeaning(String means) => CorpusIndex(<Entry>[
+      Entry(id: 'acumen', title: 'acumen', type: 'x', definition: means),
+    ]);
+    final repo = _ChangingRepository(withMeaning('old'));
+    await pumpLexomasticon(tester, size: kIpadPortrait, corpus: repo);
+    await tester.enterText(find.byKey(UiKeys.searchField), 'acum');
+    await tester.pumpAndSettle();
+    final BuildContext context = tester.element(find.byKey(UiKeys.predictions));
+    repo.index = withMeaning('new');
+    await context.read<CorpusCubit>().reload();
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(UiKeys.prediction('acumen')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('new', findRichText: true), findsWidgets);
+    expect(find.textContaining('old', findRichText: true), findsNothing);
+  });
+}
+
+class _ChangingRepository implements CorpusRepository {
+  _ChangingRepository(this.index);
+
+  CorpusIndex index;
+
+  @override
+  Future<CorpusIndex> load() async => index;
 }

@@ -83,6 +83,39 @@ void main() {
     });
   });
 
+  test('a row passes its fence only when 12 colours cannot fit', () {
+    for (final int v in <int>[
+      0xf9f9f9,
+      0x060606,
+      0xf0ffff,
+      0x00ffff,
+      ...kColourFamilies.values,
+      ...kNamedColours.values,
+    ]) {
+      SwatchRow row = SwatchRow.first((colour: Rgb.value(v), family: false));
+      for (int level = 2; level <= kSwatchLevels; level++) {
+        final SwatchRow next = row.narrow(5);
+        for (final (int side, List<Rgb> half) in <(int, List<Rgb>)>[
+          (4, next.swatches.sublist(0, 6)),
+          (6, next.swatches.sublist(6)),
+        ]) {
+          final Rgb fence = row.swatches[side];
+          final int gap = (_sum(row.swatches[5]) - _sum(fence)).abs();
+          final int reach = half
+              .map((Rgb c) => (_sum(row.swatches[5]) - _sum(c)).abs())
+              .reduce((int a, int b) => a > b ? a : b);
+          // 6 colours need 7 units of room; else it is short by the rest.
+          expect(
+            reach,
+            gap > 6 ? lessThan(gap) : lessThanOrEqualTo(6),
+            reason: '${Rgb.value(v)} level $level side $side',
+          );
+        }
+        row = next;
+      }
+    }
+  });
+
   test('the five results match his worked example', () {
     expect(teal.reverse.hex, '#eb4759');
     void near(Rgb a, Rgb b) {

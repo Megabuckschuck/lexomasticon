@@ -290,8 +290,8 @@ look up the British title).
 `parseColour` reads a name (`colour_names.dart`), hexcode or RGB code;
 `SwatchRow.first` / `.narrow` make the rows; `ColourCubit` holds the rows and
 picks. From level 3 there are often fewer than 12 whole RGB values between
-two neighbours, so those rows step one channel at a time and pass the fence
-(by up to about 20 units in one channel at level 5, worst for pale cyans).
+two neighbours, so those rows step one channel at a time. Only when the gap holds
+fewer colours than needed does a row run past its fence, by what it is short.
 
 ### Extras (his offline pages)
 
