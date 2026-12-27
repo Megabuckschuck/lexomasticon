@@ -24,8 +24,13 @@ String foldAccents(String s) {
   return out.toString();
 }
 
-/// `**Family Group:**`, the bold label that opens a row.
-final RegExp _rowLabels = RegExp(r'\*\*[^*\n]{1,40}:\s*\*\*');
+/// The label that opens a row: `**Family Group:**`, or plain `Family Group:`
+/// (one to three capitalised words, so a sentence with a colon stays).
+final RegExp _rowLabels = RegExp(
+  r'\*\*[^*\n]{1,40}:\s*\*\*|'
+  r'^[ \t]*(?:[*+-][ \t]+)?[A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*){0,2}:',
+  multiLine: true,
+);
 
 final RegExp _levelLabels = RegExp(
   r'\b(?:elementary|simple|standard|advanced|lexomasticon)(?: definition)?\W{0,4}:',

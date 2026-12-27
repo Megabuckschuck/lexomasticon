@@ -121,6 +121,30 @@ void main() {
       expect(w.mentioning('family', limit: 9), isEmpty);
     });
 
+    test('labels without bold are not a meaning either', () {
+      final WordSearch w = WordSearch(<Entry>[
+        const Entry(
+          id: 'a',
+          title: 'a',
+          type: 'x',
+          sections: <Section>[
+            Section(
+              heading: 'lexical family',
+              level: 3,
+              rawBody:
+                  'Family Group: [[flock]]\n* Family Theme: herds\n'
+                  'Used of sheep: a drove',
+            ),
+          ],
+        ),
+      ]);
+      expect(w.mentioning('group', limit: 9), isEmpty);
+      expect(w.mentioning('theme', limit: 9), isEmpty);
+      for (final String word in <String>['flock', 'herds', 'sheep', 'drove']) {
+        expect(w.mentioning(word, limit: 9), hasLength(1), reason: word);
+      }
+    });
+
     test('the level labels themselves are not a meaning', () {
       final int hits = kTestCorpus.words
           .mentioning('elementary', limit: 5000)
