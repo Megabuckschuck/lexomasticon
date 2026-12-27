@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 import 'package:lexomasticon/core/design/json_readers.dart';
+import 'package:lexomasticon/core/design/tokens_colour.dart';
 import 'package:lexomasticon/core/design/tokens_poetry.dart';
 
 /// One canopy link: a stable [id] (used for test keys and, later, routing)
@@ -72,6 +73,9 @@ class CopyStrings {
     this.poetry = const PoetryCopy(),
     this.extrasButton = 'Extras',
     this.extrasEmpty = 'No extras yet.',
+    this.closestWords = 'Closest words',
+    this.meaningMatches = 'In the meaning',
+    this.colour = const ColourCopy(),
   });
 
   factory CopyStrings.fromJson(
@@ -280,6 +284,16 @@ class CopyStrings {
       ),
       extrasButton: readString(json, 'extrasButton', fallback.extrasButton),
       extrasEmpty: readString(json, 'extrasEmpty', fallback.extrasEmpty),
+      closestWords: readString(json, 'closestWords', fallback.closestWords),
+      meaningMatches: readString(
+        json,
+        'meaningMatches',
+        fallback.meaningMatches,
+      ),
+      colour: ColourCopy.fromJson(
+        readGroup(json, 'colour'),
+        fallback: fallback.colour,
+      ),
       poetry: PoetryCopy.fromJson(
         readGroup(json, 'poetry'),
         fallback: fallback.poetry,
@@ -423,6 +437,13 @@ class CopyStrings {
   /// Shown on Extras when no page is bundled.
   final String extrasEmpty;
 
+  /// Headings of the two search drop-down lists (M8).
+  final String closestWords;
+  final String meaningMatches;
+
+  /// Colour Search (M8).
+  final ColourCopy colour;
+
   CopyStrings copyWith({
     String? appTitle,
     String? title,
@@ -478,6 +499,9 @@ class CopyStrings {
     PoetryCopy? poetry,
     String? extrasButton,
     String? extrasEmpty,
+    String? closestWords,
+    String? meaningMatches,
+    ColourCopy? colour,
   }) {
     return CopyStrings(
       appTitle: appTitle ?? this.appTitle,
@@ -552,6 +576,9 @@ class CopyStrings {
       poetry: poetry ?? this.poetry,
       extrasButton: extrasButton ?? this.extrasButton,
       extrasEmpty: extrasEmpty ?? this.extrasEmpty,
+      closestWords: closestWords ?? this.closestWords,
+      meaningMatches: meaningMatches ?? this.meaningMatches,
+      colour: colour ?? this.colour,
     );
   }
 }

@@ -182,8 +182,23 @@ spacing 1.5 = 54 points.
 | Message when a word has no entry | `copy.searchNotFound` | `No entry for "{query}" yet.` |
 | How many suggestions a miss offers | `layout.suggestionLimit` | `5` (`0` = none) |
 | Gap between suggested words | `spacing.suggestionGap` | `4` |
+| Drop-down: letters before it opens | `layout.predictiveFrom` | `4` (Design Panel: 2–6) |
+| Drop-down: words listed in all, the closest included | `layout.predictiveCount` | `21` (Design Panel: 5–40) |
+| Drop-down: how many come before the closest | `layout.predictiveBefore` | `5` (Design Panel: 0–20) |
+| Drop-down: words found by meaning | `layout.predictiveMeanings` | `12` (Design Panel: 0–40, `0` = none) |
+| Drop-down: row height / greatest height | `sizes.predictionRowHeight`, `sizes.predictionsMaxHeight` | `40`, `420` (Design Panel) |
+| Drop-down: its two headings | `copy.closestWords`, `copy.meaningMatches` | `Closest words`, `In the meaning` |
+| Drop-down: page height below which the title makes way | `layout.predictiveTitleMinHeight` | `640` |
 | Message if the library can't be loaded | `copy.searchLibraryUnavailable` | `The library couldn't be loaded.` |
 | Message text size / gap below the bubble | `typography.noticeFontSize`, `spacing.searchToNoticeGap` | `15`, `16` |
+
+The drop-down lists only words that have their own page, A to Z, with the
+closest in crimson. Beside it, "In the meaning" lists words whose definitions,
+lexical family or synonyms contain what was typed (`brim` finds
+`adimpleate`). A slip that fits one word opens that word (one letter off
+in a word of six letters or more, with the first letter right); anything less certain is offered
+instead. A real English word is never
+swapped for another.
 
 `{query}` is replaced by the word that was typed. A search ignores capitals,
 and treats spaces and hyphens alike (`bidiurnal seismic pulse` finds
@@ -398,6 +413,22 @@ its place in the list. A page not on the menu still shows, after the others,
 named by its own title (the `<title>` line in its file). The menu page itself
 is not listed, nor a file that isn't a whole page. To add a page, put the `.html` file at the top of the repository
 next to the word files; the next build includes it.
+
+### O. Colour Search
+
+Opens from the Home button or by typing "Colour search". Every word on the
+page sits under `copy.colour`.
+
+| Element | Setting | Current value |
+|---|---|---|
+| Home button and page name | `copy.colour.buttonLabel` (also in the Design Panel's Wording section) | `Colour Search` |
+| Title of the first bubble | `copy.colour.title` | `Colour codes (Hexcode and RGB) matches` |
+| Hint in the first bubble | `copy.colour.hint` | `Type a colour, a hexcode or an RGB code` |
+| Title of each narrowing row | `copy.colour.narrow` | `narrow colour` |
+| Message for an unknown name | `copy.colour.unknown` | as set |
+| The five result labels | `copy.colour.reverse`, `selection`, `dark`, `light`, `glossy` | from the colour matrix file |
+| The two buttons / copied note | `copy.colour.reuse`, `copyCode`, `copied` | `Search from this colour`, `Copy code`, `Copied {code}` |
+| Swatch width / height (results are twice this) | `sizes.swatchWidth`, `sizes.swatchHeight` (Design Panel) | `128`, `64` |
 
 ## 5. Settings outside this configuration, and why
 

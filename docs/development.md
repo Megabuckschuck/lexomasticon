@@ -269,6 +269,30 @@ CanopyNav.exitOnly)`: one crimson X, no `<` `>`, so the word trail can't move.
   the notice: `assets/words/ESDB-COPYRIGHT.txt` ships with the app and
   `copy.poetry.wordsCredit` shows at the foot of the form. `bootstrap` loads the list once (`loadEverydayWords`, none on error) and `LexomasticonApp(everydayWords:)` provides it.
 
+### Search as you type (M8)
+
+`SearchCubit.changed` fills `closestWords` and `meaningMatches` from
+`CorpusIndex.words` (`WordSearch`, `lib/features/corpus/domain/word_search.dart`,
+built with the index off the main thread) once `layout.predictiveFrom` letters
+are in; `SearchPredictions` draws them. Later typing always wins over a slow
+library. While the list is open the centre block sits at the top and, on a
+page shorter than `layout.predictiveTitleMinHeight`, the title leaves; the
+bubble is keyed so it keeps its text and focus. The list is a
+`TextFieldTapRegion`, so touching it doesn't close the keyboard. On Search
+with no such title, `sameLetters` finds it without its accents, then a single
+`nearMisses` match opens if `isSureSlip` (one letter off, six letters or more,
+the same first letter); everyday words, their plurals and verb forms (`containsForm`) and American spellings are never swapped (American spellings
+look up the British title).
+
+### Colour Search (M8)
+
+`lib/features/colour/`, from `docs/colour-matrix-&-dynamic-swatch-narrowing.md`.
+`parseColour` reads a name (`colour_names.dart`), hexcode or RGB code;
+`SwatchRow.first` / `.narrow` make the rows; `ColourCubit` holds the rows and
+picks. From level 3 there are often fewer than 12 whole RGB values between
+two neighbours, so those rows step one channel at a time. Only when the gap holds
+fewer colours than needed does a row run past its fence, by what it is short.
+
 ### Extras (his offline pages)
 
 Every `.html` page at the repo root (e.g. `tennis-grand-slams-2000-2026.html`)
@@ -313,6 +337,10 @@ so the lock keeps Flutter 3.41.6. Side pages share `SideRoute` and the crimson X
   `Colors.transparent`), `Icons.*`, `Duration(`, `FontWeight.wNNN` or
   `TextStyle(` appears in `lib/features/**/presentation/` or `lib/app/app.dart`.
   A line may opt out with a trailing `// literal-ok: <reason>`.
+- Search as you type (`test/features/corpus/word_search_test.dart`,
+  `test/features/search/`) and Colour Search (`test/features/colour/`): the
+  lookups and colour maths, plus both screens in all three sizes with the
+  keyboard off and on.
 - Poetry Corner (`test/features/poetry/`): domain rules per style, the cubit
   with a scripted fake writer (malformed replies, retries, exit/edit/resume
   during a write), the page (limits, greying, crimson, both boxes, loading
