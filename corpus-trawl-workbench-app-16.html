@@ -288,6 +288,27 @@ function renderSecPills() {
     renderSecPills(); runSearch();
   });
 }
+  const STATE_KEY = "lexo_trawl_ui_state_v1";
+    function saveTrawlState() {
+      try {
+        localStorage.setItem(STATE_KEY, JSON.stringify({
+          q: document.getElementById("qInput").value,
+          mode: document.getElementById("modeSel").value,
+          secs: [...ACTIVE_SECS],
+          exp: EXP_MODE
+        }));
+      } catch (e) {}
+    }
+    function restoreTrawlState() {
+      try {
+        const st = JSON.parse(localStorage.getItem(STATE_KEY));
+        if (!st) return;
+        if (typeof st.q === "string") document.getElementById("qInput").value = st.q;
+        if (st.mode) document.getElementById("modeSel").value = st.mode;
+        if (Array.isArray(st.secs) && st.secs.length) ACTIVE_SECS = new Set(st.secs);
+        if (st.exp) EXP_MODE = st.exp;
+      } catch (e) {}
+    }
 function runSearch() {
   const q = document.getElementById("qInput").value.trim();
   const mode = document.getElementById("modeSel").value;
@@ -314,8 +335,9 @@ function runSearch() {
     if (matchedSecs.length) LAST_HITS.push({ word: entry.word, secTag: matchedSecs.join(" · "), snip: firstSnip, plain: firstPlain, match: firstMatch });
   });
   LAST_HITS.sort((a, b) => a.word.localeCompare(b.word));
-  renderResults();
-}
+renderResults();
+      saveTrawlState();
+    }
 function renderResults() {
   document.getElementById("hitCount").textContent = `MATCHING ENTRIES (${LAST_HITS.length} A–Z)`;
   document.getElementById("resList").innerHTML = LAST_HITS.slice(0, 140).map(h =>
@@ -343,7 +365,8 @@ document.getElementById("expJsBtn").onclick = () => { EXP_MODE = "js"; renderRes
 document.getElementById("expJsonBtn").onclick = () => { EXP_MODE = "json"; renderResults(); };
 document.getElementById("copyBtn").onclick = () => { navigator.clipboard.writeText(document.getElementById("exportBox").value); };
 try { const saved = JSON.parse(localStorage.getItem("lexo_corpus_vault_v1") || "[]"); if (saved.length) { VAULT = saved; saveVault(); } } catch (e) {}
-renderSecPills(); runSearch();
+restoreTrawlState();
+    renderSecPills(); runSearch();
 </script>
 </body>
 </html>
