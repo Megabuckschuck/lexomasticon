@@ -27,6 +27,9 @@ abstract final class UiKeys {
   static const Key colourResult = ValueKey<String>('colourResult');
   static const Key colourReuse = ValueKey<String>('colourReuse');
   static const Key colourCopy = ValueKey<String>('colourCopy');
+
+  /// The painted block inside each swatch.
+  static const Key swatchColour = ValueKey<String>('swatchColour');
   static Key colourRow(int level) => ValueKey<String>('colourRow:$level');
   static Key swatch(int level, int i) => ValueKey<String>('swatch:$level:$i');
   static Key resultSwatch(String name) =>

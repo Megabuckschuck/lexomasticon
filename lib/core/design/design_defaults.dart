@@ -120,7 +120,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     extrasCardEdgeWidth: 4.0, // his Extras portal cards (IMG_2249)
     predictionRowHeight: 40.0,
     predictionsMaxHeight: 420.0,
-    swatchWidth: 136.0, // fits rgb(255, 255, 255) under the block
+    swatchWidth: 128.0, // fits rgb(255, 255, 255) under the block
     swatchHeight: 64.0,
   ),
 
@@ -140,8 +140,8 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     imageTitleMaxLines: 2,
     recentWordsMax: 10,
     predictiveFrom: 4,
-    predictiveCount: 20, // client, 27 Dec
-    predictiveBefore: 3, // client, 12 Nov
+    predictiveCount: 21, // 5 before + the closest + 15 after (client, 27 Dec)
+    predictiveBefore: 5,
     predictiveMeanings: 12,
     predictiveTitleMinHeight: 640.0,
   ),

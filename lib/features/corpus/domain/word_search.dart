@@ -24,6 +24,9 @@ String foldAccents(String s) {
   return out.toString();
 }
 
+/// `**Family Group:**`, the bold label that opens a row.
+final RegExp _rowLabels = RegExp(r'\*\*[^*\n]{1,40}:\s*\*\*');
+
 final RegExp _levelLabels = RegExp(
   r'\b(?:elementary|simple|standard|advanced|lexomasticon)(?: definition)?\W{0,4}:',
   caseSensitive: false,
@@ -58,7 +61,7 @@ String meaningText(Entry entry) {
   }
 
   read(entry.sections, inside: false);
-  return ' ${wordsOnly(out.toString().replaceAll(_levelLabels, ' '))} ';
+  return ' ${wordsOnly(out.toString().replaceAll(_rowLabels, ' ').replaceAll(_levelLabels, ' '))} ';
 }
 
 /// Letters to add, drop, change or swap to turn [a] into [b]; [limit] + 1
@@ -185,15 +188,15 @@ class WordSearch {
   }
 
   /// Whether a single near miss is sure enough to open unasked: one letter
-  /// off, or two in a long word (`subtext` is not a slip for `subject`), and
-  /// the same first letter, which people rarely get wrong.
+  /// off in a word of 6 or more, first letter right. Measured over 6,000
+  /// English words, shorter words and 2-letter slips were too often real
+  /// words of their own (`flier` / `fleer`, `concretion` / `conception`).
   static bool isSureSlip(String query, Entry entry) {
     final String q = wordsOnly(query);
-    final int limit = q.length < 9 ? 1 : 2;
     final String title = wordsOnly(entry.title);
-    return q.isNotEmpty &&
+    return q.length >= 6 &&
         title.startsWith(q[0]) &&
-        lettersOff(q, title, limit) <= limit;
+        lettersOff(q, title, 1) <= 1;
   }
 
   /// Titles 1 letter off [query] (1 or 2 from 6 letters up). None under

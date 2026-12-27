@@ -137,6 +137,49 @@ void main() {
     expect(row.bottom, lessThanOrEqualTo(list.bottom + 1));
   });
 
+  testWidgets('by default: 5 before, the closest, 15 after', (tester) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait);
+    await tester.enterText(find.byKey(UiKeys.searchField), 'dece');
+    await tester.pumpAndSettle();
+    final SearchState state = tester
+        .element(find.byKey(UiKeys.predictions))
+        .read<SearchCubit>()
+        .state;
+    expect(state.closest, 5);
+    expect(state.closestWords, hasLength(21));
+  });
+
+  testWidgets('five long near misses stay reachable in a small window', (
+    tester,
+  ) async {
+    const String stem = 'extraordinarily long imported library title number';
+    await pumpLexomasticon(
+      tester,
+      size: kCompactWindow,
+      keyboard: 300,
+      corpus: FixedCorpusRepository(
+        CorpusIndex(<Entry>[
+          for (final String c in <String>['a', 'b', 'c', 'd', 'e'])
+            Entry(id: c, title: '$stem $c', type: 'x'),
+        ]),
+      ),
+    );
+    await tester.enterText(find.byKey(UiKeys.searchField), '$stem z');
+    await tester.testTextInput.receiveAction(TextInputAction.search);
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(
+      tester.getRect(find.byKey(UiKeys.predictions)).bottom,
+      lessThanOrEqualTo(kCompactWindow.height - 300),
+    );
+    final Finder last = find.byKey(UiKeys.suggestion('e'));
+    await tester.ensureVisible(last);
+    await tester.pumpAndSettle();
+    await tester.tap(last);
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.entryScroll), findsOneWidget);
+  });
+
   testWidgets('a reloaded library refreshes an open list', (tester) async {
     CorpusIndex withMeaning(String means) => CorpusIndex(<Entry>[
       Entry(id: 'acumen', title: 'acumen', type: 'x', definition: means),

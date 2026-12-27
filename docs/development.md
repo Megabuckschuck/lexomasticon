@@ -280,8 +280,8 @@ page shorter than `layout.predictiveTitleMinHeight`, the title leaves; the
 bubble is keyed so it keeps its text and focus. The list is a
 `TextFieldTapRegion`, so touching it doesn't close the keyboard. On Search
 with no such title, `sameLetters` finds it without its accents, then a single
-`nearMisses` match opens if `isSureSlip` (one letter off, two from nine
-letters, the same first letter); everyday words, their plurals and verb forms (`containsForm`) and American spellings are never swapped (American spellings
+`nearMisses` match opens if `isSureSlip` (one letter off, six letters or more,
+the same first letter); everyday words, their plurals and verb forms (`containsForm`) and American spellings are never swapped (American spellings
 look up the British title).
 
 ### Colour Search (M8)

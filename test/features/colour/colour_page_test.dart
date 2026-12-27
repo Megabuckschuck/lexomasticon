@@ -43,9 +43,15 @@ void main() {
       expect(find.text('#14b8a6'), findsOneWidget);
       expect(find.text('rgb(20, 184, 166)'), findsOneWidget);
 
+      Size block(Key swatch) => tester.getSize(
+        find.descendant(
+          of: find.byKey(swatch),
+          matching: find.byKey(UiKeys.swatchColour),
+        ),
+      );
       await tapKey(tester, UiKeys.swatch(0, 5));
       expect(find.text(copy.narrow), findsOneWidget);
-      final Size small = tester.getSize(find.byKey(UiKeys.swatch(0, 5)));
+      final Size small = block(UiKeys.swatch(0, 5));
       for (final String label in <String>[
         copy.reverse,
         copy.selection,
@@ -54,10 +60,7 @@ void main() {
         copy.glossy,
       ]) {
         expect(find.text(label), findsOneWidget);
-        expect(
-          tester.getSize(find.byKey(UiKeys.resultSwatch(label))).width,
-          small.width * 2,
-        );
+        expect(block(UiKeys.resultSwatch(label)), small * 2);
       }
 
       await tapKey(tester, UiKeys.colourReuse);

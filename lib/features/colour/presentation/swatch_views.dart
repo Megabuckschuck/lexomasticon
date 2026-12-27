@@ -102,7 +102,7 @@ class SwatchBlock extends StatelessWidget {
 
   final Rgb colour;
 
-  /// The whole swatch, its gap included.
+  /// The painted block; the gap around it comes on top.
   final double width;
   final double height;
   final String? label;
@@ -120,12 +120,14 @@ class SwatchBlock extends StatelessWidget {
       design.sizes.familyBoxCornerRadius,
     );
     return SizedBox(
-      width: width,
+      width:
+          width + design.spacing.suggestionGap + design.spacing.suggestionGap,
       child: Padding(
         padding: EdgeInsets.all(design.spacing.suggestionGap),
         child: Column(
           children: <Widget>[
             Container(
+              key: UiKeys.swatchColour,
               height: height,
               decoration: BoxDecoration(
                 color: design.colors.swatch(colour.argb),

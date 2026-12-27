@@ -81,8 +81,17 @@ class CenterStage extends StatelessWidget {
                       // Keyed: keeps its text, cursor and keyboard when the
                       // title above it goes.
                       SearchBubble(key: UiKeys.searchArea, width: bubbleWidth),
-                      if (!predicting || missed)
+                      if (!predicting)
                         const SearchNotice()
+                      else if (missed)
+                        ConstrainedBox(
+                          constraints: BoxConstraints(
+                            maxHeight: design.missedNoticeMaxHeight(height),
+                          ),
+                          child: const SingleChildScrollView(
+                            child: SearchNotice(),
+                          ),
+                        )
                       else
                         SizedBox(height: design.spacing.searchToNoticeGap),
                       if (predicting)

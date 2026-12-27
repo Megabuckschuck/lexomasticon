@@ -96,6 +96,31 @@ void main() {
       }
     });
 
+    test('row labels are not a meaning, their values are', () {
+      final Set<String> group = kTestCorpus.words
+          .mentioning('group', limit: 5000)
+          .map((Entry e) => e.title)
+          .toSet();
+      expect(group, isNot(contains('adimpleate')));
+      final WordSearch w = WordSearch(<Entry>[
+        const Entry(
+          id: 'a',
+          title: 'a',
+          type: 'x',
+          sections: <Section>[
+            Section(
+              heading: 'lexical family',
+              level: 3,
+              rawBody: '* **Family Group:** [[flock]]\n* **Root:** a group',
+            ),
+          ],
+        ),
+      ]);
+      expect(w.mentioning('flock', limit: 9), hasLength(1));
+      expect(w.mentioning('group', limit: 9), hasLength(1));
+      expect(w.mentioning('family', limit: 9), isEmpty);
+    });
+
     test('the level labels themselves are not a meaning', () {
       final int hits = kTestCorpus.words
           .mentioning('elementary', limit: 5000)

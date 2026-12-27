@@ -128,6 +128,11 @@ class DesignConfig {
   double get titleTrackingPx =>
       typography.titleFontSize * typography.titleTrackingEm;
 
+  /// After a miss with the drop-down open: the message and its words get at
+  /// most half of the page under the bubble (they scroll), the list the rest.
+  double missedNoticeMaxHeight(double pageHeight) =>
+      math.max(0, (pageHeight - sizes.searchHeight) / 2);
+
   /// Minimum height reserved for the search notice (one body-height line).
   double get noticeReservedHeight =>
       typography.noticeFontSize * typography.bodyLineHeight;

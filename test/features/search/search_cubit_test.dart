@@ -167,8 +167,6 @@ void main() {
     });
 
     test('several near misses are offered, not guessed', () async {
-      await live.search('bate');
-      expect(live.state.entry?.id, 'bated');
       final both = make(
         () async => CorpusIndex(<Entry>[
           for (final String t in <String>['acme', 'acne'])
@@ -204,10 +202,13 @@ void main() {
         'baited',
         'subtext',
         'tore',
+        'flier',
+        'concretion',
       ]) {
         await real.search(word);
         expect(real.state.status, SearchStatus.notFound, reason: word);
       }
+      await real.search('tore');
       expect(real.state.suggestions.map((e) => e.id), contains('yore'));
       expect(searched, isEmpty);
       // The title without its accents is the word itself.
