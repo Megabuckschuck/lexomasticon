@@ -422,26 +422,40 @@ let LAST_RAW_EXPORT = "";
         box.textContent = LAST_RAW_EXPORT;
       }
     }
-document.getElementById("filePick").addEventListener("change", async e => {
-  const files = Array.from(e.target.files || []);
-  const map = new Map(VAULT.map(item => [item.word, item]));
-  for (const f of files) { const p = parseSeedMd(f.name, await f.text()); map.set(p.word, p); }
-  VAULT = Array.from(map.values()).sort((a, b) => a.word.localeCompare(b.word));
-  saveVault(); renderSecPills(); runSearch();
-});
-document.getElementById("trawlRepoBtn").onclick = trawlGitHubRepo;
-document.getElementById("clearCacheBtn").onclick = () => { localStorage.removeItem("lexo_corpus_vault_v1"); VAULT = []; saveVault(); runSearch(); };
-document.getElementById("secAllBtn").onclick = () => { ACTIVE_SECS = new Set(SEC_LIST.map(s => s.id)); renderSecPills(); runSearch(); };
-document.getElementById("secHeadBtn").onclick = () => { ACTIVE_SECS = new Set(["__headword__"]); renderSecPills(); runSearch(); };
-["qInput", "modeSel"].forEach(id => document.getElementById(id).addEventListener("input", runSearch));
-document.getElementById("expAlphaBtn").onclick = () => { EXP_MODE = "alpha"; renderResults(); };
-document.getElementById("expJsBtn").onclick = () => { EXP_MODE = "js"; renderResults(); };
-document.getElementById("expJsonBtn").onclick = () => { EXP_MODE = "json"; renderResults(); };
-  document.getElementById("copyBtn").onclick = () => { navigator.clipboard.writeText(LAST_RAW_EXPORT); };
-    document.getElementById("backToTrawlBtn").onclick = () => { document.getElementById("entryModal").classList.remove("ope
-try { const saved = JSON.parse(localStorage.getItem("lexo_corpus_vault_v1") || "[]"); if (saved.length) { VAULT = saved; saveVault(); } } catch (e) {}
-restoreTrawlState();
-    renderSecPills(); runSearch();
-</script>
+    document.getElementById("filePick").addEventListener("change", async e => {
+      const files = Array.from(e.target.files || []);
+      const map = new Map(VAULT.map(item => [item.word, item]));
+      for (const f of files) { const p = parseSeedMd(f.name, await f.text()); map.set(p.word, p); }
+      VAULT = Array.from(map.values()).sort((a, b) => a.word.localeCompare(b.word));
+      saveVault(); renderSecPills(); runSearch();
+    });
+    document.getElementById("trawlRepoBtn").onclick = trawlGitHubRepo;
+    document.getElementById("clearCacheBtn").onclick = () => {
+      localStorage.removeItem("lexo_corpus_vault_v1");
+      VAULT = [];
+      document.getElementById("vaultBadge").textContent = "0 SEEDS INDEXED";
+      document.getElementById("progTxt").textContent = "Cache cleared";
+      runSearch();
+    };
+    document.getElementById("secAllBtn").onclick = () => { ACTIVE_SECS = new Set(SEC_LIST.map(s => s.id)); renderSecPills(); runSearch(); };
+    document.getElementById("secHeadBtn").onclick = () => { ACTIVE_SECS = new Set(["__headword__"]); renderSecPills(); runSearch(); };
+    ["qInput", "modeSel"].forEach(id => document.getElementById(id).addEventListener("input", runSearch));
+    document.getElementById("expAlphaBtn").onclick = () => { EXP_MODE = "alpha"; renderResults(); };
+    document.getElementById("expJsBtn").onclick = () => { EXP_MODE = "js"; renderResults(); };
+    document.getElementById("expJsonBtn").onclick = () => { EXP_MODE = "json"; renderResults(); };
+    document.getElementById("copyBtn").onclick = () => { navigator.clipboard.writeText(LAST_RAW_EXPORT); };
+    document.getElementById("backToTrawlBtn").onclick = () => { document.getElementById("entryModal").classList.remove("open"); };
+    try {
+      const saved = JSON.parse(localStorage.getItem("lexo_corpus_vault_v1") || "[]");
+      if (saved.length) {
+        VAULT = saved;
+        document.getElementById("vaultBadge").textContent = `${VAULT.length} SEEDS INDEXED`;
+        document.getElementById("progTxt").textContent = `Loaded ${VAULT.length} cached seeds`;
+      }
+    } catch (e) {}
+    restoreTrawlState();
+    renderSecPills();
+    runSearch();
+  </script>
 </body>
 </html>
