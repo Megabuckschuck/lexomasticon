@@ -357,6 +357,24 @@ function renderSecPills() {
           exp: EXP_MODE
         }));
       } catch (e) {}
+       }
+    function restoreTrawlState() {
+      try {
+        const st = JSON.parse(localStorage.getItem(STATE_KEY));
+        if (st) {
+          if (typeof st.q === "string") document.getElementById("qInput").value = st.q;
+          if (st.mode) document.getElementById("modeSel").value = st.mode;
+          if (Array.isArray(st.secs) && st.secs.length) ACTIVE_SECS = new Set(st.secs);
+          if (st.exp) EXP_MODE = st.exp;
+        }
+      } catch (e) {}
+      const params = new URLSearchParams(window.location.search);
+      const urlQ = params.get("q");
+      if (urlQ) {
+        document.getElementById("qInput").value = urlQ;
+        document.getElementById("modeSel").value = params.get("mode") || "contains";
+      }
+    }
 function runSearch() {
   const q = document.getElementById("qInput").value.trim();
   const mode = document.getElementById("modeSel").value;
