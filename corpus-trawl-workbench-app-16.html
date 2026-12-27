@@ -357,17 +357,6 @@ function renderSecPills() {
           exp: EXP_MODE
         }));
       } catch (e) {}
-    }
-    function restoreTrawlState() {
-      try {
-        const st = JSON.parse(localStorage.getItem(STATE_KEY));
-        if (!st) return;
-        if (typeof st.q === "string") document.getElementById("qInput").value = st.q;
-        if (st.mode) document.getElementById("modeSel").value = st.mode;
-        if (Array.isArray(st.secs) && st.secs.length) ACTIVE_SECS = new Set(st.secs);
-        if (st.exp) EXP_MODE = st.exp;
-      } catch (e) {}
-    }
 function runSearch() {
   const q = document.getElementById("qInput").value.trim();
   const mode = document.getElementById("modeSel").value;
@@ -455,7 +444,19 @@ let LAST_RAW_EXPORT = "";
     } catch (e) {}
     restoreTrawlState();
     renderSecPills();
-    runSearch();
+    if (VAULT.length) {
+      runSearch();
+    } else {
+      trawlGitHubRepo();
+    }
   </script>
 </body>
 </html>
+
+
+
+
+
+
+
+    
