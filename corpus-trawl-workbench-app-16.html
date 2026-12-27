@@ -250,9 +250,6 @@
       </div>
       <div id="entryBody" class="entry-body"></div>
     </div>
-  </div>
-    </section>
-  </div>
 </div>
 <script>
 let VAULT = [];
@@ -400,16 +397,31 @@ function runSearch() {
 renderResults();
       saveTrawlState();
     }
-function renderResults() {
-  document.getElementById("hitCount").textContent = `MATCHING ENTRIES (${LAST_HITS.length} A–Z)`;
-  document.getElementById("resList").innerHTML = LAST_HITS.slice(0, 140).map(h =>
-    `<div class="hit"><div class="hit-head"><span class="hit-word">${h.word}</span><span class="hit-sec">${h.secTag}</span></div><div class="hit-snip">${h.snip}</div></div>`
-  ).join("");
-  const box = document.getElementById("exportBox");
-  if (EXP_MODE === "alpha") box.value = LAST_HITS.map(h => h.word).join("\n");
-  else if (EXP_MODE === "js") box.value = `const TRAWL_WORDS = [\n  ${LAST_HITS.map(h => JSON.stringify(h.word)).join(", ")}\n];`;
-  else box.value = JSON.stringify(LAST_HITS.map(h => ({ word: h.word, sections: h.secTag, match: h.match || h.word, excerpt: h.plain || h.snip })), null, 2);
-}
+let LAST_RAW_EXPORT = "";
+    function openEntry(word) {
+      const item = VAULT.find(v => v.word === word);
+      if (!item) return;
+      document.getElementById("entryTitle").textContent = item.word;
+      document.getElementById("entryBody").textContent = item.sections.__all__ || "";
+      document.getElementById("entryModal").classList.add("open");
+    }
+    function renderResults() {
+      document.getElementById("hitCount").textContent = `MATCHING ENTRIES (${LAST_HITS.length} A–Z)`;
+      document.getElementById("resList").innerHTML = LAST_HITS.slice(0, 140).map(h =>
+        `<div class="hit"><div class="hit-head"><span class="hit-word">${h.word}</span><span class="hit-sec">${h.secTag}</span></div><div class="hit-snip">${h.snip}</div></div>`
+      ).join("");
+      const box = document.getElementById("exportBox");
+      if (EXP_MODE === "alpha") {
+        LAST_RAW_EXPORT = LAST_HITS.map(h => h.word).join("\n");
+        box.innerHTML = LAST_HITS.map(h => `<span class="word-link" onclick="openEntry('${h.word.replace(/'/g, "\\'")}')">${h.word}</span>`).join("\n");
+      } else if (EXP_MODE === "js") {
+        LAST_RAW_EXPORT = `const TRAWL_WORDS = [\n  ${LAST_HITS.map(h => JSON.stringify(h.word)).join(", ")}\n];`;
+        box.textContent = LAST_RAW_EXPORT;
+      } else {
+        LAST_RAW_EXPORT = JSON.stringify(LAST_HITS.map(h => ({ word: h.word, sections: h.secTag, match: h.match })), null, 2);
+        box.textContent = LAST_RAW_EXPORT;
+      }
+    }
 document.getElementById("filePick").addEventListener("change", async e => {
   const files = Array.from(e.target.files || []);
   const map = new Map(VAULT.map(item => [item.word, item]));
@@ -425,7 +437,8 @@ document.getElementById("secHeadBtn").onclick = () => { ACTIVE_SECS = new Set(["
 document.getElementById("expAlphaBtn").onclick = () => { EXP_MODE = "alpha"; renderResults(); };
 document.getElementById("expJsBtn").onclick = () => { EXP_MODE = "js"; renderResults(); };
 document.getElementById("expJsonBtn").onclick = () => { EXP_MODE = "json"; renderResults(); };
-document.getElementById("copyBtn").onclick = () => { navigator.clipboard.writeText(document.getElementById("exportBox").value); };
+  document.getElementById("copyBtn").onclick = () => { navigator.clipboard.writeText(LAST_RAW_EXPORT); };
+    document.getElementById("backToTrawlBtn").onclick = () => { document.getElementById("entryModal").classList.remove("ope
 try { const saved = JSON.parse(localStorage.getItem("lexo_corpus_vault_v1") || "[]"); if (saved.length) { VAULT = saved; saveVault(); } } catch (e) {}
 restoreTrawlState();
     renderSecPills(); runSearch();
