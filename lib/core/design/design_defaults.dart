@@ -118,6 +118,10 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     familyBoxBorderWidth: 1.0,
     familyBoxCornerRadius: 12.0,
     extrasCardEdgeWidth: 4.0, // his Extras portal cards (IMG_2249)
+    predictionRowHeight: 40.0,
+    predictionsMaxHeight: 420.0,
+    swatchWidth: 136.0, // fits rgb(255, 255, 255) under the block
+    swatchHeight: 64.0,
   ),
 
   // J. Layout and orientation.
@@ -135,6 +139,11 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     imageCount: 5,
     imageTitleMaxLines: 2,
     recentWordsMax: 10,
+    predictiveFrom: 4,
+    predictiveCount: 20, // client, 27 Dec
+    predictiveBefore: 3, // client, 12 Nov
+    predictiveMeanings: 12,
+    predictiveTitleMinHeight: 640.0,
   ),
 
   // Motion, in milliseconds.

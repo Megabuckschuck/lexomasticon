@@ -107,6 +107,16 @@ class LexomasticonApp extends StatelessWidget {
             corpus: () => corpus.ready,
             suggestionLimit: () =>
                 context.read<DesignConfigCubit>().state.layout.suggestionLimit,
+            predict: () {
+              final layout = context.read<DesignConfigCubit>().state.layout;
+              return (
+                from: layout.predictiveFrom,
+                count: layout.predictiveCount,
+                before: layout.predictiveBefore,
+                meanings: layout.predictiveMeanings,
+              );
+            },
+            isEverydayWord: everydayWords.containsForm,
             onSearch: context.read<RecentWordsCubit>().record,
           ),
         ),

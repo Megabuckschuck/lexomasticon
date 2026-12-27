@@ -17,6 +17,20 @@ abstract final class UiKeys {
   static const Key navForward = ValueKey<String>('navForward');
   static const Key poetryButton = ValueKey<String>('poetryButton');
   static const Key sideExit = ValueKey<String>('sideExit');
+
+  /// The bubble's place in the centre block (its state outlives the title).
+  static const Key searchArea = ValueKey<String>('searchArea');
+  static const Key colourButton = ValueKey<String>('colourButton');
+  static const Key colourPage = ValueKey<String>('colourPage');
+  static const Key colourField = ValueKey<String>('colourField');
+  static const Key colourUnknown = ValueKey<String>('colourUnknown');
+  static const Key colourResult = ValueKey<String>('colourResult');
+  static const Key colourReuse = ValueKey<String>('colourReuse');
+  static const Key colourCopy = ValueKey<String>('colourCopy');
+  static Key colourRow(int level) => ValueKey<String>('colourRow:$level');
+  static Key swatch(int level, int i) => ValueKey<String>('swatch:$level:$i');
+  static Key resultSwatch(String name) =>
+      ValueKey<String>('resultSwatch:$name');
   static const Key extrasButton = ValueKey<String>('extrasButton');
   static const Key extrasPage = ValueKey<String>('extrasPage');
   static const Key extrasEmpty = ValueKey<String>('extrasEmpty');
@@ -77,6 +91,10 @@ abstract final class UiKeys {
 
   static Key canopyLink(String id) => ValueKey<String>('canopyLink:$id');
 
+  static const Key predictions = ValueKey<String>('predictions');
+  static const Key predictionsMeaning = ValueKey<String>('predictionsMeaning');
+  static Key prediction(String id) => ValueKey<String>('prediction:$id');
+  static Key meaningMatch(String id) => ValueKey<String>('meaningMatch:$id');
   static Key suggestion(String id) => ValueKey<String>('suggestion:$id');
 
   static Key recentWord(String word) => ValueKey<String>('recentWord:$word');

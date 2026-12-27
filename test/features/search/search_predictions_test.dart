@@ -1,0 +1,96 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:lexomasticon/app/ui_keys.dart';
+import 'package:lexomasticon/core/design/design_config.dart';
+import 'package:lexomasticon/core/design/design_defaults.dart';
+import 'package:lexomasticon/features/recent_words/recent_words_cubit.dart';
+
+import '../../helpers/pump_app.dart';
+
+void main() {
+  for (final (Size size, double keyboard) in <(Size, double)>[
+    (kIpadPortrait, 0),
+    (kIpadPortrait, 313),
+    (kIpadLandscape, 0),
+    (kIpadLandscape, 398),
+    (kCompactWindow, 0),
+    (kCompactWindow, 300),
+  ]) {
+    testWidgets('the list fits at $size, keyboard $keyboard', (tester) async {
+      await pumpLexomasticon(tester, size: size, keyboard: keyboard);
+      final Finder field = find.byKey(UiKeys.searchField);
+      await tester.tap(field);
+      await tester.enterText(field, 'dec');
+      await tester.pumpAndSettle();
+      expect(find.byKey(UiKeys.predictions), findsNothing);
+
+      await tester.enterText(field, 'dece');
+      await tester.pumpAndSettle();
+      final Rect list = tester.getRect(find.byKey(UiKeys.predictions));
+      final Rect bubble = tester.getRect(find.byKey(UiKeys.searchBubble));
+      expect(bubble.top, greaterThanOrEqualTo(0));
+      expect(list.top, greaterThanOrEqualTo(bubble.bottom));
+      expect(list.bottom, lessThanOrEqualTo(size.height - keyboard));
+      expect(list.height, greaterThan(80));
+      // The keyboard and the typed text survive the title leaving.
+      final TextField w = tester.widget<TextField>(field);
+      expect(w.focusNode!.hasFocus, isTrue);
+      expect(w.controller!.text, 'dece');
+
+      // A miss adds its message and words; the list still fits.
+      await tester.enterText(field, 'subtext');
+      await tester.testTextInput.receiveAction(TextInputAction.search);
+      await tester.pumpAndSettle();
+      expect(find.byKey(UiKeys.suggestion('subject')), findsOneWidget);
+      final Rect after = tester.getRect(find.byKey(UiKeys.predictions));
+      expect(after.bottom, lessThanOrEqualTo(size.height - keyboard));
+      expect(after.height, greaterThan(40));
+    });
+  }
+
+  testWidgets('a tap opens the word, records it, and Home comes back clean', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadPortrait, keyboard: 313);
+    final Finder field = find.byKey(UiKeys.searchField);
+    await tester.tap(field);
+    await tester.enterText(field, 'decepti');
+    await tester.pumpAndSettle();
+    final Finder word = find.byKey(UiKeys.prediction('deception'));
+    // Touching the list must not close the keyboard.
+    final TestGesture g = await tester.startGesture(tester.getCenter(word));
+    await tester.pump();
+    expect(tester.widget<TextField>(field).focusNode!.hasFocus, isTrue);
+    await g.up();
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.entryScroll), findsOneWidget);
+    await tester.tap(find.byKey(UiKeys.homeAnchor));
+    await tester.pumpAndSettle();
+    expect(find.byKey(UiKeys.predictions), findsNothing);
+    expect(tester.widget<TextField>(field).controller!.text, isEmpty);
+    final List<RecentWord> recent = tester
+        .element(field)
+        .read<RecentWordsCubit>()
+        .state;
+    expect(recent.map((RecentWord w) => w.word), <String>['deception']);
+  });
+
+  testWidgets('bigger entry text makes taller rows', (tester) async {
+    final DesignConfig big = kDefaultDesignConfig.copyWith(
+      typography: kDefaultDesignConfig.typography.copyWith(
+        entryBodyFontSize: 32,
+      ),
+    );
+    await pumpLexomasticon(tester, size: kIpadPortrait, config: big);
+    await tester.enterText(find.byKey(UiKeys.searchField), 'decepti');
+    await tester.pumpAndSettle();
+    final Finder row = find.byKey(UiKeys.prediction('deception'));
+    final Size text = tester.getSize(
+      find.descendant(of: row, matching: find.byType(Text)),
+    );
+    expect(tester.getSize(row).height, greaterThanOrEqualTo(text.height));
+    expect(text.height, greaterThan(40));
+  });
+}

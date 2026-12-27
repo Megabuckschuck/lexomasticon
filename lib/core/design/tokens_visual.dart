@@ -96,6 +96,17 @@ class ColorTokens {
   /// A wiki-link to a word in the library.
   final Color entryLink;
 
+  /// A Colour Search swatch, from its ARGB value.
+  Color swatch(int argb) => Color(argb);
+
+  /// His "glossy version": linear-gradient(135deg, rgba(255,255,255,0.4) 0%,
+  /// rgba(0,0,0,0.2) 100%).
+  LinearGradient get glossGradient => const LinearGradient(
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+    colors: <Color>[Color(0x66FFFFFF), Color(0x33000000)],
+  );
+
   ColorTokens copyWith({
     Color? background,
     Color? surface,

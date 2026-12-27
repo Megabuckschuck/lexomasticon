@@ -216,6 +216,10 @@ class SizeTokens {
     required this.familyBoxCornerRadius,
     required this.accordionIconSize,
     required this.extrasCardEdgeWidth,
+    required this.predictionRowHeight,
+    required this.predictionsMaxHeight,
+    required this.swatchWidth,
+    required this.swatchHeight,
   });
 
   factory SizeTokens.fromJson(
@@ -288,6 +292,18 @@ class SizeTokens {
         'extrasCardEdgeWidth',
         fallback.extrasCardEdgeWidth,
       ),
+      predictionRowHeight: readDouble(
+        json,
+        'predictionRowHeight',
+        fallback.predictionRowHeight,
+      ),
+      predictionsMaxHeight: readDouble(
+        json,
+        'predictionsMaxHeight',
+        fallback.predictionsMaxHeight,
+      ),
+      swatchWidth: readDouble(json, 'swatchWidth', fallback.swatchWidth),
+      swatchHeight: readDouble(json, 'swatchHeight', fallback.swatchHeight),
     );
   }
 
@@ -320,6 +336,18 @@ class SizeTokens {
   /// The coloured left edge of each card on the Extras page.
   final double extrasCardEdgeWidth;
 
+  /// One word row in the search drop-down.
+  final double predictionRowHeight;
+
+  /// Tallest the search drop-down gets.
+  final double predictionsMaxHeight;
+
+  /// One Colour Search swatch; the five result swatches are twice this.
+  final double swatchWidth;
+
+  /// Height of a Colour Search swatch.
+  final double swatchHeight;
+
   SizeTokens copyWith({
     double? searchMaxWidth,
     double? searchHeight,
@@ -338,6 +366,10 @@ class SizeTokens {
     double? familyBoxCornerRadius,
     double? accordionIconSize,
     double? extrasCardEdgeWidth,
+    double? predictionRowHeight,
+    double? predictionsMaxHeight,
+    double? swatchWidth,
+    double? swatchHeight,
   }) {
     return SizeTokens(
       searchMaxWidth: searchMaxWidth ?? this.searchMaxWidth,
@@ -359,6 +391,10 @@ class SizeTokens {
           familyBoxCornerRadius ?? this.familyBoxCornerRadius,
       accordionIconSize: accordionIconSize ?? this.accordionIconSize,
       extrasCardEdgeWidth: extrasCardEdgeWidth ?? this.extrasCardEdgeWidth,
+      predictionRowHeight: predictionRowHeight ?? this.predictionRowHeight,
+      predictionsMaxHeight: predictionsMaxHeight ?? this.predictionsMaxHeight,
+      swatchWidth: swatchWidth ?? this.swatchWidth,
+      swatchHeight: swatchHeight ?? this.swatchHeight,
     );
   }
 }
@@ -380,6 +416,11 @@ class LayoutTokens {
     required this.imageCount,
     required this.imageTitleMaxLines,
     required this.recentWordsMax,
+    required this.predictiveFrom,
+    required this.predictiveCount,
+    required this.predictiveBefore,
+    required this.predictiveMeanings,
+    required this.predictiveTitleMinHeight,
   });
 
   factory LayoutTokens.fromJson(
@@ -454,6 +495,35 @@ class LayoutTokens {
         fallback.recentWordsMax,
         min: 1,
       ),
+      predictiveFrom: readInt(
+        json,
+        'predictiveFrom',
+        fallback.predictiveFrom,
+        min: 1,
+      ),
+      predictiveCount: readInt(
+        json,
+        'predictiveCount',
+        fallback.predictiveCount,
+        min: 1,
+      ),
+      predictiveBefore: readInt(
+        json,
+        'predictiveBefore',
+        fallback.predictiveBefore,
+        min: 0,
+      ),
+      predictiveMeanings: readInt(
+        json,
+        'predictiveMeanings',
+        fallback.predictiveMeanings,
+        min: 0,
+      ),
+      predictiveTitleMinHeight: readDouble(
+        json,
+        'predictiveTitleMinHeight',
+        fallback.predictiveTitleMinHeight,
+      ),
       imageTitleMaxLines: readInt(
         json,
         'imageTitleMaxLines',
@@ -495,6 +565,21 @@ class LayoutTokens {
   /// How many words Recent History keeps.
   final int recentWordsMax;
 
+  /// Letters typed before the search drop-down opens.
+  final int predictiveFrom;
+
+  /// Words the drop-down lists in all, the closest one included.
+  final int predictiveCount;
+
+  /// How many of those come before the closest word.
+  final int predictiveBefore;
+
+  /// Words listed under "In the meaning".
+  final int predictiveMeanings;
+
+  /// Below this page height the title makes way for the drop-down.
+  final double predictiveTitleMinHeight;
+
   /// Lines of page title under each See Images picture.
   final int imageTitleMaxLines;
 
@@ -512,6 +597,11 @@ class LayoutTokens {
     int? imageCount,
     int? imageTitleMaxLines,
     int? recentWordsMax,
+    int? predictiveFrom,
+    int? predictiveCount,
+    int? predictiveBefore,
+    int? predictiveMeanings,
+    double? predictiveTitleMinHeight,
   }) {
     return LayoutTokens(
       contentMaxWidth: contentMaxWidth ?? this.contentMaxWidth,
@@ -530,6 +620,12 @@ class LayoutTokens {
       imageCount: imageCount ?? this.imageCount,
       imageTitleMaxLines: imageTitleMaxLines ?? this.imageTitleMaxLines,
       recentWordsMax: recentWordsMax ?? this.recentWordsMax,
+      predictiveFrom: predictiveFrom ?? this.predictiveFrom,
+      predictiveCount: predictiveCount ?? this.predictiveCount,
+      predictiveBefore: predictiveBefore ?? this.predictiveBefore,
+      predictiveMeanings: predictiveMeanings ?? this.predictiveMeanings,
+      predictiveTitleMinHeight:
+          predictiveTitleMinHeight ?? this.predictiveTitleMinHeight,
     );
   }
 }

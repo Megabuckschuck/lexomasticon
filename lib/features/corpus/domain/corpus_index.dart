@@ -1,5 +1,6 @@
 import 'package:lexomasticon/core/markdown/entry_parser.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
+import 'package:lexomasticon/features/corpus/domain/word_search.dart';
 
 typedef CorpusFile = ({String name, String source});
 
@@ -45,12 +46,24 @@ class CorpusIndex {
     final Map<String, Entry> byId = <String, Entry>{
       for (final e in indexed) e.id: e,
     };
-    return CorpusIndex._(List<Entry>.unmodifiable(indexed), <String, Entry>{
+    final Map<String, Entry> found = <String, Entry>{
       for (final kv in byKey.entries) kv.key: byId[kv.value.id]!,
-    }, (byKey.keys.toList()..sort()));
+    };
+    return CorpusIndex._(
+      List<Entry>.unmodifiable(indexed),
+      found,
+      byKey.keys.toList()..sort(),
+      // Each title once: the entry a typed search would open.
+      WordSearch(<Entry>{
+        for (final Entry e in indexed) found[normalizeKey(e.title)]!,
+      }),
+    );
   }
 
-  CorpusIndex._(this.entries, this._byKey, this._keys);
+  CorpusIndex._(this.entries, this._byKey, this._keys, this.words);
+
+  /// Search-as-you-type (M8).
+  final WordSearch words;
 
   /// Every entry, sorted by id.
   final List<Entry> entries;

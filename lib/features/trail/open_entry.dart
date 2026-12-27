@@ -25,14 +25,18 @@ extension OpenEntry on BuildContext {
   }
 
   /// A tapped link to a word with no file: a short notice, nothing else.
-  void showLinkUnavailable(String word) {
+  void showLinkUnavailable(String word) =>
+      showNote(designRead.copy.linkUnavailableLine(word));
+
+  /// One line above the Ground Layer that goes away by itself.
+  void showNote(String line) {
     final design = designRead;
     ScaffoldMessenger.of(this)
       ..hideCurrentSnackBar()
       ..showSnackBar(
         SnackBar(
           content: Text(
-            design.copy.linkUnavailableLine(word),
+            line,
             textAlign: TextAlign.center,
             style: DesignTextStyles(
               design,
