@@ -103,14 +103,28 @@ class _WordsState extends State<_Words> {
     super.dispose();
   }
 
-  /// Just far enough down to show the closest word (near Z it is the last).
-  ScrollController _controllerFor(double height, double rowHeight) =>
-      _scroll ??= ScrollController(
-        initialScrollOffset: math.max(
-          0,
-          ((widget.closest ?? 0) + 1) * rowHeight - height,
-        ),
-      );
+  double? _height;
+
+  /// Just far enough down to show the closest word (near Z it is the last),
+  /// again when the keyboard or a rotation makes the list shorter.
+  ScrollController _controllerFor(double height, double rowHeight) {
+    final double needed = math.max(
+      0,
+      ((widget.closest ?? 0) + 1) * rowHeight - height,
+    );
+    final ScrollController scroll = _scroll ??= ScrollController(
+      initialScrollOffset: needed,
+    );
+    if (_height != null && height < _height!) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && scroll.hasClients && scroll.offset < needed) {
+          scroll.jumpTo(math.min(needed, scroll.position.maxScrollExtent));
+        }
+      });
+    }
+    _height = height;
+    return scroll;
+  }
 
   @override
   Widget build(BuildContext context) {

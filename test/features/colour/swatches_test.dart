@@ -42,6 +42,14 @@ void main() {
       expect(parseColour('dusty blue'), parseColour('blue'));
     });
 
+    test('a pasted paragraph is quick, known ending or not', () {
+      final String long = 'lorem ipsum ' * 50000;
+      final Stopwatch watch = Stopwatch()..start();
+      expect(parseColour(long), isNull);
+      expect(parseColour('$long arctic blue')?.colour, teal);
+      expect(watch.elapsed, lessThan(const Duration(seconds: 5)));
+    });
+
     test('not a colour', () {
       for (final String s in <String>['', 'zephyr', 'rgb(300, 0, 0)', '#12']) {
         expect(parseColour(s), isNull, reason: s);
@@ -93,24 +101,22 @@ void main() {
       ...kNamedColours.values,
     ]) {
       SwatchRow row = SwatchRow.first((colour: Rgb.value(v), family: false));
+      Rgb? seed;
       for (int level = 2; level <= kSwatchLevels; level++) {
         final SwatchRow next = row.narrow(5);
-        for (final (int side, List<Rgb> half) in <(int, List<Rgb>)>[
-          (4, next.swatches.sublist(0, 6)),
-          (6, next.swatches.sublist(6)),
-        ]) {
-          final Rgb fence = row.swatches[side];
-          final int gap = (_sum(row.swatches[5]) - _sum(fence)).abs();
-          final int reach = half
-              .map((Rgb c) => (_sum(row.swatches[5]) - _sum(c)).abs())
-              .reduce((int a, int b) => a > b ? a : b);
-          // 6 colours need 7 units of room; else it is short by the rest.
+        final int lightest = _sum(row.swatches[4]);
+        // Under level 1, the row's own seed sits between swatches 5 and 6.
+        final int darkest = _sum(seed ?? row.swatches[6]);
+        // 12 colours and the seed need 14 steps between the two fences.
+        if (lightest - darkest >= 14) {
           expect(
-            reach,
-            gap > 6 ? lessThan(gap) : lessThanOrEqualTo(6),
-            reason: '${Rgb.value(v)} level $level side $side',
+            _sum(next.swatches.first) < lightest &&
+                _sum(next.swatches.last) > darkest,
+            isTrue,
+            reason: '${Rgb.value(v)} level $level: ${next.swatches}',
           );
         }
+        seed = row.swatches[5];
         row = next;
       }
     }

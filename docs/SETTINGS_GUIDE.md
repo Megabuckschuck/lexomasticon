@@ -196,7 +196,7 @@ The drop-down lists only words that have their own page, A to Z, with the
 closest in crimson. Beside it, "In the meaning" lists words whose definitions,
 lexical family or synonyms contain what was typed (`brim` finds
 `adimpleate`). A slip that fits one word opens that word (one letter off,
-or two in a word of nine letters or more); anything less certain is offered
+or two in a word of nine letters or more, with the first letter right); anything less certain is offered
 instead. A real English word is never
 swapped for another.
 

@@ -185,11 +185,15 @@ class WordSearch {
   }
 
   /// Whether a single near miss is sure enough to open unasked: one letter
-  /// off, or two in a long word (`subtext` is not a slip for `subject`).
+  /// off, or two in a long word (`subtext` is not a slip for `subject`), and
+  /// the same first letter, which people rarely get wrong.
   static bool isSureSlip(String query, Entry entry) {
     final String q = wordsOnly(query);
     final int limit = q.length < 9 ? 1 : 2;
-    return lettersOff(q, wordsOnly(entry.title), limit) <= limit;
+    final String title = wordsOnly(entry.title);
+    return q.isNotEmpty &&
+        title.startsWith(q[0]) &&
+        lettersOff(q, title, limit) <= limit;
   }
 
   /// Titles 1 letter off [query] (1 or 2 from 6 letters up). None under

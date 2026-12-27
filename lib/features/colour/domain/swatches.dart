@@ -1,6 +1,8 @@
 // The colour maths of docs/colour-matrix-&-dynamic-swatch-narrowing.md (M8).
 // Pure Dart.
 
+import 'dart:math' as math;
+
 import 'package:lexomasticon/features/colour/domain/colour_names.dart';
 import 'package:lexomasticon/features/corpus/domain/word_search.dart';
 
@@ -67,6 +69,11 @@ final RegExp _rgb = RegExp(
   r'^(?:rgb)?\s*\(?\s*(\d{1,3})\s*[, ]\s*(\d{1,3})\s*[, ]\s*(\d{1,3})\s*\)?$',
 );
 
+final int _longestName = <String>[
+  ...kColourFamilies.keys,
+  ...kNamedColours.keys,
+].map((String n) => n.length).reduce(math.max);
+
 /// A colour name, hexcode or RGB code; null when it is none of them. An
 /// unlisted nuance falls back to its last words: `dusty blue` → `blue`.
 ColourSeed? parseColour(String typed) {
@@ -88,21 +95,23 @@ ColourSeed? parseColour(String typed) {
         ? null
         : (colour: Rgb(c[0], c[1], c[2]), family: false);
   }
-  final List<String> words = wordsOnly(
-    text,
-  ).replaceAll(RegExp(r'\bgray\b'), 'grey').split(' ');
-  for (int i = 0; i < words.length; i++) {
-    final String name = words.sublist(i).join().replaceAll('gray', 'grey');
-    final int? family = kColourFamilies[name];
-    if (family != null) {
-      return (colour: Rgb.value(family), family: true);
+  final List<String> words = wordsOnly(text).split(' ');
+  // From the last word back, so the longest known name wins; a pasted
+  // paragraph stops once it is longer than any name.
+  ColourSeed? seed;
+  String name = '';
+  for (final String word in words.reversed) {
+    name = '$word$name'.replaceAll('gray', 'grey');
+    if (name.length > _longestName) {
+      break;
     }
-    final int? named = kNamedColours[name];
-    if (named != null) {
-      return (colour: Rgb.value(named), family: false);
+    final int? family = kColourFamilies[name];
+    final int? value = family ?? kNamedColours[name];
+    if (value != null) {
+      seed = (colour: Rgb.value(value), family: family != null);
     }
   }
-  return null;
+  return seed;
 }
 
 /// One row, lightest to darkest, always [kSwatchesPerRow] different colours.
@@ -167,6 +176,20 @@ class SwatchRow {
     required int lighter,
     required int darker,
   }) {
+    // A side short of room gives its share to the other while the two can
+    // still hold the whole row between them.
+    final int above = _room(seed, light, 1);
+    final int below = _room(seed, dark, -1);
+    if (above + below >= lighter + darker) {
+      final int up = math.max(
+        math.min(lighter, above),
+        lighter + darker - below,
+      );
+      return (
+        _steps(seed, light, up, 1).reversed.toList(),
+        _steps(seed, dark, lighter + darker - up, -1),
+      );
+    }
     List<Rgb> up = _steps(seed, light, lighter, 1);
     List<Rgb> down = _steps(seed, dark, darker, -1);
     final int all = lighter + darker;
@@ -176,6 +199,18 @@ class SwatchRow {
       up = _steps(seed, light, all - down.length, 1);
     }
     return (up.reversed.toList(), down);
+  }
+
+  /// How many single steps lie between [seed] and [fence], both left out.
+  static int _room(Rgb seed, Rgb fence, int direction) {
+    final List<int> gaps = <int>[
+      (fence.r - seed.r) * direction,
+      (fence.g - seed.g) * direction,
+      (fence.b - seed.b) * direction,
+    ];
+    return gaps.any((int g) => g < 0)
+        ? 0
+        : math.max(0, gaps[0] + gaps[1] + gaps[2] - 1);
   }
 
   /// [count] different colours from [seed] (left out) towards [fence] (left

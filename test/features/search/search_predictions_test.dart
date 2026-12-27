@@ -118,6 +118,25 @@ void main() {
     }
   });
 
+  testWidgets('the closest word stays in view as the keyboard opens', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadLandscape);
+    await tester.enterText(find.byKey(UiKeys.searchField), 'zzzz');
+    await tester.pumpAndSettle();
+    tester.view.viewInsets = const FakeViewPadding(bottom: 398 * 2);
+    await tester.pumpAndSettle();
+    final SearchState state = tester
+        .element(find.byKey(UiKeys.predictions))
+        .read<SearchCubit>()
+        .state;
+    final Rect list = tester.getRect(find.byKey(UiKeys.predictions));
+    final Rect row = tester.getRect(
+      find.byKey(UiKeys.prediction(state.closestWords[state.closest].id)),
+    );
+    expect(row.bottom, lessThanOrEqualTo(list.bottom + 1));
+  });
+
   testWidgets('a reloaded library refreshes an open list', (tester) async {
     CorpusIndex withMeaning(String means) => CorpusIndex(<Entry>[
       Entry(id: 'acumen', title: 'acumen', type: 'x', definition: means),

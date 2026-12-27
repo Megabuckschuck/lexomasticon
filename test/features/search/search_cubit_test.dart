@@ -203,10 +203,12 @@ void main() {
         'breaking',
         'baited',
         'subtext',
+        'tore',
       ]) {
         await real.search(word);
         expect(real.state.status, SearchStatus.notFound, reason: word);
       }
+      expect(real.state.suggestions.map((e) => e.id), contains('yore'));
       expect(searched, isEmpty);
       // The title without its accents is the word itself.
       await real.search('protege');
