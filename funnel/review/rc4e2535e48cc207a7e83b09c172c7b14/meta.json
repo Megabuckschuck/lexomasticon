@@ -1,0 +1,25 @@
+{
+  "id": "rc4e2535e48cc207a7e83b09c172c7b14",
+  "slug": "inflection",
+  "title": "inflection",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 80,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "inflection"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "modulation, flex, reflect, deflect, tint, shade, discernment, hermeneutics"
+    }
+  ]
+}

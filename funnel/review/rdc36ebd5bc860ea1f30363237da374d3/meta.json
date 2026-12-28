@@ -1,0 +1,25 @@
+{
+  "id": "rdc36ebd5bc860ea1f30363237da374d3",
+  "slug": "obligation",
+  "title": "obligation",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 152,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "obligation"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "obligatory, duty, commitment, ligament, gratitude, favour, courtesy, promise"
+    }
+  ]
+}

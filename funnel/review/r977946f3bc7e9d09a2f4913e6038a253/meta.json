@@ -1,0 +1,25 @@
+{
+  "id": "r977946f3bc7e9d09a2f4913e6038a253",
+  "slug": "autonomy",
+  "title": "autonomy",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 170,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "autonomy"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "autonomous, agency, self-determination, economy"
+    }
+  ]
+}

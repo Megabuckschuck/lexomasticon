@@ -1,0 +1,25 @@
+{
+  "id": "rf61093bd618c440d1c980f73a214825b",
+  "slug": "sanctify",
+  "title": "sanctify",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 109,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sanctify"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sacred, bless, saint, purify, revere, allhallows, desecrate"
+    }
+  ]
+}

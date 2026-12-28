@@ -1,0 +1,25 @@
+{
+  "id": "r8cd44e2884f2cb5c4dfcc82917355764",
+  "slug": "persuade",
+  "title": "persuade",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 173,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "persuade"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sweet"
+    }
+  ]
+}

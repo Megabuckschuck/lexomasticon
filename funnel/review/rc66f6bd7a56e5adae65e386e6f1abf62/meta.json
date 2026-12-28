@@ -1,0 +1,25 @@
+{
+  "id": "rc66f6bd7a56e5adae65e386e6f1abf62",
+  "slug": "boundary",
+  "title": "boundary",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 182,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "boundary"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "border, bound, boundless, privacy"
+    }
+  ]
+}

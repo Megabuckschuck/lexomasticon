@@ -1,0 +1,25 @@
+{
+  "id": "r867952c020b8e79c8d02b382b1487e1c",
+  "slug": "officious",
+  "title": "officious",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 179,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "officious"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(10)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "interfering, domineering, office, official, officiate"
+    }
+  ]
+}

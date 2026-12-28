@@ -1,0 +1,25 @@
+{
+  "id": "r2a41eeefe52a1c5a4c9c2bb9927c7ca3",
+  "slug": "intrude",
+  "title": "intrude",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 178,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "intrude"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "intrusion, obtrude, thrust, protrude, extrude"
+    }
+  ]
+}

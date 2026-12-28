@@ -1,0 +1,24 @@
+{
+  "id": "r01dbb80c16f05f6e7ab9a192a8af8e8c",
+  "slug": "pluralism",
+  "title": "pluralism",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 187,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pluralism"
+    },
+    {
+      "code": "seedMissing",
+      "blocking": false
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "diversity, coexistence, plural, plenty, scale"
+    }
+  ]
+}

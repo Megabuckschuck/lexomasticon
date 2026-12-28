@@ -1,0 +1,25 @@
+{
+  "id": "rfc84f3bdae7330f32e2c18520af2825b",
+  "slug": "pejoration",
+  "title": "pejoration",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 23,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pejoration"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pejorative, amelioration, etymology, impair, semantic drift, diachronic, lexicography, obliging, fussy, bureaucratic"
+    }
+  ]
+}

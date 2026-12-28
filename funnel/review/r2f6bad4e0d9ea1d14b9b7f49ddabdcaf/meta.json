@@ -1,0 +1,25 @@
+{
+  "id": "r2f6bad4e0d9ea1d14b9b7f49ddabdcaf",
+  "slug": "lassitude",
+  "title": "lassitude",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 71,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "lassitude"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "weariness, fatigue, lethargy, late, listlessness, enervation, weary, fatigued, drained, spent"
+    }
+  ]
+}

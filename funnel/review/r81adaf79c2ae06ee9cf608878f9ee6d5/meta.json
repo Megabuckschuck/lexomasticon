@@ -1,0 +1,25 @@
+{
+  "id": "r81adaf79c2ae06ee9cf608878f9ee6d5",
+  "slug": "sacrosanct",
+  "title": "sacrosanct",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 112,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sacrosanct"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(10)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sacred, untouchable, principle, bless, revere, allhallows, desecrate"
+    }
+  ]
+}

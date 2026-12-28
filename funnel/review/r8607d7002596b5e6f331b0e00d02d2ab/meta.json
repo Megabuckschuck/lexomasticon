@@ -1,0 +1,25 @@
+{
+  "id": "r8607d7002596b5e6f331b0e00d02d2ab",
+  "slug": "aposiopesis",
+  "title": "aposiopesis",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 135,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "aposiopesis"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "silence, em-dash"
+    }
+  ]
+}

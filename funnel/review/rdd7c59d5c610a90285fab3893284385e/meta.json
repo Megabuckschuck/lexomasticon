@@ -1,0 +1,25 @@
+{
+  "id": "rdd7c59d5c610a90285fab3893284385e",
+  "slug": "ellipsis",
+  "title": "ellipsis",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 143,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ellipsis"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(1)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "omission, elision, ellipse, eclipse, relic, relinquish"
+    }
+  ]
+}

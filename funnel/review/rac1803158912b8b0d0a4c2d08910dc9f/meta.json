@@ -1,0 +1,25 @@
+{
+  "id": "rac1803158912b8b0d0a4c2d08910dc9f",
+  "slug": "self-reliance",
+  "title": "self-reliance",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 35,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "self-reliance"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "selfhood, self-sufficiency, agency"
+    }
+  ]
+}

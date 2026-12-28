@@ -1,0 +1,25 @@
+{
+  "id": "r53559bd1f63adae64aa63717c5c8fead",
+  "slug": "malediction",
+  "title": "malediction",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 53,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "malediction"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "anathema, diction, invective, execration, profanity, venting, hypoalgesia, echolalia, psycholinguistics"
+    }
+  ]
+}

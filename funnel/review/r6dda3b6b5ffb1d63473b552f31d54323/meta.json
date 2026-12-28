@@ -1,0 +1,25 @@
+{
+  "id": "r6dda3b6b5ffb1d63473b552f31d54323",
+  "slug": "restraint",
+  "title": "restraint",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 183,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "restraint"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "self-control, tact, restrain, strict, string, strain"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r7b00a481cfe2560f00d9273df9942c78",
+  "slug": "deliverance",
+  "title": "deliverance",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 37,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "deliverance"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "liberation, release, deliver, rescue, redemption, selfhood"
+    }
+  ]
+}

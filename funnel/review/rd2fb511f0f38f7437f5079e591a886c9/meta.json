@@ -1,0 +1,30 @@
+{
+  "id": "rd2fb511f0f38f7437f5079e591a886c9",
+  "slug": "cordial",
+  "title": "cordial",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 97,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "cordial"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "cordiality, warm, heart, courage, accord, genial, guest, habitable"
+    }
+  ]
+}

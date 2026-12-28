@@ -1,0 +1,25 @@
+{
+  "id": "r23bdf31234fad00df56d3712f9f833d4",
+  "slug": "abyssal",
+  "title": "abyssal",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 141,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "abyssal"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abyss, hadal, benthic, unfathomable, bathymetry, bathysphere, aphotic, shadowy"
+    }
+  ]
+}

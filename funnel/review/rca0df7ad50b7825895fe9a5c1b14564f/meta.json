@@ -1,0 +1,30 @@
+{
+  "id": "rca0df7ad50b7825895fe9a5c1b14564f",
+  "slug": "syntax",
+  "title": "syntax",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 145,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "syntax"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "syntactic, tactics, parataxis"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "colorless → colourless"
+    }
+  ]
+}

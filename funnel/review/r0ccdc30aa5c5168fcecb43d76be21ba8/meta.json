@@ -1,0 +1,25 @@
+{
+  "id": "r0ccdc30aa5c5168fcecb43d76be21ba8",
+  "slug": "sanctuary",
+  "title": "sanctuary",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 96,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sanctuary"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sacred, saint, preserve, guest, clinic, hotel, medicine"
+    }
+  ]
+}

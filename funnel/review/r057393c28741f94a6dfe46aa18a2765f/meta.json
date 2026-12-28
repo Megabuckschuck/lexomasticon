@@ -1,0 +1,25 @@
+{
+  "id": "r057393c28741f94a6dfe46aa18a2765f",
+  "slug": "reciprocity",
+  "title": "reciprocity",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 154,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "reciprocity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "reciprocal, reciprocate, mutuality, gratitude, exchange, favour, courtesy, promise, duty"
+    }
+  ]
+}

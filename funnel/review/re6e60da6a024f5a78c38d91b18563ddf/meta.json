@@ -1,0 +1,20 @@
+{
+  "id": "re6e60da6a024f5a78c38d91b18563ddf",
+  "slug": "meddle",
+  "title": "meddle",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 124,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "meddle"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "interfere, mix, medley, mêlée"
+    }
+  ]
+}

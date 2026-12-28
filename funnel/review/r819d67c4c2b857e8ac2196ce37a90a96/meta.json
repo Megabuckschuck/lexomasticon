@@ -1,0 +1,25 @@
+{
+  "id": "r819d67c4c2b857e8ac2196ce37a90a96",
+  "slug": "venerate",
+  "title": "venerate",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 111,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "venerate"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "revere, esteem, win, wish, bless, allhallows, desecrate"
+    }
+  ]
+}

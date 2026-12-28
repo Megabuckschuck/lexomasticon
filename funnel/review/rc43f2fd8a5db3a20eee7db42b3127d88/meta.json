@@ -1,0 +1,25 @@
+{
+  "id": "rc43f2fd8a5db3a20eee7db42b3127d88",
+  "slug": "majesty",
+  "title": "majesty",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 191,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "majesty"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "grandeur, magnitude, magnanimous, master, sublime, scale"
+    }
+  ]
+}

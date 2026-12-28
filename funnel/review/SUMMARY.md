@@ -1,12 +1,5 @@
 # Funnel review: full problem list
 
-## aposiopesis (rc3e59027f214b31fd8e8efbf4b8fb39b)
-Ready to tick.
-From `funnel/inbox/Folder-Inbox 11.md`, entry 94.
-- Text after the versioning section was removed: "---"
-- Already in the library as "aposiopesis": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: silence, suspension, elaboration, hush.
-
 ## yelp (r45c10c4ca195ed9261e0c745e3054a92)
 Ready to tick.
 From `funnel/inbox/Folder-Inbox 11.md`, entry 120.
@@ -32,19 +25,12 @@ From `funnel/inbox/Funnel Inbox 15.md`, entry 7.
 - Links to words with no entry yet: exclave, corridor, Angola, Congo-River, enclave, coastline, border, contiguous-coast, peninsula, salient, coastal-corridor, pene-exclave, kaliningrad, overseas-territory, island-province.
 - Capitals that are not names (make them lowercase): Angola, Congo-River, Cabinda.
 
-## taciturn (r714bec21c4e436d5f546be629c0a619e)
-Ready to tick.
-From `funnel/inbox/Funnel Inbox 15.md`, entry 11.
-- Already in the library as "taciturn": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- The word is not at (7) in its continuum: (8).
-- Links to words with no entry yet: taciturnly, tacit, mute, silence, garrulous, chatty.
-
 ## sprezzatura (r154469bbeee6b447c6a3281d804e6ed6)
 Ready to tick.
 From `funnel/inbox/Funnel Inbox 15.md`, entry 24.
 - Already in the library as "sprezzatura": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (5).
-- Links to words with no entry yet: sprezzatura-style, artifice, authenticity, affectation, clout-chasing, cringe.
+- Links to words with no entry yet: sprezzatura-style, authenticity, affectation, clout-chasing, cringe.
 
 ## gravitas (rd3f052a0bcbfccbb26412919ef9eed64)
 Ready to tick.
@@ -146,13 +132,6 @@ From `funnel/inbox/Funnel Inbox 15.md`, entry 165.
 - The word is not at (7) in its continuum: (4).
 - Links to words with no entry yet: psithurisma, psithurous, rustle, breeze, foliage, whisper, dead-calm, stillness, sough, wind, gust, gale.
 
-## chiaroscuro (rf464d23fe5e555ac6091da29b00589a2)
-Ready to tick.
-From `funnel/inbox/Funnel Inbox 15.md`, entry 172.
-- Already in the library as "chiaroscuro": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: clarify, obscure, contrast, shadow, luminance, Caravaggio, silhouette, highlight, glare, daylight, shading, nocturne, pitch-black.
-- Capitals that are not names (make them lowercase): Caravaggio.
-
 ## serendipity (r17f95f33a5463b9312f212b22a4562ec)
 Ready to tick.
 From `funnel/inbox/Funnel Inbox 15.md`, entry 174.
@@ -195,15 +174,6 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 13.
 - Already in the library as "anthology": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (5).
 - Links to words with no entry yet: anthologies, anthologise, anthologist, chrysanthemum, garland, collection, fragment, miscellany, treasury, omnibus, encyclopaedia.
-
-## reciprocity (r518bec25f6c3798c4d7ae8171f58dd92)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 12.md`, entry 19.
-- Text after the versioning section was removed: "---"
-- Already in the library as "reciprocity": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- The word is not at (7) in its continuum: (6).
-- Links to words with no entry yet: reciprocal, reciprocate, reciprocated, reciprocating, mutuality, selfishness.
-- American spelling: organization → organisation.
 
 ## liberty (r5cd595ac47675f9a8d65992fcb6b185c)
 Ready to tick.
@@ -308,13 +278,6 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 265.
 - Links to words with no entry yet: performative, invective.
 - American spelling: anathematize → anathematise.
 
-## rhetoric (rfb510e7ff552c8e309ba5284caeb1105)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 12.md`, entry 270.
-- Already in the library as "rhetoric": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- The word is not in its own continuum line.
-- Links to words with no entry yet: argument, ethos, logos.
-
 ## clamour (r2766065570e796d569c1c834b064848c)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 12.md`, entry 295.
@@ -327,7 +290,7 @@ From `funnel/inbox/Funnel-Inbox 12.md`, entry 295.
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 12.md`, entry 297.
 - Already in the library as "tumult": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: uproar, commotion, turbulence, agitation, chaos, psychology, composure.
+- Links to words with no entry yet: uproar, commotion, agitation, chaos, psychology, composure.
 
 ## accountability (rf48943ea8d4f26564d45c02f44e89660)
 Ready to tick.
@@ -371,7 +334,7 @@ From `funnel/inbox/Funnel-Inbox 13.md`, entry 79.
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 13.md`, entry 85.
 - Already in the library as "desuetude": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: custom, repeal, obsolete, statute, linguistics, history.
+- Links to words with no entry yet: repeal, obsolete, statute, linguistics, history.
 
 ## culpable (re0f05e3c831ae326e46c9203e6121fe5)
 Ready to tick.
@@ -526,7 +489,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 17.md`, entry 21.
 - Already in the library as "optimism": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (4).
-- Links to words with no entry yet: optimist, optimistic, optimal, optimize, optimum, opus, hope, agency, buoyancy, wellbeing.
+- Links to words with no entry yet: optimist, optimistic, optimal, optimize, optimum, opus, hope, agency, wellbeing.
 - American spelling: summarizing → summarising, popularized → popularised, satirized → satirised, optimize → optimise.
 
 ## harmony (r83b2fcd0fed196ec8d8e6eb7d0521543)
@@ -653,7 +616,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 17.md`, entry 127.
 - Already in the library as "mizzle": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (4).
-- Links to words with no entry yet: misty, mizzling, phiz, stealth, atmosphere, fog, subtlety, weather.
+- Links to words with no entry yet: misty, mizzling, phiz, stealth, atmosphere, fog, weather.
 - American spelling: materialize → materialise.
 
 ## wyrd (rf74c1872e6dac719dd66190c5c05d509)
@@ -669,7 +632,7 @@ From `funnel/inbox/Funnel-Inbox 18.md`, entry 1.
 - **blocking** Not a word entry (no title and definitions).
 - Missing sections: part of speech.
 - The word is not in its own continuum line.
-- Links to words with no entry yet: capital, heteronym, synonym, antonym, wit, junction, subjunctive, comma splice, cleft sentence, cohesion, prose, clarity, malaprop, spoonerism, eggcorn, paraprosdokian, humour, comedy, drama, foreshadow, shadow, foremost, foresight, cliffhanger, symbolism, subtlety, parallel, dogma, malapropism, surprise, cliff, hang, suspense, serial, foreshadowing, tension, pacing, narrative, cleft, conjunctive adverb, tricolon, anthypophora, emphasis, focus, colon, triad, triangle, trilogy, tetracolon, asyndeton, chiasmus, balance, statesmanship, epiphora, antithesis, empathy, co-hyponym, meronymy, synonymy, capitonym, imagery, language, incision, chisel, scissors, caesarean, pyrrhic, meter, timing, comma, splice, semicolon, parataxis, split infinitive, punctuation, infinitive, finite, infinite, define, split, boldness, style, spondee, iamb, trochee, rhythm, music, philanthropy, misanthropy, anthropology, anthropomorphic, fygophobia, stillness, mondegreen, folk etymology, etymology, imagination, meronym, holonym, hyponymy, polymer, craftsmanship, structure, sponsor, solemnity, exclave, enclave, Cerdanya, Pyrenees, jurisdiction, diplomacy, cartography, septuple, duplex, triplex, complex, multiply, tuple, coprime, Llivia, clavicle, clef, conclude, conclave, diaspora, pleccative numbers, septet, September, heptagon, prime, primary, primitive, totient, fraction, phi, longevity, cryptography, Parkinson's law, Hofstadter's law, Peter principle, Goodhart's law, Pareto principle, systems thinking, coordination, complexity, heuristics, management, efficiency, Chesterton's fence, Brooks's law, bureaucracy, time-boxing, discipline, recursion, planning fallacy, estimation, Dunning-Kruger effect, Occam's razor, charity, discernment, epistemology, competence, stewardship, simplicity, decision-making, riffle, interleave, dexterity, Fitts's law, Campbell's law, metrics, incentives, Hick's law, Hanlon's razor, parsimony, kyphosis, scoliosis, lordotic, hyperlordosis, hypolordosis, anatomy, posture, biomechanics, orthopaedics, medicine, lordosis, kyphotic, hyperkyphosis, protection, scoliotic, scalene, kyphoscoliosis, isosceles, equilateral, geometry, biomechanical, mechanics, kinesiology, biomimicry, physics, orthopaedic, orthogonal, paediatric, cup, dome, vault, wonder, vision, engineering, Brunelleschian, Renaissance, ingenuity, encyclopaedia, propaedeutic, humanitas, arete, Dudgeon, Jargogle, Flosculous, Bristling, Apodictic, Rule-of-Law, Bulwark, Armored, Concordant, Inconcinnous, Parterre, Isometric, Oblectation, Bellibone, Grimalkin, Spellbound, Anachronism, Sundial, Impromptu, Improvisation, Congruent, Bathos, Catachresis, Concinnity, Disproportion, Fugacious, Cathexis, Flap-Dragon, Disperse, Squander, Clotpole, Eristic, Obstinate, Accord, Consonant, wiki-link, Triskaidekaphobia, Nomatophobia, Panphobia, Cockagraine, Phobia, Culinary, Mageirocophobia, Nomenclature, Sophophobia, Panic, Dread, Noesis, Epistemic, Misology, Hypostasis, Allee, Astasia, Locomotion, wiki-links, Grotto, Stasibasiphobia, Epitaph, Cenotaph, Claustrophobia, Caligynephobia, Venus, Bashful, Comminate, Chromophobia, Saffron, Amber, Xanthophobia, Taphephobia, Apperception, Hermeneutic, Prolegomenon, Eisegesis, Haecceity, Essence, Quibble, Inscape, Preface, Knot-Garden, Sinuous, Tortuous, chromatic number, planar graph, graph theory, Euler characteristic, Kempe chain, Heawood conjecture, combinatorics, five-colour theorem, modularity theorem, Diophantine equation, Galois representation, infinite descent, Pythagorean triple, modular form, Sophie Germain prime, ideal theory, arithmetic geometry, Mordell–Weil theorem, Fermat's Last Theorem, torus, Weierstrass equation, L-function, Birch and Swinnerton-Dyer conjecture, algebraic curve, elliptic-curve cryptography, Galois group, field extension, solvable group, Abel–Ruffini theorem, abstract algebra, automorphism, normal subgroup, symmetric group, finite field, ruler-and-compass construction, polynomial, Galois theorem, icosahedral symmetry, Bring radical, alternating group, quartic equation, cubic equation, elliptic modular function, quadratic formula, juxtaposition, phraseology, lexicography, corpus linguistics, concordance, colligate, n-gram, co-occurrence, Torah, Zabur, injeel, Quran, Abrahamic, scripture, prophethood, law, Tawrah, Psalms, hymnody, veil, apocalypse, disclosure, gnosis, inspiration, evangel, spell, testament, parable, polytope, polygon, noperthedron, dodecahedron, tetrahedron, convexity, crystallography, convex, polyhedron, optimisation, concavity, hull, optics, hyperplane, analysis, example, falsification, refutation, conjecture, proof, deduction, icosahedron, pentagon, Plato, quasicrystal, incentre, incircle, concyclic, nine-point circle, circle of Apollonius, Euclidean geometry, semiperimeter, tangential polygon, circumcircle, dulcet, euphony, resonant, melodious, lyrical, cacophony, mellisonant, fluent, legato, soothing, euphonious, symphony, liaison, sonority, baritone, Logos, prohairesis, oikeiosis, cosmopolitanism, ethics, toponymy, Taumata Hill, koauau, Maori, agglomeration, New Zealand, demography, municipality, Great Plains, Nebraska, census, ghost town, civics, mycelium, chitin, septum, mycology, rhizosphere, fungi, chiton, chitosan, hyphae, cellulose, exoskeleton, arthropod, biochemistry, septate, partition, pore, mutualism, rhizome, arbuscule, forest, biosphere, microbiome, pedology, exudate, phyllosphere, sporocarp, anastomosis, saprotroph, network, basidiocarp, ascocarp, pericarp, truffle, gill, anastomotic, stoma, collateral, braided, vasculature, bifurcation, geomorphology, autotroph, heterotroph, decomposer, lignin, sepsis, mycoremediation, sclera, ergot, sclerosis, perennation, Grand Canyon, travertine, logistics, Arizona, karst, canyon, medial triangle, Morley's theorem, centroid, orthocentre, cevian, Euler line, Feuerbach point, The Third Triangle, pi, infinite product, calculus, Stirling's approximation, Euler's formula, series, interpolation, factorial, pragmatism, praxis, quietism, otium, wu wei, abulia, ataractic, apragmatism, Epicureanism, Pyrrhonism, otiose, negotiate, villa, Cicero, humanism, practice, theory, agency, Aristotle, poiesis, empiricism, pragmatic, instrumentalism, fallibilism, Peirce, utility, exuviae, Mencken, metamorphosis, ecdysiast, ecdysone, cuticle, slough, entomology, fossil, shell, vestige, neologise, coinage, hapax, euphemistic, orthophemism, periphrasis, taboo, bourgeoisie, burgher, borough, proletariat, mercantile, capitalism, bohemian, gentrification, sociology, bourgeois, burgess, guild, commune, charter, citizenship, Hanseatic, industrialisation, class, revolution, proletarian, labour, union, history, bohemianism, counterculture, modernism, nonconformist, studio, dimension, hypersphere, spacetime, Calabi-Yau manifold, cross-section, string theory, brane, Flatland (1884), mirror symmetry, supersymmetry, Ricci curvature, complex numbers, octonion, algebra, rotation, Hamilton, gimbal lock, Lie group, non-commutative, division algebra, M-theory, quantum gravity, quaternions, Fano plane, non-associative, E8 lattice, diffraction, interference, wave optics, Fresnel, light, photon, Huygens' principle, amphigory, solecism, Rabelais, galimatias, parody, poetics, turgid, grandiloquence, verbosity, conciseness, gibber, loquacity, aphasia, garrulous, linguistics, erotema, invective, apoplexy, plectrum, reproof, epiplexis, question, erotetic, trope, hypophora, prolepsis, rebuttal, Socrates, perplexity, inveigh, vituperation, diatribe, philippic, polemic, panegyric, middle voice, conjugation, Latin, deposition, deponent, Sanskrit, Greek, inflect, declension, lemma, conjugate, paradigmatic, model, archetype, Thomas Kuhn, mens rea, actus reus, culpability, innocent, noxious, intent, tort, Roman law, embargo, sanctions, extraterritoriality, geopolitics, international law, statute, Cuba, condottiere, halberdier, pikeman, knight, freebooter, pike, gambling, infantry, lansquenet, conduct, duke, Machiavelli, patronage, merchant, commerce, soldier, contract, ratfink, quisling, renegade, defector, apostate, betrayal, allegiance, weathervane, sycophant, traitor, collaborator, fifth columnist, treason, espionage, occupation, sycophancy, flatterer, toady, informer, obsequious, phantom, parasite, Athens, renege, negate, outlaw, maverick, rebel, deny, vagabond, fugitive, deserter, Psalter, extravagant, runagate, nomad, picaresque, refugee, subterfuge, centrifugal, extradition, evasion, transience, absconder, recondite, evade, flee, embezzle, bail, truancy, shirker, absentee, idler, hooky, education, exacerbate, mitigator, extenuate, grievance, provocation, sentencing, irritant, exacerbation, acerbic, acrimony, aggravators, intensify, acid, provoke, escalate, pathology, grave, guru, auctoritas, pietas, mitigate, palliate, buffer, extenuating, attenuate, tenuous, thin, excuse, prosopography, kinship, genealogy, biography, affine, affigraphy, consanguinity, rapport, chemistry, historiography, prosopopoeia, consanguineous, sanguine, lineage, ancestry, genetics, inheritance, cartographer, chart, topography, navigation, projection, compass, atlas, geodesy, locus, inversion, circle, harmonic division, conic section, bipolar coordinates, Apollonius, otearai, washlet, privy, lavatory, bento, sanitation, Japan, hygiene, lave, laundry, benjo, monastery, basin, private, privacy, privilege, privity, outhouse, garderobe, council, sanitary, sane, sewerage, public health, infrastructure, cholera, hygienic, panacea, cleanliness, antisepsis, health, Asclepius, chaise, phaeton, brougham, gig, carriage, sedan, transport, coach, chair, cathedral, shandrydan, shay, landau, Helios, chariot, cabriolet, coupé, rattletrap, clunker, automobile, sapience, sapient, noetic, epistemophilia, logophile, intellect, attraction, psychology, nous, noosphere, sapiosexual, phenomenology, reason, cognition, scholarship, literature, pedantry, bibliophile, diction, wordplay, perspicacity, sagacity, nimble, cleverness, nimblewit, insight, spectacle, sagacious, seek, riposte, badinage, retort, conversation, epigram, part, acute, edge, dissimulation, mask, dental, emotion, person, personality, personify, eccedentesiast, theatre, dissimulate, simulation, face, surface, frontage, appearance, osculation, basiate, desiderium, affection, longing, romance, orectic, tenderness, Catullus, osculate, basorexia, oral, curvature, tangent, Leibniz, orifice, desire, desideratum, sidereal, consider, basiation, kiss, yearn, wistfulness, chagrin, vexation, disappointment, exasperation, frustration, blend, hangry, pissapointed, Carroll, chagrined, mortification, shagreen, annoyance, Balzac, vex, vexatious, irritation, disenchant, enchantment, disillusionment, incantation, chant, Weber, modernity, transcendental number, algebraic independence, Euler's identity, Lindemann-Weierstrass, exponential, doctrine, apostle, pupil, mentor, doctrinal, apprenticeship, comprehend, disciple, journeyman, craft, skill, doctor, principle, creed, document, vow, devote, devout, votive, vote, religion, mentorship, admonish, mind, teacher, guidance, apostolic, epistle, emissary, envoy, missionary, herald, advocate, emit, mission, diplomat, ambassador, legate, epistolary, letter, correspondence, missive, scroll, Horace, dispatch, evangelical, gospel, angel, preacher, champion, forerunner, omen, precursor, follow, supporter, adhere, adhesion, coherent, loyalty, retain, retainer, entourage, cortege, escort, suite, attendance, tenant, party, participant, partisanship, guerrilla, faction, partial, politics, votary, aficionado, enthusiast, passion, culture, anacoluthon, assistant, protect, sponsorship, toga, beginner, epiphyte, initiate, convert, adjutant, adjuvant, aid, colleague, deputy, successor, attend, tend, steward, concomitant, service, congregation, aggregate, egregious, assembly, worship, community, extrovert, flock, lay, layman, clergy, people, populace, communicate, common, sharing, fellow, fee, companionship, economy, neighbour, district, cadastral, county, neighbourhood, vest, vestment, invest, sacristy, committee, wardrobe, democracy, diocesan, bishopric, province, administration, inhabitant, resident, citizen, interior, native, dweller, naturalisation, pharisaical, Essene, rabbi, sanctimonious, Mishnah, legalism, scribe, Zadok, priesthood, Temple, Josephus.
+- Links to words with no entry yet: capital, heteronym, synonym, antonym, wit, junction, subjunctive, comma splice, cleft sentence, cohesion, prose, clarity, malaprop, spoonerism, eggcorn, paraprosdokian, humour, comedy, drama, foreshadow, shadow, foremost, foresight, cliffhanger, symbolism, parallel, dogma, malapropism, surprise, cliff, hang, suspense, serial, foreshadowing, tension, pacing, narrative, cleft, conjunctive adverb, tricolon, anthypophora, emphasis, focus, colon, triad, triangle, trilogy, tetracolon, asyndeton, balance, statesmanship, epiphora, antithesis, empathy, co-hyponym, meronymy, synonymy, capitonym, imagery, language, incision, chisel, scissors, caesarean, pyrrhic, meter, timing, comma, splice, semicolon, parataxis, split infinitive, punctuation, infinitive, finite, infinite, define, split, boldness, style, spondee, iamb, trochee, rhythm, music, philanthropy, misanthropy, anthropology, anthropomorphic, fygophobia, stillness, mondegreen, folk etymology, etymology, imagination, meronym, holonym, hyponymy, polymer, craftsmanship, structure, sponsor, solemnity, exclave, enclave, Cerdanya, Pyrenees, jurisdiction, diplomacy, cartography, septuple, duplex, triplex, complex, multiply, tuple, coprime, Llivia, clavicle, clef, conclude, conclave, diaspora, pleccative numbers, septet, September, heptagon, prime, primary, primitive, totient, fraction, phi, longevity, cryptography, Parkinson's law, Hofstadter's law, Peter principle, Goodhart's law, Pareto principle, systems thinking, coordination, complexity, heuristics, management, efficiency, Chesterton's fence, Brooks's law, bureaucracy, time-boxing, discipline, recursion, planning fallacy, estimation, Dunning-Kruger effect, Occam's razor, charity, discernment, epistemology, competence, stewardship, simplicity, decision-making, riffle, interleave, Fitts's law, Campbell's law, metrics, incentives, Hick's law, Hanlon's razor, parsimony, kyphosis, scoliosis, lordotic, hyperlordosis, hypolordosis, anatomy, posture, biomechanics, orthopaedics, medicine, lordosis, kyphotic, hyperkyphosis, protection, scoliotic, scalene, kyphoscoliosis, isosceles, equilateral, geometry, biomechanical, mechanics, kinesiology, biomimicry, physics, orthopaedic, orthogonal, paediatric, cup, dome, vault, wonder, vision, engineering, Brunelleschian, Renaissance, encyclopaedia, propaedeutic, humanitas, arete, Dudgeon, Jargogle, Flosculous, Bristling, Apodictic, Rule-of-Law, Bulwark, Armored, Concordant, Inconcinnous, Parterre, Isometric, Oblectation, Bellibone, Grimalkin, Spellbound, Anachronism, Sundial, Impromptu, Improvisation, Congruent, Bathos, Catachresis, Concinnity, Disproportion, Fugacious, Cathexis, Flap-Dragon, Disperse, Squander, Clotpole, Eristic, Obstinate, Accord, Consonant, wiki-link, Triskaidekaphobia, Nomatophobia, Panphobia, Cockagraine, Phobia, Culinary, Mageirocophobia, Nomenclature, Sophophobia, Panic, Dread, Noesis, Epistemic, Misology, Hypostasis, Allee, Astasia, Locomotion, wiki-links, Grotto, Stasibasiphobia, Cenotaph, Claustrophobia, Caligynephobia, Venus, Bashful, Comminate, Chromophobia, Saffron, Amber, Xanthophobia, Taphephobia, Apperception, Hermeneutic, Prolegomenon, Eisegesis, Haecceity, Essence, Quibble, Inscape, Preface, Knot-Garden, Sinuous, Tortuous, chromatic number, planar graph, graph theory, Euler characteristic, Kempe chain, Heawood conjecture, five-colour theorem, modularity theorem, Diophantine equation, Galois representation, infinite descent, Pythagorean triple, modular form, Sophie Germain prime, ideal theory, arithmetic geometry, Mordell–Weil theorem, Fermat's Last Theorem, torus, Weierstrass equation, L-function, Birch and Swinnerton-Dyer conjecture, algebraic curve, elliptic-curve cryptography, Galois group, field extension, solvable group, Abel–Ruffini theorem, abstract algebra, automorphism, normal subgroup, symmetric group, finite field, ruler-and-compass construction, polynomial, Galois theorem, icosahedral symmetry, Bring radical, alternating group, quartic equation, cubic equation, elliptic modular function, quadratic formula, juxtaposition, phraseology, lexicography, corpus linguistics, concordance, colligate, n-gram, co-occurrence, Torah, Zabur, injeel, Quran, Abrahamic, scripture, prophethood, law, Tawrah, Psalms, hymnody, veil, apocalypse, disclosure, gnosis, inspiration, evangel, spell, testament, parable, polytope, polygon, noperthedron, dodecahedron, tetrahedron, convexity, crystallography, convex, polyhedron, optimisation, concavity, hull, optics, hyperplane, analysis, example, falsification, refutation, conjecture, proof, deduction, icosahedron, pentagon, Plato, quasicrystal, incentre, incircle, concyclic, nine-point circle, circle of Apollonius, Euclidean geometry, semiperimeter, tangential polygon, circumcircle, dulcet, euphony, resonant, melodious, lyrical, cacophony, mellisonant, fluent, legato, soothing, euphonious, symphony, liaison, sonority, baritone, Logos, prohairesis, oikeiosis, cosmopolitanism, ethics, toponymy, Taumata Hill, koauau, Maori, agglomeration, New Zealand, demography, municipality, Great Plains, Nebraska, census, ghost town, civics, mycelium, chitin, septum, mycology, rhizosphere, fungi, chiton, chitosan, hyphae, cellulose, exoskeleton, arthropod, biochemistry, septate, partition, pore, mutualism, rhizome, arbuscule, forest, biosphere, microbiome, pedology, exudate, phyllosphere, sporocarp, anastomosis, saprotroph, network, basidiocarp, ascocarp, pericarp, truffle, gill, anastomotic, stoma, collateral, braided, vasculature, bifurcation, geomorphology, autotroph, heterotroph, decomposer, lignin, sepsis, mycoremediation, sclera, ergot, sclerosis, perennation, Grand Canyon, travertine, logistics, Arizona, karst, canyon, medial triangle, Morley's theorem, centroid, orthocentre, cevian, Euler line, Feuerbach point, The Third Triangle, pi, infinite product, calculus, Stirling's approximation, Euler's formula, series, interpolation, factorial, pragmatism, praxis, quietism, otium, wu wei, abulia, ataractic, apragmatism, Epicureanism, Pyrrhonism, otiose, negotiate, villa, Cicero, humanism, practice, theory, agency, Aristotle, poiesis, empiricism, pragmatic, instrumentalism, fallibilism, Peirce, utility, exuviae, Mencken, metamorphosis, ecdysiast, ecdysone, cuticle, slough, entomology, fossil, shell, vestige, neologise, coinage, hapax, euphemistic, orthophemism, periphrasis, taboo, bourgeoisie, burgher, borough, proletariat, mercantile, capitalism, bohemian, gentrification, sociology, bourgeois, burgess, guild, commune, charter, citizenship, Hanseatic, industrialisation, class, revolution, proletarian, labour, union, history, bohemianism, counterculture, modernism, nonconformist, studio, dimension, hypersphere, spacetime, Calabi-Yau manifold, cross-section, string theory, brane, Flatland (1884), mirror symmetry, supersymmetry, Ricci curvature, complex numbers, octonion, algebra, rotation, Hamilton, gimbal lock, Lie group, non-commutative, division algebra, M-theory, quantum gravity, quaternions, Fano plane, non-associative, E8 lattice, diffraction, interference, wave optics, Fresnel, light, photon, Huygens' principle, amphigory, solecism, Rabelais, galimatias, parody, poetics, turgid, grandiloquence, verbosity, conciseness, gibber, loquacity, aphasia, garrulous, linguistics, erotema, invective, apoplexy, plectrum, reproof, epiplexis, question, erotetic, trope, hypophora, prolepsis, rebuttal, Socrates, perplexity, inveigh, vituperation, diatribe, philippic, polemic, panegyric, middle voice, conjugation, Latin, deposition, deponent, Sanskrit, Greek, inflect, declension, lemma, conjugate, paradigmatic, model, archetype, Thomas Kuhn, mens rea, actus reus, culpability, innocent, noxious, intent, tort, Roman law, embargo, sanctions, extraterritoriality, geopolitics, international law, statute, Cuba, condottiere, halberdier, pikeman, knight, freebooter, pike, gambling, infantry, lansquenet, conduct, duke, Machiavelli, patronage, merchant, commerce, soldier, contract, ratfink, quisling, renegade, defector, apostate, betrayal, allegiance, weathervane, sycophant, traitor, collaborator, fifth columnist, treason, espionage, occupation, sycophancy, flatterer, toady, informer, obsequious, phantom, parasite, Athens, renege, negate, outlaw, maverick, rebel, deny, vagabond, fugitive, deserter, Psalter, extravagant, runagate, nomad, picaresque, refugee, subterfuge, centrifugal, extradition, evasion, transience, absconder, recondite, evade, flee, embezzle, bail, truancy, shirker, absentee, idler, hooky, education, exacerbate, mitigator, extenuate, grievance, provocation, sentencing, irritant, exacerbation, acerbic, acrimony, aggravators, intensify, acid, provoke, escalate, pathology, grave, guru, auctoritas, pietas, mitigate, palliate, buffer, extenuating, attenuate, tenuous, thin, excuse, prosopography, kinship, genealogy, biography, affine, affigraphy, consanguinity, rapport, chemistry, historiography, prosopopoeia, consanguineous, sanguine, lineage, ancestry, genetics, inheritance, cartographer, chart, topography, navigation, projection, compass, atlas, geodesy, locus, inversion, circle, harmonic division, conic section, bipolar coordinates, Apollonius, otearai, washlet, privy, lavatory, bento, sanitation, Japan, hygiene, lave, laundry, benjo, monastery, basin, private, privacy, privilege, privity, outhouse, garderobe, council, sanitary, sane, sewerage, public health, infrastructure, cholera, hygienic, panacea, cleanliness, antisepsis, health, Asclepius, chaise, phaeton, brougham, gig, carriage, sedan, transport, coach, chair, cathedral, shandrydan, shay, landau, Helios, chariot, cabriolet, coupé, rattletrap, clunker, automobile, sapience, sapient, noetic, epistemophilia, logophile, intellect, attraction, psychology, nous, noosphere, sapiosexual, phenomenology, reason, cognition, scholarship, literature, pedantry, bibliophile, diction, wordplay, perspicacity, sagacity, nimble, cleverness, nimblewit, insight, spectacle, sagacious, seek, riposte, badinage, retort, conversation, epigram, part, acute, edge, dissimulation, mask, dental, emotion, person, personality, personify, eccedentesiast, theatre, dissimulate, simulation, face, surface, frontage, appearance, osculation, basiate, desiderium, affection, longing, romance, orectic, tenderness, Catullus, osculate, basorexia, oral, curvature, tangent, Leibniz, orifice, desire, desideratum, consider, basiation, kiss, yearn, wistfulness, chagrin, vexation, disappointment, exasperation, frustration, blend, hangry, pissapointed, Carroll, chagrined, mortification, shagreen, annoyance, Balzac, vex, vexatious, irritation, disenchant, enchantment, disillusionment, incantation, chant, Weber, modernity, transcendental number, algebraic independence, Euler's identity, Lindemann-Weierstrass, exponential, doctrine, apostle, pupil, mentor, doctrinal, apprenticeship, comprehend, disciple, journeyman, craft, skill, doctor, principle, creed, document, vow, devote, devout, votive, vote, religion, mentorship, admonish, mind, teacher, guidance, apostolic, epistle, emissary, envoy, missionary, herald, advocate, emit, mission, diplomat, ambassador, legate, epistolary, letter, correspondence, missive, scroll, Horace, dispatch, evangelical, gospel, angel, preacher, champion, forerunner, omen, precursor, follow, supporter, adhere, adhesion, coherent, loyalty, retain, retainer, entourage, cortege, escort, suite, attendance, tenant, party, participant, partisanship, guerrilla, faction, partial, politics, votary, aficionado, enthusiast, passion, culture, assistant, protect, sponsorship, toga, beginner, epiphyte, initiate, convert, adjutant, adjuvant, aid, colleague, deputy, successor, attend, tend, steward, concomitant, service, congregation, aggregate, egregious, assembly, worship, community, extrovert, flock, lay, layman, clergy, people, populace, communicate, common, sharing, fellow, fee, companionship, economy, neighbour, district, cadastral, county, neighbourhood, vest, vestment, invest, sacristy, committee, wardrobe, democracy, diocesan, bishopric, province, administration, inhabitant, resident, citizen, interior, native, dweller, naturalisation, pharisaical, Essene, rabbi, sanctimonious, Mishnah, legalism, scribe, Zadok, priesthood, Temple, Josephus.
 - American spelling: popularized → popularised, serialized → serialised, topicalized → topicalised, skepticism → scepticism, systematized → systematised, organizing → organising, categorized → categorised, stigmatized → stigmatised, finalizing → finalising, organization → organisation, standardized → standardised, optimization → optimisation, summarized → summarised, behavioral → behavioural, recognizing → recognising, organizations → organisations, randomization → randomisation, optimize → optimise, recognize → recognise, realize → realise, penalizing → penalising, analyzing → analysing, symbolized → symbolised, harmonizing → harmonising, memorization → memorisation, characterized → characterised, traveler → traveller, demeanor → demeanour, center → centre, artifacts → artefacts, armor → armour, percent → per cent, revolutionizing → revolutionising, harmonizer → harmoniser, skeptical → sceptical, gray → grey, internalized → internalised, synthesizing → synthesising, memorized → memorised, parameterized → parameterised, behavior → behaviour, color → colour, analyze → analyse, vapor → vapour, willful → wilful, labor → labour, harmonizes → harmonises, harmonize → harmonise, normalize → normalise, centered → centred, initialize → initialise, sanitizer → sanitiser, generalized → generalised, localized → localised, paralyzing → paralysing, rumor → rumour, satirized → satirised, skeptic → sceptic, symbolizing → symbolising, splendor → splendour, traumatized → traumatised, centers → centres, initialization → initialisation, immortalized → immortalised, urbanization → urbanisation, fueled → fuelled, idealized → idealised, humor → humour, colored → coloured, harbor → harbour, rigor → rigour, travelers → travellers, emphasizing → emphasising, distill → distil, artifact → artefact, honor → honour, organized → organised, modeled → modelled, edema → oedema, aggrandize → aggrandise, aging → ageing, baptized → baptised, neighborhood → neighbourhood, denization → denisation.
 - Capitals that are not names (make them lowercase): Llivia, Brooks's law, Parkinson's law, Hofstadter's law, Chesterton's fence, Peter principle, Goodhart's law, Pareto principle, Dunning-Kruger effect, Occam's razor, Hanlon's razor, Hick's law, Brunelleschi, Winsome-Magnetism, Warm-Hospitality, Cool-Formality, Rebarbative, Thorny-Hostility, Chilling-Aversion, Repellent-Stench, Harrowing-Dread, Visceral-Abhorrence, Paper-Thin-Fragile, Leaky-Sieve, Timber-Planked, Ironclad, Riveted-Steel-Hull, Battleship-Citadel, Diamond-Aegis, Adamantine-Vault, Indestructible-Cosmos, Jarring-Collision, Skewed-Mismatch, Rough-Approximation, Congruent, Isometric-Fit, Rogerian-Authenticity, Modular-Equivalence, Pythagorean-Proportion, Universal-Isomorphism, Cold-Disenchantment, Flat-Prosaic-Scan, Mild-Intrigue, Ensorcell, Spellbound-Rapture, Siren-Cadence, Orphic-Trance, Merlin-Glamour, Cosmic-Enchantment, Rigid-Teleprompter-Script, Rehearsed-Recitation, Outline-Guided-Talk, Extemporaneous, Jazz-Improvisation, Ciceronian-Reply, Lightning-Repartee, Kairotic-Flow, Pure-Spontaneous-Creation, Alberti-Concinnitas, Classical-Symmetry, Slight-Asymmetry, Inconcinnous, Jarring-Disproportion, Clunky-Mismatch, Grotesque-Warping, Structural-Collapse, Chaotic-Deformity, Laser-Coherence, Concentrated-Reservoir, Rising-Steam, Dissipate, Thinning-Mist, Scattered-Drift, Squandered-Fortune, Thermal-Equilibrium-Death, Absolute-Void-Dispersion, Pliant-Docility, Flexible-Accord, Steadfast-Grit, Pervicacious, Mulish-Obstinacy, Bullheaded-Defiance, Iron-Jawed-Lock, Fanatical-Rigidity, Immovable-Monolith, Cacophonous-Dissonance, Jarring-Tritone, Tentative-Truce, Concordant, Polyphonic-Choir, Corroborated-Truth, Sedimentary-Strata, Symphony-Of-Spheres, Cosmic-Unison, Escoffier-Mastery, Joyful-Kitchen-Flow, Recipe-Jitters, Mageirocophobia, Stove-Avoidance, Smoke-Alarm-Panic, Culinary-Paralysis, Kitchen-Banishment, Total-Nourishment-Dread, Adam-Naming-Mastery, Confident-Nomenclature, Tip-Of-Tongue-Pause, Nomatophobia, Euphemistic-Dodge, Taboo-Whisper, Blank-Name-Panic, Anonymity-Retreat, Total-Unnaming-Silence, Epicurean-Ataraxia, Calm-Equanimity, Watchful-Prudence, Panphobia, Pervasive-Alarm, Wild-Panic, Catastrophic-Dread, Paralyzing-Terror, Total-Existential-Collapse, Olympian-Zeus-Beard-Reverence, Pogonotrophy-Pride, Clean-Shaven-Preference, Pogonophobia, Whisker-Recoil, Razor-Mandate, Facial-Hair-Panic, Barber-Shop-Flight, Total-Follical-Terror, Boundless-Philosophia, Joyful-Curiosity, Textbook-Hesitation, Sophophobia, Book-Slam-Avoidance, Misology-Cynicism, Willful-Ignorance, Book-Burning-Zeal, Total-Obscurantist-Night, Sure-Footed-Alpine-Stride, Brisk-Morning-Walk, Wobbly-First-Step, Stasibasiphobia, Banister-Clutch, Threshold-Freeze, Knees-Buckling-Dread, Horizontal-Prostration, Stone-Pillar-Immobility, Boundless-Open-Sky, Peaceful-Epitaph-Reflection, Twilight-Churchyard-Chill, Taphephobia, Safety-Coffin-Bell, Claustrophobic-Gasp, Premature-Internment, Sealed-Catacomb-Panic, Subterranean-Suffocation, Effortless-Gallantry, Warm-Conversational-Poise, Rosy-Cheeked-Shyness, Venustraphobia, Tongue-Tied-Stammer, Across-Street-Detour, Sweating-Vertigo, Blindfolded-Retreat, Total-Social-Paralysis, Golden-Heliotropism, Daffodil-Delight, Amber-Squint, Xanthophobia, Quarantine-Flag-Recoil, Neon-Glare-Migraine, Saffron-Vertigo, Monochrome-Sanctuary, Total-Chromatic-Terror, Naturalist-Wonder, Garden-Mole-Amusement, Fresh-Soil-Mound-Frown, Zemmiophobia, Lawn-Tunnel-Panic, Spade-Brandishing-Frenzy, Subterranean-Scratch-Terror, Concrete-Floor-Fortress, Total-Earth-Floor-Dread, Blind-Hearsay, Doxastic-Opinion, Plausible-Hypothesis, Epistemic, Warranted-Justification, Scientific-Episteme, Apodictic-Demonstration, Transcendent-Gnosis, Omniscient-Truth, Blind-Literalism, Isolated-Word-Lookup, Context-Clue-Scan, Hermeneutic, Part-Whole-Spiral, Fusion-Of-Horizons, Polyglot-Translation, Hermes-Threshold-Mastery, Universal-Logos-Communion, Accidental-Triviality, Surface-Attribute, Functional-Trait, Quiddity, Aristotelian-Ousia, Platonic-Archetype, Alchemical-Quintessence, Pure-Noumenal-Form, Absolute-Essential-Being, Interchangeable-Number, Generic-Specimen, Distinct-Fingerprint, Haecceity, Hopkins-Inscape, Scotist-Individuation, Irreplaceable-Soul, Unrepeatable-Moment, Absolute-Thisness-Presence, Abrupt-Cold-Drop, Title-Card-Only, Brief-Foreword, Prolegomenon, Wolfian-Apparatus, Kantian-Prolegomena, Master-Blueprint-Canon, Architectural-Genesis, Primordial-Logos-Prologue, Laser-Straight-Line, Gentle-River-Bend, Woodland-Switchback, Anfractuous, Serpentine-Canyon, Cretan-Labyrinth, Cerebral-Sulci-Fold, Mandelbrot-Coastline, Infinite-Fractal-Spiral, Smug-Dogmatism, Unexamined-Habit, First-Question-Ripple, Aporia, Torpedo-Fish-Numbness, Dialectic-Crucible, Threshold-Breakthrough, Euporia-Clear-Passage, Luminous-Wisdom-Dawn, Kempe chain, Pythagorean triple, Diophantine equation, Fermat's Last Theorem, Galois representation, Mordell–Weil theorem, Galois group, Galois theorem, Abel–Ruffini theorem, Bring radical, Abrahamic, Torah, Tawrah, Zabur, Quran, Psalms, Plato, Euclidean geometry, Conway's circle theorem, Logos, Stoic laws and the five principles, Stoicism, New Zealand, Maori, Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu, Taumata Hill, Great Plains, Nebraska, Monowi, Nebraska, Arizona, Grand Canyon, Supai, Arizona, The Third Triangle, Morley's theorem, Euler line, Wallis product, Stirling's approximation, Euler's formula, Pyrrhonism, Epicureanism, Aristotle, Hanseatic, Flatland (1884), Calabi-Yau manifold, Lie group, M-theory, Fano plane, E8 lattice, Huygens' principle, Arago spot, Fresnel, Socrates, Latin, Sanskrit, Greek, Thomas Kuhn, Roman law, Cuba, Helms-Burton Act, Renaissance, Machiavelli, Athens, Psalter, Circle of Apollonius, Japan, Asclepius, Helios, Catullus, Leibniz, Balzac, Weber, Euler's identity, Schanuel's conjecture, Horace, Mishnah, Essene, Sadducee, Pharisee, Zadok, Josephus.
 
@@ -918,7 +881,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 20.md`, entry 250.
 - Already in the library as "ludification": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (5).
-- Links to words with no entry yet: ludificatory, ludicrous, prelude, mockery, hoax, jest, subterfuge, seriousness, teasing, fraud, duplicity, treachery.
+- Links to words with no entry yet: ludificatory, ludicrous, prelude, mockery, hoax, jest, subterfuge, seriousness, teasing, fraud, treachery.
 
 ## purse-master (r09d5b6839e4f6d9a977dae56682dc648)
 Ready to tick.
@@ -1073,13 +1036,6 @@ From `funnel/inbox/Funnel-Inbox 22.md`, entry 7.
 - The word is not at (7) in its continuum: (8).
 - Links to words with no entry yet: force, fortress, acquiescence, patience, invincibility.
 
-## equanimity (r63f199d20093a13cccc823f132019d65)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 22.md`, entry 8.
-- Already in the library as "equanimity": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- The word is not at (7) in its continuum: (11).
-- Links to words with no entry yet: magnanimity, acquiescence, patience, invincibility.
-
 ## zeitgeist (r72183ee885327821d5bc40309e16006b)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 22.md`, entry 13.
@@ -1151,15 +1107,6 @@ From `funnel/inbox/Funnel-Inbox 22.md`, entry 51.
 - Missing sections: part of speech.
 - The word is not at (7) in its continuum: (5).
 - Links to words with no entry yet: pendulum, ponder, sublimity.
-
-## finesse (rb1d03641360478aefd5999695e1d0a17)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 22.md`, entry 52.
-- Already in the library as "finesse": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Missing sections: part of speech.
-- The word is not at (7) in its continuum: (8).
-- Links to words with no entry yet: tact, subtlety, deft, sublimity.
-- American spelling: analyze → analyse.
 
 ## indigenous (ra029d0599cb74928e9d74cfcccd43530)
 Ready to tick.
@@ -1329,7 +1276,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 24.md`, entry 13.
 - Already in the library as "acedia": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (3).
-- Links to words with no entry yet: accidie, sloth, burnout, pathos.
+- Links to words with no entry yet: accidie, sloth, pathos.
 
 ## grandiloquent (r6cc8b2d6e143af37171e1a07461666b8)
 Ready to tick.
@@ -1427,7 +1374,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 24.md`, entry 54.
 - Already in the library as "pleonasm": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (5).
-- Links to words with no entry yet: plus, plural, plenty, redundancy, verbosity.
+- Links to words with no entry yet: plural, plenty, redundancy, verbosity.
 
 ## tautology (r6ebbc1029416585b596a199d835c2f53)
 Ready to tick.
@@ -1524,13 +1471,6 @@ From `funnel/inbox/Funnel-Inbox 24.md`, entry 93.
 - The word is not at (7) in its continuum: (5).
 - Links to words with no entry yet: rainbow, refraction, albedo, squall, daylight, crepuscular, nimbus.
 
-## ellipsis (rd52f0c39d0c8c6bb8e018cfdcc6f7753)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 24.md`, entry 98.
-- Already in the library as "ellipsis": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- The word is not at (7) in its continuum: (1).
-- Links to words with no entry yet: ellipse, omission, punctuation, silence, subtext.
-
 ## litotes (r6a3a9067aef68cf0d702fbefee0c4fba)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 24.md`, entry 99.
@@ -1609,13 +1549,6 @@ From `funnel/inbox/Funnel-Inbox 24.md`, entry 175.
 - Already in the library as "vanillin": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (5).
 - Links to words with no entry yet: lignin, aroma, phenol, pyrolysis, oak, caramelisation.
-
-## sanctuary (ra115d4f8889c88c55f2fa5e60e629096)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 24.md`, entry 183.
-- Already in the library as "sanctuary": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- The word is not at (7) in its continuum: (1).
-- Links to words with no entry yet: chancel, sacred, eucharist, adoration.
 
 ## nave (rb889ba158834da41591737c657900412)
 Ready to tick.
@@ -2236,21 +2169,6 @@ From `funnel/inbox/Funnel-Inbox 26.md`, entry 135.
 - Links to words with no entry yet: imagination, Debussy, Rousseau, psychology, French, etymology.
 - Capitals that are not names (make them lowercase): Debussy, Rousseau, French.
 
-## elegy (rda094e7184db9082f0160e05aa29d3bf)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 26.md`, entry 138.
-- Already in the library as "elegy": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: elegiac, elegist, lament, remembrance, literature, Greek.
-- American spelling: gray → grey.
-- Capitals that are not names (make them lowercase): Greek.
-
-## autonomy (r54bed6598a9132970a97ae4c868a34d5)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 26.md`, entry 143.
-- Already in the library as "autonomy": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: autonomous, economy, self-government, freedom, ethics, Kant, Greek, politics.
-- Capitals that are not names (make them lowercase): Kant, Greek, Stoicism.
-
 ## Stoicism (rfd8621191154ab01c1e95683af308894)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 26.md`, entry 144.
@@ -2263,13 +2181,6 @@ Ready to tick.
 From `funnel/inbox/Funnel-Inbox 26.md`, entry 152.
 - Already in the library as "onomatopoeia": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Links to words with no entry yet: onomatopoeic, poem, synonym, sound, linguistics, Greek.
-- Capitals that are not names (make them lowercase): Greek.
-
-## chthonic (r99d3c4f816a58d9ce8307fd0ef96e31a)
-Ready to tick.
-From `funnel/inbox/Funnel-Inbox 26.md`, entry 153.
-- Already in the library as "chthonic": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: chthonian, chameleon, earth, mythology, geology, Greek, etymology.
 - Capitals that are not names (make them lowercase): Greek.
 
 ## humus (r95f3f084048fd6441535c4922ecfe009)
@@ -2354,23 +2265,286 @@ From `funnel/inbox/Funnel-Inbox 26.md`, entry 234.
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 26.md`, entry 241.
 - Already in the library as "tacenda": tick it to replace the library copy, or tick its discard line to throw this upload away.
-- Links to words with no entry yet: tacit, arcana, discretion, taboo, silence, diplomacy.
+- Links to words with no entry yet: tacit, discretion, taboo, silence, diplomacy.
 
 ## grumbletonian (rd8f2750f4add2cfad78c5c61b9c05f7f)
 Ready to tick.
 From `funnel/inbox/Funnel-Inbox 26.md`, entry 244.
 - Already in the library as "grumbletonian": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - Missing sections: part of speech.
-- Links to words with no entry yet: grouser, malcontent, kvetch, querulous, churlish, pettifogger, lampoon, Whig, whinger.
+- Links to words with no entry yet: kvetch, churlish, pettifogger, lampoon, Whig, whinger.
 - American spelling: skeptical → sceptical.
 - Capitals that are not names (make them lowercase): Whig.
+
+## taciturn (r5142cd6a6db4d2fe8f989420ea5e52ea)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 19.
+- Already in the library as "taciturn": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (3).
+- Links to words with no entry yet: tacit, reserved, uncommunicative, contemplative, pithy, silence, discretion, taboo.
+
+## pejoration (rfc84f3bdae7330f32e2c18520af2825b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 24.
+- Already in the library as "pejoration": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (13).
+- Links to words with no entry yet: pejorative, amelioration, etymology, impair, semantic drift, diachronic, lexicography, obliging, fussy, bureaucratic.
+
+## scoundrel (r26155a8226ca774ba86175b576b90f9b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 28.
+- Already in the library as "scoundrel": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (8).
+- Links to words with no entry yet: knave, rogue, villain, bounder, rascal.
+
+## self-reliance (rac1803158912b8b0d0a4c2d08910dc9f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 36.
+- Already in the library as "self-reliance": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (2).
+- Links to words with no entry yet: selfhood, self-sufficiency, agency.
+
+## equanimity (r00a6ebcf592942a1f99852d4f1ae0238)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 37.
+- Already in the library as "equanimity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: composure, magnanimous, unanimous, calm, selfhood.
+
+## deliverance (r7b00a481cfe2560f00d9273df9942c78)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 38.
+- Already in the library as "deliverance": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (11).
+- Links to words with no entry yet: liberation, release, deliver, rescue, redemption, selfhood.
+
+## malediction (r53559bd1f63adae64aa63717c5c8fead)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 54.
+- Already in the library as "malediction": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: anathema, diction, invective, execration, profanity, venting, hypoalgesia, echolalia, psycholinguistics.
+
+## perception (r4e5330eae26cfd63a0b7c6364534ba15)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 60.
+- Already in the library as "perception": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (10).
+- Links to words with no entry yet: perceive, cognition, impression, Gestalt, empiricism, sense.
+- Capitals that are not names (make them lowercase): Gestalt.
+
+## finesse (r631912526ddaa15c8d26cda127f2586c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 71.
+- Already in the library as "finesse": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- The word is not at (7) in its continuum: (8).
+- Links to words with no entry yet: fine, refine, tact, delicacy, craft.
+
+## lassitude (r2f6bad4e0d9ea1d14b9b7f49ddabdcaf)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 72.
+- Already in the library as "lassitude": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: weariness, fatigue, lethargy, late, listlessness, enervation, weary, fatigued, drained, spent.
+
+## inflection (rc4e2535e48cc207a7e83b09c172c7b14)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 81.
+- Already in the library as "inflection": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: modulation, flex, reflect, deflect, tint, shade, discernment, hermeneutics.
+
+## chiaroscuro (ra3e9fd51a68e387201f3f798bf3a260d)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 83.
+- Already in the library as "chiaroscuro": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (11).
+- Links to words with no entry yet: shade, clear, obscure, luminance, contrast, shadow, tint, discernment, hermeneutics.
+
+## sanctuary (r0ccdc30aa5c5168fcecb43d76be21ba8)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 97.
+- Already in the library as "sanctuary": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (11).
+- Links to words with no entry yet: sacred, saint, preserve, guest, clinic, hotel, medicine.
+
+## cordial (rd2fb511f0f38f7437f5079e591a886c9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 98.
+- Already in the library as "cordial": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- The word is not at (7) in its continuum: (2).
+- Links to words with no entry yet: cordiality, warm, heart, courage, accord, genial, guest, habitable.
+
+## sanctify (rf61093bd618c440d1c980f73a214825b)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 110.
+- Already in the library as "sanctify": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: sacred, bless, saint, purify, revere, allhallows, desecrate.
+
+## venerate (r819d67c4c2b857e8ac2196ce37a90a96)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 112.
+- Already in the library as "venerate": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (8).
+- Links to words with no entry yet: revere, esteem, win, wish, bless, allhallows, desecrate.
+
+## sacrosanct (r81adaf79c2ae06ee9cf608878f9ee6d5)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 113.
+- Already in the library as "sacrosanct": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (10).
+- Links to words with no entry yet: sacred, untouchable, principle, bless, revere, allhallows, desecrate.
+
+## stygian (r4315871d9a55d4db0ec9eeb607ac95b1)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 115.
+- Already in the library as "stygian": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: pitch-dark, Styx, stygofauna, gloomy, mythology, shadowy.
+- Capitals that are not names (make them lowercase): Styx.
+
+## meddle (re6e60da6a024f5a78c38d91b18563ddf)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 125.
+- Already in the library as "meddle": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Links to words with no entry yet: interfere, mix, medley, mêlée.
+
+## aposiopesis (r8607d7002596b5e6f331b0e00d02d2ab)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 136.
+- Already in the library as "aposiopesis": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (4).
+- Links to words with no entry yet: silence, em-dash.
+
+## abyssal (r23bdf31234fad00df56d3712f9f833d4)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 142.
+- Already in the library as "abyssal": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (8).
+- Links to words with no entry yet: abyss, hadal, benthic, unfathomable, bathymetry, bathysphere, aphotic, shadowy.
+
+## chthonic (rd81be1423da43aee0ae2dae48507cefc)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 143.
+- Already in the library as "chthonic": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (11).
+- Links to words with no entry yet: underworld, human, humble, chameleon, shadowy.
+
+## ellipsis (rdd7c59d5c610a90285fab3893284385e)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 144.
+- Already in the library as "ellipsis": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (1).
+- Links to words with no entry yet: omission, elision, ellipse, eclipse, relic, relinquish.
+
+## syntax (rca0df7ad50b7825895fe9a5c1b14564f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 146.
+- Already in the library as "syntax": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (13).
+- Links to words with no entry yet: syntactic, tactics, parataxis.
+- American spelling: colorless → colourless.
+
+## rhetoric (r650e0203aa93464aad63b7cb92794a29)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 147.
+- Already in the library as "rhetoric": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (15).
+- Links to words with no entry yet: word.
+
+## elegy (rb539ce455386d90e32eb68bd47a4fff9)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 151.
+- Already in the library as "elegy": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (10).
+- Links to words with no entry yet: elegiac, lament, memorial, chronicle, biography, archive, legacy.
+- American spelling: gray → grey.
+
+## obligation (rdc36ebd5bc860ea1f30363237da374d3)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 153.
+- Already in the library as "obligation": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (8).
+- Links to words with no entry yet: obligatory, duty, commitment, ligament, gratitude, favour, courtesy, promise.
+
+## reciprocity (r057393c28741f94a6dfe46aa18a2765f)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 155.
+- Already in the library as "reciprocity": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (11).
+- Links to words with no entry yet: reciprocal, reciprocate, mutuality, gratitude, exchange, favour, courtesy, promise, duty.
+
+## autonomy (r977946f3bc7e9d09a2f4913e6038a253)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 171.
+- Already in the library as "autonomy": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (15).
+- Links to words with no entry yet: autonomous, agency, self-determination, economy.
+
+## influence (re50962299ed6c279e59f7a10c3aa5075)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 173.
+- Already in the library as "influence": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- Missing sections: part of speech.
+- Links to words with no entry yet: sway, fluent, fluid, confluence.
+
+## persuade (r8cd44e2884f2cb5c4dfcc82917355764)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 174.
+- Already in the library as "persuade": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (8).
+- Links to words with no entry yet: sweet.
+
+## intrude (r2a41eeefe52a1c5a4c9c2bb9927c7ca3)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 179.
+- Already in the library as "intrude": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (5).
+- Links to words with no entry yet: intrusion, obtrude, thrust, protrude, extrude.
+
+## officious (r867952c020b8e79c8d02b382b1487e1c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 180.
+- Already in the library as "officious": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (10).
+- Links to words with no entry yet: interfering, domineering, office, official, officiate.
+
+## boundary (rc66f6bd7a56e5adae65e386e6f1abf62)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 183.
+- Already in the library as "boundary": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (13).
+- Links to words with no entry yet: border, bound, boundless, privacy.
+
+## restraint (r6dda3b6b5ffb1d63473b552f31d54323)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 184.
+- Already in the library as "restraint": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (15).
+- Links to words with no entry yet: self-control, tact, restrain, strict, string, strain.
+
+## pluralism (r01dbb80c16f05f6e7ab9a192a8af8e8c)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 188.
+- Already in the library as "pluralism": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not in its own continuum line.
+- Links to words with no entry yet: diversity, coexistence, plural, plenty, scale.
+
+## majesty (rc43f2fd8a5db3a20eee7db42b3127d88)
+Ready to tick.
+From `funnel/inbox/Funnel-Inbox 27.md`, entry 192.
+- Already in the library as "majesty": tick it to replace the library copy, or tick its discard line to throw this upload away.
+- The word is not at (7) in its continuum: (9).
+- Links to words with no entry yet: grandeur, magnitude, magnanimous, master, sublime, scale.
 
 ## ataraxia (re5c2cb3f33c79884d75c06b0b634ab90)
 Ready to tick.
 From `funnel/inbox/Funnel-Index 16.md`, entry 36.
 - Already in the library as "ataraxia": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (6).
-- Links to words with no entry yet: ataractic, ataraxic, taraxis, epicureanism, aponia, turbulence, pause, composure.
+- Links to words with no entry yet: ataractic, ataraxic, taraxis, epicureanism, aponia, pause, composure.
 
 ## acatelepsy (rc302a1fda8f7dd88c26cbbc3102e617b)
 Ready to tick.
@@ -2385,7 +2559,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Index 16.md`, entry 75.
 - Already in the library as "zenosyne": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (6).
-- Links to words with no entry yet: zenosynic, mnemosyne, euphrosyne, temporality, mindfulness, moment, routine, presence, timelessness.
+- Links to words with no entry yet: zenosynic, mnemosyne, euphrosyne, temporality, mindfulness, moment, presence, timelessness.
 
 ## conviviality (r7cb03e05ff10c0011cbcf9dd80ce4af8)
 Ready to tick.
@@ -2406,7 +2580,7 @@ Ready to tick.
 From `funnel/inbox/Funnel-Index 16.md`, entry 123.
 - Already in the library as "momentum": tick it to replace the library copy, or tick its discard line to throw this upload away.
 - The word is not at (7) in its continuum: (6).
-- Links to words with no entry yet: momenta, momentous, momentary, moment, motion, move, shove, force, kinetic-energy, conservation-law, propulsion.
+- Links to words with no entry yet: momenta, momentous, momentary, moment, move, shove, force, kinetic-energy, conservation-law, propulsion.
 
 ## doyen (r82889cf22740de64fc342b05c67cf25c)
 Ready to tick.

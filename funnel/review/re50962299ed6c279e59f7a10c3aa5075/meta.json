@@ -1,0 +1,25 @@
+{
+  "id": "re50962299ed6c279e59f7a10c3aa5075",
+  "slug": "influence",
+  "title": "influence",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 172,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "influence"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sway, fluent, fluid, confluence"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "r4e5330eae26cfd63a0b7c6364534ba15",
+  "slug": "perception",
+  "title": "perception",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 59,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "perception"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(10)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "perceive, cognition, impression, Gestalt, empiricism, sense"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Gestalt"
+    }
+  ]
+}

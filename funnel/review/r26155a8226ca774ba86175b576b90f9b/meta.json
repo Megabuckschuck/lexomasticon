@@ -1,0 +1,25 @@
+{
+  "id": "r26155a8226ca774ba86175b576b90f9b",
+  "slug": "scoundrel",
+  "title": "scoundrel",
+  "source": "funnel/inbox/Funnel-Inbox 27.md",
+  "piece": 27,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "scoundrel"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "knave, rogue, villain, bounder, rascal"
+    }
+  ]
+}
