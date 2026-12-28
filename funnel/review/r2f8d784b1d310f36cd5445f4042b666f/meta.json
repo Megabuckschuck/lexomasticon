@@ -1,0 +1,30 @@
+{
+  "id": "r2f8d784b1d310f36cd5445f4042b666f",
+  "slug": "hound",
+  "title": "hound",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 8,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "hound"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "greyhound, bloodhound, dachshund, canophilia, dog, Grimm's Law, Old English, etymology, linguistics"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Grimm's Law, Old English"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r95f3f084048fd6441535c4922ecfe009",
+  "slug": "humus",
+  "title": "humus",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 155,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "humus"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "humic, human, humble, soil, pedology, Latin"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Latin"
+    }
+  ]
+}

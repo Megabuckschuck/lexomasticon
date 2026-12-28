@@ -1,0 +1,25 @@
+{
+  "id": "r5f53711d11d3a54e53fb303ca170b253",
+  "slug": "autarky",
+  "title": "autarky",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 65,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "autarky"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "autarkic, self-sufficiency, economics, trade, import, Greek"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Stoicism, Greek"
+    }
+  ]
+}

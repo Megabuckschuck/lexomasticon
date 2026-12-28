@@ -1,0 +1,30 @@
+{
+  "id": "r1085acee1ed4cdb226d3aa1c814c2a12",
+  "slug": "wasteheart",
+  "title": "wasteheart",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 54,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "wasteheart"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "heart, lament, Tudor, drama, etymology"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Tudor"
+    }
+  ]
+}

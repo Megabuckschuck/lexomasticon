@@ -1,0 +1,25 @@
+{
+  "id": "r7e4db3776ab6a2ed8ae67cf4dd674425",
+  "slug": "onomatopoeia",
+  "title": "onomatopoeia",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 151,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "onomatopoeia"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "onomatopoeic, poem, synonym, sound, linguistics, Greek"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Greek"
+    }
+  ]
+}

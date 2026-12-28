@@ -1,0 +1,25 @@
+{
+  "id": "r7d912d5aab7fbe54fbf7a430df888439",
+  "slug": "glabrous",
+  "title": "glabrous",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 38,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "glabrous"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "glabrescent, glad, glade, imberb, smooth, trichome, anatomy, Latin"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Latin"
+    }
+  ]
+}

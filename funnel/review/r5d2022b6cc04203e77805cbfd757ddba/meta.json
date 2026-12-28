@@ -1,0 +1,25 @@
+{
+  "id": "r5d2022b6cc04203e77805cbfd757ddba",
+  "slug": "susurrus",
+  "title": "susurrus",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 217,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "susurrus"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "susurration, susurrant, whisper, Virgil, Latin, swarm"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Virgil, Latin"
+    }
+  ]
+}

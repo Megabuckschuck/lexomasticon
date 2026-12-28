@@ -1,0 +1,25 @@
+{
+  "id": "r950232706720ef091212f461e74ef10e",
+  "slug": "tintinnabulation",
+  "title": "tintinnabulation",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 67,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "tintinnabulation"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tintinnabulary, bell, peal, Poe, Latin"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Poe, Latin"
+    }
+  ]
+}

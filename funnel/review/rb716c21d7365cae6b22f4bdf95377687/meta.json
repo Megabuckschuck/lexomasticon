@@ -1,0 +1,20 @@
+{
+  "id": "rb716c21d7365cae6b22f4bdf95377687",
+  "slug": "sonder",
+  "title": "sonder",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 168,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sonder"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wonder, empathy, compassion, crowd, psychology, etymology"
+    }
+  ]
+}

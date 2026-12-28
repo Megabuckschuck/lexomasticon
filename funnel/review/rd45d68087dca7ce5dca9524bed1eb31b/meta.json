@@ -1,0 +1,30 @@
+{
+  "id": "rd45d68087dca7ce5dca9524bed1eb31b",
+  "slug": "psammophile",
+  "title": "psammophile",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 62,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "psammophile"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "psammophilous, sand, beach, adaptation, Greek, etymology"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Greek"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "r910cd4fa70a1646e21afdb755b68d47f",
+  "slug": "brocade",
+  "title": "brocade",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 16,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "brocade"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "brocaded, broccoli, baldachined, jacquard, silk, textiles, Venice, history"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Venice"
+    }
+  ]
+}

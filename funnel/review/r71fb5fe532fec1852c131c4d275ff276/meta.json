@@ -1,0 +1,25 @@
+{
+  "id": "r71fb5fe532fec1852c131c4d275ff276",
+  "slug": "epiphany",
+  "title": "epiphany",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 3,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "epiphany"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(9)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "presence, insight, dawn, ontology, metaphysics"
+    }
+  ]
+}

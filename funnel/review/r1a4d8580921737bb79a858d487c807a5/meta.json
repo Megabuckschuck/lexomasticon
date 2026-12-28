@@ -1,0 +1,25 @@
+{
+  "id": "r1a4d8580921737bb79a858d487c807a5",
+  "slug": "velour",
+  "title": "velour",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 88,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "velour"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "velours, textiles, fabric, nap, theatre, French, etymology, villi"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "French"
+    }
+  ]
+}

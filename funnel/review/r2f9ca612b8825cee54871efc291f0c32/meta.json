@@ -19,7 +19,7 @@
     {
       "code": "linkWithoutEntry",
       "blocking": false,
-      "detail": "pitch, roll, rudder, heading, azimuth, gyroscope, aerodynamics, navigation, kinematics, physics"
+      "detail": "pitch, roll, rudder, heading, gyroscope, aerodynamics, navigation, kinematics, physics"
     },
     {
       "code": "americanSpelling",

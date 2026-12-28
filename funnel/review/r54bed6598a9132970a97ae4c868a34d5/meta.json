@@ -1,0 +1,25 @@
+{
+  "id": "r54bed6598a9132970a97ae4c868a34d5",
+  "slug": "autonomy",
+  "title": "autonomy",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 142,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "autonomy"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "autonomous, economy, self-government, freedom, ethics, Kant, Greek, politics"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Kant, Greek, Stoicism"
+    }
+  ]
+}

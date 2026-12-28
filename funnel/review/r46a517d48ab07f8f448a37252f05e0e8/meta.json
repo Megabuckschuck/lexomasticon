@@ -1,0 +1,30 @@
+{
+  "id": "r46a517d48ab07f8f448a37252f05e0e8",
+  "slug": "yield",
+  "title": "yield",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 118,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yield"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "guild, harvest, agriculture, finance, Geld, Old English, etymology"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Geld, Old English, Danegeld"
+    }
+  ]
+}

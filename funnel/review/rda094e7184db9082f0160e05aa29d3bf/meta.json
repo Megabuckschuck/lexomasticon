@@ -1,0 +1,30 @@
+{
+  "id": "rda094e7184db9082f0160e05aa29d3bf",
+  "slug": "elegy",
+  "title": "elegy",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 137,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "elegy"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "elegiac, elegist, lament, remembrance, literature, Greek"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "gray → grey"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Greek"
+    }
+  ]
+}

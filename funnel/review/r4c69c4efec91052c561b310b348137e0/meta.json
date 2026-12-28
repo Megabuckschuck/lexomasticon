@@ -1,0 +1,25 @@
+{
+  "id": "r4c69c4efec91052c561b310b348137e0",
+  "slug": "wanderlust",
+  "title": "wanderlust",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 169,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "wanderlust"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "travel, exploration, adventure, journey, German, etymology, listless"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "German"
+    }
+  ]
+}

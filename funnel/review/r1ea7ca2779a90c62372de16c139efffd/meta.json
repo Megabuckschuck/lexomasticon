@@ -1,0 +1,25 @@
+{
+  "id": "r1ea7ca2779a90c62372de16c139efffd",
+  "slug": "pismire",
+  "title": "pismire",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 108,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pismire"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ant, entomology, Chaucer, Shakespeare, insect, Old English, etymology"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Chaucer, Shakespeare, Old English"
+    }
+  ]
+}

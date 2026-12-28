@@ -78,6 +78,18 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - abaci
 - abacuses
 - arithmetic
+- belly
+- stomach (colloquial)
+- gut
+- tummy (informal)
+- opisthosoma (arachnids)
+- thorax (chest/middle tagma)
+- cranium
+- dorsum (back)
+- thorax
+- anatomy
+- abdominal
+- viscera
 - belly pain
 - stomach pain
 - gastralgia
@@ -90,15 +102,3 @@ Words your entries mention that have no entry yet. Write them in Copilot with fu
 - paroxysmal-colic-and-smooth-muscle-spasm
 - acute-visceral-distress
 - severe-griping-tormina
-- unrelenting-somatic-torment
-- abyssal-clinical-agony
-- abdominal
-- pain
-- visceral-pain
-- parietal-pain
-- beginner
-- pre-literate-wondering-child
-- diligent-journeyman-apprentice
-- competent-independent-practitioner
-- seasoned-scholarly-specialist
-- inventive-master-craftsman

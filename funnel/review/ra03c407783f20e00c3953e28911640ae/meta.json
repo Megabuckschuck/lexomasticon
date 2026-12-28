@@ -1,0 +1,25 @@
+{
+  "id": "ra03c407783f20e00c3953e28911640ae",
+  "slug": "verity",
+  "title": "verity",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 75,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "verity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "veritas, verify, very, truth, sincerity, epistemology, Chaucer, Latin, ethics"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Chaucer, Latin"
+    }
+  ]
+}

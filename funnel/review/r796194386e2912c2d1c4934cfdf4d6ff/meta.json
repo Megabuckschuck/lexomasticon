@@ -1,0 +1,30 @@
+{
+  "id": "r796194386e2912c2d1c4934cfdf4d6ff",
+  "slug": "nasal",
+  "title": "nasal",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 233,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "nasal"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nasally, nasalise, nasality, nose, resonance, Latin, etymology, nostril, anatomy"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Latin"
+    }
+  ]
+}

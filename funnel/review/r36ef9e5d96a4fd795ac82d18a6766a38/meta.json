@@ -1,0 +1,25 @@
+{
+  "id": "r36ef9e5d96a4fd795ac82d18a6766a38",
+  "slug": "harbinger",
+  "title": "harbinger",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 125,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "harbinger"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "forerunner, herald, messenger, spring, epenthesis, literature, etymology"
+    }
+  ]
+}

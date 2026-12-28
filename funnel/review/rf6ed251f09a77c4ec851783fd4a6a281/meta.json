@@ -1,0 +1,25 @@
+{
+  "id": "rf6ed251f09a77c4ec851783fd4a6a281",
+  "slug": "persuasion",
+  "title": "persuasion",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 28,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "persuasion"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "persuasive, dispersuade, ethos, logos, Jane Austen, Latin"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Jane Austen, Latin"
+    }
+  ]
+}

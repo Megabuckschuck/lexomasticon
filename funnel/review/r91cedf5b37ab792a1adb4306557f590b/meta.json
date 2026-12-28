@@ -1,0 +1,25 @@
+{
+  "id": "r91cedf5b37ab792a1adb4306557f590b",
+  "slug": "raiker",
+  "title": "raiker",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 51,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "raiker"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "raik, Old Norse, traveller, nomad, history, etymology"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Scots, Old Norse"
+    }
+  ]
+}

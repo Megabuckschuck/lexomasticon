@@ -1,0 +1,30 @@
+{
+  "id": "rfe89b321d3b09c901fddaeb1eccffc57",
+  "slug": "transient",
+  "title": "transient",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 159,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "transient"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "transience, transiently, physics, Latin"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Latin"
+    }
+  ]
+}

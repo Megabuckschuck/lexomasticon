@@ -1,0 +1,25 @@
+{
+  "id": "ra119b09be32e9adcd51fcafa5bd97a1f",
+  "slug": "ciborium",
+  "title": "ciborium",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 15,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "ciborium"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ciboria, baldachined, lotus, Greek"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Greek"
+    }
+  ]
+}

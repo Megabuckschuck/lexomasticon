@@ -1,0 +1,25 @@
+{
+  "id": "r3292b3de43398ac32b2680da38407908",
+  "slug": "gait",
+  "title": "gait",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 212,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gait"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gaited, stride, walk, biomechanics, locomotion, Muybridge, Old Norse, etymology"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Muybridge, Old Norse, Scots"
+    }
+  ]
+}

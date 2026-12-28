@@ -1,0 +1,25 @@
+{
+  "id": "r48d23afe1c190c9a8c68f147ebcdd7fc",
+  "slug": "fernweh",
+  "title": "fernweh",
+  "source": "funnel/inbox/Funnel-Inbox 26.md",
+  "piece": 176,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fernweh"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "far, woe, longing, travel, horizon, German, etymology"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "German"
+    }
+  ]
+}
