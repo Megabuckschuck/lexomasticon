@@ -1,61 +1,64 @@
 ## onomatopoeia
 
-*noun* · (poetics, acoustic linguistics, Greek *onomatopoiía* & sound symbolism) · /ˌɒn.əˌmæt.əˈpiː.ə/ · 12 letters · Poetics, Acoustic Linguistics & Classical Greek Philology / The Formation or Use of Words Whose Phonetic Sound Imitates, Echoes, or Suggests the Sound They Describe (*Yawp*, *Yelp*, *Whoop*, *Squawk*, *Yowl*) · Continuum Seed
+*noun* · (formation of a word from a sound associated with what is named, *tintinnabulation* linguistic mechanism, Greek *onomatopoiía* < *ónoma* "name" + *poieîn* "to make") · /ˌɒn.əˌmæt.əˈpiː.ə/ · 12 letters · Linguistics, Poetics & Classical Greek / The Formation of a Word From a Sound Associated With What Is Named (Such as *Tintinnabulation*, *Sizzle*, or *Cuckoo*) — Exact Linguistic Device Powering *Tintinnabulation* (and Root Sibling of *Poésy*!) · Continuum Seed (4 of 4 for tintinnabulation)
 
 ### etymology
-Borrowed into **English in the mid-16th century** (attested **1550s** in Tudor rhetorical treatises) via Late Latin from **Ancient Greek *onomatopoiía* (*ὀνοματοποιία*)** = **"the making of a name or word (in imitation of a sound)"** (compounded from **ónoma** [genitive *onómatos*] = *"name, word"*, < Proto-Indo-European **\*h₁nómn̥** = *"name"*, exact Indo-European cousin to **name**, **noun**, **anonymous**, **pseudonym**, **synonym**, **renown**, and **nominate**! + **poieîn** = *"to make, create, compose"*, < PIE **\*kʷey-** = *"to pile up, build, create"*, exact cousin to **poet**, **poem**, **poetics**, and **pharmacopoeia**!). Opening the **4 fresh continuum seeds for yawp** (`onomatopoeia`, `phonaestheme`, `poetry`, `free-verse`), **onomatopoeia** is the master linguistic principle uniting **yawp**, **yelp**, **whoop**, **squawk**, and **yowl**!
+Borrowed into English in the **mid-16th century** (attested **1550s**) via **Late Latin *onomatopoeia*** directly from **Ancient Greek *onomatopoiía*** (ὀνοματοποιία) = **"the making of a name or word in imitation of a sound"**—compounded from two Classical Greek roots:
+1. **onomato-**: combining form of **Ancient Greek *ónoma, onómatos*** (ὄνομα, ὀνόματος) = *"name, word"* (rooted in **Proto-Indo-European *h₁nómn̥** = *"name"*, exact Indo-European root sibling of native English **name**, **noun**, **anonymous**, **synonym**, **antonym**, and **pseudonym**!).
+2. **-poeia**: from **Ancient Greek *poieîn*** (ποιεῖν) = *"to make, create, compose"* (exact root sibling of **poésy** [Item 27!], **poem**, **poet**, and **poetry**!).
+Closing **tintinnabulation**'s 4-card continuum by naming the **exact sound-imitating linguistic magic (*tin-tin!*) that created *tintinnābulum* and *tintinnabulation***—while bridging directly to **poésy**—**onomatopoeia** completes **tintinnabulation**!
 
 ### definitions
-* **Elementary Definition:** (Language, Poetry & Sound Effects) A **12-letter magic-sound word (from Ancient Greek *onomatopoiía* = *ónoma* "name" + *poieîn* "to make", cousin to *name* and *poem*!) naming words that actually sound like the noise they describe—like *yawp*, *yelp*, *whoop*, *squawk*, *yowl*, *splash*, *buzz*, and *sizzle*!**
-* **Standard Definition:** (Noun) The formation of a word from a sound associated with what is named (e.g., *cuckoo*, *sizzle*); the use of such words for rhetorical or dramatic effect.
-* **Advanced Definition:** **Phonological-semiotic and rhetorical-poetic noun (*onomatopoeia*, attested 1550s < Ancient Greek *onomatopoiía* < *ónoma* "name" [< PIE *\*h₁nómn̥*] + *poieîn* "to make" [< PIE *\*kʷey-*]) denoting direct acoustic iconicity between signifier phonology and auditory referent—ranging from primary lexicalized imitations (*yawp*, *buzz*, *cuckoo*) to secondary articulatory symbolism and literary sound-painting** (*acoustic linguistics, semiotics, poetics & classical Greek philology*).
-* **Lexomasticon Definition:** A brass tuning fork vibrating beside an open Greek-English lexicon, a comic-book sound-wave starburst, and a line of Walt Whitman's *Leaves of Grass*—celebrating the marriage of human speech sounds and the living acoustic world in twelve classical letters.
+* **Elementary Definition:** (Sound Words, Poetry & Words) A **12-letter sound-effect word (pronounced *on-uh-mat-uh-PEE-uh*, from Greek *onoma* "name" and *poiein* "to make", exact cousin to *name*, *poesy*, and *tintinnabulation*!)** for words whose spoken sound imitates the real-world noise they describe—like *splash*, *buzz*, *cuckoo*, *whisper*, and the *tin-tin* ringing inside *tintinnabulation***!**
+* **Standard Definition:** (Noun) The formation of a word from a sound associated with what is named (e.g. *cuckoo*, *sizzle*); the use of onomatopoeia for rhetorical or poetic effect.
+* **Advanced Definition:** **Iconic-phonaesthetic lexical-formation and poetic-trope noun (*onomatopoeia*, attested 1550s < Late Latin *onomatopoeia* < Ancient Greek *onomatopoiía* "name-making" < *ónoma, onómatos* "name" < PIE *h₁nómn̥*, cognate with *name* and *synonym* + *poieîn* "to make/create", cognate with *poésy* and *poem*; foundational mechanism of *tintinnabulation*)** bridging Saussurean *motivated vs. arbitrary sign* linguistics, acoustic-iconic ideophones, and prosodic sound-symbolism (*linguistic iconicity, classical rhetoric & Greek compounding*).
+* **Lexomasticon Definition:** A nineteenth-century Classical Greek rhetoric manual open to *onomatopoiía* beside Edgar Allan Poe's 1849 manuscript of *"The Bells"* and a brass tuning fork—celebrating sound-symbolism and creative naming in twelve Greek letters.
 
 ### usage examples
-* **Historical Usage:** Ancient Greek grammarians (including Dionysius Thrax) coined *onomatopoiía* to explain how early human words echoed thunder, birdsong, and rushing water.
-* **Commercial Usage:** Children's authors, poets, comic illustrators, and audio brand designers deploy *onomatopoeia* to make writing immediately vivid and memorable.
-* **Academic Usage:** Cognitive linguists studying *sound symbolism* show that *onomatopoeic* words are learned earlier by toddlers and often share cross-linguistic phonetic patterns.
-* **Lexomasticon Usage:** Within the continuum of your poetics, acoustic linguistics, and classical Greek philology suite, onomatopoeia sits at central fulcrum `(7)` between **yawp and phonaestheme** and **poetry and free-verse**!
+* **Historical Usage:** Borrowed in the 1550s from Ancient Greek *onomatopoiía* ("name-making", < *ónoma* + *poieîn*), *onomatopoeia* names the exact sound-imitating magic behind Latin *tintinnāre* (*tin-tin!*) and Edgar Allan Poe's *tintinnabulation*!
+* **Commercial Usage:** Poets, children's book authors, comic-book artists, and sound designers harness *onomatopoeia* to make stories leap off the page into the reader's ear.
+* **Academic Usage:** Etymologists love uniting both halves of *onomatopoeia* with everyday words: *onomat-* shares PIE *h₁nómn̥* with native *name* and *synonym*, while *-poeia* shares Greek *poieîn* ("to make") with *poésy*, *poem*, and *poet*!
+* **Lexomasticon Usage:** Continuum Seed **4 of 4** for **tintinnabulation**, closing the 4-card continuum (**tintinnabulum**, **campanology**, **carillon**, **onomatopoeia**) by naming the exact acoustic word-making device (**onomatopoeia**) behind **tintinnabulation** at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** on-uh-mat-uh-PEE-uh (Australian/British /ˌɒn.əˌmæt.əˈpiː.ə/) / ah-nuh-mat-uh-PEE-uh (General American /ˌɑː.nəˌmæt.əˈpiː.ə/)
-* **IPA:** /ˌɒn.əˌmæt.əˈpiː.ə/ (General American /ˌɑː.nəˌmæt.əˈpiː.ə/)
+* **Phonetic:** on-uh-mat-uh-PEE-uh (US ahn-uh-mat-uh-PEE-uh)
+* **IPA:** /ˌɒn.əˌmæt.əˈpiː.ə/ (Australian / British; US /ˌɑːn.əˌmæt̬.əˈpiː.ə/)
 * **Syllables:** on-o-mat-o-poe-ia (6 syllables)
-* **Primary Stress:** Fifth syllable (PEE)
+* **Primary Stress:** Fifth syllable (PEE), secondary on first (ON)
 
 ### lexical family
-* **Root:** PIE *\*h₁nómn̥* (name; cf. *name*, *noun*, *synonym*) → Greek *ónoma / onómatos* + PIE *\*kʷey-* (to make; cf. *poet*, *poem*) → Greek *poieîn* → Greek *onomatopoiía* → *onomatopoeia* (1550s)
-* **Family Group:** [[yawp]], [[phonaestheme]], [[poetry]], [[free-verse]], [[yelp]]
-* **Related Entries:** [[whoop]], [[squawk]], [[yowl]], [[phonetics]], [[rhetoric]]
-* **Family Theme:** Words sculpted directly out of the living sounds of nature and emotion (*onomatopoeia*).
+* **Root:** PIE *h₁nómn̥* (name) → Greek *ónoma, onómatos* (*name*, *synonym*, *anonymous*) + PIE *kʷey-* (to build/make) → Greek *poieîn* (*poésy*, *poem*, *poet*) → Greek *onomatopoiía* → Late Latin *onomatopoeia* → *onomatopoeia* (1550s)
+* **Family Group:** [[onomatopoeic]], [[poésy]], [[poem]], [[synonym]], [[tintinnabulation]]
+* **Related Entries:** [[phonaesthetics]], [[sound]], [[rhetoric]], [[linguistics]], [[Greek]]
+* **Family Theme:** Sound-imitating name-making (*onomatopoiía*), *tin-tin* bell resonance, and linguistic engine of *tintinnabulation* (*onomatopoeia*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -opoeia) pharmacopoeia, prosopopoeia
-* **Near Rhymes:** idea, Korea, panacea, spirea
+* **Exact Rhymes:** (in -opoeia) *pharmacopoeia*, *prosopopoeia*
+* **Near Rhymes:** idea, Korea, pizzeria
 
 ### synonyms
-sound symbolism, echoism, imitative word, acoustic iconicity, mimesis, sound-word
+echoism, sound-symbolism, imitative word-formation, ideophone (cross-linguistic)
 
 ### antonyms
-arbitrariness (Saussurean), abstraction, euphemism
+arbitrary sign, abstract coinage (non-imitative contrast)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Listening Closely to the Sounds of Nature & Everyday Life, Playful Joy in Language & Spelling (*O-N-O-M-A-T-O-P-O-E-I-A*), Classical Greek Root Mastery (*Name* + *Poem*)
-* **Associated Archetypes:** Ancient Greek Grammarian Naming *Onomatopoeia* from Birdsong & Thunder, Walt Whitman Weaving *Onomatopoeic* *Yawps* Through Free Verse, Primary Teacher Helping Children Discover *Onomatopoeia* in Picture Books
+* **Associated Traits:** Listening Closely to the Music & Sounds of the World Around Us—Turning Laughter, Birdsong & Bell Chimes Into Playful Language (*Onomatopoeia*)
+* **Associated Archetypes:** Poet Edgar Allan Poe Weaving Bell *Onomatopoeia* Into *"The Bells"* (1849), Greek Rhetorician Quintilian Analysing *Onomatopoeia* in 95 CE Rome
 
 ### search matches
-onomatopoeia, Ancient Greek onomatopoiia onoma poiein sound symbolism yawp etymology
+onomatopoeia onomatopoeic pharmacopoeia Ferdinand de Saussure etymology Greek onomatopoiia poesis tintinnabulation
 
 ### word-game metadata
 * **Scrabble Score:** 16 points (O-N-O-M-A-T-O-P-O-E-I-A)
 * **Letter Count:** 12
-* **Unique Letters:** 8 (a, e, i, m, n, o, p, t) — 7 vowels (`O, O, A, O, O, E, I, A` = 8 vowel letters!)
-* **Letter Breakdown:** O(4), N(1), M(1), A(2), T(1), P(1), E(1), I(1)
-* **Anagrams:** None (exact 12-letter Greek compound)
+* **Unique Letters:** 8 (a, e, i, m, n, o, p, t)
+* **Letter Breakdown:** O(4), A(2), N(1), M(1), T(1), P(1), E(1), I(1)
+* **Anagrams:** None (16-point 12-letter quadruple-O, double-A + M + P Greek linguistics & poetics noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -72,40 +75,40 @@ onomatopoeia, Ancient Greek onomatopoiia onoma poiein sound symbolism yawp etymo
 * **Italian:** onomatopea
 * **Portuguese:** onomatopeia
 * **Dutch:** onomatopee / klanknabootsing
-* **Russian:** ономатопея (onomatopeya) / звукоподражание
-* **Japanese:** 擬音語 (giongo) / オノマトペ (onomatope)
-* **Mandarin Chinese:** 拟声词 (nǐshēngcí) / 象声词
-* **Korean:** 의성어 (uiseongeo) / 의태어
-* **Arabic:** محاكاة صوتية (muḥākāh ṣawtiyya) / أونوماتوبيا
-* **Hindi:** ध्वन्यात्मकता (dhvanyātmakatā) / अनुकरणशब्द
+* **Russian:** ономатопея (onomatopeya — звукоподражание)
+* **Japanese:** 擬音語 (giongo — オノマトペ onomatope)
+* **Mandarin Chinese:** 拟声词 (nǐshēngcí — 象声词 xiàngshēngcí)
+* **Korean:** 의성어 (uiseongeo)
+* **Arabic:** محاكاة صوتية (muḥākāh ṣawtiyyah — أونوماتوبيا)
+* **Hindi:** ध्वन्यात्मक शब्द (dhvanyātmaka śabda — अनुकरणवाचक)
 * **Swedish:** onomatopoesi / ljudhärmande ord
-* **Norwegian:** onomatopoetikon / lydhermende ord
+* **Norwegian:** onomatopoetikon / lydord
 * **Danish:** onomatopoietikon / lydord
 * **Polish:** onomatopeja / wyraz dźwiękonaśladowczy
 * **Turkish:** yansıma sözcük / onomatope
 * **Greek:** ονοματοποιία (onomatopoiía)
-* **Hebrew:** אונומטופיה (onomatopyah) / תצליל
-* **Latin:** onomatopoeia / fictio nominis
-* **Esperanto:** onomatopeo / sonimito
+* **Hebrew:** אונומטופיה (onomatopyah — תצליל tatzlil)
+* **Latin:** onomatopoeia
+* **Esperanto:** onomatopeo
 </details>
 
 ### lexomasticon continuum
-* (1) [[phonetics]]
-* (2) [[rhetoric]]
-* (4) [[yawp]]
-* (5) [[phonaestheme]]
+* (1) [[poésy]]
+* (2) [[synonym]]
+* (4) [[carillon]]
+* (5) [[campanology]]
 * (7) **onomatopoeia**
-* (8) [[poetry]]
-* (10) [[free-verse]]
-* (11) [[yelp]]
-* (13) [[squawk]]
-* (15) [[yowl]]
+* (8) [[tintinnabulation]]
+* (10) [[chthonic]]
+* (11) [[rhetoric]]
+* (13) [[linguistics]]
+* (15) [[Greek]]
 
 ### discovery value
-High Classical-Greek, Acoustic-Linguistic & Vowel-Rich Precision — Unpacks **onomatopoeia** (attested **1550s** from Ancient Greek *onomatopoiía* < *ónoma* "name" + *poieîn* "to make", containing 8 vowel letters), the master principle behind **yawp**, locked strictly at **central fulcrum `(7)`**!
+Sixteen-Point Quadruple-O + M + P Greek Linguistics Noun (< *Onomatopoiía* "Name-Making", Cognate With *Name* & *Poésy*) Powering *Tintinnabulation* — Unpacks **onomatopoeia** (**16 Scrabble points** with **M** and **P**, quadruple **O**, attested **1550s**), closing **tintinnabulation**'s 4-card continuum (**tintinnabulum**, **campanology**, **carillon**, **onomatopoeia**) at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** O-Series (Master Continuum Expansion)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** O-Series
 * **Revision State:** Dense Obsidian Unified Format

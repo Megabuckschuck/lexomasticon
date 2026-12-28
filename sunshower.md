@@ -1,126 +1,109 @@
 ## sunshower
 
-*noun* · /ˈsʌnˌʃaʊ.ər/ · 9 letters · Meteorological / Poetic · Continuum Seed
+*noun* · (meteorology & folklore, compound *sun* + *shower*) · /ˈsʌnˌʃaʊ.ər/ · 9 letters · Atmospheric Optics & World Folklore / Rainfall Occurring While the Sun Shines Directly on the Area · Continuum Seed (3/4 for `serein`)
 
 ### etymology
-
-Formed in English from sun + shower—naming the magical meteorological phenomenon in which rain falls while the sun is shining brightly through a clear or partly clear sky (famed worldwide in rich folklore, such as Japanese kitsune no yomeiri, "the fox's wedding", and South African "monkey's wedding"). Anchors position 10 above serein on the poetic-precipitation continuum as serein's sunlit daytime counterpart: rain falling under an apparently clear sky!
+Compounded from **sun** (Old English *sunne* < Proto-Germanic *sunnōn* < PIE *sóh₂wl̥*) + **shower** (Old English *scūr* < Proto-Germanic *skūraz* < PIE *skeu-* = *"to cover, cloud"*). Like **serein**, a **sunshower** pairs precipitation with unoccluded light—typically when wind blows rain from a neighbouring cloud across a sunlit patch or when low-angle sunbeams slip beneath a shower deck.
 
 ### definitions
-
-Elementary Definition: A brief, light shower of rain that falls while the sun is shining brightly.
-Standard Definition: A rain shower that occurs while the sun is shining.
-Advanced Definition: A luminous optical-meteorological paradox—occurring when high-altitude winds carry raindrops into sunlit clear air or when afternoon cumulus clouds part while rain is still descending, standing as the daytime golden twin to twilight serein.
-Lexomasticon Definition: The golden diamond-rain of afternoon—where sunbeams pierce falling droplets and paint a rainbow bridge across a smiling sky.
+* **Elementary Definition:** (Weather & Folklore) A **9-letter compound word (*sun* + *shower*) for when it rains while the sun is shining—often sparking rainbows and silly folklore sayings**!
+* **Standard Definition:** (Noun) A meteorological event in which rain falls while the sun is shining, typically caused by windborne precipitation from a nearby cloud or slanted sunlight under a cloud edge.
+* **Advanced Definition:** **Co-occurring insolation and precipitation event (*sunshower*) dependent on horizontal wind advection of hydrometeors or low solar elevation angles, frequently generating vivid primary and secondary rainbow arcs** (*radiative transfer, synoptic meteorology & folkloristics*).
+* **Lexomasticon Definition:** Gold coins tumbling through silver rain—a brief truce between storm and daylight.
 
 ### usage examples
-
-Historical Usage: Cultures across every continent invented poetic names for sunshowers—from Japanese "fox's wedding" and Korean "tiger's wedding" to classic European rainbow folklore.
-Commercial Usage: Landscape photographers and rainbow hunters treasure late-afternoon sunshowers for producing vivid primary and double rainbows.
-Academic Usage: Atmospheric opticians study how low-angle sunlight refracts at 42 degrees inside falling sunshower droplets to generate brilliant rainbow arcs.
-Lexomasticon Usage: Climbing to position 10 above serein on the gentle-precipitation continuum, sunshower closes your entire 32-word poetic continuum (`dew` -> `mizzle` -> `serein` -> `drizzle` -> `sunshower`).
+* **Historical Usage:** Folklore across cultures attaches playful idioms to *sunshowers*—such as the fox's wedding in Japanese (*kitsune no yomeiri*) and Hungarian motifs.
+* **Commercial Usage:** Outdoor-gear and umbrella campaigns often feature *sunshower* photography to signal bright, optimistic versatility.
+* **Academic Usage:** Atmospheric optics notes that *sunshowers* offer ideal viewing geometry for full-circle or double rainbows when standing on elevated terrain.
+* **Lexomasticon Usage:** Continuum Seed 3/4 for **serein**, occupying position `(5)` as the sunlit optical cousin of clear-sky *serein* `(7)`.
 
 ### pronunciation
-
-Phonetic: SUN-show-uh
-IPA: /ˈsʌnˌʃaʊ.ər/
-Syllables: sun-show-er (3 syllables)
-Primary Stress: First syllable (SUN)
+* **Phonetic:** SUN-show-uhr
+* **IPA:** /ˈsʌnˌʃaʊ.ər/ (Australian / British)
+* **Syllables:** sun-show-er (3 syllables)
+* **Primary Stress:** First syllable (SUN)
 
 ### lexical family
-
-Root: Old English sunne (sun) + scur (shower, breeze)
-Family Group: [[sunshowers]], [[shower]], [[rainbow]]
-Related Entries: [[serein]], [[dew]], [[mizzle]], [[drizzle]], [[petrichor]], [[rainbow]]
-Family Theme: Rain while the sun shines, "fox's wedding" global folklore, and sunlit twin to twilight serein.
+* **Root:** PIE *sóh₂wl̥* (sun) + PIE *skeu-* (cover/shower) → *sunshower*
+* **Family Group:** [[serein]], [[mist]], [[drizzle]], [[virga]], [[rainbow]]
+* **Related Entries:** [[refraction]], [[albedo]], [[folklore]], [[squall]], [[daylight]]
+* **Family Theme:** Delicate, liminal atmospheric phenomena bridging clear skies and falling moisture (*serein* continuum).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 3-syllable compound)
-Near Rhymes: shower, flower, hour, tower, power
+* **Exact Rhymes:** (in -ower) flower, hour, power, tower
+* **Near Rhymes:** devour, sour
 
 ### synonyms
-
-fox's-wedding, monkey's-wedding, serein-daytime, rainbow-rain, sunlit-rain
+sun-rain, rainbow shower, fox's wedding (folklore)
 
 ### antonyms
-
-drought, overcast-deluge, blizzard, pitch-black-squall
+overcast downpour, blackout squall, whiteout
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Wonder, Joy, Paradox, Luminosity, Hope, Magic
-Associated Archetypes: The Fox's Wedding, The Rainbow Maker, The Golden Shower
+* **Associated Traits:** Optimism in Contrast, Wonder, Playfulness, Perceptiveness
+* **Associated Archetypes:** Child Spotting a Rainbow Over Wet Asphalt, Photographer Framing Lit Raindrops, Storyteller Recalling Regional Weather Lore
 
 ### search matches
-
-rain falling while sun is shining, foxs wedding Japanese kitsune no yomeiri, serein continuum step 10, rainbow optical refraction
+sunshower meteorology rainbow folklore kitsune no yomeiri serein
 
 ### word-game metadata
-
-Scrabble Score: 15 points (letters only: S-U-N-S-H-O-W-E-R)
-Letter Count: 9
-Unique Letters: 7 (e, h, n, o, r, s, u, w — 8 unique letters)
-Letter Breakdown: S(2), U(1), N(1), H(1), O(1), W(1), E(1), R(1)
-Anagrams: None (exact 9-letter)
+* **Scrabble Score:** 15 points (S-U-N-S-H-O-W-E-R)
+* **Letter Count:** 9
+* **Unique Letters:** 8 (e, h, n, o, r, s, u, w)
+* **Letter Breakdown:** S(2), U(1), N(1), H(1), O(1), W(1), E(1), R(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
 
-... ..- -. ... .... --- .-- . .-.
+... ..- -. / ... .... --- .-- . .-.
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** lluvia con sol
-* **French:** pluie au soleil / mariage du renard
+* **French:** giboulée ensoleillée / pluie de soleil
 * **German:** Sonnenregen
 * **Italian:** pioggia con il sole
-* **Portuguese:** chuva com sol
+* **Portuguese:** chuva de sol
 * **Dutch:** zonregen
-* **Russian:** слепой дождь / грибной дождь (slepoy dozhd' / gribnoy dozhd')
-* **Japanese:** 天気雨 / 狐の嫁入り (tenkiame / kitsune no yomeiri)
+* **Russian:** слепой дождь
+* **Japanese:** 天気雨 (tenki-ame) / 狐の嫁入り
 * **Mandarin Chinese:** 太阳雨 (tàiyángyǔ)
-* **Korean:** 여우비 / 호랑이 장가가는 날 (yeoubi)
-* **Arabic:** مطر مشمس / عرس الثعلب (maṭar mushmis)
-* **Hindi:** धूप-छाँह की बारिश / सियार की शादी (dhūpa-chāṁha kī bāriśa)
-* **Swedish:** solregn
-* **Norwegian:** solregn
-* **Danish:** solregn
-* **Polish:** deszcz ze słońcem / ślepy deszcz
-* **Turkish:** güneşli yağmur
-* **Greek:** ηλιόβροχο (ilióvrocho)
-* **Hebrew:** גשם שמש (geshem shemesh)
-* **Latin:** pluvia solaris
+* **Korean:** 여우비 (yeoubi)
+* **Arabic:** مطر مشمس
+* **Hindi:** धूप-बारिश
+* **Swedish:** solskensregn
+* **Norwegian:** solskinnsregn
+* **Danish:** solskinsregn
+* **Polish:** deszcz słoneczny
+* **Turkish:** güneş yağmuru
+* **Greek:** ήλιος με βροχή
+* **Hebrew:** גשם שמש
+* **Latin:** pluvia sōlāris
 * **Esperanto:** sunpluvo
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[drought]]
-* (2) [[dew]]
-* (4) [[mizzle]]
-* (5) [[serein]]
-* (6) [[drizzle]]
-* (7) [[sprinkle]]
-* (8) sunshower
-* (11) [[rainbow]]
-* (9) [[downpour]]
-* (15) [[deluge]]
+* (1) [[mist]]
+* (3) [[drizzle]]
+* (5) **sunshower**
+* (7) [[serein]]
+* (9) [[virga]]
+* (11) [[petrichor]]
+* (13) [[crepuscular]]
+* (15) [[nimbus]]
 
 ### discovery value
-
-Complete Serein Continuum (4/4) & Full 32/32 Completion — Pairs twilight cloudless rain (`serein`) with sunlit daytime rain (`sunshower`), completing all 40 entries across your 8 poetic words!
+Luminous Compound Bridging *Sol* and *Nimbus* — Unpacks **sunshower**, locking **continuum position `(5)`** for **serein**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: S-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed 3/4 for `serein` Operational
+* **Corpus Location:** S-Series
+* **Revision State:** Dense Obsidian Unified Format

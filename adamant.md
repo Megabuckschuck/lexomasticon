@@ -1,21 +1,21 @@
 ## adamant
 
-adjective & noun · /ˈæd.ə.mənt/ · 7 letters · Mineralogy, Mythology & Ethics / Refusing to Be Persuaded or to Change One's Mind; Legendary Unbreakable Stone · Continuum Seed
+adjective & noun (mineralogy, classical mythology, virtue ethics & Ancient Greek *adámas*) · /ˈæd.ə.mənt/ · 7 letters · Mineralogy, Classical Mythology & Greek Philology / Refusing to Be Persuaded or to Change One's Mind; Unshakeable; (Archaic Noun) A Legendary Unbreakable Stone or Diamond · Continuum Seed
 
 ### etymology
-Entered Old English via Old French *adamaunt* and Latin *adamās* (genitive *adamantis*, "the hardest iron or steel; diamond") from Ancient Greek *adámas* (genitive *adámantos*, "unconquerable, untamed, invincible; the hardest metal or stone"), formed from *a-* ("not, un-") + *damázein* / *damân* ("to tame, subdue, conquer," tracing to Proto-Indo-European *\*demh₂-* "to tame, domesticate"—cognate with *tame*, *daunt*, *domesticate*, and *diamond*, which is its direct etymological doublet!). In Greek myth, Prometheus was chained with adamantine fetters and Kronos wielded a sickle of *adámas*—making *adamant* the ultimate emblem of unyielding resolve.
+Inherited through **Middle English *adamaunt*** (attested **c. 1300**, originally naming **diamond** and **lodestone/magnetite**) via Old French *adamaunt* from **Latin *adamas*** (genitive *adamantis*) < **Ancient Greek *adámas*** ἀδάμας (genitive *adámantos*) = **"unconquerable, untameable, hardest steel or diamond"** (compounded from **a-** ἀ- = *"not, un-"* [alpha privative] + **daman** δαμᾶν = *"to tame, subdue, conquer, break in"*, derived from Proto-Indo-European **\*demh₂-** = *"to tame, domesticate, subdue"*, exact Indo-European cousin to **diamond** [which evolved directly from *adamas* via Vulgar Latin *\*diamas*!], **tame**, **domesticate**, **dominate**, and **daunt**!). Sharing the exact same Greek ancestor **adámas** as **diamond**, **adamant** bridges **mineral hardness** and **unyielding conviction**!
 
 ### definitions
-* **Elementary Definition:** Completely firm and determined—refusing to change your mind or give in no matter how hard others try to persuade you.
-* **Standard Definition:** Refusing to be persuaded or to change one's mind; or (archaic/poetic) a legendary rock or mineral of impenetrable hardness.
-* **Advanced Definition:** Unwavering cognitive and volitional commitment invariant under external social pressure, persuasion, or adversity—etymologically rooted in mythical *adámas* ("untameable crystal/alloy") and doubleted with *diamond*.
-* **Lexomasticon Definition:** A rough octahedral diamond wedged deep in bedrock—turning every iron chisel edge without yielding a single grain.
+* **Elementary Definition:** (Rocks, Myths & Word Roots) A **7-letter rock-and-willpower word (from Ancient Greek *adámas* = *a-* "not" + *daman* "to tame/break", the exact parent word of *diamond*!) describing someone who is completely sure of an important principle and refuses to give in—named after the hardest, unbreakable crystal on Earth**!
+* **Standard Definition:** (Adjective) Refusing to be persuaded or to change one's mind. (Noun, archaic or literary) A legendary rock or mineral to which many, often contradictory, properties were formerly attributed, especially associated with diamond or lodestone.
+* **Advanced Definition:** **Mineralogical-metaphoric and volitional-firmness adjective (*adamant*, attested c. 1300 < Latin *adamas* < Ancient Greek ἀδάμας "unconquerable" < *a-* + *daman* "to tame" < PIE *\*demh₂-*, doublet of *diamond*) denoting absolute refusal to compromise on a stated position or ethical boundary—bridging Mohs-scale crystalline hardness and unwavering moral conviction** (*mineralogy, classical philology & conflict negotiation*).
+* **Lexomasticon Definition:** A rough octahedral diamond crystal resting beside a natural magnetite lodestone and a classical Greek bronze stylus—celebrating unconquerable hardness and unyielding conviction in seven Greek-rooted letters.
 
 ### usage examples
-* **Historical Usage:** In Hesiod's *Theogony* and Aeschylus's *Prometheus Bound*, *adamas* named the mythical, unbreakable substance forging divine chains and sickles.
-* **Commercial Usage:** Structural safety engineers remained adamant that bridge load limits could not be relaxed without full metallurgical testing.
-* **Academic Usage:** Moral philosophers distinguish principled adamant integrity on core human rights from brittle dogmatic stubbornness on trivial preferences.
-* **Lexomasticon Usage:** Within the resolve continuum, **adamant** hardens **tenacity**, **stoicism**, and **unequivocal** conviction, standing directly opposite **vacillate** and **volatile**.
+* **Historical Usage:** In classical Greek and Roman natural history (notably Pliny the Elder's *Naturalis Historia*), *adamas* named the legendary unconquerable stone from which English derived both *adamant* and *diamond*.
+* **Commercial Usage:** Structural safety engineers remain *adamant* that bridge load-factor margins must never be compromised to cut construction costs.
+* **Academic Usage:** Historical linguists pair *adamant* and *diamond* as classic etymological doublets tracing back to Greek *adámas* (*"untameable"*).
+* **Lexomasticon Usage:** Within the continuum of your mechanics, mineralogy, and virtue ethics suite, adamant sits at central fulcrum `(7)` between **unyielding and resolute** and **diamond and tenacious**!
 
 ### pronunciation
 * **Phonetic:** AD-uh-muhnt
@@ -24,38 +24,38 @@ Entered Old English via Old French *adamaunt* and Latin *adamās* (genitive *ada
 * **Primary Stress:** First syllable (AD)
 
 ### lexical family
-* **Root:** Ancient Greek *a-* (not) + *damân* (to tame, conquer) + *adámas* (unconquerable) + PIE *\*demh₂-* (to tame)
-* **Family Group:** [[adamantly]], [[adamantine]], [[diamond]] (etymological doublet!), [[daunt]], [[undaunted]], [[tame]]
-* **Related Entries:** [[tenacity]], [[stoicism]], [[unequivocal]], [[vacillate]], [[integrity]]
-* **Family Theme:** Untameable Greek *adámas*, doublet of *diamond*, Promethean chains, and unyielding resolve (*adamant*).
+* **Root:** PIE *\*demh₂-* (to tame, subdue; cf. *tame*, *domesticate*, *daunt*) → Ancient Greek *daman* + *a-* ἀ- (not) → *adámas* ἀδάμας (unconquerable stone; doublet: *diamond*) → *adamant* (c. 1300)
+* **Family Group:** [[unyielding]], [[resolute]], [[steadfast]], [[inflexible]], [[diamond]]
+* **Related Entries:** [[adamantine]], [[tenacious]], [[tame]], [[mineralogy]], [[conviction]]
+* **Family Theme:** Unconquerable crystalline hardness and unshakeable moral conviction (*adamant*).
 
 ### rhyming words
-* **Exact Rhymes:** (none exact in standard English)
-* **Near Rhymes:** sacrament, testament, firmament, filament, ligament, ornament
+* **Exact Rhymes:** (in -amant) claimant, payment, raiment
+* **Near Rhymes:** arrogant, dominant, elephant, relevant
 
 ### synonyms
-unyielding, resolute, inflexible, steadfast, immovable, unwavering, unshakeable, determined, implacable, firm
+unyielding, resolute, inflexible, unwavering, uncompromising, steadfast, determined, immovable, obdurate
 
 ### antonyms
-yielding, flexible, compliant, vacillating, irresolute, pliable, malleable, indecisive, wavering
+yielding, compliant, flexible, irresolute, pliable, vacillating, submissive
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Unyielding Conviction, Diamond-Hard Steadfastness, Unpersuadable Resolve, Promethean Endurance
-* **Associated Archetypes:** Prometheus Bound, The Unbribable Juror, The Diamond-Crystal Bedrock
+* **Associated Traits:** Standing *Adamant* on Safety & Human Dignity While Remaining Open on Tactics, Mineralogical & Classical Literacy (*Adámas* -> *Adamant* & *Diamond*), Principled Conviction, Indo-European Root Insight (*\*demh₂-* = "Tame")
+* **Associated Archetypes:** Pliny the Elder Describing Unconquerable *Adamas* Crystals in Antiquity, Aerospace Safety Engineer Remaining *Adamant* Against Launching in Unsafe Weather, Linguist Demonstrating How *Adamant* and *Diamond* Split from Greek *Adámas*
 
 ### search matches
-adamant etymology Greek adamas untameable diamond doublet, Prometheus adamantine chains Hesiod, adamant vs obstinate vs resolute
+adamant, Ancient Greek adamas diamond Pliny the Elder unyielding etymology
 
 ### word-game metadata
 * **Scrabble Score:** 10 points (A-D-A-M-A-N-T)
 * **Letter Count:** 7
 * **Unique Letters:** 5 (a, d, m, n, t)
 * **Letter Breakdown:** A(3), D(1), M(1), N(1), T(1)
-* **Anagrams:** None (exact 7-letter)
+* **Anagrams:** None (exact 7-letter Greek-derived adjective/noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ adamant etymology Greek adamas untameable diamond doublet, Prometheus adamantine
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** inflexible, firme, rotundo
-* **French:** inflexible, catégorique, inébranlable
-* **German:** unnachgiebig, felsenfest, unbeirrbar
-* **Italian:** irremovibile, categorico, adamantino
-* **Portuguese:** irredutível, inflexível, categórico
-* **Dutch:** onvermurwbaar, onwrikbaar, beslist
-* **Russian:** непреклонный, твёрдый, адамантовый (nepreklonnyy, tvyordyy, adamantovyy)
-* **Japanese:** 断固とした、譲らない、金剛石の (danko to shita, yuzuranai, kongōseki no)
-* **Mandarin Chinese:** 坚决的、毫不动摇的、金刚石 (jiānjué de, háobù dòngyáo de, jīngāngshí)
-* **Korean:** 단호한, 요지부동의, 금강석 (danhohan, yojibudongui, geumgangseok)
-* **Arabic:** صلب الرأي، عنيد، قاطع، ألماس (ṣulb al-raʾy, ʿanīd, qāṭiʿ, almās)
-* **Hindi:** अटल, दृढ़, वज्र जैसा (aṭal, dṛṛh, vajra jaisā)
-* **Swedish:** obeveklig, stenhård, orubblig
-* **Norwegian:** urokkelig, ubøyelig, steinhard
-* **Danish:** urokkelig, ubøjelig, stenhård
-* **Polish:** nieugięty, stanowczy, diamentowy
-* **Turkish:** kararlı, ödünsüz, kaya gibi
-* **Greek:** ανένδοτος, αδαμάντινος (anéndotos, adamántinos)
-* **Hebrew:** נחרץ, בלתי מתפשר, יהלום (necheratz, bilti mitpasher, yahalom)
-* **Latin:** adamantinus, inflexibilis, obstinatus
-* **Esperanto:** nefleksebla, firmega, adamanto
+* **Spanish:** inflexible / firme / categórico / diamante (arcaico)
+* **French:** inflexible / catégorique / intraitable / diamant (archaïque)
+* **German:** unnachgiebig / felsenfest / unerbittlich
+* **Italian:** irremovibile / inflessibile / categorico / adamantino
+* **Portuguese:** irredutível / inflexível / categórico
+* **Dutch:** onvermurwbaar / onwrikbaar / beslist
+* **Russian:** непреклонный (nepreklonnyy) / твёрдый / адамант
+* **Japanese:** 断固とした (danko to shita) / 頑として譲らない / 金剛石 (古語)
+* **Mandarin Chinese:** 坚决的 (jiānjué de) / 固执的 / 坚硬无比之物
+* **Korean:** 단호한 (danhohan) / 완강한 / 금강석 (고어)
+* **Arabic:** صلب الرأي (ṣulb ar-raʾy) / لا يتزعزع / حازم
+* **Hindi:** अटल (aṭal) / अडिग (aḍig) / वज्र (vajra)
+* **Swedish:** obeveklig / orubblig / stenhård
+* **Norwegian:** ubøyelig / urokkelig / steinhard
+* **Danish:** ubøjelig / urokkelig / stenhård
+* **Polish:** nieugięty / stanowczy / nieprzejednany
+* **Turkish:** kararlı / tavizsiz / dediğim dedik / elmas (eski)
+* **Greek:** ανένδοτος (anéndotos) / αδαμάντινος / αδάμας
+* **Hebrew:** נחרץ (nachratz) / בלתי מתפשר / יהלום (ארכאי)
+* **Latin:** adamantinus / inflexibilis / adamas
+* **Esperanto:** nefleksebla / necedema / adamanto
 </details>
 
 ### lexomasticon continuum
-(1) [[spineless-fickle-weathervane]]
-(2) [[hesitant-vacillating-wavering]]
-(4) [[open-minded-provisional-stance]]
-(5) [[firm-principled-preference]]
-(7) **adamant**
-(8) [[unshakeable-jury-holdout]]
-(10) [[covalent-sp3-diamond-tetrahedron]]
-(11) [[promethean-unbroken-defiance]]
-(13) [[categorical-moral-imperative]]
-(15) [[immutable-cosmic-bedrock]]
+* (1) [[mineralogy]]
+* (2) [[diamond]]
+* (4) [[steadfast]]
+* (5) [[resolute]]
+* (7) **adamant**
+* (8) [[unyielding]]
+* (10) [[tenacious]]
+* (11) [[inflexible]]
+* (13) [[conviction]]
+* (15) [[ethics]]
 
 ### discovery value
-High Etymological Doublet — Reveals that *adamant* and *diamond* are the exact same Ancient Greek word (*adámas*, "untameable"), sharing the Indo-European root of *tame* and *daunt*!
+High Mineralogical, Classical-Mythological & Doublet-Etymological Precision — Unpacks **adamant** (attested **c. 1300** from Ancient Greek *adámas* = *a-* "not" + *daman* "to tame" < PIE *\*demh₂-*, exact etymological doublet of **diamond**), pairing crystalline hardness directly with **unyielding** in your corpus, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: A–C Series (Cycle II)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** A-Series (Master Continuum Expansion)
+* **Revision State:** Dense Obsidian Unified Format

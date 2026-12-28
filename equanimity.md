@@ -1,61 +1,61 @@
 ## equanimity
 
-*noun* · (Stoic philosophy, Buddhist *upekkha*, affective neuroscience & Latin *aequanimitas*) · /ˌɛk.wəˈnɪm.ə.ti/ (also /ˌiː.kwəˈnɪm.ə.ti/) · 10 letters · Stoic Philosophy, Contemplative Neuroscience & Latin Philology / Mental Calmness, Composure, and Evenness of Temper, Especially in a Difficult Situation · Continuum Seed
+*noun* · (Latin *aequanimitās* < *aequus* "even" + *animus* "mind", Stoic philosophy & psychology) · /ˌiː.kwəˈnɪm.ə.ti/ · 10 letters · Stoic Philosophy, Psychology & Classical Latin / Mental Calmness, Composure, and Evenness of Temper — Especially in Difficult Situations · Continuum Seed
 
 ### etymology
-Borrowed into English in the **early 17th century** (attested **1610s**, after the Latin deathbed watchword of Roman Emperor **Antoninus Pius**: *Aequanimitas*) from **Latin *aequanimitas*** = **"evenness of mind, calmness, composure, fairness of temper"** (compounded from **aequus** = *"even, level, equal, calm, fair"* [exact cousin to **equal**, **equity**, **equivalent**, and **equator**] + **animus** = *"mind, spirit, soul, breath, courage"*, derived from Proto-Indo-European **\*h₂enh₁-** = *"to breathe, blow"*, exact Indo-European cousin to **animate**, **animal**, **magnanimous**, **unanimous**, **pusillanimous**, and Greek **anemos** = *"wind"*!). Literally meaning **"an even-breathing, level mind"**, **equanimity** anchors **inner peace**!
+Borrowed into English (**attested c. 1605**) from **Latin *aequanimitās*** = **"evenness of mind, calmness, fairness, composure"** (compounded from **Latin *aequus*** = *"even, level, equal, calm"* + **Latin *animus*** = *"mind, spirit, soul, breath"*, rooted in **Proto-Indo-European *h₂enh₁-*** = *"to breathe, blow"*, exact root sibling of **equal**, **equator**, **animate**, **animus**, **unanimous**, **magnanimous**, and **pusillanimous**!). Meaning literally **"keeping the mind level like calm water"**, **equanimity** names the serene inner steadiness that powers **solivance** without bitterness or drama!
 
 ### definitions
-* **Elementary Definition:** (Feelings, Balance & Word Roots) A **steady 10-letter balance word (from Latin *aequanimitas* = *aequus* "even/level" + *animus* "mind/breath", cousin to *equal* and *animate*) naming a calm, balanced mind that stays steady and fair through both exciting good news and bumpy surprises—like a well-balanced sailboat gliding smoothly over ripples**!
+* **Elementary Definition:** (Feelings, Calm & Latin Words) A **10-letter level-mind word (from Latin *aequus* "even/level" + *animus* "mind", cousin to *equal* and *animate*) for staying calm, steady, and balanced on the inside even when things around you feel bumpy or stressful—like a deep, quiet lake that stays smooth even when the wind blows**!
 * **Standard Definition:** (Noun) Mental calmness, composure, and evenness of temper, especially in a difficult situation.
-* **Advanced Definition:** **Metacognitive-regulatory and philosophical-affective noun (*equanimity*, attested 1610s < Latin *aequanimitas* < *aequus* "even, level" + *animus* "mind, breath" < PIE *\*h₂enh₁-*) denoting an even-minded, non-grasping, and non-aversive stance toward transient emotional valence—operationalised in contemplative psychology as decentered attentional balance (*upekkha* / *aequanimitas*) distinct from emotional suppression** (*Stoic philosophy, contemplative psychology & clinical medicine*).
-* **Lexomasticon Definition:** A calibrated brass ship's gimbal compass remaining perfectly level on a rolling mahogany chart table beside Sir William Osler's 1889 *Aequanimitas* address—celebrating an even-breathing, steady mind in ten Latin-rooted letters.
+* **Advanced Definition:** **Affective-regulatory and philosophical noun (*equanimity*, attested 1605 < Latin *aequanimitās* < *aequus* "level/even" + *animus* "mind" < PIE *h₂enh₁-* "to breathe") denoting homeostatic emotional balance, non-reactive metacognitive awareness, and unshakeable poise amid praise or blame, gain or loss—central to Stoic *ataraxia* and Buddhist *upekkhā*** (*Stoic & contemplative philosophy, affective neuroscience & clinical psychology*).
+* **Lexomasticon Definition:** A brass spirit-level resting perfectly centred on a polished cedar bench beside a bowl of still water—capturing unshakeable evenness of mind in ten Latinate letters.
 
 ### usage examples
-* **Historical Usage:** In AD 161, Roman Emperor Antoninus Pius chose *Aequanimitas* as his final watchword; in 1889, physician Sir William Osler delivered his classic medical essay *"Aequanimitas"* urging clinicians to pair calm *equanimity* with deep empathy.
-* **Commercial Usage:** Emergency surgical teams and flight crews train under realistic simulation stress to maintain diagnostic *equanimity* when alarms sound.
-* **Academic Usage:** Contemplative neuroscientists measure *equanimity* as rapid recovery of autonomic baseline following affective perturbation rather than blunted emotional responsiveness.
-* **Lexomasticon Usage:** Within the continuum of your contemplative psychology and philosophy suite, equanimity sits at central fulcrum `(7)` between **composure and balance** and **inner peace and ataraxia**!
+* **Historical Usage:** Roman Emperor Marcus Aurelius and physician William Osler (in his celebrated **1889** valedictory address *"Aequanimitas"*) upheld *equanimity* as the supreme virtue under pressure.
+* **Commercial Usage:** Aviation human-factors trainers and emergency surgeons cultivate *equanimity* so high-stakes decisions remain clear and unhurried.
+* **Academic Usage:** Contemplative neuroscientists measure *equanimity* as reduced emotional reactivity paired with rapid recovery to baseline following stressful stimuli.
+* **Lexomasticon Usage:** Anchors **solivance**'s continuum at slot `(5)` immediately preceding **solivance**!
 
 ### pronunciation
-* **Phonetic:** ek-wuh-NIM-uh-tee (also ee-kwuh-NIM-uh-tee)
-* **IPA:** /ˌɛk.wəˈnɪm.ə.ti/ (also /ˌiː.kwəˈnɪm.ə.ti/)
+* **Phonetic:** ee-kwuh-NIM-uh-tee (also ek-wuh-NIM-uh-tee)
+* **IPA:** /ˌiː.kwəˈnɪm.ə.ti/ (Australian / British)
 * **Syllables:** e-qua-nim-i-ty (5 syllables)
 * **Primary Stress:** Third syllable (NIM)
 
 ### lexical family
-* **Root:** Latin *aequus* (even, level; cf. *equal*, *equity*) + PIE *\*h₂enh₁-* (to breathe; cf. *animate*, *magnanimous*) → Latin *animus* (mind, spirit) → *aequanimitas* → *equanimity* (1610s)
-* **Family Group:** [[inner-peace]], [[serenity]], [[tranquillity]], [[composure]], [[ataraxia]]
-* **Related Entries:** [[magnanimous]], [[unanimous]], [[poised]], [[mindfulness]], [[philosophy]]
-* **Family Theme:** Level, even-breathing mental balance amid changing fortunes (*equanimity*).
+* **Root:** Latin *aequus* (even, level) + PIE *h₂enh₁-* (to breathe) → Latin *animus* (mind) → *aequanimitās* → *equanimity* (1605)
+* **Family Group:** [[solivance]], [[composure]], [[serenity]], [[poise]], [[ataraxia]]
+* **Related Entries:** [[magnanimous]], [[unanimous]], [[stoic]], [[temperance]], [[calm]]
+* **Family Theme:** Level-minded stillness, non-reactive poise, and inner balance (*equanimity*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -animity) magnanimity, pusillanimity, unanimity
-* **Near Rhymes:** anonymity, proximity, sublimity
+* **Exact Rhymes:** (in -imity) anonymity, magnanimity, proximity, pusillanimity, sublimity, unanimity
+* **Near Rhymes:** calamity, extremity, sanity, vanity
 
 ### synonyms
-composure, serenity, calmness, inner peace, poise, self-possession, tranquillity, sangfroid, ataraxia
+composure, poise, serenity, calmness, tranquillity, sangfroid, self-possession, level-headedness, ataraxia
 
 ### antonyms
-agitation, panic, volatility, anxiety, perturbation, discomposure, hysteria
+agitation, panic, volatility, anxiety, discomposure, hysteria, turbulence
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Steady, Even-Breathing Composure Under Pressure, Non-Reactive Openness to Both Praise and Criticism, Pairing Clinical *Equanimity* with Warm Empathy, Indo-European Root Literacy (*Aequus* + *Animus*)
-* **Associated Archetypes:** Physician Sir William Osler Urging Young Doctors to Cultivate *Aequanimitas* in 1889, Roman Emperor Antoninus Pius Choosing *Aequanimitas* as His Final Watchword, Emergency Pilot Maintaining *Equanimity* Through Turbulence
+* **Associated Traits:** Non-Reactive Stillness, Emotional Balance, Grace Under Pressure, Clear-Eyed Detachment
+* **Associated Archetypes:** Emergency Surgeon Operating with *Equanimity* at 3 a.m., Stoic Philosopher Receiving Good and Bad News with Identical *Equanimity*, Mediator Holding *Equanimity* in a Heated Room
 
 ### search matches
-equanimity, Latin aequanimitas Antoninus Pius William Osler inner peace etymology
+equanimity etymology Latin aequanimitas aequus animus Stoic composure Osler solivance
 
 ### word-game metadata
 * **Scrabble Score:** 24 points (E-Q-U-A-N-I-M-I-T-Y)
 * **Letter Count:** 10
 * **Unique Letters:** 9 (a, e, i, m, n, q, t, u, y)
 * **Letter Breakdown:** E(1), Q(1), U(1), A(1), N(1), I(2), M(1), T(1), Y(1)
-* **Anagrams:** None (exact 10-letter Latinate noun)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ equanimity, Latin aequanimitas Antoninus Pius William Osler inner peace etymolog
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** ecuanimidad / serenidad / temple
-* **French:** équanimité / sérénité / égalité d'âme
-* **German:** Gleichmut / Gelassenheit / Seelenruhe
-* **Italian:** equanimità / serenità / imperturbabilità
-* **Portuguese:** equanimidade / serenidade / equilíbrio
-* **Dutch:** gelijkmoedigheid / kalmte / evenwichtigheid
-* **Russian:** невозмутимость (nevozmutimost') / хладнокровие / душевное равновесие
-* **Japanese:** 平静 (heisei) / 心の平静 / 不動心 (fudōshin)
-* **Mandarin Chinese:** 镇定 (zhèndìng) / 平静 (píngjìng) / 泰然自若
-* **Korean:** 평정심 (pyeongjeongsim) / 침착함 (chimchakham)
-* **Arabic:** رباطة الجأش (rabāṭat al-jaʾsh) / اتزان نفسي / سكينة
-* **Hindi:** समभाव (sambhāv) / धैर्य (dhairya) / मानसिक संतुलन
-* **Swedish:** jämnmod / sinnesro / lugn
-* **Norwegian:** sinnsro / likevekt / ro
-* **Danish:** sindsro / ligevægt / ro
-* **Polish:** równowaga ducha / spokój / opanowanie
-* **Turkish:** soğukkanlılık / sükûnet / ruh dinginliği
-* **Greek:** αταραξία (ataraxía) / ψυχραιμία (psychraimía)
-* **Hebrew:** שוויון נפש (shivyon nefesh) / קור רוח / שלווה
-* **Latin:** aequanimitas / aequus animus
+* **Spanish:** ecuanimidad / serenidad
+* **French:** équanimité / sérénité / égalité d'humeur
+* **German:** Gleichmut / Gelassenheit
+* **Italian:** equanimità / serenità d'animo
+* **Portuguese:** equanimidade / serenidade
+* **Dutch:** gelijkmoedigheid / kalmte
+* **Russian:** невозмутимость (nevozmutimost') / хладнокровие
+* **Japanese:** 平静 (heisei) / 心の平穏 / 落ち着き
+* **Mandarin Chinese:** 平静 (píngjìng) / 泰然自若 / 镇定
+* **Korean:** 평정심 (pyeongjeongsim) / 침착함
+* **Arabic:** رباطة الجأش (rabāṭat al-jaʾsh) / اتزان نفسي
+* **Hindi:** समभाव (sambhāv) / मानसिक शांति / धैर्य
+* **Swedish:** jämnmod / sinnesro
+* **Norwegian:** sinnsro / likevekt
+* **Danish:** sindsro / ligevægt
+* **Polish:** równowaga ducha / opanowanie / spokój
+* **Turkish:** soğukkanlılık / gönül dinginliği / sükûnet
+* **Greek:** αταραξία (ataraxía) / ψυχραιμία
+* **Hebrew:** שוויון נפש (shivyon nefesh) / קור רוח
+* **Latin:** aequanimitās (evenness of mind)
 * **Esperanto:** egalanimeco / trankvileco
 </details>
 
 ### lexomasticon continuum
-* (1) [[philosophy]]
-* (2) [[mindfulness]]
-* (4) [[poised]]
-* (5) [[composure]]
-* (7) **equanimity**
-* (8) [[inner-peace]]
-* (10) [[serenity]]
-* (11) [[ataraxia]]
-* (13) [[tranquillity]]
-* (15) [[psychology]]
+* (1) [[solitude]]
+* (2) [[self-reliance]]
+* (4) [[boundary]]
+* (5) **equanimity**
+* (7) [[solivance]]
+* (8) [[autonomy]]
+* (10) [[sovereignty]]
+* (11) [[deliverance]]
+* (13) [[selfhood]]
+* (15) [[neologism]]
 
 ### discovery value
-High Philosophical, Clinical-Historical & Etymological Precision — Unpacks **equanimity** (attested **1610s** from Latin *aequanimitas* = *aequus* "even" + *animus* "mind/breath" < PIE *\*h₂enh₁-*, sibling to *magnanimous* and *unanimous*), uniting Antoninus Pius and Sir William Osler with **inner peace** in your corpus, locked strictly at **central fulcrum `(7)`**!
+High-Scoring Q+Y Latin *Aequanimitās* Ideal of Stoic Composure — Unpacks **equanimity** (10 letters, 24 Scrabble points, from Latin *aequus* "even" + *animus* "mind"), anchoring **continuum slot `(5)`** for primary seed **solivance**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** E-Series (Master Continuum Expansion)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## verity
 
-*noun* · (philosophy, truth & Latin *vēritās*) · /ˈver.ə.ti/ · 6 letters · Philosophy, Classics & Latin Philology / A True Principle or Belief, Especially One of Fundamental Importance — or Truth in the Abstract · Continuum Seed
+*noun* · (truth & sincerity, Harvard's *Veritas*, Old French *verité* & Latin *vēritās*) · /ˈver.ə.ti/ · 6 letters · Epistemology, Ethics, Literature & Classical Latin / A True Principle or Belief, Especially One of Fundamental Importance; Truth and Sincerity — Direct Offspring of Latin *Vēritās* · Primary Seed (26 of 30)
 
 ### etymology
-Borrowed into Middle English (**c. 1375**, in Geoffrey Chaucer's *Troilus and Criseyde*) via **Old French *verité*** directly from **Classical Latin *vēritās*** (genitive *vēritātis*) = **"truth, truthfulness, reality, integrity"** (derived from **Classical Latin *vērus*** = *"true, real, genuine"*, rooted in **Proto-Indo-European *wēr-*** = *"true, trustworthy"*, exact root sibling of **veritable**, **verify**, **verdict**, **very**, **aver**, and **unverified**!). Immortalised in Harvard University's motto (*Veritas*) and the Roman proverb *In vino veritas*, **verity** crowns your truth-and-integrity suite at position `(11)` as **enduring, bedrock truth itself**!
+Inherited from **Middle English *verite*** (attested **late 14th century**, in **Geoffrey Chaucer**!) via **Old French *verité*** directly from **Classical Latin *vēritās, vēritātis*** = **"truth, truthfulness, reality, integrity"**—derived from **Classical Latin *vērus*** = *"true, real, genuine, honest"* (rooted in **Proto-Indo-European *weh₁ros*** = *"true, trustworthy"*, exact root sibling of **very** [originally *"truly, in truth"*!], **verify**, **verdict** ["true saying"], **verisimilitude**, **aver**, and **German *wahr*** = *"true"*!). Immortalised as the motto ***"Veritas"*** (founded **1636** at Harvard) and celebrated across Shakespeare and philosophy, **verity** shines in six crisp letters!
 
 ### definitions
-* **Elementary Definition:** (Philosophy, History & Words) A **6-letter timeless-truth word (from Latin *veritas* "truth", cousin to *veritable* and *very*) for truth itself—or an important, lasting truth that stays true across the ages**!
-* **Standard Definition:** (Noun) A true principle or belief, especially one of fundamental importance; truth in the abstract.
-* **Advanced Definition:** **Alethic-philosophical noun (*verity*, attested c. 1375 < Old French *verité* < Latin *vēritās* "truth/reality" < *vērus* "true" < PIE *wēr-* "trustworthy") denoting both transcendental truth-as-such and foundational, time-tested axioms (*eternal verities*) resistant to fashionable revisionism** (*epistemology, classical rhetoric & intellectual history*).
-* **Lexomasticon Definition:** Carved Roman marble letters spelling *VERITAS* beside a steady brass plumb-line—anchoring timeless, unshakeable truth in six letters.
+* **Elementary Definition:** (Truth, Honesty & Words) A **6-letter heartfelt-truth word (from Old French *verite* and Latin *veritas* "truth", exact cousin to *very*, *verify*, and *verdict*!)** for an important, lasting truth—or genuine honesty and sincerity when someone speaks straight from the heart**!**
+* **Standard Definition:** (Noun, plural *verities*) A true principle or belief, especially one of fundamental importance; truth; sincerity of emotion.
+* **Advanced Definition:** **Epistemological-alethic and ethical-virtue noun (*verity*, attested late 14th c. in Chaucer < Old French *verité* < Classical Latin *vēritās* "truth/integrity" < *vērus* "true/genuine" < PIE *weh₁ros* "trustworthy", cognate with *very*, *verify*, *verdict*, and German *wahr*)** denoting foundational ontological truths (*eternal verities*) alongside affective sincerity and truthfulness (*epistemology, virtue ethics & Romance-English semantic history*).
+* **Lexomasticon Definition:** A nineteenth-century Oxford Clarendon Press edition of Francis Bacon's *Essays* open to *"Of Truth"* beside a brass plumb-line and a seal stamped *VERITAS*—celebrating clarity, integrity, and classical Latin in six letters.
 
 ### usage examples
-* **Historical Usage:** Founded in 1636, Harvard College adopted the single Latin word *Veritas* (*verity*) on its shield to signify the pursuit of enduring truth.
-* **Commercial Usage:** Long-lived craftsmanship brands endure by honouring simple *verities*—honest materials, durable joinery, and fair dealing.
-* **Academic Usage:** Philosophers and literary critics refer to *eternal verities*—core moral and human truths that remain intelligible from Homer and Sophocles to the present day.
-* **Lexomasticon Usage:** Continuum Seed `(4 of 4)` for **`[[veritable]]`**, anchoring position `(11)` as timeless philosophical truth!
+* **Historical Usage:** Entering Middle English in Chaucer's era from Old French *verité* and Latin *vēritās* ("truth"), *verity* became a cornerstone word in Renaissance philosophy and Shakespearean drama—such as Touchstone's witty *"Is there any verity in it?"* in *As You Like It*.
+* **Commercial Usage:** Ethicists, journalists, and historians appeal to enduring *verities*—honest evidence, clear reporting, and sincerity—to build lasting public trust.
+* **Academic Usage:** Historical linguists love revealing that everyday *very* (< Old French *verai*, "true") originally meant "truly" (as in *"the very truth"*)—sharing the exact Latin ancestor *vērus* with *verity*, *verify*, and *verdict*!
+* **Lexomasticon Usage:** Primary Seed **26 of 30** in your current multi-image corpus at central fulcrum `(7)` between **floraison** and **poésy**!
 
 ### pronunciation
-* **Phonetic:** VER-uh-tee
+* **Phonetic:** VERR-ih-tee
 * **IPA:** /ˈver.ə.ti/ (Australian / British)
 * **Syllables:** ver-i-ty (3 syllables)
-* **Primary Stress:** First syllable (VER)
+* **Primary Stress:** First syllable (VERR)
 
 ### lexical family
-* **Root:** PIE *wēr-* (true/trustworthy) → Latin *vērus* (true) → Latin *vēritās* (truth) → Old French *verité* → *verity* (c. 1375)
-* **Family Group:** [[veritable]], [[transparent]], [[incorruptible]], [[quintessential]], [[unalloyed]]
-* **Related Entries:** [[epistemic]], [[apodictic]], [[probity]], [[rectitude]], [[truth]]
-* **Family Theme:** Enduring Truth, Foundational Axioms & Classical *Veritas* (*verity*).
+* **Root:** PIE *weh₁ros* (true, trustworthy) → Latin *vērus* (true, genuine; cognates: *very*, *verify*, *verdict*, *aver*, German *wahr*) → Latin *vēritās* → Old French *verité* → *verity* (Chaucer, late 14th c.)
+* **Family Group:** [[veritas]], [[verify]], [[verdict]], [[very]], [[truth]]
+* **Related Entries:** [[sincerity]], [[integrity]], [[epistemology]], [[Chaucer]], [[Latin]]
+* **Family Theme:** Foundational truth and sincerity (*vēritās*), *eternal verities*, and root kinship with *very* and *verdict* (*verity*).
 
 ### rhyming words
 * **Exact Rhymes:** (in -erity) asperity, austerity, celerity, dexterity, posterity, prosperity, severity, sincerity, temerity
 * **Near Rhymes:** charity, clarity, parity, rarity
 
 ### synonyms
-truth, reality, fact, axiom, truism, veracity, genuineness, authenticity
+truth, truthfulness, veracity, sincerity, authenticity, reality, *veritas* (Latin)
 
 ### antonyms
-falsehood, mendacity, fabrication, fallacy, illusion, error, fiction
+falsehood, mendacity, deceit, fabrication, fallacy, sham
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** None
+* **Homonyms:** Verity (also a classic English virtue given name, alongside *Felicity*, *Grace*, and *Hope*)
 
 ### human quality mapping
-* **Associated Traits:** Steadfast Truthfulness, Philosophical Depth, Timeless Clarity, Moral Anchoring
-* **Associated Archetypes:** Roman Philosopher Carving *In Vino Veritas* into Travertine Stone, Scholarly Archivist Preserving Enduring *Verities* Through Dark Centuries, Surveyor Checking Alignment with a Brass Plumb-Line
+* **Associated Traits:** Speaking With Sincerity, Honest Courage & Warm Integrity So Others Know They Can Always Rely on Your Word
+* **Associated Archetypes:** Philosopher Francis Bacon Writing *"Of Truth"* in 1625 London, Archivist Preserving Primary Historical Documents for *Verity*
 
 ### search matches
-verity etymology Latin veritas verus eternal verities Harvard motto Chaucer
+verity veritas eternal verities Francis Bacon Geoffrey Chaucer etymology Latin veritas verus
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (V-E-R-I-T-Y)
 * **Letter Count:** 6
 * **Unique Letters:** 6 (e, i, r, t, v, y)
 * **Letter Breakdown:** V(1), E(1), R(1), I(1), T(1), Y(1)
-* **Anagrams:** None (6-letter V-bearing isogram)
+* **Anagrams:** None (12-point 6-letter V+Y pure isogram with zero repeated letters!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ verity etymology Latin veritas verus eternal verities Harvard motto Chaucer
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** verdad / veracidad / principio verdadero
+* **Spanish:** verdad / veracidad (*veritas*)
 * **French:** vérité
-* **German:** Wahrheit / Grundwahrheit
+* **German:** Wahrheit / Aufrichtigkeit
 * **Italian:** verità
 * **Portuguese:** verdade / veracidade
-* **Dutch:** waarheid
-* **Russian:** истина (istina) / правда
-* **Japanese:** 真理 (shinri) / 真実
-* **Mandarin Chinese:** 真理 (zhēnlǐ) / 真实
-* **Korean:** 진리 (jinri) / 진실
-* **Arabic:** حقيقة (ḥaqīqah) / صدق
-* **Hindi:** सत्य (satya) / शाश्वत सत्य
-* **Swedish:** sanning / grundsanning
-* **Norwegian:** sannhet / grunnsannhet
-* **Danish:** sandhed / grundsandhed
-* **Polish:** prawda / fundamentalna prawda
-* **Turkish:** hakikat / gerçek
+* **Dutch:** waarheid / oprechtheid
+* **Russian:** истина (istina — правда pravda)
+* **Japanese:** 真理 (shinri — 真実 shinjitsu)
+* **Mandarin Chinese:** 真理 (zhēnlǐ — 真诚 zhēnchéng)
+* **Korean:** 진리 (jinli — 진실 jinsil)
+* **Arabic:** حقيقة (ḥaqīqah — صدق ṣidq)
+* **Hindi:** सत्य (satya — सच्चाई saccāī)
+* **Swedish:** sanning / uppriktighet
+* **Norwegian:** sannhet / oppriktighet
+* **Danish:** sandhed / oprigtighed
+* **Polish:** prawda / szczerość
+* **Turkish:** hakikat / gerçeklik / samimiyet
 * **Greek:** αλήθεια (alítheia)
-* **Hebrew:** אמת (emet) / אמת נצחית
+* **Hebrew:** אמת (emet — כנות kenut)
 * **Latin:** vēritās
-* **Esperanto:** vero / verajo
+* **Esperanto:** vero / vereco
 </details>
 
 ### lexomasticon continuum
-* (1) [[ostensible]]
-* (2) [[candid]]
-* (4) [[transparent]]
-* (5) [[unalloyed]]
-* (7) [[veritable]]
-* (8) [[incorruptible]]
-* (10) [[quintessential]]
-* (11) **verity**
-* (13) [[immutable]]
-* (15) [[absolute]]
+* (1) [[verdict]]
+* (2) [[verify]]
+* (4) [[sincerity]]
+* (5) [[floraison]]
+* (7) **verity**
+* (8) [[poésy]]
+* (10) [[epistemology]]
+* (11) [[ethics]]
+* (13) [[Chaucer]]
+* (15) [[Latin]]
 
 ### discovery value
-Six-Letter V-Isogram Direct From Latin *Vēritās* ("Truth") — Unpacks **verity** (attested **c. 1375**), locking **Continuum Seed `(4 of 4)`** for **`[[veritable]]`** at position `(11)`!
+Six-Letter V+Y Pure Isogram (< Latin *Vēritās* "Truth", Cognate With *Very*, *Verify* & *Verdict*) — Unpacks **verity** (all 6 letters unique, **12 Scrabble points** with **V** and **Y**, attested **late 14th c.**), standing as Primary Seed **26 of 30** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational
+* **Entry Status:** Primary Seed Operational
 * **Corpus Location:** V-Series
 * **Revision State:** Dense Obsidian Unified Format

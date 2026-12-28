@@ -1,54 +1,54 @@
 ## yawp
 
-verb & noun (American literature, phonaesthetics & dialect) · /jɔːp/ · 4 letters · Poetics, Phonaesthetics & American Literature / A Harsh, Loud, Raucous Cry or Bark; To Utter a Raw, Uninhibited Shout or Boastful Utterance · Continuum Seed
+verb & noun (American Romantic poetry, Walt Whitman, dialect & Middle English *yolpen*) · /jɔːp/ · 4 letters · American Literature, Poetics & Acoustic Onomatopoeia / To Shout, Cry Out, or Utter a Raucous, Uninhibited Squawk or Whoop; A Loud, Vigorous, Untamed Cry (Immortalised in Walt Whitman's *"Barbaric Yawp"*) · Continuum Seed
 
 ### etymology
-Inherited from **Middle English *yolpen* / *yalpen*** = **"to yelp, cry out loudly, boast"** (imitative/echoic origin, cognate with Old English **gielpan** = **"to boast, exult, shout aloud"**, Old Norse *gjálpa* = "to yelp", and Modern English **yelp**!). Though long preserved in British and Scots dialect for the raucous cry of crows or dogs, **yawp** achieved immortal literary resonance in **1855** when **Walt Whitman** proclaimed in Section 52 of *"Song of Myself"* (*Leaves of Grass*): *"I sound my barbaric yawp over the roofs of the world"*—transforming a rustic 4-letter verb into an emblem of authentic, untamed poetic voice!
+Inherited from **Middle English *yolpen*** (attested c. **1300** = *"to cry out, yelp, boast, squawk"*, an imitative/echoic variant of **yelpen** < Old English *gielpan* = *"to boast, exult, shout"* < Proto-Germanic *\*gelpaną*) [1.5.1, 1.5.4, 1.5.5]. Preserved in Scottish and northern English rural dialect (*"the cry of a bird in distress"* or boisterous shouting) [1.5.3], the noun **yawp** was immortalised in **1855** in Section 52 of **Walt Whitman's *Song of Myself*** (*Leaves of Grass*): *"I too am not a bit tamed, I too am untranslatable, / I sound my barbaric yawp over the roofs of the world"* [1.5.1, 1.5.2, 1.5.5]!
 
 ### definitions
-* **Elementary Definition:** (Poetry, Sounds & Expression) A **bold 4-letter sound word (cousin to *yelp*, made famous by poet Walt Whitman) meaning a loud, raw, unfiltered shout or cry—like a crow calling from a rooftop or a poet cheering wildly at the top of their lungs**!
-* **Standard Definition:** (Verb) Utter a harsh, loud, or raucous cry; speak loudly or complainingly. (Noun) A harsh or raucous cry; an uninhibited, boastful, or elemental utterance.
-* **Advanced Definition:** **Phonaesthetic verb and noun (*yawp*, from Middle English *yolpen* / Old English *gielpan* "to exult, shout", cognate with *yelp*) signifying a strident, unpolished vocalisation—canonised in American Romantic poetics by Walt Whitman (1855) as a metaphor for radical, unmediated self-expression** (*poetics, American literary history & phonaesthetics*).
-* **Lexomasticon Definition:** A nineteenth-century letterpress proof sheet of *Leaves of Grass* weighted by a cast-iron type block on a Brooklyn rooftop at sunrise—celebrating untamed poetic voice in four resonant letters.
+* **Elementary Definition:** (Poetry, Nature & Joyful Voices) A **4-letter wild-and-joyful sound word (cousin to *yelp*!) meaning a big, loud, untamed shout, squawk, or happy whoop—made famous by the poet Walt Whitman, who wrote about sounding his *"barbaric yawp over the roofs of the world"* like a proud hawk soaring over the rooftops!**
+* **Standard Definition:** (Verb) Shout or complain in a loud, harsh, or raucous voice; (noun) a loud, raucous cry, squawk, or shout [1.5.1, 1.5.2].
+* **Advanced Definition:** **Poetic-expressive and echoic verb & noun (*yawp*, verb attested c. 1300 < Middle English *yolpen*, variant of *yelpen* "to shout/exult"; noun attested 1835 and canonised in Walt Whitman's 1855 *Song of Myself* as *"barbaric yawp"*) denoting raw, unmediated vocal affirmation defying genteel literary convention** (*American Romantic poetics, acoustic onomatopoeia & dialect lexicography*) [1.5.1, 1.5.2, 1.5.3, 1.5.5].
+* **Lexomasticon Definition:** A red-tailed hawk crying out above sunlit city rooftops beside an open 1855 first-edition *Leaves of Grass*—celebrating untamed poetic voice and joyful self-expression in four punchy letters.
 
 ### usage examples
-* **Historical Usage:** In 1855, Walt Whitman chose the dialect word *yawp* in *"Song of Myself"* to reject polite European salon verse in favour of raw, democratic American speech.
-* **Commercial Usage:** Literary journals, independent presses, and creative-writing workshops invoke "barbaric *yawp*" as a rallying cry for bold, authentic storytelling.
-* **Academic Usage:** Literary critics and historical linguists trace how Whitman elevated regional *yawp* from rural ornithological and canine contexts into high modernist poetics.
-* **Lexomasticon Usage:** Within the continuum of your poetics and vocal expression suite, yawp sits at central fulcrum `(7)` between **yelp and yowl** and **utterance and poetics**!
+* **Historical Usage:** In 1855, Walt Whitman concluded *Song of Myself* with *"I sound my barbaric yawp over the roofs of the world,"* turning a humble dialect word into an emblem of democratic free verse [1.5.1, 1.5.5].
+* **Commercial Usage:** Voice coaches and drama workshops use Whitman's *barbaric yawp* exercise to help speakers release vocal tension and project authentically.
+* **Academic Usage:** Comparative translation scholars examine how translators render Whitman's *yawp* into world languages—balancing raw avian squawk with transcendent poetic freedom [1.5.3].
+* **Lexomasticon Usage:** Within the continuum of your poetics, literature, and acoustic onomatopoeia suite, yawp sits at central fulcrum `(7)` between **yelp and squawk** and **Whitman and free-verse**!
 
 ### pronunciation
-* **Phonetic:** YAWP
-* **IPA:** /jɔːp/
+* **Phonetic:** yawp (/jɔːp/)
+* **IPA:** /jɔːp/ (General American /jɑːp/)
 * **Syllables:** yawp (1 syllable)
 * **Primary Stress:** Monosyllabic (YAWP)
 
 ### lexical family
-* **Root:** Old English *gielpan* (to boast, exult, shout aloud) → Middle English *yalpen* / *yolpen* → *yawp* (cognate with *yelp*)
-* **Family Group:** [[yelp]], [[yowl]], [[yaul]], [[shout]], [[utterance]]
-* **Related Entries:** [[voice]], [[prosody]], [[lyric]], [[expression]], [[poetics]]
-* **Family Theme:** Unfiltered, elemental vocal expression uniting Old English *gielpan* and Whitmanian poetics (*yawp*).
+* **Root:** Proto-Germanic *\*gelpaną* (to boast, cry out) → Old English *gielpan* → Middle English *yelpen* / echoic *yolpen* (c. 1300) → *yawp* (noun 1835; Whitman 1855) [1.5.1, 1.5.5]
+* **Family Group:** [[yelp]], [[squawk]], [[whoop]], [[yowl]], [[ululate]]
+* **Related Entries:** [[onomatopoeia]], [[poetry]], [[free-verse]], [[yaul]], [[yawl]]
+* **Family Theme:** Uninhibited, spirited vocal expression soaring over polite restraint (*yawp*).
 
 ### rhyming words
 * **Exact Rhymes:** gawp
 * **Near Rhymes:** chop, drop, hop, pop, shop, stop, top, warp
 
 ### synonyms
-yelp, squawk, bark, yowl, shout, cry, whoop, declamation
+yelp, squawk, shout, whoop, holler, bawl, screech, outcry, clamor [1.5.1, 1.5.2, 1.5.4]
 
 ### antonyms
-whisper, murmur, sigh, silence, reticence
+whisper, murmur, whimper, hush, silence, mutter
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Uninhibited Creative Courage, Elemental Authenticity, Phonaesthetic Boldness, Refusal of Artificial Polish
-* **Associated Archetypes:** Walt Whitman Sounding His "Barbaric *Yawp*" Over Brooklyn Roofs in 1855, Literature Teacher Inspiring Students to Find Their Authentic Voice, Field Ornithologist Recording the Raucous *Yawp* of Corvids at Dawn
+* **Associated Traits:** Joyful, Unapologetic Authenticity & Creative Courage, Finding Your True Voice Without Fear of Sounding Imperfect, Playful Poetic Energy
+* **Associated Archetypes:** Walt Whitman Sounding His *Barbaric Yawp* in *Leaves of Grass* (1855) [1.5.1], Teacher Encouraging Shy Students to Find Their Bold *Yawp* (Echoed in *Dead Poets Society*), Red-Tailed Hawk Calling Across Open Rooftops
 
 ### search matches
-yawp, Walt Whitman barbaric yawp Song of Myself Old English gielpan yelp etymology
+yawp, Walt Whitman Song of Myself barbaric yawp Middle English yolpen yelp etymology
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (Y-A-W-P)
@@ -66,46 +66,46 @@ yawp, Walt Whitman barbaric yawp Song of Myself Old English gielpan yelp etymolo
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** alarido / graznido (el «bárbaro alarido» de Whitman)
-* **French:** cri rauque / glapissement
-* **German:** Schrei / Gekrächz (Whitmans «barbarischer Schrei»)
-* **Italian:** urlo rauco / strillo
-* **Portuguese:** grito rouco / ganido
-* **Dutch:** schreeuw / gekrijs
-* **Russian:** крик (krik) / вопль (vopl', «варварский вопль» Уитмена)
-* **Japanese:** 叫び声 (sakebigoe / ホイットマンの「野蛮な咆哮」)
-* **Mandarin Chinese:** 呐喊 (nàhǎn / 惠特曼的“野蛮的呐喊”)
-* **Korean:** 외침 (oechim / 휘트먼의 ‘야만적인 외침’)
-* **Arabic:** صرخة مدوية (ṣarkha mudawwiya)
-* **Hindi:** चीख (cīkh) / गर्जना (garjanā)
-* **Swedish:** skrän / tjut
-* **Norwegian:** skrik / hyl
-* **Danish:** skrig / hyl
-* **Polish:** wrzask / skowyt
-* **Turkish:** çığlık / haykırış
-* **Greek:** κραυγή (kravgí)
-* **Hebrew:** צווחה (tzvacha) / שאגה (she'aga)
-* **Latin:** clamor raucus / eiulatus
-* **Esperanto:** raŭka krio / jelpo
+* **Spanish:** graznido / alarido / grito bárbaro
+* **French:** cri rauque / glapissement / hurlement barbare
+* **German:** Gekreisch / Schrei / barbarischer Schrei
+* **Italian:** strillo / gracchio / urlo barbarico
+* **Portuguese:** guincho / brado / grito bárbaro
+* **Dutch:** schreeuw / gekrijs / rauwe kreet
+* **Russian:** вопль (vopl') / крик (krik) / варварский клич
+* **Japanese:** 叫び声 (sakebigoe) / わめき声 (wamekigoe)
+* **Mandarin Chinese:** 喊叫 (hǎnjiào) / 粗野的呐喊 (cūyě de nàhǎn)
+* **Korean:** 외침 (oechim) / 고함 (goham)
+* **Arabic:** صيحة (ṣayḥa) / نعيب (naʿīb)
+* **Hindi:** चीख (cīkh) / कर्कश पुकार (karkaś pukār)
+* **Swedish:** skri / vrål / barbariskt skri
+* **Norwegian:** skrik / vræl / barbarisk skrik
+* **Danish:** skrig / vræl / barbarisk skrig
+* **Polish:** wrzask / skrzek / barbarzyński krzyk
+* **Turkish:** çığlık / haykırış / kaba naralar
+* **Greek:** κραυγή (kravgí) / στριγκλιά (strinkliá)
+* **Hebrew:** צווחה (tzvachah) / שאגה פראית
+* **Latin:** clamor / ululatus / clangor
+* **Esperanto:** kriego / raŭka krio
 </details>
 
 ### lexomasticon continuum
-* (1) [[whisper]]
-* (2) [[murmur]]
+* (1) [[poetry]]
+* (2) [[onomatopoeia]]
 * (4) [[yelp]]
-* (5) [[yowl]]
+* (5) [[whoop]]
 * (7) **yawp**
-* (8) [[shout]]
-* (10) [[utterance]]
-* (11) [[voice]]
-* (13) [[lyric]]
-* (15) [[poetics]]
+* (8) [[squawk]]
+* (10) [[yowl]]
+* (11) [[yaul]]
+* (13) [[yawl]]
+* (15) [[literature]]
 
 ### discovery value
-High Poetic, Historical-Linguistic & Phonaesthetic Precision — Unpacks **yawp** (a 4-letter **100% isogram** from Old English *gielpan*, cognate with *yelp*), celebrating Walt Whitman's 1855 *"barbaric yawp"* right alongside *yaul* and *yowl* in your corpus, locked strictly at **central fulcrum `(7)`**!
+High Poetic-Historical, Acoustic & Isogram Precision — Unpacks **yawp** (a **4-letter 100% isogram**, attested c. **1300** from Middle English *yolpen* and canonised in Walt Whitman's 1855 *"barbaric yawp"*), closing your Y-series batch at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** Y-Series
+* **Corpus Location:** Y-Series (Master Continuum Expansion)
 * **Revision State:** Dense Obsidian Unified Format

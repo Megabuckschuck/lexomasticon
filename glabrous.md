@@ -1,61 +1,61 @@
 ## glabrous
 
-*adjective* · (botany, dermatology, entomology & Latin *glaber*) · /ˈɡleɪ.brəs/ · 8 letters · Botany, Dermatology, Entomology & Classical Latin / Free From Hair or Down; Smooth — the Exact Taxonomic Antonym Crowning Your *Velutinous* Continuum · Continuum Seed (4/4 for `velutinous`)
+*adjective* · (smooth & hairless in botany and anatomy, *imberb* direct scientific synonym, Latin *glaber*) · /ˈɡleɪ.brəs/ · 8 letters · Botany, Zoology, Anatomy & Classical Latin / Free From Hair or Down; Smooth — Direct Scientific Synonym of *Imberb* · Continuum Seed (1 of 4 for imberb)
 
 ### etymology
-Borrowed into English (**attested c. 1660** in early Royal Society botanical and anatomical treatises, paired directly against *pubescent* and *velutinous*!) from **Latin *glaber*, genitive *glabrī*** = **"hairless, smooth, bald, sleek, without down"** (rooted in **Proto-Indo-European *gʰleh₂dʰ-*** = *"smooth, shining, bright"*, exact root sibling of **glad** [originally *"smooth, bright, shining"*!], **glade** [a bright smooth clearing in a forest!], **glaze**, **glass** [indirectly], and German *glatt* = *"smooth, sleek"*!) + adjectival suffix ***-ous***. Forming the **indispensable binary opposite** to hairy *indumenta* across every plant-identification key, insect guide, and dermatological textbook (*glabrous skin* of palms and soles!), **glabrous** crowns your **velutinous** continuum at position `(11)`!
+Borrowed into English in the **mid-17th century** (attested **1650s** in botanical taxonomy!) directly from **Classical Latin *glaber, glabra, glabrum*** = **"hairless, bald, smooth, without down"**—rooted in **Proto-Indo-European *gʰleh₂dʰ-** = *"smooth, shining, bright"* (exact Indo-European root sibling of **glad** [originally *"bright, shining, smooth"*!], **glade** [a bright, smooth clearing in a forest!], **German *glatt*** = *"smooth, sleek"*, and **Dutch *glad*** = *"smooth"*!). Serving as the **exact modern botanical and anatomical synonym for *imberb***, **glabrous** launches **imberb**'s continuum!
 
 ### definitions
-* **Elementary Definition:** (Plants, Skin & Science) An **8-letter science-and-nature word (from Latin *glaber* "smooth and hairless", cousin to *glade* and *glad*) describing a leaf, stem, insect shell, or patch of skin that is completely smooth, sleek, and free of any tiny hairs or fuzz—the exact opposite of *velutinous***!
-* **Standard Definition:** (Adjective, biology/botany) Free from hair or down; smooth.
-* **Advanced Definition:** **Botanical-taxonomic, dermatological, and comparative-morphological loanword (*glabrous*, English c. 1660 < Latin *glaber / glabrī* "smooth/hairless" < PIE *gʰleh₂dʰ-* "smooth/shining" + *-ous*) denoting the absence of epidermal trichomes, setae, or hair follicles—serving as the primary dichotomous diagnostic contrast against *pubescent*, *tomentose*, and *velutinous* states in plant and arthropod systematics, and designating specialised non-hairy mammalian *glabrous skin* (palmar, plantar, and volar surfaces densely packed with Meissner's and Pacinian tactile mechanoreceptors)** (*systematic botany, tactile mechanoreceptor neurobiology & comparative morphology*).
-* **Lexomasticon Definition:** A glossy, rain-washed emerald *Camellia* leaf resting beside a botanical herbarium voucher labelled *foliis glabris* and a high-sensitivity tactile fingerprint diagram—crowning your *velutinous* surface-texture suite in eight PIE *gʰleh₂dʰ-* letters.
+* **Elementary Definition:** (Plants, Science & Words) An **8-letter smooth-and-hairless word (from Latin *glaber* "smooth or hairless", secret cousin to *glad* and *glade*!)** used by plant and animal scientists for leaves, petals, stems, or frogs' skin that feel completely smooth with zero tiny hairs or fuzz—the exact science twin of *imberb***!**
+* **Standard Definition:** (Adjective, Biology) Free from hair or down; smooth.
+* **Advanced Definition:** **Botanical-taxonomic and anatomical-surface descriptor adjective (*glabrous*, attested 1650s < Classical Latin *glaber* "smooth/hairless" < PIE *gʰleh₂dʰ-* "shining/smooth", exact cognate of native *glad*, *glade*, and German *glatt*)** denoting epidermal surfaces devoid of trichomes, cilia, pubescence, or setae (e.g., *Magnolia grandiflora* adaxial leaf laminae, *Amphibia* integument, and *glabrous* palmar/plantar skin)—contrasted systematically against *pubescent*, *hirsute*, *tomentose*, and *barbate* (*plant morphology, comparative dermatology & Indo-European comparative phonology*).
+* **Lexomasticon Definition:** A nineteenth-century botanical flora plate comparing a glossy, *glabrous* camellia leaf against a downy sage leaf beside a brass field magnifier—celebrating surface clarity and root kinship with *glad* in eight Latin letters.
 
 ### usage examples
-* **Historical Usage:** Carl Linnaeus and eighteenth-century field botanists relied on *glabrous* versus *velutinous* as one of the clearest visual distinctions when naming newly discovered plant species.
-* **Commercial Usage:** Agronomists breed *glabrous* (hairless) fruit varieties—such as nectarines, which are naturally *glabrous* peaches!—to suit different culinary textures.
-* **Academic Usage:** Tactile neuroscientists study human *glabrous* skin on the fingertips, which contains thousands of specialised Meissner corpuscles capable of detecting textures down to nanometre scale—including the softness of a *velutinous* leaf!
-* **Lexomasticon Usage:** Completes your `velutinous` continuum at position `(11)` between **gossamer** and **indumentum and botany**!
+* **Historical Usage:** Entering English botany in the 1650s directly from Classical Latin *glaber* ("smooth, hairless"), *glabrous* became the universal scientific term for leaves, stems, and petals lacking fine hairs—matching *imberb* ("beardless").
+* **Commercial Usage:** Botanists, horticulturalists, and dermatologists use *glabrous* in field keys and skin-biology research (such as *glabrous* skin on palms and fingertips).
+* **Academic Usage:** Historical linguists love revealing that *glabrous* (Latin *glaber*, "smooth/shining") and native English *glad* and *glade* ("bright, smooth forest clearing") share the exact same Indo-European root *gʰleh₂dʰ-* ("bright, smooth")!
+* **Lexomasticon Usage:** Continuum Seed **1 of 4** for **imberb**, pairing classical **imberb** with its exact modern botanical and anatomical synonym (**glabrous**) at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** GLAY-bruhs
+* **Phonetic:** GLAY-bruhss
 * **IPA:** /ˈɡleɪ.brəs/ (Australian / British)
 * **Syllables:** gla-brous (2 syllables)
-* **Primary Stress:** First syllable (GLA)
+* **Primary Stress:** First syllable (GLAY)
 
 ### lexical family
-* **Root:** PIE *gʰleh₂dʰ-* (smooth, shining, bright) → Latin *glaber / glabrī* (smooth, hairless) + *-ous* → English *glabrous* (c. 1660)
-* **Family Group:** [[velutinous]], [[trichome]], [[pubescent]], [[tomentose]], [[gossamer]]
-* **Related Entries:** [[glad]], [[glade]], [[smooth]], [[hairless]], [[cuticle]]
-* **Family Theme:** Sleek hairlessness, gleaming botanical surfaces, and tactile contrast (*glabrous*).
+* **Root:** PIE *gʰleh₂dʰ-* (bright, shining, smooth) → Latin *glaber* (smooth, hairless; Germanic cognates: *glad*, *glade*, German *glatt*) + *-ous* → *glabrous* (1650s)
+* **Family Group:** [[glabrescent]], [[glad]], [[glade]], [[imberb]], [[smooth]]
+* **Related Entries:** [[botany]], [[trichome]], [[barbate]], [[anatomy]], [[Latin]]
+* **Family Theme:** Smooth and hairless surfaces (*glaber*), botanical keys, and root kinship with *glad* and *imberb* (*glabrous*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -abrous) scabrous (rough — exact phonological rhyme and exact semantic antonym!)
-* **Near Rhymes:** famous, squamous, bulbous
+* **Exact Rhymes:** (in -abrous) scabrous
+* **Near Rhymes:** fibrous, hazardous, ludicrous
 
 ### synonyms
-hairless, smooth, bald, sleek, *glabrate* (becoming hairless), bare, non-hairy
+*imberb*, hairless, smooth, bald, *psilous*, *glabrate* (becoming smooth)
 
 ### antonyms
-*velutinous*, *pubescent*, *tomentose*, hairy, downy, hirsute, villous, scabrous
+*barbate* (bearded/tufted), hirsute, pubescent, tomentose, villous, pilose
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Uncluttered Sleek Clarity, Tactile Sensitivity, Clean Contrast
-* **Associated Archetypes:** Systematic Botanist Contrasting *Glabrous* vs. *Velutinous* Sister Species in a Herbarium, Tactile Neuroscientist Mapping Mechanoreceptors in Human *Glabrous* Fingertip Skin, Orchardist Comparing *Pubescent* Peaches With *Glabrous* Nectarines
+* **Associated Traits:** Keen Observational Precision Noticing Subtle Details in Nature (*Glabrous* vs. Downy Leaves); Curiosity Linking Science Terms to Everyday Words (*Glad*)
+* **Associated Archetypes:** Field Botanist Using a Hand Lens to Identify a *Glabrous* Orchid Leaf, Etymologist Connecting *Glabrous*, *Glad*, and *Glade* to PIE *Gʰleh₂dʰ-*
 
 ### search matches
-glabrous etymology Latin glaber PIE glad glade botany trichome nectarine velutinous
+glabrous glabrescent trichome glad glade etymology Latin glaber imberb
 
 ### word-game metadata
 * **Scrabble Score:** 11 points (G-L-A-B-R-O-U-S)
 * **Letter Count:** 8
-* **Unique Letters:** 8 (a, b, g, l, o, r, s, u — 8-letter isogram!)
+* **Unique Letters:** 8 (a, b, g, l, o, r, s, u)
 * **Letter Breakdown:** G(1), L(1), A(1), B(1), R(1), O(1), U(1), S(1)
-* **Anagrams:** None (single-word)
+* **Anagrams:** None (8-letter G+B pure isogram with zero repeated letters!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +66,46 @@ glabrous etymology Latin glaber PIE glad glade botany trichome nectarine velutin
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** glabro / lampiño / liso
+* **Spanish:** glabro / lampiño
 * **French:** glabre / imberbe
-* **German:** kahl / unbehaart / glatt (Botanik)
-* **Italian:** glabro / liscio
-* **Portuguese:** glabro / liso / sem pelos
-* **Dutch:** kaal / onbehaard / glad
-* **Russian:** голый (golyy — бот.) / гладкий / безволосый
-* **Japanese:** 無毛の (mumō no) / 滑らかな
-* **Mandarin Chinese:** 无毛的 (wúmáo de) / 光滑的 (guānghuá de)
-* **Korean:** 털이 없는 (teori eomneun) / 매끄러운
-* **Arabic:** أملس (amlas) / أجرد (ajrad)
-* **Hindi:** अरोमिल (aromila) / चिकना (cikanā)
-* **Swedish:** kal / hårlös / glatt
-* **Norwegian:** glatt / hårløs / snau
+* **German:** kahl / glatt / unbehaart
+* **Italian:** glabro / imberbe
+* **Portuguese:** glabro / imberbe
+* **Dutch:** kaal / onbehaard
+* **Russian:** голый (golyy — бот. гладкий, без волосков)
+* **Japanese:** 無毛の (mumō no — 滑らかな)
+* **Mandarin Chinese:** 无毛的 (wúmáo de — 光滑无绒毛的)
+* **Korean:** 털이 없는 (teori eomneun — 무모의)
+* **Arabic:** أملس (amlas — عديم الشعر)
+* **Hindi:** अरोमिल (aromila — चिकना व बाल-रहित)
+* **Swedish:** glatt / hårlös / kal
+* **Norwegian:** glatt / hårløs
 * **Danish:** glat / hårløs
-* **Polish:** nagi (bot.) / bezwłosy / gładki
-* **Turkish:** tüysüz / pürüzsüz
-* **Greek:** άτριχος (átrichos) / λείος
-* **Hebrew:** חלק (chalak) / חסר שיער
+* **Polish:** nagi / bezwłosy (bot.)
+* **Turkish:** tüysüz / pürüzsüz (botanik)
+* **Greek:** λείος / άτριχος (leíos / átrichos)
+* **Hebrew:** קירח / חלק (kire'akh — חסר שערות בבוטניקה)
 * **Latin:** glaber
 * **Esperanto:** senhara / glata
 </details>
 
 ### lexomasticon continuum
-* (1) [[trichome]]
-* (3) [[pubescent]]
-* (5) [[tomentose]]
-* (7) [[velutinous]]
-* (9) [[gossamer]]
-* (11) **glabrous**
-* (13) [[indumentum]]
-* (15) [[botany]]
+* (1) [[glade]]
+* (2) [[glad]]
+* (4) [[botany]]
+* (5) [[meridian]]
+* (7) **glabrous**
+* (8) [[imberb]]
+* (10) [[barbate]]
+* (11) [[beard]]
+* (13) [[barber]]
+* (15) [[Latin]]
 
 ### discovery value
-11-Point 8-Letter Taxonomic-Contrast Isogram (`G-L-A-B-R-O-U-S`, Latin `glaber < PIE *gʰleh₂dʰ-`, c. 1660) — Unpacks **glabrous** (all 8 letters unique, the sleek hairless counterpart crowning *velutinous*), locking **continuum position `(11)`** as Seed 4/4 and completing the `velutinous` suite!
+Eight-Letter G+B Pure Isogram (< Latin *Glaber* "Smooth/Hairless", Root Sibling of *Glad* & *Glade*) & Direct Scientific Twin of *Imberb* — Unpacks **glabrous** (all 8 letters unique, **11 Scrabble points** with **G** and **B**, attested **1650s**), standing as Continuum Seed **1 of 4** for **imberb** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed (4/4 for `velutinous`)
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** G-Series
 * **Revision State:** Dense Obsidian Unified Format

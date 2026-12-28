@@ -1,61 +1,73 @@
 ## mastery
 
-noun · /ˈmɑː.stə.ri/ · 7 letters · Craftsmanship, Pedagogy & Psychology / Comprehensive Command, Skill, and Sovereign Expertise · Continuum Seed
+*noun* · /ˈmɑː.stə.ri/ · 7 letters · Craftsmanship / Psychology & Virtuosity · Continuum Seed
 
 ### etymology
-Entered Middle English via Old French *maistrie* ("superiority, authority, skill, command"), derived from *maistre* ("master, teacher, chief"), from Latin *magister* ("chief, head, director, teacher," formed with comparative suffix *-ter* from *magnus*, "great, large," tracing to Proto-Indo-European *\*meǵh₂-* "great"). Originally denoting lordship or feudal dominion, *mastery* evolved through medieval craft guilds—where an apprentice produced a "masterpiece" to prove comprehensive command of their trade—into deep, effortless fluency in an art, science, or discipline.
+
+From Old French maistrie ("superiority, authority, supreme skill, command"), from maistre ("master, chief, teacher", from Latin magister, "chief, head, director, teacher", comparative formation from magnus, "great", from Proto-Indo-European *meg-, "great", cognate with magnitude, majesty, and maestro). Evolved from feudal authority over servants into self-command and deep, intuitive fluency in an art, craft, or science.
 
 ### definitions
-* **Elementary Definition:** Complete skill, deep understanding, and full control in an art, sport, craft, or subject.
-* **Standard Definition:** Comprehensive knowledge or skill in a subject or accomplishment; or control or superiority over someone or something.
-* **Advanced Definition:** Asymptotic domain fluency achieved through deliberate practice, rich mental schema integration, and metacognitive self-correction—enabling effortless execution, adaptive improvisation under novel constraints, and pedagogical transmission to others.
-* **Lexomasticon Definition:** Ten thousand hours distilled into unhurried grace—where rules have been absorbed so deeply into muscle and intuition that the tool becomes an extension of thought.
+
+Elementary Definition: Deep, complete skill and understanding in something—when you have practised so thoughtfully that hard things look smooth and natural.
+Standard Definition: (Skill & Knowledge) Comprehensive knowledge or skill in a subject or accomplishment; control or superiority over someone or something.
+Advanced Definition: A developmental stage of procedural and conceptual fluency (Latin magister, "teacher/guide") characterised by unconscious competence, error-anticipation, adaptive improvisation, and the ability to transmit craft to apprentices.
+Lexomasticon Definition: Ten thousand honest hours folded into a single effortless gesture—where the tool disappears in the hand, rules become intuition, and the craft begins to sing through the maker.
 
 ### usage examples
-* **Historical Usage:** In medieval European guilds, a journeyman achieved formal mastery only after submitting an exemplary *chef-d'œuvre* (masterpiece) to senior guild wardens.
-* **Commercial Usage:** Precision horology ateliers require watchmakers to demonstrate multi-year mastery of hairspring poising before assembling tourbillon calibres.
-* **Academic Usage:** Educational psychologist Benjamin Bloom pioneered "mastery learning," showing that nearly all learners achieve high competence when given tailored feedback and flexible pacing.
-* **Lexomasticon Usage:** Within the continuum of capability, **mastery** stands above **rudimentary** competence and **maturity**, crowned by **wisdom** and **grace**.
+
+Historical Usage: In medieval European craft guilds, an apprentice became a journeyman and finally earned "mastery" by submitting a single original "masterpiece" judged by senior guild masters.
+Commercial Usage: Luthier workshops, Japanese culinary apprenticeships, and software-engineering craft guilds structure mentorship around deliberate practice toward mastery.
+Academic Usage: Cognitive psychologist K. Anders Ericsson identified "deliberate practice"—focused feedback at the edge of current ability—as the primary engine of expert mastery.
+Lexomasticon Usage: Anchoring position 8 on its apex continuum, mastery crowns peak, summit, and culmination with enduring human skill.
 
 ### pronunciation
-* **Phonetic:** MAH-stuh-ree
-* **IPA:** /ˈmɑː.stə.ri/
-* **Syllables:** mas-ter-y (3 syllables)
-* **Primary Stress:** First syllable (MAH)
+
+Phonetic: MAH-stuh-ree (UK/AU) / MASS-tuh-ree (US)
+IPA: /ˈmɑː.stə.ri/ (UK/AU) · /ˈmæs.tə.ri/ (US)
+Syllables: mas-ter-y (3 syllables)
+Primary Stress: First syllable (MAH / MASS)
 
 ### lexical family
-* **Root:** Latin *magister* (chief, teacher) + *magnus* (great) + PIE *\*meǵh₂-* (great)
-* **Family Group:** [[master]], [[masterful]], [[masterpiece]], [[magistrate]], [[magisterial]], [[magnitude]]
-* **Related Entries:** [[maturity]], [[pedagogy]], [[precision]], [[perseverance]], [[wisdom]]
-* **Family Theme:** Guild craftsmanship, deliberate practice, and sovereign domain fluency (*mastery*).
+
+Root: PIE *meg- (great) → Latin magister (chief, teacher) → Old French maistrie
+Family Group: [[master]], [[masterful]], [[masterpiece]], [[maestro]], [[magistrate]]
+Related Entries: [[peak]], [[finesse]], [[poise]], [[culmination]], [[craftsmanship]], [[discipline]]
+Family Theme: Guild masterpieces, deliberate practice, and effortless command of craft.
 
 ### rhyming words
-* **Exact Rhymes:** artistry, chemistry, dentistry, forestry, ministry, pastry, registry, tapestry
-* **Near Rhymes:** history, mystery, victory, trajectory, battery
+
+Exact Rhymes: none (exact 3-syllable noun)
+Near Rhymes: mystery, history, artistry, chemistry (slant)
 
 ### synonyms
-expertise, proficiency, command, virtuosity, skill, fluency, dominion, prowess, dexterity, competence
+
+virtuosity, expertise, command, proficiency, fluency, artistry, finesse
 
 ### antonyms
-incompetence, amateurism, clumsiness, ignorance, impotence, novitiate, ineptitude
+
+amateurism, ineptitude, clumsiness, ignorance, helplessness
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Asymptotic Fluency, Deliberate Craftsmanship, Quiet Command, Pedagogical Depth
-* **Associated Archetypes:** The Guild Master, The Virtuoso Luthier, Benjamin Bloom (*Mastery Learning*)
+
+Associated Traits: Dedication, Fluency, Humility, Precision, Mentorship
+Associated Archetypes: The Master-Craftsman, The Maestro, The Guild-Elder
 
 ### search matches
-mastery etymology Latin magister, medieval guild masterpiece mastery, deliberate practice Anders Ericsson mastery
+
+mastery etymology Latin magister magnus, medieval guild masterpiece mastery, Anders Ericsson deliberate practice mastery
 
 ### word-game metadata
-* **Scrabble Score:** 12 points (M-A-S-T-E-R-Y)
-* **Letter Count:** 7
-* **Unique Letters:** 7 (a, e, m, r, s, t, y)
-* **Letter Breakdown:** M(1), A(1), S(1), T(1), E(1), R(1), Y(1)
-* **Anagrams:** streamy (7 letters: S-T-R-E-A-M-Y — exact anagram!)
+
+Scrabble Score: 12 points (letters only: M-A-S-T-E-R-Y)
+Letter Count: 7
+Unique Letters: 7 (a, e, m, r, s, t, y)
+Letter Breakdown: M(1), A(1), S(1), T(1), E(1), R(1), Y(1)
+Anagrams: streamy
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ mastery etymology Latin magister, medieval guild masterpiece mastery, deliberate
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** maestría, dominio
-* **French:** maîtrise
-* **German:** Meisterschaft, Beherrschung
-* **Italian:** maestria, padronanza
-* **Portuguese:** maestria, domínio
-* **Dutch:** meesterschap, beheersing
-* **Russian:** мастерство, владение (masterstvo, vladeniye)
-* **Japanese:** 熟達、習得、名人芸 (jukutatsu, shūtoku, meijingei)
-* **Mandarin Chinese:** 精通、造诣 (jīngtōng, zàoyì)
-* **Korean:** 숙달, 통달, 대가의 경지 (sukdal, tongdal, daegaui gyeongji)
-* **Arabic:** إتقان، براعة، سيطرة (itqān, barāʿah, sayṭarah)
-* **Hindi:** निपुणता, महारत (nipuṇatā, mahārat)
-* **Swedish:** mästerskap, behärskning
-* **Norwegian:** mesterskap, beherskelse
-* **Danish:** mesterskab, beherskelse
-* **Polish:** mistrzostwo, biegłość
-* **Turkish:** ustalık, hâkimiyet
-* **Greek:** δεξιοτεχνία, κυριαρχία (dexiotechnía, kyriarchía)
-* **Hebrew:** שליטה, מומחיות (shlitah, mumchiyut)
-* **Latin:** magisterium, peritia
-* **Esperanto:** majstreco
+* **Spanish:** maestría (destreza sobresaliente y dominio profundo de un arte, ciencia u oficio)
+* **French:** maîtrise (connaissance approfondie, habileté consommée et contrôle serein d'un art)
+* **German:** Meisterschaft (höchste Kunstfertigkeit, souveräne Beherrschung eines Fachgebiets)
+* **Italian:** maestria (abilità eccellente, padronanza completa e arte raffinata)
+* **Portuguese:** maestria (domínio profundo, perícia e excelência na execução de uma arte ou ofício)
+* **Dutch:** meesterschap (volledige beheersing, vakmanschap en hoogste vaardigheid)
+* **Russian:** мастерство (высшая степень владения ремеслом, искусством или наукой) (masterstvo)
+* **Japanese:** 熟達／巨匠の技（長年の鍛錬によって到達する深い理解と自在な技量） (jukutatsu / kyoshō no waza)
+* **Mandarin Chinese:** 精通 / 造诣（通过长期磨砺达到炉火纯青、得心应手的精湛境界） (jīngtōng / zàoyì)
+* **Korean:** 숙달 / 대가의 경지（오랜 수련을 통해 기술과 원리를 완전히 체득한 경지） (sukdal)
+* **Arabic:** إتقان / براعة تامّة (تمكّن عميق ومهارة رفيعة مكتسبة بالممارسة الطويلة) (itqān)
+* **Hindi:** निपुणता / पारंगतता (निरंतर अभ्यास से प्राप्त किसी कला या विद्या पर पूर्ण अधिकार) (nipuṇatā)
+* **Swedish:** mästerskap (fulländad skicklighet och djup behärskning av ett hantverk eller ämne)
+* **Norwegian:** mesterskap (fullkommen dyktighet og dyp beherskelse av et fag eller håndverk)
+* **Danish:** mesterskab (fuldkommen dygtighed og dyb beherskelse af et fag eller håndværk)
+* **Polish:** mistrzostwo (najwyższy stopień biegłości i doskonałości w danej dziedzinie)
+* **Turkish:** ustalık (uzun çalışma ve deneyimle kazanılan derin bilgi ve kusursuz beceri)
+* **Greek:** δεξιοτεχνία / μαεστρία (dexiotechnía / maestría)
+* **Hebrew:** מיומנות-על / שליטה מוחלטת (מומחיות עמוקה ושליטה טבעית באמנות או במלאכה) (meyumanut-al)
+* **Latin:** magisterium / perītia summa
+* **Esperanto:** majstreco (profunda regado kaj plenumita lerteco en arto aŭ metio)
 </details>
 
 ### lexomasticon continuum
-(1) [[clumsy-novitiate]]
-(2) [[rudimentary-familiarity]]
-(4) [[journeyman-competence]]
-(5) [[seasoned-proficiency]]
-(7) **mastery**
-(8) [[effortless-fluency]]
-(10) [[virtuoso-command]]
-(11) [[guild-archetype-excellence]]
-(13) [[transcendent-artistry]]
-(15) [[immortal-magisterium]]
+
+* (1) [[discipline]]
+* (2) [[finesse]]
+* (4) [[poise]]
+* (5) mastery
+* (6) [[peak]]
+* (8) [[culmination]]
+* (7) [[virtuosity]]
+* (8) [[craftsmanship]]
+* (9) [[mentorship]]
+* (15) [[wisdom]]
 
 ### discovery value
-High Pedagogical & Craft Keystone — Captures the transformation of strenuous rule-following into effortless, adaptive fluency.
+
+7-Letter Isogram & Exact Anagram of "Streamy" — Named after the medieval guild "masterpiece" required to graduate from journeyman to master.
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: M–O Series
+Corpus Location: M-Series (Continuum Expansion: Peak)
 Revision State: Dense Obsidian Unified Format

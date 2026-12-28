@@ -1,61 +1,61 @@
 ## panorama
 
-*noun* · (360-degree view, Robert Barker 1791, *vantage* & Greek *pân* + *hórama*) · /ˌpæn.əˈrɑː.mə/ · 8 letters · Landscape Art, Photography, Optics & Classical Greek / Unbroken View of the Whole Region Surrounding an Observer — Sweeping Vista Seen from a *Vantage* Point · Continuum Seed (2 of 4 for vantage)
+*noun* · (art history, optics, photography, landscape & Greek *pân* + *hórama*) · /ˌpæn.əˈrɑː.mə/ · 8 letters · Art History, Visual Technology & Geography / An Unbroken, Wide-Angle View of an Entire Surrounding Region — or a Large Continuous Painting Encircling a Viewer in a Rotunda · Continuum Seed (2/4 for `veduta`)
 
 ### etymology
-Coined in **1791** by Irish-born painter **Robert Barker** (patented in **1787** as *La Nature à Coup d'Œil* for his giant circular $360^\circ$ canvas rotunda in Leicester Square, London!) from **Ancient Greek *pân*** (πᾶν) = *"all, every, whole"* (exact root sibling of **panacea**, **pandemic**, **pantheon**, and **Pangaea**) + **Ancient Greek *hórama*** (ὅραμα) = *"that which is seen, view, sight, spectacle"* (derived from **Ancient Greek *horân*** [ὁρᾶν] = *"to see, behold, observe"*, rooted in **Proto-Indo-European *wer-** = *"to perceive, watch out for"*, exact root sibling of **aware**, **beware**, **ward**, **guard**, **warden**, and **panorama**!). Naming the **sweeping $360^\circ$ horizon revealed from a hilltop *vantage* point**, **panorama** pairs naturally with **vantage**!
+Coined in **1787–1791** by Irish-born painter **Robert Barker** (who patented his 360-degree circular painting apparatus in Edinburgh in 1787 and opened the Leicester Square Panorama rotunda in London in 1793) from **Ancient Greek *pân* (πᾶν)** = **"all, whole, every"** (neuter of ***pâs* (πᾶς)** = *"all"*, **Proto-Indo-European *\*peh₂nt-*** = *"all, whole"*, sibling of **panacea**, **pandemic**, and **pantheon**) + **Ancient Greek *hórama* (ὅραμα)** = **"that which is seen, sight, spectacle, view"** (from ***horáō* (ὁράω)** = *"to see, look at"*, **PIE *wer-*** = *"to perceive, watch out for"*, exact sibling of **diorama**, **cosmorama**, **aware**, and **wary**!). Literally **"an all-around sight"**, **panorama** bridges 360-degree Victorian rotunda spectacles and wide-horizon painted **vedute**!
 
 ### definitions
-* **Elementary Definition:** (Lookouts, Cameras & Words) An **8-letter all-around-view word (coined in 1791 from Greek *pan* "all" and *horama* "view", exact cousin to *aware*, *guard*, and *Pangaea*!)** for a wide, sweeping view stretching all the way across mountains, valleys, or ocean from a high *vantage* point—just like taking a wide *panorama* photo on a camera**!**
-* **Standard Definition:** (Noun) An unbroken view of the whole region surrounding an observer; a picture or photograph containing a wide view; a complete survey or presentation of a subject.
-* **Advanced Definition:** **Cylindrical-perspectival visual apparatus and wide-field optical noun (*panorama*, coined 1791 by Robert Barker < Greek *pân* "all" + *hórama* "view" < *horân* "to see" < PIE *wer-* "to perceive", cognate with *aware* and *ward*)** denoting an uninterrupted $360^\circ$ azimuthal field of view—realised historically in Barker's 1793 Leicester Square rotunda paintings, cylindrical panoramic cameras, and modern spherical photogrammetry stitching (*visual optics, art & virtual-reality history, and classical Greek compounding*).
-* **Lexomasticon Definition:** A nineteenth-century architectural cutaway of Robert Barker's circular Leicester Square *panorama* rotunda beside a brass revolving panoramic camera—celebrating sweeping $360^\circ$ vision in eight Greek letters.
+* **Elementary Definition:** (Art, Photography & Nature) An **8-letter wide-view word (coined in 1787 from Greek *pan* "all" + *horama* "sight") for an unbroken, sweeping view of a whole landscape or city—or a super-wide photo or circular room-sized painting that wraps all the way around you**!
+* **Standard Definition:** (Noun) An unbroken view of the whole region surrounding an observer; a picture or photograph containing a wide view; (Historical) a large, continuous painting exhibited around the inside wall of a cylindrical rotunda so the viewer stands at the centre.
+* **Advanced Definition:** **Art-historical, optical, and cartographic neologism (*panorama*, coined 1787–1791 by Robert Barker < Greek *pân* "all" + *hórama* "sight/view" < *horáō* "to see") denoting (1) a wide-azimuth visual field (up to $360^\circ$) encompassing a continuous horizon without axial framing, (2) the nineteenth-century immersive architectural medium (*cyclorama* / *panorama rotunda*) in which cylindrical perspective projection eliminated picture frames to simulate real presence, and (3) modern stitched digital panoramic photography and LiDAR terrain visualisations** (*visual media history, projective geometry & landscape aesthetics*).
+* **Lexomasticon Definition:** Robert Barker's circular 1793 Leicester Square rotunda canvas wrapping a 360-degree skyline of Edinburgh around a central viewing platform—celebrating unbounded visual sweep in eight Greek-coined letters.
 
 ### usage examples
-* **Historical Usage:** When painter Robert Barker opened his circular *panorama* of Edinburgh and London in the 1790s, visitors climbed a central *vantage* platform and felt as though they were standing on a real hilltop surrounded by sky and city.
-* **Commercial Usage:** Smartphone cameras and mountain-summit lookouts offer *panorama* modes and engraved brass horizon dials that label every distant peak around the compass.
-* **Academic Usage:** Historical linguists connect Greek *horân* ("to see", in *panorama*) with native English *aware*, *ward*, and *guard* through a single Indo-European root *wer-* ("to watch, perceive").
-* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **vantage**, uniting an elevated lookout (**vantage**) with the sweeping $360^\circ$ vista (**panorama**) it reveals at central fulcrum `(7)`!
+* **Historical Usage:** Robert Barker's 1793 Leicester Square *Panorama* was a sensation in Georgian London, immersing visitors inside a seamless 360-degree painted cityscape without frames or borders.
+* **Commercial Usage:** Smartphone cameras, real-estate photographers, and mountain-top observation decks rely on wide-angle *panoramas* to capture sweeping coastal and alpine horizons.
+* **Academic Usage:** Media archaeologists regard the eighteenth-century *panorama* as the direct ancestor of cinema, IMAX domes, and modern virtual-reality environments.
+* **Lexomasticon Usage:** Occupies position `(5)` on your `veduta` continuum directly between **vista** and **veduta**!
 
 ### pronunciation
 * **Phonetic:** pan-uh-RAH-muh
 * **IPA:** /ˌpæn.əˈrɑː.mə/ (Australian / British)
 * **Syllables:** pan-o-ra-ma (4 syllables)
-* **Primary Stress:** Third syllable (RAH)
+* **Primary Stress:** Third syllable (RA)
 
 ### lexical family
-* **Root:** Greek *pân* (all, whole) + PIE *wer-* (to perceive, watch) → Greek *horân* (to see) → *hórama* (view) → *panorama* (Robert Barker, 1791; native cognates: *aware*, *ward*)
-* **Family Group:** [[panoramic]], [[aware]], [[ward]], [[vantage]], [[perspective]]
-* **Related Entries:** [[vista]], [[horizon]], [[lookout]], [[optics]], [[art]]
-* **Family Theme:** Sweeping $360^\circ$ views (*pân* + *hórama*), Robert Barker's 1791 rotunda, and root kinship with *aware* (*panorama*).
+* **Root:** Greek *pân* (πᾶν, all) + *hórama* (ὅραμα, sight, view) → English coinage *panorama* (Robert Barker, 1787–1791)
+* **Family Group:** [[veduta]], [[vista]], [[capriccio]], [[perspective]], [[topography]]
+* **Related Entries:** [[diorama]], [[horizon]], [[landscape]], [[cityscape]], [[cyclorama]]
+* **Family Theme:** Wide-horizon visual perception, immersive architecture, and Greek *-rama* coinages (*panorama*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -ama) Alabama, drama, llama, mama, *melodrama*, pyjama
-* **Near Rhymes:** comma, grammar
+* **Exact Rhymes:** (in -ama) Alabama (proper), cinerama, cosmorama, cyclorama, diorama, drama, georama, llama, melodrama, pyjama
+* **Near Rhymes:** armour, charmer, farmer, karma (non-rhotic)
 
 ### synonyms
-vista, sweeping view, prospect, outlook, survey, bird's-eye view, cityscape, landscape
+wide view, vista, prospect, sweep, cyclorama, bird's-eye view, cityscape
 
 ### antonyms
-tunnel vision, close-up, blind spot, detail crop
+close-up, detail, tunnel vision, blindfold, vignette (narrow focus)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Taking In the Whole Horizon With Wonder & Humility, Connecting Distant Landmarks Into One Coherent Picture, Visual Curiosity
-* **Associated Archetypes:** Painter Robert Barker Unveiling the First $360^\circ$ *Panorama* in 1791, Bushwalker Reaching a Bunya Mountains Summit Lookout at Sunrise, Photographer Stitching a Wide Coastal *Panorama*
+* **Associated Traits:** Holistic Spatial Awareness, All-Around Perspective, Immersive Curiosity
+* **Associated Archetypes:** Eighteenth-Century Painter Sketching a 360-Degree Skyline from Calton Hill in Edinburgh, Mountaineer Taking in a Sweeping Ridge-Top *Panorama*, Media Historian Tracing Virtual Reality Back to Georgian Rotundas
 
 ### search matches
-panorama panoramic Robert Barker 1791 etymology Greek pan horama aware vantage
+panorama etymology Robert Barker 1787 Greek pan horama Leicester Square veduta
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (P-A-N-O-R-A-M-A)
 * **Letter Count:** 8
-* **Unique Letters:** 6 (a, m, n, o, p, r)
-* **Letter Breakdown:** A(3), P(1), N(1), O(1), R(1), M(1)
-* **Anagrams:** None (8-letter triple-A + P + M Greek visual & optical noun)
+* **Unique Letters:** 6 (a, m, n, o, p, r — with A x3)
+* **Letter Breakdown:** P(1), A(3), N(1), O(1), R(1), M(1)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -72,40 +72,38 @@ panorama panoramic Robert Barker 1791 etymology Greek pan horama aware vantage
 * **Italian:** panorama
 * **Portuguese:** panorama
 * **Dutch:** panorama / vergezicht
-* **Russian:** панорама (panorama) / круговой обзор
+* **Russian:** панорама (panorama)
 * **Japanese:** パノラマ (panorama) / 全景 (zenkei)
-* **Mandarin Chinese:** 全景 (quánjǐng) / 概观 (gàiguān)
-* **Korean:** 파노라마 (panorama) / 전경 (jeongyeong)
+* **Mandarin Chinese:** 全景 (quánjǐng)
+* **Korean:** 파노라마 (panorama) / 전경
 * **Arabic:** بانوراما (bānūrāmā) / منظر شامل
-* **Hindi:** परिदृश्य (paridṛśya) / पैनोरमा
+* **Hindi:** पैनोरमा (painoramā) / विहंगम दृश्य
 * **Swedish:** panorama / rundvy
 * **Norwegian:** panorama / rundskue
 * **Danish:** panorama / rundskue
 * **Polish:** panorama
-* **Turkish:** panorama / genel görünüm
+* **Turkish:** panorama / geniş görünüm
 * **Greek:** πανόραμα (panórama)
-* **Hebrew:** פנורמה (panoramah) / תצפית היקפית
-* **Latin:** prōspectus undique patēns / panorāma
+* **Hebrew:** פנורמה (panoramah)
+* **Latin:** prōspectus undique patēns (Neo-Latin)
 * **Esperanto:** panoramo
 </details>
 
 ### lexomasticon continuum
-* (1) [[aware]]
-* (2) [[horizon]]
-* (4) [[vista]]
-* (5) [[aphesis]]
-* (7) **panorama**
-* (8) [[vantage]]
-* (10) [[avant-garde]]
+* (1) [[view]]
+* (3) [[vista]]
+* (5) **panorama**
+* (7) [[veduta]]
+* (9) [[capriccio]]
 * (11) [[perspective]]
-* (13) [[optics]]
-* (15) [[art]]
+* (13) [[topography]]
+* (15) [[architecture]]
 
 ### discovery value
-Coined by Painter Robert Barker in 1791 (*Pân* "All" + *Hórama* "View") & Root Sibling of *Aware* — Unpacks **panorama** (**12 Scrabble points** with **P** and **M**), standing as Continuum Seed **2 of 4** for **vantage** at central fulcrum `(7)`!
+12-Point Triple-A Neologism (`Greek pân + hórama`, Robert Barker 1787) — Unpacks **panorama** (the 360-degree visual sweep directly adjacent to painted *veduta*), locking **continuum position `(5)`** as Seed 2/4 of the `veduta` suite!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational
+* **Entry Status:** Continuum Seed (2/4 for `veduta`)
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format

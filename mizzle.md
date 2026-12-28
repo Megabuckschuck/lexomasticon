@@ -1,24 +1,24 @@
 ## mizzle
 
-*noun / verb* · /ˈmɪz.əl/ · 6 letters · Dialectal / Meteorological · Continuum Seed
+*verb / noun* · /ˈmɪz.əl/ · 6 letters · British Dialect / Meteorology & Victorian Slang · Continuum Seed
 
 ### etymology
 
-Entered English in the late 15th century (preserved vibrantly in West Country, Cornish, Australian, and northern English dialect) from Middle English miselen ("to drizzle, rain in very fine drops", frequentative of *misen, related to mist, from Old English mist, "dimness, mist", from Proto-Germanic *mihstu-, from Proto-Indo-European *meigh-, "to mist, drizzle, cloud"—sharing its root with mist and Greek omichle, "mist, fog"!). Anchors position 5 directly beside serein on the gentle-precipitation continuum.
+Blends two evocative English lineages: (1) the meteorological verb/noun mizzle ("to rain in very fine, misty drops; fine drizzling mist"), recorded from the fifteenth century, akin to Low German miseln and Dutch mijzelen, frequentative of mist ("fine rain, haze", from Proto-Indo-European *meigh-, "mist, cloud, urine"); and (2) the vivid eighteenth- and nineteenth-century cant/slang verb mizzle ("to slip away quietly, vanish like mist, abscond hurriedly"), recorded from 1781—metaphorically pictured as dissolving out the back door as silently as Cornish sea-mist.
 
 ### definitions
 
-Elementary Definition: A very fine, misty rain or light drizzle that feels almost like a soft fog drifting through the air; to rain in very fine misty drops.
-Standard Definition: (Dialectal / Literary) Light rain; drizzle; rain in very fine drops.
-Advanced Definition: A gossamer micro-droplet precipitation regime (droplets smaller than 0.2 mm)—standing right beside twilight serein as the tactile English vernacular word for near-weightless misty rain.
-Lexomasticon Definition: The silver breath of mist turned to falling gossamer—so fine it clings like velvet to wool and leaf rather than pattering on stone.
+Elementary Definition: To rain in tiny, misty drops like fine spray—or in old Victorian slang, to slip away quietly and disappear before anyone notices.
+Standard Definition: (Dialect & Informal) (Verb) To rain in very fine drops; (Dated slang) to leave hurriedly or slip away quietly; (Noun) fine misty rain.
+Advanced Definition: A dual meteorological and historical-cant lexeme (frequentative of Germanic *mist-) uniting West Country/Cornish coastal drizzle with eighteenth-century London underworld slang ("to mizzle off," vanish without a trace).
+Lexomasticon Definition: Vanishing through a side alley as silently as sea-fog lifting off a harbour—a word that captures both soft misty rain and the art of a noiseless exit.
 
 ### usage examples
 
-Historical Usage: Cornish, Devon, and early Australian rural diarists used mizzle to describe soft, pervasive coastal mist-rain drifting off the sea.
-Commercial Usage: Outdoor woollens weavers and heritage waxed-cotton makers test weatherproof fabrics against persistent coastal mizzle.
-Academic Usage: Dialectologists celebrate mizzle as a classic English frequentative verb—where the suffix -le conveys tiny, repeated action (like sparkle, twinkle, and drizzle).
-Lexomasticon Usage: Sitting at position 5 directly beside serein, mizzle supplies the vivid English dialectal word for gossamer micro-droplet mist-rain.
+Historical Usage: In Victorian London penny-dreadfuls and Charles Dickens's sketches, pickpockets and debtors would "mizzle" the moment a policeman's bull's-eye lantern rounded the corner.
+Commercial Usage: West Country coastal weather forecasters, atmospheric aerosol researchers, and period-drama scriptwriters preserve *mizzle* for fine, saturating sea-mist.
+Academic Usage: Dialectologists map *mizzle* across Devon and Cornwall (where fine coastal mist is still daily weather vocabulary) alongside its semantic shift into slang disappearance.
+Lexomasticon Usage: Anchoring position 4 on its weather-and-stealth continuum, mizzle bridges drizzle, twilight, and cant.
 
 ### pronunciation
 
@@ -29,37 +29,37 @@ Primary Stress: First syllable (MIZ)
 
 ### lexical family
 
-Root: PIE *meigh- (to mist, drizzle) via Old English mist + frequentative -le
-Family Group: [[mizzles]], [[mizzled]], [[mizzling]], [[mizzly]], [[mist]]
-Related Entries: [[serein]], [[dew]], [[drizzle]], [[sunshower]], [[petrichor]], [[fog]]
-Family Theme: Frequentative -le suffix, gossamer micro-droplets, and English dialectal mist-rain.
+Root: PIE *meigh- (mist, cloud) → Germanic *mist- + frequentative -le → mizzle (15th c.)
+Family Group: [[mist]], [[misty]], [[mizzling]], [[drizzle]]
+Related Entries: [[cant]], [[twilight]], [[phiz]], [[stealth]], [[atmosphere]], [[fog]]
+Family Theme: Fine Cornish sea-mist, frequentative weather verbs, and vanishing like fog.
 
 ### rhyming words
 
-Exact Rhymes: drizzle, fizzle, frizzle, sizzle
-Near Rhymes: chisel, grizzle, whistle, thistle
+Exact Rhymes: drizzle, sizzle, fizzle, chisel, grizzle
+Near Rhymes: whistle, thistle, bristle (slant)
 
 ### synonyms
 
-drizzle, fine-mist, serein, scotch-mist, spray, dampness, smirr
+drizzle, mist, spray, vanish, slip-away, abscond, evaporate
 
 ### antonyms
 
-cloudburst, downpour, deluge, torrent, drought, sunshine
+downpour, deluge, cloudburst, appear, linger, materialize
 
 ### homophones / homonyms
 
 Homophones: None
-Homonyms: None
+Homonyms: mizzle (fine misty rain) / mizzle (slip away quietly, Victorian cant)
 
 ### human quality mapping
 
-Associated Traits: Gentleness, Subtlety, Softness, Pervasiveness, Calm
-Associated Archetypes: The Coastal Mist, The Velvet Rain, The Quiet Drift
+Associated Traits: Stealth, Elusiveness, Subtlety, Softness, Quick-Wittedness
+Associated Archetypes: The Artful-Dodger, The Cornish-Mariner, The Shadow-Walker
 
 ### search matches
 
-light misty rain fine drops dialect, frequentative le suffix drizzle etymology, serein continuum step 5, Scrabble Z word mizzle
+mizzle etymology 15th century mist frequentative, mizzle Victorian slang disappear 1781 Dickens, Cornish mizzle weather dialect
 
 ### word-game metadata
 
@@ -67,7 +67,7 @@ Scrabble Score: 26 points (letters only: M-I-Z-Z-L-E)
 Letter Count: 6
 Unique Letters: 5 (e, i, l, m, z)
 Letter Breakdown: M(1), I(1), Z(2), L(1), E(1)
-Anagrams: None (exact 6-letter; double-Z delivers 26 Scrabble points!)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,45 +78,45 @@ Anagrams: None (exact 6-letter; double-Z delivers 26 Scrabble points!)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** llovizna fina / calabobos
-* **French:** bruine fine / crachin
-* **German:** feiner Nieselregen / Sprühregen
-* **Italian:** pioggerella fine / nebbia piovigginosa
-* **Portuguese:** garoa fina / chuvisco
-* **Dutch:** motregen / stofregen
-* **Russian:** морось / мелкий дождик (moros' / melkiy dozhdik)
-* **Japanese:** 霧雨（きりさめ） (kirisame)
-* **Mandarin Chinese:** 毛毛雨 / 细雨 (máomáoyǔ / xìyǔ)
-* **Korean:** 보슬비 / 안개비 (boseulbi / angaebi)
-* **Arabic:** رذاذ خفيف جداً (radhādh khafīf jiddan)
-* **Hindi:** महीन फुहार / बूँदाबाँदी (mahīna phuhāra)
-* **Swedish:** duggregn / finregn
-* **Norwegian:** yr / duskregn
-* **Danish:** støvregn / finregn
-* **Polish:** mżawka
-* **Turkish:** çisenti / ahmakıslatan
-* **Greek:** ψιλόβροχο / πούσι (psilóvrocho / poúsi)
-* **Hebrew:** רסס גשם דק / טפטוף ערפילי (reses geshem dak)
-* **Latin:** pluvia tenuis / nebula pluviosa
-* **Esperanto:** pluvnebulo / fajna pluveto
+* **Spanish:** lloviznar / esfumarse (llover en gotas muy finas como niebla; escabullirse en silencio)
+* **French:** bruiner / s'éclipser (pleuvoir en très fines gouttelettes ; disparaître sans bruit comme la brume)
+* **German:** nieseln / sich verdrücken (fein wie Nebel regnen; sich unauffällig aus dem Staub machen)
+* **Italian:** piovigginare / svignarsela (cadere una pioggerella finissima; dileguarsi in silenzio come nebbia)
+* **Portuguese:** chuviscar / escafeder-se (cair chuva muito fina; desaparecer discretamente como neblina)
+* **Dutch:** mijzelen / ertussenuit knijpen (heel fijn motregenen; stilletjes verdwijnen als mist)
+* **Russian:** моросить / ускользнуть (идти мелкому туманному дождю; незаметно исчезнуть) (morosit' / uskol'znut')
+* **Japanese:** 霧雨が降る／こっそり姿を消す（細かい霧のような雨が降ること；霧のように静かに消えること） (kirisame ga furu)
+* **Mandarin Chinese:** 下毛毛雨 / 悄然溜走（下着如薄雾般的细雨，或像雾气一样无声无息地消失） (xià máomáoyǔ / qiǎorán liūzǒu)
+* **Korean:** 이슬비가 내리다 / 슬며시 사라지다（안개처럼 가느다란 비가 내리다; 안개처럼 조용히 자취를 감추다） (iseulbiga naerida)
+* **Arabic:** ترذّ السماء رذاذاً خفيفاً / يتسلّل خفية (هطول مطر ناعم كالضباب؛ أو الاختفاء بصمت دون أثر) (tarudhdhu al-samāʾ)
+* **Hindi:** फुहार पड़ना / चुपचाप खिसक जाना (धुंध जैसी महीन बूँदें पड़ना; कोहरे की तरह चुपके से गायब हो जाना) (phuhāra paṛanā)
+* **Swedish:** duggregna / smita iväg (regna i fina dimdroppar; försvinna ljudlöst som dimma)
+* **Norwegian:** yr / stikke av i stillhet (regne i fine tåkedråper; forsvinne lydløst som tåke)
+* **Danish:** støvregne / liste af (regne i fine tågedråber; forsvinde lydløst som tåge)
+* **Polish:** mżyć / ulotnić się (padać drobnym kapuśniaczkiem; zniknąć bez śladu jak mgła)
+* **Turkish:** çiselemek / sıvışmak (sis gibi ince yağmur yağmak; sessizce ortadan kaybolmak)
+* **Greek:** ψιχαλίζει / εξαφανίζομαι (psichalízei)
+* **Hebrew:** לטפטף ערפילית / להתחמק בשקט (גשם דקיק כערפל; להיעלם בחשאי בלי להשאיר עקבות) (letaftef arfilit)
+* **Latin:** rōrāre / clanculum ēvānēscere
+* **Esperanto:** pluveti / forŝteliĝi (pluvi per tre fajnaj nebulgutoj; silente malaperi kiel nebulo)
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[drought]]
-* (2) [[dew]]
-* (4) [[mist]]
-* (5) mizzle
-* (6) [[serein]]
-* (8) [[drizzle]]
-* (7) [[sunshower]]
-* (8) [[rain]]
-* (9) [[downpour]]
-* (15) [[deluge]]
+* (1) [[mist]]
+* (2) [[drizzle]]
+* (4) mizzle
+* (5) [[cant]]
+* (6) [[twilight]]
+* (8) [[stealth]]
+* (7) [[atmosphere]]
+* (8) [[fog]]
+* (9) [[subtlety]]
+* (15) [[weather]]
 
 ### discovery value
 
-26-Point Word-Game Powerhouse & Dialectal Jewel — Double-Z gives 26 Scrabble points in 6 letters while providing the closest native English sensory partner to French serein!
+26-Point Double-Z Gem — Unites 15th-century Cornish sea-mist with 18th-century Victorian underworld slang for vanishing without a trace.
 
 ### versioning
 

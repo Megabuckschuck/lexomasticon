@@ -1,61 +1,61 @@
 ## tranquillity
 
-*noun* · (acoustic ecology, lunar geography, Commonwealth orthography & Latin *tranquillitas*) · /træŋˈkwɪl.ə.ti/ · 12 letters · Acoustic Ecology, Lunar Geography & Latin Philology / The Quality or State of Being Tranquil; Quietness, Calm, and Freedom from Disturbance · Continuum Seed
+*noun* · (peacefulness, calm sanctuary, *sensory overload* & Latin *tranquillitās*) · /træŋˈkwɪl.ə.ti/ · 12 letters · Environmental Psychology, Philosophy & Classical Latin / Quality or State of Being Calm — Restorative Antidote to *Sensory Overload* · Continuum Seed (3 of 4 for sensory overload)
 
 ### etymology
-Inherited through **Middle English *tranquillite*** (attested **late 14th century**, in Chaucer) via Old French *tranquillité* from **Latin *tranquillitas*** = **"quietness, stillness, calm weather, smooth sea, peace of mind"** (derived from **tranquillus** = *"quiet, calm, still, serene, unruffled"*, traditionally analysed as **trans-** = *"across, beyond, thoroughly"* + **\*quillus** < **quies** = *"rest, quiet, stillness"*, < Proto-Indo-European **\*kʷyeh₁-** = *"to rest, be quiet"*, exact Indo-European cousin to **quiet**, **quiescent**, **acquiesce**, **requiem**, **coy**, and **while**!). Preserving standard Australian/British double-**-ll-** spelling (**tranquillity**, alongside *tranquillise*), it names both **whisper-quiet natural soundscapes** and **Mare Tranquillitatis** (*the Sea of Tranquillity* on the Moon)!
+Borrowed into English in the **late 14th century** (attested **c. 1380** in Geoffrey Chaucer!) via **Old French *tranquillité*** directly from **Classical Latin *tranquillitās*** = **"calmness, stillness, quiet, serenity, smooth sea"** (derived from **Classical Latin *tranquillus*** = *"calm, still, serene, untroubled"*, compounded from **trāns-** = *"across, beyond, through"* + **quiēs, quiētis** = *"rest, quiet, peace, stillness"*, rooted in **Proto-Indo-European *kʷyeh₁-** = *"to rest, be quiet"*, exact root sibling of **quiet**, **quiescent**, **acquit**, **requiem**, **coy**, and **while**!). Offering the **exact restorative sanctuary that heals *sensory overload***, **tranquillity** brings deep stillness!
 
 ### definitions
-* **Elementary Definition:** (Nature, Space & Feelings) A **peaceful 12-letter stillness word (from Latin *tranquillitas* "smooth, quiet sea", cousin to *quiet* and *quiescent*) naming deep quietness and calm—like a forest clearing where you can hear leaves rustling, or the famous *Sea of Tranquillity* on the Moon**!
-* **Standard Definition:** (Noun, Australian/British spelling) The quality or state of being tranquil; calm.
-* **Advanced Definition:** **Environmental-acoustic, contemplative, and selenographic noun (*tranquillity*, attested late 14th century in Chaucer < Latin *tranquillitas* < *tranquillus* < *trans-* + *quies* "rest" < PIE *\*kʷyeh₁-*; double-*-ll-* Commonwealth orthography) denoting (1) low-decibel, biophony-rich acoustic environments restorative to human attention, (2) sustained emotional/cognitive stillness (*inner peace*), and (3) *Mare Tranquillitatis*, the lunar basaltic basin where Apollo 11 landed on 20 July 1969** (*acoustic ecology, environmental psychology & selenography*).
-* **Lexomasticon Definition:** A full Moon rising over a windless reed-fringed billabong beside a brass acoustic decibel meter reading $28\text{ dBA}$ and an Apollo 11 lunar-map plate—celebrating deep quietness from earthly bushland to *Mare Tranquillitatis* in twelve letters.
+* **Elementary Definition:** (Peace, Nature & Words) A **12-letter quiet-sanctuary word (from Latin *trans-* "through" and *quies* "rest and peace", exact cousin to *quiet*, *quiescent*, and *while*!)** for the deep, refreshing calm of a shady forest trail, a quiet library corner, or watching gentle clouds drift across a blue sky after a noisy, busy day**!**
+* **Standard Definition:** (Noun) The quality or state of being tranquil; calm.
+* **Advanced Definition:** **Restorative-affective and environmental-psychological state (*tranquillity*, attested c. 1380 in Chaucer < Latin *tranquillitās* < *trāns-* "beyond" + *quiēs* "rest" < PIE *kʷyeh₁-*, cognate with *quiet* and *quiescent*)** operationalised in Rachel & Stephen Kaplan's **Attention Restoration Theory (ART, 1989)** as *soft fascination* in natural soundscapes and landscapes that replenishes directed attentional fatigue and resolves *sensory overload* (*environmental psychology, Attention Restoration Theory & classical Latin philology*).
+* **Lexomasticon Definition:** A nineteenth-century moss-bordered Japanese stone water-basin (*tsukubai*) in a shaded bamboo garden beside a bench and an open sketchbook—celebrating restorative stillness in twelve Latin letters.
 
 ### usage examples
-* **Historical Usage:** On 20 July 1969, humanity's first crewed lunar landing touched down on *Mare Tranquillitatis* (*"Houston, Tranquillity Base here. The Eagle has landed."*).
-* **Commercial Usage:** Acoustic ecologists and national-park planners map *tranquillity* zones to protect natural soundscapes from traffic noise.
-* **Academic Usage:** Environmental psychologists show that natural *tranquillity*—gentle birdsong and wind in eucalypts—lowers cortisol and restores directed attention.
-* **Lexomasticon Usage:** Within the continuum of your contemplative psychology, ecology, and astronomy suite, tranquillity sits at central fulcrum `(7)` between **quietness and stillness** and **inner peace and serenity**!
+* **Historical Usage:** In 1969, Apollo 11 astronauts landed on the Moon's *Mare Tranquillitatis* (*Sea of Tranquillity*)—named in 1651 by astronomer Giovanni Battista Riccioli after classical Latin *tranquillitās*.
+* **Commercial Usage:** Urban planners and hospital architects create pocket parks and quiet botanical gardens to offer residents effortless access to *tranquillity*.
+* **Academic Usage:** Environmental psychologists Rachel and Stephen Kaplan showed that spending even twenty minutes in natural *tranquillity* restores directed attention depleted by urban *sensory overload*.
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **sensory overload**, offering the restorative, nature-rooted antidote (**tranquillity**) to **sensory overload** at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** trang-KWIL-uh-tee
-* **IPA:** /træŋˈkwɪl.ə.ti/
+* **Phonetic:** trang-KWIL-ih-tee
+* **IPA:** /træŋˈkwɪl.ə.ti/ (Australian / British; US spelling also *tranquility*)
 * **Syllables:** tran-quil-li-ty (4 syllables)
 * **Primary Stress:** Second syllable (KWIL)
 
 ### lexical family
-* **Root:** PIE *\*kʷyeh₁-* (to rest, be quiet; cf. *quiet*, *quiescent*, *requiem*, *while*) → Latin *quies* + *trans-* → *tranquillus* → *tranquillitas* → *tranquillity* (late 14th c.; US variant: *tranquility*)
-* **Family Group:** [[tranquil]], [[inner-peace]], [[serenity]], [[equanimity]], [[stillness]]
-* **Related Entries:** [[quiet]], [[quiescent]], [[ataraxia]], [[calm]], [[ecology]]
-* **Family Theme:** Unruffled acoustic stillness and restorative peace from forest glades to *Mare Tranquillitatis* (*tranquillity*).
+* **Root:** PIE *kʷyeh₁-* (to rest, be quiet) → Latin *quiēs* (rest) + *trāns-* → *tranquillus* (calm) → *tranquillitās* → *tranquillity* (Chaucer, c. 1380; cognates: *quiet*, *quiescent*, *while*)
+* **Family Group:** [[tranquil]], [[quiet]], [[quiescent]], [[sensory overload]], [[serenity]]
+* **Related Entries:** [[calm]], [[placid]], [[restoration]], [[nature]], [[psychology]]
+* **Family Theme:** Smooth seas (*tranquillitās*), Apollo 11's *Sea of Tranquillity*, and Attention Restoration Theory (*tranquillity*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -illity) ability, agility, civility, facility, fertility, fragility, futility, humility, mobility, nobility, stability, utility
-* **Near Rhymes:** quality, reality, vitality
+* **Exact Rhymes:** (in -ility) ability, agility, civility, facility, fertility, fragility, *humility*, mobility, nobility, stability, utility
+* **Near Rhymes:** city, pity, witty
 
 ### synonyms
-calm, serenity, peace, inner peace, quietness, stillness, placidness, equanimity, repose
+calmness, serenity, peacefulness, quietude, stillness, repose, composure, *placidity*
 
 ### antonyms
-commotion, tumult, uproar, turmoil, clamour, agitation, pandemonium
+*sensory overload*, commotion, tumult, agitation, uproar, pandemonium, turmoil
 
 ### homophones / homonyms
-* **Homophones:** tranquility (North American spelling)
+* **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Protecting Quiet Natural Soundscapes & Contemplative Space, Restorative Stillness Amid Busy Modern Life, Astronomical & Literary Literacy (*Mare Tranquillitatis*), Australian Orthographic Precision (*-ll-*)
-* **Associated Archetypes:** Acoustic Ecologist Gordon Hempton Recording Natural *Tranquillity* in Wilderness Preserves, Apollo 11 Crew Landing at *Tranquillity* Base in July 1969, Bushwalker Listening to Dawn Birdsong in Unbroken *Tranquillity*
+* **Associated Traits:** Seeking & Sharing Quiet Sanctuary When the World Feels Loud, Restoring Attention in Nature, Gentle Presence That Calms Others
+* **Associated Archetypes:** Apollo 11 Landing at *Tranquillity Base* on 20 July 1969, Environmental Psychologists Rachel & Stephen Kaplan Discovering Attention Restoration in Nature, Gardener Tending a Shaded Fern & Water-Basin Courtyard
 
 ### search matches
-tranquillity, tranquility Latin tranquillitas quies Mare Tranquillitatis inner peace etymology
+tranquillity tranquil quiet quiescent etymology Latin tranquillitas Sea of Tranquillity sensory overload
 
 ### word-game metadata
 * **Scrabble Score:** 24 points (T-R-A-N-Q-U-I-L-L-I-T-Y)
-* **Letter Count:** 12
+* **Letter Count:** 12 (AU/UK double-L spelling)
 * **Unique Letters:** 9 (a, i, l, n, q, r, t, u, y)
-* **Letter Breakdown:** T(2), R(1), A(1), N(1), Q(1), U(1), I(2), L(2), Y(1)
-* **Anagrams:** None (exact 12-letter Australian/British noun)
+* **Letter Breakdown:** T(2), I(2), L(2), R(1), A(1), N(1), Q(1), U(1), Y(1)
+* **Anagrams:** None (high-scoring 12-letter Q+Y Latinate noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ tranquillity, tranquility Latin tranquillitas quies Mare Tranquillitatis inner p
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** tranquilidad / sosiego / calma
-* **French:** tranquillité / calme / quiétude
-* **German:** Ruhe / Stille / Gelassenheit
-* **Italian:** tranquillità / calma / quiete
-* **Portuguese:** tranquilidade / sossego / calma
+* **Spanish:** tranquilidad
+* **French:** tranquillité
+* **German:** Ruhe / Gelassenheit / Stille
+* **Italian:** tranquillità
+* **Portuguese:** tranquilidade
 * **Dutch:** rust / kalmte / stilte
-* **Russian:** спокойствие (spokoystviye) / тишина / безмятежность
-* **Japanese:** 静けさ (shizukesa) / 安らぎ (yasuragi) / 静穏 (seion)
-* **Mandarin Chinese:** 宁静 (níngjìng) / 安宁 (ānníng) / 静谧 (jìngmì)
-* **Korean:** 평온함 (pyeongonham) / 고요함 (goyoham) / 차분함
-* **Arabic:** طمأنينة (ṭumaʾnīna) / هدوء / سكينة
-* **Hindi:** शांति (śānti) / निस्तब्धता (nistabdhatā) / चैन
-* **Swedish:** stillhet / lugn / ro
+* **Russian:** спокойствие (spokoystviye) / безмятежность
+* **Japanese:** 静けさ (shizukesa) / 平穏 (heion)
+* **Mandarin Chinese:** 宁静 (níngjìng) / 安宁 (ānníng)
+* **Korean:** 평온 (pyeong-on) / 고요함
+* **Arabic:** طمأنينة (ṭumaʾnīnah) / هدوء / سكينة
+* **Hindi:** शांति (shānti) / प्रशांति
+* **Swedish:** lugn / stillhet / ro
 * **Norwegian:** ro / stillhet / fred
 * **Danish:** ro / stilhed / fred
-* **Polish:** spokój / cisza / zacisze
-* **Turkish:** dinginlik / sükûnet / huzur
-* **Greek:** ηρεμία (iremía) / γαλήνη / ησυχία
-* **Hebrew:** שלווה (shalvah) / שקט / רוגע
-* **Latin:** tranquillitas / quies
-* **Esperanto:** trankvileco / kvieto / paco
+* **Polish:** spokój / cisza
+* **Turkish:** huzur / dinginlik / sükûnet
+* **Greek:** γαλήνη (galíni) / ηρεμία
+* **Hebrew:** שלווה (shalvah) / רוגע
+* **Latin:** tranquillitās
+* **Esperanto:** trankvileco / kvieteco
 </details>
 
 ### lexomasticon continuum
-* (1) [[ecology]]
-* (2) [[stillness]]
-* (4) [[quiescent]]
-* (5) [[quiet]]
+* (1) [[quiet]]
+* (2) [[quiescent]]
+* (4) [[placid]]
+* (5) [[acoustics]]
 * (7) **tranquillity**
-* (8) [[inner-peace]]
-* (10) [[serenity]]
-* (11) [[equanimity]]
-* (13) [[ataraxia]]
+* (8) [[sensory overload]]
+* (10) [[thalamus]]
+* (11) [[ergonomics]]
+* (13) [[astronomy]]
 * (15) [[psychology]]
 
 ### discovery value
-High Acoustic-Ecological, Selenographic & Australian-Orthographic Precision — Unpacks **tranquillity** (attested **late 14th century** in Chaucer from Latin *tranquillitas* < *tranquillus* < *quies* "rest" < PIE *\*kʷyeh₁-*, preserving standard Australian double-*-ll-*), linking forest soundscapes and *Mare Tranquillitatis* right beside **inner peace**, locked strictly at **central fulcrum `(7)`**!
+Twenty-Four-Point Q+Y Latinate Noun (< *Trāns-* + *Quiēs* "Rest") Naming *Tranquillity Base* & Nature Restoration — Unpacks **tranquillity** (**24 Scrabble points** with **Q** and **Y**, attested **c. 1380**), standing as Continuum Seed **3 of 4** for **sensory overload** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** T-Series (Master Continuum Expansion)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** T-Series
 * **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## fribble
 
-noun (and intransitive/transitive verb) · /ˈfrɪb.əl/ · 7 letters · 18th-Century Literature, Theatre & Social Satire / Frivolous, Shallow Trifler or Foppish Fool · Continuum Seed
+noun & verb (18th-century satire, David Garrick 1747, foppery & *frivolous*) · /ˈfrɪb.əl/ · 7 letters · Eighteenth-Century Theatre & Satire, Historical Lexicon / Shallow, Affected, Effeminate Fop or Trifling Person — or to Act Frivolously · Primary Seed
 
 ### etymology
-Recorded in early 17th-century English (first as a verb *"to trifle, falter, stammer, act frivolously"*, of expressive/imitative origin akin to *frivolous* and *frippery*), and immortalized as a celebrated noun in **1747** when actor-playwright **David Garrick** created the iconic foppish character **Mr. Fribble** in his hit Drury Lane farce ***Miss in Her Teens***! Within months, *fribble* entered everyday Georgian and Colonial American English (used by Samuel Johnson, Tobias Smollett, and John Adams) as the definitive term for **a shallow, affected, frivolous trifler who wastes life on petty vanities**—standing directly opposite **wise**, **wisdom**, and **duguþ**!
+Emerged in English in the **early 17th / mid-18th century** (attested **1620s** as a verb *"to falter, stammer, trifle"*, and catapulted into theatrical immortality in **1747** when actor-playwright **David Garrick** created the affected dandy **Mr. Fribble** in his hit Drury Lane farce *Miss in Her Teens*!) as an **expressive blend of *frivolous* + *babble / nibble***! Naming a **precious, self-absorbed fop obsessed with ribbons, perfume, and trivial gossip rather than genuine courage or heartfelt devotion**, **fribble** stands as the **comic eighteenth-century parody of the true *gallant***!
 
 ### definitions
-* **Elementary Definition:** (History & Literature) A **shallow, silly, or frivolous person who wastes time on petty trifles**—or as a verb, to **trifle and fritter time away** (made famous by David Garrick's hit 1747 play *Miss in Her Teens*)!
-* **Standard Definition:** (Dated / Literary) A frivolous, shallow, or foolish person; (verb) act or behave in a frivolous or foolish way; trifle.
-* **Advanced Definition:** An 18th-century theatrical-eponymous social-satire lexeme (*David Garrick's Mr. Fribble, 1747*), capturing the Georgian critique of **affected triviality and self-absorbed vanity** (paired with **fard** cosmetics and **blandiloquent** small-talk)—standing directly opposite **wise** depth, **fiduciary** seriousness, and **auturgy**!
-* **Lexomasticon Definition:** A pastel silk snuffbox, lace-cuffed sleeve, and miniature pocket mirror scattered beside an untouched leather-bound philosophy folio—naming shallow frivolity in seven Georgian letters.
+* **Elementary Definition:** (Theatre, History & Words) A **7-letter funny-character word (made famous in 1747 by London actor David Garrick's character *Mr. Fribble*, blended from *frivolous* and *babble*) for a silly, fussy show-off who cares way too much about fancy clothes and tiny gossip instead of real friendship or bravery**!
+* **Standard Definition:** (Noun, Archaic / Literary) A frivolous, shallow, or effeminate person; a fop or trifler; (Verb, Archaic) act or speak in a silly or frivolous way; trifle.
+* **Advanced Definition:** **Eighteenth-century satirical character-type noun and verb (*fribble*, verb 1620s; eponymously cemented as noun by David Garrick's *Mr. Fribble* in *Miss in Her Teens*, 1747; phonesthemic blend of *frivolous* + *babble*) denoting an affected, narcissistic dandy whose performative vanity parodies authentic *gallantry* and emotional sincerity** (*Georgian theatrical history, Augustan satire & historical lexicography*).
+* **Lexomasticon Definition:** A powdered Georgian wig-stand draped with pastel silk ribbons beside a silver lorgnette and a miniature porcelain lapdog—celebrating eighteenth-century theatrical wit in seven letters.
 
 ### usage examples
-* **Historical Usage:** After David Garrick debuted *Mr. Fribble* at London's Drury Lane Theatre in January 1747, colonial newspapers from Boston to Williamsburg immediately adopted *fribble* to mock shallow fops and triflers.
-* **Commercial Usage:** Theatre historians, eighteenth-century literary critics, and rare-word stylists revive *fribble* as a lively alternative to *dilettante* or *trifler*.
-* **Academic Usage:** Lexical historians cite **fribble** alongside **quixotic** and **malapropism** as a classic **stage-character eponym** that leaped from a single hit play into permanent English usage!
-* **Lexomasticon Usage:** Within the continuum of character and seriousness, fribble pairs directly with **fard**, **mome**, and **lobcock** directly opposite **wise**, **wisdom**, and **fiduciary**!
+* **Historical Usage:** Audiences at London's Theatre Royal, Drury Lane roared with laughter in 1747 at David Garrick's mincing *Mr. Fribble*, making *fribble* an instant household word across Britain.
+* **Commercial Usage:** Theatre historians and costume designers study *fribble* caricatures in William Hogarth's prints to reconstruct Georgian fashion satire.
+* **Academic Usage:** Literary scholars analyse how eighteenth-century comedies deployed *fribbles* and *macaronis* to debate authentic civic virtue versus superficial vanity.
+* **Lexomasticon Usage:** Item **6 of 15** in your affection-and-rhetoric sequence at central fulcrum `(7)` between **gallant and trifler** and **pretender to affection and devoted leman**!
 
 ### pronunciation
 * **Phonetic:** FRIB-uhl
-* **IPA:** /ˈfrɪb.əl/
+* **IPA:** /ˈfrɪb.əl/ (Australian / British)
 * **Syllables:** frib-ble (2 syllables)
 * **Primary Stress:** First syllable (FRIB)
 
 ### lexical family
-* **Root:** 17th-c. expressive verb *fribble* (to trifle, falter) → popularized as noun via David Garrick's *Mr. Fribble* (*Miss in Her Teens*, 1747)
-* **Family Group:** [[fribbles]], [[fribbled]], [[fribbling]], [[fribbler]], [[fribblement]], [[frivolous]]
-* **Related Entries:** [[fard]], [[mome]], [[lobcock]], [[wise]], [[wisdom]], [[fiduciary]]
-* **Family Theme:** Frivolous, shallow, or foolish trifler; waste time on petty trifles (*David Garrick's Mr. Fribble, 1747*).
+* **Root:** Expressive blend of *frivolous* + *babble / nibble* → *fribble* (1620s verb; David Garrick's *Mr. Fribble*, 1747)
+* **Family Group:** [[frivolous]], [[trifler]], [[petty lover]], [[gallant]], [[fop]]
+* **Related Entries:** [[dandy]], [[coxcomb]], [[pretender to affection]], [[flirt]], [[satire]]
+* **Family Theme:** Affected vanity, Georgian theatre satire, and shallow foppery (*fribble*).
 
 ### rhyming words
-* **Exact Rhymes:** dribble, kibble, nibble, quibble, scribble
-* **Near Rhymes:** pebble, rebel, treble, syllable
+* **Exact Rhymes:** (in -ibble) dribble, kibble, nibble, quibble, scribble
+* **Near Rhymes:** belittle, brittle, fiddle, riddle
 
 ### synonyms
-trifler, fop, lightweight, dilettante, popinjay, coxcomb, mome, nincompoop
+fop, dandy, coxcomb, *trifler*, popinjay, *petty lover*, macaroni (18th-century dandy), lightweight
 
 ### antonyms
-sage, wise thinker, polymath, fiduciary steward, earnest scholar
+*gallant*, stalwart, hero, *steadfast lover*, earnest soul
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** fribble (verb: to trifle or waste time foolishly)
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Petty Vanity Triviality, Georgian Stage Foppery, Shallow Affectation, Time-Frittering Foolishness
-* **Associated Archetypes:** David Garrick's *Mr. Fribble* (1747), The Georgian Drawing-Room Dandy, The Shallow Trifler
+* **Associated Traits:** Comedic Foil to Sincerity, Warning Against Superficial Vanity, Theatrical Playfulness, Lighthearted Satire
+* **Associated Archetypes:** David Garrick Performing *Mr. Fribble* at Drury Lane in 1747, William Hogarth Sketching Fashionable Dandies in Covent Garden, Restoration/Georgian Playwright Contrasting Foppery with True Courage
 
 ### search matches
-fribble, frivolous foolish person David Garrick 1747 etymology
+fribble etymology David Garrick Miss in Her Teens 1747 frivolous fop trifler
 
 ### word-game metadata
-* **Scrabble Score:** 14 points
+* **Scrabble Score:** 14 points (F-R-I-B-B-L-E)
 * **Letter Count:** 7
 * **Unique Letters:** 6 (b, e, f, i, l, r)
 * **Letter Breakdown:** B(2), F(1), R(1), I(1), L(1), E(1)
-* **Anagrams:** None (exact 7-letter)
+* **Anagrams:** None (7-letter double-B theatrical noun/verb)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ fribble, frivolous foolish person David Garrick 1747 etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** frívolo / petimetre / persona superficial / (verbo) perder el tiempo en tonterías
-* **French:** freluquet / esprit frivole / fat / (verbe) baguenauder
-* **German:** Geck / oberflächlicher Mensch / Tändler / (Verb) tändeln
-* **Italian:** frivolo / bellimbusto / sciocco / (verbo) gingillarsi
-* **Portuguese:** frívolo / peralta / pessoa fútil / (verbo) futilizar
-* **Dutch:** fat / lichtzinnig persoon / beuzelaar / (werkwoord) beuzelen
-* **Russian:** пустомеля / франт / легкомысленный человек / (глаг.) заниматься пустяками (pustomelya)
-* **Japanese:** 軽薄な人・しゃれ者・つまらないことに時間を浪費する人（古語：フリブル） (keihaku na hito / furiburu)
-* **Mandarin Chinese:** 轻浮之人 / 纨绔子弟 / 虚度光阴的浅薄者 (qīngfú zhī rén)
-* **Korean:** 경박한 사람 / 멋쟁이 허풍선이 / 하찮은 일에 시간을 낭비하다 (gyeongbakhan saram)
-* **Arabic:** شخص تافه وسخيف / متأنّق فارغ / يضيع الوقت في التفاهات (shakhṣ tāfih)
-* **Hindi:** छिछोरा / तुच्छ व्यक्ति / व्यर्थ समय गँवाने वाला (chichorā / tuccha vyakti)
-* **Swedish:** sprätt / ytlig person / struntpratare / (verb) fjanta
-* **Norwegian:** jålebukk / overfladisk person / (verb) fjase
-* **Danish:** laps / overfladisk person / (verbum) fjante
-* **Polish:** fircyk / lekkoduch / osoba płytka / (czasownik) trwonić czas na głupstwa
-* **Turkish:** züppe / hoppa / boş işlerle uğraşan kimse
-* **Greek:** επιπόλαιος / δανδής / φλύαρος (epipólaios)
-* **Hebrew:** קל דעת / גנדרן ריקני / לבזבז זמן על שטויות (kal da'at)
-* **Latin:** nugator / levis / ineptus
-* **Esperanto:** frivolulo / vantulo / bagatelulo
+* **Spanish:** petimetre / frívolo / pisaverde
+* **French:** freluquet / fat / muscadin
+* **German:** Geck / Fant / Leichtfuß
+* **Italian:** damerino / frivolo / bellimbusto
+* **Portuguese:** janota / peralta / frívolo
+* **Dutch:** fat / ijdeltuit / beuzelaar
+* **Russian:** фанфарон (fanfaron) / вертопрах / пустышка
+* **Japanese:** 伊達男 (dateotoko) / 軽薄者
+* **Mandarin Chinese:** 纨绔子弟 (wánkù zǐdì) / 轻浮之徒
+* **Korean:** 멋쟁이 허풍선이 (meotjaeng-i heopungseoni) / 경박한 자
+* **Arabic:** متأنق تافه (mutaʾanniq tāfih) / عابث
+* **Hindi:** छैला (chhailā) / छिछोरा
+* **Swedish:** sprätt / snobb / lättsinnig narr
+* **Norwegian:** jålebukk / spradebasse
+* **Danish:** laps / spradebasse
+* **Polish:** fircyk / elegant / lekkoduch
+* **Turkish:** züppe / hoppa
+* **Greek:** δανδής (dandís) / επιπόλαιος
+* **Hebrew:** גנדרן (gandran) / קל דעת
+* **Latin:** bellus homō / nūgātor
+* **Esperanto:** dando / bagatelulo
 </details>
 
 ### lexomasticon continuum
-(1) [[wise-philosophical-depth-and-gravity]]
-(2) [[earnest-fiduciary-craftsman-stewardship]]
-(4) [[lighthearted-playful-banter]]
-(5) [[harmless-idle-daydreaming]]
-(7) **fribble**
-(8) [[garrick-1747-mr-fribble-stage-caricature]]
-(10) [[fard-and-snuffbox-drawing-room-vanity]]
-(11) [[mome-and-lobcock-comic-buffoonery]]
-(13) [[blateration-empty-chatter-spiral]]
-(15) [[abyssal-hollow-nihilistic-triviality]]
+* (1) [[satire]]
+* (2) [[fop]]
+* (4) [[trifler]]
+* (5) [[petty lover]]
+* (7) **fribble**
+* (8) [[gallant]]
+* (10) [[pretender to affection]]
+* (11) [[flirt]]
+* (13) [[steadfast lover]]
+* (15) [[theatre]]
 
 ### discovery value
-High Historical & Cultural Precision — Uncovers the **1747 Drury Lane stage origin** of **fribble** via David Garrick's hit character *Mr. Fribble*, reveals how it became a staple of 18th-century Colonial American satire, and sets it directly opposite **wise** and **fiduciary**!
+David Garrick's 1747 Drury Lane Satire on Foppery — Unpacks **fribble** (**14 Scrabble points** with double **B**, blended from *frivolous* + *babble*), advancing item **6 of 15** along your constancy arc at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Primary Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format

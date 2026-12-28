@@ -1,61 +1,61 @@
 ## dissuade
 
-*verb* · (rhetoric, persuasion, speech-act pragmatics & Latin *dissuadere*) · /dɪˈsweɪd/ · 8 letters · Rhetoric, Persuasion & Pragmatics / To Persuade Someone Not to Take a Particular Course of Action · Continuum Seed
+*verb* · (standard counterpart to *dispersuade*, persuading someone not to act, Latin *dissuādēre*) · /dɪˈsweɪd/ · 8 letters · Rhetoric, Pragmatics & Classical Latin / Persuade Someone Not to Take a Particular Course of Action — Direct Standard Sibling of *Dispersuade* · Continuum Seed (1 of 4 for dispersuade)
 
 ### etymology
-Borrowed into English in the **early 16th century** (attested **1528**) from **Latin *dissuadere*** = **"to advise against, oppose by argument, persuade against"** (compounded from **dis-** = *"apart, away, against"* + **suadere** = *"to advise, urge, recommend"*, derived from Proto-Indo-European **\*sweh₂d-** = *"sweet, pleasant, agreeable"*—the exact same root as **persuade**, **suave**, **sweet**, and **assuage**!). Literally meaning **"to advise away from"**, **dissuade** stands as the direct structural antonym of **persuade** and the close rhetorical companion of **expostulate**!
+Borrowed into English in the **late 15th century** (attested **1480s**) via **Middle French *dissuader*** directly from **Classical Latin *dissuādēre*** = **"to advise against, oppose by argument, urge not to do"**—compounded from **dis-** = *"apart, away, against"* + **suādēre** = *"to advise, urge, recommend"* (rooted in **Proto-Indo-European *sweh₂d-** = *"sweet, pleasant"*, exact root sibling of **dispersuade**, **persuade**, **suave**, **sweet**, and **assuage**!). Serving as the **direct, everyday classical twin to W. H. Auden's rare *dispersuade***, **dissuade** launches **dispersuade**'s continuum!
 
 ### definitions
-* **Elementary Definition:** (Speaking, Persuasion & Choices) An **8-letter speaking word (from Latin *dissuadere* "to advise away from", cousin to *persuade* and *sweet*) meaning to talk someone out of doing something—helping a friend change their mind away from a bad or risky choice**!
+* **Elementary Definition:** (Advice, Rhetoric & Words) An **8-letter gentle-warning word (from Latin *dis-* "away" and *suadere* "to advise sweetly", exact twin to *dispersuade* and cousin to *persuade*, *suave*, and *sweet*!)** for calmly talking a friend out of a risky or unwise plan using helpful, thoughtful reasons**!**
 * **Standard Definition:** (Verb) Persuade (someone) not to take a particular course of action.
-* **Advanced Definition:** **Perlocutionary directive-preventive speech-act verb (*dissuade*, attested 1528 < Latin *dissuadere* < *dis-* "away" + *suadere* "to advise, make agreeable" < PIE *\*sweh₂d-*) denoting successful communicative deterrence from an intended action, contrasting structurally with *persuade* and *expostulate*** (*rhetoric, pragmatics & moral psychology*).
-* **Lexomasticon Definition:** A brass compass needle gently deflected away from a rocky shoal on a nautical chart beside an open letter—capturing protective rhetorical deterrence in eight Latin-rooted letters.
+* **Advanced Definition:** **Perlocutionary preventative speech-act verb (*dissuade*, attested 1480s < Middle French *dissuader* < Classical Latin *dissuādēre* "to advise against" < *dis-* + *suādēre* "to urge/recommend" < PIE *sweh₂d-* "sweet", exact semantic twin of rare *dispersuade*)** encoding non-coercive epistemic redirection in deliberative rhetoric (*suasoria / dissuasio*) (*classical rhetoric, pragmatics & Latin prefixal morphology*).
+* **Lexomasticon Definition:** A nineteenth-century Oxford edition of Quintilian's *Institutio Oratoria* open to *suasio et dissuasio* beside a silver inkstand and a quill—celebrating thoughtful counsel and sweet reason in eight Latin letters.
 
 ### usage examples
-* **Historical Usage:** Tudor statecraft letters and Shakespearean dramas frequently used *dissuade* when counsellors urged monarchs against ill-fated alliances.
-* **Commercial Usage:** Financial fiduciaries and engineering leads *dissuade* clients from high-risk shortcuts through transparent evidence.
-* **Academic Usage:** Pragmaticists contrast *expostulate* (the act of arguing against) with *dissuade* (the successful perlocutionary outcome of changing the listener's intent).
-* **Lexomasticon Usage:** Within the continuum of your rhetoric and pragmatics suite, dissuade sits at central fulcrum between **expostulate and remonstrate** and **persuade and rhetoric**!
+* **Historical Usage:** Entering English in the 1480s directly from Classical Latin *dissuādēre*, *dissuade* named one of the two halves of classical deliberative oratory (*suasio* = urging a policy, *dissuasio* = advising against it)—and inspired W. H. Auden's 1951 variant *dispersuade*.
+* **Commercial Usage:** Mentors, mediators, and safety advisers use calm dialogue rather than commands to *dissuade* people from hasty decisions.
+* **Academic Usage:** Morphologists compare *dissuade* (< Latin *dis-* + *suādēre*) with *dispersuade* (< *dis-* + *per-* + *suādēre*), noting how *dispersuade* keeps the intensifier *per-* ("thoroughly") inside the verb!
+* **Lexomasticon Usage:** Continuum Seed **1 of 4** for **dispersuade**, pairing W. H. Auden's rare **dispersuade** with its standard classical twin (**dissuade**) at central fulcrum `(7)`!
 
 ### pronunciation
 * **Phonetic:** dih-SWAYD
-* **IPA:** /dɪˈsweɪd/
+* **IPA:** /dɪˈsweɪd/ (Australian / British)
 * **Syllables:** dis-suade (2 syllables)
-* **Primary Stress:** Second syllable (SWADE)
+* **Primary Stress:** Second syllable (SWAYD)
 
 ### lexical family
-* **Root:** PIE *\*sweh₂d-* (sweet, agreeable; cf. *sweet*, *suave*) → Latin *suadere* (to advise) → *dissuadere* (*dis-* + *suadere*) → *dissuade* (1528)
-* **Family Group:** [[persuade]], [[expostulate]], [[remonstrate]], [[deter]], [[advise]]
-* **Related Entries:** [[suave]], [[rhetoric]], [[argument]], [[counsel]], [[pragmatics]]
-* **Family Theme:** Gentle, reasoned deterrence turning an interlocutor away from harm (*dissuade*).
+* **Root:** PIE *sweh₂d-* (sweet, pleasant) → Latin *suādēre* (to advise, urge) + *dis-* → *dissuādēre* → Middle French *dissuader* → *dissuade* (1480s; siblings: *dispersuade*, *persuade*, *suave*, *sweet*)
+* **Family Group:** [[dissuasion]], [[dispersuade]], [[persuade]], [[suave]], [[sweet]]
+* **Related Entries:** [[rhetoric]], [[counsel]], [[deter]], [[etymology]], [[Latin]]
+* **Family Theme:** Advising against with sweet reason (*dissuādēre*), *suasio et dissuasio*, and twin of *dispersuade* (*dissuade*).
 
 ### rhyming words
-* **Exact Rhymes:** afraid, aid, arcade, blade, blockade, braid, cascade, crusade, decade, evade, fade, grade, invade, jade, lemonade, made, parade, persuade, shade, spade, trade, wade
-* **Near Rhymes:** head, led, read, said
+* **Exact Rhymes:** (in -suade) *dispersuade*, *persuade*
+* **Near Rhymes:** blade, cascade, evade, fade, grade, jade, lemonade, made, parade, shade, trade, wade
 
 ### synonyms
-deter, discourage, talk out of, advise against, divert, expostulate with, remonstrate with
+*dispersuade* (rare poetic twin), talk out of, discourage, advise against, deter, divert
 
 ### antonyms
-persuade (exact morphological antonym), convince, urge, induce, encourage, incite
+persuade, urge, encourage, induce, exhort
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Protective Foresight, Calm Evidentiary Persuasion, Non-Coercive Deterrence, Empathetic Counsel
-* **Associated Archetypes:** Wise Mentor *Dissuading* an Apprentice from an Impulsive Leap, Pragmaticist Contrasting Illocutionary *Expostulate* with Perlocutionary *Dissuade*, Safety Officer *Dissuading* a Crew from Crossing Flooded Roads
+* **Associated Traits:** Offering Calm, Respectful Counsel That Helps Others Pause & Rethink Without Harshness; Empathy & Tact
+* **Associated Archetypes:** Roman Rhetorician Quintilian Teaching *Dissuasio* in 95 CE, Wise Mentor Gently *Dissuading* a Young Friend From a Hasty Leap
 
 ### search matches
-dissuade, Latin dissuadere persuade PIE sweh2d sweet etymology
+dissuade dissuasion Quintilian suasio etymology Latin dissuadere suadere dispersuade
 
 ### word-game metadata
 * **Scrabble Score:** 10 points (D-I-S-S-U-A-D-E)
 * **Letter Count:** 8
 * **Unique Letters:** 6 (a, d, e, i, s, u)
-* **Letter Breakdown:** D(2), I(1), S(2), U(1), A(1), E(1)
-* **Anagrams:** None (exact 8-letter Latinate verb)
+* **Letter Breakdown:** D(2), S(2), I(1), U(1), A(1), E(1)
+* **Anagrams:** None (8-letter double-D, double-S Latinate verb)
 
 <details>
 <summary>Morse Code</summary>
@@ -72,35 +72,40 @@ dissuade, Latin dissuadere persuade PIE sweh2d sweet etymology
 * **Italian:** dissuadere
 * **Portuguese:** dissuadir
 * **Dutch:** afraden / ontraden
-* **Russian:** отговаривать (otgovarivat') / разубеждать
-* **Japanese:** 思いとどまらせる (omoitodomaraseru) / 断念させる
-* **Mandarin Chinese:** 劝阻 (quànzǔ) / 打消念头
-* **Korean:** 만류하다 (manryuhada) / 단념시키다
-* **Arabic:** يثني عن (yuthnī ʿan) / يردع بالنصح
-* **Hindi:** रोकना / मना करना / हतोत्साहित करना (hatotsāhit karnā)
-* **Swedish:** avråda / avstyra
-* **Norwegian:** fraråde / overtale til å la være
-* **Danish:** fraråde / overtale fra
-* **Polish:** odradzać / wyperswadować
+* **Russian:** отговорить (otgovorit') / разубедить
+* **Japanese:** 思いとどまらせる (omoitodomaraseru)
+* **Mandarin Chinese:** 劝阻 (quànzǔ)
+* **Korean:** 만류하다 (mallyuhada)
+* **Arabic:** يثني عن (yuthnī ʿan)
+* **Hindi:** मना करना (manā karnā — निवारण करना)
+* **Swedish:** avråda
+* **Norwegian:** fraråde
+* **Danish:** fraråde
+* **Polish:** odwieść / odradzić
 * **Turkish:** vazgeçirmek / caydırmak
-* **Greek:** αποτρέπω (apotrépo) / μεταπείθω
-* **Hebrew:** להניא (lehani) / לשכנע להימנע
-* **Latin:** dissuadere / dehortari
-* **Esperanto:** malkonsili / malpersvadi
+* **Greek:** αποτρέπω (apotrépo)
+* **Hebrew:** להניא (lehani'a)
+* **Latin:** dissuādēre
+* **Esperanto:** malkonsili
 </details>
 
 ### lexomasticon continuum
-* (1) [[expostulate]]
-* (2) [[remonstrate]]
-**dissuade**
-* (3) [[persuade]]
-* (4) [[rhetoric]]
+* (1) [[sweet]]
+* (2) [[suave]]
+* (4) [[persuasion]]
+* (5) [[dispersal]]
+* (7) **dissuade**
+* (8) [[dispersuade]]
+* (10) [[deter]]
+* (11) [[rhetoric]]
+* (13) [[ethics]]
+* (15) [[Latin]]
 
 ### discovery value
-High Rhetorical, Pragmatic & Indo-European Precision — Unpacks **dissuade** (attested **1528** from Latin *dissuadere* < PIE *\*sweh₂d-* "sweet, agreeable", sibling to *sweet* and *suave*), pairing directly with **expostulate** and **persuade** within a strict **4-word continuum**!
+Direct Classical Twin of W. H. Auden's *Dispersuade* (< Latin *Dissuādēre* "To Advise Against", Cognate With *Sweet* & *Suave*) — Unpacks **dissuade** (**10 Scrabble points**, attested **1480s**), standing as Continuum Seed **1 of 4** for **dispersuade** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** D-Series (Continuum Expansion)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format

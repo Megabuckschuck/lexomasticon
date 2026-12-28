@@ -1,61 +1,61 @@
 ## steed
 
-*noun* · (equestrianism, literature & Old English) · /stiːd/ · 5 letters · Equestrian Heritage, Chivalric Literature & Old English / A Horse Being Ridden or Available for Riding, Especially a Spirited, Noble, or Swift Horse · Continuum Seed
+*noun* · (heroic poetry, chivalry & Old English *stēda* "stallion/warhorse") · /stiːd/ · 5 letters · Heroic Literature, Cavalry History & Poetic Lexicon / Spirited, Noble Horse Ridden in Battle or State Pageantry · Continuum Seed (3/4 for `equerry`)
 
 ### etymology
-Inherited from Old English **stēda** = **"stallion, stud-horse, spirited warhorse"** (derived from Proto-Germanic ***stōdijô*** = **"stud-horse, breeding stallion"**, from Proto-Germanic ***stōdą*** = **"herd of horses, stud"**, from Proto-Indo-European root ***steh₂-*** = "to stand, place"—exact cognate with *stud*, *stand*, *stable*, *stallion*, and Old High German *stuot* → modern German *Stute* = "mare"!). Rising from Anglo-Saxon breeding pastures into medieval chivalric romance and classic Australian bush balladry alongside **yarraman**, **brumby**, and **Waler**, **steed** celebrates the noble partnership between rider and swift mount!
+Inherited directly from **Old English *stēda*** = **"stallion, stud-horse, spirited warhorse"**, derived from **Proto-Germanic *stōdją*** = **"herd of horses, stud"**, from **Old English *stōd*** = **"stud, herd of breeding horses"** (exact root sibling of **stud**, **stand**, and **steward**!), tracing back to **Proto-Indo-European *steh₂-*** = *"to stand"*. Elevated from practical Anglo-Saxon stud-breeding into high chivalric poetry (*Beowulf*, Arthurian romance, and Shakespeare), **steed** stands opposite the gentle travel **palfrey** `(5)` as the fiery mount of courage and state!
 
 ### definitions
-* **Elementary Definition:** (Animals, Stories & History) A **noble 5-letter word (from Old English *stēda* "spirited horse", related to *stud* and *stand*) naming a fast, strong, spirited riding horse—especially a knight's trusty warhorse or a hero's loyal mount in classic adventure stories**!
-* **Standard Definition:** (Noun, literary or humorous) A horse being ridden or available for riding.
-* **Advanced Definition:** **Spirited, trained riding horse (*Equus caballus*) celebrated in epic, chivalric, and pastoral literary registers for speed, stamina, and rider attunement** (*historical lexicography, equestrian culture & literary stylistics*).
-* **Lexomasticon Definition:** A dappled grey courser wearing a hand-tooled leather bridle beside an illuminated medieval romance folio and a stockman's saddle—celebrating equestrian nobility in five Old English letters.
+* **Elementary Definition:** (Stories, Knights & History) A **5-letter heroic word (from Old English *steda* "stallion", cousin to *stud* and *stand*) for a fast, brave, noble horse ridden by a knight, hero, or explorer**!
+* **Standard Definition:** (Noun, Literary/Historical) A horse being ridden or available for riding, especially a spirited, high-mettled warhorse or ceremonial mount.
+* **Advanced Definition:** **Elevated heroic-register equine noun (*steed*, OE *stēda* "stallion" < PGmc *stōdją* "breeding herd" < PIE *steh₂-* "to stand") semantically specialised in Middle and Modern English to denote a noble, mettlesome charger or ceremonial mount—and extended metaphorically in contemporary cycling and motorsport culture to a rider's prized machine** (*Old English historical semantics, Arthurian poetics & chivalric culture*).
+* **Lexomasticon Definition:** Flare-nostrilled charger pawing frost at dawn before the tournament horn—where an Anglo-Saxon stud-word became poetry's noblest name for a horse.
 
 ### usage examples
-* **Historical Usage:** From *Beowulf* and Arthurian romances to nineteenth-century balladry, *steed* denoted a prized, high-mettled riding horse rather than a heavy farm draught animal.
-* **Commercial Usage:** Heritage equestrian outfitters, endurance-riding clubs, and bespoke saddleries invoke *steed* to honour spirited horsemanship and classic tack craftsmanship.
-* **Academic Usage:** Historical semanticists trace *steed* (Old English *stēda* "breeding stallion") alongside *stud* and German *Stute* ("mare") to illustrate how Proto-Indo-European *steh₂-* ("to stand") shaped Germanic horse-breeding vocabulary.
-* **Lexomasticon Usage:** Within the continuum of your Australian lexicon and equine suite, steed sits at central fulcrum `(7)` between **colt and mount** and **yarraman and waler**!
+* **Historical Usage:** In Shakespeare's *Richard III* (V.iv), the unhorsed king's desperate cry—*"A horse! a horse! my kingdom for a horse!"*—epitomises the battlefield value of a war-*steed*.
+* **Commercial Usage:** Cycling journalists and bespoke frame-builders affectionately call a lightweight carbon road bike a rider's *"trusty steed"*.
+* **Academic Usage:** Historical lexicographers trace *steed* as an archetypal example of register elevation: a concrete Old English agricultural term (*stēda*, breeding stallion) preserved almost exclusively in elevated literary and ceremonial contexts.
+* **Lexomasticon Usage:** Continuum Seed 3/4 for **equerry**, occupying position `(9)` as the noble charger managed by an *equerry* `(7)` for battle or royal parade.
 
 ### pronunciation
-* **Phonetic:** STEED
-* **IPA:** /stiːd/
+* **Phonetic:** steed
+* **IPA:** /stiːd/ (Australian / British)
 * **Syllables:** steed (1 syllable)
 * **Primary Stress:** Monosyllabic (STEED)
 
 ### lexical family
-* **Root:** Proto-Indo-European *steh₂-* (to stand) → Proto-Germanic *stōdą* (herd of horses) → Old English *stēda* (stallion, warhorse)
-* **Family Group:** [[stud]], [[stallion]], [[mount]], [[charger]], [[yarraman]]
-* **Related Entries:** [[waler]], [[brumby]], [[gait]], [[drover]], [[equine]]
-* **Family Theme:** Spirited, loyal riding horses uniting Anglo-Saxon heritage and enduring horsemanship (*steed*).
+* **Root:** PIE *steh₂-* (to stand) → Proto-Germanic *stōdją* (horse-herd) → Old English *stēda* → *steed*
+* **Family Group:** [[equerry]], [[ostler]], [[palfrey]], [[cavalcade]], [[charger]]
+* **Related Entries:** [[stud]], [[destrier]], [[courser]], [[stallion]], [[mount]]
+* **Family Theme:** Royal stables, chivalric mounts, and ceremonial horsemanship across court and road (*equerry* continuum).
 
 ### rhyming words
-* **Exact Rhymes:** bead, bleed, breed, creed, deed, feed, freed, greed, heed, knead, lead, mead, need, plead, read, reed, seed, speed, tweed, weed
-* **Near Rhymes:** stride, ride, pride
+* **Exact Rhymes:** (in -eed) bead, bleed, breed, creed, deed, feed, freed, greed, heed, knead, lead, mead, need, plead, read, reed, seed, speed, tweed, weed
+* **Near Rhymes:** impede, recede, succeed
 
 ### synonyms
-mount, charger, horse, courser, palfrey (historical), yarraman (Australian), stallion
+charger, warhorse, mount, courser, destrier, stallion
 
 ### antonyms
-nag, jade, hack, cart-horse, draught-horse
+nag, jade, hack, pack-horse, palfrey (docile contrast)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Spirited Rider-Mount Attunement, High-Mettled Courage, Noble Chivalric & Bush Heritage, Swift Endurance
-* **Associated Archetypes:** Medieval Knight Mounting a Trained *Steed* at Dawn, Bush Poet Celebrating a Stockman's Loyal *Yarraman* *Steed*, Historical Linguist Tracing Old English *Stēda* to PIE *steh₂-*
+* **Associated Traits:** Mettlesome Courage, Loyal Partnership, Noble Bearing, Swift Readiness
+* **Associated Archetypes:** Knight Mounting a Caparisoned *Steed* at Dawn, Royal *Equerry* Inspecting the Sovereign's State Charger, Cyclist Polishing a Custom Titanium *"Trusty Steed"*
 
 ### search matches
-steed, Old English steda stud stallion horse literary etymology yarraman waler
+steed etymology Old English steda stud PIE steh2 warhorse poetry
 
 ### word-game metadata
 * **Scrabble Score:** 6 points (S-T-E-E-D)
 * **Letter Count:** 5
 * **Unique Letters:** 4 (d, e, s, t)
 * **Letter Breakdown:** S(1), T(1), E(2), D(1)
-* **Anagrams:** deets (slang)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -67,45 +67,43 @@ steed, Old English steda stud stallion horse literary etymology yarraman waler
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** corcel
-* **French:** destrier / coursier / monture
+* **French:** destrier / coursier
 * **German:** Ross / Schlachtross
 * **Italian:** destriero / corsiero
 * **Portuguese:** corcel / ginete
 * **Dutch:** ros / strijdros
-* **Russian:** скакун (skakun) / конь (kon')
-* **Japanese:** 駿馬 (shunme) / 愛馬 (aiba)
-* **Mandarin Chinese:** 骏马 (jùnmǎ) / 坐骑 (zuòqí)
-* **Korean:** 준마 (junma) / 애마 (aema)
-* **Arabic:** جواد (jawād) / مطيّة (maṭiyya)
+* **Russian:** скакун (skakun) / боевой конь
+* **Japanese:** 駿馬 (shunme) / 愛馬
+* **Mandarin Chinese:** 骏马 (jùnmǎ) / 战马
+* **Korean:** 준마 (junma) / 애마
+* **Arabic:** جواد (jawād) / صهوة
 * **Hindi:** अश्व (aśva) / तुरंग (turaṅg)
-* **Swedish:** springare / gångare
+* **Swedish:** springare / stridshäst
 * **Norwegian:** ganger / stridshest
 * **Danish:** ganger / stridshest
 * **Polish:** rumak
 * **Turkish:** küheylan / binek atı
-* **Greek:** άτι (áti) / φαρί (farí)
-* **Hebrew:** רמך (ramakh) / סוס רכיבה (sus rekhiva)
-* **Latin:** sonipes / equus bellator
-* **Esperanto:** rajdĉevalo / kurĉevalo
+* **Greek:** άτι (áti) / πολεμικό άλογο
+* **Hebrew:** רמך (ramakh) / סוס אבירים
+* **Latin:** sonipēs / equus bellātor
+* **Esperanto:** batalĉevalo / nobla ĉevalo
 </details>
 
 ### lexomasticon continuum
-* (1) [[foal]]
-* (2) [[colt]]
-* (4) [[mount]]
-* (5) [[gait]]
-* (7) **steed**
-* (8) [[yarraman]]
-* (10) [[waler]]
-* (11) [[brumby]]
-* (13) [[charger]]
-* (15) [[equine]]
+* (1) [[ostler]]
+* (3) [[groom]]
+* (5) [[palfrey]]
+* (7) [[equerry]]
+* (9) **steed**
+* (11) [[cavalcade]]
+* (13) [[retinue]]
+* (15) [[chivalry]]
 
 ### discovery value
-High Literary, Historical & Etymological Precision — Unpacks **steed** from Proto-Indo-European *steh₂-* ("to stand") and Old English *stēda* ("stallion, warhorse", sibling to *stud*), bridging chivalric romance and your *yarraman*/*waler*/*brumby* equine continuum, locked strictly at **central fulcrum `(7)`**!
+5-Letter Anglo-Saxon Heroic Jewel Rooted in *Stud* & PIE *Steh₂-* ("To Stand") — Unpacks **steed**, locking **continuum position `(9)`** for **equerry**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed 3/4 for `equerry` Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format

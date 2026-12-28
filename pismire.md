@@ -1,73 +1,61 @@
 ## pismire
 
-*noun* · /ˈpɪs.maɪər/ · 7 letters · Archaic / Entomological · Primary Seed
+*noun* · (historical & Shakespearean word for an ant, *emmet* & *ant* exact English synonym, Middle English *pissemire*) · /ˈpɪs.maɪər/ · 7 letters · Entomology, Chaucer & Shakespeare Literature, and Germanic Philology / An Ant — Colourful Middle English, Chaucerian & Shakespearean Twin of *Emmet* and *Ant* · Continuum Seed (1 of 4 for emmet)
 
 ### etymology
-
-Compounded in Middle English (circa fourteenth century, used by Geoffrey Chaucer in The Canterbury Tales) from piss ("urine", from Old French pissier, of imitative origin, referring to the pungent, acrid formic acid odour emitted by disturbed wood-ant nests) + mire ("ant", from Old English mire, "ant", cognate with Old Norse maurr, Dutch mier, and Ancient Greek μύρμηξ, myrmex, from Proto-Indo-European *morwi-, "ant", source also of myrmecology). Literally means "the sharp-scented ant", surviving in regional British and Australian dialects and historical literature.
+Inherited from **Middle English *pissemire*** (attested **14th century**, used memorably by **Geoffrey Chaucer** in *The Summoner's Tale* and **William Shakespeare** in *Henry IV, Part 1*—where Hotspur exclaims *"Why, look you, I am whipp'd and scourged with rods, / Nettled and stung with pismires!"*!)—compounded from **Middle English *pisse*** (from the sharp, pungent **formic acid** sprayed by wood ants when disturbed!) + **Old English *mȳre*** = *"ant"* (rooted in **Proto-Indo-European *morwi-** = *"ant"*, exact Indo-European root sibling of **Dutch *mier*** = *"ant"*, **Swedish *myra***, **Danish *myre***, **Russian *muravey***, **Ancient Greek *mýrmēx*** [μύρμηξ, source of **myrmecology**!], and **Classical Latin *formīca*** [source of **formic**!]!). Uniting **Chaucer, Shakespeare, and the exact Indo-European word for "ant" (*morwi-*)**, **pismire** launches **emmet**'s continuum!
 
 ### definitions
-
-Elementary Definition: An old-fashioned word for an ant, named after the sharp, tangy smell (formic acid) of an anthill.
-Standard Definition: (Archaic / Dialectal) An ant.
-Advanced Definition: A Middle English zoölogical compound combining an olfactory reference to defensive formic-acid secretions with the inherited Germanic root for ant (*mire*).
-Lexomasticon Definition: A tireless bronze worker marching in single file through pine needles—tiny in stature yet carrying ten times its own weight across the forest floor.
+* **Elementary Definition:** (Insects, History & Words) A **7-letter old-fashioned-ant word (recorded in Chaucer and Shakespeare from old *myre* "ant", secret cousin to *emmet*, *ant*, *myrmecology*, and *formic acid*!)** used centuries ago as a vivid country nickname for wood ants because anthills smell tangy when ants defend their nest**!**
+* **Standard Definition:** (Noun, Archaic & Dialect) An ant (historical synonym of *emmet* and *ant*).
+* **Advanced Definition:** **Historical-entomological and literary compound noun (*pismire*, attested 14th c. in Chaucer and Shakespeare's *1 Henry IV* < Middle English *pissemire*, referencing defensive *formic acid* spray of *Formica rufa* + Old English *mȳre* "ant" < PIE *morwi-* "ant", exact Indo-European cognate of Dutch *mier*, Swedish *myra*, Greek *mýrmēx* > *myrmecology*, and Latin *formīca* > *formic*; historical synonym of *emmet*)** (*entomological chemical ecology, Chaucerian & Shakespearean diction & Indo-European comparative phonology*).
+* **Lexomasticon Definition:** A nineteenth-century First Folio page of Shakespeare's *Henry IV, Part 1* open to Hotspur's *"stung with pismires"* beside a natural-history plate of a red wood ant (*Formica rufa*)—celebrating literary colour and ancient Germanic roots in seven letters.
 
 ### usage examples
-
-Historical Usage: Geoffrey Chaucer described an angry character in The Summoner's Tale as "as angry as a pissemyre", while Shakespeare's Hotspur scoffed at being "stung with pismires" in Henry IV, Part 1.
-Commercial Usage: Heritage nature writers and fantasy worldbuilders revive pismire for earthy medieval woodland flavour.
-Academic Usage: Entomologists note that the word "formic" (from Latin *formica*, "ant") commemorates the exact defensive acid that inspired the Middle English name pismire.
-Lexomasticon Usage: Anchoring position 2 on its creature-scale continuum right beside dandyprat, contrasting miniature tireless industry against towering leviathans.
+* **Historical Usage:** Immortalised by Geoffrey Chaucer in *The Summoner's Tale* and by William Shakespeare in *Henry IV, Part 1*, *pismire* stood beside West Country *emmet* and London *ant* as England's three historic names for the ant!
+* **Commercial Usage:** Historical novelists, Shakespearean dramaturgs, and entomological historians highlight *pismire* to show how closely observant country folk noticed ants' tangy defensive chemistry centuries before chemists isolated formic acid.
+* **Academic Usage:** Comparative philologists love the second syllable of *pismire* (< Old English *mȳre* < PIE *morwi-*): it preserves the original Indo-European root for "ant" shared with Dutch *mier*, Swedish *myra*, Greek *mýrmēx* (*myrmecology*), and Latin *formīca* (*formic*)!
+* **Lexomasticon Usage:** Continuum Seed **1 of 4** for **emmet**, pairing West Country **emmet** with its celebrated Chaucerian and Shakespearean synonym (**pismire**) at central fulcrum `(7)`!
 
 ### pronunciation
-
-Phonetic: PIS-my-uh
-IPA: /ˈpɪs.maɪər/
-Syllables: pis-mire (2 syllables)
-Primary Stress: First syllable (PIS)
+* **Phonetic:** PISS-my-uh (US PISS-myr)
+* **IPA:** /ˈpɪs.maɪər/ (Australian / British; US /ˈpɪs.maɪr/)
+* **Syllables:** pis-mire (2 syllables)
+* **Primary Stress:** First syllable (PISS)
 
 ### lexical family
-
-Root: Old French pissier (urine-like formic scent) + Old English mire (ant)
-Family Group: [[pismire]], [[mire]], [[myrmecology]]
-Related Entries: [[ant]], [[emmet]], [[formic]], [[industry]], [[colony]], [[behemoth]]
-Family Theme: Tireless ant, formic scent, and medieval woodland lore.
+* **Root:** PIE *morwi-* (ant) → Old English *mȳre* (ant; cognates: Dutch *mier*, Swedish *myra*, Greek *mýrmēx* > *myrmecology*, Latin *formīca* > *formic*) + *pisse* (referring to tangy formic acid) → Middle English *pissemire* → *pismire* (14th c.)
+* **Family Group:** [[emmet]], [[ant]], [[formic]], [[myrmecology]], [[entomology]]
+* **Related Entries:** [[Chaucer]], [[Shakespeare]], [[insect]], [[Old English]], [[etymology]]
+* **Family Theme:** Tangy wood-ant chemistry (*pismire*), Chaucer & Shakespeare, and PIE *morwi-* (*pismire*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 2-syllable compound noun stressed on first syllable)
-Near Rhymes: mire, fire, wire, spire, desire, admire (on second syllable)
+* **Exact Rhymes:** (in -ire) admire, attire, conspire, desire, empire, entire, expire, fire, hire, inspire, inquire, mire, perspire, require, retire, satire, spire, tire, wire
+* **Near Rhymes:** buyer, flyer, higher
 
 ### synonyms
-
-ant, emmet (archaic), formicid, worker-ant
+*emmet* (West Country & Old English twin), ant, *mȳre* (Old English), *formicid*
 
 ### antonyms
-
-behemoth, leviathan, colossus, sluggard (temperamental opposite)
+anteater / pangolin (predator contrast)
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Industry, Persistence, Cooperation, Humility, Stamina
-Associated Archetypes: The Tireless Worker, The Woodland Forager, The Chaucerian Creature
+* **Associated Traits:** Noticing Small Details in Nature With Keen Curiosity & Humour—Just as Country Folk Observed Wood Ants Centuries Ago
+* **Associated Archetypes:** Poet Geoffrey Chaucer Penning *Pismire* in *The Summoner's Tale* (1390), Naturalist John Ray Studying *Formica* Ant Chemistry in 1670
 
 ### search matches
-
-pismire definition archaic ant, Chaucer Shakespeare pismire etymology, Old English mire Greek myrmex ant root, funny English words pismire
+pismire Henry IV Part 1 Hotspur Geoffrey Chaucer Formica rufa etymology Old English myre PIE morwi emmet
 
 ### word-game metadata
-
-Scrabble Score: 11 points (letters only: P-I-S-M-I-R-E)
-Letter Count: 7
-Unique Letters: 6 (e, i, m, p, r, s)
-Letter Breakdown: I(2), P(1), S(1), M(1), R(1), E(1)
-Anagrams: None
+* **Scrabble Score:** 11 points (P-I-S-M-I-R-E)
+* **Letter Count:** 7
+* **Unique Letters:** 6 (e, i, m, p, r, s)
+* **Letter Breakdown:** I(2), P(1), S(1), M(1), R(1), E(1)
+* **Anagrams:** None (11-point 7-letter double-I + P + M Chaucerian & Shakespearean noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,46 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** hormiga (término arcaico)
-* **French:** fourmi (terme archaïque)
-* **German:** Ameise (veraltet: Pissemire)
-* **Italian:** formica (termine arcaico)
-* **Portuguese:** formiga (termo arcaico)
-* **Dutch:** mier
-* **Russian:** муравей (устар.) (muravey)
-* **Japanese:** 蟻（あり・古語） (ari)
-* **Mandarin Chinese:** 蚂蚁（古称） (mǎyǐ)
-* **Korean:** 개미 (고어) (gaemi)
-* **Arabic:** نملة (لفظ قديم) (namlah)
-* **Hindi:** चींटी (प्राचीन शब्द) (cīṇṭī)
-* **Swedish:** myra (ålderdomligt: pissmyra)
-* **Norwegian:** maur (pissmaur)
-* **Danish:** myre (pissemyre)
-* **Polish:** mrówka (dawniej)
-* **Turkish:** karınca (eski sözcük)
-* **Greek:** μυρμήγκι (αρχαϊκό) (myrmínki)
-* **Hebrew:** נמלה (מילה עתיקה) (nemalah)
-* **Latin:** formica
+* **Spanish:** hormiga (*pismire*)
+* **French:** fourmi (*pismire*)
+* **German:** Ameise (*pismire*)
+* **Italian:** formica (*pismire*)
+* **Portuguese:** formiga (*pismire*)
+* **Dutch:** mier (cognate with *-mire*!)
+* **Russian:** муравей (muravey — cognate with *-mire*!)
+* **Japanese:** 蟻 (ari — ピスマイア)
+* **Mandarin Chinese:** 蚂蚁 (mǎyǐ)
+* **Korean:** 개미 (gaemi)
+* **Arabic:** نملة (namlah)
+* **Hindi:** चींटी (cīṅṭī)
+* **Swedish:** myra (cognate with *-mire*!)
+* **Norwegian:** maur (cognate with *-mire*!)
+* **Danish:** myre (cognate with *-mire*!)
+* **Polish:** mrówka (cognate with *-mire*!)
+* **Turkish:** karınca
+* **Greek:** μυρμήγκι (myrmígki — cognate with *-mire*!)
+* **Hebrew:** נמלה (nemalah)
+* **Latin:** formīca (cognate with *-mire*!)
 * **Esperanto:** formiko
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[flea]]
-* (2) pismire
-* (3) [[beetle]]
-* (4) [[sparrow]]
-* (5) [[badger]]
-* (6) [[stag]]
-* (7) [[aurochs]]
-* (8) [[whale]]
-* (9) [[behemoth]]
-* (15) [[leviathan]]
+* (1) [[myrmecology]]
+* (2) [[Shakespeare]]
+* (4) [[formic]]
+* (5) [[antidote]]
+* (7) **pismire**
+* (8) [[emmet]]
+* (10) [[entomology]]
+* (11) [[Chaucer]]
+* (13) [[Old English]]
+* (15) [[etymology]]
 
 ### discovery value
-
-Used by Both Chaucer & Shakespeare — Combines the sharp vinegar-like scent of an anthill (formic acid) with Old English *mire* ("ant", cousin to Greek *myrmex*), preserving the everyday medieval word English speakers used before "ant" took over.
+Eleven-Point Chaucerian & Shakespearean Synonym of *Emmet* Preserving PIE *Morwi-* ("Ant") in *-Mire* — Unpacks **pismire** (**11 Scrabble points** with **P** and **M**, attested **14th c.**), standing as Continuum Seed **1 of 4** for **emmet** at central fulcrum `(7)`!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: P-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** P-Series
+* **Revision State:** Dense Obsidian Unified Format

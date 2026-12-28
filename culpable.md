@@ -1,21 +1,21 @@
 ## culpable
 
-*adjective* · (criminal law, moral philosophy & Latin *culpabilis*) · /ˈkʌl.pə.bəl/ · 8 letters · Criminal Jurisprudence, Moral Philosophy & Latin Philology / Deserving Blame, Censure, or Legal Responsibility for Fault or Negligence · Continuum Seed
+*adjective* · (criminal law, moral philosophy, tort jurisprudence & Latin *culpabilis*) · /ˈkʌl.pə.bəl/ · 8 letters · Criminal Law, Moral Philosophy & Latin Philology / Deserving Blame or Censure; Legally or Morally Responsible for Wrongdoing or Negligence · Continuum Seed
 
 ### etymology
-Inherited through **Middle English *coupable* / *culpable*** (attested **c. 1340**, reshaped toward classical Latin spelling in the 15th century) via Old French *coupable* from **Latin *culpabilis*** = **"worthy of blame, blameworthy, faulty"** (derived from **culpare** = *"to blame, censure"*, from **culpa** = *"fault, blame, guilt, negligence"*, exact cognate with **inculpate**, **exculpate**, **culprit**, and the Latin legal phrase **mea culpa** = *"through my fault"*!). Serving in criminal jurisprudence as the threshold of **mens rea** ("guilty mind", distinguishing *culpable negligence* from blameless accident), **culpable** anchors your **inculpate** continuum!
+Inherited through **Middle English *coupable* / *culpable*** (attested **c. 1340**, preserved in the Anglo-French courtroom verdict *"not guilty"* vs. *"culpable"*) via Old French *coupable* from **Latin *culpabilis*** = **"worthy of blame, blameworthy, faulty"** (derived from **culpare** = *"to blame, reproach, accuse"*, from **culpa** = *"fault, blame, guilt, negligence, error"*, exact cousin to **culpatory**, **inculpatory**, **exculpatory**, **culprit** [from Anglo-French *culpable: prest* = *"guilty: ready [to prove it]"*!], **exculpate**, and **mea culpa**!). Anchoring **degrees of moral and legal responsibility** (*mens rea*—purpose, knowledge, recklessness, negligence), **culpable** sits right beside **culpatory**!
 
 ### definitions
-* **Elementary Definition:** (Law, Fairness & Word Roots) An **8-letter fairness-and-law word (from Latin *culpabilis* "deserving blame", cousin to *culprit*, *inculpate*, and *exculpate*) meaning responsible for a mistake or wrongdoing because someone acted carelessly or broke a rule on purpose—helping judges tell the difference between a true accident and a preventable error**!
+* **Elementary Definition:** (Responsibility, Law & Word Roots) A **clear 8-letter responsibility word (from Latin *culpabilis* "deserving blame", parent of *culprit* and cousin to *culpatory*) describing when someone knew a choice was unsafe or unfair and did it anyway—helping us tell the difference between an honest accident and a careless choice we need to apologise for and fix**!
 * **Standard Definition:** (Adjective) Deserving blame.
-* **Advanced Definition:** **Normative-juridical culpability adjective (*culpable*, attested c. 1340 < Latin *culpabilis* < *culpa* "fault, blame") denoting moral or legal blameworthiness grounded in volitional agency, foresight, or breach of a duty of care (*mens rea* spectrum: purpose, knowledge, recklessness, *culpable negligence*)** (*criminal jurisprudence, tort law & moral philosophy*).
-* **Lexomasticon Definition:** A calibrated brass balance scale weighing a weighted stone marked *CULPA* against a feather of *mens rea* intent on an oak magistrate's bench—illustrating moral and legal accountability in eight Latin-rooted letters.
+* **Advanced Definition:** **Normative-accountability and criminal/tort-liability adjective (*culpable*, attested c. 1340 < Old French *coupable* < Latin *culpabilis* < *culpa* "fault, negligence") denoting moral or juridical blameworthiness conditioned on voluntary agency, epistemic foreseeability, and *mens rea* gradations (*culpable negligence*, *culpable homicide*)—distinguished from strict or blameless accidental causation** (*criminal jurisprudence, tort law & moral philosophy*).
+* **Lexomasticon Definition:** A calibrated brass judicial balance scale beside a folio of the *Model Penal Code* (*mens rea* hierarchy) and a ship's navigation logbook—celebrating fair, proportionate moral accountability in eight Latin-rooted letters.
 
 ### usage examples
-* **Historical Usage:** Classical Roman jurists classified *culpa* along a precise scale—from *culpa lata* (gross negligence) to *culpa levis* (ordinary carelessness)—to adjudicate civil liability fairly.
-* **Commercial Usage:** Aviation safety investigators distinguish honest human error in poorly designed cockpits from *culpable* reckless disregard of safety checklists.
-* **Academic Usage:** Moral philosophers debate the conditions of *culpability*—epistemic awareness, freedom from coercion, and reasonable foreseeability.
-* **Lexomasticon Usage:** Within the continuum of your jurisprudence and ethics suite, culpable sits at central fulcrum `(7)` between **blameworthy and guilty** and **inculpate and culprit**!
+* **Historical Usage:** In medieval English criminal trials, the clerk's shorthand *cul. prest* (*"culpable: prest"*—"guilty and ready to prove it") fused into the modern English noun **culprit**.
+* **Commercial Usage:** Aviation and hospital safety boards distinguish *honest human error* (addressed by better system design) from *culpable recklessness* (conscious disregard of vital safety checks).
+* **Academic Usage:** Moral philosophers (such as H. L. A. Hart in *Punishment and Responsibility*) analyse *culpability* as requiring fair opportunity and capacity to have acted otherwise.
+* **Lexomasticon Usage:** Within the continuum of your jurisprudence, ethics, and psychology suite, culpable sits at central fulcrum `(7)` between **blameworthy and accountable** and **culpatory and blameless**!
 
 ### pronunciation
 * **Phonetic:** KUL-puh-buhl
@@ -24,31 +24,31 @@ Inherited through **Middle English *coupable* / *culpable*** (attested **c. 1340
 * **Primary Stress:** First syllable (KUL)
 
 ### lexical family
-* **Root:** Latin *culpa* (fault, blame, negligence) → *culpare* → *culpabilis* → Old French *coupable* → *culpable* (c. 1340)
-* **Family Group:** [[inculpate]], [[exculpate]], [[culprit]], [[culpability]], [[blameworthy]]
-* **Related Entries:** [[negligence]], [[guilt]], [[accountability]], [[jurisprudence]], [[ethics]]
-* **Family Theme:** Proportionate moral and legal blameworthiness grounded in agency and duty of care (*culpable*).
+* **Root:** Latin *culpa* (fault, blame, negligence; cf. *mea culpa*, *culprit*) → *culpare* → *culpabilis* → Old French *coupable* → *culpable* (c. 1340)
+* **Family Group:** [[culpatory]], [[inculpatory]], [[blameworthy]], [[culprit]], [[accountable]]
+* **Related Entries:** [[exculpatory]], [[negligence]], [[responsibility]], [[mens-rea]], [[jurisprudence]]
+* **Family Theme:** Proportionate moral and legal responsibility grounded in voluntary agency (*culpable*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -able) capable, escapable, palpable, shapable
-* **Near Rhymes:** syllable, terrible, visible
+* **Exact Rhymes:** (in -ulpable) inculpable
+* **Near Rhymes:** capable, gullible, palpable, syllable
 
 ### synonyms
-blameworthy, guilty, at fault, liable, answerable, censurable, reprehensible, accountable
+blameworthy, guilty, accountable, censurable, liable, answerable, reproachable, at fault
 
 ### antonyms
-blameless, innocent, inculpable, irreproachable, exculpated, faultless
+blameless, innocent, inculpable (exact morphological antonym), guiltless, irreproachable, above reproach
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Fair-Minded Discrimination Between Honest Accident and *Culpable* Negligence, Just-Culture Safety Accountability, Moral Agency Awareness, Roman Legal Root Literacy (*Culpa*)
-* **Associated Archetypes:** Roman Jurist Calibrating *Culpa Lata* vs. *Culpa Levis* in Civil Law, Aviation Safety Investigator Applying "Just Culture" Principles to *Culpability*, Moral Philosopher Analysing Free Will and *Culpable* Foresight
+* **Associated Traits:** Taking Honest Ownership When One Is *Culpable* (*Mea Culpa*), Distinguishing Blameless Accidents from *Culpable* Carelessness, Fair *Just-Culture* Safety Engineering, Etymological Delight (*Culpable: Prest* -> *Culprit*)
+* **Associated Archetypes:** Legal Philosopher H. L. A. Hart Analysing Moral *Culpability* and Fair Opportunity, Aviation Safety Investigator Separating Systemic Error from *Culpable* Recklessness, Courtroom Historian Explaining How *Culpable* Gave Birth to *Culprit*
 
 ### search matches
-culpable, Latin culpabilis culpa mens rea culpability exculpate etymology
+culpable, Latin culpabilis culpa culprit mens rea H L A Hart culpatory etymology
 
 ### word-game metadata
 * **Scrabble Score:** 14 points (C-U-L-P-A-B-L-E)
@@ -66,43 +66,43 @@ culpable, Latin culpabilis culpa mens rea culpability exculpate etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** culpable
-* **French:** coupable
+* **Spanish:** culpable / responsable / censurable
+* **French:** coupable / blâmable / fautif
 * **German:** schuldig / strafbar / tadelnswert
-* **Italian:** colpevole
-* **Portuguese:** culpado / culpável
+* **Italian:** colpevole / biasimevole
+* **Portuguese:** culpado / culpável / censurável
 * **Dutch:** schuldig / laakbaar / verwijtbaar
 * **Russian:** виновный (vinovnyy) / предосудительный
-* **Japanese:** 過失のある (kashitsu no aru) / 有罪の / 責められるべき
-* **Mandarin Chinese:** 有罪的 (yǒuzuì de) / 应受责备的 (yīngshòu zébèi de)
-* **Korean:** 유죄의 (yujoeui) / 비난받을 만한
-* **Arabic:** مُذنب (mudhnib) / مستحق للوم
-* **Hindi:** दोषी (doṣī) / दंडनीय (daṇḍanīya)
-* **Swedish:** skyldig / klandervärd
-* **Norwegian:** skyldig / klanderverdig
-* **Danish:** skyldig / dadelværdig
-* **Polish:** winny / karygodny
-* **Turkish:** suçlu / kabahatli / kusurlu
-* **Greek:** ένοχος (énochos) / υπαίτιος
-* **Hebrew:** אשם (ashem) / בר-עונשין
-* **Latin:** culpabilis / noxius
+* **Japanese:** 有罪の (yūzai no) / 過失のある (kashitsu no aru) / 責められるべき
+* **Mandarin Chinese:** 有罪的 (yǒuzuì de) / 应受谴责的 (yīng shòu qiǎnzé de) / 有过失的
+* **Korean:** 유죄의 (yujoeui) / 과실이 있는 / 비난받을 만한
+* **Arabic:** مُذنب (mudhnib) / مستحق للوم / آثم
+* **Hindi:** दोषी (doṣī) / अपराधी (aprādhī) / निंदनीय
+* **Swedish:** skyldig / klandervärd / straffbar
+* **Norwegian:** skyldig / klanderverdig / straffbar
+* **Danish:** skyldig / klanderværdig / strafbar
+* **Polish:** winny / karygodny / naganny
+* **Turkish:** suçlu / kusurlu / kınanası
+* **Greek:** ένοχος (énochos) / υπαίτιος (ypaítios)
+* **Hebrew:** אשם (ashem) / ראוי לגינוי
+* **Latin:** culpabilis / nocens / reus
 * **Esperanto:** kulpa / riproĉinda
 </details>
 
 ### lexomasticon continuum
-* (1) [[ethics]]
-* (2) [[jurisprudence]]
-* (4) [[negligence]]
+* (1) [[jurisprudence]]
+* (2) [[ethics]]
+* (4) [[accountable]]
 * (5) [[blameworthy]]
 * (7) **culpable**
-* (8) [[inculpate]]
+* (8) [[culpatory]]
 * (10) [[culprit]]
-* (11) [[exculpate]]
-* (13) [[accountability]]
+* (11) [[inculpatory]]
+* (13) [[blameless]]
 * (15) [[justice]]
 
 ### discovery value
-High Juridical, Moral-Philosophical & Etymological Precision — Unpacks **culpable** (attested **c. 1340** from Latin *culpabilis* < *culpa* "fault, blame"), anchoring *mens rea* accountability directly between **inculpate**, **culprit**, and **exculpate** in your corpus, locked strictly at **central fulcrum `(7)`**!
+High Moral-Philosophical, Jurisprudential & Etymological Precision — Unpacks **culpable** (attested **c. 1340** from Latin *culpabilis* < *culpa* "fault", parent of **culprit**), anchoring degrees of moral and legal accountability right beside **culpatory** in your corpus, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

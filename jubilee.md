@@ -1,73 +1,61 @@
 ## jubilee
 
-*noun* · /ˈdʒuː.bɪ.liː/ · 7 letters · Law / Economics & Cultural History · Continuum Seed
+*noun* · (papal Holy Years, biblical law & Hebrew *yōḇēl* "ram's-horn trumpet") · /ˈdʒuː.bɪ.liː/ · 7 letters · Papal Holy Years, Pilgrimage & Biblical History / Special Holy Year of Pardon and Pilgrimage Proclaimed by the Pope Every 25 Years — Opened When the Pope Unseals the *Holy Door* of St Peter's Basilica · Continuum Seed (6/7 for `shoes-of-the-fisherman`)
 
 ### etymology
-
-From Hebrew יוֹבֵל (yōbēl / yovel, "ram's horn trumpet, year of emancipation and restoration"), via Greek iōbēlaios and Late Latin iubilaeus. Originated in ancient Levitical law (Leviticus 25) as the sacred fiftieth year proclaimed by the blast of a ram's horn, during which debts were cancelled, indentured persons freed, and ancestral lands returned to their original families—and later broadened in English to mean any grand fiftieth-anniversary celebration or season of joyful release.
+Borrowed into Middle English (**late 14th century**, attested **c. 1380** in Wycliffe) via Old French *jubilé* and Late Latin *iūbilaeus* from **Biblical Hebrew *יובל (yōḇēl)*** = **"ram's horn, trumpet blast proclaiming the fiftieth-year release of debts and slaves"** (*Leviticus 25*, blended in Christian Latin with *iūbilāre* = *"to shout for joy"*, exact root sibling of **jubilant** and **jubilation**!). Inaugurated in Christian history by **Pope Boniface VIII** in **1300**—and now celebrated every **25 years** (such as **Jubilee 2000** and **Jubilee 2025**, *"Pilgrims of Hope"*)—a papal **Jubilee** begins when the Pope pushes open the walled-up bronze **Holy Door** (*Porta Sancta*) of St Peter's Basilica!
 
 ### definitions
-
-Elementary Definition: A big, joyful celebration of a special milestone—especially a 50th anniversary—or a historic fresh-start year when heavy debts are forgiven and people are set free.
-Standard Definition: A special anniversary of an event, especially one celebrating twenty-five or fifty years; historically, the ancient Hebrew fiftieth-year observance of debt remission, liberation, and land restoration.
-Advanced Definition: A structural socio-economic reset mechanism rooted in ancient Near Eastern and Levitical law (parallel to Mesopotamian misharum edicts) designed to prevent compounding usurious debt from calcifying into permanent hereditary dispossession.
-Lexomasticon Definition: The trumpet blast that resets the ledger—the ancient wisdom that a society cannot survive endless compounding debt without an occasional year of mercy, release, and fresh beginnings.
+* **Elementary Definition:** (Churches, History & Celebrations) A **7-letter Hebrew-and-Latin-rooted celebration word (from Hebrew *yobel* "ram's-horn trumpet", cousin to *jubilant*!) for a special Catholic "Holy Year" announced by the Pope every 25 years—beginning when the Pope opens the special Holy Door of St Peter's Basilica for millions of pilgrims**!
+* **Standard Definition:** (Noun) A special anniversary of an event, especially one celebrating twenty-five or fifty years of a reign or activity; (Catholic Church) a Holy Year of pilgrimage and remission of sins proclaimed by the Pope, normally every twenty-five years.
+* **Advanced Definition:** **Quinquennial-quarter-century papal Holy Year (*Jubilee* / *Annus Sanctus*, c. 1380 < LL *iūbilaeus* < Heb. *yōḇēl* "ram's-horn trumpet" in *Leviticus 25*) instituted in 1300 by Pope Boniface VIII (*Antiquorum Habet Fida Relatio*) at century intervals and adjusted by Paul II (1470) to a 25-year cycle (supplemented by *Extraordinary Jubilees* such as the 2015–2016 *Jubilee of Mercy*); formally convoked by a *Bull of Indiction* and inaugurated on Christmas Eve when the Roman Pontiff opens the bricked-up *Porta Sancta* (*Holy Door*) of St Peter's Basilica, inviting global pilgrims to receive the *Jubilee Indulgence*** (*Catholic pilgrimage history, biblical Levitical institutions & Hebrew-Latin etymology*).
+* **Lexomasticon Definition:** Heavy bronze panels of the *Porta Sancta* swinging inward on Christmas Eve as tens of millions of pilgrims cross Rome's thresholds—a twenty-five-year festival of mercy rooted in Hebrew *yōḇēl*.
 
 ### usage examples
-
-Historical Usage: Under ancient Hebrew law, every fiftieth year was proclaimed a jubilee with the sounding of the yovel horn, cancelling compounding debts so families could return to their ancestral land.
-Commercial Usage: Sovereign-debt economists, civic historians, and commemorative mints invoke jubilee both for royal golden milestones and for structural debt-relief initiatives in developing nations.
-Academic Usage: Anthropologists and economic historians (notably David Graeber and Michael Hudson) highlight the ancient jubilee as a vital institutional check against usurious wealth concentration.
-Lexomasticon Usage: Anchoring position 9 on its credit-ethics continuum, jubilee bridges extractive usurious debt bondage and restorative social generosity.
+* **Historical Usage:** Dante Alighieri immortalised the crowds crossing Rome's Ponte Sant'Angelo in split two-way lanes during Pope Boniface VIII's inaugural *1300 Jubilee* in Canto XVIII of his *Inferno*.
+* **Commercial Usage:** During *Jubilee 2025* (*Peregrinantes in Spem*), over thirty million pilgrims visited Rome to pass through the four papal *Holy Doors* at St Peter's, St John Lateran, St Paul Outside the Walls, and St Mary Major.
+* **Academic Usage:** Linguistic historians note how Hebrew *yōḇēl* ("ram's horn") merged phonetically in Latin with *iūbilum* ("shout of joy"), giving English both *jubilee* and *jubilant*.
+* **Lexomasticon Usage:** Continuum Seed 6/7 for **shoes-of-the-fisherman**, occupying cyclic-pilgrimage position `(13)` proclaimed by the holder of *shoes-of-the-fisherman* `(7)`.
 
 ### pronunciation
-
-Phonetic: JOO-bih-lee
-IPA: /ˈdʒuː.bɪ.liː/
-Syllables: ju-bi-lee (3 syllables)
-Primary Stress: First syllable (JOO)
+* **Phonetic:** JOO-bih-lee
+* **IPA:** /ˈdʒuː.bɪ.liː/ (Australian / British)
+* **Syllables:** ju-bi-lee (3 syllables)
+* **Primary Stress:** First syllable (JU)
 
 ### lexical family
-
-Root: Hebrew yōbēl (ram's horn, year of release)
-Family Group: [[jubilant]], [[jubilation]], [[jubilate]], [[silver-jubilee]], [[golden-jubilee]]
-Related Entries: [[usurious]], [[usufruct]], [[debt-bondage]], [[amnesty]], [[restoration]], [[grace]]
-Family Theme: Debt cancellation, systemic fresh starts, and joyful celebratory release.
+* **Root:** Biblical Hebrew *yōḇēl* (ram's-horn trumpet) → Late Latin *iūbilaeus* (blended with Latin *iūbilāre* "to shout for joy") → Old French *jubilé* → *jubilee* (c. 1380)
+* **Family Group:** [[shoes-of-the-fisherman]], [[pantofole-papali]], [[simar]], [[mozzetta]], [[papal-bull]]
+* **Related Entries:** [[jubilant]], [[pilgrimage]], [[holy-door]], [[indulgence]], [[vatican]]
+* **Family Theme:** Papal footwear, secret Vatican escape corridors, schismatic claimants, supreme acts, and distinctive papal/episcopal robes (*shoes-of-the-fisherman* continuum).
 
 ### rhyming words
-
-Exact Rhymes: Galilee, pedigree, filigree, repartee, absentee, devotee
-Near Rhymes: decree, free, key
+* **Exact Rhymes:** (in -ee) agree, decree, degree, flee, free, glee, key, knee, plea, sea, see, three, tree
+* **Near Rhymes:** Galilee, filigree
 
 ### synonyms
-
-debt-remission, golden-anniversary, emancipation-year, celebratory-milestone, amnesty
+Holy Year, Annus Sanctus (Latin), Jubilee Year, Year of Grace
 
 ### antonyms
-
-debt-bondage, usurious-perpetuity, foreclosure, captivity, austerity
+ordinary liturgical year, interdict, exile
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** jubilee (royal reign milestone such as Silver/Golden/Platinum Jubilee / Australian Jubilee clip/bracket)
 
 ### human quality mapping
-
-Associated Traits: Mercy, Renewal, Generosity, Liberation, Joyfulness
-Associated Archetypes: The Liberator, The Reset-Bringer, The Celebrant
+* **Associated Traits:** Joyful Renewal, Merciful Release, Pilgrim Hope, Generational Rhythm
+* **Associated Archetypes:** Pope Boniface VIII Proclaiming the First Christian *Jubilee* in 1300, Pope Opening the Bronze *Holy Door* of St Peter's Basilica on Christmas Eve, Family of Pilgrims Walking Through the *Porta Sancta* During *Jubilee 2025*
 
 ### search matches
-
-jubilee Hebrew yobel ram's horn debt cancellation, Leviticus 25 year of jubilee economics, David Graeber debt jubilee history, silver golden diamond jubilee
+jubilee Holy Year Pope Holy Door 1300 etymology Hebrew yobel
 
 ### word-game metadata
-
-Scrabble Score: 16 points (letters only: J-U-B-I-L-E-E)
-Letter Count: 7
-Unique Letters: 6 (b, e, i, j, l, u)
-Letter Breakdown: J(1), U(1), B(1), I(1), L(1), E(2)
-Anagrams: None
+* **Scrabble Score:** 16 points (J-U-B-I-L-E-E)
+* **Letter Count:** 7
+* **Unique Letters:** 6 (b, e, i, j, l, u)
+* **Letter Breakdown:** J(1), U(1), B(1), I(1), L(1), E(2)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** jubileo (celebración solemne de un aniversario o año antiguo de remisión de deudas y liberación)
-* **French:** jubilé (célébration d'un grand anniversaire ou année antique de remise des dettes)
-* **German:** Jubiläum / Jubeljahr (feierlicher Jahrestag oder altorientalisches Erlassjahr für Schulden)
-* **Italian:** giubileo (solenne ricorrenza anniversaria o anno antico di condono dei debiti)
-* **Portuguese:** jubileu (comemoração de grande aniversário ou ano de perdão de dívidas e libertação)
-* **Dutch:** jubileum / jubeljaar (feestelijk kroonjaar of bijbels jaar van schuldkwijtschelding)
-* **Russian:** юбилей (торжественная годовщина или древний год прощения долгов и освобождения) (yubiley)
-* **Japanese:** ジュビリー／祝年（記念祭、または古代における負債免除と解放の年） (jubirī / shukunen)
-* **Mandarin Chinese:** 禧年 / 周年大庆（隆重纪念周年，亦指古代豁免债务与恢复自由的五十年大赦） (xǐnián)
-* **Korean:** 희년 / 기념 축제（50주년 등의 큰 기념일 또는 빚을 탕감하고 자유를 선포하던 고대의 해） (huinyeon)
-* **Arabic:** اليوبيل (احتفال بذكرى سنوية كبرى أو سنة العتق وإسقاط الديون في التراث القديم) (al-yūbīl)
-* **Hindi:** जयंती / जुबली (विशेष वर्षगाँठ का उत्सव या ऋण-मुक्ति और नवआरंभ का ऐतिहासिक वर्ष) (jayantī / jubalī)
-* **Swedish:** jubileum / jubelår (högtidligt årsfirande eller forntida år av skuldavskrivning)
-* **Norwegian:** jubileum / jubelår (høytidelig årsdag eller gammelt år for gjeldsslette og frigivelse)
-* **Danish:** jubilæum / jubelår (højtidelig mærkedag eller oldtidens år for gældseftergivelse)
-* **Polish:** jubileusz / rok jubileuszowy (uroczysta rocznica lub starożytny rok darowania długów)
-* **Turkish:** jübile (önemli yıldönümü kutlaması veya borçların silindiği tarihi yenilenme yılı)
-* **Greek:** ιωβηλαίο (iovilaío)
-* **Hebrew:** יובל (שנת החמישים לשחרור, שמיטת חובות והשבת נחלות, או חגיגת יובל) (yovel)
-* **Latin:** iubilaeus / annus remissionis et gaudii
-* **Esperanto:** jubileo (solena datrevena festo aŭ antikva jaro de ŝuldo-pardono)
+* **Spanish:** jubileo (Año Santo)
+* **French:** jubilé (Année sainte)
+* **German:** Heiliges Jahr / Jubiläum
+* **Italian:** giubileo (Anno Santo)
+* **Portuguese:** jubileu (Ano Santo)
+* **Dutch:** jubeljaar (Heilig Jaar)
+* **Russian:** юбилейный год (Святой год в Католической церкви)
+* **Japanese:** 聖年（ジュビリー）
+* **Mandarin Chinese:** 禧年 (xǐnián — 圣年)
+* **Korean:** 희년 (huinyeon — 성년)
+* **Arabic:** سنة اليوبيل المقدسة (السنة المقدسة)
+* **Hindi:** जुबली (पवित्र वर्ष — पोप द्वारा हर 25 वर्ष में घोषित महापर्व)
+* **Swedish:** jubelår (heligt år)
+* **Norwegian:** jubelår (hellig år)
+* **Danish:** jubelår (helligt år)
+* **Polish:** jubileusz (Rok Święty)
+* **Turkish:** jübile (Kutsal Yıl)
+* **Greek:** ιωβηλαίο (Άγιο Έτος)
+* **Hebrew:** שנת יובל (השנה הקדושה בוותיקן)
+* **Latin:** iūbilaeus (*Annus Sānctus*)
+* **Esperanto:** jubileo (Sankta Jaro)
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[debt]]
-* (2) [[usurious]]
-* (4) [[bondage]]
-* (5) [[mercy]]
-* (6) jubilee
-* (8) [[amnesty]]
-* (7) [[restoration]]
-* (8) [[usufruct]]
-* (9) [[renewal]]
-* (15) [[generosity]]
+* (1) [[pantofole-papali]]
+* (3) [[simar]]
+* (5) [[mozzetta]]
+* (7) [[shoes-of-the-fisherman]]
+* (9) [[passetto]]
+* (11) [[canonisation]]
+* (13) **jubilee**
+* (15) [[antipope]]
 
 ### discovery value
-
-The Structural Antidote to Usury — Connects modern golden anniversaries with the ancient Near Eastern mechanism that prevented compounding interest from enslaving whole generations.
+1380 16-Point J-Bearing Holy Year (*Biblical Hebrew Yōḇēl* "Ram's-Horn Trumpet", Sibling of *Jubilant*!) Opened Through St Peter's *Holy Door* Every 25 Years — Unpacks **jubilee**, locking **continuum position `(13)`** for **shoes-of-the-fisherman**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: J-Series (Continuum Expansion: Usurious)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed 6/7 for `shoes-of-the-fisherman` Operational
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format

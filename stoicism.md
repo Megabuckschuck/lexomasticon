@@ -1,61 +1,61 @@
-## stoicism
+## Stoicism
 
-noun · /ˈstəʊ.ɪ.sɪ.zəm/ · 8 letters · Hellenistic Philosophy & Practical Ethics / Enduring Hardship with Equanimity and Living in Accord with Reason and Virtue · Continuum Seed
+*noun* · (ancient Greek & Roman philosophy of inner *autárkeia* / self-sufficiency & virtue, Greek *Stoikós* < *Stoá* "painted porch") · /ˈstəʊ.ɪ.sɪ.zəm/ · 8 letters · Philosophy, Virtue Ethics & Classical Greek / Ancient Greek School of Philosophy Teaching Virtue, Calm Resilience, and Inner Self-Sufficiency (*Autárkeia*) — Original Philosophical Home of *Autarky* · Continuum Seed (4 of 4 for autarky)
 
 ### etymology
-Formed in the late sixteenth century from *Stoic* (via Latin *Stōicus* from Ancient Greek *Stōïkós*, "of the Porch," derived from *Stoà Poikílē*, the "Painted Porch" colonnade on the north side of the Athenian Agora where **Zeno of Citium** began teaching around 300 BCE) + *-ism*. Unlike schools locked inside private gardens or academies, Stoicism was born in a public civic colonnade—teaching that virtue (*aretḗ*) is the sole true good, external fortune is indifferent (*adiáphora*), and inner peace arises from aligning one's will with cosmic reason (*Lógos*).
+Formed in English in the **early 17th century** (attested **1610s**, alongside **Stoic** in the 14th century!) from **Stoic** + **-ism**—derived via **Classical Latin *Stōicus*** directly from **Ancient Greek *Stōikós*** (Στωικός) = **"of the Painted Porch (*Stoà Poikílē*) in Athens"**—from **Ancient Greek *stoá*** (στοά) = **"colonnade, roofed porch, portico"** (where **Zeno of Citium** gathered students around **300 BCE** to teach in the open public colonnade of the Athenian Agora, rather than behind private academy walls!). Closing **autarky**'s 4-card continuum with the **exact philosophical school where *autárkeia* ("inner self-sufficiency") originated**, **Stoicism** completes **autarky**!
 
 ### definitions
-* **Elementary Definition:** The ability to stay calm, brave, and patient during pain or hardship without complaining—also an ancient Greek philosophy teaching self-control and wisdom.
-* **Standard Definition:** The endurance of pain or hardship without the display of feelings and without complaint; or an ancient Greek school of philosophy founded at Athens by Zeno of Citium.
-* **Advanced Definition:** The Hellenistic philosophical system (developed by Zeno, Chrysippus, Seneca, Epictetus, and Marcus Aurelius) integrating logic, physics, and ethics around the dichotomy of control—distinguishing internal moral agency (*prohaíresis*) from external events, and cultivating *apatheia* (freedom from destructive passions) and cosmopolitan duty.
-* **Lexomasticon Definition:** A marble colonnade open to wind and public traffic—standing unshaken inside life's storms by separating what lies within our command from what belongs to fate.
+* **Elementary Definition:** (Philosophy, Calm Courage & Words) An **8-letter calm-and-steady-wisdom word (from Greek *Stoa* "painted porch" in ancient Athens, exact home of *autarky*!)** for a famous ancient philosophy taught by Zeno, Epictetus, and Emperor Marcus Aurelius—reminding us to focus on being kind, fair, and brave with what we *can* control, and stay calm about what we cannot**!**
+* **Standard Definition:** (Noun) An ancient Greek school of philosophy founded at Athens by Zeno of Citium, teaching that virtue (the highest good) is based on knowledge and that the wise live in harmony with reason and remain indifferent to external vicissitudes; (lowercase *stoicism*) the endurance of pain or hardship without complaint.
+* **Advanced Definition:** **Hellenistic-Roman philosophical system noun (*Stoicism*, attested 1610s < Ancient Greek *Stōikós* < *Stoà Poikílē* "Painted Colonnade" in Athens, founded c. 300 BCE by Zeno of Citium; primary philosophical locus of *autárkeia* > *autarky*)** anchored in the four cardinal virtues (*phrónēsis* wisdom, *andreía* courage, *dikaiosýnē* justice, *sōphrosýnē* temperance), the dichotomy of control (Epictetus), *cosmopolitanism*, and rational tranquility (*ataraxia / apatheia*) (*Hellenistic & Roman philosophy, virtue ethics & cognitive-behavioural therapy ancestry*).
+* **Lexomasticon Definition:** A nineteenth-century Oxford Greek-and-Latin edition of Marcus Aurelius's *Meditations* beside a classical engraving of Athens's *Stoà Poikílē* colonnade—celebrating inner steadiness and classical philosophy in eight letters.
 
 ### usage examples
-* **Historical Usage:** Roman Emperor Marcus Aurelius composed his personal Stoic notebooks (*Meditations*) while campaigning along the Danube frontier in the 170s CE.
-* **Commercial Usage:** Resilience coaches and executive mentors draw on Epictetus's dichotomy of control to help leaders focus energy on controllable actions rather than market volatility.
-* **Academic Usage:** Cognitive-behavioural therapy (CBT) founders Albert Ellis and Aaron Beck explicitly credited Stoic philosophy—especially Epictetus's maxim that people are disturbed not by things, but by their views of things—as a foundational inspiration.
-* **Lexomasticon Usage:** Within the philosophical continuum, **stoicism** anchors **restraint**, **resilience**, **moderation**, and **poise**, grounding **philosophy** in daily ethical practice.
+* **Historical Usage:** Founded around 300 BCE in Athens's *Stoà Poikílē* ("Painted Porch") by Zeno of Citium and carried forward by Epictetus, Seneca, and Marcus Aurelius, *Stoicism* coined the ideal of *autárkeia* (*autarky*)—inner moral self-sufficiency grounded in virtue!
+* **Commercial Usage:** Modern psychologists (especially founders of Cognitive Behavioural Therapy, Aaron Beck and Albert Ellis), athletes, and leaders draw on *Stoicism* for calm resilience under pressure.
+* **Academic Usage:** Historians of philosophy point out that *Stoicism* is unique among ancient schools in being named after a public architectural space—the open *Stoá* colonnade—rather than its founder!
+* **Lexomasticon Usage:** Continuum Seed **4 of 4** for **autarky**, closing the 4-card continuum (**autarchy**, **arcane**, **autonomy**, **Stoicism**) with the philosophical home (**Stoicism**) of *autárkeia* (**autarky**) at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** STOH-i-siz-uhm
-* **IPA:** /ˈstəʊ.ɪ.sɪ.zəm/
-* **Syllables:** sto-i-cism (3 syllables)
+* **Phonetic:** STOH-ih-siz-uhm
+* **IPA:** /ˈstəʊ.ɪ.sɪ.zəm/ (Australian / British; US /ˈstoʊ.ɪ.sɪz.əm/)
+* **Syllables:** Sto-i-cism (4 syllables)
 * **Primary Stress:** First syllable (STOH)
 
 ### lexical family
-* **Root:** Ancient Greek *Stoà Poikílē* (Painted Porch in Athens) + *Stōïkós* (of the Porch) + *-ism*
-* **Family Group:** [[stoic]], [[stoical]], [[stoically]], [[stoa]], [[logos]], [[ataraxia]], [[prohairesis]]
-* **Related Entries:** [[philosophy]], [[resilience]], [[restraint]], [[moderation]], [[poise]]
-* **Family Theme:** Dichotomy of control, civic virtue, and unruffled equanimity (*stoicism*).
+* **Root:** Greek *stoá* (colonnade, porch; *Stoà Poikílē* in Athens) → *Stōikós* (Stoic) → Latin *Stōicus* → *Stoicism* (1610s; core ideal: *autárkeia* > *autarky*)
+* **Family Group:** [[Stoic]], [[stoical]], [[autarky]], [[virtue]], [[philosophy]]
+* **Related Entries:** [[Marcus Aurelius]], [[Epictetus]], [[Athens]], [[resilience]], [[Greek]]
+* **Family Theme:** Wisdom on the Painted Porch (*Stoà Poikílē*), Marcus Aurelius & Epictetus, and birthplace of *autárkeia* (*Stoicism*).
 
 ### rhyming words
-* **Exact Rhymes:** heroism, egoism, jingoism
-* **Near Rhymes:** realism, pluralism, optimism, pessimism, magnetism
+* **Exact Rhymes:** (in -ism) classicism, criticism, empiricism, heroism, optimism, realism, romanticism, scepticism, *somnambulism*
+* **Near Rhymes:** prism, schism
 
 ### synonyms
-equanimity, fortitude, endurance, forbearance, composure, self-mastery, imperturbability, resilience, detachment
+*Stoic* philosophy, Porch philosophy, equanimity, fortitude, calm endurance (lowercase *stoicism*)
 
 ### antonyms
-hedonism (classical philosophical foil), hysteria, self-pity, panic, fragility, volatility, indulgence, complaint
+Epicureanism (historical rival school), hedonism, histrionics, panic
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Dichotomy-of-Control Clarity, Unruffled Equanimity, Civic Virtue, Enduring Fortitude
-* **Associated Archetypes:** Zeno of Citium (300 BCE), Epictetus of Hierapolis, Emperor Marcus Aurelius
+* **Associated Traits:** Practising Calm Courage, Fairness & Inner Steadiness (*Stoic Autárkeia*)—Focusing on Kind Actions Within Our Control
+* **Associated Archetypes:** Philosopher-Emperor Marcus Aurelius Writing *Meditations* in His Tent, Teacher Epictetus Discoursing on Freedom & *Autárkeia* in Nicopolis
 
 ### search matches
-stoicism etymology Stoa Poikile Painted Porch, Epictetus dichotomy of control, Marcus Aurelius Meditations stoicism
+Stoicism Stoic Zeno of Citium Stoa Poikile Epictetus Marcus Aurelius autarkeia etymology Greek autarky
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (S-T-O-I-C-I-S-M)
 * **Letter Count:** 8
 * **Unique Letters:** 6 (c, i, m, o, s, t)
 * **Letter Breakdown:** S(2), I(2), T(1), O(1), C(1), M(1)
-* **Anagrams:** None (exact 8-letter)
+* **Anagrams:** None (12-point 8-letter double-S, double-I + C + M Greek philosophy noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,44 @@ stoicism etymology Stoa Poikile Painted Porch, Epictetus dichotomy of control, M
 
 * **Spanish:** estoicismo
 * **French:** stoïcisme
-* **German:** Stoizismus, Gleichmut
+* **German:** Stoizismus / Stoa
 * **Italian:** stoicismo
 * **Portuguese:** estoicismo
-* **Dutch:** stoïcisme, gelatenheid
+* **Dutch:** stoïcisme
 * **Russian:** стоицизм (stoitsizm)
-* **Japanese:** ストア派哲学、克己主義 (sutoa-ha tetsugaku, kokki shugi)
-* **Mandarin Chinese:** 斯多葛主义、坚忍 (sīduōgé zhǔyì, jiānrěn)
-* **Korean:** 스토아 철학, 금욕주의 (seutoa cheolhak, geumyokjuui)
-* **Arabic:** رواقيّة، صبر وجَلَد (riwāqiyyah, ṣabr wa-jalad)
-* **Hindi:** स्टोइकवाद, समभाव, सहिष्णुता (sṭoikvād, samabhāv, sahiṣṇutā)
-* **Swedish:** stoicism, jämnmod
-* **Norwegian:** stoisisme, sinnsro
-* **Danish:** stoicisme, sindsro
+* **Japanese:** ストア派 (Sutoa-ha — 禁欲主義)
+* **Mandarin Chinese:** 斯多葛主义 (Sīduōgé zhǔyì)
+* **Korean:** 스토아 철학 (Seutoa cheolhak)
+* **Arabic:** الرواقية (al-Riwāqiyyah)
+* **Hindi:** स्टोइकवाद (Sṭoikavāda — समभाव दर्शन)
+* **Swedish:** stoicism
+* **Norwegian:** stoisisme
+* **Danish:** stoicisme
 * **Polish:** stoicyzm
-* **Turkish:** stoacılık, metanet
-* **Greek:** στωικισμός (stoikismós)
-* **Hebrew:** סטואיות, פילוסופיה סטואית (sto'iyut, filosofyah sto'it)
-* **Latin:** Stoicismus, constantia sapientis
+* **Turkish:** stoacılık / stoizm
+* **Greek:** στωικισμός (stoïkismós)
+* **Hebrew:** סטואיות (sto'iyut — האסכולה הסטואית)
+* **Latin:** *Stōicismus* / disciplina Stōica
 * **Esperanto:** stoikismo
 </details>
 
 ### lexomasticon continuum
-(1) [[hysterical-fragility]]
-(2) [[querulous-self-pity]]
-(4) [[brittle-stiff-upper-lip]]
-(5) [[patient-forbearance]]
-(7) **stoicism**
-(8) [[epictetian-dichotomy-of-control]]
-(10) [[senecan-tranquillity]]
-(11) [[aurelian-cosmopolitan-duty]]
-(13) [[unshakeable-ataraxia]]
-(15) [[sage-harmony-with-logos]]
+* (1) [[virtue]]
+* (2) [[Athens]]
+* (4) [[autonomy]]
+* (5) [[arcane]]
+* (7) **Stoicism**
+* (8) [[autarky]]
+* (10) [[epsilon]]
+* (11) [[philosophy]]
+* (13) [[ethics]]
+* (15) [[Greek]]
 
 ### discovery value
-High Philosophical & Psychological Keystone — Connects an open Athenian porch (*Stoà*) directly to modern cognitive-behavioural therapy and crisis leadership.
+Twelve-Point C+M Greek Philosophy Noun (< *Stoà Poikílē* "Painted Porch" in Athens) Where *Autárkeia* (*Autarky*) Originated — Unpacks **Stoicism** (**12 Scrabble points** with **C** and **M**, attested **1610s**), closing **autarky**'s 4-card continuum (**autarchy**, **arcane**, **autonomy**, **Stoicism**) at central fulcrum `(7)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: S–T Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** S-Series
+* **Revision State:** Dense Obsidian Unified Format

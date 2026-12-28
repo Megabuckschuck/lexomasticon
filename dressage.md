@@ -1,61 +1,61 @@
 ## dressage
 
-*noun* · (classical equitation, sports & French *dresser* "to train, straighten") · /ˈdrɛs.ɑːʒ/ · 8 letters · Classical Equitation, Sports & Romance Philology / The Art of Riding and Training a Horse in a Manner That Develops Obedience, Flexibility, and Balance · Continuum Seed
+*noun* · (equestrianism & Olympic sport, French *dressage* "training") · /ˈdrɛs.ɑːʒ/ · 8 letters · Classical & Olympic Horsemanship / Disciplined Art of Training a Horse to Respond to Imperceptible Aids in Harmonious Balance · Continuum Seed (1/4 for `capriole`)
 
 ### etymology
-Borrowed into English in the **early 20th century** (attested **1910s**, entering Olympic competition in 1912) from **French *dressage*** = **"training, schooling, straightening, alignment"** (derived from **French *dresser*** = *"to straighten, set upright, arrange, train"* < **Vulgar Latin *\*directiare*** = *"to make straight"*, from **Latin *directus*** = *"straight, direct"*, past participle of **dirigere** = *"to set straight, guide, direct"*, compounded from **dis-** + **regere** = *"to lead straight, rule"*, from Proto-Indo-European **\*h₃reǵ-** = *"to move in a straight line"*, exact Indo-European cousin to **direct**, **dress**, **address**, **regal**, **righteous**, and **rectitude**!). Literally meaning **"the art of guiding movement into effortless balance and harmony"**, **dressage** is the classical discipline behind the **caracole**!
+Borrowed into English (**late 19th / early 20th century** as an equestrian term, attested **1910s** ahead of its 1912 Olympic debut) from **French *dressage*** = **"training, schooling (of a horse)"**, derived from **dresser** = **"to set straight, align, arrange, train"** (from Old French *drecier* < Vulgar Latin *dīrēctiāre* = *"to make straight"*, from **Latin *dīrigere*** = *"to direct, guide straight"*, fusing *dis-* + *regere* = *"to rule, lead straight"* < PIE *h₃reǵ-* = *"to move in a straight line"*, root sibling of **direct**, **dress**, **regent**, and **right**!). Forming the classical foundation out of which supreme airs like the **capriole** `(7)` emerge, **dressage** turns horse and rider into a single kinetic instrument.
 
 ### definitions
-* **Elementary Definition:** (Horses, Sports & Word Roots) An **8-letter horse-training word (from French *dresser* "to train and straighten", cousin to *direct* and *dress*) naming the graceful Olympic equestrian sport where horse and rider perform precise, dance-like steps, turns, and *caracoles* together**!
-* **Standard Definition:** (Noun) The art of riding and training a horse in a manner that develops obedience, flexibility, and balance; competitive equestrian events demonstrating this training.
-* **Advanced Definition:** **Classical-equestrian and biomechanical noun (*dressage*, attested 1910s < French *dressage* < *dresser* "to straighten, train" < Latin *directus*) denoting systematic progressive gymnastic schooling (*haute école*) that cultivates equine collection, longitudinal straightness, impulsion, and imperceptible rider-horse communication** (*classical equitation, biomechanics & Olympic sports*).
-* **Lexomasticon Definition:** A white Lipizzaner stallion executing an elevated *passage* across a sand arena beside Xenophon's *On Horsemanship* and a brass curb bit—celebrating harmonious athleticism in eight French-rooted letters.
+* **Elementary Definition:** (Horses & Olympic Sports) An **8-letter French-rooted horse-riding word (*dresser* "to guide straight/train", cousin to *direct* and *dress*) for an Olympic sport often called "horse ballet," where horse and rider perform graceful, exact movements together using tiny, almost invisible signals**!
+* **Standard Definition:** (Noun) The art of riding and training a horse in a manner that develops obedience, flexibility, and balance; the competitive equestrian sport in which horse and rider perform a prescribed series of movements from memory.
+* **Advanced Definition:** **Systematic gymnastic and biomechanical equestrian discipline (*dressage*, Fr. < *dresser* "to align/train" < L. *dīrigere* "to guide straight") cultivating longitudinal straightness, engagement of the hindquarters, self-carriage, and lightness to subtle seat, leg, and rein aids—spanning Olympic Grand Prix tests to classical *haute école*** (*equestrian sports science, classical equitation & biomechanics*).
+* **Lexomasticon Definition:** A whisper of calf against leather answered by effortless diagonal suspension—where years of patient schooling make two nervous systems move as one.
 
 ### usage examples
-* **Historical Usage:** Xenophon's fourth-century BCE treatise *On Horsemanship* laid the ethical foundations of classical *dressage*—urging patience and lightness rather than force.
-* **Commercial Usage:** Olympic *dressage* arenas showcase choreographed Grand Prix freestyles set to orchestral music.
-* **Academic Usage:** Equine biomechanists analyse centre-of-mass shifts and hindquarter engagement during *dressage* movements like the *caracole*, *piaffe*, and half-pass.
-* **Lexomasticon Usage:** Within the continuum of your equitation, helical geometry, and architectural form suite, dressage sits at central fulcrum `(7)` between **equestrian and balance** and **caracole and pirouette**!
+* **Historical Usage:** Ancient Greek cavalry commander Xenophon laid down the humane principles of classical *dressage* in his treatise *On Horsemanship* (*Peri Hippikēs*, c. 350 BCE).
+* **Commercial Usage:** Olympic *dressage* saddles feature deep seats and long straight flaps engineered to align the rider's centre of gravity directly over the horse's spine.
+* **Academic Usage:** Equine sports scientists evaluate *dressage* collection by measuring increased weight-bearing load shift onto the hindlimbs and elevated forehand cadence.
+* **Lexomasticon Usage:** Continuum Seed 1/4 for **capriole**, occupying foundational position `(1)` as the gymnastic schooling from which all *airs above the ground* `(7)` are built.
 
 ### pronunciation
-* **Phonetic:** DRES-ahzh (also druh-SAHZH)
-* **IPA:** /ˈdrɛs.ɑːʒ/ (also /drəˈsɑːʒ/)
+* **Phonetic:** DRES-ahzh
+* **IPA:** /ˈdrɛs.ɑːʒ/ (Australian / British)
 * **Syllables:** dres-sage (2 syllables)
-* **Primary Stress:** First syllable in AU/UK (DRES); second in US (SAGE)
+* **Primary Stress:** First syllable (DRES)
 
 ### lexical family
-* **Root:** PIE *\*h₃reǵ-* (straight) → Latin *dirigere* → *directus* → Vulgar Latin *\*directiare* → French *dresser* + *-age* → *dressage* (1910s; cf. *direct*, *dress*, *rectitude*)
-* **Family Group:** [[caracole]], [[pirouette]], [[helix]], [[spiral]], [[equestrian]]
-* **Related Entries:** [[balance]], [[harmony]], [[biomechanics]], [[cavalry]], [[poise]]
-* **Family Theme:** Progressive gymnastic schooling, straightness, and silent rider-horse harmony (*dressage*).
+* **Root:** PIE *h₃reǵ-* (lead straight) → Latin *dīrigere* → Vulgar Latin *dīrēctiāre* → Old French *drecier* → French *dressage*
+* **Family Group:** [[capriole]], [[piaffe]], [[levade]], [[courbette]], [[equitation]]
+* **Related Entries:** [[collection]], [[cadence]], [[haute-ecole]], [[passage]], [[half-halt]]
+* **Family Theme:** Classical *haute école* horsemanship, collected power, and gravity-defying airs above the ground (*capriole* continuum).
 
 ### rhyming words
-* **Exact Rhymes:** (in -age pronounced /ɑːʒ/) massage, garage, mirage, collage, montage, sabotage, espionage, camouflage
-* **Near Rhymes:** passage, message, presage, visage
+* **Exact Rhymes:** (in -age /ɑːʒ/) camouflage, collage, espionage, garage, massage, mirage, montage, sabotage
+* **Near Rhymes:** passage, message
 
 ### synonyms
-horsemanship, equitation, haute école, schooling, training, manège
+horse schooling, classical equitation, manège, flatwork (foundational)
 
 ### antonyms
-unruliness, wildness, discord, clumsiness, resistance
+unbroken gait, wild galloping, cross-country steeplechase (contrast discipline)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Patient Progressive Discipline, Subtle Nonverbal Attunement & Lightness, Biomechanical Balance & Poise, Respectful Partnership Across Species
-* **Associated Archetypes:** Ancient General Xenophon Writing *On Horsemanship*, Olympic *Dressage* Rider Performing Silent Communication, Spanish Riding School Master Schooling a *Caracole*
+* **Associated Traits:** Harmonious Attunement, Invisible Communication, Patient Rhythm, Self-Carriage
+* **Associated Archetypes:** Xenophon Writing *On Horsemanship* in Fourth-Century BCE Greece, Olympic *Dressage* Rider Entering at A in Working Trot, Master Trainer Cultivating Lightness Without Force
 
 ### search matches
-dressage, dressage etymology French dresser Latin directus Xenophon caracole
+dressage etymology French dresser Xenophon Olympic equestrianism capriole
 
 ### word-game metadata
 * **Scrabble Score:** 10 points (D-R-E-S-S-A-G-E)
 * **Letter Count:** 8
 * **Unique Letters:** 6 (a, d, e, g, r, s)
 * **Letter Breakdown:** D(1), R(1), E(2), S(2), A(1), G(1)
-* **Anagrams:** None (exact 8-letter French-Latinate noun)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -68,7 +68,7 @@ dressage, dressage etymology French dresser Latin directus Xenophon caracole
 
 * **Spanish:** doma clásica / adiestramiento
 * **French:** dressage
-* **German:** Dressur / Dressurreiten
+* **German:** Dressur
 * **Italian:** dressage / addestramento
 * **Portuguese:** adestramento / dressage
 * **Dutch:** dressuur
@@ -76,36 +76,34 @@ dressage, dressage etymology French dresser Latin directus Xenophon caracole
 * **Japanese:** 馬場馬術 (bababajutsu) / ドレッサージュ
 * **Mandarin Chinese:** 盛装舞步 (shèngzhuāng wǔbù)
 * **Korean:** 마장마술 (majangmasul)
-* **Arabic:** ترويض الخيل (tarwīḍ al-khayl) / فروسية استعراضية
-* **Hindi:** ड्रेसाज (ḍresāja) / अश्व प्रशिक्षण
+* **Arabic:** ترويض الخيل (tarwīḍ al-khayl)
+* **Hindi:** ड्रेसाज / अश्व-प्रशिक्षण
 * **Swedish:** dressyr
 * **Norwegian:** dressur
 * **Danish:** dressur
-* **Polish:** ujeżdżenie / dresaż
+* **Polish:** ujeżdżenie
 * **Turkish:** at terbiyesi / dresaj
 * **Greek:** ιππική δεξιοτεχνία (ippikí dexiotechnía)
-* **Hebrew:** רכיבה אמנותית / דרסאז'
-* **Latin:** ars equestris / disciplina equorum
-* **Esperanto:** dresado / rajdarto
+* **Hebrew:** רכיבה אמנותית (rekhivah omanutit)
+* **Latin:** institūtiō equestris
+* **Esperanto:** dresado
 </details>
 
 ### lexomasticon continuum
-* (1) [[equestrian]]
-* (2) [[harmony]]
-* (4) [[balance]]
-* (5) [[pirouette]]
-* (7) **dressage**
-* (8) [[caracole]]
-* (10) [[cavalry]]
-* (11) [[poise]]
-* (13) [[biomechanics]]
-* (15) [[unruliness]]
+* (1) **dressage**
+* (3) [[piaffe]]
+* (5) [[levade]]
+* (7) [[capriole]]
+* (9) [[courbette]]
+* (11) [[ballotade]]
+* (13) [[haute-ecole]]
+* (15) [[equitation]]
 
 ### discovery value
-High Equestrian, Biomechanical & Indo-European Precision — Unpacks **dressage** (attested **1910s** from French *dresser* < Latin *directus* < PIE *\*h₃reǵ-* "straight", cousin to *righteous* and *rectitude*), framing the classical discipline of **caracole** in your corpus, locked strictly at **central fulcrum `(7)`**!
+8-Letter French-Rooted Twin of *Direct* and *Right* (PIE *H₃reǵ-*) — Unpacks **dressage**, locking **continuum position `(1)`** for **capriole**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** D-Series
+* **Entry Status:** Continuum Seed 1/4 for `capriole` Operational
+* **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format

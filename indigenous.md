@@ -1,61 +1,61 @@
 ## indigenous
 
-*adjective* · (native ecology, First Peoples, Latin *indigena* & antonym of *Exotic*) · /ɪnˈdɪdʒ.ɪ.nəs/ · 10 letters · Ecology, Anthropology, Botany & Classical Latin / Originating or Occurring Naturally in a Particular Place — Direct Ecological Counterpart to *Exotic* · Continuum Seed (2 of 4 for exotic)
+adjective & noun (ecology, anthropology & Latin *indigena*) · /ɪnˈdɪdʒ.ɪ.nəs/ · 10 letters · Anthropology, Ecology & Latin Philology / Originating or Occurring Naturally in a Particular Place; Native — Plus Standalone Geopolitical/Cultural Rule · Standalone Entry
 
 ### etymology
-Borrowed into English in the **mid-17th century** (attested **1646**, in Sir Thomas Browne's *Pseudodoxia Epidemica*!) from **Classical Latin *indigena*** = **"born in a land, native, sprung from the soil"** (compounded from **Old Latin *indu / endo-*** = *"within, inside"*, exact root sibling of **endo-** and **in** + **Classical Latin *gignere / gen-*** = *"to beget, be born, produce"*, rooted in **Proto-Indo-European *ǵenh₁-** = *"to give birth, beget, produce"*, exact root sibling of **gene**, **genesis**, **genus**, **genius**, **genuine**, **gentle**, **kind**, and **kin**!). Standing as the **exact ecological and cultural counterpart to *exotic* (*éxō* = "outside" vs *indu-* = "within")**, **indigenous** celebrates deep-rooted belonging!
+Borrowed into English in the **mid-17th century** (**1646**, in Sir Thomas Browne's *Pseudodoxia Epidemica*) from **Late Latin *indigenus*** = **"born in a country, native, original"** (derived from **Classical Latin *indigena*** = *"a native, one born in the land"*, compounded from **Old Latin *indu-*** = *"in, within"* + **Latin *gignere*** / stem *gen-* = *"to beget, bring forth, be born"*, rooted in **Proto-Indo-European *ǵenh₁-*** = *"to give birth, beget, produce"*, exact root sibling of **genesis**, **genus**, **genuine**, **gentle**, **genius**, and **engine**!). Literally meaning **"born within the land itself"**, **indigenous** honors both First Nations peoples and native flora and fauna belonging organically to their home soil—indexed as a **Standalone Geopolitical & Ecological Entry** per archival protocol!
 
 ### definitions
-* **Elementary Definition:** (Nature, Heritage & Words) A **10-letter home-grown word (from Latin *indu-* "within" and *gen-* "born", exact cousin to *gene*, *genuine*, and *kin*!)** for plants, animals, and First Peoples who belong naturally to a land from the very beginning—like koalas, *Eucalyptus* trees, and Bunya pines in Australia, contrasting with *exotic* plants brought from far away**!**
-* **Standard Definition:** (Adjective) Originating or occurring naturally in a particular place; native; (Capitalised, *Indigenous*) inhabiting or existing in a land from the earliest times or from before the arrival of colonists.
-* **Advanced Definition:** **Autochthonous-biogeographical and anthropological classifier (*indigenous*, attested 1646 < Latin *indigena* "born within" < Old Latin *indu* "within" + *gignere* "to beget" < PIE *ǵenh₁-*, cognate with *gene* and *kin*)** denoting evolutionary endemism and native ecosystem co-adaptation in ecology—contrasted directly with *exotic* / *allochthonous* introduced taxa—and First Nations custodianship (*biogeography, conservation biology & cultural anthropology*).
-* **Lexomasticon Definition:** A nineteenth-century pressed herbarium sheet of an Australian *Banksia* cone and golden *Acacia* blossom resting beside an ancient sandstone grinding stone—celebrating deep-rooted belonging in ten Latin letters.
+* **Elementary Definition:** (Nature, Culture & Words) A **10-letter born-in-the-land word (from Old Latin *indu-* "within" and *gen-* "born", cousin to *genuine* and *genesis*) for plants, animals, or First Nations peoples who belong naturally and originally to a specific place**!
+* **Standard Definition:** (Adjective) Originating or occurring naturally in a particular place; native; (Capitalised *Indigenous*) relating to the earliest known human inhabitants of a region, especially as contrasted with later colonial settlers.
+* **Advanced Definition:** **Biogeographical-and-ethnohistorical adjective (*indigenous*, attested 1646 < Latin *indigena* "born within" < Old Latin *indu-* "in" + *gignere* "to beget" < PIE *ǵenh₁-* "to produce") denoting (1) endemic or native taxa evolved in situ within a given ecoregion, and (2) First Peoples holding ancestral, pre-colonial continuity with traditional lands and languages** (*biogeography, anthropology & international human-rights law*).
+* **Lexomasticon Definition:** Ancient red-gum eucalyptus roots gripping ochre sandstone beside carved wooden message-sticks—celebrating unbroken belonging to native soil in ten Latin letters.
 
 ### usage examples
-* **Historical Usage:** Sir Thomas Browne introduced *indigenous* into English in 1646 to distinguish plants and creatures native to a region from *exotic* species brought across oceans.
-* **Commercial Usage:** Bushland regeneration teams and native-plant nurseries propagate *indigenous* local provenance seeds so rehabilitated creeks support native birds, bees, and gliders.
-* **Academic Usage:** Etymologists celebrate the exact spatial mirror between *exotic* (< Greek *éxō*, "from outside") and *indigenous* (< Latin *indu-* + *gen-*, "born within").
-* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **exotic**, pairing distant-origin **exotic** (*éxō*) with its exact native-born counterpart (**indigenous**, *indu-gen-*) at central fulcrum `(7)`!
+* **Historical Usage:** Sir Thomas Browne introduced *indigenous* into printed English in 1646 to describe flora and peoples native to their home regions rather than transplanted from abroad.
+* **Commercial Usage:** Native-plant nurseries and regenerative land managers propagate *indigenous* local-provenance grasses and eucalypts adapted to regional rainfall and soil.
+* **Academic Usage:** Ecologists distinguish *indigenous* species (native to a region, though possibly also found elsewhere) from *endemic* species (found exclusively in that single location).
+* **Lexomasticon Usage:** Indexed as a **Standalone Geopolitical & Ecological Entry** (zero continuum seeding per geopolitical/geophysical archival protocol; canonical spelling *indigenous* anchored with user prompt variant *Indiginous* noted).
 
 ### pronunciation
-* **Phonetic:** in-DIJ-ih-nuhs
+* **Phonetic:** in-DIJ-ih-nus
 * **IPA:** /ɪnˈdɪdʒ.ɪ.nəs/ (Australian / British)
 * **Syllables:** in-dig-e-nous (4 syllables)
 * **Primary Stress:** Second syllable (DIJ)
 
 ### lexical family
-* **Root:** Old Latin *indu* (within) + PIE *ǵenh₁-* (to be born, produce) → Latin *gignere* → *indigena* (native) + *-ous* → *indigenous* (Sir Thomas Browne, 1646)
-* **Family Group:** [[gene]], [[genesis]], [[genuine]], [[kin]], [[exotic]]
-* **Related Entries:** [[native]], [[endemic]], [[biogeography]], [[ecology]], [[custodianship]]
-* **Family Theme:** Born within the land (*indu-gen-*), native Australian flora and fauna, and polar contrast with *exotic* (*indigenous*).
+* **Root:** PIE *ǵenh₁-* (to be born/produce) → Old Latin *indu-* (within) + *gignere* → Latin *indigena* (native) → *indigenous* (1646)
+* **Family Group:** [[native]], [[endemic]], [[autochthonous]], [[aboriginal]], [[ancestral]]
+* **Related Entries:** [[genuine]], [[genesis]], [[provenance]], [[sanctuary]], [[heritage]]
+* **Family Theme:** Native Soil, First Peoples & Endemic Belonging (*indigenous*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -igenous) endogenous, exogenous
-* **Near Rhymes:** generous, ominous
+* **Exact Rhymes:** (in -igenous) exogenous, endogenous, homogeneously (near)
+* **Near Rhymes:** religious, prestigious, prodigious, litigious
 
 ### synonyms
-native, endemic, aboriginal, autochthonous, original, local, home-grown
+native, autochthonous, endemic, original, aboriginal, home-grown, first-peoples
 
 ### antonyms
-*exotic* (exact ecological opposite), foreign, introduced, non-native, alien, allochthonous
+exotic, introduced, alien, foreign, invasive, non-native, transplanted
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** None
+* **Homonyms:** None (Note: User prompt spelled *Indiginous*; canonical spelling *indigenous* anchored)
 
 ### human quality mapping
-* **Associated Traits:** Deep Respect for First Peoples & Ancient Custodianship of Country, Protecting Native Plants & Wildlife, Gratitude for Local Roots Alongside World Curiosity
-* **Associated Archetypes:** First Nations Elders Sharing Deep Ecological Knowledge of Country, Bushcare Volunteer Planting *Indigenous* Grevilleas & Wattles Along a Creek, Botanist Sir Thomas Browne Introducing *Indigenous* in 1646
+* **Associated Traits:** Ancestral Continuity, Ecological Belonging, Deep Custodianship, Authentic Rootedness
+* **Associated Archetypes:** First Nations Elder Sharing Seasonal Country Knowledge Across Generations, Botanist Collecting Local-Provenance *Indigenous* Seed Pods in Queensland Bushland, Sir Thomas Browne Coining *Indigenous* in 1646
 
 ### search matches
-indigenous gene genuine kin etymology Latin indigena Sir Thomas Browne exotic
+indigenous etymology Latin indigena indu gignere genuine endemic native
 
 ### word-game metadata
-* **Scrabble Score:** 12 points (I-N-D-I-G-E-N-O-U-S)
+* **Scrabble Score:** 14 points (I-N-D-I-G-E-N-O-U-S)
 * **Letter Count:** 10
 * **Unique Letters:** 8 (d, e, g, i, n, o, s, u)
 * **Letter Breakdown:** I(2), N(2), D(1), G(1), E(1), O(1), U(1), S(1)
-* **Anagrams:** None (10-letter double-I, double-N + G Latinate adjective)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,35 @@ indigenous gene genuine kin etymology Latin indigena Sir Thomas Browne exotic
 
 * **Spanish:** indígena / autóctono
 * **French:** indigène / autochtone
-* **German:** einheimisch / indigen / heimisch
+* **German:** indigen / einheimisch / heimisch
 * **Italian:** indigeno / autoctono
 * **Portuguese:** indígena / autóctone / nativo
 * **Dutch:** inheems / oorspronkelijk
-* **Russian:** коренной (korennoy) / местный / автохтонный
-* **Japanese:** 先住の (senjū no) / 土着の (dochaku no) / 在来の
-* **Mandarin Chinese:** 本土的 (běntǔ de) / 原住民的 (yuánzhùmín de) / 原生的
-* **Korean:** 토착의 (tochag-ui) / 원주민의 (wonjumin-ui)
-* **Arabic:** أصلي (aṣlī) / محلي / من السكان الأصليين
-* **Hindi:** स्वदेशी (svadeshī) / देशज / मूल निवासी
+* **Russian:** коренной (korennoy) / автохтонный / местный
+* **Japanese:** 先住の (senjū no) / 土着の / 在来の
+* **Mandarin Chinese:** 土著的 (tǔzhù de) / 原生的 / 本土的
+* **Korean:** 토착의 (tochagui) / 원주민의
+* **Arabic:** أصلي (aṣlī) / متوطن
+* **Hindi:** स्वदेशी (svadeśī) / मूलनिवासी / देशज
 * **Swedish:** inhemsk / ursprunglig
 * **Norwegian:** stedegen / innfødt / opprinnelig
 * **Danish:** hjemmehørende / oprindelig
-* **Polish:** rdzenny / rodzimy / tubylczy
+* **Polish:** rdzenny / rodzimy
 * **Turkish:** yerli / özgü
-* **Greek:** αυτόχθονος (aftóchthonos) / ιθαγενής
-* **Hebrew:** ילידי (yelidi) / מקומי
+* **Greek:** αυτόχθων (aftóchthōn) / ιθαγενής
+* **Hebrew:** ילידי (yelidi) / מקומי מקורי
 * **Latin:** indigena / vernāculus
 * **Esperanto:** indiĝena / aŭtoĥtona
 </details>
 
 ### lexomasticon continuum
-* (1) [[kin]]
-* (2) [[genuine]]
-* (4) [[endemic]]
-* (5) [[exosphere]]
-* (7) **indigenous**
-* (8) [[exotic]]
-* (10) [[biogeography]]
-* (11) [[exodus]]
-* (13) [[ecology]]
-* (15) [[anthropology]]
+*Standalone Geopolitical & Ecological Entry — No Continuum Seeding Per Archival Governance Protocol*
 
 ### discovery value
-Exact Spatial Mirror of *Exotic* (*Indu-Gen-* "Born Within" vs *Éxō* "Outside") — Unpacks **indigenous** (**12 Scrabble points** with **G**, attested **1646**), standing as Continuum Seed **2 of 4** for **exotic** at central fulcrum `(7)`!
+Shares Its Latin "Born Within" Root (*Gignere*) With *Genuine* and *Genesis* — Unpacks **indigenous** (attested **1646**), logged as a **Standalone Entry**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational
+* **Entry Status:** Standalone Entry Operational
 * **Corpus Location:** I-Series
 * **Revision State:** Dense Obsidian Unified Format

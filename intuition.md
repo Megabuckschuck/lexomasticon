@@ -1,61 +1,73 @@
 ## intuition
 
-noun · /ˌɪn.tjuˈɪʃ.ən/ · 9 letters · Epistemology & Cognitive Psychology / Immediate Non-Discursive Apprehension or Pattern Recognition · Continuum Seed
+*noun* · /ˌɪn.tjuːˈɪʃ.ən/ · 9 letters · Cognitive Psychology / Philosophy & Decision-Making · Continuum Seed
 
 ### etymology
-Entered late Middle English from Late Latin *intuitiō* (genitive *intuitiōnis*, "a looking at, contemplation, immediate perception"), derived from Latin *intuērī* ("to look at, gaze upon, consider"), formed from *in-* ("at, upon") + *tuērī* ("to look at, watch over, guard"—cognate with *tutor* and *tuition*). Originally a scholastic philosophical term denoting direct, unmediated intellectual vision (as opposed to step-by-step syllogistic deduction), it evolved in modern cognitive psychology into rapid, unconscious pattern recognition compressed from deep domain experience.
+
+From Late Latin intuitiō ("a looking at, gazing upon, direct contemplation"), from Latin intuērī ("to look at, gaze upon, observe closely, consider", combining in-, "upon, at" + tuērī, "to look at, watch over, guard", cognate with tutor and tuition). Originally meant "direct, immediate seeing" without needing step-by-step logical proof—evolving in modern cognitive science (Herbert Simon, Gary Klein, and Daniel Kahneman) into compressed, experience-built pattern recognition that surfaces rapidly as a "sixth sense."
 
 ### definitions
-* **Elementary Definition:** Understanding or sensing something immediately without needing to stop and figure it out step by step.
-* **Standard Definition:** The ability to understand something instinctively, without the need for conscious reasoning; a thing that one knows or considers likely from instinctive feeling rather than conscious evidence.
-* **Advanced Definition:** Rapid, non-conscious associative pattern matching—rooted in compressed experiential schemas and somatic markers—that yields holistic situational judgements ahead of explicit analytical articulation, distinct from ungrounded wishful guessing.
-* **Lexomasticon Definition:** Experience compressed into instant sight—the mind's silent recognition of a familiar constellation before conscious logic has finished counting the stars.
+
+Elementary Definition: Understanding or sensing something immediately without having to work through slow step-by-step reasoning—like an experienced chess player or firefighter instantly spotting the right move.
+Standard Definition: (Psychology & Philosophy) The ability to understand something instinctively, without the need for conscious reasoning; a thing that one knows or considers likely from instinctive feeling rather than conscious reasoning.
+Advanced Definition: A fast, non-conscious cognitive synthesis (Latin intuērī, "to behold directly") defined by Nobel laureate Herbert Simon as "nothing more and nothing less than recognition"—wherein thousands of stored domain patterns fire automatically in response to subtle environmental cues.
+Lexomasticon Definition: Ten thousand quiet observations crystallized into a single flash of recognition—not magic plucked from thin air, but deep experience speaking faster than words can keep up.
 
 ### usage examples
-* **Historical Usage:** Seventeenth-century rationalists like René Descartes and Baruch Spinoza placed clear, direct intellectual intuition at the foundation of self-evident axioms.
-* **Commercial Usage:** Veteran emergency-room physicians and chess grandmasters rely on trained domain intuition to spot critical board patterns within seconds.
-* **Academic Usage:** Cognitive psychologists Daniel Kahneman and Gary Klein investigated naturalistic decision-making to define when expert intuition is reliable (high-validity environments) versus misleading.
-* **Lexomasticon Usage:** Within the epistemic continuum, **intuition** acts as the swift, pattern-recognising scout that precedes formal **hypothesis** and deliberate **inference**.
+
+Historical Usage: Seventeenth-century philosophers René Descartes and Baruch Spinoza ranked *scientia intuitiva* ("intuitive knowledge") as the mind's clearest grasp of foundational truths directly seen by reason.
+Commercial Usage: Emergency-response commanders, seasoned master-mariners, and clinical diagnosticians train structured intuition through rapid-feedback pattern libraries.
+Academic Usage: Psychologist Gary Klein studied veteran firefighters and neonatal nurses, proving that expert intuition works by subconsciously matching subtle sensory anomalies against lived experience.
+Lexomasticon Usage: Anchoring position 8 on its human-senses continuum, intuition pairs rapid cognitive pattern-recognition with biological proprioception inside sixth sense.
 
 ### pronunciation
-* **Phonetic:** in-tyoo-ISH-uhn
-* **IPA:** /ˌɪn.tjuˈɪʃ.ən/
-* **Syllables:** in-tu-i-tion (4 syllables)
-* **Primary Stress:** Third syllable (ISH)
+
+Phonetic: in-tyoo-ISH-uhn (UK/AU) / in-too-ISH-uhn (US)
+IPA: /ˌɪn.tjuːˈɪʃ.ən/ (UK/AU) · /ˌɪn.tuˈɪʃ.ən/ (US)
+Syllables: in-tu-i-tion (4 syllables)
+Primary Stress: Third syllable (ISH), secondary on first (IN)
 
 ### lexical family
-* **Root:** Latin *in-* (upon) + *tuērī* (to look at, gaze upon)
-* **Family Group:** [[intuitive]], [[intuitively]], [[intuit]], [[counterintuitive]], [[tutor]], [[tuition]]
-* **Related Entries:** [[insight]], [[inference]], [[metacognition]], [[schema]], [[ideation]]
-* **Family Theme:** Immediate pattern perception, non-discursive insight, and experiential recognition (*intuition*).
+
+Root: Latin in- (upon) + tuērī (to watch over, gaze at) → intuitiō
+Family Group: [[intuitive]], [[intuitively]], [[intuit]], [[counterintuitive]], [[tutor]]
+Related Entries: [[sixth sense]], [[proprioception]], [[oculesics]], [[discernment]], [[insight]], [[perception]]
+Family Theme: Direct seeing, Herbert Simon's compressed pattern recognition, and expert gut instinct.
 
 ### rhyming words
-* **Exact Rhymes:** fruition, tuition, nutrition, condition, tradition, ambition, cognition, position, ignition, volition
-* **Near Rhymes:** vision, decision, precision, division
+
+Exact Rhymes: tuition, fruition, nutrition, ambition, condition, cognition, recognition
+Near Rhymes: suspicion, precision, decision (slant)
 
 ### synonyms
-instinct, hunch, insight, sixth sense, perception, discernment, prescience, feeling, clairvoyance, acumen
+
+instinct, sixth-sense, hunch, insight, discernment, prescience, gut-feeling
 
 ### antonyms
-deduction, analysis, calculation, deliberation, syllogism, proof, empiricism
+
+deduction, calculation, deliberation, analysis-paralysis, blindness
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Rapid Pattern Recognition, Experiential Acumen, Holistic Perception, Somatic Attunement
-* **Associated Archetypes:** The Chess Grandmaster, The Experienced Clinician, Baruch Spinoza (*Scientia Intuitiva*)
+
+Associated Traits: Attunement, Pattern-Recognition, Insight, Sensitivity, Wisdom
+Associated Archetypes: The Master-Navigator, The Diagnostician, The Sage
 
 ### search matches
-intuition etymology Latin intueri gaze upon, Kahneman Klein expert intuition validity, intuition vs inference
+
+intuition etymology Latin intueri tueri look at, Herbert Simon intuition is recognition, Gary Klein Recognition-Primed Decision intuition, Baruch Spinoza scientia intuitiva
 
 ### word-game metadata
-* **Scrabble Score:** 11 points (I-N-T-U-I-T-I-O-N)
-* **Letter Count:** 9
-* **Unique Letters:** 5 (i, n, o, t, u)
-* **Letter Breakdown:** I(3), N(2), T(2), U(1), O(1)
-* **Anagrams:** None (exact 9-letter)
+
+Scrabble Score: 9 points (letters only: I-N-T-U-I-T-I-O-N)
+Letter Count: 9
+Unique Letters: 5 (i, n, o, t, u)
+Letter Breakdown: I(3), N(2), T(2), U(1), O(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ intuition etymology Latin intueri gaze upon, Kahneman Klein expert intuition val
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** intuición
-* **French:** intuition
-* **German:** Intuition, Eingebung
-* **Italian:** intuizione
-* **Portuguese:** intuição
-* **Dutch:** intuïtie, ingeving
-* **Russian:** интуиция, чутьё (intuitsiya, chut'yo)
-* **Japanese:** 直感、直観 (chokkan)
-* **Mandarin Chinese:** 直觉 (zhíjué)
-* **Korean:** 직관, 직감 (jikgwan, jikgam)
-* **Arabic:** حدس، بديهة (ḥads, badīhah)
-* **Hindi:** अंतर्ज्ञान, सहज बोध (antarjñān, sahaj bodh)
-* **Swedish:** intuition, ingivelse
-* **Norwegian:** intuisjon, teft
-* **Danish:** intuition, indskydelse
-* **Polish:** intuicja, przeczucie
-* **Turkish:** sezgi, içgüdü
-* **Greek:** διαίσθηση, ενόραση (diaísthisi, enórasi)
-* **Hebrew:** אינטואיציה, תחושה פנימית (intu'itzyah, techushah penimit)
-* **Latin:** intuitus, praesentio
-* **Esperanto:** intuicio
+* **Spanish:** intuición (facultad de comprender las cosas instantáneamente, sin necesidad de razonamiento consciente)
+* **French:** intuition (connaissance directe et immédiate d'une vérité sans recours au raisonnement discursif)
+* **German:** Intuition (unmittelbares Erfassen und Einfühlungsvermögen ohne langes bewusstes Nachdenken)
+* **Italian:** intuizione (percezione immediata e diretta di una verità o situazione senza ragionamento step-by-step)
+* **Portuguese:** intuição (percepção imediata e clara de algo sem depender de raciocínio analítico)
+* **Dutch:** intuïtie (direct en onmiddellijk aanvoelen zonder bewuste redenering)
+* **Russian:** интуиция (чутьё, непосредственное постижение истины без логического рассуждения) (intuitsiya)
+* **Japanese:** 直感／直観（論理的な推論を経ずに物事の本質を瞬時に見抜く働き） (chokkan)
+* **Mandarin Chinese:** 直觉（不经过逐步逻辑推理而瞬间领悟事物本质的洞察力） (zhíjué)
+* **Korean:** 직관 / 직감（단계적 추론을 거치지 않고 사물의 본질을 즉각적으로 파악하는 능력） (jikgwan)
+* **Arabic:** الحدس / البصيرة الفورية (إدراك مباشر وسريع للحقائق دون الحاجة إلى استدلال منطقي مطوّل) (al-ḥads)
+* **Hindi:** अंतर्ज्ञान / सहज बोध (तार्किक विश्लेषण के बिना किसी सत्य या स्थिति को तुरंत समझ लेने की क्षमता) (antarjñāna)
+* **Swedish:** intuition (omedelbar insikt och fingertoppskänsla utan medvetet resonemang)
+* **Norwegian:** intuisjon (umiddelbar innsikt og magefølelse uten bevisst resonnement)
+* **Danish:** intuition (umiddelbar indsigt og mavefornemmelse uden bevidst ræsonnement)
+* **Polish:** intuicja (bezpośrednie, błyskawiczne uchwycenie sensu lub rozwiązania bez rozumowania)
+* **Turkish:** sezgi (bilinçli akıl yürütmeye gerek kalmadan bir gerçeği anında kavrama yetisi)
+* **Greek:** διαίσθηση (diaísthisi)
+* **Hebrew:** אינטואיציה (תפיסה מיידית וישירה של דבר מה ללא צורך בהסקה לוגית איטית) (intu'itsyah)
+* **Latin:** intuitiō / scientia intuitīva
+* **Esperanto:** intuicio (tuja kaj senpera kompreno sen konscia rezonado)
 </details>
 
 ### lexomasticon continuum
-(1) [[blind-whim]]
-(2) [[vague-hunch]]
-(4) [[somatic-gut-feeling]]
-(5) [[associative-spark]]
-(7) **intuition**
-(8) [[expert-pattern-recognition]]
-(10) [[holistic-insight]]
-(11) [[noetic-apprehension]]
-(13) [[spinozist-scientia-intuitiva]]
-(15) [[immediate-omniscience]]
+
+* (1) [[oculesics]]
+* (2) [[sixth sense]]
+* (4) [[proprioception]]
+* (5) intuition
+* (6) [[discernment]]
+* (8) [[insight]]
+* (7) [[attunement]]
+* (8) [[pattern-recognition]]
+* (9) [[wisdom]]
+* (15) [[perception]]
 
 ### discovery value
-High Cognitive & Epistemic Nuance — Demystifies intuition from mystical guesswork into compressed, high-speed pattern recognition earned through deep schema formation.
+
+Literally "Gazing Directly Upon" (Latin *in-* + *tuērī*, Same Root as *Tutor*) — Defined by Nobel laureate Herbert Simon as compressed, experience-built recognition powering our *sixth sense*.
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: I–J Series
+Corpus Location: I-Series (Continuum Expansion: Sixth Sense)
 Revision State: Dense Obsidian Unified Format

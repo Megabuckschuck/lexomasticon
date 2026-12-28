@@ -1,24 +1,24 @@
 ## valance
 
-*noun* · /ˈvæl.əns/ · 7 letters · Interior Design / Architecture · Continuum Seed
+*noun* · /ˈvæl.əns/ · 7 letters · Architectural / Textile · Continuum Seed
 
 ### etymology
 
-Entered Late Middle English (15th century) probably from Anglo-Norman valaunce ("hanging drapery"), either from Old French avaler ("to descend, hang down", from a val, "downward, to the valley", from Latin ad vallem) or named after Valence, a French town on the Rhône renowned for silk weaving. Names a short decorative border of drapery hung across the top of a window, bed canopy, or shelf edge to conceal hardware.
+Borrowed in late Middle English (circa fifteenth century), likely from Anglo-Norman valaunce or Old French avaler ("to descend, hang down, fall", from a val, "downhill, into the valley", from Latin ad vallem, from vallis, "valley", from Proto-Indo-European *wel-, "to turn, roll"), or possibly linked to Valence in southeastern France, renowned for fine silk drapery. Originally named the hanging curtain skirt draped around the base of a four-poster bed before expanding to window treatments.
 
 ### definitions
 
-Elementary Definition: A short strip of decorative fabric hung across the top of a window or around the base of a bed.
-Standard Definition: (Interior Design) A length of decorative drapery hung above a window to conceal curtain rods, or a pleated skirt fitted around the base of a bed frame.
-Advanced Definition: An architectural textile pelmet or skirting element engineered to frame fenestration apertures, obscure mounting hardware, and soften acoustic reflections.
-Lexomasticon Definition: Tailored textile crown—the draped fabric border that dresses a window's brow and hides utilitarian tracks behind pleated grace.
+Elementary Definition: A short decorative strip of fabric hung across the top of a window or around the bottom edge of a bed.
+Standard Definition: A length of decorative drapery hung above a window to conceal curtain fittings, or a gathered fabric skirt attached around the frame of a bed.
+Advanced Definition: A tailored, pleated, or gathered textile border serving both decorative softening of architectural lintels and visual concealment of drapery hardware or bed-frame undersides.
+Lexomasticon Definition: A pleated hem of gathered cloth—softening hard timber angles into gentle domestic grace.
 
 ### usage examples
 
-Historical Usage: Georgian and Victorian drawing rooms featured richly fringed velvet valances suspended from gilded wooden cornices to block draughts above tall sash windows.
-Commercial Usage: Hospitality interior designers specify tailored box-pleated valances in hotel suites to conceal motorised blackout tracks.
-Academic Usage: Decorative arts historians examine surviving 18th-century bed valances to study embroidery motifs and domestic textile trade routes.
-Lexomasticon Usage: Anchoring position 6 on its architectural-drapery continuum, valance bridges bare window frames and full theatrical stage curtains.
+Historical Usage: Tudor and Stuart four-poster beds relied on heavy woollen valances and curtains to seal out freezing draughts in stone bedchambers.
+Commercial Usage: Hospitality interior stylists pair crisp tailored bed valances with upholstered headboards to give hotel suites a clean, finished silhouette.
+Academic Usage: Textile historians examine surviving seventeenth-century embroidered valances to trace domestic needlework patterns and guild dye techniques.
+Lexomasticon Usage: Anchoring position 5 on its window-and-aperture-ornament continuum, valance sits between rigid box pelmets and carved architectural cornices.
 
 ### pronunciation
 
@@ -29,44 +29,44 @@ Primary Stress: First syllable (VAL)
 
 ### lexical family
 
-Root: Old French avaler (to hang down) / Valence (French silk town)
-Family Group: [[valanced]], [[pelmet]], [[drapery]], [[curtain]]
-Related Entries: [[cornice]], [[lambrequin]], [[festoon]], [[upholstery]], [[fenestration]], [[canopy]]
-Family Theme: Decorative drapery, window framing, and interior textiles.
+Root: Old French avaler (to hang down) / Latin vallis (valley)
+Family Group: [[valanced]], [[valancing]], [[avalanche]]
+Related Entries: [[lambrequin]], [[pelmet]], [[cornice]], [[festoon]], [[drapery]], [[curtain]]
+Family Theme: Hanging drapery, tailored fabric skirts, and soft architectural borders.
 
 ### rhyming words
 
-Exact Rhymes: balance, talents, gallants
-Near Rhymes: palace, chalice, malice
+Exact Rhymes: balance, imbalance, overbalance, counterbalance
+Near Rhymes: talent, gallant, challenge, palace, chalice
 
 ### synonyms
 
-pelmet, lambrequin, drapery-border, window-topper, bed-skirt, festoon
+pelmet, lambrequin, drapery-skirt, bed-skirt, festoon, overhang, ruffle
 
 ### antonyms
 
-bare-frame, exposure, minimalism, stripping, unveiling
+bare-frame, exposed-rail, unadorned-lintel
 
 ### homophones / homonyms
 
-Homophones: valence (in many accents)
+Homophones: valence (in chemistry and psychology, representing combining power or emotional charge)
 Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Taste, Elegance, Discretion, Warmth, Craftsmanship
-Associated Archetypes: The Interior Designer, The Upholsterer, The Host
+Associated Traits: Softness, Hospitality, Tidiness, Grace, Domesticity
+Associated Archetypes: The Gracious Host, The Textile Artisan, The Hearth-Keeper
 
 ### search matches
 
-valance vs valence spelling, valance window drapery etymology, pelmet vs valance interior design, Valence France silk
+valance vs valence spelling, valance definition architecture bed, Old French avaler etymology, valance vs pelmet
 
 ### word-game metadata
 
 Scrabble Score: 12 points (letters only: V-A-L-A-N-C-E)
 Letter Count: 7
 Unique Letters: 6 (a, c, e, l, n, v)
-Letter Breakdown: V(1), A(2), L(1), N(1), C(1), E(1)
+Letter Breakdown: A(2), V(1), L(1), N(1), C(1), E(1)
 Anagrams: None
 
 <details>
@@ -78,45 +78,45 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** cenefa (banda decorativa de tela sobre cortinas o camas)
-* **French:** cantonnière / lambrequin (bande d'étoffe décorative en haut d'un rideau)
-* **German:** Schabracke / Volant (dekorativer Stoffbehang über Fenstern oder Betten)
-* **Italian:** mantovana (fascia decorativa di tessuto sopra le tende)
-* **Portuguese:** bandô / sanefa (faixa decorativa de tecido sobre cortinas)
-* **Dutch:** volant / gordijnkap (decoratieve strook stof boven een raam)
-* **Russian:** ламбрекен / подзор (декоративная драпировка над окном или вокруг кровати) (lambreken)
-* **Japanese:** バランス / 上飾り（カーテン上部やベッド裾の装飾布） (baransu)
-* **Mandarin Chinese:** 窗帘幔 / 床裙（挂在窗帘顶部或床沿的装饰布边） (chuāngliánmàn)
-* **Korean:** 밸런스（커튼 상단이나 침대 밑단을 장식하는 천） (baelleonseu)
-* **Arabic:** ستارة علوية / إفريز قماشي (شريط قماشي مزخرف أعلى النافذة) (sitārah ʻulwīyah)
-* **Hindi:** झालर / वलेंस (खिड़की या बिस्तर के ऊपर लटकने वाली सजावटी पट्टी) (jhālar)
-* **Swedish:** gardinkappa (dekorativ tygremsa ovanför ett fönster)
-* **Norwegian:** kappe / gardinkappe (dekorativ tøystrimmel øverst på vinduet)
-* **Danish:** kappe / gardinkappe (dekorationstøj øverst over et vindue)
-* **Polish:** lambrekin (ozdobny pas tkaniny nad oknem)
-* **Turkish:** perde başlığı / fırfır (pencere üstüne asılan dekoratif kumaş)
-* **Greek:** βολάν κουρτίνας (volán kourtínas)
-* **Hebrew:** כותרת וילון (רצועת בד דקורטיבית מעל חלון) (koteret vilon)
-* **Latin:** aulaeum / fimbria
-* **Esperanto:** kurtenbordo (ornama ŝtofa strio super fenestro)
+* **Spanish:** cenefa / faldón de cama
+* **French:** cantonnière / tour de lit
+* **German:** Volant / Gardinenblende
+* **Italian:** mantovana / balza
+* **Portuguese:** sanefa / babado
+* **Dutch:** volant / gordijnval
+* **Russian:** подзор / ламбрекен (podzor)
+* **Japanese:** バランス / ベッドスカート (baransu)
+* **Mandarin Chinese:** 窗帘幔 / 床裙 (chuānglián màn)
+* **Korean:** 밸런스 / 침대 스커트 (baelleonseu)
+* **Arabic:** ستارة قصيرة / كشكش السرير (sitārah qaṣīrah)
+* **Hindi:** झालर / परदा पट्टी (jhālar)
+* **Swedish:** gardinkappa / sängkappa
+* **Norwegian:** kappe / sengekappe
+* **Danish:** kappe / sengekappe
+* **Polish:** falbana / lambrekin
+* **Turkish:** perdelik fırfır / yatak eteği
+* **Greek:** βολάν / διακοσμητική φάσα (volán)
+* **Hebrew:** חצאית מיטה / כותרת בד (chatza'it mitah)
+* **Latin:** lacinia pendula
+* **Esperanto:** valanco / kurtenrando
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[bare-frame]]
-* (2) [[blind]]
+* (1) [[lintel]]
+* (2) [[casement]]
+* (3) [[architrave]]
 * (4) [[pelmet]]
-* (5) [[cornice]]
-* (6) valance
-* (8) [[drapery]]
-* (7) [[curtain]]
+* (5) valance
+* (6) [[cornice]]
+* (7) [[lambrequin]]
 * (8) [[festoon]]
 * (9) [[canopy]]
-* (15) [[tapestry]]
+* (15) [[baldachin]]
 
 ### discovery value
 
-Classic Spelling Trap with "Valence" — Spelled with *-ance* for window and bed drapery (likely named after the French silk town of Valence), whereas chemistry's *valence* takes *-ence* from Latin *valentia*.
+Distant Cousin to "Avalanche" — Both descend from Old French avaler ("to go down into the valley"), linking a crashing mountain snowslide with a gentle strip of fabric hanging down from a window frame.
 
 ### versioning
 

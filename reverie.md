@@ -1,73 +1,61 @@
 ## reverie
 
-*noun* · /ˈrev.ər.i/ · 7 letters · Psychology / Poetics · Continuum Seed
+*noun* · (waking daydream & meditative musing, *oneirocritic* & *oneiric* waking counterpart, French *rêverie* < *rêver* "to dream") · /ˈrev.ər.i/ · 7 letters · Psychology, Poetics & Romance Philology / A State of Being Pleasantly Lost in One's Thoughts; a Daydream (Also a Dreamy Instrumental Piece of Music) — Waking-Dream Counterpart to *Oneirocritic* · Continuum Seed (3 of 4 for oneirocritic)
 
 ### etymology
-
-Entered Late Middle English (14th century, originally meaning "revelry, wild joy, violent rage") from Old French reverie ("revelry, raving, wild imagination, daydreaming"), from rever ("to dream, wander, rave", of uncertain origin, possibly from Latin rabere, "to rave", or Vulgar Latin *reexvagare, "to wander out again"). Softened in 17th-century French and English to denote a state of being pleasantly lost in one's thoughts; a daydream.
+Borrowed into English in the **mid-17th century** (attested **1650s**, the exact decade **oneirocritic** entered English in Sir Thomas Browne!) directly from **French *rêverie*** = **"daydream, musing, wandering of thought, wild fancy"**—derived from **French *rêver*** = *"to dream, muse, wander in mind"* (from **Old French *resver*** = *"to wander, rave, roam in imagination"*, probably from **Vulgar Latin *re-ex-vagāre*** = *"to wander out and about"* < **Classical Latin *vagārī*** = *"to wander, roam"*, root sibling of **vagabond** and **extravagant**!). Pairing **waking poetic daydreaming (*reverie*)** with **nocturnal dream interpretation (*oneirocritic*)**, **reverie** illuminates **oneirocritic**!
 
 ### definitions
-
-Elementary Definition: A state of being pleasantly lost in dreamy, peaceful thoughts; a gentle daydream.
-Standard Definition: (Noun) A state of being pleasantly lost in one's thoughts; a daydream; in music, an instrumental piece suggesting a dreamy or musing mood.
-Advanced Definition: Absorbed, waking imaginative contemplation—characterised by affective tranquillity, associative drift, and creative synthesis, famously explored in Jean-Jacques Rousseau's *Reveries of the Solitary Walker*.
-Lexomasticon Definition: Sunlit chamber of waking dream—where outer noise fades to a murmur and memory, music, and imagination waltz unhurriedly together.
+* **Elementary Definition:** (Daydreams, Music & Words) A **7-letter happy-daydream word (pronounced *REV-uh-ree*, from French *reverie* and *rever* "to dream or wander in imagination", cousin to *oneirocritic* and *oneiric*!)** for drifting off into a pleasant, imaginative daydream while gazing out a window at drifting clouds—or listening to Claude Debussy's gentle piano piece *Rêverie***!**
+* **Standard Definition:** (Noun) A state of being pleasantly lost in one's thoughts; a daydream; (Music) an instrumental piece suggesting a dreamy or musing state.
+* **Advanced Definition:** **Attentional-phenomenological and Romantic-musical noun (*reverie*, attested 1650s < French *rêverie* "daydream/musing" < *rêver* "to dream" < Old French *resver* "to roam in thought", probably < Vulgar Latin *re-ex-vagāre* < *vagārī* "to wander"; waking-imagination counterpart to nocturnal *oneirocritic*)** spanning Jean-Jacques Rousseau's *Les Rêveries du promeneur solitaire* (1782), Gaston Bachelard's *La Poétique de la rêverie* (1960), Claude Debussy's 1890 piano *Rêverie*, and modern cognitive *default-mode network* creative mind-wandering (*phenomenology of imagination, cognitive psychology & French–English loanwords*).
+* **Lexomasticon Definition:** A nineteenth-century Parisian piano score of Claude Debussy's 1890 *Rêverie* open beside Jean-Jacques Rousseau's 1782 *Rêveries du promeneur solitaire* and a pressed waterlily—celebrating creative mind-wandering in seven letters.
 
 ### usage examples
-
-Historical Usage: Romantic poets and composers—from William Wordsworth to Claude Debussy's piano piece *Rêverie*—celebrated reverie as the wellspring of artistic inspiration.
-Commercial Usage: Luxury perfumers, acoustic playlist curators, and boutique hotels name collections "Reverie" to evoke serene, unhurried escape.
-Academic Usage: Phenomenologists such as Gaston Bachelard analysed poetic reverie as a distinct mode of creative consciousness separate from passive night-dreaming.
-Lexomasticon Usage: Anchoring position 8 on its attention-and-reverie continuum, reverie elevates casual *woolgathering* into luminous, poetic contemplation.
+* **Historical Usage:** Entering English in the 1650s from French *rêverie* (< *rêver*, "to dream"), *reverie* became the favourite word of Romantic poets, philosophers like Jean-Jacques Rousseau, and composer Claude Debussy for gentle, waking dreaminess—balancing nocturnal *oneirocritic*.
+* **Commercial Usage:** Composers, psychologists studying creative flow, and writers celebrate constructive *reverie* as the quiet spark behind fresh ideas.
+* **Academic Usage:** Cognitive neuroscientists studying the brain's *default mode network* show that restful *reverie* (mind-wandering) helps connect distant memories and solve creative problems!
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **oneirocritic**, pairing nocturnal dream-reading (**oneirocritic**) with waking poetic daydreaming (**reverie**) at central fulcrum `(7)`!
 
 ### pronunciation
-
-Phonetic: REV-uh-ree
-IPA: /ˈrev.ər.i/
-Syllables: rev-er-ie (3 syllables)
-Primary Stress: First syllable (REV)
+* **Phonetic:** REV-uh-ree
+* **IPA:** /ˈrev.ər.i/ (Australian / British)
+* **Syllables:** rev-er-ie (3 syllables)
+* **Primary Stress:** First syllable (REV)
 
 ### lexical family
-
-Root: Old French reverie (daydream, wild imagination) < rever (to dream, wander)
-Family Group: [[rêverie]], [[dream]], [[muse]]
-Related Entries: [[woolgathering]], [[daydreaming]], [[brown-study]], [[contemplation]], [[musing]], [[trance]]
-Family Theme: Waking dreams, poetic contemplation, and serene imaginative drift.
+* **Root:** Probably Latin *vagārī* (to wander) → Vulgar Latin *re-ex-vagāre* → Old French *resver* → French *rêver* (to dream) + *-erie* → *rêverie* → *reverie* (1650s)
+* **Family Group:** [[daydream]], [[oneiric]], [[oneirocritic]], [[musing]], [[imagination]]
+* **Related Entries:** [[Debussy]], [[Rousseau]], [[psychology]], [[French]], [[etymology]]
+* **Family Theme:** Pleasantly wandering in thought (*rêverie*), Debussy's *Rêverie*, and waking partner to *oneirocritic* (*reverie*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 3-syllable French-derived noun)
-Near Rhymes: every, delivery, discovery, recovery
+* **Exact Rhymes:** (in -every) every
+* **Near Rhymes:** delivery, discovery, recovery
 
 ### synonyms
-
-daydream, woolgathering, musing, brown-study, trance, contemplation, abstraction
+daydream, musing, contemplation, trance, woolgathering, *oneiric* state
 
 ### antonyms
-
-alertness, vigilance, concentration, focus, wakefulness, realism
+vigilance, alertness, focus, concentration, wakeful realism
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Imagination, Serenity, Introspection, Poeticism, Sensitivity
-Associated Archetypes: The Dreamer, The Romantic Poet, The Solitary Walker
+* **Associated Traits:** Allowing Quiet Moments of Gentle, Curious *Reverie* Where Creative Ideas & Gratitude Naturally Blossom
+* **Associated Archetypes:** Composer Claude Debussy Sketching *Rêverie* in 1890 Paris, Philosopher Jean-Jacques Rousseau Walking Beside Lake Bienne in *Reverie*
 
 ### search matches
-
-reverie etymology Old French revelry, Rousseau Reveries of the Solitary Walker, Debussy Reverie, reverie vs woolgathering
+reverie Reverie Claude Debussy Jean-Jacques Rousseau Gaston Bachelard etymology French reverie oneirocritic
 
 ### word-game metadata
-
-Scrabble Score: 10 points (letters only: R-E-V-E-R-I-E)
-Letter Count: 7
-Unique Letters: 4 (e, i, r, v)
-Letter Breakdown: R(2), E(3), V(1), I(1)
-Anagrams: None
+* **Scrabble Score:** 10 points (R-E-V-E-R-I-E)
+* **Letter Count:** 7
+* **Unique Letters:** 4 (e, i, r, v)
+* **Letter Breakdown:** E(3), R(2), V(1), I(1)
+* **Anagrams:** None (10-point 7-letter triple-E, double-R + V French literary & musical noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,46 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** ensoñación / ensueño (estado de abstraerse en pensamientos agradables)
-* **French:** rêverie (état de l'esprit qui s'abandonne à des pensées vagabondes et douces)
-* **German:** Träumerei / Tagtraum (verträumtes Nachsinnen, Sich-Verlieren in Gedanken)
-* **Italian:** fantasticheria / sogno ad occhi aperti (dolce abbandono ai propri pensieri)
-* **Portuguese:** devaneio / enlevo (estado de quem se perde em pensamentos agradáveis)
-* **Dutch:** mijmering / dagdroom (zoete overpeinzing, wegdromen)
-* **Russian:** грёзы / задумчивость (сладкая мечтательность, витание в мыслях) (gryozy)
-* **Japanese:** 夢想 / 幻想曲（心地よい物思いにふけること；夢幻的な楽曲） (musō)
-* **Mandarin Chinese:** 遐想 / 幻想曲（沉浸在愉悦的白日梦或沉思中） (xiáxiǎng)
-* **Korean:** 몽상 / 환상곡（기분 좋은 상념에 잠긴 상태） (mongsang)
-* **Arabic:** أحلام اليقظة / شرود حالم (الاستغراق في خيالات هادئة وممتعة) (aḥlām al-yaqaẓah)
-* **Hindi:** दिवास्वप्न / तंद्रा (सुखद कल्पनाओं में खोए रहने की अवस्था) (divāsvapna)
-* **Swedish:** drömmeri / dagdröm (behagligt försjunkande i egna tankar)
-* **Norwegian:** drømmeri / dagdrøm (behagelig fortapelse i egne tanker)
-* **Danish:** drømmeri / dagdrøm (behagelig fordybelse i egne tanker)
-* **Polish:** zaduma / marzenie na jawie (przyjemne pogrążenie się w myślach)
-* **Turkish:** dalgınlık / tatlı hayal (hoş düşüncelere dalma hali)
-* **Greek:** ονειροπόληση / ρεμβασμός (remvasmós)
-* **Hebrew:** חלימה בהקיץ / הרהור חולמני (שקיעה נעימה במחשבות) (chalimah be-hakits)
-* **Latin:** somniatio / meditatio
-* **Esperanto:** revado (agrabla perdiĝo en dolĉaj pensoj)
+* **Spanish:** ensueño / ensoñación / devaneo
+* **French:** rêverie
+* **German:** Träumerei / Tagtraum (*Rêverie*)
+* **Italian:** fantasticheria / sogno ad occhi aperti (*rêverie*)
+* **Portuguese:** devaneio / sonho acordado
+* **Dutch:** mijmering / dagdroom (*rêverie*)
+* **Russian:** грёза (gryoza — мечтательность)
+* **Japanese:** 夢想 (musō — 物思い monoomoi / レヴェリー)
+* **Mandarin Chinese:** 幻想 (huànxiǎng — 沉思 chénsī / 白日梦)
+* **Korean:** 몽상 (mongsang — 백일몽 baegilmong)
+* **Arabic:** أحلام اليقظة (aḥlām al-yaqaẓah — شرود الذهن)
+* **Hindi:** दिवास्वप्न (divāsvapna — तंद्रा taṃdrā)
+* **Swedish:** dagdröm / drömmeri
+* **Norwegian:** dagdrøm / drømmeri
+* **Danish:** dagdrøm / drømmeri
+* **Polish:** zaduma / marzenie na jawie
+* **Turkish:** dalgınlık / hülya / gündüz düşü
+* **Greek:** ονειροπόληση (oneiropólisi — ρεμβασμός)
+* **Hebrew:** חלימה בהקיץ (khalimah be-hakitz — הרהור)
+* **Latin:** somnium vigilantis / meditātiō
+* **Esperanto:** revado / tagsonĝo
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[vigilance]]
-* (2) [[focus]]
-* (4) [[musing]]
-* (5) [[woolgathering]]
-* (6) [[daydreaming]]
-* (8) reverie
-* (7) [[brown-study]]
-* (8) [[contemplation]]
-* (9) [[meditation]]
-* (15) [[trance]]
+* (1) [[Debussy]]
+* (2) [[imagination]]
+* (4) [[discern]]
+* (5) [[oneiric]]
+* (7) **reverie**
+* (8) [[oneirocritic]]
+* (10) [[somnambulism]]
+* (11) [[psychology]]
+* (13) [[French]]
+* (15) [[etymology]]
 
 ### discovery value
-
-Continuum Partner from "Woolgathering" & Semantic Softening — Began in medieval French meaning rowdy *revelry* before softening into Debussy's and Rousseau's serene waking dream.
+Ten-Point Triple-E + V French Literary & Musical Noun (< French *Rêverie* < *Rêver* "To Dream") Pairing With Nocturnal *Oneirocritic* — Unpacks **reverie** (**10 Scrabble points** with **V** and triple **E**, attested **1650s**), standing as Continuum Seed **3 of 4** for **oneirocritic** at central fulcrum `(7)`!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: R-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** R-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,73 @@
 ## adjacent
 
-adjective · /əˈdʒeɪ.sənt/ · 8 letters · Geometry, Urbanism & Systems Architecture / Next to or Adjoining Something Else; Immediately Neighbouring · Continuum Seed
+*adjective* · /əˈdʒeɪ.sənt/ · 8 letters · Spatial / Geometric · Continuum Seed
 
 ### etymology
-Entered late Middle English (around 1430) from Latin *adiacēns* (genitive *adiacentis*, "lying near to, bordering upon, contiguous"), present participle of *adiacēre* ("to lie beside, be situated near"), formed from *ad-* ("to, near, at") + *iacēre* ("to lie, rest, be situated," tracing to Proto-Indo-European *\*yeh₁-* "to throw, place, lie"—intransitive partner of *iacere*, "to throw," cognate with *gist* and *subjacent*). From Euclidean *adjacent angles* sharing a vertex and ray to **Stuart Kauffman's** *adjacent possible* in evolutionary biology and innovation theory, *adjacent* maps the fertile frontier immediately reachable from where we stand.
+
+From Latin adiacentem (nominative adiacens, "lying near to, bordering upon"), present participle of adiacere ("to lie at, lie beside, border upon"), formed from ad- ("to, toward, near") + iacere ("to lie, rest", from Proto-Indo-European *ye-, "to throw, lie", source also of jet, project, and gist). Entered English in the fifteenth century to denote objects, rooms, angles, or territories situated immediately next to one another, whether touching or separated only by a narrow corridor.
 
 ### definitions
-* **Elementary Definition:** Right next to or touching something else—such as two neighbouring rooms sharing a wall or two sides of a triangle meeting at a corner.
-* **Standard Definition:** Next to or adjoining something else.
-* **Advanced Definition:** Across domains: (1) in Euclidean geometry and graph theory, angles sharing a common vertex and side without overlap, or vertices connected directly by an edge ($u \sim v$); and (2) in complexity theory (Stuart Kauffman's *adjacent possible*), the set of first-order novel states, molecules, or technologies one recombinatorial step away from the current actualised state.
-* **Lexomasticon Definition:** Two sunlit rooms joined by an open cedar threshold—distinct in purpose yet sharing a living wall and immediate passage.
+
+Elementary Definition: Next to or very close to something else, such as the room right next door.
+Standard Definition: Next to or adjoining something else; situated immediately beside without necessarily sharing a continuous physical boundary.
+Advanced Definition: Exhibiting immediate spatial or topological neighbourhood relation—such as adjacent vertices in a graph, adjacent angles sharing a vertex and ray, or neighbouring land parcels.
+Lexomasticon Definition: Next-door neighbours across a threshold—standing side by side in immediate proximity, whether touching walls or sharing a narrow lane.
 
 ### usage examples
-* **Historical Usage:** In Book I of Euclid's *Elements* (c. 300 BCE), adjacent angles formed when one straight line stands upon another were proven to sum to two right angles ($180^\circ$).
-* **Commercial Usage:** Product strategists identify adjacent markets—customer segments sharing existing distribution channels and core technology—for low-friction expansion.
-* **Academic Usage:** Theoretical biologist Stuart Kauffman introduced the "adjacent possible" to explain how evolution and technological innovation explore one reachable step beyond current configurations.
-* **Lexomasticon Usage:** Within the spatial and innovation continuum, **adjacent** links **threshold**, **symbiosis**, and **innovation**, bridging **ubiquitous** proximity with **vanguard** discovery.
+
+Historical Usage: Classical Euclidean geometers defined adjacent angles as pairs sharing a common vertex and one interior side without overlapping.
+Commercial Usage: Hotel booking engines and airline seat maps highlight adjacent rooms and seats for families travelling together.
+Academic Usage: Graph theorists store networks in an adjacency matrix to track which nodes connect directly to adjacent vertices.
+Lexomasticon Usage: Anchoring position 5 on its spatial-proximity continuum, adjacent sits just before abutting and contiguous, allowing a narrow gap where contiguous demands direct touch.
 
 ### pronunciation
-* **Phonetic:** uh-JAY-suhnt
-* **IPA:** /əˈdʒeɪ.sənt/
-* **Syllables:** ad-ja-cent (3 syllables)
-* **Primary Stress:** Second syllable (JAY)
+
+Phonetic: uh-JAY-suhnt
+IPA: /əˈdʒeɪ.sənt/
+Syllables: ad-ja-cent (3 syllables)
+Primary Stress: Second syllable (JAY)
 
 ### lexical family
-* **Root:** Latin *ad-* (near, at) + *iacēre* (to lie, rest) + *adiacēns* (lying near) + PIE *\*yeh₁-* (to place, lie)
-* **Family Group:** [[adjacently]], [[adjacency]], [[subjacent]], [[circumjacent]], [[gist]], [[interjacent]]
-* **Related Entries:** [[threshold]], [[symbiosis]], [[innovation]], [[symmetry]], [[tapestry]]
-* **Family Theme:** Lying beside (*ad-iacēre*), Euclidean angles, graph-theory edges, and Kauffman's *adjacent possible* (*adjacent*).
+
+Root: Latin ad- (to, near) + iacere (to lie)
+Family Group: [[adjacency]], [[adjacently]]
+Related Entries: [[contiguous]], [[abutting]], [[proximate]], [[vicinal]], [[juxtaposed]], [[neighbouring]]
+Family Theme: Immediate side-by-side proximity, graph neighbourhoods, and geometric angles.
 
 ### rhyming words
-* **Exact Rhymes:** complacent, subjacent
-* **Near Rhymes:** patient, ancient, nascent, agent, blatant
+
+Exact Rhymes: complacent
+Near Rhymes: nascent, agent, patient
 
 ### synonyms
-adjoining, neighbouring, contiguous, bordering, next-door, abutting, proximal, juxtaposed, touching
+
+next-door, neighbouring, adjoining, side-by-side, beside, proximate
 
 ### antonyms
-distant, remote, detached, non-adjacent, isolated, separate, far-flung, disjoint
+
+distant, remote, non-adjacent, far-flung, separated
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Neighbouring Contiguity, First-Step Reachability, Shared-Wall Proximity, Bridgeable Horizon
-* **Associated Archetypes:** Stuart Kauffman (*The Adjacent Possible*), Euclid of Alexandria, The Graph-Theory Cartographer
+
+Associated Traits: Accessibility, Proximity, Neighbourliness, Order, Connection
+Associated Archetypes: The Next-Door Neighbour, The Geometer, The Network Mapper
 
 ### search matches
-adjacent etymology Latin adiacere lie near, Stuart Kauffman adjacent possible innovation, adjacent angles Euclidean geometry
+
+adjacent vs contiguous difference, adjacent angles geometry definition, adjacency matrix graph theory, Latin adiacere etymology
 
 ### word-game metadata
-* **Scrabble Score:** 18 points (A-D-J-A-C-E-N-T)
-* **Letter Count:** 8
-* **Unique Letters:** 7 (a, c, d, e, j, n, t)
-* **Letter Breakdown:** A(2), D(1), J(1), C(1), E(1), N(1), T(1)
-* **Anagrams:** None (exact 8-letter)
+
+Scrabble Score: 18 points (letters only: A-D-J-A-C-E-N-T)
+Letter Count: 8
+Unique Letters: 7 (a, c, d, e, j, n, t)
+Letter Breakdown: A(2), D(1), J(1), C(1), E(1), N(1), T(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ adjacent etymology Latin adiacere lie near, Stuart Kauffman adjacent possible in
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** adyacente, contiguo, colindante
-* **French:** adjacent, contigu, attenant
-* **German:** angrenzend, benachbart, anliegend
-* **Italian:** adiacente, contiguo, attiguo
-* **Portuguese:** adjacente, contíguo, vizinho
-* **Dutch:** aangrenzend, naburig, belendend
-* **Russian:** смежный, прилегающий, соседний (smezhnyy, prilegayushchiy, sosedniy)
-* **Japanese:** 隣接する、隣り合った (rinsetsu suru, tonariatte)
-* **Mandarin Chinese:** 相邻的、毗连的 (xiānglín de, pílián de)
-* **Korean:** 인접한, 이웃하는 (injeophan, iuthaneun)
-* **Arabic:** مجاور، ملاصق، متاخم (mujāwir, mulāṣiq, mutākhim)
-* **Hindi:** आसन्न, संलग्न, सटा हुआ (āsanna, saṃlagna, saṭā huā)
-* **Swedish:** angränsande, intilliggande
-* **Norwegian:** tilstøtende, nabostilt
-* **Danish:** tilstødende, nabostillet
-* **Polish:** przyległy, sąsiedni
-* **Turkish:** bitişik, komşu, mücavir
-* **Greek:** παρακείμενος, γειτονικός (parakeímenos, geitonikós)
-* **Hebrew:** סמוך, גובל, שכן (samuch, govel, shachen)
-* **Latin:** adiacens, finitimus, contiguus
-* **Esperanto:** apuda, najbara, tuŝanta
+* **Spanish:** adyacente (situado en la inmediación o proximidad de otra cosa)
+* **French:** adjacent (qui est situé tout auprès, dans le voisinage immédiat)
+* **German:** benachbart / angrenzend (unmittelbar daneben liegend)
+* **Italian:** adiacente (che si trova subito accanto o nelle immediate vicinanze)
+* **Portuguese:** adjacente (situado junto ou muito próximo a algo)
+* **Dutch:** aangrenzend / naastgelegen (vlak naast elkaar gelegen)
+* **Russian:** смежный / прилегающий (находящийся непосредственно рядом) (smezhnyy)
+* **Japanese:** 隣接した（すぐ隣に位置している） (rinsetsu shita)
+* **Mandarin Chinese:** 相邻的 / 邻近的（紧挨着或位于旁边的） (xiānglín de)
+* **Korean:** 인접한 / 이웃한（바로 옆에 가까이 위치해 있는） (injeophan)
+* **Arabic:** مجاور (واقع بجانب شيء آخر مباشرة) (mujāwir)
+* **Hindi:** आसन्न / बगल का (ठीक बगल में या पास स्थित) (āsanna)
+* **Swedish:** angränsande / intilliggande (som ligger alldeles bredvid)
+* **Norwegian:** tilstøtende / nabostående (som ligger rett ved siden av)
+* **Danish:** tilstødende / nabostående (som ligger lige ved siden af)
+* **Polish:** sąsiedni / przyległy (leżący tuż obok)
+* **Turkish:** bitişik / yanındaki (hemen yanında bulunan)
+* **Greek:** παρακείμενος (parakeímenos)
+* **Hebrew:** סמוך (הנמצא מיד ליד) (samukh)
+* **Latin:** adiacens (iuxta positus)
+* **Esperanto:** apuda (kuŝanta tuj flanke de)
 </details>
 
 ### lexomasticon continuum
-(1) [[antipodal-planetary-isolation]]
-(2) [[remote-unconnected-archipelago]]
-(4) [[regional-same-watershed-neighbour]]
-(5) [[nearby-walking-distance-block]]
-(7) **adjacent**
-(8) [[graph-edge-first-degree-neighbour]]
-(10) [[kauffman-adjacent-possible-frontier]]
-(11) [[euclidean-shared-ray-supplementary-angle]]
-(13) [[contiguous-shared-party-wall]]
-(15) [[seamless-osmotic-interface]]
+
+* (1) [[remote]]
+* (2) [[detached]]
+* (3) [[vicinal]]
+* (4) [[proximate]]
+* (5) adjacent
+* (6) [[abutting]]
+* (7) [[contiguous]]
+* (8) [[conterminous]]
+* (9) [[coalescent]]
+* (15) [[seamless]]
 
 ### discovery value
-High Mathematical & Innovation Utility — Connects Euclid's *Elements* and graph-theory adjacency matrices with Stuart Kauffman's *adjacent possible* theory of how new ideas emerge.
+
+Allows a Hallway Where Contiguous Forbids One — Two hotel rooms across a corridor are adjacent ("lying near"), whereas only rooms sharing an unbroken wall are contiguous ("touching").
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: A–C Series (Cycle II)
+Corpus Location: A-Series
 Revision State: Dense Obsidian Unified Format

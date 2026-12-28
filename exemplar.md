@@ -1,61 +1,61 @@
 ## exemplar
 
-*noun* · (virtue ethics, philosophy of science, cognitive psychology & Latin *exemplar*) · /ɪɡˈzɛm.plɑːr/ (also /ɪɡˈzɛm.plər/) · 8 letters · Virtue Ethics, Philosophy of Science & Latin Philology / A Person or Thing Serving as a Typical Example or Appropriate Model; A Concrete Shared Problem-Solution in Science · Continuum Seed
+*noun* · (person or thing serving as a typical example or worthy model, *fugleman* direct standard synonym, Latin *exemplar* < *eximere* "to take out") · /ɪɡˈzem.plɑːr/ · 8 letters · Ethics, Education, Cognitive Science & Classical Latin / A Person or Thing Serving as a Typical Example or Appropriate Model — Direct Standard Synonym of *Fugleman* · Continuum Seed (3 of 4 for fugleman)
 
 ### etymology
-Inherited through **Middle English *exempler* / *exemplar*** (attested **late 14th century**) via Old French *exemplaire* from **Latin *exemplar*** = **"pattern, model, copy, original, standard, archetype"** (derived from **exemplum** = *"sample, pattern, model, precedent"*, from **eximere** = *"to take out, remove, select as a sample"*, compounded from **ex-** = *"out"* + **emere** = *"to take, buy, obtain"*, derived from Proto-Indo-European **\*h₁em-** = *"to take, distribute"*, exact Indo-European cousin to **exemplary**, **example**, **exempt**, **redeem**, **premium**, and **prompt**!). Functioning as the **concrete model** behind **exemplary**, **exemplar** anchors **Thomas Kuhn's philosophy of science** (shared canonical textbook problems), **cognitive categorisation theory** (*exemplar models* of memory), and **virtue ethics**!
+Inherited from **Middle English *exempler / exemplar*** (attested **late 14th century**, in **Geoffrey Chaucer**!) via **Old French *exemplaire*** directly from **Classical Latin *exemplar*** = **"pattern, model, original, copy, ideal standard"**—derived from **Classical Latin *exemplum*** = *"sample, specimen, pattern, example"* (from **Classical Latin *eximere*** = *"to take out, select as a sample"*, compounded from **ex-** = *"out"* + **emere** = *"to take, buy"*, rooted in **Proto-Indo-European *h₁em-** = *"to take"*, exact root sibling of **example**, **exempt**, **redeem**, **consume**, and **sumptuary** [Batch 2!]!). Serving as the **exact standard English synonym for *fugleman*** (*"a model or leader worth following"*), **exemplar** illuminates **fugleman**!
 
 ### definitions
-* **Elementary Definition:** (Learning, Role Models & Word Roots) An **8-letter role-model word (from Latin *exemplar* "a model or pattern to learn from", parent of *exemplary* and cousin to *example*) naming a person, artwork, or worked-out problem that shows the very best way to do something so others can learn by following it**!
-* **Standard Definition:** (Noun) A person or thing serving as a typical example or appropriate model.
-* **Advanced Definition:** **Paradigmatic-model and cognitive-scientific noun (*exemplar*, attested late 14th century < Latin *exemplar* < *exemplum* "selected sample" < *eximere* < PIE *\*h₁em-*) denoting (1) an admired moral or artistic paragon inspiring emulation (*exemplarist virtue ethics*), (2) a concrete, canonical problem-solution through which apprentices master a scientific paradigm (*Thomas Kuhn's Postscript*, 1969), and (3) stored instance representations in *exemplar theory* of human concept learning** (*virtue ethics, philosophy of science & cognitive psychology*).
-* **Lexomasticon Definition:** A master architect's hand-inked proportional elevation drawing resting beside an open classical mechanics textbook and a bronze craftsman's guild seal—celebrating concrete models of excellence in eight Latin-rooted letters.
+* **Elementary Definition:** (Role Models, Science & Words) An **8-letter shining-role-model word (pronounced *ig-ZEM-plar*, recorded in Chaucer from Latin *eximere* "to select as the finest sample", exact cousin to *example*, *exempt*, and *fugleman*!)** for a person, book, or artwork that shows everyone the clearest, kindest way to do something well—the modern twin of *fugleman***!**
+* **Standard Definition:** (Noun) A person or thing serving as a typical example or appropriate model (standard synonym of *fugleman*).
+* **Advanced Definition:** **Normative-pedagogical, philosophy-of-science, and cognitive-categorisation noun (*exemplar*, attested late 14th c. in Chaucer < Old French *exemplaire* < Classical Latin *exemplar* "pattern/model" < *exemplum* < *eximere* "to take out/select" < *ex-* + *emere* "to take" < PIE *h₁em-*, cognate with *example* and *redeem*; standard synonym of *fugleman*)** central to Thomas Kuhn's *The Structure of Scientific Revolutions* (1962, defining scientific paradigms via shared problem-solution *exemplars*) and cognitive psychology's *Exemplar Theory* (*philosophy of science, cognitive psychology & Latin *-emere* morphology*).
+* **Lexomasticon Definition:** A nineteenth-century Oxford Clarendon Press edition of Thomas Kuhn's *exemplar* problem-sets beside a master calligrapher's *exemplar* copperplate sheet—celebrating clarity, mentorship, and classical Latin in eight letters.
 
 ### usage examples
-* **Historical Usage:** Medieval monastic scriptoria and Renaissance workshops preserved a master *exemplar* manuscript or bronze casting against which every apprentice copy was checked for fidelity.
-* **Commercial Usage:** Engineering and design teams maintain open libraries of *exemplar* architecture diagrams and accessibility audits to raise craft quality across projects.
-* **Academic Usage:** In the 1969 *Postscript* to *The Structure of Scientific Revolutions*, Thomas Kuhn clarified that scientific paradigms operate primarily through shared *exemplars*—worked problems like the inclined plane or harmonic oscillator.
-* **Lexomasticon Usage:** Within the continuum of your virtue ethics, pedagogy, and philosophy of science suite, exemplar sits at central fulcrum `(7)` between **model and paragon** and **exemplary and archetype**!
+* **Historical Usage:** Entering Middle English in Chaucer's century from Classical Latin *exemplar* ("chosen model", < *eximere* = "to select out"), *exemplar* became English's enduring standard word for the guiding leader once called a *fugleman*!
+* **Commercial Usage:** Educators, scientists, and craft mentors share clear *exemplars* so learners can see what excellence looks like in practice.
+* **Academic Usage:** Philosopher of science Thomas Kuhn argued in 1962 that scientists learn a discipline not merely from abstract rules, but by studying concrete *exemplars* (classic worked problems)!
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **fugleman**, pairing historical **fugleman** with its standard eight-letter modern synonym (**exemplar**) at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** ig-ZEM-plah (Australian/British /ɪɡˈzɛm.plɑː/) / ig-ZEM-plər (General American /ɪɡˈzɛm.plər/)
-* **IPA:** /ɪɡˈzɛm.plɑː/ (General American /ɪɡˈzɛm.plər/)
+* **Phonetic:** ig-ZEM-plar (US ig-ZEM-plahr)
+* **IPA:** /ɪɡˈzem.plɑːr/ (Australian / British; US /ɪɡˈzem.plɑːr/)
 * **Syllables:** ex-em-plar (3 syllables)
 * **Primary Stress:** Second syllable (ZEM)
 
 ### lexical family
-* **Root:** PIE *\*h₁em-* (to take, select; cf. *redeem*, *premium*, *prompt*) → Latin *emere* → *eximere* (to take out as a sample) → *exemplum* (*example*) → *exemplar* → *exemplar* (late 14th c.)
-* **Family Group:** [[exemplary]], [[model]], [[paragon]], [[archetype]], [[prototype]]
-* **Related Entries:** [[example]], [[paradigm]], [[admirable]], [[virtuous]], [[pedagogy]]
-* **Family Theme:** Concrete, inspiring patterns of craft, scientific reasoning, and moral character (*exemplar*).
+* **Root:** PIE *h₁em-* (to take) → Latin *emere* (to take, buy; cognates: *redeem*, *consume*, *sumptuary*) + *ex-* → *eximere* (*exempt*) → *exemplum* (*example*) → Latin *exemplar* → *exemplar* (Chaucer, late 14th c.)
+* **Family Group:** [[exemplary]], [[exemplify]], [[example]], [[fugleman]], [[bellwether]]
+* **Related Entries:** [[model]], [[mentor]], [[paradigm]], [[Chaucer]], [[Latin]]
+* **Family Theme:** Selected pattern & worthy role model (*exemplar*), Thomas Kuhn's scientific *exemplars*, and modern twin of *fugleman* (*exemplar*).
 
 ### rhyming words
 * **Exact Rhymes:** (in -emplar) templar
-* **Near Rhymes:** memoir, reservoir, star
+* **Near Rhymes:** bazaar, car, far, guitar, jar, star (non-rhotic AU/UK)
 
 ### synonyms
-model, paragon, ideal, archetype, pattern, standard, prototype, touchstone, example
+*fugleman* (historical synonym), model, role model, standard, pattern, *archetype*, paragon, epitome, *bellwether*
 
 ### antonyms
-cautionary tale, aberration, anomaly, caricature, anti-model
+counter-example, anomaly, aberration, cautionary warning
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Teaching Through Concrete Worked Examples Rather Than Abstract Jargon, Living as an Authentic Moral & Craft *Exemplar*, Humility in Honouring Mentors Who Modeled Excellence, Cognitive & Kuhnian Literacy
-* **Associated Archetypes:** Thomas Kuhn Explaining How Physics Students Learn Through Canonical *Exemplars*, Master Scribe Preserving an Illuminated *Exemplar* Folio, Community Elder Serving as a Quiet *Exemplar* of Integrity and Kindness
+* **Associated Traits:** Leading by Quiet, Encouraging Example (*Exemplar*) So Others Feel Confident & Inspired to Do Their Best
+* **Associated Archetypes:** Master Craftsperson Demonstrating a Technique as a Living *Exemplar*, Philosopher Thomas Kuhn Analysing Scientific *Exemplars* in 1962
 
 ### search matches
-exemplar, Latin exemplar exemplum Thomas Kuhn Postscript exemplar theory etymology
+exemplar exemplary exemplify Thomas Kuhn scientific revolutions exemplar theory etymology Latin exemplar eximere fugleman
 
 ### word-game metadata
-* **Scrabble Score:** 17 points (E-X-E-M-P-L-A-R)
+* **Scrabble Score:** 19 points (E-X-E-M-P-L-A-R)
 * **Letter Count:** 8
 * **Unique Letters:** 7 (a, e, l, m, p, r, x)
 * **Letter Breakdown:** E(2), X(1), M(1), P(1), L(1), A(1), R(1)
-* **Anagrams:** None (exact 8-letter Latinate noun)
+* **Anagrams:** None (blockbuster 19-point 8-letter double-E + X + M + P Chaucerian & Latin noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ exemplar, Latin exemplar exemplum Thomas Kuhn Postscript exemplar theory etymolo
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** ejemplar / modelo / arquetipo / paradigma
-* **French:** exemplaire / modèle / parangon
+* **Spanish:** ejemplar / modelo
+* **French:** modèle / exemple (*exemplaire*)
 * **German:** Vorbild / Musterbeispiel / Exemplar
-* **Italian:** esemplare / modello / archetipo
-* **Portuguese:** exemplar / modelo / arquétipo
-* **Dutch:** voorbeeld / model / toonbeeld
-* **Russian:** образец (obrazets) / эталон (etalon) / пример
-* **Japanese:** 模範 (mohan) / 典型 (tenkei) / 手本 (tehon)
-* **Mandarin Chinese:** 典范 (diǎnfàn) / 楷模 (kǎimó) / 范例 (fànlì)
-* **Korean:** 모범 (mobeom) / 전형 (jeonhyeong) / 본보기
-* **Arabic:** قدوة (qudwa) / نموذج يُحتذى به / مثال
-* **Hindi:** आदर्श (ādarś) / प्रतिमान (pratimān) / मिसाल
+* **Italian:** modello / esempio / esemplare
+* **Portuguese:** exemplar / modelo
+* **Dutch:** voorbeeld / toonbeeld / exemplaar
+* **Russian:** образец (obrazets — эталон etalon)
+* **Japanese:** 模範 (mohan — 手本 tehon / 実例)
+* **Mandarin Chinese:** 典范 (diǎnfàn — 榜样 bǎngyàng)
+* **Korean:** 모범 (mobeom — 귀감 gwigam)
+* **Arabic:** قُدوة (qudwah — نموذج مثاليّ)
+* **Hindi:** आदर्श (ādarśa — उदाहरण)
 * **Swedish:** föredöme / mönster / exemplar
 * **Norwegian:** forbilde / mønster / eksemplar
 * **Danish:** forbillede / mønster / eksemplar
-* **Polish:** wzór / wzorzec / przykład
-* **Turkish:** örnek / numune / model / timsal
-* **Greek:** πρότυπο (prótypo) / υπόδειγμα (ypódeigma)
-* **Hebrew:** מופת (mofet) / דוגמה / מודל
-* **Latin:** exemplar / specimen / archetype
-* **Esperanto:** modelo / ekzemplero / arketipo
+* **Polish:** wzór / przykład / egzemplarz
+* **Turkish:** örnek / numune / model
+* **Greek:** πρότυπο (prótypo — παράδειγμα)
+* **Hebrew:** מופת (mofet — דוגמה)
+* **Latin:** exemplar
+* **Esperanto:** ekzemplero / modelo
 </details>
 
 ### lexomasticon continuum
-* (1) [[pedagogy]]
+* (1) [[example]]
 * (2) [[paradigm]]
-* (4) [[paragon]]
-* (5) [[model]]
+* (4) [[metathesis]]
+* (5) [[flügelhorn]]
 * (7) **exemplar**
-* (8) [[exemplary]]
-* (10) [[archetype]]
-* (11) [[admirable]]
-* (13) [[virtuous]]
-* (15) [[ethics]]
+* (8) [[fugleman]]
+* (10) [[bellwether]]
+* (11) [[mentor]]
+* (13) [[Chaucer]]
+* (15) [[Latin]]
 
 ### discovery value
-High Virtue-Ethical, Kuhnian-Epistemological & Cognitive-Psychological Precision — Unpacks **exemplar** (attested **late 14th century** from Latin *exemplar* < *exemplum* < *eximere* < PIE *\*h₁em-*), bridging Thomas Kuhn's scientific *exemplars*, cognitive *exemplar theory*, and **exemplary** character in your corpus, locked strictly at **central fulcrum `(7)`**!
+Nineteen-Point X+M+P Pre-1400 Latin Noun (< *Exemplar* "Selected Model" < *Eximere* "To Take Out", Cognate With *Example* & *Redeem*) & Modern Twin of *Fugleman* — Unpacks **exemplar** (**19 Scrabble points** with **X, M, P**, attested **late 14th c.**), standing as Continuum Seed **3 of 4** for **fugleman** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** E-Series (Master Continuum Expansion)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format

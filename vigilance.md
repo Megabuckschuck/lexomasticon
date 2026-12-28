@@ -1,61 +1,61 @@
 ## vigilance
 
-noun · /ˈvɪdʒ.ɪ.ləns/ · 9 letters · Cognitive Neuroscience, Ecology & Security / Action or State of Keeping Careful Watch for Possible Danger or Difficulties · Continuum Seed
+*noun* · (watchfulness, military guard & Latin *vigilantia*) · /ˈvɪdʒ.ɪ.ləns/ · 9 letters · Ethics, Security & Latin Philology / The Action or State of Keeping Careful Watch for Possible Danger or Difficulties · Continuum Seed
 
 ### etymology
-Entered English in the mid-sixteenth century (around 1560) via Middle French *vigilance* from Latin *vigilantia* ("wakefulness, watchfulness, alertness"), derived from *vigilāns* ("watchful, awake, alert"), present participle of *vigilāre* ("to keep watch, stay awake"), from *vigil* ("awake, alert; a watchman, sentinel," tracing to Proto-Indo-European *\*weǵ-* "to be strong, be lively, be awake"—cognate with *vigour*, *vigil*, *reveille*, *wake*, and *watch*). From ancient night-watch sentinels on city ramparts to modern cognitive neuroscience (Norman Mackworth's 1948 radar-operator *vigilance decrement* experiments), *vigilance* measures sustained, disciplined attention over long stretches of quiet.
+Borrowed into Middle English (**c. 1425**, via Old French *vigilance*) directly from **Classical Latin *vigilantia*** = **"wakefulness, watchfulness, alertness, careful attention"** (derived from **Latin *vigilāns***, present participle of **Latin *vigilāre*** = *"to keep watch, stay awake"*, from **Latin *vigil*** = *"awake, alert, watchman"*, rooted in **Proto-Indo-European *weǵ-*** = *"to be strong, lively, alert"*, exact root sibling of **wake**, **woke**, **watch**, **vigour**, **veloce**, and **vegetable**!). Anchoring the **grounded, clear-eyed starting point** of the *woke* continuum, **vigilance** represents calm, alert attention to real-world facts without ideological distortion!
 
 ### definitions
-* **Elementary Definition:** Staying wide awake, alert, and carefully watching out for danger, mistakes, or sudden changes.
-* **Standard Definition:** The action or state of keeping careful watch for possible danger or difficulties.
-* **Advanced Definition:** Across domains: (1) in cognitive psychology and human factors (Mackworth clock paradigm), sustained attentional readiness to detect rare, unpredictable signals over prolonged monitoring periods; and (2) in behavioural ecology, anti-predator scanning behaviour balanced against foraging time in social animals.
-* **Lexomasticon Definition:** A lantern-lit sentinel pacing the high rampart before dawn—eyes steady on the dark horizon so the sleeping town stays safe.
+* **Elementary Definition:** (Safety, Character & Words) A **9-letter wide-awake word (from Latin *vigil* "watchman", cousin to *wake* and *watch*) for staying calmly alert and paying careful attention so you spot danger or trouble early**!
+* **Standard Definition:** (Noun) The action or state of keeping careful watch for possible danger or difficulties; sustained alertness.
+* **Advanced Definition:** **Epistemic-attentional virtue noun (*vigilance*, attested c. 1425 < Latin *vigilantia* "wakefulness" < *vigil* "watchman" < PIE *weǵ-* "to be alert") denoting disciplined, sober-minded situational awareness calibrated to empirical risk rather than ideological panic** (*cognitive psychology, security studies & virtue ethics*).
+* **Lexomasticon Definition:** A polished brass ship's binnacle compass gleaming beside a watchtower telescope at dawn—representing clear-eyed, steady alertness anchored in reality.
 
 ### usage examples
-* **Historical Usage:** In ancient Rome, the *Vigiles Urbani* served as an organised nocturnal watch corps patrolling streets against fires and burglary.
-* **Commercial Usage:** Cybersecurity operations centres rotate analyst shifts every few hours to prevent cognitive vigilance decrement during continuous network monitoring.
-* **Academic Usage:** Behavioural ecologists observe that meerkat groups post a dedicated sentinel whose vocal vigilance calls let companions forage safely.
-* **Lexomasticon Usage:** Within the attention continuum, **vigilance** pairs with **prudence**, **telemetry**, and **observation**, guarding **sovereignty** and **integrity**.
+* **Historical Usage:** Roman night-watchmen (*vigiles urbani*) patrolled the streets of ancient Rome with buckets and lanterns, turning *vigilantia* into a prized civic virtue.
+* **Commercial Usage:** Aviation safety protocols and air-traffic control systems are engineered to sustain human *vigilance* across long-haul shifts without false-alarm fatigue.
+* **Academic Usage:** Cognitive psychologists study *sustained vigilance* as the capacity to maintain accurate signal detection over prolonged periods without perceptual drift.
+* **Lexomasticon Usage:** Continuum Seed `(1 of 4)` for **`[[woke]]`**, anchoring position `(4)` as grounded, empirical watchfulness before ideological drift begins!
 
 ### pronunciation
-* **Phonetic:** VIJ-i-luhns
-* **IPA:** /ˈvɪdʒ.ɪ.ləns/
+* **Phonetic:** VIJ-ih-luns
+* **IPA:** /ˈvɪdʒ.ɪ.ləns/ (Australian / British)
 * **Syllables:** vig-i-lance (3 syllables)
 * **Primary Stress:** First syllable (VIJ)
 
 ### lexical family
-* **Root:** Latin *vigil* (awake, watchman) + *vigilāre* (to stay awake) + *vigilantia* + PIE *\*weǵ-* (to be lively/awake)
-* **Family Group:** [[vigilant]], [[vigilantly]], [[vigil]], [[vigilante]], [[vigour]], [[reveille]], [[wake]]
-* **Related Entries:** [[observation]], [[prudence]], [[telemetry]], [[caution]], [[stewardship]]
-* **Family Theme:** Night-watch sentinel (*vigil*), sustained signal detection, and anti-predator alertness (*vigilance*).
+* **Root:** PIE *weǵ-* (to be lively/alert) → Latin *vigil* (watchman) → *vigilāre* → *vigilantia* → *vigilance* (c. 1425)
+* **Family Group:** [[woke]], [[orthodoxy]], [[dogmatism]], [[zealotry]], [[derangement]]
+* **Related Entries:** [[watchful]], [[sentinel]], [[prudence]], [[sobriety]], [[discernment]]
+* **Family Theme:** Clear-Eyed Alertness, Civic Watchfulness & Grounded Attention (*vigilance*).
 
 ### rhyming words
-* **Exact Rhymes:** diligence (near), intelligence (near), negligence (near)
-* **Near Rhymes:** brilliance, resilience, pestilence, petulance
+* **Exact Rhymes:** (in -igilance) none exact
+* **Near Rhymes:** diligence, intelligence, negligence, silence
 
 ### synonyms
-watchfulness, alertness, attentiveness, circumspection, wariness, surveillance, heedfulness, observance, caution
+watchfulness, alertness, attentiveness, circumspection, surveillance, guard, heedfulness
 
 ### antonyms
-negligence, carelessness, inattention, complacency, drowsiness, obliviousness, apathy, laxity
+negligence, inattention, complacency, slumber, heedlessness, apathy
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Sustained Alertness, Sentinel Stewardship, Signal-Detection Discipline, Anti-Complacency
-* **Associated Archetypes:** The Meerkat Sentinel, Norman Mackworth (Attention Psychologist), The Rampart Watchman
+* **Associated Traits:** Sober Alertness, Empirical Grounding, Calm Readiness, Protective Foresight
+* **Associated Archetypes:** Roman *Vigil* Patrolling Lantern-Lit Streets at Night, Harbour Pilot Scanning Foggy Reefs with Brass Binoculars, Air-Traffic Controller Monitoring Radar Tracks in Quiet Focus
 
 ### search matches
-vigilance etymology Latin vigil watchman, Mackworth clock vigilance decrement psychology, anti-predator vigilance ecology
+vigilance etymology Latin vigilantia vigil watchman wakefulness
 
 ### word-game metadata
 * **Scrabble Score:** 15 points (V-I-G-I-L-A-N-C-E)
 * **Letter Count:** 9
 * **Unique Letters:** 8 (a, c, e, g, i, l, n, v)
 * **Letter Breakdown:** I(2), V(1), G(1), L(1), A(1), N(1), C(1), E(1)
-* **Anagrams:** None (exact 9-letter)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,44 @@ vigilance etymology Latin vigil watchman, Mackworth clock vigilance decrement ps
 
 * **Spanish:** vigilancia
 * **French:** vigilance
-* **German:** Wachsamkeit, Aufmerksamkeit
+* **German:** Wachsamkeit / Vigilanz
 * **Italian:** vigilanza
 * **Portuguese:** vigilância
-* **Dutch:** waakzaamheid, oplettendheid
+* **Dutch:** waakzaamheid / vigilantie
 * **Russian:** бдительность (bditel'nost')
-* **Japanese:** 警戒、用心、油断のなさ (keikai, yōjin, yudan no nasa)
-* **Mandarin Chinese:** 警惕、警觉性 (jǐngtì, jǐngjuéxìng)
-* **Korean:** 경계, 방심하지 않음, 각성 (gyeonggye, bangsimhaji aneum, gakseong)
-* **Arabic:** يقظة، حذر، ترقّب (yaqaẓah, ḥadhar, taraqqub)
-* **Hindi:** सतर्कता, चौकसी, जागरूकता (satarktā, cauksī, jāgrūktā)
-* **Swedish:** vaksamhet, uppmärksamhet
-* **Norwegian:** årvåkenhet, vaktsomhet
-* **Danish:** årvågenhed, vagtsomhed
+* **Japanese:** 警戒 (keikai) / 用心深さ
+* **Mandarin Chinese:** 警惕 (jǐngtì) / 警觉
+* **Korean:** 경계 (gyeonggye) / 방심하지 않음
+* **Arabic:** يقظة (yaqaẓah) / حذر
+* **Hindi:** सतर्कता (satarkatā) / चौकसी
+* **Swedish:** vaksamhet
+* **Norwegian:** årvåkenhet
+* **Danish:** årvågenhed
 * **Polish:** czujność
-* **Turkish:** uyanıklık, teyakkuz, dikkat
-* **Greek:** επαγρύπνηση (epagrýpnisi)
-* **Hebrew:** ערנות, דריכות (eranut, derichut)
-* **Latin:** vigilantia, custodia
-* **Esperanto:** vigleco, gardemo
+* **Turkish:** uyanıklık / tetikte olma
+* **Greek:** επαγρύπνηση (epagrýpnēsē)
+* **Hebrew:** עירנות (eranoot) / דריכות
+* **Latin:** vigilantia
+* **Esperanto:** vigleco
 </details>
 
 ### lexomasticon continuum
-(1) [[complacent-slumber]]
-(2) [[culpable-negligence]]
-(4) [[casual-peripheral-glance]]
-(5) [[routine-checkpoint-scan]]
-(7) **vigilance**
-(8) [[meerkat-sentinel-overwatch]]
-(10) [[mackworth-radar-signal-discipline]]
-(11) [[zero-trust-cryptographic-monitoring]]
-(13) [[ceaseless-argus-eyed-watch]]
-(15) [[transcendent-mindful-awareness]]
+* (1) [[slumber]]
+* (2) [[awareness]]
+* (4) **vigilance**
+* (5) [[activism]]
+* (7) [[woke]]
+* (8) [[orthodoxy]]
+* (10) [[dogmatism]]
+* (11) [[zealotry]]
+* (13) [[derangement]]
+* (15) [[mania]]
 
 ### discovery value
-High Cognitive & Ecological Keystone — Links Roman fire-watch sentinels (*Vigiles*) to modern cognitive attention science and cooperative sentinel behaviour in nature.
+Shares Its Root With *Wake* and *Watch* (PIE *Weǵ-*) — Unpacks **vigilance** (from Latin *vigilantia*, attested **c. 1425**), locking **Continuum Seed `(1 of 4)`** for **`[[woke]]`** at position `(4)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** V-Series
+* **Revision State:** Dense Obsidian Unified Format

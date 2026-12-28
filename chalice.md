@@ -1,21 +1,21 @@
 ## chalice
 
-*noun* · (liturgy, metalwork, botany & Latin *calix*) · /ˈtʃæl.ɪs/ · 7 letters · Decorative Arts, Botanical Morphology & Classical Philology / A Large Cup or Goblet, Typically Used for Drinking Wine at the Christian Eucharist — or a Cup-Shaped Flower Corolla · Continuum Seed (1/4 for `vasy`)
+*noun* · (Catholic sacred vessels, Eucharistic liturgy & Latin *calix* "cup/goblet") · /ˈtʃæl.ɪs/ · 7 letters · Catholic Eucharistic Vessels & Sacred Silversmithing / Consecrated Precious-Metal Goblet Holding the Sacramental Wine Consecrated into the Blood of Christ at Mass · Primary Seed
 
 ### etymology
-Borrowed into Middle English (**c. 1300**) from **Old French *calice*** = **"goblet, ceremonial cup"** (from **Latin *calix* (genitive *calicis*)** = *"cup, goblet, drinking vessel"*, cognate with **Ancient Greek *kýlix* (κύλιξ)** = *"wine cup"* < **Proto-Indo-European *kel-*** = *"cup, hollow vessel"*, exact root sibling of **calyx**, **caliche**, and **cylinder**!). Spanning **jewelled medieval goldsmithing**, **Arthurian Grail legend**, and **the cup-shaped calyx cradling a blossom**, **chalice** gleams across seven classical letters!
+Borrowed into Middle English (**c. 1300**, replacing Old English *calic*) via Old French *calice* from **Latin *calix, calicis*** = **"cup, goblet, drinking vessel"** (from PIE *kal-* / *kel-* = *"cup, hollow shell, calyx"*, exact root sibling of botanical **calyx**!). Governed by strict Catholic liturgical rubrics—requiring a non-absorbent bowl (*cuppa*) crafted from noble metal (gold or sterling silver, and if silver or another metal, **heavily gold-plated inside**) and solemnly consecrated by a bishop with Sacred Chrism—**chalice** is the supreme sacred vessel of the Catholic Mass!
 
 ### definitions
-* **Elementary Definition:** (History, Art & Nature) A **7-letter ceremonial-cup word (from Latin *calix* "goblet", cousin to *calyx*) for a tall, graceful drinking cup on a slender stem—or a flower whose petals curve upward together like a delicate little cup**!
-* **Standard Definition:** (Noun) A large cup or goblet, typically used for drinking wine at the Christian Eucharist; (Botany / Poetic) a cup-shaped flower or floral structure.
-* **Advanced Definition:** **Liturgical-art-historical and botanical noun (*chalice*, attested c. 1300 < Old French *calice* < Latin *calix* "cup" < PIE *kel-*) denoting (1) a stemmed liturgical vessel comprising a flared bowl, central knop for secure grip, and broad weighted foot, and (2) by morphological analogy, a cup-shaped floral perianth or *calyx* holding nectar or dew** (*liturgical metalwork, decorative arts & descriptive botany*).
-* **Lexomasticon Definition:** A hammered silver-gilt goblet with a faceted central knop beside a dew-filled white crocus cup—uniting sacred craft and botanical grace in seven Latinate letters.
+* **Elementary Definition:** (Churches, Art & Sacred Objects) A **7-letter Latin-rooted church word (from *calix* "cup", cousin to flower *calyx*!) for the consecrated gold or silver goblet used by a Catholic priest at Mass to hold the Communion wine**!
+* **Standard Definition:** (Noun) A large cup or goblet, typically used for drinking wine; in the Catholic Church, the consecrated precious-metal goblet used to hold the Eucharistic wine.
+* **Advanced Definition:** **Consecrated Eucharistic wine vessel (*chalice*, c. 1300 < OF *calice* < L. *calix* "goblet" < PIE *kel-* "cup/calyx") prescribed by the *General Instruction of the Roman Missal* (§328–330) to be fashioned from solid gold or non-corroding noble metal gilded internally, comprising a broad base, central grip *node* (*nodus*—enabling the priest to hold the vessel securely while keeping thumb and forefinger joined after the Consecration), and non-absorbent *cuppa*** (*Catholic liturgical rubrics, sacred silversmithing & Christian iconography*).
+* **Lexomasticon Definition:** Hammered sterling silver lined with twenty-four-karat gold rising from an octagonal foot through a jewelled node—the sacred vessel lifted high above the *corporal* at the heart of every Mass.
 
 ### usage examples
-* **Historical Usage:** Eighth-century Irish and Anglo-Saxon silversmiths created masterpieces such as the Ardagh *Chalice*, combining spun silver, gold filigree, and enamel bosses.
-* **Commercial Usage:** Silversmiths and liturgical metalworkers hand-raise *chalices* from sheet silver using wooden mallets and steel stakes.
-* **Academic Usage:** Art historians date medieval *chalices* by tracking how the bowl evolved from broad hemispherical proportions to narrower, more conical profiles.
-* **Lexomasticon Usage:** Anchors the stemmed-cup pole of your `vasy` suite at position `(3)` ahead of **[[amphora]]**, **[[urceolate]]**, and **[[contour]]**!
+* **Historical Usage:** Eighth- and ninth-century insular metalwork masterpieces—such as the *Ardagh Chalice* and *Derrynaflan Chalice* in Ireland—exemplify the supreme artistic reverence accorded to the Eucharistic *chalice* in early medieval Catholicism.
+* **Commercial Usage:** Newly ordained Catholic priests traditionally receive a bespoke engraved *chalice* and matching *paten* from their family or home parish to celebrate their First Mass.
+* **Academic Usage:** Art historians trace the *node* (*nodus*) on the stem of medieval *chalices* directly to Roman liturgical rubrics requiring priests to keep thumb and index finger touching after handling the consecrated Host.
+* **Lexomasticon Usage:** Anchors your Catholic Eucharistic-vessels and sanctuary-linens suite at central fulcrum `(7)` ahead of its 4 continuum seeds (**paten**, **corporal**, **thurible**, **cruet**)!
 
 ### pronunciation
 * **Phonetic:** CHAL-iss
@@ -24,31 +24,31 @@ Borrowed into Middle English (**c. 1300**) from **Old French *calice*** = **"gob
 * **Primary Stress:** First syllable (CHAL)
 
 ### lexical family
-* **Root:** PIE *kel-* (cup, hollow vessel) → Latin *calix* → Old French *calice* → *chalice* (c. 1300)
-* **Family Group:** [[vasy]], [[amphora]], [[urceolate]], [[contour]], [[vessel]]
-* **Related Entries:** [[calyx]], [[goblet]], [[kylix]], [[grail]], [[cup]]
-* **Family Theme:** Vessel geometry, botanical forms, and classical ceramic contours (*chalice*).
+* **Root:** PIE *kel-* (cup/shell) → Latin *calix, calicis* (cup/goblet) → Old French *calice* → *chalice* (c. 1300)
+* **Family Group:** [[paten]], [[corporal]], [[thurible]], [[cruet]], [[ciborium]]
+* **Related Entries:** [[calyx]], [[eucharist]], [[purificator]], [[pall]], [[altar]]
+* **Family Theme:** Catholic Eucharistic sacred vessels, altar linens, and incense implements (*chalice*).
 
 ### rhyming words
 * **Exact Rhymes:** (in -alice) Alice, malice, palace
-* **Near Rhymes:** callous, phallus, ballast, trellis
+* **Near Rhymes:** callous, Dallas, phallus
 
 ### synonyms
-goblet, cup, kylix, grail, beaker, loving cup
+Eucharistic cup, sacred goblet, calix (Latin), grail (Arthurian literary parallel)
 
 ### antonyms
-platter, salver, trencher, slab
+ciborium (covered Host bowl), paten (bread plate), secular goblet
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Reverent Craftsmanship, Ceremonial Dignity, Balanced Proportion, Aesthetic Devotion
-* **Associated Archetypes:** Medieval Silversmith Raising a Stemmed Goblet on a Planishing Anvil, Botanist Sketching a Dew-Filled Tulip *Chalice* at Dawn, Museum Curator Studying Eighth-Century Insular Metalwork
+* **Associated Traits:** Sacred Reverence, Noble Craftsmanship, Consecrated Purpose, Focused Devotion
+* **Associated Archetypes:** Newly Ordained Priest Lifting His First *Chalice* at Mass, Eighth-Century Irish Goldsmith Setting Cloisonné Enamel onto the Ardagh *Chalice*, Sacristan Drying the Gold-Lined *Cuppa* with a Linen Purificator
 
 ### search matches
-chalice etymology Old French calice Latin calix calyx Ardagh Chalice
+chalice Catholic Mass etymology Latin calix node paten consecration
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (C-H-A-L-I-C-E)
@@ -68,43 +68,42 @@ chalice etymology Old French calice Latin calix calyx Ardagh Chalice
 
 * **Spanish:** cáliz
 * **French:** calice
-* **German:** Kelch
+* **German:** Kelch / Messkelch
 * **Italian:** calice
 * **Portuguese:** cálice
 * **Dutch:** kelk / miskelk
-* **Russian:** потир (potir) / чаша (chasha)
-* **Japanese:** 聖杯 (seihai) / 高脚杯
-* **Mandarin Chinese:** 圣杯 (shèngbēi) / 高脚杯
-* **Korean:** 성배 (seongbae) / 잔
-* **Arabic:** كَأْس مُقَدَّسَة (kaʾs muqaddasah) / قدح
-* **Hindi:** चषक (caṣaka) / प्याला
-* **Swedish:** kalk / bägare
-* **Norwegian:** kalk / beger
-* **Danish:** kalk / bæger
-* **Polish:** kielich
-* **Turkish:** kadeh / kutsal kase
-* **Greek:** δισκοπότηρο (diskopótiro) / κύλικα
-* **Hebrew:** גביע (gavi'a)
+* **Russian:** потир (potir) / чаша
+* **Japanese:** 聖杯 (seihai) / カリス
+* **Mandarin Chinese:** 圣爵 (shèngjué) / 圣杯
+* **Korean:** 성작 (seongjak)
+* **Arabic:** كأس القربان (kaʾs al-qurbān) / الكأس المقدسة
+* **Hindi:** पवित्र प्याला (चैलिस)
+* **Swedish:** kalk / nattvardskalk
+* **Norwegian:** kalk / nattverdskalk
+* **Danish:** kalk / alterkalk
+* **Polish:** kielich (mszalny)
+* **Turkish:** kutsal kadeh (kalis)
+* **Greek:** άγιο ποτήριο (ágio potírio)
+* **Hebrew:** גביע הקודש (גביע המיסה)
 * **Latin:** calix
 * **Esperanto:** kaliko
 </details>
 
 ### lexomasticon continuum
-* (1) [[vessel]]
-* (3) **chalice**
-* (5) [[amphora]]
-* (7) **[[vasy]]**
-* (9) [[urceolate]]
-* (11) [[contour]]
-* (13) [[silhouette]]
-* (14) [[ceramics]]
-* (15) [[symmetry]]
+* (1) [[cruet]]
+* (3) [[corporal]]
+* (5) [[paten]]
+* (7) **chalice**
+* (9) [[thurible]]
+* (11) [[ciborium]]
+* (13) [[eucharist]]
+* (15) [[liturgy]]
 
 ### discovery value
-Seven-Letter Doublet of *Calyx* (`Continuum Seed 1/4 for vasy`, attested **c. 1300**) — Unpacks **chalice** (from Latin *calix* "cup", bridging liturgical metalwork and cup-shaped blossoms), locking **position `(3)`**!
+1300 Sacred Goblet Rooted in Latin *Calix* (Botanical Sibling of *Calyx*!) — Unpacks **chalice**, locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational (1/4 for `vasy`)
+* **Entry Status:** Primary Seed Operational
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format

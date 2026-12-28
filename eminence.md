@@ -1,61 +1,61 @@
 ## eminence
 
-noun · /ˈɛm.ɪ.nəns/ · 8 letters · Ethics, Geography & History / Fame, Distinguished Superiority & Rising Height · Continuum Seed
+*noun* · (topography, ecclesiastical titles, prestige & Latin *ēminentia*) · /ˈem.ɪ.nəns/ · 8 letters · Topography, Social Honour & Classical Philology / Fame or Recognised Superiority Within a Particular Sphere — or a Piece of Rising Ground · Continuum Seed (4/4 for `vauntage`)
 
 ### etymology
-Borrowed in the early 15th century via Old French *éminence* from Classical Latin *ēminentia* ("prominence, projection, excellence, distinction"), derived from Latin *ēminēre* ("to stand out, project, tower above, be prominent", formed from *ex-* "out, forth" + *minēre* "to jut, project, overhang", root *men-* "to project, stand out", cognate with *eminent*, *prominent*, *imminent*, *mount*, *mountain*, and *menace* — literally **"towering forth like a mountain peak"**!). Designates both **fame, high rank, and recognized superiority within a field or profession** (*scientific eminence*) and **a piece of rising ground or prominent hill**—completing your seven-word positive noun summit (**exaltation**, **dignity**, **majesty**, **nobility**, **pride**, **elevation**, **eminence**)!
+Borrowed into Middle English (**c. 1425**) from **Old French *eminence*** and **Latin *ēminentia*** = **"prominence, projection, excellence, distinction"** (derived from **Latin *ēminēns* (genitive *ēminentis*)** = *"standing out, projecting, towering above"*, present participle of ***ēminēre*** = *"to stand out, project, rise above"*, combining ***ex-*** = *"out, upward"* + ***minēre*** = *"to jut, project, overhang"* < **Proto-Indo-European *men-*** = *"to project, tower"*, exact root sibling of **eminent**, **prominent**, **imminent**, **mount**, **mountain**, and **menace**!). Uniting **a physical sunlit hill rising above a plain** with **hard-won intellectual or artistic distinction**, **eminence** crowns our `vauntage` continuum in eight luminous letters!
 
 ### definitions
-* **Elementary Definition:** (Ethics, History & Geography) **High fame, respect, and distinguished achievement** in a field (such as a scientist or artist of great eminence)—as well as a **high piece of rising ground or hill**, and the traditional title *Your Eminence* for a Catholic cardinal.
-* **Standard Definition:** Fame or recognized superiority, especially within a particular sphere or profession; a piece of rising ground; (capitalized, *His/Your Eminence*) a title of honour given to a cardinal.
-* **Advanced Definition:** A classical topographic-axiological noun (*Latin ēminentia* from *minēre* = "to jut/tower forth", sharing PIE *men-* with *mountain*!), linking physical promontory height with hard-won intellectual, artistic, or moral distinction—standing directly opposite **ignominy** ("loss of good name") and **obscurity**.
-* **Lexomasticon Definition:** A sunlit granite promontory rising clear above a valley mist—naming distinguished renown and towering excellence in eight luminous letters.
+* **Elementary Definition:** (Geography, Achievement & Words) An **8-letter standing-tall word (from Latin *eminere* "to rise or stand out", cousin to *mountain* and *prominent*) for a gentle hill or high ridge rising above flat land—or great respect earned by someone who is brilliant at their work**!
+* **Standard Definition:** (Noun) Fame or recognised superiority, especially within a particular sphere or profession; a piece of rising ground; (Title, *His/Your Eminence*) a title of honour given to a cardinal of the Roman Catholic Church.
+* **Advanced Definition:** **Topographical, sociological, and honorific noun (*eminence*, attested c. 1425 < Latin *ēminentia* < *ēminēre* "to project/rise above" < PIE *men-* "to tower") denoting (1) a natural topographic elevation or commanding ridge affording panoramic observation, (2) peer-recognised intellectual, scientific, or artistic distinction (*meritocratic eminence*), and (3) the formal ecclesiastical style conferred on Roman Catholic cardinals since Pope Urban VIII's decree of 1630** (*physical geography, sociology of science & ecclesiastical protocol*).
+* **Lexomasticon Definition:** A sunlit limestone ridge rising cleanly above misty eucalyptus valleys beside a laurel-engraved medal of scholarly distinction—uniting high ground and earned renown in eight Latin letters.
 
 ### usage examples
-* **Historical Usage:** In 1630, Pope Urban VIII bestowed the official honorific style *"His Eminence"* (*Eminentissimus*) upon cardinals of the Roman Catholic Church, while Enlightenment academies praised the intellectual *eminence* of Newton and Linnaeus.
-* **Commercial Usage:** Universities, research institutes, and literary prizes celebrate scholars of international *eminence*.
-* **Academic Usage:** Etymologists note the vivid geological root inside **eminence**: it shares Indo-European *men-* ("to project/jut out") with **mountain** and **prominent**—so an *eminent* person literally "towers like a mountain peak"!
-* **Lexomasticon Usage:** Within the continuum of dignity and abjection, eminence crowns Items **70–76** (**exaltation**, **dignity**, **majesty**, **nobility**, **pride**, **elevation**, **eminence**) directly opposite **ignominy** and **degradation**!
+* **Historical Usage:** Eighteenth-century military surveyors routinely sited signal beacons and artillery batteries on the highest natural *eminence* overlooking a harbour.
+* **Commercial Usage:** Universities, research institutes, and symphony orchestras recruit scholars and conductors of international *eminence* to mentor emerging talent.
+* **Academic Usage:** Sociologist Robert K. Merton examined how scientific *eminence* accumulates over a career through peer recognition and citation networks.
+* **Lexomasticon Usage:** Completes your strategic-elevation, edge, and commanding-perspective suite at position `(11)` alongside **[[vauntage]]** and **[[ascendancy]]**!
 
 ### pronunciation
-* **Phonetic:** EM-i-nuhns
-* **IPA:** /ˈɛm.ɪ.nəns/
+* **Phonetic:** EM-uh-nuhns
+* **IPA:** /ˈem.ɪ.nəns/ (Australian / British)
 * **Syllables:** em-i-nence (3 syllables)
 * **Primary Stress:** First syllable (EM)
 
 ### lexical family
-* **Root:** PIE *men-* (to project, stand out) → Latin *minēre* → *ēminēre* (to tower forth) → Classical Latin *ēminentia* [cognate with *mountain* & *prominent*]
-* **Family Group:** [[eminent]], [[eminently]], [[prominence]], [[imminence]], [[mountain]]
-* **Related Entries:** [[elevation]], [[exaltation]], [[majesty]], [[nobility]], [[dignity]], [[ignominy]], [[the-shorthand-peaks]]
-* **Family Theme:** Fame, recognized superiority, distinguished rank, and rising ground (*Latin ēminentia* = "towering forth").
+* **Root:** PIE *men-* (to project, tower) → Latin *minēre* → *ēminēre* (to stand out) → *ēminentia* → *eminence* (c. 1425)
+* **Family Group:** [[vauntage]], [[vantage]], [[leverage]], [[ascendancy]], [[supremacy]]
+* **Related Entries:** [[eminent]], [[prominence]], [[mountain]], [[ridge]], [[distinction]]
+* **Family Theme:** Commanding high ground, strategic edge, and elevated perspective (*eminence*).
 
 ### rhyming words
-* **Exact Rhymes:** imminence, prominence, pre-eminence
-* **Near Rhymes:** permanence, reverence, innocence, resonance
+* **Exact Rhymes:** (in -eminence) pre-eminence
+* **Near Rhymes:** imminence, prominence, permanence, reverence, excellence
 
 ### synonyms
-distinction, renown, prestige, prominence, stature, greatness, superiority, celebrity, high ground
+distinction, renown, prestige, prominence, stature, greatness, hill, ridge, elevation
 
 ### antonyms
-ignominy, obscurity, insignificance, degradation, infamy, mediocrity, lowliness
+obscurity, mediocrity, valley, depression, insignificance, lowliness
 
 ### homophones / homonyms
-* **Homophones:** imminence (impending closeness in time—a classic usage pair: *eminence* = fame/height vs. *imminence* = about to happen!)
-* **Homonyms:** Eminence (ecclesiastical title: *His/Your Eminence*, formal style for a cardinal)
+* **Homophones:** *imminence* (in rapid speech, though distinct in careful articulation: /ˈem.ɪ.nəns/ vs. /ˈɪm.ɪ.nəns/)
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Distinguished Mastery, Towering Renown, Earned Prestige, Promontory Vision
-* **Associated Archetypes:** Sir Isaac Newton at the Royal Society, The Master Scholar, The Granite Promontory
+* **Associated Traits:** Earned Mastery, Dignified Authority, Generous Mentorship, Elevated Perspective
+* **Associated Archetypes:** Surveyor Setting a Theodolite atop a Commanding Limestone Ridge, Scientist of International Renown Mentoring Young Researchers, Cardinal Receiving Diplomatic Envoys Beneath Vaulted Frescoes
 
 ### search matches
-eminence, fame recognized superiority rising ground Latin eminentia mountain etymology
+eminence etymology Latin eminentia eminere mountain Robert Merton Urban VIII
 
 ### word-game metadata
-* **Scrabble Score:** 12 points
+* **Scrabble Score:** 12 points (E-M-I-N-E-N-C-E)
 * **Letter Count:** 8
 * **Unique Letters:** 5 (c, e, i, m, n)
-* **Letter Breakdown:** E(3), N(2), M(1), I(1), C(1)
-* **Anagrams:** None (exact 8-letter)
+* **Letter Breakdown:** E(3), M(1), I(1), N(2), C(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,45 @@ eminence, fame recognized superiority rising ground Latin eminentia mountain ety
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** eminencia / distinción / prominencia
-* **French:** éminence / distinction / hauteur
-* **German:** Eminenz / Berühmtheit / Anhöhe / Rang
-* **Italian:** eminenza / distinzione / altura
-* **Portuguese:** eminência / distinção / elevação
-* **Dutch:** eminentie / aanzien / hoogte
-* **Russian:** величие / выдающееся положение / возвышенность (velichiye / vozvyshennost)
-* **Japanese:** 卓越・名声・高名・高台・猊下（エミネンス） (takuetsu / meisei / takadai)
-* **Mandarin Chinese:** 卓越 / 显赫 / 声望 / 高地 (zhuóyuè / xiǎnhè / shēngwàng)
-* **Korean:** 탁월함 / 저명함 / 명성 / 고지 (tagwolham / jeomyeongham)
-* **Arabic:** سُموّ / رفعة / مكانة مرموقة / مرتفع (sumuww / rifʿah)
-* **Hindi:** प्रतिष्ठा / उत्कृष्टता / उच्चता / ऊँचा स्थान (pratiṣṭhā / utkṛṣṭatā)
-* **Swedish:** eminens / berömmelse / höjd
-* **Norwegian:** eminens / berømmelse / høyde
-* **Danish:** eminens / berømmelse / høj
-* **Polish:** eminencja / znakomitość / wzniesienie
-* **Turkish:** seçkinlik / üstünlük / ün / tepe
-* **Greek:** εξοχότητα / υπεροχή / ύψωμα (exochótita / yperochí)
-* **Hebrew:** רוממות / מצוינות / מעלה (romemut / metzuyanut)
-* **Latin:** eminentia / praestantia
-* **Esperanto:** eminenteco / fameco / altaĵo
+* **Spanish:** eminencia / elevación
+* **French:** éminence / hauteur
+* **German:** Eminenz / Anhöhe / Berühmtheit
+* **Italian:** eminenza / altura
+* **Portuguese:** eminência / elevação
+* **Dutch:** eminentie / hoogte / aanzien
+* **Russian:** возвышенность (vozvyshennost') / выдающееся положение / преосвященство
+* **Japanese:** 卓越 (takuetsu) / 高台 (takadai) / 猊下
+* **Mandarin Chinese:** 卓越 (zhuóyuè) / 高地 (gāodì) / 阁下
+* **Korean:** 탁월함 (tagwolham) / 고지 (goji) / 추기경 전하
+* **Arabic:** سُمُوّ (sumuww) / رُبْوة (rubwah) / نيافة
+* **Hindi:** विशिष्टता (viśiṣṭatā) / ऊँचा स्थान / परमश्रेष्ठ
+* **Swedish:** eminens / höjd / ryktbarhet
+* **Norwegian:** eminense / høyde / berømmelse
+* **Danish:** eminens / høj / berømmelse
+* **Polish:** eminencja / wzniesienie / znakomitość
+* **Turkish:** yücelik / tepe / saygınlık
+* **Greek:** εξοχότητα (exochótita) / ύψωμα
+* **Hebrew:** רוממות (romemut) / גבעה נישאת
+* **Latin:** ēminentia / collis
+* **Esperanto:** eminenteco / altaĵo
 </details>
 
 ### lexomasticon continuum
-(1) [[obscure-ignominy-and-disgrace]]
-(2) [[modest-anonymous-craftsmanship]]
-(4) [[quiet-self-respecting-dignity]]
-(5) [[noble-elevation-and-integrity]]
-(7) **eminence**
-(8) [[royal-society-newtonian-distinction]]
-(10) [[sovereign-majesty-and-renown]]
-(11) [[the-shorthand-peaks-granite-promontory]]
-(13) [[transcendent-exaltation-and-glory]]
-(15) [[immortal-pantheon-of-human-excellence]]
+* (1) [[foothold]]
+* (3) [[vantage]]
+* (5) [[leverage]]
+* (7) **[[vauntage]]**
+* (9) [[ascendancy]]
+* (11) **eminence**
+* (13) [[supremacy]]
+* (14) [[panopticon]]
+* (15) [[omniscience]]
 
 ### discovery value
-High Etymological & Usage Precision — Connects **eminence** directly to **mountain** via PIE *men-* ("to project/tower forth"), highlights the classic distinction between **eminence** (distinction/height) and **imminence** (impending closeness), and completes your 7-word positive noun summit!
+Eight-Letter Topographical & Prestige Noun & Final Continuum Seed (4/4 for `vauntage`, 12 Scrabble points) — Unpacks **eminence** (attested **c. 1425** from Latin *ēminēre* "to stand out/tower"), sealing **position `(11)`** to complete the `vauntage` suite!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational (4/4 for `vauntage`)
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format

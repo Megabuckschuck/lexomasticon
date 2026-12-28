@@ -1,21 +1,21 @@
 ## burlesque
 
-noun, adjective & verb (literature, theatre, satire & Italian *burlesco*) · /bɜːˈlesk/ · 9 letters · Literary Satire, Theatre History & Romance Philology / An Absurd or Comically Exaggerated Imitation of Something Serious; a Parody — or a Theatrical Variety Entertainment · Continuum Seed (2/4 for `vaudeville`)
+noun, adjective & verb (theatre, music, literature & Italian *burlesco*) · /bɜːˈlesk/ · 9 letters · Theatre History, Literary Parody, Music & Romance Philology / An Absurd or Comically Exaggerated Imitation of Something, Especially in a Literary or Dramatic Work — Genre of Molière's *Mamamouchi* Ceremony · Continuum Seed (4/4 for `mamamouchi`)
 
 ### etymology
-Borrowed into English (**1656**, in literary criticism and mock-heroic poetry) from **French *burlesque*** = **"comic, droll, ludicrous, mock-serious"** (borrowed from **Italian *burlesco*** = *"ludicrous, mocking, jesting"*, derived from **Italian *burla*** = *"joke, jest, trick, mockery"*, likely from **Late Latin *būrra*** = *"shaggy cloth, tuft of wool, trifle, nonsense"*, exact root sibling of **burlap**, **burl**, and **bourrée**!). Beginning as **witty literary parody that dressed trivial subjects in grand heroic style (or deflated pompous tragedy into everyday comedy)** before entering Victorian and American variety theatre, **burlesque** sparkles across nine letters!
+Borrowed into English (**1650s**, via **French *burlesque***) from **Italian *burlesco*** = **"mocking, comic, ludicrous, jocular"** (derived from **Italian *burla*** = *"joke, jest, mockery, trick"* < **Late Latin *būrra*** = *"shaggy garment, flock of wool, trifle, nonsense"* < **Proto-Indo-European *bʰer-*** = *"to bristle, project"* or expressive Mediterranean root, exact root sibling of **burl** [knot in wood/wool] and **Spanish *burla*** = *"mockery/jest"*!). Naming **the exact comic-parodic mode of Molière's *mamamouchi* ceremony, John Gay's *The Beggar's Opera*, and Gilbert & Sullivan's Savoy operas**, **burlesque** crowns our `mamamouchi` continuum in nine playful letters!
 
 ### definitions
-* **Elementary Definition:** (Literature, Comedy & Theatre) A **9-letter playful-parody word (from Italian *burla* "joke or trick") for a funny exaggeration or spoof that pokes gentle fun at serious stories, songs, or styles by making them silly and over-the-top**!
-* **Standard Definition:** (Noun) An absurd or comically exaggerated imitation of something, especially in a literary or dramatic work; a parody; a variety show featuring topical comedy, music, and dance; (Adjective) characterized by ridiculous exaggeration; (Verb) to cause to appear absurd by parodying or caricaturing.
-* **Advanced Definition:** **Literary-critical and theatre-historical noun, adjective, and verb (*burlesque*, attested 1656 < French *burlesque* < Italian *burlesco* < *burla* "jest/mockery") denoting (1) high or low literary parody (*mock-heroic* vs. *travesty*) that subverts classical decorum by mismatching elevated diction and lowly subject matter, and (2) nineteenth-century Anglo-American musical-comedic stage extravaganza featuring topical satire and ensemble choreography** (*literary theory, satire studies & nineteenth-century theatre history*).
-* **Lexomasticon Definition:** A gilded tragedy mask tilted playfully beside a feather fan and a mock-heroic quill pen—capturing comic parody and theatrical satire in nine Italianate letters.
+* **Elementary Definition:** (Theatre, Stories & Humour) A **9-letter playful-parody word (from Italian *burla* "joke or playful trick", cousin to *burl*) for a funny, over-the-top imitation that pokes gentle fun at serious ceremonies, heroic stories, or pompous people by exaggerating them until everyone laughs**!
+* **Standard Definition:** (Noun) An absurd or comically exaggerated imitation of something, especially in a literary or dramatic work; a parody; (Historical Variety Theatre) a variety show featuring comedy sketches, music, and dance; (Adjective) constituting or relating to burlesque; (Verb) to parody or caricature in a comic or exaggerated manner.
+* **Advanced Definition:** **Dramatic-generic, literary-parodic, and music-theatrical noun/adjective/verb (*burlesque*, attested 1650s < French *burlesque* < Italian *burlesco* < *burla* "jest") denoting high-contrast comic inversion—either *high burlesque* (treating trivial subjects in lofty epic style, as in Alexander Pope's *The Rape of the Lock*) or *low burlesque* (deflating solemn ritual or heroic themes through slapstick and mock-ceremony, exemplified by Molière's *mamamouchi* investiture, Samuel Butler's *Hudibras*, John Gay's *The Beggar's Opera*, and W. S. Gilbert's Victorian comic operas)** (*comparative literary parody, theatre history & comic aesthetics*).
+* **Lexomasticon Definition:** A nineteenth-century gilded theatre proscenium arch framing a smiling comedy mask holding a tiny cardboard crown beside a bassoon and a plumed quill—crowning playful theatrical parody in nine Italo-French letters.
 
 ### usage examples
-* **Historical Usage:** Samuel Butler's *Hudibras* (1663) and John Gay's *The Beggar's Opera* (1728) established *burlesque* satire as a razor-sharp weapon of English literary wit.
-* **Commercial Usage:** Victorian London theatres staged hugely popular musical *burlesques* that parodied grand Italian operas with puns, topical songs, and lively dances.
-* **Academic Usage:** Literary theorists distinguish *high burlesque* (treating a trivial subject in epic style, like Pope's *The Rape of the Lock*) from *low burlesque* (treating a solemn myth in colloquial slang).
-* **Lexomasticon Usage:** Anchors the satirical-parody station of your `vaudeville` suite at position `(5)` directly beside **[[vaudeville]]**!
+* **Theatre-History Usage:** The mock-Turkish *mamamouchi* investiture in Molière's *Le Bourgeois gentilhomme* is one of European theatre's finest examples of musical *burlesque*.
+* **Literary Usage:** Critics distinguish *high burlesque*—like Alexander Pope's *The Rape of the Lock*, which describes a stolen lock of hair in Homeric epic style—from *low burlesque*.
+* **Etymological Usage:** Language historians trace *burlesque* to Italian *burla* ("a playful joke"), which ultimately goes back to Late Latin *būrra* ("a tuft of wool" or "a trifle").
+* **Lexomasticon Usage:** Completes your theatrical satire, mock pageantry, and status-seeking folly suite at position `(9)` alongside **[[mamamouchi]]** and **[[charlatan]]**!
 
 ### pronunciation
 * **Phonetic:** bur-LESK
@@ -24,31 +24,31 @@ Borrowed into English (**1656**, in literary criticism and mock-heroic poetry) f
 * **Primary Stress:** Second syllable (LESK)
 
 ### lexical family
-* **Root:** Late Latin *būrra* (wool tuft, trifle) → Italian *burla* (jest) → *burlesco* → French *burlesque* → *burlesque* (1656)
-* **Family Group:** [[vaudeville]], [[cabaret]], [[pantomime]], [[slapstick]], [[parody]]
-* **Related Entries:** [[satire]], [[caricature]], [[travesty]], [[lampoon]], [[mock-heroic]]
-* **Family Theme:** Variety stagecraft, satirical song, and live theatrical entertainment (*burlesque*).
+* **Root:** Late Latin *būrra* (tuft of wool/trifle) → Italian *burla* (joke/mockery) → *burlesco* → French *burlesque* → *burlesque* (1650s)
+* **Family Group:** [[mamamouchi]], [[parvenu]], [[grandiloquent]], [[charlatan]], [[satire]]
+* **Related Entries:** [[parody]], [[farce]], [[travesty]], [[caricature]], [[lampoon]]
+* **Family Theme:** Theatrical satire, mock pageantry, and status-seeking folly (*burlesque*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -esque) arabesque, Dantesque, grotesque, Kafkaesque, picturesque, Romanesque, statuesque
-* **Near Rhymes:** desk, grotesque
+* **Exact Rhymes:** (in -esque) arabesque, grotesque, Kafkaesque, picturesque, Romanesque, statuesque
+* **Near Rhymes:** desk, fresco (near), grotesque
 
 ### synonyms
-parody, caricature, satire, travesty, lampoon, spoof, farce, send-up
+parody, travesty, caricature, farce, satire, lampoon, spoof, mockery
 
 ### antonyms
-eulogy, panegyric, tragedy, solemnity, homage (serious)
+tragedy, solemnity, panegyric, eulogy, earnestness
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Playful Irreverence, Subversive Wit, Sharp Eye for Pretension, Theatrical Exuberance
-* **Associated Archetypes:** Eighteenth-Century Satirist Deflating Pompous Epics with Mock-Heroic Couplets, Victorian Stage Comedian Spoofing Grand Opera in Rhyme, Contemporary Neo-Burlesque Performer Blending Costume Craft and Satire
+* **Associated Traits:** Playful Wit, Deflating Pomposity, Joyful Irreverence, Comic Timing
+* **Associated Archetypes:** Molière and Lully Staging the *Mamamouchi* *Burlesque* Finale in 1670, Alexander Pope Penning *The Rape of the Lock* in Twickenham, W. S. Gilbert Crafting Musical *Burlesques* of Victorian pomposity
 
 ### search matches
-burlesque etymology Italian burla burlesco John Gay Beggar's Opera satire
+burlesque etymology Italian burlesco burla Late Latin burra Moliere Pope parody
 
 ### word-game metadata
 * **Scrabble Score:** 20 points (B-U-R-L-E-S-Q-U-E)
@@ -66,45 +66,45 @@ burlesque etymology Italian burla burlesco John Gay Beggar's Opera satire
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** burlesco / parodia teatral
+* **Spanish:** burlesco / parodia burlesca
 * **French:** burlesque
-* **German:** Burleske / Possenspiel
-* **Italian:** burlesco / burlesque
-* **Portuguese:** burlesco / paródia
-* **Dutch:** burleske / klucht
+* **German:** Burleske / burlesk / Posse
+* **Italian:** burlesco / farsa burlesca
+* **Portuguese:** burlesco
+* **Dutch:** burlesk / kluchtig
 * **Russian:** бурлеск (burlesk) / пародия
-* **Japanese:** バーレスク (bāresuku) / 滑稽劇 (kokkeigeki)
-* **Mandarin Chinese:** 滑稽戏 (huájīxì) / 讽刺模仿
-* **Korean:** 벌레스크 (beolleseukeu) / 풍자극
-* **Arabic:** مَهْزَلة ساخرة (mahzalah sākhirah) / بورليسك
-* **Hindi:** प्रहसन (prahasana) / व्यंग्य-नाटिका
-* **Swedish:** burlesk / spex
-* **Norwegian:** burlesk / farse
-* **Danish:** burlesk / farce
-* **Polish:** burleska
-* **Turkish:** burlesk / güldürü
-* **Greek:** μπουρλέσκ (bourlésk) / παρωδία
-* **Hebrew:** בורלסקה (burleskah) / פרודיה
-* **Latin:** satira lūdicra / mīmus
-* **Esperanto:** burleskaĵo / parodio
+* **Japanese:** バーレスク / 滑稽な風刺劇
+* **Mandarin Chinese:** 滑稽戏 (huájīxì) / 讽刺模仿剧
+* **Korean:** 벌레스크 / 풍자희극
+* **Arabic:** مَهْزَلة ساخِرة (mahzalah sākhirah) / مُحاكاة هَزْليّة
+* **Hindi:** प्रहसन (prahasana) / हास्य-व्यंग्य नाटक
+* **Swedish:** burlesk / parodi
+* **Norwegian:** burlesk / parodi
+* **Danish:** burlesk / parodi
+* **Polish:** burleska / krotochwila
+* **Turkish:** burlesk / taşlama güldürüsü
+* **Greek:** μπουρλέσκ / κωμική παρωδία
+* **Hebrew:** בורלסקה / פרודיה קומית
+* **Latin:** lūdicrus / mīmus
+* **Esperanto:** burlesko / parodio
 </details>
 
 ### lexomasticon continuum
-* (1) [[ballad]]
-* (3) [[cabaret]]
-* (5) **burlesque**
-* (7) **[[vaudeville]]**
-* (9) [[pantomime]]
-* (11) [[slapstick]]
+* (1) [[parvenu]]
+* (3) [[grandiloquent]]
+* (5) [[charlatan]]
+* (7) **[[mamamouchi]]**
+* (9) **burlesque**
+* (11) [[satire]]
 * (13) [[farce]]
-* (14) [[revue]]
-* (15) [[theatricality]]
+* (14) [[antonomasia]]
+* (15) [[pompous]]
 
 ### discovery value
-Q-Bearing Nine-Letter Satire Noun (`Continuum Seed 2/4 for vaudeville`, 20 Scrabble points) — Unpacks **burlesque** (attested **1656** from Italian *burla* "jest"), locking **position `(5)`** directly beside `vaudeville`!
+Nine-Letter Q-Bearing Theatre & Parody Noun/Adjective/Verb & Final Continuum Seed (4/4 for `mamamouchi`, attested **1650s**, 20 Scrabble points) — Unpacks **burlesque** (from Italian *burla* "playful joke", the exact dramatic genre of Molière's *mamamouchi* ceremony), sealing **position `(9)`** to complete Batch 4/17 (`mamamouchi`)!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational (2/4 for `vaudeville`)
+* **Entry Status:** Continuum Seed Operational (4/4 for `mamamouchi`)
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format

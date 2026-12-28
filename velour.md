@@ -1,63 +1,61 @@
 ## velour
 
-*noun* · (textiles, fashion, upholstery, theatrical curtains & French *velours*) · /vəˈlʊə/ · 6 letters · Textiles, Fashion & Romance Philology / A Plush, Knitted or Woven Fabric Resembling Velvet, With a Soft, Dense Cut Pile Made From Cotton, Wool, or Synthetic Fibres · Primary Seed
+*noun* · (plush cut-pile velvet-like fabric, *raise-velvet* French & Latin *villus* sibling) · /vəˈlʊər/ · 6 letters · Textile History, Fashion & Romance Philology / Plush Woven or Knitted Fabric Resembling Velvet — Direct French & Latin *Villus* Root Sibling of *Raise-Velvet* · Continuum Seed (1 of 4 for raise-velvet)
 
 ### etymology
-*(Note: Preceding list items `velodyne` (a proprietary acoustic-feedback subwoofer trademark/device) and `velometer` (an anemometer/airspeed gauge already covered via the `velocimeter` suite) are bypassed per your IED/lexicon guardrails so we advance directly to `velour`.)*
-
-Borrowed into English (**attested c. 1700** in London drapery and tailoring ledgers) from **French *velours*** = **"velvet, plush pile fabric"** (altered from **Old French *velous*** = *"velvet, hairy, shaggy"*, inherited from **Latin *villōsus*** = *"shaggy, hairy, woolly, tufted"*, derived from **Latin *villus*** = *"shaggy hair, tuft of wool, nap of cloth"*, rooted in **Proto-Indo-European *h₂welh₁-*** = *"wool, hair"*, exact root sibling of **velvet**, **wool**, **villus**, **velutinous**, **velveret**, and **velvetine**!). Combining **velvet's lush tactile softness** with **the flexible stretch of knitted construction**, **velour** bridges luxurious textile craft and everyday comfort!
+Borrowed into English in the **early 18th century** (attested **1700s**, also spelled **velours**) directly from **French *velours*** = **"velvet, plush pile fabric"**—altered from **Old French *velous*** = *"shaggy, hairy, velvety"*, derived directly from **Classical Latin *villōsus*** = *"shaggy, hairy, covered with soft nap"*, from **Classical Latin *villus*** = *"shaggy hair, tuft of wool, soft nap of cloth"* (exact root sibling of **raise-velvet**, **velvet**, **velveteen**, **villous**, and **villi**!). Pairing **plush French *velour*** directly with **raise-velvet**, **velour** launches **raise-velvet**'s continuum!
 
 ### definitions
-* **Elementary Definition:** (Clothes, Fabrics & Touch) A **6-letter fabric-and-touch word (from French *velours* "velvet", derived from Latin *villus* "soft wool or hair", cousin to *velvet* and *wool*) for a super-soft, fuzzy, plush fabric—often stretchy like a cosy tracksuit or rich like heavy theatre curtains—that feels warm and velvety when you stroke it**!
-* **Standard Definition:** (Noun; also spelled *velours*) A plush woven or knitted fabric resembling velvet, typically made from cotton or synthetic fibres and having a soft, dense cut pile.
-* **Advanced Definition:** **Textile-engineering and decorative-arts loanword (*velour*, English c. 1700 < French *velours* < Old French *velous* < Latin *villōsus* "shaggy/tufted" < *villus* "tuft of wool/nap" < PIE *h₂welh₁-* "wool") denoting a cut-pile textile distinguished technologically from traditional warp-pile *velvet* by its frequent manufacture on circular weft-knitting machines (shearing loop-knit terry floats to yield an elastic, drapeable plush surface) as well as heavy woven woollen/cotton *stage velours* prized in acoustic theatre drapery for broadband high-frequency sound absorption** (*textile manufacturing, acoustic architecture & fashion history*).
-* **Lexomasticon Definition:** Heavy crimson cotton-stage *velour* curtains gathered in deep acoustic folds beside a walnut-mounted sample card of brushed emerald *velour* swatches—capturing plush tactile warmth in six PIE *h₂welh₁-* letters.
+* **Elementary Definition:** (Fabrics, Clothes & Words) A **6-letter super-soft-cloth word (pronounced *vuh-LOOR*, from French *velours* and Latin *villus* "soft nap", exact twin to *velvet* and *raise-velvet*!)** for a cosy, plush, velvety fabric used for jackets, theatre curtains, and snuggly blankets**!**
+* **Standard Definition:** (Noun) A plush woven or knitted fabric resembling velvet (made of cotton, silk, wool, or synthetic fibres).
+* **Advanced Definition:** **Cut-pile textile-engineering noun (*velour*, variant *velours*, attested 1700s < French *velours* "velvet" < Old French *velous* < Classical Latin *villōsus* "shaggy/napped" < *villus* "tuft/nap", exact etymological sibling of *velvet* and *raise-velvet*)** denoting sheared warp-pile woven or weft-knitted plush fabrics—prized in theatrical acoustic drapery, upholstery, and soft-shell apparel (*historical textile manufacturing, acoustic stage drapery & Romance doublets*).
+* **Lexomasticon Definition:** A nineteenth-century Paris theatrical-drapery swatch book displaying deep crimson *velour* stage curtains beside a steel pile-cutting wire—celebrating tactile softness and Latin *villus* in six letters.
 
 ### usage examples
-* **Historical Usage:** Eighteenth-century European milliners and upholsterers imported French *velours* for plush hats, carriage linings, and theatrical stage curtains.
-* **Commercial Usage:** Acoustic engineers and theatre designers specify heavyweight flame-retardant cotton *velour* stage drapes to absorb sound reflections and frame proscenium arches.
-* **Academic Usage:** Historical linguists trace both *velour* (via French *velours*) and *velvet* (via Old Italian *velluto*) back to the same **Latin *villus*** ("tuft of hair/wool") root.
-* **Lexomasticon Usage:** Anchors your pile-textiles, plush fabrics, and tactile weave suite at central fulcrum `(7)` between **fleece and plush** and **velvet and corduroy**!
+* **Historical Usage:** Borrowed in the 1700s directly from French *velours* ("velvet", < Latin *villōsus* = "covered with soft nap"), *velour* joined earlier *velvet*—the exact textile metaphor behind seventeenth-century *raise-velvet*!
+* **Commercial Usage:** Theatre designers, upholstery makers, and fashion houses rely on plush *velour* for sound-absorbing stage curtains, soft seating, and comfortable leisurewear.
+* **Academic Usage:** Textile historians note the technical distinction between *velvet* (historically woven from silk with a crisp, lustrous cut pile) and *velour* (often woven or knitted from cotton or wool with a softer, stretchier, deeply brushed nap).
+* **Lexomasticon Usage:** Continuum Seed **1 of 4** for **raise-velvet**, pairing seventeenth-century **raise-velvet** with its plush French *villus*-derived textile sibling (**velour**) at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** vuh-LOOR
-* **IPA:** /vəˈlʊə/ (Australian / British)
+* **Phonetic:** vuh-LOOR (also vuh-LURE)
+* **IPA:** /vəˈlʊər/ (Australian / British; US /vəˈlʊr/)
 * **Syllables:** ve-lour (2 syllables)
-* **Primary Stress:** Second syllable (LOUR)
+* **Primary Stress:** Second syllable (LOOR)
 
 ### lexical family
-* **Root:** PIE *h₂welh₁-* (wool, hair) → Latin *villus* (tuft of wool, nap) → *villōsus* (shaggy) → Old French *velous* → French *velours* → English *velour* (c. 1700)
-* **Family Group:** [[velvet]], [[plush]], [[corduroy]], [[chenille]], [[textile]]
-* **Related Entries:** [[velutinous]], [[velveteen]], [[pile]], [[nap]], [[fleece]]
-* **Family Theme:** Cut-pile textiles, plush tactile surfaces, and Latin *villus* nap (*velour*).
+* **Root:** Latin *villus* (shaggy hair, nap of cloth; cognates: *velvet*, *raise-velvet*, *velveteen*, *villous*, *villi*) → Latin *villōsus* → Old French *velous* → French *velours* → *velour* (1700s)
+* **Family Group:** [[velours]], [[velvet]], [[raise-velvet]], [[plush]], [[textiles]]
+* **Related Entries:** [[fabric]], [[nap]], [[theatre]], [[French]], [[etymology]]
+* **Family Theme:** Plush, velvet-soft nap (*velour*), acoustic stage curtains, and Latin *villus* sibling of *raise-velvet* (*velour*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -our / -oor) allure, amour, contour, detour, endure, ensure, immature, impure, insure, manure, mature, obscure, paramour, poor, pure, secure, sure, tour, troubadour
-* **Near Rhymes:** floor, door, more, pour
+* **Exact Rhymes:** (in -our / -ure) allure, assure, contour, cure, *demure*, detour, endure, ensure, immature, impure, insecure, insure, lure, *mature*, obscure, procure, pure, secure, sure, tour
+* **Near Rhymes:** floor, more, pour
 
 ### synonyms
-*velours*, plush, velveteen, faux velvet, veloutine, pile fabric
+*velours*, plush, *velvet* (silk counterpart), velveteen, chenille
 
 ### antonyms
-satin (smooth flat weave), canvas (coarse plain weave), burlap, denim, linen
+burlap, hessian, sackcloth, canvas, denim
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Tactile Warmth, Acoustic Softness, Effortless Comfort
-* **Associated Archetypes:** Theatre Stagehand Rigging Heavy Crimson *Velour* Front-of-House Curtains, Textile Technologist Calibrating Rotary Shearing Blades on a Circular-Knit *Velour* Loom, Historical Linguist Pairing French *Velour* With Italian *Velvet*
+* **Associated Traits:** Offering Softness, Warmth & Comfort Without Putting on *Raise-Velvet* Pretensions; Tactile Craft Appreciation
+* **Associated Archetypes:** Parisian Textile Dyer Finishing Crimson Stage *Velour* in 1750, Acoustic Designer Hanging Heavy *Velour* Curtains in a Concert Hall
 
 ### search matches
-velour etymology French velours Latin villosus villus velvet plush textiles
+velour velours velveteen cut-pile fabric etymology French velours Latin villosus raise-velvet
 
 ### word-game metadata
 * **Scrabble Score:** 9 points (V-E-L-O-U-R)
 * **Letter Count:** 6
-* **Unique Letters:** 6 (e, l, o, r, u, v — 6-letter V-isogram)
+* **Unique Letters:** 6 (e, l, o, r, u, v)
 * **Letter Breakdown:** V(1), E(1), L(1), O(1), U(1), R(1)
-* **Anagrams:** louver (6-letter V-isogram anagram pair)
+* **Anagrams:** louver (6-letter V-bearing pure isogram — exact anagram of *louver*!)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +66,46 @@ velour etymology French velours Latin villosus villus velvet plush textiles
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** velour / terciopelo elástico / felpa
+* **Spanish:** terciopelo afelpado / *velour*
 * **French:** velours
 * **German:** Velours / Samtstoff
-* **Italian:** velour / velluto rasato
-* **Portuguese:** veludo cotelê fino / velour
-* **Dutch:** velours / fluweelstof
+* **Italian:** velluto / *velour*
+* **Portuguese:** veludo / *velour*
+* **Dutch:** velours / fluweel
 * **Russian:** велюр (velyur)
-* **Japanese:** ベロア (beroa)
-* **Mandarin Chinese:** 丝绒 (sīróng) / 丝绒针织物
-* **Korean:** 벨루어 (bellueo)
-* **Arabic:** قطيفة ناعمة (qaṭīfah nāʿimah) / فيلور
-* **Hindi:** मखमली कपड़ा (makhamalī kapaṛā) / वेलोर
-* **Swedish:** velour / sammetstrikå
-* **Norwegian:** velur / fløyelsstoff
-* **Danish:** velour / fløjlsstof
+* **Japanese:** ベロア (beroa — ビロード birōdo)
+* **Mandarin Chinese:** 丝绒 (sīróng — 天鹅绒 tiān'éróng)
+* **Korean:** 벨루어 (bellueo — 우단 udan)
+* **Arabic:** مخمل ناعم (makhmal nāʿim — فيلور)
+* **Hindi:** मख़मल (makhmal — वेलोर)
+* **Swedish:** velour / sammet
+* **Norwegian:** velur / fløyel
+* **Danish:** velour / fløjl
 * **Polish:** welur
-* **Turkish:** velur / kadife kumaş
-* **Greek:** βελούρ (veloúr) / βελούδο
-* **Hebrew:** ולור (velur) / קטיפה רכה
-* **Latin:** pannus villōsus (Neo-Latin)
+* **Turkish:** velur / kadife
+* **Greek:** βελούδο (veloúdo — βελούρ)
+* **Hebrew:** קטיפה רכה (ktifah rakah — ולור)
+* **Latin:** pannus villōsus
 * **Esperanto:** veluro
 </details>
 
 ### lexomasticon continuum
-* (1) [[fleece]]
-* (3) [[plush]]
-* (5) [[chenille]]
+* (1) [[villi]]
+* (2) [[plush]]
+* (4) [[velvet]]
+* (5) [[peregrinate]]
 * (7) **velour**
-* (9) [[velvet]]
-* (11) [[corduroy]]
-* (13) [[brocade]]
-* (15) [[textile]]
+* (8) [[raise-velvet]]
+* (10) [[ostentatious]]
+* (11) [[foppish]]
+* (13) [[textiles]]
+* (15) [[French]]
 
 ### discovery value
-9-Point 6-Letter V-Isogram & Anagram of *Louver* (`V-E-L-O-U-R`, French `velours < Latin villus`) — Unpacks **velour** (all 6 letters unique, the circular-knit plush sibling of *velvet*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
+Six-Letter V-Isogram & Exact Anagram of *Louver* (< French *Velours* & Latin *Villōsus* "Soft Nap", Twin of *Raise-Velvet*) — Unpacks **velour** (all 6 letters unique, **9 Scrabble points** with **V**, attested **1700s**), standing as Continuum Seed **1 of 4** for **raise-velvet** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Primary Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** V-Series
 * **Revision State:** Dense Obsidian Unified Format

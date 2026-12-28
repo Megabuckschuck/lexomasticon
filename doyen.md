@@ -1,61 +1,73 @@
 ## doyen
 
-noun (feminine *doyenne*) · /ˈdɔɪ.ən/ (or /dwɑːˈjɛn/) · 5 letters · Diplomacy, Academia & Guild Mastery / Most Respected, Senior or Prominent Member of a Profession or Group · Continuum Seed
+*noun* · /ˈdɔɪ.ən/ · 5 letters · Society / Academia & Diplomacy · Continuum Seed
 
 ### etymology
-Borrowed in the late 17th century from French *doyen* ("dean, senior elder, oldest/most respected member of a body or diplomatic corps"), descended from Old French *deien* and Late Latin *decānus* ("chief of a group of ten, monastic officer set over ten monks, church dean", derived from Classical Latin *decem* "ten", root *déḱm̥* "ten", cognate with *dean* [an exact doublet of *doyen*!], *decade*, *decimal*, *December*, and *decimate* — literally **"the senior elder or dean of a profession"**!). In diplomacy, **the Doyen of the Diplomatic Corps** is the longest-serving ambassador in a capital city—and in any field, the **doyen** (feminine **doyenne**) is **its most respected, senior, authoritative figure**, standing directly opposite **neophyte**, **novice**, and **tyro**!
+
+From French doyen ("dean, senior member of a body, eldest or most respected practitioner in a field", feminine doyenne), from Old French deien, from Late Latin decānus ("chief of ten, officer over ten soldiers, senior monastic official", from decem, "ten", from Proto-Indo-European *dekm-, "ten"). Adopted into English in the late 17th century to honour the most senior, experienced, and respected member of a profession, diplomatic corps, or artistic circle.
 
 ### definitions
-* **Elementary Definition:** (Professions, Diplomacy & Culture) The **most respected, experienced, and senior member of a profession, art, or group**—like the elder statesperson everyone looks up to for guidance (an exact French cousin of **dean**, originally meaning **"leader of ten"** in Latin)!
-* **Standard Definition:** The most respected or prominent person in a particular field; (diplomacy) the senior ambassador in a diplomatic corps by length of service.
-* **Advanced Definition:** A socio-institutional authority lexeme (*French doyen* ← *Late Latin decānus* = "chief of ten", exact etymological doublet of English **dean**), naming **earned longitudinal eminence and institutional memory**—standing directly opposite newly planted **neophyte** and **greenhorn**, and right beside **veteran** and **maestro**!
-* **Lexomasticon Definition:** A silver-crested diplomatic signet seal resting beside leather-bound archival treaties on a polished walnut embassy table—naming senior, earned eminence in five poised French-English letters.
+
+Elementary Definition: The most respected, experienced, and senior leader in a profession, group, or field—the wise elder everyone looks up to.
+Standard Definition: The most respected or prominent person in a particular field; the senior member of a body, profession, or diplomatic corps (feminine: doyenne).
+Advanced Definition: An institutional and cultural honorific denoting seniority of tenure combined with recognised mastery and normative authority—historically formalised in diplomatic protocol as the doyen du corps diplomatique (the longest-serving ambassador in a capital).
+Lexomasticon Definition: Living memory seated at the head of the table—not merely the oldest voice in the room, but the seasoned master whose decades of craft make everyone else's work steadier.
 
 ### usage examples
-* **Historical Usage:** Under the 1815 Congress of Vienna diplomatic protocol, the longest-serving ambassador in any capital automatically became the **Doyen of the Diplomatic Corps**, speaking on behalf of all foreign envoys.
-* **Commercial Usage:** Arts critics, legal journalists, and scientific societies refer to a revered elder figure as *"the doyen (or doyenne) of Australian architecture / constitutional law / journalism"*.
-* **Academic Usage:** Historical linguists highlight **doyen** (*French doyen*) and **dean** (*Old French deien*) as **etymological doublets**—both descend from Late Latin *decānus* ("leader of ten")!
-* **Lexomasticon Usage:** Within the continuum of your Mastery Ladder, doyen pairs directly with **veteran**, **eminent**, **virtuoso**, **maestro**, and **polymath** directly opposite **neophyte**, **novice**, **tyro**, and **rookie**!
+
+Historical Usage: Under the Congress of Vienna (1815), diplomatic protocol formally recognised the longest-accredited ambassador in any capital as the doyen of the diplomatic corps.
+Commercial Usage: Financial journalists, culinary critics, and fashion editors routinely profile a discipline's reigning doyen or doyenne when tracing decades of industry evolution.
+Academic Usage: University faculties and learned societies honour a retiring doyen whose mentorship shaped multiple generations of scholars.
+Lexomasticon Usage: Anchoring position 8 on its mastery-and-mentorship continuum, doyen bridges journeyman craftsmanship and enduring civilisational legacy.
 
 ### pronunciation
-* **Phonetic:** DOY-uhn (or dwah-YEN)
-* **IPA:** /ˈdɔɪ.ən/ (or /dwɑːˈjɛn/)
-* **Syllables:** doy-en (2 syllables)
-* **Primary Stress:** First syllable (DOY)
+
+Phonetic: DOY-uhn (UK/AU) / dwah-YEN (French-influenced US)
+IPA: /ˈdɔɪ.ən/
+Syllables: doy-en (2 syllables)
+Primary Stress: First syllable (DOY)
 
 ### lexical family
-* **Root:** PIE *déḱm̥* (ten) → Latin *decem* → Late Latin *decānus* (chief of ten) → Old French *deien* → French *doyen* [exact doublet of *dean*]
-* **Family Group:** [[doyenne]], [[doyens]], [[dean]], [[decade]], [[decimal]], [[veteran]]
-* **Related Entries:** [[veteran]], [[eminent]], [[maestro]], [[virtuoso]], [[polymath]], [[neophyte]], [[novice]], [[wisdom]]
-* **Family Theme:** Most respected, senior, or prominent member of a profession or diplomatic corps (*French doyen* = "dean").
+
+Root: Latin decem (ten) → decānus (leader of ten) → French doyen
+Family Group: [[doyenne]], [[doyens]], [[dean]], [[deanery]], [[decade]]
+Related Entries: [[palaeophron]], [[erudition]], [[mastery]], [[mentorship]], [[stewardship]], [[elder]]
+Family Theme: Seniority of craft, respected elderhood, and institutional stewardship.
 
 ### rhyming words
-* **Exact Rhymes:** (near) coin, groin, join, loin, sirloin
-* **Near Rhymes:** buoyan(t), royal, loyal
+
+Exact Rhymes: none (exact 2-syllable French loanword)
+Near Rhymes:oyen, coin, join (slant on first syllable)
 
 ### synonyms
-dean, elder statesman, senior authority, patriarch/matriarch, grand master, maestro, veteran, luminary
+
+dean, elder-statesman, grand-master, senior-figure, patriarch, doyenne (feminine)
 
 ### antonyms
-neophyte, novice, tyro, greenhorn, rookie, junior, apprentice
+
+novice, tyro, neophyte, greenhorn, apprentice
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Earned Longitudinal Eminence, Diplomatic Protocol Dignity, Institutional Memory Stewardship, Respected Elder Authority
-* **Associated Archetypes:** The Doyen of the Diplomatic Corps (1815 Congress of Vienna), The Revered Senior Jurist or Architect, The Guild Elder
+
+Associated Traits: Mastery, Experience, Authority, Mentorship, Dignity
+Associated Archetypes: The Elder, The Dean, The Master-Craftsman
 
 ### search matches
-doyen, most respected prominent person field French dean Latin decanus etymology
+
+doyen definition etymology dean, doyen du corps diplomatique Congress of Vienna, doyen vs doyenne usage, Latin decanus leader of ten
 
 ### word-game metadata
-* **Scrabble Score:** 9 points
-* **Letter Count:** 5
-* **Unique Letters:** 5 (d, e, n, o, y)
-* **Letter Breakdown:** D(1), O(1), Y(1), E(1), N(1)
-* **Anagrams:** None (exact 5-letter `Y`-isogram!)
+
+Scrabble Score: 9 points (letters only: D-O-Y-E-N)
+Letter Count: 5
+Unique Letters: 5 (d, e, n, o, y)
+Letter Breakdown: D(1), O(1), Y(1), E(1), N(1)
+Anagrams: None (exact 5-letter isogram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ doyen, most respected prominent person field French dean Latin decanus etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** decano / figura más respetada y veterana (diplomacia: decano del cuerpo diplomático)
-* **French:** doyen / doyenne (membre le plus ancien et respecté)
-* **German:** Doyen / Doyenne / Altmeister / Senior (Diplomatisches Korps)
-* **Italian:** decano / figura più autorevole e rispettata
-* **Portuguese:** decano / figura mais respeitada e experiente
-* **Dutch:** deken / nestor / meest gerespecteerde vertegenwoordiger (*doyen*)
-* **Russian:** дуайен (дипломатического корпуса) / старейшина / патриарх (duayen / stareyshina)
-* **Japanese:** 最長老・重鎮・外交団長（ドワイアン） (saichōrō / jūchin / dowaian)
-* **Mandarin Chinese:** 泰斗 / 前辈权威 / 外交使团团长（法语 doyen） (tàidǒu / qiánbèi quánwēi)
-* **Korean:** 원로 / 최고 권위자 / 외교단장（프랑스어 doyen） (wollo / choego gwonwija)
-* **Arabic:** عميد（عميد السلك الدبلوماسي / كبير الخبراء والأكثر احتراماً） (ʿamīd)
-* **Hindi:** वरिष्ठतम विशेषज्ञ / कुलपति / राजनयिक कोर के प्रमुख（डॉयन） (variṣṭhatama viśeṣajña)
-* **Swedish:** doyen / nestor / ålderman
-* **Norwegian:** doyen / nestor / eldste og mest respekterte
-* **Danish:** doyen / nestor / ældste og mest respekterede
-* **Polish:** dziekan (korpusu dyplomatycznego) / nestor / senior
-* **Turkish:** duayen / en kıdemli ve saygın üye
-* **Greek:** πρύτανης / κορυφαίος εκπρόσωπος / πρεσβύτερος (prýtanis)
-* **Hebrew:** זקן הסגל / מבכיר התחום / דיקן (zaken ha-segel / bakhir)
-* **Latin:** decanus / senior / princeps ordinis
-* **Esperanto:** dekano / plej respektata senioro
+* **Spanish:** decano (miembro más antiguo, experimentado y respetado de una profesión o cuerpo)
+* **French:** doyen (membre le plus ancien et le plus respecté d'une profession, d'une assemblée ou du corps diplomatique)
+* **German:** Doyen / Altmeister (dienstältester und angesehenster Vertreter eines Fachgebiets oder diplomatischen Korps)
+* **Italian:** decano (membro più anziano, autorevole e rispettato di una categoria o del corpo diplomatico)
+* **Portuguese:** decano (membro mais antigo, experiente e respeitado de uma profissão ou instituição)
+* **Dutch:** nestor / deken (oudste en meest gerespecteerde vertegenwoordiger van een vakgebied)
+* **Russian:** дуайен / старейшина (старейший и наиболее авторитетный представитель профессии или дипломатического корпуса) (duayen / stareyshina)
+* **Japanese:** 長老／筆頭者（ある分野や外交団における最古参で最も尊敬される重鎮） (chōrō / hittōsha)
+* **Mandarin Chinese:** 泰斗 / 元老（某一领域或外交使团中资历最深、最受尊敬的权威前辈） (tàidǒu / yuánlǎo)
+* **Korean:** 원로 / 최고참（특정 분야나 외교단에서 가장 연륜이 깊고 존경받는 인물） (wollo)
+* **Arabic:** عميد (أقدم وأبرز شخصية تحظى بالتقدير والخبرة في مجال مهني أو السلك الدبلوماسي) (ʿamīd)
+* **Hindi:** वयोवृद्ध विशेषज्ञ / डoyen (किसी क्षेत्र या राजनयिक समूह का सबसे वरिष्ठ और सम्मानित व्यक्ति) (vayōvr̥ddha viśēṣajña)
+* **Swedish:** nestor / doyen (den äldste och mest ansedde företrädaren inom ett område)
+* **Norwegian:** nestor / doyen (den eldste og mest respekterte utøveren innen et fagfelt)
+* **Danish:** nestor / doyen (den ældste og mest ansete repræsentant inden for et fagområde)
+* **Polish:** dziekan / nestor (najstarszy stażem i najbardziej szanowany przedstawiciel zawodu lub korpusu dyplomatycznego)
+* **Turkish:** duayen (bir meslek veya sanat dalının en kıdemli, deneyimli ve saygın ustası)
+* **Greek:** πρύτανης / κορυφαίος εκπρόσωπος (prýtanis)
+* **Hebrew:** זקן המומחים / דיקן (החבר הוותיק והמכובד ביותר בתחום מקצועי או בסגל הדיפלומטי) (zkan ha-mumkhim)
+* **Latin:** decanus / senior honoratissimus
+* **Esperanto:** dekano / plejaĝulo (la plej sperta kaj respektata membro de profesio aŭ diplomatia korpuso)
 </details>
 
 ### lexomasticon continuum
-(1) [[neophyte-and-tyro-first-day-arrival]]
-(2) [[apprentice-and-learner-early-guild-years]]
-(4) [[adept-respected-mid-career-craftsman]]
-(5) [[veteran-decades-of-seasoned-service]]
-(7) **doyen**
-(8) [[1815-congress-of-vienna-diplomatic-doyen]]
-(10) [[eminent-luminary-and-maestro-authority]]
-(11) [[polymath-interdisciplinary-elder-sage]]
-(13) [[wise-philosophical-statesman-legacy]]
-(15) [[transcendent-immortal-canon-patriarch]]
+
+* (1) [[novice]]
+* (2) [[apprentice]]
+* (4) [[journeyman]]
+* (5) [[craftsmanship]]
+* (6) [[erudition]]
+* (8) doyen
+* (7) [[palaeophron]]
+* (8) [[mentorship]]
+* (9) [[authority]]
+* (15) [[legacy]]
 
 ### discovery value
-High Historical & Orthographic Precision — Forms a five-letter `Y`-isogram (`d-o-y-e-n`, 9 points), reveals that **doyen** and **dean** are exact etymological doublets from Late Latin *decānus* ("chief of ten"), explains the **1815 Congress of Vienna** diplomatic protocol, and stands directly opposite **neophyte** and **tyro**!
+
+5-Letter Isogram & Doublet of "Dean" — Traces from a Roman commander of ten soldiers (decānus) to the honoured senior master of any art, science, or diplomatic corps.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** D-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: D-Series
+Revision State: Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## hound
 
-noun & verb (hunting history, zoology & Old English *hund* "dog") · /haʊnd/ · 5 letters · Hunting History, Zoology & Old English Philology / A Dog of a Breed Used for Hunting; to Pursue Relentlessly · Continuum Seed
+noun & verb (hunting & swift dog, *canophilia* native Germanic root sibling, Old English *hund* & PIE *ḱwṓn*) · /haʊnd/ · 5 letters · Germanic Philology, Canine History & Comparative Phonology / Dog of a Breed Used for Hunting or Racing — Native Germanic Root Sibling of *Canophilia* and *Cynophilia* · Continuum Seed (2 of 4 for canophilia)
 
 ### etymology
-Inherited directly from **Old English *hund*** = **"dog, hound"** (cognate with Dutch **hond**, German *Hund*, Old Norse *hundr*, and Gothic *hunds*, all tracing back to **Proto-Germanic *\*hundaz*** < Proto-Indo-European **\*ḱwōn** / **\*ḱun-** = *"dog"*, exact Indo-European cousin to **canine**, **cynic**, **cynosure**, and Sanskrit *śván*!). Whereas Dutch **hond** kept the broad meaning of *"any dog"*, English **hound** narrowed after the Norman Conquest (when *dog* rose as the general term) to denote **scent- and sight-hunting canines**—making it the direct English twin to **hond**!
+Inherited directly from **Old English *hund*** = **"dog"** (the general everyday English word for *all* dogs until the mysterious 13th-century rise of **dog** [*docga*] narrowed *hound* to hunting and swift scent/sight dogs!)—descending from **Proto-Germanic *hundaz*** = *"dog"* (exact root sibling of **German *Hund***, **Dutch *hond***, **Swedish *hund***, and **dachshund** ["badger-hound"]!), rooted in **Proto-Indo-European *ḱwṓn*** = *"dog"* (exact Indo-European cognate of **Latin *canis*** \(\to\) **canophilia** and **Greek *kýōn*** \(\to\) **cynophilia** via **Grimm's Law** *ḱ* \(\to\) *h*!). Showing **Grimm's Law** in action right beside **canophilia**, **hound** pairs directly with **canophilia**!
 
 ### definitions
-* **Elementary Definition:** (Animals, History & Word Roots) A **5-letter dog-and-tracking word (from Old English *hund* "dog", direct cousin to Dutch *hond* and Latin *canine*) naming a fast, keen-nosed hunting dog—like a beagle, bloodhound, or greyhound—or meaning to chase or follow a trail persistently**!
-* **Standard Definition:** (Noun) A dog of a breed used for hunting, especially one able to track by scent; (Verb) harass, persecute, or pursue relentlessly.
-* **Advanced Definition:** **Comparative-Germanic, ethological, and historical-semantic noun and verb (*hound* < Old English *hund* < Proto-Germanic *\*hundaz* < PIE *\*ḱwōn* "dog") denoting a dolichocephalic sighthound or olfactory-specialized scenthound, exemplifying post-1066 English semantic narrowing alongside Dutch *hond*** (*canid ethology, historical semantics & Germanic philology*).
-* **Lexomasticon Definition:** A sleek greyhound and a long-eared bloodhound poised beside a brass hunting horn and an Anglo-Saxon manuscript gloss—celebrating keen-scented pursuit and semantic evolution in five Old English letters.
+* **Elementary Definition:** (Dogs, Word History & Sounds) A **5-letter swift-dog word (from Old English *hund* "dog", secret cousin to *canophilia*, *cynophilia*, and *dachshund*!)** for a keen-nosed or super-fast dog like a beagle, bloodhound, or greyhound—and once upon a time, the main English word for *every* dog**!**
+* **Standard Definition:** (Noun) A dog of a breed used for hunting, especially one able to track by scent (foxhound, bloodhound) or hunt by sight (greyhound); (Verb) harass, persecute, or pursue relentlessly.
+* **Advanced Definition:** **Native Germanic zoological noun and pursuivant verb (*hound*, < Old English *hund* "dog" < Proto-Germanic *hundaz* < PIE *ḱwṓn*, exact Grimm's-Law consonant-shifted cognate of Latin *canis* and Greek *kýōn*)** demonstrating both *Grimm's Law* (*PIE *ḱ* $\to$ Germanic *h-*) and *semantic narrowing (specialisation)*—having been displaced as the unmarked generic term by Middle English *dogge* (*dog*) while remaining the generic term across continental Germanic (*German Hund*, *Dutch hond*) (*Germanic historical phonology, Grimm's Law & diachronic semantic narrowing*).
+* **Lexomasticon Definition:** A nineteenth-century bronze statuette of a scent-trailing bloodhound beside Jacob Grimm's 1822 *Deutsche Grammatik* chart linking PIE *ḱwṓn*, Latin *canis*, and Old English *hund*—celebrating canine heritage and comparative phonology in five letters.
 
 ### usage examples
-* **Historical Usage:** In *Beowulf* and Anglo-Saxon glossaries, *hund* meant any dog—until *dogge* (originally a powerful mastiff breed) displaced it as the generic noun and narrowed *hound* to hunting breeds.
-* **Commercial Usage:** Search-and-rescue units and conservation detection teams partner with scent *hounds* to track missing hikers and endangered wildlife.
-* **Academic Usage:** Historical linguists pair English *hound* with Dutch *hond* and German *Hund* as the textbook illustration of semantic specialization.
-* **Lexomasticon Usage:** Within the continuum of your comparative Germanic zoology and domestic companionship suite, hound sits at central fulcrum `(7)` between **canine and wolf** and **hond and fidelity**!
+* **Historical Usage:** In Anglo-Saxon England, *hund* (*hound*) was the standard word for every family dog—until *dog* (*docga*) appeared in late Old English and gradually took over the general meaning, narrowing *hound* to swift hunting and racing breeds.
+* **Commercial Usage:** Scent-detection trainers, search-and-rescue teams, and heritage breed registries honour *hounds* for their extraordinary olfactory acuity and stamina.
+* **Academic Usage:** Historical linguists use *hound* (Germanic *h-*), *canine / canophilia* (Latin *c-*), and *cynic / cynophilia* (Greek *k-*) as the clearest living illustration of *Grimm's Law* (*PIE *ḱ* $\to$ Germanic *h-*)!
+* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **canophilia**, pairing Latinate **canophilia** with its native Old English Grimm's-Law root sibling (**hound**, < *hund*) at central fulcrum `(7)`!
 
 ### pronunciation
 * **Phonetic:** HOWND
-* **IPA:** /haʊnd/
+* **IPA:** /haʊnd/ (Australian / British)
 * **Syllables:** hound (1 syllable)
 * **Primary Stress:** Monosyllabic (HOWND)
 
 ### lexical family
-* **Root:** PIE *\*ḱwōn* / *\*ḱun-* (dog) → PGmc *\*hundaz* → OE *hund* → *hound* (cf. Dutch *hond*, German *Hund*, *canine*, *cynic*)
-* **Family Group:** [[hond]], [[canine]], [[companion]], [[fidelity]], [[domestication]]
-* **Related Entries:** [[scent]], [[wolf]], [[greyhound]], [[track]], [[cynosure]]
-* **Family Theme:** Keen-scented tracking, Germanic cognate heritage, and semantic narrowing (*hound*).
+* **Root:** PIE *ḱwṓn* (dog) → Proto-Germanic *hundaz* (Grimm's Law *ḱ* → *h*) → Old English *hund* → *hound* (cognates: *dachshund*, *canophilia*, *cynophilia*, *kennel*)
+* **Family Group:** [[greyhound]], [[bloodhound]], [[dachshund]], [[canophilia]], [[cynophilia]]
+* **Related Entries:** [[dog]], [[kennel]], [[Grimm's Law]], [[Old English]], [[etymology]]
+* **Family Theme:** From generic Old English *hund* to swift scent/sight *hounds*, and Grimm's Law kinship with *canophilia* (*hound*).
 
 ### rhyming words
-* **Exact Rhymes:** bound, crowned, drowned, found, ground, mound, pound, round, sound, wound (past of wind), around, profound, astound
-* **Near Rhymes:** count, mount, fount, lounge
+* **Exact Rhymes:** (in -ound) abound, around, astound, bound, compound, confound, crowned, drowned, expound, found, ground, mound, pound, profound, rebound, renowned, resound, round, sound, surround, unbound, wound
+* **Near Rhymes:** downed, frowned, gowned
 
 ### synonyms
-hunting dog, scenthound, sighthound, bloodhound, beagle, greyhound, canine, hond, pursue (verb), track (verb)
+hunting dog, scent hound, sighthound, canine, *hund* (Germanic)
 
 ### antonyms
-quarry, prey, fugitive, evade (verb), elude (verb)
+lapdog (toy/companion contrast), feline
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Relentless Focus & Sensory Discernment, Loyal Partnership in Pursuit, Historical-Linguistic Insight, Tenacity
-* **Associated Archetypes:** Search-and-Rescue Handler Working with a Scent *Hound*, Historical Linguist Comparing English *Hound* with Dutch *Hond*, Medieval Forester Leading Sighthounds
+* **Associated Traits:** Steadfast Loyalty, Keen Curiosity & Dedicated Follow-Through on Every Good Trail; Appreciation for Ancient Word Histories
+* **Associated Archetypes:** Search-and-Rescue Handler Working Alongside a Keen-Nosed Bloodhound, Philologist Jacob Grimm Formulating *Grimm's Law* in 1822
 
 ### search matches
-hound, hound etymology Old English hund Dutch hond canine semantic narrowing
+hound Old English hund dachshund Grimm's Law PIE kwon etymology canophilia cynophilia
 
 ### word-game metadata
 * **Scrabble Score:** 9 points (H-O-U-N-D)
 * **Letter Count:** 5
 * **Unique Letters:** 5 (d, h, n, o, u)
 * **Letter Breakdown:** H(1), O(1), U(1), N(1), D(1)
-* **Anagrams:** None (exact 5-letter all-unique-letter Old English noun/verb)
+* **Anagrams:** None (5-letter H-bearing pure isogram with zero repeated letters!)
 
 <details>
 <summary>Morse Code</summary>
@@ -67,45 +67,45 @@ hound, hound etymology Old English hund Dutch hond canine semantic narrowing
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** sabueso / perro de caza / lebrel
-* **French:** chien de chasse / limier / lévrier
+* **French:** chien courant / limier / lévrier
 * **German:** Jagdhund / Hund
-* **Italian:** segugio / cane da caccia / levriero
+* **Italian:** segugio / levriero
 * **Portuguese:** sabujo / cão de caça / galgo
 * **Dutch:** jachthond / hond
-* **Russian:** гончая (gonchaya) / охотничья собака
-* **Japanese:** 猟犬 (ryōken) / ハウンド
-* **Mandarin Chinese:** 猎犬 (lièquǎn) / 猎狗 (liègǒu)
-* **Korean:** 사냥개 (sanyanggae) / 하운드
-* **Arabic:** كلب صيد (kalb ṣayd) / سلوقي
+* **Russian:** гончая (gonchaya) / борзая
+* **Japanese:** 猟犬 (ryōken — ハウンド)
+* **Mandarin Chinese:** 猎犬 (lièquǎn)
+* **Korean:** 사냥개 (sanyanggae — 하운드)
+* **Arabic:** كلب صيد (kalb ṣayd)
 * **Hindi:** शिकारी कुत्ता (śikārī kuttā)
-* **Swedish:** jakthund / stövare
-* **Norwegian:** jakthund / støver
-* **Danish:** jagthund / støver
-* **Polish:** ogar / pies myśliwski / chart
+* **Swedish:** jakthund / hund
+* **Norwegian:** jakthund / hund
+* **Danish:** jagthund / hund
+* **Polish:** pies gończy / ogar
 * **Turkish:** tazı / av köpeği
-* **Greek:** κυνηγόσκυλο (kynigóskylo) / λαγωνικό
+* **Greek:** κυνηγόσκυλο (kynigóskylo)
 * **Hebrew:** כלב ציד (kelev tzayid)
-* **Latin:** canis venaticus / vertagus
-* **Esperanto:** ĉashundo / levrelo
+* **Latin:** canis vēnāticus / vertagus
+* **Esperanto:** ĉashundo
 </details>
 
 ### lexomasticon continuum
-* (1) [[wolf]]
-* (2) [[track]]
-* (4) [[canine]]
-* (5) [[domestication]]
+* (1) [[Grimm's Law]]
+* (2) [[dachshund]]
+* (4) [[kennel]]
+* (5) [[cynophilia]]
 * (7) **hound**
-* (8) [[hond]]
-* (10) [[companion]]
-* (11) [[fidelity]]
-* (13) [[cynosure]]
-* (15) [[quarry]]
+* (8) [[canophilia]]
+* (10) [[anthrozoology]]
+* (11) [[Old English]]
+* (13) [[dog]]
+* (15) [[linguistics]]
 
 ### discovery value
-High Historical-Semantic, Ethological & Old-English Precision — Unpacks **hound** (from Old English *hund* < PIE *\*ḱwōn*, direct cognate with Dutch **hond**), illustrating post-1066 English semantic specialization in your corpus, locked strictly at **central fulcrum `(7)`**!
+Five-Letter H-Isogram (< Old English *Hund*) Demonstrating Grimm's Law Alongside *Canophilia* and *Cynophilia* — Unpacks **hound** (all 5 letters unique, **9 Scrabble points** with **H**), standing as Continuum Seed **2 of 4** for **canophilia** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** H-Series
 * **Revision State:** Dense Obsidian Unified Format

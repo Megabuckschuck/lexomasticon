@@ -1,61 +1,61 @@
 ## dispersal
 
-*noun* · (ecology, biogeography, physics, optics & Latin *dispergere*) · /dɪˈspɜː.səl/ · 9 letters · Evolutionary Ecology, Biogeography & Physics / The Movement or Transport of Organisms, Seeds, or Spores Away From Their Parent Population — or the Scattering of Particles and Light · Continuum Seed (4/4 Extra for `anemochory`)
+*noun* · (ecological & optical spreading, *ingressant* colonising mechanism, Latin *dispergere*) · /dɪˈspɜː.səl/ · 9 letters · Biogeography, Optics & Classical Latin / Action or Process of Distributing or Spreading Over a Wide Area — Ecological Mechanism Bringing *Ingressant* Species to New Habitats · Continuum Seed (4 of 4 for ingressant)
 
 ### etymology
-Formed in English (**attested 1816** in geological and natural-history prose) from **disperse** (borrowed **late 14th century** via **Old French *disperser*** from **Latin *dispergere*** = *"to scatter on all sides, spread abroad, sprinkle"*, formed from distributive prefix ***dis-*** = *"apart, in every direction"* + **Latin *spargere*** = *"to scatter, strew, sprinkle"*, rooted in **Proto-Indo-European *sper-*** = *"to strew, scatter"*, exact root sibling of **spore**, **sparse**, **aspersion**, **spark**, and **sprinkle**!) + nominal suffix ***-al***. Naming the **foundational ecological process** of which **anemochory** (wind), **hydrochory** (water), and **zoochory** (animals) are the primary vectors, **dispersal** completes your 4-seed `anemochory` bonus suite!
+Formed in English in the **early 19th century** (attested **1810s**) from **disperse** + **-al** (derived from **Classical Latin *dispersus***, past participle of **Classical Latin *dispergere*** = *"to scatter on all sides, strew about, spread abroad"*, compounded from **dis-** = *"apart, in all directions"* + **spargere** = *"to scatter, strew, sprinkle"*, rooted in **Proto-Indo-European *(s)pereg-** = *"to strew, sprinkle, burst"*, exact root sibling of **sparse**, **intersperse**, **aspersion**, **spark**, and **sprinkle**!). Naming the **exact biological mechanism by which wind-borne seeds, ocean-drifting coconuts, and migrating birds become *ingressant* colonists on newly formed islands**, **dispersal** closes **ingressant**'s 4-card continuum!
 
 ### definitions
-* **Elementary Definition:** (Nature, Science & Movement) A **9-letter movement-and-nature word (from Latin *dispergere* "to scatter in all directions", cousin to *spore* and *sprinkle*) for how seeds, young animals, people, or crowds spread outward from one starting place into wide new areas**!
-* **Standard Definition:** (Noun) The action or process of distributing or spreading things or people over a wide area; (Ecology) the movement of individuals or propagules (such as seeds, spores, or larvae) away from their birth or parent site to new habitats.
-* **Advanced Definition:** **Evolutionary-ecological, biogeographical, and physical noun (*dispersal*, English 1816 < *disperse* < Latin *dispergere* "to scatter abroad" < *dis-* + *spargere* "to strew" < PIE *sper-*) denoting the spatial movement of organisms or diaspores from natal/parental loci to settlement sites—classified functionally into *natal dispersal*, *breeding dispersal*, and passive vector-mediated *diaspore dispersal* (*anemochory*, *hydrochory*, *zoochory*, *autochory*), and governed mathematically by *dispersal kernels* ($k(r)$) that determine gene flow, metapopulation persistence, and post-disturbance range expansion** (*spatial ecology, population genetics & island biogeography*).
-* **Lexomasticon Definition:** A logarithmic botanical map tracing wind-borne *samaras*, ocean-drifting coconuts, and migrating birds radiating outward from a volcanic island—completing your *anemochory* bonus suite in nine PIE *sper-* letters.
+* **Elementary Definition:** (Seeds, Islands & Words) A **9-letter scattering-and-spreading word (from Latin *dis-* "apart" and *spargere* "to sprinkle or scatter", exact cousin to *sparse*, *spark*, and *sprinkle*!)** for how dandelion seeds float on the breeze, coconuts drift across oceans, and birds fly to new islands—becoming *ingressant* newcomers in fresh habitats**!**
+* **Standard Definition:** (Noun) The action or process of distributing or spreading things or people over a wide area; (Ecology) the movement of organisms (such as seeds, spores, larvae, or animals) away from their birth site or existing population.
+* **Advanced Definition:** **Biogeographical-ecological migration and optical-wave scattering noun (*dispersal*, attested 1810s < *disperse* + *-al* < Classical Latin *dispersus* < *dispergere* "to scatter abroad" < *dis-* + *spargere* "to strew" < PIE *(s)pereg-*, cognate with *sparse* and *spark*)** encompassing *anemochory* (wind dispersal), *hydrochory* (water dispersal), and *zoochory* (animal-mediated dispersal) by which *ingressant* propagules colonise insular ecosystems (*island biogeography, seed-ecology mechanics & Latin *-spargere* morphology*).
+* **Lexomasticon Definition:** A nineteenth-century botanical biogeography plate showing winged maple samaras, drifting sea-beans, and migratory seabirds approaching a volcanic island—celebrating nature's gift for renewal in nine Latin letters.
 
 ### usage examples
-* **Historical Usage:** Charles Darwin conducted famous seed-salinity experiments in the 1850s to test how oceanic *dispersal* could carry continental plants to isolated islands like the Galápagos.
-* **Commercial Usage:** Conservation planners design wildlife corridors across fragmented agricultural landscapes to maintain safe *dispersal* pathways for native fauna and flora.
-* **Academic Usage:** Spatial ecologists model fat-tailed *dispersal* kernels to explain Reid's paradox—how post-glacial oak and pine forests migrated northward far faster than mean seed-fall distances predicted.
-* **Lexomasticon Usage:** Completes your `anemochory` bonus suite at position `(11)` between **spore** and **tumbleweed and biogeography**!
+* **Historical Usage:** In the 1850s, Charles Darwin famously soaked garden seeds in saltwater tanks for weeks to prove that oceanic *dispersal* could carry *ingressant* plants across vast ocean barriers to remote islands.
+* **Commercial Usage:** Restoration ecologists and conservationists design wildlife corridors to support natural seed and animal *dispersal* across fragmented forest landscapes.
+* **Academic Usage:** Historical linguists connect *dispersal* (< Latin *spargere*, "to strew") directly to *sparse*, *intersperse*, and native English *spark* and *sprinkle* via PIE *(s)pereg-*!
+* **Lexomasticon Usage:** Continuum Seed **4 of 4** for **ingressant**, closing the 4-card continuum (**egressant**, **gradient**, **threshold**, **dispersal**) by naming the exact ecological process (**dispersal**) that brings **ingressant** colonists into new habitats at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** dih-SPUR-suhl
-* **IPA:** /dɪˈspɜː.səl/ (Australian / British)
+* **Phonetic:** diss-PUR-suhl
+* **IPA:** /dɪˈspɜː.səl/ (Australian / British; US /dɪˈspɝː.səl/)
 * **Syllables:** dis-per-sal (3 syllables)
-* **Primary Stress:** Second syllable (SPER)
+* **Primary Stress:** Second syllable (PUR)
 
 ### lexical family
-* **Root:** PIE *sper-* (to strew, scatter) → Latin *spargere* → *dispergere* (to scatter abroad) → Old French *disperser* → English *disperse* + *-al* → *dispersal* (1816)
-* **Family Group:** [[anemochory]], [[samara]], [[pappus]], [[spore]], [[biogeography]]
-* **Related Entries:** [[pollen]], [[tumbleweed]], [[migration]], [[scatter]], [[seed]]
-* **Family Theme:** Outward ecological scattering, spatial colonisation, and PIE *sper-* movement (*dispersal*).
+* **Root:** PIE *(s)pereg-* (to strew, sprinkle) → Latin *spargere* (to scatter; cognates: *sparse*, *intersperse*, *aspersion*, *spark*) + *dis-* → *dispergere* → *disperse* + *-al* → *dispersal* (1810s)
+* **Family Group:** [[disperse]], [[dispersion]], [[sparse]], [[intersperse]], [[ingressant]]
+* **Related Entries:** [[biogeography]], [[ecology]], [[migration]], [[seed]], [[Latin]]
+* **Family Theme:** Scattering seeds & life across the globe (*dispersal*), Darwin's saltwater seed trials, and *spargere* (*dispersal*).
 
 ### rhyming words
 * **Exact Rhymes:** (in -ersal) rehearsal, reversal, transversal, universal
-* **Near Rhymes:** parcel, morsel, dorsal
+* **Near Rhymes:** commercial, controversial
 
 ### synonyms
-scattering, distribution, dissemination, spread, diffusion, radiation, propagation
+scattering, distribution, spread, dissemination, radiation, diffusion
 
 ### antonyms
-concentration, aggregation, retention, clustering, confinement
+concentration, aggregation, clustering, gathering, accumulation
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Adventurous Outreach, Generous Dissemination of Ideas, Adaptability to New Ground
-* **Associated Archetypes:** Charles Darwin Testing Seed Buoyancy in Saltwater Jars at Down House, Landscape Ecologist Mapping Wildlife *Dispersal* Corridors Across Queensland, Mathematical Biologist Fitting Long-Tail *Dispersal* Kernels to Post-Glacial Forests
+* **Associated Traits:** Sharing Good Ideas, Seeds & Generosity Widely So New Life Can Take Root Everywhere; Ecological Wonder
+* **Associated Archetypes:** Naturalist Charles Darwin Testing Saltwater Seed *Dispersal* at Down House in 1855, Restoration Ecologist Reconnecting Wildlife Corridors
 
 ### search matches
-dispersal etymology Latin dispergere spargere PIE scatter Darwin ecology anemochory
+dispersal anemochory hydrochory Charles Darwin seed dispersal etymology Latin dispergere spargere ingressant
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (D-I-S-P-E-R-S-A-L)
 * **Letter Count:** 9
-* **Unique Letters:** 8 (a, d, e, i, l, p, r, s — with S x2)
-* **Letter Breakdown:** D(1), I(1), S(2), P(1), E(1), R(1), A(1), L(1)
-* **Anagrams:** None (single-word)
+* **Unique Letters:** 8 (a, d, e, i, l, p, r, s)
+* **Letter Breakdown:** S(2), D(1), I(1), P(1), E(1), R(1), A(1), L(1)
+* **Anagrams:** palisades (no, 9 letters: none exact — 9-letter double-S + P Latinate noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -69,41 +69,43 @@ dispersal etymology Latin dispergere spargere PIE scatter Darwin ecology anemoch
 * **Spanish:** dispersión
 * **French:** dispersion / dissémination
 * **German:** Ausbreitung / Verbreitung / Zerstreuung
-* **Italian:** dispersione / disseminazione
+* **Italian:** dispersione
 * **Portuguese:** dispersão
-* **Dutch:** verspreiding / dispersie
+* **Dutch:** verspreiding
 * **Russian:** рассеивание (rasseivaniye) / распространение
-* **Japanese:** 散布 (sanpu) / 分散 (bunsan)
-* **Mandarin Chinese:** 传播 (chuánbō) / 扩散 (kuòsàn)
-* **Korean:** 산포 (sanpo) / 분산 (bunsan)
-* **Arabic:** انتشار (intishār) / تشتت (tashattut)
-* **Hindi:** प्रकीर्णन (prakīrṇana) / फैलाव (phailāva)
-* **Swedish:** spridning / dispersion
-* **Norwegian:** spredning / dispersjon
-* **Danish:** spredning / dispersion
+* **Japanese:** 分散 (bunsan — 散布 sanpu)
+* **Mandarin Chinese:** 传播 (chuánbō — 扩散)
+* **Korean:** 분산 (bunsan — 확산)
+* **Arabic:** انتشار (intishār — تشتّت)
+* **Hindi:** प्रकीर्णन (prakīrṇan — फैलाव)
+* **Swedish:** spridning
+* **Norwegian:** spredning
+* **Danish:** spredning
 * **Polish:** rozprzestrzenianie / dyspersja
-* **Turkish:** yayılma / dağılma
+* **Turkish:** dağılma / yayılma
 * **Greek:** διασπορά (diasporá)
-* **Hebrew:** הפצה (hafatzah) / התפזרות
+* **Hebrew:** הפצה (hafatzah — פיזור)
 * **Latin:** dispersiō
-* **Esperanto:** dissemado / disvastigo
+* **Esperanto:** disvastigo / disiĝo
 </details>
 
 ### lexomasticon continuum
-* (1) [[pollen]]
-* (3) [[samara]]
-* (5) [[pappus]]
-* (7) [[anemochory]]
-* (9) [[spore]]
-* (11) **dispersal**
-* (13) [[tumbleweed]]
-* (15) [[biogeography]]
+* (1) [[sparse]]
+* (2) [[intersperse]]
+* (4) [[biogeography]]
+* (5) [[threshold]]
+* (7) **dispersal**
+* (8) [[ingressant]]
+* (10) [[egressant]]
+* (11) [[ecology]]
+* (13) [[botany]]
+* (15) [[Latin]]
 
 ### discovery value
-12-Point Near-Isogram Ecological Scattering Pillar (`Latin dispergere < PIE *sper-`, `8 unique letters out of 9`, 1816) — Unpacks **dispersal** (the overarching ecological process uniting *anemochory*, *samara*, *pappus*, and *spore*), locking **continuum position `(11)`** as Extra Seed 4/4 for `anemochory`!
+Root Sibling of *Sparse*, *Intersperse* & *Spark* (< Latin *Dispergere* "To Scatter Abroad") Explaining How *Ingressant* Species Reach New Islands — Unpacks **dispersal** (**12 Scrabble points** with **P**, attested **1810s**), closing **ingressant**'s 4-card continuum (**egressant**, **gradient**, **threshold**, **dispersal**) at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed (4/4 Extra for `anemochory`)
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format

@@ -1,21 +1,21 @@
 ## fortitude
 
-*noun* · (Stoic & cardinal virtues, endurance & Latin *fortitūdō*) · /ˈfɔː.tɪ.tjuːd/ · 9 letters · Virtue Ethics, Stoic Philosophy & Classical Latin / Courage in Pain, Adversity, or Long Trial — Steady Moral and Mental Strength · Continuum Seed (1 of 4 for valorous)
+*noun* · (cardinal virtue, strength & Latin *fortis*) · /ˈfɔː.tɪ.tjuːd/ · 9 letters · Ethics, Classics & Latin Philology / Courage in Pain or Adversity — Quiet Moral Strength Under Trial · Continuum Seed
 
 ### etymology
-Borrowed into English in the **early 15th century** (attested **c. 1425**) via **Old French *fortitude*** directly from **Classical Latin *fortitūdō, fortitūdinis*** = **"strength, firmness, courage, resolution, endurance"** (derived from **Latin *fortis*** = *"strong, brave, steadfast"*, rooted in **Proto-Indo-European *bʰerǵʰ-** = *"high, elevated, strong"*, exact root sibling of **fort**, **fortress**, **fortify**, **effort**, **comfort** ["to strengthen together"], **force**, and **forte**!). Ranked by Plato, Aristotle, Cicero, and Thomas Aquinas as one of the **four Cardinal Virtues** (alongside *prudence*, *justice*, and *temperance*), **fortitude** supplies the **quiet, enduring backbone** behind every **valorous** act!
+Borrowed into late Middle English (**c. 1425**, via Old French *fortitude*) directly from **Classical Latin *fortitūdō*** (genitive *fortitūdinis*) = **"strength, firmness, courage, resolution, bravery in adversity"** (derived from **Classical Latin *fortis*** = *"strong, brave, steadfast, vigorous"*, earlier *forctis*, rooted in **Proto-Indo-European *bʰerǵʰ-*** = *"high, lofty, elevated, fortified"*, exact root sibling of **fort**, **fortress**, **force**, **comfort**, **effort**, **enforce**, **barrow**, and **borough**!). Anchoring position `(8)` immediately above *hypomone*, **fortitude** elevates patient endurance into **unyielding moral courage**!
 
 ### definitions
-* **Elementary Definition:** (Character, Heroes & Words) A **9-letter inner-strength word (from Latin *fortis* "strong and brave", cousin to *fortress*, *effort*, and *comfort*) for calm, steady courage that helps someone keep going patiently through a long illness, tough problem, or scary storm without giving up**!
-* **Standard Definition:** (Noun) Courage in pain or adversity.
-* **Advanced Definition:** **Cardinal-virtue noun (*fortitude*, attested c. 1425 < Latin *fortitūdō* < *fortis* "strong" < PIE *bʰerǵʰ-* "high/firm") distinguished in Thomistic and Stoic moral philosophy as comprising both active *aggredi* (boldly confronting danger, akin to *valorous* action) and passive *sustinere* (steadfastly enduring prolonged hardship without bitterness or despair)** (*cardinal virtue ethics, Stoicism & positive psychology*).
-* **Lexomasticon Definition:** A weathered granite lighthouse tower standing firm against breaking Atlantic surf beside a bronze Roman Stoic medallion inscribed *Fortitudo*—celebrating calm endurance in nine Latin-rooted letters.
+* **Elementary Definition:** (Courage, Character & Words) A **9-letter strong-fortress word (from Latin *fortis* "strong/brave", cousin to *fort*, *force*, and *comfort*) for quiet, steady bravery when facing pain, fear, or tough times without giving up**!
+* **Standard Definition:** (Noun) Courage in pain or adversity; strength of mind that enables a person to encounter danger or bear pain or adversity with courage.
+* **Advanced Definition:** **Cardinal-virtue courage noun (*fortitude*, attested c. 1425 < Latin *fortitūdō* "strength/firmness" < *fortis* "strong" < PIE *bʰerǵʰ-* "high/fortified") denoting sustained moral and psychological courage—primarily *enduring* severe adversity (*sustinere*) rather than impulsive aggression (*aggredi*), ranked by Plato, Aristotle, Cicero, and Aquinas among the four cardinal virtues** (*cardinal virtue ethics, Stoic philosophy & Latin lexicography*).
+* **Lexomasticon Definition:** A weathered stone watchtower standing unmoved on a coastal cliff through driving winter surf—embodying quiet, unshakeable courage in nine Latin letters.
 
 ### usage examples
-* **Historical Usage:** During Ernest Shackleton's 1914–1917 Imperial Trans-Antarctic Expedition (*Endurance*), the crew's quiet *fortitude* across months on drifting Weddell Sea pack-ice became legendary.
-* **Commercial Usage:** Clinical psychologists and rehabilitation specialists foster *fortitude* and psychological resilience in patients navigating long-term recovery.
-* **Academic Usage:** Thomas Aquinas (*Summa Theologiae*, II-II, q. 123) argued that *endurance* (*sustinere*) is an even higher expression of *fortitude* than sudden battlefield charge because sustained hardship tests the spirit longer.
-* **Lexomasticon Usage:** Continuum Seed **1 of 4** for **valorous**, pairing active battlefield/civic bravery (**valorous**) with patient, enduring strength (**fortitude**) at central fulcrum `(7)`!
+* **Historical Usage:** Thomas Aquinas observed in the *Summa Theologiae* that the chief act of *fortitude* is not reckless attack, but *endurance*—holding fast to the good when danger threatens.
+* **Commercial Usage:** Turnaround leaders and emergency surgeons rely on calm *fortitude* to make clear decisions during prolonged high-stakes crises.
+* **Academic Usage:** Positive psychologists classify *fortitude* (bravery, perseverance, and zest) under the core virtue of courage across cultures.
+* **Lexomasticon Usage:** Continuum Seed `(3 of 4)` for **`[[hypomone]]`**, anchoring position `(8)` immediately above *hypomone* as classical moral courage!
 
 ### pronunciation
 * **Phonetic:** FOR-tih-tyood
@@ -24,38 +24,38 @@ Borrowed into English in the **early 15th century** (attested **c. 1425**) via *
 * **Primary Stress:** First syllable (FOR)
 
 ### lexical family
-* **Root:** PIE *bʰerǵʰ-* (high, firm) → Latin *fortis* (strong, brave) → *fortitūdō* → Old French *fortitude* → *fortitude* (c. 1425)
-* **Family Group:** [[fortify]], [[fortress]], [[comfort]], [[valorous]], [[courage]]
-* **Related Entries:** [[effort]], [[force]], [[endurance]], [[resilience]], [[virtue]]
-* **Family Theme:** Cardinal virtue of strength in adversity, quiet endurance, and Latin *fortis* firmness (*fortitude*).
+* **Root:** PIE *bʰerǵʰ-* (high/fortified) → Latin *fortis* (strong/brave) → Latin *fortitūdō* → *fortitude* (c. 1425)
+* **Family Group:** [[hypomone]], [[resilience]], [[perseverance]], [[tenacity]], [[equanimity]]
+* **Related Entries:** [[comfort]], [[force]], [[fortress]], [[temperance]], [[rectitude]]
+* **Family Theme:** Cardinal Courage, Quiet Strength & Unyielding Resolve (*fortitude*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -itude) altitude, attitude, beatitude, gratitude, latitude, longitude, magnitude, multitude, platitude, quietude, rectitude, servitude, solitude
-* **Near Rhymes:** concluded, deluded, included
+* **Exact Rhymes:** (in -ortitude) none exact
+* **Near Rhymes:** attitude, gratitude, latitude, magnitude, multitude, rectitude, solitude
 
 ### synonyms
-courage, bravery, endurance, resilience, grit, mettle, backbone, resolution, stoicism
+courage, bravery, grit, mettle, resilience, backbone, valour, endurance, pluck
 
 ### antonyms
-cowardice, faintheartedness, pusillanimity, fragility, timidity
+cowardice, timidity, faint-heartedness, frailty, capitulation, pusillanimity
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Calm Steadiness in Prolonged Trials, Bearing Hardship Without Bitterness, Inner Anchor Amid Storms, Quiet Moral Backbone
-* **Associated Archetypes:** Ernest Shackleton & Crew Enduring Months on Weddell Sea Ice, Stoic Philosopher Marcus Aurelius Writing *Meditations* in Camp, Caregiver Supporting a Loved One Through Years of Recovery
+* **Associated Traits:** Quiet Moral Courage, Unshakeable Backbone, Calm Endurance of Pain, Cardinal Strength
+* **Associated Archetypes:** Polar Explorer Ernest Shackleton Leading His Crew Across Pack Ice After the Loss of *Endurance*, Thomas Aquinas Defining *Fortitudo* as Standing Firm for the Good, Lighthouse Keeper Tending the Lamp Through a Three-Day Gale
 
 ### search matches
-fortitude etymology Latin fortitudo fortis cardinal virtue Aquinas Shackleton valorous
+fortitude etymology Latin fortitudo fortis Aquinas cardinal virtue courage
 
 ### word-game metadata
 * **Scrabble Score:** 13 points (F-O-R-T-I-T-U-D-E)
 * **Letter Count:** 9
-* **Unique Letters:** 8 (d, e, f, i, o, r, t, u)
+* **Unique Letters:** 7 (d, e, f, i, o, r, t, u — 8 unique letters)
 * **Letter Breakdown:** T(2), F(1), O(1), R(1), I(1), U(1), D(1), E(1)
-* **Anagrams:** None (9-letter F-bearing Latinate virtue noun)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,43 +66,43 @@ fortitude etymology Latin fortitudo fortis cardinal virtue Aquinas Shackleton va
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** fortaleza (de ánimo) / entereza
+* **Spanish:** fortaleza / entereza
 * **French:** force d'âme / courage / fortitude
 * **German:** Tapferkeit / Seelenstärke / Standhaftigkeit
-* **Italian:** fortezza (d'animo) / coraggio
-* **Portuguese:** fortaleza (de ânimo) / coragem
+* **Italian:** fortezza / coraggio
+* **Portuguese:** fortaleza / coragem / firmeza
 * **Dutch:** standvastigheid / zielskracht / moed
-* **Russian:** стойкость (stoykost') / сила духа
+* **Russian:** стойкость духа (stoykost' dukha) / мужество
 * **Japanese:** 不屈の精神 (fukutsu no seishin) / 剛毅 (gōki)
-* **Mandarin Chinese:** 坚毅 (jiānyì) / 刚毅 / 勇气
-* **Korean:** 불굴의 용기 (bulgul-ui yonggi) / 인내심
-* **Arabic:** رباطة الجأش (rabāṭat al-jaʾsh) / صبر وشجاعة
-* **Hindi:** धैर्य (dhairya) / मनोबल / साहस
-* **Swedish:** själsstyrka / tapperhet / uthållighet
-* **Norwegian:** sjelelig styrke / tapperhet / utholdenhet
-* **Danish:** sjælsstyrke / tapperhed / udholdenhed
+* **Mandarin Chinese:** 刚毅 (gāngyì) / 坚韧不拔
+* **Korean:** 불굴의 용기 (bulgurui yonggi) / 강인함
+* **Arabic:** شجاعة وثبات (shajāʿah wa-thabāt) / رباطة جأش
+* **Hindi:** साहस (sāhasa) / आत्मबल / धैर्य
+* **Swedish:** själsstyrka / tapperhet / mod
+* **Norwegian:** sjelelig styrke / tapperhet / mot
+* **Danish:** sjælsstyrke / tapperhed / mod
 * **Polish:** hart ducha / męstwo / wytrwałość
-* **Turkish:** metanet / dayanıklılık / cesaret
-* **Greek:** ψυχικό σθένος (psychikó sthénos) / καρτερία
-* **Hebrew:** עוז רוח (oz ruakh) / חוסן נפשי
+* **Turkish:** metanet / cesaret / dayanma gücü
+* **Greek:** καρτερία (kartería) / ψυχικό σθένος
+* **Hebrew:** עוז רוח (oz ruaḥ) / גבורה פנימית
 * **Latin:** fortitūdō
-* **Esperanto:** animforto / kuraĝo / eltenemo
+* **Esperanto:** animforto / kuraĝo
 </details>
 
 ### lexomasticon continuum
-* (1) [[comfort]]
-* (2) [[fortress]]
-* (4) [[endurance]]
-* (5) [[resilience]]
-* (7) **fortitude**
-* (8) [[valorous]]
-* (10) [[intrepid]]
-* (11) [[dauntless]]
-* (13) [[virtue]]
-* (15) [[philosophy]]
+* (1) [[acquiescence]]
+* (2) [[patience]]
+* (4) [[resilience]]
+* (5) [[perseverance]]
+* (7) [[hypomone]]
+* (8) **fortitude**
+* (10) [[tenacity]]
+* (11) [[equanimity]]
+* (13) [[invincibility]]
+* (15) [[transcendence]]
 
 ### discovery value
-Cardinal Virtue & Root Sibling of *Comfort* ("To Strengthen Together") — Unpacks **fortitude** (**13 Scrabble points** with **F**, attested **c. 1425** from Latin *fortitūdō* < *fortis* "strong"), standing as Continuum Seed **1 of 4** for **valorous** at central fulcrum `(7)`!
+Shares Its Latin "Strong" Root (*Fortis*) With *Comfort* ("Strengthening Together") and *Fortress* — Unpacks **fortitude** (attested **c. 1425**), locking **Continuum Seed `(3 of 4)`** for **`[[hypomone]]`** at position `(8)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

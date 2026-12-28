@@ -1,61 +1,61 @@
 ## char
 
-verb & noun (cooperage firing, spirit maturation & back-formation from *charcoal*) · /tʃɑː/ · 4 letters · Cooperage Thermal Engineering, Distilling Chemistry & Wood Pyrolysis / Controlled Internal Burning of Oak Cask Staves to Form a Carbonised "Alligator" Layer That Filters and Flavours Spirits · Primary Seed
+noun & verb (ichthyology, Arctic ecology, culinary craft & Scottish Gaelic *cearr*) · /tʃɑː/ · 4 letters · Ichthyology, Arctic Ecology & Celtic Philology / A Cold-Water Salmonid Fish (*Salvelinus*, Including Arctic Char) With Pink-Spotted Flanks — Also to Scorch Black or Work as a Domestic Cleaner · Continuum Seed (2/4 for `vendace`)
 
 ### etymology
-Emerged in **late 17th-century English** (**1679**, attested in John Evelyn's *Sylva*) as a back-formation from **charcoal** (Middle English *char-cole* = *"turning-coal, wood turned into coal"*, from Old English *cierr* = *"a turn, change"* < Proto-Germanic *karzijaną* = *"to turn"* + *col* = *"coal"*). In **cooperage** and distilling, **char** denotes the intense, seconds-long open-flame firing of a barrel's interior (graded from Level #1 ~15 seconds up to Level #4 ~55 seconds "alligator char") that cracks the oak surface into deep carbon fissures while caramelising underlying hemicellulose!
+Three distinct linguistic origins meet in the 4-letter spelling **char**: (1) **noun "cold-water salmonid fish (*Salvelinus*)"** (attested **1662** in Lake Windermere natural-history accounts, borrowed from **Scottish Gaelic *cearr*** = *"blood-red, crimson-bellied"*—referring to the vivid scarlet-orange spawning belly of *Salvelinus alpinus*, which like **vendace** was stranded in deep Cumbrian and Scottish lakes at the close of the Ice Age!), (2) **verb/noun "to scorch or burn to charcoal"** (attested **1679**, back-formed from **charcoal** < Middle English *char-cole* = *"turning-wood coal"*), and (3) **noun/verb "odd job, domestic cleaner"** (from **Old English *cierr*** = *"turn, occasion, chore"*, sibling of **chore**!). Flanking **vendace** directly at position `(5)`, **char** shares its exact post-glacial Cumbrian lake habitat!
 
 ### definitions
-* **Elementary Definition:** (Barrels, Fire & Chemistry) A **4-letter word (shortened from *charcoal*) for briefly burning the inside of a wooden oak barrel with roaring flames so the wood turns black and crackly like alligator skin—which naturally filters harsh flavours out of maturing drinks and adds warm caramel and vanilla notes**!
-* **Standard Definition:** (Verb) To partially burn the surface of (something) so as to blacken it; (Noun) charred wood or carbonised residue; in cooperage, the carbonised interior layer of a spirit cask (graded #1 to #4).
-* **Advanced Definition:** **Controlled surface pyrolysis and carbonisation treatment (*char*, 1679 back-formation from *charcoal*) applied to tight-coopered *Quercus alba* barrels via high-intensity gas or oak-scrap flame (15–55 s, Levels #1–#4), generating a fissured activated-carbon surface layer (*"alligator char"*) that adsorbs volatile sulphur compounds while thermally degrading hemicellulose and lignin into furfural, lactones, and syringol/guaiacol phenols** (*cooperage thermal processing, distilling chemistry & wood pyrolysis*).
-* **Lexomasticon Definition:** Cracked obsidian "alligator hide" glowing orange for forty-five seconds inside white oak—an activated-carbon filter and caramel-sugar bakery fused into the barrel wall.
+* **Elementary Definition:** (Fish, Lakes & Cooking) A **4-letter triple-meaning word: first, in nature (from a Gaelic word meaning "crimson-bellied"), it is a colourful cold-water cousin of trout and *vendace* that swims farther north in the Arctic than any other freshwater fish; second, in cooking, it means to lightly blacken food over a flame; and third, in old British English, it means a household chore**!
+* **Standard Definition:** (Noun) A small, colourful fish (*Salvelinus alpinus* and related species) of the trout family, found in cold lakes and northern seas; (Verb) to partially burn (an object) so as to blacken its surface; (Noun, British) a chore or domestic cleaner.
+* **Advanced Definition:** **Ichthyological, Arctic-biogeographical, and homonymic noun and verb (*char* / *charr*: [1] "salmonid fish", English 1662 < Scottish Gaelic *cearr* "blood-red"; [2] "scorch", English 1679 < *charcoal*; [3] "chore", Old English *cierr* "turn") denoting the genus *Salvelinus*—specifically *Salvelinus alpinus* (*Arctic char*), the northernmost-distributed freshwater/anadromous vertebrate on Earth, which colonised proglacial meltwater lakes across Britain, Ireland, Scandinavia, and the Alps during the Younger Dryas deglaciation and survives alongside *vendace* as a stenothermal, cold-adapted glacial relict in deep oligotrophic basins (such as Windermere and Coniston Water)** (*Arctic freshwater ecology, Pleistocene glacial-relict biogeography & Celtic loanwords*).
+* **Lexomasticon Definition:** A crimson-bellied *Salvelinus alpinus* finning silently through cold Windermere depths beside cedarwood *yakisugi* planks lightly *charred* over glowing embers—anchoring northern resilience and triple-root depth in four letters.
 
 ### usage examples
-* **Historical Usage:** Eighteenth-century Kentucky and Pennsylvania distillers discovered that firing the insides of reused fish or molasses casks to remove off-odours transformed clear corn spirit into amber *bourbon*.
-* **Commercial Usage:** United States federal standards of identity legally mandate that straight bourbon whiskey be aged exclusively in *charred* new oak containers.
-* **Academic Usage:** Analytical chemists use gas chromatography–mass spectrometry (GC–MS) to map how *char* depth governs dimethyl trisulfide adsorption versus oak-lactone extraction.
-* **Lexomasticon Usage:** Anchors your cooperage thermal-chemistry, wood-sugar transformation, and barrel-ageing suite at central fulcrum `(7)` ahead of its 4 continuum seeds (**toast**, **vanillin**, **tannin**, **maturation**)!
+* **Historical Usage:** Seventeenth-century Lake District naturalists recorded potted Windermere *char*—baked in spiced butter inside decorated earthenware pots—as a prized delicacy sent by coach to London.
+* **Commercial Usage:** Sustainable aquaculture farms in Iceland, Norway, and Tasmania raise Arctic *char* in pure glacial or spring water for culinary menus.
+* **Academic Usage:** Evolutionary biologists study *Salvelinus alpinus* as a textbook model of rapid *sympatric speciation*, with up to four distinct morphs (dwarf benthic, pelagic planktivore, large piscivore) coexisting in a single Icelandic crater lake.
+* **Lexomasticon Usage:** Anchors position `(5)` on your `vendace` continuum directly between **grayling** and **vendace**!
 
 ### pronunciation
-* **Phonetic:** chah
+* **Phonetic:** CHAH
 * **IPA:** /tʃɑː/ (Australian / British)
 * **Syllables:** char (1 syllable)
-* **Primary Stress:** Monosyllabic (CHAR)
+* **Primary Stress:** Single-syllable word (CHAR)
 
 ### lexical family
-* **Root:** Old English *cierr* (a turn/change) + *col* (coal) → Middle English *char-cole* → back-formation *char* (1679)
-* **Family Group:** [[toast]], [[vanillin]], [[tannin]], [[maturation]], [[cooperage]]
-* **Related Entries:** [[cresset]], [[carbon]], [[pyrolysis]], [[bourbon]], [[oak]]
-* **Family Theme:** Thermal stave transformation, oak extractives, and barrel-aged spirit/wine chemistry (*char*).
+* **Root:** [1] Scottish Gaelic *cearr* (blood-red) → English *char* (fish, 1662); [2] *charcoal* → back-formation *char* (scorch, 1679); [3] Old English *cierr* (turn) → *char* / *chore*
+* **Family Group:** [[vendace]], [[grayling]], [[whitefish]], [[salmonid]], [[lacustrine]]
+* **Related Entries:** [[trout]], [[salmon]], [[charcoal]], [[chore]], [[relict]]
+* **Family Theme:** Glacial-relict lake salmonids, extreme cold-water endurance, and homonymic economy (*char*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -ar /ɑː/) bar, car, far, jar, mar, par, scar, spar, star, tar
-* **Near Rhymes:** bazaar, cigar, guitar
+* **Exact Rhymes:** (in -ar) ajar, bar, car, cigar, far, guitar, jar, mar, par, scar, spar, star, tar
+* **Near Rhymes:** baa, spa, bra (in non-rhotic Australian/British accents)
 
 ### synonyms
-scorch, carbonise, blacken, alligator-char, fire (cooperage)
+Arctic char, *charr* (traditional ichthyological spelling), *Salvelinus*; scorch, singe, sear, blacken (verb)
 
 ### antonyms
-toast (gentler, deeper thermal browning), raw oak, unseasoned timber
+tropical fish (ichthyology); blanch, freeze (culinary contrast)
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** char (tea, British/Australian slang; charwoman/clean; Arctic char fish)
+* **Homonyms:** **Char** (1. cold-water salmonid fish *Salvelinus*; 2. to scorch/blacken; 3. domestic chore/cleaner; 4. British/Australian slang for tea, from Mandarin *chá*)
 
 ### human quality mapping
-* **Associated Traits:** Purifying Intensity, Controlled Fire, Transformative Depth, Catalytic Patience
-* **Associated Archetypes:** Master Cooper Timing a 55-Second Level #4 *Alligator Char* on White Oak, Distiller Inspecting Charred Stave Fissures After Disgorging a Cask, Chemist Analysing Activated-Carbon Filtration in Aged Spirits
+* **Associated Traits:** Thriving Where Others Cannot Endure, Vivid Inner Colour, Unassuming Economy
+* **Associated Archetypes:** Arctic Limnologist Sampling *Salvelinus alpinus* Beneath High-Latitude Ice, Seventeenth-Century Cumbrian Potter Firing Decorated Dishes for Potted Windermere *Char*, Evolutionary Biologist Studying Four Sympatric *Char* Morphs in Thingvallavatn
 
 ### search matches
-char cooperage etymology alligator char bourbon oak barrel pyrolysis
+char etymology Scottish Gaelic cearr Salvelinus alpinus Windermere glacial relict vendace
 
 ### word-game metadata
 * **Scrabble Score:** 9 points (C-H-A-R)
 * **Letter Count:** 4
-* **Unique Letters:** 4 (a, c, h, r — 4-letter isogram!)
+* **Unique Letters:** 4 (a, c, h, r — 4-letter isogram)
 * **Letter Breakdown:** C(1), H(1), A(1), R(1)
-* **Anagrams:** arch (4-letter Scrabble anagram pair!)
+* **Anagrams:** arch (4-letter isogram anagram pair)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +66,44 @@ char cooperage etymology alligator char bourbon oak barrel pyrolysis
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** carbonizar / quemado interior (de barrica)
-* **French:** carboniser / bousinage fort
-* **German:** auskohlen / verkohlen
-* **Italian:** carbonizzare / bruciatura interna
-* **Portuguese:** carbonizar / queima interna
-* **Dutch:** verkolen / uitbranden
-* **Russian:** обугливать (obuglivat') / обжиг бочки
-* **Japanese:** チャー（樽内面焦がし） / 炭化させる
-* **Mandarin Chinese:** 烤焦 (kǎojiāo) / 桶内碳化
-* **Korean:** 차링 (charing) / 통 내부 태우기
-* **Arabic:** تفحيم البرميل (tafḥīm al-barmīl)
-* **Hindi:** पीपे को भीतर से जलाना / झुलसाना
-* **Swedish:** kola ur / bränna ur
-* **Norwegian:** forkulle / brenne innvendig
-* **Danish:** forkulle / brænde indvendigt
-* **Polish:** wypalać (beczkę) / zwęglać
-* **Turkish:** fıçı içini yakmak / kömürleştirmek
-* **Greek:** απανθρακώνω (apanthrakóno) / καψάλισμα βαρελιού
-* **Hebrew:** לחרוך חבית (laḥrokh ḥavit) / לפחם
-* **Latin:** ambūrere (*carbōnem facere*)
-* **Esperanto:** karbigi (barelinterne)
+* **Spanish:** trucha alpina / salvelino / carbonizar
+* **French:** omble chevalier / carboniser
+* **German:** Saibling / Seesaibling / verkohlen
+* **Italian:** salmerino alpino / carbonizzare
+* **Portuguese:** salvelino-ártico / carbonizar
+* **Dutch:** riddervis / verkolen
+* **Russian:** голец (golets) / обугливать (obuglivat')
+* **Japanese:** イワナ (iwana) / ホッキョクイワナ / 焦がす
+* **Mandarin Chinese:** 红点鲑 (hóngdiǎnguī) / 烧焦 (shāojiāo)
+* **Korean:** 곤들매기 (gondeulmaegi) / 그을리다
+* **Arabic:** سمك الشار القطبي / يفحم (yufaḥḥim)
+* **Hindi:** आर्कटिक चार मछली / झुलसाना (jhulasānā)
+* **Swedish:** röding / fjällröding / förkola
+* **Norwegian:** røye / sjørøye / forkulle
+* **Danish:** fjeldørred / forkulle
+* **Polish:** golec zwyczajny / zwęglać
+* **Turkish:** alabalık türü (Salvelinus) / kömürleştirmek
+* **Greek:** σαλβελίνος (salvelínos) / απανθρακώνω
+* **Hebrew:** טרוטת אגמים ארקטית / לחרוך
+* **Latin:** Salvelinus alpinus / ambūrere
+* **Esperanto:** salvelino / karbigi
 </details>
 
 ### lexomasticon continuum
-* (1) [[toast]]
-* (3) [[tannin]]
-* (5) [[vanillin]]
-* (7) **char**
-* (9) [[pyrolysis]]
-* (11) [[maturation]]
-* (13) [[oak]]
-* (15) [[cooperage]]
+* (1) [[loch]]
+* (3) [[grayling]]
+* (5) **char**
+* (7) [[vendace]]
+* (9) [[whitefish]]
+* (11) [[salmonid]]
+* (13) [[lacustrine]]
+* (15) [[ichthyology]]
 
 ### discovery value
-4-Letter Isogram & Exact Anagram of *Arch* (1679 Back-Formation from *Charcoal*) — Unpacks **char**, locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
+9-Point 4-Letter Quadruple-Homonym Isogram & Anagram of *Arch* (`C-H-A-R`, Scottish Gaelic `cearr` "blood-red") — Unpacks **char** (the Cumbrian glacial-relict lake neighbour of *vendace*), locking **continuum position `(5)`** as Seed 2/4 of the `vendace` suite!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Primary Seed Operational
+* **Entry Status:** Continuum Seed (2/4 for `vendace`)
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,73 @@
 ## ubiquitous
 
-adjective · /juːˈbɪk.wɪ.təs/ · 10 letters · Ecology, Computing & Sociology / Present, Appearing, or Found Everywhere Simultaneously · Continuum Seed
+*adjective* · /juːˈbɪk.wɪ.təs/ · 10 letters · Philosophy / Modern Usage · Continuum Seed
 
 ### etymology
-Formed in the mid-nineteenth century (around 1830) from *ubiquity* (via Modern Latin *ubīquitās*, "omnipresence," derived from Latin *ubīque*, "everywhere, in every place," formed from *ubi* "where," tracing to Proto-Indo-European *\*kʷo-* / *\*kʷu-* "where, interrogative/relative stem," + generalizing suffix *-que* "each, every") + *-ous*. Originating in sixteenth-century Lutheran Christological debates over the *ubiquity* of Christ's body, the term migrated into biogeography (cosmopolitan species thriving across every continent) and computer science (**Mark Weiser's** 1988 vision of *ubiquitous computing* woven invisibly into everyday objects).
+
+Coined in mid-19th-century English from ubiquity (entered English in the late 16th century from Modern Latin *ubīquitās*, "omnipresence", formed from Classical Latin ubīque, "everywhere", built from ubi, "where" + -que, generalising suffix meaning "ever, -soever") + adjectival suffix -ous. Originally a theological term for divine omnipresence before becoming modern English's sharpest adjective for smartphones, coffee shops, and anything encountered everywhere at once.
 
 ### definitions
-* **Elementary Definition:** Found, seen, or happening everywhere at the same time—so common that you notice it wherever you go.
-* **Standard Definition:** Present, appearing, or found everywhere.
-* **Advanced Definition:** Across domains: (1) in biogeography and ecology, cosmopolitan taxa (*ubiquists*) capable of colonising diverse habitats worldwide; (2) in computer science, ambient *ubiquitous computing* (ubicomp) embedded seamlessly across physical environments; and (3) in sociology, pervasive cultural artifacts or infrastructures taken for granted as ambient background.
-* **Lexomasticon Definition:** Dandelion seeds carried on every summer breeze—so thoroughly woven into the landscape that their presence feels like the air itself.
+
+Elementary Definition: Found, seen, or existing everywhere at the same time, like smartphones, pigeons, or Wi-Fi signals.
+Standard Definition: (Adjective) Present, appearing, or found everywhere.
+Advanced Definition: Pervasive spatial or cultural saturation—describing technologies, biological species, or social phenomena distributed simultaneously across virtually every environment.
+Lexomasticon Definition: Turning every corner on Earth and spotting the exact same silhouette—from city pigeons to glowing phone screens at midnight.
 
 ### usage examples
-* **Historical Usage:** Following the invention of movable-type printing, affordable almanacs and broadsheets became ubiquitous across early modern European towns.
-* **Commercial Usage:** Silicon-based smartphones and Bluetooth sensors have turned Mark Weiser's 1988 vision of ubiquitous computing into daily reality.
-* **Academic Usage:** Microbial ecologists test the Baas Becking hypothesis—"everything is everywhere, but the environment selects"—by mapping ubiquitous marine bacteria.
-* **Lexomasticon Usage:** Within the spatial-distribution continuum, **ubiquitous** anchors **pervasive**, **universal**, and **omnipresent**, standing opposite **scarce**, **endemic**, and **esoteric**.
+
+Historical Usage: Sixteenth-century Reformation theologians coined *ubiquity* to debate divine presence, before 19th-century essayists turned ubiquitous into an everyday secular adjective.
+Commercial Usage: Tech analysts describe cloud computing and lithium-ion batteries as ubiquitous infrastructure powering modern civilisation.
+Academic Usage: Microbiologists and ecologists classify bacteria and cosmopolitan birds as ubiquitous organisms thriving across every continent.
+Lexomasticon Usage: Anchoring position 9 on its distribution-and-rarity continuum, ubiquitous pushes widespread availability right to the doorstep of total omnipresence.
 
 ### pronunciation
-* **Phonetic:** yoo-BIK-wi-tuhs
-* **IPA:** /juːˈbɪk.wɪ.təs/
-* **Syllables:** u-biq-ui-tous (4 syllables)
-* **Primary Stress:** Second syllable (BIK)
+
+Phonetic: yoo-BIK-wuh-tuhs
+IPA: /juːˈbɪk.wɪ.təs/
+Syllables: u-biq-ui-tous (4 syllables)
+Primary Stress: Second syllable (BIK)
 
 ### lexical family
-* **Root:** Latin *ubi* (where) + *-que* (every) + *ubīque* (everywhere) + Modern Latin *ubīquitās* + *-ous*
-* **Family Group:** [[ubiquity]], [[ubiquitously]], [[ubiquitousness]], [[ubiquitin]], [[omnipresent]]
-* **Related Entries:** [[pervasive]], [[niche]], [[telemetry]], [[tapestried]], [[ephemeral]]
-* **Family Theme:** Everywhere-at-once presence, cosmopolitan species, and ambient computing (*ubiquitous*).
+
+Root: Latin ubīque (everywhere) < ubi (where) + -que (-soever)
+Family Group: [[ubiquity]], [[ubiquitously]], [[ubiquitousness]], [[ubiquitin]]
+Related Entries: [[omnipresent]], [[pervasive]], [[universal]], [[rife]], [[widespread]], [[epidemic]]
+Family Theme: Being everywhere at once, *Q-U* Latin roots, and pervasive saturation.
 
 ### rhyming words
-* **Exact Rhymes:** iniquitous
-* **Near Rhymes:** circuitous, fortuitous, gratuitous, felicitous, solicitous
+
+Exact Rhymes: iniquitous
+Near Rhymes: meticulous, ridiculous, conspicuous
 
 ### synonyms
-omnipresent, pervasive, universal, everywhere, all-over, rife, prevalent, widespread, inescapable, commonplace
+
+omnipresent, pervasive, universal, everywhere, all-over, rife, widespread
 
 ### antonyms
-rare, scarce, endemic, localized, absent, unique, sporadic, isolated, esoteric
+
+rare, scarce, absent, localized, unique, sporadic
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Ambient Pervasiveness, Cosmopolitan Adaptability, Seamless Integration, Universal Reach
-* **Associated Archetypes:** Mark Weiser (*Ubiquitous Computing*, 1988), The Cosmopolitan Botanist, The Ambient Infrastructure Architect
+
+Associated Traits: Pervasiveness, Adaptability, Familiarity, Reach, Persistence
+Associated Archetypes: The Messenger, The Network, The Cosmopolitan
 
 ### search matches
-ubiquitous etymology Latin ubique everywhere, Mark Weiser ubiquitous computing 1988, ubiquitin protein name etymology
+
+ubiquitous etymology Latin ubique everywhere, ubiquity theology history, ubiquitous pronunciation, ubiquitous vs omnipresent
 
 ### word-game metadata
-* **Scrabble Score:** 21 points (U-B-I-Q-U-I-T-O-U-S)
-* **Letter Count:** 10
-* **Unique Letters:** 7 (b, i, o, q, s, t, u)
-* **Letter Breakdown:** U(3), I(2), B(1), Q(1), T(1), O(1), S(1)
-* **Anagrams:** None (exact 10-letter)
+
+Scrabble Score: 21 points (letters only: U-B-I-Q-U-I-T-O-U-S)
+Letter Count: 10
+Unique Letters: 7 (b, i, o, q, s, t, u)
+Letter Breakdown: U(3), B(1), I(2), Q(1), T(1), O(1), S(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ ubiquitous etymology Latin ubique everywhere, Mark Weiser ubiquitous computing 1
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** ubicuo, omnipresente
-* **French:** omniprésent, ubiquitaire
-* **German:** allgegenwärtig, ubiquitär
-* **Italian:** ubiquo, onnipresente
-* **Portuguese:** ubíquo, onipresente
-* **Dutch:** alomtegenwoordig, wijdverspreid
-* **Russian:** вездесущий, повсеместный (vezdesushchiy, povsemestnyy)
-* **Japanese:** 遍在する、どこにでもある、ユビキタスな (henzai suru, doko ni demo aru, yubikitasu na)
-* **Mandarin Chinese:** 无处不在的、普遍存在的 (wúchù bùzài de, pǔbiàn cúnzài de)
-* **Korean:** 어디에나 있는, 편재하는, 유비쿼터스 (eodiena inneun, pyeonjaehaneun, yubikwoteoseu)
-* **Arabic:** موجود في كلّ مكان، واسع الانتشار (mawjūd fī kull makān, wāsiʿ al-intishār)
-* **Hindi:** सर्वव्यापी, हर जगह मौजूद (sarvavyāpī, har jagah maujūd)
-* **Swedish:** allestädes närvarande, ubikvitär
-* **Norwegian:** allestedsnærværende, utbredt
-* **Danish:** allestedsnærværende, udbredt
-* **Polish:** wszechobecny
-* **Turkish:** her yerde bulunan, yaygın
-* **Greek:** πανταχού παρών (pantachoú parón)
-* **Hebrew:** נפוץ בכל מקום, אוניברסלי (nafutz bechol makom, universali)
-* **Latin:** ubique praesens, omnipraesens
-* **Esperanto:** ĉiea, ĉieestanta
+* **Spanish:** ubicuo / omnipresente (que está presente en todas partes al mismo tiempo)
+* **French:** omniprésent / ubiquitaire (présent partout à la fois)
+* **German:** allgegenwärtig / ubiquitär (überall gleichzeitig vorhanden)
+* **Italian:** onnipresente / ubiquo (presente ovunque nello stesso momento)
+* **Portuguese:** ubíquo / onipresente (que está em toda parte ao mesmo tempo)
+* **Dutch:** alomtegenwoordig / ubiquitair (overal tegelijk aanwezig)
+* **Russian:** вездесущий / повсеместный (встречающийся повсюду одновременно) (vezdesushchiy)
+* **Japanese:** ユビキタスな / 至る所にある（いつでもどこにでも存在する） (yubikitasu na)
+* **Mandarin Chinese:** 无处不在的 / 普遍存在的（同时出现在所有地方的） (wúchù bùzài de)
+* **Korean:** 유비쿼터스한 / 어디에나 있는（언제 어디서나 동시에 존재하는） (yubikwoteoseuhan)
+* **Arabic:** واسع الانتشار / موجود في كل مكان (حاضر في كل الأنحاء في وقت واحد) (wāsiʻ al-intishār)
+* **Hindi:** सर्वव्यापी (जो हर जगह एक साथ मौजूद हो) (sarvavyāpī)
+* **Swedish:** allestädes närvarande / ubikvitär (som finns överallt samtidigt)
+* **Norwegian:** allestedsnærværende (som finnes overalt på samme tid)
+* **Danish:** allestedsnærværende (som findes overalt på én gang)
+* **Polish:** wszechobecny (obecny wszędzie w tym samym czasie)
+* **Turkish:** her yerde bulunan / yaygın (aynı anda her yerde mevcut olan)
+* **Greek:** πανταχού παρών (αυτός που βρίσκεται παντού ταυτόχρονα) (pantachoú parón)
+* **Hebrew:** נמצא בכל מקום / אוניברסלי (נוכח בכל מקום בעת ובעונה אחת) (nimtsa be-chol makom)
+* **Latin:** ubīque praesēns
+* **Esperanto:** ĉieesta (ĉeestanta ĉie samtempe)
 </details>
 
 ### lexomasticon continuum
-(1) [[singular-extinct-relic]]
-(2) [[hyper-endemic-island-species]]
-(4) [[sporadic-regional-occurrence]]
-(5) [[widespread-urban-fixture]]
-(7) **ubiquitous**
-(8) [[cosmopolitan-global-taxon]]
-(10) [[weiserian-ambient-computing-fabric]]
-(11) [[cellular-ubiquitin-housekeeping]]
-(13) [[atmospheric-nitrogen-saturation]]
-(15) [[cosmic-microwave-background-omnipresence]]
+
+* (1) [[nonexistent]]
+* (2) [[unique]]
+* (4) [[rare]]
+* (5) [[sporadic]]
+* (6) [[common]]
+* (8) [[widespread]]
+* (7) [[pervasive]]
+* (8) ubiquitous
+* (9) [[omnipresent]]
+* (15) [[infinite]]
 
 ### discovery value
-High Scientific & Technological Gem — Even gave its name to **ubiquitin**, the vital regulatory protein found in virtually every eukaryotic cell tissue!
+
+21-Point Triple-`U` + `Q` Everyday Powerhouse — Built from Latin *ubīque* ("everywhere"), packing three `U`s and a `Q` (`U-B-I-Q-U-I-T-O-U-S`) to describe anything you cannot escape.
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
+Corpus Location: U-Series
 Revision State: Dense Obsidian Unified Format

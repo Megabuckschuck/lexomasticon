@@ -1,61 +1,61 @@
 ## transient
 
-adjective & noun · /ˈtræn.zi.ənt/ · 9 letters · Physics, Philosophy & Ecology / Lasting Only for a Short Time; Impermanent or Passing Through · Continuum Seed
+adjective & noun (lasting only for a short time, *ephemeron* Latinate *trānsīre* "to pass across" counterpart) · /ˈtræn.zi.ənt/ · 9 letters · Physics, Philosophy of Time & Classical Latin / Lasting Only for a Short Time; Impermanent (Also a Temporary Visitor or Brief Electrical/Acoustic Surge) — Classical Latin Counterpart to Greek *Ephemeron* · Continuum Seed (4 of 4 for ephemeron)
 
 ### etymology
-Entered late sixteenth-century English from Latin *trānsiēns* (genitive *trānsientis*, "going over, passing across, fleeting"), present participle of *trānsīre* ("to go over, cross, pass through, pass away"), formed from *trāns-* ("across, beyond") + *īre* ("to go," tracing to Proto-Indo-European *\*h₁ey-* "to go"—cognate with *transit*, *transition*, *exit*, *initial*, and *perish*). Across philosophy (Buddhist *anicca* and Heraclitean flux), electrical engineering (short-lived voltage spikes during switching), and astronomy (supernovae and fast radio bursts), *transient* honours phenomena whose beauty or danger lies precisely in their brevity.
+Borrowed into English in the **late 16th century** (attested **1590s**, the exact same decade as **ephemeron**!) directly from **Classical Latin *trānsiēns, trānsientis*** = **"passing over, crossing, brief, fleeting"**—present participle of **Classical Latin *trānsīre*** = *"to go across, pass over, pass away"* (compounded from **trāns-** = *"across, beyond, through"* + **īre** = *"to go"*, rooted in **Proto-Indo-European *h₁ey-** = *"to go"*, exact root sibling of **itinerant** [Batch 2!], **transit**, **transition**, **exit**, **circuit**, and **ambition**!). Closing **ephemeron**'s 4-card continuum by pairing **Greek *ephemeron* ("lasting a day")** with **Latin *transient* ("passing across")**, **transient** completes **ephemeron**!
 
 ### definitions
-* **Elementary Definition:** Lasting for only a brief moment before fading or moving on—like morning mist, a shooting star, or a passing traveller.
-* **Standard Definition:** Lasting only for a short time; impermanent; or a person who is staying or working in a place for only a short time.
-* **Advanced Definition:** Across domains: (1) in physics and electrical/control engineering, the temporary non-steady-state response of a system immediately following a disturbance before decaying into steady-state equilibrium; (2) in time-domain astrophysics, a brief celestial luminosity event (supernova, tidal disruption, gamma-ray burst); and (3) in ontology, temporal impermanence.
-* **Lexomasticon Definition:** Dew glistening on a spiderweb at dawn—vivid, crystalline, and already dissolving into sunlight as you lean in to admire it.
+* **Elementary Definition:** (Time, Sound Waves & Words) A **9-letter passing-through word (pronounced *TRAN-zee-uhnt*, from Latin *trans-* "across" and *ire* "to go", exact cousin to *transit*, *exit*, *itinerant*, and *ephemeron*!)** for a visitor, passing cloud, or brief musical chime that stays for just a short stop before moving gently onward**!**
+* **Standard Definition:** (Adjective) Lasting only for a short time; impermanent; (Noun) a person who is staying or working in a place for only a short time; (Physics / Electronics) a momentary variation in current, voltage, or frequency.
+* **Advanced Definition:** **Temporal-impermanence adjective and dynamical-systems noun (*transient*, attested 1590s < Classical Latin *trānsiēns, trānsientis* "passing across" < *trānsīre* < *trāns-* "across" + *īre* "to go" < PIE *h₁ey-*, cognate with *transit*, *exit*, and *itinerant*; Latinate counterpart of Greek *ephemeron*)** denoting short-lived *transient response* solutions in differential equations and electrical circuits (before reaching *steady state*), *astronomical transients* (supernovae, fast radio bursts), and temporary guests (*dynamical systems & circuit physics, observational astrophysics & Latin participial morphology*).
+* **Lexomasticon Definition:** A nineteenth-century Cambridge oscilloscope trace showing a damped harmonic *transient* wave decaying smoothly into steady oscillation beside a pocket sundial—celebrating physics, time, and Latin *trānsīre* in nine letters.
 
 ### usage examples
-* **Historical Usage:** Seventeenth-century Dutch *vanitas* still-life painters arranged hourglasses, soap bubbles, and cut tulips to remind viewers of human life's transient span.
-* **Commercial Usage:** Power-grid engineers install surge arresters to clamp microsecond lightning transients before they damage high-voltage transformers.
-* **Academic Usage:** Time-domain sky surveys such as the Vera C. Rubin Observatory scan the heavens nightly to capture fleeting optical transients across billions of galaxies.
-* **Lexomasticon Usage:** Within the temporal continuum, **transient** contrasts with **tenure**, **perennial**, and **eternal**, echoing **ephemeral** and **liminal**.
+* **Historical Usage:** Entering English in the 1590s—the exact same decade as Greek-derived *ephemeron*—from Classical Latin *trānsīre* ("to go across"), *transient* became English's classic Latinate partner to *ephemeral* and *ephemeron*.
+* **Commercial Usage:** Electrical engineers analyse voltage *transients*, acousticians study the crisp attack *transients* of musical instruments, and astronomers monitor *transient* celestial events like supernovae.
+* **Academic Usage:** Historical linguists love showing how Classical Latin *īre* ("to go", < PIE *h₁ey-*) generates dozens of everyday English words: *transient*, *transit*, *transition*, *exit* ("going out"), *circuit* ("going around"), and *itinerant*!
+* **Lexomasticon Usage:** Continuum Seed **4 of 4** for **ephemeron**, closing the 4-card continuum (**ephemera**, **mayfly**, **ephemeral**, **transient**) with the Classical Latin temporal counterpart (**transient**, *trānsīre*) of **ephemeron** at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** TRAN-zee-uhnt
-* **IPA:** /ˈtræn.zi.ənt/
+* **Phonetic:** TRAN-zee-uhnt (also TRAN-zhuhnt / TRAN-shuhnt)
+* **IPA:** /ˈtræn.zi.ənt/ (Australian / British; US /ˈtræn.ʃənt/ or /ˈtræn.zi.ənt/)
 * **Syllables:** tran-si-ent (3 syllables)
 * **Primary Stress:** First syllable (TRAN)
 
 ### lexical family
-* **Root:** Latin *trāns-* (across) + *īre* (to go) + *trānsiēns* (passing through) + PIE *\*h₁ey-* (to go)
-* **Family Group:** [[transiently]], [[transience]], [[transit]], [[transition]], [[transitory]], [[intransigent]]
-* **Related Entries:** [[ephemeral]], [[liminal]], [[equilibrium]], [[tenure]], [[nostalgia]]
-* **Family Theme:** Passing through, fleeting duration, electrical switching spikes, and cosmic impermanence (*transient*).
+* **Root:** PIE *h₁ey-* (to go) → Latin *īre* (*exit*, *circuit*, *itinerant*) + *trāns-* (across) → *trānsīre* (*transit*, *transition*) → present participle *trānsiēns, trānsientis* → *transient* (1590s)
+* **Family Group:** [[transience]], [[transiently]], [[transit]], [[transition]], [[ephemeron]]
+* **Related Entries:** [[ephemeral]], [[time]], [[physics]], [[astronomy]], [[Latin]]
+* **Family Theme:** Passing briefly across (*trānsīre*), acoustic & astronomical *transients*, and Latin partner to *ephemeron* (*transient*).
 
 ### rhyming words
-* **Exact Rhymes:** (none exact in standard English)
-* **Near Rhymes:** ancient, patient, quotient, sentient, lenient, expedient
+* **Exact Rhymes:** (in -ient) lenient (slant), sentient (slant)
+* **Near Rhymes:** ancient, patient
 
 ### synonyms
-ephemeral, fleeting, transitory, temporary, brief, passing, momentary, short-lived, evanescent, fugacious
+*ephemeral*, transitory, fleeting, temporary, brief, short-lived, passing, momentary
 
 ### antonyms
-permanent, perennial, enduring, eternal, perpetual, abiding, constant, lasting, immutable
+permanent, steady-state (physics contrast), enduring, perpetual, everlasting
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Mindful Impermanence, Light-Footed Passage, Non-Attachment, Momentary Intensity
-* **Associated Archetypes:** The Wayfaring Pilgrim, The Time-Domain Astronomer, The *Vanitas* Painter
+* **Associated Traits:** Welcoming *Transient* Visitors With Warmth & Grace—While Holding Fast to Enduring Values Like Kindness & Honesty
+* **Associated Archetypes:** Acoustical Physicist Measuring the Crisp Attack *Transient* of a Stradivarius Violin, Astrophysicist Discovering a *Transient* Supernova
 
 ### search matches
-transient etymology Latin transire pass through, transient response electrical engineering steady state, astronomical transients Vera Rubin Observatory
+transient transience transient response astronomical transients etymology Latin transire ire ephemeron
 
 ### word-game metadata
 * **Scrabble Score:** 9 points (T-R-A-N-S-I-E-N-T)
 * **Letter Count:** 9
 * **Unique Letters:** 7 (a, e, i, n, r, s, t)
 * **Letter Breakdown:** T(2), N(2), R(1), A(1), S(1), I(1), E(1)
-* **Anagrams:** intestran (rare), nitrates (8-letter), rattines (8-letter) — exact 9-letter: none common
+* **Anagrams:** None (9-point 9-letter double-T, double-N Latin physics & philosophy noun/adjective)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ transient etymology Latin transire pass through, transient response electrical e
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** transitorio, pasajero, efímero
-* **French:** transitoire, passager, éphémère
-* **German:** vorübergehend, flüchtig, transient
-* **Italian:** transitorio, passeggero, effimero
-* **Portuguese:** transitório, passageiro, efêmero
-* **Dutch:** voorbijgaand, vluchtig, tijdelijk
-* **Russian:** мимолётный, преходящий, переходный (mimolyotnyy, prekhodyashchiy, perekhodnyy)
-* **Japanese:** 一時的な、はかない、過渡的な (ichijiteki na, hakanai, katoteki na)
-* **Mandarin Chinese:** 短暂的、瞬变的、过客 (duǎnzàn de, shùnbiàn de, guòkè)
-* **Korean:** 일시적인, 덧없는, 과도적인 (ilsijeogin, deodeomneun, gwadojeogin)
-* **Arabic:** عابر، زائل، مؤقّت (ʿābir, zāʾil, muʾaqqat)
-* **Hindi:** क्षणिक, अस्थायी, क्षणभंगुर (kṣaṇik, asthāyī, kṣaṇabhaṅgur)
-* **Swedish:** övergående, flyktig, tillfällig
-* **Norwegian:** forbigående, flyktig, midlertidig
-* **Danish:** forbigående, flygtig, midlertidig
-* **Polish:** przejściowy, ulotny, chwilowy
-* **Turkish:** geçici, fani, anlık
-* **Greek:** παροδικός, εφήμερος (parodikós, efímeros)
-* **Hebrew:** חולף, ארעי (cholef, ara'i)
-* **Latin:** transiens, caducus, brevis
-* **Esperanto:** pasema, nedaŭra, efemera
+* **Spanish:** transitorio / pasajero / transeúnte
+* **French:** transitoire / passager
+* **German:** vorübergehend / flüchtig / transient
+* **Italian:** transitorio / passeggero
+* **Portuguese:** transitório / passageiro
+* **Dutch:** voorbijgaand / vluchtig / transiënt
+* **Russian:** преходящий (prekhodyashchiy — переходный)
+* **Japanese:** 一時的な (ichijiteki na — 過渡的な katoteki na)
+* **Mandarin Chinese:** 短暂的 (duǎnzàn de — 瞬态的 shùntài de)
+* **Korean:** 일시적인 (ilsijeogin — 과도적인 gwadojeogin)
+* **Arabic:** عابر (ʿābir — مؤقّت muʾaqqat)
+* **Hindi:** क्षणिक (kṣaṇika — अस्थायी asthāyī)
+* **Swedish:** övergående / tillfällig / transient
+* **Norwegian:** forbigående / midlertidig / transient
+* **Danish:** forbigående / midlertidig / transient
+* **Polish:** przejściowy / chwilowy / nietrwały
+* **Turkish:** geçici / anlık
+* **Greek:** παροδικός (parodikós — μεταβατικός)
+* **Hebrew:** חולף (kholef — זמני)
+* **Latin:** trānsiēns
+* **Esperanto:** pasema / nedaŭra
 </details>
 
 ### lexomasticon continuum
-(1) [[planck-time-quantum-flicker]]
-(2) [[microsecond-voltage-surge]]
-(4) [[ephemeral-morning-dew]]
-(5) [[seasonal-wayfarer-sojourn]]
-(7) **transient**
-(8) [[multi-year-probationary-term]]
-(10) [[generational-human-lifespan]]
-(11) [[centennial-oak-endurance]]
-(13) [[geological-craton-stability]]
-(15) [[timeless-platonic-eternity]]
+* (1) [[transit]]
+* (2) [[physics]]
+* (4) [[mayfly]]
+* (5) [[ephemeral]]
+* (7) **transient**
+* (8) [[ephemeron]]
+* (10) [[almanac]]
+* (11) [[time]]
+* (13) [[astronomy]]
+* (15) [[Latin]]
 
 ### discovery value
-High Cross-Disciplinary Precision — Connects Latin *trāns-īre* ("passing across") across Buddhist impermanence, circuit switching transients, and exploding supernovae.
+Nine-Letter Latin Physics & Philosophy Noun/Adjective (< *Trānsiēns* "Passing Across" < *Trāns-* + *Īre* "To Go") Closing *Ephemeron* — Unpacks **transient** (**9 Scrabble points**, attested **1590s**), closing **ephemeron**'s 4-card continuum (**ephemera**, **mayfly**, **ephemeral**, **transient**) at central fulcrum `(7)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** T-Series
+* **Revision State:** Dense Obsidian Unified Format

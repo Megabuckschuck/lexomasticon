@@ -1,73 +1,61 @@
 ## agape
 
-*noun* · /ˈæɡ.ə.peɪ/ · 5 letters · Classical / Philosophical · Continuum Seed
+*noun* · (early Christian & Protestant fellowship meals, theology & Greek *agápē* "selfless love") · /ˈæɡ.ə.pi/ · 5 letters · Early Christian History, Protestant Fellowship & Greek Philosophy / Unconditional, Self-Giving Christian Love — and the Early Christian Communal Fellowship Meal Practiced in Nonconformist and House-Church Traditions · Continuum Seed (3/4 for `meeting-house`)
 
 ### etymology
-
-Entered English in the early 17th century directly from Greek agape ("brotherly love, charity, unconditional selfless goodwill, love of humanity", derived from agapan, "to greet with affection, welcome, love", of uncertain pre-Greek origin). Distinguished in classical Greek philosophy alongside eros (passionate love), philia (deep friendship), and storge (familial affection)—anchoring position 15 at the transcendent, unconditional summit of the redamancy continuum.
+Borrowed directly from Ancient Greek **ἀγάπη (*agápē*)** = **"brotherly love, charity, unconditional self-giving love, early Christian fellowship meal"** (derived from **ἀγαπάω (*agapáō*)** = *"to welcome, greet with affection, love selflessly"*—distinguished in classical and New Testament Greek from *érōs* = romantic passion, *philía* = friendship, and *storgḗ* = familial affection!). Used in the early Church (*Jude 1:12*, *1 Corinthians 11*) and revived across **Anabaptist, Brethren, Plymouth Brethren, Pentecostal, and house-church** movements as an **agape meal** (a shared potluck fellowship supper celebrating Christian unity without sacerdotal ritual), **agape** anchors the Greek ideal of unconditional community!
 
 ### definitions
-
-Elementary Definition: The highest, purest form of selfless, unconditional love and goodwill toward all people, asking nothing in return.
-Standard Definition: (Theology & Philosophy) Christian love, distinct from erotic love or simple affection; universal, unconditional love.
-Advanced Definition: A transcendent ethical orientation—crowning mutual romantic redamancy and civic amity with boundless, non-transactional compassion for humanity as a whole.
-Lexomasticon Definition: The boundless sun that shines without ledger—pouring warmth, patience, and unconditional grace upon every living soul.
+* **Elementary Definition:** (Churches, Philosophy & Greek Words) A **5-letter Greek-rooted word (from *agape* "unconditional love") for the highest kind of selfless, caring love in Christianity—and also the warm, shared community meal ("agape meal") held in early Christian and nonconformist churches**!
+* **Standard Definition:** (Noun) Unconditional, self-sacrificing love, especially as a Christian theological concept; (Historical/Ecclesiastical) a communal meal of fellowship among early Christians (or modern nonconformist/house-church congregations).
+* **Advanced Definition:** **Unconditional, benevolent love and apostolic fellowship banquet (*agape*, Gk *agápē* < *agapáō* "to welcome with affection") denoting (1) in New Testament and patristic theology, self-giving divine and neighbourly love (*agápē*, rendered *cāritās* in the Latin Vulgate), and (2) in early Christian practice (*1 Cor. 11:20–34*, *Didache*, Tertullian) and modern Anabaptist, Brethren, and house-church movements, a non-liturgical communal meal (*agape feast*) expressing egalitarian solidarity around a shared table** (*New Testament Greek lexicography, Christian ethics & early church social history*).
+* **Lexomasticon Definition:** Greek *agápē*—the selfless, welcoming love that turns an unadorned *meeting-house* table into a household of equals.
 
 ### usage examples
-
-Historical Usage: Classical Greek thinkers and early philosophical communities celebrated the agape meal—a communal fellowship banquet symbolising universal goodwill and equality.
-Commercial Usage: Humanitarian relief organisations and ethical leadership frameworks invoke agape to describe service-oriented care that transcends self-interest.
-Academic Usage: Philosophers of ethics—from Anders Nygren to Martin Luther King Jr.—analysed agape as the creative, redemptive goodwill essential to building a beloved community.
-Lexomasticon Usage: Anchoring position 15 at the summit of the redamancy continuum, agape crowns the affection arc (`unrequited` -> `amity` -> `redamancy` -> `reciprocity` -> `agape`).
+* **Historical Usage:** Second-century apologist Tertullian defended early Christian *agape* meals against Roman suspicion, explaining that the supper began with prayer, fed the poor alongside the wealthy, and closed with hymn-singing by lamplight.
+* **Commercial Usage:** Contemporary Anabaptist, Plymouth Brethren, and house-church networks regularly host Sunday *agape meals* (shared fellowship lunches) immediately following worship.
+* **Academic Usage:** Philosophers and theologians from Anders Nygren (*Agape and Eros*, 1930) to C. S. Lewis (*The Four Loves*, 1960) analyse *agape* as the distinctive New Testament Greek word for unconditional, gift-love.
+* **Lexomasticon Usage:** Continuum Seed 3/4 for **meeting-house**, occupying Greek-foundation position `(5)` underlying both the *love-feast* `(3)` and the unadorned *meeting-house* `(7)`.
 
 ### pronunciation
-
-Phonetic: AG-uh-pay (or uh-GAH-pay)
-IPA: /ˈæɡ.ə.peɪ/
-Syllables: a-ga-pe (3 syllables)
-Primary Stress: First syllable (AG)
+* **Phonetic:** AG-uh-pee · uh-GAH-pay
+* **IPA:** /ˈæɡ.ə.pi/ · /əˈɡɑː.peɪ/ (Australian / British)
+* **Syllables:** ag-a-pe (3 syllables)
+* **Primary Stress:** First syllable (AG) or second (GA)
 
 ### lexical family
-
-Root: Greek agapan (to welcome with affection, love) via agape (unconditional love)
-Family Group: [[agapic]], [[agapae]]
-Related Entries: [[redamancy]], [[unrequited]], [[amity]], [[reciprocity]], [[compassion]], [[charity]]
-Family Theme: Unconditional selfless love, Greek four-loves taxonomy, and boundless goodwill.
+* **Root:** Greek *agapáō* (to welcome/love selflessly) → Greek *agápē* (unconditional love / fellowship meal) → English *agape*
+* **Family Group:** [[meeting-house]], [[inner-light]], [[love-feast]], [[communion-table]], [[fellowship]]
+* **Related Entries:** [[charity]], [[eros]], [[philia]], [[brethren]], [[hospitality]]
+* **Family Theme:** Nonconformist, Quaker, Moravian, and Reformed simplicity in worship spaces, fellowship meals, and non-sacrificial tables (*meeting-house* continuum).
 
 ### rhyming words
-
-Exact Rhymes: none (3-syllable Greek noun; distinct from 2-syllable adjective agape /əˈɡeɪp/, "wide open")
-Near Rhymes: cafe, frappe, souffle, toupee
+* **Exact Rhymes:** (in -agape) None exact in standard English
+* **Near Rhymes:** canopy, therapy (stress-shifted)
 
 ### synonyms
-
-unconditional-love, charity, benevolence, altruism, compassion, goodwill, grace
+unconditional love, Christian charity, agape-meal, fellowship supper
 
 ### antonyms
-
-hatred, malice, selfishness, indifference, enmity, apathy
+eros (passionate desire), selfishness, schism, hostility
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: agape /əˈɡeɪp/ (adjective: wide open in wonder, from Old Norse a gapi, "on the gape")
+* **Homophones:** None
+* **Homonyms:** agape (adjective/adverb meaning "wide open in amazement", /əˈɡeɪp/, from Old Norse *á gapi* — distinct root!)
 
 ### human quality mapping
-
-Associated Traits: Compassion, Selflessness, Grace, Generosity, Benevolence, Transcendence
-Associated Archetypes: The Unconditional Sun, The Beloved Community, The Selfless Servant
+* **Associated Traits:** Unconditional Kindness, Egalitarian Welcome, Self-Giving Generosity, Peacemaking Grace
+* **Associated Archetypes:** Early Christians Sharing an Evening *Agape* Supper in Second-Century Carthage, C. S. Lewis Contrasting *Agape* with *Philia*, *Storge*, and *Eros* in *The Four Loves*, House-Church Congregation Gathering Around a Potluck *Agape* Table
 
 ### search matches
-
-highest form of unconditional love Greek, four Greek words for love eros philia agape, redamancy continuum apex step 15, agape homograph wide open
+agape Christian love fellowship meal etymology Greek Four Loves
 
 ### word-game metadata
-
-Scrabble Score: 8 points (letters only: A-G-A-P-E)
-Letter Count: 5
-Unique Letters: 4 (a, e, g, p)
-Letter Breakdown: A(2), G(1), P(1), E(1)
-Anagrams: None (exact 5-letter)
+* **Scrabble Score:** 8 points (A-G-A-P-E)
+* **Letter Count:** 5
+* **Unique Letters:** 4 (a, e, g, p)
+* **Letter Breakdown:** A(2), G(1), P(1), E(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None (exact 5-letter)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** ágape / amor incondicional
-* **French:** agapè / amour inconditionnel
-* **German:** Agape / selbstlose Liebe
-* **Italian:** agape / amore incondizionato
-* **Portuguese:** ágape / amor incondicional
-* **Dutch:** agape / onvoorwaardelijke liefde
-* **Russian:** агапэ / безусловная любовь (agape)
-* **Japanese:** アガペー（無償の愛） (agapē)
-* **Mandarin Chinese:** 博爱 / 无条件的爱 (bó'ài / wútiáojiàn de ài)
-* **Korean:** 아가페（무조건적인 사랑） (agape)
-* **Arabic:** أغابي / المحبة غير المشروطة (aghābī)
-* **Hindi:** अगापे / निःस्वार्थ प्रेम (agāpē / niḥsvārtha prēma)
-* **Swedish:** agape / villkorslös kärlek
-* **Norwegian:** agape / ubetinget kjærlighet
-* **Danish:** agape / ubetinget kærlighed
-* **Polish:** agape / bezwarunkowa miłość
-* **Turkish:** agape / koşulsuz sevgi
+* **Spanish:** ágape (amor incondicional / comida fraterna)
+* **French:** agapè / agape
+* **German:** Agape (selbstlose Liebe / Liebesmahl)
+* **Italian:** agape
+* **Portuguese:** ágape
+* **Dutch:** agape (naastenliefde)
+* **Russian:** агапе (agape — жертвенная любовь / вечеря любви)
+* **Japanese:** アガペー (agapē — 無償の愛)
+* **Mandarin Chinese:** 圣爱 (shèng'ài — 阿加佩 / 爱筵)
+* **Korean:** 아가페 (agape — 무조건적 사랑)
+* **Arabic:** أغابي (aġābī — المحبة غير المشروطة)
+* **Hindi:** अगापे (निःस्वार्थ ईश्वरीय प्रेम)
+* **Swedish:** agape
+* **Norwegian:** agape
+* **Danish:** agape
+* **Polish:** agape
+* **Turkish:** agape (koşulsuz sevgi)
 * **Greek:** αγάπη (agápi)
-* **Hebrew:** אגאפה / אהבה ללא תנאי (agapah)
-* **Latin:** agape / caritas
-* **Esperanto:** agapo / senkondiĉa amo
+* **Hebrew:** אגאפה (אהבה ללא תנאי)
+* **Latin:** agapē (*cāritās*)
+* **Esperanto:** agapo
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[indifference]]
-* (2) [[unrequited]]
-* (4) [[amity]]
-* (5) [[redamancy]]
-* (6) [[reciprocity]]
-* (7) [[benevolence]]
-* (8) [[compassion]]
-* (9) [[charity]]
-* (10) [[grace]]
-* (15) agape
+* (1) [[inner-light]]
+* (3) [[love-feast]]
+* (5) **agape**
+* (7) [[meeting-house]]
+* (9) [[communion-table]]
+* (11) [[congregational]]
+* (13) [[quaker]]
+* (15) [[simplicity]]
 
 ### discovery value
-
-Complete Redamancy Continuum (4/4) — Unites solitary yearning (`unrequited`), steady friendship (`amity`), mutual love (`redamancy`), mirrored exchange (`reciprocity`), and unconditional love (`agape`) while noting its homograph distinction!
+5-Letter New Testament Greek Pillar (*Agápē*, Homograph of *Agape* "Wide-Open"!) Powering Christian Ethics & Fellowship Suppers — Unpacks **agape**, locking **continuum position `(5)`** for **meeting-house**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: A-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed 3/4 for `meeting-house` Operational
+* **Corpus Location:** A-Series
+* **Revision State:** Dense Obsidian Unified Format

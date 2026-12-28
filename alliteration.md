@@ -1,24 +1,24 @@
 ## alliteration
 
-*noun* · /əˌlɪt.əˈreɪ.ʃən/ · 12 letters · Literary / Poetic · Continuum Seed
+*noun* · /əˌlɪt.əˈreɪ.ʃən/ · 12 letters · Poetic / Phonological · Primary Seed
 
 ### etymology
 
-Coined in the early 17th century from Modern Latin alliterationem (nominative alliteratio, "repeating and playing upon the same letter"), derived from ad- ("to, upon") + littera ("letter, script", from Proto-Indo-European *leit-, "to scratch, write"). Serves as the direct Western rhetorical counterpart to Sanskrit anupras alankar, naming the intentional recurrence of initial consonant sounds across adjacent or closely connected words.
+Coined in early seventeenth-century English (1624, from Renaissance Neo-Latin alliteratio, coined by Italian humanist Giovanni Pontano in his dialogue Actius, 1495) from Latin ad- ("to, toward", assimilated to al- before l-, from Proto-Indo-European *ad-) + littera ("letter of the alphabet, written character", of uncertain Etruscan or Greek origin, source also of letter, literal, and transliteration) + the noun-forming suffix -ation. Literally means "putting matching letters next to each other", naming the rhythmic repetition of the same initial consonant sound at the beginning of closely connected words (such as "wild and woolly", "silver stream", or "Peter Piper picked a peck").
 
 ### definitions
 
-Elementary Definition: The repetition of the same consonant sound at the beginning of nearby words, such as "wild and woolly".
-Standard Definition: The occurrence of the same letter or sound at the beginning of adjacent or closely connected words.
-Advanced Definition: A structural prosodic device—foundational to Old English, Norse, and Germanic verse—wherein recurring initial consonants bind poetic lines through acoustic percussion and rhythmic cohesion.
-Lexomasticon Definition: The twin hammer-strike of initial consonants—forging rhythmic memory and sonic momentum across the opening edge of words.
+Elementary Definition: Repeating the same starting consonant sound in several words close together—like "busy buzzing bees" or "silver stars shining".
+Standard Definition: (Literature / Poetics) The occurrence of the same letter or sound at the beginning of adjacent or closely connected words.
+Advanced Definition: Word-initial consonantal prosodic chime—functioning either as decorative euphony in modern prose or as the primary structural metre of Old English, Old Norse, and Old Germanic verse.
+Lexomasticon Definition: Matching silver bells hung at the doorway of successive words—chiming in unison as the line strides forward.
 
 ### usage examples
 
-Historical Usage: Anglo-Saxon epic poets composed Beowulf in strict alliterative verse, binding each half-line with matching stressed initial consonants rather than end-rhyme.
-Commercial Usage: Headline writers and brand architects deploy crisp alliteration to double recall in print and broadcast campaigns.
-Academic Usage: Historical linguists use poetic alliteration patterns to reconstruct ancient Germanic pronunciation and stress placement.
-Lexomasticon Usage: Sitting at position 8 alongside anupras alankar, alliteration grounds Sanskrit sonic ornamentation in the Western Germanic and Latinate poetic tradition.
+Historical Usage: Before end-rhyme arrived from France after 1066, alliteration was the structural backbone of Anglo-Saxon poetry—locking every half-line of Beowulf together across a central pause.
+Commercial Usage: Brand namers, newspaper headline writers, and children's authors use alliteration ("Coca-Cola", "PayPal", "Bed, Bath & Beyond") for instant auditory stickiness.
+Academic Usage: Cognitive psychologists show that alliterative phrases activate phonological neighbours in working memory, making proverbs and slogans measurably easier to recall.
+Lexomasticon Usage: Standalone poetic-phonological seed anchoring word-initial consonant chime alongside assonance and consonance.
 
 ### pronunciation
 
@@ -29,23 +29,23 @@ Primary Stress: Fourth syllable (RAY)
 
 ### lexical family
 
-Root: Latin ad- (to) + littera (letter) via Modern Latin alliteratio
-Family Group: [[alliterate]], [[alliterative]], [[alliteratively]], [[letter]], [[literary]], [[literature]]
-Related Entries: [[anupras alankar]], [[assonance]], [[consonance]], [[euphony]], [[cadence]], [[rhyme]]
-Family Theme: Returning initial letters, Anglo-Saxon acoustic structure, and sonic percussion.
+Root: Latin ad- (to) + littera (letter) + -ation
+Family Group: [[alliterate]], [[alliterated]], [[alliterative]], [[alliteratively]], [[transliteration]]
+Related Entries: [[assonance]], [[consonance]], [[rhyme]], [[onomatopoeia]], [[metre]], [[euphony]]
+Family Theme: Initial sound repetition, Anglo-Saxon verse chime, and auditory stickiness.
 
 ### rhyming words
 
-Exact Rhymes: iteration, alteration, generation, creation, nation, station, liberation
-Near Rhymes: relation, sensation, patience
+Exact Rhymes: obliteration, iteration, alteration, transliteration, moderation, consideration
+Near Rhymes: nation, station, creation, relation, sensation
 
 ### synonyms
 
-consonance, assonance, chime, repetition, wordplay, euphony, cadence, head-rhyme
+head-rhyme, initial-rhyme, consonantal-chime, stave-rhyme
 
 ### antonyms
 
-cacophony, dissonance, discord, arhythmia, plainness, prose
+cacophony, dissonance, assonance (vowel chime), end-rhyme
 
 ### homophones / homonyms
 
@@ -54,20 +54,20 @@ Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Rhythm, Craftsmanship, Musicality, Precision, Wit, Memory
-Associated Archetypes: The Anglo-Saxon Scop, The Lyric Poet, The Rhetoric Master
+Associated Traits: Musicality, Rhythm, Memorability, Playfulness, Craft
+Associated Archetypes: The Anglo-Saxon Scop, The Headline Bard, The Sound Sculptor
 
 ### search matches
 
-repeating consonant sounds, Beowulf alliterative verse, anupras alankar twin, poetic sound device
+alliteration definition examples poetry, alliteration vs assonance vs consonance, Old English Beowulf alliterative verse, Giovanni Pontano alliteratio etymology
 
 ### word-game metadata
 
 Scrabble Score: 12 points (letters only: A-L-L-I-T-E-R-A-T-I-O-N)
 Letter Count: 12
-Unique Letters: 7 (a, e, i, l, n, o, r, t — 8 unique letters)
-Letter Breakdown: A(2), L(2), I(2), T(2), E(1), R(1), O(1), N(1)
-Anagrams: None (exact 12-letter)
+Unique Letters: 8 (a, e, i, l, n, o, r, t)
+Letter Breakdown: L(2), I(2), T(2), A(2), E(1), R(1), O(1), N(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -85,38 +85,38 @@ Anagrams: None (exact 12-letter)
 * **Portuguese:** aliteração
 * **Dutch:** alliteratie / stafrijm
 * **Russian:** аллитерация (alliteratsiya)
-* **Japanese:** 頭韻 / アリタレーション (tōin / aritarēshon)
+* **Japanese:** 頭韻（とういん） (tōin)
 * **Mandarin Chinese:** 头韵 (tóuyùn)
 * **Korean:** 두운 (duun)
 * **Arabic:** جناس استهلالي (jinās istihlālī)
-* **Hindi:** अनुप्रास (anuprāsa)
-* **Swedish:** allitteration / bokstavsrim
+* **Hindi:** अनुप्रास अलंकार (anuprāsa alaṅkāra)
+* **Swedish:** allitteration / stavrim
 * **Norwegian:** allitterasjon / bokstavrim
 * **Danish:** allitteration / bogstavrim
 * **Polish:** aliteracja
-* **Turkish:** aliterasyon
+* **Turkish:** aliterasyon / ses yinelemesi
 * **Greek:** παρήχηση (paríchisi)
-* **Hebrew:** אליטרציה (aliteratsyah)
+* **Hebrew:** אליטרציה / חריזה תחילית (aliteratzyah)
 * **Latin:** alliteratio
-* **Esperanto:** aliteracio
+* **Esperanto:** aliteracio / komencrimo
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[prose]]
-* (2) [[cadence]]
-* (4) [[assonance]]
-* (5) [[consonance]]
-* (7) alliteration
-* (8) [[anupras-alankar]]
-* (10) [[euphony]]
-* (11) [[rhyme]]
-* (13) [[incantation]]
-* (15) [[mantra]]
+* (1) [[cacophony]]
+* (2) [[consonance]]
+* (3) [[assonance]]
+* (4) Alliteration
+* (5) [[internal-rhyme]]
+* (6) [[end-rhyme]]
+* (7) [[alliterative-metre]]
+* (8) [[refrain]]
+* (9) [[euphony]]
+* (15) [[symphony]]
 
 ### discovery value
 
-Foundational Prosodic Anchor — Pairs directly with Sanskrit anupras alankar to unite Eastern and Western traditions of sonic verse.
+The Secret Engine of Old English Poetry — Long before modern end-rhyme existed, Anglo-Saxon poets built entire epics like *Beowulf* out of alliteration—chiming initial consonants like shields clashing in rhythm.
 
 ### versioning
 

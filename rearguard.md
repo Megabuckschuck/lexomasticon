@@ -1,21 +1,21 @@
 ## rearguard
 
-noun & adjective (military strategy, protective loyalty, *Song of Roland* & Old French *reregarde*) · /ˈrɪə.ɡɑːd/ · 9 letters · Military History, Literature (*Song of Roland*) & Anglo-Norman Philology / Detachment Protecting the Rear of a Marching or Retreating Force — Direct Polar Counterpart of *Vanguard* · Continuum Seed (3 of 4 for vanguard)
+noun & adjective (military history, strategy, sport & Old French *rere-garde*) · /ˈrɪə.ɡɑːd/ · 9 letters · Military Strategy, Sports Tactics & Anglo-Norman Philology / The Troops Protecting the Rear of a Marching Army — or a Defensive Action Fought While Retreating · Continuum Seed (1/4 for `vaward`)
 
 ### etymology
-Borrowed into English in the **early 14th century** (attested **c. 1330**, *reregarde / rearguard*) from **Old French *reregarde / arriere-garde*** = **"rear guard, protective detachment guarding the back of an army"** (compounded from **Old French *rere / arrière*** = *"behind, at the back"*, from **Late Latin *ad retrō*** = *"to the back"*, exact root sibling of **rear**, **rerebrace**, and **arrears** + **Old French *garde*** = *"guard, watch"*, from **Frankish *wardōn*** = *"to watch, guard"*, exact root sibling of **vanguard**, **guard**, **ward**, and **warden**!). Immortalised in the twelfth-century French epic ***The Song of Roland*** (where Roland commands Charlemagne's heroic *rearguard* at Roncevaux Pass in 778 CE!), **rearguard** is the exact structural mirror of **vanguard**!
+Borrowed into Middle English (**c. 1380**) from **Old French *rere-garde* / *arriere-garde*** = **"rear guard, watch behind"** (combining **Old French *rere* / *arriere*** = *"behind, back, toward the rear"* < **Latin *ad retrō*** = *"to the back, backward"* < ***ad*** = *"to"* + ***retrō*** = *"back, behind"* < **Proto-Indo-European *re-*** = *"back, again"*, root sibling of **rear**, **retrograde**, and **arrear**, + **Old French *garde*** = *"guard, watch"* < **Frankish *wardōn*** = *"to watch, guard"* < **PIE *wer-***, exact root sibling of **vaward**, **vanguard**, and **ward**!). Serving as **the exact tactical and etymological mirror-twin to *vaward* and *vanguard***, **rearguard** anchors the defensive pole of our continuum in nine letters!
 
 ### definitions
-* **Elementary Definition:** (History, Stories & Words) A **9-letter loyal-protector word (from Old French *rere* "back" and *garde* "guard", exact opposite twin of *vanguard*!)** for the brave, steady team that stays at the back of a hike or expedition to make sure nobody is left behind and everyone stays safe—like the sweep-walker on a bushwalk**!
-* **Standard Definition:** (Noun) A detachment of troops protecting the rear of an army, especially during a retreat; (Adjective, *rearguard action*) a defensive effort to delay or prevent an undesirable outcome.
-* **Advanced Definition:** **Military-tactical and figurative-sociological noun (*rearguard*, attested c. 1330 < Old French *reregarde* < Late Latin *ad retrō* "behind" + Frankish *wardōn* "to watch", exact directional antonym of *vanguard*)** denoting (1) the protective detachment shielding a column's vulnerable rear and baggage train (exemplified by Roland at Roncevaux Pass 778 CE and Marshal Ney during the 1812 retreat), (2) outdoor-expedition *tail-end Charlie / sweep* safety roles, and (3) a defensive *rearguard action* resisting institutional or cultural change (*military history, epic literature & sociological change theory*).
-* **Lexomasticon Definition:** A twelfth-century illuminated manuscript folio of *La Chanson de Roland* showing Roland's horn Olifant at Roncevaux Pass resting beside a brass marching compass—celebrating protective loyalty at the rear in nine letters.
+* **Elementary Definition:** (History, Strategy & Sport) A **9-letter back-line word (from Old French *rere* "behind" and *garde* "guard", exact opposite of *vaward* and *vanguard*) for the brave group of soldiers or defenders who stay at the very back to protect the rest of a team or army from surprise attacks**!
+* **Standard Definition:** (Noun) The troops or ships detached to protect the rear of a military force, especially during a retreat; (Figurative) a defensive effort made against an inevitable change or defeat (*fighting a rearguard action*); (Adjective) relating to or constituting a rearguard.
+* **Advanced Definition:** **Military-tactical and strategic noun (*rearguard*, attested c. 1380 < Old French *rere-garde* < Latin *ad retrō* "behind" + Frankish *wardōn* "to guard") denoting the trailing security detachment charged with screening flanks, delaying pursuit during retrograde manoeuvres, and preventing baggage-train encirclement—metaphorically extended to stubborn institutional defence (*rearguard action*) against cultural or technological transformation** (*military history, strategic studies & political sociology*).
+* **Lexomasticon Definition:** A weathered iron shield and lantern held steady at a misty mountain pass as a column withdraws safely down the valley—capturing steadfast rear protection in nine Anglo-Norman letters.
 
 ### usage examples
-* **Historical Usage:** At Roncevaux Pass in 778 CE, Count Roland commanded Charlemagne's *rearguard*—inspiring *The Song of Roland*, the oldest surviving masterpiece of French epic literature.
-* **Commercial Usage:** Bushwalking clubs and youth expeditions always assign an experienced *rearguard* ("sweep") at the back of the line so slower hikers feel supported and nobody loses the trail.
-* **Academic Usage:** Historians describe late-nineteenth-century guilds fighting automated machinery as waging a determined *rearguard action* against industrial change.
-* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **vanguard**, pairing the forward-marching **vanguard** with its protective rear-guard counterpart (**rearguard**) at central fulcrum `(7)`!
+* **Historical Usage:** Marshal Michel Ney earned lasting fame for commanding the French *rearguard* during the harrowing 1812 winter retreat from Moscow.
+* **Commercial Usage:** Industry analysts often describe legacy incumbents fighting a *rearguard* battle to preserve outdated business models against disruptive newcomers.
+* **Academic Usage:** Medieval military historians divide a marching feudal host into three canonical "battles": the *vaward* (van), the *main-battle* (centre), and the *rearguard*.
+* **Lexomasticon Usage:** Anchors the protective rear-flank pole of your `vaward` suite at position `(1)` ahead of **[[forefront]]**, **[[vanguard]]**, and **[[pioneer]]**!
 
 ### pronunciation
 * **Phonetic:** REER-gahd
@@ -24,38 +24,38 @@ Borrowed into English in the **early 14th century** (attested **c. 1330**, *rere
 * **Primary Stress:** First syllable (REER)
 
 ### lexical family
-* **Root:** Late Latin *ad retrō* (behind) → Old French *rere* + Frankish *wardōn* (to watch) → Old French *reregarde* → *rearguard* (c. 1330)
-* **Family Group:** [[rear]], [[guard]], [[vanguard]], [[rerebrace]], [[avant-garde]]
-* **Related Entries:** [[ward]], [[shield]], [[loyalty]], [[chivalry]], [[history]]
-* **Family Theme:** Guarding the back of the column, *The Song of Roland*, and protective loyalty (*rearguard*).
+* **Root:** Latin *ad retrō* (behind) → Old French *rere* + PIE *wer-* (to watch) → Frankish *wardōn* → Old French *garde* → *rearguard* (c. 1380)
+* **Family Group:** [[vaward]], [[forefront]], [[vanguard]], [[pioneer]], [[guard]]
+* **Related Entries:** [[rear]], [[retrograde]], [[vanguard]], [[defensive]], [[retreat]]
+* **Family Theme:** Pioneering forefronts, vanguard leadership, and forward momentum (*rearguard*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -eguard) none exact
-* **Near Rhymes:** *avant-garde*, bard, card, guard, hard, *vanguard*, yard
+* **Exact Rhymes:** (in -ard / -uard) bodyguard, courtyard, safeguard, vanguard
+* **Near Rhymes:** bard, card, guard, hard, regard, yard
 
 ### synonyms
-rear-detachment, sweep (bushwalking/expedition), back-guard, defensive shield
+rear detachment, trailing guard, defensive screen, backstop, stubborn defence
 
 ### antonyms
-*vanguard* (exact directional opposite), *avant-garde*, advance guard, spearhead
+vaward, vanguard, advance guard, spearhead, forefront
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Loyal Care That Leaves Nobody Behind, Steady Patience at the Back of the Group, Protective Courage Under Pressure, Humility
-* **Associated Archetypes:** Count Roland Sounding His Ivory Horn Olifant in Charlemagne's *Rearguard* at Roncevaux Pass, Experienced Bushwalking Sweep Encouraging Tired Hikers at the Back of the Trail, Marshal Michel Ney Commanding the *Rearguard* Across the Berezina in 1812
+* **Associated Traits:** Steadfast Loyalty Under Pressure, Selfless Protection, Rear-Flank Vigilance, Stoic Endurance
+* **Associated Archetypes:** Commander Holding a Narrow Mountain Defile While Comrades Withdraw, Defender Anchoring the Back Line in Championship Football, Traditionalist Defending Time-Honoured Craft Against Hastily Built Substitutes
 
 ### search matches
-rearguard vanguard etymology Old French reregarde Song of Roland Roncevaux
+rearguard etymology Old French rere-garde Michel Ney medieval military battles
 
 ### word-game metadata
 * **Scrabble Score:** 11 points (R-E-A-R-G-U-A-R-D)
 * **Letter Count:** 9
 * **Unique Letters:** 6 (a, d, e, g, r, u)
-* **Letter Breakdown:** R(3), A(2), E(1), G(1), U(1), D(1)
-* **Anagrams:** None (9-letter triple-R, double-A + G Anglo-Norman noun/adjective)
+* **Letter Breakdown:** R(3), E(1), A(2), G(1), U(1), D(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -74,38 +74,37 @@ rearguard vanguard etymology Old French reregarde Song of Roland Roncevaux
 * **Dutch:** achterhoede
 * **Russian:** арьергард (ar'yergard)
 * **Japanese:** 後衛 (kōei) / 殿軍 (dengun)
-* **Mandarin Chinese:** 后卫 (hòuwèi) / 殿后部队
+* **Mandarin Chinese:** 后卫 (hòuwèi) / 殿后部队 (diànhòu bùduì)
 * **Korean:** 후위 (huwi) / 후방 부대
-* **Arabic:** مؤخرة الجيش (muʾakhkharat al-jaysh) / حرس المؤخرة
-* **Hindi:** पिछला दस्ता (pichhlā dastā) / पृष्ठरक्षक दल
+* **Arabic:** مُؤَخِّرة الجيش (muʾakhkhirat al-jaysh) / حرس المؤخرة
+* **Hindi:** पृष्ठदल (pṛṣṭhadala) / चंद्रावल
 * **Swedish:** eftertrupp / arriärgarde
-* **Norwegian:** baktropp / arrieregarde
+* **Norwegian:** baktropp / arrièregarde
 * **Danish:** bagtrop / arrieregarde
 * **Polish:** straż tylna / ariergarda
-* **Turkish:** artçı birlik / dümdar
-* **Greek:** οπισθοφυλακή (opisthofylakí)
+* **Turkish:** artçı birlik
+* **Greek:** οπισθοφυλακή (opisthophylakí)
 * **Hebrew:** משמר עורפי (mishmar orfi)
 * **Latin:** novissimum agmen / subsidiāriī
 * **Esperanto:** ariergardo / malantaŭgvardio
 </details>
 
 ### lexomasticon continuum
-* (1) [[rerebrace]]
-* (2) [[rear]]
-* (4) [[guard]]
-* (5) [[avant-garde]]
-* (7) **rearguard**
-* (8) [[vanguard]]
-* (10) [[pioneer]]
-* (11) [[spearhead]]
-* (13) [[literature]]
-* (15) [[history]]
+* (1) **rearguard**
+* (3) [[advance]]
+* (5) [[forefront]]
+* (7) **[[vaward]]**
+* (9) [[vanguard]]
+* (11) [[pioneer]]
+* (13) [[spearhead]]
+* (14) [[avant-garde]]
+* (15) [[trailblazer]]
 
 ### discovery value
-Exact Directional Mirror of *Vanguard* Immortalised in *The Song of Roland* — Unpacks **rearguard** (**11 Scrabble points** with triple **R** and **G**, attested **c. 1330**), standing as Continuum Seed **3 of 4** for **vanguard** at central fulcrum `(7)`!
+Nine-Letter Triple-R Tactical Counterweight (`Continuum Seed 1/4 for vaward`, attested **c. 1380**) — Unpacks **rearguard** (exact structural mirror of *vaward* and *vanguard*), locking **position `(1)`** on your vanguard continuum!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational
+* **Entry Status:** Continuum Seed Operational (1/4 for `vaward`)
 * **Corpus Location:** R-Series
 * **Revision State:** Dense Obsidian Unified Format

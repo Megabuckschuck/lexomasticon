@@ -1,61 +1,61 @@
 ## circadian
 
-*adjective* · (chronobiology, molecular genetics, Nobel Prize 2017 & Latin *circa* + *dies*) · /sɜːˈkeɪ.di.ən/ (General American /sərˈkeɪ.di.ən/) · 9 letters · Chronobiology, Molecular Genetics & Latin Philology / Relating to, Following, or Regulating an Endogenous ~24-Hour Biological Rhythm Synchronized with Earth's Day-Night Cycle · Continuum Seed
+*adjective* · (biology, neuroscience, Nobel science & Latin *circā* + *diēs*) · /sɜːˈkeɪ.di.ən/ · 9 letters · Chronobiology, Sleep Neuroscience, Plant Biology & Classical Philology / Relating to Biological Processes That Recur Naturally on a Twenty-Four-Hour Cycle — Tested Under *Sommarøy*'s Midnight Sun · Continuum Seed (3/4 for `sommaroy`)
 
 ### etymology
-Coined in **1959** by pioneering chronobiologist **Franz Halberg** from two classical Latin roots: **circa** = *"about, approximately"* (related to *circle* and *circumference*, < Proto-Indo-European **\*sker-** = *"to turn, bend"*) + **dies** = *"day"* (< Proto-Indo-European **\*dyew-** = *"sky, shine, daylight"*, exact Indo-European cousin to **diary**, **diurnal**, **meridian**, **journal**, **journey**, **deity**, and **Zeus / Jupiter**!) + **-an**. Completing all **4 fresh continuum seeds for yawny** (`sleepy`, `drowsy`, `somnolent`, `circadian`), **circadian** explains *why* we grow **yawny** every evening—governed by the **suprachiasmatic nucleus (SCN)** and the **PER/TIM/CLOCK** transcription-translation feedback loop honoured with the **2017 Nobel Prize in Physiology or Medicine**!
+Coined in **American Chronobiology (1959, by Romanian-born scientist Franz Halberg at the University of Minnesota!)** combining **Latin *circā*** = **"around, about, approximately"** (derived from **Latin *circus*** = *"circle, ring"* < **Proto-Indo-European *sker-*** = *"to turn, bend"*, exact root sibling of **circle**, **circus**, **circuit**, **circa**, and **ring**) + **Latin *diēs*** = **"day"** (< **Proto-Indo-European *dyew-*** = *"sky, heaven, bright day"*, exact root sibling of **day**, **diurnal**, **diary**, **journal**, **deity**, and **Zeus / Jupiter**!). Literally meaning **"around a day"** (~24.2 hours in humans without external light cues, elucidated at the molecular clockwork level by 2017 Nobel laureates Jeffrey Hall, Michael Rosbash, and Michael Young!), **circadian** orchestrates living rhythms in nine Latin letters!
 
 ### definitions
-* **Elementary Definition:** (Body Clocks, Science & Word Roots) A **9-letter internal-clock word (coined in 1959 from Latin *circa* "about" + *dies* "day", cousin to *diary* and *journal*!) naming the built-in 24-hour body clock inside humans, animals, and even plants—telling flowers when to open at sunrise and telling your brain when to feel *yawny* at bedtime!**
-* **Standard Definition:** (Adjective, biology) Recurring naturally on a twenty-four-hour cycle, even in the absence of light fluctuations.
-* **Advanced Definition:** **Chronobiological and molecular-genetic adjective (*circadian*, coined 1959 by Franz Halberg < Latin *circa* "approximately" + *dies* "day" < PIE *\*dyew-*) denoting endogenous, temperature-compensated, entrainable biological oscillations with a free-running period $\tau \approx 24\text{ h}$—orchestrated in mammals by the hypothalamic *suprachiasmatic nucleus (SCN)* via *ipRGC* melanopsin photoreceptors and driven at the cellular level by the *CLOCK–BMAL1 / PER–CRY* transcription-translation feedback loop (Hall, Rosbash & Young, 2017 Nobel Prize)** (*chronobiology, molecular genetics & sleep medicine*).
-* **Lexomasticon Definition:** A glowing 24-hour golden-and-indigo sundial dial superimposed over a double-helix *PER/CLOCK* feedback loop and a blooming morning-glory vine—celebrating the planetary rhythm ticking inside every living cell in nine Latin-rooted letters.
+* **Elementary Definition:** (Body, Plants & Science) A **9-letter body-clock word (coined in 1959 from Latin *circa* "around" and *dies* "day", cousin to *circle* and *day*) for the built-in 24-hour internal clock ticking inside humans, animals, and plants—which tells flowers when to open, owls when to wake, and your brain when to feel sleepy or wide awake**!
+* **Standard Definition:** (Adjective, Physiology) Of or relating to biological processes that recur naturally on a twenty-four-hour cycle, even in the absence of light fluctuations.
+* **Advanced Definition:** **Chronobiological and molecular-neuroscientific adjective (*circadian*, coined 1959 by Franz Halberg < Latin *circā* "around" + *diēs* "day" < PIE *dyew-*) denoting endogenous ~24-hour oscillations driven by transcription-translation feedback loops (`CLOCK`/`BMAL1` activating `PER`/`CRY` repressors, 2017 Nobel Prize in Physiology or Medicine)—entrained in mammals by intrinsically photosensitive retinal ganglion cells (melanopsin ipRGCs) projecting via the retinohypothalamic tract to the suprachiasmatic nucleus (SCN), and challenged during *Sommarøy*'s continuous Arctic summer daylight** (*chronobiology, sleep medicine & molecular genetics*).
+* **Lexomasticon Definition:** A nineteenth-century botanical *Horologium Florae* ("flower clock" inspired by Carl Linnaeus) showing blossoms opening around a dial beside a glowing suprachiasmatic neural clockwork diagram—capturing living 24-hour rhythm in nine Latin letters.
 
 ### usage examples
-* **Historical Usage:** In 1729, French astronomer Jean-Jacques d'Ortous de Mairan placed a *Mimosa pudica* plant in a dark cupboard and proved its leaves still opened and closed on an internal ~24-hour *circadian* rhythm without sunlight.
-* **Commercial Usage:** Airlines, hospitals, and lighting engineers design *circadian*-friendly warm evening illumination and jet-lag recovery schedules aligned with natural melatonin rhythms.
-* **Academic Usage:** In 2017, Jeffrey Hall, Michael Rosbash, and Michael Young received the Nobel Prize in Physiology or Medicine for elucidating the molecular clockwork governing *circadian* rhythms.
-* **Lexomasticon Usage:** Within the continuum of your chronobiology, neuroscience, and Latin philology suite, circadian sits at central fulcrum `(7)` between **yawny and sleepy** and **drowsy and somnolent**—completing all **4 fresh continuum seeds for yawny**!
+* **Neuroscience Usage:** Even inside a cave with no clocks or sunlight, the human *circadian* clock continues ticking on an endogenous cycle of roughly 24.2 hours.
+* **Connection to *Sommarøy*:** During *Sommarøy*'s two-month midnight sun, the absence of evening darkness removes the main external cue that resets human *circadian* rhythms each night.
+* **Botany Usage:** Swedish botanist Carl Linnaeus famously designed a "flower clock" (*Horologium Florae*) using plants whose *circadian* rhythms opened and closed their petals at predictable hours.
+* **Lexomasticon Usage:** Anchors the biological-timekeeping station of your `sommaroy` suite at position `(5)` directly beside **[[sommaroy]]**!
 
 ### pronunciation
-* **Phonetic:** sur-KAY-dee-uhn (Australian/British /sɜːˈkeɪ.di.ən/) / sər-KAY-dee-ən (General American /sərˈkeɪ.di.ən/)
-* **IPA:** /sɜːˈkeɪ.di.ən/ (General American /sərˈkeɪ.di.ən/)
+* **Phonetic:** sur-KAY-dee-uhn
+* **IPA:** /sɜːˈkeɪ.di.ən/ (Australian / British)
 * **Syllables:** cir-ca-di-an (4 syllables)
 * **Primary Stress:** Second syllable (KAY)
 
 ### lexical family
-* **Root:** Latin *circa* (about, around; cf. *circle*) + PIE *\*dyew-* (daylight; cf. *diary*, *diurnal*, *meridian*) → Latin *dies* (day) + *-an* → Franz Halberg *circadian* (1959)
-* **Family Group:** [[yawny]], [[sleepy]], [[drowsy]], [[somnolent]], [[diurnal]]
-* **Related Entries:** [[chronobiology]], [[melatonin]], [[rhythm]], [[neuroscience]], [[biology]]
-* **Family Theme:** Life's internal 24-hour clock harmonizing cellular biology with Earth's rotation (*circadian*).
+* **Root:** PIE *sker-* (to turn) → Latin *circus* → *circā* (around) + PIE *dyew-* (bright day) → Latin *diēs* (day) → *circadian* (1959)
+* **Family Group:** [[sommaroy]], [[archipelago]], [[solstice]], [[timeless]], [[nocturnal]]
+* **Related Entries:** [[chronobiology]], [[diurnal]], [[melatonin]], [[rhythm]], [[clock]]
+* **Family Theme:** Arctic light cycles, circadian timekeeping, and timeless island rhythms (*circadian*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -adian) Acadian, Arcadian, Canadian, meridian (near), quotidian (near), radium (near)
-* **Near Rhymes:** comedian, custodian, median, obsidian
+* **Exact Rhymes:** (in -adian) Acadian, Arcadian, Canadian, Palladian, radian
+* **Near Rhymes:** comedian, custodian, meridian, obsidian
 
 ### synonyms
-diurnal, quotidian, twenty-four-hour, nycthemeral, periodic, rhythmic, cyclic
+24-hour rhythmic, diurnal-nocturnal, chronobiological, body-clock
 
 ### antonyms
-arrhythmic, ultradian (shorter than 24 h), infradian (longer than 24 h), aperiodic, erratic
+arrhythmic, ultradian (shorter than 24h, e.g., 90-min sleep cycles), infradian (longer than 24h)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Living in Harmony with Natural Daylight & Rest Cycles, Scientific Wonder at the Internal Clock Inside Every Cell, Latin Root Literacy (*Circa* + *Dies* = "About a Day")
-* **Associated Archetypes:** Chronobiologist Franz Halberg Coining *Circadian* in 1959, Nobel Laureates Hall, Rosbash & Young Decoding the Molecular *Circadian* Feedback Loop, Astronomer De Mairan Observing *Mimosa* Leaf Rhythms in 1729
+* **Associated Traits:** Rhythmic Harmony, Inner Attunement, Restorative Balance, Biological Wisdom
+* **Associated Archetypes:** Franz Halberg Coining *Circadian* in 1959 Minnesota, Carl Linnaeus Arranging a *Horologium Florae* Garden in Uppsala, Sleep Neuroscientist Studying Suprachiasmatic Clock Genes
 
 ### search matches
-circadian, Franz Halberg 1959 circa dies suprachiasmatic nucleus Nobel Prize 2017 etymology
+circadian etymology Franz Halberg 1959 Latin circa dies 2017 Nobel suprachiasmatic nucleus
 
 ### word-game metadata
 * **Scrabble Score:** 14 points (C-I-R-C-A-D-I-A-N)
 * **Letter Count:** 9
 * **Unique Letters:** 6 (a, c, d, i, n, r)
 * **Letter Breakdown:** C(2), I(2), R(1), A(2), D(1), N(1)
-* **Anagrams:** None (exact 9-letter scientific adjective)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -71,41 +71,40 @@ circadian, Franz Halberg 1959 circa dies suprachiasmatic nucleus Nobel Prize 201
 * **German:** zirkadian / circadian
 * **Italian:** circadiano
 * **Portuguese:** circadiano
-* **Dutch:** circadiaans / circadiaan
-* **Russian:** циркадный (tsirkadnyy) / околосуточный
-* **Japanese:** 概日性の (gaijitsusei no) / サーカディアンの
-* **Mandarin Chinese:** 昼夜节律的 (zhòuyè jiélǜ de) / 近日节律的
-* **Korean:** 일주기성의 (iljugiseongui) / 서카디언
-* **Arabic:** يوماوي (yawmāwī) / متعلق بالإيقاع اليومي
-* **Hindi:** सर्कैडियन (sarkaiḍiyan) / दैनिक जैविक
-* **Swedish:** cirkadisk / dygnsrytmisk
-* **Norwegian:** cirkadisk / døgnrytmisk
-* **Danish:** cirkadisk / døgnrytmisk
+* **Dutch:** circadiaans / 24-uurs-
+* **Russian:** циркадный (tsirkadnyy) / суточный
+* **Japanese:** 概日性の (gaijitsusei no) / サーカディアン
+* **Mandarin Chinese:** 昼夜节律的 (zhòuyè jiélǜ de)
+* **Korean:** 일주기성의 (iljugiseong-ui) / 서카디언
+* **Arabic:** يَوْميّ الإيقاع (yawmīy al-īqāʿ) / سِيرْكادي
+* **Hindi:** दैनिक जैविक (dainika jaivika) / सर्कैडियन
+* **Swedish:** cirkadisk / dygns-
+* **Norwegian:** cirkadisk / døgn-
+* **Danish:** cirkadisk / døgn-
 * **Polish:** okołodobowy / cyrkadialny
-* **Turkish:** sirkadiyen / günlük biyolojik
+* **Turkish:** sirkadiyen / günlük ritmik
 * **Greek:** κιρκάδιος (kirkádios)
-* **Hebrew:** צירקדי (tzirkadi) / יממתי
-* **Latin:** circadianus / diurnus
-* **Esperanto:** cirkadia / tagnokta
+* **Hebrew:** צירקדי / מחזורי-יומי
+* **Latin:** circādiānus
+* **Esperanto:** cirkadia / ĉirkaŭtaga
 </details>
 
 ### lexomasticon continuum
-* (1) [[chronobiology]]
-* (2) [[neuroscience]]
-* (4) [[yawny]]
-* (5) [[sleepy]]
-* (7) **circadian**
-* (8) [[drowsy]]
-* (10) [[somnolent]]
-* (11) [[diurnal]]
-* (13) [[melatonin]]
-* (15) [[biology]]
+* (1) [[archipelago]]
+* (3) [[solstice]]
+* (5) **circadian**
+* (7) **[[sommaroy]]**
+* (9) [[timeless]]
+* (11) [[fjord]]
+* (13) [[nocturnal]]
+* (14) [[equinox]]
+* (15) [[chronobiology]]
 
 ### discovery value
-High Chronobiological, Molecular-Genetic & Latinate Precision — Unpacks **circadian** (coined **1959** by Franz Halberg from Latin *circa* "about" + *dies* "day" < PIE *\*dyew-*), completing all **4 fresh continuum seeds for yawny** (**sleepy**, **drowsy**, **somnolent**, **circadian**), locked strictly at **central fulcrum `(7)`**!
+Nine-Letter Nobel-Biology Adjective (`Continuum Seed 3/4 for sommaroy`, coined **1959** by Franz Halberg, < Latin *circā + diēs*) — Unpacks **circadian** (literally "around a day", the internal clock tested beneath *Sommarøy*'s midnight sun), locking **position `(5)`** directly beside `sommaroy`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** C-Series (Master Continuum Expansion)
+* **Entry Status:** Continuum Seed Operational (3/4 for `sommaroy`)
+* **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format

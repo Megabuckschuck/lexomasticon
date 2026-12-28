@@ -1,61 +1,73 @@
 ## zenosyne
 
-noun · /ˈzɛn.ə.saɪn/ · 8 letters · Poetic Neologism / Emotional-Temporal · Continuum Seed
+*noun* · /ˈzɛn.ə.saɪn/ · 8 letters · Psychology / Temporal Perception · Continuum Seed
 
 ### etymology
-Coined in the early 2010s by American writer and lexicographer **John Koenig** in *The Dictionary of Obscure Sorrows* (subsequently published in print in 2021), blending *Zeno* (evoking Zeno's paradoxes of time and motion) + *Mnemosyne* (Μνημοσύνη, the Greek Titaness of memory, mother of the Muses) + *-syne* (abstract noun ending as in *euphrosyne*). Names the poignant, universally felt psychological illusion that **time keeps speeding up** as we grow older—where childhood summers stretched like eternities, while adult decades slip past in a blink.
+
+Coined in the 2010s by American writer John Koenig in The Dictionary of Obscure Sorrows, blending Zeno (after the fifth-century BCE Greek philosopher Zeno of Elea, famed for his paradoxes of motion and infinite division of time) + -syne (Greek abstract noun suffix seen in Mnemosyne, "memory", and Euphrosyne, "merriment"). Names the bittersweet sensation that time seems to keep accelerating as one grows older—each year feeling subjectively shorter than the one before.
 
 ### definitions
-* **Elementary Definition:** The bittersweet feeling that time keeps moving faster and faster as you get older—so that a single year in adulthood feels much shorter than a summer did in childhood.
-* **Standard Definition:** (Poetic Neologism) The sense that time keeps going faster as one ages (coined by John Koenig in *The Dictionary of Obscure Sorrows*).
-* **Advanced Definition:** A modern affective-temporal neologism (*Zeno + Mnemosyne*) encoding **subjective temporal acceleration**—explained cognitively by the *proportional-time hypothesis* (one year at age 5 is $20\%$ of life, whereas at age 50 it is $2\%$) and the decline of novel episodic memory encoding (*reminiscence bump*).
-* **Lexomasticon Definition:** The autumn sundial whose shadow seems to sweep faster across the stone each year—capturing the poignant human realization that memory compresses familiar days while childhood afternoons lasted forever.
+
+Elementary Definition: The strange feeling that time moves faster and faster the older you get, making months and years seem to fly by like weeks.
+Standard Definition: (Neologism) The sense that time keeps going faster as one ages, so that consecutive years, seasons, and milestones appear to pass with ever-increasing speed.
+Advanced Definition: A subjective temporal-compression phenomenon—explained in cognitive psychology through proportional-lifespan scaling (Weber–Fechner law) and declining novel autobiographical memory encoding—experienced as an accelerating rush of perceived duration.
+Lexomasticon Definition: The tightening spiral of the hourglass—that quiet wonder at how childhood summers stretched like entire lifetimes while adult decades slip past like turning pages.
 
 ### usage examples
-* **Historical Usage:** Coined by John Koenig in *The Dictionary of Obscure Sorrows*, *zenosyne* quickly resonated worldwide as a single evocative word for the psychological acceleration of ageing.
-* **Commercial Usage:** Mindfulness writers, lifestyle essayists, and longevity thinkers cite *zenosyne* when encouraging people to seek novel experiences that slow down subjective time.
-* **Academic Usage:** Cognitive psychologists studying subjective time perception note that *zenosyne* aligns closely with William James's classic observation in *The Principles of Psychology* (1890) that monotonous routine shrinks remembered time.
-* **Lexomasticon Usage:** Within the continuum of time and memory, zenosyne pairs with *zeitgeist*, *zeitgeber*, and *Zeno's paradox* to complete your Z-series meditation on time.
+
+Historical Usage: Long before John Koenig coined zenosyne, nineteenth-century psychologist William James noted how monotonous adult routines compress remembered time compared with novel childhood days.
+Commercial Usage: Mindfulness journals, slow-living lifestyle brands, and autobiographical photography apps invoke zenosyne to encourage intentional memory-making and deliberate presence.
+Academic Usage: Cognitive neuroscientists studying time perception note that zenosyne arises because each new year represents a smaller fraction of total lived life and yields fewer first-time episodic memories.
+Lexomasticon Usage: Anchoring position 7 on its temporal-perception continuum, zenosyne bridges unhurried childhood eternity and poignant retrospective nostalgia.
 
 ### pronunciation
-* **Phonetic:** ZEN-uh-syne
-* **IPA:** /ˈzɛn.ə.saɪn/
-* **Syllables:** zen-o-syne (3 syllables)
-* **Primary Stress:** First syllable (ZEN)
+
+Phonetic: ZEN-uh-syne
+IPA: /ˈzɛn.ə.saɪn/
+Syllables: zen-o-syne (3 syllables)
+Primary Stress: First syllable (ZEN)
 
 ### lexical family
-* **Root:** Blend of *Zeno* (paradoxes of time) + Greek *Mnēmosýnē* (memory) — John Koenig
-* **Family Group:** [[sonder]], [[vellichor]], [[kenopsia]]
-* **Related Entries:** [[zeitgeist]], [[zeitgeber]], [[zenos-paradox]], [[memory]], [[nostalgia]], [[temporality]]
-* **Family Theme:** Subjective feeling that time speeds up with age, *Dictionary of Obscure Sorrows*, and memory compression.
+
+Root: Greek Zeno (Eleatic philosopher) + -syne (abstract quality suffix, cf. Mnemosyne)
+Family Group: [[zenosynic]], [[mnemosyne]], [[euphrosyne]]
+Related Entries: [[kenopsia]], [[nostalgia]], [[temporality]], [[chronesthesia]], [[ephemerality]], [[mindfulness]]
+Family Theme: Subjective acceleration of time, proportional lifespan memory, and bittersweet temporal passage.
 
 ### rhyming words
-* **Exact Rhymes:** (with /-saɪn/) design, resign, cosine, sign, line, shine, wine, pine, divine
-* **Near Rhymes:** (with /-siːn/) Mnemosyne, euphrosyne, serene, unseen
+
+Exact Rhymes: Mnemosyne, Euphrosyne, anodyne, valentine, serpentine
+Near Rhymes: incline, design, consign
 
 ### synonyms
-subjective time acceleration, proportional-time illusion, temporal compression of age
+
+temporal-acceleration, subjective-time-compression, telescoping-time
 
 ### antonyms
-childhood timelessness, endless summer eternity, dilated present-moment mindfulness
+
+childhood-timelessness, temporal-dilation, eternal-present, flow-stillness
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Bittersweet Reflection, Temporal Awareness, Nostalgic Tenderness, Mindful Appreciation
-* **Associated Archetypes:** John Koenig, The Reflective Elder, The Keeper of Childhood Summers
+
+Associated Traits: Reflection, Bittersweet-Awareness, Presence, Nostalgia, Wonder
+Associated Archetypes: The Time-Watcher, The Chronicler, The Elder
 
 ### search matches
-zenosyne, sense that time keeps going faster Dictionary of Obscure Sorrows John Koenig etymology
+
+zenosyne Dictionary of Obscure Sorrows John Koenig, why time seems to go faster as we age, proportional theory of time perception, Zeno Mnemosyne etymology
 
 ### word-game metadata
-* **Scrabble Score:** 20 points
-* **Letter Count:** 8
-* **Unique Letters:** 6 (e, n, o, s, y, z)
-* **Letter Breakdown:** E(2), N(2), Z(1), O(1), S(1), Y(1)
-* **Anagrams:** None (exact 8-letter)
+
+Scrabble Score: 20 points (letters only: Z-E-N-O-S-Y-N-E)
+Letter Count: 8
+Unique Letters: 6 (e, n, o, s, y, z)
+Letter Breakdown: Z(1), E(2), N(2), O(1), S(1), Y(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ zenosyne, sense that time keeps going faster Dictionary of Obscure Sorrows John 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** zenosyne (sensación de que el tiempo pasa cada vez más rápido)
-* **French:** zénosyne (impression que le temps accélère avec l'âge)
-* **German:** Zenosyne (Gefühl, dass die Zeit immer schneller vergeht)
-* **Italian:** zenosyne (sensazione che il tempo scorra sempre più veloce)
-* **Portuguese:** zenosyne (sensação de que o tempo acelera com a idade)
-* **Dutch:** zenosyne (gevoel dat de tijd steeds sneller gaat)
-* **Russian:** зеносин (ощущение ускорения времени с возрастом) (zenosin)
-* **Japanese:** ゼノサイン（年を重ねるほど時間が早く過ぎるように感じる感覚） (zenosain)
-* **Mandarin Chinese:** 岁月加速感（随着年龄增长感觉时间越过越快） (suìyuè jiāsùgǎn)
-* **Korean:** 제노사인（나이가 들수록 시간이 점점 빨리 가는 느낌） (jenosain)
-* **Arabic:** زينوسين (الشعور بتسارع مرور الزمن مع التقدم في العمر) (zīnūsīn)
-* **Hindi:** ज़ेनोसाइन (उम्र बढ़ने के साथ समय के तेज़ी से बीतने का अहसास) (zenosāina)
-* **Swedish:** zenosyne (känslan av att tiden går fortare med åren)
-* **Norwegian:** zenosyne
-* **Danish:** zenosyne
-* **Polish:** zenosyne (poczucie przyspieszania czasu z wiekiem)
-* **Turkish:** zenosyne (yaşlandıkça zamanın hızlandığı hissi)
-* **Greek:** ζηνοσύνη (αίσθηση ότι ο χρόνος επιταχύνεται) (zinosýni)
-* **Hebrew:** זנוסין (התחושה שהזמן מאיץ ככל שמתבגרים) (zenosin)
-* **Latin:** zenosyne (sensatio accelerantis temporis)
-* **Esperanto:** zenosino (sento de plirapidiĝanta tempo)
+* **Spanish:** zenosyne (sensación de que el tiempo pasa cada vez más rápido con la edad)
+* **French:** zénosyne (impression que le temps s'accélère à mesure que l'on vieillit)
+* **German:** Zenosyne (das Gefühl, dass die Zeit mit zunehmendem Alter immer schneller vergeht)
+* **Italian:** zenosyne (sensazione che il tempo scorra sempre più velocemente man mano che si invecchia)
+* **Portuguese:** zenosyne (sensação de que o tempo passa cada vez mais depressa com o passar dos anos)
+* **Dutch:** zenosyne (het gevoel dat de tijd steeds sneller gaat naarmate men ouder wordt)
+* **Russian:** зеносина (ощущение, что время с возрастом бежит всё быстрее) (zenosina)
+* **Japanese:** ゼノサイン（年齢を重ねるにつれて時間がますます速く過ぎ去るように感じる感覚） (zenosain)
+* **Mandarin Chinese:** 岁月加速感 / 芝诺之逝（随着年龄增长觉得时间越过越快的微妙感受） (suìyuè jiāsùgǎn)
+* **Korean:** 제노사인（나이가 들수록 시간이 점점 더 빠르게 흘러가는 듯한 감각） (jenosain)
+* **Arabic:** زينوساين / تسارع الزمن الذاتي (الشعور بأن الوقت يمضي بسرعة متزايدة كلما تقدم الإنسان في العمر) (zīnūsāyn)
+* **Hindi:** ज़ेनोसाइन / काल-त्वरण बोध (उम्र बढ़ने के साथ समय के और तेज़ी से बीतते जाने की अनुभूति) (zēnōsāin)
+* **Swedish:** zenosyne (känslan av att tiden går allt fortare ju äldre man blir)
+* **Norwegian:** zenosyne (følelsen av at tiden går raskere og raskere jo eldre man blir)
+* **Danish:** zenosyne (følelsen af at tiden går hurtigere og hurtigere med alderen)
+* **Polish:** zenosyne (poczucie, że czas płynie coraz szybciej wraz z wiekiem)
+* **Turkish:** zenosyne (yaş ilerledikçe zamanın giderek daha hızlı aktığı hissi)
+* **Greek:** ζηνοσύνη (zinosýni)
+* **Hebrew:** זנוסינה (התחושה שהזמן חולף מהר יותר ויותר ככל שמתבגרים) (zenosinah)
+* **Latin:** zenosyne / sensus temporis accelerantis
+* **Esperanto:** zenosino (sento ke la tempo kuras ĉiam pli rapide dum oni maljuniĝas)
 </details>
 
 ### lexomasticon continuum
-(1) [[endless-childhood-summer-afternoon]]
-(2) [[novel-first-journey-dilation]]
-(4) [[unhurried-seasonal-rhythm]]
-(5) [[steady-clockwork-hour]]
-(7) **zenosyne**
-(8) [[familiar-routine-year-compression]]
-(10) [[decade-slipping-like-a-season]]
-(11) [[fleeting-autumnal-retrospect]]
-(13) [[ephemeral-mayfly-heartbeat]]
-(15) [[timeless-eternity-beyond-clocks]]
+
+* (1) [[moment]]
+* (2) [[duration]]
+* (4) [[novelty]]
+* (5) [[routine]]
+* (6) zenosyne
+* (8) [[nostalgia]]
+* (7) [[ephemerality]]
+* (8) [[chronesthesia]]
+* (9) [[presence]]
+* (15) [[timelessness]]
 
 ### discovery value
-High Poetic & Psychological Precision — Captures a deeply human modern word (*Zeno + Mnemosyne*) that explains why seeking novelty and presence is the true antidote to time slipping away.
+
+Companion Coinage to Kenopsia — Also from John Koenig's Dictionary of Obscure Sorrows, zenosyne captures the universal cognitive illusion of accelerating years in one crystalline Greek-styled noun.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** Z-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: Z-Series
+Revision State: Dense Obsidian Unified Format

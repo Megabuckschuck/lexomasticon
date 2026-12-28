@@ -1,61 +1,61 @@
 ## gaucherie
 
-noun · /ˈɡəʊ.ʃə.ri/ · 9 letters · Formal / Literary · Continuum Seed
+*noun* · (etiquette, handedness & French *gauche*) · /ˌɡəʊ.ʃəˈriː/ · 9 letters · Sociology, Etiquette & Romance Philology / Awkward, Tactless, or Socially Clumsy Behaviour or Remark — Literally "Left-Handedness" · Continuum Seed
 
 ### etymology
-Borrowed in the late 18th century directly from French *gaucherie* ("awkwardness, clumsiness, tactlessness"), derived from *gauche* ("left, left-handed, awkward, clumsy", likely from Old French *gauchir* "to turn aside, warp, become crooked", of Germanic origin, akin to Old High German *welk* "weak, soft"). Reflects the historical European linguistic bias equating left-handedness (*gauche*, *sinister*) with social or physical clumsiness.
+Borrowed into English in the **late 18th century** (**1776**) directly from **French *gaucherie*** = **"awkwardness, tactlessness, social blunder, left-handed clumsiness"** (derived from **French *gauche*** = *"left, on the left side, crooked, awkward, clumsy"*, formed from **Old French *gauchir*** = *"to turn aside, swerve, bend"*, borrowed from **Frankish *\*walkan*** = *"to roll, full cloth, turn"*, rooted in **Proto-Germanic *walkaną*** = *"to roll, toss"* and **Proto-Indo-European *wel-*** = *"to turn, roll"*, exact root sibling of **walk**, **waltz**, **revolve**, and **voluble**!). Anchoring position `(10)` right above *awkwardness* and *inelegance*, **gaucherie** names **a cringeworthy social misstep**!
 
 ### definitions
-* **Elementary Definition:** Social awkwardness, clumsiness, or a lack of tact and grace when dealing with other people.
-* **Standard Definition:** Lack of social grace, sensitivity, or acuteness; awkwardness; a tactless or socially clumsy act or remark.
-* **Advanced Definition:** An inadvertent breach of interpersonal poise, diplomatic tact, or aesthetic finesse resulting from social naivety or awkward self-consciousness rather than deliberate malice.
-* **Lexomasticon Definition:** The stumbled step upon polished parquet—where well-meaning intent trips over unspoken social grace.
+* **Elementary Definition:** (Manners, History & Words) A **9-letter French social-blunder word (from French *gauche* "left/awkward", cousin to *walk* and *waltz*) for an embarrassing lack of social tact—like asking a loud, awkward question at the worst possible moment**!
+* **Standard Definition:** (Noun) Awkward or unsophisticated ways; a tactless or socially awkward action or remark.
+* **Advanced Definition:** **Pragmatic-sociolinguistic faux-pas noun (*gaucherie*, attested 1776 < French *gaucherie* "clumsiness/tactlessness" < *gauche* "left/awkward" < Frankish *\*walkan* "to turn/roll" < PIE *wel-* "to turn") denoting an uncalibrated breach of conversational tact, polite register, or ceremonial etiquette rooted in historical lateralization prejudice** (*sociolinguistics, diplomatic etiquette & Romance lexicography*).
+* **Lexomasticon Definition:** A porcelain teacup clattering onto a silver tray during a hushed salon toast—capturing an unmistakable social misstep in nine French letters.
 
 ### usage examples
-* **Historical Usage:** Nineteenth-century European diplomatic memoirs frequently contrasted the practised poise of career envoys with the earnest gaucherie of provincial newcomers.
-* **Commercial Usage:** Cross-cultural business etiquette consultants train executives to avoid unintentional gaucherie during international negotiations.
-* **Academic Usage:** Historical linguists pair French *gaucherie* with Latin *sinister* to illustrate how handedness metaphors shaped social evaluation.
-* **Lexomasticon Usage:** Within the continuum of social conduct, gaucherie denotes clumsy tactlessness rather than calculated rudeness.
+* **Historical Usage:** Eighteenth-century Parisian salon hostesses judged newcomers by their conversational grace, dismissing loud bragging or blunt questions as unforgivable *gaucherie*.
+* **Commercial Usage:** Cross-cultural business consultants coach international negotiators to avoid *gaucherie*—such as handing over business cards carelessly where formal two-handed exchange is expected.
+* **Academic Usage:** Sociolinguists examine *gaucherie* alongside *faux pas* to map the unspoken rules of politeness (*face-work*) governing social interaction.
+* **Lexomasticon Usage:** Continuum Seed `(3 of 4)` for **`[[awkwardness]]`**, anchoring position `(10)` where physical *awkwardness* escalates into a noticeable social blunder!
 
 ### pronunciation
-* **Phonetic:** GOH-shuh-ree
-* **IPA:** /ˈɡəʊ.ʃə.ri/
+* **Phonetic:** goh-shuh-REE
+* **IPA:** /ˌɡəʊ.ʃəˈriː/ (Australian / British)
 * **Syllables:** gau-che-rie (3 syllables)
-* **Primary Stress:** First syllable (GAU)
+* **Primary Stress:** Third syllable (REE)
 
 ### lexical family
-* **Root:** French *gauche* (left, clumsy) + *-erie* (quality, act)
-* **Family Group:** [[gauche]], [[gauchely]], [[gaucheness]]
-* **Related Entries:** [[awkwardness]], [[tactlessness]], [[clumsiness]], [[maladroitness]], [[faux-pas]], [[solecism]]
-* **Family Theme:** Social awkwardness, tactlessness, and lack of poise.
+* **Root:** PIE *wel-* (to turn/roll) → Frankish *\*walkan* → Old French *gauchir* → French *gauche* → French *gaucherie* → *gaucherie* (1776)
+* **Family Group:** [[awkwardness]], [[stiffness]], [[inelegance]], [[clumsiness]], [[decorum]]
+* **Related Entries:** [[finesse]], [[elegance]], [[poise]], [[tactlessness]], [[blunder]]
+* **Family Theme:** Social Missteps, Conversational Tactlessness & Left-Handed Etiquette History (*gaucherie*).
 
 ### rhyming words
-* **Exact Rhymes:** coterie, potpourri, camaraderie, rotisserie, menagerie
-* **Near Rhymes:** gallery, salary, calorie, battery
+* **Exact Rhymes:** (in -erie) camaraderie, coterie, lingerie, menagerie, patisserie, reverie
+* **Near Rhymes:** degree, decree, carefree, referee
 
 ### synonyms
-awkwardness, tactlessness, clumsiness, maladroitness, ineptitude, faux pas, boorishness, inelegance
+tactlessness, clumsiness, awkwardness, faux-pas, blunder, maladroitness, ineptitude, boorishness
 
 ### antonyms
-savoir-faire, poise, tact, grace, finesse, urbanity, elegance, adroitness
+tact, finesse, savoir-faire, poise, decorum, elegance, diplomacy, grace
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Awkwardness, Tactlessness, Naivety, Self-Consciousness, Clumsiness
-* **Associated Archetypes:** The Awkward Debutante, The Provincial Outsider, The Blundering Guest
+* **Associated Traits:** Social Tactlessness, Unpolished Candour, Conversational Misstep, Lack of *Savoir-Faire*
+* **Associated Archetypes:** Honest Country Guest Speaking Bluntly in a Gilded Parisian Salon, Diplomatic Trainee Learning Cross-Cultural Protocol Before an Overseas Posting, Sociolinguist Cataloging Everyday Conversational *Faux Pas*
 
 ### search matches
-gaucherie, lack of social grace sensitivity acuteness awkwardness, French gauche left-handed etymology, opposite of savoir-faire
+gaucherie etymology French gauche walkan faux pas etiquette social blunder
 
 ### word-game metadata
-* **Scrabble Score:** 15 points
+* **Scrabble Score:** 15 points (G-A-U-C-H-E-R-I-E)
 * **Letter Count:** 9
 * **Unique Letters:** 8 (a, c, e, g, h, i, r, u)
 * **Letter Breakdown:** E(2), G(1), A(1), U(1), C(1), H(1), R(1), I(1)
-* **Anagrams:** None (exact 9-letter)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +66,46 @@ gaucherie, lack of social grace sensitivity acuteness awkwardness, French gauche
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** torpeza social
-* **French:** gaucherie
-* **German:** Ungeschicklichkeit
-* **Italian:** goffaggine
-* **Portuguese:** falta de jeito
-* **Dutch:** onhandigheid
-* **Russian:** неловкость (nelovkost)
-* **Japanese:** 不作法 (busahō)
-* **Mandarin Chinese:** 笨拙失礼 (bènzhuō shīlǐ)
-* **Korean:** 서투름 (seotureum)
-* **Arabic:** خرق اجتماعي (kharaq ijtimāʿī)
-* **Hindi:** सामाजिक भद्दापन (sāmājika bhaddāpana)
-* **Swedish:** klumpighet
-* **Norwegian:** keitethet
-* **Danish:** klodsethed
-* **Polish:** niezręczność
-* **Turkish:** sakarlık ve patavatsızlık
-* **Greek:** αδεξιότητα (adexiótita)
-* **Hebrew:** חוסר טקט (ḥoser takt)
-* **Latin:** rusticitas
-* **Esperanto:** mallerteco
+* **Spanish:** torpeza social / metedura de pata / falta de tacto
+* **French:** gaucherie / maladresse
+* **German:** Taktlosigkeit / Ungeschicklichkeit / Fauxpas
+* **Italian:** goffaggine / gaffe / mancanza di tatto
+* **Portuguese:** gafe / falta de tato / desajeitamento
+* **Dutch:** onhandigheid / tactloosheid / blunder
+* **Russian:** бестактность (bestaktnost') / неловкость
+* **Japanese:** 無作法 (busahō) / 気の利かなさ / 失態
+* **Mandarin Chinese:** 失礼 (shīlǐ) / 笨拙 / 冒失举动
+* **Korean:** 결례 (gyeollye) / 눈치 없음 / 서투른 행동
+* **Arabic:** خرق اجتماعي (kharaq ijtimāʿī) / قلة لباقة / زلة
+* **Hindi:** अशिष्टता (aśiṣṭatā) / सामाजिक भूल
+* **Swedish:** taktlöshet / klumpighet / groda
+* **Norwegian:** taktløshet / keitethet / fadese
+* **Danish:** taktløshed / kejtethed / fadæse
+* **Polish:** nietakt / gafa / niezręczność
+* **Turkish:** pot / patavatsızlık / nezaketsizlik
+* **Greek:** αδεξιότητα (adexiótita) / γκάφα / απρέπεια
+* **Hebrew:** חוסר טאקט (ḥoser takt) / פליטת פה
+* **Latin:** rūsticitās / inscītia
+* **Esperanto:** sentakteco / mallertaĵo
 </details>
 
 ### lexomasticon continuum
-(1) [[savoir-faire]]
-(2) [[urbanity]]
-(4) [[politeness]]
-(7) **gaucherie**
-(9) [[faux-pas]]
-(11) [[boorishness]]
-(12) [[insolence]]
-(15) [[barbarism]]
+* (1) [[finesse]]
+* (2) [[ease]]
+* (4) [[hesitation]]
+* (5) [[stiffness]]
+* (7) [[awkwardness]]
+* (8) [[inelegance]]
+* (10) **gaucherie**
+* (11) [[embarrassment]]
+* (13) [[blunder]]
+* (15) [[mortification]]
 
 ### discovery value
-High Cultural & Etymological Precision — Supplies the exact foil to *savoir-faire*, preserving the historical French handedness metaphor (*gauche*) to name well-meaning social clumsiness.
+Shares Its Germanic "Turning/Rolling" Root (*Walkan*) With *Walk* and *Waltz* — Unpacks **gaucherie** (attested **1776**), locking **Continuum Seed `(3 of 4)`** for **`[[awkwardness]]`** at position `(10)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: G-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** G-Series
+* **Revision State:** Dense Obsidian Unified Format

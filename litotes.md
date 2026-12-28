@@ -1,73 +1,61 @@
 ## litotes
 
-*noun* · /ˈlaɪ.tə.tiːz/ · 7 letters · Rhetorical / Poetic · Primary Seed
+*noun* · (classical rhetoric, Greek *litótēs* "plainness/simplicity") · /ˈlaɪ.tə.tiːz/ · 7 letters · Classical Rhetoric & Understatement / Ironical Understatement Expressing an Affirmative by Negating Its Contrary · Continuum Seed (2/4 for `paraleipsis`)
 
 ### etymology
-
-Borrowed in the late sixteenth century via Late Latin litotes from Ancient Greek λιτότης (litotes, "plainness, simplicity, frugal moderation, rhetorical understatement"), derived from λιτός (litos, "plain, simple, meagre, unadorned, frugal", of uncertain origin). Names the subtle figure of ironic understatement in which an affirmative point is expressed by negating its opposite (such as saying "not bad" to mean "very good", "no small achievement" to mean "a major triumph", or "not unmindful").
+Borrowed into English (**1589** in George Puttenham's *The Arte of English Poesie*) from Late Latin *litotes* < Ancient Greek **λιτότης (*litótēs*)** = **"plainness, simplicity, frugal understatement"**, derived from **λιτός (*litós*)** = **"plain, simple, smooth, meagre"** (from PIE *lei-* = *"slim, smooth, thin"*). Rather than boasting directly, **litotes** lets negation do the heavy lifting—saying *"not bad at all"* to mean *"superb"*, or *"no small achievement"* to mean *"monumental"*.
 
 ### definitions
-
-Elementary Definition: Expressing a positive idea by saying the negative of its opposite—such as calling a brilliant meal "not bad at all" or a huge victory "no small feat".
-Standard Definition: (Rhetoric) Ironic understatement in which an affirmative is expressed by the negative of the contrary (e.g., I shan't be sorry for I shall be glad).
-Advanced Definition: Double-negative pragmatic attenuation—softening explicit assertion via negated antonymy to project dry modesty, polite restraint, or emphatic irony.
-Lexomasticon Definition: Stepping quietly backward to let a giant truth stand taller—whispering "not unremarkable" where a lesser voice would shout.
+* **Elementary Definition:** (Speaking, Writing & Clever Tricks) A **7-letter Greek rhetoric word (*litos* "plain/simple") for praising something by saying it is "not bad" or "no small feat"—using a gentle negative to mean a big positive**!
+* **Standard Definition:** (Noun, Rhetoric) Ironical understatement in which an affirmative is expressed by the negative of its contrary (e.g., *"not a bad singer"* for *"a wonderful singer"*, or *"no mean city"*).
+* **Advanced Definition:** **Figure of ironic semantic attenuation (*litotes*, Gk *litótēs* "simplicity" < *litós* "plain") operating via double negation or scalar negation of an antonymic extreme to generate a strengthened positive implicature while projecting modesty or dry wit** (*classical rhetoric, lexical semantics & pragmatic politeness theory*).
+* **Lexomasticon Definition:** Whispering *"not entirely unremarkable"* beside a towering cathedral—understatement so dry it magnifies what it pretends to shrink.
 
 ### usage examples
-
-Historical Usage: Anglo-Saxon epic poetry—most famously Beowulf—thrived on grim, understated litotes, describing a lethal sword-blow as "not a pleasant greeting".
-Commercial Usage: British and Australian conversational culture relies heavily on dry litotes ("a bit damp" during a torrential downpour, "not too shabby" for a masterpiece).
-Academic Usage: Rhetoricians contrast litotes (understatement through negation) directly with hyperbole (deliberate exaggeration).
-Lexomasticon Usage: Standalone rhetorical seed anchoring negated understatement at the opposite pole from hyperbole.
+* **Historical Usage:** Anglo-Saxon heroic poetry (*Beowulf*) and Icelandic sagas prized *litotes* as the hallmark of stoic warrior wit—calling a deadly sword-blow *"no gentle greeting"*.
+* **Commercial Usage:** British and Australian heritage brands often deploy wry *litotes* (*"Not your average cup of tea"*) to convey understated confidence without brash hype.
+* **Academic Usage:** Semanticists distinguish *litotes* (negating the contrary, e.g. *"not unhappy"*) from broader *meiosis* (any humorous belittling, such as calling a severe wound *"a scratch"*).
+* **Lexomasticon Usage:** Continuum Seed 2/4 for **paraleipsis**, occupying position `(3)` as understated negation preparing the ground for ironic omission at `(7)`.
 
 ### pronunciation
-
-Phonetic: LY-tuh-teez
-IPA: /ˈlaɪ.tə.tiːz/
-Syllables: li-to-tes (3 syllables)
-Primary Stress: First syllable (LY)
+* **Phonetic:** LYE-tuh-teez
+* **IPA:** /ˈlaɪ.tə.tiːz/ (Australian / British)
+* **Syllables:** li-to-tes (3 syllables)
+* **Primary Stress:** First syllable (LYE)
 
 ### lexical family
-
-Root: Greek litos (plain, simple, frugal) + -tes
-Family Group: [[litotic]], [[litotes]]
-Related Entries: [[understatement]], [[meiosis]], [[irony]], [[negation]], [[hyperbole]], [[euphemism]]
-Family Theme: Plain simplicity, negated opposite, and dry understatement.
+* **Root:** PIE *lei-* (slim/plain) → Greek *litós* (simple) → *litótēs* → *litotes* (1589)
+* **Family Group:** [[paraleipsis]], [[ellipsis]], [[innuendo]], [[apophasis]], [[meiosis]]
+* **Related Entries:** [[understatement]], [[irony]], [[negation]], [[restraint]], [[euphemism]]
+* **Family Theme:** Strategic omission, understatement, and indirect emphasis in classical rhetoric (*paraleipsis* continuum).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 3-syllable Greek rhetorical noun stressed on first syllable)
-Near Rhymes: devotees, amputees, refugees, degrees, trapeze (slant on final vowel)
+* **Exact Rhymes:** (in -otes) asymptotes,otes (rare in English; classical plural-form singular)
+* **Near Rhymes:** devotees, antidotes, anecdotes
 
 ### synonyms
-
-understatement, meiosis, double-negative-affirmation, restraint, downplaying
+understatement, meiosis, ironic negation, double-negative affirmation, restraint
 
 ### antonyms
-
-hyperbole, exaggeration, overstatement, boast, amplification
+hyperbole, overstatement, exaggeration, bombast, amplification
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Modesty, Dry-Wit, Restraint, Subtlety, Poise
-Associated Archetypes: The Dry Understater, The Anglo-Saxon Bard, The Stoic Wit
+* **Associated Traits:** Dry Wit, Stoic Composure, Understated Confidence, Conversational Tact
+* **Associated Archetypes:** Anglo-Saxon Scop Calling a Dragon *"No Mild Guest"*, British Diplomat Describing a Crisis as *"Somewhat Suboptimal"*, Stoic Artisan Nodding *"Not Bad"* Over a Masterpiece
 
 ### search matches
-
-litotes definition examples not bad, litotes vs understatement vs meiosis vs hyperbole, Beowulf litotes Anglo Saxon poetry, 100 linguistic terms litotes
+litotes etymology Greek litotes understatement meiosis hyperbole Beowulf
 
 ### word-game metadata
-
-Scrabble Score: 7 points (letters only: L-I-T-O-T-E-S)
-Letter Count: 7
-Unique Letters: 6 (e, i, l, o, s, t)
-Letter Breakdown: T(2), L(1), I(1), O(1), E(1), S(1)
-Anagrams: toilets (a classic English anagram!)
+* **Scrabble Score:** 7 points (L-I-T-O-T-E-S)
+* **Letter Count:** 7
+* **Unique Letters:** 6 (e, i, l, o, s, t)
+* **Letter Breakdown:** L(1), I(1), T(2), O(1), E(1), S(1)
+* **Anagrams:** toilets (7-letter Scrabble anagram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -80,47 +68,42 @@ Anagrams: toilets (a classic English anagram!)
 
 * **Spanish:** lítotes / atenuación
 * **French:** litote
-* **German:** Litotes / Untertreibung
+* **German:** Litotes
 * **Italian:** litote
 * **Portuguese:** lítotes / litote
-* **Dutch:** litotes / understatement
+* **Dutch:** litotes
 * **Russian:** литота (litota)
-* **Japanese:** 緩叙法 / 曲言法 (kanjohō)
-* **Mandarin Chinese:** 曲言法 / 间接肯定 (qūyánfǎ)
-* **Korean:** 곡언법 / 완서법 (gogeonbeop)
-* **Arabic:** إيجاز بالنفي / تقليل بلاغي (ījāz bin-nafy)
-* **Hindi:** अल्पोक्ति / निषेधात्मक प्रशंसा (alpōkti)
+* **Japanese:** 緩叙法 (kanjohō) / リトテス
+* **Mandarin Chinese:** 曲言法 (qūyánfǎ) / 间接肯定法
+* **Korean:** 완서법 (wanseobeop) / 곡언법
+* **Arabic:** الإيجاز بالنفي (al-ījāz bi-al-nafy) / التلطيف البلاغي
+* **Hindi:** न्यूनोक्ति अलंकार (nyūnokti alaṅkār)
 * **Swedish:** litotes / underdrift
-* **Norwegian:** litotes / underdrivelse
-* **Danish:** litotes / underdrivelse
+* **Norwegian:** litotes
+* **Danish:** litotes
 * **Polish:** litota
-* **Turkish:** litotes / eksiltme sanatı
-* **Greek:** λιτότητα (ρητορική) (litótita)
-* **Hebrew:** ליטוטס / לשון המעטה (litotes)
-* **Latin:** litotes / extenuatio
+* **Turkish:** litotes / eksiltili anlatım
+* **Greek:** λιτότητα (litótita) / λιτότης
+* **Hebrew:** ליטוטס / לשון המעטה
+* **Latin:** lītotēs / exēnuātiō
 * **Esperanto:** litoto
 </details>
 
 ### lexomasticon continuum
-
-* (1) Litotes
-* (2) [[understatement]]
-* (3) [[meiosis]]
-* (4) [[plain-statement]]
-* (5) [[emphasis]]
-* (6) [[embellishment]]
-* (7) [[amplification]]
-* (8) [[hyperbole]]
-* (9) [[extravaganza]]
-* (15) [[mythomania]]
+* (1) [[ellipsis]]
+* (3) **litotes**
+* (5) [[innuendo]]
+* (7) [[paraleipsis]]
+* (9) [[apophasis]]
+* (11) [[irony]]
+* (13) [[subtext]]
+* (15) [[rhetoric]]
 
 ### discovery value
-
-Literally "Plainness" — Built from Greek litos ("simple, unadorned"), explaining why saying "She's not an unwise leader" hits harder than saying "She's wise", and why British and Australian humour runs on calling a hurricane "a spot of weather".
+7-Letter Antonym of *Hyperbole* (and Anagram of *Toilets*!) — Unpacks **litotes** (from Greek *litós* "plain"), locking **continuum position `(3)`** for **paraleipsis**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: L-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed 2/4 for `paraleipsis` Operational
+* **Corpus Location:** L-Series
+* **Revision State:** Dense Obsidian Unified Format

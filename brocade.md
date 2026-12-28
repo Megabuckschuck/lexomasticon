@@ -1,61 +1,61 @@
 ## brocade
 
-noun & verb (textile art, Renaissance dress, interior design & Spanish/Italian *brocado / broccato*) · /brəˈkeɪd/ · 7 letters · Textile Art, Historical Dress & Romance Philology / A Rich Fabric, Usually Silk, Woven With a Raised Pattern, Typically With Gold or Silver Thread — Embossed Luxury Partner Directly Beside *Velvetine* · Continuum Seed (3/4 for `velvetine`)
+noun & verb (embossed gold-and-silk fabric, *baldachined* original textile, Italian *broccato* & *broccoli*) · /brəˈkeɪd/ · 7 letters · Textile History, Silk Road Trade & Romance Philology / Richly Decorative Shuttle-Woven Fabric With Raised Patterns in Coloured Silks or Gold and Silver Thread — Original Fabric of *Baldachined* Canopies · Continuum Seed (2 of 4 for baldachined)
 
 ### etymology
-Borrowed into English (**attested 1598** in Elizabethan royal wardrobe accounts and merchant inventories) via **Spanish *brocado*** and **Italian *broccato*** = **"embossed, studded, or figured silk cloth"** (past participle of **Italian *broccare*** = *"to stud, emboss, prick, weave in relief"*, derived from **Italian *brocco*** = *"small nail, stud, bud, sprout"*, inherited from **Latin *broccus*** = *"projecting, pointed, toothed"*, of Gaulish/Celtic origin, exact root sibling of **brooch**, **brochure** [originally *"stitched booklet"*], and **broccoli** [*"little sprouts"*]!). Raising **sculpted relief motifs in gold, silver, and polychrome silk** above a satin ground, **brocade** sits right beside **velvetine** at position `(9)`!
+Borrowed into English in the **mid-16th century** (attested **1560s**) from **Spanish / Portuguese *brocado***, adapted from **Italian *broccato*** = **"embossed cloth, fabric studded with raised gold or silver threads"**—past participle of **Italian *broccare*** = *"to stud, emboss, prick, set with small nails"*, derived from **Italian *brocco*** = *"small nail, sprout, twisted thread, projecting point"* (from **Vulgar Latin *brocca*** = *"spike, shoot"* and **Classical Latin *broccus / brocchus*** = *"projecting, pointed, buck-toothed"*, of Celtic/Gaulish origin—and the **exact same Italian root *brocco* that gave English *broccoli* ["little sprouts"]**!). Naming the **shimmering supplementary-weft silk-and-gold cloth originally woven in China, India, Persia, and Baghdad to drape *baldachined* thrones and altars**, **brocade** pairs directly with **baldachined**!
 
 ### definitions
-* **Elementary Definition:** (Cloth, Art & History) A **7-letter cloth-and-art word (from Italian *broccato* "embossed with raised studs", cousin to *brooch* and *broccoli*!) for a thick, shimmering silk or velvet-trimmed fabric woven with raised patterns of flowers, vines, or royal crests using gleaming gold, silver, or brightly coloured threads**!
-* **Standard Definition:** (Noun) A rich fabric, usually silk, woven with a raised pattern, typically with gold or silver thread; (Verb) to weave (fabric) with a raised pattern.
-* **Advanced Definition:** **Textile-structural, sumptuary-historical, and decorative-arts loanword (*brocade*, English 1598 < Spanish *brocado* / Italian *broccato* "embossed cloth" < *broccare* "to stud/emboss" < Latin *broccus* "projecting") denoting a supplementary-weft figured textile in which discontinuous ornamental metallic (*filé* gold/silver-wrapped silk core) or polychrome silk weft threads float selectively across only the motif zones rather than edge-to-edge selvedges—creating sculpted three-dimensional relief prized across Byzantine imperial courts, Venetian Renaissance *velluto broccato* (voided velvet *brocade*), Varanasi *Banarasi* silk *brocades*, and Japanese *Nishijin-ori* kimono textiles** (*supplementary-weft drawloom mechanics, Venetian velvet-brocade craft & global silk heritage*).
-* **Lexomasticon Definition:** A Venetian Renaissance crimson-and-gold *brocade* robe panel shimmering with raised metallic-thread pomegranates beside an Indian *Banarasi* silk *brocade* loom shuttle—anchoring sculpted textile splendour directly beside *velvetine* in seven Romance letters.
+* **Elementary Definition:** (Fabrics, Gold Thread & Words) A **7-letter raised-pattern-silk word (pronounced *bruh-KAYD*, from Italian *broccato* "embossed cloth" and *brocco* "little sprout"—secret cousin to *broccoli*!)** for a thick, shimmering silk fabric woven with extra gold, silver, or brightly coloured threads that stand up like raised embroidery—the exact royal cloth used for *baldachined* canopies**!**
+* **Standard Definition:** (Noun) A rich fabric, usually silk, woven with a raised pattern, typically with gold or silver thread; (Verb) decorate (fabric) with a raised pattern in gold or silver thread.
+* **Advanced Definition:** **Supplementary-weft shuttle-woven textile noun (*brocade*, attested 1560s < Spanish *brocado* < Italian *broccato* "embossed cloth" < *broccare* "to stud" < *brocco* "projecting point/sprout", cognate with *broccoli*)** engineered on drawlooms and post-1801 Jacquard looms by introducing non-structural discontinuous *brocading wefts* (silk, *zari* gilt-silver wire, or metallic lamella) over a satin or taffeta ground—leaving characteristic floating weft threads on the reverse (*historical textile engineering, Silk Road decorative arts & Romance etymology*).
+* **Lexomasticon Definition:** A nineteenth-century Lyon Jacquard-loom swatch book displaying crimson-and-gold Renaissance silk *brocade* beside a wooden drawloom shuttle—celebrating tactile textile artistry and root kinship with *broccoli* in seven letters.
 
 ### usage examples
-* **Historical Usage:** Fifteenth-century Venetian and Florentine weavers combined cut pile with gold-thread *brocade* (*velluto broccato*) to dress Renaissance princes and cathedrals.
-* **Commercial Usage:** Interior designers, ceremonial tailors, and historical opera costumers commission Jacquard-woven silk *brocades* for heirloom upholstery and stage gowns.
-* **Academic Usage:** Textile conservators distinguish true *brocade* (whose extra decorative weft threads are woven only inside each motif) from *damask* (whose pattern threads span the full fabric width).
-* **Lexomasticon Usage:** Anchors position `(9)` on your `velvetine` continuum directly between **velvetine** and **chenille, tapestries, and haberdashery**!
+* **Historical Usage:** Woven on hand drawlooms in ancient China, Varanasi (*zari* silk), and medieval Baghdad before flourishing in Renaissance Venice and Lyon, *brocade* was the shimmering gold-threaded fabric hung over *baldachined* royal canopies.
+* **Commercial Usage:** Textile conservators, theatrical costumers, and upholstery weavers use Jacquard *brocade* to restore historic palace interiors and ceremonial vestments.
+* **Academic Usage:** Etymologists delight in revealing that *brocade* (< Italian *broccato*, "studded with raised points") and *broccoli* (< Italian *broccolo*, "little sprout") both grow from the exact same Italian root *brocco* ("projecting point")!
+* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **baldachined**, naming the exact embossed gold-and-silk textile (**brocade**) that originally formed **baldachined** canopies at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** bruh-KAYD
-* **IPA:** /brəˈkeɪd/ (Australian / British)
+* **Phonetic:** bruh-KAYD (also broh-KAYD)
+* **IPA:** /brəˈkeɪd/ (Australian / British; US /broʊˈkeɪd/)
 * **Syllables:** bro-cade (2 syllables)
-* **Primary Stress:** Second syllable (CADE)
+* **Primary Stress:** Second syllable (KAYD)
 
 ### lexical family
-* **Root:** Latin *broccus* (projecting, pointed) → Italian *brocco* (stud, sprout) → *broccare* (to emboss) → *broccato* / Spanish *brocado* → English *brocade* (1598)
-* **Family Group:** [[velvetine]], [[weave]], [[gabardine]], [[sateen]], [[chenille]]
-* **Related Entries:** [[brooch]], [[damask]], [[silk]], [[embossed]], [[tapestry]]
-* **Family Theme:** Raised metallic and silk patterns, drawloom artistry, and tactile opulence (*brocade*).
+* **Root:** Celtic/Latin *broccus* (projecting, pointed) → Italian *brocco* (small nail, sprout; cognate: *broccoli*) → *broccare* → *broccato* (embossed cloth) → Spanish *brocado* → *brocade* (1560s)
+* **Family Group:** [[brocaded]], [[broccoli]], [[damask]], [[baldachined]], [[jacquard]]
+* **Related Entries:** [[silk]], [[loom]], [[weft]], [[textiles]], [[Venice]]
+* **Family Theme:** Embossed gold-and-silk weave (*brocade*), Silk Road drawlooms, and root sibling of *broccoli* (*brocade*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -ade) arcade, barricade, brigade, cascade, charade, colonnade, crusade, escapade, facade, glade, lemonade, masquerade, parade, promenade, serenade, shade
-* **Near Rhymes:** made, paid, trade
+* **Exact Rhymes:** (in -ade) afraid, arcade, blockade, brigade, cascade, charade, crusade, decade, escapade, facade, glade, grade, jade, lemonade, masquerade, parade, promenade, serenade, shade, spade, trade, wade
+* **Near Rhymes:** maid, paid, played, stayed
 
 ### synonyms
-figured silk, *damask* (flat reversible cousin), cloth of gold, *lampas*, Jacquard silk
+embossed silk, *broccato* (Italian), *zari* silk (Indian gold brocade), figured silk, jacquard
 
 ### antonyms
-plain homespun, unfigured linen, stark calico, drab sackcloth
+homespun, burlap, plain muslin, coarse linen
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Woven Dimensionality That Catches Every Angle of Light, Ceremonial Beauty, Patient Drawloom Artistry
-* **Associated Archetypes:** Master *Banarasi* Silk Weaver Passing Gold-Wrapped *Brocade* Shuttles in Varanasi, Venetian Renaissance Velvet-and-*Brocade* Artisan, Textile Conservator Stabilising Historic Metallic *Brocade* Tapestries
+* **Associated Traits:** Appreciating Patient Artisan Craftsmanship Where Every Gold Thread Adds Texture & Warmth; Curiosity Linking *Brocade* and *Broccoli*
+* **Associated Archetypes:** Master Silk Weaver at a Lyon Jacquard Loom in 1805, Varanasi *Zari* Artisan Threading Gold-Coated Silk Into Royal *Brocade*
 
 ### search matches
-brocade etymology Italian broccato Spanish brocado Banarasi Nishijin velvetine
+brocade brocaded Italian broccato broccoli zari silk Jacquard loom etymology baldachined
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (B-R-O-C-A-D-E)
 * **Letter Count:** 7
-* **Unique Letters:** 7 (a, b, c, d, e, o, r — 7-letter isogram!)
+* **Unique Letters:** 7 (a, b, c, d, e, o, r)
 * **Letter Breakdown:** B(1), R(1), O(1), C(1), A(1), D(1), E(1)
-* **Anagrams:** None (single-word)
+* **Anagrams:** None (7-letter B+C pure isogram with zero repeated letters!)
 
 <details>
 <summary>Morse Code</summary>
@@ -72,38 +72,40 @@ brocade etymology Italian broccato Spanish brocado Banarasi Nishijin velvetine
 * **Italian:** broccato
 * **Portuguese:** brocado
 * **Dutch:** brokaat
-* **Russian:** парча (parcha) / брокат
-* **Japanese:** ブロケード (burokēdo) / 金襴 (kinran) / 西陣織
-* **Mandarin Chinese:** 织锦 (zhījǐn) / 锦缎 (jǐnduàn)
-* **Korean:** 브로케이드 (beurokeideu) / 비단 (bidan)
-* **Arabic:** بروكار (brūkār) / ديباج (dībāj)
-* **Hindi:** ब्रोकेड (brokeḍa) / ज़रीदार रेशम / किमख़्वाब
+* **Russian:** парча (parcha — брокат)
+* **Japanese:** ブロケード (burokēdo — 金襴 kinran / 錦)
+* **Mandarin Chinese:** 织锦 (zhījǐn — 锦缎)
+* **Korean:** 브로케이드 (beurokeideu — 비단)
+* **Arabic:** ديباج (dībāj — بروكار)
+* **Hindi:** ज़री का कपड़ा (zarī kā kapṛā — किमख़्वाब)
 * **Swedish:** brokad
 * **Norwegian:** brokade
 * **Danish:** brokade
 * **Polish:** brokat
-* **Turkish:** brokar / sırmalı kumaş
-* **Greek:** μπροκάρ (brokár) / χρυσοΰφαντο ύφασμα
+* **Turkish:** brokar
+* **Greek:** μπροκάρ (brokár — χρυσοΰφαντο μετάξι)
 * **Hebrew:** ברוקד (brokad)
-* **Latin:** pannus aurō textus / broccātus (Medieval Latin)
+* **Latin:** textum aurō intertextum / broccātus
 * **Esperanto:** brokato
 </details>
 
 ### lexomasticon continuum
-* (1) [[weave]]
-* (3) [[gabardine]]
-* (5) [[sateen]]
-* (7) [[velvetine]]
-* (9) **brocade**
-* (11) [[chenille]]
-* (13) [[tapestries]]
-* (15) [[haberdashery]]
+* (1) [[jacquard]]
+* (2) [[silk]]
+* (4) [[damask]]
+* (5) [[ciborium]]
+* (7) **brocade**
+* (8) [[baldachined]]
+* (10) [[canopy]]
+* (11) [[textiles]]
+* (13) [[Venice]]
+* (15) [[history]]
 
 ### discovery value
-12-Point 7-Letter Sculpted-Silk Isogram (`B-R-O-C-A-D-E`, Italian `broccato < brocco`, 1598) — Unpacks **brocade** (all 7 letters unique, raised gold-and-silk weave flanking *velvetine*), locking **continuum position `(9)`** as Seed 3/4 of the `velvetine` suite!
+Seven-Letter B+C Pure Isogram (< Italian *Broccato* "Embossed Cloth", Root Sibling of *Broccoli*) — Unpacks **brocade** (all 7 letters unique, **12 Scrabble points**, attested **1560s**), standing as Continuum Seed **2 of 4** for **baldachined** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed (3/4 for `velvetine`)
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format

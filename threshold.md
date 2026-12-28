@@ -1,61 +1,61 @@
 ## threshold
 
-noun · /ˈθreʃ.həʊld/ · 9 letters · Architecture, Neuroscience & Systems Dynamics / Entryway Sill and Critical Point Where a New Effect or State Begins · Continuum Seed
+*noun* · (doorway sill & critical boundary, *ingressant* architectural/ecological limit, Old English *þerscold*) · /ˈθreʃ.həʊld/ · 9 letters · Architecture, Neuroscience, Ecology & Old English Philology / Strip of Wood or Stone Forming the Bottom of a Doorway Crossed When Entering — Critical Point Where a New Process Begins · Continuum Seed (3 of 4 for ingressant)
 
 ### etymology
-Entered Old English as *þerscold* / *þrescwald* ("doorsill, boundary"), formed from *þerscan* ("to tread, trample, thresh grain," tracing to Proto-Indo-European *\*terh₁-* "to rub, turn, pierce"—cognate with *thresh* and *thrash*) + *-wald* (from *weald*, "wood, timber"—literally "tread-wood," the sturdy timber plank laid across a doorway where people tread upon entering). From the physical doorsill separating outside weather from indoor hearth, *threshold* expanded into psychophysics (Ernst Weber and Gustav Fechner's sensory detection thresholds), neurophysiology (action-potential firing thresholds), and dynamical systems (tipping points).
+Inherited directly from **Old English *þerscold / þrescold*** = **"door-sill, base of a doorway"** (attested before **900 CE**, exact root sibling of **German *Drischaufel***, **Old Norse *þreskjǫldr***, and **Swedish *tröskel***!)—compounded from **Old English *þerscan*** = *"to thresh, tread, trample"* (rooted in **Proto-Indo-European *terh₁-** = *"to rub, turn, bore, thresh"*, exact root sibling of **thresh**, **throw**, **turn**, and **trite**!) + a second element denoting *"timber, sill, beam"* (altered by folk-etymology to match **hold**!). Naming the **exact architectural boundary crossed by an *ingressant* step**, **threshold** illuminates **ingressant**!
 
 ### definitions
-* **Elementary Definition:** The strip of wood or stone at the bottom of a doorway—or the exact level or point at which something starts to happen or change.
-* **Standard Definition:** A strip of wood or stone forming the bottom of a doorway and crossed in entering a house or room; or a point of entry or beginning; or the magnitude or intensity that must be exceeded for a certain reaction, phenomenon, result, or condition to occur or be manifested.
-* **Advanced Definition:** Across domains: (1) in neurophysiology, the critical membrane depolarisation potential ($\approx -55\text{ mV}$) required to open voltage-gated $\text{Na}^+$ channels and trigger an all-or-nothing action potential; (2) in psychophysics, the absolute or difference limen ($50\%$ detection probability); and (3) in complex systems and ecology, a bifurcation boundary beyond which small perturbations trigger nonlinear regime shifts.
-* **Lexomasticon Definition:** A worn oak doorsill where two worlds touch—one step before stands open air, one step across enters the warmth of a wholly altered state.
+* **Elementary Definition:** (Doorways, Science & Words) A **9-letter doorway-step word (from Old English *therscan* "to tread or step on", exact cousin to *thresh* and *turn*!)** for the wooden or stone strip at the bottom of a front door that you step across when entering a house—and in science, the exact tipping-point level where something new suddenly starts happening**!**
+* **Standard Definition:** (Noun) A strip of wood or stone forming the bottom of a doorway and crossed in entering a house or room; the magnitude or intensity that must be exceeded for a certain reaction, phenomenon, result, or condition to occur or be manifested.
+* **Advanced Definition:** **Architectural liminal boundary and non-linear activation-potential noun (*threshold*, attested before 900 CE < Old English *þerscold* "door-sill" < *þerscan* "to tread/thresh" < PIE *terh₁-* + timber element, folk-etymologised with *hold*)** denoting (1) the physical lintel-and-sill portal transition crossed by *ingressant* entrants, (2) the neurophysiological depolarisation voltage ($\approx -55\text{ mV}$) triggering an all-or-none neuronal action potential, and (3) critical ecological regime-shift tipping points (*liminal architecture, neurophysiology & Germanic compound philology*).
+* **Lexomasticon Definition:** A nineteenth-century carved sandstone Georgian doorway *threshold* worn smooth by generations of footsteps beside a neurophysiologist's action-potential chart—celebrating entryways and critical tipping points in nine Old English letters.
 
 ### usage examples
-* **Historical Usage:** In ancient Roman domestic ritual, a bride was carried across the *limen* (threshold) so she would not stumble upon entering her new household.
-* **Commercial Usage:** Automated cloud alerting triggers incident pages only when server latency exceeds a calibrated percentile threshold for five consecutive minutes.
-* **Academic Usage:** Neurobiologists measure how excitatory postsynaptic potentials sum at the axon hillock until crossing the $-55\text{ mV}$ firing threshold.
-* **Lexomasticon Usage:** Within the transition continuum, **threshold** governs **liminal**, **catalyst**, and **germinate**, marking the decisive boundary between **equilibrium** and **innovation**.
+* **Historical Usage:** Recorded in Old English before 900 CE as *þerscold* ("the timber trodden upon at the door"), *threshold* marks the exact physical boundary where *ingressant* guests step from the outside world into domestic sanctuary.
+* **Commercial Usage:** Architects design flush, accessible doorway *thresholds* for smooth entry, while audio engineers set compressor *thresholds* to keep sound balanced and clear.
+* **Academic Usage:** Neuroscientists and ecologists rely on *threshold* to describe the exact critical point—such as $-55\text{ mV}$ in a neuron—at which a quiet state crosses into active response.
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **ingressant**, naming the exact architectural and ecological boundary (**threshold**) crossed by every **ingressant** arrival at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** THRESH-hohld
-* **IPA:** /ˈθreʃ.həʊld/
+* **Phonetic:** THRESH-hohld (also THRESH-ohld)
+* **IPA:** /ˈθreʃ.həʊld/ (Australian / British; US /ˈθreʃ.hoʊld/)
 * **Syllables:** thresh-old (2 syllables)
 * **Primary Stress:** First syllable (THRESH)
 
 ### lexical family
-* **Root:** Old English *þerscan* (to tread, thresh) + *weald* (wood, timber) + PIE *\*terh₁-* (to rub, turn)
-* **Family Group:** [[thresholds]], [[thresh]], [[liminal]], [[liminality]], [[subliminal]], [[doorway]]
-* **Related Entries:** [[liminal]], [[catalyst]], [[equilibrium]], [[germinate]], [[boundary]]
-* **Family Theme:** Doorway sill, liminal crossing, firing potential, and critical tipping point (*threshold*).
+* **Root:** PIE *terh₁-* (to rub, turn, thresh) → Old English *þerscan* (to tread, thresh; cognates: *thresh*, *turn*) + timber/sill element → Old English *þerscold* → *threshold* (before 900 CE)
+* **Family Group:** [[thresh]], [[liminal]], [[ingressant]], [[portal]], [[doorway]]
+* **Related Entries:** [[entry]], [[neuron]], [[architecture]], [[Old English]], [[etymology]]
+* **Family Theme:** Door-sill trodden at entry (*þerscold*), crossing into new beginnings, and critical tipping points (*threshold*).
 
 ### rhyming words
-* **Exact Rhymes:** (none exact in standard English)
-* **Near Rhymes:** hold, fold, gold, cold, bold, household, foothold, manifold
+* **Exact Rhymes:** (in -old) behold, bold, cold, fold, gold, hold, manifold, mould, old, scold, sold, told, uphold, withhold
+* **Near Rhymes:** household, stronghold
 
 ### synonyms
-doorsill, sill, lintel (upper counterpart), brink, verge, cusp, dawn, gateway, limen, tipping point
+doorstep, doorsill, lintel-base, portal, brink, verge, tipping point, activation point
 
 ### antonyms
-interior, core, terminus, culmination, plateau, middle, heartland
+interior core, terminus, sub-threshold baseline
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Liminal Readiness, Critical-Mass Discernment, Courageous Crossing, State-Change Sensitivity
-* **Associated Archetypes:** Janus (Roman God of Doorways), Gustav Fechner (Psychophysicist), The Pioneer at the Gate
+* **Associated Traits:** Welcoming Guests Warmly Across Your Doorway *Threshold* & Stepping Courageously Over New *Thresholds* of Learning
+* **Associated Archetypes:** Master Stonecutter Dressing a Granite *Threshold* Sill, Neurophysiologist Recording the $-55\text{ mV}$ Action-Potential *Threshold*
 
 ### search matches
-threshold etymology Old English therscold tread wood, action potential firing threshold neuroscience, psychophysics detection threshold Fechner
+threshold Old English therscold therscan action potential etymology ingressant
 
 ### word-game metadata
 * **Scrabble Score:** 16 points (T-H-R-E-S-H-O-L-D)
 * **Letter Count:** 9
 * **Unique Letters:** 8 (d, e, h, l, o, r, s, t)
 * **Letter Breakdown:** H(2), T(1), R(1), E(1), S(1), O(1), L(1), D(1)
-* **Anagrams:** None (exact 9-letter)
+* **Anagrams:** None (16-point 9-letter double-H Old English compound noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,44 @@ threshold etymology Old English therscold tread wood, action potential firing th
 
 * **Spanish:** umbral
 * **French:** seuil
-* **German:** Schwelle, Schwellenwert
+* **German:** Schwelle / Türschwelle
 * **Italian:** soglia
-* **Portuguese:** limiar, soleira
-* **Dutch:** drempel, drempelwaarde
+* **Portuguese:** limiar / soleira
+* **Dutch:** drempel
 * **Russian:** порог (porog)
-* **Japanese:** 敷居、閾値（しきいち） (shikii, shikiichi)
-* **Mandarin Chinese:** 门槛、阈值 (ménkǎn, yùzhí)
-* **Korean:** 문턱, 역치, 임계점 (munteok, yeokchi, imgyejeom)
-* **Arabic:** عتبة، حدّ حرج (ʿatabah, ḥadd ḥarij)
-* **Hindi:** दहलीज़, सीमा, देहली मान (dahlīz, sīmā, dehlī mān)
-* **Swedish:** tröskel, tröskelvärde
-* **Norwegian:** terskel, terskelverdi
-* **Danish:** tærskel, tærskelværdi
-* **Polish:** próg, wartość progowa
-* **Turkish:** eşik, eşik değeri
-* **Greek:** κατώφλι, όριο (katófli, ório)
-* **Hebrew:** מפתן, סף (miftan, saf)
-* **Latin:** limen, initium
-* **Esperanto:** sojlo, sojlovaloro
+* **Japanese:** 敷居 (shikii — 閾値 ikichi)
+* **Mandarin Chinese:** 门槛 (ménkǎn — 阈值 yùzhí)
+* **Korean:** 문지방 (munjibang — 역치 yeokchi)
+* **Arabic:** عتبة (ʿatabah — حدّ فاصل)
+* **Hindi:** दहलीज़ (dahalīz — सीमा स्तर)
+* **Swedish:** tröskel
+* **Norwegian:** terskel
+* **Danish:** tærskel
+* **Polish:** próg
+* **Turkish:** eşik
+* **Greek:** κατώφλι (katófli — ουδός)
+* **Hebrew:** סף (saf — מפתן)
+* **Latin:** līmen
+* **Esperanto:** sojlo
 </details>
 
 ### lexomasticon continuum
-(1) [[deep-sub-threshold-quiescence]]
-(2) [[dormant-baseline-potential]]
-(4) [[gradual-subliminal-accumulation]]
-(5) [[brink-of-activation]]
-(7) **threshold**
-(8) [[all-or-nothing-firing-spike]]
-(10) [[liminal-rite-of-passage]]
-(11) [[nonlinear-regime-bifurcation]]
-(13) [[irreversible-phase-transition]]
-(15) [[epochal-civilisational-portal]]
+* (1) [[portal]]
+* (2) [[liminal]]
+* (4) [[egressant]]
+* (5) [[gradient]]
+* (7) **threshold**
+* (8) [[ingressant]]
+* (10) [[dispersal]]
+* (11) [[architecture]]
+* (13) [[Old English]]
+* (15) [[neuroscience]]
 
 ### discovery value
-High Cross-Disciplinary Keystone — Unites Old English timber craftsmanship (*tread-wood*) with neuronal action potentials ($-55\text{ mV}$) and ecological tipping points.
+Sixteen-Point Double-H Pre-900 CE Old English Compound (< *Þerscan* "To Tread/Thresh") Naming Both Doorways & Critical Tipping Points — Unpacks **threshold** (**16 Scrabble points** with double **H**), standing as Continuum Seed **3 of 4** for **ingressant** at central fulcrum `(7)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** T-Series
+* **Revision State:** Dense Obsidian Unified Format

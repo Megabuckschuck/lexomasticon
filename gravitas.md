@@ -1,61 +1,73 @@
 ## gravitas
 
-noun · /ˈɡræv.ɪ.tæs/ · 8 letters · Classical Rhetoric & Leadership / Dignity, Seriousness, and Moral Weight · Continuum Seed
+*noun* · /ˈɡræv.ɪ.tæs/ · 8 letters · Psychological / Rhetorical · Continuum Seed
 
 ### etymology
-Borrowed directly from Latin *gravitās* ("weight, heaviness, seriousness, dignity, importance"), derived from *gravis* ("heavy, weighty, serious, authoritative"), tracing to the Proto-Indo-European root *\*gʷréh₂us* ("heavy"). In ancient Rome, *gravitās* was one of the cardinal Roman virtues alongside *pietās*, *dignitās*, and *auctoritās*, signifying the calm, unshakeable moral seriousness expected of senators, magistrates, and elders.
+
+Direct borrowing from Latin gravitas ("weight, heaviness, seriousness, dignity, importance"), from gravis ("heavy, weighty, serious", from Proto-Indo-European *gwere-, "heavy", source also of gravity, grave, grief, and aggravate). In ancient Rome, gravitas was one of the cardinal Roman virtues alongside pietas and dignitas—denoting moral weight, composed authority, and unshakeable seriousness of purpose.
 
 ### definitions
-* **Elementary Definition:** Deep seriousness, dignity, and quiet authority that make people take someone or something seriously.
-* **Standard Definition:** Dignity, seriousness, or solemnity of manner, speech, or bearing that commands respect and trust.
-* **Advanced Definition:** The cultivated moral and intellectual weight of presence—rooted in the classical Roman civic virtue *gravitās*—whereby measured deliberation, emotional steadiness, and ethical accountability confer natural authority without theatrical bluster.
-* **Lexomasticon Definition:** Moral mass in a human room—the quiet gravitational pull of a mind that weighs its words before speaking and stands steady when storms break.
+
+Elementary Definition: Seriousness, dignity, and quiet authority that make people respect and listen to someone.
+Standard Definition: Dignity, seriousness, or solemnity of manner; weightiness of character or thought that commands respect.
+Advanced Definition: A classical civic virtue and rhetorical ethos characterised by measured composure, moral weight, and sober authority without theatrical bluster.
+Lexomasticon Definition: Anchor-stone of character—the quiet, unhurried weight in a voice or bearing that stills a noisy room before a single argument is made.
 
 ### usage examples
-* **Historical Usage:** Roman historians praised statesmen like Cato the Elder and Fabius Maximus for exemplifying *gravitās* during the existential crises of the Punic Wars.
-* **Commercial Usage:** Executive search committees frequently seek board chairs with seasoned gravitas capable of steadying shareholder confidence during restructuring.
-* **Academic Usage:** Classical rhetoricians contrasted *gravitās*—earnest, weighty counsel—with *levitās*, the fickle shallowness they feared in demagogic oratory.
-* **Lexomasticon Usage:** Within the continuum of presence, **gravitas** anchors deep authority opposite **levity**, while pairing harmoniously with **grace**.
+
+Historical Usage: Roman senators prized gravitas as the essential hallmark of statesmanship, contrasting composed senatorial weight against erratic demagoguery.
+Commercial Usage: Executive leadership coaches train boardroom speakers to cultivate vocal gravitas through deliberate pacing and grounded posture.
+Academic Usage: Classical rhetoricians link gravitas to Aristotle's concept of ethos, examining how perceived moral weight persuades audiences more deeply than ornament.
+Lexomasticon Usage: Anchoring position 2 on its social-presence continuum, gravitas sits just beside raw authenticity as the weighty counterpoint to performative aura farming.
 
 ### pronunciation
-* **Phonetic:** GRAV-i-tas
-* **IPA:** /ˈɡræv.ɪ.tæs/
-* **Syllables:** grav-i-tas (3 syllables)
-* **Primary Stress:** First syllable (GRAV)
+
+Phonetic: GRAV-ih-tas
+IPA: /ˈɡræv.ɪ.tæs/
+Syllables: grav-i-tas (3 syllables)
+Primary Stress: First syllable (GRAV)
 
 ### lexical family
-* **Root:** Latin *gravitās* (weight, seriousness) + *gravis* (heavy) + PIE *\*gʷréh₂us* (heavy)
-* **Family Group:** [[gravity]], [[grave]], [[gravitate]], [[aggravate]], [[grief]], [[grievous]]
-* **Related Entries:** [[poise]], [[grace]], [[levity]], [[leadership]], [[nobility]]
-* **Family Theme:** Moral weight, Roman civic dignity, and earned authoritative presence (*gravitas*).
+
+Root: Latin gravis (heavy, weighty, serious)
+Family Group: [[gravity]], [[grave]], [[gravitate]]
+Related Entries: [[charisma]], [[mystique]], [[sprezzatura]], [[aura-farming]], [[dignity]], [[poise]]
+Family Theme: Moral weight, quiet authority, and classical Roman dignity.
 
 ### rhyming words
-* **Exact Rhymes:** veritas, caritas, civitas
-* **Near Rhymes:** sassafras, trespass, impasse
+
+Exact Rhymes: none (exact 3-syllable Latin noun)
+Near Rhymes: veritas, caritas, sassafras
 
 ### synonyms
-dignity, weightiness, solemnity, authority, seriousness, stature, sobriety, poise, presence, earnestness
+
+dignity, weightiness, solemnity, authority, seriousness, stature
 
 ### antonyms
-levity, frivolity, flippancy, triviality, shallowness, buffoonery, giddiness
+
+frivolity, levity, flippancy, triviality, silliness
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Moral Seriousness, Earned Authority, Emotional Steadiness, Measured Deliberation
-* **Associated Archetypes:** The Roman Senator, The Elder Statesman, The Steady Crisis Leader
+
+Associated Traits: Dignity, Composure, Authority, Solemnity, Substance
+Associated Archetypes: The Elder Statesman, The Judicial Arbiter, The Stoic Anchor
 
 ### search matches
-gravitas Roman virtue etymology, gravitas vs gravity, leadership gravitas meaning
+
+gravitas definition etymology, Roman virtues gravitas dignitas pietas, executive presence gravitas leadership, Latin gravis heavy root
 
 ### word-game metadata
-* **Scrabble Score:** 12 points (G-R-A-V-I-T-A-S)
-* **Letter Count:** 8
-* **Unique Letters:** 7 (a, g, i, r, s, t, v)
-* **Letter Breakdown:** A(2), G(1), R(1), V(1), I(1), T(1), S(1)
-* **Anagrams:** None (exact 8-letter)
+
+Scrabble Score: 12 points (letters only: G-R-A-V-I-T-A-S)
+Letter Count: 8
+Unique Letters: 7 (a, g, i, r, s, t, v)
+Letter Breakdown: G(1), R(1), A(2), V(1), I(1), T(1), S(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,45 +78,48 @@ gravitas Roman virtue etymology, gravitas vs gravity, leadership gravitas meanin
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** gravedad, seriedad, aplomo
-* **French:** gravité, sérieux, prestance
-* **German:** Würde, Ernsthaftigkeit, Gravitas
-* **Italian:** gravità, autorevolezza, serietà
-* **Portuguese:** gravidade, seriedade, aprumo
-* **Dutch:** waardigheid, ernst, gezag
-* **Russian:** степенность, солидность, весомость (stepennost', solidnost', vesomost')
-* **Japanese:** 威厳、重厚感 (igen, jūkōkan)
-* **Mandarin Chinese:** 庄重、威严 (zhuāngzhòng, wēiyán)
-* **Korean:** 위엄, 중후함 (wieom, junghuham)
-* **Arabic:** وقار، رزانة، هيبة (waqār, razānah, haybah)
-* **Hindi:** गंभीरता, गरिमा (gambhīrtā, garimā)
-* **Swedish:** värdighet, allvar, tyngd
-* **Norwegian:** verdighet, tyngde, alvor
-* **Danish:** værdighed, tyngde, alvor
-* **Polish:** powaga, godność, stateczność
-* **Turkish:** vakar, ağırlık, ciddiyet
-* **Greek:** σοβαρότητα, βαρύτητα (sovarótita, varýtita)
-* **Hebrew:** כובד ראש, הדרת כבוד (koved rosh, hadrat kavod)
-* **Latin:** gravitas, auctoritas
-* **Esperanto:** graveco, digno
+* **Spanish:** gravitas / gravedad (dignidad, seriedad y peso moral que inspiran respeto)
+* **French:** gravitas / gravité (dignité sérieuse et autorité naturelle)
+* **German:** Gravitas / Würde (gewichtige Ernsthaftigkeit und ruhige Autorität)
+* **Italian:** gravitas / autorevolezza (solennità e peso morale che impongono rispetto)
+* **Portuguese:** gravitas / gravidade (seriedade digna e autoridade natural)
+* **Dutch:** gravitas (waardige ernst en gezaghebbende uitstraling)
+* **Russian:** степенность / весомость (исполненное достоинства спокойное величие) (stepennost')
+* **Japanese:** 威厳 / グラウィタス（敬意を抱かせる重厚な品格と落ち着き） (igen)
+* **Mandarin Chinese:** 庄重 / 威严（令人肃然起敬的沉稳气度与分量感） (zhuāngzhòng)
+* **Korean:** 중후함 / 위엄（존경심을 불러일으키는 진중하고 무게 있는 품격） (junghuham)
+* **Arabic:** وقار / رزانة (هيبة وجدية تبعث على الاحترام) (waqār)
+* **Hindi:** गरिमा / गंभीरता (सम्मान जगाने वाला शांत और वजनदार व्यक्तित्व) (garimā)
+* **Swedish:** gravitas / värdighet (tyngd och allvar som inger respekt)
+* **Norwegian:** gravitas / verdighet (tyngde og alvor som vekker respekt)
+* **Danish:** gravitas / værdighed (tyngde og alvor der indgyder respekt)
+* **Polish:** powaga / dostojeństwo (stateczność i autorytet budzące szacunek)
+* **Turkish:** vakar / ağırbaşlılık (saygı uyandıran ciddi ve ağır duruş)
+* **Greek:** σοβαρότητα / κύρος (sovarótita)
+* **Hebrew:** כובד ראש / הדרת כבוד (רצינות וסמכותיות המעוררות כבוד) (koved rosh)
+* **Latin:** gravitas (pondus morum et dignitas)
+* **Esperanto:** gravito / digna seriozeco (morala pezo inspiranta respekton)
 </details>
 
 ### lexomasticon continuum
-(1) [[buffoonery]]
-(2) [[flippancy]]
-(4) [[levity]]
-(5) [[earnestness]]
-(7) **gravitas**
-(8) [[auctoritas]]
-(10) [[solemnity]]
-(11) [[magisterial-presence]]
-(13) [[austere-majesty]]
-(15) [[monolithic-sobriety]]
+
+* (1) [[authenticity]]
+* (2) gravitas
+* (3) [[charisma]]
+* (4) [[mystique]]
+* (5) [[sprezzatura]]
+* (6) [[aura-farming]]
+* (7) [[posturing]]
+* (8) [[affectation]]
+* (9) [[clout-chasing]]
+* (15) [[cringe]]
 
 ### discovery value
-High Character & Leadership Precision — Preserves the classical Latin distinction between physical mass (*gravity*) and moral-rhetorical weight (*gravitas*).
+
+Physical Gravity's Moral Twin — The exact same Latin word that gave Isaac Newton "gravity" gave Roman senators gravitas: the quiet, grounded weight of true authority.
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: G-Series

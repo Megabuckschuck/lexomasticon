@@ -1,61 +1,61 @@
 ## harbinger
 
-noun & verb (historical logistics, poetry, meteorology & Old French *herbergeor*) · /ˈhɑː.bɪn.dʒə/ · 9 letters · Historical Logistics, Poetics & Germanic-French Philology / Person or Sign That Foreshadows and Announces the Approach of Something to Come · Continuum Seed (4 of 4 for apostle)
+noun & verb (forerunner & herald of spring, *heriot* & *harbour* Old English *here* sibling, Old French *herbergeor*) · /ˈhɑː.bɪn.dʒər/ · 9 letters · Phenology, Literature & Old English-French Philology / A Person or Thing That Announces or Signals the Approach of Another (Such as a Robin or Blossom Herald of Spring) — Direct Old English *Here* ("Army") Sibling of *Heriot* and *Harbour* · Continuum Seed (2 of 4 for heriot)
 
 ### etymology
-Borrowed into English in the **12th century** (attested **c. 1175**, *herbergere* = *"host, innkeeper, provider of lodging"*, shifting by the **15th century** to **"royal advance officer riding ahead of a king's army to secure lodgings and provisions"**, and by **1570s** in Elizabethan poetry to **"forerunner, omen, herald"**!) via **Old French *herbergeor*** = *"one who provides shelter"* (derived from **Old French *herbergier*** = *"to lodge, shelter"*, borrowed from **Frankish *haribergōn*** = *"to shelter an army"*, formed from **hari** = *"army, host"* + **bergan** = *"to protect, shelter"*, exact cognate of English **harbour** and French **auberge**!). Just as an **apostle** goes ahead to prepare the way for a movement, a **harbinger** (like the first wattle blossom of spring or the morning star) announces what is soon to arrive!
+Inherited from **Middle English *herbergeour / harbinger*** (attested **12th–14th century**, with intrusive *-n-* added before *-ger* just like in *messenger*, *passenger*, and *nightingale*!) via **Old French *herbergeor*** = *"one who provides or arranges lodging"*—borrowed from **Frankish / Proto-Germanic *harjabergōn*** = *"to shelter an army"* (compounded from **Proto-Germanic *harjaz*** = *"army, host"*, exact cognate of **Old English *here*** in **heriot** and **harbour**! + **Proto-Germanic *bergō*** = *"shelter, protection"*). Evolving from **a royal advance officer sent ahead to arrange lodging for a king's retinue** \(\to\) **a poetic herald of spring, dawn, or joyful news**, **harbinger** pairs directly with **heriot**!
 
 ### definitions
-* **Elementary Definition:** (Nature, History & Poetry) A **9-letter forerunner word (originally an old royal scout who rode ahead of a king's travelling party to book warm inns and stables, cousin to *harbour*!) for an early sign or messenger that lets you know something big is on the way—like golden wattle blooms announcing spring or dark clouds announcing rain**!
-* **Standard Definition:** (Noun) A person or thing that announces or signals the approach of another; a forerunner of something; (Verb, Archaic) to give a warning or indication of (something to come).
-* **Advanced Definition:** **Semantically shifted Germanic-Romance noun (*harbinger*, attested c. 1175 < Old French *herbergeor* < Frankish *haribergōn* "to shelter an army", cognate with *harbour*) evolving from mediaeval military quartermaster (*fourier*) to poetic indexical sign (*harbinger of spring / dawn*) foreshadowing imminent arrival** (*historical semantics, mediaeval logistics & lyric poetics*).
-* **Lexomasticon Definition:** A sprig of golden Australian wattle blossom resting beside a silver royal quartermaster's billeting scroll and a brass spyglass at dawn—celebrating advance messengers and seasonal signs in nine letters.
+* **Elementary Definition:** (Seasons, Nature & Words) A **9-letter springtime-herald word (from Germanic *hari* "army" and *bergo* "shelter", exact cousin to *heriot*, *harbour*, and *messenger*!)** for the very first sign that something wonderful is on its way—like the first golden wattle blossom, a migrating swallow, or a rosy sunrise announcing morning**!**
+* **Standard Definition:** (Noun) A person or thing that announces or signals the approach of another; a forerunner; (Verb, Literary) be a harbinger of.
+* **Advanced Definition:** **Semasiological-signal and phenological-forerunner noun (*harbinger*, attested 12th–14th c. with epenthetic nasal *-n-* < Middle English *herbergeour* < Old French *herbergeor* "lodging-officer" < Frankish *harjabergōn* "to shelter an army", exact Germanic root sibling of Old English *heregeatu* > *heriot* and *herebeorg* > *harbour*)** denoting early seasonal phenophase indicators (migratory swallows, vernal *ephemeron* emergences) and literary foreshadowing motifs (*phenology, Frankish–Old French contact phonology & intrusive nasal epenthesis*).
+* **Lexomasticon Definition:** A nineteenth-century natural-history phenology calendar illustrating the first returning barn swallow as a *harbinger* of spring beside a medieval royal herald's scroll—celebrating hopeful anticipation in nine letters.
 
 ### usage examples
-* **Historical Usage:** In Tudor England, the King's *Harbinger* rode a day ahead of the royal progress, chalking the royal insignia on manor doors to commandeer lodgings for the court.
-* **Commercial Usage:** Economists and technology analysts treat sharp drops in battery-cell costs or early patent surges as reliable *harbingers* of industry-wide transformation.
-* **Academic Usage:** Historical semanticists pair *harbinger* and *harbour* as morphological siblings born from Frankish *hariberga* ("army shelter") via Old French *herberge*.
-* **Lexomasticon Usage:** Continuum Seed **4 of 4** for **apostle**, closing the 4-card continuum (**emissary**, **epistle**, **evangelist**, **harbinger**) around heralds, envoys, and advance messengers at central fulcrum `(7)`!
+* **Historical Usage:** Beginning as a royal officer sent ahead to arrange lodging (*herbergeor*, built on the exact same Germanic *hari / here* "army" root as *heriot* and *harbour*), *harbinger* transformed into our most poetic noun for a forerunner of spring, dawn, or good news!
+* **Commercial Usage:** Climatologists, phenologists, and naturalists track biological *harbingers*—such as early blossoms and migrating birds—to measure seasonal rhythms.
+* **Academic Usage:** Historical phonologists group *harbinger* (< *herbergeor*) with *messenger* (< *messager*), *passenger* (< *passager*), and *nightingale* (< *nihtegale*) as classic examples of *epenthetic nasal insertion* before a palatal consonant!
+* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **heriot**, pairing Anglo-Saxon **heriot** with its poetic forerunner sibling (**harbinger**, sharing Germanic *here / hari* "army") at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** HAH-bin-juh
-* **IPA:** /ˈhɑː.bɪn.dʒə/ (Australian / British)
+* **Phonetic:** HAR-bin-juh (US HAHR-bin-jur)
+* **IPA:** /ˈhɑː.bɪn.dʒər/ (Australian / British; US /ˈhɑːr.bɪn.dʒər/)
 * **Syllables:** har-bin-ger (3 syllables)
-* **Primary Stress:** First syllable (HAH)
+* **Primary Stress:** First syllable (HAR)
 
 ### lexical family
-* **Root:** Frankish *hari* (army) + *bergan* (to shelter) → *hariberga* → Old French *herbergeor* → *harbinger* (c. 1175)
-* **Family Group:** [[harbour]], [[herald]], [[forerunner]], [[apostle]], [[emissary]]
-* **Related Entries:** [[omen]], [[precursor]], [[evangelist]], [[augury]], [[vanguard]]
-* **Family Theme:** Advance scouts, royal quartermasters, and poetic signs of arrival (*harbinger*).
+* **Root:** PIE *kóryos* (army) → Proto-Germanic *harjaz* (*here*, *heriot*, *harbour*) + *bergō* (shelter) → Frankish *harjabergōn* → Old French *herbergeor* → epenthetic *harbinger* (12th–14th c.)
+* **Family Group:** [[harbour]], [[heriot]], [[forerunner]], [[herald]], [[messenger]]
+* **Related Entries:** [[phenology]], [[spring]], [[epenthesis]], [[literature]], [[etymology]]
+* **Family Theme:** Advance herald of spring and good news (*harbinger*), intrusive *-n-*, and Germanic *here* sibling of *heriot* (*harbinger*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -inger) ginger, injurer (slant), malinger (verb)
-* **Near Rhymes:** finger, linger, singer, bringer, messenger
+* **Exact Rhymes:** (in -inger) none exact (compare hard-g *ringer / singer* vs. soft-g *ginger*)
+* **Near Rhymes:** *ginger*, *messenger*, *passenger*
 
 ### synonyms
-forerunner, herald, precursor, omen, portent, vanguard, sign, messenger, usher
+forerunner, herald, precursor, messenger, sign, omen, augury, vanguard
 
 ### antonyms
-sequel, aftermath, follower, epilogue, consequence
+aftermath, sequel, epilogue, relic
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Attentiveness to Subtle Early Signs, Foresight & Preparation, Hopeful Anticipation, Readiness for Change
-* **Associated Archetypes:** Mediaeval Royal *Harbinger* Chalking Billeting Signs Ahead of a Court Progress, Naturalist Spotting the First Migratory Swift of Spring, Astronomer Observing Venus as Morning *Harbinger* of Dawn
+* **Associated Traits:** Being a Hopeful, Encouraging *Harbinger* of Good News & Kindness Wherever You Go; Keen Awareness of Nature's Seasonal Signs
+* **Associated Archetypes:** Naturalist Gilbert White Recording Spring Swallows as *Harbingers* in 1789 Selborne, Linguist Tracing *Harbinger*, *Messenger*, and *Nightingale*
 
 ### search matches
-harbinger etymology Old French herbergeor Frankish hariberga harbour forerunner herald
+harbinger messenger passenger intrusive n Gilbert White Selborne etymology Old French herbergeor heriot harbour
 
 ### word-game metadata
 * **Scrabble Score:** 15 points (H-A-R-B-I-N-G-E-R)
 * **Letter Count:** 9
 * **Unique Letters:** 8 (a, b, e, g, h, i, n, r)
 * **Letter Breakdown:** R(2), H(1), A(1), B(1), I(1), N(1), G(1), E(1)
-* **Anagrams:** None (9-letter Frankish-French poetic noun)
+* **Anagrams:** None (15-point 9-letter double-R + H + B + G Germanic-Romance noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -67,42 +67,42 @@ harbinger etymology Old French herbergeor Frankish hariberga harbour forerunner 
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** presagio / precursor / heraldo
-* **French:** signe avant-coureur / précurseur / fourrier (historique)
-* **German:** Vorbote / Ankündiger / Quartiermacher (historisch)
-* **Italian:** presagio / precursore / araldo
+* **French:** signe avant-coureur / précurseur / messager
+* **German:** Vorbote / Ankündiger / Wegbereiter
+* **Italian:** presagio / precursore / messaggero
 * **Portuguese:** prenúncio / precursor / arauto
-* **Dutch:** voorbode / aankondiger / kwartiermaker
-* **Russian:** предвестник (predvestnik) / глашатай
-* **Japanese:** 先触れ (sakibure) / 前兆 (zenchō)
-* **Mandarin Chinese:** 先兆 (xiānzhào) / 先驱 (xiānqū)
-* **Korean:** 전조 (jeonjo) / 선구자
-* **Arabic:** بشير (bashīr) / نذير / طليعة
-* **Hindi:** अग्रदूत (agradūt) / पूर्वसूचक
-* **Swedish:** förebåd / förelöpare
-* **Norwegian:** forbud / forløper
-* **Danish:** forbud / forløber
+* **Dutch:** voorbode / aankondiger
+* **Russian:** предвестник (predvestnik — глашатай)
+* **Japanese:** 先駆け (sakigake — 前触れ maebure)
+* **Mandarin Chinese:** 先兆 (xiānzhào — 报春使者 / 先驱)
+* **Korean:** 전조 (jeonjo — 선구자 seonguja)
+* **Arabic:** بشير (bashīr — نذير / طليعة)
+* **Hindi:** अग्रदूत (agradūta — पूर्वसूचक)
+* **Swedish:** förebåd / budbärare
+* **Norwegian:** forbud / budbringer
+* **Danish:** forbud / budbringer
 * **Polish:** zwiastun / prekursor
-* **Turkish:** haberci / müjdeci / alamet
-* **Greek:** προάγγελος (proángelos) / οιωνός
-* **Hebrew:** מבשר (mevaser) / סימן מקדים
-* **Latin:** praenūntius / antecursor
+* **Turkish:** müjdeci / habercisi / öncü
+* **Greek:** προάγγελος (proággelos — οιωνός)
+* **Hebrew:** מבשר (mevaser — סימן מקדים)
+* **Latin:** praenūntius / praecursor
 * **Esperanto:** antaŭsigno / heroldo
 </details>
 
 ### lexomasticon continuum
-* (1) [[harbour]]
-* (2) [[vanguard]]
-* (4) [[precursor]]
-* (5) [[herald]]
+* (1) [[messenger]]
+* (2) [[phenology]]
+* (4) [[forerunner]]
+* (5) [[harbour]]
 * (7) **harbinger**
-* (8) [[apostle]]
-* (10) [[evangelist]]
-* (11) [[forerunner]]
-* (13) [[omen]]
-* (15) [[poetics]]
+* (8) [[heriot]]
+* (10) [[copyhold]]
+* (11) [[chattel]]
+* (13) [[literature]]
+* (15) [[etymology]]
 
 ### discovery value
-Sibling of *Harbour* & Royal Quartermaster Turned Poetic Sign — Unpacks **harbinger** (**15 Scrabble points**, attested **c. 1175** via Old French *herbergeor* from Frankish *haribergōn* "to shelter an army"), closing the 4-card continuum for **apostle** at central fulcrum `(7)`!
+Fifteen-Point H+B+G Noun (< Frankish *Harjabergōn*, Cognate With *Heriot* & *Harbour*) Illustrating Epenthetic *-N-* Alongside *Messenger* & *Nightingale* — Unpacks **harbinger** (**15 Scrabble points** with **H, B, G**, attested **12th–14th c.**), standing as Continuum Seed **2 of 4** for **heriot** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

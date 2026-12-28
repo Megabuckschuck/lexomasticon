@@ -1,73 +1,61 @@
 ## epigraphy
 
-*noun* · /ɪˈpɪɡ.rə.fi/ · 9 letters · Archaeology / Classical Studies · Continuum Seed
+*noun* · (archaeology, classical philology & history, Greek *epigraphḗ* "inscription") · /ɪˈpɪɡ.rə.fi/ · 9 letters · Classical Archaeology & Historical Linguistics / Study and Interpretation of Ancient Inscriptions Carved on Stone, Metal, Pottery, or Wood · Continuum Seed (1/4 for `boustrophedon`)
 
 ### etymology
-
-From Greek epigraphē ("inscription, writing upon", from epigraphein, "to write upon, inscribe", combining epi-, "upon, on" + graphein, "to write, scratch, engrave") + English noun suffix -y. Entered English in the 19th century as the companion discipline to palaeography, naming the study, decipherment, and historical interpretation of inscriptions engraved or painted onto durable surfaces such as stone, metal, pottery, and monuments.
+Borrowed into English (**1840s**, from French *épigraphie*, derived from **epigraph**, attested **1620s**) via Ancient Greek **ἐπιγραφή (*epigraphḗ*)** = **"inscription, title, superscription"**, from **ἐπιγράφω (*epigráphō*)** = **"to write upon, engrave, inscribe"**, fusing **ἐπί (*epí*)** = **"on, upon"** (from PIE *h₁epi-* = *"on, at"*) + **γράφω (*gráphō*)** = **"to scratch, carve, draw, write"** (from PIE *gerbʰ-* = *"to scratch, carve"*, exact root sibling of **carve**, **grammar**, **graphic**, and **autograph**!). Whereas manuscript scribes copied texts across centuries, **epigraphy** deciphers voices chiselled directly into durable stone or bronze—such as Archaic Greek *boustrophedon* decrees.
 
 ### definitions
-
-Elementary Definition: The study of ancient messages carved or engraved into stone monuments, coins, metal tablets, and pottery.
-Standard Definition: (Archaeology & History) The study and interpretation of ancient inscriptions recorded on durable materials such as stone, metal, wood, or clay.
-Advanced Definition: A primary-source historical and philological science analysing monumental, funerary, legal, and votive inscriptions—complementing palaeography (soft-surface manuscripts) and numismatics to reconstruct civic institutions, dialects, and chronology directly from contemporary physical artefacts.
-Lexomasticon Definition: History chiselled against oblivion—the patient craft of reading voices carved into marble, bronze, and temple walls long after paper has turned to dust.
+* **Elementary Definition:** (History, Archaeology & Ancient Writing) A **9-letter Greek-rooted science word (*epi* "upon" + *graphein* "to carve/write") for studying ancient messages, laws, and names chiseled directly into stone walls, coins, clay tablets, and bronze statues**!
+* **Standard Definition:** (Noun) The study and interpretation of ancient inscriptions, especially those engraved on durable materials such as stone, metal, or pottery.
+* **Advanced Definition:** **Historical and philological auxiliary science (*epigraphy*, Gk *epigraphḗ* "inscription" < *epí* "upon" + *gráphō* "to scratch/engrave") concerned with the decipherment, dating, paleographic classification, and socio-political contextualisation of primary inscribed monuments—distinguished from papyrology and codicology by hard-surface support media** (*classical archaeology, historical linguistics & ancient history*).
+* **Lexomasticon Definition:** Fingertips tracing weathered limestone grooves in Mediterranean sunlight—recovering laws, treaties, and epitaphs carved straight into the bones of the earth.
 
 ### usage examples
-
-Historical Usage: Nineteenth-century classical scholars compiled monumental corpora of Greek and Latin epigraphy, allowing historians to verify treaties, decrees, and everyday citizens' names omitted from literary histories.
-Commercial Usage: Museum curators, archaeological conservation laboratories, and architectural-restoration specialists rely on epigraphy and 3D laser-scanning to recover weathered inscriptions on heritage monuments.
-Academic Usage: Classicists pair epigraphy (hard-surface inscriptions) with palaeography (papyrus and parchment handwriting) to trace how ancient alphabets evolved across regions.
-Lexomasticon Usage: Anchoring position 8 on its temporal-wisdom continuum, epigraphy bridges manuscript palaeography and enduring civilisational heritage.
+* **Historical Usage:** Nineteenth-century monumental corpora—such as August Böckh's *Corpus Inscriptionum Graecarum* and Theodor Mommsen's *Corpus Inscriptionum Latinarum*—transformed *epigraphy* into an exact historical discipline.
+* **Commercial Usage:** Heritage conservation firms and museum stone-masons consult *epigraphic* specialists when restoring weathered war memorials and civic foundation stones.
+* **Academic Usage:** Greek *epigraphy* relies heavily on letter-form evolution and *boustrophedon* orientation to date sixth- and fifth-century BCE inscriptions within a single generation.
+* **Lexomasticon Usage:** Continuum Seed 1/4 for **boustrophedon**, occupying position `(3)` as the discipline that deciphers stone-carved *boustrophedon* inscriptions.
 
 ### pronunciation
-
-Phonetic: ih-PIG-ruh-fee
-IPA: /ɪˈpɪɡ.rə.fi/
-Syllables: e-pig-ra-phy (4 syllables)
-Primary Stress: Second syllable (PIG)
+* **Phonetic:** ih-PIG-ruh-fee
+* **IPA:** /ɪˈpɪɡ.rə.fi/ (Australian / British)
+* **Syllables:** e-pig-ra-phy (4 syllables)
+* **Primary Stress:** Second syllable (PIG)
 
 ### lexical family
-
-Root: Greek epi- (upon) + graphein (to write, engrave)
-Family Group: [[epigraph]], [[epigrapher]], [[epigraphic]], [[epigraphist]], [[epigram]]
-Related Entries: [[palaeography]], [[codicology]], [[archaeology]], [[philology]], [[palaeophron]], [[monument]]
-Family Theme: Stone and bronze inscriptions, durable memory, and archaeological decipherment.
+* **Root:** PIE *h₁epi-* (upon) + *gerbʰ-* (to scratch/carve) → Greek *epigráphō* → *epigraphḗ* → *epigraphy*
+* **Family Group:** [[boustrophedon]], [[palaeography]], [[palindrome]], [[chiastic]], [[inscription]]
+* **Related Entries:** [[epigraph]], [[lapidary]], [[stele]], [[cuneiform]], [[archaeology]]
+* **Family Theme:** Ancient inscription craft, bidirectional script flow, and mirror-symmetric textual architecture (*boustrophedon* continuum).
 
 ### rhyming words
-
-Exact Rhymes: calligraphy, typography, orthography, bibliography, iconography
-Near Rhymes: geography, biography, photography
+* **Exact Rhymes:** (in -igraphy) calligraphy, choreography, geography, photography, typography
+* **Near Rhymes:** telegraphy, biography
 
 ### synonyms
-
-inscriptional-studies, lapidary-philology, monument-decipherment
+inscription studies, epigraphics, lapidary scholarship
 
 ### antonyms
-
-oral-tradition, ephemera, unwritten-history
+papyrology (soft-media focus), oral tradition, codicology (manuscript books)
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Endurance, Precision, Reverence, Patience, Forensic-Curiosity
-Associated Archetypes: The Stone-Reader, The Archaeologist, The Chronicler
+* **Associated Traits:** Patient Forensics, Historical Reverence, Tactile Observation, Philological Rigour
+* **Associated Archetypes:** Theodor Mommsen Cataloguing Roman Stone Inscriptions Across Europe, Archaeologist Making a Squeeze-Impression of a Cretan Stele, Linguist Deciphering Linear B Clay Tablets
 
 ### search matches
-
-epigraphy study of inscriptions, epigraphy vs palaeography difference, Greek epigraphein write upon etymology, Rosetta Stone Latin Greek epigraphy
+epigraphy etymology Greek epigraphe inscriptions stone archaeology boustrophedon
 
 ### word-game metadata
-
-Scrabble Score: 18 points (letters only: E-P-I-G-R-A-P-H-Y)
-Letter Count: 9
-Unique Letters: 8 (a, e, g, h, i, p, r, y)
-Letter Breakdown: E(1), P(2), I(1), G(1), R(1), A(1), H(1), Y(1)
-Anagrams: None
+* **Scrabble Score:** 18 points (E-P-I-G-R-A-P-H-Y)
+* **Letter Count:** 9
+* **Unique Letters:** 8 (a, e, g, h, i, p, r, y)
+* **Letter Breakdown:** E(1), P(2), I(1), G(1), R(1), A(1), H(1), Y(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** epigrafía (ciencia que estudia e interpreta las inscripciones antiguas sobre piedra o metal)
-* **French:** épigraphie (science des inscriptions gravées sur des supports durables comme la pierre ou le bronze)
-* **German:** Epigrafik / Epigraphik (Inschriftenkunde; Erforschung alter Inschriften auf Stein und Metall)
-* **Italian:** epigrafia (disciplina che studia le iscrizioni antiche incise su materiali durevoli)
-* **Portuguese:** epigrafia (ciência que estuda e decifra inscrições antigas em pedra, metal ou cerâmica)
-* **Dutch:** epigrafiek (wetenschap van oude inscripties op steen, metaal en aardewerk)
-* **Russian:** эпиграфика (вспомогательная историческая дисциплина, изучающая древние надписи на твёрдых материалах) (epigrafika)
-* **Japanese:** 金石学／エピグラフィー（石碑や金属器などに刻まれた古代銘文を研究する学問） (kinsekigaku)
-* **Mandarin Chinese:** 金石学 / 铭文学（研究刻在石头、金属或陶器上的古代铭文的学科） (jīnshíxué / míngwénxué)
-* **Korean:** 금석학 / 비문학（돌이나 금속 등에 새겨진 고대 명문을 해독·연구하는 학문） (geumseokhak)
-* **Arabic:** علم النقوش الكتابية / الإبيغرافيا (العلم المختص بدراسة النقوش المحفورة على الحجر والمعدن والخزف) (ʿilm al-nuqūsh)
-* **Hindi:** पुरालेखशास्त्र / एपिग्राफी (पत्थर, धातु और स्तंभों पर खुदे प्राचीन अभिलेखों का अध्ययन करने वाला विज्ञान) (purālēkhaśāstra)
-* **Swedish:** epigrafik (vetenskapen om inskrifter på sten, metall och andra hårda material)
-* **Norwegian:** epigrafikk (vitenskapen om innskrifter på stein, metall og andre varige materialer)
-* **Danish:** epigrafik (videnskaben om indskrifter på sten, metal og andre hårde materialer)
-* **Polish:** epigrafika (nauka zajmująca się odczytywaniem dawnych napisów rytych w kamieniu i metalu)
-* **Turkish:** epigrafi / yazıt bilimi (taş ve metal gibi kalıcı yüzeylere kazınmış eski yazıtları inceleyen bilim)
+* **Spanish:** epigrafía
+* **French:** épigraphie
+* **German:** Epigraphik
+* **Italian:** epigrafia
+* **Portuguese:** epigrafia
+* **Dutch:** epigrafie
+* **Russian:** эпиграфика (epigrafika)
+* **Japanese:** 金石学 (kinsekigaku) / 碑文学
+* **Mandarin Chinese:** 铭刻学 (míngkèxué) / 金石学
+* **Korean:** 금석학 (geumseokhak) / 비문학
+* **Arabic:** علم النقوش (ʿilm al-nuqūsh)
+* **Hindi:** पुरालेखविद्या (purālekhavidyā) / अभिलेखशास्त्र
+* **Swedish:** epigrafik
+* **Norwegian:** epigrafikk
+* **Danish:** epigrafik
+* **Polish:** epigrafika
+* **Turkish:** epigrafi / yazıtbilim
 * **Greek:** επιγραφική (epigrafikí)
-* **Hebrew:** אפיגרפיה (חקר כתובות עתיקות החקוקות באבן, מתכת וחרס) (epigrafyah)
-* **Latin:** epigraphia / scientia inscriptionum antiquarum
-* **Esperanto:** epigrafiko (scienco pri antikvaj surskriboj gravuritaj en ŝtono aŭ metalo)
+* **Hebrew:** אפיגרפיה (epigrafyah) / חקר הכתובות
+* **Latin:** epigraphia
+* **Esperanto:** epigrafio
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[chisel]]
-* (2) [[stone]]
-* (4) [[inscription]]
+* (1) [[furrow]]
+* (3) **epigraphy**
 * (5) [[palaeography]]
-* (6) epigraphy
-* (8) [[palaeophron]]
-* (7) [[codicology]]
-* (8) [[archaeology]]
-* (9) [[monument]]
-* (15) [[heritage]]
+* (7) [[boustrophedon]]
+* (9) [[palindrome]]
+* (11) [[chiastic]]
+* (13) [[symmetry]]
+* (15) [[orthography]]
 
 ### discovery value
-
-The Hard-Surface Twin of Palaeography — While palaeography reads ink on papyrus and parchment, epigraphy deciphers words carved directly into marble, bronze, and temple walls.
+9-Letter Science of Stone-Carved Voices Rooted in PIE *Gerbʰ-* ("To Scratch") — Unpacks **epigraphy**, locking **continuum position `(3)`** for **boustrophedon**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: E-Series (Continuum Expansion: Palaeography)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed 1/4 for `boustrophedon` Operational
+* **Corpus Location:** E-Series
+* **Revision State:** Dense Obsidian Unified Format

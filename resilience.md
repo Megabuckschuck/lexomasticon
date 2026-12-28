@@ -1,61 +1,61 @@
 ## resilience
 
-noun · /rɪˈzɪl.i.əns/ · 10 letters · Materials Science, Ecology & Psychology / Capacity to Absorb Shock, Spring Back, and Adapt Under Stress · Continuum Seed
+*noun* · (ecology, physics & Latin *resilīre*) · /rɪˈzɪl.i.əns/ · 10 letters · Physics, Ecology & Latin Philology / The Capacity to Recover Quickly from Difficulties; Toughness — or the Ability of a Substance to Spring Back into Shape · Continuum Seed
 
 ### etymology
-Formed in the early seventeenth century (used by **Francis Bacon** in *Sylva Sylvarum*, 1626, for acoustic rebound/echo) from *resilient* (from Latin *resiliēns*, genitive *resilientis*, "leaping back, rebounding," present participle of *resilīre*, "to jump back, recoil, rebound," formed from *re-* "back" + *salīre* "to jump, leap," tracing to Proto-Indo-European *\*sel-* "to jump, spring"—cognate with *salient*, *somersault*, and *assail*) + *-ce*. From Thomas Young's 1807 modulus of elastic strain energy in metallurgy and C. S. Holling's 1973 ecological resilience, it became modern psychology's signature noun for bouncing back from adversity.
+Borrowed into English in the **early 17th century** (**1626**, in Francis Bacon's *Sylva Sylvarum*) from **Classical Latin *resilīre*** = **"to leap back, rebound, spring back, recoil"** (compounded from **Latin *re-*** = *"back, again"* + **Latin *salīre*** = *"to leap, jump, bound"*, rooted in **Proto-Indo-European *sel-*** = *"to jump, leap"*, exact root sibling of **salient**, **sally**, **somersault**, **assault**, **insult**, **exult**, and **salmon** [literally *"the leaping fish"*]!). Literally meaning **"springing right back up after being bent or struck"**, **resilience** anchors position `(4)` below *hypomone*!
 
 ### definitions
-* **Elementary Definition:** The ability to recover quickly from difficulties, setbacks, or stress—like a flexible branch that bends in the wind without snapping.
-* **Standard Definition:** The capacity to withstand or to recover quickly from difficulties; toughness; or the ability of a substance or object to spring back into shape; elasticity.
-* **Advanced Definition:** Across domains: (1) in mechanics of materials, the maximum strain energy per unit volume ($U_r = \frac{\sigma_y^2}{2E}$) a material can absorb elastically without permanent plastic deformation; (2) in systems ecology (Holling), the magnitude of disturbance an ecosystem can absorb before flipping into an alternative regime; and (3) in developmental psychology, positive adaptation and recovery in the face of significant adversity.
-* **Lexomasticon Definition:** Tempered spring steel in a gale—absorbing shock without shattering, storing the bend, and leaping cleanly back to true alignment.
+* **Elementary Definition:** (Nature, Science & Words) A **10-letter bouncing-back word (from Latin *re-* "back" and *salire* "to leap", cousin to *salmon* and *somersault*) for springing back strong after a setback—like a bent bamboo stalk snapping upright after a storm passes**!
+* **Standard Definition:** (Noun) The capacity to withstand or to recover quickly from difficulties; toughness; the ability of a substance or object to spring back into shape; elasticity.
+* **Advanced Definition:** **Materials-science, ecological, and psychological recovery noun (*resilience*, attested 1626 < Latin *resilīre* "to rebound" < *re-* "back" + *salīre* "to leap" < PIE *sel-* "to jump") denoting (1) elastic strain energy absorbed and released per unit volume (*modulus of resilience*), (2) C. S. Holling's ecosystem capacity to absorb disturbance while reorganising and retaining core function, and (3) adaptive psychological recovery following adversity** (*materials engineering, systems ecology & developmental psychology*).
+* **Lexomasticon Definition:** Green coastal bamboo bending low in a gale beside a tempered steel watch-spring—capturing elastic recovery and springing back into form in ten letters.
 
 ### usage examples
-* **Historical Usage:** In 1807, English polymath Thomas Young defined the "modulus of resilience" in his *Lectures on Natural Philosophy* to quantify elastic energy storage in structural beams.
-* **Commercial Usage:** Cloud infrastructure architects run "chaos engineering" fault-injection drills to verify service resilience during regional data-centre outages.
-* **Academic Usage:** Ecologist C. S. Holling's 1973 paper *Resilience and Stability of Ecological Systems* reshaped conservation biology by distinguishing bounce-back speed from systemic persistence.
-* **Lexomasticon Usage:** Within the continuum of endurance, **resilience** pairs elastic recovery with **grit**, **perseverance**, and **rehabilitation**, preventing brittle fracture under **tension**.
+* **Historical Usage:** Francis Bacon introduced *resilience* into English scientific prose in 1626 to describe the acoustic rebound of echoes off stone walls.
+* **Commercial Usage:** Distributed cloud architects design multi-region *resilience* so applications survive hardware failures without service interruption.
+* **Academic Usage:** Ecologist C. S. Holling revolutionized environmental science in 1973 by defining ecological *resilience* as a system's capacity to absorb shocks without flipping into collapse.
+* **Lexomasticon Usage:** Continuum Seed `(1 of 4)` for **`[[hypomone]]`**, anchoring position `(4)` as elastic recovery that supports sustained *hypomone*!
 
 ### pronunciation
-* **Phonetic:** ri-ZIL-yuhns
-* **IPA:** /rɪˈzɪl.i.əns/
-* **Syllables:** re-sil-ience (3 syllables)
+* **Phonetic:** rih-ZIL-ee-uns
+* **IPA:** /rɪˈzɪl.i.əns/ (Australian / British)
+* **Syllables:** re-sil-i-ence (4 syllables)
 * **Primary Stress:** Second syllable (ZIL)
 
 ### lexical family
-* **Root:** Latin *re-* (back) + *salīre* (to leap, jump) + PIE *\*sel-* (to jump, spring)
-* **Family Group:** [[resilient]], [[resiliently]], [[resiliency]], [[salient]], [[salience]], [[somersault]]
-* **Related Entries:** [[grit]], [[perseverance]], [[rehabilitation]], [[tension]], [[mitigation]]
-* **Family Theme:** Elastic shock absorption, leaping back from adversity, and systemic adaptability (*resilience*).
+* **Root:** PIE *sel-* (to jump/leap) → Latin *re-* (back) + *salīre* (to leap) → Latin *resilīre* → *resilience* (1626)
+* **Family Group:** [[hypomone]], [[perseverance]], [[fortitude]], [[tenacity]], [[equanimity]]
+* **Related Entries:** [[salient]], [[salmon]], [[elasticity]], [[agility]], [[stiffness]]
+* **Family Theme:** Elastic Rebound, Adaptive Recovery & Bouncing Back (*resilience*).
 
 ### rhyming words
-* **Exact Rhymes:** brilliance, dalliance, salience, valiance
-* **Near Rhymes:** reliance, compliance, defiance, alliance, science
+* **Exact Rhymes:** (in -ilience) none exact
+* **Near Rhymes:** brilliance, reliance, compliance, defiance
 
 ### synonyms
-elasticity, toughness, adaptability, buoyancy, fortitude, grit, flexibility, hardiness, recuperation, stamina
+toughness, elasticity, buoyancy, adaptability, grit, rebound, hardiness, flexibility
 
 ### antonyms
-fragility, brittleness, vulnerability, rigidity, collapse, weakness, inflexibility, breakdown
+fragility, brittleness, vulnerability, rigidity, collapse, helplessness
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Elastic Recovery, Adaptive Toughness, Shock Absorption, Buoyant Endurance
-* **Associated Archetypes:** Thomas Young (1807), C. S. Holling (1973), The Tempered Willow
+* **Associated Traits:** Elastic Recovery, Adaptive Toughness, Buoyant Optimism, Post-Shock Rebound
+* **Associated Archetypes:** Golden Bamboo Stalk Straightening Upright After a Tropical Cyclone, Systems Engineer Testing Automated Failover Across Continents, Ecologist Studying Coral Reef Recovery After Warm-Water Bleaching
 
 ### search matches
-resilience etymology Latin resilire leap back, modulus of resilience materials science formula, C. S. Holling ecological resilience 1973
+resilience etymology Latin resilire re salire Francis Bacon Holling ecology
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (R-E-S-I-L-I-E-N-C-E)
 * **Letter Count:** 10
 * **Unique Letters:** 7 (c, e, i, l, n, r, s)
 * **Letter Breakdown:** E(3), I(2), R(1), S(1), L(1), N(1), C(1)
-* **Anagrams:** None (exact 10-letter)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ resilience etymology Latin resilire leap back, modulus of resilience materials s
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** resiliencia
-* **French:** résilience
-* **German:** Resilienz, Widerstandsfähigkeit, Spannkraft
+* **Spanish:** resiliencia / elasticidad
+* **French:** résilience / ressort
+* **German:** Resilienz / Widerstandsfähigkeit / Elastizität
 * **Italian:** resilienza
 * **Portuguese:** resiliência
-* **Dutch:** veerkracht, resilientie
-* **Russian:** жизнестойкость, упругость, резильентность (zhiznestoykost', uprugost', rezil'yentnost')
-* **Japanese:** レジリエンス、回復力、弾性 (rejiriensu, kaifukuryoku, dansei)
-* **Mandarin Chinese:** 韧性、恢复力、弹性 (rènxìng, huīfùlì, tánxìng)
-* **Korean:** 회복탄력성, 탄성 (hoeboktallyeokseong, tanseong)
-* **Arabic:** مرونة نفسيّة، قدرة على التعافي (murūnah nafsiyyah, qudrah ʿalā al-taʿāfī)
-* **Hindi:** लचीलापन, प्रतिरोधक क्षमता, प्रत्यास्थता (lacīlāpan, pratirodhak kṣamtā, pratyāsthatā)
-* **Swedish:** motståndskraft, resiliens, spänst
-* **Norwegian:** motstandskraft, resiliens, spenst
-* **Danish:** modstandskraft, resiliens, spændstighed
-* **Polish:** odporność psychiczna, sprężystość, rezyliencja
-* **Turkish:** dayanıklılık, esneklik, psikolojik sağlamlık
-* **Greek:** ανθεκτικότητα, ελαστικότητα (anthektikótita, elastikótita)
-* **Hebrew:** חוסן, גמישות (chosen, gmishut)
-* **Latin:** resilientia, elasticitas
-* **Esperanto:** rezisteco, elasteco
+* **Dutch:** veerkracht / bestendigheid
+* **Russian:** жизнестойкость (zhiznestoykost') / упругость / устойчивость
+* **Japanese:** 回復力 (kaifukuryoku) / レジリエンス / 弾力性
+* **Mandarin Chinese:** 韧性 (rènxìng) / 恢复力 / 弹性
+* **Korean:** 회복탄력성 (hoeboktallyeokseong) / 탄성
+* **Arabic:** مرونة نفسية (murūnah nafsiyyah) / قدرة على التعافي
+* **Hindi:** लचीलापन (lacīlāpana) / जुझारूपन
+* **Swedish:** motståndskraft / återhämtningsförmåga / resiliens
+* **Norwegian:** motstandskraft / spenst / resiliens
+* **Danish:** modstandskraft / spændstighed / resiliens
+* **Polish:** odporność psychiczna / prężność / rezyliencja
+* **Turkish:** dayanıklılık / esneklik / toparlanma gücü
+* **Greek:** ανθεκτικότητα (anthektikótita) / ελαστικότητα
+* **Hebrew:** חוסן (ḥosen) / גמישות
+* **Latin:** elastica vīs / firmitās
+* **Esperanto:** rezistemo / elasteco / resaniĝemo
 </details>
 
 ### lexomasticon continuum
-(1) [[brittle-glass-shatter]]
-(2) [[plastic-permanent-buckling]]
-(4) [[slow-fragile-recovery]]
-(5) [[elastic-flexing]]
-(7) **resilience**
-(8) [[spring-steel-rebound]]
-(10) [[holling-ecosystem-persistence]]
-(11) [[fault-tolerant-self-healing]]
-(13) [[taleb-antifragility]]
-(15) [[phoenix-transmutation]]
+* (1) [[acquiescence]]
+* (2) [[patience]]
+* (4) **resilience**
+* (5) [[perseverance]]
+* (7) [[hypomone]]
+* (8) [[fortitude]]
+* (10) [[tenacity]]
+* (11) [[equanimity]]
+* (13) [[invincibility]]
+* (15) [[transcendence]]
 
 ### discovery value
-High Cross-Domain Polymath Pillar — Traces *leaping back* (*re-salīre*) from seventeenth-century acoustics through metallurgy and ecology into modern psychological strength.
+Shares Its Latin "Leaping" Root (*Salīre*) With *Salmon* ("The Leaping Fish") and *Somersault* — Unpacks **resilience** (attested **1626**), locking **Continuum Seed `(1 of 4)`** for **`[[hypomone]]`** at position `(4)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: R–S Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** R-Series
+* **Revision State:** Dense Obsidian Unified Format

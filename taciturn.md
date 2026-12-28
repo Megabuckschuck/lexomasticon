@@ -1,61 +1,61 @@
 ## taciturn
 
-adjective · /ˈtæs.ɪ.tɜːn/ · 8 letters · Rhetoric, Temperament & Interpersonal Psychology / Habitually Reserved, Untalkative, and Inclined to Silence · Continuum Seed
+*adjective* · (Latin *taciturnus* < *tacēre* "to be silent", temperament, rhetoric & social psychology) · /ˈtæs.ɪ.tɜːn/ · 8 letters · Temperament, Rhetoric & Classical Latin / Habitually Reserved, Untalkative, or Economical with Speech · Continuum Seed
 
 ### etymology
-Entered English in the mid-eighteenth century (around 1762) via French *taciturne* from Latin *taciturnus* ("not talkative, of few words, silent, quiet"), derived from *tacitus* ("silent, unspoken, passed over in silence"), past participle of *tacēre* ("to be silent, say nothing, pass over in silence," tracing to Proto-Indo-European *\*tak-* "to be silent"—cognate with *tacit*, *tacitly*, and *reticent*). While *tacit* describes an agreement understood without speech, *taciturn* describes an enduring human disposition toward sparse, guarded, or contemplative silence.
+Borrowed into English (**attested c. 1765**, earlier *taciturne* c. 1529) from **Latin *taciturnus*** = **"silently disposed, inclined to say little, uncommunicative"** (formed from **Latin *tacitus*** = *"silent, unmentioned"*, past participle of **Latin *tacēre*** = *"to be silent"*, rooted in **Proto-Indo-European *tak-*** = *"to be silent"*, exact root sibling of **tacenda**, **tacit**, **reticent**, and **taciturnity**!). Whereas **tacenda** names *matters better left unsaid*, **taciturn** describes the steady, close-lipped human temperament that guards words carefully and wastes none in idle chatter!
 
 ### definitions
-* **Elementary Definition:** Naturally quiet and inclined to say very little in conversation.
-* **Standard Definition:** (Of a person) reserved or uncommunicative in speech; saying little.
-* **Advanced Definition:** A stable dispositional trait characterised by low verbal output, guarded self-disclosure, and economy of utterance—distinguishable from *shyness* (driven by social anxiety) or *sullenness* (driven by resentment) by its frequent alignment with stoic composure, observational depth, or dry gravitas.
-* **Lexomasticon Definition:** A deep forest pool beneath windless pines—holding whole landscapes in quiet reflection without rippling into needless chatter.
+* **Elementary Definition:** (People, Manners & Latin Words) An **8-letter quiet-person word (from Latin *tacēre* "to be silent", cousin to *tacenda* and *tacit*) for someone who naturally speaks very little and keeps their thoughts to themselves—like a calm bushman or quiet observer who listens carefully and only speaks when it truly matters**!
+* **Standard Definition:** (Adjective) Reserved or uncommunicative in speech; saying little; habitually inclined to silence.
+* **Advanced Definition:** **Characterological and communicative-style adjective (*taciturn*, attested 1765 < Latin *taciturnus* < *tacitus* "silent" < *tacēre* "to be silent" < PIE *tak-*) denoting an enduring disposition toward verbal economy, minimal self-disclosure, and contemplative reserve—distinct from temporary situational shyness or sullenness** (*personality psychology, pragmatics & classical Latin lexicography*).
+* **Lexomasticon Definition:** A weathered broad-brimmed hat tilted over steady eyes beside a quiet campfire—honouring the eight-letter Latin temperament of unhurried, deliberate silence.
 
 ### usage examples
-* **Historical Usage:** US President Calvin Coolidge earned the nickname "Silent Cal" for a famously taciturn temperament that turned rare two-word replies into Washington legend.
-* **Commercial Usage:** Experienced negotiators recognise when a taciturn counterparty's prolonged silence signals careful weighing rather than hostility.
-* **Academic Usage:** Cross-cultural sociolinguists compare high-context societies where taciturn restraint conveys wisdom against low-context cultures that equate fluency with warmth.
-* **Lexomasticon Usage:** Within the vocal-temperament continuum, **taciturn** anchors **restraint**, **laconic**, and **stoicism**, standing opposite **garrulous** and **loquacious**.
+* **Historical Usage:** Eighteenth-century biographers praised quiet statesmen and navigators as *taciturn* when their deeds spoke louder than parliamentary speeches.
+* **Commercial Usage:** Screenwriters frequently pair a *taciturn* lead detective with a talkative partner to sharpen dramatic contrast.
+* **Academic Usage:** Sociolinguists note that *taciturn* communicators rely heavily on nonverbal cues and context rather than explicit verbal elaboration.
+* **Lexomasticon Usage:** Anchors **tacenda**'s continuum at slot `(3)` between **tacit** and **reticent**!
 
 ### pronunciation
-* **Phonetic:** TAS-i-turn
-* **IPA:** /ˈtæs.ɪ.tɜːn/
+* **Phonetic:** TAS-ih-turn
+* **IPA:** /ˈtæs.ɪ.tɜːn/ (Australian / British)
 * **Syllables:** tac-i-turn (3 syllables)
 * **Primary Stress:** First syllable (TAS)
 
 ### lexical family
-* **Root:** Latin *tacēre* (to be silent) + *tacitus* (silent) + *taciturnus* (not talkative) + PIE *\*tak-* (to be silent)
-* **Family Group:** [[taciturnity]], [[taciturnly]], [[tacit]], [[tacitly]], [[reticent]], [[reticence]]
-* **Related Entries:** [[laconic]], [[restraint]], [[stoicism]], [[poise]], [[succinct]]
-* **Family Theme:** Habitual silence, sparse speech, and contemplative reserve (*taciturn*).
+* **Root:** PIE *tak-* (to be silent) → Latin *tacēre* → *tacitus* → *taciturnus* → *taciturn* (1765)
+* **Family Group:** [[tacenda]], [[tacit]], [[reticent]], [[laconic]], [[reserved]]
+* **Related Entries:** [[taciturnity]], [[uncommunicative]], [[contemplative]], [[pithy]], [[silence]]
+* **Family Theme:** Habitual verbal economy, contemplative quietness, and deliberate reserve (*taciturn*).
 
 ### rhyming words
-* **Exact Rhymes:** (none exact in standard English)
-* **Near Rhymes:** return, concern, discern, adjourn, nocturne, upturn
+* **Exact Rhymes:** (in -urn) adjourn, burn, churn, concern, discern, earn, fern, learn, return, spurn, stern, turn, urn, yearn
+* **Near Rhymes:** cavern, govern, lantern, modern, pattern, tavern
 
 ### synonyms
-reticent, quiet, reserved, tight-lipped, uncommunicative, laconic, close-mouthed, spare, silent, guarded
+untalkative, uncommunicative, reticent, reserved, close-lipped, tight-lipped, quiet, laconic, sparing of words
 
 ### antonyms
-garrulous, loquacious, talkative, voluble, chatty, effusive, verbose, prolix, outspoken
+loquacious, garrulous, voluble, chatty, talkative, verbose, effusive
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Contemplative Reserve, Economy of Speech, Observational Stillness, Guarded Gravitas
-* **Associated Archetypes:** Calvin Coolidge ("Silent Cal"), The Stoic Watchman, The laconic Tracker
+* **Associated Traits:** Verbal Economy, Contemplative Self-Containment, Deep Listening, Composed Stoicism
+* **Associated Archetypes:** *Taciturn* Outback Drover Reading Weather in the Clouds, *Taciturn* Master Watchmaker Focused Over Tiny Gears, *Taciturn* Elder Whose Rare Advice Carries Unmistakable Weight
 
 ### search matches
-taciturn etymology Latin tacere silent, taciturn vs reticent vs laconic, Silent Cal Coolidge taciturn
+taciturn etymology Latin taciturnus tacere tacenda reserved untalkative
 
 ### word-game metadata
 * **Scrabble Score:** 10 points (T-A-C-I-T-U-R-N)
 * **Letter Count:** 8
 * **Unique Letters:** 7 (a, c, i, n, r, t, u)
 * **Letter Breakdown:** T(2), A(1), C(1), I(1), U(1), R(1), N(1)
-* **Anagrams:** None (exact 8-letter)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ taciturn etymology Latin tacere silent, taciturn vs reticent vs laconic, Silent 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** taciturno, callado
-* **French:** taciturne
-* **German:** schweigsam, wortkarg
-* **Italian:** taciturno
-* **Portuguese:** taciturno
-* **Dutch:** zwijgzaam, gesloten
-* **Russian:** молчаливый, неразговорчивый (molchalivyy, nerazgovorchivyy)
-* **Japanese:** 無口な、寡黙な (mukuchi na, kamoku na)
+* **Spanish:** taciturno / callado
+* **French:** taciturne / peu loquace
+* **German:** schweigsam / wortkarg
+* **Italian:** taciturno / silenzioso
+* **Portuguese:** taciturno / calado
+* **Dutch:** zwijgzaam / gesloten
+* **Russian:** молчаливый (molchalivyy) / неразговорчивый
+* **Japanese:** 寡黙な (kamoku na) / 無口な
 * **Mandarin Chinese:** 沉默寡言的 (chénmò guǎyán de)
-* **Korean:** 과묵한, 말수가 적은 (gwamukhan, malsuga jeogeun)
-* **Arabic:** قليل الكلام، صموت (qalīl al-kalām, ṣamūt)
-* **Hindi:** अल्पभाषी, मितभाषी, मौनप्रिय (alpabhāṣī, mitabhāṣī, maunpriya)
-* **Swedish:** fåordig, tystlåten
-* **Norwegian:** fåmælt, taus
-* **Danish:** fåmælt, tavs
-* **Polish:** małomówny, milczący
-* **Turkish:** suskun, az konuşan
-* **Greek:** ολιγόλογος, σιωπηλός (oligólogos, siopilós)
-* **Hebrew:** שתקן, ממעט בדיבור (shatkan, mema'et bedibur)
-* **Latin:** taciturnus, silens
-* **Esperanto:** silentema, malbabilema
+* **Korean:** 과묵한 (gwamukhan) / 말수가 적은
+* **Arabic:** قليل الكلام (qalīl al-kalām) / صموت
+* **Hindi:** अल्पभाषी (alpabhāṣī) / कम बोलने वाला
+* **Swedish:** fåordig / tystlåten
+* **Norwegian:** fåmælt / ordknapp
+* **Danish:** fåmælt / ordknap
+* **Polish:** małomówny / milczący
+* **Turkish:** suskun / az konuşan
+* **Greek:** λιγομίλητος (ligomílitos) / σιωπηλός
+* **Hebrew:** שתקן (shatkan) / ממעט בדיבור
+* **Latin:** taciturnus (silently disposed)
+* **Esperanto:** silentema / malparolema
 </details>
 
 ### lexomasticon continuum
-(1) [[incessant-garrulous-chatter]]
-(2) [[effusive-loquacity]]
-(4) [[conversational-sociability]]
-(5) [[measured-verbal-economy]]
-(7) **taciturn**
-(8) [[laconic-minimalism]]
-(10) [[guarded-reticence]]
-(11) [[stoic-observational-stillness]]
-(13) [[monastic-vow-of-silence]]
-(15) [[hermetic-muteness]]
+* (1) [[silence]]
+* (2) [[tacit]]
+* (3) **taciturn**
+* (4) [[reticent]]
+* (5) [[discretion]]
+* (7) [[tacenda]]
+* (8) [[aposiopesis]]
+* (10) [[arcana]]
+* (11) [[taboo]]
+* (15) [[restraint]]
 
 ### discovery value
-High Character & Temperament Nuance — Distinguishes constitutional *taciturn* reserve from anxious *reticence* and witty *laconic* brevity.
+Latin *Tacēre* Character Trait Pairing with *Tacenda* — Unpacks **taciturn** (8 letters, from Latin *taciturnus* < *tacēre* "to be silent"), anchoring **continuum slot `(3)`** for primary seed **tacenda**!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** T-Series
+* **Revision State:** Dense Obsidian Unified Format

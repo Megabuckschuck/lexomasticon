@@ -1,61 +1,61 @@
 ## yoga
 
-*noun* · (Indian philosophy, somatic discipline & Sanskrit *yuj*) · /ˈjoʊ.ɡə/ · 4 letters · Indian Philosophy, Somatic Disciplines & Sanskrit Etymology / A Classical Indian Spiritual, Philosophical, and Ascetic Discipline Uniting Breath (*Prāṇāyāma*), Posture (*Āsana*), and Meditative Stillness (*Samādhi*) · Continuum Seed
+*noun* · (Indian philosophy, contemplative practice & Sanskrit *yoga* "yoking, union") · /ˈjəʊ.ɡə/ · 4 letters · Indian Philosophy, Contemplative Practice & Sanskrit Philology / A Hindu Spiritual and Ascetic Discipline Incorporating Breath Control, Meditation, and Bodily Postures · Continuum Seed
 
 ### etymology
-Borrowed into English in the **early 17th / 19th centuries** (attested **1620s** in travel accounts and systematically from **1820** in Sanskrit scholarship) directly from **Sanskrit *yoga*** योग = **"yoking, union, joining, discipline, method"** (derived from the Proto-Indo-European verbal root **\*yeug-** = **"to join, yoke, unite"**—making Sanskrit **yoga** an exact Indo-European sibling to English **yoke**, Latin **iugum** [> *jugular*, *conjugate*], Ancient Greek **zygón** [> *zygote*], German **Joch**, and Russian **иго** [*ígo*]!). Codified systematically in **Patañjali's *Yoga Sūtras*** (*aṣṭāṅga* / eight-limbed path), **yoga** unites breath, attention, posture, and ethical clarity!
+Borrowed into English in the **early 17th century** (attested **1610s–1620s**, and popularized globally in the 19th century via Swami Vivekananda) directly from **Sanskrit *yoga* (योग)** = **"yoking, union, joining, harnessing, meditative concentration, discipline"** (derived from **Sanskrit *yuj-*** = *"to yoke, join, unite, harness, concentrate the mind"*, tracing back to Proto-Indo-European **\*yewg-** = *"to join, yoke"*, exact Indo-European cousin to English **yoke**, **join**, **junction**, **conjugate**, **subjugate**, **juxtapose**, and **zygote**!). Literally meaning **"yoking body, breath, and scattered attention into serene union"**, **yoga** is the direct Indo-European twin of **yoke**!
 
 ### definitions
-* **Elementary Definition:** (Movement, Mindfulness & World Philosophy) A **peaceful 4-letter word from ancient India (from Sanskrit *yoga*, meaning "to join together" or "unite", cousin to the English word *yoke*) naming a centuries-old practice of gentle body stretches (*āsana*), calm breathing (*prāṇāyāma*), and quiet focus that brings body, breath, and mind into harmony**!
+* **Elementary Definition:** (Mindfulness, Movement & Word Roots) A **4-letter mind-and-body word (from Sanskrit *yoga* "joining or yoking", exact cousin to English *yoke* and *join*) naming the ancient Indian practice of linking breathing, calm meditation, and stretching postures to bring stillness and balance to body and mind**!
 * **Standard Definition:** (Noun) A Hindu spiritual and ascetic discipline, a part of which, including breath control, simple meditation, and the adoption of specific bodily postures, is widely practised for health and relaxation.
-* **Advanced Definition:** **Classical Indian *darśana* (philosophical school) and contemplative-somatic praxis (*yoga*, Sanskrit योग < PIE *\*yeug-* "to join, yoke"), systematised in Patañjali's *Yoga Sūtras* as the stilling of mental fluctuations (*yogaś citta-vṛtti-nirodhaḥ*) via ethical restraint, somatic posture (*āsana*), breath regulation (*prāṇāyāma*), and meditative absorption (*dhyāna* / *samādhi*)** (*Indian philosophy, Sanskrit philology & integrative health science*).
-* **Lexomasticon Definition:** A woven natural-hemp mat resting beside a Sanskrit palm-leaf manuscript and a copper singing bowl in quiet morning sunlight—honouring the union of breath, posture, and contemplative stillness in four Indo-European letters.
+* **Advanced Definition:** **Classical-Indian philosophical, soteriological, and psychosomatic noun (*yoga*, attested 1620s < Sanskrit *yoga* "yoking, union" < PIE *\*yewg-* "to join") denoting one of the six orthodox *darśanas* of Hindu philosophy systematized in Patañjali's *Yoga Sūtras* (*citta-vṛtti-nirodhaḥ*, cessation of mental fluctuations) alongside *haṭha*, *karma*, *bhakti*, and *jñāna* traditions** (*Indology, comparative philosophy & psychosomatic medicine*).
+* **Lexomasticon Definition:** A birch-bark Sanskrit palm-leaf manuscript of Patañjali's *Yoga Sūtras* beside a hammered bronze singing bowl and a carved wooden ox-yoke—celebrating contemplative union and Indo-European kinship in four Sanskrit letters.
 
 ### usage examples
-* **Historical Usage:** Over two millennia ago, Patañjali defined *yoga* in his second *sūtra* as *"yogaś citta-vṛtti-nirodhaḥ"*—the calming of the restless turnings of the mind.
-* **Commercial Usage:** Health educators, physical therapists, and mindfulness practitioners teach *yoga* globally to cultivate spinal mobility, autonomic nervous system balance, and stress resilience.
-* **Academic Usage:** Comparative Indo-European linguists highlight Sanskrit *yoga* (< PIE *\*yeug-*) alongside English *yoke* and Greek *zygote* as a premier demonstration of shared Eurasian vocabulary.
-* **Lexomasticon Usage:** Within the continuum of your philosophy, Sanskrit, and somatic wellbeing suite, yoga sits at central fulcrum `(7)` between **breath and posture** and **meditation and philosophy**!
+* **Historical Usage:** Roughly two millennia ago, the Indian sage Patañjali codified *yoga* into an eight-limbed (*aṣṭāṅga*) path of ethical restraint, posture, breath, and meditative absorption.
+* **Commercial Usage:** Contemporary wellness studios and integrative health clinics offer *yoga* programs tailored for mobility, stress resilience, and rehabilitation.
+* **Academic Usage:** Neuroscientists and clinical psychologists study *yoga* and *prāṇāyāma* breathwork for measurable modulation of vagal tone and autonomic nervous balance.
+* **Lexomasticon Usage:** Within the continuum of your contemplative philosophy and Indo-European root suite, yoga sits at central fulcrum `(7)` between **meditation and breathwork** and **yogic and yogini**!
 
 ### pronunciation
 * **Phonetic:** YOH-guh
-* **IPA:** /ˈjəʊ.ɡə/ (General American /ˈjoʊ.ɡə/; Sanskrit /ˈjoː.ɡɐ/)
+* **IPA:** /ˈjəʊ.ɡə/ (US /ˈjoʊ.ɡə/; Sanskrit /ˈjoː.ɡɐ/)
 * **Syllables:** yo-ga (2 syllables)
-* **Primary Stress:** First syllable (YOH)
+* **Primary Stress:** First syllable (YO)
 
 ### lexical family
-* **Root:** PIE *\*yeug-* (to join, yoke; cf. English *yoke*, Latin *iugum*, Greek *zygote*) → Sanskrit *yuj* → *yoga* योग (union, discipline)
-* **Family Group:** [[yoke]], [[meditation]], [[mindfulness]], [[breath]], [[stillness]]
-* **Related Entries:** [[sanskrit]], [[balance]], [[posture]], [[equanimity]], [[philosophy]]
-* **Family Theme:** Harmonic union of body, breath, and contemplative awareness (*yoga*).
+* **Root:** PIE *\*yewg-* (to join, yoke) → Sanskrit *yuj-* → *yoga* (yoking, union) → *yoga* (1620s; cf. *yoke*, *join*, *conjugate*, *zygote*)
+* **Family Group:** [[yogic]], [[yogini]], [[yoke]], [[meditation]], [[mindfulness]]
+* **Related Entries:** [[sutra]], [[pranayama]], [[asana]], [[union]], [[equanimity]]
+* **Family Theme:** Harnessing breath, body, and scattered attention into unified stillness (*yoga*).
 
 ### rhyming words
-* **Exact Rhymes:** toga
-* **Near Rhymes:** cobra, mocha, sofa
+* **Exact Rhymes:** (in -oga) toga, boga (botanical)
+* **Near Rhymes:** cobra, soda, coda, quota, pagoda
 
 ### synonyms
-yogic discipline, dhyana, contemplative practice, union, sadhana
+meditation, contemplative discipline, union, asana practice, mindfulness, asceticism, yoking
 
 ### antonyms
-(No direct lexical antonym; conceptual contrast: distraction, fragmentation, agitation)
+distraction, fragmentation, agitation, dissipation, restlessness
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Mind-Body-Breath Integration, Contemplative Stillness (*Citta-Vṛtti-Nirodha*), Autonomic Balance & Mobility, Indo-European Philosophical Depth
-* **Associated Archetypes:** Patañjali Codifying the Eight-Limbed Path in the *Yoga Sūtras*, Sanskrit Philologist Linking *Yoga* (< PIE *\*yeug-*) to English *Yoke* and Greek *Zygote*, Somatic Educator Guiding Slow *Prāṇāyāma* Breath Awareness
+* **Associated Traits:** Integrated Balance of Body, Breath & Mind, Disciplined Stillness Amid Distraction, Etymological Insight (*Yoga* ↔ *Yoke* ↔ *Join*), Equanimity
+* **Associated Archetypes:** Sage Patañjali Codifying the *Yoga Sūtras*, Comparative Philologist Connecting Sanskrit *Yoga* with Old English *Geoc* (*Yoke*), Practitioner Cultivating *Prāṇāyāma* Breath Awareness
 
 ### search matches
-yoga, Sanskrit yuj Patanjali Yoga Sutras PIE yeug yoke etymology
+yoga, yoga etymology Sanskrit yuj yoke join Patanjali Yoga Sutras yogic yogini
 
 ### word-game metadata
 * **Scrabble Score:** 8 points (Y-O-G-A)
 * **Letter Count:** 4
-* **Unique Letters:** 4 (a, g, o, y) — *100% isogram!*
+* **Unique Letters:** 4 (a, g, o, y)
 * **Letter Breakdown:** Y(1), O(1), G(1), A(1)
-* **Anagrams:** None (4-letter 100% isogram!)
+* **Anagrams:** None (exact 4-letter all-unique-letter Sanskrit noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -84,25 +84,25 @@ yoga, Sanskrit yuj Patanjali Yoga Sutras PIE yeug yoke etymology
 * **Polish:** joga
 * **Turkish:** yoga
 * **Greek:** γιόγκα (giógka)
-* **Hebrew:** יוגה (yoga)
-* **Latin:** disciplina yoga / coniunctio mentis
+* **Hebrew:** יוגה (yogah)
+* **Latin:** iugum (cognate) / disciplina yoga
 * **Esperanto:** jogo
 </details>
 
 ### lexomasticon continuum
-* (1) [[sanskrit]]
-* (2) [[balance]]
-* (4) [[yoke]]
-* (5) [[breath]]
+* (1) [[equanimity]]
+* (2) [[pranayama]]
+* (4) [[meditation]]
+* (5) [[yoke]]
 * (7) **yoga**
-* (8) [[meditation]]
-* (10) [[stillness]]
-* (11) [[equanimity]]
+* (8) [[yogic]]
+* (10) [[yogini]]
+* (11) [[asana]]
 * (13) [[mindfulness]]
-* (15) [[philosophy]]
+* (15) [[distraction]]
 
 ### discovery value
-High Philosophical, Somatic & Indo-European Precision — Unpacks **yoga** (a 4-letter **100% isogram** from Sanskrit *yoga* < PIE *\*yeug-* "to join, yoke", sibling to English *yoke* and Greek *zygote*), uniting Patañjali's classical contemplative tradition with modern somatic science in your corpus, locked strictly at **central fulcrum `(7)`**!
+High Indological, Psychosomatic & Indo-European Precision — Unpacks **yoga** (attested **1620s** from Sanskrit *yoga* < PIE *\*yewg-* "to join, yoke", direct cognate with **yoke** and **join**), anchoring your Y-series contemplative suite in your corpus, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

@@ -1,61 +1,73 @@
 ## paradox
 
-noun · /ˈpær.ə.dɒks/ · 7 letters · Logic, Philosophy & Rhetoric / Seemingly Self-Contradictory Statement Revealing Deeper Truth · Continuum Seed
+*noun* · /ˈpær.ə.dɒks/ · 7 letters · Philosophical / Rhetorical · Primary Seed
 
 ### etymology
-Entered English in the mid-sixteenth century via Latin *paradoxum* from Ancient Greek *parádoxon* ("contrary to expectation, incredible thing, surprising statement"), neuter noun from the adjective *parádoxos* ("contrary to received opinion, unexpected, strange"), formed from *pará-* ("beside, contrary to, beyond") + *dóxa* ("opinion, belief, expectation," from *dokeîn*, "to seem, think," tracing to Proto-Indo-European *\*dek-* "to take, accept"). Originally denoting any claim that startled conventional wisdom (such as Zeno's paradoxes of motion or Stoic ethical paradoxes), *paradox* became the scalpel of formal logic—forcing breakthroughs from Russell's set-theoretic paradox to quantum wave-particle duality.
+
+Borrowed in the mid-sixteenth century via Late Latin paradoxum from Ancient Greek παράδοξον (paradoxon, "contrary to expectation, incredible statement, seeming contradiction"), neuter singular of παράδοξος (paradoxos, "contrary to expectation, strange, marvellous"), combining παρά (para-, "contrary to, beside, beyond", from Proto-Indo-European *per-, "forward, beyond") + δόξα (doxa, "opinion, belief, expectation, glory", derived from δοκεῖν, dokein, "to seem, think, expect", from Proto-Indo-European *deḱ-, "to take, accept", source also of orthodox and dogma). Literally means "contrary to common expectation", naming a statement or situation that appears self-contradictory or absurd on the surface yet reveals a deeper, well-founded truth upon reflection (such as "Less is more" or "I must be cruel only to be kind").
 
 ### definitions
-* **Elementary Definition:** A statement or situation that seems to contradict itself at first glance, yet turns out to hide a surprising truth when you think deeper.
-* **Standard Definition:** A seemingly absurd or contradictory statement or proposition which when investigated may prove to be well founded or true; or a statement that leads to a self-contradictory or logically unacceptable conclusion.
-* **Advanced Definition:** A foundational logical, semantic, or physical tension—classified by W. V. O. Quine into *veridical paradoxes* (true conclusions defying intuition, e.g., the Monty Hall problem), *falsidical paradoxes* (fallacious proofs yielding absurdities), and *antinomies* (genuine self-referential contradictions such as the Liar Paradox or Russell's Paradox that compel revision of axiomatic foundations).
-* **Lexomasticon Definition:** A locked door whose key is carved from the contradiction itself—forcing the mind to outgrow its flat assumptions and step into higher-dimensional truth.
+
+Elementary Definition: A statement or situation that seems to contradict itself at first glance, yet actually makes sense when you think deeper about it—like "The more you learn, the more you realise how little you know."
+Standard Definition: (Logic / Rhetoric) A seemingly absurd or contradictory statement or proposition which when investigated may prove to be well founded or true; a statement or proposition that, despite sound reasoning from acceptable premises, leads to a conclusion that seems logically unacceptable.
+Advanced Definition: A self-referential or counter-intuitive truth-conditional tension—spanning rhetorical/poetic paradoxes (resolvable via figurative insight) and formal logical antinomies (such as Epimenides' Liar Paradox or Russell's Paradox).
+Lexomasticon Definition: A locked riddle box whose own lid seems nailed shut from the inside—yet turns smoothly open the moment you twist your perspective.
 
 ### usage examples
-* **Historical Usage:** In fifth-century BCE Elea, Zeno formulated his famous paradoxes of Achilles and the Tortoise and the flying arrow to challenge naive intuitions about infinite divisibility and motion.
-* **Commercial Usage:** Management theorists analyse the "innovator's paradox," where listening too closely to current customers causes market leaders to miss disruptive technologies.
-* **Academic Usage:** Bertrand Russell's 1901 set-theoretic paradox ("the set of all sets that do not contain themselves") shattered naive set theory and prompted Zermelo–Fraenkel axiomatisation.
-* **Lexomasticon Usage:** Within the logical continuum, **paradox** sharpens **irony** and **scepticism**, testing the boundary between apparent **nonsense** and rigorous **theorem**.
+
+Historical Usage: Ancient Greek philosopher Zeno of Elea crafted his famous motion paradoxes (such as Achilles and the Tortoise) to challenge everyday assumptions about space, time, and infinity.
+Commercial Usage: Business strategists invoke the "Paradox of Choice" to explain why offering shoppers too many options can actually lower satisfaction and sales.
+Academic Usage: Mathematical logicians study Russell's Paradox and Gödel's incompleteness theorems to map the foundational limits of formal axiomatic systems.
+Lexomasticon Usage: Standalone philosophical-rhetorical seed anchoring deep self-contradictory truth beyond two-word oxymorons.
 
 ### pronunciation
-* **Phonetic:** PA-ruh-doks
-* **IPA:** /ˈpær.ə.dɒks/
-* **Syllables:** par-a-dox (3 syllables)
-* **Primary Stress:** First syllable (PA)
+
+Phonetic: PAR-uh-doks
+IPA: /ˈpær.ə.dɒks/
+Syllables: par-a-dox (3 syllables)
+Primary Stress: First syllable (PAR)
 
 ### lexical family
-* **Root:** Ancient Greek *pará-* (contrary to) + *dóxa* (received opinion) + *dokeîn* (to seem) + PIE *\*dek-* (to accept)
-* **Family Group:** [[paradoxical]], [[paradoxically]], [[orthodox]], [[heterodox]], [[dogma]], [[doxology]]
-* **Related Entries:** [[irony]], [[theorem]], [[rationality]], [[scepticism]], [[nonsense]]
-* **Family Theme:** Counter-intuitive truth, self-referential antinomy, and axiomatic renewal (*paradox*).
+
+Root: Greek para- (contrary to, beyond) + doxa (opinion, expectation)
+Family Group: [[paradoxical]], [[paradoxically]], [[paradoxist]], [[orthodox]], [[dogma]]
+Related Entries: [[oxymoron]], [[irony]], [[antinomy]], [[contradiction]], [[enigma]], [[truism]]
+Family Theme: Contrary to expectation, seeming contradiction, and hidden deeper truth.
 
 ### rhyming words
-* **Exact Rhymes:** orthodox, heterodox, equinox, box, fox, locks, ox, rocks, socks
-* **Near Rhymes:** blocks, clocks, knocks, shocks, stocks
+
+Exact Rhymes: orthodox, unorthodox, heterodox
+Near Rhymes: equinox, locks, rocks, clocks, fox, box
 
 ### synonyms
-contradiction, antinomy, enigma, puzzle, incongruity, anomaly, riddle, oxymoron, dilemma, conundrum
+
+contradiction, antinomy, enigma, puzzle, conundrum, anomaly, self-contradiction
 
 ### antonyms
-truism, platitude, tautology, orthodoxy, certainty, axiom, consistency, predictability
+
+truism, tautology, axiom, orthodoxy, certainty, consistency
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Dialectical Curiosity, Tolerance for Tension, Axiomatic Courage, Counter-Intuitive Insight
-* **Associated Archetypes:** Zeno of Elea (5th c. BCE), Bertrand Russell (1901), Kurt Gödel (1931)
+
+Associated Traits: Depth, Wisdom, Wonder, Subversion, Insight
+Associated Archetypes: The Zen Master, The Philosophical Riddler, The Logician
 
 ### search matches
-paradox etymology Greek para doxa, Quine classification veridical falsidical antinomy, Russell paradox set theory
+
+paradox definition examples philosophy literature, paradox vs oxymoron vs irony, Greek para doxa contrary to opinion etymology, 100 linguistic terms paradox
 
 ### word-game metadata
-* **Scrabble Score:** 17 points (P-A-R-A-D-O-X)
-* **Letter Count:** 7
-* **Unique Letters:** 6 (a, d, o, p, r, x)
-* **Letter Breakdown:** A(2), P(1), R(1), D(1), O(1), X(1)
-* **Anagrams:** None (exact 7-letter)
+
+Scrabble Score: 17 points (letters only: P-A-R-A-D-O-X)
+Letter Count: 7
+Unique Letters: 6 (a, d, o, p, r, x)
+Letter Breakdown: A(2), P(1), R(1), D(1), O(1), X(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -68,21 +80,21 @@ paradox etymology Greek para doxa, Quine classification veridical falsidical ant
 
 * **Spanish:** paradoja
 * **French:** paradoxe
-* **German:** Paradoxon, Paradox
+* **German:** Paradoxon / Widerspruch
 * **Italian:** paradosso
 * **Portuguese:** paradoxo
-* **Dutch:** paradox
+* **Dutch:** paradox / schijntegenstelling
 * **Russian:** парадокс (paradoks)
-* **Japanese:** パラドックス、逆説 (paradokkusu, gyakusetsu)
-* **Mandarin Chinese:** 悖论、自相矛盾 (bèilùn, zìxiāng máodùn)
-* **Korean:** 역설, 패러독스 (yeokseol, paereodokseu)
-* **Arabic:** مفارقة، تناقض ظاهري (mufāraqah, tanāquḍ ẓāhirī)
-* **Hindi:** विरोधाभास (virodhābhās)
+* **Japanese:** 逆説 / パラドックス (gyakusetsu)
+* **Mandarin Chinese:** 悖论 / 似非而是的论点 (bèilùn)
+* **Korean:** 역설 / 패러독스 (yeokseol)
+* **Arabic:** مفارقة / تناقض ظاهري (mufāraqah)
+* **Hindi:** विरोधाभास / गूढ़ सत्य (virōdhābhāsa)
 * **Swedish:** paradox
 * **Norwegian:** paradoks
 * **Danish:** paradoks
 * **Polish:** paradoks
-* **Turkish:** paradoks, çelişki
+* **Turkish:** paradoks / çelişki
 * **Greek:** παράδοξο (parádoxo)
 * **Hebrew:** פרדוקס (paradoks)
 * **Latin:** paradoxum
@@ -90,22 +102,25 @@ paradox etymology Greek para doxa, Quine classification veridical falsidical ant
 </details>
 
 ### lexomasticon continuum
-(1) [[banal-truism]]
-(2) [[received-orthodoxy]]
-(4) [[surprising-anomaly]]
-(5) [[veridical-puzzle]]
-(7) **paradox**
-(8) [[dialectical-tension]]
-(10) [[self-referential-antinomy]]
-(11) [[russell-set-crisis]]
-(13) [[godelian-incompleteness]]
-(15) [[transcendent-synthesis]]
+
+* (1) [[truism]]
+* (2) [[orthodoxy]]
+* (3) [[irony]]
+* (4) [[oxymoron]]
+* (5) Paradox
+* (6) [[dilemma]]
+* (7) [[antinomy]]
+* (8) [[koan]]
+* (9) [[aporia]]
+* (15) [[mystery]]
 
 ### discovery value
-High Epistemic & Mathematical Catalyst — Shows how seeming contradictions serve as the primary engine forcing human logic and physics to evolve.
+
+Literally "Beyond Expectation" — Built from Greek para- ("beyond") and doxa ("common opinion"), naming those mind-bending truths ("This statement is false") that force logic and poetry to shake hands.
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: O–P Series
+Corpus Location: P-Series
 Revision State: Dense Obsidian Unified Format

@@ -1,73 +1,61 @@
 ## ellipsis
 
-*noun* · /ɪˈlɪp.sɪs/ · 8 letters · Rhetorical / Punctuation · Continuum Seed
+*noun* · (Latin *ellipsis* < Ancient Greek *elleipsis* "a falling short/omission", grammar, typography & geometry) · /ɪˈlɪp.sɪs/ · 7 letters · Grammar, Typography & Ancient Greek / The Omission of Understood Words from a Sentence — or Three Dots (`...`) Signalling a Trailing Thought · Continuum Seed
 
 ### etymology
-
-Entered English in the mid-16th century via Latin ellipsis from Greek elleipsis ("a falling short, defect, omission, leaving out"), derived from elleipein ("to fall short, leave out, omit"), composed of en- ("in") + leipein ("to leave, abandon", from Proto-Indo-European *leikw-, "to leave", source also of eclipse, relinquish, and relic). Anchors position 8 directly beside yada yada on the conversational-compression continuum, naming both grammatical omission of understood words and the three-dot punctuation mark (…) signalling trailing thought or skipped detail.
+Borrowed into English (**attested c. 1570**, in Henry Billingsley's English edition of Euclid's *Elements*, and **1589** in George Puttenham's rhetoric) from **Latin *ellipsis*** < **Ancient Greek *elleipsis* (ἔλλειψις)** = **"a falling short, defect, omission, conic section lacking a full circle"** (derived from **Ancient Greek *elleipein* (ἐλλείπειν)** = *"to leave in, leave behind, fall short"*, compounded from **Ancient Greek *en-* (ἐν-)** = *"in"* + **Ancient Greek *leipein* (λείπειν)** = *"to leave, abandon"*, rooted in **Proto-Indo-European *leykʷ-*** = *"to leave, remain"*, exact root sibling of **ellipse** [the oval conic section!], **eclipse**, **relinquish**, **relic**, **derelict**, **loan**, **eleven** [*"one left over"* after ten!], and **anacoluthon**!). Naming **words left out because the reader's mind effortlessly fills the gap**—and the **three suspension dots (`...`)**—**ellipsis** anchors the subtle side of syntactic omission!
 
 ### definitions
-
-Elementary Definition: The leaving out of words that are understood from context, or a row of three dots (…) showing that words have been omitted or a thought trails off.
-Standard Definition: The omission from speech or writing of a word or words that are superfluous or able to be understood from contextual clues; a set of dots indicating such an omission.
-Advanced Definition: A rhetorical and syntactic compression mechanism that trusts reader or listener inference to bridge deliberate textual gaps, creating poise, suspense, or brisk economy.
-Lexomasticon Definition: The eloquent pause of three quiet dots—trusting unspoken understanding to bridge what deliberate brevity leaves unsaid.
+* **Elementary Definition:** (Writing, Punctuation & Greek Words) A **7-letter left-out-words term (from Greek *en-* "in" + *leipein* "to leave behind", cousin to *ellipse*, *eclipse*, and *relic*) that means both leaving out extra words everyone can already guess (like saying *"Want some tea?"* instead of *"Do you want some tea?"*) and the three little dots (`...`) used in writing to show a trailing thought or skipped words**!
+* **Standard Definition:** (Noun, plural *ellipses* /ɪˈlɪp.siːz/) The omission from speech or writing of a word or words that are superfluous or able to be understood from contextual clues; a set of three dots (`...`) indicating such an omission or a pause.
+* **Advanced Definition:** **Syntactic-pragmatic and typographic noun (*ellipsis*, plural *ellipses*, attested 1570/1589 < Greek *elleipsis* "falling short/omission" < *en-* + *leipein* "to leave" < PIE *leykʷ-*) denoting (1) systematic grammatical deletion of recoverable constituents (*gapping*, *sluicing*, *VP-ellipsis* — e.g., *"I can play piano, and Maya can [play piano] too"*), and (2) the three-dot punctuation mark (`…` / `...`) signalling editorial elision, aposiopetic trailing-off, or suspenseful pause** (*generative & functional syntax, editorial typography & classical Greek philology*).
+* **Lexomasticon Definition:** Three gleaming brass type-metal dots (`...`) set in a mahogany compositor's stick beside an open Euclid geometry plate—honouring expressive omission in seven Greek-rooted letters.
 
 ### usage examples
-
-Historical Usage: Classical Greek and Roman grammarians codified ellipsis as a premier figure of syntactic economy in epic poetry and forensic prose.
-Commercial Usage: Digital interface designers use the horizontal ellipsis (…) on menu labels to signal that additional options or dialogue windows follow.
-Academic Usage: Discourse analysts compare formal textual ellipsis in literary editing with informal spoken compression such as yada yada.
-Lexomasticon Usage: Sitting at position 8 directly beside yada yada, ellipsis formalises playful conversational skipping into disciplined rhetorical and typographic omission.
+* **Historical Usage:** Sixteenth-century Renaissance scholars imported *ellipsis* simultaneously into English geometry (where an *ellipse* "falls short" of a circle's eccentricity) and rhetoric (where a clause "leaves out" understood words).
+* **Commercial Usage:** Legal editors and journalists use an *ellipsis* (`...`) inside square brackets (`[...]`) to show where non-essential words were trimmed from a direct quotation without altering its meaning.
+* **Academic Usage:** Syntacticians study *sluicing* and *verb-phrase ellipsis* to uncover silent syntactic structure that remains active in the mind even when unpronounced.
+* **Lexomasticon Usage:** Anchors **anacoluthon**'s continuum at slot `(1)` establishing recoverable omission prior to *anacoluthon*'s abrupt structural break!
 
 ### pronunciation
-
-Phonetic: ih-LIP-siss
-IPA: /ɪˈlɪp.sɪs/
-Syllables: el-lip-sis (3 syllables)
-Primary Stress: Second syllable (LIP)
+* **Phonetic:** ih-LIP-sis
+* **IPA:** /ɪˈlɪp.sɪs/ (Australian / British)
+* **Syllables:** el-lip-sis (3 syllables)
+* **Primary Stress:** Second syllable (LIP)
 
 ### lexical family
-
-Root: Greek en- (in) + leipein (to leave) via elleipsis (omission, falling short)
-Family Group: [[ellipses]], [[elliptical]], [[elliptically]], [[ellipse]]
-Related Entries: [[yada yada]], [[et-cetera]], [[brevity]], [[omission]], [[aposiopesis]], [[laconic]]
-Family Theme: Deliberate omission, unspoken bridge, and syntactic compression.
+* **Root:** PIE *leykʷ-* (to leave, remain) → Greek *en-* + *leipein* (to leave) → *elleipsis* (omission) → Latin *ellipsis* → *ellipsis* (1570/1589)
+* **Family Group:** [[anacoluthon]], [[aposiopesis]], [[omission]], [[elision]], [[syntax]]
+* **Related Entries:** [[ellipse]], [[eclipse]], [[relic]], [[relinquish]], [[parenthesis]]
+* **Family Theme:** Words left unsaid, three suspension dots (`...`), and PIE *leykʷ-* ("to leave") (*ellipsis*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 3-syllable; plural: ellipses)
-Near Rhymes: crisis, thesis, basis, oasis, genesis
+* **Exact Rhymes:** (in -ipsis) none in standard English
+* **Near Rhymes:**clipses, eclipses, gypsies, tipsy
 
 ### synonyms
-
-omission, compression, brevity, aposiopesis, suppression, contraction, yada-yada, suspension
+omission, elision, deletion, suppression, suspension points, three dots, gapping (linguistics)
 
 ### antonyms
-
-plenitude, verbosity, elaboration, pleonasm, redundancy, verbatim, prolixity
+pleonasm, redundancy, tautology, verbosity, explicitness, amplification
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Restraint, Brevity, Subtlety, Economy, Trust, Poise
-Associated Archetypes: The Master Editor, The Laconic Wit, The Keeper of Silence
+* **Associated Traits:** Economy of Expression, Trust in the Listener's Mind, Suggestive Restraint, Editorial Precision
+* **Associated Archetypes:** Copy Editor Trimming a Quote Cleanly with an *Ellipsis*, Syntactician Mapping Silent Structure in Verb-Phrase *Ellipsis*, Novelist Letting Three *Ellipsis* Dots Trail into Dusk
 
 ### search matches
-
-three dots punctuation mark, grammatical omission, yada yada formal twin, Greek elleipsis etymology
+ellipsis etymology Greek elleipsis leipein ellipse eclipse syntax punctuation anacoluthon
 
 ### word-game metadata
-
-Scrabble Score: 10 points (letters only: E-L-L-I-P-S-I-S)
-Letter Count: 8
-Unique Letters: 5 (e, i, l, p, s)
-Letter Breakdown: E(1), L(2), I(2), P(1), S(2)
-Anagrams: None (exact 8-letter)
+* **Scrabble Score:** 9 points (E-L-L-I-P-S-I-S)
+* **Letter Count:** 7
+* **Unique Letters:** 5 (e, i, l, p, s)
+* **Letter Breakdown:** E(1), L(2), I(2), P(1), S(2)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -79,48 +67,45 @@ Anagrams: None (exact 8-letter)
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** elipsis / puntos suspensivos
-* **French:** ellipse / points de suspension
-* **German:** Ellipse / Auslassungspunkte
+* **French:** ellipse (grammaire) / points de suspension
+* **German:** Ellipse / Auslassung / Auslassungspunkte
 * **Italian:** ellissi / puntini di sospensione
 * **Portuguese:** elipse / reticências
-* **Dutch:** ellips / weglatingstekens
-* **Russian:** эллипсис / многоточие (ellipsis / mnogotochiye)
-* **Japanese:** 省略法 / 三点リーダー (shōryakuhō / santen rīdā)
-* **Mandarin Chinese:** 省略号 / 省略法 (shěnglüèhào / shěnglüèfǎ)
-* **Korean:** 생략법 / 말줄임표 (saengnyakbeop / maljurimpyo)
-* **Arabic:** حذف بلاغي / نقاط الحذف (ḥadhf balāghī / niqāṭ al-ḥadhf)
-* **Hindi:** लोप / तीन बिंदु चिह्न (lōpa / tīna biṁdu cihna)
-* **Swedish:** ellips / uteslutningstecken
-* **Norwegian:** ellipse / utelatelsestegn
-* **Danish:** ellipse / udeladelsestegn
-* **Polish:** elipsa / wielokropek
+* **Dutch:** ellips / weglating / beletselteken
+* **Russian:** эллипсис (ellipsis) / пропуск слов / многоточие
+* **Japanese:** 省略法 (shōryakuhō) / 三点リーダー
+* **Mandarin Chinese:** 省略法 (shěnglüèfǎ) / 省略号
+* **Korean:** 생략법 (saengnyakbeop) / 말줄임표
+* **Arabic:** الحذف البلاغي (al-ḥadhf al-balāghī) / نقاط الحذف
+* **Hindi:** लोप अलंकार (lōp alaṅkār) / लोप चिह्न
+* **Swedish:** ellips / utelämning / uteslutningstecken
+* **Norwegian:** ellipse / utelatelse / utelatelsestegn
+* **Danish:** ellipse / udeladelse / udeladelsesprikker
+* **Polish:** elipsa / wyrzutnia / wielokropek
 * **Turkish:** eksilti / üç nokta
-* **Greek:** έλλειψη / αποσιωπητικά (élleipsi / aposiopitiká)
-* **Hebrew:** השמטה / שלוש נקודות (hashmatah / shalosh nekudot)
-* **Latin:** ellipsis
-* **Esperanto:** elipso / tripunkto
+* **Greek:** έλλειψη (élleipsi) / αποσιωπητικά
+* **Hebrew:** השמטה (hashmatah) / שלוש נקודות
+* **Latin:** ellipsis / omissiō
+* **Esperanto:** elipso / forlaso / tripunkto
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[pleonasm]]
-* (2) [[verbosity]]
-* (4) [[elaboration]]
-* (5) [[summary]]
-* (7) ellipsis
-* (8) [[yada yada]]
-* (10) [[contraction]]
-* (11) [[aposiopesis]]
-* (13) [[laconicism]]
-* (15) [[silence]]
+* (1) **ellipsis**
+* (2) [[parenthesis]]
+* (4) [[aposiopesis]]
+* (5) [[self-repair]]
+* (7) [[epanorthosis]]
+* (8) [[anacoluthon]]
+* (10) [[hyperbaton]]
+* (11) [[chiasmus]]
+* (13) [[syntax]]
+* (15) [[rhetoric]]
 
 ### discovery value
-
-Rhetorical & Typographic Cornerstone — Pairs classical Greek syntactic economy directly with modern conversational yada yada.
+1570/1589 Greek *Elleipsis* ("Falling Short") Linking *Ellipse*, *Eclipse* & Three Dots (`...`) — Unpacks **ellipsis** (7 letters, plural *ellipses*, from PIE *leykʷ-* "to leave"), anchoring **continuum slot `(1)`** for primary seed **anacoluthon**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: E-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** E-Series
+* **Revision State:** Dense Obsidian Unified Format

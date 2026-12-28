@@ -1,73 +1,61 @@
 ## inclination
 
-*noun* · /ˌɪn.klɪˈneɪ.ʃən/ · 11 letters · Psychology / Geometry · Continuum Seed
+*noun* · (psychology, geometry, physics, ethics & Latin *inclīnātiō*) · /ˌɪn.klɪˈneɪ.ʃən/ · 11 letters · Moral Psychology, Geometry & Classical Latin / A Natural Tendency, Leaning, or Disposition to Feel or Act in a Particular Way — or an Angle of Slope From the Horizontal or Vertical · Continuum Seed (1/4 for `velleity`)
 
 ### etymology
-
-Entered Late Middle English (14th century) from Old French inclination, directly from Classical Latin inclinationem (nominative inclinatio, "a leaning, bending, tendency"), noun of action from inclinare ("to bend toward, lean, incline", formed from in-, "toward, upon" + clinare, "to bend, lean", from Proto-Indo-European *ḱley-, "to lean, slope", source also of incline, decline, climate, and lean). Names both a natural inner disposition or liking toward something, and a physical slope or angle of tilt.
+Inherited into Middle English (**attested c. 1340** in Richard Rolle and **c. 1386** in Geoffrey Chaucer) via **Old French *inclinacion*** from **Latin *inclīnātiō*, genitive *inclīnātiōnis*** = **"a leaning, bending, sloping, tendency, bias"** (noun of action from **Latin *inclīnāre*** = *"to lean toward, bend, tilt, incline"*, formed from ***in-*** = *"toward, upon"* + **Latin *\*clīnāre*** = *"to lean, bend"*, rooted in **Proto-Indo-European *ḱley-*** = *"to lean, slope, tilt"*, exact root sibling of **lean**, **climb**, **climax**, **climate**, **decline**, **recline**, **client**, and **ladder**!). Naming both **a gentle tilt of a compass needle or hillside** and **the inner leaning of the heart just before *velleity* and *intention***, **inclination** sits at position `(5)` right beside **velleity**!
 
 ### definitions
-
-Elementary Definition: A natural feeling that makes you want to do something, or a gentle slope or tilt.
-Standard Definition: (Noun) A person's natural tendency or urge to act or feel in a particular way; a slope or slant.
-Advanced Definition: A dispositional propensity or affective leaning—stronger and more habitual than fleeting *velleity*, yet gentler than resolute *volition*—alongside angular tilt in geometry and astronomy.
-Lexomasticon Definition: Gentle compass-needle tilt of the heart—a quiet, natural leaning toward what delights or calls us before a formal vow is ever spoken.
+* **Elementary Definition:** (Mind, Choices & Shapes) An **11-letter leaning-and-choice word (from Latin *inclinare* "to lean toward", cousin to *lean* and *climb*) for a natural feeling, preference, or gentle pull toward doing or liking something—and also a maths and science word for how much a ramp, hill, or planet's axis tilts at an angle**!
+* **Standard Definition:** (Noun) A person's natural tendency or urge to act or feel in a particular way; a disposition or propensity; a slope or slant, or the angle at which a straight line or plane is inclined to another.
+* **Advanced Definition:** **Moral-psychological, geometric, and geophysical noun (*inclination*, English c. 1340 < Old French *inclinacion* < Latin *inclīnātiō* "a leaning/sloping" < *inclīnāre* < PIE *ḱley-* "to lean/tilt") spanning two foundational domains: (1) in virtue ethics and Kantian/Thomistic psychology, a pre-reflective affective propensity or dispositional leaning (*Neigung* in Kant's *Groundwork*, contrasted with rational duty *Pflicht*, and feeding directly into *velleity* when unacted upon), and (2) in Euclidean geometry, orbital mechanics, and geomagnetism, the dihedral angle between a reference plane and a tilted line, orbital plane (*orbital inclination* $i$), or Earth's geomagnetic dip angle** (*moral psychology, orbital mechanics & descriptive geometry*).
+* **Lexomasticon Definition:** A brass magnetic dip-circle needle tilting smoothly along Earth's magnetic field lines beside a sunlit garden path branching gently toward an orchard—capturing inner and geometric leaning in eleven PIE *ḱley-* letters.
 
 ### usage examples
-
-Historical Usage: Eighteenth-century moral philosophers such as David Hume and Immanuel Kant debated whether virtuous actions spring from natural inclination or rational duty.
-Commercial Usage: Career-assessment platforms map a candidate's natural inclinations toward analytical, creative, or interpersonal roles.
-Academic Usage: Planetary astronomers measure orbital inclination—the tilt of a planet's or satellite's orbit relative to a reference plane.
-Lexomasticon Usage: Anchoring position 5 on its desire-and-willpower continuum, inclination sits directly above *velleity* as a steady, habitual leaning of character.
+* **Historical Usage:** Fourteenth-century English writers used *inclination* for both the tilt of celestial spheres and the subtle bend of human temperament toward a craft or calling.
+* **Commercial Usage:** Aerospace engineers calculate satellite orbital *inclination* precisely to determine which latitudes a spacecraft passes over on each orbit.
+* **Academic Usage:** Immanuel Kant contrasted actions performed merely from natural *inclination* with moral actions chosen from reasoned principle.
+* **Lexomasticon Usage:** Anchors position `(5)` on your `velleity` continuum directly between **whim** and **velleity**!
 
 ### pronunciation
-
-Phonetic: in-kluh-NAY-shuhn
-IPA: /ˌɪn.klɪˈneɪ.ʃən/
-Syllables: in-cli-na-tion (4 syllables)
-Primary Stress: Third syllable (NAY)
+* **Phonetic:** in-klih-NAY-shuhn
+* **IPA:** /ˌɪn.klɪˈneɪ.ʃən/ (Australian / British)
+* **Syllables:** in-cli-na-tion (4 syllables)
+* **Primary Stress:** Third syllable (NAY)
 
 ### lexical family
-
-Root: Latin in- (toward) + clinare (to lean, bend) < PIE *ḱley-
-Family Group: [[incline]], [[inclined]], [[decline]], [[recline]], [[climate]]
-Related Entries: [[velleity]], [[volition]], [[propensity]], [[penchant]], [[predilection]], [[tendency]]
-Family Theme: Natural leaning, personal disposition, and geometric tilt.
+* **Root:** PIE *ḱley-* (to lean, tilt) → Latin *\*clīnāre* → *inclīnāre* (to lean toward) → *inclīnātiō* → Old French *inclinacion* → English *inclination* (c. 1340)
+* **Family Group:** [[velleity]], [[whim]], [[intention]], [[resolve]], [[volition]]
+* **Related Entries:** [[leaning]], [[propensity]], [[bent]], [[slope]], [[tilt]]
+* **Family Theme:** Pre-volitional leanings, natural dispositions, and geometric tilt (*inclination*).
 
 ### rhyming words
-
-Exact Rhymes: nation, station, education, creation, sensation, foundation
-Near Rhymes: occasion, persuasion, invasion
+* **Exact Rhymes:** (in -ination) combination, destination, domination, examination, fascination, imagination, nomination, termination
+* **Near Rhymes:** nation, station, creation
 
 ### synonyms
-
-tendency, propensity, leaning, penchant, predilection, disposition, fondness, slope
+tendency, propensity, leaning, bent, disposition, predilection, slope, tilt
 
 ### antonyms
-
-aversion, disinclination, reluctance, antipathy, distaste, resistance
+aversion, disinclination, antipathy, reluctance, perpendicularity (geometry)
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Affinity, Curiosity, Natural-Bent, Openness, Gentleness
-Associated Archetypes: The Enthusiast, The Navigator, The Seeker
+* **Associated Traits:** Attunement to Natural Gifts, Gentle Openness Before Commitment, Geometric Sensitivity
+* **Associated Archetypes:** Orbital Dynamicist Setting a Satellite's *Inclination* Over the Equator, Moral Philosopher Weighing Natural *Inclination* Against Reasoned Duty, Mentor Helping a Student Recognise Their Deepest Creative *Inclination*
 
 ### search matches
-
-inclination definition psychology astronomy, Latin inclinare clinare etymology, inclination vs velleity, inclination synonyms propensity penchant
+inclination etymology Latin inclinatio PIE lean Kant orbital inclination velleity
 
 ### word-game metadata
-
-Scrabble Score: 13 points (letters only: I-N-C-L-I-N-A-T-I-O-N)
-Letter Count: 11
-Unique Letters: 7 (a, c, i, l, n, o, t)
-Letter Breakdown: I(3), N(3), C(1), L(1), A(1), T(1), O(1)
-Anagrams: None
+* **Scrabble Score:** 15 points (I-N-C-L-I-N-A-T-I-O-N)
+* **Letter Count:** 11
+* **Unique Letters:** 7 (a, c, i, l, n, o, t — with I x3, N x3)
+* **Letter Breakdown:** I(3), N(3), C(1), L(1), A(1), T(1), O(1)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** inclinación (tendencia natural o afición; pendiente)
-* **French:** inclination (penchant naturel, goût; pente)
-* **German:** Neigung (innere Tendenz, Vorliebe; Schräge)
-* **Italian:** inclinazione (tendenza naturale, propensione; pendenza)
-* **Portuguese:** inclinação (tendência natural, vocação; declive)
-* **Dutch:** neiging / geneigdheid (natuurlijke voorkeur; helling)
-* **Russian:** склонность / наклонение (естественное влечение; угол наклона) (sklonnost')
-* **Japanese:** 傾向 / 意向（自然とそちらへ向かう気持ち；傾き） (keikō)
-* **Mandarin Chinese:** 倾向 / 爱好（自然的偏好或意愿；倾斜度） (qīngxiàng)
-* **Korean:** 성향 / 의향（자연스럽게 마음이 기우는 경향；기울기） (seonghyang)
-* **Arabic:** ميل / نزعة (اتجاه طبيعي أو رغبة داخلية؛ انحدار) (mayl)
-* **Hindi:** झुकाव / प्रवृत्ति (स्वाभाविक रुचि या इच्छा; ढलान) (jhukāv)
-* **Swedish:** böjelse / lutning (naturlig dragning; sluttning)
-* **Norwegian:** tilbøyelighet / helning (naturlig dragning; skråning)
-* **Danish:** tilbøjelighed / hældning (naturlig dragning; skråning)
-* **Polish:** skłonność / nachylenie (naturalna predyspozycja; pochylenie)
-* **Turkish:** eğilim / meyil (doğal yatkınlık; eğim)
-* **Greek:** κλίση / προδιάθεση (klísi)
-* **Hebrew:** נטייה (משיכה טבעית או העדפה; שיפוע) (netiyah)
-* **Latin:** inclinatio
-* **Esperanto:** inklino (natura emo aŭ prefero; deklivo)
+* **Spanish:** inclinación
+* **French:** inclination / inclinaison (géométrie)
+* **German:** Neigung / Inklination
+* **Italian:** inclinazione
+* **Portuguese:** inclinação
+* **Dutch:** neiging / helling / inclinatie
+* **Russian:** склонность (sklonnost') / наклон (naklon)
+* **Japanese:** 傾向 (keikō) / 傾斜 (keisha)
+* **Mandarin Chinese:** 倾向 (qīngxiàng) / 倾角 (qīngjiǎo)
+* **Korean:** 성향 (seonghyang) / 경사 (gyeongsa)
+* **Arabic:** ميل (mayl) / انحراف (inḥirāf)
+* **Hindi:** झुकाव (jhukāva) / प्रवृत्ति (pravṛtti)
+* **Swedish:** böjelse / lutning / inklination
+* **Norwegian:** tilbøyelighet / helning / inklinasjon
+* **Danish:** tilbøjelighed / hældning / inklination
+* **Polish:** skłonność / nachylenie
+* **Turkish:** eğilim / meyil / eğim
+* **Greek:** κλίση (klísi) / ροπή (ropí)
+* **Hebrew:** נטייה (netiyah) / שיפוע (shipu'a)
+* **Latin:** inclīnātiō
+* **Esperanto:** inklino / kliniĝo
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[aversion]]
-* (2) [[reluctance]]
-* (4) [[velleity]]
-* (5) inclination
-* (6) [[penchant]]
-* (8) [[propensity]]
-* (7) [[predilection]]
-* (8) [[resolve]]
-* (9) [[volition]]
-* (15) [[passion]]
+* (1) [[apathy]]
+* (3) [[whim]]
+* (5) **inclination**
+* (7) [[velleity]]
+* (9) [[intention]]
+* (11) [[resolve]]
+* (13) [[volition]]
+* (15) [[agency]]
 
 ### discovery value
-
-Continuum Partner from "Velleity" — Bridges physical tilt (*Latin clinare*, "to lean") with human disposition, sitting one rung above *velleity* on the ladder toward *volition*.
+15-Point Triple-I, Triple-N PIE `*ḱley-` Pillar (`Latin inclīnātiō`, c. 1340) — Unpacks **inclination** (bridging pre-volitional moral disposition and orbital tilt right beside *velleity*), locking **continuum position `(5)`** as Seed 1/4 of the `velleity` suite!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: I-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed (1/4 for `velleity`)
+* **Corpus Location:** I-Series
+* **Revision State:** Dense Obsidian Unified Format

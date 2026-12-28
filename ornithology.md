@@ -1,61 +1,61 @@
 ## ornithology
 
-*noun* · (zoological science, avian biology & Ancient Greek *ornis* + *-logia*) · /ˌɔː.nɪˈθɒl.ə.dʒi/ · 11 letters · Zoological Science, Avian Ecology & Greek Philology / The Scientific Study of Birds, Encompassing Avian Evolution, Physiology, Bioacoustics, Migration, and Conservation · Continuum Seed
+*noun* · (bird science, John Gould, Gilbert White & Greek *órnis* + *-logía*) · /ˌɔː.nɪˈθɒl.ə.dʒi/ · 11 letters · Zoology, Avian Ecology & Classical Greek / Scientific Study of Birds — Disciplined Home of *Vandelas*, Storm-Petrels, and Albatrosses · Continuum Seed (4 of 4 for vandelas)
 
 ### etymology
-Coined in **Renaissance Neo-Latin** (by Italian naturalist **Ulisse Aldrovandi** in his 1599 treatise *Ornithologiae*) and borrowed into English in the **1670s** (attested **1676** in Francis Willughby and John Ray's foundational *Ornithologiae Libri Tres*) from **Ancient Greek *ornis*** ὄρνις (genitive *ornithos* ὄρνιθος) = **"bird"** (from Proto-Indo-European **\*h₃er-** = **"large bird, eagle, to soar"**, exact Indo-European cousin to English **erne** = *"sea eagle"*, German **Aar** = *"eagle"*, and Old Norse *ǫrn*!) + **-logia** -λογία = **"study, discourse, science"** (< *logos* = *"word, reason, account"*). Uniting **peregrin**, **peregrine**, **falcon**, **raptor**, and **yellowhammer**, **ornithology** serves as the scientific keystone of your avian suite!
+Borrowed into English in the **late 17th century** (attested **1676** in Francis Willughby and John Ray's landmark *Ornithologiae libri tres*!) via **Modern Latin *ornithologia*** from **Ancient Greek *ornithologos*** (ὀρνιθολόγος) = **"treating of birds, bird-scholar"** (compounded from **Ancient Greek *órnis, órnithos*** [ὄρνις, ὄρνιθος] = *"bird"*, rooted in **Proto-Indo-European *h₃er-** = *"large bird, eagle"*, exact root sibling of **eagle**, **erne** [sea-eagle], and **ornithopter** [flapping-wing aircraft] + **-logía** = *"study, discourse"*). Supplying the **exact scientific field that rescued and classified maritime *vandelas***—and celebrating **John Gould's monumental *The Birds of Australia*** (1840–1848)—**ornithology** closes the 4-card continuum around **vandelas**!
 
 ### definitions
-* **Elementary Definition:** (Science, Birds & Word Roots) An **11-letter science word (from Ancient Greek *ornithos* "bird", cousin to *erne* "sea eagle" + *-logia* "the study of") naming the branch of biology all about birds—how their feathers work, how they fly and migrate across oceans, how they sing, and how we can protect their habitats**!
-* **Standard Definition:** (Noun) The scientific study of birds.
-* **Advanced Definition:** **Branch of zoological science (*ornithology*, attested in English 1676 < Neo-Latin *ornithologia* < Greek *ornis / ornithos* "bird" < PIE *\*h₃er-* "eagle/soaring bird" + *-logia*) investigating class Aves (maniraptoran theropod dinosaurs) across systematics, flight biomechanics, bioacoustics, magnetoreceptive migration, and conservation ecology** (*zoology, evolutionary biology & conservation science*).
-* **Lexomasticon Definition:** Brass field binoculars resting beside an illustrated anatomical feather plate, a parabolic bioacoustic microphone, and a ringing-band logbook—celebrating avian science and conservation in eleven Greek-rooted letters.
+* **Elementary Definition:** (Birds, Nature & Words) An **11-letter bird-science word (from Greek *ornis* "bird" and *-logia* "study", cousin to *eagle* and *ornithopter*) for the science of watching, listening to, and studying all the world's birds—from tiny *vandelas* dancing over ocean waves to colourful Australian lorikeets and kookaburras**!
+* **Standard Definition:** (Noun, Zoology) The scientific study of birds.
+* **Advanced Definition:** **Avian-zoological discipline (*ornithology*, attested 1676 in Willughby & Ray < Greek *órnis, órnithos* "bird" < PIE *h₃er-* "eagle/large bird" + *-logía*) integrating avian systematics, bioacoustics, magnetic-compass navigation physiology, pelagic telemetry, and citizen-science conservation (*eBird*, *BirdLife Australia*)—founded in its modern empirical form by Francis Willughby, John Ray, Gilbert White, and John & Elizabeth Gould** (*avian zoology, bioacoustics & history of natural science*).
+* **Lexomasticon Definition:** A nineteenth-century folio plate from John and Elizabeth Gould's *The Birds of Australia* resting beside brass field binoculars, a hummingbird *gorget* study, and a waxed field notebook—celebrating avian wonder in eleven Greek-rooted letters.
 
 ### usage examples
-* **Historical Usage:** In 1676, Francis Willughby and John Ray published *Ornithologiae*, establishing modern empirical *ornithology* by classifying birds according to anatomical structure rather than medieval folklore.
-* **Commercial Usage:** Citizen-science platforms (such as eBird) and wildlife conservation groups mobilise millions of birders to generate real-time continental *ornithology* migration datasets.
-* **Academic Usage:** Contemporary *ornithology* integrates genomic phylogenetics, geolocator tracking, and avian cryptochrome magnetoreception to decode trans-hemispheric flyways.
-* **Lexomasticon Usage:** Within the continuum of your avian and zoological suite, ornithology sits at central fulcrum between **raptor and falcon** and **peregrine and zoology**!
+* **Historical Usage:** Published in 1676, Francis Willughby and John Ray's *Ornithologia* established scientific *ornithology* by classifying birds according to beak, foot, and anatomical structure rather than folklore—allowing old sailor names like *vandelas* to be matched accurately to *storm-petrels*.
+* **Commercial Usage:** Citizen-science platforms and conservation groups rely on amateur and professional *ornithology* surveys to track migratory shorebird and seabird populations worldwide.
+* **Academic Usage:** Modern *ornithology* has revealed that migratory birds sense Earth's magnetic field through quantum radical-pair reactions in retinal cryptochrome proteins.
+* **Lexomasticon Usage:** Continuum Seed **4 of 4** for **vandelas**, closing the 4-card continuum (**storm-petrel**, **pelagic**, **albatross**, **ornithology**) around oceanic bird-lore at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** aw-nuh-THOL-uh-jee (Australian/British /ˌɔː.nɪˈθɒl.ə.dʒi/) / or-nuh-THAH-luh-jee (General American /ˌɔːr.nəˈθɑː.lə.dʒi/)
-* **IPA:** /ˌɔː.nɪˈθɒl.ə.dʒi/ (General American /ˌɔːr.nəˈθɑː.lə.dʒi/)
+* **Phonetic:** or-nih-THOL-uh-jee
+* **IPA:** /ˌɔː.nɪˈθɒl.ə.dʒi/ (Australian / British)
 * **Syllables:** or-ni-thol-o-gy (5 syllables)
 * **Primary Stress:** Third syllable (THOL)
 
 ### lexical family
-* **Root:** PIE *\*h₃er-* (large bird, eagle; cf. *erne*) → Ancient Greek *ornis* / *ornithos* (bird) + *-logia* (study) → Neo-Latin *ornithologia* (1599) → *ornithology* (1676)
-* **Family Group:** [[raptor]], [[falcon]], [[peregrine]], [[peregrin]], [[avian]]
-* **Related Entries:** [[plumage]], [[birdsong]], [[migration]], [[taxonomy]], [[zoology]]
-* **Family Theme:** Scientific wonder, field observation, and stewardship of avian diversity (*ornithology*).
+* **Root:** PIE *h₃er-* (large bird, eagle) → Greek *órnis, órnithos* (bird) + *-logía* → Modern Latin *ornithologia* → *ornithology* (1676)
+* **Family Group:** [[ornithologist]], [[ornithopter]], [[eagle]], [[vandelas]], [[storm-petrel]]
+* **Related Entries:** [[albatross]], [[pelagic]], [[gorget]], [[bird]], [[zoology]]
+* **Family Theme:** Scientific study of birds, John & Elizabeth Gould's *Birds of Australia*, and root kinship with *eagle* (*ornithology*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -ology) anthropology, archaeology, biology, chronology, ecology, etymology, geology, morphology, mythology, philology, phonology, psychology, sociology, zoology
-* **Near Rhymes:** apology, doxology
+* **Exact Rhymes:** (in -ology) anthropology, archaeology, biology, chronology, ecology, geology, morphology, psychology, sociology, zoology
+* **Near Rhymes:** apology, trilogy
 
 ### synonyms
-avian biology, bird science, ornithological science
+avian biology, bird science, avian zoology
 
 ### antonyms
-(No direct lexical antonym)
+herpetology (reptiles/amphibians), ichthyology (fishes), entomology (insects)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Patient Field Observation & Listening, Citizen-Science Stewardship, Evolutionary & Aerodynamic Curiosity, Global Flyway Conservation
-* **Associated Archetypes:** Francis Willughby & John Ray Founding Empirical *Ornithology* in 1676, Field Ornithologist Banding Migratory Shorebirds Along the East Asian–Australasian Flyway, Indo-European Linguist Linking Greek *Ornis* (*Ornithology*) to English *Erne* ("Sea Eagle")
+* **Associated Traits:** Attentive Listening to Birdsong & Dawn Choruses, Patient Field Observation, Protecting Migratory Flyways & Pelagic Seas, Wonder at Avian Navigation
+* **Associated Archetypes:** John & Elizabeth Gould Illustrating *The Birds of Australia* in the 1840s, Gilbert White Recording Swallow Arrivals in Selborne in 1789, BirdLife Australia Volunteer Counting Migratory Shorebirds at High Tide
 
 ### search matches
-ornithology, Greek ornis ornithos Ray Willughby 1676 avian biology etymology
+ornithology etymology Greek ornis eagle Willughby Ray 1676 John Gould vandelas
 
 ### word-game metadata
 * **Scrabble Score:** 18 points (O-R-N-I-T-H-O-L-O-G-Y)
 * **Letter Count:** 11
 * **Unique Letters:** 9 (g, h, i, l, n, o, r, t, y)
 * **Letter Breakdown:** O(3), R(1), N(1), I(1), T(1), H(1), L(1), G(1), Y(1)
-* **Anagrams:** None (exact 11-letter Greek-derived noun)
+* **Anagrams:** None (high-scoring 11-letter triple-O + H + G + Y Greek scientific noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -76,31 +76,36 @@ ornithology, Greek ornis ornithos Ray Willughby 1676 avian biology etymology
 * **Japanese:** 鳥類学 (chōruigaku)
 * **Mandarin Chinese:** 鸟类学 (niǎolèixué)
 * **Korean:** 조류학 (joryuhak)
-* **Arabic:** علم الطيور (ʿilm aṭ-ṭuyūr)
+* **Arabic:** علم الطيور (ʿilm al-ṭuyūr)
 * **Hindi:** पक्षीविज्ञान (pakṣīvijñān)
-* **Swedish:** ornitologi / fågellära
-* **Norwegian:** ornitologi / fuglelære
-* **Danish:** ornitologi / fuglelære
-* **Polish:** ornitologia / ptakoznawstwo
+* **Swedish:** ornitologi / fågelkunskap
+* **Norwegian:** ornitologi / fugleläre
+* **Danish:** ornitologi / fuglekundskab
+* **Polish:** ornitologia
 * **Turkish:** ornitoloji / kuş bilimi
 * **Greek:** ορνιθολογία (ornithología)
-* **Hebrew:** אורניתולוגיה (ornitologyah) / חקר העופות
+* **Hebrew:** אורניתולוגיה (ornitologiyah) / חקר העופות
 * **Latin:** ornithologia
 * **Esperanto:** ornitologio / birdoscienco
 </details>
 
 ### lexomasticon continuum
-* (1) [[raptor]]
-* (2) [[falcon]]
-**ornithology**
-* (3) [[peregrine]]
-* (4) [[zoology]]
+* (1) [[eagle]]
+* (2) [[ornithopter]]
+* (4) [[albatross]]
+* (5) [[storm-petrel]]
+* (7) **ornithology**
+* (8) [[vandelas]]
+* (10) [[pelagic]]
+* (11) [[gorget]]
+* (13) [[zoology]]
+* (15) [[biology]]
 
 ### discovery value
-High Scientific-Historical, Zoological & Indo-European Precision — Unpacks **ornithology** (attested **1676** from Greek *ornithos* < PIE *\*h₃er-* "eagle/soaring bird", cousin to English *erne* + *-logia*), closing all **20 continuum words** from your 5-word batch cleanly within a strict **4-word continuum**!
+Root Sibling of *Eagle* Uniting Willughby & Ray (1676) with John & Elizabeth Gould — Unpacks **ornithology** (**18 Scrabble points** with **H, G, Y**), closing the 4-card continuum (**storm-petrel**, **pelagic**, **albatross**, **ornithology**) for **vandelas** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** O-Series (Continuum Expansion)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** O-Series
 * **Revision State:** Dense Obsidian Unified Format

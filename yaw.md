@@ -1,61 +1,61 @@
 ## yaw
 
-verb & noun (maritime navigation, aerospace dynamics & nautical English) · /jɔː/ · 3 letters · Naval Architecture, Aerospace Engineering & Six-Degree-of-Freedom Kinematics / Rotational Motion of a Ship, Aircraft, or Spacecraft Around Its Vertical Axis; To Deviate or Swing Off Course · Continuum Seed
+verb & noun (aeronautics, marine navigation, rigid-body dynamics & Old Norse *jaga*) · /jɔː/ · 3 letters · Aeronautics, Marine Navigation & Rigid-Body Dynamics / To Turn or Oscillate Around a Vertical Axis (Nose Left or Right); A Side-to-Side Swinging Deviation from Course · Continuum Seed
 
 ### etymology
-Entered English in the **16th century** (attested in **1548** maritime accounts; compare Low German *jauwen* / Dutch *jagen* = **"to chase, swing, swerve suddenly"** or Old Norse *jaga* = **"to move to and fro"**). Originally naming a ship's sudden sideways swing off her steered heading in a following sea, **yaw** expanded during the twentieth century alongside **pitch** and **roll** to form the universal **three-axis rotational triad** (**roll**, **pitch**, **yaw**) governing every ship, submarine, aircraft, drone, and spacecraft!
+Attested in **English maritime usage in the mid-16th century** (c. **1550** = *"of a ship: to deviate unsteadily from its course, swerve side to side"*), likely derived from **Old Norse *jaga*** = *"to chase, hunt, drive to and fro"* (or Middle Low German *jagen* = *"to move rapidly, sweep"*), < Proto-Germanic **\*jagōną** = *"to pursue, drive"*, < Proto-Indo-European **\*yek-** = *"to hunt, pursue"* (cognate with German *jagen* and *Jäger*). Later adopted into **aeronautical engineering** (by the Wright brothers and Bryan & Williams, 1904–1911) to form the fundamental **three axes of flight** alongside **pitch** and **roll**!
 
 ### definitions
-* **Elementary Definition:** (Ships, Aircraft, Space & Physics) A **crisp 3-letter motion word (used by sailors, pilots, and rocket engineers) meaning to twist or swing left or right around an upright vertical axis—the third partner to *pitch* (tilting nose up or down) and *roll* (tipping side to side)**!
-* **Standard Definition:** (Verb) (Of a moving ship or aircraft) twist or oscillate about a vertical axis; deviate erratically from a set course. (Noun) A twisting or oscillation of a moving ship or aircraft about a vertical axis.
-* **Advanced Definition:** **Rotational angular displacement or angular velocity ($\psi$) of a rigid body (marine vessel, aircraft, or spacecraft) about its vertical normal ($z$) axis, governed aerodynamically by the vertical stabiliser and rudder and coupled dynamically with *roll* and *pitch* in six-degree-of-freedom (6-DoF) kinematics** (*naval architecture, flight mechanics & control theory, attested 1548*).
-* **Lexomasticon Definition:** A brass ship's binnacle compass needle swinging smoothly against a mahogany helm wheel as a rudder slices the wake—capturing vertical-axis rotational dynamics in three letters.
+* **Elementary Definition:** (Aeroplanes, Ships & 3D Movement) A **3-letter navigation-and-flight word (from Viking sailing days!) meaning to turn left or right like a steering wheel without tilting—the third partner with *pitch* (nose up or down) and *roll* (wings tipping side to side) that pilots use to steer smoothly through the sky!**
+* **Standard Definition:** (Verb) (Of a moving ship or aircraft) twist or oscillate about a vertical axis; (noun) a twisting or oscillation of a moving ship or aircraft around a vertical axis.
+* **Advanced Definition:** **Rigid-body rotational-kinematics, aeronautical, and marine-navigation verb & noun (*yaw*, attested c. 1550 in seamanship < Old Norse *jaga* / Low German *jagen* < PIE *\*yek-*) denoting angular rotation ($\psi$, *yaw angle*) about the vertical/normal body axis ($z$-axis), controlled aerodynamically via the **rudder** and coupled dynamically with **roll** (*Dutch roll*, *adverse yaw*)** (*flight mechanics, naval architecture & robotics/IMU telemetry*).
+* **Lexomasticon Definition:** A brass marine gimbal compass beside an aircraft tail rudder and an orthogonal 3D $(x, y, z)$ roll-pitch-yaw coordinate triad—celebrating three-dimensional navigation and flight dynamics in three crisp letters.
 
 ### usage examples
-* **Historical Usage:** Sixteenth-century Tudor navigators warned helmsmen against letting a square-rigged galleon *yaw* wildly in heavy following swells, lest she broach to.
-* **Commercial Usage:** Commercial pilots and drone flight controllers use rudder pedals and differential motor thrust to coordinate *yaw* smoothly through turns without adverse sideslip.
-* **Academic Usage:** Aerospace engineers model *yaw* damping derivatives ($C_{n_r}$) and Dutch-roll coupling modes when designing swept-wing transport aircraft and orbital attitude-control thrusters.
-* **Lexomasticon Usage:** Within the continuum of your maritime and aerospace kinematics suite, yaw sits at central fulcrum `(7)` between **pitch and roll** and **rudder and navigation**!
+* **Historical Usage:** Sixteenth-century English mariners warned helmsmen not to let a square-rigged ship *yaw* wildly in a following sea lest she broach to.
+* **Commercial Usage:** Smartphone gyroscopes, autonomous drones, and spacecraft reaction wheels continuously compute **roll, pitch, and yaw** ($\phi, \theta, \psi$) at hundreds of hertz.
+* **Academic Usage:** Wilbur and Orville Wright solved **adverse yaw** in 1902 by linking their vertical tail rudder to wing-warping controls, enabling coordinated turns.
+* **Lexomasticon Usage:** Within the continuum of your aeronautics, physics, and navigation suite, yaw sits at central fulcrum `(7)` between **pitch and roll** and **rudder and heading**!
 
 ### pronunciation
-* **Phonetic:** YAW
+* **Phonetic:** yaw (/jɔː/)
 * **IPA:** /jɔː/
 * **Syllables:** yaw (1 syllable)
 * **Primary Stress:** Monosyllabic (YAW)
 
 ### lexical family
-* **Root:** 16th-c. maritime English *yaw* (attested 1548; cf. Low German *jauwen*, Old Norse *jaga*, to swing/swerve)
-* **Family Group:** [[pitch]], [[roll]], [[rudder]], [[helm]], [[bearing]]
-* **Related Entries:** [[azimuth]], [[gyroscope]], [[kinematics]], [[aerodynamics]], [[navigation]]
-* **Family Theme:** Vertical-axis rotational kinematics completing the *roll–pitch–yaw* triad (*yaw*).
+* **Root:** PIE *\*yek-* (to pursue, sweep) → Proto-Germanic *\*jagōną* → Old Norse *jaga* / Middle Low German *jagen* → nautical English *yaw* (c. 1550) → aeronautical *yaw* (1904)
+* **Family Group:** [[pitch]], [[roll]], [[rudder]], [[heading]], [[azimuth]]
+* **Related Entries:** [[gyroscope]], [[aerodynamics]], [[navigation]], [[kinematics]], [[yawl]]
+* **Family Theme:** Precise three-axis orientation and steering across sea, air, and space (*yaw*).
 
 ### rhyming words
-* **Exact Rhymes:** awe, claw, draw, flaw, jaw, law, maw, paw, raw, saw, straw, thaw
-* **Near Rhymes:** door, floor, more, oar, shore
+* **Exact Rhymes:** awe, claw, draw, flaw, gnaw, jaw, law, maw, paw, raw, saw, squaw, straw, thaw
+* **Near Rhymes:** bore, core, door, four, more, roar, shore
 
 ### synonyms
-veer, swerve, swing, sheer, fishtail, deviate, slew
+swerve, veer, slew, fishtail, deviate, sheer, swing, oscillate
 
 ### antonyms
-hold course, steady, track true, lock heading
+hold course, track straight, stabilize, dead-reckon (steady heading)
 
 ### homophones / homonyms
-* **Homophones:** yore, your, you're (in non-rhotic accents)
+* **Homophones:** None (in non-rhotic accents, *yaw* rhymes with *your* /jɔː/ in broad speech)
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Three-Axis Spatial Intuition, Helmsman & Pilot Coordination, Dynamic Stability Mastery, Precision Course Correction
-* **Associated Archetypes:** Helmsman Steadying a Tall Ship's *Yaw* in a Following Sea, Test Pilot Evaluating *Yaw* Damper Response on a Swept-Wing Jet, GNC Engineer Tuning Reaction Wheels for Spacecraft *Yaw* Attitude Control
+* **Associated Traits:** Steady Course-Correction Without Oversteering, Spatial & 3D Geometric Intuition, Engineering Problem-Solving (Wright Brothers' Rudder Breakthrough), Calm Balance in Turbulence
+* **Associated Archetypes:** Wilbur & Orville Wright Solving *Adverse Yaw* at Kitty Hawk in 1902, Helmsman Holding a Tall Ship Steady Through Following Swells, Robotics Engineer Tuning a Kalman Filter for *Roll, Pitch, and Yaw*
 
 ### search matches
-yaw, pitch roll yaw aerospace nautical vertical axis rotation etymology
+yaw, aeronautics pitch roll yaw Wright brothers adverse yaw nautical etymology
 
 ### word-game metadata
 * **Scrabble Score:** 9 points (Y-A-W)
 * **Letter Count:** 3
 * **Unique Letters:** 3 (a, w, y) — *100% isogram!*
 * **Letter Breakdown:** Y(1), A(1), W(1)
-* **Anagrams:** way
+* **Anagrams:** way (1 direct 3-letter anagram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -67,45 +67,45 @@ yaw, pitch roll yaw aerospace nautical vertical axis rotation etymology
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** guiñada / guiñar
-* **French:** lacet / embarder
-* **German:** Gieren / gieren
+* **French:** lacet / embardée / faire une embardée
+* **German:** Gieren / gieren / Wendung um die Hochachse
 * **Italian:** imbardata / imbardare
 * **Portuguese:** guinada / guinar
 * **Dutch:** gieren / gierbeweging
-* **Russian:** рыскание (ryskaniye) / рыскать (ryskat')
-* **Japanese:** ヨー (yō) / 偏揺れ (henyure)
-* **Mandarin Chinese:** 偏航 (piānháng)
-* **Korean:** 요 (yo) / 편요 (pyeonyo)
+* **Russian:** рыскание (ryskaniye) / рыскать
+* **Japanese:** ヨーイング (yōingu) / 偏揺れ (henyure)
+* **Mandarin Chinese:** 偏航 (piānháng) / 摇摆 (yáobǎi)
+* **Korean:** 요잉 (yoing) / 편요 (pyeonyo)
 * **Arabic:** انعراج (inʿirāj) / انحراف عن المسار
-* **Hindi:** यॉ (yŏ) / ऊर्ध्वाधर अक्ष पर घुमाव
-* **Swedish:** gir / gira
-* **Norwegian:** gir / gire
-* **Danish:** gir / gire
-* **Polish:** odchylenie kierunkowe / myszkowanie
-* **Turkish:** sapma / yalpa (dikey eksen dönüşü)
-* **Greek:** εκτροπή (ektropí) / λοξοδρόμηση
-* **Hebrew:** סבסוב (sivsuv)
-* **Latin:** declinatio verticalis / obliquare
-* **Esperanto:** jorado / jori
+* **Hindi:** यॉ (yŏ) / दिशा-विचलन (diśā-vicalan)
+* **Swedish:** gir / gira / girvinkel
+* **Norwegian:** gir / gire / giring
+* **Danish:** gir / gire / giring
+* **Polish:** odchylenie (kursowe) / myszkowanie
+* **Turkish:** sapma / yalpa / dümen sapması
+* **Greek:** εκτροπή (ektropí) / παρεκκλίνω
+* **Hebrew:** סבסוב (sivsuv) / סטייה מן המסלול
+* **Latin:** declinatio / aberratio
+* **Esperanto:** jorado / devojiĝo
 </details>
 
 ### lexomasticon continuum
-* (1) [[compass]]
-* (2) [[helm]]
-* (4) [[roll]]
-* (5) [[pitch]]
+* (1) [[aerodynamics]]
+* (2) [[navigation]]
+* (4) [[pitch]]
+* (5) [[roll]]
 * (7) **yaw**
 * (8) [[rudder]]
 * (10) [[azimuth]]
 * (11) [[gyroscope]]
-* (13) [[aerodynamics]]
-* (15) [[navigation]]
+* (13) [[yawl]]
+* (15) [[physics]]
 
 ### discovery value
-High Aerospace, Naval & Kinematical Precision — Unpacks **yaw** (a 3-letter **100% isogram**, attested **1548**, anagram of *way*), completing the fundamental **roll–pitch–yaw** 6-DoF rotational triad across naval architecture, flight mechanics, and spacecraft attitude control, locked strictly at **central fulcrum `(7)`**!
+High Aeronautical, Nautical & 3D-Kinematics Precision — Unpacks **yaw** (a **3-letter 100% isogram** anagramming to **way**, attested c. **1550** in seamanship and foundational to **roll-pitch-yaw** flight dynamics), locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** Y-Series
+* **Corpus Location:** Y-Series (Master Continuum Expansion)
 * **Revision State:** Dense Obsidian Unified Format

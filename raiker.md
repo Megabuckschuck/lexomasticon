@@ -1,61 +1,61 @@
 ## raiker
 
-noun · /ˈreɪ.kər/ · 6 letters · Archaic / Dialectal · Continuum Seed
+*noun* · (Older Scots & northern English word, wanderer & swift traveller, Scots *raik* & Old Norse *reika*) · /ˈreɪ.kər/ · 6 letters · Scots & Northern English Dialectology, Old Norse Contact & Travel History / A Wanderer, Traveller, or Vagabond — Derived From Scots *Raik* ("To Roam, Range, or Walk Briskly") · Primary Seed (2 of 30)
 
 ### etymology
-Formed in Middle English and Older Scots from the verb *raik* ("to wander, roam, range over", from Old Norse *reika* "to wander, stroll, take a walk") + *-er* (agent suffix). Historically used in northern English and Scottish literature to denote a restless wanderer, vagabond, or itinerant traveller.
+Formed in **Older Scots and northern Middle English** (attested **14th–15th century**) from the verb **raik** (*"to roam, wander, range freely, travel swiftly"*) + agentive **-er**—borrowed directly from **Old Norse *reika*** = **"to wander, stroll, roam, walk about, waver"** (exact root sibling of **Icelandic *reika*** = *"to wander, drift"*, **Swedish *reka***, and distinct in origin from **rake** ["garden tool", Old English *raca*]!). Vibrant across Older Scots poetry (William Dunbar, Gavin Douglas) and Border ballads for **a tireless wayfarer, roving herdsman, or free-spirited wanderer**, **raiker** celebrates Viking-age Norse heritage in Scots!
 
 ### definitions
-* **Elementary Definition:** A person who wanders or travels constantly from place to place without settling down.
-* **Standard Definition:** (Archaic/Scottish) A wanderer, rover, vagabond, or itinerant traveller.
-* **Advanced Definition:** A peripatetic wayfarer driven by restlessness or itinerant trade across open moors, highways, and borderlands without fixed abode.
-* **Lexomasticon Definition:** The unmoored footstep on the open ridge—where home is measured not in walls, but in the rhythm of continuous departure.
+* **Elementary Definition:** (Adventure, Hiking & Words) A **6-letter roaming-traveller word (pronounced *RAY-kuh*, from Older Scots *raik* and Old Norse *reika* "to wander or roam freely", cousin to Icelandic *reika*!)** for a curious explorer, hiker, or wanderer who loves strolling across hills, valleys, and open country roads**!**
+* **Standard Definition:** (Noun, Scots & Northern English Historical) A wanderer, traveller, or vagabond; one who roams or ranges about.
+* **Advanced Definition:** **Norse-contact Scots and northern English agentive-itinerant noun (*raiker*, attested 14th–15th c. < Older Scots *raik* "to roam/walk briskly" + *-er* < Old Norse *reika* "to wander/stroll", cognate with Modern Icelandic *reika* and etymologically distinct from *rake*)** denoting roving wayfarers, Border drovers, and itinerant travellers in late medieval Scottish vernacular literature (*Scots & northern English dialectology, Danelaw/Old Norse loanword strata & travel lexicon*).
+* **Lexomasticon Definition:** A nineteenth-century Ordnance Survey walking map of the Scottish Borders beside a worn leather hiking staff and an Icelandic–Scots glossary open to *reika / raik*—celebrating open-road curiosity in six letters.
 
 ### usage examples
-* **Historical Usage:** Sixteenth-century Scottish border ballads frequently depicted solitary raikers traversing misty hills between market towns.
-* **Commercial Usage:** Heritage woollen outfitters and overland expedition journals occasionally revive the term raiker to evoke rugged, unhurried wandering.
-* **Academic Usage:** Scots lexicographers trace raiker directly to Old Norse *reika*, illustrating Scandinavian lexical survival across northern Britain.
-* **Lexomasticon Usage:** Within the continuum of geographical movement, the raiker embodies free-ranging wandering rather than purposeful pilgrimage or forced exile.
+* **Historical Usage:** Borrowed into Scots and northern English from Old Norse *reika* ("to roam, stroll"), *raik* and *raiker* appeared throughout medieval Scottish chronicles and Border ballads to describe restless travellers and hill-walkers.
+* **Commercial Usage:** Scottish walking-tour guides, trail writers, and heritage clubs revive *raik* ("a brisk country walk") and *raiker* ("wanderer") to celebrate slow, joyful exploration on foot.
+* **Academic Usage:** Historical linguists distinguish three homophonous *-ake / -aik* roots in British English: *rake* (garden tool, Old English *raca*), *rake* (libertine, clipped from *rakehell*), and Scots *raik / raiker* (wanderer, Old Norse *reika*)!
+* **Lexomasticon Usage:** Primary Seed **2 of 30** in your current multi-image corpus at central fulcrum `(7)` between **protodaw** and **raise-velvet**!
 
 ### pronunciation
-* **Phonetic:** RAY-kuh
-* **IPA:** /ˈreɪ.kər/
-* **Syllables:** raik-er (2 syllables)
+* **Phonetic:** RAY-kuh (US RAY-kur)
+* **IPA:** /ˈreɪ.kər/ (Australian / British / Scots)
+* **Syllables:** rai-ker (2 syllables)
 * **Primary Stress:** First syllable (RAY)
 
 ### lexical family
-* **Root:** Old Norse *reika* (to wander, roam) + *-er* (agent suffix)
-* **Family Group:** [[raik]], [[raiking]], [[rake]]
-* **Related Entries:** [[wayfarer]], [[vagabond]], [[rover]], [[peregrinator]], [[nomad]], [[hodophile]]
-* **Family Theme:** Restless wandering, northern dialectal travel, and open-road itinerancy.
+* **Root:** Old Norse *reika* (to wander, stroll, roam; Icelandic cognate: *reika*) → Older Scots *raik* (to roam, walk briskly) + *-er* → *raiker* (14th–15th c.)
+* **Family Group:** [[raik]], [[wanderer]], [[wayfarer]], [[Scots]], [[Old Norse]]
+* **Related Entries:** [[traveller]], [[nomad]], [[dialect]], [[history]], [[etymology]]
+* **Family Theme:** Roaming freely across open hills (*raik* < Old Norse *reika*), Scottish Border wayfarers, and Norse loanwords (*raiker*).
 
 ### rhyming words
-* **Exact Rhymes:** baker, maker, taker, shaker, Quaker, breaker, caretaker
-* **Near Rhymes:** acre, fakir, nacre, walker
+* **Exact Rhymes:** (in -aker) aching (slant), baker, breaker, faker, forsaken (slant), laker, maker, Quaker, shaker, taker, waker
+* **Near Rhymes:** acre, fakir
 
 ### synonyms
-wanderer, rover, vagabond, wayfarer, nomad, itinerant, drifter, peregrinator
+wanderer, wayfarer, rover, rambler, vagabond, nomad, traveller, stravaiger (Scots)
 
 ### antonyms
-homebody, settler, stay-at-home, resident, hodophobe, denizen
+homebody, stay-at-home, settler, recluse
 
 ### homophones / homonyms
-* **Homophones:** raker (one who uses a rake)
+* **Homophones:** *raker* (/ˈreɪ.kər/ — one who rakes leaves or hay, from Old English *raca*)
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Restlessness, Independence, Wanderlust, Adaptability, Unrootedness
-* **Associated Archetypes:** The Borderland Rover, The Itinerant Wayfarer, The Free Spirit
+* **Associated Traits:** Adventurous Curiosity Exploring New Hills, Trails & Horizons With a Light Step & Open Heart
+* **Associated Archetypes:** Scottish Border Wayfarer Striding Across Heather Hills at Dawn, Norse-English Philologist Tracing *Raiker* Back to Old Norse *Reika*
 
 ### search matches
-raiker, wanderer traveller vagabond, Older Scots raik roam, Old Norse reika etymology, archaic word for rover
+raiker raik stravaiger Older Scots Old Norse reika etymology wanderer
 
 ### word-game metadata
-* **Scrabble Score:** 10 points
+* **Scrabble Score:** 10 points (R-A-I-K-E-R)
 * **Letter Count:** 6
-* **Unique Letters:** 6 (a, e, i, k, r)
+* **Unique Letters:** 5 (a, e, i, k, r)
 * **Letter Breakdown:** R(2), A(1), I(1), K(1), E(1)
-* **Anagrams:** None (exact 6-letter)
+* **Anagrams:** None (10-point 6-letter double-R + K Old Norse–Scots noun; homophone of *raker*!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +66,46 @@ raiker, wanderer traveller vagabond, Older Scots raik roam, Old Norse reika etym
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** errante
-* **French:** vagabond
-* **German:** Wanderer
-* **Italian:** girovago
-* **Portuguese:** andarilho
-* **Dutch:** zwerver
-* **Russian:** скиталец (skitalets)
-* **Japanese:** 放浪者 (hōrōsha)
-* **Mandarin Chinese:** 流浪者 (liúlàngzhě)
-* **Korean:** 방랑자 (bangnangja)
-* **Arabic:** جوّال (jawwāl)
-* **Hindi:** घुमक्कड़ (ghumakkaṛa)
-* **Swedish:** vandrare
-* **Norwegian:** vandrer
-* **Danish:** vandrer
-* **Polish:** wędrowiec
-* **Turkish:** gezgin
-* **Greek:** περιπλανώμενος (periplanómenos)
-* **Hebrew:** נווד (navad)
-* **Latin:** erro
-* **Esperanto:** vagabondo
+* **Spanish:** errante / vagabundo / caminante (*raiker*)
+* **French:** vagabond / voyageur errant (*raiker*)
+* **German:** Wanderer / Landstreicher (*raiker*)
+* **Italian:** viandante / vagabondo (*raiker*)
+* **Portuguese:** andarilho / errante (*raiker*)
+* **Dutch:** zwerver / wandelaar (*raiker*)
+* **Russian:** странник (strannik — скиталец)
+* **Japanese:** 放浪者 (hōrōsha — 旅人 tabibito)
+* **Mandarin Chinese:** 流浪者 (liúlàngzhě — 漫游者 mànyóuzhě)
+* **Korean:** 방랑자 (bangnangja — 나그네 nageune)
+* **Arabic:** جوّال (jawwāl — رحّالة raḥḥālah)
+* **Hindi:** घुमक्कड़ (ghumakkaṛ — यायावर yāyāvara)
+* **Swedish:** vandrare / kringströvande (*raiker*)
+* **Norwegian:** vandrer / streifer (*raiker*)
+* **Danish:** vandrer / strejfer (*raiker*)
+* **Polish:** wędrowiec / włóczęga
+* **Turkish:** gezgin / avare
+* **Greek:** περιπλανώμενος (periplanómenos — οδοιπόρος)
+* **Hebrew:** נווד (navad — הלך)
+* **Latin:** errō / viātor
+* **Esperanto:** vagabondo / migranto
 </details>
 
 ### lexomasticon continuum
-(1) [[housebound]]
-(2) [[homebody]]
-(4) [[stroller]]
-(7) **raiker**
-(9) [[wayfarer]]
-(11) [[vagabond]]
-(12) [[nomad]]
-(15) [[rootless]]
+* (1) [[Old Norse]]
+* (2) [[Scots]]
+* (4) [[wayfarer]]
+* (5) [[protodaw]]
+* (7) **raiker**
+* (8) [[raise-velvet]]
+* (10) [[traveller]]
+* (11) [[dialect]]
+* (13) [[geography]]
+* (15) [[etymology]]
 
 ### discovery value
-High Dialectal & Etymological Precision — Preserves a crisp Old Norse borrowing in Scots and northern English (*reika*), capturing unhurried, open-country roaming distinct from urban vagrancy.
+Ten-Point Double-R + K Old Norse–Scots Noun (< Old Norse *Reika* "To Roam/Stroll") & Homophone of *Raker* — Unpacks **raiker** (**10 Scrabble points** with **K**, attested **14th–15th c.**), standing as Primary Seed **2 of 30** at central fulcrum `(7)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: R-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Primary Seed Operational
+* **Corpus Location:** R-Series
+* **Revision State:** Dense Obsidian Unified Format

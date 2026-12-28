@@ -1,21 +1,21 @@
 ## damask
 
-noun, adjective & verb (textile art, Damascus history, metallurgy & Arabic *Dimashq*) · /ˈdæm.əsk/ · 6 letters · Textile Art, Silk Road History & Semitic-Romance Philology / A Rich Heavy Silk or Linen Fabric With a Pattern Woven Into It, Typically Used for Table Linen and Upholstery — Crowning Your *Velveret* Textile Continuum · Continuum Seed (4/4 for `velveret`)
+noun, adjective & verb (reversible figured silk/linen fabric, *baldachined* Baghdad-textile sibling & Damascus) · /ˈdæm.əsk/ · 6 letters · Silk Road Textiles, Metallurgy & Toponymic Etymology / Reversible Figured Fabric Named After Damascus — Sister City-Named Textile to Baghdad's *Baldachined* · Continuum Seed (3 of 4 for baldachined)
 
 ### etymology
-Inherited into Middle English (**attested c. 1380** in Geoffrey Chaucer's *Romaunt of the Rose* and medieval royal wardrobe accounts) via **Old French *damas*** and **Italian *damasco*** from **Medieval Latin *damascus*** = **"figured silk fabric from Damascus"** (named after **Damascus** [Arabic ***Dimashq* (دمشق)**], the ancient Syrian Silk Road metropolis famed throughout the medieval world both for its **reversible satin-weave figured silks** and its **watered *Damascus* crucible steel blades**!). Achieving **subtle tone-on-tone patterns purely through contrasting warp-faced and weft-faced satin weaves** without extra dyes, **damask** crowns your **velveret** textile continuum at position `(11)`!
+Inherited from **Middle English *damaske*** (attested **14th century** for the fabric and **15th century** as a colour/adjective!) via **Medieval Latin *damascus*** and **Italian *damasco*** directly from **Damascus** (Arabic ***Dimashq*** [دمشق]), the ancient Syrian Silk Road metropolis celebrated for trading lustrous patterned silks and watered blades. Forming a **famous pair of Middle Eastern Silk Road city-named luxury textiles** alongside **Baghdad's *baldachin / baldachined*** (plus **Mosul's *muslin*** and **Calicut's *calico***!), **damask** pairs directly with **baldachined**!
 
 ### definitions
-* **Elementary Definition:** (Cloth, History & Art) A **6-letter cloth-and-history word (named after the ancient Silk Road city of *Damascus*!) for a smooth, gleaming silk, linen, or cotton fabric with beautiful patterns—like flowers, leaves, or vines—woven right into the threads so the design shimmers differently when the light hits it from another angle**!
-* **Standard Definition:** (Noun) A rich heavy silk or linen fabric with a pattern woven into it, typically used for table linen and upholstery; a deep pink or rose colour (from the *Damask rose*); (Adjective) made of damask; of a deep pink or rose colour; (Verb) to weave with a figured pattern, or ornament (steel) with wavy markings (*damascening*).
-* **Advanced Definition:** **Textile-structural, Silk-Road-historical, and toponymic-lexical loanword (*damask*, English c. 1380 < Italian *damasco* < Medieval Latin *damascus* < Arabic *Dimashq*, Damascus) denoting a reversible, monochromatic or bichromatic figured weave produced on a drawloom or Jacquard loom by alternating warp-faced satin ground with weft-faced satin figure blocks—causing orthogonal thread orientations to reflect incident light anisotropically so motifs gleam mat against lustrous ground (and invert cleanly on the reverse face), alongside its metallurgical namesake *Damascus steel* and botanical *Damask rose* (*Rosa × damascena*)** (*Jacquard/drawloom weave physics, Silk Road material culture & anisotropic light reflection*).
-* **Lexomasticon Definition:** Crisp ivory Irish linen *damask* table drapery shimmering with woven botanical garlands in morning candlelight beside a nineteenth-century Jacquard punched-card loom harness—crowning your *velveret* textile-craft suite in six Silk Road letters.
+* **Elementary Definition:** (Cloth, History & Words) A **6-letter shiny-reversible-cloth word (from the ancient city of *Damascus*, sister textile word to Baghdad's *baldachined*!)** for a smooth, glossy silk or linen fabric whose woven flower pattern shows up on *both* sides—shiny on a matte background on the front, and matte on a shiny background on the back**!**
+* **Standard Definition:** (Noun) A figured woven fabric with a pattern visible on both sides, typically reversible, made of silk, wool, linen, cotton, or synthetic fibres; (also) Damascus steel; (Adjective) of a greyish-pink colour like that of the damask rose; (Verb) weave or decorate with figured designs.
+* **Advanced Definition:** **Reversible warp-and-weft sateen-contrast textile noun (*damask*, attested 14th c. < Middle English *damaske* < Medieval Latin *damascus* < *Damascus* / Arabic *Dimashq*)** engineered without supplementary floating threads (unlike *brocade*) by alternating warp-faced satin ground against weft-faced sateen figure on drawlooms and Jacquard looms—yielding bidirectional specular light reflection and full two-sided reversibility (*historical textile engineering, Silk Road trade lexicography & toponymic eponyms*).
+* **Lexomasticon Definition:** A nineteenth-century punched-card Jacquard loom sample of ivory linen *damask* table-napery beside a watered *Damascus* steel blade and a pressed *Rosa damascena* bloom—celebrating Silk Road craftsmanship in six letters.
 
 ### usage examples
-* **Historical Usage:** Along the medieval Silk Road, master drawloom weavers in *Damascus* perfected reversible figured silks so prized in Europe that *damask* became the universal name for self-patterned satin weaves.
-* **Commercial Usage:** Heritage linen mills and boutique hotels prize fine flax *damask* tablecloths because tightly woven satin floats resist pilling and grow softer and more lustrous with every laundering.
-* **Academic Usage:** Optical physicists explain *damask*'s shimmering contrast as anisotropic specular reflection: horizontal weft floats catch light differently from vertical warp floats even when dyed the exact same colour.
-* **Lexomasticon Usage:** Completes your `velveret` continuum at position `(11)` between **velveteen** and **brocade and textile**!
+* **Historical Usage:** Introduced to Europe along eleventh-century trade routes through Damascus and recorded in English by the 1300s, *damask* joined Baghdad's *baldachin* as one of the medieval world's most prized luxury fabrics.
+* **Commercial Usage:** Fine dining rooms, heritage hotels, and interior designers use reversible linen and silk *damask* for tablecloths, draperies, and wall coverings whose woven motifs shimmer as light shifts across the room.
+* **Academic Usage:** Textile historians contrast *damask* (a single-layer reversible weave where warp and weft trade places cleanly on both faces) with *brocade* (which adds extra raised threads that float loosely on the back).
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **baldachined**, pairing Baghdad-named **baldachined** with its fellow Silk Road city-named textile (**damask**, from Damascus) at central fulcrum `(7)`!
 
 ### pronunciation
 * **Phonetic:** DAM-uhsk
@@ -24,38 +24,38 @@ Inherited into Middle English (**attested c. 1380** in Geoffrey Chaucer's *Romau
 * **Primary Stress:** First syllable (DAM)
 
 ### lexical family
-* **Root:** Arabic *Dimashq* (دمشق, Damascus) → Medieval Latin *damascus* → Italian *damasco* → Old French *damas* → English *damask* (Chaucer, c. 1380)
-* **Family Group:** [[velveret]], [[loom]], [[fustian]], [[corduroy]], [[velveteen]]
-* **Related Entries:** [[damascene]], [[satin]], [[jacquard]], [[linen]], [[brocade]]
-* **Family Theme:** Reversible satin-weave patterns, Silk Road mastery, and light-catching textiles (*damask*).
+* **Root:** Arabic *Dimashq* (Damascus) → Medieval Latin *damascus* → Middle English *damaske* (14th c.) → *damask* (related: *damascene*, *Damascus steel*, *damask rose*)
+* **Family Group:** [[damascene]], [[Damascus]], [[brocade]], [[baldachined]], [[muslin]]
+* **Related Entries:** [[silk]], [[linen]], [[jacquard]], [[textiles]], [[history]]
+* **Family Theme:** Reversible satin-weave cloth (*damask*), Damascus city eponym, and Silk Road twin to Baghdad's *baldachined* (*damask*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -amask) none in standard English
-* **Near Rhymes:** mask, task, cask, flask
+* **Exact Rhymes:** (in -ask) ask, bask, cask, flask, mask, task
+* **Near Rhymes:** mosque
 
 ### synonyms
-figured silk, figured linen, Jacquard weave, reversible satin, *lampas* (related)
+figured linen/silk, reversible jacquard, *damasco* (Italian), diaper (historical linen weave)
 
 ### antonyms
-plain tabby weave, unfigured calico, rough burlap
+plain weave, calico (plain unfigured cotton), burlap
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** None
+* **Homonyms:** Damask (1. reversible figured fabric; 2. Damascus steel; 3. greyish-pink rose colour; 4. verb: to inlay metal or weave figured patterns)
 
 ### human quality mapping
-* **Associated Traits:** Subtle Depth Revealed When Light Shifts Angle, Reversible Integrity (Front and Back Equally Crafted), Heritage Craftsmanship
-* **Associated Archetypes:** Medieval Drawloom Master in *Damascus* Programming Warp-and-Weft Satin Floats, Joseph Marie Jacquard Automating *Damask* Pattern Cards in Lyon in 1804, Botanical Perfumer Distilling Rosewater From Fragrant *Damask* Roses
+* **Associated Traits:** Appreciating Beauty That Looks Equally Thoughtful & Finished on Both Sides (*Reversible Damask* Weave); Silk Road Cultural Heritage
+* **Associated Archetypes:** Medieval Syrian Master Weaver in Damascus Crafting Reversible Silk *Damask*, Joseph Marie Jacquard Automating *Damask* Pattern Cards in 1804 Lyon
 
 ### search matches
-damask etymology Damascus Dimashq Chaucer drawloom Jacquard satin weave velveret
+damask Damascus steel damask rose Jacquard loom etymology Middle English damaske baldachined
 
 ### word-game metadata
 * **Scrabble Score:** 13 points (D-A-M-A-S-K)
 * **Letter Count:** 6
-* **Unique Letters:** 5 (a, d, k, m, s — with A x2)
-* **Letter Breakdown:** D(1), A(2), M(1), S(1), K(1)
-* **Anagrams:** None (single-word)
+* **Unique Letters:** 5 (a, d, k, m, s)
+* **Letter Breakdown:** A(2), D(1), M(1), S(1), K(1)
+* **Anagrams:** None (6-letter double-A + M + K Silk Road textile noun/adjective/verb)
 
 <details>
 <summary>Morse Code</summary>
@@ -72,38 +72,40 @@ damask etymology Damascus Dimashq Chaucer drawloom Jacquard satin weave velveret
 * **Italian:** damasco
 * **Portuguese:** damasco
 * **Dutch:** damast
-* **Russian:** дамаст (damast) / камка (уст.)
-* **Japanese:** ダマスク織り (damasuku-ori) / 緞子 (donsu)
-* **Mandarin Chinese:** 缎纹织物 (duànwén zhīwù) / 大马士革锦缎
-* **Korean:** 다마스크 직물 (damaseukeu jingmul) / 비단
-* **Arabic:** دمشقي (dimashqī) / قماش الدمسك
-* **Hindi:** दमिश्की कपड़ा (damiśkī kapaṛā) / डमास्क
+* **Russian:** дамаст (damast — камка)
+* **Japanese:** ダマスク織 (damasuku-ori — 緞子 donsu)
+* **Mandarin Chinese:** 锦缎 (jǐnduàn — 大马士革花缎)
+* **Korean:** 다마스크 직물 (damaseukeu jingmul — 비단)
+* **Arabic:** قماش دمشقي (qumāsh Dimashqī — دامسكو)
+* **Hindi:** दमिश्क़ी कपड़ा (Damiśqī kapṛā)
 * **Swedish:** damast
-* **Norwegian:** damast
+* **Norwegian:** damask
 * **Danish:** damask
 * **Polish:** adamaszek
 * **Turkish:** şam kumaşı / damasko
 * **Greek:** δαμασκηνό ύφασμα (damaskinó ýfasma)
-* **Hebrew:** דמשק (damesek — אריג) / דמשקאי
-* **Latin:** pannus damascēnus (Medieval Latin)
+* **Hebrew:** דמשק (damasek — אריג דמשקאי)
+* **Latin:** pannus Damascēnus
 * **Esperanto:** damasko
 </details>
 
 ### lexomasticon continuum
-* (1) [[loom]]
-* (3) [[fustian]]
-* (5) [[corduroy]]
-* (7) [[velveret]]
-* (9) [[velveteen]]
-* (11) **damask**
-* (13) [[brocade]]
-* (15) [[textile]]
+* (1) [[linen]]
+* (2) [[muslin]]
+* (4) [[brocade]]
+* (5) [[ciborium]]
+* (7) **damask**
+* (8) [[baldachined]]
+* (10) [[canopy]]
+* (11) [[textiles]]
+* (13) [[Damascus]]
+* (15) [[history]]
 
 ### discovery value
-13-Point Double-A, K-Bearing Silk-Road Textile Pillar (`Arabic Dimashq` "Damascus", Chaucer c. 1380) — Unpacks **damask** (anisotropic light-catching satin weaves crowning *velveret*), locking **continuum position `(11)`** as Seed 4/4 and completing the `velveret` suite!
+Thirteen-Point Double-A + M + K Silk Road City-Named Reversible Fabric (< *Damascus*, Sister Eponym to Baghdad's *Baldachined*) — Unpacks **damask** (**13 Scrabble points** with **M** and **K**, attested **14th c.**), standing as Continuum Seed **3 of 4** for **baldachined** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed (4/4 for `velveret`)
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** D-Series
 * **Revision State:** Dense Obsidian Unified Format

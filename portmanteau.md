@@ -1,61 +1,73 @@
 ## portmanteau
 
-noun · /pɔːtˈmæn.təʊ/ · 10 letters · Linguistics, Travel & Literature / Hinged Travelling Suitcase & Blended Word · Continuum Seed
+*noun* · /pɔːtˈmæn.təʊ/ · 11 letters · Linguistics / Word-Formation · Continuum Seed
 
 ### etymology
-Borrowed in the mid-16th century from Middle French *portemanteau* ("travelling case, cloak-bag, coat-rack", compounded from French *porter* "to carry", from Latin *portāre* "to carry", root *per-* "to lead, pass over", cognate with *portable*, *transport*, and *airport* + *manteau* "cloak, coat, mantle", from Latin *mantellum* "cloak" — literally **"cloak-carrier"**!). In **1871**, **Lewis Carroll** (*Through the Looking-Glass*) immortalized *portmanteau* as a linguistic term via Humpty Dumpty's explanation of *"slithy"* (*lithe + slimy*): *"You see it's like a portmanteau—there are two meanings packed up into one word!"*—giving English its classic name for **blended words** (such as *smog*, *brunch*, *motel*, *podcast*, and *bit*)!
+
+From French portemanteau ("cloak-carrier, travelling suitcase opening into two equal hinged halves", combining porter, "to carry", from Latin portare + manteau, "cloak, coat", from Latin mantellum). Elevated into linguistics in 1871 by Lewis Carroll in Through the Looking-Glass, where Humpty Dumpty explains to Alice that words like slithy ("lithe" + "slimy") and mimsy ("flimsy" + "miserable") are "portmanteau" words because "there are two meanings packed up into one word."
 
 ### definitions
-* **Elementary Definition:** (Language & Travel) A **word made by blending the sounds and meanings of two other words together** (like *brunch* = *breakfast + lunch*, or *smog* = *smoke + fog*)—named by Lewis Carroll after a **large leather travelling suitcase that opens into two hinged halves**.
-* **Standard Definition:** A large trunk or suitcase, typically made of stiff leather and opening into two equal parts; a word blending the sounds and combining the meanings of two others (for example *motel* or *brunch*).
-* **Advanced Definition:** A dual material-culture and morphological-lexicological noun (*French portemanteau* = "cloak-carrier", Humpty Dumpty's 1871 linguistic coinage), designating **lexical blending** (where non-morphemic splinters of two source lexemes fuse into a single phonological word, distinct from standard compounding).
-* **Lexomasticon Definition:** A brass-clasped Victorian oxblood-leather travelling case opening flat into two twin compartments—naming both classic luggage and blended words in ten charming French letters.
+
+Elementary Definition: A clever blended word made by snapping parts of two words together into one—like "brunch" (breakfast + lunch), "smog" (smoke + fog), or "podcast" (iPod + broadcast).
+Standard Definition: (Linguistics) A word blending the sounds and combining the meanings of two others (for example, motel from motor + hotel, or brunch from breakfast + lunch); historically, a large leather travelling case opening into two equal compartments.
+Advanced Definition: A morphological lexical blend formed by clipping and fusing two source lexemes—often overlapping at a shared phonological pivot—serving as one of modern English's most productive engines of neologism.
+Lexomasticon Definition: Two words packed neatly into one leather suitcase—a linguistic marriage where two separate meanings snap shut inside a single syllable-hinged frame.
 
 ### usage examples
-* **Historical Usage:** Sixteenth-century horsemen strapped a leather *portmanteau* behind the saddle to carry a spare cloak, before Lewis Carroll's *Through the Looking-Glass* (1871) turned it into every linguist's favourite term for blended words.
-* **Commercial Usage:** Brand namers, lexicographers, and writers coin *portmanteaus* (*edutainment*, *fintech*, *staycation*) to pack two concepts into one memorable word.
-* **Academic Usage:** Morphologists distinguish true **portmanteau** blends (*smoke + fog → smog*) from ordinary compound words (*blow + hole → blowhole*) because a portmanteau overlaps or clips its source words.
-* **Lexomasticon Usage:** Within the continuum of craft and measurement, portmanteau pairs delightfully with **finesse** and **adimpleate** ("packed full into one vessel")!
+
+Historical Usage: In 1871, Lewis Carroll gave linguistics one of its most enduring metaphors when Humpty Dumpty compared blended neologisms to a two-sided travelling portmanteau.
+Commercial Usage: Brand-naming strategists and technology companies rely heavily on portmanteau coinages—such as Pinterest, Netflix, and Groupon—to fuse utility and memorability into a single name.
+Academic Usage: Morphologists study portmanteau blends alongside acronyms and compounds to map how speakers exploit phonological overlap for expressive economy.
+Lexomasticon Usage: Anchoring position 8 on its lexicographical-artefact continuum, portmanteau bridges experimental nonce-words and mainstream neologisms.
 
 ### pronunciation
-* **Phonetic:** port-MAN-toh
-* **IPA:** /pɔːtˈmæn.təʊ/
-* **Syllables:** port-man-teau (3 syllables)
-* **Primary Stress:** Second syllable (MAN)
+
+Phonetic: port-MAN-toh
+IPA: /pɔːtˈmæn.təʊ/
+Syllables: port-man-teau (3 syllables)
+Primary Stress: Second syllable (MAN), secondary on first (PORT)
 
 ### lexical family
-* **Root:** Latin *portāre* (to carry) → French *porter* + Latin *mantellum* (cloak) → French *manteau* → Middle French *portemanteau* [linguistic sense coined by Lewis Carroll, 1871]
-* **Family Group:** [[portmanteaus]], [[portmanteaux]], [[portable]], [[mantle]], [[lexical-blend]]
-* **Related Entries:** [[finesse]], [[adimpleate]], [[balcony]], [[penny-farthing]], [[noscible]]
-* **Family Theme:** Hinged two-part travelling suitcase; word blending two words into one (*French portemanteau* = "cloak-carrier").
+
+Root: French porter (to carry) + manteau (cloak)
+Family Group: [[portmanteaus]], [[portmanteaux]], [[portmanteau-word]]
+Related Entries: [[neologism]], [[blend]], [[coinage]], [[etymology]], [[hapax-legomenon]], [[lexicography]]
+Family Theme: Lexical blending, two meanings packed into one word, and playful word-craft.
 
 ### rhyming words
-* **Exact Rhymes:** (near) canto, Esperanto, pimento, memento, Sacramento
-* **Near Rhymes:** alto, cello, plateau, chateau, gateau
+
+Exact Rhymes: none (exact 3-syllable French loanword)
+Near Rhymes: canto, plateau, chateau, manifesto
 
 ### synonyms
-blend word, lexical blend, hybrid word, fusion word; (luggage) Gladstone bag, valise, travelling trunk, suitcase
+
+lexical-blend, blend-word, frankenword (colloquial), hybrid-coinage
 
 ### antonyms
-unblended root word, simplex lexeme, atomic morpheme
+
+root-word, monomorphemic-lexeme, unblended-compound
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** portmanteau (attributive noun/adjective: combining multiple elements, e.g., *a portmanteau film*)
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Inventive Fusion, Dual-Compartment Synthesis, Carrollian Wordplay, Compact Efficiency
-* **Associated Archetypes:** Lewis Carroll's Humpty Dumpty, The Victorian Railway Traveller, The Lexical Morphologist
+
+Associated Traits: Cleverness, Playfulness, Economy, Synthesis, Wit
+Associated Archetypes: The Word-Weaver, The Inventor, The Storyteller
 
 ### search matches
-portmanteau, word blending sounds meanings two others Lewis Carroll etymology
+
+portmanteau Lewis Carroll Humpty Dumpty 1871, portmanteau words examples brunch smog motel, French porter manteau suitcase etymology, lexical blend morphology
 
 ### word-game metadata
-* **Scrabble Score:** 14 points
-* **Letter Count:** 10
-* **Unique Letters:** 9 (a, e, m, n, o, p, r, t, u)
-* **Letter Breakdown:** T(2), P(1), O(1), R(1), M(1), A(1), N(1), E(1), U(1)
-* **Anagrams:** None (exact 10-letter)
+
+Scrabble Score: 15 points (letters only: P-O-R-T-M-A-N-T-E-A-U)
+Letter Count: 11
+Unique Letters: 9 (a, e, m, n, o, p, r, t, u)
+Letter Breakdown: P(1), O(1), R(1), T(2), M(1), A(2), N(1), E(1), U(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ portmanteau, word blending sounds meanings two others Lewis Carroll etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** palabra valija (acrónimo) / maleta de dos hojas (portmanteau)
-* **French:** mot-valise / portemanteau (bagage)
-* **German:** Kofferwort / Schachtelwort / Mantelsack
-* **Italian:** parola macedonia / valigia a due scomparti
-* **Portuguese:** palavra-valise / mala de viagem
-* **Dutch:** kofferwoord / mantelzak
-* **Russian:** слово-слиток / чемодан-саквояж (портманто) (slovo-slitok)
-* **Japanese:** かばん語（混成語）・旅行用大型かばん（ポートマントー） (kabango / pōtomantō)
-* **Mandarin Chinese:** 混成词（行李箱词）/ 双开旅行皮箱 (hùnchéngcí)
-* **Korean:** 혼성어（가방 단어）/ 여행용 큰 가방 (honseongeo)
-* **Arabic:** كلمة منحوتة（حقيبة لفظية）/ حقيبة سفر مزدوجة (kalimah manḥūtah)
-* **Hindi:** संकर शब्द / दो भागों वाला चमड़े का बक्सा (saṃkara śabda)
-* **Swedish:** teleskopord / kappsäck
-* **Norwegian:** teleskopord / håndkoffert
-* **Danish:** teleskopord / vadsæk
-* **Polish:** kontaminacja (słowo-walizka) / kufer podróżny
-* **Turkish:** birleşik karma sözcük / çift bölmeli bavul
-* **Greek:** συμφυρμός (λέξη-βαλίτσα) / ταξιδιωτικός σάκος (symfyrmós)
-* **Hebrew:** הלחם בסיסים (מילת-מזוודה) / מזוודת עור כפולה (helḥem bsisim)
-* **Latin:** verbum compositum / mantica viatoria
-* **Esperanto:** valizvorto / kunfandvorto / vojaĝkofro
+* **Spanish:** palabra valija / acrónimo (palabra formada al fusionar fragmentos y significados de dos vocablos)
+* **French:** mot-valise (mot formé par la fusion de deux mots existants qui en combine les sens)
+* **German:** Kofferwort / Portmanteauwort (aus zwei Wörtern verschmolzene Wortneubildung)
+* **Italian:** parola macedonia / parola valigia (parola nata dalla fusione di due termini diversi)
+* **Portuguese:** palavra-valise (palavra formada pela fusão sonora e semântica de outras duas)
+* **Dutch:** kofferwoord / porte-manteauwoord (samenvoeging van delen van twee woorden tot één nieuw woord)
+* **Russian:** слово-слиток / портманто (слово, образованное слиянием частей двух разных слов) (slovo-slitok / portmanto)
+* **Japanese:** かばん語／混成語（二つの語の音と意味を組み合わせて作られた新語） (kabango / konseigo)
+* **Mandarin Chinese:** 混成词 / 拼缀词（将两个词的音与义融合而成的合成新词） (hùnchéngcí)
+* **Korean:** 혼성어（두 단어의 소리와 뜻을 합쳐 만든 새로운 낱말） (honseongeo)
+* **Arabic:** كلمة منحوتة / كلمة حقيبة (لفظة مركبة من دمج مقطعين ومعنيين من كلمتين مختلفتين) (kalima manḥūta)
+* **Hindi:** संकर शब्द / पोर्टमैंटो (दो शब्दों के अंशों और अर्थों को मिलाकर बनाया गया नया शब्द) (saṅkara śabda)
+* **Swedish:** teleskopord / portmanteauord (ord bildat genom sammansmältning av två ord)
+* **Norwegian:** teleskopord / portmanteauord (ord dannet ved sammensmelting av to ord)
+* **Danish:** teleskopord / portmanteauord (ord dannet ved sammensmeltning af to ord)
+* **Polish:** kontaminacja leksykalna / zrostek (wyraz powstały ze stopienia części dwóch innych słów)
+* **Turkish:** karma sözcük / birleşik kırpma (iki sözcüğün ses ve anlamlarının kaynaştırılmasıyla türetilen sözcük)
+* **Greek:** συμφυρμός / σύνθετη λέξη-βαλίτσα (symfyrmós)
+* **Hebrew:** הלחם בסיסים (מילה שנוצרה ממיזוג צלילי ומשמעותי של שתי מילים) (helkhem bsisim)
+* **Latin:** verbum conflatum / vocabulorum mixtura
+* **Esperanto:** valizvorto / kunfandita vorto (vorto kreita per kunfando de du vortoj)
 </details>
 
 ### lexomasticon continuum
-(1) [[atomic-unblended-simplex-morpheme]]
-(2) [[two-distinct-unpacked-words]]
-(4) [[hyphenated-compound-phrase]]
-(5) [[victorian-leather-travelling-trunk]]
-(7) **portmanteau**
-(8) [[lewis-carroll-humpty-dumpty-slithy]]
-(10) [[everyday-smog-brunch-motel-blends]]
-(11) [[poetic-joycean-finnegans-wake-coinages]]
-(13) [[architectural-portmanteau-anthology-film]]
-(15) [[infinite-combinatorial-lexicon]]
+
+* (1) [[morpheme]]
+* (2) [[clipping]]
+* (4) portmanteau
+* (5) [[neologism]]
+* (6) [[coinage]]
+* (8) [[dord]]
+* (7) [[hapax-legomenon]]
+* (8) [[etymology]]
+* (9) [[lexicography]]
+* (15) [[canon]]
 
 ### discovery value
-High Linguistic & Literary Precision — Celebrates **Lewis Carroll's 1871 *Through the Looking-Glass* coinage** (*"two meanings packed up into one word"*), traces French *portemanteau* back to *"cloak-carrier"*, and distinguishes true blends from compound words!
+
+Humpty Dumpty's Linguistic Suitcase — Coined as a literary metaphor in 1871 by Lewis Carroll, portmanteau explains the exact mechanism behind thousands of modern English neologisms.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** P-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: P-Series (Continuum Expansion: Neologism)
+Revision State: Dense Obsidian Unified Format

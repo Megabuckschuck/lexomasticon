@@ -1,61 +1,61 @@
 ## gourmet
 
-noun & adjective · /ˈɡʊə.meɪ/ · 7 letters · Gastronomy & Sensory Discernment / Connoisseur of Fine Food and Drink · Continuum Seed
+noun & adjective (culinary arts, sensory connoisseurship & French) · /ˈɡɔː.meɪ/ · 7 letters · Culinary Arts, Palate Refinement & Old/Modern French / A Connoisseur of Good Food; A Person with a Discriminating Palate; Of High Culinary Quality · Continuum Seed
 
 ### etymology
-Borrowed from French *gourmet*, originally Old French *gromet* or *groumet* ("wine merchant's assistant, cellar-boy, valet," also "groom"), of uncertain Germanic or Frankish origin (possibly linked to *grom*, "boy, servant"). Over centuries in France, the cellar lad trained to taste and judge vintages evolved into a respected connoisseur of fine wines and haute cuisine—shifting the word's social register from humble servant to refined epicure.
+Borrowed in the **1820s** from French **gourmet** = **"connoisseur of wine and fine food"** (evolved from Old French **gromet** = **"boy, manservant, vintner's assistant, wine-taster"**, of uncertain, likely Germanic or Gaulish origin—possibly related to English *groom* = "attendant"!). Over centuries in France, the vintner's apprentice whose job was to sample and judge casks of wine rose from humble cellar-hand to **gourmet**—someone possessing a trained, appreciative palate capable of discerning subtle craftsmanship, freshness, and **terroir** without pompous excess!
 
 ### definitions
-* **Elementary Definition:** A person who knows a lot about good food and drink and enjoys eating fine meals; also used to describe high-quality, specially prepared food.
-* **Standard Definition:** A connoisseur of good food and drink; as an adjective, relating to or involving high-quality, carefully crafted culinary ingredients and dishes.
-* **Advanced Definition:** An individual possessing cultivated gustatory and olfactory discrimination capable of evaluating provenance, culinary technique, flavour balance, and vintage nuance—distinct from a *gourmand*, who privileges abundance of appetite over refined discernment.
-* **Lexomasticon Definition:** The educated palate—where taste ceases to be passive consumption and becomes critical, appreciative literacy in flavour and craft.
+* **Elementary Definition:** (Food, Taste & Words) A **tasty 7-letter French word (from Old French *gromet* "wine-taster's helper") naming someone who truly appreciates delicious, carefully prepared food—or describing a meal made with top-quality, fresh ingredients and special care**!
+* **Standard Definition:** (Noun) A connoisseur of good food; a person with a discerning palate. (Adjective) Of a kind or standard suitable for a gourmet; involving high-quality or exotic ingredients and skilled preparation.
+* **Advanced Definition:** **Discerning culinary connoisseur possessing educated sensory acuity for flavour balance, ingredient provenance (*terroir*), and technical execution; attributively, artisanal food prepared to exacting gastronomic standards** (*gastronomy, sensory evaluation & French lexicology, attested 1820*).
+* **Lexomasticon Definition:** A small tasting spoon beside flaky sea-salt crystals, wild chanterelles, and an open copy of *Le Guide Culinaire*—celebrating discerning sensory appreciation in seven French-rooted letters.
 
 ### usage examples
-* **Historical Usage:** In eighteenth-century Paris, the distinction between the discriminating *gourmet* and the gluttonous *gourmand* became a staple topic of French salon essays.
-* **Commercial Usage:** Specialty grocers label small-batch single-estate olive oils and aged cheeses as gourmet provisions to signal artisanal provenance.
-* **Academic Usage:** Sensory scientists test trained gourmets alongside mass consumers to map how vocabulary and experience sharpen retronasal aroma detection.
-* **Lexomasticon Usage:** Within the culinary continuum, **gourmet** represents the discerning practitioner who elevates **gastronomy** through educated taste.
+* **Historical Usage:** In nineteenth-century Paris, culinary writers distinguished the *gourmet* (a thoughtful judge of flavour and quality) from the *gourmand* (one driven merely by hearty appetite).
+* **Commercial Usage:** Artisan cheesemakers, specialty coffee roasters, and farm-to-table grocers use *gourmet* to signal small-batch craftsmanship and traceable ingredient quality.
+* **Academic Usage:** Sensory food scientists study how trained *gourmets* combine retronasal olfaction, trigeminal texture cues, and memory to identify subtle regional flavour variations.
+* **Lexomasticon Usage:** Within the continuum of your culinary and sensory suite, gourmet sits at central fulcrum `(7)` between **terroir and palate** and **connoisseur and gastronomy**!
 
 ### pronunciation
-* **Phonetic:** GOOR-may
-* **IPA:** /ˈɡʊə.meɪ/
+* **Phonetic:** GOR-may
+* **IPA:** /ˈɡɔː.meɪ/
 * **Syllables:** gour-met (2 syllables)
-* **Primary Stress:** First syllable (GOOR)
+* **Primary Stress:** First syllable (GOR)
 
 ### lexical family
-* **Root:** French *gourmet* (wine taster, connoisseur) + Old French *gromet* (wine merchant's assistant)
-* **Family Group:** [[gourmand]], [[gourmandise]], [[connoisseur]], [[epicure]], [[sommelier]]
-* **Related Entries:** [[gastronomy]], [[satiety]], [[terroir]], [[discernment]], [[artisanal]]
-* **Family Theme:** Cultivated palate, artisanal provenance, and gustatory connoisseurship (*gourmet*).
+* **Root:** Old French *gromet* (vintner's assistant, wine-taster; cf. *groom*) → Modern French *gourmet* (connoisseur of food/wine) → English (1820)
+* **Family Group:** [[gourmand]], [[gastronomy]], [[connoisseur]], [[epicure]], [[palate]]
+* **Related Entries:** [[terroir]], [[cuisine]], [[culinary]], [[savour]], [[delicacy]]
+* **Family Theme:** Educated sensory discernment and appreciation for honest, expertly crafted food (*gourmet*).
 
 ### rhyming words
-* **Exact Rhymes:** ballet, beret, bouquet, buffet, cabaret, café, chalet, crochet, duvet, fillet, ricochet, valet
-* **Near Rhymes:** survey, portray, display, relay
+* **Exact Rhymes:** (in -ay) bay, day, say, way, ballet, bouquet, cabaret, sorbet
+* **Near Rhymes:**format, doormat
 
 ### synonyms
-connoisseur, epicure, gastronomist, bon vivant, foodie, epicurean, artisanal, fine-dining
+epicure, connoisseur, gastronome, bon vivant, food-lover, discerning (adjective)
 
 ### antonyms
-glutton, philistine, ascetic, fast-food, mass-produced, unrefined
+philistine, undiscriminating eater, fast-food (attributive contrast)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Gustatory Discernment, Aesthetic Appreciation, Patience for Craft, Sensory Literacy
-* **Associated Archetypes:** The Sommelier, The Artisanal Chef, The Discerning Epicure
+* **Associated Traits:** Discerning Palate Acuity, Honest Craft Appreciation, Retronasal Aroma Mindfulness, Anti-Pretension Table Joy
+* **Associated Archetypes:** Nineteenth-Century French Cellar-Taster Evolving into Master *Gourmet*, Farm-to-Table Artisan Baker Crafting Naturally Leavened Bread, Sensory Panelist Evaluating Single-Origin Olive Oils
 
 ### search matches
-gourmet vs gourmand difference, gourmet etymology Old French gromet, gourmet sensory discernment
+gourmet, Old French gromet wine taster gourmand difference gastronomy terroir etymology
 
 ### word-game metadata
 * **Scrabble Score:** 10 points (G-O-U-R-M-E-T)
 * **Letter Count:** 7
-* **Unique Letters:** 7 (e, g, m, o, r, t, u)
+* **Unique Letters:** 7 (e, g, m, o, r, t, u) — *100% isogram!*
 * **Letter Breakdown:** G(1), O(1), U(1), R(1), M(1), E(1), T(1)
-* **Anagrams:** None (exact 7-letter)
+* **Anagrams:** None (7-letter 100% isogram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ gourmet vs gourmand difference, gourmet etymology Old French gromet, gourmet sen
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** gourmet, gastrónomo
+* **Spanish:** gourmet / gastrónomo
 * **French:** gourmet
-* **German:** Feinschmecker, Gourmet
-* **Italian:** buongustaio, gourmet
-* **Portuguese:** gourmet, gastrônomo
-* **Dutch:** fijnproever, gourmet
-* **Russian:** гурман, знаток еды (gurman, znatok yedy)
-* **Japanese:** グルメ、美食家 (gurume, bishokuka)
-* **Mandarin Chinese:** 美食家 (měishíjiā)
-* **Korean:** 미식가 (misikga)
-* **Arabic:** ذوّاقة الطعام (dhawwāqat al-ṭaʿām)
-* **Hindi:** पारखी, उत्तम भोजन प्रेमी (pārkhī, uttam bhojan premī)
-* **Swedish:** finsmakare, gourmet
-* **Norwegian:** kjenner, gourmet
-* **Danish:** feinschmecker, gourmet
-* **Polish:** smakosz, gourmet
-* **Turkish:** gurme, yemek uzmanı
-* **Greek:** καλοφαγάς, γκουρμέ (kalofagás, gkourmé)
-* **Hebrew:** אנין טעם, גורמה (anin ta'am, gurmeh)
-* **Latin:** cupediarum arbiter, ganeo elegans
-* **Esperanto:** bongustulo
+* **German:** Gourmet / Feinschmecker
+* **Italian:** gourmet / buongustaio
+* **Portuguese:** gourmet / gastrônomo
+* **Dutch:** fijnproever / gourmet
+* **Russian:** гурман (gurman) / знаток еды
+* **Japanese:** グルメ (gurume) / 美食家 (bishokuka)
+* **Mandarin Chinese:** 美食家 (měishíjiā) / 精品美食的 (jīngpǐn měishí de)
+* **Korean:** 미식가 (misikga) / 구르메 (gureume)
+* **Arabic:** ذوّاق الطعام (dhawwāq al-ṭaʿām)
+* **Hindi:** पाक-रसिक (pāk-rasik) / उत्तम भोजन प्रेमी
+* **Swedish:** gourmet / finsmakare
+* **Norwegian:** gourmet / finsmaker
+* **Danish:** gourmet / feinschmecker
+* **Polish:** smakosz / gourmet
+* **Turkish:** gurme
+* **Greek:** καλοφαγάς (kalofagás) / γκουρμέ (gkourmé)
+* **Hebrew:** גורמה (gurme) / אנין טעם (anin ta'am)
+* **Latin:** cupedinarius / epulo elegans
+* **Esperanto:** frandemulo / gastronomo
 </details>
 
 ### lexomasticon continuum
-(1) [[indiscriminate-glutton]]
-(2) [[casual-eater]]
-(4) [[appreciative-diner]]
-(5) [[foodie]]
-(7) **gourmet**
-(8) [[gastronome]]
-(10) [[sommelier]]
-(11) [[maitre-cuisinier]]
-(13) [[culinary-virtuoso]]
-(15) [[arbiter-of-taste]]
+* (1) [[ingredient]]
+* (2) [[provenance]]
+* (4) [[terroir]]
+* (5) [[palate]]
+* (7) **gourmet**
+* (8) [[gastronomy]]
+* (10) [[connoisseur]]
+* (11) [[epicure]]
+* (13) [[cuisine]]
+* (15) [[hospitality]]
 
 ### discovery value
-High Semantic & Cultural Nuance — Preserves the vital classical distinction between quality-focused connoisseurship (*gourmet*) and quantity-focused appetite (*gourmand*).
+High Cultural, Sensory & Etymological Precision — Unpacks **gourmet** (a 7-letter **100% isogram** from Old French *gromet* "vintner's taster"), clarifying the classic distinction between *gourmet* and *gourmand* and completing your *terroir*/*gastronomy* culinary triad, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: G-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** G-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## revelation
 
-noun · /ˌrev.əˈleɪ.ʃən/ · 10 letters · Epistemology, Theology & Discovery / Unveiling of Previously Hidden Truth or Insight · Continuum Seed
+*noun* · (epistemology, theology, literature, Latin *revēlātiō* & unveiling) · /ˌrɛv.əˈleɪ.ʃən/ · 10 letters · Epistemology, Theology & Literature / The Sudden, Dramatic Unveiling or Disclosure of Something Previously Hidden or Unknown — or Divine Truth Disclosed to Humankind · Continuum Seed (4/4 for `velation`)
 
 ### etymology
-Entered Middle English via Old French *revelacion* from Late Latin *revēlātiō* (genitive *revēlātiōnis*, "an uncovering, unveiling, disclosure"), derived from Latin *revēlāre* ("to unveil, uncover, lay bare, disclose"), formed from *re-* ("back, opposite of") + *vēlāre* ("to cover, veil," from *vēlum*, "veil, curtain, sail," tracing to Proto-Indo-European *\*weǵ-* "to weave"—cognate with *veil*, *reveal*, and *velum*). Literally "drawing back the curtain," *revelation* spans sudden scientific eureka moments, investigative journalism disclosures, and sacred apocalyptic unveiling (*Apokálypsis*).
+Inherited into Middle English (**attested c. 1340** in Richard Rolle's *Psalter* and **c. 1386** in Geoffrey Chaucer) via **Old French *revelacion*** from **Late Latin *revēlātiō*, genitive *revēlātiōnis*** = **"an unveiling, uncovering, disclosure"** (noun of action from **Latin *revēlāre*** = *"to unveil, uncover, lay bare"*, formed from reversive prefix ***re-*** = *"back, un-"* + **Latin *vēlāre*** = *"to veil, cover"*, from **Latin *vēlum*** = *"veil, curtain"*, **Proto-Indo-European *weg-*** = *"to weave"*, exact root sibling of **velation**, **veil**, **velum**, **velamen**, and **reveal**!). Completing your **velation** continuum at position `(15)`, **revelation** is literally **pulling back the curtain (*re-vēlātiō*) that *velation* drew closed**!
 
 ### definitions
-* **Elementary Definition:** A surprising and previously unknown fact that is suddenly made clear, or the act of uncovering a hidden secret.
-* **Standard Definition:** A surprising and previously unknown fact, especially one that is made known in a dramatic way; or the divine or supernatural disclosure to humans of something relating to human existence or the world.
-* **Advanced Definition:** Sudden cognitive, empirical, or hermeneutic unveiling whereby occluded structure becomes transparently intelligible—manifesting in cognitive psychology as Gestalt "aha!" restructuring, in law and journalism as decisive evidentiary disclosure, and in theology as *apokálypsis* (unveiling of transcendent truth).
-* **Lexomasticon Definition:** A heavy velvet curtain drawn suddenly aside at dawn—flooding a previously dark room with instant, unmistakable clarity.
+* **Elementary Definition:** (Discovery, Stories & Words) A **10-letter discovery-and-truth word (from Latin *revelare* "to pull back the veil", the exact partner-opposite of *velation*) for a surprising, eye-opening truth or secret suddenly uncovered—like the big plot twist at the end of a mystery story or a sudden scientific breakthrough**!
+* **Standard Definition:** (Noun) A surprising and previously unknown fact that has been disclosed to others; the making known of something that was previously secret or unknown; (Theology) the divine or supernatural disclosure to humans of something relating to human existence or the world.
+* **Advanced Definition:** **Epistemological, theological, and narratological noun (*revelation*, English c. 1340 < Old French *revelacion* < Late Latin *revēlātiō* "an unveiling" < *revēlāre* "to draw back the veil" < *re-* + *vēlāre* < PIE *weg-*) denoting sudden, transformative epistemic disclosure—manifesting across (1) religious epistemology (*special* vs. *general revelation*, rendering Greek *apokálypsis*), (2) classical narratology (*anagnōrisis* / recognition scenes where concealed identity is unveiled), and (3) scientific and personal heuristics (*aha!* insight), completing the dialectic initiated by *velation* at position `(7)`** (*theology, narratology & epistemology*).
+* **Lexomasticon Definition:** Heavy velvet stage curtains parting smoothly under warm theatre spotlights to reveal an intricate brass celestial orrery—completing your *velation*-to-*revelation* dialectic in ten PIE *weg-* letters.
 
 ### usage examples
-* **Historical Usage:** Archimedes's bathhouse insight into buoyant displacement—celebrated in the cry *Eureka!* ("I have found it!")—remains the archetype of sudden scientific revelation.
-* **Commercial Usage:** Investigative forensic audits occasionally uncover balance-sheet revelations that compel immediate corporate restatements.
-* **Academic Usage:** Gestalt psychologists study sudden perceptual and problem-solving revelations where reorganising mental representation dissolves an impasse instantaneously.
-* **Lexomasticon Usage:** Within the epistemic continuum, **revelation** crowns **inquiry**, **observation**, and **reflection** with sudden **phenomenon**-level clarity, dispelling **secrecy**.
+* **Historical Usage:** Fourteenth-century translators rendered Greek *apokálypsis* ("uncovering") into Latin *revelatio* and Middle English *revelation*, preserving the vivid metaphor of drawing back a curtain.
+* **Commercial Usage:** Investigative journalists, wine critics, and technology reviewers describe an unexpectedly brilliant debut or uncovered archive as a genuine *revelation*.
+* **Academic Usage:** Literary scholars link *revelation* to Aristotle's *anagnorisis*—the pivotal moment in tragedy or mystery when ignorance gives way to sudden recognition.
+* **Lexomasticon Usage:** Completes your `velation` continuum at position `(15)` beyond **esoteric, mystery, and disclosure**!
 
 ### pronunciation
 * **Phonetic:** rev-uh-LAY-shuhn
-* **IPA:** /ˌrev.əˈleɪ.ʃən/
+* **IPA:** /ˌrɛv.əˈleɪ.ʃən/ (Australian / British)
 * **Syllables:** rev-e-la-tion (4 syllables)
 * **Primary Stress:** Third syllable (LAY)
 
 ### lexical family
-* **Root:** Latin *re-* (un-, back) + *vēlum* (veil, curtain) + *revēlāre* (to unveil) + PIE *\*weǵ-* (to weave)
-* **Family Group:** [[reveal]], [[revealing]], [[revelatory]], [[veil]], [[unveil]], [[apocalypse]]
-* **Related Entries:** [[secrecy]], [[phenomenon]], [[intuition]], [[reflection]], [[inquiry]]
-* **Family Theme:** Drawing back the veil, sudden Gestalt insight, and dramatic disclosure (*revelation*).
+* **Root:** PIE *weg-* (to weave) → Latin *vēlum* (veil) → *vēlāre* → *revēlāre* (to unveil) → Late Latin *revēlātiō* → English *revelation* (c. 1340)
+* **Family Group:** [[velation]], [[veil]], [[shroud]], [[concealment]], [[esoteric]]
+* **Related Entries:** [[reveal]], [[disclosure]], [[epiphany]], [[apocalypse]], [[anagnorisis]]
+* **Family Theme:** Unveiling, transformative discovery, and the dialectic of *velation* and *revelation* (*revelation*).
 
 ### rhyming words
-* **Exact Rhymes:** elevation, salvation, starvation
-* **Near Rhymes:** nation, station, creation, relation, foundation, education
+* **Exact Rhymes:** (in -ation) creation, elation, elevation, relation, salvation, station, translation, velation
+* **Near Rhymes:** patience, nation, vacation
 
 ### synonyms
-disclosure, unveiling, discovery, epiphany, insight, manifestation, exposé, illumination, enlightenment, breakthrough
+disclosure, unveiling, epiphany, discovery, divulgence, manifestation, eye-opener, apocalypse (etymological)
 
 ### antonyms
-concealment, secrecy, veil, suppression, obscurity, mystery, hiding, cover-up
+velation, concealment, veiling, suppression, secrecy, cover-up, obfuscation
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Unveiling Clarity, Gestalt Insight, Truthful Disclosure, Perceptual Awakening
-* **Associated Archetypes:** Archimedes (*Eureka!*), The Investigative Chronicler, The Apocalyptic Seer
+* **Associated Traits:** Intellectual Wonder, Openness to Transformative Truth, Courage to Uncover What Was Hidden
+* **Associated Archetypes:** Investigative Historian Pulling Back Centuries of Archival Dust on a Lost Manuscript, Scientist Experiencing a Sudden *Anagnorisis* Breakthrough at the Chalkboard, Dramatist Crafting a Climactic Scene of *Revelation*
 
 ### search matches
-revelation etymology Latin revelare unveil, Gestalt aha insight revelation psychology, apocalypse Greek unveiling
+revelation etymology Late Latin revelatio revelare velum apocalypse Chaucer velation
 
 ### word-game metadata
 * **Scrabble Score:** 13 points (R-E-V-E-L-A-T-I-O-N)
 * **Letter Count:** 10
-* **Unique Letters:** 9 (a, e, i, l, n, o, r, t, v)
-* **Letter Breakdown:** E(2), R(1), V(1), L(1), A(1), T(1), I(1), O(1), N(1)
-* **Anagrams:** None (exact 10-letter)
+* **Unique Letters:** 9 (a, e, i, l, n, o, r, t, v — with E x2)
+* **Letter Breakdown:** R(1), E(2), V(1), L(1), A(1), T(1), I(1), O(1), N(1)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,42 @@ revelation etymology Latin revelare unveil, Gestalt aha insight revelation psych
 
 * **Spanish:** revelación
 * **French:** révélation
-* **German:** Offenbarung, Enthüllung, Erkenntnis
+* **German:** Offenbarung / Enthüllung
 * **Italian:** rivelazione
 * **Portuguese:** revelação
-* **Dutch:** openbaring, onthulling
-* **Russian:** откровение, раскрытие (otkroveniye, raskrytiye)
-* **Japanese:** 啓示、暴露、発覚 (keiji, bakuro, hakkaku)
-* **Mandarin Chinese:** 揭示、启示、真相大白 (jiēshì, qǐshì, zhēnxiàng dàbái)
-* **Korean:** 계시, 폭로, 깨달음 (gyesi, pongno, kkaedareum)
-* **Arabic:** كشف، وحي، إماطة اللثام (kashf, waḥy, imāṭat al-lithām)
-* **Hindi:** रहस्योद्घाटन, प्रकटीकरण (rahasyodghāṭan, prakaṭīkaraṇ)
-* **Swedish:** uppenbarelse, avslöjande
-* **Norwegian:** åpenbaring, avsløring
-* **Danish:** åbenbaring, afsløring
-* **Polish:** objawienie, odkrycie, rewelacja
-* **Turkish:** vahiy, ifşa, keşif
+* **Dutch:** openbaring / onthulling
+* **Russian:** откровение (otkroveniye) / разоблачение
+* **Japanese:** 啓示 (keiji) / 新発見 (shinhakken)
+* **Mandarin Chinese:** 启示 (qǐshì) / 揭露 (jiēlù)
+* **Korean:** 계시 (gyesi) / 폭로 (pongno)
+* **Arabic:** وحي (waḥy) / كشف (kashf)
+* **Hindi:** रहस्योद्घाटन (rahasyodghāṭana) / प्रकटीकरण
+* **Swedish:** uppenbarelse / avslöjande
+* **Norwegian:** åpenbaring / avsløring
+* **Danish:** åbenbaring / afsløring
+* **Polish:** objawienie / odkrycie
+* **Turkish:** vahiy / ifşa / keşif
 * **Greek:** αποκάλυψη (apokálypsi)
-* **Hebrew:** התגלות, חשיפה (hitgalut, chasifah)
-* **Latin:** revelatio, patefactio
-* **Esperanto:** malkaŝo, revelacio
+* **Hebrew:** התגלות (hitgalut) / גילוי
+* **Latin:** revēlātiō
+* **Esperanto:** revelacio / malkaŝo
 </details>
 
 ### lexomasticon continuum
-(1) [[hermetic-concealment]]
-(2) [[jealously-guarded-secrecy]]
-(4) [[veiled-hint]]
-(5) [[gradual-clue-gathering]]
-(7) **revelation**
-(8) [[dramatic-public-disclosure]]
-(10) [[archimedean-eureka-insight]]
-(11) [[gestalt-paradigm-illumination]]
-(13) [[noetic-epiphany]]
-(15) [[unveiled-apokalypsis-truth]]
+* (1) [[veil]]
+* (3) [[shroud]]
+* (5) [[concealment]]
+* (7) [[velation]]
+* (9) [[esoteric]]
+* (11) [[mystery]]
+* (13) [[disclosure]]
+* (15) **revelation**
 
 ### discovery value
-High Literary & Epistemic Drama — Restores the vivid physical gesture (*drawing back a woven veil*, *re-vēlāre*) behind sudden human discovery.
+13-Point Near-Isogram Unveiling Pillar (`Late Latin revēlātiō`, `9 unique letters out of 10`, c. 1340) — Unpacks **revelation** (the exact reversive partner of *velation*), locking **continuum position `(15)`** as Seed 4/4 and completing the `velation` suite!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: R–S Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed (4/4 for `velation`)
+* **Corpus Location:** R-Series
+* **Revision State:** Dense Obsidian Unified Format

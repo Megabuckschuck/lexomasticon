@@ -1,61 +1,73 @@
 ## anthology
 
-noun · /ænˈθɒl.ə.dʒi/ · 9 letters · Literature, Publishing & Botany / Published Collection of Poems or Other Pieces of Writing; Bouquet of Selected Works · Continuum Seed
+*noun* · /ænˈθɒl.ə.dʒi/ · 9 letters · Literary / Core · Continuum Seed
 
 ### etymology
-Entered English in the mid-seventeenth century (around 1640) via Medieval Latin *anthologia* from Ancient Greek *anthología* ("a flower-gathering, collection of small poems, garland"), derived from *anthológos* ("flower-gathering"), formed from *ánthos* ("flower, blossom," tracing to Proto-Indo-European *\*h₂endʰ-* "to sprout, bloom"—cognate with *anther*, *chrysanthemum*, and *polyanthus*) + *légein* ("to gather, pick, collect, speak," tracing to PIE *\*leǵ-* "to collect, speak"—cognate with *logic*, *legend*, and *lexicon*). Inspired by **Meleager of Gadara's** first-century BCE *Stephanos* ("Garland"), which wove each poet's verses into a symbolic flower, *anthology* reminds us that curating great writing is the literary art of arranging a timeless bouquet.
+
+Entered English in the mid-17th century via Medieval Latin anthologia from Greek anthologia ("a gathering of flowers; a collection of short poems or epigrams", composed of anthos "flower, blossom", from Proto-Indo-European *andh-, "to sprout, bloom", + logia, "collecting, gathering", from legein, "to gather, choose, speak", from Proto-Indo-European *leg-, "to gather, read"—sharing its exact root with Lexomasticon!). Anchors position 5 directly beside its Latin twin florilegium.
 
 ### definitions
-* **Elementary Definition:** A published book or collection of selected poems, short stories, essays, or songs gathered together from different writers.
-* **Standard Definition:** A published collection of poems or other pieces of writing; or a collection of songs, musical compositions, or films issued together.
-* **Advanced Definition:** Curated textual or multimedia compilation assembled according to thematic, historical, aesthetic, or pedagogical criteria—functioning as a canon-shaping cultural memory instrument.
-* **Lexomasticon Definition:** A hand-gathered bouquet of wildflowers pressed between linen pages—each blossom chosen from a different meadow so their colours and scents converse together.
+
+Elementary Definition: A published collection of poems, stories, essays, or songs chosen from different writers and gathered into one book.
+Standard Definition: A published collection of poems or other pieces of writing.
+Advanced Definition: A curated literary canon-builder—standing as the exact Greek etymological twin ("flower-gathering") to Latin florilegium on your literary-collection continuum.
+Lexomasticon Definition: The woven garland of many voices—plucking the brightest blossoms of verse and prose into a single enduring volume.
 
 ### usage examples
-* **Historical Usage:** Compiled across centuries from ancient Greek epigrams, the *Palatine Anthology* preserved thousands of classical verses that would otherwise have vanished.
-* **Commercial Usage:** Television and podcast producers popularised seasonal anthology series where each season tells a self-contained story with a fresh cast.
-* **Academic Usage:** Literary editors debate anthology selection criteria, recognising that classroom anthologies profoundly shape which authors enter a generation's canon.
-* **Lexomasticon Usage:** Within the curation continuum, **anthology** weaves **tapestry**, **aesthetic**, and **synthesis**, preserving **vernacular** and **virtuoso** voices across eras.
+
+Historical Usage: Meleager of Gadara compiled the first famous Greek Garland (Stephanos) around 60 BCE, explicitly comparing each poet's verse to a distinct garden flower.
+Commercial Usage: Educational and literary publishers produce multi-volume anthologies to preserve classic and contemporary voices for new generations of readers.
+Academic Usage: Literary historians examine how anthologies shape cultural memory by deciding which works are preserved and canonised.
+Lexomasticon Usage: Sitting at position 5 directly beside florilegium, anthology pairs the living Greek root ("flower-gathering") with its Latin twin.
 
 ### pronunciation
-* **Phonetic:** an-THOL-uh-jee
-* **IPA:** /ænˈθɒl.ə.dʒi/
-* **Syllables:** an-thol-o-gy (4 syllables)
-* **Primary Stress:** Second syllable (THOL)
+
+Phonetic: an-THOL-uh-jee
+IPA: /ænˈθɒl.ə.dʒi/
+Syllables: an-thol-o-gy (4 syllables)
+Primary Stress: Second syllable (THOL)
 
 ### lexical family
-* **Root:** Ancient Greek *ánthos* (flower) + *légein* (to gather, pick) + *anthología* (flower-gathering) + PIE *\*h₂endʰ-*
-* **Family Group:** [[anthologies]], [[anthologise]], [[anthologist]], [[anther]], [[chrysanthemum]], [[lexicon]], [[legend]]
-* **Related Entries:** [[tapestry]], [[aesthetic]], [[synthesis]], [[vernacular]], [[wisdom]]
-* **Family Theme:** Flower-gathering (*antho-logía*), Meleager's *Garland*, canon curation, and literary bouquet (*anthology*).
+
+Root: Greek anthos (flower) + legein (to gather — shared with Lexomasticon) via anthologia
+Family Group: [[anthologies]], [[anthologise]], [[anthologist]], [[chrysanthemum]], [[lexicon]]
+Related Entries: [[florilegium]], [[commonplace-book]], [[chrestomathy]], [[compendium]], [[garland]], [[collection]]
+Family Theme: Greek "flower-gathering", Meleager's Garland, and exact twin to florilegium.
 
 ### rhyming words
-* **Exact Rhymes:** apology, astrology, biology, chronology, cosmology, ecology, etymology, geology, ideology, mythology, ontology, pathology, psychology, tautology, technology, theology, zoology
-* **Near Rhymes:** prodigy, elegy, trilogy
+
+Exact Rhymes: apology, biology, geology, mythology, psychology, technology, zoology
+Near Rhymes: eulogy, trilogy, analogy
 
 ### synonyms
-collection, compendium, treasury, selection, compilation, miscellany, garland, florilegium, omnibus, reader
+
+florilegium, collection, compendium, treasury, garland, miscellany, chrestomathy, selection
 
 ### antonyms
-monograph, single-author volume, dispersion, unedited archive, raw corpus
+
+single-work, fragment, uncollected, whole-archive, chaos
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Curatorial Discernment, Canon-Shaping Stewardship, Cross-Voice Harmony, Bouquet Aesthetics
-* **Associated Archetypes:** Meleager of Gadara (1st c. BCE), The Literary Editor, The Botanical Collector
+
+Associated Traits: Discernment, Curation, Beauty, Synthesis, Preservation
+Associated Archetypes: Meleager the Flower-Gatherer, The Literary Curator, The Keeper of Verse
 
 ### search matches
-anthology etymology Greek anthos flower legein gather, Meleager Garland Greek Anthology, florilegium Latin equivalent anthology
+
+published collection of poems writings, Greek anthologia flower gathering etymology, florilegium twin, Lexomasticon root legein
 
 ### word-game metadata
-* **Scrabble Score:** 16 points (A-N-T-H-O-L-O-G-Y)
-* **Letter Count:** 9
-* **Unique Letters:** 8 (a, g, h, l, n, o, t, y)
-* **Letter Breakdown:** O(2), A(1), N(1), T(1), H(1), L(1), G(1), Y(1)
-* **Anagrams:** None (exact 9-letter)
+
+Scrabble Score: 16 points (letters only: A-N-T-H-O-L-O-G-Y)
+Letter Count: 9
+Unique Letters: 8 (a, g, h, l, n, o, t, y)
+Letter Breakdown: A(1), N(1), T(1), H(1), O(2), L(1), G(1), Y(1)
+Anagrams: None (exact 9-letter)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ anthology etymology Greek anthos flower legein gather, Meleager Garland Greek An
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** antología, florilegio
-* **French:** anthologie, florilège
-* **German:** Anthologie, Blütenlese, Auswahlband
-* **Italian:** antologia, florilegio
-* **Portuguese:** antologia, florilégio
-* **Dutch:** bloemlezing, anthologie
-* **Russian:** антология, сборник избранного (antologiya, sbornik izbrannogo)
-* **Japanese:** アンソロジー、選集、詞華集 (ansorojī, senshū, shikashū)
-* **Mandarin Chinese:** 选集、文选、诗选 (xuǎnjí, wénxuǎn, shīxuǎn)
-* **Korean:** 선집, 앤솔러지, 명작선 (seonjip, aensolleoji, myeongjakseon)
-* **Arabic:** مختارات أدبيّة، أنثولوجيا (mukhtārāt adabiyyah, anthūlūjiyā)
-* **Hindi:** संकलन, चयनिका, काव्य-संग्रह (saṃkalan, cayanikā, kāvya-saṅgrah)
-* **Swedish:** antologi, dikturval
-* **Norwegian:** antologi, diktutvalg
-* **Danish:** antologi, digtudvalg
-* **Polish:** antologia, wybór tekstów
-* **Turkish:** antoloji, seçki, güldeste
+* **Spanish:** antología
+* **French:** anthologie
+* **German:** Anthologie / Blütenlese
+* **Italian:** antologia
+* **Portuguese:** antologia
+* **Dutch:** bloemlezing / antologie
+* **Russian:** антология (antologiya)
+* **Japanese:** アンソロジー / 詞華集 (ansorojī / shikashū)
+* **Mandarin Chinese:** 选集 / 诗文选 (xuǎnjí / shīwénxuǎn)
+* **Korean:** 선집 / 앤솔러지 (seonjip / aensolleoji)
+* **Arabic:** مختارات أدبية / أنطولوجيا (mukhtārāt adabiyya)
+* **Hindi:** संकलन / काव्य-संग्रह (saṁkalana / kāvya-saṁgraha)
+* **Swedish:** antologi
+* **Norwegian:** antologi
+* **Danish:** antologi
+* **Polish:** antologia
+* **Turkish:** antoloji / seçki
 * **Greek:** ανθολογία (anthología)
-* **Hebrew:** אנתולוגיה, לקט יצירות (antologyah, leket yetzirot)
-* **Latin:** anthologia, florilegium
-* **Esperanto:** antologio, florilegio
+* **Hebrew:** אנתולוגיה (antologyah)
+* **Latin:** anthologia / florilegium
+* **Esperanto:** antologio
 </details>
 
 ### lexomasticon continuum
-(1) [[scattered-unindexed-loose-leaves]]
-(2) [[unfiltered-raw-dump-archive]]
-(4) [[chronological-complete-collected-works]]
-(5) [[thematic-classroom-reader]]
-(7) **anthology**
-(8) [[meleager-garland-flower-poetics]]
-(10) [[palatine-classical-epigram-treasury]]
-(11) [[norton-or-oxford-canon-compendium]]
-(13) [[trans-historical-world-literature-tapestry]]
-(15) [[alexandrian-timeless-human-treasury]]
+
+* (1) [[fragment]]
+* (2) [[commonplace-book]]
+* (4) [[miscellany]]
+* (5) anthology
+* (6) [[florilegium]]
+* (8) [[chrestomathy]]
+* (7) [[compendium]]
+* (8) [[treasury]]
+* (9) [[omnibus]]
+* (15) [[encyclopaedia]]
 
 ### discovery value
-High Poetic & Etymological Beauty — Literally means "flower-gathering" (*ánthos + légein*, mirrored in Latin *florilegium* and German *Blütenlese*), turning literary editing into botanical artistry.
+
+Exact Greek Counterpart to Florilegium — Both words literally mean "a gathering of flowers" and share the root of Lexomasticon!
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: A–C Series (Cycle II)
+Corpus Location: A-Series
 Revision State: Dense Obsidian Unified Format

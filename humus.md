@@ -1,61 +1,61 @@
 ## humus
 
-*noun* · (soil science, ecology & classical Latin) · /ˈhjuː.məs/ · 5 letters · Pedology, Composting & Classical Latin / The Dark, Nutrient-Rich, Stable Organic Component of Soil Formed by the Decomposition of Plant and Animal Matter · Continuum Seed
+*noun* · (rich dark organic soil, *autochthon* & *chthonic* exact PIE *dʰéǵʰōm* "earth" cognate, Latin *humus* "earth/soil") · /ˈhjuː.məs/ · 5 letters · Soil Science, Ecology & Classical Latin / The Organic Component of Soil, Formed by the Decomposition of Leaves and Other Plant Material — Exact Indo-European Root Sibling of *Autochthon*, *Human*, and *Humble* · Continuum Seed (4 of 4 for autochthon)
 
 ### etymology
-Borrowed in the **1790s** directly from Classical Latin **humus** = **"earth, ground, soil"** (from Proto-Indo-European root ***dʰéǵʰōm*** = "earth, ground"—one of the oldest nouns in human language, exact cognate with *humble*, *humility*, *exhume*, *inhume*, *human* [literally "earthling"!], *chameleon* ["ground-lion"], and Ancient Greek *khthṓn* = "earth"!). Anchoring the organic base of your soil-and-wetland suite alongside **yarpha**, **peat**, **fen**, and **peatland**, **humus** names the dark, fragrant, sponge-like soil matrix that holds water, nourishes roots, and binds terrestrial carbon!
+Borrowed directly into English in the **late 18th century** (attested **1790s**, in agricultural chemistry and soil science!) from **Classical Latin *humus*** = **"earth, ground, soil, land"** (rooted in **Proto-Indo-European *dʰéǵʰōm*** = *"earth"*, exact Indo-European root sibling of **autochthon** and **chthonic** [< Greek *khthṓn* = *"earth"*], **human** [< Latin *hūmānus* = *"earthling, earthly being"*], **humble** [< Latin *humilis* = *"lowly, close to the earth"*], **exhume**, **inhume**, and **chameleon**!). Closing **autochthon**'s 4-card continuum by revealing the **exact Latin soil-word (*humus*) that shares its ancient ancestor with Greek *autochthon* and native *human***, **humus** completes **autochthon**!
 
 ### definitions
-* **Elementary Definition:** (Earth Science, Gardening & Nature) A **rich, earthy 5-letter science word (from Latin *humus* "earth, soil", the exact same root as *human* and *humble*!) naming the dark, crumbly, super-healthy part of topsoil made when fallen leaves and plants break down—acting like a sponge that feeds plant roots and keeps gardens thriving**!
+* **Elementary Definition:** (Gardens, Soil & Words) A **5-letter rich-garden-soil word (pronounced *HYOO-muhss*, from Latin *humus* "earth or soil", exact ancient cousin to *human*, *humble*, *chthonic*, and *autochthon*!)** for the dark, crumbly, nutrient-rich forest floor soil made when fallen autumn leaves and twigs break down into food for new seedlings**!**
 * **Standard Definition:** (Noun) The organic component of soil, formed by the decomposition of leaves and other plant material by soil microorganisms.
-* **Advanced Definition:** **Dark, amorphous, biochemically recalcitrant fraction of soil organic matter (*humic substances*) synthesised through microbial and enzymatic transformation of plant litter, imparting high cation-exchange capacity, aggregate stability, and water retention** (*pedology, soil biogeochemistry & agroecology, attested 1796*).
-* **Lexomasticon Definition:** Crumbly, dark forest-floor *humus* teeming with fungal hyphae and earthworm castings beside a fallen autumn oak leaf—celebrating Earth's living skin and shared *human* etymology in five Latin letters.
+* **Advanced Definition:** **Pedological-biogeochemical soil-organic-matter noun (*humus*, attested 1790s < Classical Latin *humus* "earth/soil" < PIE *dʰéǵʰōm* "earth", exact Indo-European cognate of *human*, *humble*, *exhume*, and Greek *khthṓn* in *autochthon* and *chthonic*)** comprising dark, recalcitrant humic and fulvic macromolecules that enhance soil cation-exchange capacity, water retention, and carbon sequestration (*pedology, soil microbiology, terrestrial carbon cycling & Indo-European comparative phonology*).
+* **Lexomasticon Definition:** A nineteenth-century Rothamsted soil-science profile jar showing dark forest-floor *humus* beside Charles Darwin's 1881 *Formation of Vegetable Mould* and a Latin lexicon open to *humus*—celebrating living soil and earthly kinship in five letters.
 
 ### usage examples
-* **Historical Usage:** In 1881, Charles Darwin published *The Formation of Vegetable Mould, Through the Action of Worms*, demonstrating how earthworms continuously generate fertile *humus* across landscapes.
-* **Commercial Usage:** Regenerative farmers and compost technologists measure soil *humus* percentages as the primary indicator of long-term soil fertility, drought resilience, and carbon sequestration.
-* **Academic Usage:** Soil scientists and linguists alike delight in the shared Proto-Indo-European root *dʰéǵʰōm* linking *humus* (fertile earth), *human* (earth-dweller), and *humility* (groundedness).
-* **Lexomasticon Usage:** Within the continuum of your geology and ecology suite, humus sits at central fulcrum `(7)` between **loam and turf** and **yarpha and peatland**!
+* **Historical Usage:** Adopted in the 1790s directly from Classical Latin *humus* ("earth, soil"), *humus* preserves the exact Indo-European word for "earth" (*dʰéǵʰōm*) that produced *human* ("earth-dweller"), *humble* ("close to the ground"), and Greek *autochthon* ("sprung from the earth itself")!
+* **Commercial Usage:** Regenerative farmers, soil scientists, and gardeners build rich *humus* through composting to store carbon, retain moisture, and grow healthy crops.
+* **Academic Usage:** Historical linguists showcase *humus* (Latin *h-*) beside *autochthon* / *chthonic* (Greek *khth-*) as one of Indo-European's most famous consonant correspondences from PIE *dʰéǵʰōm* ("earth")—noting also that Middle Eastern *hummus* (chickpea dip, < Arabic *ḥummuṣ*) is a completely unrelated word!
+* **Lexomasticon Usage:** Continuum Seed **4 of 4** for **autochthon**, closing the 4-card continuum (**chthonic**, **allochthon**, **endemic**, **humus**) with the living organic earth (**humus**) that shares PIE *dʰéǵʰōm* with **autochthon** at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** HYOO-muhs
-* **IPA:** /ˈhjuː.məs/
+* **Phonetic:** HYOO-muhss (distinct from *hummus* /ˈhʊm.əs/)
+* **IPA:** /ˈhjuː.məs/ (Australian / British)
 * **Syllables:** hu-mus (2 syllables)
 * **Primary Stress:** First syllable (HYOO)
 
 ### lexical family
-* **Root:** Proto-Indo-European *dʰéǵʰōm* (earth, ground) → Classical Latin *humus* (soil, earth) → English *humus* (1796)
-* **Family Group:** [[humic]], [[humify]], [[human]], [[humble]], [[humility]]
-* **Related Entries:** [[loam]], [[turf]], [[yarpha]], [[peat]], [[peatland]]
-* **Family Theme:** Dark, life-sustaining organic soil uniting planetary carbon cycling and *human* groundedness (*humus*).
+* **Root:** PIE *dʰéǵʰōm* (earth) → Latin *humus* (earth, soil; cognates: *human*, *humble*, *exhume*, *inhume*; Greek cognates: *khthṓn* > *autochthon*, *chthonic*, *chameleon*) → *humus* (1790s)
+* **Family Group:** [[humic]], [[human]], [[humble]], [[autochthon]], [[chthonic]]
+* **Related Entries:** [[soil]], [[compost]], [[pedology]], [[ecology]], [[Latin]]
+* **Family Theme:** Living organic earth (*humus*), Charles Darwin's earthworm soil-making, and PIE *dʰéǵʰōm* sibling of *autochthon* (*humus*).
 
 ### rhyming words
-* **Exact Rhymes:** (none exact in standard English)
-* **Near Rhymes:** pumice, famous, litmus
+* **Exact Rhymes:** (in -umus) none exact
+* **Near Rhymes:** *hummus* (distinct word!), litmus, thymus
 
 ### synonyms
-topsoil organic matter, leaf-mould, compost, loam (broader), mould
+leaf mould, organic soil, topsoil, compost, *terra preta*
 
 ### antonyms
-subsoil, bedrock, sand, gravel, sterile grit
+subsoil, bedrock, sand, barren grit
 
 ### homophones / homonyms
-* **Homophones:** None (distinct from *hummus*, chickpea dip from Arabic *ḥummuṣ*)
+* **Homophones:** None (near-homophone alert: *hummus* /ˈhʊm.əs/ = chickpea paste, from Arabic *ḥummuṣ*!)
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Earth-Grounded *Humility*, Regenerative Soil Stewardship, Microbial-to-Canopy Gratitude, Slow Decomposition Patience
-* **Associated Archetypes:** Charles Darwin Measuring Earthworm *Humus* Production in His Garden (1881), Regenerative Farmer Building Deep Carbon-Rich *Humus* Without Tillage, Soil Ecologist Tracing *Humus* Horizons from Forest Floor to *Yarpha* Moor
+* **Associated Traits:** Remembering That *Humus*, *Human*, and *Humble* All Grow From the Same Word for Earth—Practising Gratitude & Care for the Soil That Feeds Us
+* **Associated Archetypes:** Naturalist Charles Darwin Studying Earthworms Making *Humus* in 1881 Down House, Regenerative Gardener Turning Autumn Leaves Into Rich *Humus*
 
 ### search matches
-humus, soil organic matter Latin earth human humility Darwin worms etymology
+humus humic acid Charles Darwin Vegetable Mould human humble etymology Latin humus PIE dheghom autochthon
 
 ### word-game metadata
 * **Scrabble Score:** 10 points (H-U-M-U-S)
 * **Letter Count:** 5
 * **Unique Letters:** 4 (h, m, s, u)
-* **Letter Breakdown:** H(1), U(2), M(1), S(1)
-* **Anagrams:** None (exact 5-letter Latin scientific noun)
+* **Letter Breakdown:** U(2), H(1), M(1), S(1)
+* **Anagrams:** None (10-point 5-letter double-U + H + M Classical Latin soil-science noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -70,42 +70,42 @@ humus, soil organic matter Latin earth human humility Darwin worms etymology
 * **French:** humus / terreau
 * **German:** Humus / Mutterboden
 * **Italian:** humus / terriccio
-* **Portuguese:** húmus
+* **Portuguese:** húmus / terra vegetal
 * **Dutch:** humus / teelaarde
-* **Russian:** гумус (gumus) / перегной (peregnoy)
-* **Japanese:** 腐植土 (fushokudo) / フムス (fumusu)
-* **Mandarin Chinese:** 腐殖质 (fǔzhízhì)
-* **Korean:** 부식토 (busikto) / 휴머스 (hyumeoseu)
-* **Arabic:** دُبال (dubāl) / هيومس (hyūmus)
-* **Hindi:** ह्यूमस (hyūmas) / खाद-मिट्टी (khād-miṭṭī)
-* **Swedish:** humus / mull
+* **Russian:** гумус (gumus — перегной peregnoy)
+* **Japanese:** 腐植土 (fushokudo — フムス fumusu)
+* **Mandarin Chinese:** 腐殖质 (fǔzhízhì — 腐殖土)
+* **Korean:** 부식토 (busikto — 부식질 busikjil)
+* **Arabic:** دُبال (dubāl — تربة عضويّة)
+* **Hindi:** ह्यूमस (Hyūmasa — जीवांश मिट्टी)
+* **Swedish:** humus / mylla
 * **Norwegian:** humus / moldjord
 * **Danish:** humus / muld
 * **Polish:** próchnica / humus
-* **Turkish:** humus / bitkisel toprak
-* **Greek:** χούμος (choúmos) / φυλλόχωμα (fyllóchoma)
-* **Hebrew:** הומוס (humus / רקבובית)
+* **Turkish:** humus / yaprak çürüntüsü toprağı
+* **Greek:** χούμος (choúmos — φυλλόχωμα)
+* **Hebrew:** הומוס (humus — רקבובית rikvuvit)
 * **Latin:** humus
-* **Esperanto:** humo / mulĉtero
+* **Esperanto:** humo / mulĉo
 </details>
 
 ### lexomasticon continuum
-* (1) [[litter]]
-* (2) [[compost]]
-* (4) [[loam]]
-* (5) [[turf]]
+* (1) [[humble]]
+* (2) [[human]]
+* (4) [[endemic]]
+* (5) [[allochthon]]
 * (7) **humus**
-* (8) [[yarpha]]
-* (10) [[peat]]
-* (11) [[fen]]
-* (13) [[peatland]]
-* (15) [[ecology]]
+* (8) [[autochthon]]
+* (10) [[ephemera]]
+* (11) [[soil]]
+* (13) [[ecology]]
+* (15) [[Latin]]
 
 ### discovery value
-High Pedological, Philosophical & Etymological Precision — Unpacks **humus** from Proto-Indo-European *dʰéǵʰōm* ("earth", the shared ancestor of *human* and *humility*), distinguishing it cleanly from culinary *hummus* and completing your *yarpha*/*peat*/*fen*/*peatland* soil-ecology continuum, locked strictly at **central fulcrum `(7)`**!
+Ten-Point H+M+Double-U Classical Latin Soil Noun (< PIE *Dʰéǵʰōm* "Earth", Exact Cognate of *Autochthon*, *Chthonic*, *Human* & *Humble*) — Unpacks **humus** (**10 Scrabble points** with **H** and **M**, attested **1790s**), closing **autochthon**'s 4-card continuum (**chthonic**, **allochthon**, **endemic**, **humus**) at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** H-Series
 * **Revision State:** Dense Obsidian Unified Format

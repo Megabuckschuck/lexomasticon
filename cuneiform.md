@@ -1,61 +1,61 @@
 ## cuneiform
 
-adjective & noun (Mesopotamian writing, anatomy, botany & Latin *cuneus* + *-fōrmis*) · /ˈkjuː.nɪ.fɔːm/ · 9 letters · Assyriology, Anatomy, Botany & Classical Latin / Wedge-Shaped — Naming Ancient Sumerian Reed-Stylus Script, Three Tarsal Foot Bones, and Wedge-Shaped Leaves · Continuum Seed (2 of 4 for valviform)
+noun & adjective (earliest writing system, Mesopotamia, *vaporiform* & Latin *cuneus* + *fōrma*) · /ˈkjuː.nɪ.fɔːm/ · 9 letters · Assyriology, Writing History & Classical Latin / Wedge-Shaped Characters Used in Ancient Mesopotamian Writing — Exact Latin *-Form* Sibling of *Vaporiform* · Continuum Seed (1 of 1 for vaporiform)
 
 ### etymology
-Coined in the **late 17th / early 18th century** (attested **1698** in anatomy for the wedge-shaped bones of the foot, and **1700** by Oxford Orientalist **Thomas Hyde** for ancient Persepolis inscriptions!) by uniting **Latin *cuneus*** = **"wedge"** (exact root sibling of **coin** ["wedge-shaped die used to stamp money"!], **coign** ["cornerstone", as in *"coign of vantage"*], and **quoin**!) + **Latin *-fōrmis*** = *"having the shape of"* (from **fōrma** = *"shape"*, exact morphological twin of **valviform**, **ensiform**, **cruciform**, and **uniform**!). Uniting **humanity's earliest writing system** (pressed into damp Mesopotamian clay tablets with a cut reed stylus around 3400 BCE!), **three *cuneiform* bones in the human midfoot**, and **wedge-shaped plant leaves**, **cuneiform** is the most famous **-form** sibling of **valviform**!
+Coined in **1700** by English Orientalist **Thomas Hyde** (using Modern Latin *cuneiformis* for ancient Persepolis inscriptions, with English **cuneiform** attested **1712**!) from **Classical Latin *cuneus*** = **"wedge"** (rooted in **Proto-Indo-European *kew-** = *"to sharpen, point"*, exact root sibling of **cuneate**, **coin** ["wedge-shaped die for stamping money"!], and **quoin** ["cornerstone wedge"]!) + **Classical Latin *-fōrmis*** = *"having the form or shape of"* (derived from **Classical Latin *fōrma*** = *"shape, figure, model"*, exact root sibling of **vaporiform** ["vapour-shaped"], **uniform**, **cruciform**, and **form**!). Celebrating **humanity's earliest known writing system** (invented in Sumerian Uruk around **3200 BCE** by pressing cut reed styluses into soft river clay!), **cuneiform** pairs directly with **vaporiform**!
 
 ### definitions
-* **Elementary Definition:** (History, Body & Words) A **9-letter wedge-shape word (from Latin *cuneus* "a triangular wedge", cousin to *coin* and *valviform*) with two awesome meanings: (1) the world's oldest writing system from ancient Mesopotamia, pressed into soft clay tablets with a wedge-shaped reed stick, and (2) anything shaped like a neat triangle wedge, including three little bones in your foot**!
-* **Standard Definition:** (Adjective & Noun) Denoting or relating to the wedge-shaped characters used in the ancient writing systems of Mesopotamia, Persia, and Ugarit, surviving mainly on clay tablets; (Anatomy & Botany) wedge-shaped (specifically the three *cuneiform* tarsal bones of the foot).
-* **Advanced Definition:** **Taxonomic-morphological and palaeographic compound (*cuneiform*, attested 1698 in osteology, 1700 in Assyriology by Thomas Hyde < Latin *cuneus* "wedge", cognate with *coin* and *quoin* + *-fōrmis* "shaped") designating (1) logosyllabic and alphabetic wedge-impressed scripts (Sumerian, Akkadian, Elamite, Hittite, Old Persian, Ugaritic) deciphered by Grotefend and Rawlinson, (2) the medial, intermediate, and lateral *cuneiform* tarsal bones of the transverse foot arch, and (3) *cuneate* / *cuneiform* botanical leaf bases** (*Assyriology, osteology & plant morphology*).
-* **Lexomasticon Definition:** A baked Mesopotamian clay tablet impressed with crisp Sumerian *cuneiform* wedges resting beside a cut marsh-reed stylus and a nineteenth-century anatomical engraving of the foot's *cuneiform* bones—celebrating wedge-shaped form across history and anatomy in nine Latin letters.
+* **Elementary Definition:** (Writing History, Clay & Words) A **9-letter wedge-writing word (named in 1700 from Latin *cuneus* "wedge" and *-formis* "shaped like", exact cousin to *coin*, *uniform*, and *vaporiform*!)** for the world's very first writing system—invented over 5,000 years ago in Mesopotamia by pressing triangular reed pens into soft clay tablets**!**
+* **Standard Definition:** (Adjective & Noun) Denoting or relating to the wedge-shaped characters used in the ancient writing systems of Mesopotamia, Persia, and Ugarit, surviving mainly impressed on clay tablets; cuneiform writing.
+* **Advanced Definition:** **Logosyllabic-abjad ancient Near Eastern script family (*cuneiform*, coined 1700 by Thomas Hyde < Latin *cuneus* "wedge" + *-fōrmis* "shaped like" < *fōrma* "shape", cognate with *coin* and exact *-form* sibling of *vaporiform*)** originating in Late Uruk IV proto-cuneiform (~3200 BCE) and adapted across Sumerian, Akkadian, Babylonian, Assyrian, Hittite, Elamite, and Old Persian—deciphered in the nineteenth century by Georg Friedrich Grotefend and Sir Henry Rawlinson via the trilingual **Behistun Inscription** (*Assyriology, grammatology & Latin *-form* morphology*).
+* **Lexomasticon Definition:** A nineteenth-century baked Mesopotamian clay tablet impressed with wedge-shaped *cuneiform* strokes beside a bevelled river-reed stylus and Henry Rawlinson's 1846 Behistun decipherment plate—celebrating five millennia of written memory in nine Latin letters.
 
 ### usage examples
-* **Historical Usage:** In 1835, Henry Rawlinson dangled from ropes on the Behistun cliff in Iran to copy trilingual *cuneiform* inscriptions in Old Persian, Elamite, and Babylonian—unlocking three millennia of Mesopotamian literature.
-* **Commercial Usage:** Podiatrists, orthopaedic surgeons, and running-shoe biomechanists examine the three *cuneiform* bones that lock together like architectural keystones across the midfoot arch.
-* **Academic Usage:** Etymologists delight in linking *cuneiform* ("wedge-shaped") to *coin*—which originally named the wedge-shaped steel die used to strike medieval money!
-* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **valviform**, pairing valve-shaped **valviform** with wedge-shaped **cuneiform** at central fulcrum `(7)`!
+* **Historical Usage:** Starting around 3200 BCE in Sumer, scribes pressed cut reed styluses into damp river clay—leaving crisp triangular wedge marks (*cuneiform*) that baked into nearly indestructible libraries preserving the *Epic of Gilgamesh* and early astronomical tables.
+* **Commercial Usage:** Assyriologists and digital-humanities teams now use 3D laser scanning and machine learning to join thousands of fragmented *cuneiform* clay tablets across world museums.
+* **Academic Usage:** Historical linguists love revealing that English *coin* comes from Latin *cuneus* ("wedge", the wedge-shaped steel die used to strike coins)—making *coin* and *cuneiform* exact root siblings!
+* **Lexomasticon Usage:** Continuum Seed **1 of 1** for **vaporiform**, pairing "vapour-shaped" (**vaporiform**) with its celebrated Latin *-form* sibling (**cuneiform**, "wedge-shaped") at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** KYOO-nih-form
+* **Phonetic:** KYOO-nih-form (also kyoo-NEE-uh-form)
 * **IPA:** /ˈkjuː.nɪ.fɔːm/ (Australian / British)
 * **Syllables:** cu-ne-i-form (4 syllables)
 * **Primary Stress:** First syllable (KYOO)
 
 ### lexical family
-* **Root:** Latin *cuneus* (wedge, < *coin* / *quoin*) + Latin *fōrma* (shape) → *cuneiform* (1698 / 1700)
-* **Family Group:** [[coin]], [[quoin]], [[valviform]], [[ensiform]], [[form]]
-* **Related Entries:** [[morphology]], [[script]], [[Mesopotamia]], [[tarsus]], [[taxonomy]]
-* **Family Theme:** Wedge-shaped reed impressions, midfoot arch keystones, and *-form* Latin morphology (*cuneiform*).
+* **Root:** PIE *kew-* (to sharpen) → Latin *cuneus* (wedge; cognates: *coin*, *quoin*) + Latin *fōrma* (shape) → *-fōrmis* → Modern Latin *cuneiformis* (Thomas Hyde, 1700) → *cuneiform* (*-form* siblings: *vaporiform*, *uniform*, *cruciform*)
+* **Family Group:** [[coin]], [[quoin]], [[vaporiform]], [[uniform]], [[form]]
+* **Related Entries:** [[Sumerian]], [[Mesopotamia]], [[tablet]], [[writing]], [[archaeology]]
+* **Family Theme:** Wedge-shaped clay writing (*cuneus* + *-fōrmis*), the *Epic of Gilgamesh*, and root kinship with *coin* (*cuneiform*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -iform) cruciform, fusiform, multiform, uniform, *valviform*, vermiform
-* **Near Rhymes:** perform, reform, storm, transform
+* **Exact Rhymes:** (in -iform) cruciform, fusiform, multiform, uniform, *vaporiform*
+* **Near Rhymes:** conform, deform, inform, perform, platform, reform, storm, transform, warm
 
 ### synonyms
-wedge-shaped, *cuneate* (botany), arrow-headed script (archaic 19th-century term)
+wedge-shaped writing, Mesopotamian script, Sumerian/Akkadian script
 
 ### antonyms
-linear script, rounded, *valviform* (clamshell-shaped contrast)
+hieroglyphic (pictorial carved script contrast), alphabetic script
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** None
+* **Homonyms:** Cuneiform (anatomy: three wedge-shaped tarsal bones in the human foot—medial, intermediate, and lateral cuneiforms!)
 
 ### human quality mapping
-* **Associated Traits:** Patience Deciphering Ancient Voices from Clay, Seeing Architectural Keystone Design in the Human Foot, Cross-Disciplinary Wonder, Linguistic Curiosity
-* **Associated Archetypes:** Sumerian Scribe Pressing a Cut Reed Stylus into Wet Euphrates Clay in 3200 BCE, Henry Rawlinson Copying the Behistun *Cuneiform* Cliff Inscription in 1835, Orthopaedic Anatomist Demonstrating the Keystone Arch of the *Cuneiform* Foot Bones
+* **Associated Traits:** Gratitude for the Scribes Who Invented Writing to Preserve Stories, Laws, Recipes & Star Charts Across Five Thousand Years, Decipherment Patience
+* **Associated Archetypes:** Sumerian Scribe Pressing a Reed Stylus Into Damp River Clay c. 3200 BCE, Sir Henry Rawlinson Copying the Trilingual Behistun *Cuneiform* Inscription in 1835–43, Etymologist Linking *Cuneiform* and *Coin* to Latin *Cuneus* ("Wedge")
 
 ### search matches
-cuneiform etymology Latin cuneus coin Thomas Hyde 1700 Mesopotamia tarsal bones valviform
+cuneiform Thomas Hyde 1700 Henry Rawlinson Behistun etymology Latin cuneus forma vaporiform
 
 ### word-game metadata
 * **Scrabble Score:** 16 points (C-U-N-E-I-F-O-R-M)
 * **Letter Count:** 9
 * **Unique Letters:** 9 (c, e, f, i, m, n, o, r, u)
 * **Letter Breakdown:** C(1), U(1), N(1), E(1), I(1), F(1), O(1), R(1), M(1)
-* **Anagrams:** None (9-letter F+M+C pure isogram with zero repeated letters)
+* **Anagrams:** None (high-scoring 9-letter C+F+M pure isogram with zero repeated letters!)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,41 +68,41 @@ cuneiform etymology Latin cuneus coin Thomas Hyde 1700 Mesopotamia tarsal bones 
 
 * **Spanish:** cuneiforme
 * **French:** cunéiforme
-* **German:** keilförmig / Keilschrift
+* **German:** Keilschrift / keilförmig
 * **Italian:** cuneiforme
 * **Portuguese:** cuneiforme
 * **Dutch:** spijkerschrift / wigvormig
-* **Russian:** клинописный (klinopisnyy) / клиновидный
+* **Russian:** клинопись (klinopis') / клиновидный
 * **Japanese:** 楔形文字 (kusabigata moji) / 楔状の
 * **Mandarin Chinese:** 楔形文字 (xiēxíng wénzì) / 楔形的
-* **Korean:** 쐐기문자 (sswaegimunja) / 설형骨 (해부학)
-* **Arabic:** مسماري (mismārī — الكتابة المسمارية) / إسفيني الشكل
-* **Hindi:** कीलाक्षर (kīlākṣar) / पच्चर के आकार का
+* **Korean:** 설형문자 (seolhyeongmunja) / 쐐기꼴의
+* **Arabic:** الكتابة المسمارية (al-kitābah al-mismāriyyah) / إسفيني الشكل
+* **Hindi:** कीलाक्षर (kīlākṣar — मेसोपोटामिया लिपि)
 * **Swedish:** kilskrift / kilformig
 * **Norwegian:** kileskrift / kileformet
 * **Danish:** kileskrift / kileformet
-* **Polish:** pismo klinowe / klinowaty
+* **Polish:** pismo klinowe / klinowy
 * **Turkish:** çivi yazısı / kama biçimli
-* **Greek:** σφηνοειδής (sfinoeidís)
-* **Hebrew:** כתב יתדות (ktav yetedot) / דמוי יתד
+* **Greek:** σφηνοειδής (sfinoeidís — γραφή)
+* **Hebrew:** כתב יתדות (ktav yatedot)
 * **Latin:** cuneifōrmis
 * **Esperanto:** kojnoskribo / kojnoforma
 </details>
 
 ### lexomasticon continuum
 * (1) [[coin]]
-* (2) [[quoin]]
-* (4) [[Mesopotamia]]
-* (5) [[morphology]]
+* (2) [[uniform]]
+* (4) [[writing]]
+* (5) [[aquifer]]
 * (7) **cuneiform**
-* (8) [[valviform]]
-* (10) [[ensiform]]
-* (11) [[taxonomy]]
-* (13) [[anatomy]]
+* (8) [[vaporiform]]
+* (10) [[vapor]]
+* (11) [[barometer]]
+* (13) [[archaeology]]
 * (15) [[history]]
 
 ### discovery value
-Nine-Letter F+M+C Pure Isogram Uniting Sumerian Clay Tablets, Foot Bones & *Coin* — Unpacks **cuneiform** (all 9 letters unique, attested **1698/1700** from Latin *cuneus* + *fōrma*), standing as Continuum Seed **2 of 4** for **valviform** at central fulcrum `(7)`!
+Nine-Letter C+F+M Pure Isogram & Exact Latin *-Form* Sibling of *Vaporiform* ("Wedge-Shaped") Naming Humanity's First Writing — Unpacks **cuneiform** (all 9 letters unique, **16 Scrabble points**, coined **1700**), standing as Continuum Seed **1 of 1** for **vaporiform** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

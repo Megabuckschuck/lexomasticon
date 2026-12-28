@@ -1,51 +1,51 @@
 ## mearcstapa
 
-*noun* · /ˈmɛərkˌstɑː.pə/ · 10 letters · Old English / Borderland Geography & Tolkien Lore · Continuum Seed
+*noun* · /ˈmæɑrkˌstɑ.pɑ/ · 10 letters · Old English / Mythic · Primary Seed
 
 ### etymology
 
-From Old English mearcstapa ("border-stepper, march-walker, wanderer of the borderlands"), combining mearc ("mark, boundary, borderland, frontier", from Proto-Germanic *markō, from Proto-Indo-European *merg-, "boundary, border", cognate with mark, march [border region], Denmark, and Mercia) + stapa ("stepper, walker, treader", from stæppan, "to step, tread", cognate with step). Appears twice in Beowulf (lines 103 and 1348) to describe creatures roaming the wild border-marshes beyond human law—and directly inspired J. R. R. Tolkien's "Strider" and the "Mark" of Rohan!
+Compounded in Old English (used in Beowulf, line 103 and line 1348, for Grendel and his mother prowling the misty borderlands) from mearc ("boundary, border, frontier, march, landmark", from Proto-Germanic *marko, from Proto-Indo-European *merǵ-, "boundary, border", source also of march, mark, and marquis) + stapa ("stepper, walker, treader", agent noun derived from stæppan, "to step, tread, go", from Proto-Germanic *stapjanan, source also of step). Literally means "border-stepper" or "march-walker", naming an exile, outlaw, or solitary wanderer haunting the wild frontier beyond settled human society.
 
 ### definitions
 
-Elementary Definition: An Old English word literally meaning "border-walker"—a lone wanderer or outcast who roams the wild frontier beyond towns and settled lands.
-Standard Definition: (Old English & Literary History) A march-stepper; an exile, outlaw, or monster dwelling in the untamed borderlands beyond human society.
-Advanced Definition: A spatial-social compound (mearc, "boundary/frontier" + stapa, "treader") illustrating the sharp Anglo-Saxon opposition between innangeard (the bright, law-bound hall-enclosure) and ūtangeard (the perilous, untamed wilderness beyond the mark).
-Lexomasticon Definition: Bootprints tracing the lonely ridge between settled farms and wild moorland—the rugged, watchful independence of one who walks the frontier where maps run out.
+Elementary Definition: An ancient Old English word meaning "border-walker"—a lonely wanderer, exile, or creature living out in the wild borderlands beyond towns and villages.
+Standard Definition: (Old English) A border-walker; a wanderer or monster haunting the desolate borderlands and moors outside human habitation.
+Advanced Definition: An Anglo-Saxon liminal compound (*mearc-stapa*) encoding exile from the communal hall-peace (*friþ*) into the untamed wilderness frontier (*mearc*).
+Lexomasticon Definition: Boot-prints pressed into grey moorland moss where the last village lantern fades—walking the lonely edge between kinship and wilderness.
 
 ### usage examples
 
-Historical Usage: In *Beowulf* (line 103), Grendel is introduced as *mǣre mearcstapa* ("the notorious border-walker who held the moors, fen, and fastness").
-Commercial Usage: Wilderness trail guides, frontier cartographers, and Tolkien-inspired storytellers use *mearcstapa* to evoke solitary borderland expertise.
-Academic Usage: Anglo-Saxon cultural historians point to *mearcstapa* as the direct philological ancestor of J. R. R. Tolkien's "Rangers of the North" (*Strider*) and "Riddermark."
-Lexomasticon Usage: Anchoring position 5 on its Anglo-Saxon poetic continuum, mearcstapa pairs frontier solitude with sceadugenga and contrarian.
+Historical Usage: To Anglo-Saxon audiences, being a *mearcstapa*—cast out from the warmth, music, and fellowship of the mead-hall—was the bleakest fate imaginable.
+Commercial Usage: Fantasy authors and open-world RPG creators adopt mearcstapa (or its modernised twin "March-walker") for solitary rangers and borderland exiles.
+Academic Usage: Literary scholars note that *mearcstapa* foreshadows J.R.R. Tolkien's Rangers of the North ("Strider"), who patrol the wild borders to keep settled lands safe.
+Lexomasticon Usage: Anchoring position 7 on its light-to-shadow continuum right beside sceadugenga, capturing liminal frontier solitude between settled hearth and deep darkness.
 
 ### pronunciation
 
-Phonetic: MAIRK-stah-puh (popular phonetic: MEH-ark-stah-pah)
-IPA: /ˈmɛərkˌstɑː.pə/
+Phonetic: MEH-ark-stah-pah
+IPA: /ˈmæɑrkˌstɑ.pɑ/
 Syllables: mearc-sta-pa (3 syllables)
-Primary Stress: First syllable (MAIRK)
+Primary Stress: First syllable (MEH-ark)
 
 ### lexical family
 
-Root: PIE *merg- (boundary) → Old English mearc (border) + stapa (stepper)
-Family Group: [[mark]], [[march]], [[step]], [[sceadugenga]], [[kenning]]
-Related Entries: [[philology]], [[mythopoeia]], [[independence]], [[frontier]], [[solitude]], [[outlandish]]
-Family Theme: Border-walkers, Anglo-Saxon *innangeard* vs *ūtangeard*, and Tolkien's Strider.
+Root: Old English mearc (border, boundary) + stæppan (to step, walk)
+Family Group: [[mearcstapa]], [[march]], [[mark]], [[step]], [[stepper]]
+Related Entries: [[sceadugenga]], [[exile]], [[frontier]], [[wanderer]], [[outcast]], [[hearth]]
+Family Theme: Border-walker, wild frontier, and solitary exile.
 
 ### rhyming words
 
-Exact Rhymes: none (3-syllable Old English compound)
-Near Rhymes: papa, kappa (final-syllable slant)
+Exact Rhymes: none (Old English compound noun)
+Near Rhymes: none (historical Old English phonology)
 
 ### synonyms
 
-border-walker, march-treader, frontiersman, outcast, ranger, wanderer
+border-walker, march-walker, exile, outcast, ranger, wanderer, recluse
 
 ### antonyms
 
-townsman, hall-dweller, citizen, homebody
+townsman, householder, citizen, kinsman, hall-thane
 
 ### homophones / homonyms
 
@@ -54,19 +54,19 @@ Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Independence, Vigilance, Hardiness, Solitude, Frontier-Skill
-Associated Archetypes: The Ranger, The Border-Walker, The Exile
+Associated Traits: Solitude, Independence, Vigilance, Liminality, Endurance
+Associated Archetypes: The Borderland Ranger, The Lone Exile, The Frontier Wanderer
 
 ### search matches
 
-mearcstapa Beowulf line 103 1348 etymology, Old English mearc stapa Tolkien Strider Rohan, innangeard utangeard Anglo-Saxon worldview
+mearcstapa Beowulf border walker meaning, Old English mearc stapa march step etymology, Tolkien Strider ranger mearcstapa, forgotten Old English words fantasy
 
 ### word-game metadata
 
 Scrabble Score: 18 points (letters only: M-E-A-R-C-S-T-A-P-A)
 Letter Count: 10
 Unique Letters: 8 (a, c, e, m, p, r, s, t)
-Letter Breakdown: M(1), E(1), A(3), R(1), C(1), S(1), T(1), P(1)
+Letter Breakdown: A(3), M(1), E(1), R(1), C(1), S(1), T(1), P(1)
 Anagrams: None
 
 <details>
@@ -78,45 +78,45 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** caminante de la frontera (palabra del inglés antiguo que significa «el que pisa los confines salvajes»)
-* **French:** marcheur des confins (terme vieil-anglais de Beowulf désignant un errant des terres frontalières)
-* **German:** Grenzgänger / Markstapfer (altenglisches Wort aus dem Beowulf für einen Wanderer im wilden Grenzland)
-* **Italian:** viandante dei confini (composto dell'inglese antico nel Beowulf per chi percorre le terre di confine)
-* **Portuguese:** caminhante das fronteiras (termo do inglês antigo para o errante das terras limítrofes selvagens)
-* **Dutch:** grensloper (Oudengels woord uit de Beowulf voor een zwerver in het ongetemde grensland)
-* **Russian:** странник пограничья (древнеанглийское слово из «Беовульфа» для скитальца диких окраин) (strannik pogranich'ya)
-* **Japanese:** 境界を歩む者（古英語『ベーオウルフ』で「人里離れた辺境をさまよう者」を意味する語） (kyōkai o ayumu mono)
-* **Mandarin Chinese:** 边境行者（古英语《贝奥武夫》词汇，字面意为“踏行于荒野边疆之人”） (biānjìng xíngzhě)
-* **Korean:** 변경의 방랑자（고대 서사시 《베오울프》에서 '황야의 경계를 걷는 자'를 뜻하는 낱말） (byeongyeong-ui bangnangja)
-* **Arabic:** جائل التخوم (لفظ إنجليزي قديم من ملحمة بيوولف يعني المتجوّل في الأراضي الحدودية البعيدة) (jāʾil al-tukhūm)
-* **Hindi:** सीमा-पथिक (प्राचीन अंग्रेज़ी काव्य शब्द जिसका अर्थ है बस्ती से बाहर बीहड़ सीमाओं पर भटकने वाला) (sīmā-pathika)
-* **Swedish:** gränsvandrare (fornengelskt ord ur Beowulf för en ensam vandrare i vilda gränsmarker)
-* **Norwegian:** grensevandrer (gammelengelsk ord fra Beowulf om en ensom vandrer i ville grenseland)
-* **Danish:** grænsevandrer (oldengelsk ord fra Beowulf om en ensom vandrer i vilde grænseegne)
-* **Polish:** wędrowiec pogranicza (staroangielskie słowo z Beowulfa oznaczające tułacza dzikich rubieży)
-* **Turkish:** sınır gezgini (Eski İngilizce Beowulf destanında yerleşim dışındaki vahşi sınırlarda dolaşan gezgin)
-* **Greek:** συνοριοβάτης (synoriovátis)
-* **Hebrew:** מהלך הגבולות (מילה באנגלית עתיקה מתוך «ביאוולף» לנודד בשולי הארץ הפראית) (mehalekh ha-gvulot)
-* **Latin:** fīnium peragrātor / exsul
-* **Esperanto:** limiranto (malnovangla vorto por vaganto en sovaĝaj limregionoj)
+* **Spanish:** caminante de las fronteras / errante de los confines
+* **French:** marcheur des frontières / errant des confins
+* **German:** Grenzgänger / Markläufer
+* **Italian:** camminatore dei confini / esule delle terre selvagge
+* **Portuguese:** caminhante das fronteiras / errante dos ermos
+* **Dutch:** grensloper / markenwandelaar
+* **Russian:** бродящий по рубежам / пограничный скиталец (brodyashchiy po rubezham)
+* **Japanese:** 境界を歩む者 / 辺境の放浪者 (kyōkai o ayumu mono)
+* **Mandarin Chinese:** 边境行者 / 荒野流放者 (biānjìng xíngzhě)
+* **Korean:** 경계를 걷는 자 / 변방의 방랑자 (gyeonggyereul geotneun ja)
+* **Arabic:** سائر على الحدود / هائم في البراري (sāʾir ʿalā al-ḥudūd)
+* **Hindi:** सीमा-चारी / बियाबान में भटकने वाला (sīmā-cārī)
+* **Swedish:** gränsvandrare / markvandrare
+* **Norwegian:** grensevandrer / markvandrer
+* **Danish:** grænsevandrer / markvandrer
+* **Polish:** wędrowiec pogranicza / wygnaniec
+* **Turkish:** sınır gezgini / yaban yolcusu
+* **Greek:** συνοροβάτης / περιπλανώμενος των εσχατιών (synorováti)
+* **Hebrew:** מהלך בגבולות / נווד הספר (mehalekh ba-gvulot)
+* **Latin:** finivagus / exsul
+* **Esperanto:** limiranto / sovaĝejvaganto
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[frontier]]
-* (2) [[sceadugenga]]
-* (4) mearcstapa
-* (5) [[contrarian]]
-* (6) [[philology]]
-* (8) [[independence]]
-* (7) [[hardiness]]
-* (8) [[solitude]]
-* (9) [[mythopoeia]]
-* (15) [[freedom]]
+* (1) [[radiance]]
+* (2) [[sunbeam]]
+* (3) [[daylight]]
+* (4) [[dusk]]
+* (5) [[twilight]]
+* (6) [[gloom]]
+* (7) mearcstapa
+* (8) [[sceadugenga]]
+* (9) [[spectre]]
+* (15) [[abyss]]
 
 ### discovery value
 
-18-Point Direct Inspiration for Tolkien's "Strider" and the "Mark" of Rohan — Literally "Boundary-Stepper" (*mearc* + *stapa*) in *Beowulf*.
+The Blueprint for Tolkien's "Strider" — Literally means "border-stepper" (*mearc*, "frontier march" + *stapa*, "stepper"), naming the lonely walkers who haunted the misty fens outside Anglo-Saxon village walls.
 
 ### versioning
 

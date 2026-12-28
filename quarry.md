@@ -1,61 +1,61 @@
 ## quarry
 
-noun & verb (venery, stone-cutting, geology & Old French *cuiree* / *quarriere*) · /ˈkwɒr.i/ · 6 letters · Historical Venery, Geology, Architecture & Romance Philology / An Animal Pursued by a Hunter or Hound — or (Homonym) an Open-Pit Excavation Where Building Stone Is Extracted · Continuum Seed (4/4 for `vauntlay`)
+noun & verb (hunting lore, stonemasonry, geology & Old French *cuiree* / *quarriere*) · /ˈkwɒr.i/ · 6 letters · Hunting Lore, Stonemasonry & Romance Philology / An Animal Pursued by a Hunter, Hound, or Bird of Prey — and an Open Pit From Which Stone Is Extracted — Direct Companion Before *Venatic* · Continuum Seed (2/4 for `venatic`)
 
 ### etymology
-Converging in Middle English (**c. 1300**) from two distinct Old French sources: (1) **hunting/pursuit sense** from **Old French *cuiree*** = *"skin, entrails, portion of game given to hounds on the hide"* (from **Old French *cuir*** = *"leather, hide"* < **Latin *corium*** = *"hide, skin, leather"* < **Proto-Indo-European *(s)ker-*** = *"to cut"*, root sibling of **cuirass**, **scourge**, and **coriaceous**), and (2) **stone-excavation sense** from **Old French *quarriere*** = *"place where stones are squared"* (< **Medieval Latin *quadrāria*** < **Latin *quadrāre*** = *"to square"* < ***quattuor*** = *"four"*, root sibling of **square** and **quadrant**!). Crowning our `vauntlay` continuum as **the elusive prize sought across forest trail or intellectual inquiry**, **quarry** sparkles in six Q-bearing letters!
+Two distinct Old French lineages merged into modern English **quarry** (**attested c. 1300**): (1) **noun "hunted animal, prey, goal of pursuit"** from **Old French *cuiree*** = *"entrails of a deer placed on the hide (cuir) and given to the hounds as their reward after a hunt"* (derived from **Old French *cuir*** = *"hide, skin, leather"*, from **Latin *corium*** = *"hide, leather"*, rooted in **Proto-Indo-European *(s)ker-*** = *"to cut"*, exact root sibling of **cuirass**, **coriaceous**, **excoriate**, and **shear**!), and (2) **noun/verb "open stone-pit"** from **Old French *quarriere*** = *"stone-quarry"* (derived from **Late Latin *quadrāria*** = *"place where stones are squared"*, from **Latin *quadrāre*** = *"to square"*, from **Latin *quattuor*** = *"four"*, **PIE *kʷetwóres*** = *"four"*, exact root sibling of **square**, **quadrangle**, and **quadrant**!). Naming **the sought-after target of every *venatic* chase**, **quarry** sits at `(5)` right before **venatic**!
 
 ### definitions
-* **Elementary Definition:** (Nature, History & Rocks) A **6-letter double-meaning word (from Old French *cuiree* "the prize of a chase" AND *quarriere* "place where stone blocks are squared") for an animal or prize being tracked and chased—or a giant open-air stone mine where limestone, granite, or marble blocks are cut from the earth**!
-* **Standard Definition:** (Noun, Sense 1) An animal pursued by a hunter, hound, predatory mammal, or bird of prey; a thing or person that is chased or sought; (Noun, Sense 2) a place, typically a large, deep pit, from which stone or other materials are or have been extracted; (Verb) to extract (stone or other materials) from a quarry.
-* **Advanced Definition:** **Convergent homonymous noun (*quarry*, attested c. 1300): (1) cynegetic/pursuit noun (< Old French *cuiree* < Latin *corium* "hide") designating the tracked game animal or figurative object of sustained investigative pursuit, and (2) geological-extractive noun (< Old French *quarriere* < Latin *quadrāre* "to square stone") denoting a surface dimension-stone or aggregate excavation pit** (*historical venery, engineering geology & homonymous lexicography*).
-* **Lexomasticon Definition:** A white-tailed stag pausing alertly beside a fern-lined forest brook next to a stepped limestone ashlar quarry face—capturing both elusive pursuit and squared stone in six Q-initial letters.
+* **Elementary Definition:** (Nature, Rocks & Words) A **6-letter nature-and-rock word with two completely different ancient stories! First (from Old French *cuiree* "deer-hide reward"), it means an animal chased by a hunter, hawk, or wolf—or any goal someone is trying hard to find; second (from Latin *quadrare* "to cut into square blocks"), it means a huge open pit in the ground where workers dig out granite, limestone, or marble for buildings**!
+* **Standard Definition:** (Noun) An animal pursued by a hunter, hound, predatory mammal, or bird of prey; a thing or person that is chased or sought; a place, typically a large, deep pit, from which stone or other materials are or have been extracted; (Verb) to extract (stone or other materials) from a quarry.
+* **Advanced Definition:** **Dual-etymon historical-cynegetic and geological-extractive homonym (*quarry*, English c. 1300 < [1] Old French *cuiree* "hounds' hide-reward" < Latin *corium* "leather" < PIE *(s)ker-* "to cut"; [2] Old French *quarriere* < Late Latin *quadrāria* "stone-squaring site" < Latin *quadrāre* < *quattuor* "four") denoting both (1) the pursued target organism in predator-prey ethology, falconry, and *venatic* literature (extended metaphorically to any elusive intellectual or journalistic objective), and (2) surface dimension-stone or aggregate extraction pits—which post-closure are frequently rehabilitated into biodiverse wetlands and botanical sanctuaries (such as Butchart Gardens in British Columbia)** (*homonymic etymology, predator-prey ethology & dimension-stone quarrying*).
+* **Lexomasticon Definition:** A peregrine falcon stooping high above sunlit moorland toward its *quarry* beside a terraced golden sandstone *quarry* where master masons square ashlar blocks—anchoring dual-rooted English history directly before *venatic* in six Q-bearing letters.
 
 ### usage examples
-* **Historical Usage:** In medieval *venery*, blowing the *mort* on the hunting horn signalled that the *quarry* had been brought to bay after the *vauntlay* relay joined the chase.
-* **Commercial Usage:** Heritage restoration architects source sandstone and slate from historic regional *quarries* to match the mineral grain of nineteenth-century civic landmarks.
-* **Academic Usage:** Palaeontologists frequently discover exceptional articulated fossils exposed along the freshly cut bedding planes of commercial limestone *quarries*.
-* **Lexomasticon Usage:** Completes your historical-venery, relay-readiness, and canine-tracking suite at position `(9)` alongside **[[vauntlay]]** and **[[relay]]**!
+* **Historical Usage:** Medieval falconers and huntsmen originally called the hounds' post-hunt reward on a deer hide the *quarry* (*cuiree*), before transferring the word to the hunted animal itself.
+* **Commercial Usage:** Heritage architects reopen historic sandstone *quarries* to match exact mineral grain and colour when restoring nineteenth-century civic buildings.
+* **Academic Usage:** Urban ecologists transform disused limestone *quarries* into thriving amphibian wetlands and native wildflower reserves.
+* **Lexomasticon Usage:** Anchors position `(5)` on your `venatic` continuum directly between **spoor** and **venatic**!
 
 ### pronunciation
 * **Phonetic:** KWOR-ee
 * **IPA:** /ˈkwɒr.i/ (Australian / British)
 * **Syllables:** quar-ry (2 syllables)
-* **Primary Stress:** First syllable (KWOR)
+* **Primary Stress:** First syllable (QUAR)
 
 ### lexical family
-* **Root:** (1) Latin *corium* (hide) → Old French *cuiree* → *quarry*; (2) Latin *quadrāre* (to square) → Old French *quarriere* → *quarry* (c. 1300)
-* **Family Group:** [[vauntlay]], [[leash]], [[venery]], [[relay]], [[pursuit]]
-* **Related Entries:** [[prey]], [[game]], [[cuirass]], [[square]], [[excavation]]
-* **Family Theme:** Medieval venery, relay anticipation, and disciplined pursuit (*quarry*).
+* **Root:** (1) PIE *(s)ker-* (to cut) → Latin *corium* (hide) → Old French *cuiree* → *quarry* (prey); (2) PIE *kʷetwóres* (four) → Latin *quadrāre* (to square) → Old French *quarriere* → *quarry* (stone pit, c. 1300)
+* **Family Group:** [[venatic]], [[tracking]], [[spoor]], [[cynegetic]], [[falconry]]
+* **Related Entries:** [[prey]], [[chase]], [[target]], [[excavate]], [[square]]
+* **Family Theme:** Pursued prey, sought-after goals, and squared stone pits (*quarry*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -orry) lorry, sorry, worry (near in some accents)
-* **Near Rhymes:** story, glory, hoary, starry, safari
+* **Exact Rhymes:** (in -orry) lorry, sorry, worry (in Australian/British /ˈkwɒr.i/!)
+* **Near Rhymes:** starry, tarry, safari (differing vowel)
 
 ### synonyms
-prey, game, target, objective, prize, pit (stone), excavation, mine
+prey, game, target, objective, prize, victim (hunt sense); pit, excavation, mine, open-cast workings (stone sense)
 
 ### antonyms
-pursuer, hunter, predator, hound
+predator, hunter, pursuer, *venator* (hunt sense)
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** *quarry* (tracked prey, < Latin *corium*) and *quarry* (stone pit, < Latin *quadrāre*) — two completely independent etymologies sharing identical spelling and sound
+* **Homonyms:** **Quarry** (1. hunted animal / sought-after target, from *corium* "hide"; 2. open stone-extraction pit, from *quadrāre* "to square")
 
 ### human quality mapping
-* **Associated Traits:** Tenacious Focus, Investigative Patience, Perceptual Acuity, Respect for Elusive Complexity
-* **Associated Archetypes:** Falconer Watching a Peregrine Stoop Toward Its *Quarry* Over Open Moorland, Investigative Archivist Tracking an Elusive Primary Source Across Libraries, Stonemason Splitting Dimensional Granite Blocks in a Hillside *Quarry*
+* **Associated Traits:** Focused Pursuit of Worthy Goals, Turning Exhausted Pits Into Living Gardens, Precision Craftsmanship
+* **Associated Archetypes:** Master Stonemason Splitting Dimension Sandstone in a Heritage *Quarry*, Field Biologist Studying Peregrine Falcon *Quarry* Selection, Landscape Architect Rehabilitating a Disused Limestone *Quarry* Into a Sunken Botanic Garden
 
 ### search matches
-quarry etymology Old French cuiree corium quarriere quadrare venery stone
+quarry etymology Old French cuiree corium quarriere quadrare dual etymon venatic
 
 ### word-game metadata
-* **Scrabble Score:** 15 points (Q-U-A-R-R-Y)
+* **Scrabble Score:** 18 points (Q-U-A-R-R-Y)
 * **Letter Count:** 6
-* **Unique Letters:** 5 (a, q, r, u, y)
+* **Unique Letters:** 5 (a, q, r, u, y — with R x2)
 * **Letter Breakdown:** Q(1), U(1), A(1), R(2), Y(1)
-* **Anagrams:** None
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,45 +66,44 @@ quarry etymology Old French cuiree corium quarriere quadrare venery stone
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** presa / cantera (piedra)
-* **French:** proie / curée / carrière (pierre)
-* **German:** Beute / Jagdwild / Steinbruch
-* **Italian:** preda / cava (di pietra)
-* **Portuguese:** presa / caça / pedreira
+* **Spanish:** presa (caza) / cantera (piedra)
+* **French:** proie / carrière (pierre)
+* **German:** Beute / Steinbruch
+* **Italian:** preda / cava (pietra)
+* **Portuguese:** presa / pedreira
 * **Dutch:** prooi / steengroeve
 * **Russian:** добыча (dobycha) / каменоломня (kamenolomnya)
-* **Japanese:** 獲物 (emono) / 採石場 (saisekijō)
+* **Japanese:** 獲物 (emono) / 石切り場 (ishikiriba)
 * **Mandarin Chinese:** 猎物 (lièwù) / 采石场 (cǎishíchǎng)
 * **Korean:** 사냥감 (sanyanggam) / 채석장 (chaeseokjang)
-* **Arabic:** طَريدَة (ṭarīdah) / مَحْجَر (maḥjar)
+* **Arabic:** فريسة (farīsah) / مقلع حجارة (miqlaʿ ḥijārah)
 * **Hindi:** शिकार (śikāra) / पत्थर की खदान (patthara kī khadāna)
-* **Swedish:** byte / villebråd / stenbrott
+* **Swedish:** byte / stenbrott
 * **Norwegian:** bytte / steinbrudd
 * **Danish:** bytte / stenbrud
 * **Polish:** zwierzyna łowna / kamieniołom
 * **Turkish:** av / taş ocağı
 * **Greek:** θήραμα (thírama) / λατομείο (latomeío)
 * **Hebrew:** טרף (teref) / מחצבה (machtzevah)
-* **Latin:** praeda / lapicīdīna
+* **Latin:** praeda (prey) / lapicīdīnae (stone quarry)
 * **Esperanto:** predo / ŝtonminejo
 </details>
 
 ### lexomasticon continuum
-* (1) [[leash]]
-* (3) [[venery]]
-* (5) [[relay]]
-* (7) **[[vauntlay]]**
-* (9) **quarry**
-* (11) [[pursuit]]
-* (13) [[baying]]
-* (14) [[falconry]]
-* (15) [[sylvan]]
+* (1) [[tracking]]
+* (3) [[spoor]]
+* (5) **quarry**
+* (7) [[venatic]]
+* (9) [[cynegetic]]
+* (11) [[falconry]]
+* (13) [[venison]]
+* (15) [[wilderness]]
 
 ### discovery value
-Q-Initial Six-Letter Convergent Homonym & Final Continuum Seed (4/4 for `vauntlay`, 15 Scrabble points) — Unpacks **quarry** (merging Old French *cuiree* "hide/game" and *quarriere* "squared stone"), sealing **position `(9)`** to complete the `vauntlay` suite!
+18-Point Q+Y Double-R Dual-Etymon Pillar (`Old French cuiree < corium` + `quarriere < quadrāre`, c. 1300) — Unpacks **quarry** (uniting hunted prey and squared stone pits directly preceding *venatic*), locking **continuum position `(5)`** as Seed 2/4 of the `venatic` suite!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational (4/4 for `vauntlay`)
+* **Entry Status:** Continuum Seed (2/4 for `venatic`)
 * **Corpus Location:** Q-Series
 * **Revision State:** Dense Obsidian Unified Format

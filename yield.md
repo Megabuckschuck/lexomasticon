@@ -1,64 +1,61 @@
 ## yield
 
-verb & noun (materials science, agronomy, finance & Old English *gieldan*) · /jiːld/ · 5 letters · Materials Mechanics, Agronomy & Financial Economics / (1) To Produce, Bear, or Generate a Harvest, Result, or Financial Return; (2) To Give Way Under Force, Pressure, or Persuasion (Elastic-to-Plastic Yield Point) · Continuum Seed
+verb & noun (produce, surrender & pay, *hidegild*'s *-gild* verb parent, Old English *ġieldan*) · /jiːld/ · 5 letters · Agriculture, Finance, Materials Science & Old English Philology / Produce or Provide (a Natural, Agricultural, or Industrial Product); Give Way to Arguments, Demands, or Pressure — Direct Old English Root Parent (*Ġieldan*) of *Hidegild* · Continuum Seed (3 of 4 for hidegild)
 
 ### etymology
-Inherited directly from **Old English *gieldan* / *gyldan*** = **"to pay, requite, render, give up, serve, worship"** (from Proto-Germanic **\*geldanan** = **"to pay, recompense, be worth"**, cognate with German **gelten** = *"to be valid/worth"*, Dutch **gelden**, and English **guild** = *"payment/brotherhood"*!). Across twelve centuries of English semantic evolution, **yield** branched into three vital technical domains while preserving its core idea of **"giving forth what is due"**:
-1. **Agronomy & Chemistry:** The harvested crop output per hectare or molar product percentage of a reaction.
-2. **Finance & Economics:** Annual percentage income return on a bond, dividend stock, or property.
-3. **Materials Engineering:** The **yield strength / yield point** where a stressed metal or beam transitions from reversible elastic bending to permanent plastic deformation!
+Inherited directly from **Old English *ġieldan / ġeldan*** = **"to pay, reward, render, give back, requite, offer"** (attested before **900 CE**, strong Class III verb)—descending from **Proto-Germanic *geldaną*** = *"to pay, requite, yield"* (exact root sibling of **hidegild**, **wergild**, **Danegeld**, **guild**, **gilt** [payment], and **German *gelten*** = *"to be worth, hold good"* + **German *Geld*** = *"money"*!). Naming the **exact Old English verb (*ġieldan* = "to pay, render") that formed the *-gild* in *hidegild***—and explaining why German *Geld* ("money") is its direct cousin—**yield** illuminates **hidegild**!
 
 ### definitions
-* **Elementary Definition:** (Farming, Science & Everyday Choices) A **rich 5-letter action and naming word (from Old English *gieldan* "to pay or give forth") with two big meanings: first, to produce a helpful result—like an apple orchard *yielding* baskets of fruit; second, to gently give way—like stepping aside at a *Yield* traffic sign or bending under pressure**!
-* **Standard Definition:** (Verb) Produce or provide (a natural, agricultural, or industrial product); give way to arguments, demands, or pressure; (of a structure) give way under force. (Noun) The full amount of an agricultural or industrial product; a financial return on an investment.
-* **Advanced Definition:** **Polysemous English verb and noun (*yield*, from Old English *gieldan* < Proto-Germanic *\*geldanan* "to pay, render") spanning (1) agricultural, chemical, and thermodynamic output efficiency; (2) financial income rate ($\text{Annual Cash Flow} / \text{Principal Value}$); and (3) continuum-mechanics *yield strength* ($\sigma_y$), the stress threshold marking onset of plastic deformation** (*agronomy, materials science, chemistry & financial economics*).
-* **Lexomasticon Definition:** A golden wheat sheaf resting beside a tensile stress–strain curve marked at its elastic *yield point* ($\sigma_y$) and a brass harvest balance—uniting agricultural abundance, materials mechanics, and economic return in five letters.
+* **Elementary Definition:** (Farming, Traffic & Words) A **5-letter give-and-produce word (from Old English *gieldan* "to pay or give back", exact parent of *hidegild*, *wergild*, *guild*, and German *Geld* "money"!)** for a garden's harvest of juicy tomatoes or apples—and also for politely letting another car or pedestrian go first at a *Yield* sign**!**
+* **Standard Definition:** (Verb) Produce or provide (a natural, agricultural, or industrial product); give way to arguments, demands, or pressure; (Noun) the full amount of an agricultural or industrial product; a financial return.
+* **Advanced Definition:** **Polysemous agronomic, financial-return, elastic-mechanics, and cooperative-right-of-way verb/noun (*yield*, attested before 900 CE < Old English *ġieldan* "to pay/render" < Proto-Germanic *geldaną*, direct root parent of *-gild* in *hidegild*, *wergild*, *Danegeld*, and *guild*, and cognate with German *Geld* "money")** spanning crop *yield* ($\text{t/ha}$), bond *yield-to-maturity*, materials-engineering *yield strength* ($\sigma_y$, onset of plastic deformation), and vehicular *yield* priority (*agronomy, fixed-income finance, solid mechanics & Old English strong-verb philology*).
+* **Lexomasticon Definition:** A nineteenth-century Royal Agricultural Society harvest-yield ledger beside a brass tensile-testing gauge and an Anglo-Saxon manuscript open to *ġieldan*—celebrating generosity, harvest, and Germanic roots in five letters.
 
 ### usage examples
-* **Historical Usage:** In Anglo-Saxon charters and Domesday-era land surveys, *gield* and *yield* measured the annual grain, wool, or silver tribute a manor could reliably render.
-* **Commercial Usage:** Agronomists breed drought-resilient cultivars to boost grain *yield* per hectare, while bond analysts track *yield* curves to gauge macroeconomic expectations.
-* **Academic Usage:** Structural engineers test steel alloys to determine their 0.2% offset *yield* strength so bridges remain safely within their elastic regime.
-* **Lexomasticon Usage:** Within the continuum of your engineering, agronomy, and economics suite, yield sits at central fulcrum `(7)` between **harvest and elasticity** and **yielding and return**!
+* **Historical Usage:** Beginning in Old English before 900 CE as *ġieldan* ("to pay, render, requite")—the exact verb behind *hidegild*, *wergild*, and *guild*—*yield* expanded from paying tribute to producing rich harvests and giving way gracefully.
+* **Commercial Usage:** Agronomists measure crop *yields*, engineers test steel *yield* strength, and investors compare bond *yields*.
+* **Academic Usage:** Comparative philologists point out that modern German *Geld* ("money") and English *yield* ("return, payment") are direct root siblings from Proto-Germanic *geldaną*!
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **hidegild**, presenting the foundational Old English root verb (**yield**, *ġieldan*) that powers the *-gild* in **hidegild** at central fulcrum `(7)`!
 
 ### pronunciation
 * **Phonetic:** YEELD
-* **IPA:** /jiːld/
+* **IPA:** /jiːld/ (Australian / British)
 * **Syllables:** yield (1 syllable)
 * **Primary Stress:** Monosyllabic (YEELD)
 
 ### lexical family
-* **Root:** Proto-Germanic *\*geldanan* (to pay, recompense; cf. German *gelten*, English *guild*) → Old English *gieldan* → *yield*
-* **Family Group:** [[yielding]], [[harvest]], [[output]], [[return]], [[elasticity]]
-* **Related Entries:** [[plasticity]], [[stress]], [[agronomy]], [[dividend]], [[mechanics]]
-* **Family Theme:** Generous productive output and calibrated compliance under force (*yield*).
+* **Root:** Proto-Germanic *geldaną* (to pay, requite) → Old English *ġieldan* (to pay, render; cognates: *hidegild*, *wergild*, *Danegeld*, *guild*, German *Geld* "money") → *yield* (before 900 CE)
+* **Family Group:** [[yielding]], [[hidegild]], [[wergild]], [[guild]], [[harvest]]
+* **Related Entries:** [[agriculture]], [[finance]], [[Geld]], [[Old English]], [[etymology]]
+* **Family Theme:** Paying and producing fruit (*ġieldan*), harvest abundance, and root parent of *hidegild* (*yield*).
 
 ### rhyming words
-* **Exact Rhymes:** annealed, concealed, congealed, field, healed, kneeled, peeled, revealed, sealed, shield, wield
-* **Near Rhymes:** build, filled, guild, skilled, spilled
+* **Exact Rhymes:** (in -ield) field, shield, wield
+* **Near Rhymes:** build, *gild*, *guild*, *hidegild*, *wergild* (short vowel)
 
 ### synonyms
-produce, bear, generate, harvest, return, output (productive sense); capitulate, concede, defer, submit, give way, bend (compliance sense)
+produce, bear, harvest, return, generate, give way, concede, defer
 
 ### antonyms
-withhold, consume, absorb (productive contrast); resist, withstand, defy, stand firm (compliance contrast)
+withhold, resist, retain, consume, defy
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Generous Productive Fruitfulness, Calibrated Structural Resilience, Diplomatic Flexibility Without Weakness, Stewardship of Long-Term Return
-* **Associated Archetypes:** Agronomist Measuring Grain *Yield* Across Regenerative Crop Trials, Materials Engineer Determining the Elastic *Yield* Point of Structural Titanium, Diplomat Knowing When Strategic Concession *Yields* Lasting Peace
+* **Associated Traits:** Giving Generously From Honest Effort Like a Fruitful Orchard (*Yielding* Good Harvests) & Giving Way Graciously When Sharing the Road
+* **Associated Archetypes:** Agronomist Measuring Wheat *Yield* on a Sunny Farm, Philologist Linking English *Yield* and *Hidegild* With German *Geld* ("Money")
 
 ### search matches
-yield, Old English gieldan yield strength curve bond yield crop yield etymology
+yield yielding yield strength German Geld etymology Old English gieldan hidegild wergild
 
 ### word-game metadata
 * **Scrabble Score:** 9 points (Y-I-E-L-D)
 * **Letter Count:** 5
-* **Unique Letters:** 5 (d, e, i, l, y) — *100% isogram!*
+* **Unique Letters:** 5 (d, e, i, l, y)
 * **Letter Breakdown:** Y(1), I(1), E(1), L(1), D(1)
-* **Anagrams:** None (5-letter 100% isogram!)
+* **Anagrams:** None (9-point 5-letter Y-bearing pure isogram with zero repeated letters!)
 
 <details>
 <summary>Morse Code</summary>
@@ -69,46 +66,46 @@ yield, Old English gieldan yield strength curve bond yield crop yield etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** rendir, producir / ceder / rendimiento
-* **French:** produire, rapporter / céder / rendement
-* **German:** einbringen, erbringen / nachgeben / Ertrag, Streckgrenze
-* **Italian:** rendere, produrre / cedere / resa, rendimento
-* **Portuguese:** render, produzir / ceder / rendimento
-* **Dutch:** opleveren / toegeven / opbrengst
-* **Russian:** приносить (prinosit') / уступать (ustupat') / урожайность, доходность
-* **Japanese:** 産出する (sanshutsu suru) / 譲る (yuzuru) / 収量・利回り
-* **Mandarin Chinese:** 产出 (chǎnchū) / 让步 (ràngbù) / 产量・收益率
-* **Korean:** 산출하다 (sanchulhada) / 양보하다 (yangbohada) / 수확량・수익률
-* **Arabic:** يُنتج (yuntij) / يستسلم (yastaslim) / محصول، عائد
-* **Hindi:** उपज देना (upaj denā) / झुकना (jhuknā) / पैदावार, प्रतिफल
-* **Swedish:** avkasta, ge / ge vika / avkastning, sträckgräns
-* **Norwegian:** gi avkastning / gi etter / avkastning, flytegrense
-* **Danish:** give udbytte / give efter / udbytte, flydespænding
-* **Polish:** przynosić plon / ustępować / plon, rentowność
-* **Turkish:** ürün vermek / boyun eğmek / verim, getiri
-* **Greek:** αποδίδω (apodído) / υποχωρώ (ypochoró) / απόδοση
-* **Hebrew:** להניב (lehaniv) / להיכנע (lehikhana) / תנובה, תשואה
-* **Latin:** reddere, ferre / cedere / fructus
-* **Esperanto:** produkti, doni / cedi / rikolto, rendimento
+* **Spanish:** rendir / producir / ceder / rendimiento
+* **French:** produire / rapporter / céder / rendement
+* **German:** abwerfen / erbringen / nachgeben / Ertrag (*Geld* cognate!)
+* **Italian:** rendere / produrre / cedere / rendimento
+* **Portuguese:** render / produzir / ceder / rendimento
+* **Dutch:** opbrengen / toegeven / opbrengst (*geld* cognate!)
+* **Russian:** приносить урожай (prinosit' urozhay — уступать / выход)
+* **Japanese:** 産出する (sanshutsu suru — 譲る yuzuru / 利回り)
+* **Mandarin Chinese:** 产出 (chǎnchū — 让步 ràngbù / 产量 chǎnliàng)
+* **Korean:** 산출하다 (sanchulhada — 양보하다 yangbohada / 수확량)
+* **Arabic:** يُنتج (yuntij — يتنازل / محصول)
+* **Hindi:** उपज देना (upaja denā — झुकना / पैदावार)
+* **Swedish:** ge avkastning / ge vika / skörd
+* **Norwegian:** gi avkastning / vike / avling
+* **Danish:** give udbytte / vige / udbytte
+* **Polish:** przynosić plon / ustąpić / wydajność
+* **Turkish:** ürün vermek / yol vermek / verim
+* **Greek:** αποδίδω (apodído — υποχωρώ / απόδοση)
+* **Hebrew:** להניב (lehaniv — לוותר / תפוקה)
+* **Latin:** reddere / prōferre / cēdere
+* **Esperanto:** produkti / cedi / rikolto
 </details>
 
 ### lexomasticon continuum
-* (1) [[agronomy]]
-* (2) [[mechanics]]
-* (4) [[elasticity]]
-* (5) [[harvest]]
+* (1) [[guild]]
+* (2) [[agriculture]]
+* (4) [[Danegeld]]
+* (5) [[wergild]]
 * (7) **yield**
-* (8) [[yielding]]
-* (10) [[output]]
-* (11) [[return]]
-* (13) [[plasticity]]
-* (15) [[economics]]
+* (8) [[hidegild]]
+* (10) [[restitution]]
+* (11) [[finance]]
+* (13) [[Old English]]
+* (15) [[etymology]]
 
 ### discovery value
-High Cross-Disciplinary, Engineering & Etymological Precision — Unpacks **yield** (a 5-letter **100% isogram** from Old English *gieldan* "to pay, render"), bridging agronomy crop output, bond/dividend economics, and continuum-mechanics *yield strength* ($\sigma_y$) directly into **yielding** next door, locked strictly at **central fulcrum `(7)`**!
+Five-Letter Y-Isogram (< Pre-900 CE Old English *Ġieldan* "To Pay/Render", Exact Parent of *Hidegild* & Cognate of German *Geld* "Money") — Unpacks **yield** (all 5 letters unique, **9 Scrabble points** with **Y**), standing as Continuum Seed **3 of 4** for **hidegild** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** Y-Series
 * **Revision State:** Dense Obsidian Unified Format

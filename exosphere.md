@@ -1,61 +1,61 @@
 ## exosphere
 
-noun · /ˈɛk.səʊ.sfɪər/ · 9 letters · Atmospheric Science / Outermost Planetary Halo · Continuum Seed
+*noun* · (atmospheric science, space boundary, satellites, *exotic* & Greek *éxō* + *sphaîra*) · /ˈek.səʊˌsfɪər/ · 9 letters · Atmospheric Physics, Aerospace Engineering & Classical Greek / Outermost Layer of Earth's Atmosphere Merging into Interplanetary Space — Direct Greek *Éxō* Sibling of *Exotic* · Continuum Seed (1 of 4 for exotic)
 
 ### etymology
-Coined in the early 20th century from Ancient Greek *éxō* (ἔξω "outside, outer, external", root *eǵhs* "out", cognate with *exotic*, *exit*, and *exodus*) + Ancient Greek *sphaîra* (σφαῖρα "globe, sphere" — literally **"outermost sphere"**!). Designates the **thin, outermost region of Earth's atmosphere**, extending upward from the **exobase (thermopause)** at roughly **$500\text{–}1{,}000\text{ km}$** altitude out to **$10{,}000\text{ km}$** (and as a faint **geocorona** of neutral hydrogen atoms extending even beyond the Moon's orbit!)—where gas molecules are so sparse that they travel along collisionless ballistic trajectories and can escape Earth's gravity into interplanetary space.
+Coined in English in the **early 20th century** (attested **1920s–1930s**, alongside **stratosphere** and **ionosphere**!) from **exo-** (from **Ancient Greek *éxō*** [ἔξω] = *"outside, beyond, outermost"*, extended from **Ancient Greek *ex*** [ἐξ] = *"out of"*, rooted in **Proto-Indo-European *eǵʰs-** = *"out, outside"*, exact root sibling of **exotic**, **exoskeleton**, **exodus**, **exit**, and **external**!) + **sphere** (from **Ancient Greek *sphaîra*** [σφαῖρα] = *"ball, globe, celestial sphere"*). Naming the **outermost, nearly collisionless shell of Earth's atmosphere** (from ~500 km altitude outward to ~10,000 km where satellites orbit and atoms escape into space), **exosphere** launches the 4-card continuum around **exotic**!
 
 ### definitions
-* **Elementary Definition:** (Earth & Space Science) The **outermost, thinnest fringe of Earth's atmosphere**, starting around **500 to 1,000 kilometres up** and fading gradually into **outer space**—where stray hydrogen and helium atoms drift almost without colliding and slowly escape into the solar system.
-* **Standard Definition:** (Atmospheric Science) The outermost region of a planet's atmosphere, above the thermosphere, from which gas molecules can escape into space.
-* **Advanced Definition:** The collisionless Knudsen-regime planetary envelope ($\text{Kn} > 1$, bounded below by the **exobase** at $\sim 500\text{–}1{,}000\text{ km}$ where vertical scale height $H$ equals collisional mean free path $\lambda$), populated mainly by lightweight **hydrogen** and **helium** atoms undergoing Jeans thermal escape and forming Earth's ultraviolet-glowing **geocorona**.
-* **Lexomasticon Definition:** A whisper-thin, sun-lit halo of escaping hydrogen atoms shimmering silently ten thousand kilometres above Earth—the final gossamer veil before open interplanetary space.
+* **Elementary Definition:** (Space, Earth & Words) A **9-letter edge-of-space word (from Greek *exo* "outermost" and *sphaira* "globe or ball", exact cousin to *exotic*, *exoskeleton*, and *sphere*!)** for the very highest, thinnest layer of Earth's atmosphere where satellites zoom around our planet and air slowly fades into outer space**!
+* **Standard Definition:** (Noun, Atmospheric Science) The outermost region of a planet's atmosphere.
+* **Advanced Definition:** **Collisionless upper-atmospheric boundary layer (*exosphere*, coined 1920s–30s < Greek *éxō* "outside" < PIE *eǵʰs-*, cognate with *exotic* + *sphaîra* "sphere")** beginning at the **exobase** (~500–700 km altitude, where mean free path exceeds atmospheric scale height) and extending to ~10,000 km (the *geocorona* of solar-scattered Lyman-alpha hydrogen glow), governed by ballistic molecular trajectories and Jeans thermal escape (*aeronomy, orbital mechanics & planetary atmospheres*).
+* **Lexomasticon Definition:** A nineteenth-century brass armillary *sphere* ringed by nested atmospheric altitude shells resting beside a Carruthers 1972 lunar far-ultraviolet *geocorona* photograph—celebrating Earth's outermost threshold in nine Greek letters.
 
 ### usage examples
-* **Historical Usage:** Ultraviolet imaging from the Apollo 16 lunar surface observatory in 1972 captured the vast glowing hydrogen halo of Earth's *exosphere* (the geocorona) extending tens of thousands of kilometres into space.
-* **Commercial Usage:** Satellite engineers operating in higher **low-Earth orbit** ($600\text{–}2{,}000\text{ km}$) model *exosphere* hydrogen density to predict multi-decade orbital lifetimes.
-* **Academic Usage:** Planetary astronomers study *exospheres* on Mercury, the Moon, and Europa—bodies whose entire thin gaseous envelopes are surface-bounded *exospheres* with no lower *troposphere* or *stratosphere*.
-* **Lexomasticon Usage:** Within the continuum of elevation and space, exosphere crowns your complete five-layer atmospheric stack (**lithosphere** → **troposphere** → **stratosphere** → **mesopause** → **thermosphere** → **exosphere**) right before **cislunar-space** and **deep-space**!
+* **Historical Usage:** In 1972, Apollo 16's far-ultraviolet camera—designed by astrophysicist George Carruthers—photographed Earth's glowing hydrogen *exosphere* (*geocorona*) from the Moon for the first time.
+* **Commercial Usage:** Low-Earth-orbit communications and weather satellites glide cleanly through the lower *exosphere* with minimal atmospheric drag.
+* **Academic Usage:** Historical linguists pair *exosphere* and *exotic* as twin descendants of Greek *éxō* ("outside, beyond")—one naming what comes from distant lands, the other naming the outermost frontier of our sky.
+* **Lexomasticon Usage:** Continuum Seed **1 of 4** for **exotic**, uniting **exotic** with its celestial Greek *éxō* sibling (**exosphere**) at central fulcrum `(7)`!
 
 ### pronunciation
 * **Phonetic:** EK-soh-sfeer
-* **IPA:** /ˈɛk.səʊ.sfɪər/
+* **IPA:** /ˈek.səʊˌsfɪər/ (Australian / British)
 * **Syllables:** ex-o-sphere (3 syllables)
-* **Primary Stress:** First syllable (EX)
+* **Primary Stress:** First syllable (EK)
 
 ### lexical family
-* **Root:** PIE *eǵhs* (out) → Greek *éxō* (outside, outer) + Greek *sphaîra* (sphere)
-* **Family Group:** [[exospheric]], [[exobase]], [[geocorona]], [[thermosphere]], [[stratosphere]], [[troposphere]]
-* **Related Entries:** [[thermosphere]], [[mesopause]], [[stratosphere]], [[troposphere]], [[low-earth-orbit]], [[cislunar-space]]
-* **Family Theme:** Outermost collisionless fringe of Earth's atmosphere (500–10,000+ km), "outermost sphere", and geocorona.
+* **Root:** PIE *eǵʰs-* (out) → Greek *éxō* (outside) + Greek *sphaîra* (ball, sphere) → *exosphere* (1920s–30s)
+* **Family Group:** [[exotic]], [[exoskeleton]], [[exodus]], [[atmosphere]], [[sphere]]
+* **Related Entries:** [[stratosphere]], [[ionosphere]], [[satellite]], [[aeronomy]], [[astronomy]]
+* **Family Theme:** Outermost atmospheric frontier (*éxō* + *sphaîra*), Apollo 16's *geocorona*, and Greek *éxō* kinship with *exotic* (*exosphere*).
 
 ### rhyming words
-* **Exact Rhymes:** atmosphere, biosphere, hemisphere, hydrosphere, ionosphere, lithosphere, mesosphere, stratosphere, thermosphere, troposphere
-* **Near Rhymes:** clear, dear, fear, near, sphere, year
+* **Exact Rhymes:** (in -osphere) atmosphere, biosphere, hemisphere, ionosphere, lithosphere, magnetosphere, stratosphere, troposphere
+* **Near Rhymes:** clear, frontier, near, year
 
 ### synonyms
-outermost atmosphere, geocorona (hydrogen halo), dissipation sphere
+outer atmosphere, *geocorona* (hydrogen envelope), fringe of space
 
 ### antonyms
-lithosphere (solid stone core-crust), troposphere (densest lowest atmospheric layer), abyssal plain
+troposphere (lowest weather-bearing atmospheric layer), core / interior
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Collisionless Freedom, Gossamer Planetary Halo, Escape-Velocity Threshold, Outer-Fringe Serenity
-* **Associated Archetypes:** The Apollo 16 Lunar UV Astronomer, The Planetary Exosphere Modeller, The Geocorona Observer
+* **Associated Traits:** Looking Beyond Horizons Toward the Frontier Between Earth & Cosmos, Scientific Curiosity, Planetary Stewardship
+* **Associated Archetypes:** Astrophysicist George Carruthers Capturing Earth's Glowing *Exosphere* From the Moon in 1972, Satellite Engineer Calculating Orbital Drag at the *Exobase*, Lexicographer Linking *Exosphere* and *Exotic* to Greek *Éxō*
 
 ### search matches
-exosphere, outermost layer atmosphere 500 10000 km geocorona Greek exo etymology
+exosphere exobase geocorona etymology Greek exo sphaira exotic atmosphere
 
 ### word-game metadata
-* **Scrabble Score:** 21 points
+* **Scrabble Score:** 21 points (E-X-O-S-P-H-E-R-E)
 * **Letter Count:** 9
-* **Unique Letters:** 8 (e, h, o, p, r, s, x)
-* **Letter Breakdown:** E(2), X(1), O(1), S(1), P(1), H(1), R(1) — *E(3), X(1), O(1), S(1), P(1), H(1), R(1)*
-* **Anagrams:** None (exact 9-letter)
+* **Unique Letters:** 7 (e, h, o, p, r, s, x)
+* **Letter Breakdown:** E(3), X(1), O(1), S(1), P(1), H(1), R(1)
+* **Anagrams:** None (high-scoring 9-letter triple-E + X + P + H Greek scientific noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -73,39 +73,39 @@ exosphere, outermost layer atmosphere 500 10000 km geocorona Greek exo etymology
 * **Portuguese:** exosfera
 * **Dutch:** exosfeer
 * **Russian:** экзосфера (ekzosfera)
-* **Japanese:** 外気圏（エクソスフィア） (gaikiken)
-* **Mandarin Chinese:** 外逸层 / 散逸层 (wàiyìcéng / sànyìcéng)
-* **Korean:** 외기권 / 엑소스피어 (oegigwon)
-* **Arabic:** الإكزوسفير (الغلاف الجوي الخارجي الأقصى) (al-ikzūsfīr)
-* **Hindi:** बहिर्मंडल (एक्सोस्फीयर) (bahirmaṃḍala)
-* **Swedish:** exosfären
-* **Norwegian:** eksosfæren
-* **Danish:** eksosfæren
+* **Japanese:** 外気圏 (gaikiken — エキソスフィア)
+* **Mandarin Chinese:** 外逸层 (wàiyìcéng) / 散逸层
+* **Korean:** 외기권 (oegigwon)
+* **Arabic:** الغلاف الخارجي (al-ghilāf al-khārijī — إكسوسفير)
+* **Hindi:** बहिर्मंडल (bahirmaṇḍal)
+* **Swedish:** exosfär
+* **Norwegian:** eksosfære
+* **Danish:** eksosfære
 * **Polish:** egzosfera
 * **Turkish:** ekzosfer
 * **Greek:** εξώσφαιρα (exósfaira)
-* **Hebrew:** אקסוספירה (eksosferah)
+* **Hebrew:** אקסוספירה (eksosfirah)
 * **Latin:** exosphaera
 * **Esperanto:** eksosfero
 </details>
 
 ### lexomasticon continuum
-(1) [[lithosphere-and-terrestrial-surface]]
-(2) [[troposphere-and-stratosphere-air]]
-(4) [[mesopause-and-thermosphere-ionosphere]]
-(5) [[exobase-collisionless-transition-500km]]
-(7) **exosphere**
-(8) [[ultraviolet-hydrogen-geocorona-halo]]
-(10) [[low-earth-orbit-and-medium-earth-orbit]]
-(11) [[cislunar-space-earth-moon-system]]
-(13) [[heliosphere-interplanetary-solar-wind]]
-(15) [[deep-space-intergalactic-infinity]]
+* (1) [[sphere]]
+* (2) [[atmosphere]]
+* (4) [[exoskeleton]]
+* (5) [[indigenous]]
+* (7) **exosphere**
+* (8) [[exotic]]
+* (10) [[biogeography]]
+* (11) [[exodus]]
+* (13) [[astronomy]]
+* (15) [[physics]]
 
 ### discovery value
-High Atmospheric & Word-Game Precision — Scores **21 Scrabble points** (`X` in 9 letters: `e-x-o-s-p-h-e-r-e`) while crowning Earth's entire vertical envelope right where escaping hydrogen atoms drift into **cislunar-space** and **deep-space**!
+Twenty-One-Point X+P+H Greek Scientific Sibling of *Exotic* (< *Éxō* "Outside" + *Sphaîra* "Globe") — Unpacks **exosphere** (**21 Scrabble points** with **X, P, H**, coined **1920s–30s**), standing as Continuum Seed **1 of 4** for **exotic** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** E-Series
 * **Revision State:** Dense Obsidian Unified Format

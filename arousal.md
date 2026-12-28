@@ -1,61 +1,61 @@
 ## arousal
 
-noun · /əˈraʊ.zəl/ · 7 letters · Neuroscience, Psychology & Physiology / State of Physiological & Cortical Activation · Continuum Seed
+*noun* · (neuroscience, alertness, sleep-wake cycles, Yerkes–Dodson law & *arouse*) · /əˈraʊ.zəl/ · 7 letters · Neuroscience, Cognitive Psychology & English Word-Formation / State of Physiological and Mental Alertness, Wakefulness, or Emotional Activation — Key Concept in the Yerkes–Dodson Performance Curve · Primary Seed
 
 ### etymology
-Formed in the 17th century from *arouse* ("to awaken, stir up, excite into action", formed from *a-* upward/intensive prefix + *rouse* "to wake up, stir from rest", borrowed via Anglo-Norman *ruser* from Old French *reuser / reüser* "to drive back, recoil, start up", from Latin *recūsāre* "to reject, push back", or Germanic *raus-* "rush, stir") + *-al* (noun-forming suffix of action or state). Standardized in twentieth-century **neuroscience and psychology** (following Moruzzi and Magoun's 1949 discovery of the Ascending Reticular Activating System and the Yerkes–Dodson law) to designate the **general physiological and psychological state of being awake, alert, and responsive to sensory stimuli**—spanning from low drowsiness (**somnolence**) through optimal focused readiness (**vigilance**) to intense **excitation** and **hyper-activity**!
+Formed in English in the **early 19th century** (attested **1820s**, and established as a foundational term in **20th-century neuroscience and psychology**!) from **arouse** (attested **1590s**, formed from intensive prefix **a-** + **rouse** = *"to wake up, stir from sleep, call forth"*, borrowed in the 14th century from **Old French *rouser*** = *"to shake, rouse hunting game"*, possibly from Latin *recūsāre* or *ruptiāre*) + noun suffix **-al**. Celebrated in cognitive psychology through the **Yerkes–Dodson Law (1908)**—showing that **moderate mental *arousal* (alertness and curiosity)** yields peak learning, focus, and creative performance!—**arousal** is a cornerstone of neuroscience!
 
 ### definitions
-* **Elementary Definition:** (Psychology & Biology) The **state of waking up or becoming physically and mentally alert, energized, and responsive** to the world around you.
-* **Standard Definition:** The action or fact of arousing or being aroused; (physiology/psychology) a state of physiological alertness, readiness for action, and responsiveness to stimuli.
-* **Advanced Definition:** The global neurobiological activation dimension of consciousness (**cortical and autonomic arousal**, *Yerkes–Dodson inverted-U curve*), governed by ascending brainstem neuromodulatory pathways (**noradrenaline, dopamine, acetylcholine, histamine, serotonin, and orexin**) projecting to the thalamus and cerebral cortex.
-* **Lexomasticon Definition:** A harpist's hand brushing across taut silver strings to set the whole chamber resonating—naming the neurophysiological tuning dial between slumber and peak **excitation** in seven crisp letters.
+* **Elementary Definition:** (Brain, Sleep & Words) A **7-letter wake-up word (from *arouse* "to wake up from sleep" + *-al*)** used by brain scientists for how awake, alert, and ready to pay attention your brain and body are—like waking up refreshed in the morning to hear birds singing outside**!
+* **Standard Definition:** (Noun) The action or fact of arousing or being aroused; (Physiology/Psychology) the physiological and psychological state of being awoken or of sense organs stimulated to a point of perception.
+* **Advanced Definition:** **Neurophysiological-attentional state noun (*arousal*, attested 1820s < *arouse* "to wake/stir" + *-al*)** regulated by the brainstem **ascending reticular activating system (ARAS)**, locus coeruleus norepinephrine, and thalamic-cortical circuits—spanning the sleep–wake continuum and modelled by the **Yerkes–Dodson inverted-U curve (1908)** linking optimal autonomic/cortical alertness to peak cognitive and motor performance (*systems neuroscience, cognitive psychology & sleep physiology*).
+* **Lexomasticon Definition:** A nineteenth-century brass EEG galvanometer trace beside an anatomical engraving of the brainstem reticular network and a morning sundial—celebrating wakeful alertness and neural readiness in seven letters.
 
 ### usage examples
-* **Historical Usage:** In 1908, psychologists Robert Yerkes and John Dodson formulated the classic **Yerkes–Dodson Law**, demonstrating that cognitive performance rises with physiological *arousal* up to an optimal peak before declining under excessive stress.
-* **Commercial Usage:** Sports psychologists, UX researchers, and biometric wearable engineers measure heart-rate variability and electrodermal conductance to track human *arousal* states.
-* **Academic Usage:** Consciousness neuroscientists (such as Steven Laureys) map human consciousness along two orthogonal axes: **arousal** (wakefulness level, from *comatose* to *aroused*) and **awareness** (subjective content of experience).
-* **Lexomasticon Usage:** Within the continuum of consciousness and arousal, arousal pairs directly with **aroused**, **vigilance**, and **excitation** directly opposite **somnolence**, **dormancy**, and **torpor**!
+* **Historical Usage:** In 1908, psychologists Robert Yerkes and John Dodson formulated the *Yerkes–Dodson law*, demonstrating that moderate physiological *arousal* (engaged alertness) optimises learning and problem-solving far better than drowsiness or panic.
+* **Commercial Usage:** Sleep-medicine clinicians and ergonomic lighting designers study circadian *arousal* rhythms to help shift workers and students stay alert by day and rest deeply at night.
+* **Academic Usage:** Neuroscientists map cortical *arousal* to the ascending reticular activating system (ARAS), which transitions the brain smoothly from deep sleep into focused wakefulness.
+* **Lexomasticon Usage:** Item **5 of 7** in your new primary-seed batch at central fulcrum `(7)` between **incitement** and **lurid and cretinous**!
 
 ### pronunciation
 * **Phonetic:** uh-ROW-zuhl
-* **IPA:** /əˈraʊ.zəl/
+* **IPA:** /əˈraʊ.zəl/ (Australian / British)
 * **Syllables:** a-rous-al (3 syllables)
-* **Primary Stress:** Second syllable (ROU)
+* **Primary Stress:** Second syllable (ROW)
 
 ### lexical family
-* **Root:** Prefix *a-* + *rouse* (Old French *reuser*, to stir up) + *-al*
-* **Family Group:** [[aroused]], [[arouse]], [[arousing]], [[rouse]], [[awakening]]
-* **Related Entries:** [[aroused]], [[vigilance]], [[excitation]], [[hyper-activity]], [[awakening]], [[somnolence]]
-* **Family Theme:** State of physiological alertness, cortical activation, and responsiveness to stimuli (*Yerkes–Dodson spectrum*).
+* **Root:** Old French *rouser* (to stir, wake) → *rouse* + intensive *a-* → *arouse* (1590s) + *-al* → *arousal* (1820s)
+* **Family Group:** [[arouse]], [[rouse]], [[alertness]], [[wakefulness]], [[attention]]
+* **Related Entries:** [[cognition]], [[circadian]], [[neuroscience]], [[stimulus]], [[psychology]]
+* **Family Theme:** Waking from sleep, brainstem alertness circuits, and the Yerkes–Dodson optimal-performance curve (*arousal*).
 
 ### rhyming words
-* **Exact Rhymes:** carousal, espousal
-* **Near Rhymes:** proposal, disposal, refusal, perusal
+* **Exact Rhymes:** (in -ousal) carousal, espousal
+* **Near Rhymes:** proposal, refusal, disposal
 
 ### synonyms
-activation, awakening, alertness, stimulation, excitement, readiness, excitation
+alertness, wakefulness, activation, stimulation, awakening, vigilance, attentiveness
 
 ### antonyms
-somnolence, torpor, sedation, dormancy, comatose unresponsiveness, quiescence
+somnolence, drowsiness, sedation, dormancy, torpor, lethargy, sleep
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Cortical Activation, Yerkes–Dodson Optimal Readiness, Autonomic Responsiveness, Waking Energy
-* **Associated Archetypes:** Robert Yerkes the Psychologist, The Peak-Performance Athlete, The Consciousness Neuroscientist
+* **Associated Traits:** Calm, Engaged Alertness (Optimal Yerkes–Dodson Balance), Morning Curiosity & Readiness to Learn, Mindful Regulation of Stress & Rest
+* **Associated Archetypes:** Neuroscientist Mapping Sleep–Wake *Arousal* Circuits in the Brainstem, Robert Yerkes & John Dodson Discovering the Inverted-U Performance Curve in 1908, Musician Balancing Calm Breathing with Alert Focus Before a Concert
 
 ### search matches
-arousal, state physiological alertness readiness Yerkes Dodson neuroscience etymology
+arousal arouse Yerkes-Dodson law ascending reticular activating system neuroscience etymology
 
 ### word-game metadata
-* **Scrabble Score:** 7 points
+* **Scrabble Score:** 7 points (A-R-O-U-S-A-L)
 * **Letter Count:** 7
 * **Unique Letters:** 6 (a, l, o, r, s, u)
 * **Letter Breakdown:** A(2), R(1), O(1), U(1), S(1), L(1)
-* **Anagrams:** None (exact 7-letter)
+* **Anagrams:** None (7-letter double-A neuroscience & psychology noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ arousal, state physiological alertness readiness Yerkes Dodson neuroscience etym
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** activación / excitación / alerta fisiológica (arousal)
-* **French:** éveil / activation physiologique / excitation
-* **German:** Erregung / Aktivierung / Wachheit (Arousal)
-* **Italian:** attivazione fisiologica / eccitazione / risveglio (arousal)
-* **Portuguese:** ativação / excitação / alerta fisiológico
-* **Dutch:** opwinding / prikkeling / waaktoestand (arousal)
-* **Russian:** возбуждение / активация / бодрствование (vozbuzhdeniye / aktivatsiya)
-* **Japanese:** 覚醒・喚起・生理的興奮（アロウザル） (kakusei / kanki)
-* **Mandarin Chinese:** 唤醒 / 生理激活 / 兴奋状态 (huànxǐng / jīhuó)
-* **Korean:** 각성 / 흥분 / 생리적 활성화 (gakseong / heungbun)
-* **Arabic:** استثارة / تيقّظ فسيولوجي / تنبيه (istithārah / tayaqquẓ)
-* **Hindi:** उत्तेजना / जागृति / शारीरिक सक्रियता (uttejanā / jāgṛti)
-* **Swedish:** aktivering / vakenhetsgrad / upphetsning (arousal)
-* **Norwegian:** aktivering / våkenhet / opphisselse
-* **Danish:** aktivering / vågenhed / ophidselse
-* **Polish:** pobudzenie / aktywacja
-* **Turkish:** uyarılma / uyanıklık düzeyi
-* **Greek:** διέγερση / εγρήγορση (diégersi / egrígorsi)
-* **Hebrew:** עוררות / דריכות פיזיולוגית (orerut)
-* **Latin:** excitatio / suscitatio
-* **Esperanto:** ekscitiĝo / vekiĝo / aktivigo
+* **Spanish:** activación / alerta / despertar
+* **French:** éveil / activation / stimulation
+* **German:** Erregung / Wachheit / Aktivierung
+* **Italian:** attivazione / risveglio
+* **Portuguese:** ativação / despertar / alerta
+* **Dutch:** alertheid / prikkeling / ontwaking
+* **Russian:** бодрствование (bodrstvovaniye) / возбуждение / активация
+* **Japanese:** 覚醒 (kakusei — 生理学・心理学) / 喚起
+* **Mandarin Chinese:** 唤醒 (huànxǐng — 心理学) / 警觉
+* **Korean:** 각성 (gakseong) / 환기
+* **Arabic:** استثارة (istithārah) / يقظة
+* **Hindi:** उद्दीपन (uddīpan) / जागरण
+* **Swedish:** vakenhet / aktivering
+* **Norwegian:** våkenhet / aktivering
+* **Danish:** vågenhed / aktivering
+* **Polish:** pobudzenie / czuwanie
+* **Turkish:** uyarılma / uyanıklık
+* **Greek:** διέγερση (diégersi) / εγρήγορση
+* **Hebrew:** עוררות (orerut)
+* **Latin:** excitātiō / vigilia
+* **Esperanto:** vekiĝo / vigleco
 </details>
 
 ### lexomasticon continuum
-(1) [[deep-comatose-cortical-silence]]
-(2) [[hibernal-torpor-and-dormancy]]
-(4) [[heavy-lidded-somnolence]]
-(5) [[calm-relaxed-waking-awareness]]
-(7) **arousal**
-(8) [[yerkes-dodson-optimal-vigilance-peak]]
-(10) [[high-voltage-neural-excitation]]
-(11) [[sympathetic-fight-or-flight-surge]]
-(13) [[frenetic-hyper-activity]]
-(15) [[overwhelmed-manic-overstimulation]]
+* (1) [[rouse]]
+* (2) [[circadian]]
+* (4) [[wakefulness]]
+* (5) [[alertness]]
+* (7) **arousal**
+* (8) [[attention]]
+* (10) [[cognition]]
+* (11) [[stimulus]]
+* (13) [[neuroscience]]
+* (15) [[psychology]]
 
 ### discovery value
-High Neuroscientific Precision — Explains the two-axis model of human consciousness (**arousal** = wakefulness level vs. **awareness** = subjective content) and the **Yerkes–Dodson inverted-U curve** linking **somnolence**, **arousal**, **vigilance**, and **excitation**!
+Core Neuroscience & Yerkes–Dodson Curve Noun (< *Arouse* "To Wake from Sleep") — Unpacks **arousal** (**7 Scrabble points**, attested **1820s**), advancing item **5 of 7** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Primary Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format

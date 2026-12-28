@@ -1,61 +1,61 @@
 ## acoustics
 
-*noun* · (physics, music, architecture & classical Greek) · /əˈkuː.stɪks/ · 9 letters · Wave Physics, Architectural Sound & Classical Greek / The Branch of Physics Concerned with the Production, Control, Transmission, Reception, and Effects of Sound; The Sound Properties of a Room or Space · Continuum Seed
+*noun* · (sound science, architectural harmony, *sensory overload* & Greek *akoustikós*) · /əˈkuː.stɪks/ · 9 letters · Physics, Architecture, Musicology & Classical Greek / Properties of a Room Affecting Sound Transmission — or Branch of Physics Concerned with Sound · Continuum Seed (2 of 4 for sensory overload)
 
 ### etymology
-Borrowed in the **1680s** (defined systematically by French physicist **Joseph Sauveur** in 1701 as *acoustique*) from Ancient Greek **akoustikós** ἀκουστικός = **"of or for hearing"** (derived from Ancient Greek **akoúein** ἀκούειν = **"to hear, listen to, heed"**, from Proto-Indo-European root ***h₂ḱows-*** = "to hear, perceive with the ear", exact cognate with *acoustic*, *hyperacusis*, and English *hear*!). Serving as the scientific capstone of your entire sound-and-vocalisation continuum—uniting **yarl**, **yarling**, **keening**, **ululation**, **clamour**, and **cadence**—**acoustics** explores how mechanical pressure waves travel through air, water, wood, and stone!
+Borrowed into English in the **late 17th century** (attested **1683**, championed by **Joseph Sauveur** in **1701** as *acoustique*!) directly from **Ancient Greek *akoustikós*** (ἀκουστικός) = **"of or for hearing, relating to sound"** (derived from **Ancient Greek *akoúein*** [ἀκούειν] = *"to hear, listen to, heed"*, rooted in **Proto-Indo-European *h₂kows-** = *"to hear, perceive sharply"*, exact root sibling of **acoustic**, **hear**, **hearken**, and **auscultation**!). Explaining why **poor room *acoustics* (harsh echoes and reverberation) trigger *sensory overload***—while **warm timber concert-hall *acoustics* turn music into pure clarity**—**acoustics** is essential to calm spaces!
 
 ### definitions
-* **Elementary Definition:** (Sound, Science & Music) A **resonant 9-letter science word (from Greek *akoúein* "to hear", related to *hear*!) naming the science of sound—how vibrations travel through air and water, why a concert hall sounds rich and clear, and how musical instruments make their notes**!
-* **Standard Definition:** (Noun, plural treated as singular) The branch of physics concerned with the properties of sound; (plural treated as plural) the properties or qualities of a room or building that determine how sound is transmitted in it.
-* **Advanced Definition:** **Interdisciplinary physical science investigating the generation, propagation, reflection, absorption, and psychoacoustic perception of mechanical longitudinal and shear waves across fluid and solid media** (*wave physics, architectural engineering & psychoacoustics, systematised by Joseph Sauveur, 1701*).
-* **Lexomasticon Definition:** Chladni sand-nodal geometric patterns vibrating across a brass plate beside a tuning fork and a timber-baffled concert hall section—celebrating wave physics and human hearing in nine Greek-rooted letters.
+* **Elementary Definition:** (Sound, Music & Words) A **9-letter sound-science word (from Greek *akouein* "to hear", exact cousin to *hear* and *hearken*!)** for the science of how sound waves bounce, echo, or soften inside a room—explaining why a library with carpets and bookshelves feels peaceful instead of causing *sensory overload***!**
+* **Standard Definition:** (Noun) The properties or qualities of a room or building that determine how sound is transmitted in it; the branch of physics concerned with the properties of sound.
+* **Advanced Definition:** **Wave-mechanical physics and architectural-design science (*acoustics*, attested 1683; Sauveur 1701 < Greek *akoustikós* "of hearing" < *akoúein* "to hear" < PIE *h₂kows-*, cognate with native English *hear*)** governed by the acoustic wave equation ($\nabla^2 p - \frac{1}{c^2}\frac{\partial^2 p}{\partial t^2} = 0$), Sabine's reverberation formula ($RT_{60} = \frac{0.161 V}{A}$), psychoacoustics, and noise-control engineering that mitigates *sensory overload* in schools, hospitals, and concert halls (*architectural & physical acoustics, psychoacoustics & Indo-European philology*).
+* **Lexomasticon Definition:** A nineteenth-century brass Helmholtz spherical acoustic resonator resting beside Wallace Sabine's reverberation notebook and a curved spruce cello soundboard—celebrating clear, harmonious sound in nine Greek letters.
 
 ### usage examples
-* **Historical Usage:** In 1701, French mathematician Joseph Sauveur coined *acoustique* to establish the mathematical study of musical harmonics, overtones, and vibrating strings.
-* **Commercial Usage:** Concert-hall architects and recording-studio engineers model room *acoustics* using ray-tracing software to balance early reflections, reverberation time (`RT60`), and speech intelligibility.
-* **Academic Usage:** Bioacousticians and phoneticians apply *acoustics* to measure formant frequencies in human *ululation* and *keening*, whale song propagation, and bell-ringing *gidyea* tonewood velocity.
-* **Lexomasticon Usage:** Within the continuum of your acoustics and vocalisation suite, acoustics sits at central fulcrum `(7)` between **ululation and clamour** and **resonance and physics**!
+* **Historical Usage:** In 1898, Harvard physicist Wallace Clement Sabine measured reverberation times with organ pipes and seat cushions—founding modern architectural *acoustics* and designing Boston's celebrated Symphony Hall.
+* **Commercial Usage:** School and hospital architects install timber baffles and mineral-fibre ceiling panels to improve room *acoustics*, lowering echo fatigue and *sensory overload*.
+* **Academic Usage:** Historical linguists connect Greek *akoúein* ("to hear", in *acoustics*) directly to native English *hear* and *hearken* via PIE *h₂kows-*.
+* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **sensory overload**, showing how thoughtful sound design (**acoustics**) prevents auditory **sensory overload** at central fulcrum `(7)`!
 
 ### pronunciation
 * **Phonetic:** uh-KOO-stiks
-* **IPA:** /əˈkuː.stɪks/
+* **IPA:** /əˈkuː.stɪks/ (Australian / British)
 * **Syllables:** a-cous-tics (3 syllables)
 * **Primary Stress:** Second syllable (KOO)
 
 ### lexical family
-* **Root:** Proto-Indo-European *h₂ḱows-* (to hear) → Ancient Greek *akoúein* (to hear) → *akoustikós* → French *acoustique* [Joseph Sauveur, 1701]
-* **Family Group:** [[acoustic]], [[acoustical]], [[acoustician]], [[hear]], [[psychoacoustics]]
-* **Related Entries:** [[yarling]], [[keening]], [[ululation]], [[clamour]], [[cadence]]
-* **Family Theme:** Wave physics, architectural reverberation, and the art of attentive listening (*acoustics*).
+* **Root:** PIE *h₂kows-* (to hear) → Greek *akoúein* (to hear) → *akoustikós* → *acoustics* (1683; Sauveur, 1701; native cognate: *hear*)
+* **Family Group:** [[acoustic]], [[hear]], [[hearken]], [[psychoacoustics]], [[sensory overload]]
+* **Related Entries:** [[reverberation]], [[resonance]], [[sound]], [[architecture]], [[physics]]
+* **Family Theme:** Science of hearing (*akoúein*), Wallace Sabine's reverberation law, and calming *sensory overload* (*acoustics*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -oostics) none exact in standard English
-* **Near Rhymes:** linguistics, statistics, logistics, mystics
+* **Exact Rhymes:** (in -oustics) none exact
+* **Near Rhymes:** linguistics, logistics, statistics
 
 ### synonyms
-sound physics, ultrasonics (high-frequency branch), bioacoustics (biological branch), reverberation quality (architectural sense)
+sound engineering, architectural sound, psychoacoustics, soundscape quality
 
 ### antonyms
-(No direct lexical antonym; physical contrast: optics [science of light], anechoic silence)
+optics (light science contrast), cacophony (harsh un-engineered noise)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Wave-Harmonic Curiosity, Attentive Listening Discipline, Architectural Space-Sound Balance, Psychoacoustic Sensitivity
-* **Associated Archetypes:** Joseph Sauveur Systematising *Acoustics* and Harmonics in Paris (1701), Ernst Chladni Visualising Nodal Sound Patterns with Sand on Brass Plates (1787), Architectural Acoustician Tuning Timber Concert Hall Reflectors
+* **Associated Traits:** Designing Spaces Where Voices & Music Sound Clear Without Harsh Echoes, Attentive Listening, Curiosity Linking Greek *Akoúein* to Native English *Hear*
+* **Associated Archetypes:** Physicist Wallace Sabine Measuring Symphony Hall *Acoustics* in 1898, Hermann von Helmholtz Analysing Musical Overtones With Brass Resonators, Architect Crafting Quiet *Acoustics* for Neurodivergent Classrooms
 
 ### search matches
-acoustics, Joseph Sauveur 1701 Greek akouein wave physics sound etymology
+acoustics acoustic Wallace Sabine Helmholtz etymology Greek akouein hear sensory overload
 
 ### word-game metadata
-* **Scrabble Score:** 17 points (A-C-O-U-S-T-I-C-S)
+* **Scrabble Score:** 15 points (A-C-O-U-S-T-I-C-S)
 * **Letter Count:** 9
 * **Unique Letters:** 7 (a, c, i, o, s, t, u)
-* **Letter Breakdown:** A(1), C(2), O(1), U(1), S(2), T(1), I(1)
-* **Anagrams:** None (exact 9-letter scientific noun)
+* **Letter Breakdown:** C(2), S(2), A(1), O(1), U(1), T(1), I(1)
+* **Anagrams:** None (9-letter double-C, double-S Greek physics & music noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,44 @@ acoustics, Joseph Sauveur 1701 Greek akouein wave physics sound etymology
 
 * **Spanish:** acústica
 * **French:** acoustique
-* **German:** Akustik
+* **German:** Akustik / Raumakustik
 * **Italian:** acustica
 * **Portuguese:** acústica
 * **Dutch:** akoestiek
 * **Russian:** акустика (akustika)
-* **Japanese:** 音響学 (onkyōgaku) / 音響効果 (onkyō kōka)
-* **Mandarin Chinese:** 声学 (shēngxué) / 音响效果 (yīnxiǎng xiàoguǒ)
-* **Korean:** 음향학 (eumhyanghak) / 음향 (eumhyang)
-* **Arabic:** علم الصوتيات (ʿilm al-ṣawtiyyāt)
-* **Hindi:** ध्वनि विज्ञान (dhvani vijñān)
+* **Japanese:** 音響学 (onkyōgaku) / 音響効果
+* **Mandarin Chinese:** 声学 (shēngxué) / 音响效果
+* **Korean:** 음향학 (eumhyanghak) / 음향 효과
+* **Arabic:** علم الصوتيات (ʿilm al-ṣawtiyyāt) / صوتيات المكان
+* **Hindi:** ध्वनिकी (dhvanikī) / ध्वनि विज्ञान
 * **Swedish:** akustik
 * **Norwegian:** akustikk
 * **Danish:** akustik
 * **Polish:** akustyka
-* **Turkish:** akustik
+* **Turkish:** akustik / ses bilimi
 * **Greek:** ακουστική (akoustikí)
-* **Hebrew:** אקוסטיקה (akustika)
-* **Latin:** acustica / scientia sonorum
+* **Hebrew:** אקוסטיקה (akustikah)
+* **Latin:** acūstica / doctrina sonōrum
 * **Esperanto:** akustiko
 </details>
 
 ### lexomasticon continuum
-* (1) [[vibration]]
-* (2) [[wave]]
-* (4) [[cadence]]
-* (5) [[clamour]]
+* (1) [[hear]]
+* (2) [[resonance]]
+* (4) [[sound]]
+* (5) [[thalamus]]
 * (7) **acoustics**
-* (8) [[ululation]]
-* (10) [[keening]]
-* (11) [[yarling]]
-* (13) [[resonance]]
+* (8) [[sensory overload]]
+* (10) [[tranquillity]]
+* (11) [[ergonomics]]
+* (13) [[architecture]]
 * (15) [[physics]]
 
 ### discovery value
-High Scientific, Historical & Etymological Precision — Unpacks **acoustics** from Proto-Indo-European *h₂ḱows-* ("to hear", cognate with English *hear*) and Joseph Sauveur's **1701** systematisation, serving as the scientific capstone for your entire vocalisation-and-sound suite (*yarl* – *yarling* – *keening* – *ululation* – *clamour* – *cadence* – *acoustics*), locked strictly at **central fulcrum `(7)`**!
+Exact Indo-European Cognate of Native English *Hear* (< Greek *Akoúein*) Founding Architectural Sound Design — Unpacks **acoustics** (**15 Scrabble points** with double **C**, attested **1683**), standing as Continuum Seed **2 of 4** for **sensory overload** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format

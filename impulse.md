@@ -1,73 +1,61 @@
 ## impulse
 
-*noun* · /ˈɪm.pʌls/ · 7 letters · Physics / Psychology & Neuroscience · Continuum Seed
+*noun* · (physics, neuroscience, sudden urge, Latin *impulsus* & *urges*) · /ˈɪm.pʌls/ · 7 letters · Classical Mechanics, Neuroscience, Psychology & Classical Latin / Sudden Strong and Unreflective Urge or Desire to Act — or Force Acting Over Time ($\mathbf{J} = \int \mathbf{F}\,dt$) — Direct Twin of *Urges* · Continuum Seed (1 of 4 for urges)
 
 ### etymology
-
-From Latin impulsus ("a pushing against, shock, pressure, incitement, sudden inner urge", past participle of impellere, "to push against, drive forward, strike against", combining in-, "on, against" + pellere, "to drive, strike, push", from Proto-Indo-European *pel-, "to thrust, strike, drive"). Entered English in the 15th–17th centuries across three rich domains: classical mechanics (force multiplied by time, Δp = F·Δt), neurobiology (electrochemical nerve impulse), and psychology (a sudden, unpremeditated urge to act).
+Borrowed into English in the **mid-17th century** (attested **1640s**) directly from **Classical Latin *impulsus*** = **"a push against, shock, pressure, incitement, sudden inner prompting"** (derived from **Classical Latin *impellere*** = *"to push against, drive forward, strike, impel"*, formed from **in-** = *"into, upon, against"* + **pellere** = *"to push, drive, strike, beat"*, rooted in **Proto-Indo-European *pelh₂-** = *"to thrust, strike, drive"*, exact root sibling of **impel**, **compel**, **propel**, **repel**, **expel**, **pulse**, **pulsate**, **catapult**, **anvil**, and **felt**!). Uniting **sudden human *urges***, **nerve *impulses*** racing along axons, and **Newtonian mechanical *impulse*** ($\mathbf{J} = \Delta \mathbf{p}$), **impulse** launches the 4-card continuum around **urges**!
 
 ### definitions
-
-Elementary Definition: Either a sudden urge to do something without thinking twice, or in physics, a quick push or jolt of force that gets an object moving.
-Standard Definition: (Psychology) A sudden strong and unreflective urge or desire to act; (Physics) a force acting briefly on a body and producing a finite change of momentum (force multiplied by time); (Biology) a wave of electrical excitation transmitted along a nerve fibre.
-Advanced Definition: A cross-disciplinary dynamical quantity—in Newtonian mechanics, the time-integral of net force (J = ∫F dt = Δp); in neurophysiology, a saltatory action potential propagating along myelinated axons; in behavioural psychology, an immediate affective-motivational trigger preceding executive inhibition.
-Lexomasticon Definition: The spark before the stride—whether a sudden surge of voltage leaping down a nerve, a golfer's club striking a ball in a millisecond, or the unbidden heartbeat that whispers "go" before reason finishes weighing the odds.
+* **Elementary Definition:** (Science, Brain & Words) A **7-letter sudden-push word (from Latin *in-* "upon" and *pellere* "to push or strike", exact cousin to *pulse*, *propel*, and *catapult*!)** with three exciting meanings: (1) a sudden inner *urge* to do something kind or spontaneous, (2) a tiny electrical message zipping along a nerve cell, and (3) a quick push that changes how fast a ball or rocket moves**!**
+* **Standard Definition:** (Noun) A sudden strong and unreflective urge or desire to act; a driving or motivating force; (Physics) a force acting briefly on a body and producing a finite change of momentum; (Physiology) a wave of excitation transmitted through tissues and especially nerve fibres.
+* **Advanced Definition:** **Dynamical-mechanics, neurophysiological, and conative-psychology noun (*impulse*, attested 1640s < Latin *impulsus* "push against" < *in-* + *pellere* "to drive/strike" < PIE *pelh₂-*, cognate with *pulse* and *catapult*)** denoting (1) the time-integral of net force $\mathbf{J} = \int_{t_1}^{t_2} \mathbf{F}\,dt = \Delta\mathbf{p}$ in Newtonian mechanics (and *specific impulse* $I_{\text{sp}}$ in rocket propulsion), (2) propagating electrochemical *nerve impulses* (action potentials), and (3) spontaneous behavioural *urges* moderated by prefrontal executive control (*classical & rocket mechanics, neurophysiology & behavioural psychology*).
+* **Lexomasticon Definition:** A nineteenth-century brass Newton's-cradle collision pendulum beside a silver-wire nerve-conduction galvanometer and a rocket-nozzle *specific impulse* schematic—celebrating sudden momentum and spontaneous generosity in seven Latin letters.
 
 ### usage examples
-
-Historical Usage: In Isaac Newton's Principia (1687), discrete mechanical impulses served as the mathematical bridge for deriving continuous orbital curvature from instantaneous force jolts.
-Commercial Usage: Automotive crash-safety engineers measure impact impulse duration to design crumple zones and airbags that spread collision forces safely over time.
-Academic Usage: Behavioural neuroscientists study impulse control in the prefrontal cortex to understand how humans balance spontaneous curiosity against long-term goals.
-Lexomasticon Usage: Anchoring position 7 on its mechanical-impulse continuum, impulse bridges raw physical shove and sustained kinetic momentum.
+* **Historical Usage:** In his 1687 *Principia*, Isaac Newton formulated his Second Law directly in terms of mechanical *impulse*: the change in a body's momentum equals the *impulse* imparted to it.
+* **Commercial Usage:** Aerospace propulsion engineers measure rocket-engine efficiency in seconds of *specific impulse* ($I_{\text{sp}}$)—how much forward momentum each kilogram of propellant delivers.
+* **Academic Usage:** Neurophysiologists measure how fast myelinated axons conduct electrical *nerve impulses*—up to 120 metres per second in human motor neurons.
+* **Lexomasticon Usage:** Continuum Seed **1 of 4** for **urges**, uniting internal motivational **urges** with their exact physical, neural, and psychological twin (**impulse**) at central fulcrum `(7)`!
 
 ### pronunciation
-
-Phonetic: IM-puls
-IPA: /ˈɪm.pʌls/
-Syllables: im-pulse (2 syllables)
-Primary Stress: First syllable (IM)
+* **Phonetic:** IM-pulss
+* **IPA:** /ˈɪm.pʌls/ (Australian / British)
+* **Syllables:** im-pulse (2 syllables)
+* **Primary Stress:** First syllable (IM)
 
 ### lexical family
-
-Root: Latin in- (against, upon) + pellere (to drive, push)
-Family Group: [[impulsive]], [[impulsively]], [[impulsivity]], [[impel]], [[propulsion]], [[compulsion]]
-Related Entries: [[shove]], [[momentum]], [[inertia]], [[force]], [[action-potential]], [[spontaneity]]
-Family Theme: Sudden driving force, change of momentum, and immediate inner urge.
+* **Root:** PIE *pelh₂-* (to thrust, strike, drive) → Latin *pellere* + *in-* → *impellere* → *impulsus* → *impulse* (1640s)
+* **Family Group:** [[impulsive]], [[impel]], [[pulse]], [[propel]], [[urges]]
+* **Related Entries:** [[momentum]], [[neuron]], [[motivation]], [[catapult]], [[physics]]
+* **Family Theme:** Sudden push (*impulsus*), Newton's momentum change, *nerve impulses*, and spontaneous generosity (*impulse*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 2-syllable noun)
-Near Rhymes: pulse, repulse, convulse, divulge (slant)
+* **Exact Rhymes:** (in -ulse) convulse, pulse, repulse
+* **Near Rhymes:** else, false
 
 ### synonyms
-
-urge, surge, drive, jolt, impetus, momentum-change, action-potential
+*urge*, inclination, whim, prompting, drive, stimulus, momentum, thrust
 
 ### antonyms
-
-deliberation, restraint, inertia, inhibition, premeditation
+deliberation, premeditation, restraint, inertia, hesitation
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Spontaneity, Vitality, Responsiveness, Immediacy, Energy
-Associated Archetypes: The Spark, The Catalyst, The Initiator
+* **Associated Traits:** Following Warm, Generous *Impulses* (Like Sharing a Compliment or Lending a Hand) While Pausing Before Rash Ones, Wonder Bridging Rocket Physics & *Nerve Impulses*
+* **Associated Archetypes:** Isaac Newton Formulating *Impulse* & Momentum in *Principia* (1687), Rocket Engineer Optimising *Specific Impulse* for Deep-Space Probes, Friend Acting on a Kind *Impulse* to Bake Bread for a Neighbour
 
 ### search matches
-
-impulse physics force times time momentum, nerve impulse action potential, psychological impulse control prefrontal cortex, Latin impellere etymology
+impulse impel pulse propel etymology Latin impulsus pellere specific impulse urges
 
 ### word-game metadata
-
-Scrabble Score: 11 points (letters only: I-M-P-U-L-S-E)
-Letter Count: 7
-Unique Letters: 7 (e, i, l, m, p, s, u)
-Letter Breakdown: I(1), M(1), P(1), U(1), L(1), S(1), E(1)
-Anagrams: None (exact 7-letter isogram!)
+* **Scrabble Score:** 11 points (I-M-P-U-L-S-E)
+* **Letter Count:** 7
+* **Unique Letters:** 7 (e, i, l, m, p, s, u)
+* **Letter Breakdown:** I(1), M(1), P(1), U(1), L(1), S(1), E(1)
+* **Anagrams:** None (7-letter M+P pure isogram with zero repeated letters)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,46 @@ Anagrams: None (exact 7-letter isogram!)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** impulso (fuerza breve que altera el movimiento; deseo súbito o señal nerviosa)
-* **French:** impulsion (poussée brève modifiant la quantité de mouvement; élan soudain ou influx nerveux)
-* **German:** Impuls (physikalischer Kraftstoß; plötzlicher innerer Antrieb oder Nervenreiz)
-* **Italian:** impulso (spinta breve che varia la quantità di moto; stimolo improvviso o segnale nervoso)
-* **Portuguese:** impulso (força aplicada num instante que altera o momento; ímpeto súbito ou sinal neural)
-* **Dutch:** impuls (korte krachtstoot in de natuurkunde; plotselinge innerlijke aandrang of zenuwprikkel)
-* **Russian:** импульс (кратковременное воздействие силы; внезапное побуждение или нервный сигнал) (impul's)
-* **Japanese:** 撃力／衝動／インパルス（短時間に働く力の積；突然の心の動きや神経信号） (gekiryoku / shōdō / inparusu)
-* **Mandarin Chinese:** 冲量 / 冲动 / 脉冲（力与作用时间的乘积；突然的心理驱力或神经电信号） (chōngliàng / chōngdòng)
-* **Korean:** 충격량 / 충동 / 임펄스（힘과 시간의 곱; 갑작스러운 내적 욕구나 신경 신호） (chunggyeongnyang / chungdong)
-* **Arabic:** دافع / نبضة (قوة مفاجئة تغير كمية الحركة؛ نزعة نفسية عاجلة أو إشارة عصبية) (dāfiʿ / nabḍa)
-* **Hindi:** आवेग / प्रेरणा (बल और समय का गुणनफल; अचानक उत्पन्न आंतरिक इच्छा या तंत्रिका संकेत) (āvēga)
-* **Swedish:** impuls (kortvarig kraftstöt; plötslig ingivelse eller nervsignal)
-* **Norwegian:** impuls (kortvarig kraftstøt; plutselig innskytelse eller nervesignal)
-* **Danish:** impuls (kortvarigt kraftstød; pludselig indskydelse eller nervesignal)
-* **Polish:** impuls (krótkotrwałe działanie siły; nagły bodziec wewnętrzny lub sygnał nerwowy)
-* **Turkish:** itme / dürtü / impuls (kısa süreli kuvvet etkisi; ani içsel istek veya sinir iletisi)
-* **Greek:** ώθηση / παρόρμηση (óthisi / parórmisi)
-* **Hebrew:** מתקף / דחף (מכפלת כוח בזמן בפיזיקה; דחף פתאומי או אות עצבי) (mitkaf / dakhaf)
-* **Latin:** impulsus / vis momentanea
-* **Esperanto:** impulso (mallonga fortopuŝo; subita interna emo aŭ nerva signalo)
+* **Spanish:** impulso
+* **French:** impulsion / élan
+* **German:** Impuls / Antrieb
+* **Italian:** impulso
+* **Portuguese:** impulso
+* **Dutch:** impuls / aandrift
+* **Russian:** импульс (impul's) / побуждение
+* **Japanese:** 衝動 (shōdō) / 力積 (rikiseki — 物理) / インパルス
+* **Mandarin Chinese:** 冲动 (chōngdòng) / 冲量 (chōngliàng — 物理)
+* **Korean:** 충동 (chungdong) / 충격량 (물리)
+* **Arabic:** دافع (dāfiʿ) / نبضة عصبية
+* **Hindi:** आवेग (āveg) / प्रेरणा
+* **Swedish:** impuls / drivkraft
+* **Norwegian:** impuls / innskytelse
+* **Danish:** impuls / indskydelse
+* **Polish:** impuls / odruch / popęd
+* **Turkish:** dürtü / itme (fizik) / impuls
+* **Greek:** παρόρμηση (parórmisi) / ώθηση (φυσική)
+* **Hebrew:** דחף (dakhaf) / מתקף (פיזיקה)
+* **Latin:** impulsus
+* **Esperanto:** impulso
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[inertia]]
-* (2) [[shove]]
-* (4) [[force]]
-* (5) impulse
-* (6) [[momentum]]
-* (8) [[action-potential]]
-* (7) [[spontaneity]]
-* (8) [[propulsion]]
-* (9) [[kinetic-energy]]
-* (15) [[motion]]
+* (1) [[catapult]]
+* (2) [[pulse]]
+* (4) [[momentum]]
+* (5) [[exhort]]
+* (7) **impulse**
+* (8) [[urges]]
+* (10) [[surge]]
+* (11) [[motivation]]
+* (13) [[neuroscience]]
+* (15) [[physics]]
 
 ### discovery value
-
-7-Letter Isogram Spanning Physics, Biology & Mind — Every letter in I-M-P-U-L-S-E is unique, uniting Newtonian mechanics (F·Δt), firing neurons, and human spontaneity in one crisp word.
+Seven-Letter M+P Pure Isogram Uniting Rocket *Specific Impulse*, *Nerve Impulses* & Sudden *Urges* — Unpacks **impulse** (all 7 letters unique, attested **1640s** from Latin *impulsus*), standing as Continuum Seed **1 of 4** for **urges** at central fulcrum `(7)`!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: I-Series (Continuum Expansion: Shove)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** I-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## rhetoric
 
-noun · /ˈret.ər.ɪk/ · 8 letters · Classical Trivium, Oratory & Persuasion / The Art of Effective, Persuasive Speaking and Writing · Continuum Seed
+*noun* · (Old French *rethorique* < Latin *rhētorica* < Ancient Greek *rhētorikē* "art of public speaking", persuasion & poetics) · /ˈrɛt.ə.rɪk/ · 8 letters · Classical Philosophy, Public Speaking & Ancient Greek / The Art of Effective or Persuasive Speaking and Writing — Using Figures of Speech and Composition · Continuum Seed
 
 ### etymology
-Entered Middle English via Old French *rethorique* and Latin *rhētorica*, borrowed from Ancient Greek *rhētorikḕ tékhnē* ("art of an orator"), derived from *rhḗtōr* ("public speaker, orator, teacher of rhetoric," from *eírein*, "to speak, say," tracing to Proto-Indo-European *\*werh₁-* "to speak"—cognate with *word*, *verb*, and *irony*). Codified by **Aristotle** in his *Rhetoric* as the counterpart (*antístrophos*) to dialectic—anchored in the three timeless modes of persuasion: *êthos* (speaker credibility), *páthos* (emotional resonance), and *lógos* (reasoned argument).
+Borrowed into Middle English (**attested c. 1330**) via **Old French *rethorique*** and **Latin *rhētorica*** from **Ancient Greek *rhētorikē (tekhnē)* (ῥητορικὴ τέχνη)** = **"the art of the orator, public speaking, persuasive eloquence"** (derived from **Ancient Greek *rhētōr* (ῥήτωρ)** = *"public speaker, orator, teacher of eloquence"*, from **Ancient Greek *erein* (ἐρεῖν)** = *"to speak, say, declare"*, rooted in **Proto-Indo-European *werh₁-*** = *"to speak, say"*, exact root sibling of **word**, **verb**, **verbal**, **verdict**, **irony**, **rhetorical**, and **anacoluthon**!). Crowning our entire **Rhetorical Repair & Syntax** continuum, **rhetoric** is the ancient art that turns **epanorthosis**, **anacoluthon**, **aposiopesis**, **hyperbaton**, and **chiasmus** into living persuasion!
 
 ### definitions
-* **Elementary Definition:** The art of speaking or writing persuasively and powerfully—or, sometimes critically, clever language that sounds impressive without real substance.
-* **Standard Definition:** The art of effective or persuasive speaking or writing, especially the exploitation of figures of speech and other compositional techniques; or language designed to have a persuasive or impressive effect, often regarded as lacking in sincerity or meaningful content.
-* **Advanced Definition:** The classical humanist discipline (one of the three liberal arts of the medieval *Trivium* alongside grammar and logic) analysing invention (*inventio*), arrangement (*dispositio*), style (*elocutio*), memory (*memoria*), and delivery (*actio*) to move civic deliberation and aesthetic conviction.
-* **Lexomasticon Definition:** Architecture built out of breath and cadence—capable of elevating civic truth into unforgettable music or gilding hollow sophistry with borrowed thunder.
+* **Elementary Definition:** (Speaking, Persuasion & Greek Words) An **8-letter persuasive-art word (from Greek *rhētōr* "public speaker", cousin to *word* and *verb*) for the skill of choosing, arranging, and delivering words so clearly, powerfully, and persuasively that listeners are moved, informed, or convinced**!
+* **Standard Definition:** (Noun) The art of effective or persuasive speaking or writing, especially the exploitation of figures of speech and other compositional techniques; language designed to have a persuasive or impressive effect, but which is often regarded as lacking in sincerity or meaningful content.
+* **Advanced Definition:** **Classical-disciplinal and communicative-philosophical noun (*rhetoric*, attested c. 1330 < Greek *rhētorikē tekhnē* "art of the speaker" < *rhētōr* "orator" < PIE *werh₁-* "to speak") denoting the systematic theory and practice of civic persuasion and symbolic action—canonically structured by Aristotle (*ethos*, *pathos*, *logos*) and Cicero/Quintilian's five canons (*invention, arrangement, style, memory, delivery*)—while also carrying a secondary pejorative sense of empty verbal ornament** (*classical rhetoric, argumentation theory & communication studies*).
+* **Lexomasticon Definition:** A carved marble Athenian *bema* speaker's podium beside a bronze water-clock (*klepsydra*) and a scroll of Aristotle's *Rhetoric*—honouring the civic craft of persuasive speech in eight Greek-rooted letters.
 
 ### usage examples
-* **Historical Usage:** In classical Athens and Republican Rome, mastery of rhetoric—exemplified by Demosthenes and Cicero—was indispensable for forensic advocacy and parliamentary statesmanship.
-* **Commercial Usage:** Brand strategists structure keynote product launches using classical rhetorical arcs—framing problem tension before unveiling a decisive resolution.
-* **Academic Usage:** Literary and communication scholars analyse rhetorical figures—such as anaphora, chiasmus, and antithesis—to explain why certain speeches endure across centuries.
-* **Lexomasticon Usage:** Within the linguistic continuum, **rhetoric** channels **pragmatics**, **irony**, **satire**, and **wit**, requiring **integrity** and **rigour** lest it degenerate into empty **nonsense**.
+* **Historical Usage:** In fourth-century BCE Athens, Aristotle's *Rhetoric* defined the discipline as *"the faculty of observing in any given case the available means of persuasion"*, uniting ethical character (*ethos*), emotion (*pathos*), and reason (*logos*).
+* **Commercial Usage:** Speechwriters, trial advocates, and science communicators master classical *rhetoric* to make complex evidence vivid, memorable, and actionable.
+* **Academic Usage:** Indo-European linguists trace Greek *rhētōr* ("speaker") and English *word* back to the exact same ancestral root *werh₁-* ("to speak").
+* **Lexomasticon Usage:** Anchors **anacoluthon**'s continuum at slot `(15)` crowning the entire syntactic-rhetorical constellation!
 
 ### pronunciation
-* **Phonetic:** RET-uh-rik
-* **IPA:** /ˈret.ər.ɪk/
+* **Phonetic:** RET-uh-rik (silent *h*)
+* **IPA:** /ˈrɛt.ə.rɪk/ (Australian / British)
 * **Syllables:** rhet-o-ric (3 syllables)
 * **Primary Stress:** First syllable (RET)
 
 ### lexical family
-* **Root:** Ancient Greek *rhḗtōr* (orator, public speaker) + *eírein* (to speak) + PIE *\*werh₁-* (to speak)
-* **Family Group:** [[rhetorical]], [[rhetorically]], [[rhetorician]], [[oratory]], [[dialectic]], [[trivium]]
-* **Related Entries:** [[pragmatics]], [[irony]], [[satire]], [[wit]], [[laconic]]
-* **Family Theme:** Persuasive oratory, classical figures of speech, and Aristotle's triad (*êthos, páthos, lógos*) (*rhetoric*).
+* **Root:** PIE *werh₁-* (to speak, say) → Greek *erein* (to say) → *rhētōr* (orator) → *rhētorikē* → Latin *rhētorica* → *rhetoric* (c. 1330)
+* **Family Group:** [[anacoluthon]], [[epanorthosis]], [[oratory]], [[eloquence]], [[persuasion]]
+* **Related Entries:** [[word]], [[verb]], [[chiasmus]], [[hyperbaton]], [[syntax]]
+* **Family Theme:** Aristotle's *ethos, pathos, logos*, Athenian public speaking, and the craft of persuasive words (*rhetoric*).
 
 ### rhyming words
-* **Exact Rhymes:** (none exact in standard English)
-* **Near Rhymes:** cleric, generic, historic, atmospheric, esoteric
+* **Exact Rhymes:** (in -etoric) none in standard English
+* **Near Rhymes:** historic, meteoric, prehistoric
 
 ### synonyms
-oratory, eloquence, persuasion, discourse, expression, diction, bombast (pejorative), declamation, style
+oratory, eloquence, persuasion, public speaking, discourse, composition, diction, grandiloquence (pejorative)
 
 ### antonyms
-inarticulateness, plain-speaking, silence, stammering, bluntness, taciturnity
+inarticulateness, plain action, silence, mumbling
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Persuasive Eloquence, Cadence Mastery, Civic Articulation, Figurative Craft
-* **Associated Archetypes:** Aristotle (*Rhetoric*), Marcus Tullius Cicero, Demosthenes of Athens
+* **Associated Traits:** Persuasive Eloquence, Civic Oratory, Stylistic Mastery, Audience Attunement
+* **Associated Archetypes:** Aristotle Systematising *Ethos, Pathos, Logos* in *Rhetoric*, Barrister Weaving *Rhetoric* and Evidence in Closing Argument, Science Communicator Using Clear *Rhetoric* to Inspire Public Curiosity
 
 ### search matches
-rhetoric Aristotle ethos pathos logos, five canons of rhetoric Cicero Quintilian, rhetoric etymology Greek rhetor orator
+rhetoric etymology Greek rhetorike rhetor Aristotle ethos pathos logos word anacoluthon
 
 ### word-game metadata
 * **Scrabble Score:** 13 points (R-H-E-T-O-R-I-C)
 * **Letter Count:** 8
 * **Unique Letters:** 7 (c, e, h, i, o, r, t)
 * **Letter Breakdown:** R(2), H(1), E(1), T(1), O(1), I(1), C(1)
-* **Anagrams:** torchier (8 letters: T-O-R-C-H-I-E-R — exact anagram!)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ rhetoric Aristotle ethos pathos logos, five canons of rhetoric Cicero Quintilian
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** retórica
-* **French:** rhétorique
-* **German:** Rhetorik, Redekunst
-* **Italian:** retorica
-* **Portuguese:** retórica
-* **Dutch:** retorica, welsprekendheid
-* **Russian:** риторика, красноречие (ritorika, krasnorechiye)
-* **Japanese:** 修辞学、レトリック (shūjigaku, retorikku)
-* **Mandarin Chinese:** 修辞、修辞学 (xiūcí, xiūcíxué)
-* **Korean:** 수사학, 미사여구 (susahak, misayeogu)
-* **Arabic:** بلاغة، خطابة (balāghah, khiṭābah)
-* **Hindi:** अलंकारशास्त्र, वाक्पटुता (alaṅkārśāstra, vākpaṭutā)
-* **Swedish:** retorik, vältalighet
-* **Norwegian:** retorikk, talekunst
-* **Danish:** retorik, talekunst
-* **Polish:** retoryka, krasomówstwo
-* **Turkish:** retorik, belagat, hitabet
+* **Spanish:** retórica / oratoria
+* **French:** rhétorique / éloquence
+* **German:** Rhetorik / Redekunst
+* **Italian:** retorica / oratoria
+* **Portuguese:** retórica / oratória
+* **Dutch:** retorica / welsprekendheid
+* **Russian:** риторика (ritorika) / красноречие
+* **Japanese:** 修辞学 (shūjigaku) / レトリック / 弁論術
+* **Mandarin Chinese:** 修辞学 (xiūcíxué) / 雄辩术
+* **Korean:** 수사학 (susahak) / 웅변술
+* **Arabic:** البلاغة (al-balāghah) / الخطابة
+* **Hindi:** अलंकारशास्त्र (alaṅkāraśāstra) / वाक्पटुता
+* **Swedish:** retorik / talekonst
+* **Norwegian:** retorikk / talekunst
+* **Danish:** retorik / talekunst
+* **Polish:** retoryka / sztuka wymowy
+* **Turkish:** retorik / hitabet sanatı / belagat
 * **Greek:** ρητορική (ritorikí)
-* **Hebrew:** רטוריקה, תורת הנאום (retorikah, torat hane'um)
-* **Latin:** rhetorica, ars oratoria
-* **Esperanto:** retoriko
+* **Hebrew:** רטוריקה (retorikah) / תורת הנאום
+* **Latin:** rhētorica / ōrātōria
+* **Esperanto:** retoriko / elokventeco
 </details>
 
 ### lexomasticon continuum
-(1) [[inarticulate-mumbling]]
-(2) [[flat-unadorned-report]]
-(4) [[persuasive-appeal]]
-(5) [[figurative-eloquence]]
-(7) **rhetoric**
-(8) [[aristotelian-triadic-mastery]]
-(10) [[ciceronian-forensic-oratory]]
-(11) [[hollow-demagogic-bombast]]
-(13) [[manipulative-sophistry]]
-(15) [[oracular-civic-immortality]]
+* (1) [[ellipsis]]
+* (2) [[parenthesis]]
+* (4) [[aposiopesis]]
+* (5) [[self-repair]]
+* (7) [[epanorthosis]]
+* (8) [[anacoluthon]]
+* (10) [[hyperbaton]]
+* (11) [[chiasmus]]
+* (13) [[syntax]]
+* (15) **rhetoric**
 
 ### discovery value
-High Classical & Literary Keystone — Preserves both the noble civic art of the medieval *Trivium* and its modern cautionary warning against hollow spin.
+1330 Greek *Rhētōr* ("Orator") Sharing Its Ancestral Root (*Werh₁-*) with English *Word* & *Verb* — Unpacks **rhetoric** (8 letters, silent *h*), anchoring **continuum slot `(15)`** for primary seed **anacoluthon**!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: R–S Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** R-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,73 +1,61 @@
 ## epiphany
 
-*noun* · /ɪˈpɪf.ə.ni/ · 8 letters · Literature / Philosophy & Theology · Continuum Seed
+*noun* · (literature, psychology, theology, calendar & Greek *epipháneia*) · /ɪˈpɪf.ə.ni/ · 8 letters · Literature, Psychology, Calendar & Classical Greek / A Moment of Sudden and Great Revelation or Realisation — or a Manifestation of a Divine or Supernatural Being — Luminous Partner Directly Beside *Parousia* · Continuum Seed (3/4 for `parousia`)
 
 ### etymology
-
-From Greek epiphaneia ("manifestation, striking appearance, dawn, revelation"), from epiphainesthai ("to appear suddenly, come into view, shine forth"), combining epi- ("on, upon, to") + phainein ("to show, bring to light, shine", from Proto-Indo-European *bha-, "to shine", source of phenomenon, fantasy, and phantom). Entered English in the 14th century for the Christian feast celebrating the manifestation of Christ to the Magi (6 January), and was secularised in the early twentieth century by Irish writer James Joyce (in Stephen Hero and A Portrait of the Artist as a Young Man) to name a sudden, luminous flash of everyday spiritual or intellectual insight.
+Inherited into Middle English (**attested c. 1325** in liturgical calendars as *Epiphanie*, and **1904–1914** in James Joyce's *Stephen Hero* and *Dubliners* as the universal literary and psychological term for **"a sudden flash of insight"**!) via **Old French *epiphanie*** and **Late Latin *epiphania*** from **Ancient Greek *epipháneia* (ἐπιφάνεια)** = **"appearance, manifestation, sudden coming into view, dawn"** (derived from **Ancient Greek *epiphaínein* (ἐπιφαίνειν)** = *"to show forth, bring to light, appear suddenly"*, formed from **Ancient Greek *epí* (ἐπί)** = *"upon, to, in addition"* [rooted in **Proto-Indo-European *h₁epi-*** = *"near, at, upon"*] + **Ancient Greek *phaínein* (φαίνειν)** = *"to bring to light, make appear, shine"*, rooted in **Proto-Indo-European *bʰeh₂-*** = *"to shine, glow, speak"*, exact root sibling of **phenomenon**, **phantom**, **phase**, **fantasy**, **beacon**, and **emphasis**!). Standing alongside **parousia**—where *parousia* is royal arrival/presence and *epiphany* is **sudden shining manifestation**—**epiphany** sits right beside **parousia** at position `(9)`!
 
 ### definitions
-
-Elementary Definition: A sudden, brilliant "aha!" moment when a simple everyday detail suddenly reveals a deep truth or clear solution.
-Standard Definition: A moment of sudden and great revelation or realisation; (Capitalised) the Christian festival observed on 6 January commemorating the manifestation of Christ to the Gentiles in the persons of the Magi.
-Advanced Definition: A phenomenological and literary flash of sudden ontological disclosure—theorised by James Joyce as the moment when an ordinary object's "whatness" (quidditas) leaps forth radiantly from background habit, alongside its classical theological sense of divine manifestation.
-Lexomasticon Definition: Lightning inside an ordinary afternoon—that breathless instant when a half-heard phrase, a slant of light, or a stubborn equation suddenly clicks open and reveals the whole hidden architecture.
+* **Elementary Definition:** (Ideas, Stories & Discovery) An **8-letter discovery-and-story word (from Greek *epiphaneia* "a sudden shining into view", cousin to *phenomenon* and *beacon*!) for that thrilling "aha!" moment when a confusing puzzle, big idea, or truth suddenly clicks into crystal-clear focus—and also the festival on 6 January celebrating the arrival of the wise men**!
+* **Standard Definition:** (Noun) A moment of sudden and great revelation or realisation; a manifestation of a divine or supernatural being; (Capitalised, *Epiphany*) the manifestation of Christ to the Gentiles as represented by the Magi (celebrated on 6 January).
+* **Advanced Definition:** **Cognitive-psychological, literary-narratological, and classical-Hellenistic loanword (*epiphany*, English c. 1325 < Old French *epiphanie* < Late Latin *epiphania* < Greek *epipháneia* "manifestation/shining forth" < *epiphaínein* < *epí* + *phaínein* "to shine" < PIE *bʰeh₂-*) denoting (1) in cognitive neuroscience and creativity research, *aha! insight* (*sudden comprehension*) accompanied by gamma-band ($40\text{ Hz}$) right-hemisphere temporal-lobe synchronisation following unconscious incubation, (2) in Modernist literary aesthetics (pioneered by James Joyce in *Stephen Hero*, 1904), a sudden radiantly meaningful disclosure (*claritas*) glimpsed within an ordinary gesture or everyday object, and (3) in Hellenistic religion and the Christian calendar (6 January), visible divine manifestation paired directly with *parousia* at position `(9)`** (*cognitive neuroscience of insight, Joycean literary aesthetics & Hellenistic theophanic terminology*).
+* **Lexomasticon Definition:** Archimedes' bronze water-displacement balance beside James Joyce's 1904 Dublin notebook page titled *Epiphanies* and a shaft of golden January sunlight piercing morning mist—anchoring sudden illumination directly beside *parousia* in eight PIE *bʰeh₂-* letters.
 
 ### usage examples
-
-Historical Usage: In his early manuscript Stephen Hero, James Joyce defined an epiphany as "a sudden spiritual manifestation, whether in the vulgarity of speech or of gesture or in a memorable phase of the mind itself."
-Commercial Usage: Product designers, scientific researchers, and documentary storytellers structure user journeys and narratives around delivering an unmistakable "aha!" epiphany.
-Academic Usage: Literary scholars and cognitive psychologists study epiphany alongside Archimedes's "Eureka!" moment to map how unconscious incubation culminates in sudden conscious insight.
-Lexomasticon Usage: Anchoring position 8 on its illumination-and-insight continuum, epiphany bridges intuitive nous and transcendent philosophical wisdom.
+* **Historical Usage:** In Hellenistic Greece, *epiphaneia* described both the dawn breaking over the sea and the sudden, unmistakable appearance of a guiding presence—which James Joyce adapted in 1904 for moments of everyday literary revelation.
+* **Commercial Usage:** Product designers, educators, and science communicators craft clear visual metaphors to spark genuine moments of *epiphany* for learners.
+* **Academic Usage:** Cognitive neuroscientists record a distinct burst of high-frequency gamma brainwaves roughly 300 milliseconds before a problem-solver experiences a sudden *epiphany*.
+* **Lexomasticon Usage:** Anchors position `(9)` on your `parousia` continuum directly between **parousia** and **eschatology, ontology, and metaphysics**!
 
 ### pronunciation
-
-Phonetic: ih-PIF-uh-nee
-IPA: /ɪˈpɪf.ə.ni/
-Syllables: e-piph-a-ny (4 syllables)
-Primary Stress: Second syllable (PIF)
+* **Phonetic:** ih-PIF-uh-nee
+* **IPA:** /ɪˈpɪf.ə.ni/ (Australian / British)
+* **Syllables:** e-piph-a-ny (4 syllables)
+* **Primary Stress:** Second syllable (PIF)
 
 ### lexical family
-
-Root: Greek epi- (upon) + phainein (to show, shine)
-Family Group: [[epiphanic]], [[epiphanous]], [[theophany]], [[hierophany]], [[phenomenon]]
-Related Entries: [[nous]], [[insight]], [[intuition]], [[eureka]], [[aporia]], [[revelation]]
-Family Theme: Sudden shining forth, luminous realisation, and unveiling of hidden truth.
+* **Root:** PIE *h₁epi-* (upon, at) → Greek *epí* + PIE *bʰeh₂-* (to shine) → Greek *phaínein* (to bring to light) → *epiphaínein* → *epipháneia* → Late Latin *epiphania* → Old French *epiphanie* → English *epiphany* (c. 1325; Joycean sense 1904)
+* **Family Group:** [[parousia]], [[presence]], [[advent]], [[immanence]], [[eschatology]]
+* **Related Entries:** [[phenomenon]], [[revelation]], [[insight]], [[dawn]], [[theophany]]
+* **Family Theme:** Sudden illumination, shining manifestation, and "aha!" clarity (*epiphany*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 4-syllable Greek noun)
-Near Rhymes: symphony, tyranny, litany, Tiffany (slant)
+* **Exact Rhymes:** (in -iphany) none in standard English
+* **Near Rhymes:** symphony, tyranny, company, destiny
 
 ### synonyms
-
-revelation, sudden-insight, aha-moment, eureka-moment, illumination, disclosure
+revelation, realisation, insight, *aha! moment*, flash of inspiration, manifestation, *theophany*, awakening
 
 ### antonyms
-
-obtuseness, blindness, confusion, obscurity, aporia (impasse before breakthrough)
+obscuration, bewilderment, blindness, concealment, confusion, eclipse
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Clarity, Wonder, Receptivity, Breakthrough, Illumination
-Associated Archetypes: The Seeker, The Mystic, The Discoverer
+* **Associated Traits:** Keeping Mind and Eyes Open for Sudden Clarity, Finding Radiance in Ordinary Moments (*Joycean Claritas*), Patient Incubation Before Insight
+* **Associated Archetypes:** Mathematician Archimedes Experiencing a Hydrostatic *Epiphany* in Syracuse, Author James Joyce Recording Everyday *Epiphanies* in Dublin in 1904, Cognitive Neuroscientist Mapping Gamma-Wave Bursts During *Epiphany* Insight
 
 ### search matches
-
-epiphany James Joyce Stephen Hero definition, Greek epiphaneia shine forth etymology, epiphany January 6 Magi theology, cognitive neuroscience insight aha moment
+epiphany etymology Greek epiphaneia phainein James Joyce cognitive insight parousia
 
 ### word-game metadata
-
-Scrabble Score: 16 points (letters only: E-P-I-P-H-A-N-Y)
-Letter Count: 8
-Unique Letters: 7 (a, e, h, i, n, p, y)
-Letter Breakdown: E(1), P(2), I(1), H(1), A(1), N(1), Y(1)
-Anagrams: None
+* **Scrabble Score:** 16 points (E-P-I-P-H-A-N-Y)
+* **Letter Count:** 8
+* **Unique Letters:** 7 (a, e, h, i, n, p, y — with P x2)
+* **Letter Breakdown:** E(1), P(2), I(1), H(1), A(1), N(1), Y(1)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** epifanía (momento súbito de revelación o comprensión profunda; festividad cristiana del 6 de enero)
-* **French:** épiphanie (illumination soudaine révélant une vérité cachée ; fête chrétienne du 6 janvier)
-* **German:** Epiphanie / Geistesblitz (plötzliche tiefe Erkenntnis oder Offenbarung; Dreikönigsfest)
-* **Italian:** epifania (improvvisa rivelazione interiore o intuizione luminosa; festività del 6 gennaio)
-* **Portuguese:** epifania (súbita revelação ou compreensão esclarecedora; celebração cristã de 6 de janeiro)
-* **Dutch:** epifanie / plotseling inzicht (plotselinge openbaring of helder besef; Driekoningen)
-* **Russian:** эпифания / озарение (внезапное глубокое прозрение или откровение) (epifaniya / ozareniye)
-* **Japanese:** エピファニー／公現祭・突然のひらめき（日常の出来事から本質が突如として閃く瞬間） (epifanī / hirameki)
-* **Mandarin Chinese:** 顿悟 / 显现（突然领悟深层真相的灵光一现；基督教主显节） (dùnwù / xiǎnxiàn)
-* **Korean:** 에피파니 / 깨달음의 순간（일상 속에서 진리가 갑자기 섬광처럼 드러나는 통찰의 순간） (epipani)
-* **Arabic:** تجلٍّ / إشراقة مفاجئة (لحظة إدراك عميق ومفاجئ لحقيقة خفية؛ عيد الغطاس) (tajallin)
-* **Hindi:** दिव्य-प्रकटन / अचानक आत्मबोध (किसी गहरे सत्य का सहसा प्रकाश की तरह स्पष्ट हो जाना) (acānaka ātmabōdha)
-* **Swedish:** epifani / uppenbarelse (plötslig insikt eller uppenbarelse av en djupare sanning)
-* **Norwegian:** epifani / åpenbaring (plutselig innsikt eller åpenbaring av en skjult sammenheng)
-* **Danish:** epifani / åbenbaring (pludselig indsigt eller åbenbaring af en dybere sandhed)
-* **Polish:** epifania / olśnienie (nagłe, głębokie zrozumienie lub objawienie prawdy)
-* **Turkish:** epifani / ani aydınlanma (gizli bir gerçeğin birdenbire zihinde parlaması)
-* **Greek:** επιφάνεια (epifáneia)
-* **Hebrew:** התגלות / אפיפניה (הארה פתאומית והבנה עמוקה של אמת נסתרת) (hitgalut)
-* **Latin:** epiphania / subita veritatis illustratio
-* **Esperanto:** epifanio (subita profunda ekkompreno aŭ malkaŝiĝo)
+* **Spanish:** epifanía / revelación
+* **French:** épiphanie / révélation soudaine
+* **German:** Epiphanie / Erleuchtung / Erscheinung
+* **Italian:** epifania / rivelazione
+* **Portuguese:** epifania / revelação
+* **Dutch:** epifanie / openbaring / ingeving
+* **Russian:** эпифания (epifaniya) / озарение (ozareniye) / Богоявление
+* **Japanese:** エピファニー (epifanī) / 閃き (hirameki) / 公現祭
+* **Mandarin Chinese:** 顿悟 (dùnwù) / 显现 / 主显节
+* **Korean:** 에피파니 (epipani) / 깨달음 / 주현절
+* **Arabic:** تجلٍّ (tajallin) / إشراقة / عيد الغطاس
+* **Hindi:** दिव्यदर्शन (divyadarśana) / अचानक बोध (acānaka bodha)
+* **Swedish:** epifani / uppenbarelse / snilleblixt
+* **Norwegian:** epifani / åpenbaring / innsikt
+* **Danish:** epifani / åbenbaring / indskydelse
+* **Polish:** epifania / olśnienie / objawienie
+* **Turkish:** epifani / ani kavrayış / tecelli
+* **Greek:** επιφάνεια (epifáneia) / Θεοφάνια
+* **Hebrew:** התגלות (hitgalut) / הארה פתאומית
+* **Latin:** epiphania
+* **Esperanto:** epifanio / subita kompreno
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[curiosity]]
-* (2) [[aporia]]
-* (4) [[incubation]]
-* (5) [[nous]]
-* (6) epiphany
-* (8) [[insight]]
-* (7) [[revelation]]
-* (8) [[clarity]]
-* (9) [[synthesis]]
-* (15) [[wisdom]]
+* (1) [[presence]]
+* (3) [[advent]]
+* (5) [[immanence]]
+* (7) [[parousia]]
+* (9) **epiphany**
+* (11) [[eschatology]]
+* (13) [[ontology]]
+* (15) [[metaphysics]]
 
 ### discovery value
-
-Shares Its Greek Root (*phainein*, "to shine") with "Phantomnation" — Unites James Joyce's literary "aha!" moment with classical Greek illumination and cognitive insight.
+16-Point Double-P, Y-Bearing Illumination Pillar (`Greek epipháneia < phainein < PIE *bʰeh₂-`, c. 1325 / Joyce 1904) — Unpacks **epiphany** (sudden shining revelation directly flanking *parousia*), locking **continuum position `(9)`** as Seed 3/4 of the `parousia` suite!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: E-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed (3/4 for `parousia`)
+* **Corpus Location:** E-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## vanillin
 
-*noun* · (organic chemistry, flavour science, cured vanilla pods & *vanilla* + *-in*) · /ˈvæn.ɪ.lɪn/ · 8 letters · Organic Chemistry, Food Science & Botanical Philology / Primary Phenolic Aldehyde Molecule ($\text{C}_8\text{H}_8\text{O}_3$) Responsible for the Characteristic Aroma of Cured Vanilla Beans — Crystallising as Frosty White Needles on Fine Pods · Continuum Seed (1 of 4 for vanilla)
+*noun* · (organic chemistry, cooperage lignin pyrolysis & botany, *vanilla* < Spanish *vainilla* "little pod") · /vəˈnɪl.ɪn/ · 8 letters · Flavour Chemistry, Cooperage Pyrolysis & Botany / Aromatic Phenolic Aldehyde Formed When Barrel Firing Breaks Down Oak Lignin — Giving Aged Spirits and Wines Their Signature Vanilla Note · Continuum Seed (3/4 for `char`)
 
 ### etymology
-Isolated and named in **1858** by French chemist **Nicolas-Théodore Gobley** (who first crystallised the needle-like aromatic crystals from cured *Vanilla planifolia* pods, followed by Wilhelm Haarmann and Ferdinand Tiemann's 1874 synthesis from coniferin!) from **vanilla** (borrowed **1662** from Spanish *vainilla* = *"little pod"*, from Latin *vāgīna* = *"sheath, husk"*) + chemical suffix **-in** (denoting a neutral organic compound). Crystallising naturally as delicate white frost (*givre*) on high-grade cured vanilla beans, **vanillin** is the exact molecular heart of **vanilla**!
+Coined in **1858** by French chemist **Nicolas-Théodore Gobley** (who first isolated the pure crystalline compound from vanilla pods) from **vanilla** + chemical suffix **-in**, rooted in **Spanish *vainilla*** = **"little pod, small sheath"** (diminutive of **vaina** = *"sheath, scabbard, pod"*, from **Latin *vāgīna*** = *"sheath, scabbard, husk"*!). Remarkably, the exact same molecule ($\text{C}_8\text{H}_8\text{O}_3$) that perfumes cured *Vanilla planifolia* orchids is generated inside every fired oak cask when **toast** `(1)` and **char** `(7)` thermally cleave guaiacyl lignin polymers in the wood wall!
 
 ### definitions
-* **Elementary Definition:** (Chemistry, Food & Words) An **8-letter flavour-molecule word (named in 1858 by French chemist Nicolas-Théodore Gobley from *vanilla* + *-in*)** for the tiny, sparkling white aroma crystals that form naturally on cured vanilla pods—and give ice cream, custard, and warm cakes their sweet, comforting smell**!
-* **Standard Definition:** (Noun, Chemistry) A white crystalline solid ($\text{C}_8\text{H}_8\text{O}_3$) with a pleasant vanilla odour, occurring naturally in vanilla beans and also manufactured synthetically for use in flavourings and perfumery.
-* **Advanced Definition:** **Phenolic-aldehyde organic compound (*vanillin*, 4-hydroxy-3-methoxybenzaldehyde, $\text{C}_8\text{H}_8\text{O}_3$, isolated 1858 by N.-T. Gobley < *vanilla* + *-in*)** generated during enzymatic beta-glucosidase curing of *glucovanillin* in *Vanilla planifolia* capsules, and synthesised industrially from guaiacol, lignin sulfonates, or bioconversion of ferulic acid—serving simultaneously as the world's most widely used flavouring molecule and a standard TLC staining reagent in organic chemistry laboratories (*organic & flavour chemistry, natural-products biochemistry & perfumery*).
-* **Lexomasticon Definition:** A nineteenth-century amber glass apothecary vial filled with silky white *vanillin* needles resting beside a cured *Vanilla planifolia* pod dusted with natural *givre* crystals—celebrating molecular fragrance in eight letters.
+* **Elementary Definition:** (Chemistry, Barrels & Flavours) An **8-letter science-and-flavour word (from Spanish *vainilla* "little pod") for the sweet, warm fragrance molecule found in vanilla beans—which is ALSO created inside oak barrels when coopers heat and char the wood, giving barrel-aged drinks a natural vanilla taste**!
+* **Standard Definition:** (Noun, Chemistry) A white or yellowish crystalline organic compound ($\text{C}_8\text{H}_8\text{O}_3$) that is the primary aromatic constituent of vanilla beans and is also produced thermally from wood lignin during barrel toasting and charring.
+* **Advanced Definition:** **4-hydroxy-3-methoxybenzaldehyde ($\text{C}_8\text{H}_8\text{O}_3$, *vanillin*, isolated 1858 by N.-T. Gobley < Sp. *vainilla* "little pod" < L. *vāgīna* "sheath") formed in tight cooperage via thermal depolymerisation and oxidation of coniferyl-alcohol (*guaiacyl*) lignin units during barrel *toasting* and *charring* (peaking around ~190–210 °C sub-char zone), migrating into maturing wine and whisky to impart signature sweet vanilla aromatics** (*flavour chemistry, lignin pyrolysis & oenology/distilling*).
+* **Lexomasticon Definition:** Snow-white needle crystals born twice in nature—once inside tropical orchid pods, and again beneath the glowing *char* of seasoned white oak.
 
 ### usage examples
-* **Historical Usage:** In 1858, French pharmacist-chemist Nicolas-Théodore Gobley isolated pure crystalline *vanillin* from *Vanilla planifolia* pods—solving the centuries-old mystery of what gave Totonac *tlilxochitl* its intoxicating aroma.
-* **Commercial Usage:** Artisanal chocolatiers and pastry chefs prize cured vanilla beans frosted with natural *vanillin* crystals (*givre*) while pairing them with the 250+ minor phenolic compounds unique to real pods.
-* **Academic Usage:** Organic chemists use an acidic *vanillin* stain in thin-layer chromatography (TLC) because it reacts with different functional groups to produce vivid rainbow spots on silica plates.
-* **Lexomasticon Usage:** Continuum Seed **1 of 4** for **vanilla**, revealing the exact crystalline molecule (**vanillin**) that gives **vanilla** its signature fragrance at central fulcrum `(7)`!
+* **Historical Usage:** Following Gobley's 1858 isolation of *vanillin* from Mexican vanilla beans, German chemists Ferdinand Tiemann and Wilhelm Haarmann synthesised it from pine-wood coniferin in 1874—revealing the deep chemical kinship between wood lignin and vanilla.
+* **Commercial Usage:** Craft bourbon distillers and winemakers monitor *vanillin* extraction curves across first-fill versus refill *charred* barrels to balance sweet oak aromatics against fruit and grain character.
+* **Academic Usage:** Wood-chemistry studies show that *vanillin* concentration rises dramatically beneath a #3 or #4 *char* layer because radiant heat creates a steep thermal gradient that cooks underlying lignin without incinerating it.
+* **Lexomasticon Usage:** Continuum Seed 3/4 for **char**, occupying position `(5)` as the signature aromatic molecule unlocked right beneath the *char* layer `(7)`.
 
 ### pronunciation
-* **Phonetic:** VAN-ih-lin (also vuh-NIL-in)
-* **IPA:** /ˈvæn.ɪ.lɪn/ (Australian / British; also /vəˈnɪl.ɪn/)
+* **Phonetic:** vuh-NIL-in
+* **IPA:** /vəˈnɪl.ɪn/ (Australian / British)
 * **Syllables:** va-nil-lin (3 syllables)
-* **Primary Stress:** First syllable (VAN) or second syllable (NIL)
+* **Primary Stress:** Second syllable (NIL)
 
 ### lexical family
-* **Root:** Spanish *vainilla* (little pod, < Latin *vāgīna*) → *vanilla* + chemical suffix *-in* → *vanillin* (Gobley, 1858)
-* **Family Group:** [[vanilla]], [[orchid]], [[aromatic]], [[aldehyde]], [[chemistry]]
-* **Related Entries:** [[spice]], [[flavour]], [[molecule]], [[perfumery]], [[botany]]
-* **Family Theme:** Crystalline *givre* needles, Gobley's 1858 discovery, and the molecular heart of *vanilla* (*vanillin*).
+* **Root:** Latin *vāgīna* (sheath/pod) → Spanish *vaina* → *vainilla* (little pod) → *vanilla* + *-in* → *vanillin* (1858)
+* **Family Group:** [[char]], [[toast]], [[tannin]], [[maturation]], [[lignin]]
+* **Related Entries:** [[aroma]], [[phenol]], [[pyrolysis]], [[oak]], [[caramelisation]]
+* **Family Theme:** Thermal stave transformation, oak extractives, and barrel-aged spirit/wine chemistry (*char* continuum).
 
 ### rhyming words
 * **Exact Rhymes:** (in -illin) penicillin
-* **Near Rhymes:** chinchilla, gorilla, *vanilla*, villain
+* **Near Rhymes:** villain, chillin', fillin'
 
 ### synonyms
-4-hydroxy-3-methoxybenzaldehyde (IUPAC), vanilla camphor (19th-century name), *givre* (natural pod crystals)
+4-hydroxy-3-methoxybenzaldehyde, vanilla aldehyde, oak-vanillin
 
 ### antonyms
-odourless carrier, bitter alkaloid
+tannin (astringent counterpoint), sulphur off-note, raw green-wood lactone
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Scientific Curiosity Uncovering Nature's Hidden Fragrance Molecules, Appreciating Both Pure Simplicity & Subtle Complexity, Artisanal Care in Curing, Warmth
-* **Associated Archetypes:** French Chemist Nicolas-Théodore Gobley Crystallising *Vanillin* in His Paris Laboratory in 1858, Pastry Chef Scraping Fragrant *Vanillin*-Frosted Vanilla Seeds into Custard, Organic Chemist Developing a Colourful *Vanillin* TLC Plate
+* **Associated Traits:** Hidden Sweetness, Transformative Warmth, Aromatic Harmony, Sub-Surface Depth
+* **Associated Archetypes:** Nicolas-Théodore Gobley Crystallising Pure *Vanillin* in 1858 Paris, Master Distiller Nosing a First-Fill *Charred* Oak Cask, Flavour Chemist Tracing Lignin Breakdown Products
 
 ### search matches
-vanillin etymology Nicolas-Theodore Gobley 1858 vanilla chemistry C8H8O3
+vanillin etymology oak barrel char lignin pyrolysis Gobley 1858
 
 ### word-game metadata
 * **Scrabble Score:** 11 points (V-A-N-I-L-L-I-N)
 * **Letter Count:** 8
 * **Unique Letters:** 5 (a, i, l, n, v)
-* **Letter Breakdown:** I(2), L(2), N(2), V(1), A(1)
-* **Anagrams:** None (8-letter V-bearing double-I, double-L, double-N chemistry noun)
+* **Letter Breakdown:** V(1), A(1), N(2), I(2), L(2)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -74,10 +74,10 @@ vanillin etymology Nicolas-Theodore Gobley 1858 vanilla chemistry C8H8O3
 * **Dutch:** vanilline
 * **Russian:** ванилин (vanilin)
 * **Japanese:** バニリン (banirin)
-* **Mandarin Chinese:** 香兰素 (xiānglánsù)
+* **Mandarin Chinese:** 香兰素 (xiānglánsù) / 香草醛
 * **Korean:** 바닐린 (banillin)
-* **Arabic:** الفانيلين (al-fānīlīn)
-* **Hindi:** वैनिलिन (Vainilin)
+* **Arabic:** فانيلين (fānīlīn)
+* **Hindi:** वैनिलिन (vainilin)
 * **Swedish:** vanillin
 * **Norwegian:** vanillin
 * **Danish:** vanillin
@@ -90,22 +90,20 @@ vanillin etymology Nicolas-Theodore Gobley 1858 vanilla chemistry C8H8O3
 </details>
 
 ### lexomasticon continuum
-* (1) [[molecule]]
-* (2) [[aldehyde]]
-* (4) [[flavour]]
-* (5) [[orchid]]
-* (7) **vanillin**
-* (8) [[vanilla]]
-* (10) [[pollination]]
-* (11) [[spice]]
-* (13) [[chemistry]]
-* (15) [[botany]]
+* (1) [[toast]]
+* (3) [[tannin]]
+* (5) **vanillin**
+* (7) [[char]]
+* (9) [[pyrolysis]]
+* (11) [[maturation]]
+* (13) [[oak]]
+* (15) [[cooperage]]
 
 ### discovery value
-Isolated in 1858 from *Vanilla Planifolia* Pods — Unpacks **vanillin** (**11 Scrabble points** with **V**, double **I**, double **L**, double **N**, $\text{C}_8\text{H}_8\text{O}_3$), standing as Continuum Seed **1 of 4** for **vanilla** at central fulcrum `(7)`!
+1858 V-Bearing Molecule Linking Tropical Orchid Pods & *Charred* Oak Lignin — Unpacks **vanillin**, locking **continuum position `(5)`** for **char**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational
+* **Entry Status:** Continuum Seed 3/4 for `char` Operational
 * **Corpus Location:** V-Series
 * **Revision State:** Dense Obsidian Unified Format

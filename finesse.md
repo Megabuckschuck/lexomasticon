@@ -1,61 +1,61 @@
 ## finesse
 
-noun (and transitive verb) · /fɪˈnɛs/ · 7 letters · Craft, Diplomacy & Games / Intricate Delicacy, Tactful Skill & Subtle Mastery · Continuum Seed
+noun & verb (Old French *finesse* < *fin* "fine/delicate", card games, diplomacy & aesthetics) · /fɪˈnɛs/ · 7 letters · Card Games, Diplomacy & Aesthetics / Intricate and Refined Delicacy — Handling a Situation with Subtlety and Tact · Continuum Seed
 
 ### etymology
-Borrowed in the early 16th century from French *finesse* ("delicacy, subtlety, refinement, cleverness, stratagem"), derived from Old French *fin* ("fine, delicate, subtle, pure, perfected", from Classical Latin *fīnis* "end, limit, boundary, highest point, perfection", root *dheigʷ-* "to stick, fix", cognate with *fine*, *finish*, *final*, *define*, and *refine* — literally **"refined to the highest point of delicacy and skill"**!). Designates **intricate and refined delicacy, tactful diplomatic skill in handling delicate situations, and subtle strategic mastery** (including the classic card-game manoeuvre in **contract bridge** where a player attempts to win a trick with a lower-ranking card by exploiting the position of an opponent's higher card!).
+Borrowed into English (**attested c. 1525**) from **Middle French *finesse*** = **"delicacy, subtlety, refinement, stratagem"** (derived from **Old French *fin*** = *"fine, refined, pure, subtle"*, from **Latin *fīnis*** = *"end, limit, highest point, perfection"*, rooted in **Proto-Indo-European *bʰeyd-*** = *"to split, fix a boundary"*, exact root sibling of **fine**, **finish**, **finite**, **define**, **refine**, and **knack**!). From **bridge players executing a subtle card *finesse*** to **master chefs and diplomats achieving effortless precision without brute force**, **finesse** elevates **knack** into polished art!
 
 ### definitions
-* **Elementary Definition:** (Craft, Diplomacy & Games) **Delicate, graceful skill and tact**—handling a tricky situation, musical passage, or craft with effortless precision rather than brute force (as well as a clever card-playing move in bridge).
-* **Standard Definition:** Intricate and refined delicacy; artful subtlety, especially in handling a difficult situation; (transitive verb) do (something) in a subtle and delicate manner; (card games) play a card in a finesse.
-* **Advanced Definition:** A Gallic aesthetic-strategic lexeme (*French finesse* from *fin* = "refined to perfection"), contrasting **subtle, high-precision mastery and diplomatic tact** against **acrasial** impulsivity, clumsy **blateration**, and heavy-handed force.
-* **Lexomasticon Definition:** A master watchmaker setting a hair-thin blue steel balance spring into a pocket chronometer with ivory tweezers—naming delicate, effortless mastery in seven graceful French letters.
+* **Elementary Definition:** (Skills, Art & Card Games) A **7-letter delicate-touch word (from French *fin* "fine and refined", cousin to *fine* and *refine*) for doing something with extra-smooth grace, subtlety, and delicate skill instead of heavy force—like lightly frosting a cake, solving a tricky disagreement gently, or playing a clever card move in bridge**!
+* **Standard Definition:** (Noun) Intricate and refined delicacy; artful subtlety, typically in handling difficult situations; (Bridge/Whist) an attempt to win a trick with a lower card while holding a higher non-consecutive card; (Verb) to do or handle with finesse.
+* **Advanced Definition:** **Aesthetic-strategic and game-theoretic noun/verb (*finesse*, attested 1525 < French *finesse* < *fin* "refined" < Latin *fīnis* "boundary/perfection") denoting high-precision, low-force modulation of execution—achieving disproportionate leverage through timing, subtlety, and calibrated touch rather than brute magnitude** (*aesthetics, diplomatic strategy & contract-bridge theory*).
+* **Lexomasticon Definition:** A gold-leaf artist's sable brush laying a hair-thin highlight beside a fanned hand of playing cards—capturing delicate mastery over brute force in seven French letters.
 
 ### usage examples
-* **Historical Usage:** Seventeenth- and eighteenth-century European diplomats and fencing masters prized *finesse*—deflecting a blade or resolving a crisis through subtle timing rather than brute strength.
-* **Commercial Usage:** Pastry chefs, musicians, surgeons, and negotiators rely on *finesse* to achieve results that force alone can never produce.
-* **Academic Usage:** Contract-bridge theorists analyze the **finesse** as a masterclass in probabilistic inference and positional strategy.
-* **Lexomasticon Usage:** Within the continuum of craft and character, finesse pairs directly with **auturgy**, **wise**, and **wisdom** directly opposite **acrasial**, **blateration**, and **ugly**!
+* **Historical Usage:** Renaissance diplomats and fencing masters prized *finesse*—the subtle feint or quiet phrasing that accomplished what loud threats could not.
+* **Commercial Usage:** Master winemakers and pastry chefs rely on *finesse* rather than heavy sugar or oak to balance delicate flavours.
+* **Academic Usage:** In contract bridge, a *finesse* is a foundational probabilistic play where a declarer leads toward a tenace (such as Ace-Queen) hoping an opponent holds the missing King.
+* **Lexomasticon Usage:** Anchors **knack**'s continuum at slot `(8)` immediately following **knack**!
 
 ### pronunciation
-* **Phonetic:** fi-NES
-* **IPA:** /fɪˈnɛs/
+* **Phonetic:** fih-NES
+* **IPA:** /fɪˈnɛs/ (Australian / British)
 * **Syllables:** fi-nesse (2 syllables)
-* **Primary Stress:** Second syllable (NESSE)
+* **Primary Stress:** Second syllable (NES)
 
 ### lexical family
-* **Root:** Latin *fīnis* (end, highest point) → Old French *fin* (refined, delicate) → French *finesse* [cognate with *fine*, *refine*, & *finish*]
-* **Family Group:** [[finessed]], [[finessing]], [[fine]], [[finely]], [[refine]], [[refinement]]
-* **Related Entries:** [[auturgy]], [[wise]], [[wisdom]], [[portmanteau]], [[acrasial]], [[blateration]]
-* **Family Theme:** Intricate delicacy, tactful skill, and subtle mastery (*French finesse* = "refined to perfection").
+* **Root:** PIE *bʰeyd-* (to fix a boundary) → Latin *fīnis* (end, perfection) → Old French *fin* (refined) → Middle French *finesse* → *finesse* (1525)
+* **Family Group:** [[knack]], [[fine]], [[refine]], [[subtlety]], [[dexterity]]
+* **Related Entries:** [[adroitness]], [[tact]], [[delicacy]], [[virtuosity]], [[craft]]
+* **Family Theme:** Delicate touch, refined subtlety, and winning without brute force (*finesse*).
 
 ### rhyming words
-* **Exact Rhymes:** address, bless, caress, confess, distress, dress, express, guess, impress, less, mess, possess, press, progress, stress, success
-* **Near Rhymes:** chess, yes, grace, trace
+* **Exact Rhymes:** (in -esse / -ess) address, assess, bless, caress, confess, distress, dress, excess, express, guess, impress, less, mess, possess, press, progress, recess, success, yes
+* **Near Rhymes:** princess
 
 ### synonyms
-subtlety, delicacy, tact, adroitness, deftness, flair, polish, artistry, diplomacy, poise
+subtlety, delicacy, tact, polish, grace, sophistication, artistry, dexterity, adroitness, knack
 
 ### antonyms
-clumsiness, brute force, tactlessness, acrasial impulsivity, blateration, crudeness, bungling
+clumsiness, brute force, heavy-handedness, crudeness, bungling, gracelessness
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** finesse (verb: to handle with subtle skill or execute a bridge finesse; bridge noun: a positional card play)
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Delicate Mastery, Diplomatic Tact, Effortless Precision, Subtle Strategem
-* **Associated Archetypes:** The Master Horologist, The Classical Diplomat, The Contract-Bridge Strategist
+* **Associated Traits:** Delicate Calibration, Subtle Leverage, Effortless Polish, Tactful Precision
+* **Associated Archetypes:** Contract-Bridge Champion Executing a Textbook *Finesse*, Sommelier Describing a Pinot Noir's Silky *Finesse*, Diplomat Resolving a Border Dispute with Quiet *Finesse*
 
 ### search matches
-finesse, intricate refined delicacy subtle skill French fin etymology
+finesse etymology French fin Latin finis bridge card game subtlety knack
 
 ### word-game metadata
-* **Scrabble Score:** 10 points
+* **Scrabble Score:** 10 points (F-I-N-E-S-S-E)
 * **Letter Count:** 7
 * **Unique Letters:** 5 (e, f, i, n, s)
-* **Letter Breakdown:** E(2), S(2), F(1), I(1), N(1)
-* **Anagrams:** None (exact 7-letter)
+* **Letter Breakdown:** F(1), I(1), N(1), E(2), S(2)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ finesse, intricate refined delicacy subtle skill French fin etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** finura / sutileza / tacto / destreza
-* **French:** finesse / délicatesse / habileté
-* **German:** Finesse / Feingefühl / Geschicklichkeit / Raffinesse
-* **Italian:** finezza / sottigliezza / destrezza / tatto
-* **Portuguese:** fineza / sutileza / destreza / tato
-* **Dutch:** finesse / fijngevoeligheid / behendigheid
-* **Russian:** тонкость / изящество / мастерство / финес (tonkost / izyashchestvo)
-* **Japanese:** 巧妙さ・繊細さ・手腕・フィネス（ブリッジ） (kōmyōsa / sensaisa / finesu)
-* **Mandarin Chinese:** 技巧 / 精妙 / 敏锐的手腕 / 飞牌（桥牌） (jìqiǎo / jīngmiào)
-* **Korean:** 섬세함 / 교묘함 / 세련된 솜씨 (seomseham / gyomyoham)
-* **Arabic:** براعة دقيقة / لباقة / دهاء لطيف (barāʿah daqīqah / labāqah)
-* **Hindi:** सूक्ष्म कौशल / निपुणता / चातुर्य (sūkṣma kauśala / nipuṇatā)
-* **Swedish:** finess / fingertoppskänsla / skicklighet
-* **Norwegian:** finesse / fingerspissfølelse / kløkt
-* **Danish:** finesse / fingerspidsfornemmelse / kløgt
-* **Polish:** finezja / subtelność / zręczność / takt
-* **Turkish:** incelik / ustalık / zarafet / kurnazlık
-* **Greek:** λεπτότητα / επιδεξιότητα / φινέτσα (leptótita / finétsa)
-* **Hebrew:** עידון / מיומנות עדינה / טאקט (idun / meyummanut adinah)
-* **Latin:** subtilitas / elegantia / dexteritas
-* **Esperanto:** subtileco / delikateco / lerteco
+* **Spanish:** finura / sutileza / delicadeza
+* **French:** finesse / subtilité / délicatesse
+* **German:** Finesse / Feingefühl / Raffinesse
+* **Italian:** finezza / sottigliezza / maestria
+* **Portuguese:** fineza / sutileza / destreza
+* **Dutch:** finesse / verfijning / subtiliteit
+* **Russian:** тонкость (tonkost') / изящество / мастерство
+* **Japanese:** 巧妙さ (kōmyōsa) / 繊細さ / フィネス
+* **Mandarin Chinese:** 巧妙 (qiǎomiào) / 精致 / 技巧
+* **Korean:** 섬세함 (seomseham) / 세련된 솜씨 / 기교
+* **Arabic:** براعة دقيقة (barāʿah daqīqah) / لباقة / رهافة
+* **Hindi:** सूक्ष्म कौशल (sūkṣma kauśal) / नफ़ासत / बारीकी
+* **Swedish:** finess / fingertoppskänsla
+* **Norwegian:** finesse / finfølelse
+* **Danish:** finesse / finfølelse
+* **Polish:** finezja / subtelność / kunszt
+* **Turkish:** incelik / ustalık / zarafet
+* **Greek:** φινέτσα (finétsa) / λεπτότητα
+* **Hebrew:** עידון (idun) / דקות / מיומנות מעודנת
+* **Latin:** subtīlitās / ēlegantia
+* **Esperanto:** fajneco / subtileco / delikateco
 </details>
 
 ### lexomasticon continuum
-(1) [[clumsy-heavy-handed-brute-force]]
-(2) [[noisy-blateration-and-tactlessness]]
-(4) [[competent-journeyman-craft]]
-(5) [[independent-auturgy-execution]]
-(7) **finesse**
-(8) [[contract-bridge-positional-inference]]
-(10) [[master-horologist-hair-spring-precision]]
-(11) [[talleyrand-diplomatic-tact-and-grace]]
-(13) [[wise-philosophical-artistry]]
-(15) [[transcendent-effortless-sprezzatura]]
+* (1) [[aptitude]]
+* (2) [[dexterity]]
+* (4) [[adroitness]]
+* (5) [[flair]]
+* (7) [[knack]]
+* (8) **finesse**
+* (10) [[craft]]
+* (11) [[virtuosity]]
+* (13) [[intuition]]
+* (15) [[mastery]]
 
 ### discovery value
-High Cultural & Etymological Precision — Connects **finesse** (*French fin* from Latin *fīnis* = "highest point/perfection") across horology, diplomacy, and contract bridge, standing directly opposite **acrasial** impulsivity and clumsy **blateration**!
+1525 French *Fin* ("Perfection") Elevating *Knack* into Subtle Art & Bridge Strategy — Unpacks **finesse** (7 letters, from Latin *fīnis*), anchoring **continuum slot `(8)`** for primary seed **knack**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** F-Series
 * **Revision State:** Dense Obsidian Unified Format

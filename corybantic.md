@@ -1,61 +1,61 @@
 ## corybantic
 
-adjective · /ˌkɒr.ɪˈbæn.tɪk/ · 10 letters · Classical / Ecstatic-Dionysian · Continuum Seed
+*adjective* · (classical antiquity, music, dance, literature & Greek *Kórybas*) · /ˌkɒr.ɪˈbæn.tɪk/ · 10 letters · Classical Mythology, Ethnomusicology, Poetics & Greek Philology / Wildly Excited, Frenzied, Ecstatic, or Tumultuous — Named After the Drum-and-Cymbal Priests of Cybele (Batch 12/17: `corybantic`) · Primary Seed
 
 ### etymology
-Borrowed in the late 17th century via Latin *Corybanticus* from Ancient Greek *Korybantikós* (Κορυβαντικός "of or like the Corybantes, wildly frenzied, ecstatic, tumultuous"), derived from **Korybantes** (Κορύβαντες — the crested, armed priests and ecstatic dancers of the Phrygian mother-goddess **Cybele**, who clashed bronze shields, beat frame-drums [*tympana*], played shrill flutes, and whirled in wild, ecstatic dances around the infant Zeus on Mount Ida to drown out his cries from Cronus). Describes behaviour, music, dancing, or celebration that is **wildly excited, frenzied, uninhibited, or tumultuously ecstatic**.
+Borrowed into English (**1650s**, via **Latin *Corybanticus***) from **Ancient Greek *Korybantikós* (Κορυβαντικός)** = **"of or like the Corybantes, wildly frenzied, ecstatic"** (derived from **Ancient Greek *Kórybas* (Κόρυβας, plural *Korýbantes* Κύρβαντες / Κορύβαντες)** = *"Corybant, one of the crested, ecstatic priests and dancers of the Phrygian mother-goddess Cybele"*, possibly from **Ancient Greek *kórys* (κόρυς)** = *"helmet, crest"* or a pre-Greek Phrygian/Anatolian cult name—exact root sibling of **Corybant**, **corybantism**, and **Corybantian**!). Launching **Batch 12/17** of your custom list, **corybantic** pulses with percussive energy in ten classical letters!
 
 ### definitions
-* **Elementary Definition:** Wildly excited, frenzied, tumultuous, and uninhibited—like the ecstatic drum-and-cymbal dances of ancient Greek priests.
-* **Standard Definition:** (Literary & Classical) Wildly excited, frenzied, or disorderly (like the ancient *Corybantes*, ecstatic worshippers of Cybele).
-* **Advanced Definition:** A classical Greco-Phrygian ritual-aesthetic adjective (*Korybantikós*), denoting rhythmic, percussive ecstatic possession (*enthousiasmós* and cathartic *korybantiasmós* described in Plato's *Ion* and *Laws*), contrasted with calm Apollonian measure.
-* **Lexomasticon Definition:** The clashing bronze shields, roaring frame-drums, and whirling torchlight of Phrygian dancers—capturing ecstatic, unbridled frenzy in ten resonant classical letters.
+* **Elementary Definition:** (Music, History & Stories) A **10-letter wild-drum-dance word (from Greek *Korybantes*, ancient crested dancers who played frame drums and bronze cymbals)** for music, dancing, celebrations, or writing that is bursting with wild, swirling, unstoppable energy and excitement—like a stadium full of drummers and brass bands at a festival finale**!
+* **Standard Definition:** (Adjective) Wildly excited, frenzied, or tumultuous (especially in dance, music, or style).
+* **Advanced Definition:** **Classical-mythological, ethnomusicological, and literary-critical adjective (*corybantic*, attested 1650s < Latin *Corybanticus* < Greek *Korybantikós* < *Korýbantes*) denoting ecstatic, percussive, trance-inducing frenzy—analysed in Plato's *Ion* (533e–536c, comparing inspired lyric poets to *Corybantic* dancers moved by divine magnetism rather than cool calculation) and *Laws* (VII.790d, noting how rhythmic motion and melody soothe agitated states), and revived in English Romantic and Victorian criticism (Thomas Carlyle, Algernon Charles Swinburne) for exuberant, dithyrambic prose and dance** (*classical Greek religion, Platonic poetics & ethnomusicology*).
+* **Lexomasticon Definition:** A nineteenth-century Greco-Roman marble bas-relief of crested *Corybantes* clashing bronze cymbals and frame drums (*tympana*) beside a swirling ribbon of ecstatic musical notation—capturing percussive exuberance in ten Greek letters.
 
 ### usage examples
-* **Historical Usage:** In Plato's dialogue *Ion*, Socrates compares inspired lyric poets to the *Corybantic* dancers who leap and compose only when swept out of their everyday wits by divine rhythm.
-* **Commercial Usage:** Music critics and cultural journalists describe thunderous, trance-inducing percussion performances and carnival nights as *corybantic*.
-* **Academic Usage:** Classicists and anthropologists study *Corybantic* rites alongside Dionysian *maenadism* to understand ancient Greek music therapy and cathartic trance.
-* **Lexomasticon Usage:** Within the continuum of energy and ecstasy, corybantic stands at the wild, percussive pole opposite *ataraxia* and *zazen*.
+* **Classical-Philosophy Usage:** In his dialogue *Ion*, Plato compared inspired poets to *Corybantic* dancers—swept up by rhythmic music and imagination rather than cold mechanical rules.
+* **Music & Dance Usage:** The percussion ensemble closed the concert with a *corybantic* finale of interlocking hand drums, shimmering cymbals, and whirling tempo changes.
+* **Literary-Criticism Usage:** Reviewers often describe Thomas Carlyle's volcanic, exclamation-filled historical prose as *corybantic* in its rhythmic intensity.
+* **Lexomasticon Usage:** Anchors your ecstatic-energy, percussive-rhythm, and Dionysian-exuberance suite at central fulcrum `(7)` ahead of **[[ecstatic]]**, **[[dithyramb]]**, **[[tumultuous]]**, and **[[frenzy]]**!
 
 ### pronunciation
-* **Phonetic:** kor-i-BAN-tik
-* **IPA:** /ˌkɒr.ɪˈbæn.tɪk/
+* **Phonetic:** kor-ih-BAN-tik
+* **IPA:** /ˌkɒr.ɪˈbæn.tɪk/ (Australian / British)
 * **Syllables:** cor-y-ban-tic (4 syllables)
 * **Primary Stress:** Third syllable (BAN)
 
 ### lexical family
-* **Root:** Ancient Greek *Korýbantes* (ecstatic priests of Cybele) + *-ikós* → *Korybantikós*
-* **Family Group:** [[corybant]], [[corybantes]], [[corybantiasm]], [[corybantically]]
-* **Related Entries:** [[frenzied]], [[ecstatic]], [[dionysian]], [[tumultuous]], [[zel]], [[ataraxia]]
-* **Family Theme:** Wildly excited, frenzied, or disorderly; ecstatic dances of the priests of Cybele (*Corybantes*).
+* **Root:** Phrygian/Greek *Kórybas* / *Korýbantes* (crested priests of Cybele) → Greek *Korybantikós* → Latin *Corybanticus* → *corybantic* (1650s)
+* **Family Group:** [[ecstatic]], [[dithyramb]], [[tumultuous]], [[frenzy]], [[bacchanalian]]
+* **Related Entries:** [[Corybant]], [[corybantism]], [[enthusiasm]], [[percussion]], [[rhapsody]]
+* **Family Theme:** Ecstatic movement, percussive rhythm, and exuberant creative energy (*corybantic*).
 
 ### rhyming words
-* **Exact Rhymes:**antic, Atlantic, frantic, gigantic, pedantic, romantic, semantic
-* **Near Rhymes:** frantic, authentic, eccentric, concentric
+* **Exact Rhymes:** (in -antic) antic, Atlantic, frantic, gigantic, pedantic, romantic, semantic
+* **Near Rhymes:** ecstatic, erratic, dramatic, charismatic
 
 ### synonyms
-frenzied, ecstatic, tumultuous, orgiastic, Dionysian, delirious, wild, unbridled
+frenzied, ecstatic, tumultuous, wild, orgiastic, Dionysian, bacchanalian, delirious, exuberant
 
 ### antonyms
-Apollonian, serene, placid, sedate, composed, staid, zazen-still
+staid, sedate, serene, phlegmatic, placid, Apollonian (measured-restraint contrast)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Ecstatic Frenzy, Percussive Abandon, Uninhibited Tumult, Rhythmic Possession
-* **Associated Archetypes:** The Phrygian Corybant Dancer, Plato's Inspired Poet, The Dionysian Reveller
+* **Associated Traits:** Uninhibited Joy, Rhythmic Vitality, Passionate Exuberance, Creative Fire
+* **Associated Archetypes:** Plato Writing *Ion* in Fourth-Century Athens on Poetic Inspiration, Master Percussionist Leading a *Corybantic* Festival Finale, Romantic Poet Swept Away by *Corybantic* Enthusiasm
 
 ### search matches
-corybantic, wildly excited frenzied disorderly priests of Cybele, Greek Korybantes etymology
+corybantic Corybantes etymology Greek Korybantikos Cybele Plato Ion
 
 ### word-game metadata
-* **Scrabble Score:** 19 points
+* **Scrabble Score:** 19 points (C-O-R-Y-B-A-N-T-I-C)
 * **Letter Count:** 10
 * **Unique Letters:** 9 (a, b, c, i, n, o, r, t, y)
 * **Letter Breakdown:** C(2), O(1), R(1), Y(1), B(1), A(1), N(1), T(1), I(1)
-* **Anagrams:** None (exact 10-letter)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,45 @@ corybantic, wildly excited frenzied disorderly priests of Cybele, Greek Korybant
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** coribántico (frenético / tumultuoso / extático)
-* **French:** corybantique (frénétique / tumultueux)
-* **German:** korybantisch (ekstatisch / rasend / ausgelassen)
-* **Italian:** coribantico (frenetico / tumultuoso)
-* **Portuguese:** coribântico (frenético / tumultuoso)
-* **Dutch:** corybantisch (extatisch / wild opgewonden)
-* **Russian:** корибантический / неистовый / экстатический (koribanticheskiy)
-* **Japanese:** 狂乱の・熱狂的な（コリュバンテス風の） (kyōran no / nekkyōteki na)
-* **Mandarin Chinese:** 狂热的 / 狂舞喧嚣的（古希腊祭司狂舞般的） (kuángrè de)
-* **Korean:** 광란의 / 열광적인（코리반테스 무용처럼 격렬한） (gwangnanui)
-* **Arabic:** صاخب ومهتاج / هستيري النشوة (ṣākhib wa-muhtāj)
-* **Hindi:** उन्मादी / अत्यंत उत्तेजित और उच्छृंखल (unmādī / atyaṃta uttejita)
-* **Swedish:** korybantisk (vildsint / extatisk)
-* **Norwegian:** korybantisk (vill / ekstatisk)
-* **Danish:** korybantisk (vild / ekstatisk)
-* **Polish:** korybancki / szaleńczy / ekstatyczny
-* **Turkish:** çılgınca / taşkın / coşkulu (korybantik)
+* **Spanish:** coribántico / frenético / extático
+* **French:** corybantique / frénétique
+* **German:** korybantisch / ekstatisch / rasend
+* **Italian:** coribantico / frenetico
+* **Portuguese:** coribântico / frenético
+* **Dutch:** corybantisch / extatisch / uitzinnig
+* **Russian:** корибантический (koribanticheskiy) / исступлённый
+* **Japanese:** 狂乱的な (kyōranteki na) / コリュバンテス風の
+* **Mandarin Chinese:** 狂热舞动的 (kuángrè wǔdòng de) / 狂欢的
+* **Korean:** 광란의 (gwangnan-ui) / 열광적인
+* **Arabic:** صاخِب ومُتَحَمِّس بِجُنون / كُوريبانتي
+* **Hindi:** उन्मादपूर्ण (unmādapūrṇa) / उन्मत्त नृत्यमय
+* **Swedish:** korybantisk / extatisk / vild
+* **Norwegian:** korybantisk / ekstatisk / vill
+* **Danish:** korybantisk / ekstatisk / vild
+* **Polish:** korybancki / szaleńczy
+* **Turkish:** korybantik / çılgınca coşkulu
 * **Greek:** κορυβαντικός (koryvantikós)
-* **Hebrew:** קוריבנטי / אחוז אקסטזה פרועה (koribanti)
+* **Hebrew:** קוריבנטי / נלהב בטירוף
 * **Latin:** Corybanticus
-* **Esperanto:** koribanta (freneze ekscitita)
+* **Esperanto:** koribanta / freneze ekstaza
 </details>
 
 ### lexomasticon continuum
-(1) [[silent-zazen-breath-stillness]]
-(2) [[calm-apollonian-measure]]
-(4) [[lively-playful-banter]]
-(5) [[spirited-folk-round-dance]]
-(7) **corybantic**
-(8) [[thunderous-shield-and-tympanum-whirl]]
-(10) [[ecstatic-maenadic-revelry]]
-(11) [[delirious-carnivalesque-bedlam]]
-(13) [[unbridled-dionysian-possession]]
-(15) [[primordial-elemental-maelstrom]]
+* (1) [[ecstatic]]
+* (3) [[dithyramb]]
+* (5) [[tumultuous]]
+* (7) **corybantic**
+* (9) [[frenzy]]
+* (11) [[bacchanalian]]
+* (13) [[rhapsody]]
+* (14) [[enthusiasm]]
+* (15) [[ebullient]]
 
 ### discovery value
-High Classical & Literary Precision — Scores 19 Scrabble points in ten letters while bringing Plato's dialogue *Ion* and the clashing bronze shields of Mount Ida straight into modern English.
+Ten-Letter Classical-Antiquity & Music Adjective (`Greek Korybantikós`, attested **1650s**, Batch 12/17, 19 Scrabble points) — Unpacks **corybantic** (named after the drum-and-cymbal priests of Cybele celebrated in Plato's *Ion*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Primary Seed Operational (12/17 of Custom Batch)
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format

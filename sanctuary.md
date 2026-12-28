@@ -1,73 +1,61 @@
 ## sanctuary
 
-*noun* · /ˈsæŋk.tʃʊə.ri/ · 9 letters · Classical / Ecological · Continuum Seed
+*noun* · (Old French *saintuarie* < Late Latin *sānctuārium* "sacred shrine/refuge", law, ecology & ethics) · /ˈsæŋk.tʃʊə.ri/ · 9 letters · Law, Wildlife Conservation & Classical Latin / A Place of Refuge or Safety — or a Nature Reserve Protecting Wildlife · Continuum Seed
 
 ### etymology
-
-Entered English in the mid-14th century via Old French saintuaire and Late Latin sanctuarium ("sacred place, shrine, repository for sacred things"), derived from Latin sanctus ("holy, sacred, inviolable", past participle of sancire, "to ratify, make sacred", from Proto-Indo-European *sak-, "to sanctify"—sharing its exact root with sacrosanct!). Anchors position 10 directly beside sacrosanct on the inviolability continuum, naming both a sacred temple precinct and an untouchable refuge for wildlife or people seeking safety.
+Borrowed into Middle English (**attested c. 1340**) via **Old French *saintuarie*** from **Late Latin *sānctuārium*** = **"sacred place, shrine, repository for holy things, right of asylum"** (derived from **Latin *sānctus*** = *"holy, sacred, inviolable"*, past participle of **Latin *sancīre*** = *"to make sacred, ratify, forbid under penalty"*, rooted in **Proto-Indo-European *sak-*** = *"to sanctify, make a treaty"*, exact root sibling of **sanctify**, **saint**, **sacred**, **sanction**, **sacrament**, and **hospital**!). Expanding from **medieval church altars where fugitives claimed legal immunity** to **bushland wildlife *sanctuaries* protecting koalas, platypuses, and migratory birds**, **sanctuary** represents the highest protective ideal of **hospital**!
 
 ### definitions
-
-Elementary Definition: A sacred place of peace and worship, or a protected safe haven where people or wild animals are sheltered from harm.
-Standard Definition: A place of refuge or safety; a nature reserve where birds and animals are protected; the holiest part of a sacred building.
-Advanced Definition: A spatial embodiment of sacrosanct inviolability—extending ancient temple right-of-asylum into modern wildlife refuges and ecological conservation reserves.
-Lexomasticon Definition: The quiet grove beyond the storm—where ancient oath and living mercy draw an unbroken circle of safety around every creature within.
+* **Elementary Definition:** (Nature, Safety & Latin Words) A **9-letter safe-haven word (from Latin *sānctus* "sacred and protected", cousin to *saint* and *sacred*) for a peaceful, protected place where people or animals are completely safe from harm—like a bushland wildlife *sanctuary* for kangaroos and koalas, or a quiet room where you can rest and feel at peace**!
+* **Standard Definition:** (Noun) Refuge or safety from pursuit, persecution, or other danger; a nature reserve; the holiest part of a sacred building.
+* **Advanced Definition:** **Legal-historical, conservation-biological, and spatial-ethical noun (*sanctuary*, attested c. 1340 < Late Latin *sānctuārium* < *sānctus* "inviolable" < *sancīre* "to ratify" < PIE *sak-*) denoting (1) an inviolable jurisdictional zone conferring asylum and immunity from seizure (*right of sanctuary*), (2) a legally gazetted wildlife refuge protecting biodiversity and threatened habitats, and (3) a restorative psychological haven** (*legal history, conservation biology & spatial ethics*).
+* **Lexomasticon Definition:** Sun-dappled eucalyptus forest misted over a clear platypus creek beside an ancient carved stone threshold—honouring sacred protection and living refuge in nine Latinate letters.
 
 ### usage examples
-
-Historical Usage: Ancient Greek, Roman, and medieval laws recognised temple sanctuaries as sacrosanct ground where fugitives could claim peaceful asylum from violence.
-Commercial Usage: Wildlife conservationists and eco-tourism trusts manage protected bird and koala sanctuaries across Queensland and Australia to safeguard native biodiversity.
-Academic Usage: Environmental legal scholars trace modern national park protections back to the ancient civic principle of sacrosanct sanctuary.
-Lexomasticon Usage: Climbing to position 10 directly beside sacrosanct, sanctuary turns abstract inviolability into a living refuge of peace and protection.
+* **Historical Usage:** Under medieval English common law, a fugitive who reached a church *sanctuary* enjoyed forty days of legal protection from arrest before choosing trial or abjuration of the realm.
+* **Commercial Usage:** Wildlife *sanctuaries* across Queensland and Australia rehabilitate injured native birds, gliders, and koalas while educating visitors about habitat stewardship.
+* **Academic Usage:** Conservation biologists design marine and terrestrial *sanctuaries* as ecological refugia that replenish surrounding ecosystems.
+* **Lexomasticon Usage:** Anchors **hospital**'s continuum at slot `(11)` elevating medical shelter into inviolable protection!
 
 ### pronunciation
-
-Phonetic: SANGK-choo-uh-ree
-IPA: /ˈsæŋk.tʃʊə.ri/
-Syllables: sanc-tu-a-ry (4 syllables)
-Primary Stress: First syllable (SANGK)
+* **Phonetic:** SANGK-choo-uh-ree (also SANGK-chuh-ree)
+* **IPA:** /ˈsæŋk.tʃʊə.ri/ (Australian / British)
+* **Syllables:** sanc-tu-ar-y (4 syllables)
+* **Primary Stress:** First syllable (SANGK)
 
 ### lexical family
-
-Root: Latin sanctus (sacred, ratified) + -arium (place for) via sanctuarium
-Family Group: [[sanctuaries]], [[sanctify]], [[sanctity]], [[sacrosanct]], [[saint]]
-Related Entries: [[sacrosanct]], [[profane]], [[hallowed]], [[inviolable]], [[refuge]], [[asylum]]
-Family Theme: Shared sanctus root with sacrosanct, temple asylum, and protected wildlife haven.
+* **Root:** PIE *sak-* (to sanctify, ratify) → Latin *sancīre* → *sānctus* (holy, inviolable) → Late Latin *sānctuārium* → *sanctuary* (c. 1340)
+* **Family Group:** [[hospital]], [[hospitable]], [[refuge]], [[haven]], [[asylum]]
+* **Related Entries:** [[sanctify]], [[sacred]], [[saint]], [[hospice]], [[preserve]]
+* **Family Theme:** Inviolable refuge, wildlife protection, and sacred shelter (*sanctuary*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 4-syllable)
-Near Rhymes: estuary, January, February, statuary, obituary
+* **Exact Rhymes:** (in -uary)uary, February, January, mortuary, obituary, statuary
+* **Near Rhymes:** canary, contrary, library, wary
 
 ### synonyms
-
-refuge, haven, asylum, reserve, shrine, shelter, retreat, oasis
+refuge, haven, asylum, shelter, retreat, oasis, reserve, preserve, ark, shrine
 
 ### antonyms
-
-danger-zone, battlefield, profane, exposure, peril, trap
+danger zone, trap, exposure, hunting ground, peril, wilderness threat
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Protection, Peace, Mercy, Reverence, Shelter, Stewardship
-Associated Archetypes: The Protected Grove, The Safe Haven, The Temple Asylum
+* **Associated Traits:** Fierce Protective Stewardship, Reverence for Vulnerable Life, Restorative Peace, Moral Inviolability
+* **Associated Archetypes:** Wildlife Carer Tending Orphaned Joeys in a Bushland *Sanctuary*, Medieval Abbot Upholding the Right of *Sanctuary* at the Cathedral Door, Homeowner Turning a Backyard Garden into a Bird *Sanctuary*
 
 ### search matches
-
-place of refuge safety wildlife reserve, Latin sanctuarium etymology, sacrosanct continuum step 10, right of asylum history
+sanctuary etymology Late Latin sanctuarium sanctus refuge wildlife reserve hospital
 
 ### word-game metadata
-
-Scrabble Score: 14 points (letters only: S-A-N-C-T-U-A-R-Y)
-Letter Count: 9
-Unique Letters: 8 (a, c, n, r, s, t, u, y)
-Letter Breakdown: S(1), A(2), N(1), C(1), T(1), U(1), R(1), Y(1)
-Anagrams: None (exact 9-letter)
+* **Scrabble Score:** 14 points (S-A-N-C-T-U-A-R-Y)
+* **Letter Count:** 9
+* **Unique Letters:** 8 (a, c, n, r, s, t, u, y)
+* **Letter Breakdown:** S(1), A(2), N(1), C(1), T(1), U(1), R(1), Y(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,46 @@ Anagrams: None (exact 9-letter)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** santuario / refugio
-* **French:** sanctuaire / refuge
-* **German:** Heiligtum / Schutzgebiet
-* **Italian:** santuario / rifugio
-* **Portuguese:** santuário / refúgio
-* **Dutch:** heiligdom / toevluchtsoord
-* **Russian:** святилище / заповедник (svyatilishche / zapovednik)
-* **Japanese:** 聖域 / 保護区 (seiiki / hogoku)
-* **Mandarin Chinese:** 圣所 / 保护区 (shèngsuǒ / bǎohùqū)
-* **Korean:** 성역 / 보호구역 (seongyeok / bohoguyeok)
-* **Arabic:** ملاذ آمن / حرم مقدس (malādh āmin / ḥaram muqaddas)
-* **Hindi:** अभयारण्य / पवित्र स्थल (abhayāraṇya / pavitra sthala)
-* **Swedish:** fristad / helgedom
-* **Norwegian:** helligdom / fristed
-* **Danish:** helligdom / fristed
-* **Polish:** sanktuarium / azyl
-* **Turkish:** sığınak / kutsal alan
-* **Greek:** άσυλο / ιερό (ásylo / ieró)
-* **Hebrew:** מקלט / קודש הקודשים (miklat / kodesh hakodashim)
-* **Latin:** sanctuarium / asylum
-* **Esperanto:** sanktejo / rifuĝejo
+* **Spanish:** santuario / refugio / reserva natural
+* **French:** sanctuaire / refuge / réserve naturelle
+* **German:** Zufluchtsort / Heiligtum / Schutzgebiet
+* **Italian:** santuario / rifugio / oasi naturalistica
+* **Portuguese:** santuário / refúgio / reserva
+* **Dutch:** toevluchtsoord / heiligdom / natuurreservaat
+* **Russian:** святилище (svyatilishche) / убежище / заповедник
+* **Japanese:** 聖域 (seiiki) / 避難所 / 保護区
+* **Mandarin Chinese:** 避难所 (bìnànsuǒ) / 圣殿 / 自然保护区
+* **Korean:** 안식처 (ansikcheo) / 성역 / 보호구역
+* **Arabic:** ملاذ آمن (malādh āmin) / محمية / حرم
+* **Hindi:** अभयारण्य (abhayāraṇya) / शरणस्थली / पवित्र स्थान
+* **Swedish:** fristad / helgedom / naturreservat
+* **Norwegian:** tilfluktssted / helligdom / verneområde
+* **Danish:** fristed / helligdom / reservat
+* **Polish:** sanktuarium / azyl / rezerwat
+* **Turkish:** sığınak / kutsal mekân / koruma alanı
+* **Greek:** καταφύγιο (katafýgio) / άσυλο / ιερό
+* **Hebrew:** מקלט (miklat) / שמורת טבע / מקדש
+* **Latin:** sānctuārium / asȳlum / refugium
+* **Esperanto:** rifuĝejo / sanktejo / naturrezervejo
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[profane]]
-* (2) [[exposed]]
-* (4) [[shelter]]
-* (5) [[hallowed]]
-* (6) [[haven]]
-* (7) [[sacrosanct]]
-* (8) sanctuary
-* (11) [[asylum]]
-* (9) [[consecrated]]
-* (15) [[inviolable]]
+* (1) [[guest]]
+* (2) [[hostel]]
+* (4) [[hospice]]
+* (5) [[infirmary]]
+* (7) [[hospital]]
+* (8) [[clinic]]
+* (10) [[hospitable]]
+* (11) **sanctuary**
+* (13) [[hotel]]
+* (15) [[medicine]]
 
 ### discovery value
-
-Direct Etymological & Ecological Sibling to Sacrosanct — Shares Latin sanctus while connecting temple asylum with Australian wildlife conservation sanctuaries.
+1340 Latin *Sānctus* Bridge Uniting Medieval Asylum Law & Wildlife Reserves — Unpacks **sanctuary** (9 letters, Y-bearing, from Late Latin *sānctuārium*), anchoring **continuum slot `(11)`** for primary seed **hospital**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: S-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** S-Series
+* **Revision State:** Dense Obsidian Unified Format

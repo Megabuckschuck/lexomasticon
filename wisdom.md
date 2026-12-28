@@ -1,21 +1,21 @@
 ## wisdom
 
-noun · /ˈwɪz.dəm/ · 6 letters · Philosophy, Ethics & Cognitive Science / Quality of Having Experience, Knowledge, and Good Judgment; Deep Discernment · Continuum Seed
+*noun* · (philosophy, ethics & Old English) · /ˈwɪz.dəm/ · 6 letters · Virtue Ethics, Epistemology & Old English / The Quality of Having Experience, Knowledge, and Good Judgement; Sound, Compassionate Discernment in Living Well · Continuum Seed
 
 ### etymology
-Entered Old English as *wīsdōm* ("knowledge, learning, experience, discernment, prudence"), formed from *wīs* ("wise, learned, experienced, cunning," tracing to Proto-Germanic *\*wīsaz* and Proto-Indo-European *\*weyd-* "to see, know"—cognate with *wise*, *vision*, *video*, *wit*, *idea*, *history*, and Sanskrit *Veda*, "sacred knowledge") + *-dōm* ("state, condition, jurisdiction"—cognate with *freedom* and *kingdom*). Across traditions—Greek *phrónēsis* (practical wisdom) and *sophía* (theoretical wisdom), Confucian *zhì*, and Buddhist *prajñā*—*wisdom* stands above raw *data*, *information*, and *knowledge* as the capacity to judge well when values collide.
+Inherited from Old English **wīsdōm** = **"wisdom, learning, experience, sagacity"** (compounded from Old English **wīs** = **"wise, prudent, learned"**, from Proto-Germanic ***wīsaz***, from Proto-Indo-European root ***weyd-*** = "to see, know"—exact cognate with *wise*, *vision*, *evident*, *idea*, *history*, *Veda*, and *wit*! + abstract noun suffix **-dōm** = **"state, realm, judgement"**, cognate with *freedom*, *kingdom*, and *deem*!). Literally **"the realm of clear seeing and sound judgement"**, **wisdom** stands as the ultimate philosophical capstone of your entire Lexomasticon continuum—uniting **humility**, **reverence**, **omoiyari**, **integrity**, **logic**, **ecology**, and **mastery**!
 
 ### definitions
-* **Elementary Definition:** Deep understanding and good judgment gained from experience, careful thinking, and kindness—knowing not just facts, but the right way to use them.
-* **Standard Definition:** The quality of having experience, knowledge, and good judgment; the quality of being wise.
-* **Advanced Definition:** Metacognitive and ethical integration (Berlin Wisdom Paradigm / Aristotle's *phrónēsis*) combining rich factual and procedural knowledge about life's pragmatics with relativistic tolerance of value pluralism, recognition of uncertainty, and prosocial orientation toward the common good.
-* **Lexomasticon Definition:** Knowledge tempered by winter, humility, and compassion—knowing both how to build the bridge and whether the river ought to be crossed at all.
+* **Elementary Definition:** (Character, Philosophy & Life) A **timeless 6-letter word (from Old English *wīsdōm*, rooted in *weyd-* "to see clearly") naming the deep understanding that combines knowledge, life experience, kindness, and calm good judgement to make thoughtful choices that help everyone flourish**!
+* **Standard Definition:** (Noun) The quality of having experience, knowledge, and good judgement; the quality of being wise; the body of knowledge and experience that develops within a specified society or period.
+* **Advanced Definition:** **Highest-order practical and philosophical virtue (*phronēsis* and *sophia*), integrating empirical knowledge, *humility*, empathetic perspective-taking (*omoiyari*), and long-horizon moral judgement toward human and ecological flourishing** (*virtue ethics, epistemology & cross-cultural philosophy*).
+* **Lexomasticon Definition:** Morning sunlight illuminating an ancient olive branch beside an open astrolabe, a handwritten field journal, and a warm cup of tea—celebrating clear-eyed, compassionate human discernment in six Old English letters.
 
 ### usage examples
-* **Historical Usage:** Aristotle's *Nicomachean Ethics* distinguished *sophia* (contemplative philosophical wisdom) from *phronesis* (practical wisdom in concrete moral action).
-* **Commercial Usage:** Seasoned engineering leaders exercise architectural wisdom by choosing boring, proven tools over trendy complexity when reliability matters most.
-* **Academic Usage:** Developmental psychologists studying the Berlin Wisdom Paradigm find that wisdom correlates less with raw IQ than with openness to experience and reflective life integration.
-* **Lexomasticon Usage:** Within the epistemic continuum, **wisdom** crowns **knowledge**, **synthesis**, **prudence**, and **stoicism**, transforming **veracity** into humane **leadership**.
+* **Historical Usage:** Across classical Greek (*phronēsis* / *sophia*), Confucian (*zhì*), Sanskrit (*prajñā*), and Indigenous Australian Country stewardship traditions, *wisdom* was prized above mere cleverness as the art of living harmoniously.
+* **Commercial Usage:** Long-horizon institutional stewards, ethical technology boards, and intergenerational family enterprises embed *wisdom* councils to weigh multi-decade consequences beyond quarterly metrics.
+* **Academic Usage:** Cognitive and developmental psychologists studying *wisdom* identify five core pillars: rich factual and procedural knowledge, lifespan contextualism, value relativism with tolerance, recognition of uncertainty, and intellectual *humility*.
+* **Lexomasticon Usage:** Within the continuum of your virtue ethics and knowledge suite, wisdom sits at central fulcrum `(7)` between **humility and integrity** and **mastery and philosophy**!
 
 ### pronunciation
 * **Phonetic:** WIZ-duhm
@@ -24,38 +24,38 @@ Entered Old English as *wīsdōm* ("knowledge, learning, experience, discernment
 * **Primary Stress:** First syllable (WIZ)
 
 ### lexical family
-* **Root:** Old English *wīs* (wise, seeing) + *-dōm* (condition, realm) + PIE *\*weyd-* (to see, know)
-* **Family Group:** [[wise]], [[wisely]], [[wiseness]], [[wit]], [[vision]], [[idea]], [[veda]]
-* **Related Entries:** [[prudence]], [[synthesis]], [[stoicism]], [[philosophy]], [[veracity]]
-* **Family Theme:** Seeing clearly (*\*weyd-*), Aristotelian *phrónēsis*, DIKW pyramid apex, and humane judgment (*wisdom*).
+* **Root:** Proto-Indo-European *weyd-* (to see, know) → Proto-Germanic *wīsaz* → Old English *wīs* (wise) + *-dōm* (state, judgement) → *wīsdōm*
+* **Family Group:** [[wise]], [[wisely]], [[wit]], [[vision]], [[veda]]
+* **Related Entries:** [[humility]], [[reverence]], [[integrity]], [[mastery]], [[philosophy]]
+* **Family Theme:** Clear-eyed, compassionate judgement uniting knowledge, *humility*, and long-horizon flourishing (*wisdom*).
 
 ### rhyming words
-* **Exact Rhymes:** (none exact in standard English)
-* **Near Rhymes:** kingdom, freedom, boredom, fandom, stardom, serfdom, system
+* **Exact Rhymes:** (in -izdom) none exact in standard English
+* **Near Rhymes:** kingdom, freedom, system
 
 ### synonyms
-sagacity, prudence, discernment, insight, judgment, enlightenment, sapience, understanding, erudition, foresight
+sagacity, prudence, insight, discernment, judgement, sapience, phronesis, enlightenment
 
 ### antonyms
-folly, foolishness, ignorance, naivety, stupidity, imprudence, rashness, obtuseness
+folly, foolishness, imprudence, hubris, ignorance, shortsightedness
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Practical *Phrónēsis*, Epistemic Humility, Value-Pluralist Discernment, Compassionate Foresight
-* **Associated Archetypes:** Aristotle (*Phrónēsis*), Solomon / Athena, The Quiet Elder Counselor
+* **Associated Traits:** Long-Horizon Moral Discernment, Uncertainty-Embracing *Humility*, Compassionate Perspective Integration, Clear-Eyed Action
+* **Associated Archetypes:** Aristotle Distinguishing Practical *Phronēsis* from Theoretical *Sophia* in the *Nicomachean Ethics*, First Nations Elder Sharing 65,000 Years of Country *Wisdom*, Modern *Wisdom* Researcher Mapping *Humility* and Uncertainty Tolerance
 
 ### search matches
-wisdom etymology Old English wisdom PIE weyd see, Aristotle phronesis vs sophia wisdom, Berlin Wisdom Paradigm psychology
+wisdom, Old English wisdom PIE weyd see know phronesis Aristotle humility etymology
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (W-I-S-D-O-M)
 * **Letter Count:** 6
-* **Unique Letters:** 6 (d, i, m, o, s, w)
+* **Unique Letters:** 6 (d, i, m, o, s, w) — *100% isogram!*
 * **Letter Breakdown:** W(1), I(1), S(1), D(1), O(1), M(1)
-* **Anagrams:** mid-sow (hyphenated), dismow (archaic) — exact 6-letter common: none
+* **Anagrams:** None (6-letter 100% isogram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -69,43 +69,43 @@ wisdom etymology Old English wisdom PIE weyd see, Aristotle phronesis vs sophia 
 * **Spanish:** sabiduría
 * **French:** sagesse
 * **German:** Weisheit
-* **Italian:** saggezza, sapienza
+* **Italian:** saggezza / sapienza
 * **Portuguese:** sabedoria
 * **Dutch:** wijsheid
 * **Russian:** мудрость (mudrost')
-* **Japanese:** 知恵、賢明さ (chie, kenmeisa)
-* **Mandarin Chinese:** 智慧、明智 (zhìhuì, míngzhì)
-* **Korean:** 지혜, 슬기 (jihye, seulgi)
-* **Arabic:** حكمة، رشد (ḥikmah, rushd)
-* **Hindi:** प्रज्ञा, विवेक, बुद्धिमानी (prajñā, vivek, buddhimānī)
-* **Swedish:** visdom, vishet
-* **Norwegian:** visdom, klokskap
-* **Danish:** visdom, klogskab
+* **Japanese:** 知恵 (chie) / 叡智 (eichi)
+* **Mandarin Chinese:** 智慧 (zhìhuì)
+* **Korean:** 지혜 (jihye)
+* **Arabic:** حكمة (ḥikma)
+* **Hindi:** प्रज्ञा (prajñā) / बुद्धिमत्ता (buddhimattā)
+* **Swedish:** visdom / vishet
+* **Norwegian:** visdom
+* **Danish:** visdom
 * **Polish:** mądrość
-* **Turkish:** bilgelik, hikmet, irfan
-* **Greek:** σοφία, φρόνηση (sofía, frónisi)
-* **Hebrew:** חוכמה, תבונה (chochmah, tevunah)
-* **Latin:** sapientia, prudentia
-* **Esperanto:** saĝeco, saĝo
+* **Turkish:** bilgelik / hikmet
+* **Greek:** σοφία (sofía) / φρόνηση (frónisi)
+* **Hebrew:** חוכמה (ḥokhma)
+* **Latin:** sapientia / prudentia
+* **Esperanto:** saĝeco
 </details>
 
 ### lexomasticon continuum
-(1) [[willful-hubristic-folly]]
-(2) [[fragmented-raw-data]]
-(4) [[bookish-untested-knowledge]]
-(5) [[street-smart-shrewdness]]
-(7) **wisdom**
-(8) [[aristotelian-practical-phronesis]]
-(10) [[socratic-epistemic-humility]]
-(11) [[berlin-paradigm-life-pragmatics]]
-(13) [[contemplative-philosophical-sophia]]
-(15) [[transcendent-compassionate-prajna]]
+* (1) [[observation]]
+* (2) [[knowledge]]
+* (4) [[humility]]
+* (5) [[integrity]]
+* (7) **wisdom**
+* (8) [[reverence]]
+* (10) [[discernment]]
+* (11) [[mastery]]
+* (13) [[ethics]]
+* (15) [[philosophy]]
 
 ### discovery value
-High Epistemic & Philosophical Apex — Connects Old English *wīsdōm* to Indo-European *\*weyd-* ("to see"—the exact same root as *vision*, *idea*, and Sanskrit *Veda*).
+High Philosophical, Psychological & Etymological Precision — Unpacks **wisdom** (a 6-letter **100% isogram** from Proto-Indo-European *weyd-* "to see, know" and Old English *wīsdōm*), serving as the ultimate capstone uniting *humility*, *reverence*, *integrity*, *omoiyari*, *logic*, *ecology*, and *mastery* across your entire Lexomasticon corpus, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** W-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## tumult
 
-noun · /ˈtjuː.mʌlt/ · 6 letters · History, Acoustics & Psychology / Loud Confused Noise of a Crowd; Violent Commotion or Emotional Uproar · Continuum Seed
+*noun* · (collective dynamics, acoustics, inner psychology & Latin *tumultus*) · /ˈtjuː.mʌlt/ (General American /ˈtuː.mʌlt/) · 6 letters · Collective Dynamics, Psychology & Latin Philology / A Loud, Confused Noise Caused by a Large Mass of People; A State of Confusion, Disorder, or Inner Emotional Agitation · Continuum Seed
 
 ### etymology
-Entered late Middle English (around 1450) via Old French *tumulte* from Latin *tumultus* ("uproar, commotion, disturbance, sudden alarm, civil insurrection"), derived from *tumēre* ("to swell, surge, be excited," tracing to Proto-Indo-European *\*tewh₂-* "to swell, crowd"—cognate with *tumid*, *tumour*, *tuber*, and *thumb*). In Roman constitutional law, a *tumultus* was an officially proclaimed state of emergency triggered by sudden invasion or domestic uprising—capturing the swelling roar of a surging crowd or a storm-tossed mind.
+Inherited through **Middle English *tumult*** (attested **late 14th century**) via Old French *tumulte* from **Latin *tumultus*** = **"uproar, commotion, sudden civil disturbance, violent agitation"** (derived from **tumere** = *"to swell, surge, rise up"*, from Proto-Indo-European **\*tewh₂-** = *"to swell, be strong, crowd together"*, exact Indo-European cousin to **tumid**, **tumour**, **contumely**, **thumb** [the "swollen/thick" finger!], and **thousand**!). Originally evoking a sudden **swelling wave of crowd energy or inner emotion**, **tumult** links external acoustic uproar (**obstreperise**, **clamour**) with internal psychological turbulence!
 
 ### definitions
-* **Elementary Definition:** A loud, confused noise made by a large crowd—or a state of wild confusion, chaos, and strong emotion.
-* **Standard Definition:** A loud, confused noise, especially one caused by a large mass of people; or confusion or disorder.
-* **Advanced Definition:** High-amplitude acoustic and socio-political turbulence characterised by overlapping vocalisations, rapid crowd contagion, and breakdown of orderly sequence—paralleling internal affective agitation under conflicting passions.
-* **Lexomasticon Definition:** A thousand overlapping voices swelling like breakers against a harbour wall—raw, unorchestrated energy surging in every direction at once.
+* **Elementary Definition:** (Crowds, Feelings & Word Roots) A **vivid 6-letter word (from Latin *tumultus* "a swelling commotion", cousin to *thumb*!) naming either a loud, swirling uproar of a huge crowd—like waves crashing on rocks—or a whirlwind of strong, tangled feelings inside your mind**!
+* **Standard Definition:** (Noun) A loud, confused noise, especially one caused by a large mass of people; confusion or disorder; a state of inner agitation.
+* **Advanced Definition:** **Collective-kinetic and affective noun (*tumult*, attested 14th century < Latin *tumultus* < *tumere* "to swell" < PIE *\*tewh₂-*) denoting (1) high-energy crowd disorder or acoustic commotion, and (2) acute internal cognitive-affective turbulence** (*crowd dynamics, affective psychology & Latin philology*).
+* **Lexomasticon Definition:** Choppy storm-tossed sea waves breaking against a stone lighthouse wall beside a spinning brass compass needle—capturing external commotion and inner emotional turbulence in six Latin-rooted letters.
 
 ### usage examples
-* **Historical Usage:** When news of Hannibal's approach reached Rome in 211 BCE, the Senate declared a formal *tumultus*, suspending ordinary civic business to mobilise every citizen.
-* **Commercial Usage:** Trading floors erupted into tumult at the opening bell following an unexpected central-bank interest-rate announcement.
-* **Academic Usage:** Crowd-dynamics physicists model how acoustic tumult and local density spikes transition peaceful assemblies into turbulent flows.
-* **Lexomasticon Usage:** Within the acoustic and civic continuum, **tumult** opposes **serenity**, **tranquillity**, and **poise**, testing **stoicism** and **leadership**.
+* **Historical Usage:** In Roman republican law, a *tumultus* denoted a sudden civil or military emergency requiring immediate mobilisation of citizens.
+* **Commercial Usage:** Crisis-response leaders train in calm decision-making protocols so they remain clear-headed amid organisational *tumult*.
+* **Academic Usage:** Social physicists model crowd *tumult* as a phase transition from laminar pedestrian flow into turbulent collective motion.
+* **Lexomasticon Usage:** Within the continuum of your comportment and psychology suite, tumult sits at central fulcrum `(7)` between **uproar and clamour** and **turbulence and serenity**!
 
 ### pronunciation
-* **Phonetic:** TYOO-mult (UK) / TOO-mult (US)
-* **IPA:** /ˈtjuː.mʌlt/
+* **Phonetic:** TYOO-mult (Australian/British /ˈtjuː.mʌlt/) / TOO-mult (General American /ˈtuː.mʌlt/)
+* **IPA:** /ˈtjuː.mʌlt/ (General American /ˈtuː.mʌlt/)
 * **Syllables:** tu-mult (2 syllables)
-* **Primary Stress:** First syllable (TYOO)
+* **Primary Stress:** First syllable (TYOO / TOO)
 
 ### lexical family
-* **Root:** Latin *tumēre* (to swell) + *tumultus* (uproar, emergency) + PIE *\*tewh₂-* (to swell)
-* **Family Group:** [[tumultuous]], [[tumultuously]], [[tumultuousness]], [[tumid]], [[tuber]], [[tumour]]
-* **Related Entries:** [[serenity]], [[poise]], [[stoicism]], [[harmony]], [[cacophony]]
-* **Family Theme:** Swelling crowd roar, Roman emergency declaration, and inner emotional storm (*tumult*).
+* **Root:** PIE *\*tewh₂-* (to swell, crowd; cf. *thumb*, *thousand*) → Latin *tumere* (to swell) → *tumultus* → *tumult* (14th c.)
+* **Family Group:** [[tumultuous]], [[uproar]], [[commotion]], [[clamour]], [[turbulence]]
+* **Related Entries:** [[obstreperise]], [[agitation]], [[chaos]], [[serenity]], [[psychology]]
+* **Family Theme:** Swelling collective commotion and inner emotional turbulence (*tumult*).
 
 ### rhyming words
 * **Exact Rhymes:** (none exact in standard English)
-* **Near Rhymes:** result, adult, consult, exult, insult, occult, catapult
+* **Near Rhymes:** adult, consult, cult, exult, insult, occult, result
 
 ### synonyms
-uproar, commotion, din, clamour, pandemonium, hubbub, turmoil, bedlam, furor, agitation
+uproar, commotion, hubbub, pandemonium, turmoil, upheaval, turbulence, agitation
 
 ### antonyms
-serenity, tranquillity, calm, hush, stillness, peace, order, composure, quietude
+serenity, tranquillity, calm, peace, order, stillness, composure
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Collective Ferment, Unfiltered Uproar, Turbulent Passion, Storm-Tossed Agitation
-* **Associated Archetypes:** The Roman Forum Crowd, The Storm-Tossed Mariner, The Calm Helmsman in the Din
+* **Associated Traits:** Composure Amid External or Inner *Tumult*, Crowd-Safety & Phase-Transition Awareness, Emotional Regulation Under Stress, Indo-European Root Insight (*\*tewh₂-*)
+* **Associated Archetypes:** Lighthouse Keeper Maintaining Steady Beacon Light Through Coastal *Tumult*, Stoic Philosopher Cultivating Inner *Ataraxia* Amid Civic *Tumult*, Crowd-Safety Engineer Designing Plazas to Prevent *Tumultuous* Bottlenecks
 
 ### search matches
-tumult etymology Latin tumere swell tumultus, Roman tumultus emergency declaration, tumult vs turmoil vs uproar
+tumult, Latin tumultus tumere swell thumb uproar etymology
 
 ### word-game metadata
 * **Scrabble Score:** 8 points (T-U-M-U-L-T)
 * **Letter Count:** 6
-* **Unique Letters:** 5 (l, m, t, u)
+* **Unique Letters:** 4 (l, m, t, u)
 * **Letter Breakdown:** T(2), U(2), M(1), L(1)
-* **Anagrams:** None (exact 6-letter)
+* **Anagrams:** None (exact 6-letter Latinate noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ tumult etymology Latin tumere swell tumultus, Roman tumultus emergency declarati
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** tumulto, alboroto, bullicio
-* **French:** tumulte, vacarme
-* **German:** Tumult, Aufruhr, Getümmel
-* **Italian:** tumulto, frastuono, subbuglio
-* **Portuguese:** tumulto, alvoroço
-* **Dutch:** tumult, oproer, rumoer
-* **Russian:** суматоха, шум, смятение (sumatokha, shum, smyateniye)
-* **Japanese:** 騒動、喧騒、動揺 (sōdō, kensō, dōyō)
-* **Mandarin Chinese:** 喧哗、骚动、混乱 (xuānhuá, sāodòng, hùnluàn)
-* **Korean:** 소동, 아우성, 격동 (sodong, auseong, gyeokdong)
-* **Arabic:** صخب، هياج، جلبة (ṣakhab, hiyāj, jalabah)
-* **Hindi:** कोलाहल, हंगामा, उथल-पुथल (kolāhal, haṅgāmā, uthal-puthal)
-* **Swedish:** tumult, larm, uppståndelse
-* **Norwegian:** tumult, oppstyr, bråk
-* **Danish:** tumult, postyr, larm
-* **Polish:** zgiełd, wrzawa, zamęt
-* **Turkish:** kargaşa, uğultu, patırtı
-* **Greek:** ταραχή, οχλαγωγία, βουή (tarachí, ochlagogía, vouí)
-* **Hebrew:** המולה, מהומה, סערה (hamulah, mehumah, se'arah)
-* **Latin:** tumultus, strepitus, turba
-* **Esperanto:** tumulto, bruo, maltrankvilo
+* **Spanish:** tumulto / alboroto / agitación
+* **French:** tumulte / vacarme / agitation
+* **German:** Tumult / Aufruhr / Getümmel
+* **Italian:** tumulto / trambusto / agitazione
+* **Portuguese:** tumulto / alvoroço / agitação
+* **Dutch:** tumult / opschudding / rumoer
+* **Russian:** суматоха (sumatokha) / шум / смятение (smyateniye)
+* **Japanese:** 騒動 (sōdō) / 喧騒 (kensō) / 動揺 (dōyō)
+* **Mandarin Chinese:** 喧嚣 (xuānxiāo) / 骚动 (sāodòng) / 纷乱 (fēnluàn)
+* **Korean:** 소동 (sodong) / 소란 (soran) / 격동 (gyeokdong)
+* **Arabic:** جلبة (jalaba) / هياج (hayāj) / اضطراب
+* **Hindi:** कोलाहल (kolāhal) / हंगामा (haṅgāmā) / उथल-पुथल
+* **Swedish:** tumult / uppståndelse / larm
+* **Norwegian:** tumult / oppstyr / røre
+* **Danish:** tumult / postyr / larm
+* **Polish:** zgiełk / zamieszanie / wzburzenie
+* **Turkish:** kargaşa / gürültü / çalkantı
+* **Greek:** ταραχή (tarachí) / οχλαγωγία / αναταραχή
+* **Hebrew:** מהומה (mehumah) / סערה (se'arah)
+* **Latin:** tumultus / turba
+* **Esperanto:** tumulto / bruego / maltrankvilo
 </details>
 
 ### lexomasticon continuum
-(1) [[anechoic-chamber-silence]]
-(2) [[monastic-library-hush]]
-(4) [[gentle-market-murmur]]
-(5) [[lively-festival-buzz]]
-(7) **tumult**
-(8) [[surging-forum-uproar]]
-(10) [[deafening-stadium-roar]]
-(11) [[chaotic-street-pandemonium]]
-(13) [[cataclysmic-elemental-tempest]]
-(15) [[apocalyptic-cacophony]]
+* (1) [[obstreperise]]
+* (2) [[clamour]]
+* (4) [[uproar]]
+* (5) [[commotion]]
+* (7) **tumult**
+* (8) [[turbulence]]
+* (10) [[agitation]]
+* (11) [[composure]]
+* (13) [[serenity]]
+* (15) [[psychology]]
 
 ### discovery value
-High Historical & Sensory Resonance — Traces *tumult* to Latin *tumēre* ("to swell") and the official Roman Senate state of emergency (*tumultus*).
+High Collective-Dynamic, Psychological & Indo-European Precision — Unpacks **tumult** (attested **14th century** from Latin *tumultus* < *tumere* "to swell" < PIE *\*tewh₂-*, cognate with *thumb* and *thousand*), bridging crowd acoustics and inner emotional turbulence right alongside **obstreperise** and **clamour**, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** T-Series (Master Continuum Expansion)
+* **Revision State:** Dense Obsidian Unified Format

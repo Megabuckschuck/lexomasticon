@@ -1,24 +1,24 @@
 ## umami
 
-*noun* · /uːˈmɑː.mi/ · 5 letters · Culinary / Scientific · Continuum Seed
+*noun* · /uːˈmɑː.mi/ · 5 letters · Gastronomy / Taste Physiology & Glutamate Chemistry · Continuum Seed
 
 ### etymology
 
-Coined in 1908 by Japanese chemist Kikunae Ikeda at Tokyo Imperial University from Japanese umai ("delicious, savoury, rich, tasty") + mi ("taste, flavour, essence"—the exact same second morpheme as yakumi!). Identified as the fifth basic human taste alongside sweet, sour, salty, and bitter—triggered by L-glutamate and ribonucleotides in kelp dashi, shiitake mushrooms, aged cheese, and fermented soy—anchoring position 13 at the sensory summit of the yakumi continuum.
+Coined in 1908 by Japanese physical chemist Kikunae Ikeda at Tokyo Imperial University, combining Japanese umai ("delicious, savoury, rich, palatable") + mi ("taste, flavour, essence", written 旨味 or うま味). After noticing that the rich, lingering broth of kombu kelp shared a distinct savoury quality unexplainable by sweet, sour, salty, or bitter, Ikeda isolated crystalline L-glutamate—naming the fifth basic taste and founding monosodium glutamate (MSG) seasoning. Confirmed nearly a century later (2000–2002) by the discovery of dedicated G-protein-coupled glutamate receptors (T1R1/T1R3 and mGluR4) on human taste buds.
 
 ### definitions
 
-Elementary Definition: The fifth basic taste (alongside sweet, sour, salty, and bitter)—a deep, rich, savoury deliciousness found in broth, mushrooms, soy sauce, and aged cheese.
-Standard Definition: A category of taste in food (besides sweet, sour, salt, and bitter), corresponding to the flavour of glutamates, especially monosodium glutamate.
-Advanced Definition: A neuro-gastronomic sensory cornerstone discovered through kelp-broth chemistry—uniting Japanese culinary intuition (yakumi / dashi) with modern human taste-receptor biology.
-Lexomasticon Definition: The deep resonant bass-note of the palate—rounding sharp aromatics into lingering, soul-satisfying savoury fullness.
+Elementary Definition: The fifth basic taste—alongside sweet, sour, salty, and bitter—described as a deep, rich, meaty, or brothy savouriness found in tomatoes, aged cheese, mushrooms, seaweed, and soy sauce.
+Standard Definition: (Physiology & Gastronomy) A category of taste in food (besides sweet, sour, salty, and bitter), corresponding to the flavour of glutamates, especially monosodium glutamate.
+Advanced Definition: A dedicated chemosensory taste modality mediated by heterodimeric T1R1 + T1R3 taste receptors responding to L-glutamate and L-aspartate, synergistically amplified up to eightfold by ribonucleotides such as inosinate (IMP, abundant in fish/meat) and guanylate (GMP, abundant in dried shiitake mushrooms).
+Lexomasticon Definition: The quiet bass-note beneath a simmering pot—the lingering, mouth-watering roundness where seaweed, sun-ripened tomato, and aged parmesan speak the fifth syllable of human taste.
 
 ### usage examples
 
-Historical Usage: Chemist Kikunae Ikeda isolated glutamic acid crystals from kombu kelp broth in 1908, naming the newly recognised fifth taste umami ("essence of deliciousness").
-Commercial Usage: Chefs worldwide pair glutamate-rich ingredients like tomato, miso, and aged parmesan with inosinate-rich meats or bonito to create synergistic umami depth.
-Academic Usage: Sensory neuroscientists identified dedicated human G-protein-coupled glutamate taste receptors (T1R1/T1R3) in 2002, confirming Ikeda's century-old discovery.
-Lexomasticon Usage: Climbing to position 13 at the summit of the yakumi continuum, umami shares the exact Japanese suffix -mi ("flavour/essence") while crowning culinary savour (`garnish` -> `yakumi` -> `wasabi` -> `condiment` -> `umami`).
+Historical Usage: In 1908, Kikunae Ikeda boiled down twelve kilograms of kombu kelp to extract thirty grams of pure glutamic acid crystals, naming their unmistakable brothy taste *umami*.
+Commercial Usage: Fermentation chefs, plant-based culinary developers, and food-science formulators layer glutamate-rich and nucleotide-rich ingredients to create deep savoury satisfaction with less sodium.
+Academic Usage: Sensory neuroscientists map umami signals from lingual T1R1/T1R3 receptors along the chorda tympani and glossopharyngeal nerves to the primary gustatory cortex.
+Lexomasticon Usage: Anchoring position 5 on its human-senses continuum, umami expands our sensory vocabulary alongside oculesics and sixth sense.
 
 ### pronunciation
 
@@ -29,23 +29,23 @@ Primary Stress: Second syllable (MAH)
 
 ### lexical family
 
-Root: Japanese umai (delicious, savoury) + mi (taste, essence — shared with yakumi)
-Family Group: [[umamis]], [[dashi]], [[glutamate]]
-Related Entries: [[yakumi]], [[wasabi]], [[garnish]], [[condiment]], [[agedashi]], [[yakidofu]]
-Family Theme: Fifth basic taste, Kikunae Ikeda's 1908 kelp discovery, and shared -mi ("essence") root with yakumi.
+Root: Japanese umai (delicious, savoury) + mi (taste) — coined by Kikunae Ikeda (1908)
+Family Group: [[glutamate]], [[inosinate]], [[guanylate]], [[dashi]], [[kokumi]]
+Related Entries: [[gustation]], [[sixth sense]], [[oculesics]], [[chemoreception]], [[gastronomy]], [[savoury]]
+Family Theme: Fifth basic taste, Kikunae Ikeda's 1908 discovery, and glutamate-nucleotide synergy.
 
 ### rhyming words
 
-Exact Rhymes: none (exact 3-syllable Japanese noun)
-Near Rhymes: tsunami, origami, salami, swami, pastrami, yakumi
+Exact Rhymes: tsunami, origami, salami, pastrami, Swami, Miami
+Near Rhymes: mommy, balmy, army (slant)
 
 ### synonyms
 
-savouriness, fifth-taste, deliciousness, depth, richness, glutamate-taste
+savouriness, fifth-taste, meatiness, brothy-richness, glutamate-taste
 
 ### antonyms
 
-blandness, insipidity, tastelessness, bitterness, sourness
+blandness, insipidity, tastelessness
 
 ### homophones / homonyms
 
@@ -54,12 +54,12 @@ Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Depth, Resonance, Balance, Satisfaction, Nuance
-Associated Archetypes: The Fifth Sense, The Kelp Alchemist, The Savoury Core
+Associated Traits: Depth, Warmth, Richness, Savouring, Synergy
+Associated Archetypes: The Alchemist-Chef, The Sensory-Chemist, The Gastronome
 
 ### search matches
 
-fifth basic taste savoury deliciousness, Kikunae Ikeda 1908 kombu discovery, yakumi shared mi suffix etymology, T1R1 T1R3 taste receptor
+umami Kikunae Ikeda 1908 kombu glutamate, T1R1 T1R3 umami taste receptor discovery, umami synergy inosinate guanylate
 
 ### word-game metadata
 
@@ -67,7 +67,7 @@ Scrabble Score: 9 points (letters only: U-M-A-M-I)
 Letter Count: 5
 Unique Letters: 4 (a, i, m, u)
 Letter Breakdown: U(1), M(2), A(1), I(1)
-Anagrams: None (exact 5-letter)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,45 +78,45 @@ Anagrams: None (exact 5-letter)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** umami (quinto sabor sabroso)
-* **French:** umami (cinquième saveur savoureuse)
-* **German:** Umami (fünfte Geschmacksrichtung / herzhaft)
-* **Italian:** umami (quinto gusto sapido)
-* **Portuguese:** umami (quinto sabor)
-* **Dutch:** umami (vijfde basissmaak)
-* **Russian:** умами (пятый вкус) (umami)
-* **Japanese:** 旨味 / うま味 (umami)
-* **Mandarin Chinese:** 鲜味 (xiānwèi)
-* **Korean:** 감칠맛 / 우마미 (gamchilmat / umami)
-* **Arabic:** أومامي (المذاق الخامس اللذيذ) (ūmāmī)
-* **Hindi:** उमामी (पाँचवाँ स्वादिष्ट स्वाद) (umāmī)
-* **Swedish:** umami (femte grundsmaken)
-* **Norwegian:** umami (femte grunnsmak)
-* **Danish:** umami (femte grundsmag)
-* **Polish:** umami (piąty smak)
-* **Turkish:** umami (beşinci temel tat)
-* **Greek:** ουμάμι (πέμπτη βασική γεύση) (oumámi)
-* **Hebrew:** אומאמי (הטעם החמישי) (umami)
-* **Latin:** sapor quintus / umami
-* **Esperanto:** umamo (kvina bazgusto)
+* **Spanish:** umami (el quinto sabor básico, sabroso y profundo, asociado al glutamato y los caldos ricos)
+* **French:** umami (cinquième saveur fondamentale, savoureuse et enveloppante, liée au glutamate)
+* **German:** Umami (fünfte Geschmacksqualität neben süß, sauer, salzig und bitter, herzhaft-würzig)
+* **Italian:** umami (quinto gusto fondamentale, sapido e avvolgente, tipico di pomodori maturi, funghi e formaggi stagionati)
+* **Portuguese:** umami (quinto sabor básico, encorpado e saboroso, associado aos glutamatos)
+* **Dutch:** umami (vijfde basissmaak, hartig en vol van smaak door glutamaat)
+* **Russian:** умами (пятый базовый вкус — глубокий, пикантный и бульонный, открытый Кикунаэ Икэдой) (umami)
+* **Japanese:** うま味／旨味（甘味・酸味・塩味・苦味に並ぶ第五の基本味で、グルタミン酸などによる深い味わい） (umami)
+* **Mandarin Chinese:** 鲜味（与酸、甜、苦、咸并列的第五种基本味觉，由谷氨酸盐等呈现的醇厚鲜美） (xiānwèi)
+* **Korean:** 감칠맛 / 우마미（단맛·신맛·짠맛·쓴맛에 이은 다섯 번째 기본 맛으로, 글루탐산이 내는 깊고 풍부한 맛） (gamchilmat / umami)
+* **Arabic:** أومامي / المذاق اللذيذ العميق (المذاق الأساسي الخامس إلى جانب الحلو والحامض والمالح والمرّ) (ūmāmī)
+* **Hindi:** उमामी / पाँचवाँ मूल स्वाद (मीठे, खट्टे, नमकीन और कड़वे के अतिरिक्त गहरा, स्वादिष्ट और सूप जैसा पाँचवाँ स्वाद) (umāmī)
+* **Swedish:** umami (den femte grundsmaken, fyllig och mustig, kopplad till glutamat)
+* **Norwegian:** umami (den femte grunnsmaken, fyldig og smaksrik, knyttet til glutamat)
+* **Danish:** umami (den femte grundsmag, fyldig og velsmagende, knyttet til glutamat)
+* **Polish:** umami (piąty podstawowy smak, głęboki i esencjonalny, związany z glutaminianem)
+* **Turkish:** umami (tatlı, ekşi, tuzlu ve acının yanındaki beşinci temel tat; derin ve etsi lezzet)
+* **Greek:** ουμάμι (oumámi)
+* **Hebrew:** אומאמי (הטעם הבסיסי החמישי לצד מתוק, חמוץ, מלוח ומר — עשיר, עמוק ומלא גוף) (umami)
+* **Latin:** sapor quīntus / umami
+* **Esperanto:** umamo (la kvina baza gusto, profunda kaj bongusta, ligita al glutamato)
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[plainness]]
-* (2) [[salt]]
-* (4) [[garnish]]
-* (5) [[yakumi]]
-* (6) [[wasabi]]
-* (7) [[condiment]]
-* (8) [[dashi]]
-* (9) [[savour]]
-* (10) umami
-* (15) [[elixir]]
+* (1) [[gustation]]
+* (2) [[chemoreception]]
+* (4) [[kokumi]]
+* (5) umami
+* (6) [[sixth sense]]
+* (8) [[oculesics]]
+* (7) [[gastronomy]]
+* (8) [[synergy]]
+* (9) [[savouring]]
+* (15) [[perception]]
 
 ### discovery value
 
-Complete Yakumi Continuum (4/4) — Unites Japanese garnish philosophy with its exact linguistic sibling (`yaku-mi` + `uma-mi` = `garnish` -> `yakumi` -> `wasabi` -> `condiment` -> `umami`).
+Coined in 1908 by Kikunae Ikeda From Kombu Kelp — Confirmed 92 years later by dedicated T1R1/T1R3 taste receptors on the human tongue.
 
 ### versioning
 

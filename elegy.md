@@ -1,73 +1,61 @@
 ## elegy
 
-*noun* · /ˈel.ɪ.dʒi/ · 5 letters · Literary / Memorial · Continuum Seed
+*noun* · (French *élégie* < Latin *elegīa* < Ancient Greek *elegeia* "poem of mourning", poetry & music) · /ˈɛl.ə.dʒi/ · 5 letters · Poetics, Classical Music & Ancient Greek / A Poem of Serious Reflection — Typically a Lament for the Dead, or a Reflective Musical Piece · Continuum Seed
 
 ### etymology
-
-Entered English in the early 16th century via Old French élégie and Latin elegia, borrowed from Greek elegeia ("elegiac poem, song of mourning", derived from elegos, "mournful song, lament", of uncertain pre-Greek or Phrygian origin—possibly linked to Armenian elegn, "reed, flute", as early Greek elegies were accompanied by the reed-pipe aulos). Anchors position 10 above yahrzeit and vigil on the remembrance continuum, naming a reflective poem or musical piece of solemn lament and enduring praise for the dead.
+Borrowed into English (**attested c. 1514**) via **Middle French *élégie*** and **Latin *elegīa*** from **Ancient Greek *elegeia* (ἐλεγεία)** = **"elegiac poem, song of mourning, couplet alternating hexameter and pentameter"** (derived from **Ancient Greek *elegos* (ἔλεγος)** = *"song of lamentation accompanied by the flute (aulos)"*, possibly from **Phrygian / Armenian *elegn*** = *"reed, reed-flute"*, exact root sibling of **elegiac**, **elegist**, and **obituary**!). Evolving from **ancient Greek flute-accompanied couplets** to **John Milton's *Lycidas*, Thomas Gray's *Elegy Written in a Country Churchyard*, and Edward Elgar's *Elegy for Strings***, **elegy** transforms grief into enduring beauty in five resonant letters!
 
 ### definitions
-
-Elementary Definition: A sad, thoughtful poem or piece of music written to mourn and honour someone who has died.
-Standard Definition: A poem of serious reflection, typically a lament for the dead.
-Advanced Definition: A classical literary and musical genre that transforms raw personal grief into enduring artistic form—guiding mourning through lamentation, praise, and final consolation.
-Lexomasticon Definition: The silver reed-song of memory—where mortal sorrow is sculpted into enduring verse so love outlives the grave.
+* **Elementary Definition:** (Poetry, Music & Greek Words) A **5-letter gentle-sorrow poem word (from Greek *elegos* "a sad song played with a reed flute")** for a thoughtful, musical poem or piece of music that remembers someone who has passed away—or reflects quietly on a time or place that has gone by**!
+* **Standard Definition:** (Noun) A poem of serious reflection, typically a lament for the dead; (Music) a composition of a pensive or reflective character.
+* **Advanced Definition:** **Generic-poetic and musicological noun (*elegy*, attested 1514 < Latin *elegīa* < Greek *elegeia* < *elegos* "flute-accompanied lament") denoting (1) in classical Greco-Roman prosody, any poem composed in alternating dactylic hexameter and pentameter (*elegiac couplets*), and (2) in post-Renaissance literature and music, a meditative lyric moving from grief and lamentation through memory toward philosophical consolation** (*comparative poetics, classical prosody & musicology*).
+* **Lexomasticon Definition:** A silver concert flute resting across an open folio of Thomas Gray's verse beneath autumn cypress leaves—honouring reflective mourning turned into song in five Greek-rooted letters.
 
 ### usage examples
-
-Historical Usage: English poets from John Milton ("Lycidas") and Thomas Gray ("Elegy Written in a Country Churchyard") to W.H. Auden elevated the elegy into a supreme meditative art.
-Commercial Usage: Classical string ensembles perform Elgar's "Elegy" and Fauré's "Élégie" at state memorials and commemorative concerts.
-Academic Usage: Literary scholars trace the traditional pastoral elegy's three-part emotional arc: grief, eulogy, and transcendent consolation.
-Lexomasticon Usage: Climbing to position 10 above yahrzeit on the remembrance continuum, elegy bridges private candlelit vigil and monumental symphonic requiem.
+* **Historical Usage:** Thomas Gray's *Elegy Written in a Country Churchyard* (**1751**) became one of the most quoted poems in English literature, celebrating the quiet dignity of ordinary villagers.
+* **Commercial Usage:** Cellists and chamber orchestras frequently programme Gabriel Fauré's *Élégie* or Edward Elgar's *Elegy* for memorial concerts and reflective recordings.
+* **Academic Usage:** Literary scholars trace the canonical pastoral *elegy* arc—grief, questioning, procession of mourners, and final consolation—from Theocritus and Virgil through Milton's *Lycidas* and Shelley's *Adonais*.
+* **Lexomasticon Usage:** Anchors **obituary**'s continuum at slot `(10)` elevating factual biography into lyric reflection!
 
 ### pronunciation
-
-Phonetic: EL-ih-jee
-IPA: /ˈel.ɪ.dʒi/
-Syllables: el-e-gy (3 syllables)
-Primary Stress: First syllable (EL)
+* **Phonetic:** EL-uh-jee
+* **IPA:** /ˈɛl.ə.dʒi/ (Australian / British)
+* **Syllables:** el-e-gy (3 syllables)
+* **Primary Stress:** First syllable (EL)
 
 ### lexical family
-
-Root: Greek elegos (mournful song, reed-pipe lament) via elegeia
-Family Group: [[elegies]], [[elegiac]], [[elegiacal]], [[elegist]], [[elegise]]
-Related Entries: [[yahrzeit]], [[vigil]], [[requiem]], [[commemoration]], [[lamentation]], [[oblivion]]
-Family Theme: Reed-flute lament, reflective verse for the dead, and grief transfigured into art.
+* **Root:** Greek *elegos* (song of mourning accompanied by reed-flute) → *elegeia* → Latin *elegīa* → Middle French *élégie* → *elegy* (1514)
+* **Family Group:** [[obituary]], [[elegiac]], [[lament]], [[epitaph]], [[eulogy]]
+* **Related Entries:** [[tribute]], [[requiem]], [[dirge]], [[memorial]], [[lyric]]
+* **Family Theme:** Reed-flute laments (*elegos*), country churchyards, and sorrow transmuted into art (*elegy*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 3-syllable)
-Near Rhymes: energy, synergy, effigy, liturgy, strategy
+* **Exact Rhymes:** (in -elegy) none in standard English
+* **Near Rhymes:** allergy, analogy, apology, energy, strategy, trilogy
 
 ### synonyms
-
-lament, dirge, requiem, threnody, tribute, monody, memorial-poem, eulogy
+lament, dirge, requiem, threnody, monody, memorial poem, eulogy, tribute
 
 ### antonyms
-
-epithalamium, paean, ode-of-joy, fanfare, panegyric, celebration
+paean, ode of joy, epithalamium (wedding song), jubilee, celebration
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Reflection, Eloquence, Reverence, Tenderness, Depth, Consolation
-Associated Archetypes: The Elegiac Poet, The Reed-Piper of Grief, The Keeper of Verse
+* **Associated Traits:** Contemplative Grief, Lyric Consolation, Tender Remembrance, Musical Poise
+* **Associated Archetypes:** Thomas Gray Composing His *Elegy* at Twilight in a Country Churchyard, Cellist Performing Fauré's *Élégie* in a Quiet Hall, Poet Transforming Loss into Enduring *Elegy*
 
 ### search matches
-
-poem of mourning for the dead, Thomas Gray Country Churchyard, yahrzeit continuum step 10, Greek reed flute etymology
+elegy etymology Greek elegeia elegos reed flute Thomas Gray Milton obituary
 
 ### word-game metadata
-
-Scrabble Score: 9 points (letters only: E-L-E-G-Y)
-Letter Count: 5
-Unique Letters: 4 (e, g, l, y)
-Letter Breakdown: E(2), L(1), G(1), Y(1)
-Anagrams: None (exact 5-letter)
+* **Scrabble Score:** 9 points (E-L-E-G-Y)
+* **Letter Count:** 5
+* **Unique Letters:** 4 (e, g, l, y)
+* **Letter Breakdown:** E(2), L(1), G(1), Y(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -85,42 +73,39 @@ Anagrams: None (exact 5-letter)
 * **Portuguese:** elegia
 * **Dutch:** elegie / klaagzang
 * **Russian:** элегия (elegiya)
-* **Japanese:** 哀歌 / エレジー (aika / erejī)
-* **Mandarin Chinese:** 挽歌 / 哀歌 (wǎngē / āigē)
-* **Korean:** 비가 / 애가 (biga / aega)
-* **Arabic:** مرثية / رثاء شعري (marthiya / rithāʾ shiʿrī)
-* **Hindi:** शोकगीत / विलाप-काव्य (śōkagīta / vilāpa-kāvya)
+* **Japanese:** 哀歌 (aika) / エレジー / 挽歌
+* **Mandarin Chinese:** 挽歌 (wǎngē) / 哀歌
+* **Korean:** 애가 (aega) / 비가 / 엘레지
+* **Arabic:** مرثاة (marthāh) / رثاء شعري
+* **Hindi:** शोकगीत (śōkagīt) / विलाप-काव्य
 * **Swedish:** elegi / klagosång
 * **Norwegian:** elegi / klagesang
 * **Danish:** elegi / klagesang
-* **Polish:** elegia
-* **Turkish:** ağıt / mersiye
-* **Greek:** ελεγεία (elegeía)
-* **Hebrew:** אלגיה / שיר קינה (elegyah / shir kinah)
-* **Latin:** elegia
-* **Esperanto:** elegio
+* **Polish:** elegia / pieśń żałobna
+* **Turkish:** ağıt / mersiye / eleji
+* **Greek:** ελεγεία (elegeía) / θρήνος
+* **Hebrew:** אלגיה (elegyah) / קינה
+* **Latin:** elegīa / carmen fūnebre
+* **Esperanto:** elegio / funebra kanto
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[oblivion]]
-* (2) [[forgetting]]
-* (4) [[yahrzeit]]
-* (5) [[vigil]]
-* (6) elegy
-* (8) [[threnody]]
-* (7) [[commemoration]]
-* (8) [[eulogy]]
-* (9) [[requiem]]
-* (15) [[immortality]]
+* (1) [[chronicle]]
+* (2) [[biography]]
+* (4) [[tribute]]
+* (5) [[eulogy]]
+* (7) [[obituary]]
+* (8) [[epitaph]]
+* (10) **elegy**
+* (11) [[memorial]]
+* (13) [[archive]]
+* (15) [[legacy]]
 
 ### discovery value
-
-Supreme Literary Memorial Anchor — Connects ancient Greek reed-flute laments directly to yahrzeit, vigil, and requiem.
+1514 Greek *Elegos* ("Reed-Flute Lament") Uniting Classical Couplets, Thomas Gray & Fauré — Unpacks **elegy** (5 letters, Y-bearing), anchoring **continuum slot `(10)`** for primary seed **obituary**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: E-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** E-Series
+* **Revision State:** Dense Obsidian Unified Format

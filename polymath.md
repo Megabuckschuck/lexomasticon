@@ -1,61 +1,61 @@
 ## polymath
 
-noun · /ˈpɒl.i.mæθ/ · 8 letters · Philosophy, Science & Renaissance Humanism / Person of Wide-Ranging Knowledge Across Many Fields · Continuum Seed
+*noun* · (Renaissance humanism, Greek *polymathēs* & *manthanein*) · /ˈpɒl.i.mæθ/ · 8 letters · Epistemology, Wisdom & Greek Philology / A Person of Wide-Ranging Knowledge or Learning Across Many Fields · Continuum Seed
 
 ### etymology
-Borrowed in the early 17th century from Ancient Greek *polymathḗs* (πολυμαθής "having learned much, knowing many things, deeply versed in many arts and sciences", used by Heraclitus, Plato, and Strabo), compounded from Ancient Greek *polýs* (πολύς "much, many", root *pelh₁-* "many, full", cognate with *poly-*, *polygon*, *polyglot*, *polychrome*, and *full*) + *manthánein* (μανθάνειν "to learn, understand, inquire", root *mendʰ-* "to learn, direct one's mind", cognate with *mathematics* [literally **"things learned"**!], *chrestomathy*, and *polymathy* — literally **"one who has learned many disciplines"**!). Embodied historically by **Leonardo da Vinci**, **Aristotle**, **Avicenna (Ibn Sina)**, **Gottfried Wilhelm Leibniz**, **Hypatia**, and **Mary Somerville**—crowning the intellectual summit of your Mastery Ladder!
+Borrowed into English in the **early 17th century** (**1624**, in Robert Burton's *The Anatomy of Melancholy*) via **Late Latin *polymathēs*** from **Classical Greek *polymathēs*** = **"having learned much, knowing many things"** (compounded from **Greek *polys*** = *"much, many"*, rooted in **Proto-Indo-European *pelə-*** = *"to fill"*, sibling of **polyglot**, **polygon**, and **full**, + **Greek *manthanein*** / stem *math-* = *"to learn, understand"*, rooted in **PIE *mendh-*** = *"to learn"*, exact root sibling of **mathematics**, **chrestomathy**, and **opsimath**!). Naming **a genuine master of multiple sciences and arts**—from Leonardo da Vinci and Ibn Sina to Gottfried Wilhelm Leibniz—**polymath** stands as the triumphant antidote to the *sciolist*!
 
 ### definitions
-* **Elementary Definition:** (Knowledge & Genius) A **person with deep knowledge and remarkable skill across many different subjects**—someone who shines in science, art, languages, and philosophy all at once, like **Leonardo da Vinci** (from Greek *polýs* = "many" + *manthánein* = "to learn", sharing its root with **mathematics**)!
-* **Standard Definition:** A person of wide-ranging knowledge or learning.
-* **Advanced Definition:** A Renaissance-humanist and cognitive-epistemic ideal (*Greek polymathḗs* = "having learned much", Latin *homo universalis* = "universal person"), defined by **cross-domain transfer, structural pattern recognition, and integrative synthesis** rather than isolated specialization—standing alongside **protean** versatility, **noscible** breadth, and **wisdom**!
-* **Lexomasticon Definition:** Geometric flight-machine sketches, anatomical studies, astronomical brass astrolabes, and polyphonic musical scores spread across a sunlit Florentine studio table—naming universal, many-sided learning in eight classical Greek letters.
+* **Elementary Definition:** (Genius, Learning & Words) An **8-letter multi-talent word (from Greek *poly-* "many" and *math-* "to learn", cousin to *mathematics*) for a brilliant person who knows a great deal about many different subjects—like Leonardo da Vinci painting masterpieces while designing flying machines**!
+* **Standard Definition:** (Noun) A person of wide-ranging knowledge or learning; someone who draws upon multiple distinct disciplines to solve complex problems.
+* **Advanced Definition:** **Epistemic-integrative noun (*polymath*, attested 1624 < Greek *polymathēs* "much-learned" < *polys* "many" + *manthanein* "to learn") denoting deep, multi-domain cognitive mastery (*Renaissance man* / *universalgelehrter*) integrating structural patterns across disparate fields** (*intellectual history, cognitive science & epistemology*).
+* **Lexomasticon Definition:** A Renaissance bronze astrolabe, anatomical sketchbook, and botanical press arranged together on a sunlit oak desk—celebrating deep, multi-disciplinary mastery across human knowledge.
 
 ### usage examples
-* **Historical Usage:** From Aristotle and Hypatia in antiquity to Avicenna, Leonardo da Vinci, Gottfried Wilhelm Leibniz, and Benjamin Franklin, *polymaths* have driven breakthroughs precisely by connecting insights across seemingly unrelated disciplines.
-* **Commercial Usage:** Technology founders, interdisciplinary researchers, and educators champion *polymathic* thinking in an era where complex problems bridge engineering, design, ethics, and linguistics.
-* **Academic Usage:** Etymologists love showing that **polymath** (*Greek polýs + manthánein*) shares its second root directly with **mathematics** (*mathēmatikḗ* = "the art of learning")—literally making a *polymath* **"a many-learner"**!
-* **Lexomasticon Usage:** Within the continuum of your Mastery Ladder, polymath stands at the summit alongside **virtuoso**, **maestro**, **doyen**, **veteran**, and **adept**, pairing directly with **protean**, **noscible**, and **wisdom**!
+* **Historical Usage:** Seventeenth-century scholars hailed Gottfried Wilhelm Leibniz—who co-invented calculus, designed mechanical calculators, drafted legal codes, and coined *apperception*—as the last universal *polymath*.
+* **Commercial Usage:** Modern research labs actively recruit *polymaths* capable of bridging molecular biology, machine learning, and systems engineering.
+* **Academic Usage:** Cognitive historians contrast genuine *polymathy* (deep mastery in several fields) with shallow *sciolism* (knowing buzzwords in many fields without mastering any).
+* **Lexomasticon Usage:** Continuum Seed `(4 of 4)` for **`[[sciolist]]`**, anchoring position `(13)` near the summit of the knowledge continuum!
 
 ### pronunciation
 * **Phonetic:** POL-ee-math
-* **IPA:** /ˈpɒl.i.mæθ/
+* **IPA:** /ˈpɒl.i.mæθ/ (Australian / British)
 * **Syllables:** pol-y-math (3 syllables)
 * **Primary Stress:** First syllable (POL)
 
 ### lexical family
-* **Root:** PIE *pelh₁-* (many, full) → Greek *polýs* (many) + PIE *mendʰ-* (to learn) → Greek *manthánein* (to learn) → Greek *polymathḗs* [cognate with *mathematics* & *polyglot*]
-* **Family Group:** [[polymaths]], [[polymathy]], [[polymathic]], [[mathematics]], [[polyglot]], [[protean]]
-* **Related Entries:** [[protean]], [[wisdom]], [[wise]], [[noscible]], [[virtuoso]], [[maestro]], [[doyen]], [[learner]]
-* **Family Theme:** Person of wide-ranging knowledge and mastery across many disciplines (*Greek polymathḗs* = "having learned much").
+* **Root:** PIE *pelə-* (many) + PIE *mendh-* (to learn) → Greek *polymathēs* (much-learned) → *polymath* (1624)
+* **Family Group:** [[sciolist]], [[dabbler]], [[dilettante]], [[pedant]], [[savant]]
+* **Related Entries:** [[epistemic]], [[apperception]], [[noesis]], [[propaedeutic]], [[erudition]]
+* **Family Theme:** Multi-Disciplinary Mastery, Renaissance Humanism & Deep Learning (*polymath*).
 
 ### rhyming words
-* **Exact Rhymes:** (math) aftermath, bath, path, wrath (wrāþ!)
-* **Near Rhymes:** Sabbath, Goliath, psychopath
+* **Exact Rhymes:** (in -math) aftermath, math, path, bath (broad vowel in some dialects)
+* **Near Rhymes:** psychopath, sociopath, osteopath
 
 ### synonyms
-Renaissance person, homo universalis, universal genius, savant, erudite scholar, protean thinker, encyclopedist
+Renaissance-person, universal-scholar, sage, savant, encyclopedist, intellect, generalist-master
 
 ### antonyms
-monomath (specialist in only one narrow topic), dilettante, novice, tyro, ignoramus
+sciolist, ignoramus, narrow-specialist, dilettante, novice
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Cross-Disciplinary Synthesis, Insatiable Many-Sided Curiosity, Renaissance Universal Mastery, Pattern-Connecting Genius
-* **Associated Archetypes:** Leonardo da Vinci in Florence, Gottfried Wilhelm Leibniz, Hypatia of Alexandria
+* **Associated Traits:** Integrative Curiosity, Deep Synthesis, Cross-Domain Rigor, Intellectual Generosity
+* **Associated Archetypes:** Leonardo da Vinci Dissecting Anatomy to Paint Living Light, Gottfried Wilhelm Leibniz Inventing Calculus and Philosophical Systems, Hildegard of Bingen Composing Sacred Music While Writing Natural Medicine
 
 ### search matches
-polymath, person wide-ranging knowledge Greek polymathes mathematics etymology
+polymath etymology Greek polymathes manthanein Renaissance man Robert Burton
 
 ### word-game metadata
-* **Scrabble Score:** 18 points
+* **Scrabble Score:** 18 points (P-O-L-Y-M-A-T-H)
 * **Letter Count:** 8
 * **Unique Letters:** 8 (a, h, l, m, o, p, t, y)
 * **Letter Breakdown:** P(1), O(1), L(1), Y(1), M(1), A(1), T(1), H(1)
-* **Anagrams:** None (exact 8-letter `Y` + `P` + `H` + `M` isogram!)
+* **Anagrams:** None (8-letter isogram)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ polymath, person wide-ranging knowledge Greek polymathes mathematics etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** polímata / erudito universal / hombre del Renacimiento
-* **French:** polymathe / esprit universel / savant encyclopédique
-* **German:** Universalgelehrter / Polyhistor / Alleswisser
-* **Italian:** poliedrico / erudito universale / uomo rinascimentale (*polymath*)
-* **Portuguese:** polímata / erudito universal / gênio renascentista
-* **Dutch:** universeel geleerde / polymath / allesweter
-* **Russian:** эрудит / полимат / универсальный гений (erudit / polimat)
-* **Japanese:** 博学者・万能人・ポリマス（ルネサンス人） (hakugakusha / porimasu)
-* **Mandarin Chinese:** 博学者 / 通才 / 文艺复兴式全才 (bóxuézhě / tōngcái)
-* **Korean:** 박학다식한 사람 / 만능인 / 폴리매스 (bakhakdasikhan saram / pollmaeseu)
-* **Arabic:** موسوعيّ المعرفة / عالمٌ مُتعدّد الفنون والعلوم (mawsūʿiyy al-maʿrifah)
-* **Hindi:** बहुज्ञ / सर्वशास्त्रज्ञ / बहुमुखी विद्वान（पॉलीमैथ） (bahujña / sarvaśāstrajña)
-* **Swedish:** universalgeni / polymat / mångkunnig lärd
-* **Norwegian:** universalgeni / polyhistor / allsidig lærd
-* **Danish:** universalgeni / polyhistor / alsidig lærd
-* **Polish:** polihistor / erudyta / człowiek renesansu
-* **Turkish:** hezarfen / çok yönlü bilgin / polimat
-* **Greek:** πολυμαθής / πανεπιστήμων (polymathís / panepistímon)
-* **Hebrew:** איש אשכולות / רב-תחומי (ish eshkolot)
-* **Latin:** polymathēs / homo universalis
+* **Spanish:** polímata
+* **French:** polymathe
+* **German:** Universalgelehrter / Polyhistor
+* **Italian:** polimate / eclettico erudito
+* **Portuguese:** polímata
+* **Dutch:** universeel geleerde / homo universalis
+* **Russian:** эрудит-универсал (erudit-universal) / полимат
+* **Japanese:** 博学者 (hakugakusha) / 万能人
+* **Mandarin Chinese:** 博学者 (bóxuézhě) / 通才
+* **Korean:** 박학다식한 사람 (bakhakdasikhan saram) / 폴리매스
+* **Arabic:** موسوعي (mawsūʿī) / واسع المعرفة
+* **Hindi:** बहुश्रुत विद्वान (bahuśrut vidvān) / सर्वज्ञानी
+* **Swedish:** universalgeni / mångkunnig
+* **Norwegian:** universalgeni / polyhistor
+* **Danish:** universalgeni / polyhistor
+* **Polish:** polihistor / człowiek renesansu
+* **Turkish:** hezarfen / çok yönlü bilgin
+* **Greek:** πολυμαθής (polymathḗs)
+* **Hebrew:** איש אשכולות (ish eshkolot)
+* **Latin:** polymathēs / homō universālis
 * **Esperanto:** polimato / universala klerulo
 </details>
 
 ### lexomasticon continuum
-(1) [[novice-and-learner-first-spark-of-curiosity]]
-(2) [[single-subject-monomath-specialist]]
-(4) [[dual-discipline-scientist-artist-bridge]]
-(5) [[protean-versatile-cross-domain-explorer]]
-(7) **polymath**
-(8) [[leonardo-da-vinci-and-leibniz-universal-genius]]
-(10) [[virtuoso-and-maestro-expressive-synthesis]]
-(11) [[doyen-and-veteran-encyclopedic-wisdom]]
-(13) [[wise-philosophical-unity-of-knowledge]]
-(15) [[transcendent-akashic-omniscience]]
+* (1) [[ignoramus]]
+* (2) [[novice]]
+* (4) [[dabbler]]
+* (5) [[dilettante]]
+* (7) [[sciolist]]
+* (8) [[pedant]]
+* (10) [[specialist]]
+* (11) [[savant]]
+* (13) **polymath**
+* (15) [[omniscience]]
 
 ### discovery value
-High Intellectual & Word-Game Precision — Forms an eight-letter `Y`-isogram (`p-o-l-y-m-a-t-h`, 18 points!), links **polymath** directly to **mathematics** (*Greek manthánein* = "to learn") and Turkish **hezarfen** (*"master of a thousand sciences"*), and crowns your 13-word Mastery Ladder!
+Eight-Letter Isogram Sharing Its Root With *Mathematics* — Unpacks **polymath** (from Greek *polymathēs*, attested **1624**), locking **Continuum Seed `(4 of 4)`** for **`[[sciolist]]`** at position `(13)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format

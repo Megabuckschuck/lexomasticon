@@ -1,73 +1,61 @@
 ## metrology
 
-*noun* · /mɪˈtrɒl.ə.dʒi/ · 9 letters · Science / Measurement & Standards · Continuum Seed
+*noun* · (science of measurement, SI units, *vaporimeter* & Greek *métron* + *-logía*) · /məˈtrɒl.ə.dʒi/ · 9 letters · Measurement Science, Physics, Engineering & Classical Greek / Scientific Study of Measurement — Overarching Science of *Vaporimeter*, *Barometer* & *Hygrometer* · Continuum Seed (4 of 4 for vaporimeter)
 
 ### etymology
-
-From Greek metron ("measure, rule, standard, poetic metre", from Proto-Indo-European *me-, "to measure") + -logy ("study, science", from Greek -logia). Entered English in the early 19th century to name the scientific study of measurement—spanning historical weights and measures (such as the windle and bushel) to ultra-precise quantum atomic clocks and the International System of Units (SI).
+Formed in English in the **early 19th century** (attested **1816**, shortly after the **French Revolution's 1790s Metric System**!) from **Ancient Greek *métron*** (μέτρον) = *"measure, rule, standard, proportion"* (rooted in **Proto-Indo-European *meh₁-** = *"to measure"*, exact root sibling of **metre**, **meter**, **geometry**, **symmetry**, **diameter**, **vaporimeter**, **measure**, **month**, and **Moon**!) + **Ancient Greek *-logía*** (-λογία) = *"study, science"*. Naming the **exact overarching science of precision measurement and shared international standards** (codified globally by the **1875 Metre Convention** in Paris!), **metrology** closes **vaporimeter**'s 4-card continuum!
 
 ### definitions
-
-Elementary Definition: The science of measurement—making sure that a metre, a kilogram, a second, or a litre means the exact same thing everywhere in the world.
-Standard Definition: The scientific study of measurement, encompassing both theoretical foundations and practical standards of units, calibration, and uncertainty across science, industry, and trade.
-Advanced Definition: A foundational physical and engineering science subdivided into scientific metrology (realisation of SI base units via fundamental physical constants such as Planck's constant and the speed of light), industrial metrology (instrument calibration and manufacturing tolerances), and legal metrology (fair-trade weights and measures).
-Lexomasticon Definition: The quiet grammar of trust—the science that turns local guesses like a Lancashire windle into a universal planetary language where a second in Brisbane matches a second in Geneva to within a billionth of a billionth.
+* **Elementary Definition:** (Measurement, Tools & Words) A **9-letter science-of-measuring word (from Greek *metron* "measure" and *-logia* "study", exact cousin to *metre*, *geometry*, *Moon*, and *vaporimeter*—careful not to mix it up with *meteorology*!)** for the science of inventing fair, accurate ways to measure length, mass, time, temperature, and *vapor* pressure**!**
+* **Standard Definition:** (Noun) The scientific study of measurement.
+* **Advanced Definition:** **Foundational physical-instrumentation and standards-traceability science (*metrology*, attested 1816 < Greek *métron* "measure" < PIE *meh₁-*, cognate with *measure*, *month*, and *Moon* + *-logía*)** structured around *scientific metrology*, *industrial metrology*, and *legal metrology*—anchored since the 2019 SI redefinition in seven exact invariant constants of nature ($c$, $h$, $e$, $k_B$, $N_A$, $\Delta\nu_{\text{Cs}}$, $K_{\text{cd}}$) (*precision metrology, quantum standards & history of science*).
+* **Lexomasticon Definition:** A nineteenth-century platinum-iridium international prototype *metre* bar resting beside a precision equal-arm analytical balance and a brass vernier calliper—celebrating fair, shared standards of measurement in nine Greek letters.
 
 ### usage examples
-
-Historical Usage: Following the French Revolution's creation of the metric system and the 1875 Metre Convention, metrology transformed measurement from royal body-parts and regional baskets into universal scientific standards.
-Commercial Usage: Semiconductor fabricators, aerospace manufacturers, and pharmaceutical laboratories rely on nanoscale metrology to verify tolerances thousands of times thinner than a human hair.
-Academic Usage: In 2019, quantum metrology achieved a historic milestone by redefining the kilogram directly in terms of Planck's constant rather than a physical platinum-iridium cylinder in Paris.
-Lexomasticon Usage: Anchoring position 8 on its agrarian-and-scientific continuum, metrology bridges pre-metric county measures like windle and bushel and universal physical constants.
+* **Historical Usage:** On 20 May 1875, seventeen nations signed the *Metre Convention* in Paris, establishing the International Bureau of Weights and Measures (*BIPM*) and modern international *metrology*.
+* **Commercial Usage:** Aerospace manufacturers, medical device labs, and national measurement institutes (such as Australia's *National Measurement Institute*) use *metrology* so a millimetre, kilogram, or pascal means the exact same thing everywhere on Earth.
+* **Academic Usage:** Historical linguists love showing that *metrology* and *measure* (< PIE *meh₁-*, "to measure") share their exact Indo-European root with *Moon* and *month*—because early humanity measured time by the Moon!
+* **Lexomasticon Usage:** Continuum Seed **4 of 4** for **vaporimeter**, closing the 4-card continuum (**barometer**, **hygrometer**, **manometer**, **metrology**) by naming the overarching science of measurement (**metrology**) uniting every *-meter* instrument at central fulcrum `(7)`!
 
 ### pronunciation
-
-Phonetic: meh-TROL-uh-jee
-IPA: /mɪˈtrɒl.ə.dʒi/
-Syllables: me-trol-o-gy (4 syllables)
-Primary Stress: Second syllable (TROL)
+* **Phonetic:** muh-TROL-uh-jee
+* **IPA:** /məˈtrɒl.ə.dʒi/ (Australian / British)
+* **Syllables:** me-trol-o-gy (4 syllables)
+* **Primary Stress:** Second syllable (TROL)
 
 ### lexical family
-
-Root: Greek metron (measure) + -logia (study)
-Family Group: [[metrological]], [[metrologist]], [[metre]], [[metric]], [[symmetry]], [[geometry]]
-Related Entries: [[windle]], [[bushel]], [[standardisation]], [[calibration]], [[precision]], [[quantum-clock]]
-Family Theme: Science of measurement, unit standards, calibration, and universal trust.
+* **Root:** PIE *meh₁-* (to measure) → Greek *métron* (measure) + *-logía* (study) → *metrology* (1816; cognates: *metre*, *geometry*, *measure*, *Moon*, *month*)
+* **Family Group:** [[metrological]], [[metre]], [[geometry]], [[measure]], [[vaporimeter]]
+* **Related Entries:** [[barometer]], [[hygrometer]], [[manometer]], [[calibration]], [[physics]]
+* **Family Theme:** Science of fair measurement (*métron* + *-logía*), the 1875 Metre Convention, and root kinship with *Moon* and *measure* (*metrology*).
 
 ### rhyming words
-
-Exact Rhymes: neurology, astrology, ecology, theology, ponerology, gelotology, agathology, codicology
-Near Rhymes: technology, methodology, chronology
+* **Exact Rhymes:** (in -ology) astrology, *biology*, *chronology*, *ecology*, *enology*, *geology*, *morphology*, *phenology*, *psychology*, *technology*, *zoology*
+* **Near Rhymes:** apology, trilogy
 
 ### synonyms
-
-science-of-measurement, weights-and-measures, calibration-science
+science of measurement, weights-and-measures science, calibration science
 
 ### antonyms
-
-guesswork, approximation, arbitrariness, uncalibrated-estimation
+guesswork, approximation, estimation (informal contrast)
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None (distinct from meteorology, the study of weather)
+* **Homophones:** None (paronym alert: distinct from *meteorology*, the science of weather!)
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Precision, Fairness, Trust, Consistency, Rigour
-Associated Archetypes: The Measurer, The Calibrator, The Standard-Bearer
+* **Associated Traits:** Honesty, Fairness & Shared Trust Built on Clear, Transparent Standards (*To All Times, To All Peoples* — 1799 Metric Motto), Precision Curiosity
+* **Associated Archetypes:** French Astronomers Jean-Baptiste Delambre & Pierre Méchain Surveying the Dunkirk–Barcelona Meridian in 1792–99, Quantum Metrologist Defining the Kilogram via the Kibble Balance & Planck's Constant, Calibration Engineer Certifying Precision Gauges
 
 ### search matches
-
-metrology science of measurement SI units, 2019 redefinition of kilogram Planck constant, scientific industrial legal metrology, metrology vs meteorology
+metrology metrological Metre Convention 1875 SI units etymology Greek metron Moon vaporimeter
 
 ### word-game metadata
-
-Scrabble Score: 15 points (letters only: M-E-T-R-O-L-O-G-Y)
-Letter Count: 9
-Unique Letters: 8 (e, g, l, m, o, r, t, y)
-Letter Breakdown: M(1), E(1), T(1), R(1), O(2), L(1), G(1), Y(1)
-Anagrams: None
+* **Scrabble Score:** 15 points (M-E-T-R-O-L-O-G-Y)
+* **Letter Count:** 9
+* **Unique Letters:** 8 (e, g, l, m, o, r, t, y)
+* **Letter Breakdown:** O(2), M(1), E(1), T(1), R(1), L(1), G(1), Y(1)
+* **Anagrams:** None (9-letter double-O + M + G + Y Greek science noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,46 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** metrología (ciencia de las mediciones, los sistemas de unidades y la calibración)
-* **French:** métrologie (science de la mesure, des étalons et des incertitudes)
-* **German:** Metrologie (Wissenschaft vom Messen und vom internationalen Einheitensystem)
-* **Italian:** metrologia (scienza che studia la misurazione, le unità di misura e la taratura)
-* **Portuguese:** metrologia (ciência da medição e dos padrões de unidades)
-* **Dutch:** metrologie (wetenschap van het meten, ijken en standaardiseren)
-* **Russian:** метрология (наука об измерениях, методах и средствах обеспечения их единства) (metrologiya)
-* **Japanese:** 計量学／メトロロジー（測定の原理・単位基準・校正を研究する科学） (keiryōgaku / metororojī)
-* **Mandarin Chinese:** 计量学（研究测量原理、单位标准与校准精度的科学） (jìliàngxué)
-* **Korean:** 계량학 / 측정학（측정의 원리와 단위 표준, 교정을 연구하는 과학） (gyeryanghak)
-* **Arabic:** علم القياس / المترولوجيا (العلم المختص بالقياسات ووحداتها ومعايرتها بدقة) (ʿilm al-qiyās)
-* **Hindi:** मापविज्ञान / मेट्रोलॉजी (मापन, मानक इकाइयों और अंशांकन का अध्ययन करने वाला विज्ञान) (māpavijñāna)
-* **Swedish:** metrologi (vetenskapen om mätning, måttenheter och kalibrering)
-* **Norwegian:** metrologi (vitenskapen om måling, måleenheter og kalibrering)
-* **Danish:** metrologi (videnskaben om måling, måleenheder og kalibrering)
-* **Polish:** metrologia (nauka o pomiarach, wzorcach jednostek i wzorcowaniu)
-* **Turkish:** metroloji / ölçüm bilimi (ölçme yöntemlerini, birim standartlarını ve kalibrasyonu inceleyen bilim)
+* **Spanish:** metrología
+* **French:** métrologie
+* **German:** Metrologie / Messwesen
+* **Italian:** metrologia
+* **Portuguese:** metrologia
+* **Dutch:** metrologie / meetkunde
+* **Russian:** метрология (metrologiya)
+* **Japanese:** 計量学 (keiryōgaku — メトロロジー)
+* **Mandarin Chinese:** 计量学 (jìliàngxué)
+* **Korean:** 계량학 (gyeryanghak — 측정학)
+* **Arabic:** علم القياس (ʿilm al-qiyās — مترولوجيا)
+* **Hindi:** मापविज्ञान (māpavijñān — मेट्रोलॉजी)
+* **Swedish:** metrologi / mätteknik
+* **Norwegian:** metrologi / målevitenskap
+* **Danish:** metrologi / målevidenskab
+* **Polish:** metrologia
+* **Turkish:** metroloji / ölçüm bilimi
 * **Greek:** μετρολογία (metrología)
-* **Hebrew:** מטרולוגיה (מדע המדידה, יחידות המידה והכיול) (metrologyah)
-* **Latin:** metrologia / scientia mensurarum
-* **Esperanto:** metrologio (scienco pri mezurado, mezurunuoj kaj kalibrado)
+* **Hebrew:** מטרולוגיה (metrologyah — תורת המדידה)
+* **Latin:** metrōlogia
+* **Esperanto:** metrologio / mezurscienco
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[windle]]
-* (2) [[bushel]]
-* (4) [[calibration]]
-* (5) metrology
-* (6) [[standardisation]]
-* (8) [[si-units]]
-* (7) [[precision]]
-* (8) [[quantum-clock]]
-* (9) [[trust]]
-* (15) [[science]]
+* (1) [[Moon]]
+* (2) [[measure]]
+* (4) [[geometry]]
+* (5) [[manometer]]
+* (7) **metrology**
+* (8) [[vaporimeter]]
+* (10) [[hygrometer]]
+* (11) [[barometer]]
+* (13) [[engineering]]
+* (15) [[physics]]
 
 ### discovery value
-
-The Hidden Pillar of All Science & Commerce — Connects medieval county baskets (windle and bushel) directly to quantum atomic clocks and Planck's constant.
+Root Sibling of *Metre*, *Geometry*, *Measure* & *Moon* (< PIE *Meh₁-* "To Measure") Governing All *-Meter* Instruments — Unpacks **metrology** (**15 Scrabble points** with **M, G, Y**, attested **1816**), closing **vaporimeter**'s 4-card continuum (**barometer**, **hygrometer**, **manometer**, **metrology**) at central fulcrum `(7)`!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: M-Series (Continuum Expansion: Windle & Bushel)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** M-Series
+* **Revision State:** Dense Obsidian Unified Format

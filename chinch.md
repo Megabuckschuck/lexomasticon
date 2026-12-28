@@ -1,61 +1,73 @@
 ## chinch
 
-noun (entomology, historical English & Spanish loanword) · /tʃɪntʃ/ · 6 letters · Historical Entomology, Colonial English & Spanish Etymology / An Old English and Early American Term for a Bedbug (*Cimex lectularius*) or Similar Small Plant-Sucking Insect (Surviving in *Chinch Bug*) · Continuum Seed
+*noun* · /tʃɪntʃ/ · 6 letters · Entomology / History · Continuum Seed
 
 ### etymology
-Borrowed in the seventeenth century from Spanish **chinche** = **"bedbug, blood-sucking flat household insect"**, inherited directly from Classical Latin **cīmex** (genitive *cīmicis*) = **"bedbug"** (cognate with Italian *cimice*, French *punaise*, and the modern scientific genus name ***Cimex lectularius*** = literally *"the bed-bug of the couch/bed"*!). Recorded across seventeenth- and eighteenth-century English and colonial North American diaries, ship logs, and natural-history accounts (including William Byrd II's *History of the Dividing Line* in 1728) as the everyday word for a **bedbug**—before gradually yielding in household speech to *bedbug* while surviving permanently in North American agriculture as the **chinch bug** (*Blissus leucopterus*, a destructive grain-sucking hemipteran)!
+
+Entered Early Modern English (early 17th century) from Spanish chinche ("bedbug, biting bug"), from Classical Latin cimicem (nominative cimex, "bedbug", of uncertain pre-Roman Mediterranean origin). Originally denoted the common bedbug (*Cimex lectularius*) before becoming the standard agricultural name for the destructive North American grain-feeding chinch bug (*Blissus leucopterus*).
 
 ### definitions
-* **Elementary Definition:** (Word History & Insects) A **crisp 6-letter old word (from Spanish *chinche* and Latin *cimex*) meaning "a bedbug"**—widely used in seventeenth- and eighteenth-century Britain and early America before *bedbug* took over, and still heard today in the name of the crop-eating **chinch bug**!
-* **Standard Definition:** (Archaic / Regional) A bedbug (*Cimex lectularius*); also, a small destructive plant-sucking insect, especially the chinch bug (*Blissus leucopterus*).
-* **Advanced Definition:** A **Romance-to-Anglo-American entomological loanword** (*Latin cīmex* → *Spanish chinche* → *17th-century English chinch*), illustrating **lexical displacement by transparent compounding** (as speakers replaced the opaque Spanish loanword *chinch* with the self-explanatory compound *bed-bug* in domestic hygiene, while retaining *chinch* in agricultural entomology for *Blissus leucopterus*)!
-* **Lexomasticon Definition:** A nineteenth-century brass-mounted naturalist's hand lens resting beside a copperplate entomological plate of *Cimex lectularius* and *Blissus leucopterus*—naming an historic insect term in six crisp letters.
+
+Elementary Definition: A small, foul-smelling bug that sucks plant juices from grain crops or, historically, a bedbug.
+Standard Definition: (Noun, Entomology) A bedbug; specifically, a small black-and-white North American true bug (*Blissus leucopterus*) that feeds on wheat, maize, and turfgrasses.
+Advanced Definition: A hemipteran piercing-sucking insect of family Blissidae or Cimicidae—infamous in 19th-century agronomy for devastating midwestern wheat and maize harvests and emitting a pungent defensive odour when crushed.
+Lexomasticon Definition: Tiny, pungent crop-raider—a pinhead-sized true bug capable of turning golden wheatfields brittle in a single dry summer.
 
 ### usage examples
-* **Historical Usage:** Seventeenth- and eighteenth-century travellers and colonial diarists routinely complained of *chinches* infesting tavern bedsteads long before the compound *bedbug* became universal.
-* **Commercial Usage:** Agricultural agronomists, turfgrass managers, and entomological extension services track *chinch bugs* (*Blissus leucopterus*) across wheat, maize, and lawn grasses.
-* **Academic Usage:** Historical linguists trace **chinch** directly back to Classical Latin **cīmex** ("bedbug") via Spanish **chinche**—providing a clean example of how an older Romance loanword survives inside a specialized compound (**chinch bug**) after being displaced in everyday speech!
-* **Lexomasticon Usage:** Within the continuum of your historical-lexicon and natural-history suite, chinch sits at central fulcrum `(7)` between **Latin *cīmex* and Spanish *chinche*** and **agricultural entomology (*Blissus leucopterus*)**!
+
+Historical Usage: Nineteenth-century agricultural reports chronicled devastating chinch-bug outbreaks across Illinois and Kansas that wiped out entire seasonal wheat harvests.
+Commercial Usage: Turfgrass agronomists and cereal-crop breeders develop resistant cultivars and biological fungal controls to protect lawns and grain fields from chinch damage.
+Academic Usage: Entomologists study wing-dimorphism in chinch bugs to understand how drought triggers long-winged migratory morphs.
+Lexomasticon Usage: Anchoring position 6 on its agricultural-pests continuum, chinch bridges microscopic plant mites and swarming migratory locusts.
 
 ### pronunciation
-* **Phonetic:** CHINCH
-* **IPA:** /tʃɪntʃ/
-* **Syllables:** chinch (1 syllable)
-* **Primary Stress:** Monosyllabic (CHINCH)
+
+Phonetic: CHINCH
+IPA: /tʃɪntʃ/
+Syllables: chinch (1 syllable)
+Primary Stress: Monosyllabic (CHINCH)
 
 ### lexical family
-* **Root:** Classical Latin *cīmex* (bedbug) → Spanish *chinche* → Early Modern English *chinch* [17th century; surviving in *chinch bug*]
-* **Family Group:** [[cimex-lectularius]], [[chinch-bug-blissus-leucopterus]], [[hemiptera]], [[entomology]], [[lexical-displacement]]
-* **Related Entries:** [[entomology]], [[hemiptera]], [[lexical-displacement]], [[colonial-american-english]]
-* **Family Theme:** An old term for a bedbug (*Cimex lectularius*) or similar small sap-sucking insect (*chinch*).
+
+Root: Spanish chinche (bedbug) < Latin cimex (bug)
+Family Group: [[chinch-bug]], [[cinch]], [[cimicosis]]
+Related Entries: [[bedbug]], [[aphid]], [[weevil]], [[hemiptera]], [[blight]], [[infestation]]
+Family Theme: Sap-sucking crop pests, true bugs, and Latin-Spanish entomological terms.
 
 ### rhyming words
-* **Exact Rhymes:** cinch, clinch, finch, flinch, inch, lynch, pinch, winch
-* **Near Rhymes:** bench, drench, French, trench, wrench
+
+Exact Rhymes: cinch, finch, flinch, inch, lynch, pinch, winch
+Near Rhymes: bench, drench, wrench, trench
 
 ### synonyms
-bedbug (*Cimex lectularius*), *chinche* (Spanish), wall-louse (archaic)
+
+chinch-bug, bedbug, true-bug, plant-bug, crop-pest
 
 ### antonyms
-(entomological/ecological contrast) predatory ladybird, beneficial lacewing
+
+pollinator, beneficial-insect, ladybird, lacewing
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: chinch (variant of cinch, saddle girth, from Spanish cincha)
 
 ### human quality mapping
-* **Associated Traits:** Historical Domestic Hygiene Reality, Romance-to-English Loanword Trajectory, Agricultural Entomological Vigilance, Lexical Displacement Study
-* **Associated Archetypes:** The Eighteenth-Century Colonial Diarist Inspecting a Tavern Bedstead, The Agronomist Monitoring Grain Crops for *Blissus leucopterus*, The Historical Entomologist
+
+Associated Traits: Persistence, Voracity, Stealth, Pungency, Multiplication
+Associated Archetypes: The Swarm, The Pest, The Agronomist
 
 ### search matches
-chinch, bedbug Spanish chinche Latin cimex chinch bug etymology
+
+chinch bug etymology Spanish chinche Latin cimex, Blissus leucopterus chinch bug, chinch bedbug history, chinch rhymes
 
 ### word-game metadata
-* **Scrabble Score:** 16 points (C-H-I-N-C-H)
-* **Letter Count:** 6
-* **Unique Letters:** 4 (c, h, i, n)
-* **Letter Breakdown:** C(2), H(2), I(1), N(1)
-* **Anagrams:** None (6-letter entomological noun)
+
+Scrabble Score: 16 points (letters only: C-H-I-N-C-H)
+Letter Count: 6
+Unique Letters: 4 (c, h, i, n)
+Letter Breakdown: C(2), H(2), I(1), N(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ chinch, bedbug Spanish chinche Latin cimex chinch bug etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** chinche (insecto hemíptero parásito, especialmente la chinche de cama)
-* **French:** punaise (punaise des lits; anciennement emprunté sous la forme *chinch* en anglais)
-* **German:** Wanze / Bettwanze (historisch im Englischen *chinch*)
-* **Italian:** cimice (cimice dei letti, dal latino *cimex*)
-* **Portuguese:** percevejo / percevejo-de-cama (do espanhol *chinche*)
-* **Dutch:** wandluis / bedwants (historisch Engels *chinch*)
-* **Russian:** клоп / постельный клоп (устаревшее англ. *chinch*)
-* **Japanese:** トコジラミ・ナンキンムシ（古英語・初期米語の古称 *chinch*、およびカメムシ類）
-* **Mandarin Chinese:** 臭虫（古英语与早期美语中对床虱的旧称 *chinch*，现亦指麦长蝽） (chòuchóng)
-* **Korean:** 빈대（옛 영어·초기 미국 영어에서 빈대를 가리키던 말 *chinch*） (bindae)
-* **Arabic:** بقّ الفراش（لفظ إنجليزيّ قديم مأخوذ من الإسبانيّة *chinche*）
-* **Hindi:** खटमल（प्राचीन अंग्रेज़ी में खटमल के लिए प्रयुक्त पुराना शब्द *chinch*） (khaṭamala)
-* **Swedish:** vägglus (äldre engelskt ord *chinch* från spanska *chinche*)
-* **Norwegian:** veggedyr (eldre engelsk ord *chinch* fra spansk *chinche*)
-* **Danish:** væggelus (ældre engelsk ord *chinch* fra spansk *chinche*)
-* **Polish:** pluskwa domowa (dawne angielskie słowo *chinch* z hiszpańskiego *chinche*)
-* **Turkish:** tahtakurusu (eski İngilizcede İspanyolca *chinche* sözcüğünden geçen ad)
-* **Greek:** κοριός (παλαιός αγγλικός όρος *chinch* για τον κοριό του κρεβατιού)
-* **Hebrew:** פשפש המיטה (מילה אנגלית עתיקה שמקורה בספרדית *chinche*)
-* **Latin:** cimex (*Cimex lectularius*)
-* **Esperanto:** cimo / litcimo (malnova angla vorto *chinch*)
+* **Spanish:** chinche (insecto hemíptero chupador de savia o chinche de cama)
+* **French:** punaise (punaise des céréales ou punaise des lits)
+* **German:** Wanze / Getreidewanze (pflanzensaugende Wanze oder Bettwanze)
+* **Italian:** cimice (insetto emittero parassita dei cereali o cimice dei letti)
+* **Portuguese:** percevejo (inseto sugador de cereais ou percevejo-de-cama)
+* **Dutch:** wants / graanwants (plantenzuigende wants of bedwants)
+* **Russian:** клоп / земляной клоп (вредитель злаков или постельный клоп) (klop)
+* **Japanese:** カメムシ / ナンキンムシ（穀物の汁を吸う害虫またはトコジラミ） (kamemushi)
+* **Mandarin Chinese:** 椿象 / 臭虫（吸食谷物汁液的害虫或床虱） (chūnxiàng)
+* **Korean:** 노린재 / 빈대（곡물 즙을 빨아먹는 해충 또는 빈대） (norinjae)
+* **Arabic:** بق الحبوب / بق الفراش (حشرة ماصة للعصارة تصيب المحاصيل) (baqq al-ḥubūb)
+* **Hindi:** खटमल / अनाज का मत्कुण (फसलों का रस चूसने वाला कीट) (khaṭamal)
+* **Swedish:** skinnbagge / vägglus (växtsugande skadeinsekt)
+* **Norwegian:** tege / veggedyr (plantesugende skadeinsekt)
+* **Danish:** tæge / væggelus (plantesugende skadedyr)
+* **Polish:** pluskwiak / pluskwa (owad wysysający soki ze zbóż)
+* **Turkish:** tahtakurusu / ekin böceği (tahıl özsuyunu emen böcek)
+* **Greek:** κοριός / βρωμούσα (koriós)
+* **Hebrew:** פשפש התבואה / פשפש המיטה (חרק המוצץ מוהל מצמחים) (pishpesh ha-tvu'ah)
+* **Latin:** cimex
+* **Esperanto:** cimo (suĉinsekto damaĝanta grenojn aŭ litcimo)
 </details>
 
 ### lexomasticon continuum
-(1) [[classical-latin-cimex-etymology]]
-(2) [[spanish-chinche-loanword-transfer]]
-(4) [[cimex-lectularius-and-colonial-hygiene]]
-(5) [[lexical-displacement-by-transparent-compounds]]
-(7) **chinch**
-(8) [[blissus-leucopterus-agricultural-chinch-bug]]
-(10) [[hemiptera-piercing-sucking-mouthparts]]
-(11) [[integrated-pest-management-agronomy]]
-(13) [[diachronic-vocabulary-survival]]
-(15) [[transcendent-scientific-observation]]
+
+* (1) [[pollinator]]
+* (2) [[ladybird]]
+* (4) [[mite]]
+* (5) [[aphid]]
+* (6) chinch
+* (8) [[weevil]]
+* (7) [[bedbug]]
+* (8) [[beetle]]
+* (9) [[blight]]
+* (15) [[locust]]
 
 ### discovery value
-High Entomological, Historical & Etymological Precision — Unpacks **chinch** (*Spanish chinche* ← *Latin cīmex* = "bedbug"), explains how *bedbug* displaced it in domestic speech while *chinch bug* (*Blissus leucopterus*) preserved it in agriculture, and locks the seed strictly at **central fulcrum `(7)`**!
+
+16-Point Double-`CH` Powerhouse — Packs two `C-H` digraphs into just 6 letters (`C-H-I-N-C-H`), tracing from Roman *cimex* through Spanish *chinche* to the infamous grain pest of the Great Plains.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** C-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: C-Series
+Revision State: Dense Obsidian Unified Format

@@ -1,73 +1,61 @@
 ## hallowed
 
-*adjective* · /ˈhæl.əʊd/ · 8 letters · Literary / Sacred · Continuum Seed
+adjective & verb (cultural memory, history, literature & Old English *hālgian*) · /ˈhæl.əʊd/ · 8 letters · Cultural Memory, History & Germanic Philology / Made Holy, Consecrated, or Greatly Revered and Honoured Through Time and Tradition — Crowning Your *Venerable* Continuum · Continuum Seed (4/4 for `venerable`)
 
 ### etymology
-
-Derived from Old English halgian ("to make holy, sanctify, consecrate, bless", from halig, "holy, whole, uninjured, hale", from Proto-Germanic *hailaga-, from Proto-Indo-European *kailo-, "whole, uninjured, of good omen"—sharing its exact root with whole, hale, health, and holy!) + -ed. Anchors position 7 directly beside sacrosanct on the sanctity continuum, naming places, traditions, and memories made deeply venerable through centuries of reverence.
+Inherited directly from **Old English *gehālgod***, past participle of **Old English *hālgian*** = **"to make holy, bless, consecrate, keep sacred"** (derived from **Old English *hālig*** = *"holy, sacred, inviolable"*, **Proto-Germanic *hailagaz*** = *"whole, uninjured, auspicious, sacred"*, rooted in **Proto-Indo-European *kóylos*** = *"whole, uninjured, healthy, complete"*, exact root sibling of **holy**, **whole**, **heal**, **health**, **hale**, **hail** [greeting], and **Halloween** = *"All Hallows' Eve"*!). Immortalised in **Abraham Lincoln's 1863 Gettysburg Address** (*"we can not dedicate—we can not consecrate—we can not hallow—this ground"*), **hallowed** crowns your **venerable** suite at position `(13)`!
 
 ### definitions
-
-Elementary Definition: Made holy, deeply respected, and honoured through age, tradition, or sacred dedication.
-Standard Definition: Made holy; consecrated; greatly revered and honoured.
-Advanced Definition: Characterised by time-honoured reverence and moral wholeness ("made whole/holy")—standing directly beside Roman-rooted sacrosanct as the native Anglo-Saxon voice of sacred respect.
-Lexomasticon Definition: The moss-grown stone of ancient reverence—where generations of quiet gratitude have rendered earth and memory whole and holy.
+* **Elementary Definition:** (History, Places & Respect) An **8-letter history-and-wonder word (from Old English *halgian* "to make whole and sacred", cousin to *holy*, *whole*, and *heal*) describing a place, tradition, or memory treated with deep respect and care because of the important people or events connected to it—like the *hallowed* turf of a famous stadium or a historic library**!
+* **Standard Definition:** (Adjective) Made holy; consecrated; greatly revered and honoured; (Verb) past tense and past participle of *hallow* (to honour as holy).
+* **Advanced Definition:** **Cultural-historical, rhetorical, and Anglo-Saxon-philological participial adjective and verb (*hallowed*, < *hallow* < Old English *hālgian* "to consecrate" < *hālig* "holy" < Proto-Germanic *hailagaz* < PIE *kóylos* "whole/uninjured") denoting places, institutions, or customs invested with collective reverence through historical sacrifice, scholarly continuity, or sacred tradition—canonised in American civic rhetoric by Abraham Lincoln's 1863 Gettysburg Address (*"the brave men, living and dead, who struggled here, have consecrated it, far above our poor power to add or detract"*) and applied across English prose to *hallowed* halls, grounds, and memories** (*Anglo-Saxon historical semantics, civic rhetoric & cultural heritage studies*).
+* **Lexomasticon Definition:** Sunlight slanting through tall Gothic lancet windows onto worn stone steps inside a centuries-old university quadrangle—completing your *venerable* reverence-and-memory continuum in eight PIE *kóylos* letters.
 
 ### usage examples
-
-Historical Usage: Abraham Lincoln's 1863 Gettysburg Address immortalised the Anglo-Saxon cadence of hallowed—"we cannot dedicate—we cannot consecrate—we cannot hallow—this ground".
-Commercial Usage: Heritage trusts and historic university quadrangles preserve hallowed halls and botanical grounds as living cultural landmarks.
-Academic Usage: Historical linguists highlight how Old English halig ("holy") and hal ("whole, healthy") spring from the same Indo-European root of unbroken wholeness.
-Lexomasticon Usage: Sitting at position 7 directly beside sacrosanct, hallowed pairs Anglo-Saxon ancestral reverence with Latinate constitutional inviolability.
+* **Historical Usage:** In November 1863, Abraham Lincoln used *hallow* in the Gettysburg Address to declare that deeds of courage, rather than speeches alone, make historic ground *hallowed*.
+* **Commercial Usage:** Sports commentators and heritage guides routinely refer to iconic venues—from Lord's Cricket Ground and Melbourne's MCG to Brisbane's Gabba—as *hallowed* turf.
+* **Academic Usage:** Historical linguists point out that *hallowed*, *holy*, *whole*, and *heal* all spring from the single Proto-Germanic root *hailagaz* ("whole, unharmed").
+* **Lexomasticon Usage:** Completes your `venerable` continuum at position `(13)` between **august** and **heritage**!
 
 ### pronunciation
-
-Phonetic: HAL-ohd
-IPA: /ˈhæl.əʊd/
-Syllables: hal-lowed (2 syllables)
-Primary Stress: First syllable (HAL)
+* **Phonetic:** HAL-ohd
+* **IPA:** /ˈhæl.əʊd/ (Australian / British)
+* **Syllables:** hal-lowed (2 syllables)
+* **Primary Stress:** First syllable (HAL)
 
 ### lexical family
-
-Root: PIE *kailo- (whole, uninjured) via Old English halig (holy) and halgian (to hallow)
-Family Group: [[hallow]], [[hallowing]], [[Halloween]], [[holy]], [[whole]], [[health]]
-Related Entries: [[sacrosanct]], [[profane]], [[sanctuary]], [[inviolable]], [[consecration]], [[reverence]]
-Family Theme: Wholeness-as-holiness, Lincoln's Gettysburg cadence, and Anglo-Saxon twin to sacrosanct.
+* **Root:** PIE *kóylos* (whole, uninjured) → Proto-Germanic *hailagaz* → Old English *hālig* (holy) → *hālgian* (to hallow) → English *hallowed*
+* **Family Group:** [[venerable]], [[revered]], [[venerate]], [[august]], [[heritage]]
+* **Related Entries:** [[holy]], [[whole]], [[sacred]], [[consecrated]], [[veneration]]
+* **Family Theme:** Consecrated memory, honoured traditions, and Anglo-Saxon wholeness (*hallowed*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 2-syllable participial adjective)
-Near Rhymes: followed, swallowed, wallowed, shadowed
+* **Exact Rhymes:** (in -allowed) disallowed, fallowed, followed (near), swallowed (near), wallowed (near)
+* **Near Rhymes:** shadowed, meadowed
 
 ### synonyms
-
-sacred, sacrosanct, consecrated, sanctified, revered, venerable, blessed, holy
+sacred, consecrated, *revered*, *venerable*, blessed, sanctified, honoured, time-honoured
 
 ### antonyms
-
-profane, desecrated, unholy, secular, cursed, defiled, trivial
+profane, desecrated, unsanctified, cursed, commonplace
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Reverence, Wholeness, Tradition, Dignity, Honour, Serenity
-Associated Archetypes: The Ancestral Ground, The Venerable Hall, The Gettysburg Memory
+* **Associated Traits:** Reverent Stewardship of Shared Memory, Sense of Wholeness, Honouring Sacrifice and Craft
+* **Associated Archetypes:** Abraham Lincoln Delivering the Gettysburg Address in November 1863, Groundskeeper Tending the *Hallowed* Pitch at the Melbourne Cricket Ground Before a Boxing Day Test, University Historian Preserving Centuries-Old Archival Halls
 
 ### search matches
-
-made holy greatly revered honoured, Old English halig whole etymology, Lincoln Gettysburg Address hallow, sacrosanct continuum step 7
+hallowed etymology Old English halgian holy whole Gettysburg Address Lincoln venerable
 
 ### word-game metadata
-
-Scrabble Score: 15 points (letters only: H-A-L-L-O-W-E-D)
-Letter Count: 8
-Unique Letters: 7 (a, d, e, h, l, o, w)
-Letter Breakdown: H(1), A(1), L(2), O(1), W(1), E(1), D(1)
-Anagrams: None (exact 8-letter)
+* **Scrabble Score:** 12 points (H-A-L-L-O-W-E-D)
+* **Letter Count:** 8
+* **Unique Letters:** 7 (a, d, e, h, l, o, w — with L x2)
+* **Letter Breakdown:** H(1), A(1), L(2), O(1), W(1), E(1), D(1)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None (exact 8-letter)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** santificado / venerado
-* **French:** sanctifié / vénéré
+* **Spanish:** consagrado / sagrado / venerado
+* **French:** sacré / consacré / vénéré
 * **German:** geheiligt / ehrwürdig
-* **Italian:** santificato / venerato
-* **Portuguese:** santificado / venerado
-* **Dutch:** geheiligd / eerbiedwaardig
-* **Russian:** священный / освящённый (svyashchennyy / osvyashchyonnyy)
-* **Japanese:** 神聖化された / 尊ばれる (shinseika sareta / tōtobareru)
-* **Mandarin Chinese:** 神圣化的 / 受崇敬的 (shénshènghuà de)
-* **Korean:** 신성시되는 / 숭고한 (sinseongsidoeneun / sunggohan)
-* **Arabic:** مقدس / مبجل (muqaddas / mubajjal)
-* **Hindi:** पवित्र किया हुआ / पूज्य (pavitra kiyā huā / pūjya)
+* **Italian:** consacrato / sacro / venerato
+* **Portuguese:** consagrado / sagrado / venerado
+* **Dutch:** geheiligd / gewijd / eerbiedwaardig
+* **Russian:** священный (svyashchennyy) / освящённый
+* **Japanese:** 神聖視された (shinseishi sareta) / 由緒ある
+* **Mandarin Chinese:** 神圣的 (shénshèng de) / 备受尊崇的
+* **Korean:** 신성시되는 (sinseongsidoeneun) / 유서 깊은
+* **Arabic:** مقدس (muqaddas) / مكرس (mukarras)
+* **Hindi:** पवित्र (pavitra) / पूज्य (pūjya)
 * **Swedish:** helgad / vördad
 * **Norwegian:** helliget / ærverdig
 * **Danish:** helliget / ærværdig
 * **Polish:** uświęcony / czcigodny
-* **Turkish:** kutsanmış / saygıdeğer
-* **Greek:** αγιασμένος / ιερός (agiasménos / ierós)
-* **Hebrew:** מקודש / נערץ (mekudash / na'aratz)
-* **Latin:** sacratus / sanctificatus
+* **Turkish:** kutsal / aziz / saygıdeğer
+* **Greek:** καθαγιασμένος (kathagiasménos) / ιερός
+* **Hebrew:** מקודש (mekudash) / נכבד
+* **Latin:** sacrātus / sānctus / venerātus
 * **Esperanto:** sanktigita / honorata
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[profane]]
-* (2) [[respected]]
-* (4) [[cherished]]
-* (5) [[venerable]]
-* (6) hallowed
-* (8) [[sanctuary]]
-* (7) [[sacrosanct]]
-* (8) [[consecrated]]
-* (9) [[sacred]]
-* (15) [[inviolable]]
+* (1) [[esteemed]]
+* (3) [[revered]]
+* (5) [[sage]]
+* (7) [[venerable]]
+* (9) [[venerate]]
+* (11) [[august]]
+* (13) **hallowed**
+* (15) [[heritage]]
 
 ### discovery value
-
-Anglo-Saxon Twin to Latin Sacrosanct — Unites Old English "whole = holy" etymology and Lincoln's Gettysburg prose with Roman sacrosanctitas.
+12-Point Double-L Anglo-Saxon Wholeness Pillar (`Old English hālgian < PIE *kóylos`, Gettysburg Address) — Unpacks **hallowed** (consecrated cultural memory crowning your *venerable* suite), locking **continuum position `(13)`** as Seed 4/4 and completing the `venerable` suite!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: H-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed (4/4 for `venerable`)
+* **Corpus Location:** H-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,21 +1,21 @@
 ## sparring
 
-noun & adjective (boxing, fencing & dialectic, Old English *sperran* "to strike/thrust") · /ˈspɑː.rɪŋ/ · 8 letters · Martial Arts, Fencing & Intellectual Debate / Controlled Practice Combat or Lively Verbal Cut-and-Thrust · Continuum Seed (2/4 for `sciarmachy`)
+noun & verb (boxing, martial arts, rhetoric, debate & Old English *sperran* / nautical *spar*) · /ˈspɑː.rɪŋ/ · 8 letters · Combat Sports, Rhetoric & Germanic Philology / Practice Fighting With Controlled Blows — or Lively, Good-Humoured Verbal Arguing and Testing of Wits · Continuum Seed (2/4 for `velitation`)
 
 ### etymology
-Derived from the verb **spar** (attested **15th century** as *"to strike out, thrust, make motions of attack"*, from Old English *sperran* = *"to strike, bar, thrust with a spar/lance"* < Proto-Germanic *sparraz* = *"beam, pole, rafter"* < PIE *sper-* = *"beam, spear, prop"*, cognate with **spear** and **spar**). Originally describing cockfighting preliminaries before moving into eighteenth-century bare-knuckle boxing and fencing salons, **sparring** bridges solo **sciarmachy** `(7)` and full competitive combat through cooperative, rule-bound testing.
+Formed in English from **spar** (attested **15th century** for striking or thrusting with a pole/boom, **1755** in bare-knuckle prize-fighting for making preliminary feints and defensive motions before landing heavy punches, derived from **Old English *gesparrian*** = *"to bar, bolt, strike"* or **Middle English *sparre*** = *"wooden beam, pole, ship's yard"*, rooted in **Proto-Germanic *sparrô*** = *"beam, rafter, spear"* and **Proto-Indo-European *(s)per-*** = *"spear, pole, beam"*, exact root sibling of **spear**, **spar**, **sparrow** (indirect), and **spire**!) + suffix ***-ing***. Capturing **controlled, exploratory back-and-forth exchange**—whether with padded boxing gloves or sharp wit—**sparring** bridges physical **skirmish** and verbal **velitation**!
 
 ### definitions
-* **Elementary Definition:** (Sports, Martial Arts & Friendly Debate) An **8-letter action word (related to *spear* and *spar*) for practising boxing, martial arts, or fencing with a partner using controlled moves—or trading quick, playful arguments with a friend**!
-* **Standard Definition:** (Noun) Making the motions of attack and defence with the fists, feet, or weapons as a form of training; (Figurative) lively, good-humoured verbal arguing or banter.
-* **Advanced Definition:** **Cooperative dyadic combat-simulation protocol (*sparring*, ME *sparren* < OE *sperran* "to thrust" < PIE *sper-*) calibrating strike velocity, tactical unpredictability, and defensive timing between two live partners while constraining injury risk—extended metaphorically to agonistic intellectual dialectic** (*combat-sport methodology, HEMA & pragmatics*).
-* **Lexomasticon Definition:** Two padded gloves tapping together in mutual respect before circling the ring—where solitary shadow-work meets a living, unpredictable mind.
+* **Elementary Definition:** (Sports, Conversation & Words) An **8-letter practice-and-wit word (from *spar* "to trade light practice blows or thrust with a pole", cousin to *spear*) for friendly practice boxing or martial-arts fighting where partners test their footwork safely—or a playful, lively back-and-forth argument where two people trade clever remarks**!
+* **Standard Definition:** (Noun) The activity or practice of boxing or fighting with an opponent using controlled blows as training; lively, often good-humoured argument or banter; (Verb) present participle of *spar*.
+* **Advanced Definition:** **Combat-sports, motor-learning, and conversational-pragmatic noun and verb (*sparring*, < *spar*, attested 1755 in pugilism < Middle English *sparre* "pole/beam" < Proto-Germanic *sparrô* < PIE *(s)per-* "pole/spear") denoting sub-maximal, reciprocal tactical practice between partners—designed in boxing, fencing, and martial arts to calibrate timing, distance (*maai*), and feints without full-force injury, and extended metaphorically in discourse analysis to playful agonistic verbal exchange (*verbal sparring*, the modern conversational counterpart to classical *velitation*)** (*combat-sports pedagogy, motor control & conversational pragmatics*).
+* **Lexomasticon Definition:** Two leather-gloved boxers circling lightly on a canvas ring mat beside two philosophers trading rapid Socratic questions over espresso—capturing exploratory, mutually sharpening exchange in eight Germanic letters.
 
 ### usage examples
-* **Historical Usage:** Eighteenth-century English pugilists such as Jack Broughton introduced *mufflers* (early boxing gloves) specifically to make gentlemanly *sparring* safe in London academies.
-* **Commercial Usage:** Olympic combat-sport federations mandate certified headgear and mouthpiece standards for all sanctioned *sparring* sessions.
-* **Academic Usage:** Discourse analysts describe witty parliamentary or courtroom exchanges as *verbal sparring*, highlighting rapid turn-taking and controlled rhetorical thrust-and-parry.
-* **Lexomasticon Usage:** Continuum Seed 2/4 for **sciarmachy**, occupying position `(5)` as live-partner practice advancing beyond solo *sciarmachy* `(7)`.
+* **Historical Usage:** Eighteenth-century English boxing masters introduced *sparring* with padded mufflers (early boxing gloves) so gentlemen pupils could practise defensive guard without injury.
+* **Commercial Usage:** Olympic boxing gyms, debating societies, and startup founders alike rely on structured *sparring* sessions to stress-test technique and strategy before high-stakes events.
+* **Academic Usage:** Sociolinguists observe that playful verbal *sparring* often signals high trust and intellectual rapport between close friends or colleagues.
+* **Lexomasticon Usage:** Occupies position `(5)` on your `velitation` continuum directly between **skirmish** and **velitation**!
 
 ### pronunciation
 * **Phonetic:** SPAH-ring
@@ -24,38 +24,38 @@ Derived from the verb **spar** (attested **15th century** as *"to strike out, th
 * **Primary Stress:** First syllable (SPAR)
 
 ### lexical family
-* **Root:** PIE *sper-* (beam/spear) → Proto-Germanic *sparraz* → Old English *sperran* → *spar* → *sparring*
-* **Family Group:** [[sciarmachy]], [[shadowboxing]], [[straw-man]], [[quixotic]], [[fencing]]
-* **Related Entries:** [[bout]], [[parry]], [[banter]], [[rehearsal]], [[dialectic]]
-* **Family Theme:** Rehearsed combat, solo athletic drilling, and tilting at imaginary adversaries (*sciarmachy* continuum).
+* **Root:** PIE *(s)per-* (pole, spear, beam) → Proto-Germanic *sparrô* → Middle English *sparre* → English *spar* (1755 pugilism) + *-ing* → *sparring*
+* **Family Group:** [[velitation]], [[skirmish]], [[foray]], [[repartee]], [[banter]]
+* **Related Entries:** [[spear]], [[feint]], [[parry]], [[banter]], [[debate]]
+* **Family Theme:** Exploratory back-and-forth practice, mutual sharpening, and playful agonistic exchange (*sparring*).
 
 ### rhyming words
 * **Exact Rhymes:** (in -arring) barring, charring, jarring, marring, scarring, starring, tarring
-* **Near Rhymes:** caring, daring, sharing
+* **Near Rhymes:** caring, daring, sharing, wearing (differing vowel /eə/ vs /ɑː/)
 
 ### synonyms
-practice bout, fencing, scrimmage, verbal jousting, cut-and-thrust, banter
+practice fighting, shadow-boxing (solo), verbal *velitation*, banter, fencing, wrangling
 
 ### antonyms
-title fight, mortal combat, solo shadowboxing, armistice, truce
+all-out brawl, knockout bout, passive agreement, silence
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** None
+* **Homonyms:** **Sparring** (nautical/construction: fitting a vessel or roof with wooden spars)
 
 ### human quality mapping
-* **Associated Traits:** Reciprocal Sharpening, Controlled Intensity, Tactical Adaptability, Sporting Respect
-* **Associated Archetypes:** Two Fencers Saluting Before a Practice Assault, Debate Partners Testing Arguments Over Coffee, Coach Calling Combinations Between Sparring Rounds
+* **Associated Traits:** Mutual Sharpening Without Malice, Calibrated Restraint, Agile Responsiveness
+* **Associated Archetypes:** Boxing Trainer Coaching Footwork and Feints During Light *Sparring*, Parliamentary Debaters Trading Good-Humoured Verbal *Sparring* Across the Dispatch Box, Research Partners Stress-Testing a Hypothesis Through Friendly Critique
 
 ### search matches
-sparring etymology Old English sperran spear boxing verbal debate
+sparring etymology spar pugilism 1755 mufflers Old English spear verbal sparring velitation
 
 ### word-game metadata
 * **Scrabble Score:** 11 points (S-P-A-R-R-I-N-G)
 * **Letter Count:** 8
-* **Unique Letters:** 7 (a, g, i, n, p, r, s)
+* **Unique Letters:** 7 (a, g, i, n, p, r, s — with R x2)
 * **Letter Breakdown:** S(1), P(1), A(1), R(2), I(1), N(1), G(1)
-* **Anagrams:** rasping, parsing (8-letter Scrabble anagrams!)
+* **Anagrams:** parrings, rasping-r (parrings is a valid 8-letter anagram)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +66,44 @@ sparring etymology Old English sperran spear boxing verbal debate
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** sparring / combate de entrenamiento
-* **French:** sparring / assaut d'entraînement
-* **German:** Sparring / Übungskampf
-* **Italian:** sparring / combattimento di allenamento
-* **Portuguese:** sparring / treino de luta
-* **Dutch:** sparren / oefengevecht
-* **Russian:** спарринг (sparring)
-* **Japanese:** スパーリング (supāringu)
-* **Mandarin Chinese:** 对练 (duìliàn) / 实战演练
-* **Korean:** 스파링 (seuparing)
-* **Arabic:** نزال تدريبي (nizāl tadrībī)
-* **Hindi:** अभ्यास मुक़ाबला (abhyās muqāblā)
-* **Swedish:** sparring
-* **Norwegian:** sparring
-* **Danish:** sparring
-* **Polish:** sparing
-* **Turkish:** idman dövüşü / sparring
-* **Greek:** προπονητικός αγώνας (proponitikós agónas)
-* **Hebrew:** אימון קרב (imun krav)
-* **Latin:** prolūsiō (*exercitātiō pugnae*)
-* **Esperanto:** trejnlukto
+* **Spanish:** sparring / combate de entrenamiento / esgrima verbal
+* **French:** sparring / assaut d'entraînement / joute verbale
+* **German:** Sparring / Übungskampf / Wortgeplänkel
+* **Italian:** sparring / allenamento sul ring / battibecco
+* **Portuguese:** sparring / treino de luta / duelo verbal
+* **Dutch:** sparren / oefengevecht / woordenwisseling
+* **Russian:** спарринг (sparring) / словесная пикировка
+* **Japanese:** スパーリング (supāringu) / 言葉の応酬
+* **Mandarin Chinese:** 对打练习 (duìdǎ liànxí) / 唇枪舌剑
+* **Korean:** 스파링 (seuparing) / 설전 (seoljeon)
+* **Arabic:** ملاكمة تدريبية (mulākamah tadrībiyyah) / سجال
+* **Hindi:** अभ्यास मुक्केबाज़ी (abhyāsa mukkebāzī) / नोकझोंक
+* **Swedish:** sparring / träningsmatch / ordväxling
+* **Norwegian:** sparring / treningskamp
+* **Danish:** sparring / træningskamp
+* **Polish:** sparing / utarczka słowna
+* **Turkish:** antrenman dövüşü / söz düellosu
+* **Greek:** προπονητικός αγώνας / λογομαχία
+* **Hebrew:** אימון קרב (imon krav) / התנצחות
+* **Latin:** prolūsiō / vēlitātiō
+* **Esperanto:** trejnbatalo / vortbatalado
 </details>
 
 ### lexomasticon continuum
-* (1) [[rehearsal]]
-* (3) [[shadowboxing]]
+* (1) [[foray]]
+* (3) [[skirmish]]
 * (5) **sparring**
-* (7) [[sciarmachy]]
-* (9) [[straw-man]]
-* (11) [[logomachy]]
-* (13) [[quixotic]]
-* (15) [[illusion]]
+* (7) [[velitation]]
+* (9) [[repartee]]
+* (11) [[banter]]
+* (13) [[disputation]]
+* (15) [[polemic]]
 
 ### discovery value
-8-Letter Root Cousin of *Spear* (and Anagram of *Parsing* & *Rasping*!) — Unpacks **sparring**, locking **continuum position `(5)`** for **sciarmachy**!
+11-Point Pugilistic & Conversational Practice Noun (`spar`, 1755 mufflers < `PIE *(s)per-`) — Unpacks **sparring** (controlled exploratory exchange directly preceding *velitation*), locking **continuum position `(5)`** as Seed 2/4 of the `velitation` suite!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed 2/4 for `sciarmachy` Operational
+* **Entry Status:** Continuum Seed (2/4 for `velitation`)
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format

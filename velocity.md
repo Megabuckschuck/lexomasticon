@@ -1,61 +1,61 @@
 ## velocity
 
-noun · /vəˈlɒs.ə.ti/ · 8 letters · Kinematics, Astrodynamics & Economics / Speed of Something in a Given Direction (Vector Rate of Change of Position) · Continuum Seed
+*noun* · (physics, kinematics, fluid mechanics, economics & Latin *vēlōcitās*) · /vəˈlɒs.ɪ.ti/ · 8 letters · Physics, Kinematics & Classical Latin / The Speed of Something in a Given Direction — the Rate of Change of Position Vector With Respect to Time · Continuum Seed (3/4 for `velocimeter`)
 
 ### etymology
-Entered late Middle English (around 1475) via Old French *vélocité* from Latin *vēlōcitās* ("swiftness, speed, rapidity"), derived from *vēlōx* (genitive *vēlōcis*, "swift, fleet, rapid," possibly tracing to Proto-Indo-European *\*weǵʰ-* "to go, move, transport in a vehicle"—cognate with *vehicle*, *vector*, and *velociraptor*, "swift seizer"). In Newtonian mechanics, **velocity** was elevated from everyday "swiftness" into a strict Euclidean vector quantity ($\mathbf{v} = d\mathbf{r}/dt$) possessing both scalar magnitude (*speed*) and spatial direction—so a satellite in circular orbit experiences constant speed yet continuously changing velocity!
+Inherited into Middle English (**attested c. 1425** in Late Middle English astronomy and **1550s** in natural philosophy) via **Old French *velocité*** from **Latin *vēlōcitās*, genitive *vēlōcitātis*** = **"swiftness, fleetness, speed"** (derived from **Latin *vēlōx*, *vēlōcis*** = *"swift, fleet, rapid"*, exact root parent of **velocimeter**, **velocipede**, **velodrome**, and **velometer**!). Elevated by **Galileo Galilei** and **Isaac Newton** into the foundational **vector quantity** ($\mathbf{v} = d\mathbf{r}/dt$) distinguishing **directed motion** from directionless **speed**, **velocity** sits directly at `(9)` beside **velocimeter**!
 
 ### definitions
-* **Elementary Definition:** How fast something is moving AND the exact direction it is going—like 60 kilometres per hour heading north.
-* **Standard Definition:** The speed of something in a given direction; or (in economics) the rate at which money changes hands in an economy.
-* **Advanced Definition:** Across domains: (1) in classical kinematics, the first time-derivative of the position vector ($\mathbf{v} = \dot{\mathbf{r}}$), decomposing into tangential speed and normal centripetal acceleration; (2) in monetary economics (Irving Fisher's equation of exchange $MV = PQ$), the average frequency with which a currency unit transacts final output; and (3) in agile engineering, team throughput per iteration.
-* **Lexomasticon Definition:** Speed given a compass—uniting raw swiftness with deliberate aim so motion becomes purposeful vector rather than aimless rush.
+* **Elementary Definition:** (Physics, Space & Motion) An **8-letter science-and-motion word (from Latin *velocitas* "swiftness", the direct parent word of *velocimeter*) for how fast something is moving *and* the exact direction it is heading—so a car turning a corner changes its velocity even if its speedometer stays at 60 km/h**!
+* **Standard Definition:** (Noun) The speed of something in a given direction; (Physics) the rate of change of displacement (position) of an object with respect to time, a vector quantity having both magnitude and direction; (Economics) the rate at which money circulates through an economy (*velocity of money*).
+* **Advanced Definition:** **Kinematical, continuum-mechanical, and monetary-economic loanword (*velocity*, English c. 1425 < Old French *velocité* < Latin *vēlōcitās* "swiftness" < *vēlōx* "swift") denoting (1) in Newtonian and relativistic mechanics, the first time-derivative of the position vector ($\mathbf{v}(t) = \lim_{\Delta t \to 0} \Delta\mathbf{r}/\Delta t$, SI unit $\text{m}\cdot\text{s}^{-1}$)—a true vector quantity measured directly by a *velocimeter* and contrasted with scalar *speed* ($\|\mathbf{v}\|$), (2) in fluid mechanics, a continuous Eulerian *velocity field* $\mathbf{u}(\mathbf{x}, t)$ governed by the Navier–Stokes equations, and (3) in macroeconomics (Irving Fisher's equation of exchange $MV = PT$), the average frequency with which a unit of currency is spent per period** (*classical kinematics, continuum fluid dynamics & monetary economics*).
+* **Lexomasticon Definition:** A glowing tangent vector arrow kissing a parabolic projectile trajectory above a swirling fluid-flow streamline field—anchoring directed rate of motion in eight classical letters.
 
 ### usage examples
-* **Historical Usage:** Escape velocity from Earth's surface—approximately $11.186\text{ km/s}$—was calculated from Newtonian gravitation centuries before the first rocket achieved it.
-* **Commercial Usage:** Central bankers monitor the velocity of money alongside money supply to gauge inflationary pressure and consumer spending confidence.
-* **Academic Usage:** Seismologists measure the propagation velocity of P-waves and S-waves through Earth's mantle to image deep planetary structure.
-* **Lexomasticon Usage:** Within the kinetic continuum, **velocity** directs **momentum** along a **trajectory**, distinguishing aimed progress from mere **frenzy**.
+* **Historical Usage:** Seventeenth-century natural philosophers Galileo and Newton formalised *velocity* as a directional rate of displacement, laying the mathematical foundation of classical mechanics.
+* **Commercial Usage:** Orbital launch providers calculate *escape velocity* ($11.186\text{ km/s}$ from Earth's surface) and *delta-v* budgets to place satellites into geostationary orbit.
+* **Academic Usage:** Macroeconomists track the *velocity* of money to understand how changes in money supply translate into nominal GDP growth or inflation.
+* **Lexomasticon Usage:** Occupies position `(9)` on your `velocimeter` continuum directly between **velocimeter** and **accelerometer, anemometer, and kinematics**!
 
 ### pronunciation
-* **Phonetic:** vuh-LOS-i-tee
-* **IPA:** /vəˈlɒs.ə.ti/
+* **Phonetic:** vuh-LOS-ih-tee
+* **IPA:** /vəˈlɒs.ɪ.ti/ (Australian / British)
 * **Syllables:** ve-loc-i-ty (4 syllables)
-* **Primary Stress:** Second syllable (LOS)
+* **Primary Stress:** Second syllable (LOC)
 
 ### lexical family
-* **Root:** Latin *vēlōx* (swift, fleet) + *vēlōcitās* (swiftness) + PIE *\*weǵʰ-* (to move, transport)
-* **Family Group:** [[velocities]], [[velocipede]], [[velociraptor]], [[vector]], [[vehicle]], [[momentum]]
-* **Related Entries:** [[momentum]], [[trajectory]], [[equilibrium]], [[thermodynamics]], [[strategy]]
-* **Family Theme:** Directed speed ($\mathbf{v} = d\mathbf{r}/dt$), escape velocity, and monetary circulation (*velocity*).
+* **Root:** Latin *vēlōx / vēlōcis* (swift, fleet) → *vēlōcitās* (swiftness) → Old French *velocité* → English *velocity* (c. 1425)
+* **Family Group:** [[velocimeter]], [[tachometer]], [[speedometer]], [[accelerometer]], [[kinematics]]
+* **Related Entries:** [[vector]], [[speed]], [[momentum]], [[displacement]], [[escape-velocity]]
+* **Family Theme:** Directed motion, rate of displacement, and classical kinematics (*velocity*).
 
 ### rhyming words
-* **Exact Rhymes:** atrocity, ferocity, generosity, monstrosity, pomposity, precocity, reciprocity, verbosity, virtuosity
-* **Near Rhymes:** audacity, capacity, tenacity, veracity
+* **Exact Rhymes:** (in -ocity) animosity, atrocity, curiosity, ferocity, generosity, luminosity, monstrosity, pomposity, precocity, verbosity, virtuosity
+* **Near Rhymes:** parity, charity, clarity
 
 ### synonyms
-speed, pace, rate, swiftness, rapidity, celerity, vector, tempo, momentum, briskness
+speed (scalar), pace, swiftness, rate of motion, celerity, vector speed
 
 ### antonyms
-immobility, stasis, rest, inertia, sluggishness, standstill, slowness, deceleration
+rest, stasis, immobility, stillness, inertia (relative)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Aimed Swiftness, Vector Discipline, Purposeful Pace, Directional Clarity
-* **Associated Archetypes:** Isaac Newton (*Principia*, 1687), Irving Fisher (Monetary Economist), The Orbital Ballistician
+* **Associated Traits:** Purposeful Direction Paired With Momentum, Vector Clarity, Dynamic Precision
+* **Associated Archetypes:** Orbital Mission Designer Computing *Delta-V* Transfer Trajectories to Mars, Fluid Physicist Mapping Turbulent *Velocity* Fields With a *Velocimeter*, Economist Analysing Monetary *Velocity* Across Credit Cycles
 
 ### search matches
-velocity vs speed vector scalar physics, velocity etymology Latin velox swift, velocity of money equation of exchange
+velocity etymology Latin velocitas velox Newton kinematics vector speed velocimeter
 
 ### word-game metadata
 * **Scrabble Score:** 16 points (V-E-L-O-C-I-T-Y)
 * **Letter Count:** 8
-* **Unique Letters:** 8 (c, e, i, l, o, t, v, y)
+* **Unique Letters:** 8 (c, e, i, l, o, t, v, y — 8-letter V+Y isogram)
 * **Letter Breakdown:** V(1), E(1), L(1), O(1), C(1), I(1), T(1), Y(1)
-* **Anagrams:** None (exact 8-letter)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -67,45 +67,43 @@ velocity vs speed vector scalar physics, velocity etymology Latin velox swift, v
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** velocidad
-* **French:** vélocité, vitesse (vectorielle)
-* **German:** Geschwindigkeit (vektoriell)
+* **French:** vélocité / vitesse
+* **German:** Geschwindigkeit / Vektor-Geschwindigkeit
 * **Italian:** velocità
 * **Portuguese:** velocidade
-* **Dutch:** snelheid
+* **Dutch:** snelheid / velociteit
 * **Russian:** скорость (skorost')
 * **Japanese:** 速度 (sokudo)
-* **Mandarin Chinese:** 速度、速率 (sùdù, sùlǜ)
+* **Mandarin Chinese:** 速度 (sùdù) / 速率 (sùlǜ)
 * **Korean:** 속도 (sokdo)
-* **Arabic:** سرعة متّجهة (surʿah muttajihah)
-* **Hindi:** वेग, गति (veg, gati)
+* **Arabic:** سرعة متجهة (surʿah muttajiḥah)
+* **Hindi:** वेग (vega)
 * **Swedish:** hastighet
-* **Norwegian:** hastighet, fart
-* **Danish:** hastighed, fart
+* **Norwegian:** hastighet / fart
+* **Danish:** hastighed / fart
 * **Polish:** prędkość
-* **Turkish:** hız, sürat
+* **Turkish:** hız / sürat / vektörel hız
 * **Greek:** ταχύτητα (tachýtita)
 * **Hebrew:** מהירות (mehirut)
-* **Latin:** velocitas, celeritas
-* **Esperanto:** rapideco, rapido
+* **Latin:** vēlōcitās / celeritās
+* **Esperanto:** rapido / rapideco
 </details>
 
 ### lexomasticon continuum
-(1) [[absolute-inertial-rest]]
-(2) [[glacial-tectonic-creep]]
-(4) [[brisk-pedestrian-stride]]
-(5) [[terminal-free-fall-speed]]
-(7) **velocity**
-(8) [[supersonic-shock-vector]]
-(10) [[low-earth-orbital-velocity]]
-(11) [[earth-escape-velocity-11-km-s]]
-(13) [[relativistic-near-c-dilation]]
-(15) [[invariant-speed-of-light-c]]
+* (1) [[odometer]]
+* (3) [[tachometer]]
+* (5) [[speedometer]]
+* (7) [[velocimeter]]
+* (9) **velocity**
+* (11) [[accelerometer]]
+* (13) [[anemometer]]
+* (15) [[kinematics]]
 
 ### discovery value
-High Physics & Conceptual Distinction — Sharpens everyday thinking by contrasting scalar *speed* (how fast) with vector *velocity* (how fast *and in what direction*).
+16-Point 8-Letter V+Y Physics Isogram (`V-E-L-O-C-I-T-Y`, Latin `vēlōcitās`, c. 1425) — Unpacks **velocity** (all 8 letters unique, the exact vector quantity measured by a *velocimeter*), locking **continuum position `(9)`** as Seed 3/4 of the `velocimeter` suite!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed (3/4 for `velocimeter`)
+* **Corpus Location:** V-Series
+* **Revision State:** Dense Obsidian Unified Format

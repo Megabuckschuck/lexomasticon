@@ -1,61 +1,61 @@
 ## anagnorisis
 
-noun (drama, poetics & narrative theory) · /ˌæn.æɡˈnɒr.ə.sɪs/ · 11 letters · Aristotelian Poetics, Tragedy & Storytelling / The Sudden, Crucial Moment in a Play or Story When a Character Discovers a Hidden Identity or True Nature of Their Situation (Variant spelling: *anagnorasis*) · Continuum Seed
+*noun* · (poetics, Aristotle, drama, detective fiction & Greek *anagnṓrisis*) · /ˌæn.əɡˈnɒr.ɪ.sɪs/ · 11 letters · Classical Poetics, Narratology, Detective Fiction & Greek Philology / The Point in a Play, Novel, or Story at Which a Principal Character Recognises or Discovers Another Character's True Identity or the True Nature of Their Own Circumstances — Literally "Recognition" · Continuum Seed (2/4 for `eucatastrophe`)
 
 ### etymology
-Transliterated directly from Ancient Greek **anagnṓrisis** ἀναγνώρισις = **"recognition, discovery, realization of truth"** (also occasionally rendered in English with the variant vowel spelling **anagnorasis**), formed from prefix **ana-** ἀνά ("back, again, upward") + **gnōrízein** γνωρίζειν ("to make known, gain knowledge of, recognise", derived from **gignṓskō** γιγνώσκω = "to know, perceive", root *ǵneh₃-* "to know", cognate with *know*, *gnosis*, *agnostic*, *diagnosis*, *prognosis*, and *recognise*!). Defined by **Aristotle** in Chapter 11 of his ***Poetics*** (*1452a29*) as **"a change from ignorance to knowledge, producing love or hate between the persons destined by the poet for good or bad fortune"**—famously exemplified by **Oedipus** realising he himself is the killer he has been hunting, or **Darth Vader** revealing his true identity to Luke Skywalker!
+Borrowed into English (**18th century**, in classical literary criticism of Aristotle's *Poetics*) directly from **Ancient Greek *anagnṓrisis* (ἀναγνώρισις)** = **"recognition, discovery, realisation"** (derived from **Ancient Greek *anagignṓskō* (ἀναγιγνώσκω)** = *"to know again, recognise, read aloud"*, combining **Ancient Greek *aná* (ἀνά)** = *"again, back, up"* + **Ancient Greek *gignṓskō* (γιγνώσκω)** = *"to know, perceive, come to know"* < **Proto-Indo-European *ǵneh₃-*** = *"to know"*, exact root sibling of **know**, **gnosis**, **agnostic**, **diagnosis**, **prognosis**, **cognition**, and **recognise**!). Paired by **Aristotle with *peripeteia* as the twin engines of great storytelling**, **anagnorisis** sparks sudden realization in eleven Greek letters!
 
 ### definitions
-* **Elementary Definition:** (Storytelling & Drama) A **classic Greek storytelling word (defined by Aristotle!) for that jaw-dropping "Aha!" moment in a play, book, or movie** when a character suddenly discovers a hidden secret or realizes who someone truly is—changing the entire story forever!
-* **Standard Definition:** (Literary Criticism) The point in the plot of a tragedy or other literary work at which the protagonist recognises their own or another character's true identity or discovers the true nature of their circumstances.
-* **Advanced Definition:** The **epistemic turning point of Aristotelian tragic plot-structure** (*Aristotle, Poetics XI, 1452a29–39*), ideally coupled directly with **peripeteia** (sudden reversal of fortune, as in Sophocles's *Oedipus Rex*) and culminating in **katharsis** (emotional purification)—marking the decisive shift from **hamartia** (tragic error/ignorance) to **unveiled self-knowledge**!
-* **Lexomasticon Definition:** A fallen theatrical bronze mask lying beside a shattered mirror reflecting a wide-eyed tragic actor on an ancient Epidaurus stone stage—naming sudden dramatic recognition in eleven classical letters.
+* **Elementary Definition:** (Stories, Mysteries & Drama) An **11-letter sudden-recognition word (from Greek *ana-* "again" and *gignoskein* "to know", cousin to *know*, *recognise*, and *diagnosis*) for the thrilling "aha!" moment in a story or mystery when a hero suddenly discovers a hidden truth or recognises who someone really is—like Odysseus's old nurse spotting his childhood scar or a detective solving the final clue**!
+* **Standard Definition:** (Noun, Literary Criticism) The point in a play, novel, etc., in which a principal character recognises or discovers another character's true identity or the true nature of their own circumstances.
+* **Advanced Definition:** **Aristotelian-narratological noun (*anagnorisis*, < Greek *anagnṓrisis* "recognition" < *aná* + *gignṓskō* < PIE *ǵneh₃-* "to know") defined in Chapter 11 of Aristotle's *Poetics* (*ex agnoias eis gnōsin metabolē*, "a change from ignorance to knowledge")—taxonomised by Aristotle into six escalating modes (recognition by physical tokens/scars like Odysseus's *oulē*, contrived revelation, memory-triggered tears, syllogistic reasoning, paralogism, and recognition arising organically from the plot's own causal chain, exemplified by Sophocles' *Oedipus Rex* and Shakespeare's *The Winter's Tale*)** (*Aristotelian poetics, narratology & mystery fiction*).
+* **Lexomasticon Definition:** An ancient Greek bronze signet ring and a scar-marked bow resting beside an open manuscript of Aristotle's *Poetics*—capturing sudden transformative recognition in eleven Greek letters.
 
 ### usage examples
-* **Historical Usage:** In his *Poetics* (c. 335 BCE), Aristotle identified *anagnorisis* alongside *peripeteia* as one of the two supreme devices of complex tragic plotting.
-* **Commercial Usage:** Screenwriters, novelists, and mystery-fiction editors design every major third-act twist around a earned moment of *anagnorisis*.
-* **Academic Usage:** Literary scholars note that **anagnorisis** shares its exact Indo-European root (*ǵneh₃-* "to know") with **diagnosis** ("knowing apart") and **prognosis** ("knowing beforehand")—making **anagnorisis** literally **"knowing again / sudden recognition"** (occasionally spelled *anagnorasis* in informal transcriptions, though *anagnorisis* is the standard Greek-derived dictionary form)!
-* **Lexomasticon Usage:** Within the continuum of your poetics and drama suite, anagnorisis sits at central fulcrum `(7)` between **hamartia (tragic error)** and **peripeteia (reversal of fortune)**!
+* **Classical-Literature Usage:** In Book 19 of Homer's *Odyssey*, Eurycleia washes the disguised beggar's feet, touches the old boar-hunt scar above his knee, and experiences an instant *anagnorisis* that her master Odysseus has come home.
+* **Literary-Theory Usage:** In his *Poetics*, Aristotle observed that the finest plots fuse *anagnorisis* (sudden discovery of truth) with *peripeteia* (sudden reversal of fortune) in the very same scene.
+* **Modern-Fiction Usage:** From Jane Austen's *Pride and Prejudice* (Elizabeth Bennet reading Darcy's letter) to classic mystery novels, *anagnorisis* delivers the deeply satisfying click when hidden truth comes to light.
+* **Lexomasticon Usage:** Anchors the sudden-discovery station of your `eucatastrophe` suite at position `(3)` ahead of **[[mythopoeia]]** and **[[eucatastrophe]]**!
 
 ### pronunciation
-* **Phonetic:** an-ag-NOR-uh-sis
-* **IPA:** /ˌæn.æɡˈnɒr.ə.sɪs/
+* **Phonetic:** an-ug-NOR-uh-sis
+* **IPA:** /ˌæn.əɡˈnɒr.ɪ.sɪs/ (Australian / British)
 * **Syllables:** an-ag-no-ri-sis (5 syllables)
-* **Primary Stress:** Third syllable (NO)
+* **Primary Stress:** Third syllable (NOR)
 
 ### lexical family
-* **Root:** Ancient Greek *ana-* (back, again) + *gignṓskō* (to know, root *ǵneh₃-*) → *anagnṓrisis* (Aristotle, *Poetics* XI) [Variant spelling: *anagnorasis*]
-* **Family Group:** [[peripeteia]], [[hamartia]], [[catharsis]], [[aristotle-poetics]], [[epiphany]]
-* **Related Entries:** [[peripeteia]], [[hamartia]], [[catharsis]], [[aristotle-poetics]], [[epiphany]]
-* **Family Theme:** The sudden, crucial moment in a drama or narrative when a character discovers a hidden identity or the true nature of their situation (*anagnorisis*).
+* **Root:** Greek *aná* (again/up) + PIE *ǵneh₃-* (to know) → Greek *gignṓskō* → *anagignṓskō* → *anagnṓrisis* → *anagnorisis*
+* **Family Group:** [[eucatastrophe]], [[catastrophe]], [[mythopoeia]], [[deliverance]], [[peripeteia]]
+* **Related Entries:** [[know]], [[gnosis]], [[diagnosis]], [[cognition]], [[epiphany]]
+* **Family Theme:** Mythopoeic storytelling, sudden narrative turns, and unexpected grace (*anagnorisis*).
 
 ### rhyming words
-* **Exact Rhymes:** (near) metamorphosis, apotheosis, diagnosis, prognosis
-* **Near Rhymes:** catharsis, nemesis, genesis
+* **Exact Rhymes:** (in -orisis) none common in English
+* **Near Rhymes:** analysis, genesis, metamorphosis, osmosis, synthesis
 
 ### synonyms
-dramatic recognition, tragic discovery, epiphany, moment of revelation, unmasking
+recognition, discovery, revelation, epiphany, realisation, unveiling, disclosure
 
 ### antonyms
-dramatic blindness, tragic ignorance, delusion, self-deception, hubristic denial
+ignorance, blindness, delusion, concealment, disguise
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Sudden Epistemic Awakening, Shattering of Tragic Illusion, Courageous Self-Recognition, Narrative Turning-Point Clarity
-* **Associated Archetypes:** Sophocles's Oedipus Discovering the Truth, Aristotle Analysing Tragedy in the *Poetics*, The Mystery Detective Unveiling the Culprit
+* **Associated Traits:** Awakening Clarity, Honest Self-Knowledge, Perceptive Insight, Emotional Truth
+* **Associated Archetypes:** Aristotle Analysing *Anagnorisis* in Fourth-Century Athens, Elizabeth Bennet Experiencing Moral *Anagnorisis* in *Pride and Prejudice*, Detective Connecting the Final Clue in a Mystery
 
 ### search matches
-anagnorisis, anagnorasis Aristotle Poetics tragic recognition discovery etymology
+anagnorisis etymology Greek anagnorisis Aristotle Poetics Odyssey peripeteia
 
 ### word-game metadata
-* **Scrabble Score:** 14 points (A-N-A-G-N-O-R-I-S-I-S)
+* **Scrabble Score:** 12 points (A-N-A-G-N-O-R-I-S-I-S)
 * **Letter Count:** 11
 * **Unique Letters:** 7 (a, g, i, n, o, r, s)
-* **Letter Breakdown:** A(2), N(2), I(2), S(2), G(1), O(1), R(1)
-* **Anagrams:** None (11-letter literary-critical noun)
+* **Letter Breakdown:** A(2), N(2), G(1), O(1), R(1), I(2), S(2)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,45 @@ anagnorisis, anagnorasis Aristotle Poetics tragic recognition discovery etymolog
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** anagnórisis (reconocimiento o descubrimiento trágico en la trama)
-* **French:** anagnorisis / reconnaissance (moment de révélation tragique)
-* **German:** Anagnorisis (Wiedererkennung, plötzliche Erkenntnis im Drama)
-* **Italian:** anagnorisi / agnizione (improvviso riconoscimento della verità)
-* **Portuguese:** anagnórise (reconhecimento súbito da verdade na narrativa)
-* **Dutch:** anagnorisis (plotse herkenning of onthulling in een drama)
-* **Russian:** анагноризис / узнавание (переход от неведения к знанию в трагедии)
-* **Japanese:** アナグノリシス・認知（悲劇における真実の急転的発見） (anagunorishisu)
-* **Mandarin Chinese:** 发现；突然醒悟（亚里士多德悲剧诗学中的“认知”时刻） (fāxiàn / tūrán xǐngwù)
-* **Korean:** 아나그노리시스, 인지（비극에서 주인공이 진실을 깨닫는 순간） (anageunoriseuseu)
-* **Arabic:** التعرّف التراجيديّ / لحظة الكشف في المسرحيّة（أرسطو） (at-taʿarruf at-trājīdiyy)
-* **Hindi:** अभिज्ञान / नाटकीय रहस्योद्घाटन（अरस्तू के काव्यशास्त्र का निर्णायक क्षण） (abhijñāna)
-* **Swedish:** anagnorisis (plötslig insikt eller igenkänning i dramat)
-* **Norwegian:** anagnorisis (plutselig gjenkjennelse eller avsløring i dramaet)
-* **Danish:** anagnorisis (pludselig genkendelse eller erkendelse i dramaet)
-* **Polish:** anagnorisis / rozpoznanie (nagłe odkrycie prawdy w tragedii)
-* **Turkish:** anagnorisis / tanıma anı (trajedide gerçeğin aniden ortaya çıkışı)
-* **Greek:** αναγνώριση (anagnórisi — η δραματική αποκάλυψη στην *Ποιητική* του Αριστοτέλη)
-* **Hebrew:** אנאגנוריזיס / רגע ההכרה והגילוי הטראגי (anagnorizis)
-* **Latin:** agnitio (Aristoteles, *Poetica* XI)
-* **Esperanto:** anagnorizo (subita rekono de la vero en dramo)
+* **Spanish:** anagnórisis / reconocimiento
+* **French:** anagnorisis / reconnaissance (dramaturgie)
+* **German:** Anagnorisis / Wiedererkennung
+* **Italian:** agnizione / anagnorisi
+* **Portuguese:** anagnórise / reconhecimento
+* **Dutch:** anagnorisis / herkenning
+* **Russian:** анагнорисис (anagnorisis) / узнавание
+* **Japanese:** アナグノリシス / 認知（劇的発見）
+* **Mandarin Chinese:** 发现 (fāxiàn — 亚里士多德诗学术语) / 顿悟时刻
+* **Korean:** 아나그노리시스 / 극적 인지
+* **Arabic:** التَّعَرُّف الدِّرامي (at-taʿarruf ad-dirāmī) / أَناغْنوريسيس
+* **Hindi:** नाटकीय पहचान / अभिज्ञान (abhijñāna)
+* **Swedish:** anagnorisis / igenkännande
+* **Norwegian:** anagnorisis / gjenkjennelse
+* **Danish:** anagnorisis / genkendelse
+* **Polish:** anagnoryzm / rozpoznanie
+* **Turkish:** anagnorisis / dramatik tanıma
+* **Greek:** αναγνώριση (anagnórisi)
+* **Hebrew:** אנאגנוריסיס / רגע ההכרה
+* **Latin:** agnitiō / anagnōrisis
+* **Esperanto:** anagnorizo / dramatikeca rekono
 </details>
 
 ### lexomasticon continuum
-(1) [[greek-gignosko-to-know-root]]
-(2) [[aristotle-poetics-complex-plot]]
-(4) [[hamartia-tragic-error-and-ignorance]]
-(5) [[dramatic-irony-and-concealed-identity]]
-(7) **anagnorisis**
-(8) [[peripeteia-sudden-reversal-of-fortune]]
-(10) [[sophocles-oedipus-rex-revelation]]
-(11) [[catharsis-emotional-purification]]
-(13) [[epiphany-and-self-knowledge]]
-(15) [[transcendent-truth-and-awakening]]
+* (1) [[catastrophe]]
+* (3) **anagnorisis**
+* (5) [[mythopoeia]]
+* (7) **[[eucatastrophe]]**
+* (9) [[deliverance]]
+* (11) [[peripeteia]]
+* (13) [[euphony]]
+* (14) [[catharsis]]
+* (15) [[grace]]
 
 ### discovery value
-High Literary & Etymological Precision — Unpacks **Aristotle's *Poetics* XI** definition of **anagnorisis** (*Greek ana- + gignṓskō* = "sudden recognition"), notes the variant spelling *anagnorasis*, connects its root to **diagnosis** and **gnosis**, and locks the seed strictly at **central fulcrum `(7)`**!
+Eleven-Letter Classical-Poetics & Narratology Noun (`Continuum Seed 2/4 for eucatastrophe`, < Greek *anagnṓrisis*, 12 Scrabble points) — Unpacks **anagnorisis** (Aristotle's term for transformative narrative recognition, paired closely with *peripeteia* and *eucatastrophe*), locking **position `(3)`** on your storytelling continuum!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational (2/4 for `eucatastrophe`)
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format
