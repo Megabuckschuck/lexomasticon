@@ -1,0 +1,30 @@
+{
+  "id": "r1729e71f08817f667c09c92a2742e484",
+  "slug": "reverence",
+  "title": "reverence",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 132,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "reverence"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abhor, abhorrence, awe, veneration, revere, reverent, fondness, distaste"
+    }
+  ]
+}

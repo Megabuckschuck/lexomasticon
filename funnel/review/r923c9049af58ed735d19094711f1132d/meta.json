@@ -1,0 +1,25 @@
+{
+  "id": "r923c9049af58ed735d19094711f1132d",
+  "slug": "facade",
+  "title": "facade",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 73,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "facade"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mask, front, face, surface, archetype, character"
+    }
+  ]
+}

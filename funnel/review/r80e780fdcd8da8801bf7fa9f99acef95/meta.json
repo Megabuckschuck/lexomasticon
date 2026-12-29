@@ -1,0 +1,25 @@
+{
+  "id": "r80e780fdcd8da8801bf7fa9f99acef95",
+  "slug": "sovereignty",
+  "title": "sovereignty",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 94,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sovereignty"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "supreme, superior, rule of law, charter, tribunal, adjudicate"
+    }
+  ]
+}

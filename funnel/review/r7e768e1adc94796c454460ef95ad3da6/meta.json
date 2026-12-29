@@ -1,0 +1,30 @@
+{
+  "id": "r7e768e1adc94796c454460ef95ad3da6",
+  "slug": "candour",
+  "title": "candour",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 60,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "candour"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "candid, honesty, frankness, sincerity, candle, candidate, fraud, perfidy"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "candor → candour"
+    }
+  ]
+}

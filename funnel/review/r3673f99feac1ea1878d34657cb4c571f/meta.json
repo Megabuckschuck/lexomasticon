@@ -1,0 +1,30 @@
+{
+  "id": "r3673f99feac1ea1878d34657cb4c571f",
+  "slug": "stoicism",
+  "title": "stoicism",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 165,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "Stoicism"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "stand, perturbation, fluster, steadiness"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "capitalized → capitalised"
+    }
+  ]
+}

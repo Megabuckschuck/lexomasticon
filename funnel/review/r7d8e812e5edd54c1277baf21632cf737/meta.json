@@ -1,0 +1,30 @@
+{
+  "id": "r7d8e812e5edd54c1277baf21632cf737",
+  "slug": "prologue",
+  "title": "prologue",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "prologue"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "preface, introduction, monologue, catalogue, legend, exordium, corps"
+    }
+  ]
+}

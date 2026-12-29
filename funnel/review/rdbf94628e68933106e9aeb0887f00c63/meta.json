@@ -1,0 +1,30 @@
+{
+  "id": "rdbf94628e68933106e9aeb0887f00c63",
+  "slug": "epilogue",
+  "title": "epilogue",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 79,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "epilogue"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "coda, afterword, monologue, catalogue, preface, exordium, corps"
+    }
+  ]
+}

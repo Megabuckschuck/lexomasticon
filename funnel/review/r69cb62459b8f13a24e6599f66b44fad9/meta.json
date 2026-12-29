@@ -1,0 +1,30 @@
+{
+  "id": "r69cb62459b8f13a24e6599f66b44fad9",
+  "slug": "paraphrase",
+  "title": "paraphrase",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 115,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "paraphrase"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "restate, comprehend, metaphrase, parallel, paragraph, opaque, lucid, rapport"
+    }
+  ]
+}

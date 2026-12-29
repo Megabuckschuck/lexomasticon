@@ -1,0 +1,25 @@
+{
+  "id": "r1a500592190f833930aa6676e5105fde",
+  "slug": "decorum",
+  "title": "decorum",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 124,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "decorum"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "courteous, propriety, decorous, decorate, decent, doctor, irreverent, saucy, insolent, brazen"
+    }
+  ]
+}

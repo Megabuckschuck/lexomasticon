@@ -1,0 +1,25 @@
+{
+  "id": "r97127a4eb74ff90057604f4df1d327d9",
+  "slug": "fortitude",
+  "title": "fortitude",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 72,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fortitude"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "courage, endurance, fort, fortress, forte, cautious, spirited"
+    }
+  ]
+}

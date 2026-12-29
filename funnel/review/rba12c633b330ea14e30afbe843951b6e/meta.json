@@ -1,0 +1,25 @@
+{
+  "id": "rba12c633b330ea14e30afbe843951b6e",
+  "slug": "duplicity",
+  "title": "duplicity",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 59,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "duplicity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "fraud, perfidy, duplex, duplicate, simplicity"
+    }
+  ]
+}

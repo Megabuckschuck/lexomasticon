@@ -1,0 +1,25 @@
+{
+  "id": "ra325fdafbc79470e0614d0cb6eab6dac",
+  "slug": "dichotomy",
+  "title": "dichotomy",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 110,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "dichotomy"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(8)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "binary, partition, spectrum, atom, anatomy, epitome, holism"
+    }
+  ]
+}

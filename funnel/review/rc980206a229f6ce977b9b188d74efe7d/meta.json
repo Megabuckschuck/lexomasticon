@@ -1,0 +1,25 @@
+{
+  "id": "rc980206a229f6ce977b9b188d74efe7d",
+  "slug": "pertinent",
+  "title": "pertinent",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 122,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "pertinent"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "relevant, pertain, contain, maintain, courteous, irreverent, saucy, insolent, brazen"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rfbe121810d4148f599bcd6597cbd8e37",
+  "slug": "audacious",
+  "title": "audacious",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 71,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "audacious"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(10)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "audacity, avid, avarice, cautious, spirited"
+    }
+  ]
+}

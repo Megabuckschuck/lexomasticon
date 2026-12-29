@@ -1,0 +1,30 @@
+{
+  "id": "rbd8b3d486b69f0ebeba18442554cb305",
+  "slug": "flow",
+  "title": "flow",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 85,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "flow"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(2)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "flood, float, fleet, current, unobstructed, artery"
+    }
+  ]
+}

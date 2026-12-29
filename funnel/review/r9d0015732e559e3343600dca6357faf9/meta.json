@@ -1,0 +1,25 @@
+{
+  "id": "r9d0015732e559e3343600dca6357faf9",
+  "slug": "stipend",
+  "title": "stipend",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 30,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "stipend"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "allowance, honorarium, salary, spend, pension, pendulum, ponder, compensate, pro bono, remuneration, emolument, endowment"
+    }
+  ]
+}

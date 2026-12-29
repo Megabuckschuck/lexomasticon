@@ -1,0 +1,25 @@
+{
+  "id": "rbffb6173cb16936826e7dc171aecb834",
+  "slug": "serendipity",
+  "title": "serendipity",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 107,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "serendipity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(10)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "coincidence, fortuity, discovery, providence, serendipitous, sagacity, eureka, wonder, sequential, concurrent, chronometer, eternity"
+    }
+  ]
+}

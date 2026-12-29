@@ -1,0 +1,25 @@
+{
+  "id": "rebce0b89e6ed9d90aa2957cadd2078da",
+  "slug": "culpable",
+  "title": "culpable",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 146,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "culpable"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "reprehensible, reprehensibly, blameworthy, guilty, irreproachable, inadvertent, inexcusable, contrition"
+    }
+  ]
+}

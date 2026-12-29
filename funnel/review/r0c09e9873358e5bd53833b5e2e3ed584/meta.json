@@ -1,0 +1,25 @@
+{
+  "id": "r0c09e9873358e5bd53833b5e2e3ed584",
+  "slug": "aversion",
+  "title": "aversion",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 129,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "aversion"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(5)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abhor, abhorrence, avert, averse, convert, universe, fondness, distaste"
+    }
+  ]
+}

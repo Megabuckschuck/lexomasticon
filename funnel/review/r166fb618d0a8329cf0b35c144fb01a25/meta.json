@@ -1,0 +1,25 @@
+{
+  "id": "r166fb618d0a8329cf0b35c144fb01a25",
+  "slug": "serenity",
+  "title": "serenity",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 164,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "serenity"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(11)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "peace, calm, serenade, stillness, perturbation, fluster, steadiness"
+    }
+  ]
+}

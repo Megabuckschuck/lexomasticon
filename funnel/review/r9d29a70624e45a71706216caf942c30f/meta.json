@@ -1,0 +1,30 @@
+{
+  "id": "r9d29a70624e45a71706216caf942c30f",
+  "slug": "rhetoric",
+  "title": "rhetoric",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 159,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "rhetoric"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(4)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "rhetorical, word, deliberation, orator, agitator"
+    }
+  ]
+}

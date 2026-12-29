@@ -1,0 +1,25 @@
+{
+  "id": "rc369221d82c851d0346cb3117a124a0a",
+  "slug": "temperance",
+  "title": "temperance",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 155,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "temperance"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(10)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abstain, abstinence, temper, temperature, temporal, partake, renounce"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "re90f4eeee9ee6894a41fc5b5e7b4afb5",
+  "slug": "persona",
+  "title": "persona",
+  "source": "funnel/inbox/Funnel-Inbox 28.md",
+  "piece": 7,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "persona"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "person, personality, character, impersonate, personify, archetype, mask"
+    }
+  ]
+}
