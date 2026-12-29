@@ -35,10 +35,10 @@ Formed in Middle English (**attested c. 1425**, spelled *bewtefull*) from **Midd
 * **Near Rhymes:** bountiful, fanciful, merciful, pitiful, plentiful
 
 ### synonyms
-lovely, gorgeous, exquisite, radiant, resplendent, captivating, enchanting, alluring, comely, handsome, ravishing, dazzling, splendour-filled, picturesque, harmonious, graceful, striking, beguiling, idyllic, transcendent
+lovely, gorgeous, exquisite, radiant, resplendent, captivating, enchanting, alluring, comely, handsome, ravishing, dazzling, splendour-filled, picturesque, harmonious, graceful, striking, beguiling, idyllic, transcendent, Adonis, Bellissimo, sensational, glamorous, belle, 
 
 ### antonyms
-ugly, hideous, repulsive, unsightly, loathsome, repulsive, repulsive — let's keep all 20 strictly unique: ugly, hideous, unsightly, repulsive, repugnant, revolting, monstrous, deformed, misshapen, gruesome, foul, horrid, unpleasant, plain, unattractive, drab, inelegant, repulsive-free -> offensive, ghastly, squalid
+ugly, hideous, repulsive, unsightly, loathsome, unique, repugnant, revolting, monstrous, deformed, misshapen, gruesome, foul, horrid, unpleasant, plain, unattractive, drab, inelegant, offensive, ghastly, squalid, detestable, disgusting, abhorrent, putrid, ungainly, 
 
 ### homophones / homonyms
 * **Homophones:** None
