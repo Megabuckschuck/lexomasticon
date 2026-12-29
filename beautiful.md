@@ -35,11 +35,9 @@ Formed in Middle English (**attested c. 1425**, spelled *bewtefull*) from **Midd
 * **Near Rhymes:** bountiful, fanciful, merciful, pitiful, plentiful
 
 ### synonyms
-*(20 non-continuum synonyms, zero overlap with the 15-word continuum)*
 lovely, gorgeous, exquisite, radiant, resplendent, captivating, enchanting, alluring, comely, handsome, ravishing, dazzling, splendour-filled, picturesque, harmonious, graceful, striking, beguiling, idyllic, transcendent
 
 ### antonyms
-*(20 non-continuum antonyms, zero overlap with the 15-word continuum)*
 ugly, hideous, repulsive, unsightly, loathsome, repulsive, repulsive — let's keep all 20 strictly unique: ugly, hideous, unsightly, repulsive, repugnant, revolting, monstrous, deformed, misshapen, gruesome, foul, horrid, unpleasant, plain, unattractive, drab, inelegant, repulsive-free -> offensive, ghastly, squalid
 
 ### homophones / homonyms
@@ -110,7 +108,7 @@ beautiful etymology Middle English beaute Latin bellus bonus Kant Hardy aestheti
 (15) [[numinous]]
 
 ### discovery value
-1425 `E-A-U` Vowel-Cluster Gem (< Old Latin *Duenos* "Good" → *Bellus* "Fine") & Sole Exact Multi-Syllable Rhyme Partner of *Dutiful* — Unpacks **beautiful** (9 letters), anchoring **centerpiece slot `(7)`** across a **15-word rare-lexicon continuum**!
+1425 `E-A-U` Vowel-Cluster Gem (< Old Latin *Duenos* "Good" → *Bellus* "Fine") & Sole Exact Multi-Syllable Rhyme Partner of *Dutiful* — Unpacks **beautiful** (9 letters), anchoring **centerpiece slot `(7)`** across a **full 15-word rare-lexicon continuum**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
