@@ -11,7 +11,8 @@ const int kSwatchesPerRow = 12;
 const int kSwatchLevels = 4;
 
 /// The two finest rows (client, 30 Dec): 4 swatches, each this far from the
-/// next ([Rgb.distance]), so the eye can tell them apart.
+/// next ([Rgb.distance]), so the eye can tell them apart. They pass the chosen swatch's
+/// neighbours on purpose: between those, 4 shades look the same.
 const int kFineSwatches = 4;
 const Map<int, double> kFineGaps = <int, double>{3: 9, 4: 6};
 

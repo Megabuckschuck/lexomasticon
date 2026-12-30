@@ -104,14 +104,16 @@ class ColorTokens {
   LinearGradient get glossGradient => const LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    // A bright sheen with a clear edge, then shade.
+    // A bright sheen with a clear edge, the plain colour where the sample text
+    // stands (so it stays readable), then shade.
     colors: <Color>[
       Color(0xB3FFFFFF),
-      Color(0x40FFFFFF),
+      Color(0x59FFFFFF),
       Color(0x00FFFFFF),
-      Color(0x66000000),
+      Color(0x00000000),
+      Color(0x73000000),
     ],
-    stops: <double>[0, 0.45, 0.46, 1],
+    stops: <double>[0, 0.25, 0.26, 0.74, 1],
   );
 
   ColorTokens copyWith({

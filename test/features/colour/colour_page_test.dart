@@ -89,6 +89,16 @@ void main() {
     });
   }
 
+  test('the gloss leaves the middle plain, where the sample text stands', () {
+    final LinearGradient gloss = kDefaultDesignConfig.colors.glossGradient;
+    expect(gloss.colors.first.a, greaterThan(0.5));
+    expect(gloss.colors.last.a, greaterThan(0.3));
+    expect(gloss.colors[2].a, 0);
+    expect(gloss.colors[3].a, 0);
+    expect(gloss.stops![2], lessThan(0.3));
+    expect(gloss.stops![3], greaterThan(0.7));
+  });
+
   testWidgets('typing "Colour search" opens it; an unknown name says so', (
     tester,
   ) async {

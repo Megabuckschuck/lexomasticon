@@ -105,10 +105,12 @@ class _WordsState extends State<_Words> {
   }
 
   double? _height;
+  double? _rowHeight;
 
   /// Opens with `predictiveBefore` words above the closest one, or fewer when
   /// the list is too short to show it then. It comes back into view when the
-  /// keyboard or a rotation covers it, unless the reader has scrolled away.
+  /// keyboard, a rotation or a new text size moves it out, unless the reader
+  /// has scrolled away.
   ScrollController _controllerFor(double height, double rowHeight) {
     final int closest = widget.closest ?? 0;
     final double top = closest * rowHeight;
@@ -122,17 +124,30 @@ class _WordsState extends State<_Words> {
         math.max(needed, math.max(0, closest - before) * rowHeight),
       ),
     );
-    final double? old = _height;
-    if (old != null && height < old) {
+    final double? oldHeight = _height;
+    final double? oldRow = _rowHeight;
+    if (oldHeight != null &&
+        oldRow != null &&
+        (height < oldHeight || rowHeight != oldRow)) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted &&
-            scroll.hasClients &&
-            scroll.offset < needed &&
-            bottom <= scroll.offset + old) {
-          scroll.jumpTo(math.min(needed, scroll.position.maxScrollExtent));
+        if (!mounted || !scroll.hasClients) {
+          return;
+        }
+        // The same word stays on top when the rows change height.
+        final double first = scroll.offset / oldRow;
+        final bool inView =
+            first <= closest && closest + 1 <= first + oldHeight / oldRow;
+        final double same = first * rowHeight;
+        final double to = math.min(
+          inView ? math.max(same, needed) : same,
+          scroll.position.maxScrollExtent,
+        );
+        if (to != scroll.offset) {
+          scroll.jumpTo(to);
         }
       });
     }
+    _rowHeight = rowHeight;
     _height = height;
     return scroll;
   }
