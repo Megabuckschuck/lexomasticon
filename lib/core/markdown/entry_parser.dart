@@ -224,13 +224,27 @@ List<String> _markPlainTitle(List<String> lines, String id, String word) {
   if (key.isEmpty || (key != normalizeKey(id) && key != normalizeKey(word))) {
     return lines;
   }
-  final Set<int> levels = <int>{
-    for (final String l in lines) ?_heading.firstMatch(l)?.group(1)!.length,
-  };
+  final List<int> levels = _headingLevels(lines);
   if (!levels.contains(3) || levels.contains(1) || levels.contains(2)) {
     return lines;
   }
   return <String>[...lines]..[first] = '## ${lines[first].trim()}';
+}
+
+/// The level of each heading in order; headings inside code fences don't count.
+List<int> _headingLevels(List<String> lines) {
+  final List<int> levels = <int>[];
+  bool fenced = false;
+  for (final String line in lines) {
+    final String t = line.trimLeft();
+    if (t.startsWith('```') || t.startsWith('~~~')) {
+      fenced = !fenced;
+    } else if (!fenced) {
+      final RegExpMatch? h = _heading.firstMatch(line);
+      if (h != null) levels.add(h.group(1)!.length);
+    }
+  }
+  return levels;
 }
 
 /// The H1 (plain text) and the sections, in order. Headings inside code
@@ -265,17 +279,7 @@ List<String> _markPlainTitle(List<String> lines, String id, String word) {
   // One `##` above `###` sections is the title even when its spelling
   // differs from the file name (`## aspersion` in `aspersions.md`). Raw
   // lines: the Morse / translations dropdowns become `##` headings above.
-  final List<int> levels = <int>[];
-  bool fenced = false;
-  for (final String line in lines) {
-    final String t = line.trimLeft();
-    if (t.startsWith('```') || t.startsWith('~~~')) {
-      fenced = !fenced;
-    } else if (!fenced) {
-      final RegExpMatch? h = _heading.firstMatch(line);
-      if (h != null) levels.add(h.group(1)!.length);
-    }
-  }
+  final List<int> levels = _headingLevels(lines);
   final bool soleH2 =
       !levels.contains(1) &&
       levels.where((int l) => l == 2).length == 1 &&
@@ -418,6 +422,9 @@ Section? _firstSection(List<Section> sections, Set<String> aliases) {
   return null;
 }
 
+/// A heading mark with no words: a stray `###`.
+final RegExp _bareHeading = RegExp(r'^[ \t]*#{1,6}[ \t]*$');
+
 /// The first paragraph, or the first item when the body opens with a list,
 /// as plain text. Null when there is none.
 String? _leadText(String? body) {
@@ -426,7 +433,10 @@ String? _leadText(String? body) {
   }
   final List<String> lead = <String>[];
   for (final String line in body.split('\n')) {
-    final bool blank = line.trim().isEmpty || _rule.hasMatch(line);
+    final bool blank =
+        line.trim().isEmpty ||
+        _rule.hasMatch(line) ||
+        _bareHeading.hasMatch(line);
     if (lead.isEmpty) {
       if (blank) {
         continue;

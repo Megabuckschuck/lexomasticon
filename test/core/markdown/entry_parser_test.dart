@@ -313,4 +313,24 @@ void main() {
     );
     expect(note.title, 'gamut');
   });
+
+  test('a heading inside a code fence does not stop a plain title', () {
+    final e = parseEntry(
+      'gamut\n\n### definitions\nA range.\n\n```text\n# example\n```\n'
+      '\n### synonyms\nscope\n',
+      fileName: 'gamut.md',
+    );
+    expect(e.title, 'gamut');
+    expect(e.definition, 'A range.');
+  });
+
+  test('a stray heading mark never reaches the definition', () {
+    for (final String body in <String>['A range.\n###', '###\nA range.']) {
+      final e = parseEntry(
+        '## gamut\n### definitions\n$body\n### synonyms\nscope\n',
+        fileName: 'gamut.md',
+      );
+      expect(e.definition, 'A range.');
+    }
+  });
 }
