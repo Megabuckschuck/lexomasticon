@@ -291,4 +291,26 @@ void main() {
     );
     expect(prose.partOfSpeech, isNull);
   });
+
+  test('a plain first line that is the file word is the title '
+      '(pulchritude.md, typed on GitHub)', () {
+    final e = parseEntry(
+      File('test/fixtures/corpus/plain-title.md').readAsStringSync(),
+      fileName: 'pulchritude.md',
+    );
+    expect(e.title, 'pulchritude');
+    expect(e.definition, contains('11-letter surprisingly-musical word'));
+    expect(e.related.first.target, 'beautiful');
+    expect(
+      e.warnings.map((w) => w.kind),
+      isNot(contains(ParseWarningKind.missingDefinition)),
+    );
+
+    // Any other first line stays text, never a title.
+    final note = parseEntry(
+      'A note about words\n\n### etymology\nx\n',
+      fileName: 'gamut.md',
+    );
+    expect(note.title, 'gamut');
+  });
 }

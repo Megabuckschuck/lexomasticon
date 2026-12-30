@@ -1,5 +1,4 @@
 import 'package:lexomasticon/core/markdown/front_matter.dart';
-import 'package:lexomasticon/core/markdown/markdown_blocks.dart';
 import 'package:lexomasticon/core/markdown/markdown_text.dart';
 import 'package:lexomasticon/core/markdown/section_aliases.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
@@ -130,7 +129,11 @@ Entry _parse(String source, String id) {
   // `word: hungry` names the entry when the heading is a page title
   // (`# THE HUNGRY CONTINUUM`).
   final String word = '${data['word'] ?? data['word_core'] ?? ''}'.trim();
-  final (String? h1, List<Section> body) = _body(fm.body, id, word);
+  final (String? h1, List<Section> body) = _body(
+    _markPlainTitle(fm.body, id, word),
+    id,
+    word,
+  );
   final List<Section> sections = _foldContinuumTiers(body);
   // `# abuse — the repeated violation…`: the word, then a one-line gloss.
   final List<String> h1Parts = (h1 ?? '').split(_titleGloss);
@@ -209,6 +212,26 @@ final RegExp _levelLabel = RegExp(
 final RegExp _titleGloss = RegExp(r'\s+[—–]\s+');
 
 String _titleFromId(String id) => id.replaceAll('-', ' ');
+
+/// `pulchritude` typed with no `##` above `###` sections (GitHub edits): the
+/// first line is the title when it is the file's own word.
+List<String> _markPlainTitle(List<String> lines, String id, String word) {
+  final int first = lines.indexWhere((String l) => l.trim().isNotEmpty);
+  if (first < 0) {
+    return lines;
+  }
+  final String key = normalizeKey(MarkdownText.toPlain(lines[first]));
+  if (key.isEmpty || (key != normalizeKey(id) && key != normalizeKey(word))) {
+    return lines;
+  }
+  final Set<int> levels = <int>{
+    for (final String l in lines) ?_heading.firstMatch(l)?.group(1)!.length,
+  };
+  if (!levels.contains(3) || levels.contains(1) || levels.contains(2)) {
+    return lines;
+  }
+  return <String>[...lines]..[first] = '## ${lines[first].trim()}';
+}
 
 /// The H1 (plain text) and the sections, in order. Headings inside code
 /// fences are content.
@@ -329,7 +352,6 @@ List<Section> _foldContinuumTiers(List<Section> sections) {
               rawBody: s.rawBody,
               subsections: List<Section>.unmodifiable(tiers),
               links: s.links,
-              blocks: s.blocks,
             ),
     );
   }
@@ -383,7 +405,6 @@ class _SectionBuilder {
       rawBody: body,
       subsections: List<Section>.unmodifiable(subsections),
       links: MarkdownText.links(body),
-      blocks: MarkdownBlocks.parse(body),
     );
   }
 }

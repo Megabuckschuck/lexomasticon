@@ -1,7 +1,7 @@
 // The parsed form of one corpus file. Pure Dart (no Flutter imports), so the
 // parser, the index and the tool/ scripts can use it, including in isolates.
 
-import 'package:lexomasticon/features/corpus/domain/blocks.dart';
+import 'package:lexomasticon/core/markdown/markdown_blocks.dart';
 
 /// Types and tags that make an entry Surface-only (no With The Works view).
 const Set<String> kSurfaceOnlyMarkers = <String>{
@@ -85,13 +85,12 @@ class LinkRef {
 
 /// A `##` section (or a `###`+ subsection), kept in file order.
 class Section {
-  const Section({
+  Section({
     required this.heading,
     required this.level,
     required this.rawBody,
     this.subsections = const <Section>[],
     this.links = const <LinkRef>[],
-    this.blocks = const <MdBlock>[],
   });
 
   /// Plain-text heading; '' for the text before the first `##`.
@@ -105,8 +104,10 @@ class Section {
   /// Links in [rawBody] only, in order, de-duplicated.
   final List<LinkRef> links;
 
-  /// [rawBody] as display blocks (paragraphs and list items).
-  final List<MdBlock> blocks;
+  /// [rawBody] as display blocks (paragraphs and list items), read the first
+  /// time a page shows them: doing it for the whole library at launch took
+  /// most of the loading time.
+  late final List<MdBlock> blocks = MarkdownBlocks.parse(rawBody);
 
   /// Links in this section and its subsections, in order, de-duplicated.
   List<LinkRef> get allLinks => <LinkRef>{
