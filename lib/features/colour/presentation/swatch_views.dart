@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'package:lexomasticon/app/ui_keys.dart';
 import 'package:lexomasticon/core/design/design_context.dart';
+import 'package:lexomasticon/core/design/tokens_visual.dart';
 import 'package:lexomasticon/features/colour/colour_cubit.dart';
 import 'package:lexomasticon/features/colour/domain/swatches.dart';
 
@@ -165,12 +166,15 @@ class SwatchBlock extends StatelessWidget {
                         borderRadius: corners,
                       ),
                       child: ExcludeSemantics(
-                        child: FittedBox(
-                          fit: BoxFit.scaleDown,
-                          child: Text(
-                            design.copy.colour.sample,
-                            style: styles.sectionHeading.copyWith(
-                              color: design.colors.swatch(letters.argb),
+                        child: FractionallySizedBox(
+                          widthFactor: ColorTokens.sampleWidth,
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text(
+                              design.copy.colour.sample,
+                              style: styles.sectionHeading.copyWith(
+                                color: design.colors.swatch(letters.argb),
+                              ),
                             ),
                           ),
                         ),

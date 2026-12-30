@@ -128,13 +128,15 @@ class _WordsState extends State<_Words> {
     final double? oldRow = _rowHeight;
     if (oldHeight != null &&
         oldRow != null &&
+        scroll.hasClients &&
         (height < oldHeight || rowHeight != oldRow)) {
+      // Read now: the coming layout may already cut the offset short.
+      final double first = scroll.offset / oldRow;
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!mounted || !scroll.hasClients) {
           return;
         }
         // The same word stays on top when the rows change height.
-        final double first = scroll.offset / oldRow;
         final bool inView =
             first <= closest && closest + 1 <= first + oldHeight / oldRow;
         final double same = first * rowHeight;

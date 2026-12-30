@@ -89,14 +89,45 @@ void main() {
     });
   }
 
-  test('the gloss leaves the middle plain, where the sample text stands', () {
+  testWidgets('the gloss never touches the sample text, even on the smallest '
+      'swatch with large text', (tester) async {
     final LinearGradient gloss = kDefaultDesignConfig.colors.glossGradient;
     expect(gloss.colors.first.a, greaterThan(0.5));
     expect(gloss.colors.last.a, greaterThan(0.3));
     expect(gloss.colors[2].a, 0);
     expect(gloss.colors[3].a, 0);
-    expect(gloss.stops![2], lessThan(0.3));
-    expect(gloss.stops![3], greaterThan(0.7));
+
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      config: kDefaultDesignConfig.copyWith(
+        sizes: kDefaultDesignConfig.sizes.copyWith(
+          swatchWidth: 96,
+          swatchHeight: 32,
+        ),
+      ),
+    );
+    await tapKey(tester, UiKeys.colourButton);
+    await searchColour(tester, '#707070');
+    await tapKey(tester, UiKeys.swatch(0, 5));
+    final Finder glossy = find.byKey(UiKeys.resultSwatch(copy.glossy));
+    final Rect block = tester.getRect(
+      find.descendant(of: glossy, matching: find.byKey(UiKeys.swatchColour)),
+    );
+    final Rect text = tester.getRect(
+      find.descendant(of: glossy, matching: find.text(copy.sample)),
+    );
+    // How far along the corner-to-corner gradient a point lies, 0 to 1.
+    double along(Offset p) {
+      final Offset d = block.bottomRight - block.topLeft;
+      final Offset v = p - block.topLeft;
+      return (v.dx * d.dx + v.dy * d.dy) / d.distanceSquared;
+    }
+
+    expect(along(text.topLeft), greaterThanOrEqualTo(gloss.stops![2]));
+    expect(along(text.bottomRight), lessThanOrEqualTo(gloss.stops![3]));
   });
 
   testWidgets('typing "Colour search" opens it; an unknown name says so', (

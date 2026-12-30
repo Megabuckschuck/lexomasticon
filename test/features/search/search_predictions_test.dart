@@ -172,32 +172,34 @@ void main() {
     expect(row(state().closest).hitTestable(), findsOneWidget);
   });
 
-  testWidgets('a new iPad text size keeps the closest word in view', (
-    tester,
-  ) async {
-    // Short rows (Design Panel), which larger text makes taller.
-    final DesignConfig short = kDefaultDesignConfig.copyWith(
-      sizes: kDefaultDesignConfig.sizes.copyWith(predictionRowHeight: 28),
-    );
-    await pumpLexomasticon(tester, size: kIpadPortrait, config: short);
-    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-    await tester.enterText(find.byKey(UiKeys.searchField), 'dece');
-    await tester.pumpAndSettle();
-    final SearchState state = tester
-        .element(find.byKey(UiKeys.predictions))
-        .read<SearchCubit>()
-        .state;
-    final Finder row = find.byKey(
-      UiKeys.prediction(state.closestWords[state.closest].id),
-    );
-    for (final double scale in <double>[2, 1]) {
-      final double before = tester.getSize(row).height;
-      tester.platformDispatcher.textScaleFactorTestValue = scale;
+  for (final String typed in <String>['dece', 'zzzz']) {
+    testWidgets('a new iPad text size keeps the closest word in view: $typed', (
+      tester,
+    ) async {
+      // Short rows (Design Panel), which larger text makes taller.
+      final DesignConfig short = kDefaultDesignConfig.copyWith(
+        sizes: kDefaultDesignConfig.sizes.copyWith(predictionRowHeight: 28),
+      );
+      await pumpLexomasticon(tester, size: kIpadPortrait, config: short);
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      await tester.enterText(find.byKey(UiKeys.searchField), typed);
       await tester.pumpAndSettle();
-      expect(row.hitTestable(), findsOneWidget, reason: 'scale $scale');
-      expect(tester.getSize(row).height, isNot(before));
-    }
-  });
+      final SearchState state = tester
+          .element(find.byKey(UiKeys.predictions))
+          .read<SearchCubit>()
+          .state;
+      final Finder row = find.byKey(
+        UiKeys.prediction(state.closestWords[state.closest].id),
+      );
+      for (final double scale in <double>[2, 1]) {
+        final double before = tester.getSize(row).height;
+        tester.platformDispatcher.textScaleFactorTestValue = scale;
+        await tester.pumpAndSettle();
+        expect(row.hitTestable(), findsOneWidget, reason: 'scale $scale');
+        expect(tester.getSize(row).height, isNot(before));
+      }
+    });
+  }
 
   testWidgets('the keyboard leaves a list scrolled elsewhere alone', (
     tester,

@@ -99,6 +99,10 @@ class ColorTokens {
   /// A Colour Search swatch, from its ARGB value.
   Color swatch(int argb) => Color(argb);
 
+  /// Share of a result swatch's width the sample text may fill, which keeps it
+  /// on the plain middle of [glossGradient].
+  static const double sampleWidth = 0.5;
+
   /// His "glossy version", at his 135 degrees but stronger than his file's
   /// 0.4 white to 0.2 black, which didn't read as gloss (client, 30 Dec).
   LinearGradient get glossGradient => const LinearGradient(
