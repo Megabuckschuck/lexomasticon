@@ -1,0 +1,25 @@
+{
+  "id": "rc40579d703e7d60847d6d030c8158bc8",
+  "slug": "melancholy",
+  "title": "melancholy",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 186,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "melancholy"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "melanin, choleric, elegiac, sombre"
+    }
+  ]
+}

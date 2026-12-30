@@ -1,0 +1,20 @@
+{
+  "id": "r00fba68b258a31a2ef6846607445e0ac",
+  "slug": "placid",
+  "title": "placid",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 268,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "placid"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "imperturbable, please, placebo, tempestuous, choppy"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "r6ec44aefb95b3e9b1008b8da7aad84ea",
+  "slug": "prolix",
+  "title": "prolix",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 257,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "prolix"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "liquid, elixir"
+    }
+  ]
+}

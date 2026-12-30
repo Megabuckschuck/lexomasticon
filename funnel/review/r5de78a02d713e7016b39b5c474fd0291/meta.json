@@ -1,0 +1,20 @@
+{
+  "id": "r5de78a02d713e7016b39b5c474fd0291",
+  "slug": "inquiry",
+  "title": "inquiry",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 104,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "inquiry"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "query, quest, question, investigation, discovery"
+    }
+  ]
+}

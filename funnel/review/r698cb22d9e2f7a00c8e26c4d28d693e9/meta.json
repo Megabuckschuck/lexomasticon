@@ -1,0 +1,20 @@
+{
+  "id": "r698cb22d9e2f7a00c8e26c4d28d693e9",
+  "slug": "vitality",
+  "title": "vitality",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 212,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "vitality"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exuberance, vital, vitamin, vivid, survive, vigour, lethargy"
+    }
+  ]
+}

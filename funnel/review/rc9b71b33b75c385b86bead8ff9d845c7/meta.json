@@ -1,0 +1,20 @@
+{
+  "id": "rc9b71b33b75c385b86bead8ff9d845c7",
+  "slug": "curiosity",
+  "title": "curiosity",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 75,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "curiosity"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "curator, cure, accurate, discovery, fascination"
+    }
+  ]
+}

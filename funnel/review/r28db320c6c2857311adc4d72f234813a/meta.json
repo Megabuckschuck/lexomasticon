@@ -1,0 +1,25 @@
+{
+  "id": "r28db320c6c2857311adc4d72f234813a",
+  "slug": "stoic",
+  "title": "stoic",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 167,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "stoic"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "stand, stable"
+    }
+  ]
+}

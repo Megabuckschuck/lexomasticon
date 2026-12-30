@@ -1,0 +1,20 @@
+{
+  "id": "r68a9e07c40f070fa7906454ede6b111a",
+  "slug": "atramentous",
+  "title": "atramentous",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 8,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "atramentous"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "atrium, calligraphy, nocturne, melanism, pitch, dusk, shadow, void"
+    }
+  ]
+}

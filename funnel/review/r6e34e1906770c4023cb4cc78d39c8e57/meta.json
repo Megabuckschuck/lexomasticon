@@ -1,0 +1,20 @@
+{
+  "id": "r6e34e1906770c4023cb4cc78d39c8e57",
+  "slug": "reticent",
+  "title": "reticent",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 260,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "reticent"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tacit, discreet, forthcoming"
+    }
+  ]
+}

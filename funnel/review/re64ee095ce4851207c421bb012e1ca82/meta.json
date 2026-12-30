@@ -1,0 +1,20 @@
+{
+  "id": "re64ee095ce4851207c421bb012e1ca82",
+  "slug": "fervour",
+  "title": "fervour",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 204,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fervour"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ferment, effervescence, brew, frigidity, warmth"
+    }
+  ]
+}

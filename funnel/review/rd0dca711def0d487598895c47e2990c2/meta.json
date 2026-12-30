@@ -1,0 +1,20 @@
+{
+  "id": "rd0dca711def0d487598895c47e2990c2",
+  "slug": "compendium",
+  "title": "compendium",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 78,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "compendium"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tome, encyclopedia, digest, synopsis, handbook"
+    }
+  ]
+}

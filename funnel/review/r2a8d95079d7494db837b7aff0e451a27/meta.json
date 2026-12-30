@@ -1,0 +1,20 @@
+{
+  "id": "r2a8d95079d7494db837b7aff0e451a27",
+  "slug": "poised",
+  "title": "poised",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 223,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "poised"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "debonair, ponder, pendulum, rattled, flustered"
+    }
+  ]
+}

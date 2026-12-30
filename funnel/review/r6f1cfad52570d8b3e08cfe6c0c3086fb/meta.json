@@ -1,0 +1,20 @@
+{
+  "id": "r6f1cfad52570d8b3e08cfe6c0c3086fb",
+  "slug": "unyielding",
+  "title": "unyielding",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 296,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "unyielding"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "guild, pliable, compliant"
+    }
+  ]
+}

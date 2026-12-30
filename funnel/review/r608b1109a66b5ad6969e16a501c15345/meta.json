@@ -1,0 +1,25 @@
+{
+  "id": "r608b1109a66b5ad6969e16a501c15345",
+  "slug": "poise",
+  "title": "poise",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 178,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "poise"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ponder, pendulum, imbalance, flustered"
+    }
+  ]
+}

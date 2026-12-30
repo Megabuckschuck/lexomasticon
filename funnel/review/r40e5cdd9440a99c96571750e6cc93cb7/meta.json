@@ -1,0 +1,20 @@
+{
+  "id": "r40e5cdd9440a99c96571750e6cc93cb7",
+  "slug": "compassionate",
+  "title": "compassionate",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 315,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "compassionate"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sympathetic, compassion, heartless"
+    }
+  ]
+}

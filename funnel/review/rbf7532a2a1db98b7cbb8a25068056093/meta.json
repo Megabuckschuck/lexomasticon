@@ -1,0 +1,25 @@
+{
+  "id": "rbf7532a2a1db98b7cbb8a25068056093",
+  "slug": "twilight",
+  "title": "twilight",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 139,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "twilight"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dusk, crepuscular, light, twin, between, nocturne, noon, afternoon, afterglow, nightfall"
+    }
+  ]
+}

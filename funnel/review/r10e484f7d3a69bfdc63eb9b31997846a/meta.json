@@ -1,0 +1,20 @@
+{
+  "id": "r10e484f7d3a69bfdc63eb9b31997846a",
+  "slug": "fragile",
+  "title": "fragile",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 93,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "fragile"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "tenuous, fracture, fraction, refract, antifragile"
+    }
+  ]
+}

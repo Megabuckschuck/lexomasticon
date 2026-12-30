@@ -1,0 +1,20 @@
+{
+  "id": "rc2125ecf1cf01898598934045663937c",
+  "slug": "steadfast",
+  "title": "steadfast",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 169,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "steadfast"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "stead, fasten, constant, loyal, anchor, fickle"
+    }
+  ]
+}

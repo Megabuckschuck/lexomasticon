@@ -1,0 +1,25 @@
+{
+  "id": "r7182cbbdf0afe0e9f270d788ac98c604",
+  "slug": "arcane",
+  "title": "arcane",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 106,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "arcane"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "ark, arcanum, cryptic, plain, recondite"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "specialized → specialised"
+    }
+  ]
+}

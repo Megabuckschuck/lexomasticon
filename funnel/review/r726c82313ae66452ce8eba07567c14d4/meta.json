@@ -1,0 +1,20 @@
+{
+  "id": "r726c82313ae66452ce8eba07567c14d4",
+  "slug": "verbose",
+  "title": "verbose",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 251,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "verbose"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "word"
+    }
+  ]
+}

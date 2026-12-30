@@ -1,0 +1,20 @@
+{
+  "id": "r20ccf327e590d20081dec8a46f0c6582",
+  "slug": "glacier",
+  "title": "glacier",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 86,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "glacier"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "moraine, icecap, glacial, cold, cool, gel, fjord, flake, tundra, epoch"
+    }
+  ]
+}

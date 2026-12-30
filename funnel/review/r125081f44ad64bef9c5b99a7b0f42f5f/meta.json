@@ -1,0 +1,20 @@
+{
+  "id": "r125081f44ad64bef9c5b99a7b0f42f5f",
+  "slug": "dignified",
+  "title": "dignified",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 226,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "dignified"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "debonair, decent, respect, undignified, vulgar"
+    }
+  ]
+}

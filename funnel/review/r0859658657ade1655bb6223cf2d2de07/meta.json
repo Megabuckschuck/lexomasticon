@@ -1,0 +1,25 @@
+{
+  "id": "r0859658657ade1655bb6223cf2d2de07",
+  "slug": "eudaimonia",
+  "title": "eudaimonia",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 5,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "eudaimonia"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(15)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "eudaimonic, pathe"
+    }
+  ]
+}

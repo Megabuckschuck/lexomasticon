@@ -1,0 +1,20 @@
+{
+  "id": "r8bc248e3ca84b65b61189ff22b3fa05e",
+  "slug": "laconic",
+  "title": "laconic",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 249,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "laconic"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "wit"
+    }
+  ]
+}

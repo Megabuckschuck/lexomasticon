@@ -1,0 +1,25 @@
+{
+  "id": "r8865d29a95c8c14e8bd34dc6b992a50a",
+  "slug": "zest",
+  "title": "zest",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 208,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "zest"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "gusto, citrus, relish, blandness, listlessness, exuberance"
+    }
+  ]
+}

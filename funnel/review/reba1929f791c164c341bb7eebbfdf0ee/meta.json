@@ -1,0 +1,25 @@
+{
+  "id": "reba1929f791c164c341bb7eebbfdf0ee",
+  "slug": "noble",
+  "title": "noble",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 309,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "noble"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "magnanimous, know, recognise, honourable, magnanimity, ignoble, petty"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "r5c46e44641f18b49b33416cc0b16bead",
+  "slug": "euphoria",
+  "title": "euphoria",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 197,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "euphoria"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "bliss, euphony, ferry, dysphoria, jubilation"
+    }
+  ]
+}

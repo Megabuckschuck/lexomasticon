@@ -1,0 +1,20 @@
+{
+  "id": "rc39e5a0d1aa4e025e1ef8fad94e35fcd",
+  "slug": "flamboyant",
+  "title": "flamboyant",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 231,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "flamboyant"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "exuberance, flame, flamingo, vivid, theatrical, understated"
+    }
+  ]
+}

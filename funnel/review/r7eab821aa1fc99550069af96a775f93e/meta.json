@@ -1,0 +1,25 @@
+{
+  "id": "r7eab821aa1fc99550069af96a775f93e",
+  "slug": "daring",
+  "title": "daring",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 282,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "daring"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "dare, courage, adventure, audacity, cowardly, pioneering"
+    }
+  ]
+}

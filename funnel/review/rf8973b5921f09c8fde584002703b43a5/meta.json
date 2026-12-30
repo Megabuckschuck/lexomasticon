@@ -1,0 +1,20 @@
+{
+  "id": "rf8973b5921f09c8fde584002703b43a5",
+  "slug": "shard",
+  "title": "shard",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 116,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "shard"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "potsherd, shear, share, shore, score, vessel, relic, archaeology"
+    }
+  ]
+}

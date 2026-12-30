@@ -1,0 +1,20 @@
+{
+  "id": "ree56b5e895fd173cab286bf4bfa742ca",
+  "slug": "resolute",
+  "title": "resolute",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 295,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "resolute"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "solve, solution, courage, vacillating, irresolute"
+    }
+  ]
+}

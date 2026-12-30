@@ -1,0 +1,20 @@
+{
+  "id": "r00c6b5f2969506f60ee0753af957db07",
+  "slug": "terse",
+  "title": "terse",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 244,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "terse"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "standardized → standardised"
+    }
+  ]
+}

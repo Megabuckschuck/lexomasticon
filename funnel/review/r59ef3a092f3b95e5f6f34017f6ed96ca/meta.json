@@ -1,0 +1,25 @@
+{
+  "id": "r59ef3a092f3b95e5f6f34017f6ed96ca",
+  "slug": "splinter",
+  "title": "splinter",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 115,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "splinter"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "flake, split, splice, splint, flint, timber, fracture"
+    }
+  ]
+}

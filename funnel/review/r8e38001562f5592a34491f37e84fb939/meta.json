@@ -1,0 +1,20 @@
+{
+  "id": "r8e38001562f5592a34491f37e84fb939",
+  "slug": "chivalry",
+  "title": "chivalry",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 281,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "chivalry"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "courtesy, cavalry, cavalier, villainy, treachery"
+    }
+  ]
+}

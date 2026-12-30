@@ -1,0 +1,20 @@
+{
+  "id": "r8b9fc27da82f279fb614879f74a9c6f0",
+  "slug": "eloquent",
+  "title": "eloquent",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 235,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "eloquent"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "articulate, colloquial, inarticulate, halting"
+    }
+  ]
+}

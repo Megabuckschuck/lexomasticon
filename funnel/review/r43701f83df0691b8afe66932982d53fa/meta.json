@@ -1,0 +1,20 @@
+{
+  "id": "r43701f83df0691b8afe66932982d53fa",
+  "slug": "perseverance",
+  "title": "perseverance",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 285,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "perseverance"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "persevere, severe, dedication, constancy, patience, vacillation, irresolution, diligence"
+    }
+  ]
+}

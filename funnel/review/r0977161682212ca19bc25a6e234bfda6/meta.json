@@ -1,0 +1,20 @@
+{
+  "id": "r0977161682212ca19bc25a6e234bfda6",
+  "slug": "concise",
+  "title": "concise",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 243,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "concise"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "precise, decide, incise, clarity"
+    }
+  ]
+}

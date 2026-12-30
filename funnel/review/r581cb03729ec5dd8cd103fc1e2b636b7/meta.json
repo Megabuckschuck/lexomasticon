@@ -1,0 +1,25 @@
+{
+  "id": "r581cb03729ec5dd8cd103fc1e2b636b7",
+  "slug": "stygian",
+  "title": "Stygian",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 82,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "stygian"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "styx, hades, nocturne, void, abyss, elysian"
+    },
+    {
+      "code": "capitalNotName",
+      "blocking": false,
+      "detail": "Stygian"
+    }
+  ]
+}

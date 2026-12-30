@@ -1,0 +1,20 @@
+{
+  "id": "r12ae1fd8d4255a071be9eecb16f7c3e4",
+  "slug": "composure",
+  "title": "composure",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 271,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "composure"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "compose, repose, position, hysteria, self-mastery"
+    }
+  ]
+}

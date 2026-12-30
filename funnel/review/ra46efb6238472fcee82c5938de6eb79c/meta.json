@@ -1,0 +1,25 @@
+{
+  "id": "ra46efb6238472fcee82c5938de6eb79c",
+  "slug": "sable",
+  "title": "sable",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 80,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "sable"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "argent, heraldry, blazon, marten, nocturne, void"
+    }
+  ]
+}

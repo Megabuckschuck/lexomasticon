@@ -1,0 +1,20 @@
+{
+  "id": "r85c626e29afcb7b5f154a7dd798a9a79",
+  "slug": "nostalgia",
+  "title": "nostalgia",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 183,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "nostalgia"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "nest, analgesic, homecoming, remembrance, futurism, anticipation"
+    }
+  ]
+}

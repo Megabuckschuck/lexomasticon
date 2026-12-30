@@ -1,0 +1,25 @@
+{
+  "id": "r63171bc5de0f5198fc70fa09a814c4ac",
+  "slug": "gleam",
+  "title": "gleam",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 125,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "gleam"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "flicker, glad, tarnish, sheen, radiance"
+    }
+  ]
+}

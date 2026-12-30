@@ -1,0 +1,25 @@
+{
+  "id": "rceecb2b85ad6069f9ebbc22814b61748",
+  "slug": "grit",
+  "title": "grit",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 283,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "grit"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "grind, great, courage, spinelessness, timidity"
+    }
+  ]
+}

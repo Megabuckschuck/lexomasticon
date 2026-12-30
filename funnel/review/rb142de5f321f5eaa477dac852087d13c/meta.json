@@ -1,0 +1,25 @@
+{
+  "id": "rb142de5f321f5eaa477dac852087d13c",
+  "slug": "yearning",
+  "title": "yearning",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 185,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "yearning"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "yearn, desire, complacency"
+    }
+  ]
+}

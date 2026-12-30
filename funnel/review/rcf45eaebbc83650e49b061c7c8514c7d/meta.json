@@ -1,0 +1,20 @@
+{
+  "id": "rcf45eaebbc83650e49b061c7c8514c7d",
+  "slug": "aurora",
+  "title": "aurora",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 145,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "aurora"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "daybreak, east, magnetosphere, radiance"
+    }
+  ]
+}

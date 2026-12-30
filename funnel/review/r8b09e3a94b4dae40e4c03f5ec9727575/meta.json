@@ -1,0 +1,20 @@
+{
+  "id": "r8b09e3a94b4dae40e4c03f5ec9727575",
+  "slug": "mettlesome",
+  "title": "mettlesome",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 305,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "mettlesome"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "mettle, metal, courage, spiritless, sluggish"
+    }
+  ]
+}

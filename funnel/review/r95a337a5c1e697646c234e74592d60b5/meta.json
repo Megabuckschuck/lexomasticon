@@ -1,0 +1,20 @@
+{
+  "id": "r95a337a5c1e697646c234e74592d60b5",
+  "slug": "boldness",
+  "title": "boldness",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 277,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "boldness"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "courage, audacity, initiative, confidence, diffidence, timidity"
+    }
+  ]
+}

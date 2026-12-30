@@ -1,0 +1,20 @@
+{
+  "id": "rde85af5e051b7f64b4f414cb6e457082",
+  "slug": "elan",
+  "title": "elan",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 234,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "elan"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "launch, brio, lethargy"
+    }
+  ]
+}

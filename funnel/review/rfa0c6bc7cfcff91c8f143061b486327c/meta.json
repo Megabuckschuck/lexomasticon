@@ -1,0 +1,25 @@
+{
+  "id": "rfa0c6bc7cfcff91c8f143061b486327c",
+  "slug": "manifest",
+  "title": "manifest",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 109,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "manifest"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "manual, manuscript, defend, cryptic, clarity"
+    }
+  ]
+}

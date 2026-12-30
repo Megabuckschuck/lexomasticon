@@ -1,0 +1,25 @@
+{
+  "id": "r2b131a5c0f103a9d669dd9dc68c043b5",
+  "slug": "eupatheiai",
+  "title": "eupatheiai",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 6,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "eupatheiai"
+    },
+    {
+      "code": "seedNotAtSeven",
+      "blocking": false,
+      "detail": "(13)"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "pathos, compassion, perturbation, fluster"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "r3a691dd726a96749c5d71b5069bf2be2",
+  "slug": "brief",
+  "title": "brief",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 245,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "brief"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "abbreviate, abridge, summary, protracted, lengthy"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "fiber → fibre"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "r153f9980f886bee853d7897e77c06a75",
+  "slug": "altruistic",
+  "title": "altruistic",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 313,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "altruistic"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "magnanimous, alter, egoistic, selfish"
+    }
+  ]
+}

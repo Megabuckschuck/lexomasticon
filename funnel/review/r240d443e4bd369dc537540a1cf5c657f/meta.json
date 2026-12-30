@@ -1,0 +1,25 @@
+{
+  "id": "r240d443e4bd369dc537540a1cf5c657f",
+  "slug": "diaphanous",
+  "title": "diaphanous",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 153,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "diaphanous"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "translucent, beacon, sheer, ethereal, opaque, dense"
+    },
+    {
+      "code": "americanSpelling",
+      "blocking": false,
+      "detail": "diaphanization → diaphanisation"
+    }
+  ]
+}

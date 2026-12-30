@@ -1,0 +1,20 @@
+{
+  "id": "r83816e1331932e1c17359d3f929a5f7d",
+  "slug": "dune",
+  "title": "dune",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 84,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "dune"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "down, aeolian, sand, barchan, headland, horizon"
+    }
+  ]
+}

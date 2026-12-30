@@ -1,0 +1,20 @@
+{
+  "id": "r09702f5ca4e98b7a038ceabdaef4ee76",
+  "slug": "revelry",
+  "title": "revelry",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 194,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "revelry"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "festivity, rebel, duel, carnival, austerity, solemnity, jubilation"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r7590ed13931b55ab8aa2aadd39aa824a",
+  "slug": "glint",
+  "title": "glint",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 129,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "glint"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "glance, acuity, shadow, flicker"
+    }
+  ]
+}

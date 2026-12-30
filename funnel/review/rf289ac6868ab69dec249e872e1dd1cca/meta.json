@@ -1,0 +1,20 @@
+{
+  "id": "rf289ac6868ab69dec249e872e1dd1cca",
+  "slug": "tenebrous",
+  "title": "tenebrous",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 81,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "tenebrous"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "murky, shadow, nocturne, void"
+    }
+  ]
+}

@@ -19,7 +19,7 @@
     {
       "code": "linkWithoutEntry",
       "blocking": false,
-      "detail": "mask, front, face, surface, archetype, character"
+      "detail": "mask, front, face, archetype, character"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "r4da4f61dd12ce7b493b93040c7be05b1",
+  "slug": "understanding",
+  "title": "understanding",
+  "source": "funnel/inbox/Funnel-Inbox 29.md",
+  "piece": 317,
+  "blocking": false,
+  "problems": [
+    {
+      "code": "duplicateOfLibrary",
+      "blocking": false,
+      "detail": "understanding"
+    },
+    {
+      "code": "missingSection",
+      "blocking": false,
+      "detail": "part of speech"
+    },
+    {
+      "code": "linkWithoutEntry",
+      "blocking": false,
+      "detail": "sympathetic, tolerant, understand, stand, comprehension, insight, intolerant, judgemental"
+    }
+  ]
+}
