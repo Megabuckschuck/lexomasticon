@@ -103,7 +103,7 @@ void main() {
           .toSet();
       expect(group, isNot(contains('adimpleate')));
       final WordSearch w = WordSearch(<Entry>[
-        const Entry(
+        Entry(
           id: 'a',
           title: 'a',
           type: 'x',
@@ -123,7 +123,7 @@ void main() {
 
     test('labels without bold are not a meaning either', () {
       final WordSearch w = WordSearch(<Entry>[
-        const Entry(
+        Entry(
           id: 'a',
           title: 'a',
           type: 'x',

@@ -1,5 +1,4 @@
 import 'package:lexomasticon/core/markdown/front_matter.dart';
-import 'package:lexomasticon/core/markdown/markdown_blocks.dart';
 import 'package:lexomasticon/core/markdown/markdown_text.dart';
 import 'package:lexomasticon/core/markdown/section_aliases.dart';
 import 'package:lexomasticon/features/corpus/domain/corpus_index.dart';
@@ -15,7 +14,8 @@ const Set<String> _knownKeys = <String>{
   'word_core',
 };
 
-final RegExp _heading = RegExp(r'^(#{1,6})[ \t]+(.*?)[ \t#]*$');
+/// A heading with words; a stray `###` on its own is not one.
+final RegExp _heading = RegExp(r'^(#{1,6})[ \t]+(?=.*[^ \t#])(.*?)[ \t#]*$');
 final RegExp _listItem = RegExp(r'^[ \t]*(?:[*+-]|\d+[.)])[ \t]+');
 final RegExp _rule = RegExp(r'^[ \t]*(?:-{3,}|\*{3,}|_{3,})[ \t]*$');
 final RegExp _caution = RegExp(
@@ -130,7 +130,11 @@ Entry _parse(String source, String id) {
   // `word: hungry` names the entry when the heading is a page title
   // (`# THE HUNGRY CONTINUUM`).
   final String word = '${data['word'] ?? data['word_core'] ?? ''}'.trim();
-  final (String? h1, List<Section> body) = _body(fm.body, id, word);
+  final (String? h1, List<Section> body) = _body(
+    _markPlainTitle(fm.body, id, word),
+    id,
+    word,
+  );
   final List<Section> sections = _foldContinuumTiers(body);
   // `# abuse — the repeated violation…`: the word, then a one-line gloss.
   final List<String> h1Parts = (h1 ?? '').split(_titleGloss);
@@ -210,6 +214,40 @@ final RegExp _titleGloss = RegExp(r'\s+[—–]\s+');
 
 String _titleFromId(String id) => id.replaceAll('-', ' ');
 
+/// `pulchritude` typed with no `##` above `###` sections (GitHub edits): the
+/// first line is the title when it is the file's own word.
+List<String> _markPlainTitle(List<String> lines, String id, String word) {
+  final int first = lines.indexWhere((String l) => l.trim().isNotEmpty);
+  if (first < 0) {
+    return lines;
+  }
+  final String key = normalizeKey(MarkdownText.toPlain(lines[first]));
+  if (key.isEmpty || (key != normalizeKey(id) && key != normalizeKey(word))) {
+    return lines;
+  }
+  final List<int> levels = _headingLevels(lines);
+  if (!levels.contains(3) || levels.contains(1) || levels.contains(2)) {
+    return lines;
+  }
+  return <String>[...lines]..[first] = '## ${lines[first].trim()}';
+}
+
+/// The level of each heading in order; headings inside code fences don't count.
+List<int> _headingLevels(List<String> lines) {
+  final List<int> levels = <int>[];
+  bool fenced = false;
+  for (final String line in lines) {
+    final String t = line.trimLeft();
+    if (t.startsWith('```') || t.startsWith('~~~')) {
+      fenced = !fenced;
+    } else if (!fenced) {
+      final RegExpMatch? h = _heading.firstMatch(line);
+      if (h != null) levels.add(h.group(1)!.length);
+    }
+  }
+  return levels;
+}
+
 /// The H1 (plain text) and the sections, in order. Headings inside code
 /// fences are content.
 (String?, List<Section>) _body(List<String> lines, String id, String word) {
@@ -242,17 +280,7 @@ String _titleFromId(String id) => id.replaceAll('-', ' ');
   // One `##` above `###` sections is the title even when its spelling
   // differs from the file name (`## aspersion` in `aspersions.md`). Raw
   // lines: the Morse / translations dropdowns become `##` headings above.
-  final List<int> levels = <int>[];
-  bool fenced = false;
-  for (final String line in lines) {
-    final String t = line.trimLeft();
-    if (t.startsWith('```') || t.startsWith('~~~')) {
-      fenced = !fenced;
-    } else if (!fenced) {
-      final RegExpMatch? h = _heading.firstMatch(line);
-      if (h != null) levels.add(h.group(1)!.length);
-    }
-  }
+  final List<int> levels = _headingLevels(lines);
   final bool soleH2 =
       !levels.contains(1) &&
       levels.where((int l) => l == 2).length == 1 &&
@@ -329,7 +357,6 @@ List<Section> _foldContinuumTiers(List<Section> sections) {
               rawBody: s.rawBody,
               subsections: List<Section>.unmodifiable(tiers),
               links: s.links,
-              blocks: s.blocks,
             ),
     );
   }
@@ -383,7 +410,6 @@ class _SectionBuilder {
       rawBody: body,
       subsections: List<Section>.unmodifiable(subsections),
       links: MarkdownText.links(body),
-      blocks: MarkdownBlocks.parse(body),
     );
   }
 }
@@ -397,6 +423,9 @@ Section? _firstSection(List<Section> sections, Set<String> aliases) {
   return null;
 }
 
+/// A heading mark with no words: a stray `###`.
+final RegExp _bareHeading = RegExp(r'^[ \t]*#{1,6}[ \t]*$');
+
 /// The first paragraph, or the first item when the body opens with a list,
 /// as plain text. Null when there is none.
 String? _leadText(String? body) {
@@ -405,7 +434,10 @@ String? _leadText(String? body) {
   }
   final List<String> lead = <String>[];
   for (final String line in body.split('\n')) {
-    final bool blank = line.trim().isEmpty || _rule.hasMatch(line);
+    final bool blank =
+        line.trim().isEmpty ||
+        _rule.hasMatch(line) ||
+        _bareHeading.hasMatch(line);
     if (lead.isEmpty) {
       if (blank) {
         continue;

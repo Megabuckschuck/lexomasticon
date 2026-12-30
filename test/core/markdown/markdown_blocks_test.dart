@@ -14,6 +14,10 @@ void main() {
     expect(_shapes('one\ntwo\n\nthree'), <String>['one two', 'three']);
   });
 
+  test('a heading mark with no words is dropped (zizz.md)', () {
+    expect(_shapes('one\n###\ntwo\n### '), <String>['one', 'two']);
+  });
+
   test('bullets, nesting and numbered items', () {
     expect(_shapes('* a\n  * b\n1. c\n- d'), <String>[
       '* a',

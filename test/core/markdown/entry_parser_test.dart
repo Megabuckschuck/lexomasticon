@@ -291,4 +291,51 @@ void main() {
     );
     expect(prose.partOfSpeech, isNull);
   });
+
+  test('a plain first line that is the file word is the title '
+      '(pulchritude.md, typed on GitHub)', () {
+    final e = parseEntry(
+      File('test/fixtures/corpus/plain-title.md').readAsStringSync(),
+      fileName: 'pulchritude.md',
+    );
+    expect(e.title, 'pulchritude');
+    expect(e.definition, contains('11-letter surprisingly-musical word'));
+    expect(e.related.first.target, 'beautiful');
+    expect(
+      e.warnings.map((w) => w.kind),
+      isNot(contains(ParseWarningKind.missingDefinition)),
+    );
+
+    // Any other first line stays text, never a title.
+    final note = parseEntry(
+      'A note about words\n\n### etymology\nx\n',
+      fileName: 'gamut.md',
+    );
+    expect(note.title, 'gamut');
+  });
+
+  test('a heading inside a code fence does not stop a plain title', () {
+    final e = parseEntry(
+      'gamut\n\n### definitions\nA range.\n\n```text\n# example\n```\n'
+      '\n### synonyms\nscope\n',
+      fileName: 'gamut.md',
+    );
+    expect(e.title, 'gamut');
+    expect(e.definition, 'A range.');
+  });
+
+  test('a stray heading mark never reaches the definition', () {
+    for (final String body in <String>[
+      'A range.\n###',
+      '###\nA range.',
+      '### \nA range.',
+      '###\t \nA range.',
+    ]) {
+      final e = parseEntry(
+        '## gamut\n### definitions\n$body\n### synonyms\nscope\n',
+        fileName: 'gamut.md',
+      );
+      expect(e.definition, 'A range.');
+    }
+  });
 }

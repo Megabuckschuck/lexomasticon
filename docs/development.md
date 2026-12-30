@@ -181,6 +181,8 @@ differs from `word_core` only by an apostrophe keeps its own spelling
 on adjacent lines, and translations written as `Mandarin • 论证结构` lines show
 as one row per language. Translations always show one line per language,
 the words lined up after the longest language name.
+A plain first line that is the file's own word (`pulchritude`, typed on GitHub
+without `##`) counts as that title when `###` sections follow.
 
 ### Word funnel (M6)
 

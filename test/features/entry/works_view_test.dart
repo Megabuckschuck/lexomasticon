@@ -98,9 +98,11 @@ Future<List<String>> _history(WidgetTester tester) async {
   return words;
 }
 
-/// The real library plus the Works fixtures.
+/// The real library plus the Works fixtures. The client's own `gradient`
+/// makes way for the level-sections fixture of that name.
 CorpusIndex _withFixtures() => CorpusIndex(<Entry>[
-  ...kTestCorpus.entries,
+  for (final e in kTestCorpus.entries)
+    if (e.id != 'gradient') e,
   for (final name in <String>[
     'specimen',
     'bypass-encyclopedia',

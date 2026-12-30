@@ -13,7 +13,7 @@ abstract final class MarkdownBlocks {
   static final RegExp _rule = RegExp(r'^[ \t]*(?:-{3,}|\*{3,}|_{3,})[ \t]*$');
   static final RegExp _fence = RegExp(r'^[ \t]*(?:```|~~~)');
   static final RegExp _quote = RegExp(r'^[ \t]*>[ \t]?');
-  static final RegExp _heading = RegExp(r'^[ \t]*#{1,6}[ \t]+');
+  static final RegExp _heading = RegExp(r'^[ \t]*#{1,6}(?:[ \t]+|$)');
   static final RegExp _htmlTag = RegExp(r'</?[a-zA-Z][^>]*>');
   static final RegExp _arrow = RegExp(r'\s*-+>\s*');
   static final RegExp _space = RegExp(r'\s+');
@@ -64,6 +64,11 @@ abstract final class MarkdownBlocks {
       final String line = raw
           .replaceFirst(_quote, '')
           .replaceFirst(_heading, '');
+      // A heading mark with no words (a stray `###`) only ends the paragraph.
+      if (line.trim().isEmpty) {
+        flush();
+        continue;
+      }
       final RegExpMatch? item = _bullet.firstMatch(line);
       if (item != null) {
         flush();
