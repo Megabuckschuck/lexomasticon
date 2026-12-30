@@ -1,73 +1,61 @@
 ## velleity
 
-*noun* · /vɛˈliː.ɪ.ti/ · 8 letters · Philosophy / Psychology · Continuum Seed
+*noun* · (philosophy, psychology, ethics, scholasticism & Medieval Latin *velleitās*) · /vɛˈliː.ɪ.ti/ · 8 letters · Philosophy of Action, Moral Psychology & Scholastic Latin / A Mere Wish, Faint Inclination, or Lowest Degree of Desire That Never Rises to Deliberate Will, Effort, or Action · Primary Seed
 
 ### etymology
-
-Entered Early Modern English (early 17th century) from Medieval Latin velleitas ("wish, inclination, weak volition"), coined by scholastic philosophers from Classical Latin velle ("to wish, will, desire", from Proto-Indo-European *welh₁-, "to wish, choose", source also of volition, voluntary, and will). Names a wish or inclination so slight, passive, or half-hearted that it prompts zero practical effort or action toward achieving it.
+Borrowed into English (**attested 1609** in John Donne's prose and **1628** in Thomas Burton's *Anatomy of Melancholy*) via **French *velléité*** from **Medieval Latin *velleitās*, genitive *velleitātis*** = **"faint wish, incomplete volition, conditional wishing without action"** (coined by Scholastic philosophers from **Latin *velle*** = *"to wish, will, be willing"*, irregular infinitive of ***volō*** = *"I wish, I will"*, rooted in **Proto-Indo-European *welh₁-*** = *"to wish, choose, want"*, exact root sibling of **will**, **volition**, **voluntary**, **benevolent**, **malevolent**, **velivolant** [indirectly], and **wealth**!). Distinguished by **Thomas Aquinas** and **John Locke** from true **volition**, **velleity** names the quiet, unexecuted daydream of wishing something were so without lifting a finger to bring it about!
 
 ### definitions
-
-Elementary Definition: A weak wish or desire that is not strong enough to make you actually do anything about it.
-Standard Definition: (Noun, Formal) A wish or inclination not strong enough to lead to action.
-Advanced Definition: A scholastic volitional category denoting bare, unactualised wishing (*velleitas*)—contrasted with effective, action-initiating will (*voluntas*).
-Lexomasticon Definition: Armchair wishing—a faint spark of desire that warms the imagination for a moment without ever lifting a finger to light the fire.
+* **Elementary Definition:** (Mind, Choices & Words) An **8-letter wishing-and-willpower word (from Latin *velle* "to wish or want", cousin to *will* and *volition*) for a weak, half-hearted wish that never turns into real action—like wishing you could play the piano or speak French while never actually practising**!
+* **Standard Definition:** (Noun) A wish or inclination not strong enough to lead to action; the lowest degree of desire.
+* **Advanced Definition:** **Scholastic-philosophical and moral-psychological loanword (*velleity*, English 1609 < French *velléité* < Medieval Latin *velleitās* "incomplete wishing" < Latin *velle* "to wish/will" < PIE *welh₁-* "to wish/choose") denoting an ineffectual, counterfactual, or sub-threshold appetitive inclination (*voluntas incompleta* in Thomistic action theory; *uneasiness* insufficient to determine the will in John Locke's *Essay Concerning Human Understanding*, Book II, Ch. 21)—occupying the inert, non-executive baseline of the volitional spectrum prior to *inclination*, *intention*, *resolve*, and full *volition*** (*philosophy of action, moral psychology & Scholastic lexicology*).
+* **Lexomasticon Definition:** A closed leather-bound cello case gathering dust beside a rain-streaked window while a half-written sheet of music rests untouched on a stand—capturing unacted wishing in eight Scholastic letters.
 
 ### usage examples
-
-Historical Usage: Medieval scholastic theologians debated whether divine or human velleity constituted true moral intention when unaccompanied by concrete action.
-Commercial Usage: Behavioural economists design friction-free auto-enrolment savings plans specifically to convert passive customer velleity into real financial action.
-Academic Usage: Philosophers of action distinguish velleity from genuine intention by testing whether an agent commits resources or overcomes obstacles.
-Lexomasticon Usage: Anchoring position 4 on its desire-and-willpower continuum, velleity bridges fleeting idle whim and resolute determination.
+* **Historical Usage:** Seventeenth-century philosophers from John Donne to John Locke adopted *velleity* to distinguish idle wishing from genuine moral agency and *volition*.
+* **Commercial Usage:** Behavioural economists and habit-design coaches target the gap between *velleity* (passive resolution) and committed action through implementation intentions.
+* **Academic Usage:** In Scholastic action theory, *velleity* takes the grammatical form *"I would if I could"* (*vellem si possem*), lacking the executive commitment of *"I will"* (*volo*).
+* **Lexomasticon Usage:** Anchors your desire, willpower, and philosophy-of-action suite at central fulcrum `(7)` between **whim and inclination** and **intention and volition**!
 
 ### pronunciation
-
-Phonetic: veh-LEE-uh-tee
-IPA: /vɛˈliː.ɪ.ti/
-Syllables: vel-le-i-ty (4 syllables)
-Primary Stress: Second syllable (LEE)
+* **Phonetic:** veh-LEE-ih-tee
+* **IPA:** /vɛˈliː.ɪ.ti/ (Australian / British)
+* **Syllables:** vel-le-i-ty (4 syllables)
+* **Primary Stress:** Second syllable (LE)
 
 ### lexical family
-
-Root: Latin velle (to wish, will) < PIE *welh₁-
-Family Group: [[volition]], [[voluntary]], [[benevolent]], [[malevolent]], [[will]]
-Related Entries: [[whim]], [[inclination]], [[yearning]], [[inertia]], [[procrastination]], [[intention]]
-Family Theme: Passive wishing, scholastic philosophy of will, and unacted desire.
+* **Root:** PIE *welh₁-* (to wish, choose) → Latin *volō / velle* (to wish, will) → Medieval Latin *velleitās* → French *velléité* → English *velleity* (1609)
+* **Family Group:** [[volition]], [[inclination]], [[intention]], [[resolve]], [[whim]]
+* **Related Entries:** [[willpower]], [[yearning]], [[apathy]], [[agency]], [[desire]]
+* **Family Theme:** Volitional gradients, unacted wishing versus decisive agency, and PIE *welh₁-* desire (*velleity*).
 
 ### rhyming words
-
-Exact Rhymes: deity, spontaneity, homogeneity, corporeity
-Near Rhymes: reality, vitality, quality
+* **Exact Rhymes:** (in -eity) corporeity, deity, homogeneity, spontaneity
+* **Near Rhymes:** frailty, gaiety, laity
 
 ### synonyms
-
-idle-wish, faint-desire, inclination, whim, hankering, yearning, daydream
+mere wish, faint desire, idle fancy, inclination, hankering, daydream
 
 ### antonyms
-
-determination, resolve, volition, willpower, zeal, commitment, action
+volition, resolve, determination, commitment, agency, execution, willpower
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Passivity, Dreaminess, Hesitation, Inertia, Mild-Curiosity
-Associated Archetypes: The Armchair Dreamer, The Scholastic, The Procrastinator
+* **Associated Traits:** Self-Honesty About Unacted Wishes, Bridging Intention to Action, Philosophical Nuance
+* **Associated Archetypes:** Scholastic Philosopher Distinguishing *Velleitas* From *Voluntas* in a Cloister Library, Behavioural Psychologist Designing Micro-Habits to Turn *Velleity* Into *Volition*, Writer Turning a Long-Held Daydream Into a First Page
 
 ### search matches
-
-velleity definition philosophy, Latin velleitas velle etymology, velleity vs volition, velleity examples
+velleity etymology Medieval Latin velleitas velle John Locke Aquinas volition
 
 ### word-game metadata
-
-Scrabble Score: 14 points (letters only: V-E-L-L-E-I-T-Y)
-Letter Count: 8
-Unique Letters: 6 (e, i, l, t, v, y)
-Letter Breakdown: V(1), E(2), L(2), I(1), T(1), Y(1)
-Anagrams: None
+* **Scrabble Score:** 14 points (V-E-L-L-E-I-T-Y)
+* **Letter Count:** 8
+* **Unique Letters:** 6 (e, i, l, t, v, y — with E x2, L x2)
+* **Letter Breakdown:** V(1), E(2), L(2), I(1), T(1), Y(1)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** veleidad (deseo ligero, inconstante o que no lleva a la acción)
-* **French:** velléité (intention faible et hésitante qui ne passe pas à l'acte)
-* **German:** Velleität (bloßes, tatloses Wünschen ohne ernsthaften Willen)
-* **Italian:** velleità (desiderio vago, debole o irrealizzabile)
-* **Portuguese:** veleidade (desejo fraco, passageiro e sem iniciativa)
-* **Dutch:** velleïteit (zwakke wens die niet tot handelen leidt)
-* **Russian:** веллеитет / слабое желание (нерешительное желание без действия) (velleitet)
-* **Japanese:** 微弱な願望（行動を伴わないかすかな望み） (bijaku na ganbō)
-* **Mandarin Chinese:** 淡漠的愿望 / 空想（不足以付诸行动的微弱念头） (dànmò de yuànwàng)
-* **Korean:** 막연한 소망（행동으로 이어지지 않는 미약한 바람） (magyeonhan somang)
-* **Arabic:** رغبة واهنة / تمنٍّ عابر (ميل ضعيف لا يدفع صاحبه إلى العمل) (raghbah wāhinah)
-* **Hindi:** क्षीण इच्छा / निष्क्रिय अभिलाषा (ऐसी हल्की इच्छा जो कार्य में परिवर्तित न हो) (kṣīṇ icchā)
-* **Swedish:** velleitet (svag önskan som inte leder till handling)
-* **Norwegian:** velleitet (svakt ønske uten vilje til handling)
-* **Danish:** velleitet (svagt ønske der ikke fører til handling)
-* **Polish:** zachcianka / słabe pragnienie (przelotna chęć nieprowadząca do działania)
-* **Turkish:** zayıf istek / heves (eyleme dönüşmeyen hafif arzu)
-* **Greek:** αδύναμη επιθυμία / βούληση χωρίς πράξη (adýnami epithymía)
-* **Hebrew:** רצון רפה / משאלה חולפת (חשק חלש שאינו מוביל לפעולה) (ratson rafeh)
-* **Latin:** velleitas
-* **Esperanto:** veleito (malforta deziro ne kondukanta al ago)
+* **Spanish:** veleidad
+* **French:** velléité
+* **German:** Velleität / bloßer Wunsch / Anwandlung
+* **Italian:** velleità
+* **Portuguese:** veleidade
+* **Dutch:** velleïteit / vage wens
+* **Russian:** слабое желание (slaboye zhelaniye) / поползновение
+* **Japanese:** 弱い願望 (yowai ganbō) / 気まぐれな望み
+* **Mandarin Chinese:** 微弱的愿望 (wēiruò de yuànwàng) / 空想
+* **Korean:** 막연한 소망 (magyeonhan somang) / 미약한 의욕
+* **Arabic:** رغبة عابرة (raghbah ʿābirah) / تمنٍّ ضعيف
+* **Hindi:** क्षीण इच्छा (kṣīṇa icchā) / अधूरी कामना
+* **Swedish:** svag önskan / velleitet
+* **Norwegian:** svak lyst / velleitet
+* **Danish:** svagt ønske / velleitet
+* **Polish:** zachcianka / słaba chęć
+* **Turkish:** zayıf arzu / heves
+* **Greek:** αδύναμη επιθυμία (adínami epithymía)
+* **Hebrew:** משאלה רפה (mish'alah rafah)
+* **Latin:** velleitās
+* **Esperanto:** malforta deziro / veleitato
 </details>
 
 ### lexomasticon continuum
-
 * (1) [[apathy]]
-* (2) [[inertia]]
-* (4) velleity
+* (3) [[whim]]
 * (5) [[inclination]]
-* (6) [[desire]]
-* (8) [[intention]]
-* (7) [[ambition]]
-* (8) [[resolve]]
-* (9) [[volition]]
-* (15) [[zeal]]
+* (7) **velleity**
+* (9) [[intention]]
+* (11) [[resolve]]
+* (13) [[volition]]
+* (15) [[agency]]
 
 ### discovery value
-
-Scholastic Philosopher's Precision Word — Coined by medieval thinkers from Latin *velle* ("to wish") to name every New Year's resolution that never leaves the sofa.
+14-Point Double-E, Double-L Scholastic Philosophy Gem (`Medieval Latin velleitās < velle`, Donne 1609) — Unpacks **velleity** (the unacted wish at the threshold of willpower), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: V-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Primary Seed Operational
+* **Corpus Location:** V-Series
+* **Revision State:** Dense Obsidian Unified Format

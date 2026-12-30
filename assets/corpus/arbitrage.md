@@ -1,61 +1,61 @@
 ## arbitrage
 
-noun (and verb) · /ˈɑː.bɪ.trɑːʒ/ · 9 letters · Financial / Economic-Logical · Continuum Seed
+noun & verb (finance, currency exchange, Venetian banking & Old French *arbitrage*) · /ˈɑː.bɪ.trɑːʒ/ · 9 letters · Financial Economics, International Banking & Old French Philology / Simultaneous Buying and Selling of Currency or Assets in Different Markets to Profit from Price Differences — Equalising Global Valuta Rates · Continuum Seed (3 of 4 for valuta)
 
 ### etymology
-Borrowed in the late 19th century (in stock-exchange and foreign-exchange terminology, attested from 1881) from French *arbitrage* ("judgment, decision, arbitration, price-differential trading", derived from *arbitrer* "to judge, decide, arbitrate", from Latin *arbitrārī* "to examine, judge, decide", from *arbiter* "witness, judge, umpire", formed from *ad-* "to" + *baetere* "to go, come" — literally "one who goes to see/witness"). Evolved from commercial dispute-judging into the foundational financial and economic concept of simultaneously buying and selling the same (or equivalent) asset across different markets to profit risk-free from temporary price discrepancies.
+Borrowed into English in the **late 15th century** (attested **c. 1475** for legal *arbitration*, and **1880s** in London and Paris banking for **international currency and bullion *arbitrage***!) via **Old French *arbitrage*** = **"judgement, decision, discretionary choice"** (derived from **Old French *arbitrer*** = *"to judge, decide"*, from **Latin *arbitrārī*** = *"to observe, judge, witness"*, from **Latin *arbiter*** = *"witness, judge, umpire"*, formed from **ad-** = *"to"* + **baetere / bītere** = *"to go, come"*, exact root sibling of **arbiter**, **arbitrary**, and **arbitrate**!). Naming the **exact market mechanism that keeps *valuta* exchange rates aligned across London, New York, Tokyo, and Sydney**, **arbitrage** brings mathematical equilibrium to international finance!
 
 ### definitions
-* **Elementary Definition:** The practice of buying something in one market where the price is slightly lower and immediately selling it in another market where the price is slightly higher—locking in a risk-free profit while bringing both prices into balance.
-* **Standard Definition:** (Finance & Economics) The simultaneous buying and selling of securities, currency, or commodities in different markets or in derivative forms in order to take advantage of differing prices for the same asset.
-* **Advanced Definition:** A market-equilibrating mechanism enforcing the **Law of One Price** (*no-arbitrage principle* / Fundamental Theorem of Asset Pricing), wherein rational agents exploit transient spatial, temporal, or cross-instrument valuation mispricings until price convergence eliminates risk-free excess return.
-* **Lexomasticon Definition:** The twin brass balance pans levelling swiftly across two distant market halls—turning momentary price imbalance into restored equilibrium.
+* **Elementary Definition:** (Money, Maths & Words) A **9-letter clever-trade word (pronounced *AH-bih-trahzh*, from Old French *arbitrage* and Latin *arbiter* "careful judge or observer", cousin to *arbitrate*) for noticing that the exact same coin, currency, or apple is priced slightly cheaper in Market A than Market B, buying it in A and selling it in B at the same moment—which naturally evens out prices everywhere**!
+* **Standard Definition:** (Noun, Finance) The simultaneous buying and selling of securities, currency, or commodities in different markets or in derivative forms in order to take advantage of differing prices for the same asset; (Verb) buy and sell (assets) by arbitrage.
+* **Advanced Definition:** **No-arbitrage equilibrium and market-microstructure mechanism (*arbitrage*, attested 1880s in financial sense < Old French *arbitrage* "discretionary judgement" < Latin *arbiter* "witness/judge") encompassing spatial *two-point* and *triangular currency arbitrage* (closing cross-rate discrepancies across *valutas* $\frac{S_{A/B} \cdot S_{B/C}}{S_{A/C}} \neq 1$), statistical arbitrage, and the Fundamental Theorem of Asset Pricing (equating absence of arbitrage with existence of a risk-neutral martingale measure)** (*quantitative finance, foreign-exchange microstructure & mathematical economics*).
+* **Lexomasticon Definition:** A nineteenth-century Paris–London submarine telegraph ticker tape resting beside a brass triangular currency slide-rule and a Venetian merchant's double-entry ledger—celebrating price-equalising market symmetry in nine Franco-Latin letters.
 
 ### usage examples
-* **Historical Usage:** Nineteenth-century telegraph and transatlantic cable operators revolutionised foreign-exchange *arbitrage* between London, Paris, and New York by transmitting gold and currency quotes within minutes.
-* **Commercial Usage:** Quantitative trading desks run automated statistical and latency arbitrage engines across global equities, futures, and cryptocurrency venues.
-* **Academic Usage:** Financial economists build option-pricing models (such as Black–Scholes–Merton) directly upon the foundational axiom of *no-arbitrage* equilibrium.
-* **Lexomasticon Usage:** Within the continuum of value and exchange, arbitrage represents rapid price-levelling discernment alongside *purse-master* and *equatorium*.
+* **Historical Usage:** Following the laying of the transatlantic telegraph cable in 1866, London and New York bankers used real-time *arbitrage* to keep sterling–dollar *valuta* rates aligned within fractions of a penny.
+* **Commercial Usage:** Automated foreign-exchange market makers execute *triangular arbitrage* across currency pairs in microseconds, tightening bid–ask spreads for everyday travellers and exporters.
+* **Academic Usage:** Financial economists rely on the *no-arbitrage principle*—often called the "law of one price"—as the foundational axiom of modern derivatives pricing.
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **valuta**, revealing the cross-market balancing engine (**arbitrage**) that keeps international **valuta** rates in harmony at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** AR-bi-trahzh
-* **IPA:** /ˈɑː.bɪ.trɑːʒ/
+* **Phonetic:** AH-bih-trahzh
+* **IPA:** /ˈɑː.bɪ.trɑːʒ/ (Australian / British)
 * **Syllables:** ar-bi-trage (3 syllables)
-* **Primary Stress:** First syllable (AR)
+* **Primary Stress:** First syllable (AH)
 
 ### lexical family
-* **Root:** Latin *ad-* (to) + *baetere* (to go) → *arbiter* (witness, judge) → French *arbitrage*
-* **Family Group:** [[arbitraged]], [[arbitraging]], [[arbitrageur]], [[arbiter]], [[arbitrate]], [[arbitrary]]
-* **Related Entries:** [[equilibrium]], [[law-of-one-price]], [[hedging]], [[spread]], [[speculation]], [[purse-master]]
-* **Family Theme:** Simultaneous buying and selling across markets, Law of One Price, and financial equilibrium.
+* **Root:** Latin *ad-* (to) + *baetere* (to go) → *arbiter* (witness, judge) → *arbitrārī* → Old French *arbitrage* → *arbitrage* (c. 1475 / 1880s)
+* **Family Group:** [[arbiter]], [[arbitrate]], [[arbitrary]], [[valuta]], [[forex]]
+* **Related Entries:** [[agio]], [[convertibility]], [[exchange]], [[equilibrium]], [[finance]]
+* **Family Theme:** Witnessing price discrepancies, triangular currency balance, and the Law of One Price (*arbitrage*).
 
 ### rhyming words
-* **Exact Rhymes:** mirage, garage, barrage, camouflage, collage, entourage, espionage, fuselage, massage, montage, sabotage
-* **Near Rhymes:** barge, charge, large, marge
+* **Exact Rhymes:** (in -age /ɑːʒ/) barrage, camouflage, collage, espionage, garage, massage, mirage, montage, sabotage
+* **Near Rhymes:** barge, charge, large
 
 ### synonyms
-cross-market spread trading, risk-free spread capture, price-differential trading
+cross-market trading, triangular currency balancing, risk-free spread capture, *arbitration* (archaic legal sense)
 
 ### antonyms
-unhedged directional speculation, blind gambling, persistent market inefficiency
+market segmentation, price distortion, directional speculation
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** arbitrage (verb: to engage in simultaneous buying and selling across markets)
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Discerning Vigilance, Equilibrating Precision, Quantitative Acumen, Swift Execution
-* **Associated Archetypes:** The Quantitative Arbitrageur, The Telegraph Bullion Trader, The Market Equilibrium-Maker
+* **Associated Traits:** Sharp-Eyed Pattern Recognition (*Arbiter* = "Close Observer"), Bringing Scattered Markets into Harmonious Balance, Calm Analytical Precision, Mathematical Curiosity
+* **Associated Archetypes:** Nineteenth-Century Telegraph *Arbitrageur* Bridging London & Paris *Valuta* Quotes, Quantitative Mathematician Proving the Fundamental Theorem of Asset Pricing, Economist Explaining the Law of One Price
 
 ### search matches
-arbitrage, simultaneous buying selling securities currency different markets differing prices, Law of One Price, Latin arbiter etymology
+arbitrage etymology Old French arbitrage Latin arbiter currency forex valuta
 
 ### word-game metadata
-* **Scrabble Score:** 21 points
+* **Scrabble Score:** 12 points (A-R-B-I-T-R-A-G-E)
 * **Letter Count:** 9
-* **Unique Letters:** 8 (a, b, e, g, i, r, t)
+* **Unique Letters:** 7 (a, b, e, g, i, r, t)
 * **Letter Breakdown:** A(2), R(2), B(1), I(1), T(1), G(1), E(1)
-* **Anagrams:** None (exact 9-letter)
+* **Anagrams:** None (9-letter B+G Franco-Latin financial noun/verb)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,42 +68,44 @@ arbitrage, simultaneous buying selling securities currency different markets dif
 
 * **Spanish:** arbitraje (financiero)
 * **French:** arbitrage
-* **German:** Arbitrage
+* **German:** Arbitrage / Kursausgleichsgeschäft
 * **Italian:** arbitraggio
-* **Portuguese:** arbitragem
+* **Portuguese:** arbitragem (financeira)
 * **Dutch:** arbitrage
-* **Russian:** арбитраж (финансовый) (arbitrazh)
-* **Japanese:** 裁定取引・アービトラージ (saitei torihiki / ābitorāji)
-* **Mandarin Chinese:** 套利 / 仲裁交易 (tàolì)
-* **Korean:** 차익거래 / 아비트라지 (chaikgeorae / abiteuraji)
-* **Arabic:** المراجحة المالية (al-murājaḥah al-māliyyah)
-* **Hindi:** अंतरपणन / आर्बिट्राज (aṃtarapaṇana / ārbiṭrāja)
+* **Russian:** арбитраж (arbitrazh)
+* **Japanese:** 裁定取引 (saitei torihiki) / アービトラージ
+* **Mandarin Chinese:** 套利 (tàolì) / 仲裁交易
+* **Korean:** 차익거래 (chaikgeorae) / 재정거래
+* **Arabic:** المراجحة (al-murājaḥah) / التحكيم المالي
+* **Hindi:** अंतरपणन (antarpaṇan) / आर्बिट्राज
 * **Swedish:** arbitrage
 * **Norwegian:** arbitrasje
 * **Danish:** arbitrage
 * **Polish:** arbitraż (finansowy)
 * **Turkish:** arbitraj
-* **Greek:** αρμπιτράζ / εξισωτική κερδοσκοπία (armpitráz)
+* **Greek:** αρμπιτράζ (armpitráz) / εξισορροπητική αγοραπωλησία
 * **Hebrew:** ארביטראז' (arbitrazh)
-* **Latin:** arbitrium mercatorium
-* **Esperanto:** arbitraĝo (financa)
+* **Latin:** arbitrātus / aequātiō pretiōrum
+* **Esperanto:** arbitraĝo
 </details>
 
 ### lexomasticon continuum
-(1) [[blind-directional-gamble]]
-(2) [[unhedged-speculation]]
-(4) [[relative-value-pair-trade]]
-(7) **arbitrage**
-(9) [[statistical-mean-reversion]]
-(11) [[atomic-cross-venue-execution]]
-(12) [[law-of-one-price-convergence]]
-(15) [[perfect-walrasian-equilibrium]]
+* (1) [[arbiter]]
+* (2) [[equilibrium]]
+* (4) [[convertibility]]
+* (5) [[forex]]
+* (7) **arbitrage**
+* (8) [[valuta]]
+* (10) [[agio]]
+* (11) [[currency]]
+* (13) [[economics]]
+* (15) [[finance]]
 
 ### discovery value
-High Economic & Etymological Precision — Connects modern quantitative trading back to Latin *arbiter* ("an eyewitness judge"), showing how an arbitrageur acts as a market judge who spots two disagreeing prices and brings them back into truth.
+Root Sibling of *Arbiter* ("Close Witness") Equalising Global *Valuta* Rates — Unpacks **arbitrage** (**12 Scrabble points**, attested **1880s** in finance from Old French *arbitrage*), standing as Continuum Seed **3 of 4** for **valuta** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format

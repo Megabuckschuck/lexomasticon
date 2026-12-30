@@ -1,24 +1,24 @@
 ## valence
 
-*noun* · /ˈveɪ.ləns/ · 7 letters · Chemistry / Atomic Structure · Continuum Seed
+*noun* · /ˈveɪ.ləns/ · 7 letters · Chemistry / Linguistics / Psychology · Continuum Seed
 
 ### etymology
 
-Entered English chemistry terminology in the mid-19th century (coined around 1865–1868 by German chemists Hermann Wichelhaus and August Kekulé as *Valenz*, adapted into English alongside *valency*) from Late Latin valentia ("power, capacity, strength"), derived from Classical Latin valēre ("to be strong, be worth, have power", from Proto-Indo-European *wal-*, "to be strong", cognate with *valid*, *valour*, and *value*). Names an atom's outermost electrons—and the combining "hand-holding" power they give the atom when bonding with neighbours.
+Entered English (mid-19th century, alongside British variant valency) from Late Latin valentia ("strength, capacity, power"), abstract noun from Classical Latin valens, present participle of valere ("to be strong, be well, have worth", from Proto-Indo-European *wal-, "to be strong"). Names the combining capacity of an atom in chemistry, the number of arguments governed by a verb in linguistics, and the intrinsic emotional attractiveness or aversiveness of an experience in psychology.
 
 ### definitions
 
-Elementary Definition: The electrons riding on the very outside ring of an atom—the only ones that touch, trade, or link up with other atoms.
-Standard Definition: (Noun, Chemistry) The combining power of an element, especially as measured by the number of hydrogen atoms it can displace or combine with; relating to electrons in the outermost shell of an atom.
-Advanced Definition: Outermost electronic shell occupancy governing chemical reactivity, covalent bond multiplicity, and ionic oxidation states via the octet-stabilisation principle.
-Lexomasticon Definition: An atom's outstretched hands at the edge of the dancefloor—the outer-ring electrons that decide whether an element shakes hands, steals a partner, or stands aloof like a noble gas.
+Elementary Definition: In chemistry, the combining power of an atom measured by how many chemical bonds it can form with other atoms.
+Standard Definition: (Chemistry / Linguistics / Psychology) The combining capacity of an element or radical; in linguistics, the number of grammatical arguments controlled by a verb; in psychology, the positive or negative emotional charge of a stimulus.
+Advanced Definition: A formal relational capacity—quantifying outer-shell electron bonding potential in quantum chemistry, syntactic argument structure in dependency grammar, and affective polarity in cognitive science.
+Lexomasticon Definition: Invisible hooks of affinity—the elemental capacity of atoms, verbs, and emotions to reach out and bond with the world.
 
 ### usage examples
 
-Historical Usage: Nineteenth-century chemists discovered that carbon always forms four bonds while oxygen forms two, revealing fixed valence rules decades before electrons were discovered.
-Commercial Usage: Semiconductor engineers dope silicon crystals with three-valence boron or five-valence phosphorus atoms to create the p-n junctions inside every microchip.
-Academic Usage: Quantum chemists map valence-shell electron-pair repulsion (VSEPR) geometry to predict the exact three-dimensional shape of molecules.
-Lexomasticon Usage: Anchoring position 5 on its atomic-interaction continuum, valence bridges isolated inner-core structure and full molecular architecture.
+Historical Usage: Nineteenth-century chemists including Edward Frankland and August Kekulé established valence theory to explain why carbon consistently forms four chemical bonds.
+Commercial Usage: Semiconductor engineers engineer dopant atoms with specific valence electron counts to tune silicon conductivity.
+Academic Usage: Cognitive psychologists measure emotional valence alongside arousal to map human affective states in two-dimensional space.
+Lexomasticon Usage: Anchoring position 6 on its bonding-and-affinity continuum, valence bridges inert isolation and complex molecular networks.
 
 ### pronunciation
 
@@ -29,37 +29,37 @@ Primary Stress: First syllable (VAY)
 
 ### lexical family
 
-Root: Latin valēre (to be strong, have capacity) > valentia (strength)
-Family Group: [[valency]], [[valent]], [[covalent]], [[monovalent]], [[divalent]], [[equivalence]]
-Related Entries: [[electron-shell]], [[ionic-bond]], [[octet-rule]], [[noble-gas]], [[electronegativity]], [[orbital]]
-Family Theme: Outermost bonding electrons, combining capacity, and Latin *valēre* ("strength") roots.
+Root: Latin valere (to be strong, have capacity)
+Family Group: [[valency]], [[valent]], [[covalent]], [[ambivalent]], [[equivalent]]
+Related Entries: [[bond]], [[atom]], [[electron]], [[affinity]], [[polarity]], [[syntax]]
+Family Theme: Combining capacity, chemical bonding, and relational affinity.
 
 ### rhyming words
 
-Exact Rhymes: none (exact 2-syllable Latinate noun)
-Near Rhymes: balance, silence, talent, challenge
+Exact Rhymes: none (exact 2-syllable noun; distinct from valance in careful speech)
+Near Rhymes: balance, talents, silence
 
 ### synonyms
 
-valency, combining-power, outer-electrons, bonding-capacity, oxidation-number
+valency, combining-power, bonding-capacity, affinity, polarity, charge
 
 ### antonyms
 
-core-electrons, inner-shell, inertness, non-reactivity
+inertness, neutrality, isolation, non-reactivity, detachment
 
 ### homophones / homonyms
 
-Homophones: valence / valance (a decorative fabric drapery hung across the top of a window or bedframe)
+Homophones: valance (in many accents)
 Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Sociability, Reach, Connection, Agency, Initiative
-Associated Archetypes: The Matchmaker, The Handshaker, The Diplomat
+Associated Traits: Connectivity, Affinity, Magnetism, Versatility, Balance
+Associated Archetypes: The Chemist, The Connector, The Catalyst
 
 ### search matches
 
-valence chemistry definition etymology, valence electrons outer shell explained, valence vs valency, valence homophone valance
+valence chemistry definition, Latin valentia etymology, valence linguistics verb arguments, emotional valence psychology
 
 ### word-game metadata
 
@@ -78,45 +78,45 @@ Anagrams: enclave
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** valencia (capacidad de combinación de un átomo o electrones de su capa más externa)
-* **French:** valence (pouvoir de combinaison d'un atome lié aux électrons de sa couche externe)
-* **German:** Valenz / Wertigkeit (Bindungsfähigkeit eines Atoms durch seine Außenelektronen)
-* **Italian:** valenza (capacità di combinazione di un atomo determinata dagli elettroni esterni)
-* **Portuguese:** valência (capacidade de ligação de um átomo pelos elétrons da camada externa)
-* **Dutch:** valentie / waardigheid (bindingsvermogen van een atoom via de buitenste elektronenschil)
-* **Russian:** валентность (способность атомов образовывать химические связи внешними электронами) (valentnost')
-* **Japanese:** 原子価 / 最外殻電子（原子が他の原子と結びつく力や一番外側の電子） (genshika)
-* **Mandarin Chinese:** 化合价 / 价电子（原子最外层参与化学键合的电子及结合能力） (huàhéjià)
-* **Korean:** 원자가 / 최외각 전자（원자가 다른 원자와 결합하는 능력 및 가장 바깥 껍질의 전자） (wonjaga)
-* **Arabic:** تكافؤ (قدرة الذرة على الارتباط الكيميائي عبر إلكترونات غلافها الخارجي) (takāfuʼ)
-* **Hindi:** संयोजकता (परमाणु के सबसे बाहरी कोश के इलेक्ट्रॉनों द्वारा बंध बनाने की क्षमता) (saṁyōjakatā)
-* **Swedish:** valens (en atoms bindningsförmåga via de yttersta elektronerna)
-* **Norwegian:** valens (et atoms bindingsevne bestemt av de ytterste elektronene)
-* **Danish:** valens (et atoms bindingsevne gennem dets yderste elektroner)
-* **Polish:** wartościowość / walencja (zdolność atomu do tworzenia wiązań przez elektrony walencyjne)
-* **Turkish:** değerlik / valans (bir atomun en dış kabuğundaki elektronlarla bağ kurma kapasitesi)
-* **Greek:** σθένος (η ικανότητα ένωσης ενός ατόμου μέσω των εξωτερικών ηλεκτρονίων) (sthénos)
-* **Hebrew:** ערכיות (כושר ההתקשרות של אטום באמצעות האלקטרונים החיצוניים שלו) (erkiyut)
+* **Spanish:** valencia (capacidad de combinación de un átomo)
+* **French:** valence (capacité de combinaison d'un atome)
+* **German:** Valenz / Wertigkeit (Bindungsfähigkeit eines Atoms)
+* **Italian:** valenza (capacità di combinazione di un atomo)
+* **Portuguese:** valência (capacidade de combinação de um átomo)
+* **Dutch:** valentie (bindingsvermogen van een atoom)
+* **Russian:** валентность (способность атома образовывать химические связи) (valentnost')
+* **Japanese:** 原子価 / 結合価（原子が他の原子と結合する力） (genshika)
+* **Mandarin Chinese:** 化合价 / 价态（原子的化学结合能力） (huàhéjià)
+* **Korean:** 원자가（원자가 다른 원자와 결합하는 능력） (wonjaga)
+* **Arabic:** تكافؤ (قدرة الذرة على الارتباط الكيميائي) (takāfuʼ)
+* **Hindi:** संयोजकता (परमाणु की रासायनिक बंध बनाने की क्षमता) (saṁyōjakatā)
+* **Swedish:** valens (en atoms bindningsförmåga)
+* **Norwegian:** valens (et atoms bindingsevne)
+* **Danish:** valens (et atoms bindingsevne)
+* **Polish:** wartościowość (zdolność atomu do tworzenia wiązań)
+* **Turkish:** değerlik / valans (bir atomun bağ yapma kapasitesi)
+* **Greek:** σθένος (sthénos)
+* **Hebrew:** ערכיות (כושר ההתקשרות של אטום) (erkiyyut)
 * **Latin:** valentia
-* **Esperanto:** valento (la kombina kapablo de atomo per ĝiaj eksteraj elektronoj)
+* **Esperanto:** valento (kombinkapablo de atomo)
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[nucleus]]
-* (2) [[core-electrons]]
-* (4) [[electron-shell]]
-* (5) valence
-* (6) [[octet-rule]]
-* (8) [[ionic-bond]]
-* (7) [[covalent-bond]]
+* (1) [[inertness]]
+* (2) [[atom]]
+* (4) [[electron]]
+* (5) [[affinity]]
+* (6) valence
+* (8) [[covalent]]
+* (7) [[bond]]
 * (8) [[molecule]]
-* (9) [[lattice]]
-* (15) [[macromolecule]]
+* (9) [[polymer]]
+* (15) [[synthesis]]
 
 ### discovery value
 
-Exact Anagram of "Enclave" & Homophone of "Valance" — Rearranges cleanly into *enclave* and shares its sound with window *valance* curtains, naming the outer-ring electrons that drive all chemistry.
+Exact Anagram of "Enclave" & Tri-Disciplinary Bridge — Rearranges into *enclave* and links quantum chemistry, dependency linguistics, and affective psychology under one Latin root (*valentia*).
 
 ### versioning
 

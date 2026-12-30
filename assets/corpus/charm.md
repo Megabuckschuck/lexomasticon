@@ -1,61 +1,61 @@
 ## charm
 
-noun (and verb) · /tʃɑːm/ · 5 letters · Regional / Acoustic-Collective · Continuum Seed
+noun & verb (aesthetics, physics, folklore & Old French *charme*) · /tʃɑːm/ · 5 letters · Aesthetics, Particle Physics & Romance Philology / The Power of Delighting, Attracting, or Fascinating Others — or a Small Lucky Trinket / Quark Flavour · Continuum Seed (2/4 for `nuevo-bonito`)
 
 ### etymology
-While modern standard *charm* ("delight, spell, enchantment") descends via Old French *charme* from Latin *carmen* ("song, verse, incantation"), the specific regional English noun **charm** meaning *"a loud, continuous noise or blended chatter of voices, birds, or children"* (famously immortalised in the collective noun **"a charm of goldfinches"**!) descends directly from Old English *cirm* / *cierm* ("cry, shout, clamour, din, loud blended noise of voices or birds", cognate with Middle Dutch *kerm* "lament, outcry" and Old High German *karm*). Two completely separate ancient roots—Latin *carmen* ("magic song") and Old English *cirm* ("blended clamour/birdsong")—merged into a single five-letter English spelling!
+Borrowed into Middle English (**c. 1300**) from **Old French *charme*** = **"magic spell, incantation, fascination, beauty"** (derived from **Latin *carmen*** = *"song, verse, chant, oracle, incantation"*, from **Proto-Indo-European *kan-*** = *"to sing, chant"*, exact root sibling of **chant**, **canticle**, **accent**, **enchant**, and **hen**!). Beginning as **a rhythmic sung spell that captivated the listener**, **charm** evolved into **effortless personal magnetism and sunlit aesthetic grace**—and in 1974 lent its name to **the fourth quark flavour in quantum physics**!
 
 ### definitions
-* **Elementary Definition:** (Regional & Collective Noun) A loud, continuous, blended noise of many voices chattering or birds singing together (as in **"a charm of goldfinches"**)—separate in origin from the usual word *charm* meaning magic or delight.
-* **Standard Definition:** (British Dialect & Collective Noun) A loud, continuous noise, especially of people chattering or birds calling (e.g., *a charm of goldfinches*).
-* **Advanced Definition:** A surviving Anglo-Saxon acoustic-collective noun (*Old English cirm* = "clamour, blended birdsong"), phonologically merged with Romance *charm* (*Latin carmen*), preserved in traditional English venery/collective nomenclature (*a charm of finches*) and West Country/Midlands dialect (*"what a charm the children are making!"*).
-* **Lexomasticon Definition:** A hedgerow of crimson-faced goldfinches erupting at dawn into a shimmering chorus of silver notes—preserving Old English *cirm* ("blended birdsong") inside five familiar letters.
+* **Elementary Definition:** (People, Stories & Words) A **5-letter warmth-and-magic word (from Latin *carmen* "song or spell", cousin to *chant* and *enchant*) for a warm, friendly quality that makes people like something right away—or a tiny lucky trinket hanging on a bracelet**!
+* **Standard Definition:** (Noun) The power or quality of delighting, attracting, or fascinating others; a small ornament worn on a bracelet or chain; a practice or object believed to have magic power; (Physics) a quark flavour with electric charge +⅔; (Verb) to delight greatly or captivate.
+* **Advanced Definition:** **Aesthetic, folkloric, and particle-physics noun (*charm*, attested c. 1300 < Old French *charme* < Latin *carmen* "incantation/song" < PIE *kan-* "to sing") denoting (1) unforced, disarming interpersonal or architectural grace (*bonito* appeal without ostentation), (2) an apotropaic amulet or verbal incantation, and (3) in the Standard Model of particle physics, the second-generation up-type quark flavour (*c* quark, discovered 1974 via the J/ψ meson)** (*comparative aesthetics, anthropology & high-energy physics*).
+* **Lexomasticon Definition:** A warm terracotta doorway draped in flowering bougainvillea beside a tiny silver compass pendant—uniting sung enchantment and effortless grace in five golden letters.
 
 ### usage examples
-* **Historical Usage:** Fifteenth-century English books of venery and nineteenth-century Somerset and Gloucestershire dialect glossaries recorded *charm* for the lively, overlapping chorus of finches or bustling village chatter.
-* **Commercial Usage:** Birdwatchers, nature writers, and British countryside guides cherish **"a charm of goldfinches"** as one of English's loveliest collective nouns.
-* **Academic Usage:** Historical linguists cite *charm* (*Old English cirm* "clamour" vs. *Latin carmen* "incantation") as a classic example of homonymic merger between native Germanic and borrowed Romance words.
-* **Lexomasticon Usage:** Within the continuum of sound and chorus, charm bridges natural birdsong with lively human conversation (*clish-ma-claver*, *haver*) opposite *zazen* stillness.
+* **Historical Usage:** Medieval English manuscripts preserved dozens of rhyming *charms* spoken to bless newly ploughed fields or soothe toothaches.
+* **Commercial Usage:** Heritage towns and boutique hotels market their cobblestone lanes and timber verandahs as possessing timeless *charm*.
+* **Academic Usage:** Sheldon Glashow and James Bjorken named the *charm* quark in 1964 out of delight at the symmetry its discovery brought to the four-quark weak-interaction model.
+* **Lexomasticon Usage:** Anchors the warm-appeal station of your `nuevo-bonito` suite at position `(3)` between **[[novelty]]** and **[[vitality]]**!
 
 ### pronunciation
-* **Phonetic:** charm
-* **IPA:** /tʃɑːm/
+* **Phonetic:** CHAHM
+* **IPA:** /tʃɑːm/ (Australian / British)
 * **Syllables:** charm (1 syllable)
-* **Primary Stress:** First syllable (CHARM)
+* **Primary Stress:** Monosyllabic (CHAHM)
 
 ### lexical family
-* **Root:** Old English *cirm / cierm* (clamour, blended birdsong) [distinct from Latin *carmen* "incantation"]
-* **Family Group:** [[charms]], [[charmed]], [[charming]], [[chirm]]
-* **Related Entries:** [[clamour]], [[chorus]], [[goldfinches]], [[chatter]], [[murmuration]], [[dialect]]
-* **Family Theme:** Loud continuous blended noise of voices or birds (*a charm of goldfinches*), Old English *cirm*.
+* **Root:** PIE *kan-* (to sing) → Latin *carmen* (song, incantation) → Old French *charme* → *charm* (c. 1300)
+* **Family Group:** [[nuevo-bonito]], [[novelty]], [[vitality]], [[panache]], [[enchantment]]
+* **Related Entries:** [[chant]], [[amulet]], [[talisman]], [[grace]], [[magnetism]]
+* **Family Theme:** Fresh aesthetic renewal, modern warmth, and effortless charm (*charm*).
 
 ### rhyming words
-* **Exact Rhymes:** alarm, arm, disarm, farm, forearm, harm
-* **Near Rhymes:** calm, palm, psalm, balm
+* **Exact Rhymes:** (in -arm) alarm, arm, disarm, farm, forearm, harm
+* **Near Rhymes:** balm, calm, palm, psalm
 
 ### synonyms
-chirm, blended chatter, chorus, clamour, babble, hubbub, twittering, din
+allure, appeal, grace, magnetism, fascination, charisma, enchantment, loveliness
 
 ### antonyms
-hush, dead silence, stillness, muteness, zazen quiet
+repulsion, abrasiveness, dullness, coarseness, off-puttingness
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** charm (standard noun/verb: delight, attractiveness, magic spell, or small trinket, from Latin *carmen*)
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Lively Chorus, Hedgerow Vivacity, Blended Voices, Communal Hubbub
-* **Associated Archetypes:** The Dawn Goldfinch Flock, The Village Green Chorus, The Country Naturalist
+* **Associated Traits:** Disarming Warmth, Effortless Sociability, Aesthetic Sensitivity, Light-Hearted Grace
+* **Associated Archetypes:** Storyteller Holding a Room Spellbound Without Raising Their Voice, Architect Restoring a Sunlit Sandstone Cottage, Particle Physicist Naming a Quark After Aesthetic Symmetry
 
 ### search matches
-charm, loud continuous noise people chattering birds calling regional Old English cirm etymology
+charm etymology Old French charme Latin carmen song quark physics
 
 ### word-game metadata
-* **Scrabble Score:** 12 points
+* **Scrabble Score:** 12 points (C-H-A-R-M)
 * **Letter Count:** 5
 * **Unique Letters:** 5 (a, c, h, m, r)
 * **Letter Breakdown:** C(1), H(1), A(1), R(1), M(1)
-* **Anagrams:** march (exact 5-letter anagram!)
+* **Anagrams:** march (5-letter C-H-A-R-M / M-A-R-C-H pair)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,45 @@ charm, loud continuous noise people chattering birds calling regional Old Englis
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** algarabía / murmullo continuo / bandada cantora (dialectal *charm*)
-* **French:** brouhaha / gazouillis continu / volée de chardonnerets
-* **German:** Stimmengewirr / Vogelgezwitscher / Schwarm (dialektal *charm*)
-* **Italian:** cinguettio continuo / brusio / stormo di cardellini
-* **Portuguese:** algazarra / chilreio contínuo / bando de pintassilgos
-* **Dutch:** gekwetter / geroezemoes / zwerm putters
-* **Russian:** щебет / гомон / стайка щеглов (диал.) (shchebet / gomon)
-* **Japanese:** さえずりの合唱・ざわめき（英国方言・集合名詞：a charm of goldfinches） (saezuri no gasshō)
-* **Mandarin Chinese:** 喧闹声 / 鸟鸣合唱（英国方言・集合名词） (xuānnào shēng)
-* **Korean:** 재잘거리는 소리 / 새들의 합창（영국 방언·집합명사） (jaejaelgeorineun sori)
-* **Arabic:** زقزقة متواصلة / لغط الأصوات (لهجة بريطانية) (zaqzaqah mutawāṣilah)
-* **Hindi:** चहचहाहट / कोलाहलपूर्ण गुंजन (ब्रिटिश बोली) (cahacahāhaṭa)
-* **Swedish:** kvitter / sorl / flock av steglitsor
-* **Norwegian:** kvitter / surr / flokk med stillits
-* **Danish:** kvidren / summen / flok af stillitser
-* **Polish:** świergot / gwar / stadko szczygłów
-* **Turkish:** cıvıltı korosu / uğultu (lehçe)
-* **Greek:** κελάηδισμα / βουητό φωνών (keláidisma)
-* **Hebrew:** המולת קולות / ציוץ ציפורים מתמשך (hamulat kolot)
-* **Latin:** strepitus / garritus avium
-* **Esperanto:** pepado / voĉbruo / aro da kardeloj
+* **Spanish:** encanto / gracia / amuleto
+* **French:** charme / attrait / breloque
+* **German:** Charme / Reiz / Glücksbringer
+* **Italian:** fascino / grazia / ciondolo
+* **Portuguese:** charme / encanto / berloque
+* **Dutch:** charme / bekoring / bedeltje
+* **Russian:** обаяние (obayaniye) / шарм / талисман
+* **Japanese:** 魅力 (miryoku) / チャーム / お守り
+* **Mandarin Chinese:** 魅力 (mèilì) / 护身符 (hùshēnfú)
+* **Korean:** 매력 (maeryeok) / 참 (cham)
+* **Arabic:** سِحْر (siḥr) / جاذبية (jādhibiyyah)
+* **Hindi:** आकर्षण (ākarṣaṇa) / मोहकता
+* **Swedish:** charm / behag / berlock
+* **Norwegian:** sjarm / ynde / anheng
+* **Danish:** charme / ynde / vedhæng
+* **Polish:** urok / wdzięk / zawieszka
+* **Turkish:** cazibe / çekicilik / tılsım
+* **Greek:** γοητεία (goiteía) / φυλαχτό
+* **Hebrew:** קסם (kesem) / חן (chen)
+* **Latin:** lepor / venustās / carmen
+* **Esperanto:** ĉarmo / allogo / amuleto
 </details>
 
 ### lexomasticon continuum
-(1) [[silent-snow-blanketed-forest-hush]]
-(2) [[single-distant-robin-chirp]]
-(4) [[soft-library-page-turning-rustle]]
-(5) [[gentle-fireside-conversational-murmur]]
-(7) **charm**
-(8) [[dawn-hedgerow-charm-of-goldfinches]]
-(10) [[bustling-sunday-village-market-hubbub]]
-(11) [[soaring-starling-twilight-murmuration]]
-(13) [[corybantic-festival-drum-and-song-tumult]]
-(15) [[thunderous-oceanic-surf-symphony]]
+* (1) [[novelty]]
+* (3) **charm**
+* (5) [[vitality]]
+* (7) **[[nuevo-bonito]]**
+* (9) [[panache]]
+* (11) [[finesse]]
+* (13) [[splendour]]
+* (14) [[radiance]]
+* (15) [[sublime]]
 
 ### discovery value
-High Historical & Linguistic Precision — Forms a five-letter isogram (`c-h-a-r-m`, 12 points) with an exact anagram (*march*) while revealing that *"a charm of goldfinches"* comes from Old English *cirm* ("blended birdsong"), completely separate from magic *charms*!
+Five-Letter Isogram & Anagram of *March* (`Continuum Seed 2/4 for nuevo-bonito`) — Unpacks **charm** (all 5 letters unique, attested **c. 1300** from Latin *carmen* "song/spell"), locking **position `(3)`** on your fresh-aesthetic continuum!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational (2/4 for `nuevo-bonito`)
 * **Corpus Location:** C-Series
 * **Revision State:** Dense Obsidian Unified Format

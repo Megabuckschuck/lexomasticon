@@ -1,73 +1,61 @@
 ## elegance
 
-*noun* · /ˈɛl.ɪ.ɡəns/ · 8 letters · Aesthetics / Mathematics & Design · Continuum Seed
+*noun* · (aesthetics, mathematics & Latin *ēligere*) · /ˈel.ɪ.ɡəns/ · 8 letters · Aesthetics, Mathematics & Latin Philology / The Quality of Being Graceful and Stylish in Appearance or Manner — or Pleasingly Ingenious and Simple · Primary Seed
 
 ### etymology
-
-From Middle French élégance, from Latin ēlegantia ("taste, refinement, grace, propriety"), from ēlegāns ("tasteful, fastidious, graceful, selective", originally a present participle variant of ēligere, "to pick out, select carefully", combining ex-, "out" + legere, "to choose, gather, read", from Proto-Indo-European *leg-, "to collect, gather"). Literally means "the art of choosing well and leaving out everything unnecessary"—uniting couture, architecture, and mathematical proofs.
+Borrowed into late Middle English (**c. 1475**, via Middle French *élégance*) directly from **Classical Latin *ēlegantia*** = **"taste, propriety, refinement, grace, choiceness"** (derived from **Classical Latin *ēlegāns***, genitive *ēlegantis* = *"tasteful, fastidious, choice, graceful"*, originally a variant present participle of **Latin *ēligere*** = *"to pick out, select carefully, choose"*, compounded from **Latin *ex-*** = *"out"* + **Latin *legere*** = *"to gather, choose, pick, read"*, rooted in **Proto-Indo-European *leǵ-*** = *"to collect, gather"*, exact root sibling of **elect**, **select**, **collect**, **lecture**, **legend**, and **intellect**!). Literally meaning **"the art of choosing only what is essential and leaving out everything superfluous"**, **elegance** anchors your aesthetic-grace suite (`elegance, poise, finesse, agility, charm`) at central fulcrum `(7)`!
 
 ### definitions
-
-Elementary Definition: Graceful, simple beauty and refined good taste—when something looks or works effortlessly well without anything extra or cluttered.
-Standard Definition: (Aesthetics & Design) The quality of being graceful and stylish in appearance or manner; pleasingly ingenious and simple (especially of a scientific theory or mathematical proof).
-Advanced Definition: A cross-disciplinary principle of parsimony and proportion (Latin ēligere, "to select out")—manifesting in high fashion as restrained silhouette, in engineering as minimal-part efficiency, and in mathematics as a short, illuminating proof.
-Lexomasticon Definition: Power achieved through subtraction—the quiet grace of choosing only what belongs, whether in a tailored lapel, a suspension bridge, or a three-line mathematical proof.
+* **Elementary Definition:** (Beauty, Science & Words) An **8-letter careful-choosing word (from Latin *elegans* "well-chosen", cousin to *elect* and *select*) for effortless grace and good taste—or a clever, simple solution in maths or engineering that works with zero wasted steps**!
+* **Standard Definition:** (Noun) The quality of being graceful and stylish in appearance or manner; the quality of being pleasingly ingenious and simple.
+* **Advanced Definition:** **Aesthetic-and-epistemic parsimony noun (*elegance*, attested c. 1475 < Latin *ēlegantia* "choiceness/refinement" < *ēligere* "to pick out" < *ex-* "out" + *legere* "to gather" < PIE *leǵ-* "to collect") denoting effortless economy of form in movement, design, mathematical proof, or algorithmic architecture where maximum explanatory or expressive power is achieved with minimal superfluous structure** (*aesthetics, philosophy of mathematics & industrial design*).
+* **Lexomasticon Definition:** A single unbroken ink-brush circle on handmade cotton rag paper beside a silver fountain pen—capturing effortless grace and economy of line in eight Latin letters.
 
 ### usage examples
-
-Historical Usage: When mathematician Paul Erdős praised a proof as coming straight from "The Book," he celebrated mathematical elegance—maximum insight achieved with minimum machinery.
-Commercial Usage: Industrial designers from Dieter Rams to Apple's hardware studios treat elegance as the elimination of visual noise until only essential form remains.
-Academic Usage: Theoretical physicists invoke elegance alongside empirical testability when evaluating symmetrical field equations.
-Lexomasticon Usage: Anchoring position 7 on its sartorial-and-design continuum, elegance crowns schmick, tailoring, panache, and finesse.
+* **Historical Usage:** In classical Roman rhetoric, Cicero praised *ēlegantia* as the twin virtue of clarity and pure diction—selecting the exact word rather than piling on ornament.
+* **Commercial Usage:** Industrial designers and software architects prize *elegance* when a single clean interface eliminates dozens of cluttered buttons and configuration menus.
+* **Academic Usage:** Mathematicians describe Euclid's proof of the infinitude of primes as a model of *elegance* because five brief steps establish an eternal truth.
+* **Lexomasticon Usage:** Anchors your grace, refinement, and social-harmony suite at central fulcrum `(7)` alongside **poise**, **finesse**, **agility**, and **charm**!
 
 ### pronunciation
-
-Phonetic: EL-ih-guhns
-IPA: /ˈɛl.ɪ.ɡəns/
-Syllables: el-e-gance (3 syllables)
-Primary Stress: First syllable (EL)
+* **Phonetic:** EL-ih-guns
+* **IPA:** /ˈel.ɪ.ɡəns/ (Australian / British)
+* **Syllables:** el-e-gance (3 syllables)
+* **Primary Stress:** First syllable (EL)
 
 ### lexical family
-
-Root: PIE *leg- (to gather, choose) → Latin ēligere (to pick out) → ēlegantia
-Family Group: [[elegant]], [[elegantly]], [[inelegant]], [[elect]], [[select]]
-Related Entries: [[schmick]], [[tailoring]], [[panache]], [[finesse]], [[decorum]], [[simplicity]]
-Family Theme: Graceful restraint, selective discernment, and parsimonious beauty.
+* **Root:** PIE *leǵ-* (to gather/choose) → Latin *ex-* (out) + *legere* (to pick) → Latin *ēlegāns* → *elegance* (c. 1475)
+* **Family Group:** [[poise]], [[finesse]], [[agility]], [[charm]], [[refinement]]
+* **Related Entries:** [[decorum]], [[inelegance]], [[clumsiness]], [[elect]], [[parsimony]]
+* **Family Theme:** Effortless Grace, Selective Simplicity & Aesthetic Harmony (*elegance*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 3-syllable abstract noun)
-Near Rhymes: eloquence, intelligence, negligence, diligence (slant)
+* **Exact Rhymes:** (in -egance) inelegance
+* **Near Rhymes:** arrogance, extravagance, intelligence, negligence
 
 ### synonyms
-
-grace, refinement, poise, sophistication, simplicity, polish, taste
+grace, refinement, poise, sophistication, finesse, simplicity, tastefulness, polish
 
 ### antonyms
-
-clumsiness, ostentation, garishness, clutter, inelegance, crudeness
+inelegance, clumsiness, awkwardness, coarseness, vulgarity, stiffness, crudeness
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Grace, Discernment, Restraint, Clarity, Refinement
-Associated Archetypes: The Aesthete, The Geometer, The Minimalist-Designer
+* **Associated Traits:** Effortless Economy, Refined Taste, Graceful Restraint, Ingenious Simplicity
+* **Associated Archetypes:** Mathematician Writing a Five-Line Proof on a Slate Blackboard, Calligrapher Drawing a Single Unbroken Circle with One Brushstroke, Tailor Cutting a Suit with Zero Wasted Seam
 
 ### search matches
-
-elegance etymology Latin eligere pick out, mathematical elegance Paul Erdos, Dieter Rams simplicity elegance design, elegance vs ostentation
+elegance etymology Latin elegantia eligere select mathematics proof simplicity
 
 ### word-game metadata
-
-Scrabble Score: 11 points (letters only: E-L-E-G-A-N-C-E)
-Letter Count: 8
-Unique Letters: 6 (a, c, e, g, l, n)
-Letter Breakdown: E(3), L(1), G(1), A(1), N(1), C(1)
-Anagrams: None
+* **Scrabble Score:** 11 points (E-L-E-G-A-N-C-E)
+* **Letter Count:** 8
+* **Unique Letters:** 6 (a, c, e, g, l, n)
+* **Letter Breakdown:** E(3), L(1), G(1), A(1), N(1), C(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,46 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** elegancia (gracia, sencillez refinada y buen gusto en la forma o el movimiento)
-* **French:** élégance (grâce sobre, raffinement et justesse sans surcharge)
-* **German:** Eleganz (geschmackvolle Anmut, schlichte Klarheit und stilvolle Vollendung)
-* **Italian:** eleganza (grazia sobria, raffinatezza e armonia delle proporzioni)
-* **Portuguese:** elegância (graça refinada, sobriedade e bom gosto)
-* **Dutch:** elegantie (sierlijke eenvoud, verfijning en stijlvolle beheersing)
-* **Russian:** элегантность / изящество (утончённая простота, грация и безупречный вкус) (elegantnost')
-* **Japanese:** 優雅さ／エレガンス（無駄を削ぎ落とした洗練と気品ある美しさ） (yūgasa / eregansu)
-* **Mandarin Chinese:** 优雅 / 简洁之美（去繁就简、从容大方且极具品位的美学境界） (yōuyǎ)
-* **Korean:** 우아함 / 품격（군더더기 없이 절제되고 세련된 아름다움） (uaham)
-* **Arabic:** أناقة / رقيّ (جمال هادئ يقوم على حسن الاختيار والبساطة المتقنة) (anāqa)
-* **Hindi:** लालित्य / सुरुचि (अनावश्यक दिखावे से मुक्त, सहज और परिष्कृत सौंदर्य) (lālitya)
-* **Swedish:** elegans (stilfull enkelhet, behag och förfinad smak)
-* **Norwegian:** eleganse (stilfull enkelhet, ynde og raffinert smak)
-* **Danish:** elegance (stilfuld enkelhed, ynde og raffineret smag)
-* **Polish:** elegancja (pełna umiaru gracja, szyk i szlachetna prostota)
-* **Turkish:** zarafet (gereksiz fazlalıklardan arınmış, sade ve incelikli güzellik)
-* **Greek:** κομψότητα (kompsótita)
-* **Hebrew:** אלגנטיות / חן מאופק (יופי מעודן המבוסס על בחירה מדויקת ופשטות נקייה) (elegantyut)
-* **Latin:** ēlegantia / venustās / grātia
-* **Esperanto:** eleganteco (gracia simpleco, rafiniteco kaj bona gusto)
+* **Spanish:** elegancia
+* **French:** élégance
+* **German:** Eleganz / Anmut
+* **Italian:** eleganza
+* **Portuguese:** elegância
+* **Dutch:** elegantie / sierlijkheid
+* **Russian:** элегантность (elegantnost') / изящество
+* **Japanese:** 優雅さ (yūgasa) / 洗練 / 簡潔美
+* **Mandarin Chinese:** 优雅 (yōuyǎ) / 精致 / 简洁之美
+* **Korean:** 우아함 (uaham) / 세련미
+* **Arabic:** أناقة (anāqah) / رشاقة
+* **Hindi:** लालित्य (lālitya) / सुरुचि / शालीनता
+* **Swedish:** elegans / behag
+* **Norwegian:** eleganse / ynde
+* **Danish:** elegance / ynde
+* **Polish:** elegancja / wytworność
+* **Turkish:** zarafet / şıklık / incelik
+* **Greek:** κομψότητα (kompsótita) / χάρη
+* **Hebrew:** אלגנטיות (elegantiyut) / חן
+* **Latin:** ēlegantia / venustās
+* **Esperanto:** eleganteco
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[schmick]]
-* (2) [[tailoring]]
-* (4) [[finesse]]
-* (5) [[panache]]
-* (6) elegance
-* (8) [[decorum]]
-* (7) [[simplicity]]
-* (8) [[grace]]
-* (9) [[discernment]]
-* (15) [[style]]
+* (1) [[inelegance]]
+* (2) [[clumsiness]]
+* (4) [[agility]]
+* (5) [[poise]]
+* (7) **elegance**
+* (8) [[finesse]]
+* (10) [[charm]]
+* (11) [[refinement]]
+* (13) [[decorum]]
+* (15) [[sublimity]]
 
 ### discovery value
-
-Literally "Choosing Out" (*ēligere*) — Reveals why couture, clean engineering, and short mathematical proofs all share the same word: beauty by subtraction.
+Shares Its Latin "Careful-Choosing" Root (*Ēligere*) With *Elect* and *Select* — Unpacks **elegance** (attested **c. 1475**), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: E-Series (Continuum Expansion: Schmick & Attired)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Primary Seed Operational
+* **Corpus Location:** E-Series
+* **Revision State:** Dense Obsidian Unified Format

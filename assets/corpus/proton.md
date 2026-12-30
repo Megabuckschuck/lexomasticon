@@ -1,73 +1,61 @@
 ## proton
 
-*noun* · /ˈprəʊ.tɒn/ · 6 letters · Particle Physics / Chemistry · Continuum Seed
+*noun* · (positively charged atomic particle, Ernest Rutherford 1920 & Greek *prôton* "first") · /ˈprəʊ.tɒn/ · 6 letters · Nuclear Physics, Chemistry & Classical Greek / Stable Subatomic Particle Occurring in All Atomic Nuclei With a Positive Electric Charge — Named "First" (*Prôton*) by Ernest Rutherford · Continuum Seed (3 of 4 for protodaw)
 
 ### etymology
-
-Coined in 1920 by Ernest Rutherford at a British Association meeting in Cardiff from Ancient Greek πρῶτον (*prôton*, neuter singular of *prôtos*, "first", from Proto-Indo-European *per-*, "forward, first") + subatomic particle suffix -on (patterned on *electron*), simultaneously honouring English chemist William Prout, who had hypothesised in 1815 that all elements were built from hydrogen atoms. Every proton carries a `+1` positive charge—and the exact number of protons in the nucleus is the element's unchangeable identity card.
+Coined in **1920** by New Zealand–British physicist **Ernest Rutherford** (at the British Association meeting in Cardiff, honouring both William Prout's 1815 *protyle* hypothesis and the hydrogen nucleus as the fundamental building block of all elements!) directly from **Ancient Greek *prôton*** (πρῶτον) = **"first, primary thing"**—neuter singular of **Ancient Greek *prôtos*** (πρῶτος) = *"first, foremost"* (rooted in **Proto-Indo-European *per-** = *"forward, first"*, exact root sibling of **protodaw**, **prototype**, **protocol**, **first**, and **prime**!). Linking **the positively charged heart of every atom in the universe** with the exact Greek word *prôtos* ("first") inside **protodaw**, **proton** illuminates **protodaw**!
 
 ### definitions
-
-Elementary Definition: A tiny, positively charged particle (`+1`) inside the centre of an atom—count the protons and you know which element you are looking at.
-Standard Definition: (Noun, Physics) A stable subatomic particle occurring in all atomic nuclei, with a positive electric charge equal in magnitude to that of an electron, but of opposite sign.
-Advanced Definition: Positively charged baryon composed of two up quarks and one down quark (*uud*), defining atomic number (*Z*) and anchoring electrostatic attraction over orbiting electrons.
-Lexomasticon Definition: The atom's permanent passport stamp—add just one positive proton to the core and Lead transforms into Gold or Fluorine becomes Neon.
+* **Elementary Definition:** (Atoms, Space & Words) A **6-letter tiny-atom-heart word (named in 1920 by scientist Ernest Rutherford from Greek *proton* "first", exact cousin to *protodaw*, *prototype*, and *first*!)** for the positively charged particle sitting right inside the middle (*nucleus*) of every single atom—including the hydrogen atoms in water and stars**!**
+* **Standard Definition:** (Noun, Physics & Chemistry) A stable subatomic particle occurring in all atomic nuclei, with a positive electric charge equal in magnitude to that of an electron.
+* **Advanced Definition:** **Hadronic-baryonic subatomic particle noun (*proton*, coined 1920 by Ernest Rutherford < Ancient Greek *prôton* "first thing", neuter of *prôtos* < PIE *per-*, cognate with *protodaw* and *prototype*)** denoting the spin-$\frac{1}{2}$ composite baryon ($uud$ valence quarks bound by gluons, rest mass $m_p \approx 1.6726 \times 10^{-27}\text{ kg} \approx 938.27\text{ MeV}/c^2$, charge $+1e$) whose nuclear count ($Z$, atomic number) uniquely defines every chemical element (*nuclear & particle physics, periodic-table chemistry & Greek scientific nomenclature*).
+* **Lexomasticon Definition:** A nineteenth-century-style Cavendish Laboratory cloud-chamber photograph of alpha-particle *proton* tracks beside Ernest Rutherford's 1920 Cardiff paper and a periodic table—celebrating fundamental atomic structure in six Greek letters.
 
 ### usage examples
-
-Historical Usage: Ernest Rutherford named the hydrogen nucleus the proton in 1920 after proving that knocking a single positive particle out of nitrogen nuclei turned nitrogen into oxygen.
-Commercial Usage: Proton-beam cancer therapy centres accelerate precision streams of protons to destroy deep tumours while sparing healthy surrounding tissue.
-Academic Usage: Particle physicists at CERN's Large Hadron Collider smash counter-rotating beams of protons together at 99.9999991% the speed of light.
-Lexomasticon Usage: Anchoring position 3 on its subatomic-particles continuum, proton defines every element's atomic number from `#1` Hydrogen to `#118` Oganesson.
+* **Historical Usage:** In 1920, physicist Ernest Rutherford named the positively charged hydrogen nucleus the *proton*—from Greek *prôton* ("first"), the exact same Greek root that opens Tudor *protodaw* and *prototype*!
+* **Commercial Usage:** Medical physicists use precision *proton* beam therapy to treat tumours with pinpoint accuracy while sparing surrounding healthy tissue.
+* **Academic Usage:** Chemists point out that the number of *protons* ($Z$) in an atom's nucleus determines its identity—one *proton* makes hydrogen, six make carbon, and seventy-nine make gold!
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **protodaw**, pairing Tudor comic **protodaw** with its subatomic *prôtos* ("first") root sibling (**proton**) at central fulcrum `(7)`!
 
 ### pronunciation
-
-Phonetic: PROH-ton
-IPA: /ˈprəʊ.tɒn/
-Syllables: pro-ton (2 syllables)
-Primary Stress: First syllable (PROH)
+* **Phonetic:** PROH-ton
+* **IPA:** /ˈprəʊ.tɒn/ (Australian / British; US /ˈproʊ.tɑːn/)
+* **Syllables:** pro-ton (2 syllables)
+* **Primary Stress:** First syllable (PROH)
 
 ### lexical family
-
-Root: Greek prôtos (first) + particle suffix -on
-Family Group: [[protonic]], [[protonate]], [[deprotonate]], [[protium]]
-Related Entries: [[neutron]], [[electron]], [[nucleus]], [[atomic-number]], [[quark]], [[hydrogen]]
-Family Theme: Positive nuclear identity, Greek *prôtos* ("first"), and atomic number *Z*.
+* **Root:** PIE *per-* (forward, first) → Greek *prôtos* (first; cognates: *protodaw*, *prototype*, *protocol*, *first*) → neuter *prôton* → *proton* (Ernest Rutherford, 1920)
+* **Family Group:** [[protonic]], [[neutron]], [[electron]], [[prototype]], [[protodaw]]
+* **Related Entries:** [[nucleus]], [[hydrogen]], [[atom]], [[physics]], [[Greek]]
+* **Family Theme:** First building block of matter (*prôton*), Ernest Rutherford (1920), and Greek *prôtos* (*proton*).
 
 ### rhyming words
-
-Exact Rhymes: photon, crouton, futon
-Near Rhymes: neutron, electron, baton, python
+* **Exact Rhymes:** (in -oton) photon
+* **Near Rhymes:** baton, cotton, electron, forgotten, neutron, rotten
 
 ### synonyms
-
-hydrogen-ion, nucleon, positive-baryon, hydron
+hydrogen ion ($\text{H}^+$), hydron, nucleon (broader)
 
 ### antonyms
-
-antiproton, electron, negative-charge
+electron (negatively charged orbital lepton contrast), antiproton (antimatter counterpart)
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Identity, Positivity, Leadership, Constancy, Anchor
-Associated Archetypes: The First-Born, The Passport-Holder, The Anchor
+* **Associated Traits:** Carrying Steady, Positive Energy at Your Core That Holds Everything Around You Together (Like a *Proton* in an Atom); Scientific Wonder
+* **Associated Archetypes:** Physicist Ernest Rutherford Discovering & Naming the *Proton* at Cavendish Laboratory, Medical Physicist Calibrating a *Proton* Therapy Beam
 
 ### search matches
-
-proton etymology Ernest Rutherford 1920 Greek protos first, proton vs neutron vs electron, proton atomic number identity, proton beam therapy
+proton Ernest Rutherford 1920 William Prout hydrogen nucleus etymology Greek proton protos protodaw
 
 ### word-game metadata
-
-Scrabble Score: 8 points (letters only: P-R-O-T-O-N)
-Letter Count: 6
-Unique Letters: 5 (n, o, p, r, t)
-Letter Breakdown: P(1), R(1), O(2), T(1), N(1)
-Anagrams: None
+* **Scrabble Score:** 8 points (P-R-O-T-O-N)
+* **Letter Count:** 6
+* **Unique Letters:** 5 (n, o, p, r, t)
+* **Letter Breakdown:** O(2), P(1), R(1), T(1), N(1)
+* **Anagrams:** None (8-point 6-letter double-O + P Greek physics noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,46 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** protón (partícula subatómica con carga eléctrica positiva situada en el núcleo del átomo)
-* **French:** proton (particule subatomique de charge positive présente dans le noyau atomique)
-* **German:** Proton (positiv geladenes Elementarteilchen im Atomkern)
-* **Italian:** protone (particella subatomica con carica elettrica positiva nel nucleo dell'atomo)
-* **Portuguese:** próton (partícula subatômica de carga positiva localizada no núcleo atômico)
-* **Dutch:** proton (positief geladen subatomair deeltje in de atoomkern)
-* **Russian:** протон (положительно заряженная субатомная частица в ядре атома) (proton)
-* **Japanese:** 陽子（原子核を構成する正の電荷を持った粒子） (yōshi)
-* **Mandarin Chinese:** 质子（原子核中带正电荷的亚原子粒子） (zhìzǐ)
-* **Korean:** 양성자（원자핵을 구성하는 양전하를 띤 아원자 입자） (yangseongja)
-* **Arabic:** بروتون (جسيم دون ذري يحمل شحنة كهربائية موجبة داخل نواة الذرة) (brūtūn)
-* **Hindi:** प्रोटॉन (परमाणु के नाभिक में स्थित धनावेशित उप-परमाण्विक कण) (prōṭŏna)
-* **Swedish:** proton (positivt laddad subatomär partikel i atomkärnan)
-* **Norwegian:** proton (positivt ladd subatomær partikkel i atomkjernen)
-* **Danish:** proton (positivt ladet subatomar partikel i atomkernen)
-* **Polish:** proton (dodatnio naładowana cząstka subatomowa w jądrze atomowym)
-* **Turkish:** proton (atom çekirdeğinde bulunan artı yüklü atom altı parçacık)
-* **Greek:** πρωτόνιο (θετικά φορτισμένο υποατομικό σωματίδιο στον πυρήνα) (protónio)
-* **Hebrew:** פרוטון (חלקיק תת-אטומי בעל מטען חשמלי חיובי בגרעין האטום) (proton)
-* **Latin:** prōton
-* **Esperanto:** protono (pozitive ŝargita subatoma partiklo en la atomkerno)
+* **Spanish:** protón
+* **French:** proton
+* **German:** Proton
+* **Italian:** protone
+* **Portuguese:** protão / próton
+* **Dutch:** proton
+* **Russian:** протон (proton)
+* **Japanese:** 陽子 (yōshi — プロトン puroton)
+* **Mandarin Chinese:** 质子 (zhìzǐ)
+* **Korean:** 양성자 (yangseongja — 프로톤)
+* **Arabic:** بروتون (brūtūn)
+* **Hindi:** प्रोटॉन (Proṭŏn — धनाणु)
+* **Swedish:** proton
+* **Norwegian:** proton
+* **Danish:** proton
+* **Polish:** proton
+* **Turkish:** proton
+* **Greek:** πρωτόνιο (protónio)
+* **Hebrew:** פרוטון (proton)
+* **Latin:** *prōton*
+* **Esperanto:** protono
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[quark]]
-* (2) [[electron]]
-* (4) proton
-* (5) [[neutron]]
-* (6) [[nucleus]]
-* (8) [[atom]]
-* (7) [[isotope]]
-* (8) [[ion]]
-* (9) [[molecule]]
-* (15) [[element]]
+* (1) [[atom]]
+* (2) [[nucleus]]
+* (4) [[physics]]
+* (5) [[prototype]]
+* (7) **proton**
+* (8) [[protodaw]]
+* (10) [[jackdaw]]
+* (11) [[simpleton]]
+* (13) [[chemistry]]
+* (15) [[Greek]]
 
 ### discovery value
-
-Greek for "The First One" — Named by Ernest Rutherford in 1920 from *prôtos* ("first"); change the proton count by even one and you literally change the element itself.
+Ernest Rutherford's 1920 Subatomic Particle Noun (< Greek *Prôton* "First", Exact Root Sibling of *Protodaw* & *Prototype*) — Unpacks **proton** (**8 Scrabble points** with **P**, coined **1920**), standing as Continuum Seed **3 of 4** for **protodaw** at central fulcrum `(7)`!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: P-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** P-Series
+* **Revision State:** Dense Obsidian Unified Format

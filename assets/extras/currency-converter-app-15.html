@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App 15 · Lexomasticon 39-Destination FX Trawl &amp; Ready-Reckoner</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --panel: #131a26;
+    --card: #192232;
+    --card-lit: #1c2a3e;
+    --border: #263347;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --teal: #2dd4bf;
+    --teal-dim: rgba(45, 212, 191, 0.14);
+    --amber: #fbbf24;
+    --amber-dim: rgba(251, 191, 36, 0.16);
+    --rose: #fb7185;
+    --rose-dim: rgba(251, 113, 133, 0.14);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.4; padding: 14px 12px 56px;
+  }
+  .wrap { max-width: 1200px; margin: 0 auto; }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 8px; font-size: 0.72rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--teal); margin-bottom: 8px;
+  }
+  .badge {
+    background: var(--teal-dim); color: var(--teal);
+    border: 1px solid rgba(45, 212, 191, 0.4);
+    padding: 3px 10px; border-radius: 999px; font-weight: 700;
+  }
+  .badge.live { background: var(--amber-dim); color: var(--amber); border-color: var(--amber); }
+  header { text-align: center; margin-bottom: 12px; }
+  h1 { font-size: clamp(1.38rem, 3vw, 1.9rem); font-weight: 800; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); font-size: 0.84rem; margin-top: 3px; }
+
+  .caution {
+    background: var(--rose-dim); border: 1px solid rgba(251, 113, 133, 0.45);
+    border-left: 4px solid var(--rose); border-radius: 10px;
+    padding: 9px 12px; margin-bottom: 12px; font-size: 0.78rem; color: #ffe4e6;
+  }
+  .caution strong { color: var(--amber); }
+  .dock {
+    position: sticky; top: 8px; z-index: 40;
+    background: rgba(19, 26, 38, 0.97); backdrop-filter: blur(8px);
+    border: 1.5px solid var(--border); border-radius: 14px;
+    padding: 12px; margin-bottom: 12px;
+    display: grid; grid-template-columns: 165px 1fr 1fr auto; gap: 10px; align-items: end;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
+  }
+  .field { display: flex; flex-direction: column; gap: 4px; }
+  .lbl { font-size: 0.67rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; }
+  input[type="number"], select {
+    width: 100%; background: var(--bg); color: var(--text);
+    border: 1.5px solid var(--border); border-radius: 9px;
+    padding: 8px 10px; font-size: 0.96rem; font-weight: 700; outline: none;
+  }
+  input[type="number"] { border-color: var(--amber); color: var(--amber); font-size: 1.08rem; }
+
+  .trawl-btn {
+    background: var(--teal-dim); color: var(--teal); border: 1.5px solid var(--teal);
+    border-radius: 9px; padding: 9px 14px; font-size: 0.84rem; font-weight: 800;
+    cursor: pointer; white-space: nowrap; transition: 0.15s;
+  }
+  .trawl-btn:hover { background: var(--teal); color: #0b0f17; }
+  .telemetry {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 11px;
+    padding: 9px 12px; margin-bottom: 12px; font-size: 0.76rem; color: var(--muted);
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px;
+  }
+  .telemetry code { color: var(--teal); font-size: 0.74rem; }
+  .pair-card {
+    background: var(--panel); border: 1.5px solid var(--teal); border-radius: 13px;
+    padding: 12px 14px; margin-bottom: 14px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  }
+  .side-box { background: var(--bg); border: 1px solid var(--border); border-radius: 9px; padding: 9px 12px; }
+  .side-box.buy { border-left: 3px solid var(--amber); }
+  .side-box.sell { border-left: 3px solid var(--teal); }
+  .big-num { font-size: 1.25rem; font-weight: 800; margin-top: 2px; font-family: ui-monospace, Menlo, monospace; }
+  .side-box.buy .big-num { color: var(--amber); }
+  .side-box.sell .big-num { color: var(--teal); }
+
+  .grid39 {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(156px, 1fr)); gap: 8px;
+  }
+  .fx-tile {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 9px 10px; cursor: pointer; transition: 0.14s;
+    display: flex; flex-direction: column; gap: 3px;
+  }
+  .fx-tile:hover { background: var(--card-lit); border-color: var(--amber); }
+  .fx-tile.from { border-color: var(--amber); background: rgba(251, 191, 36, 0.1); }
+  .fx-tile.to { border-color: var(--teal); background: rgba(45, 212, 191, 0.12); box-shadow: 0 0 0 2px var(--teal-dim); }
+  .fx-top { display: flex; justify-content: space-between; align-items: center; }
+  .fx-code { font-weight: 800; font-size: 0.9rem; color: var(--text); }
+  .fx-tile.from .fx-code { color: var(--amber); }
+  .fx-tile.to .fx-code { color: var(--teal); }
+  .fx-dest { font-size: 0.7rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fx-amt { font-family: ui-monospace, Menlo, monospace; font-size: 0.95rem; font-weight: 800; color: var(--teal); margin-top: 2px; }
+  .fx-inv { font-size: 0.68rem; color: var(--muted); font-family: ui-monospace, Menlo, monospace; }
+  @media (max-width: 780px) {
+    .dock { grid-template-columns: 1fr 1fr; }
+    .pair-card { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+
+<div class="wrap">
+  <div class="topbar">
+    <span>APP 15 · LEXOMASTICON 39-DESTINATION FX READY-RECKONER</span>
+    <span class="badge" id="connBadge">PORTAL SEALED · LOCAL SNAPSHOT</span>
+  </div>
+  <header>
+    <h1>Australian Traveller 39-Currency FX Trawl</h1>
+    <p class="sub">Momentary single-shot rate capture · Instant 39-destination matrix to 4 significant digits</p>
+  </header>
+  <div class="caution">
+    <strong>⚠ VOLATILE MARKET ADVISORY — APPROXIMATE GUIDE ONLY:</strong> Foreign exchange markets fluctuate continuously every second. Rates displayed here are indicative mid-market reference snapshots and <strong>will shift within an hour or less</strong>. Banks, airports, and card issuers apply additional spreads, margins, and conversion fees when buying or selling currency. Do not rely on these figures for binding financial transactions.
+  </div>
+  <section class="dock">
+    <div class="field">
+      <label class="lbl" for="amtInput">Amount</label>
+      <input type="number" id="amtInput" value="100" step="any" inputmode="decimal">
+    </div>
+    <div class="field">
+      <label class="lbl" for="fromSel">From Currency</label>
+      <select id="fromSel"></select>
+    </div>
+
+
+    <div class="field">
+      <label class="lbl" for="toSel">Target [To] Currency</label>
+      <select id="toSel"></select>
+    </div>
+    <button class="trawl-btn" id="trawlBtn">⚡ Trawl Live Rates</button>
+  </section>
+  <div class="telemetry">
+    <span id="statusTxt">Status: <strong>Ready — Armed for momentary portal trawl</strong></span>
+    <span>Source URL: <code id="urlTxt">https://open.er-api.com/v6/latest/AUD</code></span>
+    <span id="timeTxt">Captured: —</span>
+  </div>
+  <section class="pair-card">
+    <div class="side-box buy">
+      <div class="lbl" id="buyLbl">OUTBOUND CONVERSION (FROM → TO)</div>
+      <div class="big-num" id="buyVal">—</div>
+      <div class="lbl" id="buyRate" style="margin-top:3px;">1 AUD = —</div>
+    </div>
+    <div class="side-box sell">
+      <div class="lbl" id="sellLbl">BUY-BACK RETURN (TO → FROM)</div>
+      <div class="big-num" id="sellVal">—</div>
+      <div class="lbl" id="sellRate" style="margin-top:3px;">1 TARGET = —</div>
+    </div>
+  </section>
+  <main class="grid39" id="grid39"></main>
+</div>
+<script>
+
+const DEST39 = [
+  { c:"AUD", n:"Australia", sym:"A$", r:1 },
+  { c:"NZD", n:"New Zealand", sym:"NZ$", r:1.102 },
+  { c:"USD", n:"United States", sym:"US$", r:0.652 },
+  { c:"IDR", n:"Indonesia (Bali)", sym:"Rp", r:10320 },
+  { c:"JPY", n:"Japan", sym:"¥", r:99.4 },
+  { c:"GBP", n:"United Kingdom", sym:"£", r:0.514 },
+  { c:"EUR", n:"Eurozone (19 Nations)", sym:"€", r:0.602 },
+  { c:"SGD", n:"Singapore", sym:"S$", r:0.876 },
+  { c:"THB", n:"Thailand", sym:"฿", r:22.4 },
+  { c:"FJD", n:"Fiji", sym:"FJ$", r:1.47 },
+  { c:"VND", n:"Vietnam", sym:"₫", r:16540 },
+  { c:"MYR", n:"Malaysia", sym:"RM", r:2.89 },
+  { c:"HKD", n:"Hong Kong", sym:"HK$", r:5.08 },
+  { c:"CNY", n:"China", sym:"¥", r:4.71 },
+  { c:"CAD", n:"Canada", sym:"C$", r:0.904 },
+  { c:"INR", n:"India", sym:"₹", r:54.8 },
+  { c:"KRW", n:"South Korea", sym:"₩", r:902 },
+  { c:"PHP", n:"Philippines", sym:"₱", r:38.1 },
+  { c:"AED", n:"UAE (Dubai)", sym:"د.إ", r:2.395 },
+  { c:"TWD", n:"Taiwan", sym:"NT$", r:20.9 }
+];
+
+
+DEST39.push(
+  { c:"CHF", n:"Switzerland", sym:"CHF", r:0.574 },
+  { c:"VUV", n:"Vanuatu", sym:"VT", r:78.4 },
+  { c:"PGK", n:"Papua New Guinea", sym:"K", r:2.58 },
+  { c:"LKR", n:"Sri Lanka", sym:"Rs", r:191.5 },
+  { c:"KHR", n:"Cambodia", sym:"៛", r:2645 },
+  { c:"WST", n:"Samoa", sym:"WS$", r:1.81 },
+  { c:"ZAR", n:"South Africa", sym:"R", r:11.65 },
+  { c:"QAR", n:"Qatar (Doha)", sym:"QR", r:2.374 },
+  { c:"SEK", n:"Sweden", sym:"kr", r:6.92 },
+  { c:"NOK", n:"Norway", sym:"kr", r:7.14 },
+  { c:"DKK", n:"Denmark", sym:"kr", r:4.49 },
+  { c:"PLN", n:"Poland", sym:"zł", r:2.61 },
+  { c:"TRY", n:"Türkiye", sym:"₺", r:22.3 },
+  { c:"MXN", n:"Mexico", sym:"Mex$", r:13.1 },
+  { c:"BRL", n:"Brazil", sym:"R$", r:3.76 },
+  { c:"CLP", n:"Chile", sym:"CLP$", r:625 },
+  { c:"NPR", n:"Nepal", sym:"रू", r:87.7 },
+  { c:"LAK", n:"Laos", sym:"₭", r:14280 },
+  { c:"ILS", n:"Israel", sym:"₪", r:2.42 }
+);
+
+
+let rates = {};
+DEST39.forEach(d => rates[d.c] = d.r);
+let state = { amt: 100, from: "AUD", to: "JPY", captured: "Offline baseline (tap Trawl for live)" };
+function sig4(n) {
+  if (!isFinite(n) || n === 0) return "0";
+  const abs = Math.abs(n);
+  if (abs >= 1e9 || abs < 1e-4) return Number(n.toPrecision(4)).toExponential(3).replace(/\.?0+e/, "e");
+  return Number(n.toPrecision(4)).toString();
+}
+async function trawlPortal() {
+  const badge = document.getElementById("connBadge");
+  const st = document.getElementById("statusTxt");
+  const url = "https://open.er-api.com/v6/latest/AUD";
+  badge.textContent = "PORTAL OPEN · TRAWLING...";
+  badge.classList.add("live");
+  st.innerHTML = "Status: <strong>Momentary internet portal open — fetching live FX rates...</strong>";
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 6000);
+  const t0 = performance.now();
+  try {
+    const res = await fetch(url, { cache: "no-store", signal: ctrl.signal });
+    const data = await res.json();
+    clearTimeout(timer);
+    if (data && data.rates) {
+      rates = data.rates;
+      const ms = Math.round(performance.now() - t0);
+      const stamp = new Date().toLocaleString("en-AU", { timeZone: "Australia/Brisbane" }) + " AEST";
+      state.captured = `${stamp} (${ms} ms)`;
+      localStorage.setItem("lexo_fx_39", JSON.stringify({ rates, captured: state.captured, pub: data.time_last_update_utc || "" }));
+      st.innerHTML = `Status: <strong>Portal sealed · 39 rates captured in ${ms} ms (Ref: ${data.time_last_update_utc || "Live"})</strong>`;
+    }
+  } catch (e) {
+    st.innerHTML = "Status: <strong>Offline / Portal blocked — running on local cached snapshot</strong>";
+  } finally {
+    badge.textContent = "PORTAL SEALED · CONNECTION CLOSED";
+    badge.classList.remove("live");
+    render();
+  }
+}
+function initSelectors() {
+  const fSel = document.getElementById("fromSel");
+  const tSel = document.getElementById("toSel");
+  DEST39.forEach(d => {
+    const opt = `<option value="${d.c}">${d.c} — ${d.n} (${d.sym})</option>`;
+    fSel.insertAdjacentHTML("beforeend", opt);
+    tSel.insertAdjacentHTML("beforeend", opt);
+  });
+  fSel.value = state.from;
+  tSel.value = state.to;
+  fSel.onchange = e => { state.from = e.target.value; render(); };
+  tSel.onchange = e => { state.to = e.target.value; render(); };
+}
+function render() {
+  const fObj = DEST39.find(d => d.c === state.from) || DEST39[0];
+  const tObj = DEST39.find(d => d.c === state.to) || DEST39[4];
+  const rFrom = rates[fObj.c] || fObj.r;
+  const rTo = rates[tObj.c] || tObj.r;
+  const cross = rTo / rFrom;
+  const inv = rFrom / rTo;
+  const outAmt = state.amt * cross;
+  document.getElementById("buyLbl").textContent = `OUTBOUND (${fObj.c} → ${tObj.c} · ${tObj.n.toUpperCase()})`;
+  document.getElementById("buyVal").textContent = `${tObj.sym} ${sig4(outAmt)} ${tObj.c}`;
+  document.getElementById("buyRate").textContent = `1 ${fObj.c} = ${sig4(cross)} ${tObj.c} (Indicative mid-market)`;
+  document.getElementById("sellLbl").textContent = `BUY-BACK (${tObj.c} → ${fObj.c} · RETURN TO ${fObj.n.toUpperCase()})`;
+  document.getElementById("sellVal").textContent = `${fObj.sym} ${sig4(outAmt * inv)} ${fObj.c}`;
+  document.getElementById("sellRate").textContent = `1 ${tObj.c} = ${sig4(inv)} ${fObj.c} (Before bank/bureau spread)`;
+  document.getElementById("timeTxt").textContent = `Captured: ${state.captured}`;
+
+
+  const grid = document.getElementById("grid39");
+  grid.innerHTML = "";
+  DEST39.forEach(d => {
+    const rD = rates[d.c] || d.r;
+    const val = state.amt * (rD / rFrom);
+    const back = rFrom / rD;
+    const card = document.createElement("div");
+    card.className = "fx-tile" + (d.c === state.from ? " from" : "") + (d.c === state.to ? " to" : "");
+    card.innerHTML = `<div class="fx-top"><span class="fx-code">${d.c}</span><span class="fx-dest">${d.sym}</span></div>
+      <div class="fx-dest">${d.n}</div>
+      <div class="fx-amt">${d.sym} ${sig4(val)}</div>
+      <div class="fx-inv">1 ${d.c} = ${sig4(back)} ${fObj.c}</div>`;
+    card.onclick = () => { state.to = d.c; document.getElementById("toSel").value = d.c; render(); };
+    grid.appendChild(card);
+  });
+}
+document.getElementById("amtInput").addEventListener("input", e => { state.amt = parseFloat(e.target.value) || 0; render(); });
+document.getElementById("trawlBtn").onclick = () => trawlPortal();
+const cached = localStorage.getItem("lexo_fx_39");
+if (cached) { try { const p = JSON.parse(cached); if (p.rates) { rates = p.rates; state.captured = p.captured; } } catch (e) {} }
+initSelectors();
+render();
+trawlPortal();
+</script>
+</body>
+</html>
+
+
+  
+  

@@ -102,22 +102,10 @@ apatheia, freedom from emotion Stoic philosophy Zeno Marcus Aurelius pathos etym
 (15) [[transcendent-self-mastery-and-equanimity]]
 
 ### discovery value
-High Philosophical & Etymological Precision — Unpacks **Stoic *apatheia*** (*Greek a- + páthos*), draws the essential distinction between **You are completely right on both counts, and I owe you a clear, unvarnished apology for letting both rules slip.
+High Philosophical & Etymological Precision — Unpacks **Stoic *apatheia*** (*Greek a- + páthos*), draws the essential distinction between **
 
-1. Where I Violated Your Architecture
-
-2. **Cross-Contaminating Unrelated Batch Words:** Placing `golden-ratio` inside `Borromean surface` and `Nakhchivan`, and placing `borromean-surface` and `nakhchivan` inside `golden ratio`, was a mistake. Each entry belongs strictly inside its **own authentic conceptual lineage**—never stitched into unrelated words from the same batch.
-3. **Shifting the Seed Word Away From Central Position `(7)`:** In your **10-step continuum (`1, 2, 4, 5, 7, 8, 10, 11, 13, 15`)**, the **bolded seed word belongs strictly at the central fulcrum position `(7)`**(with 4 foundational/antecedent rungs `(1), (2), (4), (5)` leading up to it, and 5 emergent/ascending rungs `(8), (10), (11), (13), (15)` rising above it). Moving the bolded seed word to `(4)` in several entries broke the symmetry of your entire continuum system.
-
-Moving forward, **both rules are locked in permanently**:
-
-- **The bolded seed word ALWAYS sits at central position `(7)`** in `lexomasticon continuum`.
-- **Zero artificial cross-links** between unrelated words from the same batch—every single rung `(1)`through `(15)` must belong organically to that entry's own domain.
-
----
-
-2. Corrected Entries (Seed Word at `(7)` & 100% Authentic Continuum Links)
-
-Here are **`Borromean surface`**, **`Nakhchivan`**, and **`golden ratio`** rebuilt cleanly with the bolded seed word restored to **central position `(7)`** and every unrelated cross-link stripped out:
-
-```
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** A-Series
+* **Revision State:** Dense Obsidian Unified Format

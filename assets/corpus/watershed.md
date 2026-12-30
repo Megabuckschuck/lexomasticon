@@ -1,61 +1,73 @@
 ## watershed
 
-noun · /ˈwɔː.tə.ʃed/ · 9 letters · Hydrology, Geomorphology & Historiography / Ridge Dividing Drainage Basins; Critical Turning Point in History or Thought · Continuum Seed
+*noun* · /ˈwɔː.tə.ʃɛd/ · 9 letters · Hydrology / Ecology & History · Continuum Seed
 
 ### etymology
-Entered English in the early nineteenth century (around 1803, modelled on German *Wasserscheide*, "water-parting, divide") from *water* (from Old English *wæter*, tracing to Proto-Indo-European *\*wed-* "water") + *shed* ("divide, ridge, parting," from Old English *scādan* / *sceādan*, "to divide, separate, part," tracing to PIE *\*skey-* "to cut, split"—cognate with *schism*, *science*, and *conscience*). Physically, a *watershed* is the high mountain crest where two raindrops falling inches apart flow into wholly separate river basins and oceans—making it an unmatched metaphor for decisive historical turning points.
+
+Coined in early nineteenth-century English (recorded from 1803, modelled on German Wasserscheide, "water-parting"), combining water (from Old English wæter) + shed (in its original Old English sense sċādan, "to divide, separate, part", cognate with German scheiden, "to separate", rather than "a garden hut"). Literally means "the ridge line that parts falling rainwater into two separate river basins"—and by natural extension, the entire drainage basin collected by a river system, plus a decisive historical turning point from which events flow in a new direction.
 
 ### definitions
-* **Elementary Definition:** A high ridge of land where rainwater splits to flow down opposite sides into different rivers—or an important turning point when everything changes direction.
-* **Standard Definition:** An area or ridge of land that separates waters flowing to different rivers, basins, or seas; or an event or period marking a turning point in a course of action or state of affairs.
-* **Advanced Definition:** Dual hydrological and historical construct: (1) in geomorphology and hydrology, either the topographic drainage divide (*Wasserscheide*) separating adjacent catchments (British usage) or the entire catchment basin draining to a common outlet (North American usage); and (2) in historiography, a critical bifurcation point altering long-term institutional or scientific trajectories.
-* **Lexomasticon Definition:** A razorback granite ridge in a mountain rainstorm—where two drops landing a handspan apart are destined for opposite oceans.
+
+Elementary Definition: An area of land where all rain and melting snow drains down into the same river or lake—or a major turning point in history when things change direction forever.
+Standard Definition: (Geography & Figurative) An area or ridge of land that separates waters flowing to different rivers, basins, or seas; a drainage basin; an event or period marking a turning point in a course of action or state of affairs.
+Advanced Definition: A hydrological catchment unit bounded by topographic drainage divides (orographic ridges), governing surface runoff, groundwater recharge, nutrient cycling, and downstream estuarine health—used figuratively as a critical bifurcation point in historical trajectories.
+Lexomasticon Definition: A mountain ridge deciding the destiny of raindrops—sending one drop west to the Atlantic and its neighbour east to the Black Sea, just as one bold choice redirects a whole life.
 
 ### usage examples
-* **Historical Usage:** The 1450s invention of Gutenberg's movable-type printing press marked a watershed moment in European literacy, science, and civic discourse.
-* **Commercial Usage:** Municipal water utilities reforest upland watersheds to filter storm runoff naturally and safeguard reservoir purity.
-* **Academic Usage:** Hydrologists delineate digital elevation watershed boundaries to model flood routing, sediment transport, and groundwater recharge.
-* **Lexomasticon Usage:** Within the transition continuum, **watershed** amplifies **threshold**, **catalyst**, and **trajectory**, separating past **stagnation** from new **vanguard** eras.
+
+Historical Usage: John Wesley Powell famously urged the U.S. Congress in 1890 to draw western state boundaries along natural watersheds rather than straight surveyor lines so communities would share water stewardship.
+Commercial Usage: Municipal water utilities, regenerative graziers, and hydroelectric basin managers monitor upper mountain watersheds to safeguard clean drinking water.
+Academic Usage: Catchment hydrologists model precipitation-runoff relationships across forested watersheds to predict flood peaks and drought resilience.
+Lexomasticon Usage: Anchoring position 7 on its orographic continuum, watershed links high mountain and alps snowpack to the valleys below.
 
 ### pronunciation
-* **Phonetic:** WAW-tuh-shed (UK) / WAW-tur-shed (US)
-* **IPA:** /ˈwɔː.tə.ʃed/
-* **Syllables:** wa-ter-shed (3 syllables)
-* **Primary Stress:** First syllable (WAW)
+
+Phonetic: WAW-tuhr-shed
+IPA: /ˈwɔː.tə.ʃɛd/
+Syllables: wa-ter-shed (3 syllables)
+Primary Stress: First syllable (WAW)
 
 ### lexical family
-* **Root:** Old English *wæter* (water) + *scādan* (to divide, separate) + German *Wasserscheide* + PIE *\*skey-* (to split)
-* **Family Group:** [[watersheds]], [[catchment]], [[drainage-divide]], [[water]], [[schism]], [[science]]
-* **Related Entries:** [[threshold]], [[trajectory]], [[catalyst]], [[vanguard]], [[tide]]
-* **Family Theme:** Mountain drainage divide (*Wasserscheide*), river catchment, and irreversible historical turning point (*watershed*).
+
+Root: Old English wæter (water) + sċādan (to divide, part)
+Family Group: [[watersheds]], [[catchment]], [[drainage-basin]], [[divide]]
+Related Entries: [[mountain]], [[alps]], [[ridge]], [[glacier]], [[foothill]], [[turning-point]]
+Family Theme: Drainage divides, river catchments, and decisive turning points.
 
 ### rhyming words
-* **Exact Rhymes:** bloodshed, woodshed, cowshed, toolshed
-* **Near Rhymes:** bed, bread, head, lead, red, spread, thread
+
+Exact Rhymes: none (3-syllable compound noun)
+Near Rhymes: daughter-bed, slaughter-shed (compound slant)
 
 ### synonyms
-turning point, milestone, landmark, divide, bifurcation, crossroads, tipping point, catchment, drainage basin, crux
+
+catchment, drainage-basin, river-basin, water-parting, turning-point, milestone, crossroad
 
 ### antonyms
-continuity, routine, plateau, stasis, stagnation, status quo, unremarkable stretch
+
+status-quo, standstill, stagnant-pool
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Irreversible Bifurcation, Topographic Clarity, Epoch-Dividing Pivots, Catchment Stewardship
-* **Associated Archetypes:** The Continental-Divide Surveyor, Johannes Gutenberg (1450s Pivot), The Catchment Hydrologist
+
+Associated Traits: Stewardship, Discernment, Foresight, Consequence, Clarity
+Associated Archetypes: The Hydrologist, The River-Keeper, The Historian
 
 ### search matches
-watershed etymology German Wasserscheide water divide, watershed British vs American usage drainage basin, watershed moment turning point
+
+watershed etymology German Wasserscheide divide, John Wesley Powell watershed states 1890, watershed catchment hydrology definition
 
 ### word-game metadata
-* **Scrabble Score:** 16 points (W-A-T-E-R-S-H-E-D)
-* **Letter Count:** 9
-* **Unique Letters:** 8 (a, d, e, h, r, s, t, w)
-* **Letter Breakdown:** E(2), W(1), A(1), T(1), R(1), S(1), H(1), D(1)
-* **Anagrams:** None (exact 9-letter)
+
+Scrabble Score: 16 points (letters only: W-A-T-E-R-S-H-E-D)
+Letter Count: 9
+Unique Letters: 8 (a, d, e, h, r, s, t, w)
+Letter Breakdown: W(1), A(1), T(1), E(2), R(1), S(1), H(1), D(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ watershed etymology German Wasserscheide water divide, watershed British vs Amer
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** parteaguas, cuenca hidrográfica, punto de inflexión
-* **French:** ligne de partage des eaux, bassin versant, tournant décisif
-* **German:** Wasserscheide, Wendepunkt
-* **Italian:** spartiacque, punto di svolta
-* **Portuguese:** divisor de águas, bacia hidrográfica, marco decisivo
-* **Dutch:** waterscheiding, keerpunt
-* **Russian:** водораздел, переломный момент (vodorazdel, perelomnyy moment)
-* **Japanese:** 分水嶺（ぶんすいれい）、転換点 (bunsuirei, tenkanten)
-* **Mandarin Chinese:** 分水岭、转折点 (fēnshuǐlǐng, zhuǎnzhédiǎn)
-* **Korean:** 분수령, 전환점 (bunsuryeong, jeonhwanjeom)
-* **Arabic:** خطّ تقسيم المياه، نقطة تحوّل حاسمة (khaṭṭ taqsīm al-miyāh, nuqṭat taḥawwul ḥāsimah)
-* **Hindi:** जलविभाजक, निर्णायक मोड़ (jalvibhājak, nirṇāyak moṛ)
-* **Swedish:** vattendelare, vändpunkt
-* **Norwegian:** vannskille, vendepunkt
-* **Danish:** vandskel, vendepunkt
-* **Polish:** dział wodny, punkt zwrotny
-* **Turkish:** su bölümü çizgisi, dönüm noktası
-* **Greek:** υδροκρίτης, σημείο καμπής (ydrokrítis, simeío kampís)
-* **Hebrew:** קו פרשת המים, נקודת מפנה (kav parashat hamayim, nekudat mifneh)
-* **Latin:** divortium aquarum, discrimen
-* **Esperanto:** akvodislimo, turnopunkto
+* **Spanish:** cuenca hidrográfica / punto de inflexión (territorio cuyas aguas vierten a un mismo río; momento decisivo)
+* **French:** bassin versant / tournant décisif (aire géographique alimentant un cours d'eau ; moment charnière)
+* **German:** Wasserscheide / Einzugsgebiet (Kamm, der Flussgebiete trennt; entscheidender Wendepunkt)
+* **Italian:** spartiacque / bacino idrografico (linea di cresta che divide le acque; momento di svolta)
+* **Portuguese:** bacia hidrográfica / divisor de águas (área de captação de um rio; marco decisivo)
+* **Dutch:** waterscheiding / stroomgebied (scheiding tussen twee rivierbekkens; beslissend keerpunt)
+* **Russian:** водораздел / переломный момент (граница между бассейнами рек; решающий поворотный рубеж) (vodorazdel)
+* **Japanese:** 分水嶺／転換点（雨水が異なる水系へ分かれる尾根、または歴史の大きな節目） (bunsuirei / tenkanten)
+* **Mandarin Chinese:** 分水岭 / 流域（分隔不同水系的山脊，亦喻指历史发展的重大转折点） (fēnshuǐlǐng / liúyù)
+* **Korean:** 분수령 / 유역（빗물이 서로 다른 강으로 나뉘는 산등성이, 또는 중대한 전환점） (bunsuryeong)
+* **Arabic:** مستجمع مائي / نقطة تحوّل (حوض تصريف الأنهار أو الحدّ الفاصل بينها؛ منعطف حاسم) (mustajmaʿ māʾī)
+* **Hindi:** जलविभाजक / निर्णायक मोड़ (वह पर्वतीय रेखा जो वर्षा जल को अलग-अलग नदी घाटियों में बाँटती है) (jalavibhājaka)
+* **Swedish:** vattendelare / avrinningsområde (höjdrygg som skiljer vattensystem; avgörande vändpunkt)
+* **Norwegian:** vannskille / nedbørfelt (høydedrag som deler elveløp; avgjørende vendepunkt)
+* **Danish:** vandskel / afvandingsområde (højderyg der adskiller vandløb; afgørende vendepunkt)
+* **Polish:** dział wodny / punkt zwrotny (linia rozdzielająca dorzecza; przełomowy moment)
+* **Turkish:** su bölümü çizgisi / dönüm noktası (yağmur sularını farklı havzalara ayıran sırt; kritik eşik)
+* **Greek:** υδροκρίτης / σημείο καμπής (ydrokrítis)
+* **Hebrew:** קו פרשת המים / נקודת מפנה (רכס המפריד בין אגני ניקוז; רגע הכרעה היסטורי) (kav parashat ha-mayim)
+* **Latin:** dīvortium aquārum / discrīmen
+* **Esperanto:** akvodislimo / turnopunkto (montodorso disiganta riverbasenojn; decida momento)
 </details>
 
 ### lexomasticon continuum
-(1) [[flat-featureless-alluvial-plain]]
-(2) [[minor-routine-fork]]
-(4) [[seasonal-tributary-shift]]
-(5) [[notable-policy-inflection]]
-(7) **watershed**
-(8) [[continental-divide-raindrop-split]]
-(10) [[gutenberg-printing-revolution]]
-(11) [[copernican-heliocentric-shift]]
-(13) [[industrial-thermodynamic-transition]]
-(15) [[civilisational-axial-age-bifurcation]]
+
+* (1) [[ridge]]
+* (2) [[mountain]]
+* (4) watershed
+* (5) [[glacier]]
+* (6) [[alps]]
+* (8) [[foothill]]
+* (7) [[turning-point]]
+* (8) [[stewardship]]
+* (9) [[clarity]]
+* (15) [[river]]
 
 ### discovery value
-High Geomorphological & Historical Gem — Explains why *shed* here comes from Old English *scādan* ("to split/divide," cognate with *science* and *schism*), not a garden hut!
+
+"Shed" Means "Divide" (German *Wasserscheide*), Not a Garden Hut — Explains why mountain ridges and historical turning points share the same word.
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
+Corpus Location: W-Series (Continuum Expansion: Mountain & Alps)
 Revision State: Dense Obsidian Unified Format

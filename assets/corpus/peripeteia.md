@@ -1,61 +1,61 @@
 ## peripeteia
 
-noun · /ˌpɛr.ɪ.pɪˈtiː.ə/ (or /ˌpɛr.ɪ.pɪˈtaɪ.ə/) · 10 letters · Literary / Aristotelian-Dramatic · Continuum Seed
+*noun* · (poetics, Aristotle, drama, narrative & Greek *peripéteia*) · /ˌper.ɪ.pɪˈtiː.ə/ · 10 letters · Classical Poetics, Narratology, Dramatic Structure & Greek Philology / A Sudden Reversal of Fortune or Change in Circumstances, Especially in Reference to Fictional Narrative — Aristotelian Twin to *Anagnorisis* and *Eucatastrophe* (Batch 16/17: `peripeteia`) · Primary Seed
 
 ### etymology
-Borrowed in the 16th century (immortalised in **Aristotle's *Poetics***, c. 335 BCE) directly from Ancient Greek *peripéteia* (περιπέτεια "a sudden change of fortune, abrupt reversal of circumstances", derived from *peripíptein* περιπίπτειν "to fall around, turn about suddenly, encounter a reversal", formed from *perí-* "around, over" + *píptein* πίπτειν "to fall", root *pet-* "to rush, fall, fly", cognate with *symptom*, *asymptote*, *petition*, and *feather*). Codified by Aristotle as one of the two supreme engines of complex tragic plot—alongside **anagnorisis** (recognition/discovery)—where an action intended to bring safety or triumph suddenly produces its exact opposite!
+Borrowed into English (**1580s**, via **Late Latin *peripetia***) directly from **Ancient Greek *peripéteia* (περιπέτεια)** = **"a turning right about, sudden change, reverse of fortune, vicissitude"** (derived from **Ancient Greek *peripíptō* (περιπίπτω)** = *"to fall around, turn about, happen suddenly, encounter"*, combining **Ancient Greek *perí* (περί)** = *"around, about, over"* < **Proto-Indo-European *per-*** = *"forward, through, around"*, exact root sibling of **perimeter**, **periscope**, **period**, and **peripatetic**, + **Ancient Greek *píptō* (πίπτω)** = *"to fall, happen, turn out"* < **PIE *peth₂-*** = *"to rush, fly, fall"*, exact root sibling of **symptom**, **asymptote**, **ptomaine**, **feather**, and **petition**!). Defined in **Chapter 11 of Aristotle's *Poetics* as the dramatic engine that flips a story's direction in a single stroke**, **peripeteia** pivots narrative destiny in ten Greek letters!
 
 ### definitions
-* **Elementary Definition:** A sudden, dramatic reversal of fortune or change of circumstances in a story, play, or real life—when everything turns upside down in an instant.
-* **Standard Definition:** (Literature & Drama) A sudden reversal of fortune or change in circumstances, especially in reference to fictional narrative.
-* **Advanced Definition:** An Aristotelian dramaturgical turning point (*peripéteia*, *Poetics* Ch. 11: *"a change by which the action veers round to its opposite, subject always to our rule of probability or necessity"*), classically exemplified in Sophocles' *Oedipus Rex* when the Corinthian messenger's attempt to free Oedipus from fear inadvertently reveals his true parentage.
-* **Lexomasticon Definition:** The single spoken line in a Greek amphitheatre that turns a triumphant king into a tragic pilgrim—capturing dramatic reversal in ten classical letters.
+* **Elementary Definition:** (Stories, Drama & Books) A **10-letter big-plot-twist word (from Greek *peri* "around" and *piptein* "to fall/turn", cousin to *perimeter* and *symptom*) for a sudden, dramatic turning point in a story or play when a character's luck flips upside-down—either from good fortune into trouble or from danger into triumph**!
+* **Standard Definition:** (Noun, Literary Criticism) A sudden reversal of fortune or change in circumstances, especially in reference to fictional narrative.
+* **Advanced Definition:** **Aristotelian-narratological and dramatic-structural noun (*peripeteia*, attested 1580s < Greek *peripéteia* "sudden reversal" < *perí* + *píptō* < PIE *peth₂-*) defined in Aristotle's *Poetics* (1452a22) as *eis to enantion tōn prattomenōn metabolē* ("a change of the action into its opposite, subject to probability or necessity")—operating in both tragic downturns (the Corinthian messenger's revelation in Sophocles' *Oedipus Rex* intended to relieve Oedipus yet triggering his downfall) and comic/redemptive upturns (Portia's courtroom turning of the bond in Shakespeare's *The Merchant of Venice* or Tolkien's *eucatastrophe*), ideally fused with simultaneous *anagnorisis*** (*classical poetics, dramaturgy & narratology*).
+* **Lexomasticon Definition:** A nineteenth-century Greco-Roman bronze Wheel of Fortune (*Rota Fortunae*) pivoted at its axis beside an open Greek text of Aristotle's *Poetics* Chapter 11—capturing dramatic narrative reversal in ten Greek letters.
 
 ### usage examples
-* **Historical Usage:** In *Poetics* (c. 335 BCE), Aristotle celebrated *Oedipus Rex* for fusing *peripeteia* (sudden reversal of fortune) and *anagnorisis* (moment of truth) into a single breathtaking scene.
-* **Commercial Usage:** Screenwriters, novelists, and narrative designers structure second-act plot twists around a sharp *peripeteia* that flips the protagonist's world upside down.
-* **Academic Usage:** Literary theorists contrast tragic *peripeteia* (a fall from prosperity into ruin) with Tolkien's *eucatastrophe* (a sudden, joyful turn from despair into grace).
-* **Lexomasticon Usage:** Within the continuum of narrative and fate, peripeteia pairs with *eucatastrophe* and *Zeno's paradox* as a masterwork of Greek conceptual design.
+* **Classical-Poetics Usage:** In his *Poetics*, Aristotle singled out Sophocles' *Oedipus Rex* as the supreme model of *peripeteia*, because the very message meant to free Oedipus from fear brings about his sudden reversal.
+* **Storytelling Usage:** Every gripping adventure novel builds toward a decisive *peripeteia*—the mid-story or climactic pivot where the hero's plans collapse or suddenly transform.
+* **Cross-Suite Connection:** Tolkien's *eucatastrophe* (Batch 8/17) is a specialised joyous form of Aristotelian *peripeteia*, while *anagnorisis* (recognition) is its classic dramatic twin.
+* **Lexomasticon Usage:** Anchors your dramatic-reversal, narrative-pivot, and Aristotelian-poetics suite at central fulcrum `(7)` ahead of **[[vicissitude]]**, **[[denouement]]**, **[[catharsis]]**, and **[[hamartia]]**!
 
 ### pronunciation
-* **Phonetic:** per-i-pi-TEE-uh (or per-i-pi-TY-uh)
-* **IPA:** /ˌpɛr.ɪ.pɪˈtiː.ə/
+* **Phonetic:** per-ih-pih-TEE-uh (also per-ih-PET-ee-uh)
+* **IPA:** /ˌper.ɪ.pɪˈtiː.ə/ (Australian / British)
 * **Syllables:** per-i-pe-tei-a (5 syllables)
-* **Primary Stress:** Fourth syllable (TEI)
+* **Primary Stress:** Fourth syllable (TEE)
 
 ### lexical family
-* **Root:** PIE *pet-* (to fall, fly) → Ancient Greek *perí-* (around) + *píptein* (to fall) → *peripéteia*
-* **Family Group:** [[peripeteias]], [[peripetia]], [[peripety]]
-* **Related Entries:** [[reversal]], [[anagnorisis]], [[catharsis]], [[tragedy]], [[eucatastrophe]], [[poetics]]
-* **Family Theme:** Sudden reversal of fortune in drama or narrative, Aristotle's *Poetics*, and Greek *peripéteia*.
+* **Root:** PIE *per-* (around) → Greek *perí* + PIE *peth₂-* (to fall/fly) → Greek *píptō* → *peripíptō* → *peripéteia* → *peripeteia* (1580s)
+* **Family Group:** [[vicissitude]], [[denouement]], [[catharsis]], [[hamartia]], [[anagnorisis]]
+* **Related Entries:** [[peripety]], [[peripatetic]], [[symptom]], [[asymptote]], [[eucatastrophe]]
+* **Family Theme:** Dramatic reversals, narrative pivots, and Aristotelian story craft (*peripeteia*).
 
 ### rhyming words
-* **Exact Rhymes:** (with /-tiː.ə/) Galatea, Medea, idea, panacea, onomatopoeia, pharmacopoeia
-* **Near Rhymes:** (with /-taɪ.ə/) pariah, messiah, papyrus (near)
+* **Exact Rhymes:** (in -eia) Cassiopeia, Galatea, Medea, onomatopoeia, pharmacopoeia
+* **Near Rhymes:** idea, Korea, panacea, tortilla
 
 ### synonyms
-sudden reversal of fortune, plot twist, peripety, volte-face, dramatic turn, upshot
+reversal of fortune, plot twist, peripety, turning point, vicissitude, pivot, sudden change
 
 ### antonyms
-stasis, steady predictable trajectory, uneventful continuity, flat plateau
+stasis, equilibrium, plateau, continuity, predictability
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Dramatic Irony, Sudden Fortune-Shift, Narrative Pivot, Tragic Poignancy
-* **Associated Archetypes:** Sophocles' King Oedipus, Aristotle in the Poetics, The Master Playwright
+* **Associated Traits:** Dramatic Insight, Adaptive Agility, Narrative Mastery, Poetic Humility
+* **Associated Archetypes:** Aristotle Analysing *Peripeteia* and *Anagnorisis* in Fourth-Century Athens, Sophocles Structuring the Messenger Scene in *Oedipus Rex*, Novelist Engineering a Believable Mid-Book *Peripeteia*
 
 ### search matches
-peripeteia, sudden reversal of circumstances change in fortune literary work Aristotle Poetics etymology
+peripeteia peripety etymology Greek peripeteia Aristotle Poetics Oedipus Rex anagnorisis
 
 ### word-game metadata
-* **Scrabble Score:** 14 points
+* **Scrabble Score:** 14 points (P-E-R-I-P-E-T-E-I-A)
 * **Letter Count:** 10
 * **Unique Letters:** 6 (a, e, i, p, r, t)
-* **Letter Breakdown:** E(3), P(2), I(2), R(1), T(1), A(1)
-* **Anagrams:** None (exact 10-letter)
+* **Letter Breakdown:** P(2), E(3), R(1), I(2), T(1), A(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,45 @@ peripeteia, sudden reversal of circumstances change in fortune literary work Ari
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** peripecia (cambio repentino de fortuna)
-* **French:** péripétie (renversement de fortune)
-* **German:** Peripetie (plötzlicher Glücksumschwung im Drama)
-* **Italian:** peripezia (improvviso rovesciamento di fortuna)
-* **Portuguese:** peripécia (reviravolta súbita)
-* **Dutch:** peripetie (plotselinge ommekeer)
-* **Russian:** перипетия (внезапный поворот судьбы) (peripetiya)
-* **Japanese:** 急転・ペリペテイア（アリストテレス『詩学』の運命の逆転） (kyūten / peripeteia)
-* **Mandarin Chinese:** 突转 / 命运逆转（亚里士多德《诗学》术语） (tūzhuǎn / mìngyùn nìzhuǎn)
-* **Korean:** 급전 / 페리페테이아（아리스토텔레스 『시학』의 운명의 반전） (geupjeon / peripeteia)
-* **Arabic:** تحوّل مفاجئ في المصير / انقلاب درامي (taḥawwul mufājiʾ)
-* **Hindi:** आकस्मिक भाग्य-परिवर्तन / नाटकीय मोड़ (पेरीपेटिया) (ākasmika bhāgya-parivartana)
-* **Swedish:** peripeti (plötslig vändning i dramat)
-* **Norwegian:** peripeti (plutselig omslag)
-* **Danish:** peripeti (pludseligt omslag)
-* **Polish:** perypetia (nagły zwrot akcji)
-* **Turkish:** peripeteia (dramatik kader dönüşü)
+* **Spanish:** peripecia
+* **French:** péripétie
+* **German:** Peripetie / Schicksalswende
+* **Italian:** peripezia
+* **Portuguese:** peripécia
+* **Dutch:** peripetie / ommekeer
+* **Russian:** перипетия (peripetiya) / крутой поворот
+* **Japanese:** ペリペテイア / 急転（劇的逆転）
+* **Mandarin Chinese:** 突转 (tūzhuǎn — 亚里士多德诗学术语) / 命运逆转
+* **Korean:** 페리페테이아 / 극적 반전
+* **Arabic:** انْقِلاب الحَظّ (inqilāb al-ḥaẓẓ) / تَحَوُّل دِرامي مُفاجِئ
+* **Hindi:** आकस्मिक भाग्य-परिवर्तन / पेरिपेटिया
+* **Swedish:** peripeti / vändpunkt
+* **Norwegian:** peripeti / omslag
+* **Danish:** peripeti / omslag
+* **Polish:** perypetia / nagły zwrot
+* **Turkish:** peripeteia / ani talih dönüşü
 * **Greek:** περιπέτεια (peripéteia)
-* **Hebrew:** פריפטיה (מהפך פתאומי בגורל) (peripetyah)
-* **Latin:** peripetia (subita fortunae mutatio)
-* **Esperanto:** peripetio (subita sortoŝanĝo)
+* **Hebrew:** פריפטיאה / מפנה גורלי
+* **Latin:** peripetia / conversiō fortūnae
+* **Esperanto:** peripetio / subita sortoŝanĝo
 </details>
 
 ### lexomasticon continuum
-(1) [[flat-unchanging-narrative-stasis]]
-(2) [[gradual-predictable-progression]]
-(4) [[minor-plot-complication]]
-(5) [[rising-dramatic-foreshadowing]]
-(7) **peripeteia**
-(8) [[simultaneous-anagnorisis-recognition]]
-(10) [[tolkienian-joyful-eucatastrophe]]
-(11) [[sophoclean-tragic-catastrophe]]
-(13) [[cathartic-audience-transfiguration]]
-(15) [[cosmic-wheel-of-fortune-inversion]]
+* (1) [[vicissitude]]
+* (3) [[hamartia]]
+* (5) [[catharsis]]
+* (7) **peripeteia**
+* (9) [[denouement]]
+* (11) [[anagnorisis]]
+* (13) [[eucatastrophe]]
+* (14) [[catastrophe]]
+* (15) [[dramaturgy]]
 
 ### discovery value
-High Literary & Philosophical Precision — Preserves Aristotle's exact Greek term from *Poetics* (*peripéteia*, 14 points), naming the electric instant when a story's fortune flips completely around.
+Ten-Letter Classical-Poetics & Narratology Noun (`Greek peripéteia`, attested **1580s**, Batch 16/17, 14 Scrabble points) — Unpacks **peripeteia** (Aristotle's dramatic reversal of fortune, root sibling of *perimeter* and *symptom*), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Primary Seed Operational (16/17 of Custom Batch)
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format

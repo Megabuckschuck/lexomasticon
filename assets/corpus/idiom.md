@@ -1,24 +1,24 @@
 ## idiom
 
-*noun* · /ˈɪd.i.əm/ · 5 letters · Linguistics / Rhetoric & Cultural Memory · Continuum Seed
+*noun* · /ˈɪd.i.əm/ · 5 letters · Lexical / Figurative · Primary Seed
 
 ### etymology
 
-From Late Latin idiōma ("a peculiarity in language"), from Greek idiōma ("peculiarity, private property, distinctive phraseology", from idiousthai, "to make one's own", from idios, "one's own, private, personal, peculiar", from Proto-Indo-European *swed-yo-, "one's own", cognate with idiosyncrasy and idiot). Names a community's unique, lived-in turn of phrase whose figurative meaning cannot be deduced word-for-word from its individual parts (such as "honky-dory", "shipshape and Bristol fashion", or "kick the bucket").
+Borrowed in the late sixteenth century via French idiome and Late Latin idioma from Ancient Greek ἰδίωμα (idioma, "peculiarity, specific property, unique phraseology, characteristic style"), derived from ἰδιοῦσθαι (idiousthai, "to make one's own, appropriate"), itself from ἴδιος (idios, "one's own, private, peculiar", from Proto-Indo-European *swed-yo-, source also of idiolect and idiosyncrasy). Names a fixed, traditional expression whose figurative meaning cannot be deduced simply by adding up the literal meanings of its individual words (such as "spill the beans", "break the ice", or "barking up the wrong tree").
 
 ### definitions
 
-Elementary Definition: A common saying or expression whose real meaning is different from the literal dictionary meaning of its individual words—like "piece of cake" or "honky-dory."
-Standard Definition: (Linguistics) A group of words established by usage as having a meaning not deducible from those of the individual words; a characteristic mode of expression in music, art, or regional speech.
-Advanced Definition: A non-compositional lexicalized multi-word expression (Greek idiōma, "that which belongs uniquely to a speech community") encoding historical, maritime, or cultural metaphors that resist literal word-for-word translation.
-Lexomasticon Definition: A language's private family jokes and heirloom pocket-knives—phrases forged on docks, farms, and street corners that carry centuries of shared life inside three or four everyday words.
+Elementary Definition: A common saying or fixed phrase whose overall meaning is different from the literal meanings of the individual words—like "raining cats and dogs" or "a piece of cake".
+Standard Definition: (Linguistics) A group of words established by usage as having a meaning not deducible from those of the individual words (e.g., over the moon, see the light).
+Advanced Definition: A non-compositional multi-word lexeme exhibiting syntactic frozenness and holistic figurative semantics stored as a single unit in the mental lexicon.
+Lexomasticon Definition: A secret password baked into everyday speech—locking whole stories inside a handful of familiar words that native speakers unlock at a glance.
 
 ### usage examples
 
-Historical Usage: Every generation leaves fossilized history inside its idioms—from medieval falconry ("fed up") and eighteenth-century Bristol shipping ("shipshape") to New York street games ("honky-dory").
-Commercial Usage: Literary translators, localisation engineers, and natural-language-processing researchers treat idioms as the ultimate test of true cultural fluency.
-Academic Usage: Cognitive linguists study idioms to see how embodied human metaphors ("bite the bullet," "spill the beans") crystallize into fixed grammatical chunks.
-Lexomasticon Usage: Anchoring position 7 on its equilibrium-and-wellbeing continuum, idiom illuminates the living vernacular craft behind honky-dory, schmick, and shipshape.
+Historical Usage: Many enduring English idioms preserve fossilised words or forgotten trades—such as "by and large" from square-rigged sailing and "rule of thumb" from traditional carpentry.
+Commercial Usage: Language-learning platforms dedicate specialised modules to idioms because mastering figurative expressions marks the leap from textbook fluency to natural conversation.
+Academic Usage: Psycholinguists demonstrate that native speakers process familiar idioms faster than novel literal phrases of identical length, proving idioms are retrieved whole from memory.
+Lexomasticon Usage: Standalone lexical seed anchoring non-compositional figurative expressions between literal phrases and full proverbs.
 
 ### pronunciation
 
@@ -29,23 +29,23 @@ Primary Stress: First syllable (ID)
 
 ### lexical family
 
-Root: Greek idios (one's own, peculiar) → idiōma (distinctive phrase)
-Family Group: [[idiomatic]], [[idiomatically]], [[idiosyncrasy]], [[idiolect]]
-Related Entries: [[honky-dory]], [[schmick]], [[shipshape]], [[copacetic]], [[metaphor]], [[vernacular]]
-Family Theme: Non-literal expressions, regional voice, and cultural memory in speech.
+Root: Greek idios (one's own, peculiar) + idioma (peculiar phraseology)
+Family Group: [[idiomatic]], [[idiomatically]], [[idiolect]], [[idiosyncrasy]]
+Related Entries: [[proverb]], [[metaphor]], [[phrase]], [[colloquialism]], [[slang]], [[literalism]]
+Family Theme: Non-compositional phrase, native turn of speech, and figurative lock-and-key.
 
 ### rhyming words
 
-Exact Rhymes: none (3-syllable noun)
-Near Rhymes: medium, tedium, stadium, podium (slant)
+Exact Rhymes: none (exact 3-syllable noun stressed on first syllable)
+Near Rhymes: medium, tedium, stadium, podium, radium
 
 ### synonyms
 
-expression, turn-of-phrase, locution, saying, vernacular, parlance, figure-of-speech
+expression, turn-of-phrase, locution, adage, colloquialism, set-phrase
 
 ### antonyms
 
-literalism, word-for-word-prose, sterile-jargon
+literal-phrase, compositional-expression, plain-statement, calque
 
 ### homophones / homonyms
 
@@ -54,12 +54,12 @@ Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Cultural-Fluency, Wit, Colourfulness, Heritage, Nuance
-Associated Archetypes: The Lexicographer, The Storyteller, The Translator
+Associated Traits: Wit, Cultural-Depth, Colourfulness, Fluency, Tradition
+Associated Archetypes: The Native Storyteller, The Folk Wordsmith, The Cultural Insider
 
 ### search matches
 
-idiom etymology Greek idioma idios, non-compositional meaning idioms linguistics, cognitive linguistics embodied idioms
+idiom definition examples non compositional, idiom vs proverb vs metaphor, Greek idioma idios etymology, 100 linguistic terms idiom
 
 ### word-game metadata
 
@@ -78,49 +78,49 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** modismo / expresión idiomática (frase hecha propia de una lengua cuyo sentido no es literal)
-* **French:** idiotisme / expression idiomatique (tournure propre à une langue dont le sens dépasse celui des mots isolés)
-* **German:** Redewendung / Idiom (feste sprachliche Wendung mit übertragener Gesamtbedeutung)
-* **Italian:** espressione idiomatica / modo di dire (locuzione tipica di una lingua dal significato non letterale)
-* **Portuguese:** expressão idiomática / modismo (expressão própria de um idioma cujo sentido não é literal)
-* **Dutch:** idioom / zegswijze (vaste uitdrukking waarvan de betekenis niet letterlijk uit de woorden volgt)
-* **Russian:** идиома / фразеологизм (устойчивый оборот речи с целостным переносным значением) (idioma / frazeologizm)
-* **Japanese:** 慣用句／イディオム（単語ごとの文字通りの意味からは導けない固有の言い回し） (kan'yōku / idiomu)
-* **Mandarin Chinese:** 习语 / 成语（约定俗成、整体意义不能按字面逐词推演的习惯用语） (xíyǔ)
-* **Korean:** 관용구 / 숙어（단어 각각의 글자 그대로의 뜻이 아닌 고유한 비유적 의미를 지닌 표현） (gwanyonggu)
-* **Arabic:** تعبير اصطلاحي (عبارة متداولة تحمل معنى مجازياً خاصاً يختلف عن المعنى الحرفي لمفرداتها) (taʿbīr iṣṭilāḥī)
-* **Hindi:** मुहावरा / विशिष्ट अभिव्यक्ति (ऐसा प्रचलित वाक्यांश जिसका अर्थ उसके शब्दों के शाब्दिक अर्थ से भिन्न होता है) (muhāvarā)
-* **Swedish:** idiom / talesätt (fast uttryck vars betydelse inte kan utläsas ordagrant)
-* **Norwegian:** idiom / fast uttrykk (språklig vending med overført betydning utover enkeltordene)
-* **Danish:** idiom / talemåde (fast vending med overført betydning ud over de enkelte ord)
-* **Polish:** idiom / związek frazeologiczny (utarte wyrażenie właściwe danemu językowi o znaczeniu przenośnym)
-* **Turkish:** deyim (kelimelerin gerçek anlamından farklı, kalıplaşmış mecazlı söz öbeği)
+* **Spanish:** modismo / locución idiomática
+* **French:** idiotisme / expression idiomatique
+* **German:** Redewendung / Idiom
+* **Italian:** modo di dire / espressione idiomatica
+* **Portuguese:** expressão idiomática / idiomatismo
+* **Dutch:** idioom / uitdrukking
+* **Russian:** идиома / фразеологизм (idioma)
+* **Japanese:** 慣用句 / イディオム (kan'yōku)
+* **Mandarin Chinese:** 习语 / 成语 (xíyǔ)
+* **Korean:** 관용구 / 숙어 (gwanyonggu)
+* **Arabic:** تعبير اصطلاحي (taʿbīr iṣṭilāḥī)
+* **Hindi:** मुहावरा (muhāvarā)
+* **Swedish:** idiom / talesätt
+* **Norwegian:** idiom / fast uttrykk
+* **Danish:** idiom / fast vending
+* **Polish:** idiom / związek frazeologiczny
+* **Turkish:** deyim
 * **Greek:** ιδιωματισμός (idiomatismós)
-* **Hebrew:** ניב / ביטוי לשוני (צירוף מילים קבוע שמשמעותו שונה ממשמעותן המילולית של המילים) (niv)
-* **Latin:** idiōma / locūtiō propria
-* **Esperanto:** idiomo / frazturno (propra esprimo kies senco ne sekvas laŭvorte el la vortoj)
+* **Hebrew:** ניב / ביטוי לשוני (niv)
+* **Latin:** idioma / locutio propria
+* **Esperanto:** idiomo / frazturno
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[vernacular]]
-* (2) [[metaphor]]
-* (4) idiom
-* (5) [[honky-dory]]
-* (6) [[shipshape]]
-* (8) [[copacetic]]
-* (7) [[schmick]]
-* (8) [[nuance]]
-* (9) [[heritage]]
-* (15) [[language]]
+* (1) [[literal-phrase]]
+* (2) [[collocation]]
+* (3) [[phrasal-verb]]
+* (4) Idiom
+* (5) [[catchphrase]]
+* (6) [[proverb]]
+* (7) [[adage]]
+* (8) [[maxim]]
+* (9) [[aphorism]]
+* (15) [[myth]]
 
 ### discovery value
 
-From Greek *idios* ("One's Own") — Explains why "honky-dory," "schmick," and "shipshape" carry whole worlds inside a single turn of phrase.
+Why "Spill the Beans" Has Nothing to Do With Groceries — Built from Greek idios ("peculiar to itself"), naming those magical phrases where the whole meaning refuses to equal the sum of its parts.
 
 ### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: I-Series (Continuum Expansion: Honky-Dory & Schmick)
+Corpus Location: I-Series
 Revision State: Dense Obsidian Unified Format

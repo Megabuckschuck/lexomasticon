@@ -1,61 +1,61 @@
 ## logic
 
-noun · /ˈlɒdʒ.ɪk/ · 5 letters · Standard / Philosophical-Computational · Continuum Seed
+*noun* · (philosophy, mathematics & classical Greek) · /ˈlɒdʒ.ɪk/ · 5 letters · Formal Reasoning, Philosophy & Classical Greek / Reasoning Conducted or Assessed According to Strict Principles of Validity; The Systematic Study of Valid Inference · Continuum Seed
 
 ### etymology
-Entered Middle English in the mid-14th century via Old French *logique* from Late Latin *logica* ("the art of reasoning"), borrowed from Ancient Greek *logikḗ (tékhnē)* ("reasoning art"), feminine of *logikós* ("of or pertaining to reason, speech, or discourse"), derived from *lógos* ("word, reason, speech, account, proportion, rational principle", from *légein* "to gather, count, speak", cognate with *lexicon*, *analogy*, and *dialogue*). Anchors Western and Eastern philosophy (Aristotle's *Organon*, Stoic propositional logic, Nyāya), mathematics (Boole, Frege, Gödel), and digital computer architecture (Boolean logic gates).
+Borrowed in the **late 14th century** via Old French **logique** and Late Latin **logica** from Ancient Greek **logikḕ [tékhnē]** λογικὴ τέχνη = **"the art of reasoning"** (derived from Ancient Greek **lógos** λόγος = **"word, speech, reason, ratio, account, proportion, ordering principle"**, from Ancient Greek **légein** λέγειν = **"to gather, pick out, count, speak, reason"**, from Proto-Indo-European root ***leǵ-*** = "to collect, gather"—exact cognate with *lecture*, *legible*, *collect*, *select*, *analogy*, *dialogue*, and *-logy*!). Codified in **Aristotle's *Organon*** and transformed into symbolic algebra by **George Boole** (1854) and **Gottlob Frege** (1879), **logic** crowns your entire reasoning, precision-prose, and number-theory continuum alongside **pertinent**, **germane**, **apposite**, **apropos**, **discriminant**, and **number-theory**!
 
 ### definitions
-* **Elementary Definition:** Clear, valid, step-by-step reasoning that tests whether conclusions truly follow from given facts or premises.
-* **Standard Definition:** Reasoning conducted or assessed according to strict principles of validity; a particular system or codification of the principles of proof and inference; the quality of being justifiable by reason.
-* **Advanced Definition:** The formal science of valid inference and deductive/inductive entailment—spanning classical syllogistics, first-order predicate calculus, modal systems, and silicon Boolean switching circuits.
-* **Lexomasticon Definition:** The plumb-line stretched across thought—ensuring every stone of inference rests squarely upon the premise beneath it.
+* **Elementary Definition:** (Thinking, Maths & Computers) A **sharp 5-letter word (from Greek *lógos* "reason, word, gathering") naming the science of clear, step-by-step thinking—using clues and rules carefully so that if your starting facts are true, your conclusion must be true too**!
+* **Standard Definition:** (Noun) Reasoning conducted or assessed according to strict principles of validity; a particular system or codification of the principles of proof and inference; the quality of being justifiable by reason.
+* **Advanced Definition:** **Formal and philosophical discipline investigating valid deductive, inductive, and modal inference, truth-functional semantics, proof theory, and computability** (*formal logic, analytic philosophy, mathematics & computer science*).
+* **Lexomasticon Definition:** Aristotle's *Prior Analytics* open beside George Boole's 1854 *Laws of Thought* and a silicon NAND-gate schematic—celebrating the architecture of valid inference in five Greek-rooted letters.
 
 ### usage examples
-* **Historical Usage:** Aristotle codified formal deductive logic in his *Prior Analytics* by analysing how valid syllogisms preserve truth regardless of subject matter.
-* **Commercial Usage:** Hardware architects design billions of microscopic CMOS logic gates onto silicon microprocessors to execute binary arithmetic at gigahertz speeds.
-* **Academic Usage:** Mathematical logicians examine Kurt Gödel's incompleteness theorems to understand the inherent boundaries of formal axiomatic systems.
-* **Lexomasticon Usage:** Within the continuum of thought and proof, logic supplies the rigorous connective spine linking *evidence* to *knowledge*.
+* **Historical Usage:** In fourth-century BCE Athens, Aristotle systematised syllogistic *logic* in the *Organon*, creating the formal toolset used across philosophy, law, and science for over two millennia.
+* **Commercial Usage:** Semiconductor architects and software verification engineers translate Boolean *logic* gates into billions of nanoscale transistors inside every modern processor.
+* **Academic Usage:** Mathematical logicians examine the foundations of proof, completeness, and decidability across first-order predicate *logic* and *number-theory*.
+* **Lexomasticon Usage:** Within the continuum of your logic and rhetoric suite, logic sits at central fulcrum `(7)` between **pertinent and apposite** and **inference and mathematics**!
 
 ### pronunciation
 * **Phonetic:** LOJ-ik
 * **IPA:** /ˈlɒdʒ.ɪk/
 * **Syllables:** log-ic (2 syllables)
-* **Primary Stress:** First syllable (LOG)
+* **Primary Stress:** First syllable (LOJ)
 
 ### lexical family
-* **Root:** Ancient Greek *lógos* (word, reason, account) + *-ikós*
-* **Family Group:** [[logical]], [[logically]], [[logician]], [[illogical]], [[analogous]], [[syllogism]], [[lexicon]]
-* **Related Entries:** [[reason]], [[deduction]], [[inference]], [[validity]], [[syllogism]], [[epicheirema]]
-* **Family Theme:** Valid reasoning, formal inference, and Greek *lógos*.
+* **Root:** Proto-Indo-European *leǵ-* (to gather, pick out) → Ancient Greek *légein* (to gather, speak, reason) → *lógos* (reason, word) → *logikḕ tékhnē*
+* **Family Group:** [[logical]], [[logician]], [[illogical]], [[syllogism]], [[logos]]
+* **Related Entries:** [[pertinent]], [[germane]], [[apposite]], [[rhetoric]], [[mathematics]]
+* **Family Theme:** Rigorous valid inference gathering scattered premises into undeniable truth (*logic*).
 
 ### rhyming words
-* **Exact Rhymes:** hydrologic, geologic, biologic, ecologic,ologic (compound *-logic* terms)
-* **Near Rhymes:** magic, tragic, comic, tonic, sonic
+* **Exact Rhymes:** (in -ojik) none exact in standard English
+* **Near Rhymes:** magic, tragic, comic, sonic, tonic
 
 ### synonyms
-reasoning, rationality, deduction, inference, coherence, soundness, syllogistics, ratiocination
+reasoning, rationality, deduction, inference, validity, coherence, sense, dialectic
 
 ### antonyms
-fallacy, sophistry, absurdity, irrationality, non-sequitur, incoherence, paralogism
+fallacy, illogic, irrationality, contradiction, sophistry, absurdity
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Coherence, Rigour, Clarity of Inference, Rationality, Soundness
-* **Associated Archetypes:** The Logician, The Geometrician of Thought, The Systems Architect
+* **Associated Traits:** Non-Contradictory Inference Discipline, Premise-to-Conclusion Clarity, Fallacy Detection Vigilance, Mathematical & Verbal Precision
+* **Associated Archetypes:** Aristotle Forging Syllogistic *Logic* in the Lyceum (c. 335 BCE), George Boole Algebrising Propositional *Logic* (1854), Systems Verifier Proving Software Correctness via Formal *Logic*
 
 ### search matches
-logic, reasoning conducted according to strict principles of validity, Greek logos etymology, Aristotle Boolean logic
+logic, Aristotle Organon George Boole Greek logos legein inference etymology
 
 ### word-game metadata
-* **Scrabble Score:** 8 points
+* **Scrabble Score:** 8 points (L-O-G-I-C)
 * **Letter Count:** 5
-* **Unique Letters:** 5 (c, g, i, l, o)
+* **Unique Letters:** 5 (c, g, i, l, o) — *100% isogram!*
 * **Letter Breakdown:** L(1), O(1), G(1), I(1), C(1)
-* **Anagrams:** None (exact 5-letter)
+* **Anagrams:** None (5-letter 100% isogram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -73,34 +73,36 @@ logic, reasoning conducted according to strict principles of validity, Greek log
 * **Portuguese:** lógica
 * **Dutch:** logica
 * **Russian:** логика (logika)
-* **Japanese:** 論理学 / 論理 (ronrigaku / ronri)
-* **Mandarin Chinese:** 逻辑 (luóji)
-* **Korean:** 논리 (nolli)
-* **Arabic:** المنطق (al-manṭiq)
-* **Hindi:** तर्कशास्त्र (tarkaśāstra)
+* **Japanese:** 論理学 (ronrigaku) / 論理 (ronri)
+* **Mandarin Chinese:** 逻辑 (luóji) / 逻辑学 (luójixué)
+* **Korean:** 논리학 (nollihak) / 논리 (nolli)
+* **Arabic:** منطق (manṭiq)
+* **Hindi:** तर्कशास्त्र (tarkaśāstra) / तर्क (tark)
 * **Swedish:** logik
 * **Norwegian:** logikk
 * **Danish:** logik
 * **Polish:** logika
 * **Turkish:** mantık
 * **Greek:** λογική (logikí)
-* **Hebrew:** לוגיקה / היגיון (logikah / higayon)
-* **Latin:** logica
+* **Hebrew:** לוגיקה (logika) / היגיון (higayon)
+* **Latin:** logica / ars disserendi
 * **Esperanto:** logiko
 </details>
 
 ### lexomasticon continuum
-(1) [[incoherent-delirium]]
-(2) [[sophistical-fallacy]]
-(4) [[loose-intuition]]
-(7) **logic**
-(9) [[syllogistic-deduction]]
-(11) [[predicate-calculus]]
-(12) [[formal-proof]]
-(15) [[apodictic-necessity]]
+* (1) [[premise]]
+* (2) [[inference]]
+* (4) [[pertinent]]
+* (5) [[germane]]
+* (7) **logic**
+* (8) [[apposite]]
+* (10) [[syllogism]]
+* (11) [[rhetoric]]
+* (13) [[proof]]
+* (15) [[mathematics]]
 
 ### discovery value
-High Philosophical & Computational Precision — Connects ancient Greek *lógos* ("reason, gathered speech") directly to the silicon logic gates powering modern computation, revealing thought's enduring architecture.
+High Philosophical, Mathematical & Etymological Precision — Unpacks **logic** (a 5-letter **100% isogram** from Proto-Indo-European *leǵ-* "to gather, reason" and Ancient Greek *logikḕ tékhnē*), serving as the overarching capstone connecting your *pertinent*/*germane*/*apposite*/*rhetoric* suite with your *discriminant*/*gauses-conjecture*/*number-theory* mathematical suite, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

@@ -1,61 +1,73 @@
 ## ludification
 
-noun · /ˌluː.dɪ.fɪˈkeɪ.ʃən/ · 12 letters · Archaic / Literary-Cultural · Continuum Seed
+*noun* · /ˌluː.dɪ.fɪˈkeɪ.ʃən/ · 12 letters · Medieval / Theatrical · Primary Seed
 
 ### etymology
-Borrowed in the early 17th century from Late Latin *lūdificātiō* ("a making sport of, mockery, derision, deception, playing tricks", genitive *lūdificātiōnis*), derived from *lūdificāre* / *lūdificārī* ("to make sport of, delude, mock, deceive", compounded from Latin *lūdus* "play, game, sport, jest", root *leid-* "to play", cognate with *ludicrous*, *delude*, *illusion*, and *prelude* + *facere* "to make, do"). Anchors Renaissance satirical prose as the act of making sport of or deceiving someone—and resonates directly with modern *gamification* (French *ludification* is the standard French term for gamification!).
+
+Borrowed in late Middle English (circa fifteenth century) from Late Latin ludificationem (nominative ludificatio, "a making sport of, mockery, deception, derision"), noun of action from past-participle stem of ludificare ("to make sport of, befool, deceive, mock"), compounding ludus ("play, game, sport, jest, stage play", from Proto-Indo-European *leid-, "to play", source also of ludicrous, prelude, and illusion) + facere ("to make, do", from Proto-Indo-European *dheh₁-, "to set, put"). Literally means "making a game of someone", naming playful mockery, theatrical hoaxing, or artful deception.
 
 ### definitions
-* **Elementary Definition:** An old literary word meaning the act of mocking, deceiving, or making playful sport of someone—and also the modern French-derived term for turning an activity into a game (*gamification*).
-* **Standard Definition:** (Archaic / Literary) Deception, mockery, or the act of making sport of someone; (contemporary cultural theory, via French *ludification*) the application of game-like mechanics to non-game contexts.
-* **Advanced Definition:** A dual-epoch Latinate noun spanning classical rhetoric (*lūdificātiō* = mocking illusion or playful trickery) and twenty-first-century media studies (*ludification of culture*, as theorised by Johan Huizinga and Joost Raessens).
-* **Lexomasticon Definition:** The painted jester's mask tilted in candlelight—spanning both ancient playful mockery and the modern transformation of serious tasks into games.
+
+Elementary Definition: Tricking, teasing, or making a fool of someone as part of a joke or playful game.
+Standard Definition: (Archaic / Literary) Deception, mockery, or the act of making a fool or sport of someone.
+Advanced Definition: Ludic deception or performative befoolment—transforming social trickery into playful satire, dramatic irony, or carnival inversion.
+Lexomasticon Definition: A jester's bauble spun before a solemn magistrate—turning pompous certainty into harmless theatrical sport.
 
 ### usage examples
-* **Historical Usage:** Seventeenth-century English theologians and essayists used *ludification* to condemn elaborate theatrical hoaxes and mocking deceptions.
-* **Commercial Usage:** French and European interactive software designers use *ludification* as the standard equivalent of English *gamification*.
-* **Academic Usage:** Media and game-studies theorists cite *ludification* to trace how playful structures increasingly permeate education, civic engagement, and digital interfaces.
-* **Lexomasticon Usage:** Within the continuum of play and illusion, ludification links Latin *lūdus* ("play, jest") with *illusion*, *delusion*, and *hornussen*.
+
+Historical Usage: Medieval Feast of Fools revelries and Renaissance stage comedies delighted in elaborate plots of ludification aimed at outwitting misers and pedants.
+Commercial Usage: Game designers and interactive theatre producers study historical ludification techniques to craft playful misdirection and puzzle illusions.
+Academic Usage: Cultural historians compare medieval ludification rituals with Johan Huizinga's theory of Homo Ludens ("Man the Player").
+Lexomasticon Usage: Anchoring position 5 on its play-and-deception continuum, ludification bridges lighthearted jesting and deliberate fraudulent hoaxing.
 
 ### pronunciation
-* **Phonetic:** loo-di-fi-KAY-shuhn
-* **IPA:** /ˌluː.dɪ.fɪˈkeɪ.ʃən/
-* **Syllables:** lu-di-fi-ca-tion (5 syllables)
-* **Primary Stress:** Fourth syllable (CA)
+
+Phonetic: loo-dih-fih-KAY-shuhn
+IPA: /ˌluː.dɪ.fɪˈkeɪ.ʃən/
+Syllables: lu-di-fi-ca-tion (5 syllables)
+Primary Stress: Fourth syllable (KAY)
 
 ### lexical family
-* **Root:** Latin *lūdus* (play, game, jest) + *facere* (to make) → *lūdificātiō*
-* **Family Group:** [[ludic]], [[ludicrous]], [[delude]], [[delusion]], [[illusion]], [[prelude]], [[allude]]
-* **Related Entries:** [[mockery]], [[deception]], [[gamification]], [[jest]], [[hoax]], [[play]]
-* **Family Theme:** Making sport of someone, playful deception, and Latin *lūdus* ("game/play").
+
+Root: Latin ludus (play, game, sport) + facere (to make, do)
+Family Group: [[ludificatory]], [[ludicrous]], [[illusion]], [[delusion]], [[prelude]]
+Related Entries: [[mockery]], [[hoax]], [[jest]], [[subterfuge]], [[candour]], [[seriousness]]
+Family Theme: Playful mockery, making sport of someone, and theatrical befoolment.
 
 ### rhyming words
-* **Exact Rhymes:**ification, edification, ratification, modification,ification, unification, amplification,ification
-* **Near Rhymes:** creation, relation, nation, station, vacation
+
+Exact Rhymes: modification, qualification, certification, clarification,ification, amplification
+Near Rhymes: vacation, sensation, temptation, creation, relation
 
 ### synonyms
-mockery, derision, deception, making sport of, hoaxing, trickery, gamification (modern)
+
+mockery, deception, befoolment, hoaxing, derision, sport, trickery, banter
 
 ### antonyms
-earnestness, solemnity, candour, gravity, reverence, seriousness
+
+candour, sincerity, earnestness, reverence, straightforwardness, solemnity
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Playful Mockery, Theatrical Illusion, Trickery, Ludic Spirit
-* **Associated Archetypes:** The Court Jester, The Trickster, The Game Designer
+
+Associated Traits: Playfulness, Mischief, Wit, Theatricality, Cunning
+Associated Archetypes: The Trickster Fool, The Carnival Jester, The Stage Illusionist
 
 ### search matches
-ludification, deception mockery making sport of someone, Latin ludificatio ludus play etymology, ludification gamification
+
+ludification definition medieval English, Latin ludificare make sport of etymology, forgotten medieval English words ludification, ludicrous ludus play root
 
 ### word-game metadata
-* **Scrabble Score:** 18 points
-* **Letter Count:** 12
-* **Unique Letters:** 9 (a, c, d, f, i, l, n, o, t, u)
-* **Letter Breakdown:** I(3), L(1), U(1), D(1), F(1), C(1), A(1), T(1), O(1), N(1)
-* **Anagrams:** None (exact 12-letter)
+
+Scrabble Score: 21 points (letters only: L-U-D-I-F-I-C-A-T-I-O-N)
+Letter Count: 12
+Unique Letters: 10 (a, c, d, f, i, l, n, o, t, u)
+Letter Breakdown: I(3), L(1), U(1), D(1), F(1), C(1), A(1), T(1), O(1), N(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +78,49 @@ ludification, deception mockery making sport of someone, Latin ludificatio ludus
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** ludificación / burla / engaño
-* **French:** ludification / moquerie
-* **German:** Verspottung / Ludifikation (Spielifizierung)
-* **Italian:** ludicizzazione / derisione / beffa
-* **Portuguese:** ludificação / zombaria
-* **Dutch:** ludificatie / bespotting
-* **Russian:** осмеяние / лудификация (osmeyaniye / ludifikatsiya)
-* **Japanese:** 嘲弄・欺瞞（現代ではゲーミフィケーション） (chōrō / giman)
-* **Mandarin Chinese:** 嘲弄 / 戏耍（现代亦指游戏化） (cháonòng / xìshuǎ)
-* **Korean:** 조롱 / 희롱（현대에는 게임화） (jorong / huirong)
-* **Arabic:** سخرية / تلاعب / تلعيب (sukhriyah / talāʿub)
-* **Hindi:** उपहास / छल-क्रीड़ा (upahāsa / chala-krīḍā)
-* **Swedish:** förlöjligande / spelifiering
-* **Norwegian:** latterliggjøring / spillifisering
-* **Danish:** latterliggørelse / spilificering
-* **Polish:** drwina / ludyfikacja
-* **Turkish:** alay etme / oyunlaştırma
-* **Greek:** εμπαιγμός / παιχνιδοποίηση (empaigmós / paichnidopoíisi)
-* **Hebrew:** לעג / משחקיות (la'ag / misḥakiyut)
+* **Spanish:** burla / engaño / ludificación
+* **French:** moquerie / duperie / ludification
+* **German:** Verspottung / Täuschung / Narretei
+* **Italian:** beffa / derisione / inganno
+* **Portuguese:** zombaria / logro / ludibriação
+* **Dutch:** bespotting / fopperij
+* **Russian:** осмеяние / одурачивание (osmeyaniye)
+* **Japanese:** 愚弄 / 嘲弄 / からかい (gurō)
+* **Mandarin Chinese:** 愚弄 / 戏弄 (yúnòng)
+* **Korean:** 우롱 / 조롱 (urong)
+* **Arabic:** سخرية / خداع ساخر (sukhriyah)
+* **Hindi:** उपहास / मूर्ख बनाना (upahāsa)
+* **Swedish:** begabberi / gäckeri / lureri
+* **Norwegian:** gjøn / narreri / lureri
+* **Danish:** narrespil / gækkeri / lureri
+* **Polish:** drwina / wystrychnięcie na dudka
+* **Turkish:** alaya alma / kandırmaca
+* **Greek:** εμπαιγμός / κοροϊδία (empaigmós)
+* **Hebrew:** הלצה / הולכת שולל (halatzah)
 * **Latin:** ludificatio
-* **Esperanto:** mokado / ludigo
+* **Esperanto:** mokado / trompludo
 </details>
 
 ### lexomasticon continuum
-(1) [[austere-solemnity]]
-(2) [[earnest-discourse]]
-(4) [[gentle-banter]]
-(7) **ludification**
-(9) [[elaborate-hoax]]
-(11) [[cutting-derision]]
-(12) [[malicious-delusion]]
-(15) [[total-deceptive-illusion]]
+
+* (1) [[earnestness]]
+* (2) [[teasing]]
+* (3) [[banter]]
+* (4) [[jest]]
+* (5) ludification
+* (6) [[subterfuge]]
+* (7) [[hoax]]
+* (8) [[fraud]]
+* (9) [[duplicity]]
+* (15) [[treachery]]
 
 ### discovery value
-High Historical & Contemporary Precision — Unites seventeenth-century Latinate satire (*lūdificātiō* = "making sport of") with modern digital *gamification*, showing how the same root *lūdus* ("play") spans ancient jesters and modern interfaces.
+
+Cousin to "Ludicrous" & "Illusion" — Built from Latin ludus ("game, play"), turning the act of fooling or mocking someone into a spirited medieval theatrical game.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** L-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: L-Series
+Revision State: Dense Obsidian Unified Format

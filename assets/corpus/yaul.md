@@ -1,57 +1,54 @@
 ## yaul
 
-verb & noun (Middle English / Scots dialect & maritime variant) · /jɔːl/ · 4 letters · Dialect Lexicography, Poetics & Maritime History / Variant Spelling of *Yawl* (To Howl, Cry Out, or Wail; Also an Early Variant of the Small Sailing Vessel *Yawl*) · Continuum Seed
+verb & noun (archaic/dialect variant of *yawl* [1.1.2, 1.3.1] & English surname from Old English *geol* "Yule" [1.3.5]) · /jɔːl/ · 4 letters · Historical Orthography, Onomastics & Acoustic Onomatopoeia / Archaic/Dialect Variant of *Yawl* (To Howl or Wail; A Small Ship's Boat) & Medieval English Surname from *Yule* · Continuum Seed
 
 ### etymology
-Preserved in **Older Scots, Middle English, and regional British dialect** from two distinct historical roots converging in four letters:
-1. **Vocal verb/noun:** From **Middle English *yaulen* / *yowlen*** = **"to howl, cry out, wail"** (imitative/echoic origin, cognate with Middle Low German *jōlen*, German *jaulen* = "to yelp/howl", and English **yowl**).
-2. **Maritime noun:** Early 17th–18th century variant spelling of **yawl** (from Dutch **jol** = **"small dinghy or two-masted sailing boat"**), appearing in historical naval logs and coastal customs records.
-Pairing directly with **yawl**, **yowl**, **yawp**, and **ululate**, **yaul** anchors historical spelling continuity in your corpus!
+An **archaic and regional orthographic variant** of **yawl** in both its distinct senses: (1) **echoic verb** (attested late **14th century** as *yaulen* / *yawlen* = *"to cry out loudly, howl, wail"*, imitative alongside *yowl* and *yawp*) [1.3.1], and (2) **maritime noun** (attested **1660s** from Middle Low German *jolle* or Dutch *jol* = *"a small ship's boat / Jutland skiff"*, cognate with *jolly-boat*) [1.3.1]. Separately in English onomastics, **Yaul** is a medieval English surname derived from **Old English *geol*** = **"Yule, midwinter festival"** (identifying someone born at Yuletide or active in midwinter festivities) [1.3.5]!
 
 ### definitions
-* **Elementary Definition:** (Old Words, Sounds & Sea Lore) A **4-letter historic spelling word (cousin to *yowl* and *yawl*) used in older Scottish and English writing either for a loud, echoing howl or cry—or as an old spelling for a nimble two-masted sailing boat (*yawl*)**!
-* **Standard Definition:** (Verb & noun, dialectal & archaic) Variant of **yowl** (to howl or cry loudly); (noun, historical nautical) variant spelling of **yawl** (a small sailing vessel).
-* **Advanced Definition:** **Historical orthographic and dialectal form (*yaul*) uniting (1) the echoic Middle English/Older Scots verb *yaulen* ("to howl, wail", cognate with German *jaulen* and Modern English *yowl*) and (2) early modern maritime orthography for *yawl* (< Dutch *jol*)** (*historical lexicography, Scots dialectology & nautical philology*).
-* **Lexomasticon Definition:** A salt-stained eighteenth-century harbour ledger beside a brass storm lantern and a windswept Scottish headland—preserving archaic vocal and nautical spelling in four letters.
+* **Elementary Definition:** (Word Spelling History, Sea Boats & Names) A **4-letter historical twin spelling of *yawl* (from Dutch *jol* "small boat" and echoic *yaulen* "to howl"), plus an old English family name meaning "born at Yule (midwinter)"!**
+* **Standard Definition:** (Verb & Noun, archaic/variant) Variant spelling of **yawl** (to utter a loud, plaintive cry or howl; a small ship's boat or two-masted fore-and-aft sailing vessel).
+* **Advanced Definition:** **Orthographic variant of *yawl* (*yaul*, attested 14th–18th c. in two homonymic lines: echoic verb *yaulen* "to wail/ululate" and maritime noun < Middle Low German *jolle* / Dutch *jol* "ship's boat"), plus an English topographical/calendrical surname (< Old English *geol* "Yule")** (*historical orthography, nautical lexicography & English onomastics*).
+* **Lexomasticon Definition:** A clinker-built wooden ship's tender bobbing beside a seventeenth-century quill manuscript and a midwinter Yule holly sprig—celebrating English spelling history and double etymologies in four crisp letters.
 
 ### usage examples
-* **Historical Usage:** Seventeenth- and eighteenth-century port books along the North Sea frequently recorded coastal tenders and fishing craft under the spelling *yaul*.
-* **Commercial Usage:** Historical dictionaries (such as the *Dictionary of the Scots Language* and the *OED*) cross-reference *yaul* so readers can navigate archival texts seamlessly.
-* **Academic Usage:** Historical orthographers examine *yaul* ~ *yawl* ~ *yowl* to trace the standardisation of *-au-* and *-aw-* diphthongs in Early Modern English and Scots.
-* **Lexomasticon Usage:** Within the continuum of your phonaesthetics and maritime suite, yaul sits at central fulcrum `(7)` between **yowl and yawp** and **yawl and ketch**!
+* **Historical Usage:** Early modern English nautical logs and dictionaries frequently alternated between *yaul* and *yawl* when recording ship's tenders lowered for harbour sounding.
+* **Commercial Usage:** Scrabble and historical-lexicon enthusiasts value *yaul* alongside *yawl* as a rare, high-utility Y-initial four-letter isogram.
+* **Academic Usage:** Onomasticians trace the surname *Yaul* to Old English *geol* (*Yule*), illustrating how seasonal festival names became hereditary English family names [1.3.5].
+* **Lexomasticon Usage:** Within the continuum of your orthography, nautical history, and onomastics suite, yaul sits at central fulcrum `(7)` between **yowl and ululate** and **yawl and jolly-boat**!
 
 ### pronunciation
-* **Phonetic:** YAWL
+* **Phonetic:** yawl (/jɔːl/)
 * **IPA:** /jɔːl/
 * **Syllables:** yaul (1 syllable)
-* **Primary Stress:** Monosyllabic (YAWL)
+* **Primary Stress:** Monosyllabic (YAUL)
 
 ### lexical family
-* **Root:** (1) Middle English *yaulen* (echoic; cf. German *jaulen*, English *yowl*); (2) Dutch *jol* (variant of *yawl*)
-* **Family Group:** [[yawl]], [[yowl]], [[yawp]], [[howl]], [[wail]]
-* **Related Entries:** [[ketch]], [[dinghy]], [[scots]], [[orthography]], [[acoustics]]
-* **Family Theme:** Historical orthographic bridge linking echoing cries (*yowl*) and coastal craft (*yawl*) (*yaul*).
+* **Root:** (1) Echoic Middle English *yaulen* (to howl; cf. *yowl*, *yawp*) [1.3.1]; (2) Middle Low German *jolle* / Dutch *jol* (small boat; cf. *yawl*, *jolly-boat*) [1.3.1]; (3) Old English *geol* (Yule) [1.3.5]
+* **Family Group:** [[yawl]], [[yowl]], [[yawp]], [[jolly-boat]], [[ululate]]
+* **Related Entries:** [[skiff]], [[dinghy]], [[onomastics]], [[orthography]], [[etymology]]
+* **Family Theme:** Early English spelling variation bridging nautical craft, resonant cries, and Yuletide names (*yaul*).
 
 ### rhyming words
-* **Exact Rhymes:** all, ball, call, fall, gall, hall, mall, maul, shawl, small, squall, tall, wall, yawl
-* **Near Rhymes:** bowl, coal, foal, goal, soul
+* **Exact Rhymes:** all, ball, call, fall, gall, hall, mall, maul, pall, shawl, small, squall, stall, tall, trawl, wall, yawl
+* **Near Rhymes:** bowl, coal, foal, goal, roll, soul
 
 ### synonyms
-yowl, howl, wail, caterwaul (vocal sense); yawl, jolly-boat (nautical sense)
+yawl, yowl, howl, wail, ululate, cry, jolly-boat, tender, skiff
 
 ### antonyms
-whisper, murmur, hush, silence (vocal sense)
+whisper, murmur, hush, silence, ship-of-the-line (nautical contrast)
 
 ### homophones / homonyms
-* **Homophones:** yawl
-* **Homonyms:** yaul (vocal cry) vs. yaul (archaic spelling of the sailing vessel *yawl*)
+* **Homophones:** yawl, y'all (in merged accents)
+* **Homonyms:** (1) Echoic verb *yaul* (to howl); (2) Nautical noun *yaul* (small boat); (3) Surname *Yaul* (< *Yule*)
 
 ### human quality mapping
-* **Associated Traits:** Archival & Orthographic Literacy, Phonaesthetic Ear for Vocal Resonance, Maritime Historical Continuity, Dialectal Sensitivity
-* **Associated Archetypes:** Archivist Transcribing Seventeenth-Century North Sea *Yaul* Customs Ledgers, Scots Philologist Comparing *Yaul*, *Yowl*, and German *Jaulen*, Maritime Historian Tracing Early Spellings of *Yawl*
+* **Associated Traits:** Curiosity About How English Spelling Evolved Before Standardisation, Appreciation for Maritime & Seasonal Naming Traditions, Playful Word-Game Mastery
+* **Associated Archetypes:** Early Modern Harbour Master Logging *Yauls* in a Port Ledger, Historical Lexicographer Comparing *Yaul* and *Yawl* Orthography, Onomastician Tracing *Yaul* Back to Old English *Geol* (Yule) [1.3.5]
 
 ### search matches
-yaul, yowl yawl Scots Middle English jaulen etymology
+yaul, yawl etymology Dutch jol Middle English yaulen Old English geol surname
 
 ### word-game metadata
 * **Scrabble Score:** 7 points (Y-A-U-L)
@@ -69,46 +66,46 @@ yaul, yowl yawl Scots Middle English jaulen etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** aullar / yola (grafía antigua)
-* **French:** hurler / yole (graphie ancienne)
-* **German:** jaulen / Jolle (alte Schreibung)
-* **Italian:** ululare / iola (grafia antica)
-* **Portuguese:** uivar / iole (grafia antiga)
-* **Dutch:** janken / jol (oude spelling)
-* **Russian:** выть (vyt') / ял (yal, устар.)
-* **Japanese:** 遠吠えする (tōboe suru) / ヨール船の古綴り
-* **Mandarin Chinese:** 嚎叫 (háojiào) / 小帆船古拼法
-* **Korean:** 울부짖다 (ulbujitda) / 욜(범선)의 옛 철자
-* **Arabic:** يعوي (yaʿwī) / تهجئة قديمة لقارب يول
-* **Hindi:** चिल्लाना (cillānā) / यॉल नाव की पुरानी वर्तनी
-* **Swedish:** yla / jolle (äldre stavning)
-* **Norwegian:** ule / jolle (eldre stavemåte)
-* **Danish:** hyle / jolle (ældre stavemåde)
-* **Polish:** wyć / jol (dawna pisownia)
-* **Turkish:** ulumak / yawl teknesinin eski yazımı
-* **Greek:** ουρλιάζω (ourliázo) / παλαιά γραφή του yawl
-* **Hebrew:** ליילל (leyayel) / כתיב ישן לסירת יול
-* **Latin:** ululare / celox (orthographia vetus)
-* **Esperanto:** jelpi / jolo (malnova ortografio)
+* **Spanish:** yola / aullar / gañir
+* **French:** yole / hurler / glapir
+* **German:** Jolle / heulen / jaulen
+* **Italian:** iola / ululare / guaire
+* **Portuguese:** iole / uivar / ganir
+* **Dutch:** jol / janken / huilen
+* **Russian:** ял (yal) / выть (vyt')
+* **Japanese:** ヨール (yōru) / 遠吠えする (tōboe suru)
+* **Mandarin Chinese:** 小帆船 (xiǎo fānchuán) / 嚎叫 (háojiào)
+* **Korean:** 욜 (yol) / 울부짖다 (ulbujitda)
+* **Arabic:** يول (yūl) / يعوي (yaʿwī)
+* **Hindi:** छोटी नाव (choṭī nāv) / चीखना (cīkhnā)
+* **Swedish:** jolle / yla / tjuta
+* **Norwegian:** jolle / ule / hyle
+* **Danish:** jolle / hyle / tude
+* **Polish:** jol / wyć / skowyczeć
+* **Turkish:** yol (tekne) / ulumak
+* **Greek:** γιόλα (gióla) / ουρλιάζω (ourliázo)
+* **Hebrew:** יול (yol) / ליילל (leyalel)
+* **Latin:** scapha / ululare
+* **Esperanto:** jolo / hurli
 </details>
 
 ### lexomasticon continuum
-* (1) [[murmur]]
-* (2) [[wail]]
-* (4) [[howl]]
-* (5) [[yowl]]
+* (1) [[orthography]]
+* (2) [[onomastics]]
+* (4) [[yowl]]
+* (5) [[ululate]]
 * (7) **yaul**
 * (8) [[yawl]]
-* (10) [[yawp]]
-* (11) [[ketch]]
-* (13) [[orthography]]
-* (15) [[acoustics]]
+* (10) [[jolly-boat]]
+* (11) [[skiff]]
+* (13) [[yawp]]
+* (15) [[etymology]]
 
 ### discovery value
-High Historical Orthographic, Dialectological & Maritime Precision — Unpacks **yaul** (a 4-letter **100% isogram**), bridging Middle English/Scots *yaulen* ("to yowl/howl", cognate with German *jaulen*) and early modern maritime orthography for *yawl*, locked strictly at **central fulcrum `(7)`**!
+High Orthographic, Nautical & Onomastic Precision — Unpacks **yaul** (a **4-letter 100% isogram**, preserving early English spelling of **yawl** < Dutch *jol* / Middle English *yaulen*, plus the Old English *geol* "Yule" surname), locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** Y-Series
+* **Corpus Location:** Y-Series (Master Continuum Expansion)
 * **Revision State:** Dense Obsidian Unified Format

@@ -1,133 +1,114 @@
----
-type: dictionary-seed
-word: wanderlust
-matrix: 15-seed-continuum
-baseline_weight: 7
-status: verified-lexomasticon-core
-date: 2026-11-17
----
-
 ## wanderlust
-*noun* · `/ˈwɒn.də.lʌst/` · **10 letters** · Everyday / Cultural Loanword Core · Continuum Seed
+
+*noun* · (strong desire to travel & explore, *sonderlust* exact German *-lust* structural model, German *Wanderlust*) · /ˈwɒn.də.lʌst/ · 10 letters · Travel Literature, Psychology & German Loanwords / A Strong Desire to Travel — Exact German *-Lust* Structural Model Behind *Sonderlust* · Continuum Seed (2 of 4 for sonderlust)
 
 ### etymology
-Adopted into English in the early 20th century (circa 1902) directly from German **Wanderlust** ("desire for hiking and travel," composed of *wandern*, "to hike, roam, wander" + *Lust*, "desire, pleasure, longing"). Rooted in the German Romantic *Wandervogel* tradition of walking through forests and mountains, it entered global English as the premier word for an irresistible inner longing to travel and explore the world.
+Borrowed into English in the **early 20th century** (attested **1902**, used earlier in **19th-century German Romanticism**!) directly from **German *Wanderlust*** = **"desire for hiking, passion for roaming and travel"**—compounded from two native Germanic roots:
+1. **Wander**: **German *wandern*** = *"to hike, roam, stroll, travel"* (exact cognate of English **wander**, inherited from **Old English *wandrian*** = *"to roam, wind about"*, rooted in **Proto-Indo-European *wendʰ-** = *"to turn, wind, weave"*, exact root sibling of **wind**, **wend**, and **went**!).
+2. **Lust**: **German *Lust*** = *"desire, delight, joy, longing, appetite"* (exact cognate of English **lust** in its original wholesome Germanic sense of *"joy, pleasure, eager desire"*, inherited from **Old English *lust*** = *"pleasure, delight"*, exact root sibling of **listless** ["lacking joy/desire"] and **sonderlust**!).
+Providing the **exact *-lust* ("joyful yearning") template from which *sonderlust* was coined**, **wanderlust** pairs directly with **sonderlust**!
 
 ### definitions
-1. **Elementary Definition:** A strong, restless desire to travel and explore new places around the world.
-2. **Standard Definition:** A strong desire for or impulse to wander or travel and explore the world.
-3. **Advanced Definition:** An intrinsic motivational drive toward geographical novelty, cultural immersion, and spatial exploration, rooted in German Romanticism and studied in evolutionary psychology alongside dopamine-receptor curiosity traits.
-4. **Lexomasticon Definition:** The compass needle trembling in the chest—an irrepressible call toward distant coastlines, mountain passes, and unwritten maps.
+* **Elementary Definition:** (Exploration, Maps & Words) A **10-letter adventure-yearning word (borrowed in 1902 from German *wandern* "to hike or roam" and *Lust* "joyful desire", exact twin to *sonderlust* and cousin to *wander* and *wind*!)** for that excited, curious tug in your heart that makes you want to pack a backpack, read a map, and explore new mountains, oceans, and cultures**!**
+* **Standard Definition:** (Noun) A strong desire to travel.
+* **Advanced Definition:** **Affective-exploratory compound loanword noun (*wanderlust*, attested 1902 in English < 19th-c. German Romantic *Wanderlust* "joy in hiking/roaming" < *wandern* "to roam" < PIE *wendʰ-* "to turn/wind", cognate with *wander* and *wend* + German *Lust* "delight/desire", cognate with *listless* and *sonderlust*)** rooted in German *Wandervogel* hiking culture and Romantic *Wanderjahre* travel narratives (*travel literature, Romantic cultural history & German *-lust* lexical compounding*).
+* **Lexomasticon Definition:** A nineteenth-century German Romantic *Wanderkarte* Alpine trail map beside a brass pocket compass and a leather-bound travel journal—celebrating joyful curiosity about the wide world in ten letters.
 
 ### usage examples
-* **Historical Usage:** Early 20th-century travel essayists borrowed **wanderlust** from German hiking culture to name the romantic urge to cross oceans and continents.
-* **Commercial Usage:** Adventure airlines, boutique luggage makers, and travel magazines invoke **wanderlust** to inspire spontaneous international itineraries.
-* **Academic Usage:** Cultural geographers contrast contemplative **wanderlust** with mass-market overtourism when examining modern travel motivation.
-* **Lexomasticon Usage:** Paired immediately after **wanderer**, **wanderlust** captures the inner spark that sets every journey in motion.
+* **Historical Usage:** Entering English in 1902 directly from German *Wanderlust* ("joy in roaming", < *wandern* + *Lust*), *wanderlust* gave English a beloved template for *-lust* compounds—inspiring *sonderlust* a century later!
+* **Commercial Usage:** Travel writers, outdoor outfitters, and cultural guides invoke *wanderlust* to capture the uplifting thrill of discovering new places and perspectives.
+* **Academic Usage:** Historical semanticists love pointing out that German *Lust* (in *wanderlust* and *sonderlust*) preserves the original Old English meaning of *lust* ("joy, delight, wholesome enthusiasm")—still visible in *listless* ("without joy or energy")!
+* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **sonderlust**, pairing **sonderlust** with its famous German *-lust* ("joyful yearning") structural model (**wanderlust**) at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** WON-duh-lust
-* **IPA:** `/ˈwɒn.də.lʌst/`
+* **Phonetic:** WON-duh-lust (US WAHN-dur-lust)
+* **IPA:** /ˈwɒn.də.lʌst/ (Australian / British; US /ˈwɑːn.dər.lʌst/)
 * **Syllables:** wan-der-lust (3 syllables)
-* **Primary Stress:** First syllable (**WAN**)
+* **Primary Stress:** First syllable (WON)
 
 ### lexical family
-* **Root:** German *wandern* ("to roam, hike") + *Lust* ("desire, delight")
-* **Family Group:** [[wanderlust]], [[wanderer]], [[wander]], [[lust]]
-* **Related Entries:** [[fernweh]], [[itchy-feet]], [[exploration]], [[curiosity]], [[odyssey]], [[expedition]]
-* **Family Theme:** Travel desire, German Romanticism, and global curiosity.
+* **Root:** PIE *wendʰ-* (to turn, wind) → German *wandern* (*wander*, *wend*, *went*) + Proto-Germanic *lustuz* (pleasure, desire) → German *Lust* (*listless*, *sonderlust*) → German *Wanderlust* → *wanderlust* (1902)
+* **Family Group:** [[wander]], [[sonderlust]], [[fernweh]], [[travel]], [[exploration]]
+* **Related Entries:** [[curiosity]], [[adventure]], [[journey]], [[German]], [[etymology]]
+* **Family Theme:** Joyful yearning to roam & explore (*Wanderlust*), *Wandervogel* hiking, and *-lust* model of *sonderlust* (*wanderlust*).
 
 ### rhyming words
-* **Exact Rhymes:** (none exact in standard English)
-* **Near Rhymes:** sawdust, stardust, adjust, distrust, robust
+* **Exact Rhymes:** (in -ust) adjust, bust, crust, dust, entrust, gust, just, lust, must, rust, *sonderlust*, thrust, trust
+* **Near Rhymes:** robust
 
 ### synonyms
-* itchy feet, travel bug, restlessness, *fernweh*, yearning to travel, dromomania (clinical extreme)
+travel bug, itch to travel, *fernweh* (German far-sickness), *sonderlust* (human-story yearning), restlessness
 
 ### antonyms
-* homesickness, *heimweh*, agoraphobia, rootedness, domesticity, inertia
+heimweh / homesickness (longing for home contrast), stay-at-home contentment
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Curiosity, Restlessness, Adventure, Open-Mindedness, Yearning
-* **Associated Archetypes:** The Explorer, The Romantic, The Voyager, The Seeker
+* **Associated Traits:** Channeling *Wanderlust* Into Respectful, Curious Learning About Other Places, Landscapes & Neighbours
+* **Associated Archetypes:** Nineteenth-Century *Wandervogel* Hiker Exploring Alpine Trails With a Sketchbook, Travel Essayist Freya Stark Chronicling Journeys Driven by *Wanderlust*
 
 ### search matches
-* German Wanderlust etymology, fernweh vs wanderlust, strong desire to travel noun, ten-letter W loanwords
+wanderlust Wanderlust Wandervogel listless Freya Stark etymology German wandern Lust sonderlust
 
 ### word-game metadata
-* **Scrabble Score:** 14 points
+* **Scrabble Score:** 14 points (W-A-N-D-E-R-L-U-S-T)
 * **Letter Count:** 10
-* **Unique Letters:** 10 (`a, d, e, l, n, r, s, t, u, w`)
+* **Unique Letters:** 10 (a, d, e, l, n, r, s, t, u, w)
 * **Letter Breakdown:** W(1), A(1), N(1), D(1), E(1), R(1), L(1), U(1), S(1), T(1)
-* **Anagrams:** None (10-letter heterogram)
+* **Anagrams:** None (14-point 10-letter W-bearing pure isogram with all 10 letters unique!)
 
 <details>
 <summary>Morse Code</summary>
 
-`.-- .- -. -.. . .-. .-.. ..- ... -`
+.-- .- -. -.. . .-. .-.. ..- ... -
 </details>
 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Mandarin (中文):** 漫游癖 / 强烈的旅行欲望 (mànyóupǐ)
-* **Spanish (Español):** pasión por viajar / espíritu viajero / deseo de explorar el mundo
-* **Hindi (हिन्दी):** यात्रा-लालसा / घूमने की तीव्र इच्छा (yātrā-lālasā)
-* **Arabic (العربية):** شغف السفر والترحال / حب التجوال (shaghaf al-safar)
-* **French (Français):** goût des voyages / bougeotte / envie d'ailleurs
-* **Bengali (বাংলা):** ভ্রমণতৃষ্ণা / দেশভ্রমণের তীব্র আকাঙ্ক্ষা (bhramaṇatr̥ṣṇā)
-* **Portuguese (Português):** desejo de viajar / espírito aventureiro / sede de explorar
-* **Russian (Русский):** страсть к путешествиям / охота к перемене мест (strast' k puteshestviyam)
-* **Japanese (日本語):** 放浪癖 / 旅心 / 未知の世界への憧れ (hōrōheki / tabigokoro)
-```
+* **Spanish:** pasión por viajar / *wanderlust*
+* **French:** envie de voyager / goût du voyage / *wanderlust*
+* **German:** Wanderlust / Reiselust
+* **Italian:** voglia di viaggiare / *wanderlust*
+* **Portuguese:** desejo de viajar / *wanderlust*
+* **Dutch:** reislust / zwerflust / *wanderlust*
+* **Russian:** страсть к путешествиям (strast' k puteshestviyam — охота к перемене мест)
+* **Japanese:** 放浪癖 (hōrōheki — 旅心 tabigokoro / ワンダーラスト)
+* **Mandarin Chinese:** 流浪癖 (liúlàngpǐ — 旅行渴望 lǚxíng kěwàng)
+* **Korean:** 방랑벽 (bangnangbyeok — 여행 열망)
+* **Arabic:** شغف السفر (shaghaf al-safar — حبّ الترحال)
+* **Hindi:** यायावरी प्रवृत्ति (yāyāvarī pravṛtti — घूमने की ललक)
+* **Swedish:** reslust / vandringslust
+* **Norwegian:** reiselyst / vandrelyst
+* **Danish:** rejselyst / vandrelyst
+* **Polish:** zew podróży / chęć wędrowania / *wanderlust*
+* **Turkish:** gezme tutkusu / seyahat aşkı
+* **Greek:** πάθος για ταξίδια (páthos gia taxídia)
+* **Hebrew:** חשק לנדוד (kheshek lindod — תאוות נדודים)
+* **Latin:** cupīdō peregrinandi
+* **Esperanto:** vojaĝemo / vagemo
+</details>
 
-Use code with caution.
+### lexomasticon continuum
+* (1) [[listless]]
+* (2) [[adventure]]
+* (4) [[fernweh]]
+* (5) [[sonder]]
+* (7) **wanderlust**
+* (8) [[sonderlust]]
+* (10) [[ubuntu]]
+* (11) [[travel]]
+* (13) [[German]]
+* (15) [[etymology]]
 
-- **Punjabi (ਪੰਜਾਬੀ):** ਸਫ਼ਰ ਦਾ ਸ਼ੌਕ / ਘੁੰਮਣ ਦੀ ਤੀਬਰ ਇੱਛਾ (safara dā śauka)
-- **German (Deutsch):** Wanderlust
-- **Indonesian (Bahasa Indonesia):** hasrat berkelana / gairah menjelajah dunia
-- **Vietnamese (Tiếng Việt):** niềm đam mê xê dịch / khát khao khám phá thế giới
-- **Filipino (Tagalog):** matinding pagnanais maglakbay / hilig sa paglalakbay
-- **Farsi (فارسی):** عشق به سفر / سودای جهانگردی (ʿeshq beh safar)
-- **Tamil (தமிழ்):** பயண ஆர்வம் / உலகைச் சுற்றிப் பார்க்கும் தாகம் (payaṇa ārvam)
-- **Māori (Te Reo Māori):** ngākaunui ki te haereere i te ao
-- **Dutch (Nederlands):** reislust / zwerflust
-- **Swedish (Svenska):** vandringslust / reslust
-- **Norwegian (Norsk):** vandrelyst / reiselyst
-- **Finnish (Suomi):** vaellusvietti / matkakuume  
-    
+### discovery value
+Ten-Letter W-Bearing Pure Isogram (All 10 Letters Unique, < German *Wanderlust* "Joy in Roaming", Cognate With *Listless*) & Structural Model of *Sonderlust* — Unpacks **wanderlust** (all 10 letters unique, **14 Scrabble points** with **W**, attested **1902**), standing as Continuum Seed **2 of 4** for **sonderlust** at central fulcrum `(7)`!
 
-lexomasticon continuum
-
-- **(1)** [[agoraphobia]]
-- **(2)** [[homesickness]]
-- **(3)** [[domesticity]]
-- **(4)** [[contentment]]
-- **(5)** [[curiosity]]
-- **(6)** [[itchy-feet]]
-- **(7) wanderlust**
-- **(8)** [[fernweh]]
-- **(9)** [[restlessness]]
-- **(10)** [[expedition]]
-- **(11)** [[odyssey]]
-- **(12)** [[pilgrimage]]
-- **(13)** [[nomadism]]
-- **(14)** [[exploration]]
-- **(15)** [[dromomania]]
-
-discovery value
-
-**10-Letter Perfect Heterogram** — Contains 10 distinct letters with zero repeats (`a, d, e, l, n, r, s, t, u, w`), making it both a word-game marvel and a cultural icon.
-
----
-
-versioning
-
-- **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-- **Entry Status:** Unified Blueprint Seed Operational
-- **Corpus Location:** W-Series
-- **Revision State:** Dense Obsidian Unified Format
+### versioning
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** W-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## jurisprudence
 
-noun · /ˌdʒʊə.rɪsˈpruː.dəns/ · 13 letters · Legal Philosophy & Constitutional Theory / The Science, Theory, and Philosophy of Law · Continuum Seed
+*noun* · (law, philosophy, ethics, governance & Latin *iūrisprūdentia*) · /ˌdʒʊə.rɪsˈpruː.dəns/ · 13 letters · Law, Legal Philosophy & Classical Latin / The Theory or Philosophy of Law — or a Legal System — Crowning Your *Verdict* Continuum · Continuum Seed (4/4 for `verdict`)
 
 ### etymology
-Entered English in the early seventeenth century via Late Latin *iūrisprūdentia* ("the science of law, knowledge of law"), formed from Latin *iūs* (genitive *iūris*, "law, right, justice," tracing to Proto-Indo-European *\*yewes-* "law, sacred formula") + *prūdentia* ("foresight, practical wisdom, knowledge," contracted from *prōvidentia*, "seeing ahead"). Literally "foresight or practical wisdom in the law," *jurisprudence* encompasses both the systematic body of judicial decisions and the foundational philosophy asking what makes law legitimate, just, and binding.
+Borrowed into English (**attested 1628** in Sir Edward Coke's *Institutes of the Laws of England*!) via **French *jurisprudence*** from **Late Latin *iūrisprūdentia*** = **"knowledge of the law, legal wisdom, science of right"** (compounded from **Latin *iūs*, genitive *iūris*** = *"law, right, justice, binding oath"* [rooted in **Proto-Indo-European *h₂yew-*** = *"vital force, right, cosmic order"*, exact root sibling of **just**, **justice**, **jury**, **jurist**, **injury**, **perjury**, and **abjure**!] + **Latin *prūdentia*** = *"foresight, practical wisdom, sagacity"*, contracted from *prōvidentia* < *prō-* + *vidēre* = *"to see"*, **PIE *weyd-*** = *"to see, know"*, exact root sibling of **prudence**, **provide**, **providence**, **vision**, and **wise**!). Literally **"far-seeing practical wisdom in the service of right"**, **jurisprudence** crowns your **verdict** continuum at position `(11)`!
 
 ### definitions
-* **Elementary Definition:** The study, science, and philosophy of law—how laws are made, interpreted, and applied fairly in society.
-* **Standard Definition:** The theory or philosophy of law; or a legal system and the body of judicial decisions that establish legal doctrine.
-* **Advanced Definition:** The systematic theoretical inquiry into the nature, sources, validity, and moral legitimacy of legal norms—spanning natural law theory, legal positivism, legal realism, and constitutional interpretation.
-* **Lexomasticon Definition:** The deep architecture beneath every courtroom verdict—where statute, precedent, and moral philosophy wrestle to turn raw power into principled justice.
+* **Elementary Definition:** (Law, Philosophy & Fairness) A **13-letter law-and-wisdom word (from Latin *iuris* "of right and law" + *prudentia* "far-seeing wisdom", cousin to *justice*, *jury*, and *prudence*!) for the deep study and philosophy of law—asking big questions like what makes a rule fair, how judges interpret laws, and how a society keeps justice balanced for everyone**!
+* **Standard Definition:** (Noun) The theory or philosophy of law; a legal system (*Roman jurisprudence*).
+* **Advanced Definition:** **Legal-philosophical, comparative-constitutional, and classical-Roman-juristic loanword (*jurisprudence*, English 1628 in Coke < French *jurisprudence* < Late Latin *iūrisprūdentia* "wisdom of law" < *iūs / iūris* "right/law" < PIE *h₂yew-* + *prūdentia* "foresight" < *prō-vidēre* < PIE *weyd-* "to see") denoting both (1) the systematic philosophy and analytical science of law—spanning *natural-law theory* (Aquinas, Fuller), *legal positivism* (Bentham, Austin, H.L.A. Hart), *interpretivism* (Ronald Dworkin), and *sociological/comparative jurisprudence*, and (2) in civil-law traditions (*la jurisprudence*), the settled body of judicial precedent giving coherent predictability to individual *verdicts*** (*legal philosophy, comparative civil/common-law systems & Roman juristic wisdom*).
+* **Lexomasticon Definition:** Emperor Justinian's sixth-century illuminated *Corpus Iuris Civilis* manuscript resting beside Sir Edward Coke's 1628 *Institutes* and H.L.A. Hart's *The Concept of Law*—crowning your *verdict* evidentiary-justice suite in thirteen Greco-Latinate letters.
 
 ### usage examples
-* **Historical Usage:** Roman jurists such as Ulpian and Gaius elevated *iurisprudentia* into a rigorous civic science codified later in Emperor Justinian's sixth-century *Corpus Juris Civilis*.
-* **Commercial Usage:** International commercial arbitrators consult comparative jurisprudence across common-law and civil-law traditions when resolving cross-border sovereign contracts.
-* **Academic Usage:** Twentieth-century jurisprudence was shaped by the landmark debate between H. L. A. Hart's legal positivism and Ronald Dworkin's interpretive law-as-integrity theory.
-* **Lexomasticon Usage:** Within the civic continuum, **jurisprudence** provides the philosophical backbone supporting **governance**, **legitimacy**, and **judgement**.
+* **Historical Usage:** In 533 CE, Byzantine jurists led by Tribonian compiled the *Digest* (*Pandectae*), preserving centuries of classical Roman *jurisprudence* that still shapes legal systems across five continents.
+* **Commercial Usage:** Law schools, constitutional courts, and international arbitration tribunals rely on comparative *jurisprudence* to interpret treaties and commercial agreements consistently.
+* **Academic Usage:** Legal philosophers debate whether *jurisprudence* rests primarily on moral principles of fairness (*natural law*) or on the social rules recognised by a community's institutions (*legal positivism*).
+* **Lexomasticon Usage:** Completes your `verdict` continuum at position `(11)` between **acquittal** and **arbitration and justice**!
 
 ### pronunciation
-* **Phonetic:** joor-is-PROO-duhns
-* **IPA:** /ˌdʒʊə.rɪsˈpruː.dəns/
+* **Phonetic:** joor-iss-PROO-duhnss
+* **IPA:** /ˌdʒʊə.rɪsˈpruː.dəns/ (Australian / British)
 * **Syllables:** ju-ris-pru-dence (4 syllables)
-* **Primary Stress:** Third syllable (PROO)
+* **Primary Stress:** Third syllable (PRU)
 
 ### lexical family
-* **Root:** Latin *iūs* / *iūris* (law, right) + *prūdentia* (foresight, practical wisdom) + PIE *\*yewes-* (law)
-* **Family Group:** [[jurisprudential]], [[jurist]], [[jury]], [[juridical]], [[justice]], [[prudence]]
-* **Related Entries:** [[judgement]], [[legitimacy]], [[sovereignty]], [[governance]], [[impartiality]]
-* **Family Theme:** Philosophy of law, doctrinal precedent, and principled legal foresight (*jurisprudence*).
+* **Root:** PIE *h₂yew-* (right, order) → Latin *iūs / iūris* (law, right) + PIE *weyd-* (to see) → Latin *prōvidēre* → *prūdentia* (foresight, wisdom) → Late Latin *iūrisprūdentia* → French *jurisprudence* → English *jurisprudence* (Coke, 1628)
+* **Family Group:** [[verdict]], [[evidence]], [[testimony]], [[forensic]], [[acquittal]]
+* **Related Entries:** [[justice]], [[jurist]], [[jury]], [[prudence]], [[law]]
+* **Family Theme:** Far-seeing legal wisdom, philosophy of right, and coherent justice (*jurisprudence*).
 
 ### rhyming words
-* **Exact Rhymes:** prudence, imprudence, students
-* **Near Rhymes:** inference, deference, preference, reference, coherence
+* **Exact Rhymes:** (in -udence) impudence, imprudence, prudence
+* **Near Rhymes:** students, truants
 
 ### synonyms
-legal philosophy, legal theory, science of law, case law, legal doctrine, equity, nomology
+legal philosophy, science of law, legal theory, *nomology*, case law (civil-law sense), *corpus iuris*
 
 ### antonyms
-lawlessness, anarchy, arbitrary rule, tyranny, legal nihilism
+lawlessness, anarchy, arbitrariness, caprice
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Doctrinal Foresight, Principled Reasoning, Constitutional Stewardship, Analytical Equity
-* **Associated Archetypes:** Ulpian of Rome, H. L. A. Hart & Ronald Dworkin, The Constitutional Jurist
+* **Associated Traits:** Far-Seeing Wisdom Guided by Fairness (*Iūris-Prūdentia*), Principled Consistency Across Cases, Reflective Humility Before Law's Purpose
+* **Associated Archetypes:** Roman Jurist Ulpian Defining *Jurisprudence* as "The Knowledge of Things Divine and Human, the Science of the Just and Unjust", English Jurist Sir Edward Coke Introducing *Jurisprudence* in 1628, High Court Justice Writing a Landmark Constitutional Opinion
 
 ### search matches
-jurisprudence etymology Latin ius prudentia, natural law vs legal positivism jurisprudence, Corpus Juris Civilis
+jurisprudence etymology Latin iurisprudentia ius prudentia Justinian Digest Coke verdict
 
 ### word-game metadata
 * **Scrabble Score:** 25 points (J-U-R-I-S-P-R-U-D-E-N-C-E)
 * **Letter Count:** 13
-* **Unique Letters:** 10 (c, d, e, i, j, n, p, r, s, u)
-* **Letter Breakdown:** U(2), R(2), I(2), E(2), J(1), S(1), P(1), D(1), N(1), C(1)
-* **Anagrams:** None (exact 13-letter)
+* **Unique Letters:** 10 (c, d, e, i, j, n, p, r, s, u — with U x2, R x2, E x2!)
+* **Letter Breakdown:** J(1), U(2), R(2), I(1), S(1), P(1), D(1), E(2), N(1), C(1)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,44 @@ jurisprudence etymology Latin ius prudentia, natural law vs legal positivism jur
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** jurisprudencia
-* **French:** jurisprudence
-* **German:** Rechtswissenschaft, Jurisprudenz, Rechtsprechung
+* **Spanish:** jurisprudencia / filosofía del derecho
+* **French:** jurisprudence / science du droit
+* **German:** Rechtswissenschaft / Jurisprudenz / Rechtsprechung
 * **Italian:** giurisprudenza
 * **Portuguese:** jurisprudência
-* **Dutch:** rechtsgeleerdheid, jurisprudentie
-* **Russian:** юриспруденция, правоведение (yurisprudentsiya, pravovedeniye)
-* **Japanese:** 法理学、法学、判例法 (hōrigaku, hōgaku, hanreihō)
-* **Mandarin Chinese:** 法理学、法学、判例 (fǎlǐxué, fǎxué, pànlì)
-* **Korean:** 법학, 법리학, 판례 (beophak, beomnihak, pallye)
-* **Arabic:** فقه القانون، علم القانون، اجتهاد قضائي (fiqh al-qānūn, ʿilm al-qānūn, ijtihād qaḍāʾī)
-* **Hindi:** विधिशास्त्र, न्यायशास्त्र (vidhiśāstra, nyāyaśāstra)
-* **Swedish:** rättsvetenskap, jurisprudens
-* **Norwegian:** rettsvitenskap, jurisprudens
-* **Danish:** retsvidenskab, jurisprudens
-* **Polish:** prawoznawstwo, jurysprudencja, orzecznictwo
-* **Turkish:** hukuk bilimi, içtihat
-* **Greek:** νομολογία (nomología)
-* **Hebrew:** תורת המשפט, פסיקה (torat hamishpat, psika)
-* **Latin:** iurisprudentia
-* **Esperanto:** jurisprudenco, jurscienco
+* **Dutch:** rechtsgeleerdheid / jurisprudentie
+* **Russian:** юриспруденция (yurisprudentsiya) / правоведение
+* **Japanese:** 法理学 (hōrigaku) / 法学 (hōgaku) / 判例法
+* **Mandarin Chinese:** 法理学 (fǎlǐxué) / 法学 (fǎxué) / 判例
+* **Korean:** 법학 (beophak) / 법리학 (beomnihak) / 판례
+* **Arabic:** فقه القانون (fiqh al-qānūn) / الاجتهاد القضائي
+* **Hindi:** विधिशास्त्र (vidhiśāstra) / न्यायशास्त्र
+* **Swedish:** rättsvetenskap / jurisprudens
+* **Norwegian:** rettsvitenskap / jurisprudens
+* **Danish:** retsvidenskab / jurisprudens
+* **Polish:** prawoznawstwo / jurysprudencja / orzecznictwo
+* **Turkish:** hukuk bilimi / içtihat
+* **Greek:** νομολογία (nomología) / επιστήμη του δικαίου
+* **Hebrew:** תורת המשפט (torat ha-mishpat) / פסיקה
+* **Latin:** iūrisprūdentia
+* **Esperanto:** jurisprudenco / jurscienco
 </details>
 
 ### lexomasticon continuum
-(1) [[arbitrary-edict]]
-(2) [[ad-hoc-decree]]
-(4) [[customary-statute]]
-(5) [[black-letter-codification]]
-(7) **jurisprudence**
-(8) [[precedential-doctrine]]
-(10) [[constitutional-hermeneutics]]
-(11) [[analytical-legal-positivism]]
-(13) [[natural-law-philosophy]]
-(15) [[transcendent-nomos]]
+* (1) [[evidence]]
+* (3) [[testimony]]
+* (5) [[forensic]]
+* (7) [[verdict]]
+* (9) [[acquittal]]
+* (11) **jurisprudence**
+* (13) [[arbitration]]
+* (15) [[justice]]
 
 ### discovery value
-High Constitutional & Philosophical Keystone — Synthesises *law* (*iūs*) and *foresight* (*prūdentia*) into the overarching discipline that keeps legal systems coherent and humane.
+25-Point J-Bearing Triple-Doubled Legal-Wisdom Pillar (`U x2, R x2, E x2`, `Late Latin iūrisprūdentia`, Coke 1628) — Unpacks **jurisprudence** (uniting far-seeing wisdom with the science of right to crown *verdict*), locking **continuum position `(11)`** as Seed 4/4 and completing the `verdict` suite!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: I–J Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed (4/4 for `verdict`)
+* **Corpus Location:** J-Series
+* **Revision State:** Dense Obsidian Unified Format

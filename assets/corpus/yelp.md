@@ -1,61 +1,61 @@
 ## yelp
 
-noun (and intransitive/transitive verb) · /jɛlp/ · 4 letters · Acoustics, Zoology & Everyday / Short, Sharp High-Pitched Cry · Continuum Seed
+verb & noun (acoustic onomatopoeia, ethology, Old English *gielpan* & Germanic philology) · /jɛlp/ · 4 letters · Acoustic Onomatopoeia, Animal Ethology & Germanic Philology / To Utter a Short, Sharp, High-Pitched Cry or Bark (Especially of Pain, Alarm, or Excitement); A Quick, Piercing Cry · Continuum Seed
 
 ### etymology
-Descended from Old English *gielpan* ("to boast, exult, cry out loudly, clamour", from Proto-Germanic *gelpaną* "to cry out, boast, shriek", root *ghel-* "to call, cry out, shout", cognate with *yell*, *nightingale* [literally **"night-singer"**!], *galp*, and German *gellen* "to ring shrill, yell" — literally **"a sharp, shrill cry"**!). Evolved from Old English heroic boasting (*gielp* = a warrior's formal vow in *Beowulf*!) to Middle English barking/crying out, and in Modern English to **a short, sharp, high-pitched cry or bark, especially of sudden pain, alarm, or excitement** (plus the modern digital verb/brand meaning *to review a business online*).
+Inherited directly from **Old English *gielpan*** (West Saxon *gielpan*, Anglian *gelpan* = *"to boast, exult, cry out loudly, make a loud sound"*), from **Proto-Germanic *\*gelpaną*** = *"to cry out, boast, sound loudly"* (cognate with Old Norse *gjalpa* = *"to yelp, splash loudly"*, Middle High German *gelfen* = *"to bark, scream, boast"*), from **Proto-Indo-European *\*gʰel-*** = *"to call, cry out, shout"* (exact Indo-European cousin to **yawp**, **yell**, **nightingale** [*"night-singer"*!], **gale**, and **galvanic** [via shared root extensions]!). Originally meaning **"to cry out in triumph or boast"** in *Beowulf*, **yelp** narrowed in Middle English to the **short, high-pitched cry of a startled dog or fox**—and in the 21st century became an everyday verb for checking local reviews!
 
 ### definitions
-* **Elementary Definition:** (Sounds & Animals) A **short, sharp, high-pitched cry or bark**—like the sudden sound a puppy makes when startled, or a quick shout of surprise or pain (sharing its ancient root with *yell* and *nightingale*!).
-* **Standard Definition:** A short, sharp cry, especially of pain or alarm; (intransitive verb) utter a short, sharp cry.
-* **Advanced Definition:** An Anglo-Saxon acoustic-vocalisation lexeme (*Old English gielpan* from PIE *ghel-* = "to cry out"), encoding rapid, high-frequency glottal burst vocalization in canines, foxes, and startled humans—contrasting sharply with sustained melodic song (*nightingale*) or pompous **blateration**.
-* **Lexomasticon Definition:** A startled red fox kit letting out a bright, crisp bark across a frosty meadow at dawn—naming sudden high-pitched vocalization in four punchy letters.
+* **Elementary Definition:** (Sounds, Animals & Word Roots) A **quick 4-letter sound-and-animal word (from Old English *gielpan* "to cry out", twin to *yawp* and cousin to *yell* and *nightingale*!) naming that sudden, high-pitched *"yip!"* a puppy or startled fox lets out when surprised or excited—or the quick *"eep!"* you make if you stub your toe!**
+* **Standard Definition:** (Verb) Utter a short, sharp cry, especially of pain or alarm; (noun) a short, sharp cry.
+* **Advanced Definition:** **Echoic-kinematic and bioacoustic verb & noun (*yelp*, attested in Old English *gielpan* < Proto-Germanic *\*gelpaną* < PIE *\*gʰel-* "to call/cry out", doublet of *yawp*) denoting a brief, frequency-modulated high-pitched vocalization ($f_0 \approx 500\text{–}2000\text{ Hz}$) functioning in canid bioacoustics as an immediate nociceptive, startle, or appeasement signal** (*bioacoustics, canid ethology & historical Germanic semantics*).
+* **Lexomasticon Definition:** A red fox kit mid-leap beside an acoustic spectrogram spike and a vellum folio of *Beowulf*—celebrating ancient Germanic sound symbolism and living animal communication in four crisp letters.
 
 ### usage examples
-* **Historical Usage:** In the Anglo-Saxon epic *Beowulf*, *gielp* (*yelp*) meant a warrior's solemn public vow before battle—before shifting in the fourteenth century to the sharp barking of hounds and foxes!
-* **Commercial Usage:** Veterinarians and animal behaviourists note sudden *yelps* as key diagnostic cues of acute localised pain (**twinge**), while modern consumers also recognise *Yelp* as a major online review platform.
-* **Academic Usage:** Historical linguists marvel at PIE *ghel-* ("to cry/sing out"): it produced both the shrill **yelp / yell** and the enchanting **nightingale** (*nihtegale* = "night-singer")!
-* **Lexomasticon Usage:** Within the continuum of sound and speech, yelp sits right beside **blateration** and **twinge** opposite **quiescence** and **pulpit** eloquence!
+* **Historical Usage:** In Old English heroic poetry (*Beowulf*), *gielpan* meant *"to utter a proud battle-boast"*, shifting by the fourteenth century to describe the sharp cry of hunting hounds.
+* **Commercial Usage:** Bioacoustic wildlife monitors detect nocturnal dingo and fox *yelps* to map pack territories non-invasively across Australian bushland.
+* **Academic Usage:** Historical semanticists cite *yelp* (Old English *gielpan* "to boast" $\rightarrow$ Modern English "dog's sharp cry") as a textbook example of **semantic narrowing and pejoration**.
+* **Lexomasticon Usage:** Within the continuum of your acoustic onomatopoeia, ethology, and Germanic philology suite, yelp sits at central fulcrum `(7)` between **yell and nightingale** and **yawp and squawk**!
 
 ### pronunciation
-* **Phonetic:** yelp
+* **Phonetic:** yelp (/jɛlp/)
 * **IPA:** /jɛlp/
 * **Syllables:** yelp (1 syllable)
-* **Primary Stress:** First syllable (YELP)
+* **Primary Stress:** Monosyllabic (YELP)
 
 ### lexical family
-* **Root:** PIE *ghel-* (to call, cry out) → Old English *gielpan* (to cry out, boast) [cognate with *yell* & *nightingale*]
-* **Family Group:** [[yelps]], [[yelped]], [[yelping]], [[yell]], [[nightingale]]
-* **Related Entries:** [[blateration]], [[twinge]], [[fallaciloquence]], [[blowhole]], [[quiescence]]
-* **Family Theme:** Short, sharp, high-pitched cry of pain, alarm, or canine bark (*Old English gielpan*).
+* **Root:** PIE *\*gʰel-* (to call, cry out; cf. *yell*, *nightingale*) → Proto-Germanic *\*gelpaną* → Old English *gielpan* → Middle English *yelpen* (variant *yolpen* → *yawp*) → *yelp* (pre-1000)
+* **Family Group:** [[yawp]], [[yell]], [[squawk]], [[whoop]], [[yowl]]
+* **Related Entries:** [[onomatopoeia]], [[bioacoustics]], [[nightingale]], [[ethology]], [[semantics]]
+* **Family Theme:** Sudden, unguarded vocal bursts across human speech and animal signalling (*yelp*).
 
 ### rhyming words
 * **Exact Rhymes:** help, kelp, whelp
 * **Near Rhymes:** belt, felt, melt, pelt, self, shelf
 
 ### synonyms
-cry, bark, yap, squeal, shriek, yowl, screech, exclamation, shout
+yip, yap, squeal, screech, shriek, cry, squawk, yawp, bark
 
 ### antonyms
-whisper, murmur, silence, hush, quiescence, purr, croon
+purr, murmur, whisper, croon, hum, sigh
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** yelp (verb: to utter a short, sharp cry; proper noun: *Yelp*, the online business-review directory)
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Sudden Startled Reflex, High-Pitched Alarm, Canine Sharpness, Spontaneous Exclamation
-* **Associated Archetypes:** The Startled Fox Kit, The Anglo-Saxon Vow-Maker (*Beowulf*), The Veterinarian Listening for Pain
+* **Associated Traits:** Quick, Honest Reflexive Reactions Without Pretence, Attunement to Animal & Nature Vocalizations, Fascination with How Word Meanings Evolve Over Centuries (*Boast* $\rightarrow$ *Puppy Cry*)
+* **Associated Archetypes:** Canid Bioacoustician Recording Wild Dingo & Fox *Yelps* at Dusk, Old English Philologist Tracing *Gielpan* from *Beowulf* to Modern *Yelp*, Playful Puppy Letting Out a Happy *Yelp* of Greeting
 
 ### search matches
-yelp, short sharp cry pain alarm Old English gielpan Beowulf etymology
+yelp, Old English gielpan Beowulf semantic narrowing yawp nightingale etymology
 
 ### word-game metadata
-* **Scrabble Score:** 9 points
+* **Scrabble Score:** 9 points (Y-E-L-P)
 * **Letter Count:** 4
-* **Unique Letters:** 4 (e, l, p, y)
+* **Unique Letters:** 4 (e, l, p, y) — *100% isogram!*
 * **Letter Breakdown:** Y(1), E(1), L(1), P(1)
-* **Anagrams:** None (exact 4-letter)
+* **Anagrams:** None (4-letter 100% isogram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ yelp, short sharp cry pain alarm Old English gielpan Beowulf etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** gañido / aullido corto / chillido / (verbo) gañir
-* **French:** glapissement / jappement / cri aigu / (verbe) glapir
-* **German:** Jaulen / Aufschrei / Kläffen / (Verb) aufjaulen
-* **Italian:** guaito / uggiolio / strillo / (verbo) guaire
-* **Portuguese:** ganido / latido agudo / grito / (verbo) ganir
-* **Dutch:** jank / gil / keffertje / (werkwoord) janken
-* **Russian:** визг / тявканье / вскрик (vizg / tyavkanye)
-* **Japanese:** キャンと鳴く声・悲鳴・鋭い叫び声 (kyan to naku koe / himei)
-* **Mandarin Chinese:** 吠叫 / 尖叫 / 痛叫声 (fèijiào / jiānjiào)
-* **Korean:** 깽깽거리는 소리 / 외마디 비명 (kkaengkkaenggeorineun sori)
-* **Arabic:** نباح حادّ / صرخة مفاجئة / عواء قصير (nubāḥ ḥādd)
-* **Hindi:** कर्कश चीख / कुत्ते की तीखी भौंक / दर्द भरी चिल्लाहट (karkaśa cīkha)
-* **Swedish:** gläfs / gny / skrik / (verb) gläfsa
-* **Norwegian:** bjeff / hvin / skrik / (verb) bjeffe
-* **Danish:** bjæf / hvin / skrig / (verbum) bjæffe
-* **Polish:** skowyt / skomlenie / okrzyk / (czasownik) skowyczeć
-* **Turkish:** havlama / keskin çığlık / viyaklama
-* **Greek:** στριγκλιά / γάβγισμα / κραυγή πόνου (strigkliá / gávgisma)
-* **Hebrew:** יללה חדה / צווחה / נביחה (yelalah ḥadah / tzvachah)
-* **Latin:** gannitus / clamor acutus
-* **Esperanto:** jelpo / akra krio / bojeto
+* **Spanish:** gañido / aullido corto / gañir
+* **French:** jappement / glapissement / japper
+* **German:** Kläffen / Jaulen / aufjaulen
+* **Italian:** guaito / guaire
+* **Portuguese:** ganido / ganir
+* **Dutch:** jank / keffen / janken
+* **Russian:** визг (vizg) / тявканье / взвизгнуть
+* **Japanese:** キャンと鳴く (kyan to naku) / 悲鳴 (himei)
+* **Mandarin Chinese:** 吠叫 (fèijiào) / 尖叫 (jiānjiào) / 汪汪叫
+* **Korean:** 깽깽거리다 (kkaengggaenggeorida) / 비명 (bimyeong)
+* **Arabic:** نباح حاد (nubāḥ ḥādd) / يعوي (yaʿwī)
+* **Hindi:** कूं-कूं करना (kū̃-kū̃ karnā) / चीख (cīkh)
+* **Swedish:** gläfs / gny / gläfsa
+* **Norwegian:** bjeff / klynk / bjeffe
+* **Danish:** bjæf / klynk / bjæffe
+* **Polish:** skowyt / skomlenie / skowyczeć
+* **Turkish:** havlama / ciyaklama / ciyaklamak
+* **Greek:** γαύγισμα (gávgisma) / στριγκλιά / γαυγίζω
+* **Hebrew:** יבבה (yevavah) / לייבב (leyavev)
+* **Latin:** gannitus / gannire / eiulare
+* **Esperanto:** bojeto / jelpi / bojeti
 </details>
 
 ### lexomasticon continuum
-(1) [[absolute-anechoic-chamber-silence]]
-(2) [[soft-whispered-murmur-and-hush]]
-(4) [[melodic-nightingale-twilight-song]]
-(5) [[conversational-spoken-word]]
-(7) **yelp**
-(8) [[startled-fox-and-puppy-bark]]
-(10) [[noisy-blateration-and-chatter]]
-(11) [[piercing-alarm-siren-shriek]]
-(13) [[deafening-thunderclap-roar]]
-(15) [[cosmic-supernova-shockwave]]
+* (1) [[onomatopoeia]]
+* (2) [[ethology]]
+* (4) [[yell]]
+* (5) [[nightingale]]
+* (7) **yelp**
+* (8) [[yawp]]
+* (10) [[squawk]]
+* (11) [[whoop]]
+* (13) [[yowl]]
+* (15) [[philology]]
 
 ### discovery value
-High Historical & Etymological Precision — Reveals that **yelp** originally meant a **heroic warrior's vow in *Beowulf*** (*Old English gielp*), and shares its ancient Proto-Indo-European vocal root *ghel-* with **yell** and **nightingale**!
+High Bioacoustic, Semantic-Shift & Isogram Precision — Unpacks **yelp** (a **4-letter 100% isogram**, attested in Old English *gielpan* < PIE *\*gʰel-* "to cry out", doublet of **yawp**), illuminating how a *Beowulf* battle-boast became a puppy's sharp cry, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** Y-Series
+* **Corpus Location:** Y-Series (Master Continuum Expansion)
 * **Revision State:** Dense Obsidian Unified Format

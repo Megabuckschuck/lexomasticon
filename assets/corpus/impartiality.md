@@ -1,111 +1,96 @@
 ## impartiality
 
-noun · /ˌɪm.pɑː.ʃiˈæl.ə.ti/ · 12 letters · Jurisprudence, Ethics & Governance / Equal Treatment Free from Bias or Favouritism · Continuum Seed
+*noun* · (ethics, jurisprudence & classical Latin) · /ˌɪm.pɑː.ʃiˈæl.ə.ti/ · 12 letters · Judicial Ethics, Scientific Objectivity & Classical Latin / Equal Treatment of All Rivals or Disputants; Freedom From Bias, Prejudice, or Favouritism · Continuum Seed
 
 ### etymology
-Formed in the late sixteenth century from *impartial* (*im-* "not" + *partial*, from Old French *parcial* and Late Latin *partiālis*, "of a part, favouring one side," derived from Latin *pars*, genitive *partis*, "part, share, faction") + *-ity* (abstract noun suffix). Literally "not belonging to a part or faction," *impartiality* became a foundational pillar of constitutional due process, scientific objectivity, and journalistic ethics.
+
+Formed in English (attested from **1593**) from **impartial** + **-ity**, built from Latin privative prefix **in- / im-** = **"not"**+ **partial** (from Late Latin **partiālis** = **"of a part, one-sided"**, derived from Classical Latin **pars**, genitive _partis_= **"part, piece, share, side, faction"**, from Proto-Indo-European root _**perh₂-**_ = "to grant, allot, share", exact cognate with _part_, _party_, _partisan_, _portion_, and _parcel_!). Literally **"not belonging to either side or faction (_pars_)"**—enshrined in **common-law natural justice** (_nemo iudex in causa sua_ = _"no one may be a judge in their own cause"_) and embodied by an **amicus curiae** who assists the court without partisan stake!
 
 ### definitions
-* **Elementary Definition:** Treating all people, sides, and opinions fairly and equally without taking favourites.
-* **Standard Definition:** Equal treatment of all rivals or disputants; fairness, objectivity, and freedom from prejudice or favouritism.
-* **Advanced Definition:** The procedural and epistemic discipline of adjudicating claims, allocating resources, or evaluating evidence strictly according to universal criteria rather than personal affinity, self-interest, or partisan allegiance.
-* **Lexomasticon Definition:** The level beam of the balance scale—refusing to tilt for friend, faction, or self-interest until every weight of evidence has been heard.
+
+- **Elementary Definition:** (Fairness, Sport & Law) A **clear 12-letter word (from Latin _im-_ "not" + _pars_"taking a side"!) for being completely fair and neutral, without taking sides or playing favourites**—like a referee in a grand final or an _amicus_ helper in court who cares only about the truth!
+- **Standard Definition:** (Noun) Equal treatment of all rivals or disputants; fairness.
+- **Advanced Definition:** **Non-partisan adjudicative neutrality and absence of actual or apprehended bias** (_Latin im-_ + _partiālis_ ← _pars_ = "side/faction" + _-ity_, attested 1593; _High Court of Australia Ebner test for apprehended bias_), requiring that a decision-maker or **amicus curiae** remain **free from financial, personal, or ideological alignment** with any litigant—distinct from **indifference** because **impartiality** cares deeply about **truth and justice** while refusing to favour any person!
+- **Lexomasticon Definition:** A blindfolded bronze statue of Lady Justice holding level balance pans beside a white feather and an appellate judicial oath parchment—naming non-partisan neutrality in twelve classical letters.
 
 ### usage examples
-* **Historical Usage:** The 1689 English Bill of Rights and subsequent judicial tenure reforms entrenched judicial impartiality by shielding judges from royal dismissal.
-* **Commercial Usage:** Accredited third-party certification bodies undergo annual audits to prove operational impartiality when testing client products.
-* **Academic Usage:** Philosopher John Rawls modelled political impartiality through the "veil of ignorance," asking citizens to design fair rules without knowing their own social position.
-* **Lexomasticon Usage:** Within the civic continuum, **impartiality** anchors procedural fairness directly opposite **prejudice**, sustaining **legitimacy** and **trust**.
+
+- **Historical Usage:** Coined in late-sixteenth-century English from _impartial_ ("not taking a side", Latin _pars_), _impartiality_ became the foundational pillar of judicial independence and scientific peer review.
+- **Commercial Usage:** Appellate judges, commercial arbitrators, and investigative journalists uphold strict _impartiality_ by disclosing conflicts of interest and weighing all evidence evenly.
+- **Academic Usage:** Legal philosophers distinguish **impartiality** from **cold apathy**: Lady Justice wears a blindfold not because she is blind to human suffering, but so she **cannot see wealth, rank, or friendship**—allowing **impartiality** to weigh the **merits of the argument alone**!
+- **Lexomasticon Usage:** Within the continuum of your jurisprudence and ethics suite, impartiality sits at central fulcrum `(7)` between **neutrality and objectivity** and **amicus and equity**!
 
 ### pronunciation
-* **Phonetic:** im-pah-shee-AL-uh-tee
-* **IPA:** /ˌɪm.pɑː.ʃiˈæl.ə.ti/
-* **Syllables:** im-par-ti-al-i-ty (6 syllables)
-* **Primary Stress:** Fourth syllable (AL)
+
+- **Phonetic:**
+    
+    im-par-shee-AL-i-tee
+- **IPA:** /ˌɪm.pɑː.ʃiˈæl.ə.ti/
+- **Syllables:** im-par-ti-al-i-ty (6 syllables)
+- **Primary Stress:** Fourth syllable (AL)
 
 ### lexical family
-* **Root:** Latin *im-* (not) + *pars* / *partis* (part, faction) + *-ity*
-* **Family Group:** [[impartial]], [[impartially]], [[partial]], [[partiality]], [[nonpartisan]], [[bipartisan]]
-* **Related Entries:** [[prejudice]], [[judgement]], [[jurisprudence]], [[integrity]], [[transparency]]
-* **Family Theme:** Unbiased adjudication, procedural neutrality, and equal justice (*impartiality*).
+
+- **Root:** Proto-Indo-European _perh₂-_ (to allot, share) → Latin _pars / partis_ (part, side) → Late Latin _partiālis_→ _im-_ (not) + _partial_ + _-ity_ [Attested 1593]
+- **Family Group:** [[impartial]], [[neutrality]], [[objectivity]], [[fairness]], [[equity]]
+- **Related Entries:** [[amicus]], [[fairness]], [[equity]], [[justice]], [[jurisprudence]]
+- **Family Theme:** Equal treatment of all rivals or disputants; freedom from bias or favouritism (_impartiality_).
 
 ### rhyming words
-* **Exact Rhymes:** partiality, bestiality, cordiality, joviality, materiality, spatiality, triviality
-* **Near Rhymes:** neutrality, equality, legality, morality, reality
+
+- **Exact Rhymes:** (near)ality (finality, formality, hospitaliy, locality, mentality, morality, nationality, normality, personality, plurality, reality, vitality)
+- **Near Rhymes:** quality, equality
 
 ### synonyms
-neutrality, objectivity, fairness, equity, detachment, even-handedness, nonpartisanship, disinterestedness, justice
+
+neutrality, objectivity, fairness, even-handedness, non-partisanship, detachment, equity, open-mindedness
 
 ### antonyms
-bias, partiality, prejudice, favouritism, partisanship, nepotism, discrimination, unfairness
+
+partiality, bias, favouritism, prejudice, partisanship, nepotism, one-sidedness
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+- **Homophones:** None
+- **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Even-Handed Fairness, Epistemic Objectivity, Procedural Neutrality, Freedom from Favouritism
-* **Associated Archetypes:** Lady Justice (Blindfolded Scale), John Rawls (*Veil of Ignorance*), The Independent Arbitrator
+
+- **Associated Traits:** Non-Partisan Truth Devotion (_Im-Partial_), Blindfolded Lady-Justice Evenness, Apprehended-Bias Freedom, Disinterested _Amicus_ Integrity
+- **Associated Archetypes:** Lady Justice Weighing Evidence With Level Scales, The Appellate Judge Applying _Nemo Iudex in Causa Sua_, The _Amicus Curiae_ Offering Non-Partisan Expertise
 
 ### search matches
-impartiality etymology Latin pars faction, John Rawls veil of ignorance impartiality, judicial impartiality principle
+
+impartiality, neutrality fairness judicial bias Latin pars partiality etymology
 
 ### word-game metadata
-* **Scrabble Score:** 19 points (I-M-P-A-R-T-I-A-L-I-T-Y)
-* **Letter Count:** 12
-* **Unique Letters:** 9 (a, i, l, m, p, r, t, y)
-* **Letter Breakdown:** I(3), A(2), T(2), M(1), P(1), R(1), L(1), Y(1)
-* **Anagrams:** None (exact 12-letter)
 
-<details>
-<summary>Morse Code</summary>
-
-.. -- .--. .- .-. - .. .- .-.. .. - -.--
-</details>
-
-<details>
-<summary>Global Translations (21 Languages)</summary>
-
-* **Spanish:** imparcialidad
-* **French:** impartialité
-* **German:** Unparteilichkeit
-* **Italian:** imparzialità
-* **Portuguese:** imparcialidade
-* **Dutch:** onpartijdigheid
-* **Russian:** беспристрастность (bespristrastnost')
-* **Japanese:** 公平、不偏不党 (kōhei, fuhen-futō)
-* **Mandarin Chinese:** 公正、不偏不倚 (gōngzhèng, bùpiān-bùyǐ)
-* **Korean:** 공정성, 불편부당 (gongjeongseong, bulpyeonbudang)
-* **Arabic:** حياد، نزاهة، عدم التحيّز (ḥiyād, nazāhah, ʿadam al-taḥayyuz)
-* **Hindi:** निष्पक्षता (niṣpakṣatā)
-* **Swedish:** opartiskhet
-* **Norwegian:** upartiskhet
-* **Danish:** upartiskhed
-* **Polish:** bezstronność
-* **Turkish:** tarafsızlık, yansızlık
-* **Greek:** αμεροληψία (amerolipsía)
-* **Hebrew:** חוסר משוא פנים, אובייקטיביות (choser maso panim, objektiviyut)
-* **Latin:** aequitas, iustitia incorrupta
-* **Esperanto:** senpartieco
-</details>
+- **Scrabble Score:** 19 points (I-M-P-A-R-T-I-A-L-I-T-Y)
+- **Letter Count:** 12
+- **Unique Letters:** 8 (a, i, l, m, p, r, t, y)
+- **Letter Breakdown:** I(3), A(2), T(2), M(1), P(1), R(1), L(1), Y(1)
+- **Anagrams:** None (12-letter ethical/legal noun)
 
 ### lexomasticon continuum
-(1) [[corrupt-favouritism]]
-(2) [[partisan-prejudice]]
-(4) [[implicit-bias]]
-(5) [[sympathetic-leaning]]
-(7) **impartiality**
-(8) [[even-handed-neutrality]]
-(10) [[procedural-objectivity]]
-(11) [[disinterested-adjudication]]
-(13) [[blindfolded-equity]]
-(15) [[transcendent-justice]]
+
+* (1) [[objectivity]]
+* (2) [[detachment]]
+* (4) [[neutrality]]
+* (5) [[fairness]]
+* (7) **impartiality**
+* (8) [[amicus]]
+* (10) [[equity]]
+* (11) [[recusal]]
+* (13) [[justice]]
+* (15) [[jurisprudence]]
 
 ### discovery value
-High Jurisprudential & Epistemic Anchor — Defines the structural discipline required to judge disputes and evidence without faction or self-interest.
+
+High Legal, Ethical & Etymological Precision — Unpacks **impartiality** (_Latin im-_ "not" + _partiālis_ ← _pars_ = "side/faction" + _-ity_, attested 1593), anchors **natural justice (_nemo iudex in causa sua_)**, the **apprehended-bias test**, and **amicus curiae neutrality**, locks the seed strictly at **central fulcrum `(7)`**, and uses clean single-word continuum nodes!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: H–I Series
-Revision State: Dense Obsidian Unified Format
+
+- **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+- **Entry Status:** Unified Blueprint Seed Operational
+- **Corpus Location:** I-Series
+- **Revision State:** Dense Obsidian Unified Format

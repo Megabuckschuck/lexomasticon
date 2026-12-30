@@ -1,61 +1,73 @@
 ## serenity
 
-*noun* · (contemplative psychology, meteorology, aesthetics & Latin *serenitas*) · /səˈrɛn.ə.ti/ · 8 letters · Contemplative Psychology, Aesthetics & Latin Philology / The State of Being Calm, Peaceful, and Untroubled; Clear, Cloudless Weather or Luminosity · Continuum Seed
+*noun* · /səˈrɛn.ɪ.ti/ · 8 letters · Contemplative Philosophy / Nature & Architecture · Continuum Seed
 
 ### etymology
-Inherited through **Middle English *serenyte*** (attested **early 15th century**) via Old French *sérénité* from **Latin *serenitas*** = **"clear weather, fairness of sky, cloudlessness, tranquillity, calm"** (derived from **serenus** = *"clear, fair, bright, cloudless, unclouded, tranquil"*, from Proto-Indo-European **\*kser-** = *"dry, clear, bright"*—evoking a crisp, dry, cloudless Mediterranean sky after rain has washed away every trace of haze!). Anchoring your **inner peace** continuum, **serenity** unites atmospheric clarity with unclouded emotional stillness!
+
+From Old French serenite, from Latin serēnitās ("clear, fair weather; brightness; cheerfulness, tranquillity"), from serēnus ("clear, unclouded, bright, calm", originally used of dry, cloudless skies, from Proto-Indo-European *ksero-, "dry", cognate with Greek xēros, "dry", source of xeriscape). Shifted metaphorically from a clear, storm-free sky to an unclouded, untroubled human spirit.
 
 ### definitions
-* **Elementary Definition:** (Feelings, Nature & Word Roots) A **gentle 8-letter calmness word (from Latin *serenitas* "a clear, bright, cloudless sky") naming a deep, quiet feeling of peace and safety—like watching a still lake at sunrise under a clear blue sky with not a single storm cloud in sight**!
-* **Standard Definition:** (Noun) The state of being calm, peaceful, and untroubled.
-* **Advanced Definition:** **Affective-regulation and atmospheric-clarity noun (*serenity*, attested 15th century < Old French *sérénité* < Latin *serenitas* < *serenus* "clear, cloudless" < PIE *\*kser-*) denoting sustained low-arousal positive affect characterised by cognitive clarity, emotional non-turbulence, and parasympathetic restoration—distinct from passive numbness or resignation** (*contemplative psychology, environmental aesthetics & Latin philology*).
-* **Lexomasticon Definition:** A mirror-still alpine lake at dawn reflecting snow-dusted granite ridges under a cloudless azure sky beside a smooth river stone—celebrating unclouded emotional and atmospheric clarity in eight Latin-rooted letters.
+
+Elementary Definition: Deep, peaceful calm—like a clear, windless morning sky or a quiet lake without a ripple.
+Standard Definition: (Psychology & Aesthetics) The state of being calm, peaceful, and untroubled; clearness and stillness.
+Advanced Definition: A contemplative and aesthetic state (Latin serēnitās, "cloudless sky") denoting untroubled clarity of consciousness and spatial stillness—expressed in Japanese zen gardens, Roman Stoic letters (Seneca's De Tranquillitate Animi), and Reinhold Niebuhr's Serenity Prayer.
+Lexomasticon Definition: Cloudless sky reflected in still water—the luminous peace that arrives not by escaping the world, but when inner noise clears away like mist at sunrise.
 
 ### usage examples
-* **Historical Usage:** Classical Roman poets and Stoic philosophers praised *serenitas* both for cloudless Mediterranean evenings and for a mind unclouded by anger or panic.
-* **Commercial Usage:** Hospital healing gardens and library reading rooms use natural timber, soft daylight, and acoustic buffering to foster *serenity*.
-* **Academic Usage:** Positive psychologists (such as Barbara Fredrickson) identify *serenity* as a core positive emotion that broadens mindful reflection and integrates life experiences.
-* **Lexomasticon Usage:** Within the continuum of your contemplative psychology and philosophy suite, serenity sits at central fulcrum `(7)` between **calm and stillness** and **inner peace and equanimity**!
+
+Historical Usage: In the 1930s, theologian Reinhold Niebuhr composed the Serenity Prayer, distilling practical wisdom into accepting what cannot be changed, changing what can, and knowing the difference.
+Commercial Usage: Biophilic architects, acoustic sanctuary designers, and botanical spa retreats engineer daylight, water features, and natural timber to evoke serenity.
+Academic Usage: Environmental psychologists study how "soft fascination" in natural landscapes restores directed attention and induces measurable physiological serenity.
+Lexomasticon Usage: Anchoring position 8 on its equilibrium-and-wellbeing continuum, serenity pairs luminous stillness with active equanimity.
 
 ### pronunciation
-* **Phonetic:** suh-REN-uh-tee
-* **IPA:** /səˈrɛn.ə.ti/
-* **Syllables:** se-ren-i-ty (4 syllables)
-* **Primary Stress:** Second syllable (REN)
+
+Phonetic: suh-REN-ih-tee
+IPA: /səˈrɛn.ɪ.ti/
+Syllables: se-ren-i-ty (4 syllables)
+Primary Stress: Second syllable (REN)
 
 ### lexical family
-* **Root:** PIE *\*kser-* (dry, clear, bright) → Latin *serenus* (clear, cloudless, calm; cf. *serene*, *serenade*) → *serenitas* → Old French *sérénité* → *serenity* (15th c.)
-* **Family Group:** [[serene]], [[inner-peace]], [[equanimity]], [[tranquillity]], [[stillness]]
-* **Related Entries:** [[calm]], [[ataraxia]], [[mindfulness]], [[clarity]], [[psychology]]
-* **Family Theme:** Unclouded sky-like clarity and peaceful emotional stillness (*serenity*).
+
+Root: PIE *ksero- (dry, clear) → Latin serēnus (cloudless sky) → serēnitās
+Family Group: [[serene]], [[serenely]], [[serenade]] (distant kin via Italian sereno, "open night sky")
+Related Entries: [[equanimity]], [[harmony]], [[poise]], [[honky-dory]], [[stillness]], [[clarity]]
+Family Theme: Cloudless skies, untroubled stillness, and biophilic calm.
 
 ### rhyming words
-* **Exact Rhymes:** (in -enity) amenity, obscenity
-* **Near Rhymes:** dignity, infinity, trinity, vicinity
+
+Exact Rhymes: amenity, obscenity, lenity
+Near Rhymes: eternity, modernity, fraternity (slant)
 
 ### synonyms
-tranquillity, calm, peacefulness, inner peace, equanimity, stillness, composure, placidness
+
+tranquillity, calm, peace, stillness, placidity, composure, repose
 
 ### antonyms
-turmoil, agitation, tumult, anxiety, commotion, storminess, panic
+
+turmoil, agitation, turbulence, storminess, anxiety, uproar
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Unclouded Clarity Amid Busy Schedules, Soothing Presence That Steadies Anxious Rooms, Restorative Savouring of Quiet Morning Light, Latin Atmospheric Literacy (*Serenus* = "Cloudless")
-* **Associated Archetypes:** Landscape Painter Capturing Dawn *Serenity* Over a Mist-Free Estuary, Positive Psychologist Barbara Fredrickson Mapping *Serenity* Among Broaden-and-Build Emotions, Architect Designing Acoustic *Serenity* in a Paediatric Clinic
+
+Associated Traits: Peacefulness, Clarity, Stillness, Acceptance, Grace
+Associated Archetypes: The Contemplative, The Garden-Architect, The Sage
 
 ### search matches
-serenity, Latin serenitas serenus Barbara Fredrickson inner peace etymology
+
+serenity etymology Latin serenus cloudless sky, Serenity Prayer Reinhold Niebuhr, attention restoration theory nature serenity
 
 ### word-game metadata
-* **Scrabble Score:** 11 points (S-E-R-E-N-I-T-Y)
-* **Letter Count:** 8
-* **Unique Letters:** 7 (e, i, n, r, s, t, y)
-* **Letter Breakdown:** S(1), E(2), R(1), N(1), I(1), T(1), Y(1)
-* **Anagrams:** None (exact 8-letter Latinate noun)
+
+Scrabble Score: 11 points (letters only: S-E-R-E-N-I-T-Y)
+Letter Count: 8
+Unique Letters: 7 (e, i, n, r, s, t, y)
+Letter Breakdown: S(1), E(2), R(1), N(1), I(1), T(1), Y(1)
+Anagrams: entirety
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ serenity, Latin serenitas serenus Barbara Fredrickson inner peace etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** serenidad / calma / sosiego
-* **French:** sérénité / calme / quiétude
-* **German:** Gelassenheit / Ruhe / Heiterkeit
-* **Italian:** serenità / calma / quiete
-* **Portuguese:** serenidade / calma / sossego
-* **Dutch:** sereniteit / kalmte / gemoedsrust
-* **Russian:** безмятежность (bezmyatezhnost') / спокойствие / ясность
-* **Japanese:** 静けさ (shizukesa) / 平穏 (heion) / 澄み切った心
-* **Mandarin Chinese:** 宁静 (níngjìng) / 安详 (ānxiáng) / 平静
-* **Korean:** 평온 (pyeongon) / 고요함 (goyoham) / 차분함
-* **Arabic:** صفاء (ṣafāʾ) / سكينة (sakīna) / هدوء
-* **Hindi:** निर्मलता (nirmaltā) / शांति (śānti) / प्रशांति
-* **Swedish:** sinnesro / lugn / klarhet
-* **Norwegian:** sinnsro / ro / klarhet
-* **Danish:** sindsro / ro / klarhed
-* **Polish:** pogoda ducha / spokój / cisza
-* **Turkish:** dinginlik / huzur / sükûnet
-* **Greek:** γαλήνη (galíni) / νηνεμία
-* **Hebrew:** שלווה (shalvah) / רוגע / בהירות
-* **Latin:** serenitas / tranquillitas
-* **Esperanto:** sereneco / trankvilo / kvieto
+* **Spanish:** serenidad (calma profunda, claridad de espíritu y paz interior)
+* **French:** sérénité (calme profond, paix intérieure et clarté d'esprit sans nuage)
+* **German:** Gelassenheit / Heiterkeit (tiefe innere Ruhe und ungetrübte Klarheit)
+* **Italian:** serenità (calma limpida, pace interiore e assenza di turbamenti)
+* **Portuguese:** serenidade (paz profunda, tranquilidade e clareza de espírito)
+* **Dutch:** sereniteit (diepe kalmte, vredige stilte en helderheid van geest)
+* **Russian:** безмятежность / умиротворение (глубокий покой и ясная тишина души) (bezmyatezhnost')
+* **Japanese:** 静穏／晴朗な心（雲ひとつない空のように澄み渡った穏やかさ） (sei'on)
+* **Mandarin Chinese:** 宁静 / 澄明之心（如晴空般澄澈、无波无澜的平和心境） (níngjìng)
+* **Korean:** 평온 / 고요함（구름 한 점 없는 하늘처럼 맑고 잔잔한 마음의 평화） (pyeong-on)
+* **Arabic:** سكينة / صفاء (هدوء عميق وطمأنينة صافية كالسماء الخالية من الغيوم) (sakīna)
+* **Hindi:** प्रशांति / निर्मल शांति (स्वच्छ आकाश जैसी निश्चल, शांत और निर्मल मानसिक अवस्था) (praśānti)
+* **Swedish:** sinnesro / klarhet (djup stillhet, frid och molnfri ro)
+* **Norwegian:** sinnsro / stillhet (dyp fred, klarhet og uforstyrret ro)
+* **Danish:** sindsro / stilhed (dyb fred, klarhed og uforstyrret ro)
+* **Polish:** pogoda ducha / błogi spokój (głęboka cisza wewnętrzna i jasność umysłu)
+* **Turkish:** dinginlik / huzur (bulutsuz bir gökyüzü gibi berrak ve derin iç huzuru)
+* **Greek:** γαλήνη (galíni)
+* **Hebrew:** שלווה / צלילות שלווה (שקט פנימי עמוק ובהירות נפשית נטולת סערות) (shalvah)
+* **Latin:** serēnitās / pāx animī
+* **Esperanto:** sereneco (klara, sennuba paco kaj interna trankvilo)
 </details>
 
 ### lexomasticon continuum
-* (1) [[psychology]]
+
+* (1) [[stillness]]
 * (2) [[clarity]]
-* (4) [[stillness]]
-* (5) [[calm]]
-* (7) **serenity**
-* (8) [[inner-peace]]
-* (10) [[equanimity]]
-* (11) [[tranquillity]]
-* (13) [[ataraxia]]
-* (15) [[mindfulness]]
+* (4) serenity
+* (5) [[equanimity]]
+* (6) [[harmony]]
+* (8) [[honky-dory]]
+* (7) [[poise]]
+* (8) [[alpine]]
+* (9) [[acceptance]]
+* (15) [[peace]]
 
 ### discovery value
-High Contemplative-Psychological, Atmospheric & Etymological Precision — Unpacks **serenity** (attested **15th century** from Latin *serenitas* < *serenus* "clear, cloudless sky" < PIE *\*kser-*), pairing unclouded clarity directly with **inner peace** in your corpus, locked strictly at **central fulcrum `(7)`**!
+
+Exact Anagram of "Entirety" & Originally Meant "Cloudless Sky" — Connects weather, Zen gardens, and untroubled inner peace.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** S-Series (Master Continuum Expansion)
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: S-Series (Continuum Expansion: Honky-Dory)
+Revision State: Dense Obsidian Unified Format

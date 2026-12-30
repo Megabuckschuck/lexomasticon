@@ -1,61 +1,61 @@
 ## anopisthograph
 
-noun · /ˌæn.əˈpɪs.θə.ɡrɑːf/ · 14 letters · Palaeographical / Classical-Manuscript · Continuum Seed
+*noun* · (codicology, papyrology, classical antiquity & Greek *an-* + *ópisthen* + *gráphein*) · /ˌæn.əˈpɪs.θə.ɡrɑːf/ · 14 letters · Papyrology, Manuscript Studies, Book History & Greek Philology / A Manuscript, Papyrus Roll, or Inscribed Stone Written on One Side Only — Literally "Not-Written-on-the-Back" (Batch 10/17: `anopisthograph`) · Primary Seed
 
 ### etymology
-Borrowed in the 18th century via Late Latin *anopisthographus* from Ancient Greek *anopisthógraphos* (ἀνοπισθόγραφος "written on one side only, not written on the back", compounded from *an-* ἀν- "not, without" + *ópisthen* ὄπισθεν "behind, on the back" + *gráphein* γράφειν "to write", cognate with *opisthograph* [written on both sides], *graphic*, and *epigraphy*). Designates a **papyrus scroll, parchment roll, inscription, or early block-printed leaf bearing writing or printing on only one side**—leaving the reverse blank.
+Constructed in **Classical Bibliography & Papyrology (17th–18th centuries, via Late Latin *anopisthographus*)** from **Ancient Greek *anopisthógraphos* (ἀνοπισθόγραφος)** = **"not written on the back, inscribed on one side only"**, combining **Ancient Greek *an-* (ἀν-)** = **"not, without"** (< **Proto-Indo-European *n̥-*** = *"un-, not"*, exact root sibling of **un-**, **anonymous**, and **anarchy**) + **Ancient Greek *ópisthen* (ὄπισθεν)** = **"behind, at the back, on the reverse"** (< **PIE *h₁epi*** = *"on, at, behind"*, exact root sibling of **opisthograph** and **epi-**) + **Ancient Greek *gráphein* (γράφειν)** = **"to scratch, draw, write"** (< **PIE *gerbʰ-*** = *"to scratch, carve"*, exact root sibling of **graph**, **graphic**, **grammar**, **autograph**, **biography**, and **carve**!). Advancing cleanly to **Batch 10/17** of your custom list, **anopisthograph** celebrates ancient book-roll craft in fourteen Greek letters!
 
 ### definitions
-* **Elementary Definition:** A manuscript scroll, parchment sheet, or early printed page that has writing or printing on **only one side**, leaving the back completely blank (the opposite of an *opisthograph*).
-* **Standard Definition:** (Palaeography & Bibliography) A manuscript or early printed document inscribed or printed on one side only.
-* **Advanced Definition:** A codicological and papyrological classification (*anopisthógraphos*), standard for classical literary papyrus rolls (where writing followed only the horizontal recto fibres so rolling would not abrade ink on the vertical verso fibres) as well as fifteenth-century European xylographic blockbooks.
-* **Lexomasticon Definition:** The unrolled Egyptian papyrus scroll inscribed cleanly along its horizontal recto grain while its golden verso remains untouched—preserving ancient scribal craft in fourteen classical letters.
+* **Elementary Definition:** (Books, Scrolls & History) A **14-letter one-sided-scroll word (from Greek *an-* "not", *opisthen* "on the back", and *graphein* "to write", cousin to *graph*, *grammar*, and *carve*) for an ancient papyrus scroll, stone tablet, or manuscript that has writing on the front side only, leaving the back completely blank**!
+* **Standard Definition:** (Noun, Bibliography / Classical Antiquity) A manuscript, papyrus roll, or inscribed stone having writing on one side only (contrasted with an *opisthograph*).
+* **Advanced Definition:** **Papyrological, codicological, and epigraphic noun (*anopisthograph*, < Greek *anopisthógraphos* "not written on the back" < *an-* + *ópisthen* + *gráphein* < PIE *gerbʰ-*) denoting a single-sided textual support—standard in Graeco-Roman *volumen* book production where scribes wrote exclusively along the smooth horizontal *recto* fibres (transverse to the vertical *verso* fibres) so rolling would not abrade outer ink, before scarcity or personal note-taking prompted reuse of the blank *verso* to create a double-sided *opisthograph*** (*papyrology, Greco-Roman book history & epigraphy*).
+* **Lexomasticon Definition:** A nineteenth-century archaeological plate of an unrolled Egyptian papyrus *volumen* showing neat Greek columns along the horizontal *recto* fibres while its turned-back *verso* edge gleams blank golden-ivory beside a reed *kalamos* pen—capturing classical book-roll craft in fourteen Greek letters.
 
 ### usage examples
-* **Historical Usage:** In classical antiquity, luxury literary papyrus scrolls were almost always *anopisthographs*, whereas thrifty scholars recycled the blank backs of used rolls to create double-sided *opisthographs*.
-* **Commercial Usage:** Rare-book cataloguers and manuscript auctioneers specify whether a fifteenth-century woodblock leaf is an *anopisthograph* printed via hand-rubbing on a single face.
-* **Academic Usage:** Papyrologists and codicologists pair *anopisthograph* (one-sided) with *opisthograph* (two-sided) and *palimpsest* (scraped and overwritten) to reconstruct ancient book production.
-* **Lexomasticon Usage:** Within the continuum of books and writing, anopisthograph pairs directly with *incunabula* and *imprimatur*.
+* **Papyrology Usage:** Standard Graeco-Roman literary scrolls were *anopisthographs*, written solely on the smooth inner *recto* side so rolling and unrolling would not smudge the ink.
+* **Contrast with *Opisthograph*:** When papyrus was expensive, students or poets sometimes copied notes onto the blank back of an *anopisthograph*, turning it into a two-sided *opisthograph*.
+* **Everyday-Analogy Usage:** Early block-printed books in fifteenth-century Europe—rubbed by hand on one side of each paper leaf before pasting sheets back-to-back—were essentially *anopisthographs*.
+* **Lexomasticon Usage:** Anchors your ancient-manuscript, papyrology, and scribal-media suite at central fulcrum `(7)` ahead of **[[opisthograph]]**, **[[papyrus]]**, **[[recto]]**, and **[[epigraphy]]**!
 
 ### pronunciation
-* **Phonetic:** an-uh-PIS-thuh-grahf
-* **IPA:** /ˌæn.əˈpɪs.θə.ɡrɑːf/
+* **Phonetic:** an-uh-PIS-thuh-grahf (Australian / British; US: an-uh-PIS-thuh-graf)
+* **IPA:** /ˌæn.əˈpɪs.θə.ɡrɑːf/ (Australian / British)
 * **Syllables:** an-o-pis-tho-graph (5 syllables)
 * **Primary Stress:** Third syllable (PIS)
 
 ### lexical family
-* **Root:** Ancient Greek *an-* (not) + *ópisthen* (on the back) + *gráphein* (to write) → *anopisthógraphos*
-* **Family Group:** [[anopisthographs]], [[anopisthographic]], [[opisthograph]]
-* **Related Entries:** [[manuscript]], [[papyrus]], [[incunabula]], [[palimpsest]], [[codex]], [[palaeography]]
-* **Family Theme:** Written or printed on one side only, ancient papyrus roll craft, and Greek *anopisthógraphos*.
+* **Root:** PIE *n̥-* (not) → Greek *an-* + PIE *h₁epi* (behind) → Greek *ópisthen* (at the back) + PIE *gerbʰ-* (to scratch/write) → Greek *gráphein* → *anopisthógraphos* → *anopisthograph*
+* **Family Group:** [[opisthograph]], [[papyrus]], [[recto]], [[epigraphy]], [[codex]]
+* **Related Entries:** [[anopisthographic]], [[verso]], [[volumen]], [[graph]], [[scribe]]
+* **Family Theme:** Ancient writing supports, papyrology, and physical book architecture (*anopisthograph*).
 
 ### rhyming words
-* **Exact Rhymes:** (graph) autograph, photograph, telegraph, epitaph, paragraph, monograph, cenotaph, choreograph
-* **Near Rhymes:** half, calf, laugh, staff, carafe
+* **Exact Rhymes:** (in -ograph) autograph, biography (near), chronograph, lithograph, monograph, opisthograph, photograph, seismograph, telegraph
+* **Near Rhymes:** calf, half, laugh, paragraph
 
 ### synonyms
-one-sided manuscript, single-face papyrus roll, recto-only leaf
+one-sided manuscript, single-sided scroll, recto-only roll
 
 ### antonyms
-opisthograph (written on both front and back), duplex folio, palimpsest
+opisthograph (written on both front and back), palimpsest (scraped and overwritten)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Scribal Purity, Single-Sided Clarity, Papyrological Precision, Uncrowded Craft
-* **Associated Archetypes:** The Alexandrian Scribe, The Papyrologist, The Blockbook Printer
+* **Associated Traits:** Scribal Care, Material Respect, Archival Precision, Historical Attentiveness
+* **Associated Archetypes:** Alexandrian Scribe Trimming a Reed *Kalamos* Pen to Copy Homer onto a Fresh Papyrus *Anopisthograph*, Papyrologist Examining *Recto* and *Verso* Fibres Under Raking Light in Oxford, Book Historian Comparing Single-Sided Scrolls and Bound Codices
 
 ### search matches
-anopisthograph, manuscript written document writing only one side, Greek anopisthographos etymology
+anopisthograph opisthograph etymology Greek anopisthographos papyrus recto verso
 
 ### word-game metadata
-* **Scrabble Score:** 23 points
+* **Scrabble Score:** 23 points (A-N-O-P-I-S-T-H-O-G-R-A-P-H)
 * **Letter Count:** 14
-* **Unique Letters:** 11 (a, g, h, i, n, o, p, r, s, t) — *10 unique letters (a, g, h, i, n, o, p, r, s, t)*
-* **Letter Breakdown:** A(2), O(2), P(2), H(2), N(1), I(1), S(1), T(1), G(1), R(1)
-* **Anagrams:** None (exact 14-letter)
+* **Unique Letters:** 11 (a, g, h, i, n, o, p, r, s, t) -> 10 unique letters!
+* **Letter Breakdown:** A(2), N(1), O(2), P(2), I(1), S(1), T(1), H(2), G(1), R(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,45 @@ anopisthograph, manuscript written document writing only one side, Greek anopist
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** anopistógrafo (manuscrito escrito por una sola cara)
-* **French:** anopisthographe (manuscrit écrit d'un seul côté)
-* **German:** Anopisthograph (einseitig beschriebene Handschrift)
-* **Italian:** anopistografo (manoscritto scritto su un solo lato)
-* **Portuguese:** anopistógrafo (manuscrito escrito apenas de um lado)
-* **Dutch:** anopisthograaf (eenzijdig beschreven handschrift)
-* **Russian:** анопистограф (рукопись, исписанная только с одной стороны) (anopistograf)
-* **Japanese:** 片面書写本・アノピストグラフ（古文書学） (katamen shoshabon / anopisutogurafu)
-* **Mandarin Chinese:** 单面书写卷轴（古文书学） (dānmiàn shūxiě juànzhóu)
-* **Korean:** 단면 필사본 / 아노피스토그라프（고문서학） (danmyeon pilsabon)
-* **Arabic:** مخطوطة مكتوبة على وجه واحد فقط (anopisthograph)
-* **Hindi:** एकतरफ़ा पांडुलिपि (केवल एक ओर लिखा हुआ ग्रंथ) (ekatarafā pāṃḍulipi)
-* **Swedish:** anopistograf (ensidigt skriven handskrift)
+* **Spanish:** anopistógrafo
+* **French:** anopisthographe
+* **German:** Anopisthograph / einseitig beschriebene Rolle
+* **Italian:** anopistografo
+* **Portuguese:** anopistógrafo
+* **Dutch:** anopisthograaf / eenzijdig beschreven rol
+* **Russian:** анопистограф (anopistograf)
+* **Japanese:** 片面書写巻子本 (katamen shosha kansubon) / アノピストグラフ
+* **Mandarin Chinese:** 单面写本 (dānmiàn xiěběn) / 单面铭刻
+* **Korean:** 단면 사본 (danmyeon sabon) / 아노피스토그래프
+* **Arabic:** مَخْطوط مَكْتوب على وَجْه واحِد / أنوبيستوغراف
+* **Hindi:** एकपक्षीय पांडुलिपि (ekapakṣīya pāṇḍulipi)
+* **Swedish:** anopistograf / ensidigt skriven rulle
 * **Norwegian:** anopistograf
 * **Danish:** anopistograf
-* **Polish:** anopistograf (rękopis zapisany jednostronnie)
-* **Turkish:** tek yüzü yazılı elyazması (anopistograf)
-* **Greek:** ανοπισθόγραφος (παπυρικός κύλινδρος) (anopisthógrafos)
-* **Hebrew:** אנופיסתוגרף (כתב יד הכתוב על צד אחד בלבד) (anopistograf)
+* **Polish:** anopistograf
+* **Turkish:** tek yüzlü yazma / anopistograf
+* **Greek:** ανοπισθόγραφος (anopisthógrafos)
+* **Hebrew:** כתב-יד חד-צדדי / אנופיסתוגרף
 * **Latin:** anopisthographus
-* **Esperanto:** unuflanka manuskripto (anopistografo)
+* **Esperanto:** unuflanka manuskripto / anopistografo
 </details>
 
 ### lexomasticon continuum
-(1) [[blank-unprepared-papyrus-sheet]]
-(2) [[brief-margin-ostracon-note]]
-(4) [[single-wax-tablet-memorandum]]
-(5) [[recto-inscribed-papyrus-letter]]
-(7) **anopisthograph**
-(8) [[alexandrian-luxury-literary-scroll]]
-(10) [[recycled-two-sided-opisthograph]]
-(11) [[scraped-and-reused-palimpsest]]
-(13) [[illuminated-vellum-codex-gathering]]
-(15) [[monumental-epigraphic-marble-stele]]
+* (1) [[papyrus]]
+* (3) [[recto]]
+* (5) [[opisthograph]]
+* (7) **anopisthograph**
+* (9) [[epigraphy]]
+* (11) [[volumen]]
+* (13) [[codex]]
+* (14) [[verso]]
+* (15) [[papyrology]]
 
 ### discovery value
-High Palaeographical & Word-Game Precision — Scores 23 Scrabble points in fourteen letters while teaching a fascinating secret of ancient books: why luxury papyrus scrolls were written only on the front (*recto*) so rolling wouldn't smudge the back!
+Fourteen-Letter Papyrology & Book-History Noun (`Greek anopisthógraphos`, Batch 10/17, 23 Scrabble points) — Unpacks **anopisthograph** (root sibling of *graph* and *carve*, naming single-sided ancient scrolls and inscriptions), locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Primary Seed Operational (10/17 of Custom Batch)
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format

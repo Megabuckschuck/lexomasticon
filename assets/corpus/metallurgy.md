@@ -1,61 +1,61 @@
 ## metallurgy
 
-*noun* · (materials science, engineering & classical Greek) · /ˈmɛt.əl.ɜː.dʒi/ · 10 letters · Materials Science, Chemistry & Classical Greek / The Branch of Science and Technology Concerned with the Properties of Metals and Their Production and Purification · Continuum Seed
+*noun* · (ore-processing, smelting, alloys, *vanner* & Greek *métallon* + *-ourgía*) · /ˈmet.əl.ɜː.dʒi/ · 10 letters · Materials Science, Mining Engineering & Classical Greek / Branch of Science and Technology Concerned with the Properties of Metals and Their Production and Purification — Engineering Home of *Vanner* · Continuum Seed (2 of 4 for vanner)
 
 ### etymology
-Borrowed in the **1700s** via Modern Latin **metallurgia** from Ancient Greek **metallourgós** μεταλλουργός = **"worker in metal, miner"** (uniting Ancient Greek **métallon** μέταλλον = **"mine, quarry, metal, ore"**, originally "searching after, probing" from *metá* + *állos* = "seeking out other things" + Ancient Greek **-ergós** -εργός = **"worker, doer"**, from **érgon** ἔργον = **"work, deed, energy"**, from Proto-Indo-European root ***werǵ-*** = "to do, work"—exact cognate with *work*, *energy*, *ergonomics*, *synergy*, *liturgy*, and *surgeon*!). Serving as the grand scientific capstone of your entire bladesmithing-and-arms suite—uniting **pommel**, **yataghan**, **kilij**, **sabre**, and **forging**—**metallurgy** explores the atomic crystal lattices that give metals their strength, edge, and lustre!
+Borrowed into English in the **early 18th century** (attested **1704** in John Harris's *Lexicon Technicum*) via **Modern Latin *metallurgia*** from **Ancient Greek *metallourgós*** (μεταλλουργός) = **"worker in mines or metals"** (compounded from **Ancient Greek *métallon*** [μέταλλον] = *"mine, quarry, pit, mineral, metal"*, derived from **metallân** = *"to search after, explore, seek carefully"*, exact root sibling of **metal** and **medal** + **Ancient Greek *-ourgía / érgon*** [ἔργον] = *"work, craft, deed"*, rooted in **Proto-Indo-European *werǵ-** = *"to work"*, exact root sibling of **energy**, **organology**, **ergonomics**, **liturgy**, and **surgeon**!). Supplying the **exact science of extractive ore-dressing (*vanners*, flotation, smelting) and alloy design**, **metallurgy** frames the engineering home of **vanner**!
 
 ### definitions
-* **Elementary Definition:** (Science, Machines & History) A **sparkling 10-letter science word (from Greek *métallon* "metal/mine" + *érgon* "work") naming the science and craft of extracting metals from rocks, mixing them into super-strong alloys like steel and bronze, and shaping them into everything from surgical tools to spacecraft**!
-* **Standard Definition:** (Noun) The branch of science and technology concerned with the properties of metals and their production and purification.
-* **Advanced Definition:** **Materials science and engineering discipline investigating extractive smelting, phase diagrams, crystalline microstructure, alloy thermodynamics, heat treatment, and mechanical failure of metallic elements and intermetallics** (*materials science, solid-state physics & chemical engineering, attested 1704*).
-* **Lexomasticon Definition:** A polished etching of dendritic Damascus wootz steel crystal grain resting beside an iron-carbon phase diagram and a crucible—celebrating atomic-to-anvil materials mastery in ten Greek-rooted letters.
+* **Elementary Definition:** (Science, Metals & Words) A **10-letter metal-craft word (from Greek *metallon* "mine or metal" and *ergon* "work", cousin to *metal*, *medal*, and *energy*) for the fascinating science of separating pure gold, copper, tin, and iron from rocky ore—using machines like a *vanner*—and blending strong, useful metals together**!
+* **Standard Definition:** (Noun, Science & Engineering) The branch of science and technology concerned with the properties of metals and their production and purification.
+* **Advanced Definition:** **Materials-science and mineral-engineering discipline (*metallurgy*, attested 1704 < Greek *métallon* "mine/metal" + *érgon* "work" < PIE *werǵ-*, cognate with *energy* and *organology*)** bifurcated into (1) *extractive metallurgy* (comminution, gravity concentration via *Frue vanners* and spiral jigs, froth flotation, pyrometallurgical smelting, and hydrometallurgical leaching—immortalised in Georgius Agricola's 1556 *De Re Metallica*) and (2) *physical metallurgy* (phase diagrams, crystal dislocations, heat treatment, and alloy engineering) (*materials science, extractive mineral processing & history of technology*).
+* **Lexomasticon Definition:** A sixteenth-century Basel folio of Georgius Agricola's *De Re Metallica* resting beside a gleaming cast-bronze bell-metal sample and a *Frue vanner* concentrate vial—celebrating metal science and craft in ten Greek-rooted letters.
 
 ### usage examples
-* **Historical Usage:** From the Bronze Age smelting of copper-tin alloys to Indian wootz crucible steel used in Ottoman *kilij* and *yataghan* blades, *metallurgy* propelled human technological eras.
-* **Commercial Usage:** Aerospace and clean-energy metallurgists engineer single-crystal nickel superalloys for jet turbines and high-silicon electrical steels for wind-turbine generators.
-* **Academic Usage:** Physical *metallurgy* uses electron backscatter diffraction and X-ray crystallography to map how carbon martensite and pearlite phases govern steel hardness and ductility.
-* **Lexomasticon Usage:** Within the continuum of your metallurgy and historical arms suite, metallurgy sits at central fulcrum `(7)` between **forging and steel** and **alloy and engineering**!
+* **Historical Usage:** Published in 1556, Georgius Agricola's richly illustrated *De Re Metallica* laid the foundations of modern *metallurgy*, documenting every stage from ore-washing tables (ancestors of the *vanner*) to assaying furnaces.
+* **Commercial Usage:** Australian *metallurgical* engineers across Queensland and Western Australia design low-energy gravity and flotation circuits to recover copper, gold, tin, and critical battery minerals.
+* **Academic Usage:** Historical linguists love noting that Greek *métallon* originally meant "searching carefully in a quarry" (*metallân* = "to seek after")—connecting *metallurgy*, *metal*, and *medal*.
+* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **vanner**, situating the gravity ore-concentrator (**vanner**) inside the broader science of **metallurgy** at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** MET-uhl-ur-jee / muh-TAL-ur-jee
-* **IPA:** /ˈmɛt.əl.ɜː.dʒi/
+* **Phonetic:** MET-uhl-ur-jee (US also muh-TAL-ur-jee)
+* **IPA:** /ˈmet.əl.ɜː.dʒi/ (Australian / British)
 * **Syllables:** met-al-lur-gy (4 syllables)
-* **Primary Stress:** First syllable (MET) or second syllable (TAL)
+* **Primary Stress:** First syllable (MET)
 
 ### lexical family
-* **Root:** Ancient Greek *métallon* (mine, metal) + PIE *werǵ-* (to work) → *érgon* (work) → *metallourgós* → Modern Latin *metallurgia* (1704)
-* **Family Group:** [[metallurgical]], [[metallurgist]], [[metal]], [[alloy]], [[smelting]]
-* **Related Entries:** [[forging]], [[kilij]], [[yataghan]], [[sabre]], [[pommel]]
-* **Family Theme:** Extracting, alloying, and heat-treating metallic crystal structures from ancient crucibles to modern aerospace (*metallurgy*).
+* **Root:** Greek *métallon* (mine, metal) + PIE *werǵ-* → Greek *érgon* (work) → *metallourgós* → Modern Latin *metallurgia* → *metallurgy* (1704)
+* **Family Group:** [[metallurgist]], [[metal]], [[medal]], [[vanner]], [[alloy]]
+* **Related Entries:** [[cassiterite]], [[energy]], [[smelting]], [[mining]], [[engineering]]
+* **Family Theme:** Seeking metals in the earth (*metallân*), Agricola's *De Re Metallica*, and extractive ore concentration (*metallurgy*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -urgy) dramaturgy, liturgy, surgery, thaumaturgy
-* **Near Rhymes:** energy, synergy, allergy
+* **Exact Rhymes:** (in -urgy) dramaturgy, liturgy, thaumaturgy
+* **Near Rhymes:** allergy, clergy, energy, synergy
 
 ### synonyms
-metal science, materials engineering (broader), siderurgy (iron & steel branch), extractive metallurgy
+metal science, extractive & physical metallurgy, ore-dressing (mineral processing branch)
 
 ### antonyms
-(No direct lexical antonym; materials-science counterparts: polymer science, ceramics, mineralogy [pre-extraction])
+ceramics (non-metallic inorganic materials contrast), polymer chemistry
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Atomic-to-Anvil Structural Literacy, Phase-Transformation Patience, Alloy Alchemy Curiosity, Historical-to-Modern Craft Continuity
-* **Associated Archetypes:** Georgius Agricola Systematising Mining and *Metallurgy* in *De Re Metallica* (1556), Archaeometallurgist Decoding Wootz Crucible Steel Dendrites, Aerospace Metallurgist Growing Single-Crystal Turbine Blades
+* **Associated Traits:** Searching Patiently Beneath Rough Surfaces for Hidden Value (*Metallân* = "To Seek Carefully"), Craft Mastery Turning Raw Ore into Useful Tools, Scientific Precision, Industrial Heritage
+* **Associated Archetypes:** Georgius Agricola Documenting Ore-Washing & Smelting in *De Re Metallica* (1556), Metallurgical Engineer Testing *Frue Vanner* Recovery Rates at a Tin Mill, Materials Scientist Designing Lightweight Aerospace Alloys
 
 ### search matches
-metallurgy, Greek metallon ergon Georgius Agricola wootz steel forging kilij etymology
+metallurgy etymology Greek metallon ergon Agricola De Re Metallica vanner
 
 ### word-game metadata
 * **Scrabble Score:** 16 points (M-E-T-A-L-L-U-R-G-Y)
 * **Letter Count:** 10
-* **Unique Letters:** 8 (a, e, g, l, m, r, t, u, y — 9 unique letters)
-* **Letter Breakdown:** M(1), E(1), T(1), A(1), L(2), U(1), R(1), G(1), Y(1)
-* **Anagrams:** None (exact 10-letter scientific noun)
+* **Unique Letters:** 9 (a, e, g, l, m, r, t, u, y)
+* **Letter Breakdown:** L(2), M(1), E(1), T(1), A(1), U(1), R(1), G(1), Y(1)
+* **Anagrams:** None (high-scoring 10-letter double-L + M + G + Y Greek scientific noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -73,39 +73,39 @@ metallurgy, Greek metallon ergon Georgius Agricola wootz steel forging kilij ety
 * **Portuguese:** metalurgia
 * **Dutch:** metallurgie / metaalkunde
 * **Russian:** металлургия (metallurgiya)
-* **Japanese:** 冶金学 (yakingaku) / 金属工学 (kinzoku kōgaku)
+* **Japanese:** 冶金学 (yakingaku) / 金属工学
 * **Mandarin Chinese:** 冶金学 (yějīnxué)
-* **Korean:** 야금학 (yageumhak) / 금속공학 (geumsok gonghak)
-* **Arabic:** علم الفلزات (ʿilm al-filizzāt) / تعدين (taʿdīn)
-* **Hindi:** धातुकर्म (dhātukarma) / धातु विज्ञान (dhātu vijñān)
+* **Korean:** 야금학 (yageumhak) / 금속공학
+* **Arabic:** علم الفلزات (ʿilm al-filizzāt) / تعدين
+* **Hindi:** धातुकर्म विज्ञान (dhātukarma vijñān)
 * **Swedish:** metallurgi
 * **Norwegian:** metallurgi
 * **Danish:** metallurgi
 * **Polish:** metalurgia
 * **Turkish:** metalurji / maden bilimi
 * **Greek:** μεταλλουργία (metallourgía)
-* **Hebrew:** מטלורגיה (metalurgya)
+* **Hebrew:** מטלורגיה (metalurgyah) / חקר המתכות
 * **Latin:** metallurgia
 * **Esperanto:** metalurgio
 </details>
 
 ### lexomasticon continuum
-* (1) [[ore]]
-* (2) [[smelting]]
-* (4) [[pommel]]
-* (5) [[forging]]
+* (1) [[medal]]
+* (2) [[energy]]
+* (4) [[alloy]]
+* (5) [[winnow]]
 * (7) **metallurgy**
-* (8) [[alloy]]
-* (10) [[kilij]]
-* (11) [[yataghan]]
-* (13) [[sabre]]
+* (8) [[vanner]]
+* (10) [[cassiterite]]
+* (11) [[gravity]]
+* (13) [[mining]]
 * (15) [[engineering]]
 
 ### discovery value
-High Scientific, Historical & Etymological Precision — Unpacks **metallurgy** from Ancient Greek *métallon* ("mine, metal") + *érgon* ("work", PIE *werǵ-*), serving as the grand scientific capstone for your entire historical-arms and bladesmithing continuum (*pommel* – *yataghan* – *kilij* – *sabre* – *forging* – *metallurgy*), locked strictly at **central fulcrum `(7)`**!
+Root Sibling of *Medal* & *Energy* Uniting Agricola (1556) & Modern Materials Science — Unpacks **metallurgy** (**16 Scrabble points** with **M, G, Y**, attested **1704** from Greek *métallon* + *érgon*), standing as Continuum Seed **2 of 4** for **vanner** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** M-Series
 * **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## benediction
 
-*noun* · (liturgical & civic pragmatics, classical rhetoric & Latin *benedictio*) · /ˌbɛn.ɪˈdɪk.ʃən/ · 11 letters · Rhetoric, Cultural Ritual & Latin Philology / The Utterance or Bestowing of a Blessing; A Closing Prayer or Words of Goodwill and Peace · Continuum Seed
+*noun* · (liturgy, rhetoric & Latin *benedīcere*) · /ˌben.ɪˈdɪk.ʃən/ · 11 letters · Religion, Rhetoric & Latin Philology / The Utterance or Bestowing of a Blessing, Goodwill, or Gratitude · Continuum Seed
 
 ### etymology
-Inherited through **Middle English *benediccioun*** (attested **c. 1300**) via Old French *benediction* from **Latin *benedictio*** = **"a speaking well of, praise, blessing"** (compounded from **bene** = *"well, rightly, kindly"*, adverb of **bonus** = *"good"*, < Proto-Indo-European **\*deu-** = *"to do, perform, revere"* + **dictio** = *"a saying, speaking, utterance"*, from **dicere** = *"to say, pronounce solemnly"*, < Proto-Indo-European **\*deyḱ-** = *"to show, pronounce"*, exact Indo-European cousin to **diction**, **verdict**, **benefactor**, and **malediction**!). Literally meaning **"good-speaking"**, **benediction** stands as the luminous counter-pole to **malediction** and **imprecate**!
+Borrowed into Middle English (**c. 1340**, via Old French *benediction*) directly from **Classical Latin *benedictiō*** (genitive *benedictiōnis*) = **"a blessing, praise, speaking well of"** (derived from **Latin *benedīcere*** = *"to speak well of, bless, praise"*, compounded from **Latin *bene*** = *"well"*, rooted in **Proto-Indo-European *deu-*** = *"to do, perform, revere"*, + **Latin *dīcere*** = *"to speak, say"*, rooted in **PIE *deik-*** = *"to show, pronounce solemnly"*, exact root sibling of **diction**, **dictate**, **predict**, **verdict**, and **apodictic**!). Crowning the protective continuum, **benediction** transforms defensive warding into active, luminous blessing!
 
 ### definitions
-* **Elementary Definition:** (Kindness, Rituals & Word Roots) A **warm 11-letter word (from Latin *benedictio* = *bene* "well/kindly" + *dictio* "speaking", exact opposite of *malediction* "evil speaking"!) naming a heartfelt blessing or spoken wish for peace, safety, and happiness—often shared at the end of a gathering, meal, or celebration**!
-* **Standard Definition:** (Noun) The utterance or bestowing of a blessing, especially at the end of a religious service; the state of being blessed.
-* **Advanced Definition:** **Performative speech-act nominal (*benediction*, attested c. 1300 < Latin *benedictio* < *bene* "well" + *dictio* "utterance" < PIE *\*deyḱ-* "to pronounce solemnly") denoting a formal invocation of peace, grace, and flourishing upon an assembly or individual, paired antonymically with *malediction*** (*speech-act pragmatics, comparative ritual studies & Latin philology*).
-* **Lexomasticon Definition:** Warm morning sunlight falling across an olive branch and a hand-lettered parchment scroll inscribed *PAX ET BONUM* beside a brass bell—celebrating "good-speaking" and communal goodwill in eleven Latin-rooted letters.
+* **Elementary Definition:** (Ceremony, Kindness & Words) An **11-letter good-word blessing (from Latin *bene* "well" and *dicere* "to speak", cousin to *diction*) for a formal blessing or prayer wishing someone peace, safety, and good fortune**!
+* **Standard Definition:** (Noun) The utterance or bestowing of a blessing, especially at the end of a religious service; a state of blessing, grace, or deep gratitude.
+* **Advanced Definition:** **Performative-liturgical speech-act noun (*benediction*, attested c. 1340 < Latin *benedictiō* "speaking well" < *bene* "well" + *dīcere* "to speak" < PIE *deik-* "to pronounce solemnly") denoting the solemn invocation of divine favour, peace, and protection upon an assembly or threshold** (*liturgical studies, speech-act theory & Latin lexicography*).
+* **Lexomasticon Definition:** Golden morning sunlight streaming through a stone cloister archway onto an open illuminated psalter—crowning threshold protection with an active blessing of peace.
 
 ### usage examples
-* **Historical Usage:** Across medieval and early modern Europe, civic ceremonies, university convocations, and sea voyages opened and closed with a formal *benediction* wishing safe passage and wisdom.
-* **Commercial Usage:** Commencement speakers, community elders, and interfaith chaplains conclude milestone gatherings with a unifying *benediction* of gratitude and hope.
-* **Academic Usage:** Pragmaticists (following J. L. Austin) cite *benediction* alongside *curse* and *oath* as quintessential institutional performatives whose utterance enacts social solidarity.
-* **Lexomasticon Usage:** Within the continuum of your rhetoric and speech-act suite, benediction sits at central fulcrum between **blessing and grace** and **malediction and valediction**!
+* **Historical Usage:** Traditional monastic and civic ceremonies concluded with a formal *benediction* asking peace upon travellers setting out along uncertain roads.
+* **Commercial Usage:** Commencement speakers and civic leaders often close milestone ceremonies with a secular *benediction* wishing graduates courage and wisdom.
+* **Academic Usage:** Philosophers of language following J. L. Austin cite a formal *benediction* as a classic *performative utterance*—where speaking the words accomplishes the act of blessing.
+* **Lexomasticon Usage:** Continuum Seed `(4 of 4)` for **`[[apotropaic]]`**, anchoring position `(15)` at the radiant summit of the protective continuum!
 
 ### pronunciation
-* **Phonetic:** ben-uh-DIK-shuhn
-* **IPA:** /ˌbɛn.ɪˈdɪk.ʃən/
+* **Phonetic:** ben-ih-DIK-shun
+* **IPA:** /ˌben.ɪˈdɪk.ʃən/ (Australian / British)
 * **Syllables:** ben-e-dic-tion (4 syllables)
 * **Primary Stress:** Third syllable (DIK)
 
 ### lexical family
-* **Root:** Latin *bene* (well, kindly) + Latin *dicere* (to say, pronounce; < PIE *\*deyḱ-*, cf. *diction*, *benefactor*) → *benedictio* → *benediction* (c. 1300)
-* **Family Group:** [[blessing]], [[grace]], [[malediction]], [[valediction]], [[diction]]
-* **Related Entries:** [[benefit]], [[benevolence]], [[performative]], [[rhetoric]], [[pragmatics]]
-* **Family Theme:** Intentional "good-speaking" that cultivates peace, solidarity, and flourishing (*benediction*).
+* **Root:** PIE *deu-* (well) + PIE *deik-* (to pronounce) → Latin *benedīcere* (to speak well) → *benediction* (c. 1340)
+* **Family Group:** [[apotropaic]], [[amulet]], [[talisman]], [[warding]], [[exorcism]]
+* **Related Entries:** [[diction]], [[apodictic]], [[sanctuary]], [[grace]], [[goodwill]]
+* **Family Theme:** Spoken Blessing, Liturgical Peace & Performative Goodwill (*benediction*).
 
 ### rhyming words
-* **Exact Rhymes:** affliction, contradiction, conviction, depiction, diction, fiction, friction, jurisdiction, malediction, prediction, restriction, valediction
-* **Near Rhymes:** action, fraction, section
+* **Exact Rhymes:** (in -iction) addiction, affliction, contradiction, conviction, depiction, fiction, friction, jurisdiction, prediction, restriction
+* **Near Rhymes:** diction, eviction
 
 ### synonyms
-blessing, invocation of grace, prayer of goodwill, benison (archaic doublet), consecration
+blessing, invocation, grace, consecration, well-wishing, approval, sanction
 
 ### antonyms
-malediction (exact morphological antonym), curse, imprecation, anathema, execration
+malediction, curse, anathema, execration, commination, hex
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Generous Well-Wishing ("Good-Speaking"), Communal Peace-Building, Ritual & Rhetorical Dignity, Gratitude at Thresholds & Departures
-* **Associated Archetypes:** University Chancellor Delivering a Graduation *Benediction* to New Scholars, Latin Philologist Aligning *Benedictio* and *Maledictio* Through *Dicere*, Community Elder Offering a *Benediction* of Peace Over a Shared Harvest Table
+* **Associated Traits:** Generous Goodwill, Solemn Reverence, Peace-Bestowing Grace, Uplifting Speech
+* **Associated Archetypes:** Elder Raising Open Hands in Blessing Over Departing Travellers, Cathedral Choir Singing a Quiet Evening *Benediction*, Poet Closing an Epic Poem with Words of Peace
 
 ### search matches
-benediction, Latin benedictio bene dictio malediction blessing etymology
+benediction etymology Latin benedicere bene dicere blessing malediction
 
 ### word-game metadata
 * **Scrabble Score:** 16 points (B-E-N-E-D-I-C-T-I-O-N)
 * **Letter Count:** 11
-* **Unique Letters:** 9 (b, c, d, e, i, n, o, t)
-* **Letter Breakdown:** B(1), E(2), N(2), D(1), I(2), C(1), T(1), O(1)
-* **Anagrams:** None (exact 11-letter Latinate noun)
+* **Unique Letters:** 8 (b, c, d, e, i, n, o, t)
+* **Letter Breakdown:** E(2), N(2), I(2), B(1), D(1), C(1), T(1), O(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -68,39 +68,44 @@ benediction, Latin benedictio bene dictio malediction blessing etymology
 
 * **Spanish:** bendición
 * **French:** bénédiction
-* **German:** Segen / Segnung / Benediktion
+* **German:** Segen / Benediktion
 * **Italian:** benedizione
-* **Portuguese:** bênção / benção
-* **Dutch:** zegen / zegening
+* **Portuguese:** bênção / benedicção
+* **Dutch:** zegen / benedictie
 * **Russian:** благословение (blagosloveniye)
-* **Japanese:** 祝福 (shukufuku) / 祝祷 (shukutō)
-* **Mandarin Chinese:** 祝福 (zhùfú) / 祈福 (qífú)
-* **Korean:** 축복 (chukbok) / 강복 (gangbok)
-* **Arabic:** بركة (baraka) / دعاء بالخير
-* **Hindi:** आशीर्वाद (āśīrvād) / मंगलकामना (maṅgalakāmanā)
+* **Japanese:** 祝福 (shukufuku) / 祝祷
+* **Mandarin Chinese:** 祝福 (zhùfú) / 祈福
+* **Korean:** 축복 (chukbok) / 강복
+* **Arabic:** بركة (barakah) / دعاء بالخير
+* **Hindi:** आशीर्वाद (āśīrvāda) / मंगलकामना
 * **Swedish:** välsignelse
 * **Norwegian:** velsignelse
 * **Danish:** velsignelse
 * **Polish:** błogosławieństwo
 * **Turkish:** hayır dua / kutsama
 * **Greek:** ευλογία (evlogía)
-* **Hebrew:** ברכה (brakhah)
-* **Latin:** benedictio
-* **Esperanto:** beno / benediko
+* **Hebrew:** ברכה (berakhah)
+* **Latin:** benedictiō
+* **Esperanto:** beno / benedikto
 </details>
 
 ### lexomasticon continuum
-* (1) [[blessing]]
-* (2) [[grace]]
-**benediction**
-* (3) [[valediction]]
-* (4) [[malediction]]
+* (1) [[hex]]
+* (2) [[omen]]
+* (4) [[amulet]]
+* (5) [[talisman]]
+* (7) [[apotropaic]]
+* (8) [[warding]]
+* (10) [[exorcism]]
+* (11) [[consecration]]
+* (13) [[sanctuary]]
+* (15) **benediction**
 
 ### discovery value
-High Pragmatic, Ritual & Latin-Morphological Precision — Unpacks **benediction** (attested **c. 1300** from Latin *benedictio* = *bene* "well" + *dictio* "speaking"), completing the antonymic symmetry against **malediction** and **imprecate** within a strict **4-word continuum**!
+Direct Antonym of *Malediction* ("Speaking Well" vs. "Speaking Ill") — Unpacks **benediction** (from Latin *benedictiō*, attested **c. 1340**), locking **Continuum Seed `(4 of 4)`** for **`[[apotropaic]]`** at position `(15)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** B-Series (Continuum Expansion)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** B-Series
 * **Revision State:** Dense Obsidian Unified Format

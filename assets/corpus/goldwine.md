@@ -1,51 +1,51 @@
 ## goldwine
 
-*noun* · /ˈɡoʊldˌwɪn.ə/ · 8 letters · Old English / Friendship & Mead-Hall Poetics · Continuum Seed
+*noun* · /ˈɡoldˌwi.ne/ · 8 letters · Old English / Kenning · Primary Seed
 
 ### etymology
 
-From Old English goldwine ("gold-friend, generous prince or protector who shares gold in friendship"), combining gold ("gold", from Proto-Germanic *gulþą, from Proto-Indo-European *ghel-, "to shine, yellow, green", cognate with yellow and glow) + wine ("friend, protector, dear companion", from Proto-Germanic *winiz, "friend", cognate with Old High German wini and modern names like Edwin ["rich friend"] and Godwin ["good friend"]). Appears in Beowulf (lines 1171, 1476, 1602, 2419, 2584) and The Wanderer (line 35)—uniting material generosity with warm personal friendship.
+Compounded in Old English (appearing in Beowulf, lines 1171, 1476, 1602, 2419, and 2584, and The Wanderer, line 35) from gold ("gold, precious yellow metal, treasure", from Proto-Germanic *gultham, from Proto-Indo-European *ǵhel-, "to shine, yellow, green", source also of yellow and gleam) + wine ("friend, protector, dear lord, companion", from Proto-Germanic *winiz, "friend", from Proto-Indo-European *wenh₁-, "to wish, desire, love", source also of winsome, wish, and win—plus English names like Edwin, "rich-friend", and Godwin, "god-friend"). Literally means "gold-friend", a warm, affectionate Anglo-Saxon kenning for a generous prince or protector who binds followers through friendship and shared treasure rather than fear.
 
 ### definitions
 
-Elementary Definition: An Old English poetic word literally meaning "gold-friend"—a kind, generous leader or protector who treats followers like treasured friends rather than servants.
-Standard Definition: (Old English & Poetics) A gold-friend; a munificent lord, prince, or protector who bestows gifts out of friendship.
-Advanced Definition: A compound Old English affective-political kenning (Beowulf, l. 1171; The Wanderer, l. 35) demonstrating that Anglo-Saxon loyalty rested on personal affection (wine, "friend") paired with visible generosity (gold).
-Lexomasticon Definition: Friendship forged brighter than hammered gold—a word reminding us that true leadership is never cold command, but warmth, loyalty, and shared abundance.
+Elementary Definition: An ancient Old English poetic word meaning "gold-friend"—a warm, generous leader or protector who shares treasure and friendship with loyal followers.
+Standard Definition: (Old English / Poetics) A gold-friend; a generous prince, lord, or protector who rewards followers with gold and fellowship.
+Advanced Definition: An affective Old English heroic compound (*gold-wine*) fusing material generosity (*gold*) with personal kinship and protection (*wine*, "friend"), expressing mutual devotion between ruler and retainer.
+Lexomasticon Definition: A warm clasp of hands beside a blazing hearth—where royal gold is not cold payment, but the shining token of lifelong friendship.
 
 ### usage examples
 
-Historical Usage: In *The Wanderer* (line 35), an exiled warrior dreams wistfully of laying his head and hands once more upon the knee of his beloved *goldwine* ("gold-friend") in the warm mead-hall.
-Commercial Usage: Servant-leadership educators, cooperative guild founders, and philanthropic patrons cite *goldwine* as an ancient model of relational generosity.
-Academic Usage: Old English lexicographers highlight *wine* ("friend," preserved in *Edwin* and *Winifred*) to show how *goldwine* blended kinship warmth with royal patronage.
-Lexomasticon Usage: Anchoring position 4 on its Anglo-Saxon poetic continuum, goldwine pairs warm friendship directly with beaggyfa.
+Historical Usage: In the elegiac Old English poem The Wanderer, a lonely exile weeps in winter dreams as he remembers laying his head and hands on the knee of his beloved *goldwine* ("gold-friend") in happier days.
+Commercial Usage: Fantasy authors and historical storytellers use *goldwine* to evoke deep, personal loyalty between noble rulers and their companions.
+Academic Usage: Etymologists point out that Old English *wine* ("friend") still hides inside everyday English names like Edwin ("prosperity-friend"), Baldwin ("bold-friend"), and Winfred ("friend-of-peace").
+Lexomasticon Usage: Anchoring position 9 on its generosity-and-leadership continuum right beside bēaggyfa, uniting royal generosity with warm personal fellowship.
 
 ### pronunciation
 
-Phonetic: GOLD-win-uh (popular phonetic: GOLD-wee-neh)
-IPA: /ˈɡoʊldˌwɪn.ə/
+Phonetic: GOLD-wee-neh
+IPA: /ˈɡoldˌwi.ne/
 Syllables: gold-wi-ne (3 syllables)
 Primary Stress: First syllable (GOLD)
 
 ### lexical family
 
-Root: Old English gold (gold) + wine (friend, protector — seen in Edwin, Godwin)
-Family Group: [[beaggyfa]], [[Edwin]], [[Godwin]], [[kenning]], [[gold]]
-Related Entries: [[friendship]], [[generosity]], [[hospitality]], [[philology]], [[grace]], [[loyalty]]
-Family Theme: Gold-friends, *The Wanderer*, and leadership rooted in friendship.
+Root: Old English gold (gold) + wine (friend, protector)
+Family Group: [[goldwine]], [[gold]], [[golden]], [[winsome]], [[Edwin]], [[Baldwin]]
+Related Entries: [[bēaggyfa]], [[benefactor]], [[fellowship]], [[protector]], [[munificence]], [[kinship]]
+Family Theme: Gold-friend, generous protector, and warm fellowship.
 
 ### rhyming words
 
-Exact Rhymes: none (3-syllable Old English compound)
-Near Rhymes: none
+Exact Rhymes: none (Old English compound kenning)
+Near Rhymes: none (historical Old English phonology)
 
 ### synonyms
 
-gold-friend, beaggyfa, protector, generous-companion, benefactor
+bēaggyfa, ring-giver, generous-lord, protector, patron, benefactor, liege-friend
 
 ### antonyms
 
-tyrant, taskmaster, betrayer, miser
+tyrant, oppressor, betrayer, miser, foe
 
 ### homophones / homonyms
 
@@ -54,12 +54,12 @@ Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Friendship, Generosity, Warmth, Protection, Loyalty
-Associated Archetypes: The Gold-Friend, The Servant-Leader, The Protector
+Associated Traits: Fellowship, Generosity, Protection, Warmth, Loyalty
+Associated Archetypes: The Gold-Friend Lord, The Beloved Protector, The Hearth Companion
 
 ### search matches
 
-goldwine Beowulf The Wanderer line 35 etymology, Old English wine friend Edwin Godwin, goldwine vs beaggyfa Anglo-Saxon
+goldwine Beowulf The Wanderer gold friend meaning, Old English wine friend Edwin Baldwin etymology, Anglo-Saxon kennings goldwine beaggyfa, forgotten Old English words fantasy
 
 ### word-game metadata
 
@@ -78,45 +78,45 @@ Anagrams: None (exact 8-letter isogram!)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** amigo de oro (compuesto del inglés antiguo que designa a un señor o protector generoso y leal)
-* **French:** ami d'or (mot vieil-anglais de Beowulf désignant un chef bienveillant qui partage l'or en amitié)
-* **German:** Goldfreund (altenglisches Wort aus dem Beowulf und Wanderer für einen freigebigen, freundschaftlichen Beschützer)
-* **Italian:** amico d'oro (voce dell'inglese antico per un signore generoso e protettore leale)
-* **Portuguese:** amigo de ouro (termo do inglês antigo para um líder generoso que une amizade e dádivas)
-* **Dutch:** goudvriend (Oudengels woord voor een vrijgevige beschermer en trouwe metgezel)
-* **Russian:** золотой друг (древнеанглийский поэтический эпитет для щедрого покровителя и друга) (zolotoy drug)
-* **Japanese:** 黄金の友（古英語『ベーオウルフ』で友情と惜しみない贈り物を分かち合う寛大な守護者を指す語） (ōgon no tomo)
-* **Mandarin Chinese:** 黄金之友（古英语词汇，字面意为“黄金般珍贵且慷慨赐金的挚友与庇护者”） (huángjīn zhī yǒu)
-* **Korean:** 황금의 벗（고대 영어로 우정과 황금을 아낌없이 나누는 관대한 수호자를 뜻하는 시어） (hwanggeum-ui beot)
-* **Arabic:** صديق الذهب (لفظ إنجليزي قديم يعني الصديق والحامي الكريم الذي يجود بالعطاء والمودّة) (ṣadīq al-dhahab)
-* **Hindi:** स्वर्ण-मित्र (प्राचीन अंग्रेज़ी काव्य शब्द जिसका अर्थ है उदारतापूर्वक उपहार देने वाला स्नेही संरक्षक) (svarṇa-mitra)
-* **Swedish:** guldvän (fornengelskt ord ur Beowulf för en givmild beskyddare och trogen vän)
-* **Norwegian:** gullvenn (gammelengelsk ord fra Beowulf om en gavmild beskytter og trofast venn)
-* **Danish:** guldven (oldengelsk ord fra Beowulf om en gavmild beskytter og trofast ven)
-* **Polish:** złoty przyjaciel (staroangielskie określenie hojnego opiekuna łączącego przyjaźń i szczodrość)
-* **Turkish:** altın dost (Eski İngilizcede dostlukla altın ve koruma sunan cömert önderi anlatan sözcük)
-* **Greek:** χρυσόφιλος (chrysófilos)
-* **Hebrew:** ידיד הזהב (מילה באנגלית עתיקה למנהיג נדיב המשלב ידידות אמת עם נתינה) (yedid ha-zahav)
-* **Latin:** amīcus aureus / patrōnus benīgnus
-* **Esperanto:** oramiko (malnovangla vorto por malavara protektanto kaj fidela amiko)
+* **Spanish:** amigo de oro / señor generoso y protector
+* **French:** ami d'or / seigneur protecteur et généreux
+* **German:** Goldfreund / freigebiger Schutzherr
+* **Italian:** amico d'oro / signore generoso e protettore
+* **Portuguese:** amigo de ouro / senhor generoso e protetor
+* **Dutch:** goudvriend / vrijgevige beschermer
+* **Russian:** златой друг / щедрый покровитель (zlatoy drug)
+* **Japanese:** 黄金の友 / 気前のよい守護者 (ōgon no tomo)
+* **Mandarin Chinese:** 黄金之友 / 慷慨的保护者 (huángjīn zhī yǒu)
+* **Korean:** 황금의 벗 / 너그러운 수호자 (hwanggeumui beot)
+* **Arabic:** صديق الذهب / الحامي الجواد (ṣadīq adh-dhahab)
+* **Hindi:** स्वर्ण-मित्र / उदार संरक्षक (svarṇa-mitra)
+* **Swedish:** guldvän / givmild beskyddare
+* **Norwegian:** gullvenn / gavmild beskytter
+* **Danish:** guldven / gavmild beskytter
+* **Polish:** złoty przyjaciel / hojny opiekun
+* **Turkish:** altın dost / cömert koruyucu
+* **Greek:** χρυσός φίλος / γενναιόδωρος προστάτης (chrysós fílos)
+* **Hebrew:** ידיד הזהב / מגן נדיב (yedid ha-zahav)
+* **Latin:** amicus aureus / patronus munificus
+* **Esperanto:** oramiko / malavara protektanto
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[friendship]]
-* (2) [[generosity]]
-* (4) goldwine
-* (5) [[beaggyfa]]
-* (6) [[hospitality]]
-* (8) [[loyalty]]
-* (7) [[philology]]
-* (8) [[warmth]]
-* (9) [[grace]]
-* (15) [[leadership]]
+* (1) [[hoarder]]
+* (2) [[miser]]
+* (3) [[stingy]]
+* (4) [[thrifty]]
+* (5) [[fair-dealer]]
+* (6) [[patron]]
+* (7) [[benefactor]]
+* (8) [[bēaggyfa]]
+* (9) goldwine
+* (15) [[munificence]]
 
 ### discovery value
 
-8-Letter Isogram Uniting *Gold* With Old English *Wine* ("Friend," Alive Inside "Edwin" and "Godwin") — Celebrates leadership rooted in genuine friendship.
+8-Letter Isogram Hiding the Secret Root of "Edwin" — Every letter in `G-O-L-D-W-I-N-E` is unique, preserving Old English *wine* ("beloved friend", pronounced *wee-neh*)—the exact same root still alive inside the names Edwin, Godwin, and Baldwin.
 
 ### versioning
 

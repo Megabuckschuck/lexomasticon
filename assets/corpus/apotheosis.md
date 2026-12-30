@@ -1,61 +1,73 @@
 ## apotheosis
 
-noun · /əˌpɒθ.iˈəʊ.sɪs/ · 10 letters · Classical Mythology, Art History & Rhetoric / Elevation to Divine Status, Supreme Climax or Quintessential Ideal · Continuum Seed
+*noun* · /əˌpɒθ.iˈəʊ.sɪs/ · 10 letters · Classical Religion / Rhetoric · Continuum Seed
 
 ### etymology
-Borrowed in the late 16th century via Late Latin *apotheōsis* from Ancient Greek *apothéōsis* (ἀποθέωσις "deification, elevation to the rank of a god", derived from *apotheoûn* ἀποθεοῦν "to deify, make a god of", compounded from Ancient Greek *apó* ἀπό "from, away, completely" + *theós* θεός "god", root *dʰeh₁s-* "sacred, divine", cognate with *theology*, *theism*, *atheist*, *enthusiasm* [literally **"having a god within"**!], *pantheon*, and *Dorothy* — literally **"elevation to divine status; the supreme culmination or perfection of something"**!). Marks the **absolute architectural apex** of your 45-item Elevation Arc (`wretched` → `apotheosis`) before the wise, grounded descent through `sovereign`, `majesty`, `dignity`, `chastened`, `humbled`, and `modesty`!
+
+Entered Late Middle English (14th century) via Late Latin apotheōsis, from Ancient Greek ἀποθέωσις (*apothéōsis*, "deification, elevation to divine rank"), derived from ἀποθεόω (*apotheóō*, "to make a god of"), formed from ἀπό (*apó*, "away, completely") + θεός (*theós*, "god", from Proto-Indo-European *dʰeh₁s-*, "sacred"). Originally denoted the Roman imperial ritual of declaring a deceased emperor a god (marked by releasing an eagle from the funeral pyre), expanding to mean the highest point, crowning glory, or perfect embodiment of any ideal.
 
 ### definitions
-* **Elementary Definition:** (History, Art & Literature) The **highest possible point, climax, or crowning glory of something**—originally the ancient Greek and Roman ceremony of **elevating a hero or emperor to the status of a god** (from Greek *apó* = "up/into" + *theós* = "god", sharing its root with **theology** and **enthusiasm**)!
-* **Standard Definition:** The highest point in the development of something; a culmination or climax; the elevation of someone to divine status.
-* **Advanced Definition:** A Greco-Roman imperial-theological and aesthetic-rhetorical noun (*Ancient Greek apothéōsis* = "deification"), immortalized in **Ovid's *Metamorphoses*** (the *apotheosis* of Hercules, Aeneas, and Julius Caesar), **Baroque ceiling frescoes** (Constantino Brumidi's 1865 *The Apotheosis of Washington* inside the U.S. Capitol dome), and **concert-music finales** (Beethoven's Seventh Symphony — called by Richard Wagner *"the apotheosis of the dance"*)—crowning the summit of your Elevation Arc!
-* **Lexomasticon Definition:** Rays of golden celestial sunlight pouring through a monumental Pantheon oculus onto a marble-winged laurel crown—crowning the supreme zenith of your entire 45-word Elevation Arc in ten classical Greek letters.
+
+Elementary Definition: The highest, most glorious peak of something, or the act of elevating a person to the status of a god.
+Standard Definition: (Noun) The highest point in the development of something; a culmination or climax; the elevation of someone to divine status.
+Advanced Definition: Imperial deification ritual and aesthetic culmination—spanning Hellenistic-Roman ruler cults (*divus*) and the supreme, archetypal realisation of an artistic style or principle.
+Lexomasticon Definition: Stepping off the marble pedestal into pure starlight—the crowning summit where mortal craft becomes immortal legend.
 
 ### usage examples
-* **Historical Usage:** In classical antiquity, Roman emperors from Augustus onward received formal *apotheosis* (*cōnsecrātiō*) upon death, while Renaissance and Enlightenment artists adapted the motif for civic heroes (such as Brumidi's *Apotheosis of Washington*).
-* **Commercial Usage:** Music, film, and literary critics invoke *apotheosis* to salute a masterpiece that represents the supreme pinnacle of its genre.
-* **Academic Usage:** Etymologists point out the luminous family sharing Ancient Greek *theós* ("god"): **apotheosis** ("elevation to the divine"), **enthusiasm** (*en + theós* = "inspired by a god within"), and **pantheon** (*pân + theós* = "all gods")!
-* **Lexomasticon Usage:** Within the continuum of your Elevation Arc, apotheosis stands at the **exact summit** right after **transcendent** and **exalted**, directly opposite **wretched**, **miserable**, and **degraded**, before gently resolving into **sovereign**, **majesty**, **dignity**, **chastened**, **humbled**, and **modesty**!
+
+Historical Usage: After Augustus died in AD 14, the Roman Senate decreed his apotheosis, erecting temples to *Divus Augustus* across the Mediterranean world.
+Commercial Usage: Luxury watchmakers, automotive engineers, and culinary critics hail a flagship masterpiece as the apotheosis of decades of craftsmanship.
+Academic Usage: Art historians analyse Baroque ceiling frescoes—such as the *Apotheosis of Hercules* at Versailles—as visual propaganda of royal divinity.
+Lexomasticon Usage: Anchoring position 10 on its ascent-and-achievement continuum, apotheosis crowns earthly mastery with transcendent perfection.
 
 ### pronunciation
-* **Phonetic:** uh-poth-ee-OH-sis (or ap-uh-THEE-uh-sis)
-* **IPA:** /əˌpɒθ.iˈəʊ.sɪs/
-* **Syllables:** a-poth-e-o-sis (5 syllables)
-* **Primary Stress:** Fourth syllable (O)
+
+Phonetic: uh-poth-ee-OH-sis
+IPA: /əˌpɒθ.iˈəʊ.sɪs/
+Syllables: a-poth-e-o-sis (5 syllables)
+Primary Stress: Fourth syllable (OH)
 
 ### lexical family
-* **Root:** PIE *dʰeh₁s-* (sacred) → Greek *theós* (god) + *apó* (up, completely) → Ancient Greek *apothéōsis* → Late Latin *apotheōsis* [cognate with *theology*, *enthusiasm*, & *pantheon*]
-* **Family Group:** [[apotheoses]], [[apotheosize]], [[theology]], [[pantheon]], [[enthusiasm]], [[exalted]], [[transcendent]]
-* **Related Entries:** [[transcendent]], [[exalted]], [[majestic]], [[sovereign]], [[majesty]], [[wuldor]], [[wretched]], [[modesty]]
-* **Family Theme:** Elevation to divine status; the highest culmination, climax, or quintessential perfection of something (*Greek apothéōsis*).
+
+Root: Greek apó (completely) + theós (god) > apothéōsis (deification)
+Family Group: [[apotheosise]], [[theology]], [[pantheon]], [[enthusiasm]]
+Related Entries: [[pinnacle]], [[culmination]], [[zenith]], [[deification]], [[acme]], [[transcendence]]
+Family Theme: Deification rituals, crowning summits, and Greek *theós* ("god") roots.
 
 ### rhyming words
-* **Exact Rhymes:** (near) diagnosis, hypnosis, metamorphosis, osmosis, prognosis, symbiosis
-* **Near Rhymes:** doses, roses, closes, composes
+
+Exact Rhymes: metamorphosis, symbiosis, diagnosis, hypnosis, osmosis
+Near Rhymes: neurosis, sclerosis, thrombosis
 
 ### synonyms
-culmination, pinnacle, zenith, climax, acme, quintessence, perfection, deification, peak, summit
+
+pinnacle, culmination, zenith, peak, summit, acme, deification, paragon
 
 ### antonyms
-nadir, abyss, wretchedness (wretched), degradation (degraded), bathos, anticlimax
+
+nadir, trough, degradation, abyss, anticlimax, downfall
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Supreme Zenith Culmination, Deified Heroic Exemplar, Quintessential Artistic Perfection, Baroque Dome Grandeur
-* **Associated Archetypes:** Ovid's Apotheosis of Hercules, Wagner Hailing Beethoven's Seventh as *"The Apotheosis of the Dance"*, Constantino Brumidi's U.S. Capitol Fresco
+
+Associated Traits: Transcendence, Mastery, Grandeur, Reverence, Triumph
+Associated Archetypes: The Sovereign, The Master-Craftsman, The Hero
 
 ### search matches
-apotheosis, highest point development culmination divine Greek theos etymology
+
+apotheosis etymology Greek apotheosis deification, Roman emperor apotheosis eagle funeral pyre, apotheosis pronunciation, apotheosis vs zenith
 
 ### word-game metadata
-* **Scrabble Score:** 15 points
-* **Letter Count:** 10
-* **Unique Letters:** 8 (a, e, h, i, o, p, s, t)
-* **Letter Breakdown:** O(2), S(2), A(1), P(1), T(1), H(1), E(1), I(1)
-* **Anagrams:** None (exact 10-letter)
+
+Scrabble Score: 15 points (letters only: A-P-O-T-H-E-O-S-I-S)
+Letter Count: 10
+Unique Letters: 8 (a, e, h, i, o, p, s, t)
+Letter Breakdown: A(1), P(1), O(2), T(1), H(1), E(1), S(2), I(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ apotheosis, highest point development culmination divine Greek theos etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** apoteosis / culminación / deificación / punto culminante
-* **French:** apothéose / couronnement / déification / point culminant
-* **German:** Apotheose / Vergöttlichung / Höhepunkt / Verklärung
-* **Italian:** apoteosi / culminazione / divinizzazione / trionfo supremo
-* **Portuguese:** apoteose / culminação / deificação / auge
-* **Dutch:** apotheose / vergoddelijking / hoogtepunt / bekroning
-* **Russian:** апофеоз / высшая точка / обожествление (apofeoz)
-* **Japanese:** アポテオーシス・神格化・最高潮・極致 (apoteōshisu / shinkakuka / saikōchō)
-* **Mandarin Chinese:** 巅峰 / 最高典范 / 神化（希腊语 apotheosis） (diānfēng / shénhuà)
-* **Korean:** 아포테오시스 / 신격화 / 최고조・극치 (apoteosiseu / singyeokhwa / choegojo)
-* **Arabic:** ذُروة الكمال / تأليه / قِمّة التتويج（أبوثيوسيس） (dhurwat al-kamāl / taʾlīh)
-* **Hindi:** चरमोत्कर्ष / देवत्व-प्राप्ति / पराकाष्ठा（अपोथियोसिस） (caramotkarṣa / parākāṣṭhā)
-* **Swedish:** apoteos / förgudning / höjdpunkt / kröning
-* **Norwegian:** apoteose / guddommeliggjøring / høydepunkt
-* **Danish:** apoteose / guddommeliggørelse / højdepunkt
-* **Polish:** apoteoza / ubóstwienie / punkt kulminacyjny
-* **Turkish:** apoteoz / tanrılaştırma / doruk noktası / zirve
-* **Greek:** αποθέωση (apothéosi)
-* **Hebrew:** אפותיאוזה / האלהה / שיא השיאים (apote'ozah / ha'alahah)
-* **Latin:** apotheosis / consecratio / fastigium summum
-* **Esperanto:** apoteozo / diigo / kulmino
+* **Spanish:** apoteosis (punto culminante de gloria o elevación de un mortal a la categoría de dios)
+* **French:** apothéose (point culminant de gloire ou élévation au rang des dieux)
+* **German:** Apotheose (Vergöttlichung oder glanzvoller Höhepunkt einer Entwicklung)
+* **Italian:** apoteosi (esaltazione suprema, culmine di gloria o divinizzazione)
+* **Portuguese:** apoteose (ponto culminante de esplendor ou elevação à condição divina)
+* **Dutch:** apotheose (glorieus hoogtepunt of vergoddelijking)
+* **Russian:** апофеоз (высшая точка славы, торжества или обожествление) (apofeoz)
+* **Japanese:** アポテオーシス / 神格化・絶頂（神の地位へ高めること、または栄光の極み） (apoteōshisu)
+* **Mandarin Chinese:** 神化 / 巅峰（将人奉为神明，或事物发展的最高辉煌顶点） (shénhuà)
+* **Korean:** 신격화 / 절정（신으로 추앙함, 또는 발전과 영광의 최고 정점） (singyeokhwa)
+* **Arabic:** تأليه / ذروة المجد (رفع الإنسان إلى مرتبة الألوهية أو بلوغ قمة الكمال) (taʼlīh)
+* **Hindi:** देवत्व-आरोहण / चरमोत्कर्ष (किसी को देवता का दर्जा देना या विकास का सर्वोच्च शिखर) (dēvatva-ārōhaṇa)
+* **Swedish:** apoteos (förgudande eller glansfull höjdpunkt)
+* **Norwegian:** apoteose (guddommeliggjøring eller strålende høydepunkt)
+* **Danish:** apoteose (guddommeliggørelse eller glansfuldt højdepunkt)
+* **Polish:** apoteoza (ubóstwienie lub szczytowy punkt chwały i doskonałości)
+* **Turkish:** tanrılaştırma / doruk noktası (birini tanrı katına yükseltme veya görkemli zirve)
+* **Greek:** αποθέωση (η ανύψωση σε θεό ή το ανώτατο σημείο δόξας) (apothéosi)
+* **Hebrew:** אפותיאוזה / האלהה (העלאה לדרגת אל או שיא הפאר והשלמות) (apote'oza)
+* **Latin:** apotheōsis
+* **Esperanto:** apoteozo (diigo aŭ plej alta glora kulmino)
 </details>
 
 ### lexomasticon continuum
-(1) [[wretched-and-hopeless-deepest-nadir]]
-(2) [[degraded-and-pitiable-valley-floor]]
-(4) [[dignity-and-modesty-solid-foothills]]
-(5) [[noble-and-proud-alpine-ridge]]
-(7) [[majestic-and-sovereign-high-peaks]]
-(8) [[transcendent-and-exalted-cloud-piercing-spire]]
-(10) **apotheosis**
-(11) [[beethoven-seventh-symphony-apotheosis-of-dance]]
-(13) [[ovid-metamorphoses-starry-constellation]]
-(15) [[akashic-omniscience-infinite-light]]
+
+* (1) [[nadir]]
+* (2) [[foundation]]
+* (4) [[ascent]]
+* (5) [[milestone]]
+* (6) [[summit]]
+* (8) [[zenith]]
+* (7) [[culmination]]
+* (8) [[paragon]]
+* (9) apotheosis
+* (15) [[transcendence]]
 
 ### discovery value
-High Historical & Philosophical Precision — Crowns the **exact architectural summit** of your 45-word Elevation Arc (`wretched` → `apotheosis`), unpacks Ancient Greek *apó + theós* (**"elevation to the divine"**), links to **enthusiasm** and **pantheon**, and quotes **Ovid** and **Richard Wagner**!
+
+Literally "Becoming a God" — Built from Greek *apó* + *theós* ("god"), tracing from Roman emperors released heavenward by funeral eagles to the crowning masterpiece of any craft.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** A-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: A-Series
+Revision State: Dense Obsidian Unified Format

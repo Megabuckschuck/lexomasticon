@@ -1,94 +1,109 @@
 ## fascia
 
-*noun* · (anatomy, architecture & classical Latin) · /ˈfæʃ.ə/ or /ˈfeɪ.ʃə/ · 6 letters · Connective-Tissue Anatomy, Architecture & Classical Latin / A Continuous Band or Sheet of Fibrous Connective Tissue Enclosing, Supporting, and Separating Muscles and Organs (Such as Colles' Fascia in the Perineum) · Continuum Seed
+*noun* · (anatomy, architecture, automotive design, physiotherapy & Latin *fascia*) · /ˈfæʃ.ə/ (or /ˈfeɪ.ʃə/) · 6 letters · Anatomy, Architecture & Classical Latin / A Thin Sheath of Fibrous Connective Tissue Enclosing Muscles and Organs — or a Flat Horizontal Band Below a Roof Edge or on a Dashboard · Continuum Seed (3/4 Extra for `fasciculation`)
 
 ### etymology
-
-Borrowed in the **1560s** (initially in classical Vitruvian architecture for a horizontal band on an entablature, and from **1788** in anatomy!) directly from Classical Latin **fascia** = **"band, bandage, fillet, ribbon, swaddling-band, girth"** (derived from Classical Latin **fascis** = **"bundle, packet, bound sheaf of rods"**, from Proto-Indo-European root _**bʰask-**_ = "band, bundle", exact cognate with _fasces_, _fascinate_ [originally "to bind with a spell"], and _faggot_ [bundle of sticks]!). Literally **"a woven biological bandage wrapping and uniting every muscle, nerve, and organ from head to toe"**—spanning **superficial and deep anatomical fasciae** (including **Colles' fascia** of the **perineum** and the **plantar fascia** of the foot) and **architectural roofline fascia boards**!
+Borrowed directly into English (**attested 1563** in classical architecture and **1788** in anatomy) from **Latin *fascia*** = **"band, bandage, ribbon, swaddling-band, fillet, architectural frieze-band"** (derived from **Latin *fascis*** = *"bundle, band"*, rooted in **Proto-Indo-European *bʰask-*** = *"bundle, band"*, exact root sibling of **fasciculation**, **fascicle**, **fasces**, and **faggot**!). Wrapping and uniting muscles, bones, nerves, and organs into a continuous tensional web—and crowning architectural eaves—**fascia** sits at position `(9)` right beside **fasciculation**!
 
 ### definitions
-
-- **Elementary Definition:** (Human Body, Building & Science) A **clever 6-letter Latin word (_fascia_, meaning "a strong band or ribbon"!) with two interesting meanings**: in your body, the **stretchy, silvery web of connective tissue that wraps around muscles and organs like a supportive bodysuit**, and on a house, the **long flat board running along the edge of a roof** where the gutter attaches!
-- **Standard Definition:** (Noun) (Anatomy) A thin sheath of fibrous tissue enclosing a muscle or other organ; (Architecture) a board or other flat piece of material covering the ends of rafters or other fittings; (British) the dashboard of a motor vehicle (historical variant _facia_).
-- **Advanced Definition:** **Continuous viscoelastic collagenous connective-tissue matrix and biotensegrity network** (_Classical Latin fascia_ = "band/bandage" ← _fascis_ = "bundle" ← *PIE *bʰask-**, attested in architecture 1563, anatomy 1788; _Terminologia Anatomica_), organized into **superficial adipose-membranous fascia** (e.g., **Scarpa's and Colles' fascia** spanning the abdominal wall and **perineum**), **deep investing epimysial fascia**, and **visceral fascia**—richly innervated with **Ruffini and Pacinian proprioceptive mechanoreceptors**!
-- **Lexomasticon Definition:** A nineteenth-century anatomical dissection plate illustrating glistening pearlescent collagen fascial sheaths beside a classical Roman Corinthian architrave frieze—naming continuous connective bands in six classical letters.
+* **Elementary Definition:** (Body, Buildings & Cars) A **6-letter band-and-wrapping word (from Latin *fascia* "band or bandage", cousin to *fascicle* and *fasciculation*) for the stretchy, silvery-white web of tissue under your skin that wraps around and connects all your muscles—and also the flat trim board along the edge of a house roof or the front panel of a car's dashboard**!
+* **Standard Definition:** (Noun; plural *fasciae* or *fascias*) A thin sheath of fibrous tissue enclosing a muscle or other organ; (Architecture) a flat horizontal band or board along the lower edge of a roof (*eaves fascia*) or between mouldings in an entablature; (Automotive/British) the dashboard instrument panel of a motor vehicle.
+* **Advanced Definition:** **Anatomical, architectural, and industrial-design loanword (*fascia*, plural *fasciae* / *fascias*, English 1563 in architecture; 1788 in anatomy < Latin *fascia* "band/bandage" < *fascis* "bundle" < PIE *bʰask-*) denoting (1) in musculoskeletal anatomy and biotensegrity, the continuous, viscoelastic collagenous connective-tissue matrix (*superficial*, *deep/epimysial*, and *visceral fasciae*) investing muscles, compartmentalising *fascicles*, transmitting myofascial force chains, and housing rich mechanoreceptive innervation (Ruffini and Pacinian corpuscles), (2) in classical and vernacular architecture, the vertical trim board affixed to rafter tails supporting guttering or the stepped horizontal bands of an Ionic/Corinthian architrave, and (3) in British automotive terminology, an instrument panel or bumper cover** (*myofascial anatomy, biotensegrity & classical architecture*).
+* **Lexomasticon Definition:** A pearlescent, glistening collagenous *fascia* sheath enveloping red skeletal muscle bundles beside a classical carved Ionic entablature band—anchoring connective continuity in six PIE *bʰask-* letters.
 
 ### usage examples
-
-- **Historical Usage:** Entering English in 1563 as a Vitruvian architectural term and adopted into anatomy in 1788 from Latin _fascia_ ("band, bandage"), the word unified structural wrapping across buildings and bodies.
-- **Commercial Usage:** Myofascial physiotherapists, orthopaedic surgeons, and residential roofers work daily with anatomical _fascia_ and timber or aluminium roofline _fascia_ boards.
-- **Academic Usage:** Modern biomechanists view **fascia** not as inert packing wrap, but as a **body-wide sensory and force-transmitting biotensegrity web**: for example, **Scarpa's fascia** of the lower abdomen continues unbroken into **Colles' membranous fascia** of the **perineum**!
-- **Lexomasticon Usage:** Within the continuum of your anatomy and architecture suite, fascia sits at central fulcrum `(7)` between **collagen and connective** and **perineum and anatomy**!
+* **Historical Usage:** Sixteenth-century Renaissance architects adopted Latin *fascia* for the three stepped horizontal bands of a classical Ionic architrave before anatomists applied it to fibrous muscle sheaths in the late eighteenth century.
+* **Commercial Usage:** Physiotherapists, sports-medicine clinicians, and structural bodyworkers focus on *fascia* hydration and gliding mobility to relieve chronic musculoskeletal stiffness.
+* **Academic Usage:** Biomechanists now model human *fascia* not as passive packing material, but as a body-wide sensory and force-transmitting *tensegrity* network.
+* **Lexomasticon Usage:** Anchors position `(9)` on your `fasciculation` continuum directly between **fasciculation** and **axon, spasm, and myology**!
 
 ### pronunciation
-
-- **Phonetic:** FASH-uh or FAY-shuh
-- **IPA:** /ˈfæʃ.ə/ or /ˈfeɪ.ʃə/
-- **Syllables:** fas-ci-a (3 syllables; plural: _fasciae_ /ˈfæʃ.i.iː/ or _fascias_)
-- **Primary Stress:** First syllable (FAS)
+* **Phonetic:** FASH-uh (or FAY-shuh)
+* **IPA:** /ˈfæʃ.ə/ (or /ˈfeɪ.ʃə/, Australian / British)
+* **Syllables:** fas-ci-a (2–3 syllables)
+* **Primary Stress:** First syllable (FASH / FAY)
 
 ### lexical family
-
-- **Root:** Proto-Indo-European _bʰask-_ (band, bundle) → Latin _fascis_ (bundle) → Classical Latin _fascia_ (band, bandage) [Attested 1563 architecture, 1788 anatomy]
-- **Family Group:** [[fascial]], [[myofascial]], [[collagen]], [[ligament]], [[anatomy]]
-- **Related Entries:** [[perineum]], [[pelvis]], [[diaphragm]], [[ligament]], [[anatomy]]
-- **Family Theme:** A continuous band or sheet of fibrous connective tissue enclosing muscles and organs; a flat architectural band (_fascia_).
+* **Root:** PIE *bʰask-* (bundle, band) → Latin *fascis* (bundle) → Latin *fascia* (band, bandage) → English *fascia* (1563 / 1788)
+* **Family Group:** [[fasciculation]], [[fascicle]], [[myofibril]], [[axon]], [[myology]]
+* **Related Entries:** [[connective-tissue]], [[sheath]], [[collagen]], [[architrave]], [[dashboard]]
+* **Family Theme:** Fibrous wrapping bands, myofascial continuity, and PIE *bʰask-* binding (*fascia*).
 
 ### rhyming words
-
-- **Exact Rhymes:** (near) acacia (near)
-- **Near Rhymes:** Asia, aphasia, dysplasia
+* **Exact Rhymes:** (in -acia) acacia
+* **Near Rhymes:** Asia, geisha, glacier (in non-rhotic accents)
 
 ### synonyms
-
-connective sheath, aponeurosis, membrane, band, tissue-web, architrave-band (architecture), eaves-board
+connective sheath, aponeurosis (sheet-like variant), epimysium, eaves board, architrave band, dashboard (UK automotive)
 
 ### antonyms
-
-(anatomical/structural contrast) parenchyma (functional organ cells vs. connective stroma), lumen, cavity
+parenchyma (functional organ tissue), muscle belly (enclosed content)
 
 ### homophones / homonyms
-
-- **Homophones:** facia (alternative British spelling for dashboard/shopfront)
-- **Homonyms:** fascia (anatomical connective-tissue sheath vs. architectural roofline board vs. vehicle dashboard)
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-- **Associated Traits:** Body-Wide Biotensegrity Continuity (_Fascia_ = "Band"), Proprioceptive Sensory Richness, Inter-Compartmental Plane Guidance, Structural Wrapping Support
-- **Associated Archetypes:** Andreas Vesalius & Antonio Scarpa Dissecting Superficial _Fascial_ Planes, The Myofascial Physiotherapist Releasing _Plantar Fascia_ Tension, The Architect Detailing a Classical Entablature _Fascia_
+* **Associated Traits:** Holistic Connectivity, Elastic Resilience, Holding Diverse Parts in Harmony
+* **Associated Archetypes:** Sports Physiotherapist Assessing Myofascial Glide Around Contracting Muscle *Fascicles*, Heritage Carpenter Fitting Timber Eaves *Fascia* Boards on a Queenslander Verandah, Biotensegrity Researcher Modelling Force Transmission Across Collagen *Fascia*
 
 ### search matches
-
-fascia, connective tissue anatomy Colles fascia perineum Latin band etymology
+fascia etymology Latin fascia fascis PIE band anatomy myofascial architecture fasciculation
 
 ### word-game metadata
+* **Scrabble Score:** 11 points (F-A-S-C-I-A)
+* **Letter Count:** 6
+* **Unique Letters:** 5 (a, c, f, i, s — with A x2)
+* **Letter Breakdown:** F(1), A(2), S(1), C(1), I(1)
+* **Anagrams:** None (single-word)
 
-- **Scrabble Score:** 11 points (F-A-S-C-I-A)
-- **Letter Count:** 6
-- **Unique Letters:** 5 (a, c, f, i, s)
-- **Letter Breakdown:** A(2), F(1), S(1), C(1), I(1)
-- **Anagrams:** None (6-letter anatomical/architectural noun)
+<details>
+<summary>Morse Code</summary>
+
+..-. .- ... -.-. .. .-
+</details>
+
+<details>
+<summary>Global Translations (21 Languages)</summary>
+
+* **Spanish:** fascia / aponeurosis / imposta (arquitectura)
+* **French:** fascia / aponévrose / bandeau (architecture)
+* **German:** Faszie / Bindegewebshülle / Traufbrett
+* **Italian:** fascia / aponeurosi / fregio
+* **Portuguese:** fáscia / aponeurose / testeira
+* **Dutch:** fascie / bindweefselvlies / boeiboord
+* **Russian:** фасция (fastsiya) / лобовая доска
+* **Japanese:** 筋膜 (kinmaku) / 破風板 (hafūita)
+* **Mandarin Chinese:** 筋膜 (jīnmó) / 檐板 (yánbǎn)
+* **Korean:** 근막 (geunmak) / 처마널
+* **Arabic:** لفافة عضلية (lifāfah ʿaḍaliyyah) / إفريز
+* **Hindi:** प्रावरणी (prāvaraṇī) / फासिया
+* **Swedish:** fascia / muskelhinna / vindskiva
+* **Norwegian:** fascie / muskelhinne / vindski
+* **Danish:** fascie / muskelhinde / vindskede
+* **Polish:** powięź / pas (architektura)
+* **Turkish:** fasya / kas zarı / alın tahtası
+* **Greek:** περιτονία (peritonía) / ταινία
+* **Hebrew:** חיתולית (chitulit) / פסיה
+* **Latin:** fascia
+* **Esperanto:** fascio / muskola ingo
+</details>
 
 ### lexomasticon continuum
-
-* (1) [[collagen]]
-* (2) [[matrix]]
-* (4) [[sheath]]
-* (5) [[tendon]]
-* (7) **fascia**
-* (8) [[perineum]]
-* (10) [[ligament]]
-* (11) [[proprioception]]
-* (13) [[biotensegrity]]
-* (15) [[anatomy]]
+* (1) [[fibre]]
+* (3) [[fascicle]]
+* (5) [[myofibril]]
+* (7) [[fasciculation]]
+* (9) **fascia**
+* (11) [[axon]]
+* (13) [[spasm]]
+* (15) [[myology]]
 
 ### discovery value
-
-High Anatomical, Architectural & Etymological Precision — Unpacks **fascia** (_Classical Latin fascia_ = "band/bandage" ← _fascis_ = "bundle" ← PIE _bʰask-_, attested in architecture 1563 and anatomy 1788), links **Colles' perineal fascia** and **biotensegrity proprioception** with classical roofline fascia boards, locks the seed strictly at **central fulcrum `(7)`**, and uses clean single-word continuum nodes!
+11-Point PIE `*bʰask-` Anatomical & Architectural Pillar (`Latin fascia`, 1563/1788) — Unpacks **fascia** (the connective-tissue matrix wrapping muscle *fascicles*), locking **continuum position `(9)`** as Extra Seed 3/4 for `fasciculation`!
 
 ### versioning
-
-- **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-- **Entry Status:** Unified Blueprint Seed Operational
-- **Corpus Location:** F-Series
-- **Revision State:** Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed (3/4 Extra for `fasciculation`)
+* **Corpus Location:** F-Series
+* **Revision State:** Dense Obsidian Unified Format

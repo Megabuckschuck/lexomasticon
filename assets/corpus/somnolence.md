@@ -1,61 +1,61 @@
 ## somnolence
 
-noun · /ˈsɒm.nə.ləns/ · 10 letters · Medical & Literary / Drowsiness & Sleepiness · Continuum Seed
+*noun* · (sleepiness, drowsiness, Latin *somnolentia*, *arousal* & *insomnia*) · /ˈsɒm.nə.ləns/ · 10 letters · Sleep Medicine, Literature & Classical Latin / Quality or State of Being Drowsy — Direct Physiological Polar Opposite of *Arousal* · Continuum Seed (3 of 4 for arousal)
 
 ### etymology
-Borrowed in the late 14th century via Old French *somnolence* from Late Latin *somnolentia* ("sleepiness, drowsiness"), derived from Classical Latin *somnolentus* ("sleepy, drowsy, full of sleep"), formed from Latin *somnus* ("sleep", root *swep-* "to sleep", cognate with *insomnia*, *somnambulist*, *hypnosis*, and Old English *swefn* "dream/sleep") + *-olentus* ("abounding in, full of"). Designates **strong drowsiness, sleepiness, or a heavy-lidded inclination to fall asleep**—sitting right beside **somnolent** and **soporific** in your Consciousness & Dormancy continuum!
+Borrowed into English in the **late 14th century** (attested **c. 1386** in Geoffrey Chaucer's *Parson's Tale*!) via **Old French *somnolence*** directly from **Classical Latin *somnolentia*** = **"sleepiness, drowsiness, inclination to sleep"** (derived from **Classical Latin *somnolentus*** = *"sleepy, drowsy"*, from **Classical Latin *somnus*** = *"sleep"*, rooted in **Proto-Indo-European *swep-** = *"to sleep"*, exact root sibling of **insomnia** ["sleeplessness"], **somnambulism** ["sleepwalking"], **hypnosis** [< Greek *hýpnos* = *"sleep"*], and **soporific**!). Standing as the **peaceful, drowsy polar opposite of cortical *arousal***—like a warm afternoon hammock under shady trees—**somnolence** completes the sleep–wake continuum around **arousal**!
 
 ### definitions
-* **Elementary Definition:** (Formal & Medical) A state of **strong sleepiness, drowsiness, or heavy-lidded tiredness**—the warm, foggy feeling right before **falling asleep**.
-* **Standard Definition:** (Formal & Medicine) Sleepiness; drowsiness; strong inclination to sleep.
-* **Advanced Definition:** A clinically graded level of reduced vigilance (*Glasgow Coma / Richmond Agitation-Sedation Scale* spectrum, *Latin somnolentia*), occupying the physiological bridge between relaxed wakefulness (**aware**) and pathological obtundation/stupor (**torpor / comatose**), driven by rising homeostatic **adenosine** pressure and circadian **melatonin** secretion.
-* **Lexomasticon Definition:** Heavy eyelids drooping softly beside a dying hearth fire as warm dusk settles over a quiet room—naming drowsy sleepiness in ten velvety letters.
+* **Elementary Definition:** (Sleep, Rest & Words) A **10-letter cosy-sleepy word (from Latin *somnus* "sleep", exact cousin to *insomnia*, *somnambulism*, and *hypnosis*!)** for that warm, heavy-eyelid feeling when you are ready for a restful nap or bedtime—the exact opposite of wide-awake *arousal***!
+* **Standard Definition:** (Noun) A quality or state of being drowsy; sleepiness.
+* **Advanced Definition:** **Neurophysiological-hypnagogic state noun (*somnolence*, attested c. 1386 in Chaucer < Latin *somnolentia* < *somnus* "sleep" < PIE *swep-*, cognate with *insomnia* and Greek *hýpnos* $\to$ *hypnosis*)** characterised by rising adenosine homeostatic sleep pressure, pineal melatonin secretion, EEG alpha-to-theta slowing, and reduced ascending reticular *arousal*—serving as the polar physiological counterpart to wakeful *arousal* (*sleep medicine, neurophysiology & Indo-European comparative philology*).
+* **Lexomasticon Definition:** A nineteenth-century Victorian velvet-cushioned reading chair beside a guttering beeswax candle, a sprig of dried lavender, and an open copy of Chaucer's *Canterbury Tales*—celebrating gentle drowsiness in ten Latin letters.
 
 ### usage examples
-* **Historical Usage:** Medieval and Renaissance medical texts used *somnolence* alongside *lethargy* to describe post-prandial drowsiness, winter sluggishness, or feverish sleepiness.
-* **Commercial Usage:** Pharmacologists and clinical trial labels list *somnolence* as the standard medical term for drowsiness caused by sedatives, antihistamines, or sleep aids (**soporifics**).
-* **Academic Usage:** Sleep researchers quantify daytime *somnolence* using the **Epworth Sleepiness Scale** and the **Multiple Sleep Latency Test (MSLT)**.
-* **Lexomasticon Usage:** Within the continuum of consciousness and arousal, somnolence pairs directly with **somnolent**, **falling asleep**, **sleep-onset**, and **soporific** opposite **vigilance**, **arousal**, and **awakening**!
+* **Historical Usage:** Geoffrey Chaucer introduced *somnolence* into English around 1386 in *The Canterbury Tales*—drawing directly on Latin *somnus* ("sleep") to describe heavy-lidded afternoon drowsiness.
+* **Commercial Usage:** Sleep-medicine clinicians measure daytime *somnolence* (such as with the Epworth Sleepiness Scale) to help patients restore healthy nighttime rest and daytime *arousal*.
+* **Academic Usage:** Historical linguists pair Latin-derived *somnolence* and *insomnia* with Greek-derived *hypnosis* as exact Indo-European cognates from PIE *swep-* ("to sleep").
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **arousal**, pairing wakeful alertness (**arousal**) with its gentle, drowsy physiological polar opposite (**somnolence**) at central fulcrum `(7)`!
 
 ### pronunciation
 * **Phonetic:** SOM-nuh-luhns
-* **IPA:** /ˈsɒm.nə.ləns/
+* **IPA:** /ˈsɒm.nə.ləns/ (Australian / British)
 * **Syllables:** som-no-lence (3 syllables)
 * **Primary Stress:** First syllable (SOM)
 
 ### lexical family
-* **Root:** PIE *swep-* (to sleep) → Latin *somnus* (sleep) → *somnolentus* → Late Latin *somnolentia*
-* **Family Group:** [[somnolent]], [[somnolently]], [[insomnia]], [[somnambulist]], [[hypnosis]]
-* **Related Entries:** [[somnolent]], [[falling-asleep]], [[sleep-onset]], [[soporific]], [[dormancy]], [[vigilance]]
-* **Family Theme:** Sleepiness, drowsiness, and heavy-lidded inclination to sleep (*Latin somnus* = "sleep").
+* **Root:** PIE *swep-* (to sleep) → Latin *somnus* (sleep) → *somnolentus* → *somnolentia* → Old French *somnolence* → *somnolence* (Chaucer, c. 1386; Greek cognate: *hýpnos* → *hypnosis*)
+* **Family Group:** [[somnolent]], [[insomnia]], [[somnambulism]], [[hypnosis]], [[arousal]]
+* **Related Entries:** [[sleep]], [[drowsiness]], [[circadian]], [[vigilance]], [[neuroscience]]
+* **Family Theme:** Heavy-lidded sleepiness (*somnus*), Chaucer's 1386 introduction, and polar contrast with *arousal* (*somnolence*).
 
 ### rhyming words
-* **Exact Rhymes:** condolence, indolence, insolence, malevolence, redolence, turbulence, violence
-* **Near Rhymes:** silence, balance, talents, challenge
+* **Exact Rhymes:** (in -olence) condolence, indolence, insolence
+* **Near Rhymes:** benevolence, malevolence, turbulence
 
 ### synonyms
-sleepiness, drowsiness, lethargy, torpor, languor, sluggishness, heaviness
+drowsiness, sleepiness, lethargy, languor, heaviness, doziness, torpor
 
 ### antonyms
-vigilance, alertness, wakefulness, arousal, excitation, insomnia
+*arousal* (exact physiological opposite), wakefulness, alertness, *vigilance*, *insomnia* (inability to sleep contrast)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Heavy-Lidded Drowsiness, Pre-Sleep Surrender, Soporific Calm, Circadian Wind-Down
-* **Associated Archetypes:** The Sleep-Medicine Clinician, The Fireside Reader at Midnight, Morpheus the Dream-Weaver
+* **Associated Traits:** Honoring the Body's Need for Deep, Restorative Sleep After Active Days, Gentle Evening Wind-Down Without Screens, Literary Appreciation (Chaucer, 1386)
+* **Associated Archetypes:** Geoffrey Chaucer Introducing *Somnolence* in *The Canterbury Tales* (c. 1386), Sleep Researcher Recording EEG Theta Waves at Sleep Onset, Cat Curled in a Sunbeam Experiencing Peaceful *Somnolence*
 
 ### search matches
-somnolence, sleepiness drowsiness Latin somnus sleep insomnia etymology
+somnolence somnolent insomnia hypnosis etymology Latin somnolentia Chaucer arousal
 
 ### word-game metadata
-* **Scrabble Score:** 14 points
+* **Scrabble Score:** 14 points (S-O-M-N-O-L-E-N-C-E)
 * **Letter Count:** 10
-* **Unique Letters:** 8 (c, e, l, m, n, o, s) — *7 unique letters (c, e, l, m, n, o, s)*
+* **Unique Letters:** 7 (c, e, l, m, n, o, s)
 * **Letter Breakdown:** O(2), N(2), E(2), S(1), M(1), L(1), C(1)
-* **Anagrams:** None (exact 10-letter)
+* **Anagrams:** None (10-letter M+C Latinate sleep-physiology noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -71,41 +71,41 @@ somnolence, sleepiness drowsiness Latin somnus sleep insomnia etymology
 * **German:** Schläfrigkeit / Somnolenz
 * **Italian:** sonnolenza
 * **Portuguese:** sonolência
-* **Dutch:** slaperigheid / somnolentie
-* **Russian:** сонливость / сомноленция (sonlivost)
-* **Japanese:** 眠気・傾眠（医学用語：ソムノレンス） (nemuke / keimin)
-* **Mandarin Chinese:** 嗜睡 / 困倦 / 睡意（医学术语） (shìshuì / kùnjuàn)
-* **Korean:** 졸음 / 기면（의학 용어） (joreum / gimyeon)
-* **Arabic:** نُعاس / ميل شديد إلى النوم (nuʿās)
-* **Hindi:** तंद्रा / उनींदापन / गहरी नींद आना (taṃdrā / unīṃdāpana)
-* **Swedish:** sömnighet / dåsighet / somnolens
-* **Norwegian:** søvnighet / døsighet / somnolens
-* **Danish:** søvnighed / døsighed / somnolens
-* **Polish:** senność / ospałość
-* **Turkish:** uyku hali / uyuşukluk / somnolans
-* **Greek:** υπνηλία / νύστα (ypnilía / nýsta)
-* **Hebrew:** נמנום / ישנוניות (nimnum / yashnuniyut)
-* **Latin:** somnolentia / veternus
-* **Esperanto:** dormemo / dormemeco
+* **Dutch:** slaperigheid / dommeligheid
+* **Russian:** сонливость (sonlivost')
+* **Japanese:** 眠気 (nemuke) / 傾眠 (keimin)
+* **Mandarin Chinese:** 嗜睡 (shìshuì) / 困倦 (kùnjuàn)
+* **Korean:** 졸음 (joreum) / 기면 (gimyeon)
+* **Arabic:** نعاس (nuʿās)
+* **Hindi:** तंद्रा (tandrā) / ऊँघ (ūṅgh)
+* **Swedish:** sömnighet / dåsighet
+* **Norwegian:** søvnighet / døsighet
+* **Danish:** søvnighed / døsighed
+* **Polish:** senność
+* **Turkish:** uyuklama / uykululuk
+* **Greek:** υπνηλία (ypnilía)
+* **Hebrew:** נמנום (nimnum) / ישנוניות
+* **Latin:** somnolentia
+* **Esperanto:** dormemo / lanteco
 </details>
 
 ### lexomasticon continuum
-(1) [[hyper-activity-and-sympathetic-excitation]]
-(2) [[heightened-vigilance-and-arousal]]
-(4) [[calm-alert-waking-awareness]]
-(5) [[languorous-evening-relaxation]]
-(7) **somnolence**
-(8) [[falling-asleep-and-sleep-onset]]
-(10) [[restorative-non-rem-dormancy]]
-(11) [[hibernal-torpor-and-winter-slumber]]
-(13) [[deep-unresponsive-comatose-state]]
-(15) [[abyssal-dreamless-oblivion]]
+* (1) [[hypnosis]]
+* (2) [[insomnia]]
+* (4) [[sleep]]
+* (5) [[circadian]]
+* (7) **somnolence**
+* (8) [[arousal]]
+* (10) [[vigilance]]
+* (11) [[neuroscience]]
+* (13) [[literature]]
+* (15) [[physiology]]
 
 ### discovery value
-High Medical & Etymological Precision — Connects **somnolence** directly to **insomnia** and Greek **hypnosis** via the ancient Proto-Indo-European sleep root *swep-*, anchoring the drowsy descent between waking **awareness** and **sleep-onset**!
+Chaucerian (c. 1386) Polar Opposite of *Arousal* & Root Sibling of *Hypnosis* (< PIE *Swep-*) — Unpacks **somnolence** (**14 Scrabble points** with **M** and **C**), standing as Continuum Seed **3 of 4** for **arousal** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format

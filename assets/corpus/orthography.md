@@ -1,61 +1,73 @@
 ## orthography
 
-noun · /ɔːˈθɒɡ.rə.fi/ · 11 letters · Linguistics & Philology / Conventional Spelling System and Correct Written Representation of a Language · Continuum Seed
+*noun* · /ɔːˈθɒɡ.rə.fi/ · 11 letters · Orthographic / Linguistic · Primary Seed
 
 ### etymology
-Entered Middle English via Old French *ortografie* and Latin *orthographia*, borrowed from Ancient Greek *orthographía* ("correct writing, right spelling"), formed from *orthós* ("straight, upright, right, correct," tracing to Proto-Indo-European *\*h₃erdʰ-* "upright, straight"—cognate with *orthodox* and *orthopaedic*) + *-graphía* ("writing, description," from *gráphein*, "to scratch, draw, write"). Literally "straight or upright writing," *orthography* encompasses a language's alphabet/script, spelling conventions, hyphenation, capitalisation, and punctuation rules.
+
+Borrowed in late Middle English via Old French orthografie and Latin orthographia from Ancient Greek ὀρθογραφία (orthographia, "correct writing, right spelling"), combining ὀρθός (orthos, "straight, right, true, correct", from Proto-Indo-European *eredh-, "high, upright", source also of orthodox and orthopaedics) + -γραφία (-graphia, "writing, description", derived from γράφειν, graphein, "to scratch, write", from Proto-Indo-European *gerbh-, "to scratch, carve"). Literally means "straight, upright writing", naming the conventional spelling system of a language—including letters, diacritics, capitalisation, hyphenation, and punctuation.
 
 ### definitions
-* **Elementary Definition:** The standard, accepted system of spelling, punctuation, and writing words correctly in a language.
-* **Standard Definition:** The conventional spelling system of a language; or the study of spelling and how letters represent sounds.
-* **Advanced Definition:** The normative graphemic architecture of a written language—mapping phonemes, morphemes, and etymological history onto standardised orthographic representations across shallow (phonemic) and deep (morphophonemic) writing systems.
-* **Lexomasticon Definition:** The shared road-markings of written civilisation—preserving etymological memory and mutual intelligibility across centuries and continents.
+
+Elementary Definition: The official, accepted system of spelling and writing a language correctly—including letters, capital letters, hyphens, and punctuation.
+Standard Definition: (Linguistics) The conventional spelling system of a language; the study of spelling and how letters combine to represent sounds and form words.
+Advanced Definition: Normative graphemic codification—spanning shallow phonemic orthographies (such as Finnish or Spanish) to deep morphophonemic orthographies (such as English or French).
+Lexomasticon Definition: Plumb-lines and mason's squares for the written word—keeping centuries of ink upright, legible, and shared across continents.
 
 ### usage examples
-* **Historical Usage:** Samuel Johnson's 1755 *Dictionary of the English Language* helped stabilise modern English orthography after centuries of fluid Renaissance printer variations.
-* **Commercial Usage:** Lexicographic software engines maintain locale-specific orthographic dictionaries to enforce British (*colour*, *analyse*) versus American (*color*, *analyze*) spelling standards.
-* **Academic Usage:** Psycholinguists compare shallow orthographies (such as Finnish or Spanish) with deep orthographies (such as English) to measure how grapheme-phoneme transparency affects reading acquisition.
-* **Lexomasticon Usage:** Within the linguistic continuum, **orthography** safeguards textual **precision** and **provenance**, directly governing benchmarks like **SA spelling test**.
+
+Historical Usage: Noah Webster's American Dictionary (1828) deliberately altered British orthography ("colour" -> "color", "centre" -> "center"), creating the enduring transatlantic spelling divide.
+Commercial Usage: Publishing houses and software localisation teams enforce regional orthography standards—such as Australian and British "-ise" and "-our" conventions—across every release.
+Academic Usage: Reading researchers compare shallow and deep orthographies to explain why children master decoding Italian faster than English's historically layered spelling.
+Lexomasticon Usage: Standalone orthographic seed anchoring conventional spelling systems alongside grapheme, digraph, and transliteration.
 
 ### pronunciation
-* **Phonetic:** aw-THOG-ruh-fee
-* **IPA:** /ɔːˈθɒɡ.rə.fi/
-* **Syllables:** or-thog-ra-phy (4 syllables)
-* **Primary Stress:** Second syllable (THOG)
+
+Phonetic: or-THOG-ruh-fee
+IPA: /ɔːˈθɒɡ.rə.fi/
+Syllables: or-thog-ra-phy (4 syllables)
+Primary Stress: Second syllable (THOG)
 
 ### lexical family
-* **Root:** Ancient Greek *orthós* (straight, right, correct) + *gráphein* (to write)
-* **Family Group:** [[orthographic]], [[orthographically]], [[orthographer]], [[orthodox]], [[typography]], [[calligraphy]]
-* **Related Entries:** [[sa-spelling-test]], [[precision]], [[order]], [[syntax]], [[philology]]
-* **Family Theme:** Standardised spelling conventions, graphemic history, and textual clarity (*orthography*).
+
+Root: Greek orthos (straight, right, correct) + graphein (to write)
+Family Group: [[orthographic]], [[orthographical]], [[orthographically]], [[orthographer]], [[orthodox]]
+Related Entries: [[grapheme]], [[digraph]], [[alphabet]], [[punctuation]], [[transliteration]], [[cacography]]
+Family Theme: Right writing, conventional spelling, and alphabetic order.
 
 ### rhyming words
-* **Exact Rhymes:** biography, calligraphy, cartography, choreography, demography, geography, photography, topography
-* **Near Rhymes:** philosophy, atrophy, catastrophe
+
+Exact Rhymes: geography, biography, photography, calligraphy, typography, choreography
+Near Rhymes: philosophy, atrophy, trophy
 
 ### synonyms
-spelling, graphemic system, writing convention, transcription, lettering, orthographics
+
+spelling-system, correct-spelling, writing-conventions, graphemic-standard
 
 ### antonyms
-cacography, misspelling, illiteracy, phonetic chaos, solecism
+
+cacography, misspelling, heterography, illiteracy, scribal-chaos
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Textual Precision, Etymological Stewardship, Standardised Clarity, Scribal Discipline
-* **Associated Archetypes:** Samuel Johnson (1755), Noah Webster (1828), The Historical Lexicographer
+
+Associated Traits: Precision, Convention, Order, Legibility, Heritage
+Associated Archetypes: The Master Printer, The Lexicographer, The Scribe of Rules
 
 ### search matches
-orthography etymology Greek orthos graphein, deep vs shallow orthography linguistics, Samuel Johnson 1755 spelling standardization
+
+orthography definition linguistics shallow vs deep, Greek orthos graphein right writing etymology, British Australian vs American orthography, 100 linguistic terms orthography
 
 ### word-game metadata
-* **Scrabble Score:** 20 points (O-R-T-H-O-G-R-A-P-H-Y)
-* **Letter Count:** 11
-* **Unique Letters:** 9 (a, g, h, o, p, r, t, y)
-* **Letter Breakdown:** O(2), H(2), R(1), T(1), G(1), A(1), P(1), Y(1)
-* **Anagrams:** None (exact 11-letter)
+
+Scrabble Score: 20 points (letters only: O-R-T-H-O-G-R-A-P-H-Y)
+Letter Count: 11
+Unique Letters: 9 (a, g, h, o, p, r, t, y)
+Letter Breakdown: O(2), H(2), R(2), T(1), G(1), A(1), P(1), Y(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +80,47 @@ orthography etymology Greek orthos graphein, deep vs shallow orthography linguis
 
 * **Spanish:** ortografía
 * **French:** orthographe
-* **German:** Orthografie, Rechtschreibung
+* **German:** Orthografie / Rechtschreibung
 * **Italian:** ortografia
 * **Portuguese:** ortografia
-* **Dutch:** orthografie, spelling
-* **Russian:** орфография, правописание (orfografiya, pravopisaniye)
+* **Dutch:** orthografie / spelling
+* **Russian:** орфография / правописание (orfografiya)
 * **Japanese:** 正書法 (seishohō)
-* **Mandarin Chinese:** 正字法、拼写法 (zhèngzìfǎ, pīnxiěfǎ)
-* **Korean:** 정서법, 맞춤법 (jeongseobeop, matchumbeop)
-* **Arabic:** إملاء، رسم إملائي (imlāʾ, rasm imlāʾī)
-* **Hindi:** वर्तनी, हिज्जे (vartanī, hijje)
-* **Swedish:** ortografi, stavning
-* **Norwegian:** ortografi, rettskriving
-* **Danish:** ortografi, retskrivning
-* **Polish:** ortografia, pisownia
-* **Turkish:** yazım, imla, ortografi
+* **Mandarin Chinese:** 正字法 / 拼写法 (zhèngzìfǎ)
+* **Korean:** 정서법 / 맞춤법 (jeongseobeop)
+* **Arabic:** إملاء / قواعد الكتابة (imlāʾ)
+* **Hindi:** वर्तनी / अक्षर-विन्यास (vartanī)
+* **Swedish:** ortografi / stavning
+* **Norwegian:** ortografi / rettskriving
+* **Danish:** ortografi / retskrivning
+* **Polish:** ortografia / pisownia
+* **Turkish:** yazım kuralları / imla / ortografi
 * **Greek:** ορθογραφία (orthografía)
-* **Hebrew:** כתיב, אורתוגרפיה (ktiv, ortografyah)
-* **Latin:** orthographia
-* **Esperanto:** ortografio
+* **Hebrew:** כתיב / אורתוגרפיה (ktiv)
+* **Latin:** orthographia / recta scriptura
+* **Esperanto:** ortografio / skribmaniero
 </details>
 
 ### lexomasticon continuum
-(1) [[idiosyncratic-scribble]]
-(2) [[chaotic-cacography]]
-(4) [[ad-hoc-phonetic-spelling]]
-(5) [[regional-printer-usage]]
-(7) **orthography**
-(8) [[etymological-morphophonemics]]
-(10) [[lexicographic-standard]]
-(11) [[academy-codified-norm]]
-(13) [[paleographic-fidelity]]
-(15) [[universal-graphemic-canon]]
+
+* (1) [[scribal-improvisation]]
+* (2) [[phonetic-spelling]]
+* (3) [[grapheme]]
+* (4) [[alphabet]]
+* (5) Orthography
+* (6) [[style-guide]]
+* (7) [[dictionary-standard]]
+* (8) [[typography]]
+* (9) [[calligraphy]]
+* (15) [[sacred-script]]
 
 ### discovery value
-High Lexicographic Meta-Seed — Names the very discipline governing spelling integrity across the entire Lexomasticon corpus.
+
+Literally "Upright Writing" — Combines Greek orthos ("straight, true") and graphein ("to write"), explaining why English keeps silent letters like the "k" in "knight" and the "b" in "doubt": our orthography acts like a living museum of word history.
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: O–P Series
+Corpus Location: O-Series
 Revision State: Dense Obsidian Unified Format

@@ -1,24 +1,24 @@
 ## gustation
 
-*noun* · /ɡʌsˈteɪ.ʃən/ · 9 letters · Sensory Physiology / Neurobiology · Continuum Seed
+*noun* · /ɡʌsˈteɪ.ʃən/ · 9 letters · Sensory Physiology / Neuroscience & Gastronomy · Continuum Seed
 
 ### etymology
 
-From Classical Latin gustātiō ("a tasting, slight repast, appetiser", from gustāre, "to taste, partake of, enjoy", from gustus, "a tasting, flavour, relish", from Proto-Indo-European *geus-, "to taste, choose", the same ancient root that gave English choose, Valkyrie's kyrja, and French goût). Entered English in the 17th century as the formal physiological term for the sense of taste—working alongside olfaction and the vallate/circumvallate papillae of the tongue.
+From Latin gustātiō ("a tasting, sampling, light appetizer"), from gustāre ("to taste, take a little of, enjoy", from Proto-Indo-European *geus-, "to taste, choose", cognate with choose, gusto, disgust, and German kosten, "to taste"). Names the physiological sense of taste—the chemosensory gateway on the tongue and soft palate that evaluates nutrients and toxins across sweet, sour, salty, bitter, and Kikunae Ikeda's umami.
 
 ### definitions
 
-Elementary Definition: The scientific word for the sense of taste—how your tongue's taste buds detect sweet, salty, sour, bitter, and umami flavours.
-Standard Definition: (Physiology) The action or faculty of tasting; the sense of taste.
-Advanced Definition: The chemosensory modality mediated by G-protein-coupled receptors and ion channels within taste receptor cells (housed inside fungiform, foliate, and vallate/circumvallate papillae), transducing chemical stimuli along cranial nerves VII, IX, and X into central gustatory perception.
-Lexomasticon Definition: Chemistry translated into delight—the ancient sensory dialogue between the molecules of the earth and the walled taste-fortresses of the human tongue.
+Elementary Definition: The biological sense of taste—how tiny taste buds on your tongue recognize sweet, sour, salty, bitter, and savoury umami flavours.
+Standard Definition: (Physiology & Psychology) The action or faculty of tasting; the sense of taste.
+Advanced Definition: A specialized chemosensory modality mediated by G-protein-coupled receptors (T1R and T2R families) and ion channels inside lingual papillae—transmitting signals via cranial nerves VII, IX, and X to the nucleus of the solitary tract, thalamus, and insular gustatory cortex, where it merges with retronasal olfaction to produce flavour.
+Lexomasticon Definition: The tongue's quiet five-string harp—reading molecules of sugar, salt, acid, alkaloid, and glutamate in milliseconds to turn simple nourishment into human delight.
 
 ### usage examples
 
-Historical Usage: In ancient Roman dining, the gustatio was the opening course of light appetisers designed to awaken the palate before the main banquet—giving modern science its name for the sense of taste itself.
-Commercial Usage: Food-flavour chemists, culinary neuroscientists, and pharmaceutical formulation engineers map gustation pathways to balance sweetness, acidity, and bitterness.
-Academic Usage: Sensory neurobiologists distinguish pure gustation (five basic taste qualities on the tongue) from retronasal olfaction, which together create multi-sensory flavour.
-Lexomasticon Usage: Anchoring position 8 on its anatomical-and-sensory continuum, gustation supplies the physiological function behind vallate and circumvallate papillae.
+Historical Usage: In 1825, French gastronome Jean Anthelme Brillat-Savarin opened *The Physiology of Taste* by elevating *gustation* from mere appetite into a refined art of discernment.
+Commercial Usage: Sensory panel directors, craft coffee roasters, and clinical nutritionists train formal gustation protocols to calibrate flavour balance.
+Academic Usage: Neuroscientists distinguish pure *gustation* (tongue-bud taste modalities) from *flavour* (the multisensory synthesis of gustation, retronasal aroma, and trigeminal texture).
+Lexomasticon Usage: Anchoring position 1 on its human-senses continuum, gustation supplies the physiological foundation beneath umami and kokumi.
 
 ### pronunciation
 
@@ -29,23 +29,23 @@ Primary Stress: Second syllable (TAY)
 
 ### lexical family
 
-Root: Proto-Indo-European *geus- (to taste, choose) → Latin gustāre (to taste)
-Family Group: [[gustatory]], [[gusto]], [[disgust]], [[degustation]]
-Related Entries: [[vallate]], [[circumvallate]], [[olfaction]], [[palate]], [[papilla]], [[commensality]]
-Family Theme: The sense of taste, chemosensory flavour, and Roman banquet appetisers.
+Root: PIE *geus- (to taste, choose) → Latin gustāre → gustātiō
+Family Group: [[gustatory]], [[gusto]], [[disgust]], [[degustation]], [[choose]]
+Related Entries: [[umami]], [[kokumi]], [[sixth sense]], [[chemoreception]], [[gastronomy]], [[perception]]
+Family Theme: Sense of taste, lingual receptors, and Brillat-Savarin's gastronomy.
 
 ### rhyming words
 
-Exact Rhymes: sensation, station, nation, creation, vibration, libation,ation
-Near Rhymes: plantation, foundation, translation
+Exact Rhymes: station, nation, creation, sensation, foundation, elevation
+Near Rhymes: translation, frustration, relation (slant)
 
 ### synonyms
 
-sense-of-taste, tasting, palatal-perception, degustation (ceremonial)
+tasting, sense-of-taste, palate, flavour-perception, degustation
 
 ### antonyms
 
-ageusia (loss of taste), tastelessness, insipidity
+ageusia (loss of taste), insipidity, numbness
 
 ### homophones / homonyms
 
@@ -54,12 +54,12 @@ Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Discernment, Savouring, Sensitivity, Appreciation, Curiosity
-Associated Archetypes: The Taster, The Gastronome, The Sensory-Scientist
+Associated Traits: Discernment, Appreciation, Presence, Refinement, Savouring
+Associated Archetypes: The Gastronome, The Sensory-Scientist, The Taster
 
 ### search matches
 
-gustation physiology sense of taste, Latin gustare PIE geus choose etymology, gustation vs olfaction flavor, vallate papillae gustation
+gustation etymology Latin gustare PIE geus choose, gustation vs retronasal olfaction flavor, Brillat-Savarin Physiology of Taste 1825
 
 ### word-game metadata
 
@@ -78,49 +78,49 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** gustación (sentido del gusto y percepción de los sabores mediante las papilas gustativas)
-* **French:** gustation (sens du goût ; perception sensorielle des saveurs par les bourgeons gustatifs)
-* **German:** Geschmackssinn / Gustation (Wahrnehmung von Geschmacksreizen über die Zunge)
-* **Italian:** gustazione (senso del gusto e percezione chimica dei sapori)
-* **Portuguese:** gustação (sentido do paladar e percepção dos sabores)
-* **Dutch:** smaakzin / gustatie (zintuiglijke waarneming van smaken via de tong)
-* **Russian:** вкусовое восприятие / густация (ощущение вкуса посредством вкусовых рецепторов) (vkusovoye vospriyatiye)
-* **Japanese:** 味覚（舌の味蕾を通じて甘味・塩味・酸味・苦味・うま味を感じ取る感覚） (mikaku)
-* **Mandarin Chinese:** 味觉（通过舌部味蕾感知酸甜苦咸鲜等化学刺激的感官功能） (wèijué)
-* **Korean:** 미각（혀의 미뢰를 통해 맛을 느끼는 감각 기능） (migak)
-* **Arabic:** حاسة التذوق (القدرة الحسية على إدراك المذاقات عبر براعم التذوق في اللسان) (ḥāssat al-tadhawwuq)
-* **Hindi:** स्वाद-बोध / रसनेन्द्रिय संवेदना (जीभ की स्वाद कलिकाओं द्वारा स्वाद को पहचानने की इंद्रिय क्षमता) (svāda-bōdha)
-* **Swedish:** smaksinne / gustation (sinnesförmågan att uppfatta smak via tungans smaklökar)
-* **Norwegian:** smakssans / gustasjon (sanseevnen til å oppfatte smak gjennom tungens smaksløker)
-* **Danish:** smagssans / gustation (sanseevnen til at opfatte smag via tungens smagsløg)
-* **Polish:** zmysł smaku / gustacja (zdolność odbierania wrażeń smakowych za pomocą kubków smakowych)
-* **Turkish:** tat alma duyusu / gustasyon (dil üzerindeki tat tomurcukları aracılığıyla tatları algılama yetisi)
+* **Spanish:** gustación (sentido del gusto y facultad fisiológica de percibir los sabores mediante las papilas gustativas)
+* **French:** gustation (sens du goût ; perception des saveurs par les récepteurs de la langue)
+* **German:** Gustation / Geschmackssinn (Wahrnehmung von Geschmacksqualitäten über die Geschmacksrezeptoren)
+* **Italian:** gustazione (senso del gusto e percezione chimica dei sapori sulla lingua)
+* **Portuguese:** gustação (sentido do paladar; percepção dos sabores pelas papilas gustativas)
+* **Dutch:** smaakzin / gustatie (het zintuig waarmee zoet, zuur, zout, bitter en umami worden waargenomen)
+* **Russian:** вкусовое восприятие / густация (способность различать вкусы с помощью рецепторов языка) (vkusovoye vospriyatiye)
+* **Japanese:** 味覚（舌の味蕾を通じて甘味・酸味・塩味・苦味・うま味を感じ取る感覚） (mikaku)
+* **Mandarin Chinese:** 味觉（通过舌面味蕾感知酸、甜、苦、咸、鲜等味道的化学感觉） (wèijué)
+* **Korean:** 미각（혀의 미뢰를 통해 단맛·신맛·짠맛·쓴맛·감칠맛을 느끼는 감각） (migak)
+* **Arabic:** حاسّة الذوق / التذوّق (القدرة الفسيولوجية على تمييز المذاقات عبر براعم التذوّق في اللسان) (ḥāssat al-dhawq)
+* **Hindi:** स्वाद-बोध / रसेंद्रिय (जीभ की स्वाद कलिकाओं द्वारा मीठे, खट्टे, नमकीन, कड़वे और उमामी स्वाद की अनुभूति) (svāda-bōdha)
+* **Swedish:** smaksinne / gustation (förmågan att uppfatta grundsmaker via tungans smaklökar)
+* **Norwegian:** smakssans / gustasjon (evnen til å oppfatte grunnsmaker gjennom tungens smaksløker)
+* **Danish:** smagssans / gustation (evnen til at opfatte grundsmage gennem tungens smagsløg)
+* **Polish:** zmysł smaku / gustacja (zdolność odbierania bodźców smakowych za pomocą kubków smakowych)
+* **Turkish:** tat alma duyusu (dil üzerindeki tat tomurcuklarıyla temel tatları algılama yetisi)
 * **Greek:** γεύση (géfsi)
-* **Hebrew:** חוש הטעם / גוסטציה (היכולת החושית לקלוט טעמים באמצעות פקעיות הטעם בלשון) (khush ha-ta'am)
-* **Latin:** gustatio / sensus gustandi
-* **Esperanto:** gustumado / gustosento (sensa kapablo percepti gustojn per la lango)
+* **Hebrew:** חוש הטעם (היכולת הביולוגית להבחין בטעמים באמצעות פקעיות הטעם בלשון) (khush ha-ta'am)
+* **Latin:** gustātiō / sēnsus gustūs
+* **Esperanto:** gustumado / gustosento (la fiziologia kapablo senti gustojn per la lango)
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[molecule]]
-* (2) [[papilla]]
-* (4) [[vallate]]
-* (5) [[circumvallate]]
-* (6) gustation
-* (8) [[olfaction]]
-* (7) [[palate]]
-* (8) [[commensality]]
-* (9) [[appreciation]]
+* (1) gustation
+* (2) [[umami]]
+* (4) [[kokumi]]
+* (5) [[chemoreception]]
+* (6) [[sixth sense]]
+* (8) [[oculesics]]
+* (7) [[gastronomy]]
+* (8) [[discernment]]
+* (9) [[savouring]]
 * (15) [[perception]]
 
 ### discovery value
 
-Shares Its Root (*geus-*, "to taste, choose") with "Choose" and "Valkyrie" — Ties your vallate/circumvallate anatomy cluster directly to your deipnosophistic and commensality gastronomy seeds.
+Shares Its PIE Root (*geus-*, "to taste") With "Choose" and "Gusto" — The physiological gateway supporting *umami* and *kokumi*.
 
 ### versioning
 
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: G-Series (Continuum Expansion: Vallate)
+Corpus Location: G-Series (Continuum Expansion: Umami)
 Revision State: Dense Obsidian Unified Format

@@ -1,73 +1,61 @@
 ## neologism
 
-*noun* · /niˈɒl.ə.dʒɪz.əm/ · 9 letters · Linguistics / Lexicography · Continuum Seed
+*noun* · (linguistics, literature, lexicography & Greek *néos* + *lógos*) · /niˈɒl.ə.dʒɪz.əm/ · 9 letters · Lexicography, Historical Linguistics, Literature & Greek Philology / A Newly Coined Word or Expression — Often Greeted with *Misoneism* Before Becoming Everyday Language · Continuum Seed (2/4 for `misoneism`)
 
 ### etymology
-
-From French néologisme (coined in 1735 by French lexicographer Pierre-François Guyot Desfontaines), combining Greek neos ("new, young, recent", from Proto-Indo-European *newo-, "new") + logos ("word, speech, reason", from legein, "to speak, gather") + suffix -ism. Names a newly coined word, phrase, or fresh sense of an existing word that is entering a language—often before full dictionary canonisation.
+Borrowed into English (**1800**, from **French *néologisme***, coined in 18th-century Paris!) combining **Ancient Greek *néos* (νέος)** = **"new, young, fresh"** (< **Proto-Indo-European *néwos*** = *"new"*, exact root sibling of **misoneism** and **neophilia**) + **Ancient Greek *lógos* (λόγος)** = **"word, speech, expression"** (< **PIE *leǵ-*** = *"to gather, speak"*, exact root sibling of **logic**, **lexicon**, and **lethologica**) + abstract noun suffix **-ism**. Celebrating **Shakespeare's 1,700+ coinages (*eyeball*, *lonely*, *bedroom*), Lewis Carroll's *chortle* and *galumph*, and Tolkien's *eucatastrophe***, **neologism** refreshes language in nine letters!
 
 ### definitions
-
-Elementary Definition: A brand-new word or phrase that someone has just invented or started using—like "kenopsia," "zenosyne," or "solastalgia."
-Standard Definition: (Linguistics) A newly coined word, expression, or novel usage of an existing word that may be in the process of entering common use, though not yet fully accepted into mainstream dictionaries.
-Advanced Definition: A lexical innovation—formed via compounding, blending (portmanteau), derivation, borrowing, or semantic shift—serving as the primary evolutionary engine through which living languages adapt to new technologies, philosophies, and affective states.
-Lexomasticon Definition: The green shoot on the tree of language—a freshly minted word stepping out onto the page for the very first time, carrying a name for something humanity felt long before it could speak it.
+* **Elementary Definition:** (Words, Books & Writing) A **9-letter brand-new-word word (from Greek *neos* "new" and *logos* "word", cousin to *new*, *logic*, and *lexicon*) for a newly invented word or phrase—like Lewis Carroll inventing *chortle* (from *chuckle* + *snort*), Roald Dahl inventing *scrumdiddlyumptious*, or scientists coining *podcast* and *robot***!
+* **Standard Definition:** (Noun) A newly coined word or expression; the coining or use of new words.
+* **Advanced Definition:** **Lexicographical, morphological-linguistic, and literary-stylistic noun (*neologism*, attested 1800 < French *néologisme* < Greek *néos* "new" + *lógos* "word" < PIE *leǵ-*) denoting a lexical innovation entering a language via compounding (*skyline*), blending/portmanteau (*smog*, *brunch*, *chortle*), derivation (*eucatastrophe*), eponymous transfer (*boycott*, *sandwich*), or technological coinage (*laser*, *pixel*, *qubit*)—frequently resisted initially by linguistic *misoneism* (Jonathan Swift's 1712 *Proposal* attacking *banter* and *mob*) before achieving canonical dictionary attestation** (*historical lexicography, derivational morphology & literary coinages*).
+* **Lexomasticon Definition:** A nineteenth-century Oxford English Dictionary *Scriptorium* wooden pigeonhole slip bearing a freshly inked citation for Lewis Carroll's *chortle* beside a brass printing-press type block—capturing living linguistic invention in nine Greek letters.
 
 ### usage examples
-
-Historical Usage: Across centuries of English, prolific coiners from William Shakespeare to Lewis Carroll and John Koenig enriched the language through vivid neologism that eventually became everyday speech.
-Commercial Usage: Brand-naming agencies, technology marketers, and science-fiction worldbuilders craft memorable neologisms to distinguish new product categories and future concepts.
-Academic Usage: Corpus linguists track neologism birth and survival rates across digital media to observe real-time morphological productivity and lexical diffusion.
-Lexomasticon Usage: Anchoring position 7 on its lexicographical-artefact continuum, neologism bridges accidental ghost words like dord and enduring canonical vocabulary.
+* **Literary-History Usage:** Many everyday words—including *eyeball*, *gloomy*, and *assassination*—entered English as bold *neologisms* in William Shakespeare's plays.
+* **Lexicography Usage:** Dictionary editors track *neologisms* across books, newspapers, and science journals to see which new coinages endure and which fade away.
+* **Connection to *Misoneism*:** In 1712, satirist Jonathan Swift displayed classic linguistic *misoneism* when he tried to ban new slang *neologisms* like *mob* and *banter*—both of which survived effortlessly.
+* **Lexomasticon Usage:** Anchors the linguistic-innovation station of your `misoneism` suite at position `(3)` ahead of **[[orthodox]]** and **[[misoneism]]**!
 
 ### pronunciation
-
-Phonetic: nee-OL-uh-jiz-uhm
-IPA: /niˈɒl.ə.dʒɪz.əm/
-Syllables: ne-ol-o-gism (4 syllables)
-Primary Stress: Second syllable (OL)
+* **Phonetic:** nee-OL-uh-jiz-uhm
+* **IPA:** /niˈɒl.ə.dʒɪz.əm/ (Australian / British)
+* **Syllables:** ne-ol-o-gism (4 syllables)
+* **Primary Stress:** Second syllable (OL)
 
 ### lexical family
-
-Root: Greek neos (new) + logos (word, speech)
-Family Group: [[neologise]], [[neologist]], [[neologistic]], [[protologism]], [[nonce-word]]
-Related Entries: [[dord]], [[hapax-legomenon]], [[lexicography]], [[etymology]], [[portmanteau]], [[kenopsia]]
-Family Theme: Lexical invention, linguistic evolution, and naming the previously unnamed.
+* **Root:** PIE *néwos* (new) → Greek *néos* (new) + PIE *leǵ-* (to speak/gather) → Greek *lógos* (word) + *-ism* → French *néologisme* → *neologism* (1800)
+* **Family Group:** [[misoneism]], [[neophilia]], [[orthodox]], [[iconoclast]], [[lexicon]]
+* **Related Entries:** [[neologise]], [[coinage]], [[portmanteau]], [[nonce-word]], [[lexicography]]
+* **Family Theme:** Human responses to novelty, linguistic invention, and paradigm change (*neologism*).
 
 ### rhyming words
-
-Exact Rhymes: syllogism, apologism, tautologism
-Near Rhymes: anachronism, antagonism, metabolism
+* **Exact Rhymes:** (in -ogism) syllogism, apologism, paralogism
+* **Near Rhymes:** prism, schism, rhythm
 
 ### synonyms
-
-coinage, newly-minted-word, lexical-innovation, protologism, nonce-word (temporary)
+coinage, new word, lexical innovation, portmanteau, nonce word, invention
 
 ### antonyms
-
-archaism, obsolescence, fossil-word, cliché
+archaism (obsolete/ancient word), cliché, fossilised idiom
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Creativity, Expressiveness, Precision, Audacity, Linguistic-Playfulness
-Associated Archetypes: The Word-Smith, The Namer, The Innovator
+* **Associated Traits:** Linguistic Playfulness, Creative Wit, Adaptive Expression, Verbal Courage
+* **Associated Archetypes:** Lewis Carroll Coining *Chortle* and *Jabberwocky* in 1871 Oxford, James Murray Sorting Citation Slips for New *Neologisms* in the OED *Scriptorium*, Scientist Naming a Newly Discovered Particle or Phenomenon
 
 ### search matches
-
-neologism definition etymology, Greek neos logos new word, protologism vs neologism vs nonce word, Shakespeare John Koenig neologisms
+neologism etymology Greek neos logos Shakespeare Lewis Carroll chortle OED
 
 ### word-game metadata
-
-Scrabble Score: 12 points (letters only: N-E-O-L-O-G-I-S-M)
-Letter Count: 9
-Unique Letters: 8 (e, g, i, l, m, n, o, s)
-Letter Breakdown: N(1), E(1), O(2), L(1), G(1), I(1), S(1), M(1)
-Anagrams: None
+* **Scrabble Score:** 13 points (N-E-O-L-O-G-I-S-M)
+* **Letter Count:** 9
+* **Unique Letters:** 8 (e, g, i, l, m, n, o, s)
+* **Letter Breakdown:** N(1), E(1), O(2), L(1), G(1), I(1), S(1), M(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,45 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** neologismo (palabra o acepción recién creada o incorporada a una lengua)
-* **French:** néologisme (mot nouveau ou sens nouveau récemment créé dans une langue)
-* **German:** Neologismus (neu geprägtes Wort oder neue Wortbedeutung in einer Sprache)
-* **Italian:** neologismo (parola o locuzione di recente coniazione o introduzione nella lingua)
-* **Portuguese:** neologismo (palavra ou expressão recém-criada ou adotada em um idioma)
-* **Dutch:** neologisme (nieuw gevormd woord of nieuwe betekenis in een taal)
-* **Russian:** неологизм (новое слово или выражение, недавно появившееся в языке) (neologizm)
-* **Japanese:** 新語／ネオロギズム（新たに作られた言葉や新しい意味を与えられた語） (shingo / neorogizumu)
-* **Mandarin Chinese:** 新词 / 新造词（新近创造或引入语言中的词汇与新义） (xīncí)
-* **Korean:** 신조어（새로 만들어지거나 새로운 의미로 쓰이기 시작한 낱말） (sinjoeo)
-* **Arabic:** لفظ مستحدث / مولّد (كلمة أو تعبير جديد يُبتكر أو يُدخل حديثاً في اللغة) (lafẓ mustaḥdath)
-* **Hindi:** नवशब्द / नियोलोज़िज़्म (भाषा में नया गढ़ा गया शब्द या नवीन प्रयोग) (navaśabda)
-* **Swedish:** neologism (nybildat ord eller nytt uttryck i ett språk)
-* **Norwegian:** neologisme (nyord eller nydannet uttrykk i et språk)
-* **Danish:** neologisme (nyord eller nydannet udtryk i et sprog)
-* **Polish:** neologizm (nowo utworzony wyraz lub nowe znaczenie istniejącego słowa)
-* **Turkish:** neolojizm / yeni sözcük (dile yeni kazandırılan türetilmiş sözcük veya terim)
+* **Spanish:** neologismo
+* **French:** néologisme
+* **German:** Neologismus / Wortneuschöpfung
+* **Italian:** neologismo
+* **Portuguese:** neologismo
+* **Dutch:** neologisme / nieuwvorming
+* **Russian:** неологизм (neologizm)
+* **Japanese:** 新語 (shingo) / 造語 (zōgo) / ネオロジズム
+* **Mandarin Chinese:** 新词 (xīncí) / 生造词
+* **Korean:** 신조어 (sinjoeo)
+* **Arabic:** لَفْظ مُسْتَحْدَث (lafẓ mustaḥdath) / نحت لغوي جديد
+* **Hindi:** नवशब्द (navaśabda) / नवनिर्मित शब्द
+* **Swedish:** neologism / nyord
+* **Norwegian:** neologisme / nyord
+* **Danish:** neologisme / nyord
+* **Polish:** neologizm
+* **Turkish:** neolojizm / yeni sözcük
 * **Greek:** νεολογισμός (neologismós)
-* **Hebrew:** נאולוגיזם / תחדיש (מילה או ביטוי שנטבעו לאחרונה בשפה) (neologizm / takhdish)
-* **Latin:** neologismus / verbum noviter fictum
-* **Esperanto:** neologismo (nove kreita aŭ enkondukita vorto en lingvo)
+* **Hebrew:** ניאולוגיזם / חידוש לשוני
+* **Latin:** neologismus / verbum novum
+* **Esperanto:** neologismo / novvorto
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[nonce-word]]
-* (2) [[protologism]]
-* (4) [[dord]]
-* (5) [[hapax-legomenon]]
-* (6) neologism
-* (8) [[portmanteau]]
-* (7) [[lexicography]]
-* (8) [[etymology]]
-* (9) [[vernacular]]
-* (15) [[canon]]
+* (1) [[neophilia]]
+* (3) **neologism**
+* (5) [[orthodox]]
+* (7) **[[misoneism]]**
+* (9) [[iconoclast]]
+* (11) [[paradigm]]
+* (13) [[neophobia]]
+* (14) [[novelty]]
+* (15) [[innovation]]
 
 ### discovery value
-
-The Engine of Your Entire Corpus — Unites modern coinages like kenopsia, zenosyne, and solastalgia with classical linguistics, completing the arc from ghost word (dord) and one-time rarity (hapax-legomenon) to living lexicon.
+Nine-Letter Lexicography & Literature Noun (`Continuum Seed 2/4 for misoneism`, attested **1800**, < Greek *néos + lógos*, 13 Scrabble points) — Unpacks **neologism** (newly coined words that test linguistic *misoneism* before enriching the dictionary), locking **position `(3)`** on your innovation-psychology continuum!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: N-Series (Continuum Expansion: Dord)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational (2/4 for `misoneism`)
+* **Corpus Location:** N-Series
+* **Revision State:** Dense Obsidian Unified Format

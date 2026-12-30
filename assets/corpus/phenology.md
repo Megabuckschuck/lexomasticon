@@ -1,61 +1,61 @@
 ## phenology
 
-*noun* · (botany, climate ecology, ornithology & Ancient Greek *phaínein* + *-logía*) · /fɪˈnɒl.ə.dʒi/ · 9 letters · Botany, Climate Ecology & Greek Philology / The Study of Cyclic and Seasonal Natural Phenomena—Such as Cherry Blossoming, Bird Migration, and Leaf-Fall—Especially in Relation to Climate and Plant and Animal Life · Continuum Seed
+*noun* · (nature's seasonal calendar, blossoms, *precocious* flowering & Greek *phaínein*) · /fɪˈnɒl.ə.dʒi/ · 9 letters · Ecology, Botany, Climate Science & Classical Greek / Study of Cyclic and Seasonal Natural Phenomena — Science Explaining *Precocious* Spring Blossoms · Continuum Seed (3 of 4 for precocious)
 
 ### etymology
-Coined in **1849** by Belgian botanist **Charles Morren** (and entered into English by **1853**) as a contraction of **phenomenology** (from **Ancient Greek *phaínein*** φαίνειν = *"to bring to light, show, appear, shine"*, < Proto-Indo-European **\*bʰeh₂-** = *"to shine, glow, appear"*, exact Indo-European cousin to **phenomenon**, **phase**, **fantasy**, **phantom**, **emphasis**, **beacon**, and **photo-** + **-logía** -λογία = *"study of, discourse on"*, from *logos* < PIE **\*leǵ-** = *"to gather, speak"*!). Literally meaning **"the study of seasonal appearances"**—when plum, cherry, peach, and apricot blossoms open across spring—**phenology** anchors your **oubaitori** continuum!
+Coined in **1849–1853** by Belgian botanist **Charles Morren** (from **Ancient Greek *phaínein*** [φαίνειν] = *"to show, bring to light, appear, shine"*, rooted in **Proto-Indo-European *bʰeh₂-** = *"to shine, glow, appear"*, exact root sibling of **phenomenon**, **phase**, **phantom**, **emphasis**, **epiphany**, **beacon**, and **fancy**!) + **-logía** = *"study, science"*. Naming the **science of nature's seasonal calendar**—recording the exact week when *precocious* golden wattles burst into bloom, migratory birds arrive, and spring leaves unfurl—**phenology** illuminates the botanical roots of **precocious**!
 
 ### definitions
-* **Elementary Definition:** (Nature, Seasons & Word Roots) A **9-letter nature-calendar word (coined in 1849 from Greek *phaínein* "to appear/show" + *-logía* "study of", cousin to *phenomenon* and *phase*) naming the science of nature's seasonal timetable—watching when wattle trees bloom, when migrating birds return, and when autumn leaves turn gold**!
-* **Standard Definition:** (Noun, biology) The study of cyclic and seasonal natural phenomena, especially in relation to climate and plant and animal life.
-* **Advanced Definition:** **Ecological-temporal and bioclimatological discipline (*phenology*, coined by Charles Morren 1849 < Greek *phaínein* "to appear" < PIE *\*bʰeh₂-* + *-logía*) investigating periodic life-cycle events—budburst, anthesis (*blossoming*), avian migration, insect emergence, and leaf senescence—as sensitive biological indicators of regional climate variability and trophic synchrony** (*botany, climate ecology & conservation biology*).
-* **Lexomasticon Definition:** A leather-bound naturalist's seasonal field journal opened beside pressed *Prunus* blossom specimens, a brass thermometer, and a migratory shorebird calendar—celebrating nature's living seasonal clock in nine Greek-rooted letters.
+* **Elementary Definition:** (Nature, Seasons & Words) A **9-letter nature-calendar word (named in 1849 from Greek *phainein* "to appear or shine", exact cousin to *phenomenon*, *phase*, and *beacon*!)** for studying when seasonal wonders appear in nature—like the exact week *precocious* spring blossoms open, kookaburras nest, or autumn leaves turn gold**!**
+* **Standard Definition:** (Noun, Ecology & Botany) The study of cyclic and seasonal natural phenomena, especially in relation to climate and plant and animal life.
+* **Advanced Definition:** **Ecological-climatological discipline (*phenology*, coined 1849 by Charles Morren < Greek *phaínein* "to appear/shine" < PIE *bʰeh₂-*, cognate with *phenomenon* and *beacon* + *-logía*)** tracking temperature- and photoperiod-driven biological timing—including *precocious* hysteranthous flowering (blossoming prior to leaf emergence in *Prunus*, *Magnolia*, and *Acacia*), insect emergence synchrony, and multi-century cherry-blossom & harvest archives used as high-resolution paleoclimate proxies (*plant & animal phenology, climate science & classical Greek compounding*).
+* **Lexomasticon Definition:** A nineteenth-century botanist's seasonal field diary recording *precocious* spring *Prunus* blossom dates beside Robert Marsham's 1736 Norfolk *Indications of Spring* ledger—celebrating nature's living calendar in nine Greek letters.
 
 ### usage examples
-* **Historical Usage:** Centuries-old Japanese imperial court records of Kyoto cherry-blossom *phenology* (dating back to AD 812) provide one of humanity's longest continuous climate archives.
-* **Commercial Usage:** Orchardists and viticulturists track budburst and flowering *phenology* closely to protect blossoms from late frosts and time pollination.
-* **Academic Usage:** Climate ecologists monitor *phenological* mismatches—when warming springs cause caterpillars to hatch before migratory songbirds arrive to feed their chicks.
-* **Lexomasticon Usage:** Within the continuum of your botany, ecology, and aesthetics suite, phenology sits at central fulcrum `(7)` between **seasonality and botany** and **oubaitori and blossoming**!
+* **Historical Usage:** Starting in 1736, Norfolk naturalist Robert Marsham recorded twenty-seven *Indications of Spring*—first snowdrops, hawthorn leaves, and cuckoo calls—across five generations, creating one of the founding records of *phenology*.
+* **Commercial Usage:** Orchardists, beekeepers, and viticulturists track *phenology* stages (budburst, *precocious* flowering, fruit set) to time pollination and harvest.
+* **Academic Usage:** Climate scientists analyse over 1,200 years of Kyoto cherry-blossom *phenology* diaries (dating back to 812 CE) as an extraordinary historical temperature record.
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **precocious**, naming the exact botanical and ecological science (**phenology**) that explains **precocious** early-season flowering at central fulcrum `(7)`!
 
 ### pronunciation
 * **Phonetic:** fih-NOL-uh-jee
-* **IPA:** /fɪˈnɒl.ə.dʒi/
+* **IPA:** /fɪˈnɒl.ə.dʒi/ (Australian / British)
 * **Syllables:** phe-nol-o-gy (4 syllables)
 * **Primary Stress:** Second syllable (NOL)
 
 ### lexical family
-* **Root:** PIE *\*bʰeh₂-* (to shine, appear; cf. *beacon*, *phase*, *phenomenon*) → Ancient Greek *phaínein* φαίνειν + *-logía* -λογία → *phénologie* (Morren, 1849) → *phenology* (1853)
-* **Family Group:** [[oubaitori]], [[blossoming]], [[seasonality]], [[botany]], [[ecology]]
-* **Related Entries:** [[phenomenon]], [[phase]], [[migration]], [[climate]], [[biology]]
-* **Family Theme:** Reading nature's seasonal calendar of blossoming, migration, and renewal (*phenology*).
+* **Root:** PIE *bʰeh₂-* (to shine, appear) → Greek *phaínein* (to appear, show) + *-logía* (study) → *phenology* (Charles Morren, 1849; cognates: *phenomenon*, *phase*, *beacon*)
+* **Family Group:** [[phenological]], [[phenomenon]], [[phase]], [[epiphany]], [[precocious]]
+* **Related Entries:** [[season]], [[botany]], [[climate]], [[ecology]], [[blossom]]
+* **Family Theme:** Nature's seasonal calendar (*phaínein*), Marsham's 1736 spring ledger, and *precocious* spring blooms (*phenology*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -ology) analogy, anthology, apology, biology, chronology, ecology, etymology, geology, hydrology, meteorology, morphology, mythology, ornithology, pathology, philology, phonology, physiology, psychology, sociology, technology, theology, topology, zoology
-* **Near Rhymes:** prodigy, strategy, trilogy
+* **Exact Rhymes:** (in -ology) anthropology, archaeology, biology, chronology, ecology, *endocrinology*, geology, morphology, psychology, technology, zoology
+* **Near Rhymes:** apology, trilogy
 
 ### synonyms
-seasonal biology, bioclimatology, nature's calendar, cyclic ecology
+seasonal ecology, biological timing, nature's calendar
 
 ### antonyms
-aperiodicity, timelessness, stasis
+morphology (static organismal form contrast), geology (deep non-seasonal time)
 
 ### homophones / homonyms
-* **Homophones:** None (distinct from *phrenology*, the discredited 19th-century skull-bump pseudoscience)
+* **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Attentive Observation of Local Seasons, Wildflowers & Birdsong, Patience with Natural Cycles of Growth & Dormancy, Climate-Stewardship Literacy, Indo-European Root Insight (*\*bʰeh₂-* = "To Shine/Appear")
-* **Associated Archetypes:** Charles Morren Coining *Phenology* in 1849 to Track Plant Flowering Calendars, Citizen Scientist Logging Wattle-Blossom Dates for Australia's ClimateWatch Network, Kyoto Chronicler Recording Cherry-Blossom *Phenology* Across Twelve Centuries
+* **Associated Traits:** Patient, Loving Attention to Nature's Quiet Seasonal Clues (First Blossoms, Migrating Birds & Rain), Gratitude for Earth's Cycles, Scientific Curiosity
+* **Associated Archetypes:** Naturalist Robert Marsham Recording *Indications of Spring* From 1736 to 1797, Botanist Charles Morren Coining *Phenology* in 1849 Brussels, Citizen Scientist Logging Local Wattle & Jacaranda Blossom Dates
 
 ### search matches
-phenology, Charles Morren 1849 Kyoto cherry blossom climate ecology oubaitori etymology
+phenology phenological Charles Morren 1849 Robert Marsham etymology Greek phainein precocious
 
 ### word-game metadata
 * **Scrabble Score:** 18 points (P-H-E-N-O-L-O-G-Y)
 * **Letter Count:** 9
 * **Unique Letters:** 8 (e, g, h, l, n, o, p, y)
-* **Letter Breakdown:** P(1), H(1), E(1), N(1), O(2), L(1), G(1), Y(1)
-* **Anagrams:** None (exact 9-letter Greek-derived noun)
+* **Letter Breakdown:** O(2), P(1), H(1), E(1), N(1), L(1), G(1), Y(1)
+* **Anagrams:** None (9-letter double-O + P + H + G + Y Greek ecological noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -75,14 +75,14 @@ phenology, Charles Morren 1849 Kyoto cherry blossom climate ecology oubaitori et
 * **Russian:** фенология (fenologiya)
 * **Japanese:** 生物季節学 (seibutsu kisetsugaku) / フェノロジー
 * **Mandarin Chinese:** 物候学 (wùhòuxué)
-* **Korean:** 생물계절학 (saengmulgyejeolhak) / 페놀로지
-* **Arabic:** علم الفينولوجيا (ʿilm al-fīnūlūjiyā) / علم المواسم الحيوية
-* **Hindi:** ऋतुजैविकी (ṛtujaivikī) / घटनाविज्ञान
+* **Korean:** 생물계절학 (saengmulgyejeolhak)
+* **Arabic:** علم الفينولوجيا (ʿilm al-fīnūlūjiyā — علم المواسم الأحيائية)
+* **Hindi:** ऋतुजैविकी (ṛtujaivikī)
 * **Swedish:** fenologi
 * **Norwegian:** fenologi
 * **Danish:** fænologi
 * **Polish:** fenologia
-* **Turkish:** fenoloji / mevsimbilim
+* **Turkish:** fenoloji
 * **Greek:** φαινολογία (fainología)
 * **Hebrew:** פנולוגיה (fenologyah)
 * **Latin:** phaenologia
@@ -90,22 +90,22 @@ phenology, Charles Morren 1849 Kyoto cherry blossom climate ecology oubaitori et
 </details>
 
 ### lexomasticon continuum
-* (1) [[ecology]]
-* (2) [[botany]]
-* (4) [[climate]]
-* (5) [[seasonality]]
+* (1) [[beacon]]
+* (2) [[phenomenon]]
+* (4) [[blossom]]
+* (5) [[apricot]]
 * (7) **phenology**
-* (8) [[oubaitori]]
-* (10) [[blossoming]]
-* (11) [[phenomenon]]
-* (13) [[migration]]
-* (15) [[biology]]
+* (8) [[precocious]]
+* (10) [[prodigy]]
+* (11) [[concoct]]
+* (13) [[botany]]
+* (15) [[ecology]]
 
 ### discovery value
-High Ecological, Climatological & Etymological Precision — Unpacks **phenology** (coined by Charles Morren in **1849** from Greek *phaínein* "to appear" < PIE *\*bʰeh₂-* + *-logía*), illuminating the seasonal botanical rhythm behind **oubaitori** in your corpus, locked strictly at **central fulcrum `(7)`**!
+Coined by Charles Morren in 1849 (< Greek *Phaínein* "To Shine/Appear") Charting *Precocious* Spring Blooms — Unpacks **phenology** (**18 Scrabble points** with **P, H, G, Y**), standing as Continuum Seed **3 of 4** for **precocious** at central fulcrum `(7)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** P-Series (Master Continuum Expansion)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format

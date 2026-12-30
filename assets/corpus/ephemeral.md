@@ -1,73 +1,61 @@
 ## ephemeral
 
-*adjective* · /ɪˈfem.ər.əl/ · 9 letters · Philosophy / Biology · Continuum Seed
+*adjective* · (lasting for a very short time, *ephemeron* & *ephemeris* exact Greek *ephḗmeros* adjectival sibling) · /ɪˈfem.ər.əl/ · 9 letters · Poetics, Botany, Ecology & Classical Greek / Lasting for a Very Short Time — Direct Adjectival Sibling of *Ephemeron* and *Ephemeris* · Continuum Seed (3 of 4 for ephemeron)
 
 ### etymology
-
-Entered English (late 16th century) via Medieval Latin *ephemeralis*, from Ancient Greek ἐφήμερος (*ephḗmeros*, "lasting only a day, short-lived"), compounded from ἐπί (*epí*, "on, for") + ἡμέρα (*hēméra*, "day"). Originally described short-lived fevers and mayflies (*Ephemeroptera*—insects living just a single day as winged adults) before expanding to any fleeting beauty or transient phenomenon.
+Formed in **late 16th-century English** (attested **1570s**, directly alongside **ephemeron** and **ephemeris**!) by attaching the English adjectival suffix **-al** onto **Ancient Greek *ephḗmeros*** (ἐφήμερος) = **"lasting only a day, short-lived, daily, temporary"**—compounded from **Ancient Greek *epí-*** (ἐπι-) = *"upon, for, during"* + **Ancient Greek *hēméra*** (ἡμέρα) = *"day"* (exact root sibling of **ephemeron**, **ephemera**, and **ephemeris**!). Describing **both desert wildflowers (*desert ephemerals*) that burst into bloom after rare rainfall and fleeting moments of joy**, **ephemeral** illuminates **ephemeron**!
 
 ### definitions
-
-Elementary Definition: Lasting for only a very short time, like morning dew, soap bubbles, or cherry blossoms.
-Standard Definition: (Adjective) Lasting for a very short time.
-Advanced Definition: Temporal transience—characterising biological organisms (desert ephemerals, mayflies), geological features (ephemeral creeks), or artworks designed to dissolve within hours or days.
-Lexomasticon Definition: Beauty written in morning frost—blooming at dawn and vanishing before sunset so completely you wonder if you dreamed it.
+* **Elementary Definition:** (Nature, Rainbows & Words) A **9-letter brief-and-precious word (pronounced *ih-FEM-uh-ruhl*, from Greek *epi-* "for" and *hemera* "day", exact twin to *ephemeron*, *ephemera*, and *ephemeris*!)** for something lovely that lasts for only a little while—like morning dewdrops sparkling on grass, a rainbow after rain, or desert wildflowers blooming after a storm**!**
+* **Standard Definition:** (Adjective) Lasting for a very short time; (Botany, as noun *ephemeral*) a plant with a very short life cycle.
+* **Advanced Definition:** **Temporal-transience adjective and botanical life-history noun (*ephemeral*, attested 1570s < Ancient Greek *ephḗmeros* "lasting a day" < *epí-* + *hēméra* "day" + *-al*, direct adjectival sibling of *ephemeron* and *ephemeris*)** spanning desert *therophyte ephemerals* completing seed-to-seed reproduction within weeks of rainfall, *vernal spring ephemerals* carpeting deciduous woodland floors before canopy closure, and ephemeral streams/lakes (*plant ecology, hydrology & Greek derivational morphology*).
+* **Lexomasticon Definition:** A nineteenth-century botanical watercolour of woodland *spring ephemerals* (*Trillium* and *Erythronium* trout-lilies) blooming beneath budding beech boughs beside a dew-covered spiderweb—celebrating fleeting beauty in nine Greek letters.
 
 ### usage examples
-
-Historical Usage: Ancient Greek lyric poets called mortals *ephēmeroi* ("creatures of a day") to contrast fragile human lifespans with the immortality of the Olympians.
-Commercial Usage: Social-media platforms pioneered "ephemeral messaging" with disappearing 24-hour stories and self-deleting photo snaps.
-Academic Usage: Australian arid-zone ecologists study ephemeral desert wildflowers that sprout, bloom, and set seed within days of rare outback rainfall.
-Lexomasticon Usage: Anchoring position 3 on its temporal-duration continuum, ephemeral bridges instantaneous flashes and brief seasonal cycles.
+* **Historical Usage:** Coined in the 1570s directly from Ancient Greek *ephḗmeros* ("lasting a single day", < *epí-* + *hēméra*), *ephemeral* became English's most lyrical adjective for things as brief and luminous as an *ephemeron* mayfly!
+* **Commercial Usage:** Ecologists study *ephemeral* desert wildflowers and *ephemeral* inland waterways (such as Australia's Kati Thanda–Lake Eyre basin rivers), while digital designers build *ephemeral* messaging tools.
+* **Academic Usage:** Botanists classify *spring ephemerals* (wildflowers that emerge, bloom, and set seed in early spring before forest leaves shade the ground) as master strategists of short-lived ecological windows!
+* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **ephemeron**, pairing the noun **ephemeron** with its iconic nine-letter adjectival twin (**ephemeral**) at central fulcrum `(7)`!
 
 ### pronunciation
-
-Phonetic: ih-FEM-uh-ruhl
-IPA: /ɪˈfem.ər.əl/
-Syllables: e-phem-er-al (4 syllables)
-Primary Stress: Second syllable (FEM)
+* **Phonetic:** ih-FEM-uh-ruhl
+* **IPA:** /ɪˈfem.ər.əl/ (Australian / British)
+* **Syllables:** e-phem-er-al (4 syllables)
+* **Primary Stress:** Second syllable (FEM)
 
 ### lexical family
-
-Root: Greek epí (for) + hēméra (day) > ephḗmeros (lasting a day)
-Family Group: [[ephemera]], [[ephemerality]], [[ephemerally]], [[ephemeris]]
-Related Entries: [[fleeting]], [[transient]], [[evanescent]], [[transitory]], [[impermanent]], [[mayfly]]
-Family Theme: Short-lived phenomena, "lasting a day" Greek roots, and desert ecology.
+* **Root:** Greek *epí-* (upon, for) + Greek *hēméra* (day) → *ephḗmeros* (lasting a day; siblings: *ephemeron*, *ephemera*, *ephemeris*) + *-al* → *ephemeral* (1570s)
+* **Family Group:** [[ephemerality]], [[ephemerally]], [[ephemeron]], [[ephemera]], [[ephemeris]]
+* **Related Entries:** [[transient]], [[fleeting]], [[botany]], [[time]], [[Greek]]
+* **Family Theme:** Lasting for a single sunlit day (*ephemeral*), desert & woodland wildflowers, and adjectival twin of *ephemeron* (*ephemeral*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 4-syllable Greek-derived adjective)
-Near Rhymes: general, federal, mineral, liberal
+* **Exact Rhymes:** (in -emeral) *femoral* (slant)
+* **Near Rhymes:** feral, general, mineral, several
 
 ### synonyms
-
-fleeting, transient, transitory, brief, short-lived, momentary, evanescent
+transitory, *transient*, fleeting, passing, short-lived, momentary, brief, evanescent, fugacious
 
 ### antonyms
-
-eternal, permanent, perpetual, enduring, everlasting, timeless
+permanent, perpetual, perennial, eternal, enduring, *amaranthine*
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Poignancy, Mindfulness, Impermanence, Delicacy, Present-Focus
-Associated Archetypes: The Mayfly, The Sand-Mandala Artist, The Poet
+* **Associated Traits:** Paying Wholehearted Attention to Brief, *Ephemeral* Moments of Kindness, Laughter & Beauty While They Are Right Here
+* **Associated Archetypes:** Desert Botanist Studying *Ephemeral* Wildflower Blooms After Outback Rain, Poet Celebrating Dewdrops & Rainbows as *Ephemeral* Gifts
 
 ### search matches
-
-ephemeral etymology Greek ephemeros lasting a day, ephemeral desert plants Australia, ephemeral vs transient, ephemeral pronunciation
+ephemeral ephemerality spring ephemerals desert ephemerals etymology Greek ephemeros hemera ephemeron ephemeris
 
 ### word-game metadata
-
-Scrabble Score: 16 points (letters only: E-P-H-E-M-E-R-A-L)
-Letter Count: 9
-Unique Letters: 7 (a, e, h, l, m, p, r)
-Letter Breakdown: E(3), P(1), H(1), M(1), R(1), A(1), L(1)
-Anagrams: None
+* **Scrabble Score:** 16 points (E-P-H-E-M-E-R-A-L)
+* **Letter Count:** 9
+* **Unique Letters:** 7 (a, e, h, l, m, p, r)
+* **Letter Breakdown:** E(3), P(1), H(1), M(1), R(1), A(1), L(1)
+* **Anagrams:** None (16-point 9-letter triple-E + P + H + M Greek poetic & botany adjective!)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,46 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** efímero (que dura muy poco tiempo o apenas un día)
-* **French:** éphémère (qui ne dure qu'un jour ou un temps très bref)
-* **German:** ephemer / vergänglich (nur kurzzeitig bestehend, flüchtig)
-* **Italian:** effimero (che dura un solo giorno o pochissimo tempo)
-* **Portuguese:** efêmero (passageiro, que dura por um período muito curto)
-* **Dutch:** efemeer / kortstondig (slechts één dag of zeer korte tijd durend)
-* **Russian:** эфемерный / мимолетный (недолговечный, длящийся одно мгновение или день) (efemernyy)
-* **Japanese:** 儚い / 短命な（一日かぎりの、ほんの短い間しか続かない） (hakanai)
-* **Mandarin Chinese:** 短暂的 / 朝生暮死的（只持续极短时间、转瞬即逝的） (duǎnzàn de)
-* **Korean:** 덧없는 / 단명하는（하루살이처럼 아주 짧은 시간 동안만 지속되는） (deodeomneun)
-* **Arabic:** عابر / زائل (يدوم ليوم واحد أو لفترة وجيزة جداً) (ʻābir)
-* **Hindi:** क्षणभंगुर / अल्पकालिक (केवल एक दिन या अत्यंत अल्प समय तक रहने वाला) (kṣaṇabhaṅgura)
-* **Swedish:** efemär / kortvarig (som varar endast en dag eller en mycket kort tid)
-* **Norwegian:** efemær / flyktig (kortvarig, som bare varer en dag eller et øyeblikk)
-* **Danish:** efemær / flygtig (kortvarig, som kun varer en enkelt dag)
-* **Polish:** efemeryczny / ulotny (trwający bardzo krótko, jednodniowy)
-* **Turkish:** geçici / kısa ömürlü (yalnızca bir gün veya çok kısa süre devam eden)
-* **Greek:** εφήμερος (αυτός που διαρκεί μία ημέρα ή ελάχιστο χρόνο) (efímeros)
-* **Hebrew:** חולף / ארעי (נמשך זמן קצר מאוד או יום אחד בלבד) (cholef)
-* **Latin:** ephēmerus
-* **Esperanto:** efemera (daŭranta nur unu tagon aŭ tre mallongan tempon)
+* **Spanish:** efímero (pasajero / fugaz)
+* **French:** éphémère
+* **German:** vergänglich / flüchtig / ephemer
+* **Italian:** effimero
+* **Portuguese:** efémero / efêmero
+* **Dutch:** vluchtig / kortstondig / efemeer
+* **Russian:** эфемерный (efemernyy — мимолетный)
+* **Japanese:** 儚い (hakanai — 一時的な ichijiteki na)
+* **Mandarin Chinese:** 短暂的 (duǎnzàn de — 朝生暮死的)
+* **Korean:** 덧없는 (deodeomneun — 일시적인 ilsijeogin)
+* **Arabic:** عابر (ʿābir — زائل zāʾil)
+* **Hindi:** क्षणभंगुर (kṣaṇabhaṃgura — अल्पकालिक)
+* **Swedish:** efemär / kortvarig / flyktig
+* **Norwegian:** efemær / flyktig / kortvarig
+* **Danish:** efemær / flygtig / kortvarig
+* **Polish:** efemeryczny / ulotny / krótkotrwały
+* **Turkish:** geçici / fani / kısa ömürlü
+* **Greek:** εφήμερος (efímeros)
+* **Hebrew:** בן-חלוף (ben-khalof — זמני)
+* **Latin:** ephēmerus / cadūcus
+* **Esperanto:** efemera / pasema
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[instantaneous]]
-* (2) [[momentary]]
-* (4) ephemeral
-* (5) [[transient]]
-* (6) [[seasonal]]
-* (8) [[annual]]
-* (7) [[decadal]]
-* (8) [[centennial]]
-* (9) [[millennial]]
-* (15) [[eternal]]
+* (1) [[fleeting]]
+* (2) [[botany]]
+* (4) [[mayfly]]
+* (5) [[ephemera]]
+* (7) **ephemeral**
+* (8) [[ephemeron]]
+* (10) [[transient]]
+* (11) [[time]]
+* (13) [[ecology]]
+* (15) [[Greek]]
 
 ### discovery value
-
-Literally "For a Single Day" — Derived from Greek *epí* ("on") + *hēméra* ("day"), naming both mayflies and outback desert wildflowers that bloom and vanish overnight.
+Sixteen-Point Triple-E + P + H + M Greek Adjective (< *Ephḗmeros* "Lasting One Day", Exact Twin of *Ephemeron* & *Ephemeris*) — Unpacks **ephemeral** (**16 Scrabble points** with **P, H, M**, attested **1570s**), standing as Continuum Seed **3 of 4** for **ephemeron** at central fulcrum `(7)`!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: E-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** E-Series
+* **Revision State:** Dense Obsidian Unified Format

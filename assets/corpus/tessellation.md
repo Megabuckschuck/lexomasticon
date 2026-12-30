@@ -1,51 +1,51 @@
 ## tessellation
 
-*noun* · /ˌtes.əˈleɪ.ʃən/ · 12 letters · Mathematical / Artistic · Continuum Seed
+*noun* · /ˌtes.əˈleɪ.ʃən/ · 12 letters · Geometry / Art & Architecture · Continuum Seed
 
 ### etymology
 
-Formed in the mid-17th century from tessellate + -ion, derived from Latin tessellatus ("checkered, inlaid with small square stones or tiles"), from tessella ("small square tile, cube, mosaic piece", diminutive of tessera, "four-sided tile, die, token", borrowed from Greek tesseres, Ionic variant of tessares, "four", from Proto-Indo-European *kwetwer-, "four"). Anchors position 11 at the infinite mathematical-plane summit of the yantra continuum—where interlocking triangles and polygons tile space seamlessly without gap or overlap.
+Entered English (mid-17th century, British/Australian double-`l` spelling tessellation) from Late Latin tessellationem ("checkered mosaic work"), noun of action from tessellare ("to pave with small square stones"), derived from Classical Latin tessella ("small square tile or cube", diminutive of tessera, "square tablet, die, token", borrowed from Ancient Greek τέσσαρες, téssares, "four", referring to four-cornered tiles). Names the covering of a flat surface with one or more geometric shapes with zero overlaps and zero gaps.
 
 ### definitions
 
-Elementary Definition: A repeating pattern of geometric shapes—like tiles, triangles, or hexagons—that fit together completely flat with no gaps or overlaps.
-Standard Definition: An arrangement of shapes closely fitted together, especially of polygons in a repeated pattern without gaps or overlapping.
-Advanced Definition: A mathematical and artistic symmetry group (wallpaper and aperiodic tilings)—extending the interlocking triangular geometry of the Sri Yantra across infinite Euclidean planes as seen in Alhambra mosaics and M.C. Escher prints.
-Lexomasticon Definition: The seamless tapestry of polygon and tile—where triangles and hexagons lock together into infinite, gapless harmony.
+Elementary Definition: A pattern made of one or more shapes fitted together cleanly so they cover a flat surface completely without any gaps or overlaps.
+Standard Definition: (Mathematics / Art) An arrangement of shapes closely fitted together, especially of polygons in a repeated or non-repeating pattern without gaps or overlapping.
+Advanced Definition: A complete partition of a Euclidean or hyperbolic manifold into congruent or polygonal tiles without interior intersection—spanning the 17 periodic wallpaper groups, Islamic girih star patterns, M.C. Escher's metamorphoses, and modern aperiodic monotiles.
+Lexomasticon Definition: Geometry's seamless tapestry—interlocking polygons locking edge-to-edge so not a single sliver of empty space escapes between them.
 
 ### usage examples
 
-Historical Usage: Islamic geometric artisans at Granada's Alhambra palace discovered all seventeen mathematically possible planar wallpaper symmetry groups centuries before modern group theory.
-Commercial Usage: Architectural tile-makers, textile designers, and computer-graphics mesh engineers apply polygon tessellation to cover complex surfaces cleanly.
-Academic Usage: Mathematicians celebrated the 2023 discovery of the "Einstein" aperiodic monotile—a single thirteen-sided hat-shaped polygon that tessellates the plane infinitely without ever repeating periodically.
-Lexomasticon Usage: Climbing to position 11 at the summit of the yantra continuum, tessellation completes your 4/4 yantra series (`bindu` -> `yantra` -> `mandala` -> `labyrinth` -> `tessellation`).
+Historical Usage: Roman mosaicists laid millions of stone tessellae to pave villa floors, while Moorish artisans at the Alhambra perfected intricate geometric tessellations across palace walls.
+Commercial Usage: Game-engine programmers and architectural facade engineers use real-time polygon tessellation to subdivide surfaces into crisp, gap-free meshes.
+Academic Usage: Crystallographers and geometers classify regular, semi-regular, and aperiodic tessellations to model atomic lattices and quasicrystals.
+Lexomasticon Usage: Anchoring position 4 on its symmetry-and-tessellation continuum, tessellation provides the foundational canvas for Penrose tilings, the *Einstein tile*, and the *Spectre*.
 
 ### pronunciation
 
-Phonetic: tess-uh-LAY-shuhn
+Phonetic: tes-uh-LAY-shuhn
 IPA: /ˌtes.əˈleɪ.ʃən/
 Syllables: tes-sel-la-tion (4 syllables)
 Primary Stress: Third syllable (LAY)
 
 ### lexical family
 
-Root: Greek tessares (four) via Latin tessera / tessella (small square mosaic tile) + -ation
-Family Group: [[tessellate]], [[tessellated]], [[tessellating]], [[tessera]], [[mosaic]]
-Related Entries: [[yantra]], [[bindu]], [[mandala]], [[labyrinth]], [[symmetry]], [[polygon]]
-Family Theme: Roman mosaic tilework, Alhambra symmetry groups, and gapless infinite geometry.
+Root: Latin tessella (small square stone) < Greek tessares (four)
+Family Group: [[tessellate]], [[tessellated]], [[tessera]], [[mosaic]]
+Related Entries: [[Einstein-tile]], [[Spectre]], [[polygon]], [[symmetry]], [[lattice]], [[parquetry]]
+Family Theme: Gap-free geometric tilings, mosaics, and mathematical patterns.
 
 ### rhyming words
 
-Exact Rhymes: relation, sensation, creation, foundation, station, nation, elevation, revelation
-Near Rhymes: patience, ancient, radiant
+Exact Rhymes: relation, creation, nation, station, foundation, translation
+Near Rhymes: occasion, equation, persuasion
 
 ### synonyms
 
-tiling, mosaic, parquetry, paving, symmetry-pattern, lattice, grid
+tiling, mosaic, parquetry, paving, patchwork, latticework, grid
 
 ### antonyms
 
-gap, scatter, chaos, fragmentation, void, overlap
+gap, void, scatter, fragmentation, overlap, disarray
 
 ### homophones / homonyms
 
@@ -54,20 +54,20 @@ Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Order, Infinity, Harmony, Precision, Symmetry, Continuity
-Associated Archetypes: The Alhambra Tile-Master, The Geometer of Infinity, The Seamless Weaver
+Associated Traits: Harmony, Precision, Orderliness, Craftsmanship, Mathematical-Beauty
+Associated Archetypes: The Mosaicist, The Geometer, The Architect
 
 ### search matches
 
-interlocking polygons pattern no gaps overlaps, Latin tessella mosaic tile etymology, yantra continuum step 11, Alhambra Escher geometry
+tessellation geometry definition, Latin tessella Greek four etymology, Alhambra tessellations Escher, regular vs aperiodic tessellation
 
 ### word-game metadata
 
-Scrabble Score: 14 points (letters only: T-E-S-S-E-L-L-A-T-I-O-N)
+Scrabble Score: 12 points (letters only: T-E-S-S-E-L-L-A-T-I-O-N)
 Letter Count: 12
-Unique Letters: 8 (a, e, i, l, n, o, s, t)
+Unique Letters: 7 (a, e, i, l, n, o, s, t)
 Letter Breakdown: T(2), E(2), S(2), L(2), A(1), I(1), O(1), N(1)
-Anagrams: None (exact 12-letter)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,45 +78,45 @@ Anagrams: None (exact 12-letter)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** teselación / mosaico geométrico
-* **French:** pavage / tessellation
-* **German:** Parkettierung / Tessellation
-* **Italian:** tassellatura
-* **Portuguese:** tesselação
-* **Dutch:** vlakvulling / tessellatie
-* **Russian:** тесселяция / замощение (tesselyatsiya / zamoshcheniye)
-* **Japanese:** 平面充填 / テセレーション (heimen jūten / teserēshon)
-* **Mandarin Chinese:** 密铺 / 镶嵌图案 (mìpū / xiāngqiàn tú'àn)
-* **Korean:** 테셀레이션 / 쪽매맞춤 (teselleisyeon / jjokmaematchum)
-* **Arabic:** تبليط هندسي / فسيفساء متكررة (tabḷīṭ handasī)
-* **Hindi:** चौपड़-विन्यास / टेसेलेशन (caupaṛa-vinyāsa)
-* **Swedish:** tessellation / plattsättning
-* **Norwegian:** tessellering / flislegging
-* **Danish:** tessellation / flisemønster
-* **Polish:** teselacja / parkietaż
-* **Turkish:** mozaikleme / döşeme deseni
-* **Greek:** ψηφιδοθέτηση / πλακόστρωση (psifidothéti̱si)
-* **Hebrew:** ריצוף גיאומטרי / טסלציה (ritzuf geometri)
+* **Spanish:** teselación / teselado (recubrimiento de un plano con figuras sin huecos ni solapamientos)
+* **French:** pavage / tessellation (recouvrement complet d'un plan sans trous ni chevauchements)
+* **German:** Parkettierung / Tessellation (lückenlose und überlappungsfreie Überdeckung einer Ebene)
+* **Italian:** tassellatura / tassellazione (rivestimento di un piano con poligoni senza spazi vuoti)
+* **Portuguese:** tesselação / pavimentação (cobertura completa de um plano sem lacunas)
+* **Dutch:** vlakvulling / tessellatie (naadloze bedekking van een vlak met veelhoeken)
+* **Russian:** тесселяция / замощение (покрытие плоскости фигурами без пробелов и наложений) (tesselyatsiya)
+* **Japanese:** テッセレーション / 平面充填（隙間や重なりなく図形で平面を敷き詰めること） (tesserēshon)
+* **Mandarin Chinese:** 密铺 / 镶嵌（用几何图形无空隙、无重叠地铺满平面） (mìpū)
+* **Korean:** 테셀레이션 / 쪽매맞춤（빈틈이나 겹침 없이 도형으로 평면을 채우는 것） (teselleisyeon)
+* **Arabic:** تبليط / فسيفساء هندسية (تغطية سطح مستوٍ بأشكال هندسية دون فراغات أو تداخل) (tablīṭ)
+* **Hindi:** चौपड़-सज्जा / टेसेलेशन (बिना किसी रिक्त स्थान या अतिव्यापन के आकृतियों से समतल को ढकना) (caupaṛ-sajjā)
+* **Swedish:** tessellation / plattsättning (luckfri täckning av ett plan med geometriska figurer)
+* **Norwegian:** tessellasjon / flislegging (sømløs dekking av et plan uten mellomrom)
+* **Danish:** tessellation / fliselægning (sømløs dækning af en plan uden huller)
+* **Polish:** teselacja / parkietaż (pokrycie płaszczyzny figurami bez luk i nakładania się)
+* **Turkish:** mozaikleme / döşeme (düzlemi boşluk ve çakışma olmadan şekillerle kaplama)
+* **Greek:** ψηφιδωτή επικάλυψη / πλακόστρωση (psifidotí epikálypsi)
+* **Hebrew:** ריצוף גיאומטרי / טסלציה (כיסוי מישור בצורות ללא רווחים או חפיפות) (ritsuf geometri)
 * **Latin:** opus tessellatum
-* **Esperanto:** kahelado / teselacio
+* **Esperanto:** kahelado / teselacio (seninterspaca kovrado de ebeno per figuroj)
 </details>
 
 ### lexomasticon continuum
 
-* (1) [[bindu]]
-* (2) [[yantra]]
-* (4) [[mandala]]
-* (5) [[labyrinth]]
-* (6) tessellation
-* (8) [[mosaic]]
-* (7) [[wallpaper-group]]
+* (1) [[scatter]]
+* (2) [[grid]]
+* (4) tessellation
+* (5) [[mosaic]]
+* (6) [[Penrose-tiling]]
+* (8) [[Einstein-tile]]
+* (7) [[Spectre]]
 * (8) [[quasicrystal]]
-* (9) [[fractal]]
-* (15) [[cosmos]]
+* (9) [[symmetry]]
+* (15) [[aperiodicity]]
 
 ### discovery value
 
-Complete Yantra Continuum (4/4) — Unites dimensionless origin (`bindu`), interlocking triangles (`yantra`), cosmic wheel (`mandala`), walkable path (`labyrinth`), and infinite planar symmetry (`tessellation`).
+Double-`S`, Double-`L` Classical Mosaic Term — Traces back to Roman *tessellae* (tiny four-cornered mosaic stones from Greek *tessares*, "four"), uniting ancient Alhambra tilework with 2023's aperiodic monotiles.
 
 ### versioning
 

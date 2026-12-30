@@ -1,61 +1,73 @@
 ## gastronomy
 
-noun · /ɡæsˈtrɒn.ə.mi/ · 10 letters · Culinary Arts & Cultural Anthropology / The Art and Science of Good Eating · Continuum Seed
+*noun* · /ɡæsˈtrɒn.ə.mi/ · 10 letters · Culinary / Cultural · Continuum Seed
 
 ### etymology
-Coined in France in 1801 as the title of Joseph Berchoux's didactic poem *La Gastronomie*, formed from Ancient Greek *gastḗr* (genitive *gastrós*, "belly, stomach") + *-nomia* ("custom, law, system of rules," from *nómos*, "law"). Literally "the law or regulation of the stomach," the term rapidly expanded via Jean Anthelme Brillat-Savarin's *Physiologie du goût* (1825) into the comprehensive cultural, historical, and scientific study of food and nourishment.
+
+Borrowed in the early nineteenth century from French gastronomie, coined in 1801 by poet Joseph Berchoux as the title of his didactic poem La Gastronomie, from Ancient Greek γαστρονομία (gastronomia, "the art or law of regulating the belly", title of a lost fourth-century BC treatise by Archestratus), combining γαστήρ (gaster, stem gastr-, "belly, stomach", from Proto-Indo-European *gras-, "to devour", source also of gastric and gastropod) + νόμος (nomos, "law, custom, management, rule", from Proto-Indo-European *nem-, "to assign, allot", source also of astronomy and economy). Names the art, science, and cultural appreciation of fine food and good eating.
 
 ### definitions
-* **Elementary Definition:** The art, practice, and study of preparing, cooking, and enjoying fine food.
-* **Standard Definition:** The practice or art of choosing, cooking, and eating good food, encompassing the culinary traditions, techniques, and cultural customs of a region.
-* **Advanced Definition:** An interdisciplinary field examining the sensory, chemical, historical, and sociocultural relationships between human nourishment, culinary craft, and terroir—bridging molecular food science with anthropological heritage.
-* **Lexomasticon Definition:** The elevated grammar of appetite—where raw agricultural harvest is governed by technique, terroir, and ritual into edible culture.
+
+Elementary Definition: The art and science of cooking and enjoying delicious, well-prepared food.
+Standard Definition: The practice or art of choosing, cooking, and eating good food; the culinary customs of a particular region.
+Advanced Definition: The holistic cultural, sensory, and scientific discipline governing fine cuisine, flavour pairing, regional foodways, and the aesthetics of the table.
+Lexomasticon Definition: The laws of the discerning palate—where harvest, heat, and hospitality unite in celebration of shared life.
 
 ### usage examples
-* **Historical Usage:** Following the French Revolution, displaced aristocratic chefs opened public restaurants in Paris, transforming gastronomy from private court luxury into an urban civic art.
-* **Commercial Usage:** National tourism boards promote regional gastronomy—such as Basque pintxos or Oaxacan mole—as flagship cultural attractions for international travellers.
-* **Academic Usage:** Contemporary food studies programmes integrate molecular gastronomy with agricultural history to investigate how fermentation and heat alter nutrient bioavailability.
-* **Lexomasticon Usage:** Within the continuum of nourishment, **gastronomy** stands at the cultivated midpoint between basic caloric sustenance and extravagant banquet ritual.
+
+Historical Usage: Jean Anthelme Brillat-Savarin elevated gastronomy into a philosophical art with his 1825 classic The Physiology of Taste.
+Commercial Usage: UNESCO designates Creative Cities of Gastronomy to honour regions whose culinary heritage drives sustainable tourism.
+Academic Usage: Sensory scientists and molecular gastronomists investigate how aroma, texture, and temperature shape flavour perception.
+Lexomasticon Usage: Anchoring position 7 on its culinary-craft continuum, gastronomy elevates practical magiric cookery into refined cultural connoisseurship.
 
 ### pronunciation
-* **Phonetic:** gas-TRON-uh-mee
-* **IPA:** /ɡæsˈtrɒn.ə.mi/
-* **Syllables:** gas-tron-o-my (4 syllables)
-* **Primary Stress:** Second syllable (TRON)
+
+Phonetic: gas-TRON-uh-mee
+IPA: /ɡæsˈtrɒn.ə.mi/
+Syllables: gas-tron-o-my (4 syllables)
+Primary Stress: Second syllable (TRON)
 
 ### lexical family
-* **Root:** Ancient Greek *gastḗr* (stomach) + *nómos* (law, custom)
-* **Family Group:** [[gastronome]], [[gastronomic]], [[gastronomical]], [[gastric]], [[gastroenterology]], [[molecular-gastronomy]]
-* **Related Entries:** [[gourmet]], [[satiety]], [[terroir]], [[culinary-craft]], [[fermentation]]
-* **Family Theme:** Culinary mastery, sensory discernment, and the cultural science of food (*gastronomy*).
+
+Root: Greek gaster (stomach, belly) + nomos (law, management)
+Family Group: [[gastronome]], [[gastronomic]], [[gastronomical]], [[gastric]]
+Related Entries: [[magiric]], [[magirology]], [[epicureanism]], [[culinary]], [[cookery]], [[scullery]]
+Family Theme: Laws of the palate, fine dining culture, and culinary mastery.
 
 ### rhyming words
-* **Exact Rhymes:** astronomy, autonomy, economy, physiognomy, taxonomy
-* **Near Rhymes:** harmony, ceremony, hegemony
+
+Exact Rhymes: astronomy, economy, agronomy, taxonomy, autonomy, physiognomy
+Near Rhymes: Deuteronomy, monotony, dichotomy, anatomy
 
 ### synonyms
-culinary arts, haute cuisine, epicurism, cookery, culinary science, food culture
+
+culinary-arts, haute-cuisine, epicurism, magirology, fine-dining, food-culture
 
 ### antonyms
-starvation, famine, asceticism, malnutrition, fast-food subsistence
+
+asceticism, fasting, gluttony, malnutrition, sustenance-only
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Sensory Discernment, Cultural Stewardship, Culinary Craftsmanship, Appetitive Refinement
-* **Associated Archetypes:** Brillat-Savarin (1825), The Master Chef, The Culinary Anthropologist, The Food Scientist
+
+Associated Traits: Connoisseurship, Hospitality, Sensibility, Culture, Appreciation
+Associated Archetypes: The Epicurean Host, The Master Gastronome, The Culinary Philosopher
 
 ### search matches
-gastronomy etymology Brillat-Savarin, molecular gastronomy food science, culinary heritage terroir
+
+gastronomy definition etymology, Greek gaster nomos law of the belly, Brillat-Savarin gastronomy, molecular gastronomy meaning
 
 ### word-game metadata
-* **Scrabble Score:** 16 points (G-A-S-T-R-O-N-O-M-Y)
-* **Letter Count:** 10
-* **Unique Letters:** 9 (a, g, m, n, o, r, s, t, y)
-* **Letter Breakdown:** O(2), G(1), A(1), S(1), T(1), R(1), N(1), M(1), Y(1)
-* **Anagrams:** None (exact 10-letter)
+
+Scrabble Score: 16 points (letters only: G-A-S-T-R-O-N-O-M-Y)
+Letter Count: 10
+Unique Letters: 9 (a, g, m, n, o, r, s, t, y)
+Letter Breakdown: O(2), G(1), A(1), S(1), T(1), R(1), N(1), M(1), Y(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -68,43 +80,46 @@ gastronomy etymology Brillat-Savarin, molecular gastronomy food science, culinar
 
 * **Spanish:** gastronomía
 * **French:** gastronomie
-* **German:** Gastronomie
+* **German:** Gastronomie / Feinschmeckerkunst
 * **Italian:** gastronomia
 * **Portuguese:** gastronomia
 * **Dutch:** gastronomie
 * **Russian:** гастрономия (gastronomiya)
-* **Japanese:** ガストロノミー、美食学 (gasutoronomī, bishokugaku)
-* **Mandarin Chinese:** 美食学、烹饪艺术 (měishíxué, pēngrèn yìshù)
-* **Korean:** 미식학 (misikhak)
-* **Arabic:** فن الطبخ، علم التذوق (fann al-ṭabkh, ʿilm al-tadhawwuq)
-* **Hindi:** पाक कला, पाकशास्त्र (pāk kalā, pākśāstra)
+* **Japanese:** 美食学 / ガストロノミー (bishokugaku)
+* **Mandarin Chinese:** 美食学 / 烹饪艺术 (měishíxué)
+* **Korean:** 미식학 / 가스트로노미 (misikhak)
+* **Arabic:** فن الطهي والأكل الفاخر (fann aṭ-ṭahy)
+* **Hindi:** पाक-कला / उत्तम भोजन शास्त्र (pāka-kalā)
 * **Swedish:** gastronomi
 * **Norwegian:** gastronomi
 * **Danish:** gastronomi
 * **Polish:** gastronomia
 * **Turkish:** gastronomi
 * **Greek:** γαστρονομία (gastronomía)
-* **Hebrew:** גסטרונומיה (gastronomiyah)
-* **Latin:** gastronomia, ars coquinaria
+* **Hebrew:** גסטרונומיה (gastronomya)
+* **Latin:** gastronomia / ars epularis
 * **Esperanto:** gastronomio
 </details>
 
 ### lexomasticon continuum
-(1) [[starvation]]
-(2) [[foraging]]
-(4) [[sustenance]]
-(5) [[home-cookery]]
-(7) **gastronomy**
-(8) [[gourmet]]
-(10) [[haute-cuisine]]
-(11) [[molecular-gastronomy]]
-(13) [[epicurean-banquet]]
-(15) [[ambrosial-feast]]
+
+* (1) [[foraging]]
+* (2) [[sustenance]]
+* (3) [[scullery]]
+* (4) [[cookery]]
+* (5) [[culinary]]
+* (6) [[magiric]]
+* (7) gastronomy
+* (8) [[epicureanism]]
+* (9) [[haute-cuisine]]
+* (15) [[ambrosia]]
 
 ### discovery value
-High Cultural & Interdisciplinary Bridge — Elevates everyday eating into a rigorous intersection of chemistry, history, agriculture, and aesthetic philosophy.
+
+Literally "The Law of the Belly" — Coined in ancient Sicily by the poet Archestratus, proving that thoughtful eating has had its own branch of philosophy for over two millennia.
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
 Corpus Location: G-Series

@@ -1,21 +1,21 @@
 ## veracity
 
-noun · /vəˈræs.ə.ti/ · 8 letters · Epistemology, Jurisprudence & Virtue Ethics / Conformity to Facts; Habitual Truthfulness and Accuracy · Continuum Seed
+*noun* · (ethics, epistemology & classical Latin) · /vəˈræs.ə.ti/ · 8 letters · Virtue Ethics, Epistemology & Classical Latin / Conformity to Facts; Accuracy; Habitual Truthfulness and Honesty · Continuum Seed
 
 ### etymology
-Entered English in the early seventeenth century (around 1605) via Medieval Latin *vērācitās* ("truthfulness"), derived from Latin *vērāx* (genitive *vērācis*, "speaking truly, truthful, veracious"), formed from *vērus* ("true, real, genuine," tracing to Proto-Indo-European *\*weh₁-* "true, trustworthy"—cognate with *verdict*, *verify*, *verisimilitude*, *very*, and German *wahr*). While *truth* names an objective property of reality or propositions, *veracity* names the active human and scholarly virtue of **speaking and reporting truthfully** without distortion, exaggeration, or omission.
+Borrowed in the **early 17th century** via Medieval Latin **vērācitās** = **"truthfulness"** from Classical Latin **vērāx**, stem **vērāc-** = **"speaking truly, truthful"** (derived from Classical Latin **vērus** = **"true, real, genuine"**, from Proto-Indo-European root ***weh₁-*** = "true, trustworthy", exact cognate with *verify*, *veritable*, *verdict*, *aver*, *very*, and German *wahr* = "true"!). While *truth* names an objective property of propositions, **veracity** names both **precision of factual correspondence** and the **settled moral habit of speaking truthfully**—anchoring the ethical arc alongside **genuine** and **provenance**!
 
 ### definitions
-* **Elementary Definition:** Honest truthfulness and accuracy—telling the facts faithfully without stretching or hiding the truth.
-* **Standard Definition:** Conformity to facts; accuracy; or habitual truthfulness.
-* **Advanced Definition:** Epistemic and moral fidelity comprising both *subjective veracity* (sincere intention to communicate without deceit) and *objective veracity* (empirical correspondence between testimony, archival record, and historical/physical fact).
-* **Lexomasticon Definition:** A calibrated brass balance scale untouched by hidden weights—measuring and reporting reality with scrupulous fidelity.
+* **Elementary Definition:** (Truth, Character & Science) A **noble 8-letter word (from Latin *vērus* "true") naming both complete factual accuracy and the admirable habit of always telling the truth—like a careful scientist checking every measurement or a friend whose word you can always trust**!
+* **Standard Definition:** (Noun) Conformity to facts; accuracy; habitual truthfulness.
+* **Advanced Definition:** **Epistemic accuracy of a statement, witness, or empirical record paired with the settled moral disposition toward candour and non-deception** (*virtue ethics, jurisprudence & epistemology, attested 1605*).
+* **Lexomasticon Definition:** A calibrated brass balance scale at equilibrium beside a sworn witness deposition and an astronomer's verified observation log—capturing factual accuracy and habitual truthfulness in eight Latin-rooted letters.
 
 ### usage examples
-* **Historical Usage:** Nineteenth-century historian Leopold von Ranke revolutionised historiography by insisting on primary archival documents to verify the veracity of national chronicles.
-* **Commercial Usage:** Investigative newsrooms employ dedicated fact-checkers to corroborate the veracity of anonymous sources before publication.
-* **Academic Usage:** Cross-examining eyewitness testimony in court tests both perceptual accuracy and testimonial veracity under oath.
-* **Lexomasticon Usage:** Within the epistemic-virtue continuum, **veracity** anchors **integrity**, **transparency**, and **empirical**, standing directly opposite **slander**, **sophistry**, and **deception**.
+* **Historical Usage:** Seventeenth-century natural philosophers of the Royal Society elevated experimental *veracity*—reproducible observation witnessed by peers—above scholastic authority.
+* **Commercial Usage:** Investigative newsrooms, financial auditors, and clinical trial monitors enforce multi-tier verification protocols to guarantee the *veracity* of published claims.
+* **Academic Usage:** In Anglo-American courtroom cross-examination, opposing counsel may probe a witness's reputation for *veracity* to assist the jury in weighing testimonial credibility.
+* **Lexomasticon Usage:** Within the continuum of your ethics and authenticity suite, veracity sits at central fulcrum `(7)` between **genuine and provenance** and **truth and integrity**!
 
 ### pronunciation
 * **Phonetic:** vuh-RAS-i-tee
@@ -24,38 +24,38 @@ Entered English in the early seventeenth century (around 1605) via Medieval Lati
 * **Primary Stress:** Second syllable (RAS)
 
 ### lexical family
-* **Root:** Latin *vērus* (true) + *vērāx* (truthful) + Medieval Latin *vērācitās* + PIE *\*weh₁-* (true)
-* **Family Group:** [[veracious]], [[veraciously]], [[verity]], [[verify]], [[verisimilitude]], [[verdict]], [[aver]]
-* **Related Entries:** [[integrity]], [[transparency]], [[empirical]], [[slander]], [[precision]]
-* **Family Theme:** Habitual truthfulness, factual accuracy, primary-source verification, and moral candour (*veracity*).
+* **Root:** Proto-Indo-European *weh₁-* (true, trustworthy) → Classical Latin *vērus* (true) → *vērāx* (truthful) → Medieval Latin *vērācitās*
+* **Family Group:** [[veracious]], [[verify]], [[veritable]], [[verdict]], [[aver]]
+* **Related Entries:** [[genuine]], [[provenance]], [[candour]], [[honesty]], [[integrity]]
+* **Family Theme:** Habitual personal truthfulness and rigorous factual accuracy (*veracity*).
 
 ### rhyming words
-* **Exact Rhymes:** audacity, capacity, mendacity, opacity, perspicacity, pugnacity, rapacity, sagacity, tenacity, vivacity, voracity
-* **Near Rhymes:** atrocity, ferocity, velocity
+* **Exact Rhymes:** audacity, capacity, pugnacity, rapacity, sagacity, tenacity, vivacity
+* **Near Rhymes:** simplicity, felicity, authenticity
 
 ### synonyms
-truthfulness, truth, accuracy, honesty, candour, fidelity, authenticity, probity, exactitude, reliability
+truthfulness, accuracy, honesty, candour, fidelity, authenticity, probity, exactitude
 
 ### antonyms
-mendacity, falsehood, deceit, fabrication, perjury, slander, duplicity, inaccuracy, fiction
+mendacity, falsehood, deceit, fabrication, inaccuracy, perjury, duplicity
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Habitual Truthfulness, Factual Fidelity, Primary-Source Rigour, Unvarnished Candour
-* **Associated Archetypes:** Leopold von Ranke (Archival Historian), The Sworn Fact-Checker, The Unbribable Witness
+* **Associated Traits:** Habitual Truthfulness, Empirical Verification Discipline, Testimonial Credibility, Anti-Mendacity Moral Courage
+* **Associated Archetypes:** Royal Society Experimenter Replicating Trials for Empirical *Veracity* (1660s), Investigative Fact-Checker Corroborating Primary Sources, Honest Witness Upholding Testimonial *Veracity* Under Oath
 
 ### search matches
-veracity etymology Latin verax verus true, veracity vs truth vs verisimilitude, mendacity antonym veracity
+veracity, Latin verus verax truthfulness accuracy epistemology genuine etymology
 
 ### word-game metadata
 * **Scrabble Score:** 16 points (V-E-R-A-C-I-T-Y)
 * **Letter Count:** 8
-* **Unique Letters:** 8 (a, c, e, i, r, t, v, y)
+* **Unique Letters:** 8 (a, c, e, i, r, t, v, y) — *100% isogram!*
 * **Letter Breakdown:** V(1), E(1), R(1), A(1), C(1), I(1), T(1), Y(1)
-* **Anagrams:** None (exact 8-letter)
+* **Anagrams:** None (8-letter 100% isogram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,44 @@ veracity etymology Latin verax verus true, veracity vs truth vs verisimilitude, 
 
 * **Spanish:** veracidad
 * **French:** véracité
-* **German:** Wahrhaftigkeit, Richtigkeit
-* **Italian:** veridicità, veracità
+* **German:** Wahrhaftigkeit / Richtigkeit
+* **Italian:** veridicità / veracità
 * **Portuguese:** veracidade
-* **Dutch:** waarachtigheid, juistheid
-* **Russian:** правдивость, достоверность (pravdivost', dostovernost')
-* **Japanese:** 真実性、誠実さ、正確さ (shinjitsusei, seijitsusa, seikakusa)
-* **Mandarin Chinese:** 真实性、诚实 (zhēnshíxìng, chéngshí)
-* **Korean:** 진실성, 정직성 (jinsilseong, jeongjikseong)
-* **Arabic:** صدق، صحّة ومصداقيّة (ṣidq, ṣiḥḥah wa-miṣdāqiyyah)
-* **Hindi:** सत्यता, सच्चाई, प्रामाणिकता (satyatā, saccāī, prāmāṇiktā)
-* **Swedish:** sanningsenlighet, vederhäftighet
-* **Norwegian:** sannferdighet, etterrettelighet
-* **Danish:** sandfærdighed, troværdighed
-* **Polish:** prawdomówność, prawdziwość
-* **Turkish:** doğruluk, gerçeklik, sadakat
-* **Greek:** φιλαλήθεια, ακρίβεια (filalítheia, akríveia)
-* **Hebrew:** אמיתות, מהימנות (amitut, meheimanut)
-* **Latin:** veracitas, fides
-* **Esperanto:** vereco, fidindeco
+* **Dutch:** waarachtigheid / juistheid
+* **Russian:** правдивость (pravdivost') / достоверность (dostovernost')
+* **Japanese:** 真実性 (shinjitsusei) / 誠実さ (seijitsusa)
+* **Mandarin Chinese:** 真实性 (zhēnshíxìng) / 诚实 (chéngshí)
+* **Korean:** 진실성 (jinsilseong) / 정확성 (jeonghwakseong)
+* **Arabic:** مصداقية (miṣdāqiyya) / صدق (ṣidq)
+* **Hindi:** सत्यता (satyatā) / सच्चाई (sachchāī)
+* **Swedish:** sanningsenlighet / vederhäftighet
+* **Norwegian:** sannferdighet / etterrettelighet
+* **Danish:** sandfærdighed / pålidelighed
+* **Polish:** prawdomówność / prawdziwość
+* **Turkish:** doğruluk / dürüstlük
+* **Greek:** φιλαλήθεια (filalítheia) / ακρίβεια (akríveia)
+* **Hebrew:** אמינות (aminut) / אמיתות (amitut)
+* **Latin:** veracitas / veritas
+* **Esperanto:** veremo / vereco
 </details>
 
 ### lexomasticon continuum
-(1) [[malicious-perjury-and-slander]]
-(2) [[habitual-mendacity]]
-(4) [[selective-self-serving-spin]]
-(5) [[casual-approximate-anecdote]]
-(7) **veracity**
-(8) [[corroborated-eyewitness-testimony]]
-(10) [[rankean-primary-archival-proof]]
-(11) [[double-blind-replicated-data]]
-(13) [[cryptographically-signed-provenance]]
-(15) [[incorruptible-crystalline-truth]]
+* (1) [[candour]]
+* (2) [[honesty]]
+* (4) [[genuine]]
+* (5) [[provenance]]
+* (7) **veracity**
+* (8) [[accuracy]]
+* (10) [[fidelity]]
+* (11) [[probity]]
+* (13) [[truth]]
+* (15) [[integrity]]
 
 ### discovery value
-High Ethical & Epistemic Keystone — Pairs with *mendacity* as its exact Latin rhyme-opposite (*vērāx* truthful vs. *mendāx* lying), distinguishing *speaking truthfully* from abstract *truth*.
+High Ethical, Epistemological & Etymological Precision — Unpacks **veracity** (an 8-letter **100% isogram** from Proto-Indo-European *weh₁-* and Classical Latin *vērāx*), pairing personal truthfulness with factual exactitude and completing your *genuine*/*provenance* ethics triad, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** V-Series
+* **Revision State:** Dense Obsidian Unified Format

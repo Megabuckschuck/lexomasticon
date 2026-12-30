@@ -1,61 +1,61 @@
 ## resolute
 
-*adjective* · (virtue ethics, leadership psychology, naval history & Latin *resolutus*) · /ˈrɛz.ə.luːt/ · 8 letters · Virtue Ethics, Leadership Psychology & Latin Philology / Admirably Purposeful, Determined, and Unwavering in Resolve · Continuum Seed
+*adjective* · (character, ethics, leadership, navigation & Latin *resolūtus*) · /ˈrɛz.ə.luːt/ · 8 letters · Character, Ethics & Classical Latin / Admirably Purposeful, Determined, and Unwavering — Anchoring *Venturous* Daring With Steady Resolve · Continuum Seed (2/4 for `venturous`)
 
 ### etymology
-Inherited through **Middle English *resolut*** (attested **late 14th century**, originally meaning *"loosened, dissolved, relaxed"*, and shifting in the **15th–16th centuries** to *"fixed in purpose, determined, unshaken"*) from **Latin *resolutus***, past participle of **resolvere** = **"to unbind, untie, loosen, melt, solve, settle, determine"** (compounded from **re-** = *"back, again"* + **solvere** = *"to loosen, untie, release, set free"*, derived from Proto-Indo-European **\*se-** = *"apart"* + **\*lewh₁-** = *"to loosen, divide, cut apart"*, exact Indo-European cousin to **resolve**, **solve**, **solution**, **absolve**, **dissolve**, **solvent**, and **loose**!). Remarkably, **resolute** evolved from **"untying all tangled doubts"** into **"standing clear-headed and unwavering in purpose"**—anchoring your **unyielding** continuum!
+Inherited into Middle English (**attested c. 1425** in Late Middle English moral and chivalric prose) from **Latin *resolūtus*** = **"untied, loosened, free from doubt, decided, firm, steadfast"** (past participle of **Latin *resolvere*** = *"to untie, unbind, loosen, solve, decide"*, formed from ***re-*** = *"back, un-"* + **Latin *solvere*** = *"to loosen, untie, release"*, rooted in **Proto-Indo-European *se-*** = *"self, apart"* + **PIE *lewh₁-*** = *"to loosen, cut free"*, exact root sibling of **resolve**, **resolution**, **solve**, **solution**, **absolve**, and **dissolve**!). Notice the illuminating semantic arc: **untying every lingering knot of doubt** (*resolūtus*) produces **crystal-clear, unwavering determination** at position `(3)`!
 
 ### definitions
-* **Elementary Definition:** (Courage, Effort & Word Roots) A **strong 8-letter determination word (from Latin *resolutus* "having untied all doubts", cousin to *resolve* and *solve*) describing someone who makes a thoughtful, fair decision and sticks with it bravely—like practicing a tricky piece of music every day until you master it**!
+* **Elementary Definition:** (Character, Goals & Stories) An **8-letter determination-and-character word (from Latin *resolutus* "untied from doubt and firmly decided", cousin to *resolve* and *solve*) for someone who makes up their mind carefully and sticks to a good goal with calm, steady determination even when obstacles appear**!
 * **Standard Definition:** (Adjective) Admirably purposeful, determined, and unwavering.
-* **Advanced Definition:** **Volitional-constancy and self-regulation adjective (*resolute*, attested late 14th century < Latin *resolutus* < *resolvere* "to untie, settle" < *re-* + *solvere* "to loosen" < PIE *\*lewh₁-*) denoting clear-headed, sustained commitment to a chosen course of action despite obstacles or fatigue—distinguished from rigid obstinacy by reflective deliberation (*resolve*) prior to commitment** (*virtue ethics, motivational psychology & leadership studies*).
-* **Lexomasticon Definition:** A brass marine sextant resting beside an oak ship's helm and a hand-drawn polar expedition chart—celebrating clear-headed courage and unwavering purpose in eight Latin-rooted letters.
+* **Advanced Definition:** **Virtue-ethical, cognitive-decisional, and classical-Latinate participial adjective (*resolute*, English c. 1425 < Latin *resolūtus* "untied/decided" < *resolvere* "to untie/solve" < *re-* + *solvere* < PIE *se-lewh₁-* "to set free") denoting volitional steadfastness following cognitive deliberation—untying internal ambivalence (*inresolution*) into sustained goal-directed persistence (*grit* and *self-regulation* in contemporary motivational psychology), immortalised in polar history by HMS *Resolute* (1850, whose Arctic oak timbers later formed the *Resolute Desk* in Washington) and grounding *venturous* exploration at position `(3)`** (*virtue ethics, volitional psychology & polar maritime history*).
+* **Lexomasticon Definition:** The carved nineteenth-century *Resolute* oak desk crafted from the recovered Arctic exploration ship HMS *Resolute* beside a brass divider compass set firmly on a rhumb line—anchoring unwavering purpose in eight PIE *lewh₁-* letters.
 
 ### usage examples
-* **Historical Usage:** During polar exploration and maritime expeditions (such as Ernest Shackleton's 1914–1916 *Endurance* rescue), *resolute* leadership kept every crew member alive through extraordinary adversity.
-* **Commercial Usage:** Clean-energy engineers remain *resolute* through years of iterative battery testing to bring reliable grid storage into reality.
-* **Academic Usage:** Motivational psychologists link *resolute* goal commitment—paired with flexible problem-solving tactics—to high long-term resilience.
-* **Lexomasticon Usage:** Within the continuum of your virtue ethics, psychology, and mechanics suite, resolute sits at central fulcrum `(7)` between **determined and purposeful** and **unyielding and steadfast**!
+* **Historical Usage:** Built in 1879 from the salvaged Arctic timbers of the British exploration barque HMS *Resolute*, the *Resolute* Desk stands as a lasting emblem of endurance and goodwill.
+* **Commercial Usage:** Engineering leads and expedition planners value *resolute* teammates who keep a calm, methodical focus when unexpected setbacks arise.
+* **Academic Usage:** Etymologists point out that *resolute* literally means "untied" (*re-* + *solvere*)—a mind freed from the tangles of hesitation.
+* **Lexomasticon Usage:** Anchors position `(3)` on your `venturous` continuum between **prudence** and **intrepid and venturous**!
 
 ### pronunciation
 * **Phonetic:** REZ-uh-loot
-* **IPA:** /ˈrɛz.ə.luːt/
+* **IPA:** /ˈrɛz.ə.luːt/ (Australian / British)
 * **Syllables:** res-o-lute (3 syllables)
-* **Primary Stress:** First syllable (REZ)
+* **Primary Stress:** First syllable (RES)
 
 ### lexical family
-* **Root:** PIE *\*se-* (apart) + *\*lewh₁-* (to loosen; cf. *loose*, *solve*, *absolve*) → Latin *solvere* → *resolvere* (*re-* + *solvere*) → *resolutus* → *resolute* (late 14th c.)
-* **Family Group:** [[resolve]], [[unyielding]], [[steadfast]], [[determined]], [[tenacious]]
-* **Related Entries:** [[solve]], [[purposeful]], [[courage]], [[perseverance]], [[virtue]]
-* **Family Theme:** Untying doubt through clear deliberation and standing unwavering in purpose (*resolute*).
+* **Root:** PIE *se-* (apart) + *lewh₁-* (to loosen) → Latin *solvere* (to loosen) → *resolvere* (to untie, decide) → participle *resolūtus* → English *resolute* (c. 1425)
+* **Family Group:** [[venturous]], [[prudence]], [[intrepid]], [[audacious]], [[fortitude]]
+* **Related Entries:** [[resolve]], [[resolution]], [[solve]], [[steadfast]], [[determined]]
+* **Family Theme:** Untying doubt into steady purpose, unwavering commitment, and calm grit (*resolute*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -olute) absolute, convolute, destitute, dilute, dissolute, execute, flute, institute, irresolute, lute, minute (adjective), mute, persecute, pollute, prosecute, prostitute, refute, salute, solute, substitute, tribute
-* **Near Rhymes:** boot, fruit, root, suit
+* **Exact Rhymes:** (in -olute) absolute, convolute, dissolute, irresolute, pollute, salute, solute
+* **Near Rhymes:** acute, astuteness, minute, tribute
 
 ### synonyms
-determined, purposeful, steadfast, unyielding, unwavering, staunch, firm, tenacious, intrepid
+determined, purposeful, steadfast, unwavering, staunch, firm, dogged, unyielding, tenacious
 
 ### antonyms
-irresolute (exact morphological antonym), vacillating, hesitant, wavering, spineless, half-hearted
+irresolute, vacillating, hesitant, wavering, fickle, half-hearted, indecisive
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Deliberate Clarity Before Committing (*Resolvere* = "Untying Doubts"), Calm Courage Under Sustained Adversity, Purposeful Follow-Through Without Cruelty, Indo-European Root Literacy (*Solvere*)
-* **Associated Archetypes:** Polar Explorer Ernest Shackleton Leading His Crew to Safety with *Resolute* Calm, Community Doctor Working *Resolutely* Through a Rural Health Crisis, Linguist Unpacking How *Resolute*, *Solve*, *Absolve*, and *Loose* Share PIE *\*lewh₁-*
+* **Associated Traits:** Untying Doubt Into Calm Commitment (*Resolūtus*), Steady Purpose Under Pressure, Quiet Persistence
+* **Associated Archetypes:** Master Shipwright Carving the *Resolute* Desk From Arctic Oak Timbers in 1879, Community Volunteer Rebuilding Coastal Dunes Storm After Storm With *Resolute* Care, Scientist Repeating Ten Thousand Assays Until a Hypothesis Holds
 
 ### search matches
-resolute, Latin resolutus resolvere solvere resolve unyielding etymology
+resolute etymology Latin resolutus resolvere HMS Resolute Desk grit venturous
 
 ### word-game metadata
 * **Scrabble Score:** 8 points (R-E-S-O-L-U-T-E)
 * **Letter Count:** 8
-* **Unique Letters:** 7 (e, l, o, r, s, t, u)
+* **Unique Letters:** 7 (e, l, o, r, s, t, u — with E x2)
 * **Letter Breakdown:** R(1), E(2), S(1), O(1), L(1), U(1), T(1)
-* **Anagrams:** None (exact 8-letter Latinate adjective)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,44 @@ resolute, Latin resolutus resolvere solvere resolve unyielding etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** resuelto / decidido / firme / determinado
+* **Spanish:** resuelto / decidido / firme
 * **French:** résolu / déterminé / ferme
 * **German:** entschlossen / zielstrebig / standhaft
-* **Italian:** risoluto / determinato / deciso / fermo
+* **Italian:** risoluto / determinato / fermo
 * **Portuguese:** resoluto / determinado / firme
-* **Dutch:** vastberaden / resoluut / beslist
-* **Russian:** решительный (reshitel'nyy) / твёрдый / непреклонный
-* **Japanese:** 断固とした (danko to shita) / 決然とした (ketsuzen to shita) / 揺るぎない
-* **Mandarin Chinese:** 坚决的 (jiānjué de) / 果断的 (guǒduàn de) / 坚定的
-* **Korean:** 단호한 (danhohan) / 결연한 (gyeolyeonhan) / 확고한
-* **Arabic:** حازم (ḥāzim) / مصمّم (muṣammim) / ثابت العزم
-* **Hindi:** दृढ़निश्चयी (dṛḍhniścayī) / संकल्पबद्ध / अटल
-* **Swedish:** beslutsam / resolut / fast
-* **Norwegian:** besluttsom / resolutt / standhaftig
-* **Danish:** beslutsom / resolut / standhaftig
-* **Polish:** zdecydowany / stanowczy / niezłomny
-* **Turkish:** kararlı / azimli / kesin
-* **Greek:** αποφασιστικός (apofasistikós) / ακλόνητος
-* **Hebrew:** נחוש (nachush) / החלטי / איתן
-* **Latin:** firmus / constans / propositi tenax
-* **Esperanto:** decida / firma / rezoluta
+* **Dutch:** vastberaden / resoluut
+* **Russian:** решительный (reshitel'nyy) / твёрдый
+* **Japanese:** 断固とした (danko to shita) / 決然たる (ketsuzentaru)
+* **Mandarin Chinese:** 坚决的 (jiānjué de) / 果断的 (guǒduàn de)
+* **Korean:** 단호한 (danhohan) / 결연한 (gyeolyeonhan)
+* **Arabic:** حازم (ḥāzim) / مصمم (muṣammim)
+* **Hindi:** दृढ़निश्चयी (dṛṛhaniścayī) / संकल्पित
+* **Swedish:** beslutsam / resolut
+* **Norwegian:** besluttsom / resolutt
+* **Danish:** beslutsom / resolut
+* **Polish:** zdecydowany / stanowczy
+* **Turkish:** kararlı / azimli
+* **Greek:** αποφασιστικός (apofasistikós)
+* **Hebrew:** נחוש (nachush) / החלטי (hechleti)
+* **Latin:** resolūtus / cōnstāns
+* **Esperanto:** decidema / firma
 </details>
 
 ### lexomasticon continuum
-* (1) [[virtue]]
-* (2) [[perseverance]]
-* (4) [[purposeful]]
-* (5) [[determined]]
-* (7) **resolute**
-* (8) [[unyielding]]
-* (10) [[steadfast]]
-* (11) [[tenacious]]
-* (13) [[resolve]]
-* (15) [[ethics]]
+* (1) [[prudence]]
+* (3) **resolute**
+* (5) [[intrepid]]
+* (7) [[venturous]]
+* (9) [[audacious]]
+* (11) [[mettlesome]]
+* (13) [[valour]]
+* (15) [[fortitude]]
 
 ### discovery value
-High Virtue-Ethical, Motivational-Psychological & Semantic-Historical Precision — Unpacks **resolute** (attested **late 14th century** from Latin *resolutus* < *resolvere* "to untie doubts" < *solvere* < PIE *\*lewh₁-*), pairing clear-headed purpose directly with **unyielding** in your corpus, locked strictly at **central fulcrum `(7)`**!
+8-Point Double-E Volitional-Clarity Pillar (`Latin resolūtus < resolvere < PIE *lewh₁-`, c. 1425) — Unpacks **resolute** (freeing the mind from doubt into steady purpose upstream of *venturous*), locking **continuum position `(3)`** as Seed 2/4 of the `venturous` suite!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** R-Series (Master Continuum Expansion)
+* **Entry Status:** Continuum Seed (2/4 for `venturous`)
+* **Corpus Location:** R-Series
 * **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,64 @@
 ## prototype
 
-noun & verb · /ˈprəʊ.tə.taɪp/ · 9 letters · Engineering, Design & Semiotics / First Working Model Built to Test and Refine a Concept · Continuum Seed
+noun & verb (first working model, *protodaw* Greek *prôtos* root sibling, *prôtos* + *týpos*) · /ˈprəʊ.tə.taɪp/ · 9 letters · Engineering, Industrial Design & Classical Greek / First or Preliminary Version of a Device or Vehicle From Which Other Forms Are Developed — Direct Greek *Prôtos* Sibling of *Protodaw* · Continuum Seed (2 of 4 for protodaw)
 
 ### etymology
-Entered English around 1600 via Middle French *prototype* and Late Latin *prōtotypus* from Ancient Greek *prōtótypon* ("first or primitive form, original model"), neuter of *prōtótypos* ("original, primitive"), formed from *prôtos* ("first, foremost," superlative of *pró*, "before," tracing to Proto-Indo-European *\*preh₂-* "before, in front") + *týpos* ("impression, mould, figure, model," from *týptein*, "to strike, beat"—cognate with *type*, *typography*, and *archetype*). Literally "the first impression struck from a mould," *prototype* denotes the tangible experimental build that bridges abstract ideation and mass production.
+Borrowed into English in the **late 16th century** (attested **1590s**) via **French *prototype*** and **Late Latin *prōtotypus*** directly from **Ancient Greek *prōtótypos*** (πρωτότυπος) = **"original, primitive, first-moulded, archetype"**—compounded from two Classical Greek roots:
+1. **proto-**: combining form from **Ancient Greek *prôtos*** (πρῶτος) = *"first, foremost, original"* (rooted in **Proto-Indo-European *per-** = *"forward, first"*, exact root sibling of **protodaw**, **proton**, **protocol**, **first**, **prime**, and **prince**!).
+2. **-type**: from **Ancient Greek *týpos*** (τύπος) = *"impression, mould, pattern, model, blow"* (derived from **týptein** [τύπτειν] = *"to strike, stamp"*, exact root sibling of **type**, **typography**, **archetype**, and **stereotype**!).
+Showing **how Greek *prôtos* ("first") powers modern invention and design** right alongside Tudor *protodaw*, **prototype** pairs directly with **protodaw**!
 
 ### definitions
-* **Elementary Definition:** A first, early working model of a new invention, product, or design built to test how it works and improve it before making many copies.
-* **Standard Definition:** A first, typical, or preliminary model of something, especially a machine, from which other forms are developed or copied.
-* **Advanced Definition:** Across domains: (1) in systems and product engineering, a functional physical or digital artefact constructed to validate technical feasibility, ergonomics, and failure modes across iterative fidelity stages (wireframe, alpha, beta); and (2) in cognitive linguistics (Eleanor Rosch's Prototype Theory), the most central, representative exemplar of a semantic category.
-* **Lexomasticon Definition:** An idea's first encounter with gravity, friction, and human hands—the honest workshop build that exposes hidden flaws before concrete is poured.
+* **Elementary Definition:** (Inventions, Building & Words) A **9-letter first-model word (from Greek *protos* "first" and *typos* "mould or pattern", exact cousin to *protodaw*, *proton*, and *type*!)** for the very first working test version of a new invention—like the Wright brothers' first wooden glider or a cardboard robot model—built so inventors can test ideas and make them even better**!**
+* **Standard Definition:** (Noun) A first or preliminary version of a device or vehicle from which other forms are developed; an archetype or original model; (Verb) make a prototype of (a product).
+* **Advanced Definition:** **Engineering-design and cognitive-categorisation noun (*prototype*, attested 1590s < French *prototype* < Late Latin *prōtotypus* < Ancient Greek *prōtótypos* "first-moulded" < *prôtos* "first" < PIE *per-* + *týpos* "impression/pattern", cognate with *protodaw*, *proton*, and *archetype*)** spanning iterative rapid prototyping in industrial systems engineering and Eleanor Rosch's *Prototype Theory* of graded semantic categorisation (*industrial design engineering, cognitive semantics & Greek nominal compounding*).
+* **Lexomasticon Definition:** A nineteenth-century Patent Office working-model steam locomotive in brass and mahogany beside a Greek lexicon open to *prōtótypos*—celebrating inventive iteration and first principles in nine Greek letters.
 
 ### usage examples
-* **Historical Usage:** In December 1903, Wilbur and Orville Wright tested successive wind-tunnel airfoils and glider prototypes at Kitty Hawk before achieving powered flight with the Wright Flyer.
-* **Commercial Usage:** Automotive studios sculpt full-size clay prototypes and assemble camouflaged engineering mules years before final assembly-line tooling is ordered.
-* **Academic Usage:** Cognitive psychologist Eleanor Rosch demonstrated in the 1970s that human minds categorise concepts around graded prototypes (e.g., a robin as a prototypical bird) rather than rigid checklists.
-* **Lexomasticon Usage:** Within the creative continuum, **prototype** translates **ideation** and **schema** into tangible reality, enabling empirical testing on the path to **innovation**.
+* **Historical Usage:** Entering English in the 1590s directly from Greek *prōtótypos* ("first-moulded"), *prototype* became the universal word for an inventor's first working test model—sharing its *prôtos* prefix with Tudor *protodaw*.
+* **Commercial Usage:** Aerospace engineers, software designers, and industrial workshops build rapid *prototypes* to test safety, ergonomics, and performance before full production.
+* **Academic Usage:** Cognitive psychologist Eleanor Rosch's *Prototype Theory* showed that human minds organise categories around best-example *prototypes* (for instance, a robin or *jackdaw* feels like a more "prototypical" bird than a penguin!).
+* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **protodaw**, pairing Tudor comic **protodaw** with its inventive engineering *prôtos*-sibling (**prototype**) at central fulcrum `(7)`!
 
 ### pronunciation
 * **Phonetic:** PROH-tuh-typ
-* **IPA:** /ˈprəʊ.tə.taɪp/
+* **IPA:** /ˈprəʊ.tə.taɪp/ (Australian / British; US /ˈproʊ.t̬ə.taɪp/)
 * **Syllables:** pro-to-type (3 syllables)
 * **Primary Stress:** First syllable (PROH)
 
 ### lexical family
-* **Root:** Ancient Greek *prôtos* (first) + *týpos* (impression, mould, model)
-* **Family Group:** [[prototypical]], [[prototyping]], [[archetype]], [[stereotype]], [[type]], [[typography]]
-* **Related Entries:** [[ideation]], [[innovation]], [[schema]], [[scaffolding]], [[precision]]
-* **Family Theme:** First working models, iterative testing, and representative exemplars (*prototype*).
+* **Root:** PIE *per-* (forward, first) → Greek *prôtos* (first; cognates: *protodaw*, *proton*, *protocol*, *first*) + Greek *týpos* (mould, pattern; cognates: *type*, *archetype*) → Greek *prōtótypos* → *prototype* (1590s)
+* **Family Group:** [[prototypical]], [[archetype]], [[type]], [[proton]], [[protodaw]]
+* **Related Entries:** [[invention]], [[engineering]], [[design]], [[model]], [[Greek]]
+* **Family Theme:** First-moulded original model (*prōtótypos*), iterative engineering, and Greek *prôtos* (*prototype*).
 
 ### rhyming words
-* **Exact Rhymes:** archetype, genotype, phenotype, stereotype, tintype, daguerreotype, monotype, linotype
-* **Near Rhymes:** pipe, ripe, stripe, swipe, wipe
+* **Exact Rhymes:** (in -otype) *archetype*, *daguerreotype*, *linotype*, *monotype*, *stereotype*
+* **Near Rhymes:** pipe, ripe, stripe, type, wipe
 
 ### synonyms
-model, mockup, pattern, forerunner, precursor, archetype, exemplar, testbed, pilot, original
+original model, test model, mock-up, *archetype*, forerunner, pattern, exemplar
 
 ### antonyms
-final product, mass-production unit, derivative, copy, replica, afterthought
+final production model, replica, imitation, derivative
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Iterative Experimentation, Tangible Humility, Rapid Learning, Constructive Realism
-* **Associated Archetypes:** The Wright Brothers (1903), Eleanor Rosch (*Prototype Theory*), The Workshop Tinkerer
+* **Associated Traits:** Embracing Early Mistakes as Stepping-Stones to Better Ideas—Willing to Build a First Rough *Prototype* and Improve It Step by Step
+* **Associated Archetypes:** Inventor Thomas Edison Testing Early Phonograph *Prototypes* in Menlo Park, Cognitive Scientist Eleanor Rosch Formulating *Prototype* Theory
 
 ### search matches
-prototype etymology Greek protos typos, Eleanor Rosch prototype theory cognitive science, rapid prototyping engineering
+prototype prototypical Eleanor Rosch rapid prototyping etymology Greek prototypos protodaw
 
 ### word-game metadata
 * **Scrabble Score:** 16 points (P-R-O-T-O-T-Y-P-E)
 * **Letter Count:** 9
 * **Unique Letters:** 6 (e, o, p, r, t, y)
 * **Letter Breakdown:** P(2), O(2), T(2), R(1), Y(1), E(1)
-* **Anagrams:** None (exact 9-letter)
+* **Anagrams:** None (16-point 9-letter double-P, double-O, double-T + Y Greek engineering noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +71,44 @@ prototype etymology Greek protos typos, Eleanor Rosch prototype theory cognitive
 
 * **Spanish:** prototipo
 * **French:** prototype
-* **German:** Prototyp, Erstmodell
+* **German:** Prototyp / Urmodell
 * **Italian:** prototipo
 * **Portuguese:** protótipo
-* **Dutch:** prototype
-* **Russian:** прототип, опытный образец (prototip, opytnyy obrazets)
-* **Japanese:** プロトタイプ、試作品、原型 (purototaipu, shisakuhin, genkei)
-* **Mandarin Chinese:** 原型、样机 (yuánxíng, yàngjī)
-* **Korean:** 프로토타입, 시제품, 원형 (peurototaip, sijepum, wonhyeong)
-* **Arabic:** نموذج أوّلي (namūdhaj awwalī)
-* **Hindi:** प्रोटोटाइप, आदिप्ररूप, नमूना (proṭoṭāip, ādiprarūp, namūnā)
-* **Swedish:** prototyp
-* **Norwegian:** prototype
-* **Danish:** prototype
-* **Polish:** prototyp
-* **Turkish:** prototip, ilk örnek
+* **Dutch:** prototype / oermodel
+* **Russian:** прототип (prototip — опытный образец)
+* **Japanese:** プロトタイプ (purototaipu — 原型 genkei / 試作品)
+* **Mandarin Chinese:** 原型 (yuánxíng — 样机 yàngjī)
+* **Korean:** 프로토타입 (peurototaip — 원형 wonhyeong)
+* **Arabic:** نموذج أوّلي (namūdhaj awwalī — بروتوتايب)
+* **Hindi:** प्रोटोटाइप (Proṭoṭāip — मूल प्रतिरूप)
+* **Swedish:** prototyp / urmodell
+* **Norwegian:** prototype / urmodell
+* **Danish:** prototype / urmodel
+* **Polish:** prototyp / pierwowzór
+* **Turkish:** prototip / ilk örnek
 * **Greek:** πρωτότυπο (protótypo)
-* **Hebrew:** אב-טיפוס (av-tipus)
-* **Latin:** prototypus, exemplar primum
+* **Hebrew:** אב-טיפוס (av-tipus — פרוטוטייפ)
+* **Latin:** *prōtotypus* / exemplar prīmum
 * **Esperanto:** prototipo
 </details>
 
 ### lexomasticon continuum
-(1) [[untested-daydream]]
-(2) [[napkin-sketch]]
-(4) [[low-fidelity-wireframe]]
-(5) [[breadboard-mockup]]
-(7) **prototype**
-(8) [[functional-alpha-build]]
-(10) [[field-tested-beta]]
-(11) [[pre-production-pilot]]
-(13) [[tooled-serial-manufacture]]
-(15) [[iconic-industrial-archetype]]
+* (1) [[archetype]]
+* (2) [[engineering]]
+* (4) [[proton]]
+* (5) [[jackdaw]]
+* (7) **prototype**
+* (8) [[protodaw]]
+* (10) [[simpleton]]
+* (11) [[design]]
+* (13) [[invention]]
+* (15) [[Greek]]
 
 ### discovery value
-High Engineering & Cognitive Dualism — Connects workshop hardware iteration directly to Eleanor Rosch's discovery of how human memory organises concepts around central exemplars.
+Sixteen-Point Double-P + Y Greek Engineering & Cognitive Noun (< *Prōtótypos* "First-Moulded", Root Sibling of *Protodaw*) — Unpacks **prototype** (**16 Scrabble points** with two **P**s and **Y**, attested **1590s**), standing as Continuum Seed **2 of 4** for **protodaw** at central fulcrum `(7)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: P–R Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** P-Series
+* **Revision State:** Dense Obsidian Unified Format

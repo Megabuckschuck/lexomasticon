@@ -1,61 +1,61 @@
-## stations of the cross
+## stations-of-the-cross
 
-noun phrase · /ˌsteɪ.ʃənz əv ðə ˈkrɒs/ · 18 letters (compound) · Christian Liturgy, Art & Pilgrimage / Fourteen-Step Devotional Way of the Cross · Continuum Seed
+*noun* · (Catholic devotion, church architecture & Latin *statiō* "standing-place/pilgrimage halt") · /ˈsteɪ.ʃənz əv ðə krɒs/ · 18 letters · Catholic Devotional Art, Sacred Pilgrimage & Church Interior Architecture / Fourteen Sculpted or Painted Depictions of Christ's Passion Arranged Around a Catholic Church Nave for Meditative Walked Prayer · Primary Seed
 
 ### etymology
-Compounded from *stations* ("stopping places along a sacred pilgrimage route", derived from Latin *stātiō* "a standing still, post, stopping-place, liturgical assembly", from *stāre* "to stand", root *steh₂-* "to stand", cognate with *station*, *stasis*, *statue*, and **homeostasis**) + *of the cross* (from Old English *crūc / cros*, via Old Irish *cros* and Old Norse *kross* from Latin *crux*, genitive *crucis* "wooden cross", cognate with *crucial*, *crucible*, and *crusade*). Also known in Latin as the **Via Dolorosa** (*"Sorrowful Way"*) or **Via Crucis** (*"Way of the Cross"*), it designates a **series of fourteen devotional images, sculptures, or plaques depicting Jesus Christ on the day of his crucifixion—from Pilate's condemnation to his burial in the tomb—accompanied by prayerful meditation at each stopping place**!
+Named from **Latin *statiō, statiōnis*** = **"standing-place, post, pilgrimage halt, liturgical stop"** (derived from **stāre** = *"to stand, stand firm"* < PIE *steh₂-* = *"to stand"*, exact root sibling of **station**, **statue**, **stance**, and **state**!) + **cross** (**Latin *crux, crucis*** = *"cross"*). Originating in fourth-century Jerusalem when Christian pilgrims walked the *Via Dolorosa* ("Way of Sorrows") from Pilate's Praetorium to Calvary—and brought home to every Catholic parish church worldwide by **St Francis of Assisi** and the **Franciscan Friars** in the thirteenth through eighteenth centuries—**Stations of the Cross** (*Via Crucis*) turns the perimeter walls of every Catholic nave into a miniature pilgrimage to Jerusalem!
 
 ### definitions
-* **Elementary Definition:** (Religion, Art & History) A **series of fourteen pictures, carvings, or plaques** found around the walls of churches or along outdoor pilgrimage paths, showing **fourteen key moments on Jesus's final walk carrying the cross**—where visitors pause to pray and reflect at each stop.
-* **Standard Definition:** (Christianity) A series of fourteen images or carvings representing successive incidents during Jesus's progress from his condemnation by Pilate to his crucifixion and burial, before which devotions are performed.
-* **Advanced Definition:** A contemplative liturgical-architectural pilgrimage sequence (*Latin Via Crucis* = "Way of the Cross", developed by Franciscan friars in the fourteenth century so pilgrims unable to travel to Jerusalem's **Via Dolorosa** could walk the sacred itinerary locally), structured into **fourteen canonical stations** (plus the modern devotional **Fifteenth Station: The Resurrection**) and frequently prayed with **rosary beads** or during Lent and Good Friday.
-* **Lexomasticon Definition:** Fourteen carved cedar-and-limestone reliefs spaced solemnly along the quiet stone aisle of a vaulted cathedral—anchoring your sacred liturgy suite right beside **garden of Gethsemane**, **rosary beads**, **pulpit**, **altar**, and **holy communion**!
+* **Elementary Definition:** (Churches, Art & Catholic Traditions) An **18-letter Catholic church tradition (from Latin *statio* "pilgrimage stop") consisting of fourteen carved or painted pictures hung along the side walls of a Catholic church showing fourteen moments from Jesus carrying his cross—where people walk from station to station praying, especially on Fridays and during Lent**!
+* **Standard Definition:** (Plural Noun) A series of fourteen images or carvings depicting consecutive events in the Passion of Christ, arranged around the walls of a Catholic church (or along an outdoor path) before which devotions are performed.
+* **Advanced Definition:** **Fourteen-stage ambulatory Passion devotion and architectural cycle (*Stations of the Cross* / *Via Crucis*, L. *statiō* "pilgrimage halt" + *crux*) standardised at fourteen stations by Pope Clement XII in 1731 (from *Jesus Is Condemned to Death* to *Jesus Is Laid in the Tomb*), canonically erected in Catholic churches via fourteen wooden crosses blessed by a priest with Franciscan or diocesan faculty—a signature Catholic devotional and architectural feature largely absent from Reformed Protestant churches** (*Catholic devotional history, Franciscan spirituality & ecclesiastical interior art*).
+* **Lexomasticon Definition:** Fourteen carved bas-reliefs crowned by small wooden crosses ringing the nave walls—bringing the stone cobblestones of Jerusalem's *Via Dolorosa* into every parish church on earth.
 
 ### usage examples
-* **Historical Usage:** After the Franciscan Order became custodians of the Holy Places in Jerusalem in 1342, they popularized the fourteen *Stations of the Cross* across European churches and outdoor hillsides (*Sacri Monti*).
-* **Commercial Usage:** Sacred-art sculptors, stained-glass artisans, and liturgical architects design *Stations of the Cross* cycles for cathedrals, parish churches, and retreat gardens worldwide.
-* **Academic Usage:** Art historians study *Stations of the Cross* cycles—from Renaissance woodcarvings to Henri Matisse's celebrated modernist *Stations* in the Chapelle du Rosaire at Vence (1951)—as a masterwork of sequential narrative art.
-* **Lexomasticon Usage:** Within the continuum of sacred spaces and devotion, stations of the cross pairs directly with **garden of Gethsemane**, **rosary beads**, **altar**, **pulpit**, and **holy communion**!
+* **Historical Usage:** Franciscan friars—custodians of the Holy Land shrines since the thirteenth century—spread the *Stations of the Cross* across Europe so believers unable to travel to Jerusalem could make a spiritual pilgrimage in their own parish church.
+* **Commercial Usage:** Ecclesiastical sculptors in Oberammergau, Val Gardena, and Pietrasanta carve lindenwood and bronze *Stations of the Cross* sets commissioned for new parish churches worldwide.
+* **Academic Usage:** Liturgical historians point out that canonically, the spiritual indulgence and validity of the *Stations of the Cross* attach strictly to the fourteen small wooden crosses mounted above or upon each artistic depiction.
+* **Lexomasticon Usage:** Anchors your Catholic devotional-furnishings and church-interior architecture suite at central fulcrum `(7)` ahead of its 4 continuum seeds (**prie-dieu**, **confessional**, **rood-screen**, **campanile**)—completing the 8-batch Catholic series!
 
 ### pronunciation
 * **Phonetic:** STAY-shuhnz uhv thuh KROS
-* **IPA:** /ˌsteɪ.ʃənz əv ðə ˈkrɒs/
+* **IPA:** /ˈsteɪ.ʃənz əv ðə krɒs/ (Australian / British)
 * **Syllables:** sta-tions of the cross (6 syllables)
-* **Primary Stress:** First syllable (STA) and sixth syllable (CROSS)
+* **Primary Stress:** First syllable of *Stations* (STA) and *Cross* (CROSS)
 
 ### lexical family
-* **Root:** PIE *steh₂-* (to stand) → Latin *stātiō* (*station*) + Latin *crux* (*cross*) [also *Via Crucis* / *Via Dolorosa*]
-* **Family Group:** [[via-crucis]], [[via-dolorosa]], [[station]], [[cross]], [[crucial]], [[crucible]]
-* **Related Entries:** [[garden-of-gethsemane]], [[rosary-beads]], [[altar]], [[pulpit]], [[holy-communion]], [[7-hills-of-rome]]
-* **Family Theme:** Fourteen-step Christian liturgical pilgrimage sequence (*Via Crucis*); sacred art and Lenten meditation.
+* **Root:** PIE *steh₂-* (to stand) → Latin *stāre* → *statiō* (pilgrimage stop) + Latin *crux* (cross) → *Stations of the Cross*
+* **Family Group:** [[prie-dieu]], [[confessional]], [[rood-screen]], [[campanile]], [[nave]]
+* **Related Entries:** [[via-dolorosa]], [[pilgrimage]], [[lent]], [[passion]], [[crucifix]]
+* **Family Theme:** Catholic devotional architecture, sacramental privacy, threshold screens, and bell-towers (*Stations of the Cross*).
 
 ### rhyming words
-* **Exact Rhymes:** (cross) across, boss, dross, floss, gloss, loss, moss, toss
-* **Near Rhymes:** (stations) nations, relations, foundations, meditations
+* **Exact Rhymes:** (in -oss) albatross, boss, dross, floss, gloss, loss, moss, toss
+* **Near Rhymes:** course, force, source
 
 ### synonyms
-Way of the Cross, Via Crucis, Via Dolorosa, Fourteen Stations, Passion Cycle
+Via Crucis (Latin), Way of the Cross, Via Dolorosa (Jerusalem prototype), Way of Sorrows
 
 ### antonyms
-(thematic contrast) Joyful Mysteries, Resurrection triumph, secular promenade
+Glorious Mysteries (Resurrection joy focus), static pew-sitting
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Contemplative Pilgrimage, Via Dolorosa Compassion, Sequential Meditation, Sacred Endurance
-* **Associated Archetypes:** The Franciscan Holy-Land Pilgrim, Henri Matisse at Vence Chapel, The Good Friday Meditator
+* **Associated Traits:** Empathetic Pilgrimage, Meditative Endurance, Embodied Compassion, Step-by-Step Devotion
+* **Associated Archetypes:** Parishioners Walking Together from Station to Station on Good Friday Afternoon, Franciscan Friar Erecting Fourteen Blessed Wooden Crosses in a New Church, Val Gardena Woodcarver Sculpting *Veronica Wiping the Face of Jesus* in Lindenwood
 
 ### search matches
-stations of the cross, fourteen images Jesus crucifixion Via Crucis Franciscan etymology
+Stations of the Cross Catholic church etymology Via Crucis Franciscan 14 stations
 
 ### word-game metadata
-* **Scrabble Score:** 23 points (letters only: S-T-A-T-I-O-N-S-O-F-T-H-E-C-R-O-S-S)
-* **Letter Count:** 18 (letters; 21 characters with spaces)
-* **Unique Letters:** 10 (a, c, e, f, h, i, n, o, r, s, t) — *11 unique letters (a, c, e, f, h, i, n, o, r, s, t)*
-* **Letter Breakdown:** S(4), T(3), O(2), A(1), I(1), N(1), F(1), H(1), E(1), C(1), R(1)
-* **Anagrams:** None (18-letter phrase)
+* **Scrabble Score:** 25 points (S-T-A-T-I-O-N-S O-F T-H-E C-R-O-S-S)
+* **Letter Count:** 18
+* **Unique Letters:** 10 (a, c, e, f, h, i, n, o, r, s, t) — 11 unique letters
+* **Letter Breakdown:** S(4), T(3), A(1), I(1), O(3), N(1), F(1), H(1), E(1), C(1), R(1)
+* **Anagrams:** None (18-letter compound devotional landmark)
 
 <details>
 <summary>Morse Code</summary>
@@ -67,45 +67,43 @@ stations of the cross, fourteen images Jesus crucifixion Via Crucis Franciscan e
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** Vía Crucis / Estaciones de la Cruz
-* **French:** Chemin de croix / Stations de la croix
-* **German:** Kreuzweg / Stationen des Kreuzwegs
-* **Italian:** Via Crucis / Stazioni della Croce
-* **Portuguese:** Via-Sacra / Via-Crúcis / Estações da Cruz
+* **French:** Chemin de Croix / Stations de la Croix
+* **German:** Kreuzweg / Kreuzwegstationen
+* **Italian:** Via Crucis / Stazioni della Via Crucis
+* **Portuguese:** Via-Sacra / Estações da Cruz
 * **Dutch:** Kruisweg / Kruiswegstaties
-* **Russian:** Крестный путь / Стояния Крестного пути (Krestnyy put)
-* **Japanese:** 十字架の道行き（十四留） (Jūjika no michiyuki)
-* **Mandarin Chinese:** 苦路十四处（拜苦路） (Kǔlù shísì chù)
-* **Korean:** 십자가의 길（14처） (Sipjagaui gil)
-* **Arabic:** درب الصليب / مراحل درب الصليب الأربعة عشر (Darb aṣ-Ṣalīb)
-* **Hindi:** क्रूस का मार्ग (चौदह पड़ाव) (Krūsa kā mārga)
-* **Swedish:** Korsvägen / Korsvägsandakten
-* **Norwegian:** Korsveien / Korsveiens stasjoner
-* **Danish:** Korsvejen / Korsvejens stationer
+* **Russian:** Крестный путь (Krestnyy put' — 14 стояний)
+* **Japanese:** 十字架の道行き (Jūjika no michiyuki)
+* **Mandarin Chinese:** 拜苦路 (bài kǔlù) / 苦路十四处
+* **Korean:** 십자가의 길 (sipjagaui gil — 14처)
+* **Arabic:** درب الصليب (darb al-ṣalīb)
+* **Hindi:** क्रूस का रास्ता (क्रूस के चौदह मुकाम)
+* **Swedish:** korsvägen / korsvägsandakt
+* **Norwegian:** korsveien / korsveisstasjoner
+* **Danish:** korsvejen / korsvejsstationer
 * **Polish:** Droga Krzyżowa / Stacje Drogi Krzyżowej
-* **Turkish:** Haç Yolu / Çile Yolu Durakları
-* **Greek:** Οδός του Μαρτυρίου / Στάσεις του Σταυρού (Odós tou Martyríou)
-* **Hebrew:** דרך הייסורים / תחנות הצלב (Derekh ha-Yisurim)
-* **Latin:** Via Crucis / Stationes Crucis
+* **Turkish:** Haç Yolu (14 Durak)
+* **Greek:** Οδός του Μαρτυρίου / Σταθμοί του Σταυρού
+* **Hebrew:** דרך הייסורים (ויה דולורוזה — 14 התחנות)
+* **Latin:** Via Crucis (*Statiōnes Crucis*)
 * **Esperanto:** Krucvojo / Stacioj de la Kruco
 </details>
 
 ### lexomasticon continuum
-(1) [[garden-of-gethsemane-midnight-olive-grove]]
-(2) [[station-i-pilate-condemnation]]
-(4) [[station-iv-meeting-his-mother]]
-(5) [[station-vi-veronica-wipes-the-face]]
-(7) **stations of the cross**
-(8) [[station-xii-crucifixion-on-calvary]]
-(10) [[station-xiv-burial-in-the-tomb]]
-(11) [[rosary-beads-contemplative-prayer]]
-(13) [[cathedral-altar-and-holy-communion]]
-(15) [[easter-dawn-resurrection-light]]
+* (1) [[prie-dieu]]
+* (3) [[confessional]]
+* (5) [[rood-screen]]
+* (7) **stations-of-the-cross**
+* (9) [[campanile]]
+* (11) [[nave]]
+* (13) [[pilgrimage]]
+* (15) [[cathedral]]
 
 ### discovery value
-High Historical & Artistic Precision — Connects the Franciscan **Via Crucis** (*stations of the cross*, from Latin *stātiō* = "stopping place") directly to **garden of Gethsemane**, **rosary beads**, **pulpit**, **altar**, and **holy communion** in your corpus!
+18-Letter Franciscan Pilgrimage Cycle (*Via Crucis*) Bringing Jerusalem's *Via Dolorosa* into Every Catholic Nave — Unpacks **stations-of-the-cross**, locking **central fulcrum `(7)`** ahead of the final 4 continuum seeds!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Primary Seed Operational
 * **Corpus Location:** S-Series
 * **Revision State:** Dense Obsidian Unified Format

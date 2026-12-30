@@ -1,61 +1,73 @@
 ## undoffed
 
-adjective · /ʌnˈdɒft/ · 8 letters · Archaic / Literary-Sartorial · Continuum Seed
+*adjective* · /ʌnˈdɒft/ · 8 letters · Medieval / Sartorial · Primary Seed
 
 ### etymology
-Formed in Early Modern English (attested from the 17th century) from *un-* ("not", from Old English *un-*) + *doffed* (past participle of *doff* "to take off a hat, cloak, or garment", a medieval contraction of *do off* = "put off, remove", paired symmetrically with *don* = *do on* "put on"). Denotes a hat, helmet, cloak, or garment that has not been removed—remaining still worn upon the head or shoulders, often signalling either unhurried readiness or a refusal to bare one's head in deference.
+
+Formed in late Middle English (circa fifteenth century) from the negative prefix un- ("not", from Old English un-) + doffed, past participle of doff ("to take off clothing, remove a hat or armour", contracted in the fourteenth century from do off, "put off", mirroring don from do on, "put on", from Old English don, "to put, place, do", from Proto-Indo-European *dheh₁-, "to set, put"). Literally means "still worn, not taken off, never laid aside".
 
 ### definitions
-* **Elementary Definition:** Not taken off; still being worn (especially of a hat, helmet, or cloak).
-* **Standard Definition:** (Archaic / Literary) Not taken off or removed; still worn (the opposite of *doffed*).
-* **Advanced Definition:** A negative participial adjective preserving the medieval English contraction *doff* (*do off*), encoding sartorial persistence—whether practical readiness for travel or proud refusal to uncover one's head before authority.
-* **Lexomasticon Definition:** The travel-stained felt hat resting unmoved upon a wayfarer's brow—signalling either readiness to ride onward or unbroken independence.
+
+Elementary Definition: Still worn or kept on, not taken off (like a hat, coat, or piece of armour).
+Standard Definition: (Archaic / Medieval) Not removed or taken off; still worn or attached.
+Advanced Definition: Remaining unremoved upon the wearer—signifying either continuous readiness (such as undoffed armour) or breached etiquette (such as an undoffed cap indoors).
+Lexomasticon Definition: Steel gauntlets kept buckled past sunset—a sentinel's vow not to disarm until the watch is done.
 
 ### usage examples
-* **Historical Usage:** Seventeenth-century English diarists and Quaker chroniclers noted how steadfast dissenters stood before magistrates with their hats *undoffed* as a sign of spiritual equality.
-* **Commercial Usage:** Historical costume directors and period novelists use *undoffed* to convey swift departure or dignified defiance in a single stroke.
-* **Academic Usage:** Historical morphologists pair *doff* (*do off*) and *don* (*do on*) to illustrate how frequent early modern phrasal verbs fused into single lexical stems.
-* **Lexomasticon Usage:** Within the continuum of attire and ceremony, undoffed stands beside *dight* and *yare* as a marker of kept-on readiness.
+
+Historical Usage: Medieval chivalric romances praised knights who slept in undoffed mail during winter sieges, while etiquette books rebuked rustics who entered hall with undoffed hoods.
+Commercial Usage: Historical costume designers and museum curators use undoffed in exhibition notes describing layered Tudor and Stuart garments.
+Academic Usage: Historical linguists cite doff / undoffed alongside don as classic examples of English proclitic verb coalescence ("do off" -> "doff").
+Lexomasticon Usage: Anchoring position 2 on its sartorial-readiness continuum, undoffed marks full, unbroken attire before loosening, unbuckling, or disrobing begins.
 
 ### pronunciation
-* **Phonetic:** un-DOFT
-* **IPA:** /ʌnˈdɒft/
-* **Syllables:** un-doffed (2 syllables)
-* **Primary Stress:** Second syllable (DOFFED)
+
+Phonetic: un-DOFT
+IPA: /ʌnˈdɒft/
+Syllables: un-doffed (2 syllables)
+Primary Stress: Second syllable (DOFT)
 
 ### lexical family
-* **Root:** Old English *un-* (not) + *dōn* (to do, put) + *of* (off) → *doff* + *-ed*
-* **Family Group:** [[doff]], [[doffed]], [[doffing]], [[don]], [[donned]]
-* **Related Entries:** [[worn]], [[unremoved]], [[clad]], [[attired]], [[dight]], [[uncovered]]
-* **Family Theme:** Still being worn, not taken off, and medieval *do off* (*doff*) contractions.
+
+Root: Old English un- (not) + don (do) + of (off)
+Family Group: [[doff]], [[doffing]], [[don]], [[donned]]
+Related Entries: [[armoured]], [[clad]], [[attired]], [[unbuckled]], [[disrobed]], [[hatless]]
+Family Theme: Still worn, unremoved attire, and unbroken readiness.
 
 ### rhyming words
-* **Exact Rhymes:** doffed, loft, soft, aloft, croft, coughed, scoffed
-* **Near Rhymes:** off, trough, moth, cloth
+
+Exact Rhymes: doffed, loft, soft, croft, aloft
+Near Rhymes: coughed, scoffed, aloft, aloft
 
 ### synonyms
-still worn, unremoved, kept on, unbared, covered, clad
+
+still-worn, unremoved, kept-on, clad, attired, buckled-on
 
 ### antonyms
-doffed, removed, taken off, bared, uncovered, stripped, disrobed
+
+doffed, removed, shed, taken-off, disrobed, bareheaded
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Unhurried Readiness, Dignified Defiance, Sartorial Persistence, Still-Clad Poise
-* **Associated Archetypes:** The Quaker Dissenter, The Ready Traveller, The Unbowed Knight
+
+Associated Traits: Readiness, Vigilance, Stubbornness, Pride, Endurance
+Associated Archetypes: The Vigilant Sentinel, The Stubborn Squire, The Unyielding Knight
 
 ### search matches
-undoffed, not taken off still being worn, doff do off don do on etymology, undoffed hat
+
+undoffed definition medieval English, doff and don etymology do off do on, forgotten medieval words undoffed, synonyms for still worn unremoved
 
 ### word-game metadata
-* **Scrabble Score:** 13 points
-* **Letter Count:** 8
-* **Unique Letters:** 6 (d, e, f, n, o, u)
-* **Letter Breakdown:** D(2), F(2), U(1), N(1), O(1), E(1)
-* **Anagrams:** None (exact 8-letter)
+
+Scrabble Score: 13 points (letters only: U-N-D-O-F-F-E-D)
+Letter Count: 8
+Unique Letters: 6 (d, e, f, n, o, u)
+Letter Breakdown: D(2), F(2), U(1), N(1), O(1), E(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +78,49 @@ undoffed, not taken off still being worn, doff do off don do on etymology, undof
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** sin quitarse / aún puesto
+* **Spanish:** sin quitar / aún puesto
 * **French:** non ôté / encore porté
-* **German:** nicht abgenommen / noch getragen
+* **German:** nicht abgelegt / noch getragen
 * **Italian:** non tolto / ancora indossato
 * **Portuguese:** não tirado / ainda vestido
 * **Dutch:** niet afgezet / nog gedragen
 * **Russian:** неснятый / всё ещё надетый (nesnyatyy)
-* **Japanese:** 脱がれていない・身につけたままの (nugarete inai)
+* **Japanese:** 脱いでいない / 身につけたままの (nuide inai)
 * **Mandarin Chinese:** 未脱下的 / 仍穿戴着的 (wèi tuōxià de)
 * **Korean:** 벗지 않은 / 여전히 착용한 (beotji aneun)
 * **Arabic:** غير مخلوع / لا يزال مرتدى (ghayr makhlūʿ)
-* **Hindi:** न उतारा हुआ / अभी भी पहना हुआ (na utārā huā)
-* **Swedish:** inte avtagen / fortfarande buren
-* **Norwegian:** ikke tatt av / fortsatt på
+* **Hindi:** न उतारा हुआ / पहना हुआ (na utārā huā)
+* **Swedish:** oavtagen / fortfarande buren
+* **Norwegian:** ikke tatt av / fortsatt båret
 * **Danish:** ikke taget af / stadig båret
 * **Polish:** niezdjęty / wciąż noszony
-* **Turkish:** çıkarılmamış / hâlâ giyilen
-* **Greek:** που δεν έχει αφαιρεθεί / φορεμένος ακόμη (pou den échei afairetheí)
+* **Turkish:** çıkarılmamış / hâlâ giyili
+* **Greek:** αφαίρετος / που φοριέται ακόμη (afaíretos)
 * **Hebrew:** שלא הוסר / עדיין לבוש (she-lo husar)
-* **Latin:** nondum exutus / adhuc gestatus
-* **Esperanto:** ne demetita / ankoraŭ portata
+* **Latin:** non exutus / adhuc indutus
+* **Esperanto:** nedemetita / ankoraŭ portata
 </details>
 
 ### lexomasticon continuum
-(1) [[completely-disrobed]]
-(2) [[ceremonially-doffed]]
-(4) [[loosened-collar]]
-(7) **undoffed**
-(9) [[tightly-buckled-armour]]
-(11) [[hermetically-sealed-panoply]]
-(12) [[inseparable-mantle]]
-(15) [[second-skin-vestment]]
+
+* (1) [[fully-armoured]]
+* (2) undoffed
+* (3) [[clad]]
+* (4) [[loosened]]
+* (5) [[unbuckled]]
+* (6) [[unhatted]]
+* (7) [[doffed]]
+* (8) [[disrobed]]
+* (9) [[unclad]]
+* (15) [[bare]]
 
 ### discovery value
-High Historical & Morphological Precision — Preserves the crisp medieval fusion of *do off* (*doff*) inside an eight-letter participle that evokes both a traveller ready to ride and a principled citizen refusing to uncover before power.
+
+Born From "Do Off" — Just as "don" compressed "do on", "doff" compressed "do off", making "undoffed" the crisp medieval word for a hat kept squarely on one's head or armour still buckled through the night.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** U-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: U-Series
+Revision State: Dense Obsidian Unified Format

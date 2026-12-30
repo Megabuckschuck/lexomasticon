@@ -1,61 +1,61 @@
 ## gravity
 
-noun · /ˈɡræv.ɪ.ti/ · 7 letters · Physics, Cosmology & Semantics / Fundamental Attractive Interaction and Extreme Seriousness · Continuum Seed
+*noun* · (physics, Isaac Newton, Albert Einstein, *vanner* separation & Latin *gravitās*) · /ˈɡræv.ə.ti/ · 7 letters · Theoretical & Classical Physics, Astronomy & Classical Latin / Fundamental Attraction Giving Mass Weight and Guiding Planetary Orbits — Driving Force of *Vanner* Ore Concentration · Continuum Seed (4 of 4 for vanner)
 
 ### etymology
-Entered English around 1500 via Old French *gravité* ("seriousness, solemnity, weight"), from Latin *gravitās* ("weight, heaviness, seriousness"), derived from *gravis* ("heavy") and Proto-Indo-European *\*gʷréh₂us* ("heavy"). Initially used in English to mean moral seriousness or physical heaviness, it was transformed into a foundational scientific term by **Sir Isaac Newton** in his *Philosophiæ Naturalis Principia Mathematica* (1687) to denote universal gravitation, and later reconceptualised by **Albert Einstein** (1915) as the curvature of spacetime induced by mass-energy.
+Borrowed into English in the **early 16th century** (attested **1509** as *"weight, seriousness, dignity"*, and **1620s–1687** in Galileo and **Isaac Newton's *Principia*** for **universal gravitational attraction**!) via **Middle French *gravité*** directly from **Classical Latin *gravitās*** = **"weight, heaviness, seriousness, dignity"** (derived from **Classical Latin *gravis*** = *"heavy, weighty, serious, important"*, rooted in **Proto-Indo-European *gʷréh₂us*** = *"heavy"*, exact root sibling of **grave**, **grief**, **aggravate**, **baritone** ["heavy-toned" < Greek *barýs*], **barometer** ["weight-measurer"], and **guru** [Sanskrit *gurú* = *"weighty, venerable teacher"*]!). Supplying the **exact physical force that pulls heavy gold and cassiterite onto a *vanner* belt**—and holds planets, moons, and galaxies in graceful orbit!—**gravity** closes the 4-card continuum around **vanner**!
 
 ### definitions
-* **Elementary Definition:** The invisible natural force that pulls objects toward each other, keeping our feet on the ground and planets orbiting the Sun; also the extreme seriousness of a situation.
-* **Standard Definition:** The fundamental physical force by which a planet or other body draws objects toward its centre, or—figuratively—extreme importance and seriousness.
-* **Advanced Definition:** One of the four fundamental interactions of nature, modelled classically by Newton's inverse-square law ($F = G \frac{m_1 m_2}{r^2}$) and relativistically by Einstein's field equations ($G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$) as the geometric curvature of four-dimensional spacetime caused by stress-energy.
-* **Lexomasticon Definition:** The silent architecture of cosmic allegiance—where mass bends the fabric of space itself so moons, tides, and galaxies orbit in mutual remembrance.
+* **Elementary Definition:** (Space, Science & Words) A **7-letter universe-glue word (from Latin *gravis* "heavy or weighty", cousin to *grave*, *barometer*, and *guru*!)** for the invisible force that keeps our feet on Earth, pulls heavy gold specks down onto a miner's *vanner* belt, keeps the Moon circling Earth, and holds entire galaxies together**!
+* **Standard Definition:** (Noun) The force that attracts a body towards the centre of the earth, or towards any other physical body having mass; extreme or alarming importance; seriousness.
+* **Advanced Definition:** **Fundamental physical interaction and classical-rhetorical virtue noun (*gravity*, attested 1509 < Latin *gravitās* "weight/dignity" < *gravis* "heavy" < PIE *gʷréh₂us*, cognate with *barometer* and *guru*)** formulated classically by Isaac Newton ($F = G\frac{m_1 m_2}{r^2}$, *Principia*, 1687) and geometrised in Albert Einstein's General Relativity ($G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$) as spacetime curvature induced by stress-energy—and exploited industrially in *gravity concentration* (*vanners*, shaking tables, sluices) (*theoretical & classical physics, astrophysics & mineral processing*).
+* **Lexomasticon Definition:** A nineteenth-century brass Cavendish torsion-balance sphere resting beside a first edition of Isaac Newton's 1687 *Principia Mathematica* and a glass prism—celebrating cosmic attraction and grounded seriousness in seven Latin-rooted letters.
 
 ### usage examples
-* **Historical Usage:** In 1687, Isaac Newton demonstrated that the same gravity pulling an apple toward Earth governs the elliptical orbit of the Moon.
-* **Commercial Usage:** Aerospace engineers calculate Earth's surface gravity ($g \approx 9.80665\text{ m/s}^2$) and orbital escape velocities when designing multi-stage launch vehicles.
-* **Academic Usage:** General relativists confirmed a century-old prediction of Einstein's theory of gravity when LIGO directly detected gravitational waves from merging black holes in 2015.
-* **Lexomasticon Usage:** Within the continuum of physical interactions, **gravity** binds celestial architecture at macro scales while **gravitas** names its human moral echo.
+* **Historical Usage:** In 1687, Isaac Newton unified falling apples on Earth with the Moon's celestial orbit in his *Principia Mathematica*, showing that a single universal law of *gravity* governs both.
+* **Commercial Usage:** Mining engineers rely on *gravity* separation—from nineteenth-century *Frue vanners* to modern centrifugal concentrators—to recover dense gold and tin without toxic chemicals.
+* **Academic Usage:** Historical linguists connect Latin *gravis* ("heavy"), Greek *barýs* ("heavy", in *barometer* and *baritone*), and Sanskrit *gurú* ("weighty teacher") to a single Indo-European root *gʷréh₂us*.
+* **Lexomasticon Usage:** Continuum Seed **4 of 4** for **vanner**, closing the 4-card continuum (**winnow**, **metallurgy**, **cassiterite**, **gravity**) by naming the fundamental physical force (**gravity**) driving every **vanner** at central fulcrum `(7)`!
 
 ### pronunciation
-* **Phonetic:** GRAV-i-tee
-* **IPA:** /ˈɡræv.ɪ.ti/
+* **Phonetic:** GRAV-ih-tee
+* **IPA:** /ˈɡræv.ə.ti/ (Australian / British)
 * **Syllables:** grav-i-ty (3 syllables)
 * **Primary Stress:** First syllable (GRAV)
 
 ### lexical family
-* **Root:** Latin *gravitās* (weight, heaviness) + *gravis* (heavy) + PIE *\*gʷréh₂us* (heavy)
-* **Family Group:** [[gravitation]], [[gravitational]], [[gravitate]], [[gravitas]], [[grave]], [[microgravity]]
-* **Related Entries:** [[momentum]], [[magnetism]], [[thermodynamics]], [[vortex]], [[equilibrium]]
-* **Family Theme:** Fundamental physical attraction, spacetime curvature, and existential seriousness (*gravity*).
+* **Root:** PIE *gʷréh₂us* (heavy) → Latin *gravis* (heavy, serious) → *gravitās* → Middle French *gravité* → *gravity* (1509 / Newton 1687)
+* **Family Group:** [[gravitation]], [[grave]], [[aggravate]], [[vanner]], [[barometer]]
+* **Related Entries:** [[guru]], [[mass]], [[orbit]], [[Newton]], [[physics]]
+* **Family Theme:** Universal attraction, Newton's apple and Moon, *gravity* ore separation, and root kinship with *barometer* and *guru* (*gravity*).
 
 ### rhyming words
-* **Exact Rhymes:** cavity, depravity, suavity
-* **Near Rhymes:** brevity, levity, activity, relativity, sensitivity
+* **Exact Rhymes:** (in -avity) cavity, concavity, depravity, suavity
+* **Near Rhymes:** brevity, levity
 
 ### synonyms
-gravitation, attraction, weight, pull, mass-attraction, seriousness, severity, magnitude, consequence
+gravitation, gravitational pull, weight, attraction; seriousness, solemnity, weightiness
 
 ### antonyms
-weightlessness, levity, buoyancy, zero-gravity, triviality, insignificance
+weightlessness, zero-G, *levity* (lightness/frivolity contrast)
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** gravity (fundamental physical force of attraction vs. extreme seriousness or danger of an event)
+* **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Groundedness, Cosmic Humility, Analytical Rigour, Existential Sobriety
-* **Associated Archetypes:** Sir Isaac Newton (1687), Albert Einstein (1915), The Orbital Astrodynamicist
+* **Associated Traits:** Keeping One's Feet Grounded While Reaching for the Stars, Deep Wonder at Cosmic Order, Thoughtful Seriousness Balanced by *Levity*, Scientific Curiosity
+* **Associated Archetypes:** Isaac Newton Deducing Universal *Gravitation* in Woolsthorpe in 1666, Albert Einstein Imagining a Freely Falling Observer in 1907 Bern, Astrophysicist Detecting *Gravitational* Waves from Merging Black Holes
 
 ### search matches
-gravity Newton Principia 1687, Einstein general relativity spacetime curvature, gravity vs gravitas etymology
+gravity gravitation etymology Latin gravitas gravis Newton Einstein barometer guru vanner
 
 ### word-game metadata
 * **Scrabble Score:** 14 points (G-R-A-V-I-T-Y)
 * **Letter Count:** 7
 * **Unique Letters:** 7 (a, g, i, r, t, v, y)
 * **Letter Breakdown:** G(1), R(1), A(1), V(1), I(1), T(1), Y(1)
-* **Anagrams:** None (exact 7-letter)
+* **Anagrams:** None (high-scoring 7-letter V+G+Y pure isogram with zero repeated letters)
 
 <details>
 <summary>Morse Code</summary>
@@ -67,45 +67,45 @@ gravity Newton Principia 1687, Einstein general relativity spacetime curvature, 
 <summary>Global Translations (21 Languages)</summary>
 
 * **Spanish:** gravedad
-* **French:** gravité
-* **German:** Schwerkraft, Gravitation, Ernst
+* **French:** gravité / pesanteur
+* **German:** Schwerkraft / Gravitation / Ernst
 * **Italian:** gravità
 * **Portuguese:** gravidade
-* **Dutch:** zwaartekracht, ernst
-* **Russian:** гравитация, тяготение, серьёзность (gravitatsiya, tyagoteniye, ser'yoznost')
-* **Japanese:** 重力、引力、重大さ (jūryoku, inryoku, jūdaiza)
-* **Mandarin Chinese:** 重力、引力、严重性 (zhònglì, yǐnlì, yánzhòngxìng)
-* **Korean:** 중력, 심각성 (jungnyeok, simgakseong)
-* **Arabic:** جاذبية، خطورة (jādhibiyyah, khuṭūrah)
-* **Hindi:** गुरुत्वाकर्षण, गंभीरता (gurutvākarṣaṇ, gambhīrtā)
-* **Swedish:** gravitation, tyngdkraft, allvar
-* **Norwegian:** gravitasjon, tyngdekraft, alvor
-* **Danish:** tyngdekraft, gravitation, alvor
-* **Polish:** grawitacja, ciążenie, powaga
-* **Turkish:** yerçekimi, kütleçekimi, ciddiyet
-* **Greek:** βαρύτητα, σοβαρότητα (varýtita, sovarótita)
-* **Hebrew:** כוח משיכה, כבידה, חומרה (koach meshikhah, kvidah, chumrah)
-* **Latin:** gravitas
-* **Esperanto:** gravito, pezeco
+* **Dutch:** zwaartekracht / gravitatie
+* **Russian:** гравитация (gravitatsiya) / сила тяжести
+* **Japanese:** 重力 (jūryoku) / 重大さ
+* **Mandarin Chinese:** 重力 (zhònglì) / 引力 (yǐnlì)
+* **Korean:** 중력 (jungnyeok) / 엄숙함
+* **Arabic:** الجاذبية (al-jādhibiyyah) / خطورة
+* **Hindi:** गुरुत्वाकर्षण (gurutvākarṣaṇ) / गंभीरता
+* **Swedish:** gravitation / tyngdkraft / allvar
+* **Norwegian:** gravitasjon / tyngdekraft / alvor
+* **Danish:** tyngdekraft / gravitation / alvor
+* **Polish:** grawitacja / powaga
+* **Turkish:** yerçekimi / kütleçekimi / ciddiyet
+* **Greek:** βαρύτητα (varýtita) / σοβαρότητα
+* **Hebrew:** כבידה (kvidah) / כוח המשיכה
+* **Latin:** gravitās
+* **Esperanto:** gravito / pezeco
 </details>
 
 ### lexomasticon continuum
-(1) [[weightlessness]]
-(2) [[microgravity]]
-(4) [[lunar-pull]]
-(5) [[terrestrial-weight]]
-(7) **gravity**
-(8) [[escape-velocity]]
-(10) [[orbital-resonance]]
-(11) [[relativistic-spacetime-curvature]]
-(13) [[neutron-star-density]]
-(15) [[black-hole-singularity]]
+* (1) [[barometer]]
+* (2) [[guru]]
+* (4) [[Newton]]
+* (5) [[cassiterite]]
+* (7) **gravity**
+* (8) [[vanner]]
+* (10) [[metallurgy]]
+* (11) [[orbit]]
+* (13) [[astronomy]]
+* (15) [[physics]]
 
 ### discovery value
-High Scientific & Conceptual Dualism — Connects universal cosmic physics directly to the existential weight of human crises.
+Seven-Letter V+G+Y Pure Isogram & Root Sibling of *Barometer* and *Guru* (< PIE *Gʷréh₂us*) — Unpacks **gravity** (all 7 letters unique, attested **1509** from Latin *gravitās*), closing the 4-card continuum (**winnow**, **metallurgy**, **cassiterite**, **gravity**) for **vanner** at central fulcrum `(7)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: G-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational
+* **Corpus Location:** G-Series
+* **Revision State:** Dense Obsidian Unified Format

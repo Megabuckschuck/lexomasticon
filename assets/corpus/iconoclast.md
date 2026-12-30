@@ -1,21 +1,21 @@
 ## iconoclast
 
-*noun* · (Byzantine history, challenging stale conventions, art & Greek *eikṓn* + *klástēs*) · /aɪˈkɒn.ə.klæst/ · 10 letters · Byzantine History, Cultural Criticism & Classical Greek / Destroyer of Religious Images — and Anyone Who Boldly Challenges Cherished Beliefs or Stale Conventions · Continuum Seed (3 of 4 for vandal)
+*noun* · (history, art, philosophy & Greek *eikṓn* + *klân*) · /aɪˈkɒn.ə.klæst/ · 10 letters · Byzantine History, History of Ideas, Art & Greek Philology / A Person Who Attacks or Criticises Cherished Beliefs or Institutions — Literally an "Image-Breaker" (Arch-Nemesis of *Misoneism*) · Continuum Seed (4/4 for `misoneism`)
 
 ### etymology
-Borrowed into English in the **late 16th / early 17th century** (attested **1596**) via **Medieval Latin *iconoclastēs*** directly from **Byzantine Greek *eikonoklástēs*** (εἰκονοκλάστης) = **"image-breaker"** (compounded from **Ancient Greek *eikṓn, eikónos*** [εἰκών] = *"likeness, image, portrait, icon"*, exact root sibling of **icon**, **iconic**, and **iconography** + **Ancient Greek *klástēs*** [κλάστης] = *"breaker"*, from **klân** = *"to break, snap off"*, exact root sibling of **clastic** [geology: broken rock fragments] and **osteoclast** [bone-remodelling cell]!). Contrasting subtly with **vandal**—a **vandal** destroys carelessly or maliciously without principle, whereas a modern **iconoclast** challenges outdated idols, dogmas, or clichés with constructive insight!—**iconoclast** sharpens our vocabulary around **vandal**!
+Borrowed into English (**1590s**, via **Medieval Latin *iconoclastēs***) directly from **Byzantine / Ancient Greek *eikonoklástēs* (εἰκονοκλάστης)** = **"image-breaker, destroyer of sacred images"**, combining **Ancient Greek *eikṓn* (εἰκών)** = **"image, likeness, portrait, figure"** (< **Proto-Indo-European *weyk-*** = *"to be like, resemble, fitting"*, exact root sibling of **icon**, **iconic**, **iconography**, and **ecumenical** [unrelated; *eikṓn* is strictly *icon*/*iconic*]) + **Ancient Greek *klástēs* (κλάστης)** = *"breaker"* (< **Ancient Greek *klân* (κλᾶν)** = *"to break, snap off"* < **PIE *kelh₂-*** = *"to strike, beat, break"*, exact root sibling of **clastic** [broken rock fragments in geology!], **osteoclast** [bone-remodelling cell!], and **calamity**!). Originating in **8th–9th-century Byzantine Empire controversies** before widening into **a badge of honour for bold thinkers who overturn outdated dogmas**, **iconoclast** crowns our `misoneism` continuum in ten Greek letters!
 
 ### definitions
-* **Elementary Definition:** (Ideas, History & Words) A **10-letter bold-thinker word (from Greek *eikon* "picture or statue" and *klastes* "breaker", cousin to *icon*) that originally meant people who broke statues in ancient times, and today means an independent thinker who cheerfully questions stale rules or old myths to spark fresh ideas**!
-* **Standard Definition:** (Noun) A person who attacks or criticises cherished beliefs or institutions; (Historical) a destroyer of images used in religious worship, in particular during the eighth- and ninth-century Byzantine Iconoclastic Controversy or the sixteenth-century Reformation.
-* **Advanced Definition:** **Byzantine-theological and cultural-sociological noun (*iconoclast*, attested 1596 < Byzantine Greek *eikonoklástēs* "image-breaker" < *eikṓn* "image" + *klân* "to break") denoting historically the opponents of religious figural imagery under Leo III and Constantine V (726–843 CE) and Reformation-era image-removers, and undergoing semantic amelioration in modern English to signify a creative dissenter who dismantles intellectual orthodoxies—sharply distinct from wanton *vandals*** (*Byzantine ecclesiastical history, sociology of innovation & semantic amelioration*).
-* **Lexomasticon Definition:** A nineteenth-century engraving of a ninth-century Byzantine Chludov Psalter folio resting beside an avant-garde sculptor's studio maquette—celebrating independent thought and historical nuance in ten Greek-rooted letters.
+* **Elementary Definition:** (History, Ideas & Words) A **10-letter rule-questioning-pioneer word (from Greek *eikon* "image" and *klan* "to break", cousin to *icon* and *iconic*) for a bold, independent thinker who isn't afraid to question old habits, challenge unfair rules, or shake up dusty ideas so better ones can take their place—the exact opposite of someone stuck in *misoneism***!
+* **Standard Definition:** (Noun) A person who attacks or criticises cherished beliefs or institutions; (Historical) a destroyer of images used in religious worship, especially during the 8th- and 9th-century Byzantine Iconoclastic Controversy.
+* **Advanced Definition:** **Byzantine-historical, sociological-intellectual, and art-historical noun (*iconoclast*, attested 1590s < Medieval Greek *eikonoklástēs* "image-breaker" < *eikṓn* + *klân* < PIE *kelh₂-*) denoting both (1) historical participants in the Byzantine *Eikonomachia* (726–843 CE under Leo III and Constantine V) and 16th-century Reformation *Beeldenstorm*, and (2) in modern cultural and scientific historiography, a fearless intellectual dissenter (Galileo Galilei, Charles Darwin, Marie Curie, Rosalind Franklin, Barry Marshall & Robin Warren proving bacterial ulcers) who dismantles entrenched *misoneism* and *orthodox* dogma through empirical evidence** (*Byzantine history, sociology of scientific discovery & intellectual dissent*).
+* **Lexomasticon Definition:** A nineteenth-century laboratory microscope resting beside a shattered plaster bust of Aristotelian dogma and Barry Marshall's 1984 *Helicobacter pylori* culture dish—crowning fearless truth-seeking in ten Greek letters.
 
 ### usage examples
-* **Historical Usage:** During the Byzantine Iconoclastic Controversy (726–843 CE), *iconoclasts* and *iconodules* ("image-venerators") debated whether sacred art elevated devotion or risked idolatry.
-* **Commercial Usage:** Design pioneers, independent scientists, and investigative journalists are often praised as constructive *iconoclasts* who question "the way it has always been done."
-* **Academic Usage:** Semanticists compare *vandal* (pejoration: from an ethnic group to a mindless destroyer) with *iconoclast* (amelioration: from literal statue-breaker to courageous independent thinker).
-* **Lexomasticon Usage:** Continuum Seed **3 of 4** for **vandal**, contrasting mindless destruction (**vandal**) with principled questioning of stale conventions (**iconoclast**) at central fulcrum `(7)`!
+* **Science-History Usage:** Australian physicians Barry Marshall and Robin Warren acted as true medical *iconoclasts* in the 1980s when they proved that stomach ulcers are caused by bacteria rather than stress alone—winning the 2005 Nobel Prize.
+* **Byzantine-History Usage:** Originally, *iconoclast* ("image-breaker") referred to eighth-century Byzantine reformers who ordered the removal of painted religious icons across Constantinople.
+* **Contrast with *Misoneism*:** Where *misoneism* clings fearfully to old habits, an *iconoclast* tests cherished assumptions against fresh evidence.
+* **Lexomasticon Usage:** Completes your human responses to novelty, linguistic invention, and paradigm change suite at position `(9)` alongside **[[misoneism]]** and **[[orthodox]]**!
 
 ### pronunciation
 * **Phonetic:** eye-KON-uh-klast
@@ -24,38 +24,38 @@ Borrowed into English in the **late 16th / early 17th century** (attested **1596
 * **Primary Stress:** Second syllable (KON)
 
 ### lexical family
-* **Root:** Greek *eikṓn* (image, likeness) + Greek *klân* (to break) → Byzantine Greek *eikonoklástēs* → Medieval Latin *iconoclastēs* → *iconoclast* (1596)
-* **Family Group:** [[iconoclastic]], [[iconoclasm]], [[icon]], [[vandal]], [[clastic]]
-* **Related Entries:** [[heretic]], [[maverick]], [[dissent]], [[Byzantine]], [[art]]
-* **Family Theme:** Image-breakers of Byzantium, principled challengers of stale orthodoxy, and contrast with *vandal* (*iconoclast*).
+* **Root:** PIE *weyk-* (to resemble) → Greek *eikṓn* (image) + PIE *kelh₂-* (to break) → Greek *klân* → *klástēs* → Byzantine Greek *eikonoklástēs* → *iconoclast* (1590s)
+* **Family Group:** [[misoneism]], [[neophilia]], [[neologism]], [[orthodox]], [[paradigm]]
+* **Related Entries:** [[iconoclastic]], [[icon]], [[iconic]], [[clastic]], [[maverick]]
+* **Family Theme:** Human responses to novelty, linguistic invention, and paradigm change (*iconoclast*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -oclast) none exact
-* **Near Rhymes:** blast, cast, contrast, fast, last, outcast, past, vast
+* **Exact Rhymes:** (in -oclast) osteoclast
+* **Near Rhymes:** broadcast, contrast, enthusiast, outcast, steadfast
 
 ### synonyms
-nonconformist, maverick, dissenter, rebel, free-thinker, challenger of orthodoxy, *vandal* (literal historical destruction overlap only)
+rebel, nonconformist, maverick, dissenter, trailblazer, heretic, challenger, innovator
 
 ### antonyms
-traditionalist, conformist, *iconodule* (Byzantine historical opposite), orthodox adherent, conservator
+conformist, traditionalist, orthodox believer, dogmatist, misoneist
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Independent Thinking Unafraid to Question Stale Myths, Constructing Better Ideas Rather Than Merely Breaking Old Ones, Intellectual Courage, Historical Literacy
-* **Associated Archetypes:** Scientist Challenging an Outdated Paradigm with Fresh Evidence, Byzantine Scholar Illuminating the Ninth-Century Chludov Psalter, Lexicographer Contrasting *Iconoclast* and *Vandal*
+* **Associated Traits:** Intellectual Courage, Independent Thinking, Fearless Inquiry, Constructive Dissent
+* **Associated Archetypes:** Australian Nobel Laureates Barry Marshall and Robin Warren Challenging Medical Orthodoxy in Perth, Galileo Galilei Turning His Telescope Toward Jupiter's Moons in 1610, *Iconoclastic* Architect Designing Bold New Civic Spaces
 
 ### search matches
-iconoclast iconoclasm etymology Byzantine Greek eikonoklastes vandal
+iconoclast iconoclastic etymology Greek eikonoklastes Byzantine Barry Marshall maverick
 
 ### word-game metadata
 * **Scrabble Score:** 14 points (I-C-O-N-O-C-L-A-S-T)
 * **Letter Count:** 10
 * **Unique Letters:** 8 (a, c, i, l, n, o, s, t)
-* **Letter Breakdown:** C(2), O(2), I(1), N(1), L(1), A(1), S(1), T(1)
-* **Anagrams:** None (10-letter double-C, double-O Greek philosophical & historical noun)
+* **Letter Breakdown:** I(1), C(2), O(2), N(1), L(1), A(1), S(1), T(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,43 @@ iconoclast iconoclasm etymology Byzantine Greek eikonoklastes vandal
 
 * **Spanish:** iconoclasta
 * **French:** iconoclaste
-* **German:** Ikonoklast / Bilderstürmer
+* **German:** Ikonoklast / Bilderstürmer / Tabubrecher
 * **Italian:** iconoclasta
 * **Portuguese:** iconoclasta
-* **Dutch:** iconoclast / beeldenstormer
-* **Russian:** иконоборец (ikonoborets) / иконокласт
-* **Japanese:** 偶像破壊者 (gūzō hakaisha) / 既存の権威を打破する人
-* **Mandarin Chinese:** 偶像破坏者 (ǒuxiàng pòhuàizhě) / 反传统者
-* **Korean:** 우상 파괴자 (usang pagoeja) / 인습 타파주의자
-* **Arabic:** محطم الأيقونات (muḥaṭṭim al-ayqūnāt) / ثائر على التقاليد
-* **Hindi:** मूर्तिभंजक (mūrtibhañjak) / रूढ़िभंजक
-* **Swedish:** ikonoklast / bildstormare
-* **Norwegian:** ikonoklast / billedstormer
-* **Danish:** ikonoklast / billedstormer
+* **Dutch:** iconoclast / beeldenstormer / dwarsdenker
+* **Russian:** иконоборец (ikonoborets) / иконокласт / ниспровергатель
+* **Japanese:** 偶像破壊者 (gūzō hakaisha) / 因習打破主義者
+* **Mandarin Chinese:** 打破旧习者 (dǎpò jiùxízhě) / 偶像破坏者
+* **Korean:** 우상 파괴자 (usang pagoeja) / 인습 타파론자
+* **Arabic:** مُحَطِّم التَّقاليد البالية / مُحَطِّم الأَيْقونات
+* **Hindi:** मूर्तिभंजक (mūrtibhaṁjaka) / रूढ़िभंजक
+* **Swedish:** ikonoklast / bildstormare / normbrytare
+* **Norwegian:** ikonoklast / billedstormer / normbryter
+* **Danish:** ikonoklast / billedstormer / normbryder
 * **Polish:** ikonoklasta / obrazoburca
 * **Turkish:** ikonoklast / put kırıcı / tabuları yıkan
 * **Greek:** εικονοκλάστης (eikonoklástis)
-* **Hebrew:** איקונוקלסט (ikonoklast) / מנפץ מוסכמות
+* **Hebrew:** איקונוקלסט / מנפץ מוסכמות
 * **Latin:** īconoclastēs
 * **Esperanto:** ikonoklasto / bildrompisto
 </details>
 
 ### lexomasticon continuum
-* (1) [[clastic]]
-* (2) [[icon]]
-* (4) [[Byzantine]]
-* (5) [[maverick]]
-* (7) **iconoclast**
-* (8) [[vandal]]
-* (10) [[vandalise]]
-* (11) [[dissent]]
-* (13) [[philosophy]]
-* (15) [[history]]
+* (1) [[neophilia]]
+* (3) [[neologism]]
+* (5) [[orthodox]]
+* (7) **[[misoneism]]**
+* (9) **iconoclast**
+* (11) [[paradigm]]
+* (13) [[neophobia]]
+* (14) [[novelty]]
+* (15) [[innovation]]
 
 ### discovery value
-Byzantine "Image-Breaker" Turned Emblem of Bold Independent Thought — Unpacks **iconoclast** (**14 Scrabble points**, attested **1596** from Byzantine Greek *eikonoklástēs*), standing as Continuum Seed **3 of 4** for **vandal** at central fulcrum `(7)`!
+Ten-Letter History, Art & Philosophy Noun & Final Continuum Seed (4/4 for `misoneism`, attested **1590s**, < Greek *eikonoklástēs* "image-breaker", 14 Scrabble points) — Unpacks **iconoclast** (root sibling of *icon* and geological *clastic*, arch-nemesis of *misoneism*), sealing **position `(9)`** to complete Batch 14/17 (`misoneism`)!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational
+* **Entry Status:** Continuum Seed Operational (4/4 for `misoneism`)
 * **Corpus Location:** I-Series
 * **Revision State:** Dense Obsidian Unified Format

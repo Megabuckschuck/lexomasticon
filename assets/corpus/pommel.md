@@ -1,61 +1,61 @@
 ## pommel
 
-noun & verb (historical arms, equestrianism & Old French) · /ˈpʌm.əl/ · 6 letters · Arms & Armour, Horsemanship & Old French / The Rounded Knob at the End of a Sword Hilt or the Raised Front Arch of a Saddle; To Strike Repeatedly · Continuum Seed
+noun & verb (equestrian saddlery, fencing & swordsmithing, Old French *pomel* "little apple/knob") · /ˈpʌm.əl/ · 6 letters · Equestrian Saddlery, Swordsmithing & Gymnastics / Raised Front Arch of a Saddle — or Rounded Counterweight Knob on a Sword Hilt · Continuum Seed (3/4 for `crupper`)
 
 ### etymology
-Borrowed in the **14th century** from Old French **pomel** = **"small apple, rounded knob, boss"** (diminutive of Old French **pome** = **"apple"**, from Vulgar Latin *pōma* ← Classical Latin **pōmum** = **"fruit, apple"**, exact cognate with *pomegranate*, *pomade*, and French *pomme*!). Originally describing the **apple-shaped counterweight knob** screwed onto the tang of a medieval sword hilt (which balanced the blade's point of percussion and kept the sword from flying out of a knight's hand—later evolving into the signature flared "eared" grip of the Ottoman **yataghan**!), **pommel** also named the rounded front horn of a saddle and, by the 1500s, became a verb meaning **"to beat as if with a heavy sword-pommel"**!
+Borrowed into Middle English (**c. 1300**, attested in *Kyng Alisaunder*) from **Old French *pomel*** = **"little apple, rounded knob, saddle-bow, sword-hilt ball"**, diminutive of **pome** = **"apple"** (from **Latin *pōmum*** = *"fruit, apple"*, exact root sibling of **pomegranate**, **pomade**, and **pomology**!). Named because medieval saddle-bows and sword-hilts were crowned with rounded apple-shaped brass or gilded knobs, **pommel** forms the front architectural arch of the saddle—balancing the rear **cantle** `(5)` and clearing the horse's sensitive **withers** `(1)`!
 
 ### definitions
-* **Elementary Definition:** (History, Horses & Sports) A **sturdy 6-letter word (from Old French *pomel* "little apple") naming the rounded counterweight knob at the bottom of a sword handle, the raised front bump on a horse's saddle—or a gymnastic apparatus called the *pommel horse*!**
-* **Standard Definition:** (Noun) A rounded knob on the end of the handle of a sword, dagger, or old-fashioned gun; the upward-curving front part of a saddle. (Verb) Strike repeatedly with the fists (variant of *pummel*).
-* **Advanced Definition:** **Terminal counterweight mass affixed to the peened tang of a bladed weapon to tune dynamic balance and prevent hand slippage; also the anterior arch of a saddletree or one of two handles on an artistic gymnastics pommel horse** (*historical arms & armour, equestrianism & mechanics*).
-* **Lexomasticon Definition:** A faceted bronze medieval wheel-pommel counterbalancing a fuller-grooved steel blade beside a walrus-ivory *yataghan* eared hilt—illustrating rotational mechanics in six Old French letters.
+* **Elementary Definition:** (Horses, Swords & Gymnastics) A **6-letter French-rooted word (from *pomel* "little apple") for the raised front arch of a horse's saddle right behind its neck—and also the round knob at the bottom of a sword handle, or the handles on a gymnastics pommel horse**!
+* **Standard Definition:** (Noun) The upward-curving or projecting front part of a horse's saddle; the rounded knob on the end of the handle of a sword, dagger, or firearm; (Verb) to strike repeatedly with the fists or a pommel (variant of *pummel*).
+* **Advanced Definition:** **Anterior saddle-tree arch (*pommel*, c. 1300 < OF *pomel* "little apple" < L. *pōmum* "fruit") structurally reinforced by the wooden or carbon-fibre *gullet plate* to elevate the saddle clear of the equine dorsal spinous processes (withers), and in Western/stock saddles surmounted by a roping horn; concurrently denoting a sword hilt's counterweight finial and gymnastics vaulting handles** (*equestrian saddlery, historical metallurgy & artistic gymnastics*).
+* **Lexomasticon Definition:** Twin arched leather wings framing the wither-channel like a cathedral vault—the front keystone of every saddle tree.
 
 ### usage examples
-* **Historical Usage:** Fourteenth-century European bladesmiths tuned sword handling by pairing heavy scent-stopper or wheel *pommels* with long tapering blades so the point of balance sat just forward of the crossguard.
-* **Commercial Usage:** Olympic gymnastics equipment manufacturers engineer leather-wrapped *pommel* horses with precision-contoured wooden or composite grips for high-velocity circular swings.
-* **Academic Usage:** Historical martial-arts researchers and metallurgists measure *pommel* mass and rotational inertia to reconstruct authentic medieval fencing biomechanics.
-* **Lexomasticon Usage:** Within the continuum of your metallurgy and historical arms suite, pommel sits at central fulcrum `(7)` between **hilt and grip** and **yataghan and metallurgy**!
+* **Historical Usage:** Medieval war-saddles and fifteenth-century longswords both relied on heavy gilded *pommels*—one to anchor the rider's thighs, the other to counterbalance a metre-long steel blade.
+* **Commercial Usage:** Modern adjustable-gullet *pommel* plates allow saddle fitters to widen or narrow the front arch as a horse builds or loses trapezius muscle across seasons.
+* **Academic Usage:** Equine veterinarians check *pommel*-to-wither clearance (typically three fingers under rider weight) to prevent painful pressure on the supraspinous ligament.
+* **Lexomasticon Usage:** Continuum Seed 3/4 for **crupper**, occupying position `(3)` as the front saddle arch balancing the rear *cantle* `(5)` and *crupper* `(7)`.
 
 ### pronunciation
 * **Phonetic:** PUM-uhl
-* **IPA:** /ˈpʌm.əl/
+* **IPA:** /ˈpʌm.əl/ (Australian / British)
 * **Syllables:** pom-mel (2 syllables)
-* **Primary Stress:** First syllable (PUM)
+* **Primary Stress:** First syllable (POM)
 
 ### lexical family
-* **Root:** Classical Latin *pōmum* (fruit, apple) → Old French *pome* (apple) → *pomel* (little apple, knob) → Middle English *pomel*
-* **Family Group:** [[pummel]], [[pomade]], [[pomegranate]], [[hilt]], [[tang]]
-* **Related Entries:** [[yataghan]], [[blade]], [[sabre]], [[saddle]], [[counterweight]]
-* **Family Theme:** Apple-shaped counterweights, saddle arches, and ergonomic sword-grip terminals (*pommel*).
+* **Root:** Latin *pōmum* (apple/fruit) → Old French *pome* → *pomel* (little apple/knob) → *pommel* (c. 1300)
+* **Family Group:** [[crupper]], [[breastplate]], [[cantle]], [[withers]], [[saddle]]
+* **Related Entries:** [[gullet]], [[horn]], [[hilt]], [[pummel]], [[tree]]
+* **Family Theme:** Longitudinal saddle geometry, dorsal horse anatomy, and counter-gravity tack engineering (*crupper* continuum).
 
 ### rhyming words
-* **Exact Rhymes:** pummel
-* **Near Rhymes:** tunnel, funnel, channel, flannel
+* **Exact Rhymes:** (in -ommel) pummel (homophone!)
+* **Near Rhymes:** camel, enamel, mammal, trammel
 
 ### synonyms
-knob, boss, finial, hilt-cap, saddle-bow, horn (Western saddle)
+saddle-bow, front arch, fore-bow, swell (Western), knob (sword), pummel (verb)
 
 ### antonyms
-point, tip, blade-edge (structural opposite end of a sword)
+cantle (rear arch), hind-bow, blade-tip (sword contrast)
 
 ### homophones / homonyms
-* **Homophones:** pummel (in many accents)
+* **Homophones:** pummel (verb meaning to pound repeatedly)
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Rotational Counterbalance Intuition, Ergonomic Grip Security, Historical Bladesmithing Literacy, Gymnastic Fulcrum Control
-* **Associated Archetypes:** Medieval Armourer Peening a Wheel *Pommel* onto a Sword Tang, Ottoman Bladesmith Carving Flared *Kulak* Ears on a *Yataghan* Hilt, Olympic Gymnast Executing Flairs Across the *Pommel* Horse
+* **Associated Traits:** Front-Line Clearance, Counterbalanced Poise, Structural Protection, Steadying Grip
+* **Associated Archetypes:** Master Saddle Fitter Measuring Gullet Clearance Behind the *Pommel*, Bladesmith Peening a Brass *Pommel* onto a Tang, Olympic Gymnast Swinging Flairs Across a *Pommel* Horse
 
 ### search matches
-pommel, sword hilt counterweight Old French pomel little apple yataghan etymology
+pommel etymology Old French pomel little apple saddle sword gymnastics
 
 ### word-game metadata
 * **Scrabble Score:** 12 points (P-O-M-M-E-L)
 * **Letter Count:** 6
 * **Unique Letters:** 5 (e, l, m, o, p)
 * **Letter Breakdown:** P(1), O(1), M(2), E(1), L(1)
-* **Anagrams:** None (exact 6-letter Old French noun)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,44 @@ pommel, sword hilt counterweight Old French pomel little apple yataghan etymolog
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** pomo (de espada o silla)
+* **Spanish:** pomo / borren delantero
 * **French:** pommeau
-* **German:** Knauf (Schwertknauf / Sattelknauf)
-* **Italian:** pomo / pomolo
-* **Portuguese:** pomo / maçã da espada
-* **Dutch:** knop (zwaardknop / zadelknop)
-* **Russian:** навершие (navershiye) / лука седла (luka sedla)
-* **Japanese:** 柄頭 (tsukagashira) / 鞍の前輪 (kura no zenrin)
-* **Mandarin Chinese:** 剑首 (jiànshǒu) / 鞍桥 (ānqiáo)
-* **Korean:** 칼자루 끝 (kaljaru kkeut) / 안장 앞부분 (anjang apbubun)
-* **Arabic:** قبيعة السيف (qabīʿat al-sayf) / قربوس السرج (qarbūs al-sarj)
-* **Hindi:** मूठ का सिरा (mūṭh kā sirā)
-* **Swedish:** svärdsknapp / sadelknapp
-* **Norwegian:** sverdknapp / salknapp
-* **Danish:** sværdknap / sadelknap
-* **Polish:** głowica (miecza) / łęk siodła
-* **Turkish:** kabza topuzu / eyer kaşı
-* **Greek:** μήλο ξίφους (mílo xífous)
-* **Hebrew:** גולת החרב (gulat ha-ḥerev)
-* **Latin:** pomum ensis
-* **Esperanto:** glavtenilo-kapo / selarkopinto
+* **German:** Vorderzwiesel / Knauf
+* **Italian:** pomo / arcione anteriore
+* **Portuguese:** pomo / arção dianteiro
+* **Dutch:** voorboom / knop
+* **Russian:** передняя лука (perednyaya luka) / навершие
+* **Japanese:** 前橋 (zenkyō) / 柄頭 (tsukagashira)
+* **Mandarin Chinese:** 鞍前桥 (ānqiánqiáo) / 剑首
+* **Korean:** 안장 앞머리 (anjang ammeori) / 칼자루 끝
+* **Arabic:** قَرَبُوس السرج الأمامي (qarabūs al-sarj al-amāmī)
+* **Hindi:** काठी का अगला सिरा (kāṭhī kā aglā sirā) / मूठ की घुंडी
+* **Swedish:** framvalv / svärdsknapp
+* **Norwegian:** framsvissel / sverdknapp
+* **Danish:** forsvidsel / sværdknap
+* **Polish:** przedni łęk / głowica
+* **Turkish:** ön kaş (eyer) / kabza topuzu
+* **Greek:** εμπρόσθιο τόξο σέλας (embrósthio tóxo sélas)
+* **Hebrew:** קשת האוכף הקדמית (keshet ha-ukhaf ha-kidmit)
+* **Latin:** antēla (*arcus anterior sellae*)
+* **Esperanto:** antaŭa selarko / glava butono
 </details>
 
 ### lexomasticon continuum
-* (1) [[tang]]
-* (2) [[grip]]
-* (4) [[hilt]]
-* (5) [[counterweight]]
-* (7) **pommel**
-* (8) [[blade]]
-* (10) [[yataghan]]
-* (11) [[sabre]]
-* (13) [[forging]]
-* (15) [[metallurgy]]
+* (1) [[withers]]
+* (3) **pommel**
+* (5) [[cantle]]
+* (7) [[crupper]]
+* (9) [[breastplate]]
+* (11) [[breeching]]
+* (13) [[saddle]]
+* (15) [[equilibrium]]
 
 ### discovery value
-High Historical, Mechanical & Etymological Precision — Unpacks **pommel** from Old French *pomel* ("little apple", Latin *pōmum*), explaining sword counterweight physics and anchoring your *yataghan* continuum, locked strictly at **central fulcrum `(7)`**!
+1300 "Little Apple" (*Old French Pomel*) Bridging Saddlery, Sword-Hilts & Gymnastics — Unpacks **pommel**, locking **continuum position `(3)`** for **crupper**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed 3/4 for `crupper` Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format

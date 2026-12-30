@@ -1,61 +1,73 @@
 ## curmudgeon
 
-*noun* · (characterology, lexicography & disputed 16th-century English origins) · /kərˈmʌdʒ.ən/ · 10 letters · Characterology, Lexicography & Etymological Mystery / A Bad-Tempered, Surly, or Gruffly Stubborn Person · Continuum Seed
+*noun* · /kərˈmʌdʒ.ən/ · 10 letters · Character Archetypes / Wit & Rare Lexicon · Continuum Seed
 
 ### etymology
-First recorded in English in the **late 16th century** (attested **1577**, in Holinshed's *Chronicles*, originally meaning *"a miser, churlish fellow"*), **curmudgeon** is one of the English language's most famous **etymological mysteries**—famously sparking Samuel Johnson's 1755 dictionary entry attributing it to an unknown correspondent's guess *cœur méchant* ("wicked heart"), with other theories proposing Scots *curmud* ("niggardly"), Gaelic *muigean* ("churl"), or expressive English sound-symbolism! Softening over centuries into a **gruff, cantankerous old grump** (often with a hidden soft heart), **curmudgeon** pairs naturally with **dryshite**!
+
+Recorded in English from the 1570s (originally spelled curmudgin or cornmudgin, "a miser, churlish grasping fellow", later shifting to "a crusty, ill-tempered, yet often secretly warm-hearted old grumbler"). Its exact root remains one of lexicography's great unsolved puzzles—Samuel Johnson famously guessed French cœur méchant ("wicked/evil heart", attributed to an unknown correspondent), while modern etymologists favour a compound of dialectal cur ("snarling dog") + mudgeon (obscure element akin to micher, "skulker, miser").
 
 ### definitions
-* **Elementary Definition:** (Character, History & Word Mysteries) A **10-letter mystery-origin word (first seen in 1577 and famous in Samuel Johnson's 1755 dictionary) naming a grumpy, crusty, hard-to-please person who loves to complain about everything—though sometimes with a secret sense of humour underneath**!
-* **Standard Definition:** (Noun) A bad-tempered, difficult, cantankerous person.
-* **Advanced Definition:** **Characterological-lexicographical noun (*curmudgeon*, attested 1577, etymology uncertain—celebrated locus classicus in Samuel Johnson's *Dictionary*, 1755) denoting a habitually irascible, misanthropic, or gruffly contrarian individual whose crusty exterior often masks dry wit or fierce independence** (*historical lexicography, character typology & English etymology*).
-* **Lexomasticon Definition:** A weathered mahogany armchair beside a steaming pewter mug, a stack of grumpy editorial letters, and Samuel Johnson's 1755 folio—celebrating crusty lexical character in ten storied letters.
+
+Elementary Definition: A grumpy, crusty person who loves to complain and frown—often with a dry sense of humour and a surprisingly soft heart hidden underneath.
+Standard Definition: (Informal) A bad-tempered, difficult, cantankerous person, especially an older one.
+Advanced Definition: A vivid English character-archetype noun (recorded 1577) that evolved from sixteenth-century "avaricious miser" to modern "loveable crusty eccentric"—immortalised in literature by Charles Dickens's Ebenezer Scrooge and comic journalism's H. L. Mencken.
+Lexomasticon Definition: A prickly chestnut burr guarding a sweet kernel—the gruff, eye-rolling realist who mutters about modern nonsense while quietly fixing the neighbour's gate before sunrise.
 
 ### usage examples
-* **Historical Usage:** Samuel Johnson famously defined *curmudgeon* in 1755 as "an avaricious churlish fellow; a griper; a miser; a churl," inadvertently spawning centuries of lexicographical folklore.
-* **Commercial Usage:** Columnists and satirists such as H. L. Mencken and Ambrose Bierce cultivated a persona of the lovable literary *curmudgeon*.
-* **Academic Usage:** Historical lexicographers cite *curmudgeon* as a premier case study in folk etymology and ghost-etymology transmission across dictionaries.
-* **Lexomasticon Usage:** Within the continuum of your sociolinguistic vernacular and social temperament suite, curmudgeon sits at central fulcrum `(7)` between **dryshite and killjoy** and **cantankerous and banter**!
+
+Historical Usage: In his 1755 *Dictionary of the English Language*, Samuel Johnson entered *curmudgeon* with the candid etymological note "it is a vitious manner of pronouncing *cœur méchant*, Fr. an unknown correspondent."
+Commercial Usage: Newspaper columnists, character actors, and gift-book editors celebrate the "lovable curmudgeon" archetype as a staple of dry comedic storytelling.
+Academic Usage: Lexicographers cite *curmudgeon* alongside *blizzard* and *shenanigans* as classic English words whose exact etymology remains tantalisingly debated.
+Lexomasticon Usage: Anchoring position 6 on its civic-temperament continuum, curmudgeon sits right beside Restoration grumbletonian.
 
 ### pronunciation
-* **Phonetic:** kuhr-MUJ-uhn
-* **IPA:** /kərˈmʌdʒ.ən/ (US /kɚˈmʌdʒ.ən/)
-* **Syllables:** cur-mudg-eon (3 syllables)
-* **Primary Stress:** Second syllable (MUDG)
+
+Phonetic: kuhr-MUJ-uhn
+IPA: /kərˈmʌdʒ.ən/
+Syllables: cur-mudg-eon (3 syllables)
+Primary Stress: Second syllable (MUJ)
 
 ### lexical family
-* **Root:** Uncertain 16th-century English origin (attested 1577; famously debated in Johnson's 1755 *Dictionary*) → *curmudgeon*
-* **Family Group:** [[dryshite]], [[killjoy]], [[pedant]], [[spoilsport]], [[banter]]
-* **Related Entries:** [[cantankerous]], [[churl]], [[miser]], [[gruff]], [[satire]]
-* **Family Theme:** Gruff, cantankerous contrarianism and lexicographical mystery (*curmudgeon*).
+
+Root: Early Modern English (1577) — famous etymological puzzle (Johnson's *cœur méchant* vs *cur*)
+Family Group: [[curmudgeonly]], [[curmudgeonliness]]
+Related Entries: [[grumbletonian]], [[contrarian]], [[satire]], [[cant]], [[humour]], [[candour]]
+Family Theme: Gruff exterior, dry wit, and one of the OED's favourite etymological mysteries.
 
 ### rhyming words
-* **Exact Rhymes:** (in -udgeon) bludgeon, dudgeon, gudgeon, truncheon (near)
-* **Near Rhymes:** dungeon, luncheon, surgeon, sturgeon, virgin
+
+Exact Rhymes: bludgeon, gudgeon, dudgeon
+Near Rhymes: dungeon, truncheon, luncheon (slant)
 
 ### synonyms
-grump, grouch, crank, churl, dryshite, killjoy, misanthrope, sourpuss, cantankerous person
+
+grouch, grump, crank, crosspatch, grumbletonian, sourpuss, churl
 
 ### antonyms
-optimist, sweetheart, angel, charmer, ray of sunshine, bon vivant
+
+sweetheart, optimist, ray-of-sunshine, Pollyanna, charmer
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Dry Contrarian Wit Beneath a Gruff Exterior, Fierce Independence from Herd Thinking, Appreciation of Lexicographical History, Self-Deprecating Humour
-* **Associated Archetypes:** Lexicographer Samuel Johnson Investigating *Curmudgeon* in 1755, Satirical Essayist H. L. Mencken Playing the Literary *Curmudgeon*, Gruff Village Elder With a Secretly Generous Heart
+
+Associated Traits: Gruffness, Candour, Dry-Wit, Independence, Hidden-Kindness
+Associated Archetypes: The Gruff-Mentor, The Village-Crank, The Satirist
 
 ### search matches
-curmudgeon, curmudgeon etymology 1577 Samuel Johnson coeur mechant dryshite
+
+curmudgeon etymology Samuel Johnson coeur mechant 1755, curmudgeon definition OED 1577, lovable curmudgeon literary archetype
 
 ### word-game metadata
-* **Scrabble Score:** 17 points (C-U-R-M-U-D-G-E-O-N)
-* **Letter Count:** 10
-* **Unique Letters:** 9 (c, d, e, g, m, n, o, r, u)
-* **Letter Breakdown:** C(1), U(2), R(1), M(1), D(1), G(1), E(1), O(1), N(1)
-* **Anagrams:** None (exact 10-letter storied English noun)
+
+Scrabble Score: 17 points (letters only: C-U-R-M-U-D-G-E-O-N)
+Letter Count: 10
+Unique Letters: 9 (c, d, e, g, m, n, o, r, u)
+Letter Breakdown: C(1), U(2), R(1), M(1), D(1), G(1), E(1), O(1), N(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ curmudgeon, curmudgeon etymology 1577 Samuel Johnson coeur mechant dryshite
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** cascarrabias / gruñón / viejo verde (diff) / avaro
-* **French:** grincheux / bougon / grippe-sou
-* **German:** Griesgram / Miesepeter / Brummbär
-* **Italian:** brontolone / scorbutico / bisbetico
-* **Portuguese:** rabugento / resmungão
-* **Dutch:** kniesoor / brompot / chagrijn
-* **Russian:** брюзга (bryuzga) / ворчун (vorchun)
-* **Japanese:** 気難しい人 (kimuzukashii hito) / 頑固おやじ
-* **Mandarin Chinese:** 脾气暴躁的人 (píqi bàozào de rén) / 守财奴 / 怪老头
-* **Korean:** 심술궂은 사람 (simsulgujeun saram) / 투덜이
-* **Arabic:** نكد (nakid) / شكس الطباع / بخيل
-* **Hindi:** चिड़चिड़ा व्यक्ति (ciṛaciṛā vyakti) / खड़ूस (khaṛūs)
-* **Swedish:** tvärvigg / surkart / vresig person
-* **Norwegian:** grinebiter / surpomp
-* **Danish:** gnavpot / tvær driver
-* **Polish:** zrzęda / gbur / mruk
-* **Turkish:** huysuz / aksi adam
-* **Greek:** γκρινιάρης (gkriniáris) / στριμμένος
-* **Hebrew:** נרגן (nirgan) / זעפן
-* **Latin:** morosus / difficilis
-* **Esperanto:** grumblemulo / malafablulo
+* **Spanish:** cascarrabias / gruñón (persona malhumorada, refunfuñona y de trato brusco pero a menudo ingeniosa)
+* **French:** grincheux / vieux bougon (personne grognonne, bourrue et prompte à râler)
+* **German:** Griesgram / Brummbär (mürrischer, verschrobener Mensch mit rauer Schale)
+* **Italian:** brontolone / scorbutico (persona bisbetica, musona e sempre pronta a lamentarsi)
+* **Portuguese:** rabugento / resmungão (pessoa mal-humorada, implicante e de gênio difícil)
+* **Dutch:** brompot / kniesoor (knorrige, mopperende persoon met een ruwe bolster)
+* **Russian:** брюзга / ворчун (угрюмый, вечно недовольный и ворчливый человек) (bryuzga)
+* **Japanese:** 気難しい人／へそ曲がり（ぶっきらぼうで不平ばかり言う頑固者） (kimuzukashii hito / hesomagari)
+* **Mandarin Chinese:** 脾气乖戾的老顽固 / 爱发牢骚的人（性情古怪、爱抱怨却往往刀子嘴豆腐心的人） (píqi guāilì de lǎowángù)
+* **Korean:** 심술궂은 사람 / 툴툴이（성미가 까다롭고 불평이 많지만 속정이 있는 사람） (simsulgujeun saram)
+* **Arabic:** نَكِد / كثير التذمّر (شخص عبوس حادّ الطبع كثير الشكوى والتبرّم) (nakid)
+* **Hindi:** चिड़चिड़ा / झक्की व्यक्ति (रूखे स्वभाव वाला और हर बात पर बुदबुदाने वाला व्यक्ति) (ciṛaciṛā)
+* **Swedish:** tvärvigg / vresig gubbe (knarrig, lättretlig och surmulen person)
+* **Norwegian:** gretten gubbe / grinebiter (surmulen, tverr og vanskelig person)
+* **Danish:** gnavpot / surmulende person (tvær, knarvoren og let irritabel person)
+* **Polish:** zrzęda / gbur (opryskliwy, wiecznie niezadowolony maruda)
+* **Turkish:** huysuz / aksi kimse (somurtkan, çabuk sinirlenen ve sürekli söylenen kişi)
+* **Greek:** γκρινιάρης / στριμμένος (gkriniáris)
+* **Hebrew:** נרגן / זעפן (אדם קשוח, רוטן וחסר סבלנות כלפי הסביבה) (nargan)
+* **Latin:** mōrōsus / difficilis / querulus
+* **Esperanto:** grumblemulo / malafablulo (ĉagrena, malkontenta kaj kruda persono)
 </details>
 
 ### lexomasticon continuum
-* (1) [[churl]]
-* (2) [[cantankerous]]
-* (4) [[killjoy]]
-* (5) [[dryshite]]
-* (7) **curmudgeon**
-* (8) [[pedant]]
-* (10) [[satire]]
-* (11) [[banter]]
-* (13) [[levity]]
-* (15) [[optimist]]
+
+* (1) [[grumbletonian]]
+* (2) [[contrarian]]
+* (4) curmudgeon
+* (5) [[satire]]
+* (6) [[candour]]
+* (8) [[humour]]
+* (7) [[cant]]
+* (8) [[independence]]
+* (9) [[warmth]]
+* (15) [[equanimity]]
 
 ### discovery value
-High Lexicographical, Literary-Historical & Characterological Precision — Unpacks **curmudgeon** (attested **1577**, famous etymological puzzle in Samuel Johnson's 1755 *Dictionary*), pairing cantankerous character with Hiberno-English **dryshite** in your corpus, locked strictly at **central fulcrum `(7)`**!
+
+17-Point Etymological Mystery From Samuel Johnson's 1755 Dictionary — Captures the gruff exterior hiding dry wit and unexpected kindness.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** C-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: C-Series (Continuum Expansion: Grumbletonian)
+Revision State: Dense Obsidian Unified Format

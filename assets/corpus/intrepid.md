@@ -1,61 +1,61 @@
 ## intrepid
 
-*adjective* · (exploration, fearlessness & Latin *intrepidus*) · /ɪnˈtrep.ɪd/ · 8 letters · Exploration History, Literature & Classical Latin / Fearless, Adventurous, and Unshaken by Danger or the Unknown · Continuum Seed (2 of 4 for valorous)
+*adjective* · (exploration, character, literature & Latin *intrepidus*) · /ɪnˈtrɛp.ɪd/ · 8 letters · Exploration, Literature & Classical Latin / Fearless and Adventurous — Unshaken by Danger or Uncertainty — Steadfast Companion to *Venturous* · Continuum Seed (1/4 for `venturous`)
 
 ### etymology
-Borrowed into English in the **late 17th century** (attested **1690s**) via **French *intrépide*** directly from **Classical Latin *intrepidus*** = **"unshaken, undaunted, not trembling, fearless"** (formed from privative prefix **in-** = *"not"* + **trepidus** = *"anxious, agitated, trembling, alarmed"*, derived from **Latin *trepidāre*** = *"to hurry with alarm, tremble, quiver"*, rooted in **Proto-Indo-European *trep-** = *"to tremble, turn, quiver"*, exact root sibling of **trepidation** ["trembling fear"]!). Literally meaning **"not trembling"**—forming the exact Latin antonym of **trepidation**—**intrepid** celebrates calm, curious courage in explorers and pioneers!
+Borrowed into English (**attested 1690s** in John Dryden and Restoration heroic prose) via **French *intrépide*** from **Latin *intrepidus*** = **"unshaken, undaunted, fearless, calm in peril"** (formed from privative prefix ***in-*** = *"not, without"* + **Latin *trepidus*** = *"anxious, agitated, trembling, alarmed"*, derived from **Latin *trepere*** = *"to turn, hurry, tremble"*, rooted in **Proto-Indo-European *trep-*** = *"to turn, tremble, trample"*, exact root sibling of **trepidation**, **trepid**, and **atrophy** [unrelated] / Sanskrit *trápate* = *"is abashed"*!). Literally **"without trembling"** (*in-* + *trepidus*), **intrepid** pairs calm inner steadiness with **venturous** exploration at position `(5)`!
 
 ### definitions
-* **Elementary Definition:** (Explorers, Adventure & Words) An **8-letter explorer-courage word (from Latin *in-* "not" and *trepidus* "trembling"—so it literally means "not trembling at all", the exact opposite of *trepidation*!)** for a brave, curious adventurer who calmly explores unknown oceans, mountains, or scientific frontiers without letting fear stop them**!
+* **Elementary Definition:** (Exploration, Stories & Character) An **8-letter bravery-and-adventure word (from Latin *intrepidus* "not trembling", exact opposite of *trepidation*) for an explorer, scientist, or everyday hero who stays calm, curious, and fearless when facing a big, tricky, or unknown challenge**!
 * **Standard Definition:** (Adjective) Fearless; adventurous (often used for rhetorical or humorous effect).
-* **Advanced Definition:** **Privative-affective courage adjective (*intrepid*, attested 1690s < French *intrépide* < Latin *intrepidus* "not trembling" < *in-* + *trepidus* "alarmed", exact morphological antonym of *trepidation*) denoting composed exploratory boldness in uncertain environments—characteristic of polar, maritime, aerospace, and scientific pioneers** (*exploration historiography, personality psychology & Latin privative morphology*).
-* **Lexomasticon Definition:** A nineteenth-century brass marine sextant and leather-bound Antarctic expedition logbook resting beside a compass rose—celebrating unshaken exploratory courage in eight Latin-rooted letters.
+* **Advanced Definition:** **Moral-philosophical, exploratory-historical, and classical-Latinate loanword (*intrepid*, English 1690s < French *intrépide* < Latin *intrepidus* "unshaken/not trembling" < *in-* "not" + *trepidus* "trembling/anxious" < PIE *trep-* "to turn/tremble") denoting composure and cognitive clarity under acute physical or epistemic uncertainty—canonised in Stoic moral philosophy (Seneca's *animus intrepidus*), Victorian polar and botanical exploration narratives, and modern aerospace/deep-sea expedition reporting, functioning as the calm-nerved partner to *venturous* daring** (*Stoic virtue ethics, history of exploration & affective composure*).
+* **Lexomasticon Definition:** Nineteenth-century botanical explorer Marianne North painting rare tropical flora on a misty Bornean ridge beside a brass aneroid barometer and a leather field-press—anchoring unshaken curiosity directly before *venturous* in eight PIE *trep-* letters.
 
 ### usage examples
-* **Historical Usage:** In 1802–1803, *intrepid* navigator Matthew Flinders and Bungaree circumnavigated mainland Australia in the leaky sloop *Investigator*, charting thousands of miles of coastline.
-* **Commercial Usage:** Science journalists and aerospace chroniclers describe deep-ocean submersible pilots and planetary rover engineers as *intrepid* explorers of extreme frontiers.
-* **Academic Usage:** Etymologists pair *intrepid* ("not trembling") with *trepidation* ("trembling alarm") as an illuminating *in-* privative pair from Latin *trepidāre*.
-* **Lexomasticon Usage:** Continuum Seed **2 of 4** for **valorous**, highlighting exploratory fearlessness (**intrepid**) alongside martial/civic courage (**valorous**) at central fulcrum `(7)`!
+* **Historical Usage:** Roman Stoic philosopher Seneca praised the *intrepid* mind that meets unexpected storms with clear eyes and unshaken judgment rather than panic.
+* **Commercial Usage:** Documentary filmmakers and science journalists profile *intrepid* cave divers, glaciologists, and wildlife photographers working in Earth's most remote ecosystems.
+* **Academic Usage:** Linguists highlight *intrepid* ("not trembling") and *trepidation* ("fearful trembling") as a transparent Latinate antonym pair built on the same root *trep-*.
+* **Lexomasticon Usage:** Anchors position `(5)` on your `venturous` continuum directly between **resolute** and **venturous**!
 
 ### pronunciation
 * **Phonetic:** in-TREP-id
-* **IPA:** /ɪnˈtrep.ɪd/ (Australian / British)
+* **IPA:** /ɪnˈtrɛp.ɪd/ (Australian / British)
 * **Syllables:** in-trep-id (3 syllables)
 * **Primary Stress:** Second syllable (TREP)
 
 ### lexical family
-* **Root:** PIE *trep-* (to tremble) → Latin *trepidāre* (to tremble) → *trepidus* (alarmed) + *in-* (not) → *intrepidus* → *intrepid* (1690s)
-* **Family Group:** [[trepidation]], [[valorous]], [[dauntless]], [[fortitude]], [[bold]]
-* **Related Entries:** [[fearless]], [[adventurous]], [[explorer]], [[courage]], [[gallant]]
-* **Family Theme:** "Not trembling" (*in-trepidus*), exploratory boldness, and calm composure in the unknown (*intrepid*).
+* **Root:** PIE *trep-* (to turn, tremble) → Latin *trepidus* (trembling, anxious) + privative *in-* (not) → *intrepidus* (unshaken) → French *intrépide* → English *intrepid* (1690s)
+* **Family Group:** [[venturous]], [[resolute]], [[audacious]], [[mettlesome]], [[valour]]
+* **Related Entries:** [[trepidation]], [[fearless]], [[undaunted]], [[daring]], [[explorer]]
+* **Family Theme:** Unshaken composure, fearless curiosity, and calm courage (*intrepid*).
 
 ### rhyming words
 * **Exact Rhymes:** (in -epid) tepid
-* **Near Rhymes:** insipid, liquid, vivid
+* **Near Rhymes:** insipid, rapid, vapid
 
 ### synonyms
-fearless, unafraid, undaunted, *dauntless*, bold, daring, *valorous*, courageous, audacious, plucky
+fearless, unafraid, undaunted, dauntless, *venturous*, bold, valiant, plucky, doughty
 
 ### antonyms
-timid, fearful, trepidatious, cowardly, craven, fainthearted
+trepid (trembling), fearful, timid, cowardly, faint-hearted, apprehensive
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Calm Composure When Stepping into the Unknown, Adventurous Curiosity, Unshaken Focus Under Uncertainty, Cheerful Grit
-* **Associated Archetypes:** Matthew Flinders & Bungaree Circumnavigating Australia in 1802–1803, Deep-Sea Submersible Pilot Descending into the Mariana Trench, Young Scientist Testing a Bold New Hypothesis
+* **Associated Traits:** Calm Nerves Under Uncertainty (*Without Trembling*), Curious Composure, Steady Leadership in Uncharted Ground
+* **Associated Archetypes:** Victorian Botanical Painter Marianne North Sketching Pitcher Plants on Remote Mountain Slopes, Deep-Cave Hydrologist Mapping Flooded Karst Tunnels, Stoic Thinker Maintaining an *Intrepid* Mind Amid Sudden Change
 
 ### search matches
-intrepid trepidation etymology Latin intrepidus trepidus fearless explorer valorous
+intrepid etymology Latin intrepidus trepidus trepidation Seneca explorer venturous
 
 ### word-game metadata
 * **Scrabble Score:** 11 points (I-N-T-R-E-P-I-D)
 * **Letter Count:** 8
-* **Unique Letters:** 7 (d, e, i, n, p, r, t)
+* **Unique Letters:** 7 (d, e, i, n, p, r, t — with I x2)
 * **Letter Breakdown:** I(2), N(1), T(1), R(1), E(1), P(1), D(1)
-* **Anagrams:** None (8-letter Latinate exploration adjective)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,44 @@ intrepid trepidation etymology Latin intrepidus trepidus fearless explorer valor
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** intrépido
+* **Spanish:** intrépido / intrépida
 * **French:** intrépide
 * **German:** unerschrocken / furchtlos / kühn
 * **Italian:** intrepido
-* **Portuguese:** intrépido
-* **Dutch:** onverschrokken / koen
+* **Portuguese:** intrépido / destemido
+* **Dutch:** onverschrokken / onbevreesd
 * **Russian:** неустрашимый (neustrashimyy) / бесстрашный
-* **Japanese:** 大胆不敵な (daitan futeki na) / 恐れを知らない
-* **Mandarin Chinese:** 无畏的 (wúwèi de) / 勇敢的
-* **Korean:** 용감무쌍한 (yonggammussanghan) / 겁 없는
-* **Arabic:** جريء (jarīʾ) / مقدام / لا يهاب
-* **Hindi:** निडर (niḍar) / निर्भीक
-* **Swedish:** oförskräckt / djärv
-* **Norwegian:** uredd / djerv
-* **Danish:** uforfærdet / djærv
+* **Japanese:** 恐れを知らない (osore o shiranai) / 勇敢な (yūkan na)
+* **Mandarin Chinese:** 无畏的 (wúwèi de) / 勇猛的 (yǒngměng de)
+* **Korean:** 두려움을 모르는 (duryeoumeul moreuneun) / 용감한
+* **Arabic:** مقدام (miqdām) / جسور (jasūr)
+* **Hindi:** निडर (niḍara) / निर्भीक (nirbhīka)
+* **Swedish:** oförskräckt / orädd
+* **Norwegian:** uforferdet / uredde
+* **Danish:** uforfærdet / frygtløs
 * **Polish:** nieustraszony / śmiały
-* **Turkish:** gözü pek / korkusuz / yılmaz
+* **Turkish:** korkusuz / gözü pek
 * **Greek:** ατρόμητος (atrómitos)
-* **Hebrew:** חסר פחד (khasar pakhad) / נועז
+* **Hebrew:** חסר פחד (chasar pachad) / נועז
 * **Latin:** intrepidus
-* **Esperanto:** sentima / maltima
+* **Esperanto:** sentima / kuraĝega
 </details>
 
 ### lexomasticon continuum
-* (1) [[trepidation]]
-* (2) [[explorer]]
-* (4) [[bold]]
-* (5) [[fortitude]]
-* (7) **intrepid**
-* (8) [[valorous]]
-* (10) [[dauntless]]
-* (11) [[chivalry]]
-* (13) [[courage]]
-* (15) [[history]]
+* (1) [[prudence]]
+* (3) [[resolute]]
+* (5) **intrepid**
+* (7) [[venturous]]
+* (9) [[audacious]]
+* (11) [[mettlesome]]
+* (13) [[valour]]
+* (15) [[fortitude]]
 
 ### discovery value
-Exact Etymological Antonym of *Trepidation* ("Not Trembling") — Unpacks **intrepid** (**11 Scrabble points**, attested **1690s** from Latin *intrepidus* < *in-* + *trepidus*), standing as Continuum Seed **2 of 4** for **valorous** at central fulcrum `(7)`!
+11-Point Double-I Antonym Twin of *Trepidation* (`Latin intrepidus < in- + trepidus < PIE *trep-`, 1690s) — Unpacks **intrepid** (unshaken composure directly preceding *venturous*), locking **continuum position `(5)`** as Seed 1/4 of the `venturous` suite!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Continuum Seed Operational
+* **Entry Status:** Continuum Seed (1/4 for `venturous`)
 * **Corpus Location:** I-Series
 * **Revision State:** Dense Obsidian Unified Format

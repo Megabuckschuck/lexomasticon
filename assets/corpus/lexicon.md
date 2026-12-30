@@ -1,73 +1,61 @@
 ## lexicon
 
-*noun* · /ˈlɛk.sɪ.kɒn/ · 7 letters · Lexicography / Linguistics & Knowledge Architecture · Continuum Seed
+*noun* · (linguistics, lexicography, literature & Greek *lexikón*) · /ˈlek.sɪ.kɒn/ · 7 letters · Lexicography, Psycholinguistics, Classical Philology & Literature / The Vocabulary of a Person, Language, or Branch of Knowledge — Plus a Comprehensive Dictionary (The Mental Storehouse Searched During *Lethologica*) · Continuum Seed (1/4 for `lethologica`)
 
 ### etymology
-
-From Modern Latin lexicon, from Ancient Greek lexikon (biblion) ("word-book, dictionary"), neuter of lexikos ("of or for words", from lexis, "word, speech, diction, way of speaking", from legein, "to gather, choose, speak", from Proto-Indo-European *leg-, "to collect, gather, speak", cognate with logic, legible, legend, and anthology). Literally means "a gathered treasury of words"—naming both an organized dictionary of a language or domain and the mental vocabulary stored inside a human mind.
+Borrowed into Early Modern English (**1600s**, in Renaissance humanist scholarship) via **Medieval Latin *lexicon*** from **Ancient Greek *lexikón (biblíon)* (λεξικόν)** = **"wordbook, dictionary, book of words"**, neuter of **Ancient Greek *lexikós* (λεξικός)** = *"of or for words"* (derived from **Ancient Greek *léxis* (λέξις)** = *"word, phrase, diction, way of speaking"* < **Ancient Greek *légein* (λέγειν)** = *"to gather, pick out, count, speak"* < **Proto-Indo-European *leǵ-*** = *"to gather, collect, speak"*, exact root sibling of **logic**, **legend**, **legible**, **collect**, **select**, **elect**, and **lethologica**!). Naming **both the printed dictionary on your shelf and the vast 50,000-word mental *lexicon* wired inside your brain**, **lexicon** anchors word-craft in seven X-bearing Greek letters!
 
 ### definitions
-
-Elementary Definition: The complete vocabulary of a language, a special subject, or a person—or a rich, organized dictionary that explains every word's meaning and history.
-Standard Definition: (Linguistics) The vocabulary of a person, language, or branch of knowledge; a dictionary, especially of Greek, Hebrew, Syriac, or Arabic.
-Advanced Definition: Both an external lexicographical reference corpus (arranged alphabetically, thematically, or onomasiologically) and the cognitive "mental lexicon"—the associative neural network storing phonological, morphological, syntactic, and semantic entries.
-Lexomasticon Definition: A living cathedral of gathered words—not a dusty shelf of dead definitions, but an interconnected web where every word opens a doorway into history, science, poetry, and human character.
+* **Elementary Definition:** (Words, Books & Brain) A **7-letter word-treasure word (from Greek *lexis* "word" and *legein* "to gather", cousin to *logic* and *collect*) with two great meanings: a complete dictionary of a language or special subject, and the huge invisible library of tens of thousands of words stored inside your own brain**!
+* **Standard Definition:** (Noun, plural *lexicons* or *lexica*) The vocabulary of a person, language, or branch of knowledge; a dictionary, especially of Greek, Hebrew, Syriac, or Arabic.
+* **Advanced Definition:** **Lexicographical, psycholinguistic, and computational-linguistic noun (*lexicon*, attested 1600s < Greek *lexikón biblíon* "wordbook" < *légein* "to gather/speak" < PIE *leǵ-*) denoting (1) an encyclopaedic reference dictionary tracing orthography, etymology, and semantic attestation (from Hesychius of Alexandria's 5th-century Greek *Lexicon* and Samuel Johnson's 1755 *Dictionary* to the *Oxford English Dictionary* and your personal *Lexomasticon*), and (2) the *mental lexicon*—the distributed cortical semantic-phonological network (~40,000–70,000 entries in literate adults) interrogated milliseconds before speech production and temporarily stalled during *lethologica*** (*lexicography, neurolinguistics & natural-language semantics*).
+* **Lexomasticon Definition:** A nineteenth-century brass-bound edition of Liddell & Scott's *Greek-English Lexicon* open beside a glowing neural-network map of semantic word clusters—capturing gathered word-wealth in seven Greek letters.
 
 ### usage examples
-
-Historical Usage: From Hesychius of Alexandria's fifth-century Greek lexicon and Samuel Johnson's 1755 *Dictionary* to the Oxford English Dictionary, lexicons have mapped the expanding horizons of human thought.
-Commercial Usage: Computational linguists, search-engine engineers, and terminology architects build structured domain lexicons to power semantic discovery.
-Academic Usage: Psycholinguists study the "mental lexicon" to measure how rapidly human brains retrieve related words through semantic priming networks.
-Lexomasticon Usage: Anchoring position 1 on its scholarship-and-reflection continuum, lexicon is the literal root-engine of your entire **Lexomasticon** corpus.
+* **Psycholinguistics Usage:** Psycholinguists estimate that an avid reader's mental *lexicon* stores over 50,000 words, retrieving most of them in under 200 milliseconds—except during rare moments of *lethologica*.
+* **Academic Usage:** Every discipline—from botany and astronomy to sailing and music—develops its own specialised *lexicon* for naming fine distinctions clearly.
+* **Etymological Usage:** Language historians connect *lexicon* ("gathered words") with *collect* and *select* via the Proto-Indo-European root *leǵ-* ("to gather").
+* **Lexomasticon Usage:** Anchors the mental-wordhouse pole of your `lethologica` suite at position `(1)` ahead of **[[mnemonic]]**, **[[anomia]]**, and **[[lethologica]]**!
 
 ### pronunciation
-
-Phonetic: LEK-sih-kon
-IPA: /ˈlɛk.sɪ.kɒn/
-Syllables: lex-i-con (3 syllables)
-Primary Stress: First syllable (LEK)
+* **Phonetic:** LEK-sih-kon (also LEK-sih-kuhn)
+* **IPA:** /ˈlek.sɪ.kɒn/ (Australian / British)
+* **Syllables:** lex-i-con (3 syllables)
+* **Primary Stress:** First syllable (LEK)
 
 ### lexical family
-
-Root: PIE *leg- (to gather, speak) → Greek legein → lexis (word) → lexikon (word-book)
-Family Group: [[lexical]], [[lexicography]], [[lexicographer]], [[lexeme]], [[dyslexia]], [[alexia]]
-Related Entries: [[phrontistery]], [[scriptorium]], [[philology]], [[gloss]], [[etymology]], [[vocabulary]]
-Family Theme: Gathered treasuries of words, mental semantic networks, and the soul of Lexomasticon.
+* **Root:** PIE *leǵ-* (to gather/pick out/speak) → Greek *légein* → *léxis* (word) → *lexikós* → *lexikón* → *lexicon* (1600s)
+* **Family Group:** [[lethologica]], [[mnemonic]], [[anomia]], [[presque-vu]], [[cognition]]
+* **Related Entries:** [[lexical]], [[lexicography]], [[vocabulary]], [[glossary]], [[thesaurus]]
+* **Family Theme:** Lexical memory retrieval, tip-of-the-tongue cognition, and mnemonic recall (*lexicon*).
 
 ### rhyming words
-
-Exact Rhymes: none (3-syllable Greek noun)
-Near Rhymes: silicon, rubicon, pelican, skeleton (unstressed-syllable slant)
+* **Exact Rhymes:** (in -exicon) none exact
+* **Near Rhymes:** icon, silicon, rubicon, decagon, polygon
 
 ### synonyms
-
-vocabulary, dictionary, wordbook, glossary, thesaurus, nomenclature, terminology
+vocabulary, dictionary, glossary, wordbook, thesaurus, word-stock, nomenclature
 
 ### antonyms
-
-wordlessness, aphasia, silence, inarticulacy
+speechlessness, illiteracy, silence, aphasia
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Curiosity, Orderliness, Articulation, Memory, Breadth
-Associated Archetypes: The Lexicographer, The Word-Gatherer, The Architect-of-Knowledge
+* **Associated Traits:** Curatorial Wonder, Articulate Precision, Intellectual Generosity, Deep Memory
+* **Associated Archetypes:** Henry George Liddell and Robert Scott Compiling Their Monumental *Greek-English Lexicon* in Oxford, Psycholinguist Mapping Semantic Spreading Activation Across the Mental *Lexicon*, Curious Reader Building a Personal *Lexomasticon*
 
 ### search matches
-
-lexicon etymology Greek lexikon legein gather, mental lexicon psycholinguistics semantic network, Hesychius of Alexandria lexicon
+lexicon etymology Greek lexikon lexis legein mental lexicon psycholinguistics
 
 ### word-game metadata
-
-Scrabble Score: 16 points (letters only: L-E-X-I-C-O-N)
-Letter Count: 7
-Unique Letters: 7 (c, e, i, l, n, o, x)
-Letter Breakdown: L(1), E(1), X(1), I(1), C(1), O(1), N(1)
-Anagrams: None (exact 7-letter isogram!)
+* **Scrabble Score:** 16 points (L-E-X-I-C-O-N)
+* **Letter Count:** 7
+* **Unique Letters:** 7 (c, e, i, l, n, o, x)
+* **Letter Breakdown:** L(1), E(1), X(1), I(1), C(1), O(1), N(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,45 @@ Anagrams: None (exact 7-letter isogram!)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** léxico (caudal de palabras de una lengua o disciplina; diccionario especializado)
-* **French:** lexique (ensemble des mots d'une langue ou d'un domaine ; dictionnaire)
-* **German:** Lexikon (Wortschatz einer Sprache oder eines Fachgebiets; Nachschlagewerk)
-* **Italian:** lessico (patrimonio delle parole di una lingua o di un ambito; vocabolario)
-* **Portuguese:** léxico (conjunto das palavras de um idioma ou área do saber; dicionário)
-* **Dutch:** lexicon (woordenschat van een taal of vakgebied; verklarend woordenboek)
-* **Russian:** лексикон (словарный запас языка, науки или человека; словарь) (leksikon)
-* **Japanese:** 語彙／辞典（言語や専門分野の言葉の総体、または体系的な辞書） (goi / jiten)
-* **Mandarin Chinese:** 词汇库 / 词典（一门语言或学科的全部词汇体系，亦指专门辞书） (cíhuìkù / cídiǎn)
-* **Korean:** 어휘집 / 사전（한 언어나 학문 분야의 낱말 총체, 또는 체계적인 사전） (eohwijip)
-* **Arabic:** مُعْجَم / رصيد لغوي (مجموع مفردات لغة أو علمٍ ما؛ أو كتاب يجمع الألفاظ ويشرحها) (muʿjam)
-* **Hindi:** शब्दकोश / शब्दावली (किसी भाषा या ज्ञान-शाखा के समस्त शब्दों का संग्रह) (śabdakōśa)
-* **Swedish:** lexikon (ordförråd i ett språk eller ämne; uppslagsbok och ordbok)
-* **Norwegian:** leksikon (ordforråd i et språk eller fagfelt; oppslagsverk og ordbok)
-* **Danish:** leksikon (ordforråd i et sprog eller fagområde; opslagsværk og ordbog)
-* **Polish:** leksykon (zasób słownictwa języka lub dziedziny; słownik encyklopedyczny)
-* **Turkish:** sözlük / söz varlığı (bir dilin veya bilim dalının tüm kelimeleri; kapsamlı sözlük)
+* **Spanish:** léxico / lexicón
+* **French:** lexique
+* **German:** Lexikon / Wortschatz
+* **Italian:** lessico
+* **Portuguese:** léxico
+* **Dutch:** lexicon / woordenschat
+* **Russian:** лексикон (leksikon) / словарный запас
+* **Japanese:** 語彙 (goi) / 辞典 (jiten) / レキシコン
+* **Mandarin Chinese:** 词汇 (cíhuì) / 词典 (cídiǎn)
+* **Korean:** 어휘 (eohwi) / 사전
+* **Arabic:** مُعْجَم (muʿjam) / قاموس
+* **Hindi:** शब्दकोश (śabdakośa) / शब्दावली
+* **Swedish:** lexikon / ordförråd
+* **Norwegian:** leksikon / ordforråd
+* **Danish:** leksikon / ordforråd
+* **Polish:** leksykon / słownictwo
+* **Turkish:** sözlük / söz varlığı / leksikon
 * **Greek:** λεξικό (lexikó)
-* **Hebrew:** לקסיקון / אוצר מילים (מכלול המילים של שפה או תחום דעת; מילון מקיף) (leksikon)
-* **Latin:** lexicon / vocābulārium / thēsaurus verbōrum
-* **Esperanto:** leksikono (vortprovizo de lingvo aŭ fako; vortaro)
+* **Hebrew:** לקסיקון / אוצר מילים
+* **Latin:** lexicon
+* **Esperanto:** leksikono / vortprovizo
 </details>
 
 ### lexomasticon continuum
-
-* (1) lexicon
-* (2) [[scriptorium]]
-* (4) [[phrontistery]]
-* (5) [[philology]]
-* (6) [[gloss]]
-* (8) [[exegesis]]
-* (7) [[etymology]]
-* (8) [[articulation]]
-* (9) [[curiosity]]
-* (15) [[language]]
+* (1) **lexicon**
+* (3) [[mnemonic]]
+* (5) [[anomia]]
+* (7) **[[lethologica]]**
+* (9) [[presque-vu]]
+* (11) [[amnesia]]
+* (13) [[aletheia]]
+* (14) [[aphasia]]
+* (15) [[cognition]]
 
 ### discovery value
-
-16-Point 7-Letter X-Isogram From Greek *legein* ("To Gather") — Literally the parent seed of your entire **Lexomasticon** universe!
+Seven-Letter Pure Isogram X-Bearing Linguistics Noun (`Continuum Seed 1/4 for lethologica`, attested **1600s**, all 7 letters unique, 16 Scrabble points) — Unpacks **lexicon** (the mental storehouse searched during *lethologica*), locking **position `(1)`** on your memory-and-language continuum!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: L-Series (Continuum Expansion: Phrontistery)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational (1/4 for `lethologica`)
+* **Corpus Location:** L-Series
+* **Revision State:** Dense Obsidian Unified Format

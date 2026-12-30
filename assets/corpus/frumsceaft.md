@@ -1,51 +1,51 @@
 ## frumsceaft
 
-*noun* · /ˈfrʊm.ʃæft/ · 10 letters · Old English / Anglo-Saxon Cosmology & Philology · Continuum Seed
+*noun* · /ˈfrum.ʃæɑft/ · 10 letters · Old English / Mythic · Primary Seed
 
 ### etymology
 
-From Old English frumsceaft ("the original creation, the beginning of the world, primal origin of existence"), combining frum- ("first, original, primal, beginning", from Proto-Germanic *frumō, "first, foremost", from Proto-Indo-European *per-, "forward, first", cognate with foremost and first) + sceaft ("creation, creature, shape, destiny", from scieppan, "to shape, create", cognate with shape and landscape). Immortalised in the opening hymn of Cædmon's Hymn (c. 670 CE)—the oldest surviving named Old English poem—where the Creator establishes "frumsceaft fīra" ("the first shaping of humankind").
+Compounded in Old English (famously appearing in Cædmon's Hymn, late seventh century, and Beowulf) from frum- ("first, original, beginning, primal, chief", derived from fruma, "origin, beginning, creator", from Proto-Germanic *frumo, from Proto-Indo-European *per-, "forward, first", source also of former and first) + sceaft ("creation, creature, shaped thing, destiny", derived from scieppan, "to shape, form, create", from Proto-Germanic *skapjanan, source also of shape and landscape). Literally means "the first-shaping", naming the original creation of the universe, the dawn of existence, or the foundational origin of all things.
 
 ### definitions
 
-Elementary Definition: An Old English word meaning "the very first creation" or "the beginning of everything"—how the world and living things were first shaped into being.
-Standard Definition: (Old English & Historical Philology) The original creation; the beginning or primal origin of existence; the created world.
-Advanced Definition: A compound Old English cosmological noun (frum-, "primal" + sceaft, "shaping") central to Anglo-Saxon creation poetry—appearing in Cædmon's Hymn (line 9) and Beowulf (line 91, the scop's song of Creation inside Heorot).
-Lexomasticon Definition: The first anvil-stroke of light across empty dark—when the world was freshly shaped and every mountain, sea, and star still wore the morning dew of its beginning.
+Elementary Definition: An ancient Old English word meaning the very first creation of the world—the dawn and beginning of everything that exists.
+Standard Definition: (Old English) Original creation; the beginning or first shaping of the world and existence.
+Advanced Definition: An Anglo-Saxon cosmogonic compound (*frum-sceaft*, literally "primal shaping") uniting temporal primacy with artisanal creation (*scieppan*, "to shape").
+Lexomasticon Definition: Hammer-sparks flying on the anvil of dawn—the first breath that shaped starlight, sea-floor, and green earth out of stillness.
 
 ### usage examples
 
-Historical Usage: In *Cædmon's Hymn* (c. 670 CE) and *Beowulf* (line 91), Anglo-Saxon bards (*scops*) sang of *frumsceaft*—the majestic shaping of earth ringed by ocean—inside timber mead-halls.
-Commercial Usage: Mythopoeic fantasy authors, historical linguists, and Old English game world-builders draw on *frumsceaft* for authentic creation lore.
-Academic Usage: Anglo-Saxon philologists analyse *frumsceaft* to show how Old English conceived creation not as abstraction, but as a master craftsman's *shaping* (*scieppan*).
-Lexomasticon Usage: Anchoring position 1 on its Anglo-Saxon poetic continuum, frumsceaft opens our ten-word Old English treasury.
+Historical Usage: In Cædmon's Hymn—the oldest surviving poem in English (circa 670 AD)—the humble herdsman sang of how the Heavenly Guardian established *frumsceaft*, the wondrous beginning of the world.
+Commercial Usage: Fantasy authors, worldbuilders, and mythological tabletop designers draw on Old English cosmogonic terms like frumsceaft to name creation myths.
+Academic Usage: Anglo-Saxonists compare Old English *frumsceaft* with Old Norse *ginnungagap* to reconstruct pre-Christian and early Christian Germanic creation vocabulary.
+Lexomasticon Usage: Anchoring position 1 on its cosmic-time continuum, standing at the absolute dawn of existence before history, age, or epoch.
 
 ### pronunciation
 
-Phonetic: FROOM-shaft (traditional Old English: FROOM-sheh-ahft)
-IPA: /ˈfrʊm.ʃæft/
+Phonetic: FROOM-sheh-ahft
+IPA: /ˈfrum.ʃæɑft/
 Syllables: frum-sceaft (2 syllables)
 Primary Stress: First syllable (FROOM)
 
 ### lexical family
 
-Root: Old English frum- (first, primal) + scieppan / sceaft (to shape, creation)
-Family Group: [[sceaft]], [[scieppan]], [[shape]], [[foremost]], [[kenning]]
-Related Entries: [[philology]], [[mythopoeia]], [[abiogenesis]], [[origination]], [[genesis]], [[cosmos]]
-Family Theme: Anglo-Saxon creation poetry, Cædmon's Hymn, and shaping the world.
+Root: Old English frum- (first, origin) + scieppan / sceaft (to shape, creation)
+Family Group: [[frumsceaft]], [[shape]], [[landscape]], [[first]], [[former]]
+Related Entries: [[genesis]], [[creation]], [[dawn]], [[primordial]], [[cosmos]], [[oblivion]]
+Family Theme: Primal shaping, dawn of creation, and origin of existence.
 
 ### rhyming words
 
-Exact Rhymes: shaft, craft, draft, raft (second-syllable English rhyme)
-Near Rhymes: waft, laughed (slant)
+Exact Rhymes: none (Old English compound noun)
+Near Rhymes: shaft, craft, draft, raft (on second element -sceaft)
 
 ### synonyms
 
-creation, genesis, origination, dawn-of-existence, primal-shaping
+genesis, primordial-creation, dawn-of-existence, origin, first-shaping, cosmogony
 
 ### antonyms
 
-doom, apocalypse, end-of-days, unmaking, oblivion
+oblivion, apocalypse, ragnarok, doom, annihilation, end-of-days
 
 ### homophones / homonyms
 
@@ -54,12 +54,12 @@ Homonyms: None
 
 ### human quality mapping
 
-Associated Traits: Origination, Wonder, Craftsmanship, Reverence, Dawn-Vision
-Associated Archetypes: The Scop, The World-Shaper, The Anglo-Saxon-Poet
+Associated Traits: Wonder, Origin, Awe, Primacy, Creativity
+Associated Archetypes: The Primal Shaper, The Dawn Singer (Cædmon), The Mythic Chronicler
 
 ### search matches
 
-frumsceaft Old English etymology Caedmons Hymn, frumsceaft Beowulf line 91 creation song, Old English scieppan shape etymology
+frumsceaft Old English Caedmon Hymn meaning, frum sceaft shape etymology Beowulf, forgotten Old English words fantasy world, Anglo-Saxon creation vocabulary
 
 ### word-game metadata
 
@@ -78,45 +78,45 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** creación primordial (palabra del inglés antiguo que designa el origen primero y la creación del mundo)
-* **French:** création originelle (terme vieil-anglais désignant le commencement premier et le façonnement du monde)
-* **German:** Urschöpfung (altenglisches Wort für die erste Schöpfung und den Uranfang allen Seins)
-* **Italian:** creazione primordiale (voce dell'inglese antico che indica l'origine prima e il principio dell'esistenza)
-* **Portuguese:** criação primordial (termo do inglês antigo para o início primeiro e a origem da existência)
-* **Dutch:** oerschepping (Oudengels woord voor de eerste schepping en het prille begin van het bestaan)
-* **Russian:** первотворение (древнеанглийское слово, означающее изначальное сотворение и начало бытия) (pervotvoreniye)
-* **Japanese:** 原初の創造（古英語で「万物の最初の創造・存在の始まり」を意味する詩的語彙） (gensho no sōzō)
-* **Mandarin Chinese:** 原初创世（古英语词汇，意为天地万物的最初塑造与存在之始） (yuánchū chuàngshì)
-* **Korean:** 원초적 창조（고대 영어로 '만물의 최초 창조와 존재의 시작'을 뜻하는 시적 낱말） (wonchojeok changjo)
-* **Arabic:** الخلق الأوّل / بدء الوجود (لفظ إنجليزي قديم يعني الصياغة الأولى للكون وبداية الوجود) (al-khalq al-awwal)
-* **Hindi:** आदि-सृष्टि (प्राचीन अंग्रेज़ी का काव्य शब्द जिसका अर्थ है अस्तित्व का प्रथम सृजन या आरंभ) (ādi-sṛṣṭi)
-* **Swedish:** urskapelse (fornengelskt ord för den allra första skapelsen och tillvarons begynnelse)
-* **Norwegian:** urskapelse (gammelengelsk ord for den aller første skapelsen og tilværelsens opphav)
-* **Danish:** urskabelse (oldengelsk ord for den allerførste skabelse og tilværelsens begyndelse)
-* **Polish:** prastworzenie (staroangielskie słowo oznaczające pierwsze stworzenie i początek istnienia)
-* **Turkish:** ilk yaratılış (Eski İngilizcede varoluşun en ilk biçimlenişini ve başlangıcını anlatan sözcük)
-* **Greek:** πρωτοδημιουργία (protodimiourgía)
-* **Hebrew:** בריאה ראשונית (מילה באנגלית עתיקה שפירושה הבריאה הראשונה וראשית הקיום) (bri'ah rishonit)
-* **Latin:** prīma creātiō / orīgō rērum
-* **Esperanto:** prakreado (malnovangla vorto signifanta la unuan kreadon kaj komencon de ekzisto)
+* **Spanish:** creación primordial / origen del mundo
+* **French:** création originelle / commencement du monde
+* **German:** Urschöpfung / Anbeginn der Welt
+* **Italian:** creazione primordiale / origine dell'esistenza
+* **Portuguese:** criação primordial / origem de tudo
+* **Dutch:** oerschepping / begin der tijden
+* **Russian:** первотворение / сотворение мира (pervotvoreniye)
+* **Japanese:** 天地創造 / 万物の始まり (tenchi sōzō)
+* **Mandarin Chinese:** 创世之初 / 万物起源 (chuàngshì zhī chū)
+* **Korean:** 천지창조 / 태초 (cheonjichangjo)
+* **Arabic:** الخلق الأول / فجر الوجود (al-khalq al-awwal)
+* **Hindi:** आदि सृष्टि / सृष्टि का आरंभ (ādi sr̥ṣṭi)
+* **Swedish:** urskapelse / tidernas begynnelse
+* **Norwegian:** urskapelse / tidenes morgen
+* **Danish:** urskabelse / tidernes morgen
+* **Polish:** prastworzenie / początek świata
+* **Turkish:** ilk yaratılış / varoluşun başlangıcı
+* **Greek:** πρωταρχική δημιουργία / γένεση (protarchikí dimiourgía)
+* **Hebrew:** בריאת העולם / ראשית הבריאה (bri'at ha-olam)
+* **Latin:** prima creatio / exordium mundi
+* **Esperanto:** prakreo / komenco de la ekzisto
 </details>
 
 ### lexomasticon continuum
 
 * (1) frumsceaft
-* (2) [[philology]]
-* (4) [[kenning]]
-* (5) [[mythopoeia]]
-* (6) [[origination]]
-* (8) [[abiogenesis]]
-* (7) [[sceadugenga]]
-* (8) [[wonder]]
-* (9) [[craftsmanship]]
-* (15) [[cosmos]]
+* (2) [[dawn]]
+* (3) [[primordial-age]]
+* (4) [[antiquity]]
+* (5) [[epoch]]
+* (6) [[present-age]]
+* (7) [[twilight]]
+* (8) [[waning]]
+* (9) [[apocalypse]]
+* (15) [[oblivion]]
 
 ### discovery value
 
-18-Point Opening Word of *Cædmon's Hymn* (c. 670 CE) — Literally "First-Shaping," showing how Old English pictured creation as a master craftsman's handiwork.
+The Very First Word for Creation in English Poetry — Sung by the seventh-century cowherd Cædmon in the oldest surviving English poem, picturing the Creator not as a distant abstraction, but as a master craftsman *shaping* (*sceaft*) the world at dawn.
 
 ### versioning
 

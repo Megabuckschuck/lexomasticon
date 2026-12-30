@@ -1,61 +1,61 @@
 ## tautology
 
-noun · /tɔːˈtɒl.ə.dʒi/ · 9 letters · Formal Logic, Rhetoric & Philosophy of Language / Saying the Same Thing Twice or a Statement Necessarily True in Every Interpretation · Continuum Seed
+*noun* · (logic, mathematics, rhetoric & Greek *tautología*) · /tɔːˈtɒl.ə.dʒi/ · 9 letters · Formal Logic, Rhetoric, Philosophy of Language & Greek Philology / The Saying of the Same Thing Twice in Different Words — or a Logical Statement That Is Necessarily True in Every Possible Interpretation · Continuum Seed (4/4 for `battology`)
 
 ### etymology
-Entered English in the mid-sixteenth century (around 1560s) via Late Latin *tautologia* from Ancient Greek *tautología* ("repetition of the same thing, saying the same word again"), derived from *tautológos* ("repeating what has been said"), formed from *tautó* (crasis of *tò autó*, "the same thing") + *-logía* ("speaking, discourse," from *lógos*, "word, reason"). In classical rhetoric, *tautology* flagged redundant phrasing ("free gift," "true fact"), whereas in twentieth-century symbolic logic (**Ludwig Wittgenstein**, *Tractatus Logico-Philosophicus*, 1921), a tautology ($P \lor \neg P$) became the gold-standard definition of logical necessity—true across every conceivable truth-value assignment.
+Borrowed into Early Modern English (**1560s**) via **Late Latin *tautologia*** directly from **Ancient Greek *tautología* (ταυτολογία)** = **"repeating what has been said, saying the same thing"** (derived from **Ancient Greek *tautológos* (ταυτολόγος)** = *"repeating the same words"*, combining **Ancient Greek *tautó* (ταὐτό)** = *"the same"* [contraction of ***tò autó* (τὸ αὐτό)** = *"the same"*, exact root sibling of **tautochrone**, **auto-**, and **authentic**] + **Ancient Greek *lógos* (λόγος)** = *"word, speech, proposition"* < **PIE *leǵ-*** = *"to gather, speak"*, exact root sibling of **battology** and **logic**!). Bridging **rhetorical circularity (*"it will either rain tomorrow or it won't"*) and Ludwig Wittgenstein's *Tractatus* propositional logic**, **tautology** crowns our `battology` continuum in nine Greek letters!
 
 ### definitions
-* **Elementary Definition:** Saying the exact same thing twice in different words—or a statement that is automatically true no matter what happens (like "either it will rain tomorrow or it won't").
-* **Standard Definition:** The saying of the same thing twice over in different words, generally considered to be a fault of style; or (in logic) a statement that is true by necessity or by virtue of its logical form.
-* **Advanced Definition:** Dual concept: (1) in rhetoric and stylistics, pleonastic semantic redundancy where a modifier merely restates an entailment of its head noun; and (2) in propositional and first-order logic, a well-formed formula ($\models \varphi$) evaluating to `TRUE` under every valuation in its truth table, conveying zero empirical contingency while anchoring deductive validity.
-* **Lexomasticon Definition:** A mirror facing another mirror—reflecting its own premise endlessly with absolute logical certainty while adding zero news from the outside world.
+* **Elementary Definition:** (Logic, Maths & Words) A **9-letter saying-the-same-thing word (from Greek *tauto* "the same" and *logos* "word", cousin to *auto-* and *logic*) with two big meanings: in everyday writing, repeating the same idea in different words (like "a beginner who is just starting out"), and in maths and logic, a statement that is ALWAYS 100% true no matter what—like "It is either Tuesday or it is not Tuesday"**!
+* **Standard Definition:** (Noun) The saying of the same thing twice in different words, generally considered to be a fault of style (e.g., *they arrived one after the other in succession*); (Logic) a phrase or expression in which the same thing is said twice in different words; a statement that is true by necessity or by virtue of its logical form ($P \lor \neg P$).
+* **Advanced Definition:** **Propositional-logical and rhetorical-stylistic noun (*tautology*, attested 1560s < Late Latin *tautologia* < Greek *tautología* "saying the same" < *tò autó* + *lógos* < PIE *leǵ-*) denoting both (1) circular rhetorical restatement lacking new semantic content (allied with *battology* and *pleonasm*), and (2) in formal truth-functional logic (codified by Ludwig Wittgenstein's *Tractatus Logico-Philosophicus*, 1921, §4.46), a well-formed formula evaluating to `TRUE` under every truth-value assignment to its atomic variables (such as the Law of Excluded Middle $P \lor \neg P$ or Modus Ponens $[(P \to Q) \land P] \to Q$)** (*symbolic logic, philosophy of language & classical rhetoric*).
+* **Lexomasticon Definition:** A nineteenth-century truth-table brass mechanical logic demonstrator displaying all `T` outputs for $P \lor \neg P$ beside a rhetorical circle diagram—crowning logical necessity and verbal economy in nine Greek letters.
 
 ### usage examples
-* **Historical Usage:** Ancient Greek grammarians catalogued rhetorical tautologies alongside pleonasm as stylistic traps for careless orators.
-* **Commercial Usage:** Copy editors trim everyday tautologies—such as "added bonus," "past history," and "end result"—to keep technical writing crisp and succinct.
-* **Academic Usage:** In his 1921 *Tractatus Logico-Philosophicus*, Ludwig Wittgenstein demonstrated that all valid propositions of pure logic are tautologies whose truth tables yield only `T`.
-* **Lexomasticon Usage:** Within the epistemic and rhetorical continuum, **tautology** sits at the pole of analytic certainty alongside **axiom** and **logic**, contrasted with empirical **hypothesis** and **succinct** style.
+* **Rhetoric Usage:** Saying "the reason is because" or "a new innovation" introduces a mild *tautology* that repeats the same concept twice.
+* **Logic-and-Maths Usage:** In formal logic, the statement *"Either the cat is in the garden or the cat is not in the garden"* ($P \lor \neg P$) is a *tautology* because its logical structure guarantees it is always true.
+* **Philosophy-of-Language Usage:** Philosopher Ludwig Wittgenstein observed that while logical *tautologies* add no new empirical facts about the world, they reveal the pure scaffolding of valid reasoning.
+* **Lexomasticon Usage:** Completes your rhetorical economy, stylistic clarity, and the contrast between clutter and concision suite at position `(9)` alongside **[[battology]]** and **[[pleonasm]]**!
 
 ### pronunciation
 * **Phonetic:** taw-TOL-uh-jee
-* **IPA:** /tɔːˈtɒl.ə.dʒi/
+* **IPA:** /tɔːˈtɒl.ə.dʒi/ (Australian / British)
 * **Syllables:** tau-tol-o-gy (4 syllables)
 * **Primary Stress:** Second syllable (TOL)
 
 ### lexical family
-* **Root:** Ancient Greek *tò autó* (the same) + *lógos* (word, speech) + *tautología* (saying the same)
-* **Family Group:** [[tautological]], [[tautologous]], [[tautologically]], [[pleonasm]], [[axiom]], [[logic]]
-* **Related Entries:** [[logic]], [[axiom]], [[paradox]], [[succinct]], [[precision]]
-* **Family Theme:** Semantic repetition, truth-table necessity, and analytic certainty (*tautology*).
+* **Root:** Greek *tò autó* (the same) → *tautó* + PIE *leǵ-* (to speak/reason) → Greek *lógos* → *tautología* → Late Latin *tautologia* → *tautology* (1560s)
+* **Family Group:** [[battology]], [[laconic]], [[prolix]], [[pleonasm]], [[rhetoric]]
+* **Related Entries:** [[tautological]], [[logic]], [[auto]], [[contradiction]], [[truism]]
+* **Family Theme:** Rhetorical economy, stylistic clarity, and the contrast between clutter and concision (*tautology*).
 
 ### rhyming words
-* **Exact Rhymes:** apology, astrology, biology, chronology, cosmology, ecology, etymology, geology, ideology, mythology, ontology, pathology, psychology, technology, theology, zoology
-* **Near Rhymes:** prodigy, elegy, trilogy
+* **Exact Rhymes:** (in -ology) anthology, apology, astrology, battology, biology, chronology, ecology, etymology, geology, mythology, psychology, zoology
+* **Near Rhymes:** prodigy, strategy, trilogy
 
 ### synonyms
-redundancy, repetition, pleonasm, truism, circularity, reiteration, identity, truistic necessity
+redundancy, pleonasm, battology, truism, circularity, logical necessity (formal logic)
 
 ### antonyms
-contradiction (logical opposite), contingency, paradox, oxymoron, conciseness, novelty
+contradiction (formal logic: always false $P \land \neg P$), contingency, concision (rhetoric)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Analytic Necessity, Self-Contained Certainty, Stylistic Redundancy, Truth-Table Invariance
-* **Associated Archetypes:** Ludwig Wittgenstein (*Tractatus*, 1921), The Strict Logician, The Ruthless Copy Editor
+* **Associated Traits:** Logical Rigour, Conceptual Clarity, Structural Honesty, Analytical Precision
+* **Associated Archetypes:** Ludwig Wittgenstein Analysing Truth-Table *Tautologies* in *Tractatus Logico-Philosophicus*, George Boole Formalising Symbolic Logic in Cork, Rhetoric Teacher Spotting Circular Definitions
 
 ### search matches
-tautology etymology Greek tauto logos, Wittgenstein Tractatus tautology logic, tautology vs pleonasm rhetoric
+tautology tautological etymology Greek tautologia Wittgenstein Tractatus truth table
 
 ### word-game metadata
 * **Scrabble Score:** 13 points (T-A-U-T-O-L-O-G-Y)
 * **Letter Count:** 9
 * **Unique Letters:** 7 (a, g, l, o, t, u, y)
-* **Letter Breakdown:** T(2), O(2), A(1), U(1), L(1), G(1), Y(1)
-* **Anagrams:** None (exact 9-letter)
+* **Letter Breakdown:** T(2), A(1), U(1), O(2), L(1), G(1), Y(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -73,39 +73,38 @@ tautology etymology Greek tauto logos, Wittgenstein Tractatus tautology logic, t
 * **Portuguese:** tautologia
 * **Dutch:** tautologie
 * **Russian:** тавтология (tavtologiya)
-* **Japanese:** トートロジー、同語反復 (tōtorojī, dōgo hanpuku)
-* **Mandarin Chinese:** 同义反复、重言式 (tóngyì fǎnfù, chóngyánshì)
-* **Korean:** 동어반복, 항진명제 (dongeobanbok, hangjinmyeongje)
-* **Arabic:** تحصيل حاصل، حشو، طوطولوجيا (taḥṣīl ḥāṣil, ḥashw, ṭūṭūlūjiyā)
-* **Hindi:** पुनरुक्ति, पुनरावृत्ति दोष (punarukti, punarāvṛtti doṣ)
-* **Swedish:** tautologi, omsägning
-* **Norwegian:** tautologi, smør på flesk
-* **Danish:** tautologi, dobbeltkonfekt
+* **Japanese:** トートロジー / 同語反復 (dōgo hanpuku)
+* **Mandarin Chinese:** 同义反复 (tóngyì fǎnfù) / 重言式（逻辑）
+* **Korean:** 동어반복 (dongeobanbok) / 항진명제
+* **Arabic:** تَحْصيل الحاصِل (taḥṣīl al-ḥāṣil) / طوطولوجيا
+* **Hindi:** पुनरुक्ति दोष (punarukti doṣa) / पुनरावृत्ति
+* **Swedish:** tautologi
+* **Norwegian:** tautologi
+* **Danish:** tautologi
 * **Polish:** tautologia
-* **Turkish:** totoloji, eşsöz
+* **Turkish:** totoloji / eşsöz
 * **Greek:** ταυτολογία (taftología)
-* **Hebrew:** טאוטולוגיה, כפל לשון (tautologyah, kefel lashon)
-* **Latin:** tautologia, iteratio
+* **Hebrew:** טאוטולוגיה
+* **Latin:** tautologia
 * **Esperanto:** taŭtologio
 </details>
 
 ### lexomasticon continuum
-(1) [[logical-contradiction]]
-(2) [[contingent-empirical-claim]]
-(4) [[stylistic-pleonasm]]
-(5) [[everyday-truism]]
-(7) **tautology**
-(8) [[law-of-excluded-middle]]
-(10) [[boolean-truth-table-invariance]]
-(11) [[wittgensteinian-logical-form]]
-(13) [[modal-necessary-truth]]
-(15) [[pure-analytic-identity]]
+* (1) [[laconic]]
+* (3) [[prolix]]
+* (5) [[pleonasm]]
+* (7) **[[battology]]**
+* (9) **tautology**
+* (11) [[concise]]
+* (13) [[verbosity]]
+* (14) [[rhetoric]]
+* (15) [[brevity]]
 
 ### discovery value
-High Logical & Stylistic Dualism — Shows how a flaw in prose ("free gift") becomes the bedrock of mathematical logic ($P \lor \neg P$) in Wittgenstein's *Tractatus*.
+Nine-Letter Rhetoric & Symbolic-Logic Noun & Final Continuum Seed (4/4 for `battology`, attested **1560s**, < Greek *tautología*, 13 Scrabble points) — Unpacks **tautology** (uniting circular rhetoric with Wittgenstein's truth-table logic alongside *battology*), sealing **position `(9)`** to complete Batch 11/17 (`battology`)!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: T–Z Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational (4/4 for `battology`)
+* **Corpus Location:** T-Series
+* **Revision State:** Dense Obsidian Unified Format

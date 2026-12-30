@@ -1,73 +1,61 @@
 ## pleonasm
 
-*noun* · /ˈpliː.ə.næz.əm/ · 8 letters · Rhetorical / Linguistic · Continuum Seed
+*noun* · (grammar, rhetoric, linguistics & Greek *pleonasmós*) · /ˈpliː.ə.næz.əm/ · 8 letters · Grammar, Rhetoric, Stylistics & Greek Philology / The Use of More Words Than Are Necessary to Convey Meaning (Such as "See with One's Eyes" or "Free Gift") — Structural Sibling of *Battology* · Continuum Seed (3/4 for `battology`)
 
 ### etymology
-
-Entered English in the mid-16th century via Late Latin pleonasmus from Greek pleonasmos ("excess, superabundance, redundancy of words"), derived from pleonazein ("to be more than enough, abound, be redundant"), from pleon ("more", comparative of polys, "much, many", from Proto-Indo-European *pele-, "to fill"). Anchors position 1 at the maximalist, word-multiplying pole opposite yada yada and ellipsis on the conversational-compression continuum.
+Borrowed into Early Modern English (**1550s**) via **Late Latin *pleonasmus*** directly from **Ancient Greek *pleonasmós* (πλεονασμός)** = **"excess, abundance, exaggeration, redundant use of words"** (derived from **Ancient Greek *pleonázō* (πλεονάζω)** = *"to be more than enough, abound, exceed"* < **Ancient Greek *pléōn* (πλέων)** = *"more, fuller"*, comparative of ***polýs* (πολύς)** = *"much, many"* < **Proto-Indo-European *pelh₁-*** = *"to fill, abundance"*, exact root sibling of **plus**, **plural**, **plenty**, **plenary**, **complete**, **fill**, and **full**!). Naming **everyday phrase-level doubling such as *"tuna fish," "ATM machine,"* and *"burning hot fire"***, **pleonasm** sharpens grammatical awareness in eight Greek letters!
 
 ### definitions
-
-Elementary Definition: The use of more words than are necessary to express a meaning clearly, such as "free gift" or "true fact".
-Standard Definition: The use of more words than are necessary to convey meaning (e.g. "see with one's eyes"), either as a fault of style or for emphasis.
-Advanced Definition: A rhetorical figure of semantic saturation—standing as the exact structural antipode to ellipsis and yada yada by doubling or tripling verbal expression for deliberate poetic weight or unwitting redundancy.
-Lexomasticon Definition: The overflowing cup of syntax—where words double back to say twice what one crisp syllable had already completed.
+* **Elementary Definition:** (Grammar, Writing & Words) An **8-letter extra-word-doubling word (from Greek *pleon* "more/fuller", cousin to *plus*, *plenty*, and *full*) for using extra words that repeat a meaning already packed inside another word—like saying "a free gift" (all gifts are free!), "safe haven," or "nodded his head"**!
+* **Standard Definition:** (Noun) The use of more words than are necessary to convey meaning (e.g., *see with one's eyes*), either as a fault of style or for emphasis; an instance of pleonasm.
+* **Advanced Definition:** **Grammatical-rhetorical and pragmatic-linguistic noun (*pleonasm*, attested 1550s < Late Latin *pleonasmus* < Greek *pleonasmós* "excess" < *pléōn* "more" < PIE *pelh₁-* "to fill") denoting syntactic or lexical semantic overlap within a phrase—classified by classical grammarians (Quintilian, Donatus) into *vitious pleonasm* (unintentional redundancy such as *"revert back"* or *"PIN number"*) and *emphatic/poetic pleonasm* (deliberate vividness, as in Shakespeare's *"This was the most unkindest cut of all"* or biblical *"we have seen with our own eyes"*), contrasted with whole-proposition *tautology* and repetitive *battology*** (*syntax, classical rhetoric & pragmatic linguistics*).
+* **Lexomasticon Definition:** A nineteenth-century brass balance scale holding two identical silver weights on the same pan beside a proofreader's blue-pencilled phrase *"free gift"*—capturing semantic doubling in eight Greek letters.
 
 ### usage examples
-
-Historical Usage: Classical Greek and Roman rhetoricians distinguished careless, accidental pleonasm from deliberate poetic pleonasm used for solemn emphasis in epic verse.
-Commercial Usage: Copy editors hunt down everyday corporate pleonasms—such as "advance planning" and "past history"—to sharpen executive prose.
-Academic Usage: Cognitive linguists study why human speakers naturally insert pleonastic intensifiers in emotional speech to guard against noisy communication channels.
-Lexomasticon Usage: Anchoring position 1 at the expansive pole opposite yada yada, pleonasm defines maximal verbal redundancy against conversational compression.
+* **Grammar-and-Style Usage:** Phrases like "true facts," "past history," and "advance warning" are classic examples of *pleonasm* because the adjective repeats meaning already inside the noun.
+* **Poetic-Emphasis Usage:** Writers sometimes use *pleonasm* intentionally for dramatic emphasis—as in *"I saw it with my own eyes"* or Shakespeare's famous double superlative *"most unkindest."*
+* **Distinction from *Battology*:** While *battology* repeats the same words or ideas tiresomely across a speech, *pleonasm* packs redundant modifiers inside a single compact phrase.
+* **Lexomasticon Usage:** Anchors the phrase-level redundancy station of your `battology` suite at position `(5)` directly beside **[[battology]]**!
 
 ### pronunciation
-
-Phonetic: PLEE-uh-naz-uhm
-IPA: /ˈpliː.ə.næz.əm/
-Syllables: ple-o-nasm (3 syllables)
-Primary Stress: First syllable (PLEE)
+* **Phonetic:** PLEE-uh-naz-uhm
+* **IPA:** /ˈpliː.ə.næz.əm/ (Australian / British)
+* **Syllables:** ple-o-nasm (3 syllables)
+* **Primary Stress:** First syllable (PLEE)
 
 ### lexical family
-
-Root: Greek polys / pleon (more, much) via pleonasmos (excess of words)
-Family Group: [[pleonastic]], [[pleonastically]], [[polymath]]
-Related Entries: [[yada yada]], [[ellipsis]], [[aposiopesis]], [[verbosity]], [[redundancy]], [[tautology]]
-Family Theme: Excess of words, semantic doubling, and the opposite of ellipsis.
+* **Root:** PIE *pelh₁-* (to fill/abundance) → Greek *polýs* (much) → *pléōn* (more) → *pleonázō* → *pleonasmós* → Late Latin *pleonasmus* → *pleonasm* (1550s)
+* **Family Group:** [[battology]], [[laconic]], [[prolix]], [[tautology]], [[rhetoric]]
+* **Related Entries:** [[pleonastic]], [[plus]], [[plural]], [[plenty]], [[redundancy]]
+* **Family Theme:** Rhetorical economy, stylistic clarity, and the contrast between clutter and concision (*pleonasm*).
 
 ### rhyming words
-
-Exact Rhymes: chasm, enthusiasm, sarcasm, spasm, orgasm, protoplasm
-Near Rhymes: prism, schism, rhythm
+* **Exact Rhymes:** (in -asm) chasm, enthusiasm, miasm, orgasm, phantasm, plasm, protoplasm, sarcasm, spasm, vasospasm
+* **Near Rhymes:** blossom, opossum, possum
 
 ### synonyms
-
-redundancy, tautology, verbosity, wordiness, prolixity, repetition, circumlocution, padding
+redundancy, verbiage, superabundance, periphrasis, tautology (near)
 
 ### antonyms
-
-ellipsis, yada-yada, brevity, conciseness, laconicism, aposiopesis, economy, compression
+ellipsis (grammatical omission of understood words), concision, economy, laconicism
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Excess, Emphasis, Verbosity, Redundancy, Abundance
-Associated Archetypes: The Wordy Orator, The Semantic Doubler, The Rhetorical Maximalist
+* **Associated Traits:** Grammatical Acuity, Purposeful Emphasis, Editorial Precision, Playful Language Awareness
+* **Associated Archetypes:** Quintilian Distinguishing Faulty *Pleonasm* from Poetic Emphasis in First-Century Rome, Style-Guide Author Collecting Humorous *Pleonasms* Like "ATM Machine", Poet Crafting Deliberate *Pleonasm* for Emotional Weight
 
 ### search matches
-
-more words than necessary, Greek pleonasmos excess, opposite of ellipsis and yada yada, tautology companion
+pleonasm pleonastic etymology Greek pleonasmos Quintilian tautology battology
 
 ### word-game metadata
-
-Scrabble Score: 12 points (letters only: P-L-E-O-N-A-S-M)
-Letter Count: 8
-Unique Letters: 8 (a, e, l, m, n, o, p, s)
-Letter Breakdown: P(1), L(1), E(1), O(1), N(1), A(1), S(1), M(1)
-Anagrams: None (exact 8-letter isogram)
+* **Scrabble Score:** 12 points (P-L-E-O-N-A-S-M)
+* **Letter Count:** 8
+* **Unique Letters:** 8 (a, e, l, m, n, o, p, s)
+* **Letter Breakdown:** P(1), L(1), E(1), O(1), N(1), A(1), S(1), M(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,45 @@ Anagrams: None (exact 8-letter isogram)
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** pleonasmo / redundancia
-* **French:** pléonasme / redondance
-* **German:** Pleonasmus / Wortfülle
-* **Italian:** pleonasmo / ridondanza
-* **Portuguese:** pleonasmo / redundância
-* **Dutch:** pleonasme / overtolligheid
-* **Russian:** плеоназм / многословие (pleonazm / mnogosloviye)
-* **Japanese:** 重言法 / 冗語 (jūgenhō / jōgo)
-* **Mandarin Chinese:** 赘语 / 冗余修辞 (zhuìyǔ / rǒngyú xiūcí)
-* **Korean:** 중언법 / 잉여 표현 (jungeonbeop / ingyeo pyohyeon)
-* **Arabic:** حشو بلاغي / إطناب زائد (ḥashw balāghī / iṭnāb zāʾid)
-* **Hindi:** पुनरुक्ति / शब्दों की अधिकता (punarukti / śabdōṁ kī adhikatā)
-* **Swedish:** pleonasm / överflödig upprepning
-* **Norwegian:** pleonasme / smør på flesk
-* **Danish:** pleonasme / dobbeltkonfekt
-* **Polish:** pleonazm / masło maślane
-* **Turkish:** pleonazm / gereksiz söz tekrarı
+* **Spanish:** pleonasmo
+* **French:** pléonasme
+* **German:** Pleonasmus
+* **Italian:** pleonasmo
+* **Portuguese:** pleonasmo
+* **Dutch:** pleonasme
+* **Russian:** плеоназм (pleonazm)
+* **Japanese:** 冗語法 (jōgohō) / プレオナズム
+* **Mandarin Chinese:** 赘语 (zhuìyǔ) / 叠义修辞
+* **Korean:** 췌언법 (chweeonbeop) / 중복 표현
+* **Arabic:** حَشْو لَفْظي (ḥashw lafẓī) / إطْناب
+* **Hindi:** पुनरुक्ति (punarukti) / अधिकपदत्व
+* **Swedish:** pleonasm
+* **Norwegian:** pleonasme
+* **Danish:** pleonasme
+* **Polish:** pleonazm
+* **Turkish:** pleonazm / gereksiz sözcük kullanımı
 * **Greek:** πλεονασμός (pleonasmós)
-* **Hebrew:** פלאונזם / כפל לשון (pleonazm / kefel lashon)
+* **Hebrew:** פלאונזם / כפל לשון
 * **Latin:** pleonasmus
-* **Esperanto:** pleonasmo / vortsuperfluo
+* **Esperanto:** pleonasmo
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[tautology]]
-* (2) [[verbosity]]
-* (4) pleonasm
-* (5) [[elaboration]]
-* (7) [[verbatim]]
-* (8) [[summary]]
-* (5) [[yada yada]]
-* (11) [[ellipsis]]
-* (6) [[aposiopesis]]
-* (15) [[laconicism]]
+* (1) [[laconic]]
+* (3) [[prolix]]
+* (5) **pleonasm**
+* (7) **[[battology]]**
+* (9) [[tautology]]
+* (11) [[concise]]
+* (13) [[verbosity]]
+* (14) [[rhetoric]]
+* (15) [[brevity]]
 
 ### discovery value
-
-8-Letter Isogram & Rhetorical Antipode — Every letter is unique (12 Scrabble points), establishing the exact maximalist pole opposite yada yada and ellipsis.
+Eight-Letter Pure Isogram Grammar & Rhetoric Noun (`Continuum Seed 3/4 for battology`, attested **1550s**, all 8 letters unique, 12 Scrabble points) — Unpacks **pleonasm** (root sibling of *plus* and *plenty*, phrase-level semantic doubling beside *battology*), locking **position `(5)`** directly beside `battology`!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: P-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed Operational (3/4 for `battology`)
+* **Corpus Location:** P-Series
+* **Revision State:** Dense Obsidian Unified Format

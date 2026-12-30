@@ -1,61 +1,61 @@
 ## pedant
 
-*noun* · (education, rhetoric, Italian *pedante* & Greek *paideuein* "to teach") · /ˈpɛd.ənt/ · 6 letters · Education, Rhetoric & Romance-Greek Philology / A Person Who Is Excessively Concerned with Minor Details and Rules or with Displaying Academic Learning · Continuum Seed
+*noun* · (Renaissance schooling, Italian *pedante* & Greek *paideuein*) · /ˈped.ənt/ · 6 letters · Rhetoric, Scholarship & Romance Philology / One Who Excessively Displays Minor Rules, Book Learning, or Trivial Corrections · Continuum Seed
 
 ### etymology
-Borrowed into English in the **late 16th century** (attested **1588**, in Shakespeare's *Love's Labour's Lost*) from **French *pédant*** = **"schoolmaster, pompous scholar"** (adapted from **Italian *pedante*** = *"teacher, schoolmaster, hair-splitter"*, likely blended from **Ancient Greek *paideuein* (παιδεύειν)** = *"to bring up a child, educate, instruct"*, derived from **pais**, genitive *paidos* = *"child"*, exact Greek cousin to **pedagogy**, **encyclopaedia**, **paediatrics**, and **pedagogue**!). Shifting from **"honourable schoolmaster"** to **"narrow-minded nitpicker who misses the spirit for the letter"**, **pedant** captures the stiff, humorless side of **dryshite**!
+Borrowed into English in the **late 16th century** (**1588**, famously satirised by William Shakespeare in *Love's Labour's Lost* and *Twelfth Night*) via **French *pédant*** from **Italian *pedante*** = **"schoolmaster, tutor, strict grammarian"** (coined in Renaissance Italy on the model of *pedagogo*, from **Classical Greek *paideuein*** = *"to educate, train a child"*, from *pais* = *"child"*, rooted in **Proto-Indo-European *pōu-*** = *"small, young"*, exact root sibling of **pedagogy**, **pediatric**, **encyclopedia**, and **propaedeutic**!). Shifting from a **dedicated Renaissance schoolmaster** to **someone obsessed with petty rules and showy footnotes**, **pedant** sits just one step beyond *sciolist*!
 
 ### definitions
-* **Elementary Definition:** (Learning, Rules & Word Roots) A **6-letter school-and-rules word (from Italian *pedante* "schoolmaster" and Greek *pais* "child", cousin to *pedagogy* and *encyclopaedia*) naming someone who cares way too much about tiny rules, technicalities, and showing off book learning—missing the bigger picture or the joke**!
-* **Standard Definition:** (Noun) A person who is excessively concerned with minor details and rules or with displaying academic learning.
-* **Advanced Definition:** **Pragmatic-rhetorical and educational-historical noun (*pedant*, attested 1588 < French *pédant* < Italian *pedante* < Greek *paideuein* "to educate") denoting an interlocutor or scholar who elevates rigid formalism, trivial orthographic/taxonomic minutiae, and ostentatious erudition above substance, context, or communicative grace** (*rhetoric, pragmatics & history of education*).
-* **Lexomasticon Definition:** A brass-rimmed magnifying glass hovering over a single misplaced comma in a dusty folio beside a neglected globe—celebrating living wisdom over lifeless hair-splitting in six Romance-Greek letters.
+* **Elementary Definition:** (School, Rules & Words) A **6-letter rule-obsessed word (from Italian *pedante* "schoolmaster", cousin to *pedagogy*) for someone who cares way too much about tiny, fussy rules and loves showing off minor facts or correcting small mistakes**!
+* **Standard Definition:** (Noun) A person who is excessively concerned with minor details and rules or with displaying academic learning; a rigid stickler for formal accuracy.
+* **Advanced Definition:** **Epistemic-behavioural noun (*pedant*, attested 1588 < Italian *pedante* "schoolmaster" < Greek *paideuein* "to instruct") denoting hyper-fixation on formalistic minutiae, orthographic punctilio, or ostentatious erudition at the expense of substantive insight** (*rhetoric, pragmatics & educational history*).
+* **Lexomasticon Definition:** A brass magnifying glass poised over a single misplaced semicolon beside stacked grammar primers—magnifying tiny details until the larger forest disappears.
 
 ### usage examples
-* **Historical Usage:** In *Love's Labour's Lost* (1588), Shakespeare satirized the Latin-spouting schoolmaster Holofernes as the archetypal Renaissance *pedant*.
-* **Commercial Usage:** Skilled editors distinguish helpful clarity from nitpicking *pedantry* that drains voice and energy from a writer's prose.
-* **Academic Usage:** Pragmatic linguists note that conversational *pedants* violate Grice's cooperative principle by derailing dialogue over trivial lexical technicalities.
-* **Lexomasticon Usage:** Within the continuum of your sociolinguistic vernacular and social temperament suite, pedant sits at central fulcrum `(7)` between **formalism and nitpicker** and **killjoy and dryshite**!
+* **Historical Usage:** In Shakespeare's *Twelfth Night* (1601), Maria mocks Malvolio's stiff, rule-bound airs by comparing him to *"a pedant that keeps a school i' the church."*
+* **Commercial Usage:** Technical writers and software code reviewers balance style-guide enforcement carefully so constructive feedback never degenerates into unproductive *pedantry*.
+* **Academic Usage:** Linguists distinguish helpful precision (clarifying an ambiguity that changes meaning) from *pedantry* (policing obsolete grammar myths).
+* **Lexomasticon Usage:** Continuum Seed `(3 of 4)` for **`[[sciolist]]`**, anchoring position `(8)` immediately above *sciolist* where genuine facts are present but imprisoned in rigid formalism!
 
 ### pronunciation
-* **Phonetic:** PED-uhnt
-* **IPA:** /ˈpɛd.ənt/
+* **Phonetic:** PED-unt
+* **IPA:** /ˈped.ənt/ (Australian / British)
 * **Syllables:** ped-ant (2 syllables)
 * **Primary Stress:** First syllable (PED)
 
 ### lexical family
-* **Root:** Greek *pais* / *paidos* (child) → *paideuein* (to educate) → Italian *pedante* (schoolmaster) → French *pédant* → *pedant* (1588; cf. *pedagogy*, *encyclopaedia*)
-* **Family Group:** [[dryshite]], [[killjoy]], [[curmudgeon]], [[spoilsport]], [[banter]]
-* **Related Entries:** [[pedagogy]], [[nitpicker]], [[formalism]], [[erudition]], [[nuance]]
-* **Family Theme:** Lifeless hair-splitting over trivial rules versus living, generous wisdom (*pedant*).
+* **Root:** PIE *pōu-* (young/child) → Greek *paideuein* (to educate) → Italian *pedante* (schoolmaster) → *pedant* (1588)
+* **Family Group:** [[sciolist]], [[dabbler]], [[dilettante]], [[savant]], [[polymath]]
+* **Related Entries:** [[propaedeutic]], [[stickler]], [[purist]], [[scholastic]], [[punctilious]]
+* **Family Theme:** Rule-Bound Formalism, Minor Corrections & Hyper-Literal Scholarship (*pedant*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -edant) none common in standard English
-* **Near Rhymes:** tenant, pennant, remnant, pendant, attendant, defendant, ascendant
+* **Exact Rhymes:** (in -edant) credent (near)
+* **Near Rhymes:** tenant, pendant, attendant, defendant
 
 ### synonyms
-nitpicker, hair-splitter, purist, stickler, dogmatist, doctrinaire, quibbler, dryshite, killjoy
+stickler, purist, nitpicker, hair-splitter, disciplinarian, doctrinaire, quibbler, grammarian
 
 ### antonyms
-humanist, sage, pragmatist, free spirit, latitudinarian, wit
+visionary, synthesizer, generalist, latitudinarian, pragmatist
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** None
+* **Homonyms:** None (Note: Distinct from *pendant* /ˈpen.dənt/, a hanging ornament)
 
 ### human quality mapping
-* **Associated Traits:** Wisdom to Value Spirit Over Mere Letter, Humility in Sharing Knowledge, Conversational Flexibility, Precision Without Pomposity
-* **Associated Archetypes:** Shakespeare Satirizing Holofernes in *Love's Labour's Lost*, Master Lexicographer Balancing Rigour with Joyful Curiosity, Pragmatic Editor Preserving Authorial Flow Over Petty *Pedantry*
+* **Associated Traits:** Hyper-Attention to Detail, Rigid Formalism, Corrective Reflex, Literal-Mindedness
+* **Associated Archetypes:** Renaissance Schoolmaster Policing Latin Declensions with a Birch Rod, Online Commenter Correcting a Typo While Missing the Thesis, Copy-Editor Guarding Comma Rules with Unyielding Zeal
 
 ### search matches
-pedant, pedant etymology Italian pedante Greek paideuein pedagogy Shakespeare dryshite
+pedant etymology Italian pedante Shakespeare schoolmaster Greek paideuein
 
 ### word-game metadata
 * **Scrabble Score:** 9 points (P-E-D-A-N-T)
 * **Letter Count:** 6
 * **Unique Letters:** 6 (a, d, e, n, p, t)
 * **Letter Breakdown:** P(1), E(1), D(1), A(1), N(1), T(1)
-* **Anagrams:** None (exact 6-letter all-unique-letter noun)
+* **Anagrams:** None (6-letter isogram)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ pedant, pedant etymology Italian pedante Greek paideuein pedagogy Shakespeare dr
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** pedante / quisquilloso / sabihondo
-* **French:** pédant / cuistre / ergoteur
-* **German:** Pedant / Korinthenkacker / Erbsenzähler
-* **Italian:** pedante / pignolo
-* **Portuguese:** pedante / meticuloso em excesso
-* **Dutch:** pedant / betweter / muggenzifter
+* **Spanish:** pedante
+* **French:** pédant
+* **German:** Pedant / Haarspalter
+* **Italian:** pedante
+* **Portuguese:** pedante
+* **Dutch:** pedant / muggenzifter
 * **Russian:** педант (pedant) / буквоед
-* **Japanese:** 衒学者 (gengakusha) / 杓子定規な人
-* **Mandarin Chinese:** 卖弄学问者 (màinòng xuéwènzhě) / 书呆子
-* **Korean:** 현학자 (hyeonhakja) / 깐깐한 사람
-* **Arabic:** متحذلق (mutaḥadhliq) / مدقق ممل
-* **Hindi:** पंडिताऊ (paṇḍitāū) / बाल की खाल निकालने वाला
-* **Swedish:** pedant / besserwisser
+* **Japanese:** 衒学者 (gengakusha) / 形式主義者
+* **Mandarin Chinese:** 卖弄学问者 (màinòng xuéwènzhě) / 迂腐之人
+* **Korean:** 현학자 (hyeonhakja) / 규칙에 얽매인 사람
+* **Arabic:** متحذلق (mutaḥadhliq) / مدقّق متزمت
+* **Hindi:** पांडित्य-प्रदर्शक (pāṇḍitya-pradarśak) / बाल की खाल निकालने वाला
+* **Swedish:** pedant / ordryttare
 * **Norwegian:** pedant / flisespikker
-* **Danish:** pedant / flueknepper
-* **Polish:** pedant / służbista
-* **Turkish:** bilgiç / kılı kırk yaran
-* **Greek:** σχολαστικός (scholastikós) / ξερόλας
+* **Danish:** pedant / ordkløver
+* **Polish:** pedant / formalista
+* **Turkish:** bilgiç / kılı kırk yaran kimse
+* **Greek:** σχολαστικός (scholastikós) / μικρολόγος
 * **Hebrew:** פדנט (pedant) / קפדן יתר על המידה
-* **Latin:** paedagogus / litterator ineptus
-* **Esperanto:** pedanto / harfendisto
+* **Latin:** paedagōgus / litterātor morōsus
+* **Esperanto:** pedanto
 </details>
 
 ### lexomasticon continuum
-* (1) [[pedagogy]]
-* (2) [[erudition]]
-* (4) [[formalism]]
-* (5) [[nitpicker]]
-* (7) **pedant**
-* (8) [[killjoy]]
-* (10) [[dryshite]]
-* (11) [[curmudgeon]]
-* (13) [[nuance]]
-* (15) [[humanist]]
+* (1) [[ignoramus]]
+* (2) [[novice]]
+* (4) [[dabbler]]
+* (5) [[dilettante]]
+* (7) [[sciolist]]
+* (8) **pedant**
+* (10) [[specialist]]
+* (11) [[savant]]
+* (13) [[polymath]]
+* (15) [[omniscience]]
 
 ### discovery value
-High Literary-Historical, Pragmatic & Romance-Greek Precision — Unpacks **pedant** (attested **1588** in Shakespeare < Italian *pedante* < Greek *paideuein* "to educate", cousin to *encyclopaedia*), illuminating the pompous hair-splitting side of **dryshite** in your corpus, locked strictly at **central fulcrum `(7)`**!
+Six-Letter Isogram From Shakespeare's Schoolroom — Unpacks **pedant** (from Italian *pedante*, attested **1588**), locking **Continuum Seed `(3 of 4)`** for **`[[sciolist]]`** at position `(8)`!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational
 * **Corpus Location:** P-Series
 * **Revision State:** Dense Obsidian Unified Format

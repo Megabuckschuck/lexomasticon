@@ -1,73 +1,61 @@
 ## boustrophedon
 
-*noun* · /ˌbuː.strəˈfiː.dɒn/ · 13 letters · Epigraphy / Palaeography · Continuum Seed
+noun & adverb (epigraphy, palaeography & typography, Greek *boustrophēdón* "turning like oxen in ploughing") · /ˌbuː.strəˈfiː.dɒn/ · 13 letters · Epigraphy, Palaeography & Writing Systems / Bidirectional Writing System Alternating Left-to-Right and Right-to-Left on Consecutive Lines · Primary Seed
 
 ### etymology
-
-Borrowed directly from Ancient Greek βουστροφηδόν (boustrophēdón, "turning like oxen in ploughing"), an adverb formed from βοῦς (boûs, "ox, cow", from Proto-Indo-European *gʷow-) + στρέφειν (stréphein, "to turn, twist", from Proto-Indo-European *strebh-, "to wind, turn") + adverbial suffix -δόν (-dón). Names an ancient method of writing in which alternate lines run in opposite directions—left-to-right, then right-to-left, and back again—resembling the back-and-forth furrows ploughed by oxen across a field.
+Borrowed into English (**1690s**, attested **1699** in Richard Bentley's *Dissertation upon the Epistles of Phalaris*) from Ancient Greek **βουστροφηδόν (*boustrophēdón*)** = **"turning like oxen in ploughing"**, fusing **βοῦς (*boûs*)** = **"ox, bull, cow"** (from PIE *gʷṓws* = *"cattle, ox"*, exact root sibling of **bovine**, **beef**, **butter**, and **bucolic**) + **στρέφω (*stréphō*)** = **"to turn, twist"** (from PIE *strebʰ-* = *"to turn, wind"*, root sibling of **strophe**, **catastrophe**, and **apostrophe**) + adverbial suffix **-δόν (*-dón*)** (*"in the manner of"*). Naming the early Greek, Etruscan, Sabellic, and Rongorongo practice of writing alternating lines in opposite directions—with glyphs mirrored on reverse passes—**boustrophedon** mimics an ox-team ploughing back and forth across a furrow without lifting the share!
 
 ### definitions
-
-Elementary Definition: An ancient way of writing where one line goes left-to-right and the next line goes right-to-left, like an ox ploughing back and forth across a field.
-Standard Definition: (Epigraphy / Palaeography) Writing in alternate directions—one line from left to right and the next from right to left, with letters often reversed on the return line.
-Advanced Definition: A bidirectional epigraphic script layout characteristic of Archaic Greek, Etruscan, Safaitic, Sabaean, and Rongorongo inscriptions, designed to preserve visual continuity at line breaks without returning the eye across wide stone surfaces.
-Lexomasticon Definition: Plough-furrow prose—ancient stone lines turning smoothly at every margin like disciplined oxen at the end of a field.
+* **Elementary Definition:** (Writing, History & Ancient Scripts) A **13-letter Greek word (*bous* "ox" + *strephein* "to turn") for an ancient way of writing where the first line goes left-to-right, the next line turns around and goes right-to-left with backwards letters, and so on—just like an ox ploughing back and forth across a field**!
+* **Standard Definition:** (Noun & Adverb) A method of writing used in ancient inscriptions in which alternate lines run in opposite directions (left-to-right, then right-to-left) with individual characters mirrored accordingly; written in alternating directions.
+* **Advanced Definition:** **Bidirectional epigraphic script orientation (*boustrophedon*, Gk *boustrophēdón* < *boûs* "ox" + *stréphō* "to turn") attested in Archaic Greek (e.g., the Gortyn Law Code), Old Italic, Safaitic, and Rapa Nui *rongorongo* (reverse *boustrophedon*, requiring 180° tablet rotation each line), minimising visual saccade jumps and replicated in modern dot-matrix/inkjet printheads and robotic path-planning** (*palaeography, grammatology, cognitive reading science & robotics*).
+* **Lexomasticon Definition:** Twin oxen turning cleanly at the headland of a limestone slab—chiselling letters left-to-right and right-to-left so the stonecutter's chisel never wastes a return stroke.
 
 ### usage examples
-
-Historical Usage: Sixth-century BC Greek lawmakers inscribed the famous Law Code of Gortyn in Crete in monumental boustrophedon across twelve stone columns.
-Commercial Usage: Typography historians and UX designers occasionally adapt boustrophedon reading layouts for wide-format museum walls and experimental e-readers to minimise eye-sweep fatigue.
-Academic Usage: Palaeographers analyse letter orientation in boustrophedon inscriptions to pinpoint the exact era when Greek alphabets standardised left-to-right directionality.
-Lexomasticon Usage: Anchoring position 6 on its script-and-directionality continuum, boustrophedon bridges unidirectional linear text and labyrinthine visual calligrams.
+* **Historical Usage:** Inscribed around 450 BCE on twelve stone columns in Crete, the *Law Code of Gortyn* remains the longest surviving Ancient Greek *boustrophedon* inscription.
+* **Commercial Usage:** High-speed serial printers, CNC milling machines, and laser engravers operate in *boustrophedon* passes to eliminate dead-head carriage return time.
+* **Academic Usage:** Cognitive psychologists testing modern readers on *boustrophedon* English text found that alternating line directions dramatically reduces return-sweep eye-tracking errors once mirror-reversed glyphs are learned.
+* **Lexomasticon Usage:** Anchors your epigraphy, script-orientation, and bidirectional-pattern suite at central fulcrum `(7)` ahead of its 4 continuum seeds (**epigraphy**, **palaeography**, **palindrome**, **chiastic**)!
 
 ### pronunciation
-
-Phonetic: boo-struh-FEE-don
-IPA: /ˌbuː.strəˈfiː.dɒn/
-Syllables: bou-stro-phe-don (4 syllables)
-Primary Stress: Third syllable (FEE)
+* **Phonetic:** boo-struh-FEE-don
+* **IPA:** /ˌbuː.strəˈfiː.dɒn/ (Australian / British)
+* **Syllables:** bou-stro-phe-don (4 syllables)
+* **Primary Stress:** Third syllable (PHE)
 
 ### lexical family
-
-Root: Greek bous (ox) + strephein (to turn)
-Family Group: [[boustrophedonic]], [[strophe]], [[catastrophe]], [[apostrophe]], [[bovine]]
-Related Entries: [[epigraphy]], [[palaeography]], [[inscription]], [[Rongorongo]], [[script]], [[furrow]]
-Family Theme: Ancient writing systems, bidirectional text, and agricultural metaphors.
+* **Root:** PIE *gʷṓws* (ox) + *strebʰ-* (to turn) → Greek *boûs* + *stréphō* → *boustrophēdón* → *boustrophedon* (1699)
+* **Family Group:** [[epigraphy]], [[palaeography]], [[palindrome]], [[chiastic]], [[calligraphy]]
+* **Related Entries:** [[inscription]], [[script]], [[orthography]], [[furrow]], [[symmetry]]
+* **Family Theme:** Ancient inscription craft, bidirectional script flow, and mirror-symmetric textual architecture (*boustrophedon*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 4-syllable Greek loanword)
-Near Rhymes: mastodon, glyptodon, lexicon
+* **Exact Rhymes:** (in -edon) Armageddon, Corydon, Myrmidon
+* **Near Rhymes:** lexicon, pantheon, Parthenon
 
 ### synonyms
-
-ox-turning-script, bidirectional-writing, furrow-writing, alternating-script
+ox-turning writing, alternating-line script, bidirectional inscription, furrow-wise writing
 
 ### antonyms
-
-unidirectional, left-to-right, right-to-left, linear-script
+unidirectional script, sinistrodextral (left-to-right only), dextrosinistral (right-to-left only)
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Methodicalness, Continuity, Ingenuity, Patience, Craftsmanship
-Associated Archetypes: The Stonecutter, The Scribe, The Epigrapher
+* **Associated Traits:** Ergonomic Efficiency, Spatial Symmetry, Craft Economy, Bidirectional Adaptability
+* **Associated Archetypes:** Cretan Stonemason Chiselling the Gortyn Code in *Boustrophedon*, Rapa Nui *Tangata Rongorongo* Rotating an Inscribed Tablet, Robotics Engineer Programming Furrow-Turn Coverage Paths
 
 ### search matches
-
-boustrophedon etymology Greek ox turning, Gortyn law code boustrophedon, Rongorongo boustrophedon script, boustrophedon definition
+boustrophedon etymology Greek ox ploughing Gortyn code rongorongo epigraphy
 
 ### word-game metadata
-
-Scrabble Score: 19 points (letters only: B-O-U-S-T-R-O-P-H-E-D-O-N)
-Letter Count: 13
-Unique Letters: 11 (b, d, e, h, n, o, p, r, s, t, u)
-Letter Breakdown: B(1), O(3), U(1), S(1), T(1), R(1), P(1), H(1), E(1), D(1), N(1)
-Anagrams: None
+* **Scrabble Score:** 19 points (B-O-U-S-T-R-O-P-H-E-D-O-N)
+* **Letter Count:** 13
+* **Unique Letters:** 11 (b, d, e, h, n, o, p, r, s, t, u)
+* **Letter Breakdown:** B(1), O(3), U(1), S(1), T(1), R(1), P(1), H(1), E(1), D(1), N(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** bustrofedón (escritura antigua en líneas alternas de izquierda a derecha y viceversa)
-* **French:** boustrophédon (écriture antique alternant le sens de lecture à chaque ligne)
-* **German:** Bustrophedon (altgriechische Schreibweise mit wechselnder Schreibrichtung)
-* **Italian:** bustrofedico / bustrofedone (scrittura antica a senso alternato come i solchi dell'aratro)
-* **Portuguese:** bustrofédon (escrita antiga em linhas alternadas nos dois sentidos)
-* **Dutch:** boustrophedon (oud schrift waarbij de schrijfrichting per regel wisselt)
-* **Russian:** бустрофедон (древний способ письма с чередованием направления строк) (bustrofedon)
-* **Japanese:** 牛耕式（牛が畑を耕すように行ごとに左右交互に書く古代の書法） (gyūkōshiki)
-* **Mandarin Chinese:** 牛耕式书写（如牛耕地般逐行左右往返的古代书写方式） (niúgēngshì shūxiě)
-* **Korean:** 좌우교대서법（소가 밭을 갈듯 줄마다 방향을 바꾸어 쓰는 고대 서법） (jwaugyodaeseobeop)
-* **Arabic:** البوستروفيدون (كتابة قديمة تتناوب اتجاهاتها من سطر لآخر كمحراث الثور) (al-būstrūfīdūn)
-* **Hindi:** बुस्ट्रोफेडॉन (बैल के हल चलाने की तरह बारी-बारी से दोनों दिशाओं में लिखी जाने वाली प्राचीन लिपि) (busṭrōphēḍŏn)
-* **Swedish:** bustrofedon (forntida skriftsätt med växlande skrivriktning på varje rad)
-* **Norwegian:** bustrofedon (oldtids skrivemåte med skiftende skriveretning for hver linje)
-* **Danish:** bustrofedon (oldtids skrivemåde med skiftende skriveretning på hver linje)
-* **Polish:** bustrofedon (starożytny sposób pisania o naprzemiennym kierunku wierszy)
-* **Turkish:** bustrofedon (satır yönünün öküz sabanı gibi dönüşümlü değiştiği antik yazı biçimi)
-* **Greek:** βουστροφηδόν (voustrofidón)
-* **Hebrew:** בוסטרופדון (כתיבה עתיקה בכיוונים מתחלפים משורה לשורה) (bustrofedon)
-* **Latin:** boustrophedon
-* **Esperanto:** bustrofedono (antikva skribmaniero alternanta direkton ĉe ĉiu linio)
+* **Spanish:** bustrofedón
+* **French:** boustrophédon
+* **German:** Bustrophedon
+* **Italian:** bustrofedico / bustrofedone
+* **Portuguese:** bustrofédon / bustrofedão
+* **Dutch:** boustrophedon
+* **Russian:** бустрофедон (bustrofedon)
+* **Japanese:** 耕牛式書法 (kōgyūshiki shohō) / ブストロフェドン
+* **Mandarin Chinese:** 牛耕式转行书写法 (niúgēngshì zhuǎnháng shūxiěfǎ)
+* **Korean:** 좌우 교대 서법 (jwau gyodae seobeop) / 부스트로페돈
+* **Arabic:** الكتابة المحراثية (al-kitābah al-miḥrāthiyyah)
+* **Hindi:** बस्ट्रोफेडन / हल-रेखा लेखन
+* **Swedish:** bustrofedon / plogskrift
+* **Norwegian:** bustrofedon
+* **Danish:** bustrofedon
+* **Polish:** bustrofedon
+* **Turkish:** bustrofedon / saban izi yazısı
+* **Greek:** βουστροφηδόν (boustrophēdón)
+* **Hebrew:** בוסטרופדון (bustrofedon)
+* **Latin:** boustrophēdon
+* **Esperanto:** bustrofedono
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[pictogram]]
-* (2) [[linear-script]]
-* (4) [[inscription]]
+* (1) [[furrow]]
+* (3) [[epigraphy]]
 * (5) [[palaeography]]
-* (6) boustrophedon
-* (8) [[epigraphy]]
-* (7) [[Rongorongo]]
-* (8) [[palimpsest]]
-* (9) [[cipher]]
-* (15) [[calligram]]
+* (7) **boustrophedon**
+* (9) [[palindrome]]
+* (11) [[chiastic]]
+* (13) [[symmetry]]
+* (15) [[orthography]]
 
 ### discovery value
-
-Agrarian Metaphor in Palaeography — Literally translates to "ox-turning", showing how early stonecutters modelled the geometry of written language directly on ploughing a field.
+13-Letter Ox-Ploughing Script Fusing *Boûs* ("Ox") + *Stréphō* ("Turn") — Unpacks **boustrophedon**, locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: B-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Primary Seed Operational
+* **Corpus Location:** B-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,73 +1,62 @@
 ## syzygy
 
-*noun* · /ˈsɪz.ɪ.dʒi/ · 6 letters · Astronomy / Word-Game Legend · Continuum Seed
+*noun* · (astronomy, poetry & Greek *suzugía* "yoking together") · /ˈsɪz.ɪ.dʒi/ · 6 letters · Astronomy, Prosody, Typography & Orthographic Trivia / Nearly Straight-Line Alignment of Three Celestial Bodies (Such as Sun, Earth, and Moon During an Eclipse) — Six-Letter Word Without `A, E, I, O, U` Whose Five Letters After `S` (`y-z-y-g-y`) All Have Lowercase Descender Hooks · Primary Seed (Thread 4 — Entry 16/100)
 
 ### etymology
-
-Entered English (mid-17th century) via Late Latin syzygia, from Ancient Greek συζυγία (*suzugía*, "yoking together, pair, conjunction"), formed from σύν (*sún*, "together") + ζυγόν (*zugón*, "yoke", from Proto-Indo-European *yeug-*, "to join", cognate with English *yoke* and *join*). Names the straight-line gravitational alignment of three or more celestial bodies—such as the Sun, Earth, and Moon during a solar or lunar eclipse.
+Borrowed into English (**mid-17th century**, attested **1650s**) via Late Latin *syzygia* from Ancient Greek **συζυγία (*suzugía*)** = **"union, conjunction, yoking together, pair"** (fusing **σύν (*sún*)** = *"together, with"* + **ζυγόν (*zugón*)** = *"yoke, crossbar"* < PIE *yewg-* = *"to join, yoke"*, exact root sibling of **yoke**, **conjugate**, **zygote**, **juxtapose**, and **yoga**!). Packing **three `Y`s** alongside **`S`, `Z`, and `G`**, **syzygy** contains **zero standard vowels (`A, E, I, O, U`)**—and in traditional lowercase typography (`s-y-z-y-g-y`), every single letter after the initial `s` (`y, z, y, g, y`) drops below the baseline with a **lowercase descender/tail hook**!
 
 ### definitions
-
-Elementary Definition: A straight-line lineup of three space bodies—like the Sun, Earth, and Moon during a total eclipse.
-Standard Definition: (Noun, Astronomy) A conjunction or opposition, especially of the moon with the sun; an alignment of three celestial bodies in a gravitational system.
-Advanced Definition: Collinear orbital configuration of three gravitating masses, producing spring tides via constructive solar-lunar tidal forcing and enabling transits, occultations, and eclipses.
-Lexomasticon Definition: Cosmic bullseye—three worlds snapping onto a single invisible thread of gravity to turn midday into eclipse twilight.
+* **Elementary Definition:** (Space, Typography & Word Trivia) A **6-letter Greek-rooted astronomy word (*syn* "together" + *zygon* "yoke", cousin to *yoke* and *yoga*!) for when three space bodies—like the Sun, Earth, and Moon—line up straight in a row during an eclipse, famous in word trivia because it has zero standard vowels (`A, E, I, O, U`) and every letter after `"s"` (`y-z-y-g-y`) has a downward lowercase hook/tail**!
+* **Standard Definition:** (Noun, Astronomy) A conjunction or opposition, especially of the moon with the sun (an alignment of three celestial bodies in a gravitational system); (Prosody) a group of two coupled metrical feet.
+* **Advanced Definition:** **Collinear gravitational-system configuration (*syzygy*, 1650s < LL *syzygia* < Gk *suzugía* "yoking together" < *sún* + *zugón* "yoke" < PIE *yewg-*) occurring when three celestial bodies (canonically Sun, Earth, and Moon at new or full moon, producing solar/lunar eclipses and heightened *spring tides*) align along a single gravitational axis; celebrated in orthography and typography as a 6-letter word lacking `A, E, I, O, U` whose five terminal glyphs (`y-z-y-g-y`) all feature lowercase descenders/hooks below the baseline (and scoring 25 Scrabble points)** (*celestial mechanics, tidal oceanography, typography & word-game orthography*).
+* **Lexomasticon Definition:** Sun, Earth, and Moon yoked along one celestial axis—spelled in six vowel-free letters (`s-y-z-y-g-y`) whose five trailing hooks hang beneath the typographer's baseline like a constellation.
 
 ### usage examples
-
-Historical Usage: Seventeenth-century astronomers Johannes Kepler and Isaac Newton used syzygy to calculate spring tides and predict solar eclipses across centuries.
-Commercial Usage: Competitive Scrabble players revere syzygy as one of English's rarest vowel-less (Y-only) high-scoring words.
-Academic Usage: Planetary dynamicists monitor exoplanet syzygies—known as transit-timing variations—to detect unseen neighbouring worlds.
-Lexomasticon Usage: Anchoring position 9 on its orbital-geometry continuum, syzygy elevates casual planetary proximity into exact collinear eclipse alignment.
+* **Historical Usage:** Seventeenth-century astronomers Johannes Kepler and Isaac Newton used *syzygy* to calculate why spring tides surge highest at new and full moons when solar and lunar gravitational pulls align.
+* **Commercial Usage:** Scrabble tournament players prize *syzygy* as one of the highest-scoring 6-letter words in the official tournament lexicon (worth 25 points before bonus squares!).
+* **Academic Usage:** Typographers and font designers inspect *syzygy* (`s-y-z-y-g-y`) when testing lowercase descender balance across `g`, `y`, and cursive/italic `z` forms.
+* **Trivia Usage:** `#trivia` **Syzygy** (6 letters) has **no standard vowels (`A, E, I, O, U`)**—tying singular *rhythm* behind 7-letter *rhythms*—and **every single letter after its initial `"s"` (`y-z-y-g-y`) features a lowercase descender hook/tail** in standard and cursive typefaces!
+* **Lexomasticon Usage:** Continues **Thread 4 (100 Everyday English Word Peculiarities)** as **Entry 16 of 100**, paired directly with upgraded 7-letter *rhythms* (`1/100`).
 
 ### pronunciation
-
-Phonetic: SIZ-uh-jee
-IPA: /ˈsɪz.ɪ.dʒi/
-Syllables: syz-y-gy (3 syllables)
-Primary Stress: First syllable (SIZ)
+* **Phonetic:** SIZ-ih-jee
+* **IPA:** /ˈsɪz.ɪ.dʒi/ (Australian / British)
+* **Syllables:** syz-y-gy (3 syllables)
+* **Primary Stress:** First syllable (SYZ)
 
 ### lexical family
-
-Root: Greek sún (together) + zugón (yoke) > suzugía (yoking)
-Family Group: [[syzygial]], [[zygote]], [[zeugma]], [[yoke]]
-Related Entries: [[eclipse]], [[conjunction]], [[opposition]], [[alignment]], [[tide]], [[occultation]]
-Family Theme: Celestial alignments, "yoked together" Greek roots, and triple-`Y` wordplay.
+* **Root:** PIE *yewg-* (to join/yoke) → Greek *zugón* (yoke) + *sún* (together) → *suzugía* → Late Latin *syzygia* → *syzygy* (1650s)
+* **Family Group:** [[eclipse]], [[conjunction]], [[alignment]], [[rhythms]], [[zygote]]
+* **Related Entries:** [[yoke]], [[yoga]], [[conjugate]], [[spring-tide]], [[typography]]
+* **Family Theme:** Thread 4 — 100 Everyday English Words with Distinct Structural & Orthographic Peculiarities (`#trivia`).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 3-syllable Greek noun)
-Near Rhymes: prodigy, elegy, effigy, strategy
+* **Exact Rhymes:** (in -igy) None exact in standard English
+* **Near Rhymes:** effigy, prodigy
 
 ### synonyms
-
-alignment, conjunction, opposition, collinearity, yoking, eclipse-lineup
+celestial alignment, conjunction, opposition, collinearity, yoking
 
 ### antonyms
-
-quadrature, misalignment, dispersion, offset, divergence
+quadrature (right-angle celestial configuration), misalignment, scatter
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Precision, Harmony, Convergence, Destiny, Order
-Associated Archetypes: The Astronomer, The Wordsmith, The Navigator
+* **Associated Traits:** Cosmic Alignment, Harmonious Convergence, Geometric Poise, Rare Precision
+* **Associated Archetypes:** Astronomer Predicting a Total Solar Eclipse at *Syzygy*, Type Designer Balancing the Lowercase Descenders of `s-y-z-y-g-y`, Tournament Scrabble Master Laying Down *Syzygy* on a Triple-Word Square
 
 ### search matches
-
-syzygy astronomy definition eclipse, syzygy etymology Greek sun zugon yoke, syzygy Scrabble score triple Y, syzygy pronunciation
+syzygy astronomy alignment no vowels descenders etymology Greek trivia
 
 ### word-game metadata
-
-Scrabble Score: 21 points (letters only: S-Y-Z-Y-G-Y)
-Letter Count: 6
-Unique Letters: 4 (g, s, y, z)
-Letter Breakdown: S(1), Y(3), Z(1), G(1)
-Anagrams: None
+* **Scrabble Score:** 25 points (S-Y-Z-Y-G-Y)
+* **Letter Count:** 6
+* **Unique Letters:** 4 (g, s, y, z)
+* **Letter Breakdown:** S(1), Y(3), Z(1), G(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +67,37 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** sicigia (alineación en línea recta de tres cuerpos celestes, como Sol, Tierra y Luna)
-* **French:** syzygie (alignement de trois astres, notamment lors d'une éclipse ou d'une grande marée)
-* **German:** Syzygie / Syzygium (geradlinige Konstellation dreier Himmelskörper)
-* **Italian:** sizigia (allineamento di tre corpi celesti lungo una stessa retta)
-* **Portuguese:** sizígia (alinhamento em linha reta de três astros no espaço)
-* **Dutch:** syzygie (rechte lijnopstelling van drie hemellichamen)
-* **Russian:** сизигия (выстраивание трёх небесных тел на одной прямой) (sizigiya)
-* **Japanese:** 朔望 / シジジー（太陽・地球・月など3つの天体が一直線に並ぶこと） (sakubō)
-* **Mandarin Chinese:** 朔望 / 冲合（太阳、地球和月球等三个天体排成一条直线的天文位置） (shuòwàng)
-* **Korean:** 삭망 / 시지기（태양·지구·달 등 세 천체가 일직선으로 정렬하는 현상） (sangmang)
-* **Arabic:** اقتران / اصطفاف كوكبي (اصطفاف ثلاثة أجرام سماوية على خط مستقيم واحد) (iqtirān)
-* **Hindi:** युति-वियुति / सिज़ीगी (सूर्य, पृथ्वी और चंद्रमा जैसे तीन खगोलीय पिंडों का एक सीधी रेखा में आना) (yuti-viyuti)
-* **Swedish:** syzygy / syzygium (rätlinjig uppradning av tre himlakroppar)
-* **Norwegian:** syzygy (rettlinjet oppstilling av tre himmellegemer)
-* **Danish:** syzygi (retlinjet opstilling af tre himmellegemer)
-* **Polish:** syzygium (ustawienie trzech ciał niebieskich w jednej linii prostej)
-* **Turkish:** kavuşum / dizilim (üç gök cisminin aynı doğru üzerinde hizalanması)
-* **Greek:** συζυγία (ευθυγράμμιση τριών ουράνιων σωμάτων) (syzygía)
-* **Hebrew:** סיזיגיה (היערכות של שלושה גרמי שמיים בקו ישר אחד) (sizigya)
+* **Spanish:** sicigia
+* **French:** syzygie
+* **German:** Syzygie / Syzygium
+* **Italian:** sizigia
+* **Portuguese:** sizígia
+* **Dutch:** syzygie
+* **Russian:** сизигия (sizigiya)
+* **Japanese:** 朔望 (sakubō) / シジジー
+* **Mandarin Chinese:** 朔望 (shuòwàng — 天体直线排列)
+* **Korean:** 삭망 (sakmang) / 시지기
+* **Arabic:** اقتران كوكبي (iqtirān kawkabī / سيزيجي)
+* **Hindi:** सिज़िगी (तीन खगोलीय पिंडों का एक सीध में आना)
+* **Swedish:** syzygy / konjunktion
+* **Norwegian:** syzygy
+* **Danish:** syzygy
+* **Polish:** syzygium
+* **Turkish:** kavuşum / sizigi
+* **Greek:** συζυγία (syzygía)
+* **Hebrew:** סיזיגיה (היערכות ישרה של גרמי שמיים)
 * **Latin:** syzygia
-* **Esperanto:** sizigio (rektlinia vicigo de tri ĉielaj korpoj)
+* **Esperanto:** sizigio
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[scatter]]
-* (2) [[orbit]]
-* (4) [[quadrature]]
-* (5) [[transit]]
-* (6) [[conjunction]]
-* (8) [[occultation]]
-* (7) [[opposition]]
-* (8) syzygy
-* (9) [[eclipse]]
-* (15) [[singularity]]
+* (7) **syzygy** — Standalone Thread 4 Primary Seed (`16/100` · `#trivia` 6-Letter Vowel-Free Word Whose Last 5 Letters `y-z-y-g-y` Have Lowercase Hooks)
 
 ### discovery value
-
-21-Point Triple-`Y` + `Z` Word-Game Legend — Packs three `Y`s and a `Z` into 6 letters (`S-Y-Z-Y-G-Y`) with zero A/E/I/O/U vowels, meaning "yoked together" in celestial eclipse alignment.
+25-Point Astronomical Alignment (`s-y-z-y-g-y`) Pairing Zero Standard Vowels with Five Trailing Lowercase Descender Hooks — Unpacks **syzygy** (`Entry 16/100`)!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: S-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture — Standalone Trivia Mode)
+* **Entry Status:** Primary Seed Operational (Thread 4 — Entry 16/100)
+* **Corpus Location:** S-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## propinquity
 
-noun · /prəˈpɪŋ.kwɪ.ti/ · 11 letters · Formal / Literary-Sociological · Continuum Seed
+*noun* · (social psychology, spatial topology, kinship law & Latin *propinquitas*) · /prəˈpɪŋ.kwə.ti/ · 11 letters · Social Psychology, Spatial Topology & Kinship Law / The State of Being Close to Someone or Something; Nearness in Space, Time, or Blood Relationship · Continuum Seed
 
 ### etymology
-Entered Middle English in the late 14th century via Old French *propinquité* from Latin *propinquitās* ("nearness, proximity, neighbourhood, kinship, affinity"), derived from *propinquus* ("near, neighbouring, closely related", formed from *prope* "near, close" + *-inquus* adjectival suffix, cognate with *proximate*, *proximity*, *approach*, and *reproach*). Rendered in your note with the slight slip *propingquity* (correct standard spelling: *propinquity*), serving across literature, sociology, and law to denote close physical nearness, temporal proximity, or blood kinship—famously theorised in social psychology as the *propinquity effect* (how physical or functional closeness breeds friendship and attraction).
+Inherited through **Middle English *propinquite*** (attested **c. 1374** in Geoffrey Chaucer's *Troilus and Criseyde*) via Old French *propinquite* from **Latin *propinquitas*** = **"nearness, proximity, neighbourhood, kinship, affinity"** (derived from **propinquus** = *"near, neighbouring, kindred"*, formed from **prope** = *"near, close"* + relational suffix **-inquus**, exact cousin to **propinquous**, **approach**, **approximate**, **reproach**, and **proximity**!). Famous in social psychology for the **propinquity effect** (physical and functional nearness catalyzing friendship) and in inheritance law for **next-of-kin propinquity**, **propinquity** anchors your **propinquous** continuum!
 
 ### definitions
-* **Elementary Definition:** Close nearness to someone or something in space, time, or family relationship.
-* **Standard Definition:** (Formal / Literary) The state of being close to someone or something; proximity; close kinship or affinity.
-* **Advanced Definition:** Spatial, temporal, or genealogical contiguity—analysed in social psychology (*the propinquity effect*) as a primary structural driver of interpersonal bond formation through repeated passive exposure.
-* **Lexomasticon Definition:** The shared garden wall between neighbouring doors—where nearness in space, time, or blood quietly weaves familiarity and kinship.
+* **Elementary Definition:** (Relationships, Space & Word Roots) An **11-letter closeness word (from Latin *propinquitas* "nearness", cousin to *propinquous*, *approach*, and *approximate*) naming the state of being close to someone or something in space, time, or family—showing how simply spending time near one another helps friendships grow**!
+* **Standard Definition:** (Noun, formal) The state of being close to someone or something; proximity; close kinship.
+* **Advanced Definition:** **Relational-topological and sociometric noun (*propinquity*, attested c. 1374 in Chaucer < Latin *propinquitas* < *propinquus* "near" < *prope*) denoting spatial/temporal adjacency, social-network closeness driving repeated interaction (*Festinger–Schachter–Back propinquity effect*), or degree of consanguineal kinship in probate law** (*social psychology, urban design & kinship anthropology*).
+* **Lexomasticon Definition:** Two wooden park benches angled toward a shared courtyard fountain beside a brass surveyor's divider and an illuminated Chaucer manuscript leaf—celebrating spatial nearness and human connection in eleven Latin-rooted letters.
 
 ### usage examples
-* **Historical Usage:** Jane Austen and Victorian novelists frequently observed how country-house propinquity turned casual neighbours into lifelong confidants or rivals.
-* **Commercial Usage:** Workplace architects design central atrium staircases and shared kitchens to foster creative propinquity among isolated engineering teams.
-* **Academic Usage:** Social psychologists Leon Festinger, Stanley Schachter, and Kurt Back demonstrated the propinquity effect in their classic 1950 study of residential housing layouts.
-* **Lexomasticon Usage:** Within the continuum of distance and relation, propinquity occupies the warm, intimate register of nearness alongside *anigh* and *nexus*.
+* **Historical Usage:** In fourteenth-century English literature and common-law inheritance rules, *propinquity* measured closeness of blood relationship among heirs.
+* **Commercial Usage:** Campus and workplace architects design shared coffee hubs and staircases to harness *propinquity* for spontaneous cross-team collaboration.
+* **Academic Usage:** In their landmark 1950 Westgate housing study, Leon Festinger, Stanley Schachter, and Kurt Back demonstrated that functional *propinquity* strongly predicts friendship formation.
+* **Lexomasticon Usage:** Within the continuum of your spatial topology and social psychology suite, propinquity sits at central fulcrum `(7)` between **propinquous and proximity** and **adjacent and fellowship**!
 
 ### pronunciation
-* **Phonetic:** pruh-PING-kwi-tee
-* **IPA:** /prəˈpɪŋ.kwɪ.ti/
+* **Phonetic:** pruh-PING-kwuh-tee
+* **IPA:** /prəˈpɪŋ.kwə.ti/ (also /prɒˈpɪŋ.kwə.ti/)
 * **Syllables:** pro-pin-qui-ty (4 syllables)
-* **Primary Stress:** Second syllable (PIN)
+* **Primary Stress:** Second syllable (PING)
 
 ### lexical family
-* **Root:** Latin *prope* (near) → *propinquus* (near, akin) + *-tās*
-* **Family Group:** [[propinquities]], [[propinquous]], [[proximity]], [[proximate]], [[approach]], [[reproach]]
-* **Related Entries:** [[proximity]], [[nearness]], [[kinship]], [[contiguity]], [[affinity]], [[anigh]]
-* **Family Theme:** Close nearness, spatial proximity, and kinship affinity.
+* **Root:** Latin *prope* (near, close; cf. *approach*, *approximate*) + *-inquus* → *propinquus* (*propinquous*) → *propinquitas* → *propinquity* (c. 1374)
+* **Family Group:** [[propinquous]], [[proximity]], [[proximate]], [[adjacent]], [[kindred]]
+* **Related Entries:** [[affinity]], [[neighbouring]], [[kinship]], [[fellowship]], [[topology]]
+* **Family Theme:** Spatial, temporal, and relational nearness nurturing human bonds (*propinquity*).
 
 ### rhyming words
-* **Exact Rhymes:** ubiquity, iniquity, obliquity, antiquity
-* **Near Rhymes:** equity, liquidity,idity,idity
+* **Exact Rhymes:** (in -inquity) antiquity, iniquity, obliquity, ubiquity
+* **Near Rhymes:** ambiguity, continuity, ingenuity
 
 ### synonyms
-proximity, nearness, closeness, contiguity, adjacency, kinship, affinity, neighbourhood
+proximity, nearness, closeness, adjacency, kinship, affinity, neighbourhood, contiguity
 
 ### antonyms
-remoteness, distance, estrangement, separation, farness, alienation, isolation
+distance, remoteness, separation, estrangement, isolation, disparity
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Nearness, Familiarity, Kinship, Attunement, Neighbourliness
-* **Associated Archetypes:** The Next-Door Neighbour, The Kinsman, The Spatial Architect
+* **Associated Traits:** Intentional Community Building Through Shared Spaces, Neighbourly Warmth & Accessibility, Appreciation of Kinship & Affinity, Literary & Sociological Precision
+* **Associated Archetypes:** Social Psychologist Leon Festinger Quantifying the *Propinquity* Effect in 1950, Community Architect Designing Shared Courtyards That Turn *Propinquity* into Friendship, Chaucerian Scholar Glossing *Propinquity* in *Troilus and Criseyde*
 
 ### search matches
-propinquity, state of being close proximity kinship, propinquity effect social psychology Festinger, Latin propinquitas prope etymology
+propinquity, Latin propinquitas propinquous Festinger propinquity effect Chaucer etymology
 
 ### word-game metadata
-* **Scrabble Score:** 25 points
+* **Scrabble Score:** 25 points (P-R-O-P-I-N-Q-U-I-T-Y)
 * **Letter Count:** 11
-* **Unique Letters:** 8 (i, n, o, p, q, r, t, u, y)
-* **Letter Breakdown:** I(3), P(2), R(1), O(1), N(1), Q(1), U(1), T(1), Y(1)
-* **Anagrams:** None (exact 11-letter)
+* **Unique Letters:** 8 (i, n, o, p, q, r, t, u, y — 9 unique letters!)
+* **Letter Breakdown:** P(2), R(1), O(1), I(2), N(1), Q(1), U(1), T(1), Y(1)
+* **Anagrams:** None (exact 11-letter Latinate noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +66,46 @@ propinquity, state of being close proximity kinship, propinquity effect social p
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** propincuidad / cercanía
-* **French:** proximité / parenté proche
-* **German:** Nähe / Verwandtschaft
-* **Italian:** propinquità / vicinanza
-* **Portuguese:** propinquidade / proximidade
+* **Spanish:** propincuidad / cercanía / proximidad / parentesco
+* **French:** proximité / voisinage / parenté / affinité
+* **German:** Nähe / Nachbarschaft / Verwandtschaft
+* **Italian:** propinquità / vicinanza / prossimità / parentela
+* **Portuguese:** propinquidade / proximidade / vizinhança / parentesco
 * **Dutch:** nabijheid / verwantschap
-* **Russian:** близость / родство (blizost / rodstvo)
-* **Japanese:** 近接・親近性 (kinsetsu / shinkinsei)
-* **Mandarin Chinese:** 邻近 / 亲近 (línjìn / qīnjìn)
-* **Korean:** 근접성 / 친근함 (geunjeopseong / chingeunham)
-* **Arabic:** قرب مكاني أو قرابة (qurb makānī aw qarābah)
-* **Hindi:** सामीप्य / निकटता (sāmīpya / nikaṭatā)
-* **Swedish:** närhet / släktskap
-* **Norwegian:** nærhet / slektskap
-* **Danish:** nærhed / slægtskab
-* **Polish:** bliskość / pokrewieństwo
-* **Turkish:** yakınlık / akrabalık
-* **Greek:** εγγύτητα / συγγένεια (engýtita / syngéneia)
-* **Hebrew:** קרבה (kirvah)
-* **Latin:** propinquitas
-* **Esperanto:** proksimeco / parenceco
+* **Russian:** близость (blizost') / соседство / родство
+* **Japanese:** 近接 (kinsetsu) / 親近性 (shinkinsei) / 血縁
+* **Mandarin Chinese:** 邻近 (línjìn) / 接近 (jiējìn) / 亲近关系
+* **Korean:** 근접 (geunjeop) / 가까움 / 친족 관계
+* **Arabic:** قرب (qurb) / جوار (jiwār) / قرابة
+* **Hindi:** सामीप्य (sāmīpya) / निकटता (nikaṭatā) / संबंध
+* **Swedish:** närhet / grannskap / släktskap
+* **Norwegian:** nærhet / naboskap / slektskap
+* **Danish:** nærhed / naboskab / slægtskab
+* **Polish:** bliskość / sąsiedztwo / pokrewieństwo
+* **Turkish:** yakınlık / komşuluk / akrabalık
+* **Greek:** εγγύτητα (engýtita) / γειτνίαση / συγγένεια
+* **Hebrew:** קרבה (kirvah) / סמיכות / שארות
+* **Latin:** propinquitas / vicinitas / cognatio
+* **Esperanto:** proksimeco / najbareco / parenceco
 </details>
 
 ### lexomasticon continuum
-(1) [[antipodal-remoteness]]
-(2) [[distant-horizon]]
-(4) [[loose-vicinity]]
-(7) **propinquity**
-(9) [[immediate-adjacency]]
-(11) [[contiguity]]
-(12) [[intimate-embrace]]
-(15) [[indivisible-coincidence]]
+* (1) [[topology]]
+* (2) [[proximity]]
+* (4) [[adjacent]]
+* (5) [[propinquous]]
+* (7) **propinquity**
+* (8) [[proximate]]
+* (10) [[kindred]]
+* (11) [[affinity]]
+* (13) [[fellowship]]
+* (15) [[sociology]]
 
 ### discovery value
-High Literary & Sociological Precision — Preserves Latin *propinquitās* ("nearness, kinship"), naming both physical closeness and the quiet psychological law by which shared space turns strangers into friends.
+High Sociological, Literary & Etymological Precision — Unpacks **propinquity** (attested **c. 1374** in Chaucer from Latin *propinquitas* < *prope* "near"), pairing directly with **propinquous** and Festinger's *propinquity effect* in your corpus, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** P-Series
+* **Corpus Location:** P-Series (Master Continuum Expansion)
 * **Revision State:** Dense Obsidian Unified Format

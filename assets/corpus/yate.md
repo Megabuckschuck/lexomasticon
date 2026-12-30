@@ -1,61 +1,61 @@
 ## yate
 
-noun · /jeɪt/ · 4 letters · Dialectal / Old English-Architectural · Continuum Seed
+*noun* · (Australian botany, timber engineering & Noongar language) · /jeɪt/ · 4 letters · Australian Flora, Eucalyptus Ecology & Noongar Lexicon / A South-Western Australian Eucalyptus Tree (*Eucalyptus cornuta*) Celebrated for Extraordinarily Strong, Tough, Elastic Timber · Continuum Seed
 
 ### etymology
-Descended directly from Old English *geat* ("gate, opening, doorway, mountain pass", plural *gatu*, from Proto-Germanic *gatą* "hole, opening, passage", cognate with Old Norse *gat* "opening, hole" and Dutch *gat* "hole, gap"). In Old English, initial *g-* before front vowels (*ea / e*) palatalised to a **`y-` sound** (`/j/`), producing *geat* → Middle English *yate* / *yet* (preserved across **Northern English, Yorkshire, Lancashire, and Scots**, as well as in British surnames like *Yates* = "dweller by the gate"!), whereas our modern standard word **gate** took its hard `g-` from the Old English plural *gatu* and Old Norse *gat*!
+Borrowed into Australian English in the **1830s** from **Noongar** (the Indigenous language of south-western Western Australia) **yate** / **yeit** = **"hard-wooded gum (*Eucalyptus cornuta*)"**. Thriving along granite outcrops, coastal valleys, and damp gullies of south-western Australia alongside **wandoo**, **jarrah**, **karri**, and **marri**, **yate** earned legendary status among nineteenth-century engineers and wheelwrights—ranking among the **strongest and toughest timbers in the world**, rivaling wrought iron in tensile and bending strength!
 
 ### definitions
-* **Elementary Definition:** A historic Northern English and Scottish dialect word for a **gate, doorway, or entrance** (preserved in the surname *Yates* and sharing the exact same origin as *gate*).
-* **Standard Definition:** (Archaic & Northern English / Scots Dialect) A gate or entrance.
-* **Advanced Definition:** An Anglo-Saxon palatalised phonological doublet (*Old English singular geat* → *yate* vs. *plural gatu* → *gate*), illustrating regular Old English palatalisation of velar *g-* before front vowels (*geat → yate*, parallel to *geard → yard* and *geolu → yellow*).
-* **Lexomasticon Definition:** The weathered oak pasture gate swinging shut between dry-stone Yorkshire walls—preserving King Alfred's pronunciation of *gate* in four crisp letters.
+* **Elementary Definition:** (Australian Trees, Engineering & Nature) A **mighty 4-letter Western Australian word (from the Noongar language) naming a coastal gum tree (*Eucalyptus cornuta*) whose pale, super-dense wood is one of the strongest and toughest timbers on Earth—once used for wagon axles, boat keels, and heavy tool handles**!
+* **Standard Definition:** (Noun, Australian English) A Western Australian eucalyptus tree (*Eucalyptus cornuta*) with rough dark lower bark, smooth upper branches, and exceptionally hard, strong, elastic timber.
+* **Advanced Definition:** **Endemic south-western Australian myrtaceous tree (*Eucalyptus cornuta*, family Myrtaceae) characterised by horn-shaped elongated opercula (*cornuta*) and ultra-high-density heartwood (~1,120 kg/m³) exhibiting extraordinary modulus of rupture and impact toughness** (*Australian botany, wood engineering & Noongar lexicology, attested 1837*).
+* **Lexomasticon Definition:** Long horn-capped *Eucalyptus cornuta* flower buds clustering above pale, ultra-dense *yate* heartwood and a wheelwright's spokeshave—celebrating Noongar forest heritage and natural structural strength in four letters.
 
 ### usage examples
-* **Historical Usage:** Mediaeval Northern English ballads, Chaucer's *Reeve's Tale*, and nineteenth-century Yorkshire and Cumbrian parish records regularly wrote *yate* for a field gate or town gateway.
-* **Commercial Usage:** Genealogists trace the widespread English surname *Yates* directly to *yate* ("one who lived beside the village gate"), while Scrabble players (`Y-A-T-E`, 7 points) prize it as a high-utility `Y`-word.
-* **Academic Usage:** Historical phonologists cite *yate* vs. *gate* (*Old English geat* singular vs. *gatu* plural) as one of the clearest surviving examples of paradigm split in English sound history.
-* **Lexomasticon Usage:** Within the continuum of threshold and architecture, yate pairs with *bressummer*, *ginnel*, and *twitten* as an authentic British spatial word.
+* **Historical Usage:** In colonial Western Australia, wheelwrights and shipbuilders prized *yate* above almost every other timber for cart shafts, rudder stocks, and heavy agricultural implements subjected to extreme shock loads.
+* **Commercial Usage:** Australian specialty woodworkers and acoustic-instrument craftsmen select seasoned *yate* for high-stress structural joints, mallet heads, and resonant components.
+* **Academic Usage:** Wood-mechanics researchers test *Eucalyptus cornuta* (*yate*) as a benchmark biological composite whose interlocking cellulose microfibrils deliver remarkable strength-to-weight performance.
+* **Lexomasticon Usage:** Within the continuum of your Australian flora and materials suite, yate sits at central fulcrum `(7)` between **eucalyptus and wandoo** and **jarrah and heartwood**!
 
 ### pronunciation
-* **Phonetic:** yayt
+* **Phonetic:** YAYT
 * **IPA:** /jeɪt/
 * **Syllables:** yate (1 syllable)
-* **Primary Stress:** First syllable (YATE)
+* **Primary Stress:** Monosyllabic (YAYT)
 
 ### lexical family
-* **Root:** Proto-Germanic *gatą* (opening, passage) → Old English singular *geat* → Middle English *yate* (doublet of *gate*)
-* **Family Group:** [[yates]], [[gate]], [[yet]] (Scots "gate")
-* **Related Entries:** [[gate]], [[entrance]], [[portal]], [[threshold]], [[ginnel]], [[twitten]]
-* **Family Theme:** Gate or entrance in Northern English and Scots dialect, Old English *geat*, and origin of the surname *Yates*.
+* **Root:** Noongar (South-West Western Australia) *yate* / *yeit* (*Eucalyptus cornuta*) → Australian English *yate* (1837)
+* **Family Group:** [[wandoo]], [[jarrah]], [[karri]], [[marri]], [[eucalyptus]]
+* **Related Entries:** [[operculum]], [[heartwood]], [[hardwood]], [[timber]], [[botany]]
+* **Family Theme:** Ultra-strong, shock-resistant Western Australian eucalyptus timber uniting Noongar country and structural craft (*yate*).
 
 ### rhyming words
-* **Exact Rhymes:** ate, bait, crate, date, debate, eight, fate, gate, grate, great, hate, late, mate, plate, rate, skate, slate, state, straight, trait, wait, weight
-* **Near Rhymes:** get, let, met, net, set, yet
+* **Exact Rhymes:** bait, date, fate, gait, gate, hate, late, mate, plate, rate, state, wait, weight, straight
+* **Near Rhymes:** height, light, sight
 
 ### synonyms
-gate, gateway, entrance, portal, doorway, stile, yet (Scots)
+Eucalyptus cornuta, flat-topped yate (allied species *E. occidentalis*), swamp yate
 
 ### antonyms
-dead-end wall, sealed barrier, cul-de-sac, impasse
+(No direct lexical antonym; material contrast: balsa, cork, pith, softwood)
 
 ### homophones / homonyms
 * **Homophones:** None
-* **Homonyms:** None
+* **Homonyms:** yate (northern English dialect noun meaning "gate", from Old English *geat*)
 
 ### human quality mapping
-* **Associated Traits:** Threshold Passage, Northern Heritage, Ancestral Continuity, Pastoral Openness
-* **Associated Archetypes:** The Village Gatekeeper, The Yorkshire Shepherd, The Historical Phonologist
+* **Associated Traits:** Shock-Absorbing Tensile Toughness, Unassuming Structural Strength, Noongar Woodland Reverence, Horn-Capped Botanical Distinction
+* **Associated Archetypes:** Noongar Custodian Caring for Coastal *Yate* Country, Colonial Wheelwright Shaping *Yate* Shafts and Rudder Stocks, Materials Engineer Measuring *Eucalyptus cornuta* Modulus of Rupture
 
 ### search matches
-yate, gate entrance historical regional Old English geat Yates surname etymology
+yate, Eucalyptus cornuta Noongar Western Australian strongest timber wandoo jarrah etymology
 
 ### word-game metadata
-* **Scrabble Score:** 7 points
+* **Scrabble Score:** 7 points (Y-A-T-E)
 * **Letter Count:** 4
-* **Unique Letters:** 4 (a, e, t, y)
+* **Unique Letters:** 4 (a, e, t, y) — *100% isogram!*
 * **Letter Breakdown:** Y(1), A(1), T(1), E(1)
-* **Anagrams:** None (exact 4-letter)
+* **Anagrams:** None (4-letter 100% isogram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,43 +66,43 @@ yate, gate entrance historical regional Old English geat Yates surname etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** puerta / portón / entrada (dialectal *yate*)
-* **French:** portail / barrière / entrée (dialectal)
-* **German:** Tor / Pforte / Eingang (nordenglisch)
-* **Italian:** cancello / porta / ingresso (dialettale)
-* **Portuguese:** portão / porteira / entrada (dialetal)
-* **Dutch:** poort / hek / ingang (dialect)
-* **Russian:** ворота / калитка / вход (сев.-англ. диал.) (vorota / kalitka)
-* **Japanese:** 門・入り口（イングランド北部・スコットランド方言：gateの古形） (mon / iriguchi)
-* **Mandarin Chinese:** 大门 / 入口（英格兰北部・苏格兰方言：gate的古体） (dàmén / rùkǒu)
-* **Korean:** 대문 / 출입구（잉글랜드 북부·스코틀랜드 방언：gate의 옛 형태） (daemun)
-* **Arabic:** بوابة / مدخل (لهجة شمال إنجلترا وإسكتلندا) (bawwābah / madkhal)
-* **Hindi:** फाटक / प्रवेश द्वार (उत्तरी अंग्रेजी बोली) (phāṭaka / praveśa dvāra)
-* **Swedish:** grind / port / ingång (dialektalt)
-* **Norwegian:** grind / port / inngang (dialekt)
-* **Danish:** låge / port / indgang (dialekt)
-* **Polish:** brama / furtka / wejście (dialektalne)
-* **Turkish:** kapı / bahçe kapısı / giriş (lehçe)
-* **Greek:** πύλη / είσοδος (διάλεκτος) (pýli / eísodos)
-* **Hebrew:** שער / כניסה (דיאלקט צפון-אנגלי) (sha'ar)
-* **Latin:** porta / ianua / aditus
-* **Esperanto:** pordego / enirejo (dialekta)
+* **Spanish:** yate (eucalipto australiano de madera ultradura)
+* **French:** yate (eucalyptus d'Australie-Occidentale)
+* **German:** Yate (westaustralischer Hartholz-Eukalyptus)
+* **Italian:** yate (eucalipto australiano)
+* **Portuguese:** yate (eucalipto australiano)
+* **Dutch:** yate (West-Australische hardhout-eucalyptus)
+* **Russian:** ейт (yeyt, западноавстралийский эвкалипт)
+* **Japanese:** エイトユーカリ (eito yūkari / 西オーストラリア産硬質ユーカリ)
+* **Mandarin Chinese:** 耶特桉 (yètè'ān)
+* **Korean:** 예이트 유칼립투스 (yeiteu yukalliptuseu)
+* **Arabic:** شجرة اليات الأسترالية (shajarat al-yāt al-usturāliyya)
+* **Hindi:** येट नीलगिरी (yeṭ nīlagirī)
+* **Swedish:** yate-eukalyptus
+* **Norwegian:** yate-eukalyptus
+* **Danish:** yate-eukalyptus
+* **Polish:** eukaliptus yate
+* **Turkish:** yate okaliptüsü
+* **Greek:** ευκάλυπτος γέιτ (efkályptos géit)
+* **Hebrew:** אקליפטוס ייט (akliptus yeit)
+* **Latin:** Eucalyptus cornuta
+* **Esperanto:** jateo (okcidentaŭstralia malmolligna eŭkalipto)
 </details>
 
 ### lexomasticon continuum
-(1) [[sealed-impenetrable-fortress-wall]]
-(2) [[narrow-stone-mountain-stile]]
-(4) [[wooden-pasture-yate-swinging-latch]]
-(5) **yate**
-(7) **yate**
-(8) [[arched-medieval-abbey-gatehouse]]
-(10) [[ornate-wrought-iron-estate-portal]]
-(11) [[monumental-classical-propylaea-entrance]]
-(13) [[sacred-temenos-sanctuary-threshold]]
-(15) [[boundless-open-horizon]]
+* (1) [[sapling]]
+* (2) [[operculum]]
+* (4) [[eucalyptus]]
+* (5) [[wandoo]]
+* (7) **yate**
+* (8) [[jarrah]]
+* (10) [[karri]]
+* (11) [[marri]]
+* (13) [[heartwood]]
+* (15) [[botany]]
 
 ### discovery value
-High Historical & Word-Game Precision — Forms a four-letter isogram (`y-a-t-e`, 7 points) that explains the surname *Yates* and shows how Old English singular *geat* became *yate* while plural *gatu* gave us modern *gate*!
+High Australian Botanical, Engineering & Etymological Precision — Unpacks **yate** (a 4-letter **100% isogram** from Noongar *yate*, *Eucalyptus cornuta*), celebrating one of Earth's strongest structural timbers and locking together the full south-western Australian forest pentad (*yate*, *wandoo*, *jarrah*, *karri*, *marri*), locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App 16 · Lexomasticon Corpus Section &amp; Affix Trawl Workbench</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --panel: #131a26;
+    --card: #192232;
+    --border: #263347;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --teal: #2dd4bf;
+    --teal-dim: rgba(45, 212, 191, 0.14);
+    --amber: #fbbf24;
+    --amber-dim: rgba(251, 191, 36, 0.16);
+    --sky: #38bdf8;
+    --rose: #fb7185;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.42; padding: 14px 12px 56px;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 8px; font-size: 0.72rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--amber); margin-bottom: 8px;
+  }
+  .badge {
+    background: var(--amber-dim); color: var(--amber);
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    padding: 3px 10px; border-radius: 999px; font-weight: 700;
+  }
+  header { text-align: center; margin-bottom: 12px; }
+  h1 { font-size: clamp(1.38rem, 3vw, 1.9rem); font-weight: 800; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); font-size: 0.84rem; margin-top: 3px; }
+
+  .panel {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; padding: 12px; margin-bottom: 12px;
+  }
+  .source-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    border-radius: 9px; padding: 8px 13px; font-size: 0.82rem; font-weight: 700;
+    cursor: pointer; transition: 0.14s; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .btn:hover { border-color: var(--teal); color: var(--teal); }
+  .btn-amber { background: var(--amber-dim); color: var(--amber); border-color: var(--amber); }
+  .btn-teal { background: var(--teal-dim); color: var(--teal); border-color: var(--teal); }
+  .prog { font-size: 0.78rem; color: var(--muted); flex: 1 1 240px; }
+  .prog strong { color: var(--teal); }
+.filter-grid {
+  display: grid; grid-template-columns: 1fr 220px; gap: 10px; align-items: end;
+}
+  .field { display: flex; flex-direction: column; gap: 4px; }
+  .lbl { font-size: 0.67rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; }
+
+  input[type="text"], select, textarea {
+    width: 100%; background: var(--bg); color: var(--text);
+    border: 1.5px solid var(--border); border-radius: 9px;
+    padding: 8px 11px; font-size: 0.92rem; font-weight: 600; outline: none;
+  }
+  input[type="text"] { border-color: var(--teal); }
+   .split {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 14px;
+      width: 100%;
+      height: calc(100dvh - 330px);
+      min-height: 460px;
+      margin-top: 14px;
+    }
+    .split > section {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 0;
+    }
+    .res-list {
+      flex: 1;
+      max-height: none;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding-right: 4px;
+    }
+  .hit {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 9px 11px;
+  }
+  .hit-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; }
+  .hit-word { font-weight: 800; font-size: 0.98rem; color: var(--amber); }
+  .hit-sec { font-size: 0.68rem; text-transform: uppercase; color: var(--teal); font-weight: 700; }
+  .hit-snip { font-size: 0.8rem; color: var(--muted); }
+  mark { background: var(--amber-dim); color: var(--amber); padding: 0 3px; border-radius: 4px; font-weight: 800; }
+
+  .export-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+   .export-box {
+      flex: 1;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      padding: 10px 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 0.85rem;
+      line-height: 1.65;
+      color: var(--teal);
+      white-space: pre;
+      overflow: auto;
+    }
+    .word-link {
+      color: var(--teal);
+      cursor: pointer;
+      display: inline-block;
+      padding: 1px 5px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+    .word-link:hover, .word-link:active {
+      background: var(--teal-dim);
+      text-decoration: underline;
+    }
+    .entry-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(5, 10, 18, 0.94);
+      padding: 16px;
+      overflow-y: auto;
+    }
+    .entry-modal.open { display: block; }
+    .entry-card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .entry-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .entry-body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: var(--text);
+      white-space: pre-wrap;
+    }
+    .sec-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .sec-pill {
+    background: var(--card); color: var(--muted); border: 1px solid var(--border);
+    border-radius: 999px; padding: 4px 11px; font-size: 0.74rem; font-weight: 700;
+    cursor: pointer; transition: 0.14s;
+  }
+  .sec-pill.on { background: var(--teal-dim); color: var(--teal); border-color: var(--teal); }
+  .sec-pill.util { border-color: rgba(251, 191, 36, 0.45); color: var(--amber); }
+  @media (max-width: 820px) {
+    .filter-grid, .split { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span>APP 16 · LEXOMASTICON OWNER BUILD WORKBENCH</span>
+    <span class="badge" id="vaultBadge">0 SEEDS INDEXED</span>
+  </div>
+  <header>
+    <h1>Corpus Section &amp; Affix Trawl Workbench</h1>
+    <p class="sub">Intercept any Lexomasticon ### section · Filter by prefix, suffix, or root · Export alphabetical App arrays</p>
+  </header>
+  <section class="panel">
+    <div class="source-row">
+      <button class="btn btn-amber" id="trawlRepoBtn">⚡ Trawl GitHub Seed Repo</button>
+      <label class="btn btn-teal" for="filePick">📂 Load Local .md Files</label>
+      <input type="file" id="filePick" accept=".md,.txt" multiple style="display:none">
+      <button class="btn" id="clearCacheBtn">🗑 Clear Cache</button>
+      <span class="prog" id="progTxt">Ready — Load from GitHub repo or select .md files from Obsidian/iPad</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="filter-grid">
+      <div class="field">
+        <label class="lbl" for="qInput">Affix / Root / Pattern (e.g. ectomy, vel, slīfan)</label>
+        <input type="text" id="qInput" placeholder="Type affix or root (e.g. ectomy)..." autocomplete="off">
+      </div>
+      <div class="field">
+        <label class="lbl" for="modeSel">Match Mode</label>
+        <select id="modeSel">
+          <option value="suffix">Suffix (-query)</option>
+          <option value="prefix">Prefix (query-)</option>
+          <option value="word">Exact Word</option>
+          <option value="contains">Contains Anywhere</option>
+        </select>
+      </div>
+  <div class="field" style="grid-column: 1 / -1;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+            <span class="lbl">Target Template Sections (Multi-Select)</span>
+            <div style="display:flex; gap:6px;">
+              <button type="button" class="sec-pill sec-pill-util" id="secAllBtn">Select All</button>
+              <button type="button" class="sec-pill sec-pill-util" id="secHeadBtn">Headword Only</button>
+            </div>
+          </div>
+          <div class="sec-bar" id="secPills"></div>
+        </div>
+  <div class="split">
+    <section class="panel">
+      <div class="lbl" style="margin-bottom:8px;" id="hitCount">MATCHING ENTRIES (0)</div>
+      <div class="res-list" id="resList"></div>
+    </section>
+    <section class="panel">
+      <div class="lbl" style="margin-bottom:6px;">ALPHABETICAL EXPORT FOR NEW EXTRAS APP</div>
+      <div class="export-bar">
+        <button class="btn btn-teal" id="expAlphaBtn">A–Z Word List</button>
+        <button class="btn" id="expJsBtn">JS Array [ ]</button>
+        <button class="btn" id="expJsonBtn">JSON + Snippet</button>
+        <button class="btn btn-amber" id="copyBtn">📋 Copy Output</button>
+      </div>
+   <div id="exportBox" class="export-box"></div>
+      </section>
+    </div>
+  </div>
+  <div id="entryModal" class="entry-modal">
+    <div class="entry-card">
+      <div class="entry-top">
+        <span id="entryTitle" style="font-size:1.3rem; font-weight:800; color:var(--amber);"></span>
+        <button type="button" class="btn btn-teal" id="backToTrawlBtn">← Back to Trawl</button>
+      </div>
+      <div id="entryBody" class="entry-body"></div>
+    </div>
+</div>
+<script>
+let VAULT = [];
+let LAST_HITS = [];
+let EXP_MODE = "alpha";
+function parseSeedMd(filename, raw) {
+      const clean = raw.replace(/\r\n/g, "\n").trim();
+      const lines = clean.split("\n");
+      const h2Line = lines.find(l => /^##\s+/.test(l));
+      const head = (h2Line ? h2Line.replace(/^##\s+/, "") : filename.replace(/\.md$/i, "")).trim().toLowerCase();
+      const sections = { __headword__: head, __all__: clean };
+      let cur = "__preamble__";
+      sections[cur] = "";
+  lines.forEach(line => {
+    const m = line.match(/^###\s+(.+)$/i);
+    if (m) {
+      cur = m[1].trim().toLowerCase();
+      sections[cur] = "";
+    } else {
+      sections[cur] = (sections[cur] ? sections[cur] + "\n" : "") + line;
+    }
+  });
+  return { word: head, file: filename, sections };
+}
+function saveVault() {
+  try { localStorage.setItem("lexo_corpus_vault_v1", JSON.stringify(VAULT)); } catch (e) {}
+  document.getElementById("vaultBadge").textContent = `${VAULT.length} SEEDS INDEXED`;
+}
+
+async function trawlGitHubRepo() {
+  const prog = document.getElementById("progTxt");
+  prog.innerHTML = "Opening momentary GitHub tree trawl for <strong>megabuckschuck/lexomasticon</strong>...";
+  try {
+    const treeRes = await fetch("https://api.github.com/repos/megabuckschuck/lexomasticon/git/trees/main?recursive=1", { cache: "no-store" });
+    if (!treeRes.ok) throw new Error("GitHub API rate limit or network unreachable");
+    const treeData = await treeRes.json();
+    const skip = new Set(["readme.md", "index.md", "license.md", "summary.md"]);
+    const files = (treeData.tree || [])
+      .filter(n => n.type === "blob" && /^[a-z0-9-]+\.md$/.test(n.path) && !skip.has(n.path))
+      .map(n => n.path);
+    prog.innerHTML = `Found <strong>${files.length}</strong> seed files · Fetching in batches...`;
+    const map = new Map(VAULT.map(item => [item.word, item]));
+    for (let i = 0; i < files.length; i += 25) {
+      const slice = files.slice(i, i + 25);
+      await Promise.all(slice.map(async path => {
+        const r = await fetch(`https://raw.githubusercontent.com/megabuckschuck/lexomasticon/main/${path}`);
+        if (r.ok) { const txt = await r.text(); const p = parseSeedMd(path, txt); map.set(p.word, p); }
+      }));
+      prog.innerHTML = `Indexed <strong>${Math.min(i + 25, files.length)} / ${files.length}</strong> seeds...`;
+    }
+    VAULT = Array.from(map.values()).sort((a, b) => a.word.localeCompare(b.word));
+    saveVault();
+    prog.innerHTML = `Portal sealed · <strong>${VAULT.length}</strong> Lexomasticon seeds indexed &amp; cached offline`;
+    runSearch();
+  } catch (err) {
+    prog.innerHTML = `Trawl notice: <strong>${err.message}</strong> (Use Load Local .md Files if offline)`;
+  }
+}
+
+function buildRegex(q, mode) {
+  const esc = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  if (mode === "prefix") return new RegExp(`(?<![a-zA-ZÀ-ÿ-])${esc}[a-zA-ZÀ-ÿ-]*`, "i");
+  if (mode === "suffix") return new RegExp(`[a-zA-ZÀ-ÿ-]+${esc}(?![a-zA-ZÀ-ÿ-])`, "i");
+  if (mode === "word") return new RegExp(`(?<![a-zA-ZÀ-ÿ-])${esc}(?![a-zA-ZÀ-ÿ-])`, "i");
+  return new RegExp(esc, "i");
+}
+ const SEC_LIST = [
+  { id:"__headword__", lbl:"Headword" },
+  { id:"etymology", lbl:"etymology" },
+  { id:"definitions", lbl:"definitions" },
+  { id:"usage examples", lbl:"usage examples" },
+  { id:"pronunciation", lbl:"pronunciation" },
+  { id:"lexical family", lbl:"lexical family" },
+  { id:"rhyming words", lbl:"rhyming words" },
+  { id:"synonyms", lbl:"synonyms" },
+  { id:"antonyms", lbl:"antonyms" },
+  { id:"homophones / homonyms", lbl:"homophones" },
+  { id:"human quality mapping", lbl:"human quality" },
+  { id:"search matches", lbl:"search matches" },
+  { id:"word-game metadata", lbl:"metadata" },
+  { id:"lexomasticon continuum", lbl:"continuum" },
+  { id:"discovery value", lbl:"discovery value" },
+  { id:"versioning", lbl:"versioning" }
+];
+let ACTIVE_SECS = new Set(["__headword__", "etymology", "lexical family"]);
+function renderSecPills() {
+  const host = document.getElementById("secPills");
+  host.innerHTML = SEC_LIST.map(s =>
+    `<button type="button" class="sec-pill${ACTIVE_SECS.has(s.id)?" on":""}" data-sec="${s.id}">${s.lbl}</button>`
+  ).join("");
+  host.querySelectorAll(".sec-pill").forEach(b => b.onclick = () => {
+    const id = b.dataset.sec;
+    if (ACTIVE_SECS.has(id)) { if (ACTIVE_SECS.size > 1) ACTIVE_SECS.delete(id); }
+    else ACTIVE_SECS.add(id);
+    renderSecPills(); runSearch();
+  });
+}
+  const STATE_KEY = "lexo_trawl_ui_state_v1";
+    function saveTrawlState() {
+      try {
+        localStorage.setItem(STATE_KEY, JSON.stringify({
+          q: document.getElementById("qInput").value,
+          mode: document.getElementById("modeSel").value,
+          secs: [...ACTIVE_SECS],
+          exp: EXP_MODE
+        }));
+      } catch (e) {}
+       }
+    function restoreTrawlState() {
+      try {
+        const st = JSON.parse(localStorage.getItem(STATE_KEY));
+        if (st) {
+          if (typeof st.q === "string") document.getElementById("qInput").value = st.q;
+          if (st.mode) document.getElementById("modeSel").value = st.mode;
+          if (Array.isArray(st.secs) && st.secs.length) ACTIVE_SECS = new Set(st.secs);
+          if (st.exp) EXP_MODE = st.exp;
+        }
+      } catch (e) {}
+      const params = new URLSearchParams(window.location.search);
+      const urlQ = params.get("q");
+      if (urlQ) {
+        document.getElementById("qInput").value = urlQ;
+        document.getElementById("modeSel").value = params.get("mode") || "contains";
+      }
+    }
+function runSearch() {
+  const q = document.getElementById("qInput").value.trim();
+  const mode = document.getElementById("modeSel").value;
+  const rx = q ? buildRegex(q, mode) : null;
+  LAST_HITS = [];
+  VAULT.forEach(entry => {
+    const matchedSecs = [];
+    let firstSnip = "", firstPlain = "", firstMatch = "";
+    ACTIVE_SECS.forEach(sec => {
+      const body = entry.sections[sec] || "";
+      if (!body) return;
+      if (!rx) { matchedSecs.push(sec); if (!firstSnip) firstSnip = body.slice(0, 120); return; }
+      const m = body.match(rx);
+      if (m) {
+        matchedSecs.push(sec === "__headword__" ? "HEADWORD" : sec);
+        if (!firstSnip) {
+          const idx = m.index || 0, start = Math.max(0, idx - 40);
+          firstPlain = body.slice(start, idx + m[0].length + 70).replace(/\s+/g, " ").trim();
+          firstSnip = firstPlain.replace(/</g, "&lt;").replace(rx, s => `<mark>${s}</mark>`);
+          firstMatch = m[0];
+        }
+      }
+    });
+    if (matchedSecs.length) LAST_HITS.push({ word: entry.word, secTag: matchedSecs.join(" · "), snip: firstSnip, plain: firstPlain, match: firstMatch });
+  });
+  LAST_HITS.sort((a, b) => a.word.localeCompare(b.word));
+renderResults();
+      saveTrawlState();
+    }
+let LAST_RAW_EXPORT = "";
+    function openEntry(word) {
+      const item = VAULT.find(v => v.word === word);
+      if (!item) return;
+      document.getElementById("entryTitle").textContent = item.word;
+      document.getElementById("entryBody").textContent = item.sections.__all__ || "";
+      document.getElementById("entryModal").classList.add("open");
+    }
+    function renderResults() {
+      document.getElementById("hitCount").textContent = `MATCHING ENTRIES (${LAST_HITS.length} A–Z)`;
+      document.getElementById("resList").innerHTML = LAST_HITS.slice(0, 140).map(h =>
+        `<div class="hit"><div class="hit-head"><span class="hit-word">${h.word}</span><span class="hit-sec">${h.secTag}</span></div><div class="hit-snip">${h.snip}</div></div>`
+      ).join("");
+      const box = document.getElementById("exportBox");
+      if (EXP_MODE === "alpha") {
+        LAST_RAW_EXPORT = LAST_HITS.map(h => h.word).join("\n");
+        box.innerHTML = LAST_HITS.map(h => `<span class="word-link" onclick="openEntry('${h.word.replace(/'/g, "\\'")}')">${h.word}</span>`).join("\n");
+      } else if (EXP_MODE === "js") {
+        LAST_RAW_EXPORT = `const TRAWL_WORDS = [\n  ${LAST_HITS.map(h => JSON.stringify(h.word)).join(", ")}\n];`;
+        box.textContent = LAST_RAW_EXPORT;
+      } else {
+        LAST_RAW_EXPORT = JSON.stringify(LAST_HITS.map(h => ({ word: h.word, sections: h.secTag, match: h.match })), null, 2);
+        box.textContent = LAST_RAW_EXPORT;
+      }
+    }
+    document.getElementById("filePick").addEventListener("change", async e => {
+      const files = Array.from(e.target.files || []);
+      const map = new Map(VAULT.map(item => [item.word, item]));
+      for (const f of files) { const p = parseSeedMd(f.name, await f.text()); map.set(p.word, p); }
+      VAULT = Array.from(map.values()).sort((a, b) => a.word.localeCompare(b.word));
+      saveVault(); renderSecPills(); runSearch();
+    });
+    document.getElementById("trawlRepoBtn").onclick = trawlGitHubRepo;
+    document.getElementById("clearCacheBtn").onclick = () => {
+      localStorage.removeItem("lexo_corpus_vault_v1");
+      VAULT = [];
+      document.getElementById("vaultBadge").textContent = "0 SEEDS INDEXED";
+      document.getElementById("progTxt").textContent = "Cache cleared";
+      runSearch();
+    };
+    document.getElementById("secAllBtn").onclick = () => { ACTIVE_SECS = new Set(SEC_LIST.map(s => s.id)); renderSecPills(); runSearch(); };
+    document.getElementById("secHeadBtn").onclick = () => { ACTIVE_SECS = new Set(["__headword__"]); renderSecPills(); runSearch(); };
+    ["qInput", "modeSel"].forEach(id => document.getElementById(id).addEventListener("input", runSearch));
+    document.getElementById("expAlphaBtn").onclick = () => { EXP_MODE = "alpha"; renderResults(); };
+    document.getElementById("expJsBtn").onclick = () => { EXP_MODE = "js"; renderResults(); };
+    document.getElementById("expJsonBtn").onclick = () => { EXP_MODE = "json"; renderResults(); };
+    document.getElementById("copyBtn").onclick = () => { navigator.clipboard.writeText(LAST_RAW_EXPORT); };
+    document.getElementById("backToTrawlBtn").onclick = () => { document.getElementById("entryModal").classList.remove("open"); };
+    try {
+      const saved = JSON.parse(localStorage.getItem("lexo_corpus_vault_v1") || "[]");
+      if (saved.length) {
+        VAULT = saved;
+        document.getElementById("vaultBadge").textContent = `${VAULT.length} SEEDS INDEXED`;
+        document.getElementById("progTxt").textContent = `Loaded ${VAULT.length} cached seeds`;
+      }
+    } catch (e) {}
+    restoreTrawlState();
+    renderSecPills();
+    if (VAULT.length) {
+      runSearch();
+    } else {
+      trawlGitHubRepo();
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+    

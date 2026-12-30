@@ -1,73 +1,61 @@
 ## mythopoeia
 
-*noun* · /ˌmɪθ.əˈpiː.ə/ · 10 letters · Mythic Literature / World-Building & Philology · Continuum Seed
+*noun* · (poetics, comparative mythology & Tolkienian aesthetics, 1846, Greek *mûthos* "myth" + *poiēsis* "making") · /ˌmɪθ.əˈpiː.ə/ · 10 letters · Literary Theory, Comparative Religion & Fantasy Poetics / Conscious Creation of New Myths or Mythic Worlds · Continuum Seed (3/4 for `paracosm`)
 
 ### etymology
-
-From Ancient Greek mythopoiia ("myth-making, fabrication of mythic tales"), combining mythos ("story, word, sacred narrative, myth", from Proto-Indo-European *meudh-, "to reflect on, care for, desire") + poiein ("to make, create, compose", from Proto-Indo-European *kwei-, "to pile up, build, make", cognate with poet, poetry, and onomatopoeia). Immortalised in modern literature by J. R. R. Tolkien's famous 1931 poem "Mythopoeia" (addressed to C. S. Lewis during an autumn walk along Addison's Walk in Oxford), defending mythic imagination as a sacred "sub-creation" reflecting truth rather than mere falsehood.
+Borrowed into English (**mid-19th century**, attested **1846**) from Ancient Greek **μυθοποιία (*muthopoiía*)** = **"myth-making, fabrication of fables"**, fusing **μῦθος (*mûthos*)** = **"speech, tale, sacred story, myth"** (from PIE *mū-* = *"to speak, murmur"* or *meudh-* = *"to ponder, desire"*) + **ποιεῖν (*poieîn*)** = **"to make, create, compose"** (from PIE *kʷei-* = *"to pile up, build, make"*, root sibling of **poet**, **poetry**, **onomatopoeia**, and **pharmacopoeia**). Immortally revitalised by **J. R. R. Tolkien** in his 1931 poem *"Mythopoeia"* (addressed to C. S. Lewis) and his essay *"On Fairy-Stories"* (1939), which defended myth-making not as "lies breathed through silver" but as human *sub-creation* refracting splintered light into new worlds.
 
 ### definitions
-
-Elementary Definition: The art of creating rich, believable myths and imaginary worlds—like J. R. R. Tolkien inventing Middle-earth and its languages.
-Standard Definition: (Literature) The making of myths; a literary genre or creative process in which a writer invents a coherent mythology or mythic world.
-Advanced Definition: A deliberate mythopoeic art form (Greek mythopoiia, "story-making") distinct from inherited folk mythology—exemplified by William Blake, George MacDonald, J. R. R. Tolkien, and Ursula K. Le Guin, wherein invented languages, maps, and legends embody enduring moral and poetic truths.
-Lexomasticon Definition: Building a whole starry sky out of newly minted words and maps—where an author steps forward as "sub-creator" to weave a legend so true in spirit that readers carry its lantern back into waking life.
+* **Elementary Definition:** (Myths, Poetry & Storytelling) A **10-letter Greek-rooted word (*mythos* "sacred story" + *poiein* "to make") made famous by J. R. R. Tolkien for inventing brand-new myths, legends, and gods that feel as ancient and meaningful as real-world folklore**!
+* **Standard Definition:** (Noun) The making or creation of myths; a narrative genre or artistic mode in modern literature and film in which the creator invents an original, integrated body of mythology.
+* **Advanced Definition:** **Aesthetic and comparative-mythological praxis (*mythopoeia*, Gk *muthopoiía* < *mûthos* "sacred narrative" + *poieîn* "to make") denoting the deliberate literary construction of an original mythic cosmology—exemplified by William Blake, Lord Dunsany, and J. R. R. Tolkien's theology of *sub-creation*** (*comparative mythology, literary theory & speculative poetics*).
+* **Lexomasticon Definition:** Forging a creation-song before the first star is lit—elevating personal *paracosms* into sacred legend and ancestral memory.
 
 ### usage examples
-
-Historical Usage: On 19 September 1931 in Oxford, J. R. R. Tolkien wrote the poem *Mythopoeia* to persuade his friend C. S. Lewis that myths are not "lies breathed through silver," but splintered rays of a true light.
-Commercial Usage: Tabletop-RPG architects, interactive-fiction narrative directors, and speculative-fiction world-builders practice structured mythopoeia.
-Academic Usage: Literary scholars distinguish traditional collective *mythology* from author-crafted *mythopoeia* (such as Blake's prophetic books and Tolkien's *Silmarillion*).
-Lexomasticon Usage: Anchoring position 4 on its narrative-and-grace continuum, mythopoeia supplies the world-building vessel inside which eucatastrophe unfolds.
+* **Historical Usage:** Following their famous midnight walk along Addison's Walk in Oxford in September 1931, J. R. R. Tolkien composed *"Mythopoeia"* to persuade C. S. Lewis that human myth-making reflects divine creativity.
+* **Commercial Usage:** Cinema franchises such as *Star Wars* and *Dune* achieve enduring cultural resonance largely through deliberate *mythopoeia*—archetypal orders, prophecies, and origin legends.
+* **Academic Usage:** Literary scholars distinguish classical *mythography* (recording traditional myths) from modern *mythopoeia* (inventing coherent new mythologies, as in William Blake's prophetic books).
+* **Lexomasticon Usage:** Continuum Seed 3/4 for **paracosm**, occupying position `(11)` where private imaginary worlds ascend into sacred mythic resonance.
 
 ### pronunciation
-
-Phonetic: mith-uh-PEE-uh
-IPA: /ˌmɪθ.əˈpiː.ə/
-Syllables: myth-o-poe-ia (4 syllables)
-Primary Stress: Third syllable (PEE), secondary on first (MITH)
+* **Phonetic:** mith-uh-PEE-uh
+* **IPA:** /ˌmɪθ.əˈpiː.ə/ (Australian / British)
+* **Syllables:** myth-o-poe-ia (4 syllables)
+* **Primary Stress:** Third syllable (PEE)
 
 ### lexical family
-
-Root: Greek mythos (story, narrative) + poiein (to make, compose)
-Family Group: [[mythopoeic]], [[myth]], [[mythology]], [[poet]], [[poetry]], [[onomatopoeia]]
-Related Entries: [[eucatastrophe]], [[philology]], [[narrative]], [[world-building]], [[imagination]], [[grace]]
-Family Theme: Myth-making, Tolkien's "sub-creation," and world-building through language.
+* **Root:** Greek *mûthos* (sacred tale) + PIE *kʷei-* (to build/make) → Greek *poieîn* → *muthopoiía* → *mythopoeia*
+* **Family Group:** [[paracosm]], [[daydream]], [[worldbuilding]], [[utopia]], [[cosmology]]
+* **Related Entries:** [[subcreation]], [[archetype]], [[folklore]], [[allegory]], [[epos]]
+* **Family Theme:** Sustained architectural imagination constructing parallel worlds alongside reality (*paracosm* continuum).
 
 ### rhyming words
-
-Exact Rhymes: onomatopoeia, prosopopoeia
-Near Rhymes: pharmacopoeia, panacea, idea (slant)
+* **Exact Rhymes:** (in -opoeia) onomatopoeia, pharmacopoeia, prosopopoeia
+* **Near Rhymes:** idea, panacea, spiraea
 
 ### synonyms
-
-myth-making, world-building, sub-creation, legend-crafting
+myth-making, sub-creation, cosmogony (literary), legendarium-building, mythogenesis
 
 ### antonyms
-
-literalism, demythologizing, dry-chronicle, reductionism
+demythologisation, historical positivism, literalism, naturalism, debunking
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Imagination, Craft, Wonder, Coherence, Vision
-Associated Archetypes: The Sub-Creator, The Bard, The World-Builder
+* **Associated Traits:** Archetypal Vision, Poetic Reverence, Symbolic Depth, Sub-Creative Boldness
+* **Associated Archetypes:** J. R. R. Tolkien Walking Addison's Walk with C. S. Lewis in 1931, William Blake Engraving *Jerusalem* in Lambeth, Bard Singing an Origin-Cosmogony by Hearthlight
 
 ### search matches
-
-mythopoeia JRR Tolkien poem 1931 CS Lewis Addisons Walk, Greek mythopoiia etymology mythos poiein, mythopoeia vs mythology literature
+mythopoeia etymology Greek muthopoiia Tolkien C S Lewis subcreation Blake
 
 ### word-game metadata
-
-Scrabble Score: 19 points (letters only: M-Y-T-H-O-P-O-E-I-A)
-Letter Count: 10
-Unique Letters: 8 (a, e, h, i, m, o, p, t, y — 9 unique letters!)
-Letter Breakdown: M(1), Y(1), T(1), H(1), O(2), P(1), E(1), I(1), A(1)
-Anagrams: None
+* **Scrabble Score:** 17 points (M-Y-T-H-O-P-O-E-I-A)
+* **Letter Count:** 10
+* **Unique Letters:** 9 (a, e, h, i, m, o, p, t, y)
+* **Letter Breakdown:** M(1), Y(1), T(1), H(1), O(2), P(1), E(1), I(1), A(1)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** mitopeya (creación deliberada de mitos o mundos mitológicos coherentes en la literatura)
-* **French:** mythopoïèse / création mythique (art d'inventer une mythologie cohérente et symbolique, illustré par Tolkien)
-* **German:** Mythopoesie (bewusste Erschaffung einer eigenen Mythologie und poetischen Welt)
-* **Italian:** mitopoiesi (creazione artistica e letteraria di nuovi miti e universi simbolici)
-* **Portuguese:** mitopeia (criação literária deliberada de mitos e mundos míticos coerentes)
-* **Dutch:** mythopoeïa / mythevorming (het kunstzinnig scheppen van een samenhangende eigen mythologie)
-* **Russian:** мифопоэтика / мифотворчество (художественное сотворение целостной авторской мифологии) (mifopoetika)
-* **Japanese:** 神話創作／ミソポエイア（トールキンのように言語や歴史を備えた独自の神話世界を創り出す芸術） (shinwa sōsaku)
-* **Mandarin Chinese:** 造神话艺术 / 神话创作（如托尔金般通过语言与史诗构建完整神话世界的文学创造） (zàoshénhuà yìshù)
-* **Korean:** 신화 창작 / 미소포이아（톨킨처럼 언어와 역사를 갖춘 독자적 신화 세계를 창조하는 문학 예술） (sinhwa changjak)
-* **Arabic:** صناعة الأساطير الأدبية (فنّ ابتكار عالم أسطوري متكامل يحمل دلالات رمزية وجمالية عميقة) (ṣināʿat al-asāṭīr)
-* **Hindi:** मिथक-सृजन (साहित्य और कल्पना के माध्यम से एक सुसंगत पौराणिक विश्व रचने की कला) (mithaka-sṛjana)
-* **Swedish:** mytopoesi (konstnärligt skapande av en egen sammanhängande mytologi)
-* **Norwegian:** mytopoesi (kunstnerisk skapelse av en egen sammenhengende mytologi)
-* **Danish:** mytopoesi (kunstnerisk skabelse af en egen sammenhængende mytologi)
-* **Polish:** mitotwórstwo / mitopeja (świadome tworzenie spójnej mitologii i świata przedstawionego)
-* **Turkish:** mitopoei / mit yaratımı (edebiyatta tutarlı ve sembolik bir mitoloji dünyası inşa etme sanatı)
+* **Spanish:** mitopeya / creación mítica
+* **French:** mythopoïèse / création mythique
+* **German:** Mythopoesie / Mythenschöpfung
+* **Italian:** mitopoiesi
+* **Portuguese:** mitopeia / mitopoese
+* **Dutch:** mythopoëzie
+* **Russian:** мифотворчество (mifotvorchestvo)
+* **Japanese:** 神話創造 (shinwa sōzō) / ミソポエイア
+* **Mandarin Chinese:** 神话创作 (shénhuà chuàngzuò) / 造神
+* **Korean:** 신화 창작 (sinhwa changjak)
+* **Arabic:** صياغة الأساطير (ṣiyāghat al-asāṭīr)
+* **Hindi:** मिथक-निर्माण (mithak-nirmāṇ)
+* **Swedish:** mytskapande / mythopoeia
+* **Norwegian:** myteskaping
+* **Danish:** myteskabelse
+* **Polish:** mitotwórstwo
+* **Turkish:** mit yaratımı / mitopoetik
 * **Greek:** μυθοποιία (mythopoiía)
-* **Hebrew:** מיתופואיה / יצירת מיתוסים (האמנות הספרותית של בריאת עולם מיתולוגי שלם ובעל משמעות) (mitopoyah)
-* **Latin:** mythopoeia / fābulārum creātiō
-* **Esperanto:** mitopoezo (arta kreado de kohera propra mitologio en literaturo)
+* **Hebrew:** מיתופואיה (mitopo'eyah) / יצירת מיתוסים
+* **Latin:** mȳthopoeia
+* **Esperanto:** mitokreado
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[philology]]
-* (2) [[narrative]]
-* (4) mythopoeia
-* (5) [[eucatastrophe]]
-* (6) [[peripeteia]]
-* (8) [[imagination]]
-* (7) [[world-building]]
-* (8) [[wonder]]
-* (9) [[grace]]
-* (15) [[poetry]]
+* (1) [[daydream]]
+* (3) [[reverie]]
+* (5) [[worldbuilding]]
+* (7) [[paracosm]]
+* (9) [[secondary-world]]
+* (11) **mythopoeia**
+* (13) [[utopia]]
+* (15) [[cosmology]]
 
 ### discovery value
-
-19-Point Coinage From Greek *mythopoiia* ("Story-Making") — Written as a 1931 Oxford poem by Tolkien to C. S. Lewis, forming the crucible of *eucatastrophe*.
+10-Letter Tolkienian Watchword Fusing *Mûthos* + *Poieîn* — Unpacks **mythopoeia** (9 unique letters!), locking **continuum position `(11)`** for **paracosm**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: M-Series (Continuum Expansion: Eucatastrophe)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed 3/4 for `paracosm` Operational
+* **Corpus Location:** M-Series
+* **Revision State:** Dense Obsidian Unified Format

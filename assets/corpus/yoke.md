@@ -1,61 +1,61 @@
 ## yoke
 
-noun & verb (agriculture, mechanics, Indo-European philology & Old English *geoc*) · /joʊk/ · 4 letters · Agricultural Engineering, Comparative Indo-European Linguistics & Mechanics / A Shaped Wooden Crosspiece Fastening Two Draught Animals Together; A Coupling Frame or Structural Collar; To Join or Link Together · Continuum Seed
+noun & verb (agriculture, Indo-European philology & Old English *geoc* < PIE *\*yewg-* "to join") · /jəʊk/ · 4 letters · Agriculture, Indo-European Philology & Cultural History / A Wooden Crosspiece Fastened Over the Necks of Two Animals to Pull a Plough; to Join or Link Together · Continuum Seed
 
 ### etymology
-Inherited directly from **Old English *geoc*** = **"yoke for oxen, pair of oxen, measure of land"** (from Proto-Germanic **\*juką** = **"yoke"**, derived from the landmark Proto-Indo-European verbal root **\*yeug-** = **"to join, unite, harness"**—making English **yoke** a direct sibling to Sanskrit **yoga** योग, Latin **iugum** [> *jugular*, *conjugate*, *subjugate*], Ancient Greek **zygón** [> *zygote*, *syzygy*], German **Joch**, Dutch **juk**, Russian **иго** [*ígo*], and Welsh **iau**!). Across engineering, aviation, garment tailoring, and electronics, **yoke** denotes any curved structural bridge that distributes load symmetrically between paired elements!
+Inherited directly from **Old English *geoc*** = **"yoke, wooden harness bar, pair of oxen"** (cognate with Dutch *juk*, German *Joch*, Old Norse *ok*, Latin *iugum*, Ancient Greek *zygon*, and **Sanskrit *yoga***, all tracing back to **Proto-Indo-European *\*yewg-*** = *"to join, yoke, unite"*, exact Indo-European cousin to **yoga**, **yogic**, **yogini**, **join**, **junction**, **conjugate**, **subjugate**, **juxtapose**, and **zygote**!). Uniting **ancient agricultural cooperation** with **Sanskrit contemplative *yoga*** through one shared Indo-European root, **yoke** is the etymological keystone of your entire Y-series!
 
 ### definitions
-* **Elementary Definition:** (Farming, Engineering & Word History) A **strong 4-letter word (from Old English *geoc* and the ancient Indo-European root *\*yeug-* "to join", exact cousin to Sanskrit *yoga*!) naming a carved wooden shoulder-bar that teams two oxen together so they can pull a heavy plough side by side—and also any curved bar or control wheel that links two sides into balanced teamwork**!
-* **Standard Definition:** (Noun) A wooden crosspiece fastened over the necks of two animals and attached to the plough or cart they are to pull; a part of a garment fitting closely over the shoulders; an aircraft control column; a burden or bond. (Verb) Put a yoke on; couple or join together.
-* **Advanced Definition:** **Structural coupling member (*yoke*, from Old English *geoc* < Proto-Germanic *\*juką* < PIE *\*yeug-* "to join", exact cognate of Sanskrit *yoga*, Latin *iugum*, and Greek *zygón*) distributing balanced tensile or torsional loads across paired linkages—spanning agricultural draught harnesses, aircraft flight-control columns, ferromagnetic transformer cores, and tailored shoulder panels** (*agricultural history, mechanical engineering & comparative Indo-European philology*).
-* **Lexomasticon Definition:** A hand-carved ash-wood oxbow *yoke* with wrought-iron rings resting beside an aircraft control *yoke* and a copper-wound magnetic transformer *yoke*—celebrating balanced mechanical coupling across millennia in four Indo-European letters.
+* **Elementary Definition:** (Farming, History & Word Roots) A **4-letter teamwork word (from Old English *geoc* "wooden harness", exact Indo-European cousin to *yoga*, *join*, and *conjugate*) naming the carved wooden bar that links two oxen or horses together so they can pull a heavy load as a team—or meaning to join two things closely together**!
+* **Standard Definition:** (Noun) A wooden crosspiece that is fastened over the necks of two animals and attached to the plough or cart that they are to pull; a shaped piece of fabric fitting around the neck and shoulders of a garment; something that oppresses or restricts freedom. (Verb) Put a yoke on; join or link together.
+* **Advanced Definition:** **Comparative-Indo-European, agrarian-technological, and sartorial noun and verb (*yoke* < Old English *geoc* < Proto-Germanic *\*juką* < PIE *\*yewg-* "to join", direct cognate of Sanskrit *yoga* and Latin *iugum*) denoting a draught-animal traction beam distributing tractive effort across paired bovids, a structural shoulder panel in tailoring, or a conceptual coupling between two systems** (*Indo-European philology, history of agriculture & structural design*).
+* **Lexomasticon Definition:** A hand-carved ash-wood ox yoke with wrought-iron bows resting beside a Sanskrit palm-leaf *yoga* scroll and a tailor's linen shoulder pattern—celebrating Indo-European kinship and shared effort in four Old English letters.
 
 ### usage examples
-* **Historical Usage:** For over five thousand years across Eurasia, carved wooden neck and horn *yokes* enabled paired oxen to convert steady muscular traction into deep furrow ploughing.
-* **Commercial Usage:** Aerospace engineers design ergonomic flight-control *yokes* for commercial airliners, while electrical engineers wind copper coils around laminated silicon-steel transformer *yokes*.
-* **Academic Usage:** Historical linguists showcase English *yoke*, Sanskrit *yoga*, Latin *iugum*, and Greek *zygón* as one of the clearest cognate sets proving the shared Proto-Indo-European language family.
-* **Lexomasticon Usage:** Within the continuum of your Indo-European philology and mechanical engineering suite, yoke sits at central fulcrum `(7)` between **harness and coupling** and **yoga and linkage**!
+* **Historical Usage:** For over five millennia, the carved wooden *yoke* multiplied human agricultural capacity by harnessing paired oxen in synchronized traction.
+* **Commercial Usage:** Aviation engineers and tailors still use *yoke* for an aircraft's control column and the structured shoulder piece of a shirt or dress.
+* **Academic Usage:** Historical linguists pair English *yoke* (OE *geoc*), Latin *iugum*, and Sanskrit *yoga* as the clearest demonstration of Proto-Indo-European *\*yewg-* across Eurasia.
+* **Lexomasticon Usage:** Within the continuum of your Indo-European philology and cooperative partnership suite, yoke sits at central fulcrum `(7)` between **yoga and join** and **yokefellow and synergy**!
 
 ### pronunciation
 * **Phonetic:** YOHK
-* **IPA:** /jəʊk/ (General American /joʊk/)
+* **IPA:** /jəʊk/ (US /joʊk/)
 * **Syllables:** yoke (1 syllable)
 * **Primary Stress:** Monosyllabic (YOHK)
 
 ### lexical family
-* **Root:** PIE *\*yeug-* (to join, unite; cf. Sanskrit *yoga*, Latin *iugum*, Greek *zygón*, German *Joch*) → Proto-Germanic *\*juką* → Old English *geoc* → *yoke*
-* **Family Group:** [[yoga]], [[yogi]], [[harness]], [[coupling]], [[linkage]]
-* **Related Entries:** [[zygote]], [[conjugate]], [[draught]], [[symbiosis]], [[mechanics]]
-* **Family Theme:** Symmetrical coupling and shared load-bearing teamwork across engineering and Indo-European heritage (*yoke*).
+* **Root:** PIE *\*yewg-* (to join, yoke) → PGmc *\*juką* → OE *geoc* → *yoke* (cf. *yoga*, *yogic*, *yogini*, *yokefellow*, *join*, *conjugate*, *zygote*)
+* **Family Group:** [[yokefellow]], [[yoga]], [[join]], [[synergy]], [[harness]]
+* **Related Entries:** [[conjugate]], [[zygote]], [[partnership]], [[traction]], [[teamwork]]
+* **Family Theme:** Joining two forces into synchronized traction and shared purpose (*yoke*).
 
 ### rhyming words
-* **Exact Rhymes:** awoke, broke, choke, cloak, coke, croak, folk, joke, oak, poke, smoke, soak, spoke, stroke, woke, yolk
-* **Near Rhymes:** book, cook, hook, look, took
+* **Exact Rhymes:** bloke, broke, choke, cloak, coke, evoke, folk, invoke, joke, oak, poke, provoke, revoke, smoke, soak, spoke, stroke, woke
+* **Near Rhymes:** hawk, talk, walk, chalk
 
 ### synonyms
-harness, coupling, collar, brace, crossbar, span, team, link, join
+harness, join, couple, link, unite, bind, pair, team, collar
 
 ### antonyms
-unyoke, uncouple, sever, detach, sunder, liberate
+unyoke, sever, uncouple, liberate, separate, divide, release
 
 ### homophones / homonyms
-* **Homophones:** yolk (in most modern accents)
+* **Homophones:** **yolk** (yellow centre of an egg)
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Balanced Load-Sharing Teamwork, Mechanical Coupling Ingenuity, Indo-European Root Synthesis, Steady Draught Endurance
-* **Associated Archetypes:** Comparative Linguist Aligning English *Yoke*, Sanskrit *Yoga*, Latin *Iugum*, and Greek *Zygón*, Wheelwright Carving a Balanced Ash-Wood Ox *Yoke*, Aerospace Engineer Refining Tactile Force Feedback on an Airliner Control *Yoke*
+* **Associated Traits:** Synchronized Teamwork & Shared Effort, Etymological Insight Connecting Farming and Contemplation (*Yoke* ↔ *Yoga*), Balanced Distribution of Load, Structural Cohesion
+* **Associated Archetypes:** Comparative Philologist Linking Old English *Geoc* with Sanskrit *Yoga*, Master Woodwright Shaping a Balanced Ash-Wood *Yoke*, Aerospace Designer Engineering a Tactile Flight *Yoke*
 
 ### search matches
-yoke, Old English geoc PIE yeug yoga iugum zygon etymology
+yoke, yoke etymology Old English geoc PIE yewg yoga join yolk homophone
 
 ### word-game metadata
 * **Scrabble Score:** 11 points (Y-O-K-E)
 * **Letter Count:** 4
-* **Unique Letters:** 4 (e, k, o, y) — *100% isogram!*
+* **Unique Letters:** 4 (e, k, o, y)
 * **Letter Breakdown:** Y(1), O(1), K(1), E(1)
-* **Anagrams:** None (4-letter 100% isogram!)
+* **Anagrams:** None (exact 4-letter all-unique-letter Old English noun/verb)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,43 +66,43 @@ yoke, Old English geoc PIE yeug yoga iugum zygon etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** yugo / unir, uncir
-* **French:** joug / atteler, unir
-* **German:** Joch / anspannen
-* **Italian:** giogo / aggiogare
-* **Portuguese:** jugo / canga / jungir
-* **Dutch:** juk / koppelen
-* **Russian:** ярмо (yarmo) / иго (igo) / запрягать
-* **Japanese:** くびき (kubiki) / 操縦桿 (sōjūkan) / 結びつける
-* **Mandarin Chinese:** 轭 (è) / 驾驶盘 / 结合
-* **Korean:** 멍에 (meong-e) / 조종간 / 결합하다
-* **Arabic:** نِير (nīr) / يقرن (yaqrin)
-* **Hindi:** जुआ (juā) / जोतना (jotanā)
-* **Swedish:** ok / spänna för
-* **Norwegian:** åk / spenne for
-* **Danish:** åg / spænde for
-* **Polish:** jarzmo / zaprzęgać
-* **Turkish:** boyunduruk / koşmak
-* **Greek:** ζυγός (zygós) / ζεύγνυμι
-* **Hebrew:** עול (ol) / לרתום (lirtom)
+* **Spanish:** yugo / uncir / unir
+* **French:** joug / atteler / unir
+* **German:** Joch / anjochen / verbinden
+* **Italian:** giogo / aggiogare / unire
+* **Portuguese:** jugo / canga / unir
+* **Dutch:** juk / inspannen / verbinden
+* **Russian:** ярмо (yarmo) / иго / соединять
+* **Japanese:** 軛 (kubiki) / 結びつける (musubitsukeru)
+* **Mandarin Chinese:** 轭 (è) / 连接 (liánjiē)
+* **Korean:** 멍에 (meong-e) / 결합하다
+* **Arabic:** نير (nīr) / يقرن (yaqrin)
+* **Hindi:** जुआ (juā) / जोड़ना (joṛnā)
+* **Swedish:** ok / spänna för / förena
+* **Norwegian:** åk / spenne for / forene
+* **Danish:** åg / spænde for / forene
+* **Polish:** jarzmo / łączyć
+* **Turkish:** boyunduruk / birleştirmek
+* **Greek:** ζυγός (zygós) / ενώνω
+* **Hebrew:** עול (ol) / לרתום
 * **Latin:** iugum / iungere
-* **Esperanto:** jugo / jungi
+* **Esperanto:** jugo / kunligi
 </details>
 
 ### lexomasticon continuum
-* (1) [[mechanics]]
-* (2) [[draught]]
+* (1) [[join]]
+* (2) [[conjugate]]
 * (4) [[harness]]
-* (5) [[coupling]]
+* (5) [[yoga]]
 * (7) **yoke**
-* (8) [[yoga]]
-* (10) [[linkage]]
-* (11) [[zygote]]
-* (13) [[conjugate]]
-* (15) [[philology]]
+* (8) [[yokefellow]]
+* (10) [[synergy]]
+* (11) [[partnership]]
+* (13) [[zygote]]
+* (15) [[sever]]
 
 ### discovery value
-High Indo-European, Mechanical-Engineering & Homophonic Precision — Unpacks **yoke** (a 4-letter **100% isogram** from Old English *geoc* < PIE *\*yeug-*, exact sibling to Sanskrit *yoga*, Latin *iugum*, and Greek *zygón*, and homophone of **yolk**), anchoring symmetrical coupling across agriculture, aviation, and comparative linguistics, locked strictly at **central fulcrum `(7)`**!
+High Indo-European, Agrarian-Historical & Cross-Cultural Precision — Unpacks **yoke** (from Old English *geoc* < PIE *\*yewg-* "to join", direct cognate with Sanskrit **yoga**, Latin *iugum*, and *zygote*), serving as the etymological bridge across your Y-series in your corpus, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)

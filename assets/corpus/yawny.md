@@ -1,61 +1,61 @@
 ## yawny
 
-*adjective* · (colloquial English, physiology & phonaesthetics) · /ˈjɔː.ni/ · 5 letters · Somnology, Everyday Affect & Phonaesthetics / Characterised by Frequent Yawning; Drowsy, Sleepy, or Dull and Tedious · Continuum Seed
+*adjective* · (colloquial English, circadian physiology, mirror-neuron contagion & Old English *geonian* + *-y*) · /ˈjɔː.ni/ · 5 letters · Circadian Physiology, Social Neuroscience & Germanic Philology / Inclined to Yawn; Drowsy, Sleepy, or Tediously Unstimulating · Continuum Seed
 
 ### etymology
-Formed in English in the **17th–18th centuries** (attested from **1684**) by suffixing **-y** ("characterised by, inclined to") to **yawn** (from Old English **geonian** / **ginian** = **"to open the mouth wide, gape, yawn"**, from Proto-Germanic **\*ginōnan** = **"to gape open"**, cognate with German *gähnen* and Old Norse *gina*). Moving seamlessly between **physiological drowsiness** ("a yawny morning stretch") and **critical boredom** ("a yawny lecture"), **yawny** pairs directly with **yawning gap**, **yawn**, **drowsy**, and **lethargy** in your corpus!
+Formed in **Modern English** (attested **19th century**) by attaching the native Germanic adjectival suffix **-y** (*"characterized by, inclined to"*, < Old English *-ig*) to **yawn** (inherited from **Old English *geonian* / *ganian*** = *"to gape wide open, yawn"*, < Proto-Germanic **\*ginōną**, < Proto-Indo-European **\*ǵʰeh₂-** = *"to gape wide open"*, exact Indo-European cousin to **yawning gap**, **chasm**, **chaos**, **hiatus**, and **gape**!). Expressively colloquial, **yawny** captures both **sleepy afternoon drowsiness** and **contagious yawning**—one of neurobiology's most intriguing social reflexes!
 
 ### definitions
-* **Elementary Definition:** (Feelings, Sleep & Everyday Words) A **sleepy 5-letter describing word (built from *yawn* + *-y*) meaning full of yawns and drowsiness—like feeling cozy and *yawny* right before bedtime, or sitting through a slow, boring speech that makes everyone yawn**!
-* **Standard Definition:** (Adjective, informal) Inclined to yawn; drowsy, sleepy; causing yawns, dull, or tedious.
-* **Advanced Definition:** **Deverbal colloquial adjective (*yawny*, attested 1684, *yawn* + *-y*) functioning both subjectively (denoting somnolence or contagious pandiculation) and objectively (characterising soporific, unengaging discourse or atmosphere)** (*lexical semantics, informal English & behavioural physiology*).
-* **Lexomasticon Definition:** A steaming mug of chamomile tea beside a folded wool blanket and an open novel on a rainy Sunday afternoon—capturing gentle drowsiness and slow-paced quietude in five letters.
+* **Elementary Definition:** (Sleep, Brain Science & Word Roots) A **cosy 5-letter sleepy-time word (from Old English *geonian* "to gape wide" + *-y*) describing that warm, stretchy feeling at bedtime or on a rainy afternoon when big yawns keep sneaking out—and how seeing a friend or even a pet puppy yawn can make you feel yawny too!**
+* **Standard Definition:** (Adjective, informal) Inclined to yawn; sleepy, drowsy, or dull.
+* **Advanced Definition:** **Colloquial-affective and neurophysiological adjective (*yawny*, attested 19th c. < Old English *geonian* "to yawn" + *-y*) describing states of parasympathetic drowsiness, brain-thermoregulatory yawning reflexes, or socially contagious yawning mediated by human empathy and mirror-neuron/default-mode circuits** (*circadian physiology, social neuroscience & colloquial English*).
+* **Lexomasticon Definition:** A steaming mug of chamomile tea beside an open bedtime storybook and a curled-up tabby cat mid-stretch—celebrating gentle evening drowsiness and social empathy in five friendly letters.
 
 ### usage examples
-* **Historical Usage:** Late-seventeenth- and eighteenth-century diarists and essayists used *yawny* to describe both late-night weariness and long-winded parliamentary debates.
-* **Commercial Usage:** Sleep-wellness writers and children's bedtime-story authors use *yawny* to evoke warm, gentle wind-down routines.
-* **Academic Usage:** Neuroscientists studying contagious yawning examine how visual and auditory cues trigger *yawny* motor resonance across social groups.
-* **Lexomasticon Usage:** Within the continuum of your sleep, affect, and everyday register suite, yawny sits at central fulcrum `(7)` between **drowsy and yawn** and **somnolence and slumber**!
+* **Historical Usage:** Nineteenth-century letters and domestic novels adopted *yawny* as an affectionate, informal adjective for fireside drowsiness after long winter journeys.
+* **Commercial Usage:** Children's bedtime books and sleep-hygiene apps use gentle, rhythmic words like *yawny* to cue calm winding-down routines.
+* **Academic Usage:** Evolutionary neuroscientists study *contagious yawning*—why feeling *yawny* upon seeing another person (or even a companion dog) yawn correlates with social bonding and empathy.
+* **Lexomasticon Usage:** Within the continuum of your circadian physiology, neuroscience, and colloquial English suite, yawny sits at central fulcrum `(7)` between **drowsy and somnolent** and **yawning gap and circadian**!
 
 ### pronunciation
-* **Phonetic:** YAW-nee
-* **IPA:** /ˈjɔː.ni/
+* **Phonetic:** YAW-nee (/ˈjɔː.ni/)
+* **IPA:** /ˈjɔː.ni/ (General American /ˈjɑː.ni/)
 * **Syllables:** yawn-y (2 syllables)
 * **Primary Stress:** First syllable (YAW)
 
 ### lexical family
-* **Root:** Old English *geonian* (to gape, yawn) → *yawn* + *-y* → *yawny* (1684)
-* **Family Group:** [[yawn]], [[yawning gap]], [[drowsy]], [[sleepy]], [[slumber]]
-* **Related Entries:** [[fatigue]], [[somnolence]], [[tedious]], [[rest]], [[circadian]]
-* **Family Theme:** Contagious drowsiness and slow-paced atmospheric quietude (*yawny*).
+* **Root:** PIE *\*ǵʰeh₂-* (to gape wide open; cf. *chasm*, *hiatus*, *gape*) → Old English *geonian* → *yawn* + *-y* → *yawny* (19th c.)
+* **Family Group:** [[drowsy]], [[sleepy]], [[somnolent]], [[yawning gap]], [[lethargic]]
+* **Related Entries:** [[circadian]], [[empathy]], [[chasm]], [[hiatus]], [[physiology]]
+* **Family Theme:** Gentle physiological drowsiness and empathetic contagious yawning (*yawny*).
 
 ### rhyming words
 * **Exact Rhymes:** brawny, scrawny, tawny
-* **Near Rhymes:** bonny, coney, phony, stony
+* **Near Rhymes:** bonny, corny, horny, thorny
 
 ### synonyms
-drowsy, sleepy, somnolent, yawning, soporific, tedious, humdrum
+sleepy, drowsy, somnolent, tired, sluggish, lethargic, dozy, heavy-eyed, tedious
 
 ### antonyms
-wide-awake, alert, brisk, riveting, electrifying, sprightly
+alert, wide-awake, energetic, lively, invigorating, brisk, sprightly
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Attunement to Circadian Rest Cues, Honest Conversational Pacing Feedback, Gentle Bedtime Calm, Contagious Empathy Resonance
-* **Associated Archetypes:** Children's Author Crafting a Gentle *Yawny* Bedtime Tale, Sleep Researcher Studying Contagious Yawning Across Primates, Speaker Noticing a *Yawny* Room and Shifting to an Interactive Story
+* **Associated Traits:** Listening Kindly to Your Body's Need for Rest & Sleep, Warm Empathetic Attunement (Mirroring Others' Yawns), Playful, Cozy Everyday Language
+* **Associated Archetypes:** Sleep Researcher Studying Contagious *Yawny* Reflexes and Brain Thermoregulation, Parent Reading a Bedtime Story to a *Yawny* Child, Tabby Cat Stretching into a Long Afternoon Nap
 
 ### search matches
-yawny, yawn etymology Old English geonian drowsy etymology
+yawny, yawn etymology Old English geonian contagious yawning neuroscience
 
 ### word-game metadata
 * **Scrabble Score:** 11 points (Y-A-W-N-Y)
 * **Letter Count:** 5
 * **Unique Letters:** 4 (a, n, w, y)
 * **Letter Breakdown:** Y(2), A(1), W(1), N(1)
-* **Anagrams:** None (exact 5-letter adjective)
+* **Anagrams:** None (5-letter Germanic adjective)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +66,46 @@ yawny, yawn etymology Old English geonian drowsy etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** soñoliento / bostezante
-* **French:** somnolent / bâillant
-* **German:** schläfrig / gähnend
-* **Italian:** assonnato / sbadigliante
-* **Portuguese:** sonolento / bocejante
-* **Dutch:** slaperig / geeuwerig
-* **Russian:** сонливый (sonlivyy) / зевающий (zevayushchiy)
-* **Japanese:** 眠そうな (nemusō na) / あくびが出る (akubi ga deru)
-* **Mandarin Chinese:** 困倦的 (kùnjuàn de) / 打哈欠的 (dǎ hāqian de)
-* **Korean:** 졸린 (jollin) / 하품이 나오는 (hapumi naoneun)
+* **Spanish:** soñoliento / bostezante / adormilado
+* **French:** somnolent / ensommeillé / qui fait bâiller
+* **German:** schläfrig / verschlafen / zum Gähnen
+* **Italian:** assonnato / sonnolento / sbadigliante
+* **Portuguese:** sonolento / bocejante / ensonado
+* **Dutch:** slaperig / geeuwerig / doezelig
+* **Russian:** сонный (sonnyy) / зевающий (zevayushchiy)
+* **Japanese:** 眠い (nemui) / あくびが出る (akubi ga deru)
+* **Mandarin Chinese:** 困倦的 (kùnjuàn de) / 打哈欠的 (dǎ hāqiàn de)
+* **Korean:** 졸린 (jollin) / 하품이 나오는
 * **Arabic:** نعسان (naʿsān) / كثير التثاؤب
-* **Hindi:** उनींदा (unīndā) / जंभाई भरा (jambhāī bharā)
-* **Swedish:** sömnig / gäspig
-* **Norwegian:** søvnig / gjespende
-* **Danish:** søvnig / gabende
-* **Polish:** senny / ziewający
-* **Turkish:** uykulu / esneten
-* **Greek:** νυσταγμένος (nystagménos)
-* **Hebrew:** ישנוני (yeshnuni)
+* **Hindi:** उनींदा (unīndā) / जम्हाई भरा (jamhāī bharā)
+* **Swedish:** sömnig / gäspig / dåsig
+* **Norwegian:** søvnig / gjespete / trøtt
+* **Danish:** søvnig / gabende / døsig
+* **Polish:** senny / ziewający / ospały
+* **Turkish:** uykulu / esneten / mahmur
+* **Greek:** νυσταγμένος (nystagménos) / χασμουρητός
+* **Hebrew:** מנומנם (menumnam) / ישנוני (yeshnoni)
 * **Latin:** somniculosus / oscitans
-* **Esperanto:** dormema / oscediga
+* **Esperanto:** dormema / oscedema
 </details>
 
 ### lexomasticon continuum
-* (1) [[alert]]
-* (2) [[fatigue]]
-* (4) [[yawn]]
+* (1) [[physiology]]
+* (2) [[neuroscience]]
+* (4) [[sleepy]]
 * (5) [[drowsy]]
 * (7) **yawny**
-* (8) [[sleepy]]
-* (10) [[somnolence]]
-* (11) [[slumber]]
-* (13) [[rest]]
-* (15) [[circadian]]
+* (8) [[somnolent]]
+* (10) [[yawning gap]]
+* (11) [[circadian]]
+* (13) [[alert]]
+* (15) [[empathy]]
 
 ### discovery value
-High Physiological, Phonaesthetic & Etymological Precision — Unpacks **yawny** (attested **1684**, from Old English *geonian* + *-y*), bridging somatic drowsiness and soporific critique right beside *yawning gap* in your Y-Series, locked strictly at **central fulcrum `(7)`**!
+High Circadian-Physiological, Social-Neuroscience & Germanic Precision — Unpacks **yawny** (attested **19th c.** from Old English *geonian* < PIE *\*ǵʰeh₂-* + *-y*), bridging everyday bedtime warmth with contagious-yawning neuroscience, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** Y-Series
+* **Corpus Location:** Y-Series (Master Continuum Expansion)
 * **Revision State:** Dense Obsidian Unified Format

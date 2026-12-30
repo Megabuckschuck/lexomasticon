@@ -1,61 +1,61 @@
 ## altar
 
-noun · /ˈɔːl.tər/ · 5 letters · Religion, Architecture & History / Sacred Table or Elevated Structure for Worship & Eucharist · Continuum Seed
+*noun* · (Catholic liturgy, sacred architecture & Latin *altāre* "high sacrificial table") · /ˈɔːl.tər/ · 5 letters · Catholic Sanctuary Architecture & Sacrificial Liturgy / Consecrated Stone or Marble Table Enclosing Martyrs' Relics Where the Eucharistic Sacrifice of the Mass Is Celebrated · Primary Seed
 
 ### etymology
-Borrowed in Old English (*alter / altar*) from Classical Latin *altāre* (plural *altāria* "high altar, burnt-offering structure placed atop an *āra*"), derived from Classical Latin *altus* ("high, tall, lofty, elevated", root *al-* "to grow, nourish", cognate with **100-kilometre altitude**, **exaltation**, **exalted**, and *alto* — literally **"the high place / elevated sacred table"**!). Designates **the table or flat-topped block used as the focus for a religious ritual, especially for making sacrifices or offerings to a deity, or the table in a Christian church at which the bread and wine are consecrated during Holy Communion**!
+Inherited into **Old English** (**before 900**, as *altare* / *alter*) directly from **Latin *altāre*** = **"high altar, sacrificial table"** (probably derived from **Latin *altus*** = *"high, elevated"* + **-āre**, or from **adolēre** = *"to burn sacrificially"*, from PIE *h₂el-* = *"to grow, nourish"*!). In Catholic theology and architecture—uniquely distinguishing a Catholic **altar** from the wooden *communion table* of Reformed traditions—the altar is an immovable, consecrated stone slab (**mensa**) anointed with Sacred Chrism, incised with five Greek crosses (recalling Christ's five wounds), and housing a sealed **sepulchre** containing relics of the martyrs!
 
 ### definitions
-* **Elementary Definition:** (Religion, History & Architecture) A **special sacred table or raised stone structure** in a church or temple where prayers, offerings, or **Holy Communion** (bread and wine) are celebrated (literally meaning *"the high place"*, from Latin *altus* = "high").
-* **Standard Definition:** The table in a Christian church at which the bread and wine are consecrated in communion services; a table or flat-topped block used as the focus for a religious ritual, especially for making sacrifices or offerings to a deity.
-* **Advanced Definition:** The central liturgical-architectural axis mundi of sanctuary design (*Classical Latin altāre* = "high structure", sharing Latin *altus* = "high" with **exaltation** and **altitude**!), serving as the sacred focal table for **Holy Communion / the Eucharist**—distinct from the **pulpit** (which serves the liturgy of the spoken word).
-* **Lexomasticon Definition:** Fine white linen draped across a carved limestone sanctuary table lit by twin beeswax candles and a golden chalice—anchoring **holy communion** right beside **pulpit** and **stations of the cross**!
+* **Elementary Definition:** (Churches, History & Sacred Architecture) A **5-letter Latin-rooted church word (from *altare* "high sacrificial table", cousin to *altitude*!) for the sacred stone or marble table at the centre of a Catholic sanctuary where the priest celebrates Mass**!
+* **Standard Definition:** (Noun) The table in a Christian church at which the bread and wine are consecrated in communion services; a raised structure or place at which sacrifices are offered or religious rites performed.
+* **Advanced Definition:** **Consecrated sacrificial liturgical table (*altar*, OE *altare* < L. *altāre* "high altar") governed by Catholic liturgical law (*Code of Canon Law*, Can. 1235–1239; *GIRM* §296–308), featuring a fixed stone *mensa* (tabletop) anointed by the bishop with *Sacred Chrism*, marked with five carved crosses, and traditionally embedding a martyr's *relic* (*sepulchrum*)—symbolising simultaneously the table of the Last Supper, the altar of Calvary, and Christ Himself as the living cornerstone** (*Catholic liturgical architecture, sacramental theology & Christian archaeology*).
+* **Lexomasticon Definition:** Honed Carrara marble anointed with fragrant chrism over sealed martyrs' relics—the immovable stone axis around which the entire Catholic liturgy turns.
 
 ### usage examples
-* **Historical Usage:** From ancient Mesopotamian, Greek (*bōmós*), and Roman (*āra / altāre*) sanctuaries to the high altars of Roman basilicas (**7 hills of Rome**), the *altar* has stood at the architectural heart of sacred spaces for millennia.
-* **Commercial Usage:** Liturgical architects, silversmiths, and stone masons craft *altars* in marble, limestone, and hardwood as the focal point of churches and chapels.
-* **Academic Usage:** Etymologists point out the crisp homophone distinction between **altar** (noun: sacred table, from Latin *altus* = "high") and **alter** (verb: to change, from Latin *alter* = "other")!
-* **Lexomasticon Usage:** Within the continuum of sacred spaces and devotion, altar pairs directly with **holy communion**, **pulpit**, **stations of the cross**, **rosary beads**, and **7 hills of Rome**!
+* **Historical Usage:** In the Roman catacombs during second- and third-century persecutions, early Christians celebrated the Eucharist directly atop the horizontal stone slabs (*arcosolia*) sealing martyrs' tombs—establishing the enduring Catholic tradition of placing martyrs' relics inside every fixed *altar*.
+* **Commercial Usage:** Ecclesiastical marble workshops in Carrara and Pietrasanta carve monolithic limestone and porphyry *altars* with inset bronze relic *sepulchra* for newly dedicated cathedrals.
+* **Academic Usage:** Liturgical historians note that the Second Vatican Council (*Sacrosanctum Concilium*) restored freestanding *versus populum* *altars* so the priest and congregation gather visibly around a single table of sacrifice.
+* **Lexomasticon Usage:** Anchors your Catholic altar-architecture and sanctuary-furnishings suite at central fulcrum `(7)` ahead of its 4 continuum seeds (**reredos**, **predella**, **baldachin**, **ambo**)!
 
 ### pronunciation
-* **Phonetic:** AWL-tuh
-* **IPA:** /ˈɔːl.tər/
+* **Phonetic:** AWL-tuhr
+* **IPA:** /ˈɔːl.tər/ (Australian / British)
 * **Syllables:** al-tar (2 syllables)
 * **Primary Stress:** First syllable (AL)
 
 ### lexical family
-* **Root:** PIE *al-* (to grow, nourish) → Latin *altus* (high, lofty) → Classical Latin *altāre* (high altar) [cognate with *altitude* & *exaltation*]
-* **Family Group:** [[altars]], [[altarpiece]], [[high-altar]], [[altitude]], [[exaltation]]
-* **Related Entries:** [[holy-communion]], [[pulpit]], [[stations-of-the-cross]], [[rosary-beads]], [[garden-of-gethsemane]], [[7-hills-of-rome]]
-* **Family Theme:** Sacred table or elevated structure for worship and Holy Communion (*Latin altāre* = "high place").
+* **Root:** PIE *h₂el-* (to nourish/grow) → Latin *altus* (high) → *altāre* (high sacrificial table) → Old English *altare* → *altar*
+* **Family Group:** [[reredos]], [[predella]], [[baldachin]], [[ambo]], [[sanctuary]]
+* **Related Entries:** [[mensa]], [[tabernacle]], [[chalice]], [[eucharist]], [[relic]]
+* **Family Theme:** Catholic sacrificial altar architecture, sanctuary elevation, and proclamation furnishings (*altar*).
 
 ### rhyming words
-* **Exact Rhymes:** alter (exact homophone!), falter, halter, palter, psalter
-* **Near Rhymes:** water, daughter, quarter, mortar
+* **Exact Rhymes:** (in -altar) alter (homophone!), falter, halter, palter, psalter
+* **Near Rhymes:** daughter, water, quarter
 
 ### synonyms
-sanctuary table, communion table, high altar, shrine, sacrificial stone, Lord's table
+high altar, mensa (tabletop), holy table, table of the Lord, sacrificial stone
 
 ### antonyms
-(thematic contrast) profane marketplace, secular podium, nave threshold
+nave (lay floor), secular dining table, profane hearth
 
 ### homophones / homonyms
-* **Homophones:** alter (verb: to change or modify — classic homophone pair: *altar* = sacred table vs. *alter* = to change!)
+* **Homophones:** alter (verb meaning "to change")
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Sacred Reverence, Liturgical Focal Point, Covenant Table, Elevated Devotion
-* **Associated Archetypes:** The Cathedral Stone Mason, The Eucharistic Celebrant, The Bride and Groom at the Altar
+* **Associated Traits:** Steadfast Gravity, Sacrificial Generosity, Consecrated Focus, Cornerstone Strength
+* **Associated Archetypes:** Bishop Anointing a New Stone *Altar* with Sacred Chrism at a Church Dedication, Early Christians Celebrating Mass Over a Martyr's Tomb in the Catacombs of St Callixtus, Priest Kissing the Consecrated *Mensa* at the Opening of Mass
 
 ### search matches
-altar, table Christian church bread wine consecrated Latin altare etymology
+altar Catholic church etymology Latin altare mensa relics consecration
 
 ### word-game metadata
-* **Scrabble Score:** 5 points
+* **Scrabble Score:** 5 points (A-L-T-A-R)
 * **Letter Count:** 5
 * **Unique Letters:** 4 (a, l, r, t)
 * **Letter Breakdown:** A(2), L(1), T(1), R(1)
-* **Anagrams:** None (exact 5-letter)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -72,40 +72,38 @@ altar, table Christian church bread wine consecrated Latin altare etymology
 * **Italian:** altare
 * **Portuguese:** altar
 * **Dutch:** altaar
-* **Russian:** алтарь / престол (altar / prestol)
-* **Japanese:** 祭壇（さいだん） (saidan)
-* **Mandarin Chinese:** 祭坛 / 圣坛 (jìtán / shèngtán)
-* **Korean:** 제단 / 성단 (jedan / seongdan)
-* **Arabic:** مذبح / هيكل（في الكنيسة） (madhbaḥ)
-* **Hindi:** वेदी / वेदि / पूजा-वेदी (vedī)
+* **Russian:** алтарь (altar') / престол
+* **Japanese:** 祭壇 (saidan)
+* **Mandarin Chinese:** 祭台 (jìtái) / 圣坛
+* **Korean:** 제대 (jedae) / 제단
+* **Arabic:** مذبح (madhbaḥ)
+* **Hindi:** वेदी (vedī)
 * **Swedish:** altare
 * **Norwegian:** alter
 * **Danish:** alter
 * **Polish:** ołtarz
-* **Turkish:** sunak / mihrap (kilise sunağı)
-* **Greek:** βωμός / Αγία Τράπεζα (vomós / Agía Trápeza)
+* **Turkish:** sunak / altar
+* **Greek:** βωμός (vomós) / αγία τράπεζα
 * **Hebrew:** מזבח (mizbeaḥ)
-* **Latin:** altare / ara
+* **Latin:** altāre
 * **Esperanto:** altaro
 </details>
 
 ### lexomasticon continuum
-(1) [[outer-cathedral-porch-threshold]]
-(2) [[stations-of-the-cross-nave-aisle]]
-(4) [[carved-oak-pulpit-of-the-word]]
-(5) [[white-linen-and-beeswax-candles]]
-(7) **altar**
-(8) [[holy-communion-bread-and-chalice]]
-(10) [[gilded-renaissance-altarpiece]]
-(11) [[st-peters-baldachin-high-altar-rome]]
-(13) [[exaltation-of-sacred-liturgy]]
-(15) [[transcendent-heavenly-sanctuary]]
+* (1) [[predella]]
+* (3) [[ambo]]
+* (5) [[reredos]]
+* (7) **altar**
+* (9) [[baldachin]]
+* (11) [[tabernacle]]
+* (13) [[sanctuary]]
+* (15) [[sacrifice]]
 
 ### discovery value
-High Historical & Linguistic Precision — Connects **altar** (*Latin altāre* = **"high place"**) directly to **exaltation** and **altitude** via Latin *altus* ("high"), clarifies the classic homophone pair **altar** vs. **alter**, and leads directly into **holy communion**!
+Pre-900 Old English Cornerstone Rooted in Latin *Altāre* (Homophone of *Alter*, Enclosing Martyrs' Relics!) — Unpacks **altar**, locking **central fulcrum `(7)`** ahead of its 4 continuum seeds!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Primary Seed Operational
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format

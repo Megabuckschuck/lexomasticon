@@ -1,61 +1,73 @@
 ## wyrd
 
-noun (and historical adjective) · /wɪəd/ (Old English /wyrd/) · 4 letters · Anglo-Saxon Philosophy, Mythology & Etymology / Fate, Destiny & The Woven Course of Events (Origin of *Weird*) · Continuum Seed
+*noun / adjective* · /wɪərd/ · 4 letters · Old English / Destiny, Agency & Shakespeare's Weird Sisters · Continuum Seed
 
 ### etymology
-Descended directly from Old English *wyrd* ("fate, destiny, fortune, chance, providence, that which comes to pass"), from Proto-Germanic *wurdiz* ("fate, destiny", cognate with Old Norse *Urðr* — one of the three **Norns** watering the root of Yggdrasil! — Old Saxon *wurd*, and Old High German *wurt*), derived from Proto-Indo-European *wert-* ("to turn, wind, spin", cognate with **tergiversant**, *verse*, *convert*, *worth*, and German *werden* "to become" — literally **"that which turns and comes to pass"**!). In Modern English, Old English *wyrd* evolved into the everyday adjective **weird** (via Shakespeare's *"Weird Sisters"* — the three Fates in *Macbeth*, 1606 — shifting from *"having power over fate"* to *"uncanny, strange"*!), launching your extraordinary **15-word Old English / Anglo-Saxon heritage suite**!
+
+From Old English wyrd ("fate, destiny, fortune, course of events, that which comes to pass"), from Proto-Germanic *wurdiz ("fate, turning"), from Proto-Indo-European *wert- ("to turn, wind, revolve", cognate with worth, ward, vertex, universe, and German werden, "to become"). Far from passive fatalism, Anglo-Saxon wyrd meant the unfolding web of what "becomes" through both circumstance and heroic choice ("Wyrd oft nereð unfǣgne eorl, þonne his ellen dēah" — "Wyrd often saves an undoomed warrior when his courage holds," Beowulf l. 572)—before evolving in Scots into Shakespeare's "Weird Sisters" in Macbeth and modern English weird!
 
 ### definitions
-* **Elementary Definition:** (History, Mythology & Language) The **ancient Anglo-Saxon word for fate, destiny, or how events unfold**—literally meaning *"that which turns and comes to pass"*, and the **direct ancestor of the modern English word "weird"** (via the three Fates, the *"Weird Sisters"*, in Shakespeare's *Macbeth*)!
-* **Standard Definition:** (Historical / Anglo-Saxon) Fate, destiny, or the course of events in Anglo-Saxon thought; (modern revival) the interconnected web of fate and personal agency.
-* **Advanced Definition:** The foundational metaphysical concept of Anglo-Saxon worldview (*Old English wyrd* from PIE *wert-* = "to turn/become"), famously synthesized by **King Alfred the Great** in his Old English translation of Boethius's *Consolation of Philosophy* (*"Wyrd bið ful ārǣd"* — *"Fate is wholly inexorable"* in *The Wanderer*, balanced against human **volition** and **wisdom**!)—launching Items **5–19** of your Old English suite!
-* **Lexomasticon Definition:** Golden and silver threads spun across an ancient ash-wood loom beside a mist-shrouded Northumbrian standing stone—launching your 15-word Anglo-Saxon lexicon in four primordial letters.
+
+Elementary Definition: An Old English word meaning "fate" or "what comes to pass"—the unfolding web of events shaped by both life's turns and a person's own courage, and the ancestor of our modern word "weird."
+Standard Definition: (Old English & Historical) Destiny, fate, or personal fortune; the principle of order or course of events in the universe; the etymological ancestor of weird.
+Advanced Definition: A Germanic ontological concept (PIE *wert-, "to turn/become"; cognate with Old Norse Urðr, the Norn of the Past/Becoming) blending cosmic pattern with human agency—preserved in Scots weird ("destiny") and Shakespeare's Macbeth ("the Weïrd Sisters").
+Lexomasticon Definition: The turning spindle of what is becoming—where outer circumstance meets inner courage, proving that destiny is never a locked cage for a heart that refuses to yield.
 
 ### usage examples
-* **Historical Usage:** In the Anglo-Saxon elegy *The Wanderer* (*"Wyrd bið ful ārǣd"*) and *Beowulf* (*"Gǣð ā wyrd swā hīo scel"* — *"Wyrd ever goes as it must"*), *wyrd* named the unfolding tapestry of destiny that tested a hero's courage.
-* **Commercial Usage:** Historical novelists (Bernard Cornwell's *The Last Kingdom*: *"Wyrd bið ful ārǣd"*), etymologists, and medievalists celebrate *wyrd* as one of Old English's most evocative words.
-* **Academic Usage:** Historical linguists trace **weird** directly back to Old English *wyrd*: after Shakespeare named the three prophetic Fates of *Macbeth* **"the Weird Sisters"** (1606), nineteenth-century readers reinterpreted *weird* from *"fateful"* to *"uncanny and strange"*!
-* **Lexomasticon Usage:** Within the continuum of your corpus, wyrd launches your 15-item Anglo-Saxon lexicon (**wyrd** through **wundor**) while pairing directly with **volition**, **tergiversant** (PIE *wert-*), and **wisdom**!
+
+Historical Usage: In *Beowulf* (line 572), the hero declares that *wyrd* often spares an undoomed warrior "when his courage holds"—and in King Alfred's Old English translation of Boethius, *wyrd* translates Latin *fatum* as God's unfolding providence in time.
+Commercial Usage: Mythic storytellers, philosophical writers, and etymology educators trace modern *weird* back to Anglo-Saxon *wyrd* to restore its original depth.
+Academic Usage: Germanic philologists connect Old English *wyrd* with Old Norse *Urðr* ("That Which Has Become") and German *werden* ("to become").
+Lexomasticon Usage: Anchoring position 7 on its Anglo-Saxon continuum, wyrd links frumsceaft, sceadugenga, and courage.
 
 ### pronunciation
-* **Phonetic:** weerd (or wurd)
-* **IPA:** /wɪəd/ (Old English /wyrd/)
-* **Syllables:** wyrd (1 syllable)
-* **Primary Stress:** First syllable (WYRD)
+
+Phonetic: WEERD (historical Old English: WIRD, with rounded vowel)
+IPA: /wɪərd/
+Syllables: wyrd (1 syllable)
+Primary Stress: Monosyllabic (WEERD)
 
 ### lexical family
-* **Root:** PIE *wert-* (to turn, become) → Proto-Germanic *wurdiz* → Old English *wyrd* [cognate with Old Norse *Urðr*, *weird*, *worth*, & *tergiversant*]
-* **Family Group:** [[weird]], [[weird-sisters]], [[urdr]], [[norns]], [[worth]], [[tergiversant]]
-* **Related Entries:** [[volition]], [[wer]], [[guma]], [[duguth]], [[galdor]], [[wundor]], [[wisdom]]
-* **Family Theme:** Fate, destiny, and the unfolding course of events (*Old English wyrd*; ancestor of *weird*).
+
+Root: PIE *wert- (to turn, become) → Proto-Germanic *wurdiz → Old English wyrd → weird
+Family Group: [[weird]], [[worth]], [[vertex]], [[universe]], [[revert]]
+Related Entries: [[frumsceaft]], [[sceadugenga]], [[philology]], [[courage]], [[peripeteia]], [[destiny]]
+Family Theme: Turning of what becomes, *Beowulf* line 572, and Shakespeare's Weird Sisters.
 
 ### rhyming words
-* **Exact Rhymes:** beard, cheered, cleared, feared, geared, heard, peered, reared, seared, sheared, smeared, sneered, speared, steered, tiered, veered, weird
-* **Near Rhymes:** bird, curd, herd, third, word
+
+Exact Rhymes: weird, beard, feared, cleared, steered, cheered
+Near Rhymes: word, bird, heard (slant in non-rhotic accents)
 
 ### synonyms
-fate, destiny, providence, fortune, lot, doom (Old English *dōm*), karma,kismet, course of events
+
+destiny, fate, fortune, lot, providence, becoming, weird (Scots)
 
 ### antonyms
-chance accident, pure randomness, uncoerced volition (philosophical tension)
+
+chance-chaos, accident, caprice
 
 ### homophones / homonyms
-* **Homophones:** weird (standard modern pronunciation /wɪəd/ — exact homophone pair: *wyrd* vs. *weird*!)
-* **Homonyms:** None
+
+Homophones: weird (modern English descendant)
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Inexorable Destinal Loom, Heroic Courage Before Fate, Interconnected Web of Events, Anglo-Saxon Stoicism
-* **Associated Archetypes:** The Beowulfian Hero Facing Wyrd, King Alfred Translating Boethius, Shakespeare's Weird Sisters
+
+Associated Traits: Courage, Agency, Resilience, Perspective, Fortitude
+Associated Archetypes: The Weaver-of-Wyrd, The Undoomed-Hero, The Philosopher
 
 ### search matches
-wyrd, fate destiny course of events Old English weird etymology
+
+wyrd Old English etymology PIE wert become, Beowulf line 572 wyrd oft nered courage, Shakespeare Macbeth Weird Sisters wyrd Scots
 
 ### word-game metadata
-* **Scrabble Score:** 11 points
-* **Letter Count:** 4
-* **Unique Letters:** 4 (d, r, w, y)
-* **Letter Breakdown:** W(1), Y(1), R(1), D(1)
-* **Anagrams:** None (exact 4-letter vowelless `Y`-isogram!)
+
+Scrabble Score: 11 points (letters only: W-Y-R-D)
+Letter Count: 4
+Unique Letters: 4 (d, r, w, y)
+Letter Breakdown: W(1), Y(1), R(1), D(1)
+Anagrams: None (exact 4-letter isogram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ wyrd, fate destiny course of events Old English weird etymology
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** destino / hado / sino (anglosajón *wyrd*)
-* **French:** destin / destinée / fatalité (vieil anglais *wyrd*)
-* **German:** Schicksal / Verhängnis / Fügung (althochdeutsch *wurt* / *wyrd*)
-* **Italian:** fato / destino / sorte (anglosassone *wyrd*)
-* **Portuguese:** destino / fado / sina (anglo-saxão *wyrd*)
-* **Dutch:** lot / noodlot / bestemming (Oudengels *wyrd*)
-* **Russian:** судьба / рок / удел (древнеанглийское *wyrd*) (sudba / rok)
-* **Japanese:** 運命・宿命・因果の織りなす流れ（古英語：ウィルド） (unmei / wirudo)
-* **Mandarin Chinese:** 命运 / 天命 / 事态演变的必然轨迹（古英语 wyrd） (mìngyùn / tiānmìng)
-* **Korean:** 운명 / 숙명 / 사건의 흐름（고대 영어 wyrd） (unmyeong / sungmyeong)
-* **Arabic:** القَدَر / المصير / مجرى الأحداث（في الإنجليزية القديمة） (al-qadar / al-maṣīr)
-* **Hindi:** नियति / भाग्य / घटनाओं का विधान（प्राचीन अंग्रेज़ी wyrd） (niyati / bhāgya)
-* **Swedish:** öde / skifte (fornengelska *wyrd*)
-* **Norwegian:** skjebne / lagnad (gammelengelsk *wyrd* / norrønt *Urðr*)
-* **Danish:** skæbne / tilskikkelse (oldengelsk *wyrd*)
-* **Polish:** los / przeznaczenie / dola (staroangielskie *wyrd*)
-* **Turkish:** kader / yazgı / alın yazısı (Eski İngilizce *wyrd*)
-* **Greek:** μοίρα / πεπρωμένο / ειμαρμένη (moíra / peproméno)
-* **Hebrew:** גורל / ייעוד / מהלך הדברים (goral / yi'ud)
-* **Latin:** fatum / sors / fortuna
-* **Esperanto:** sorto / destino / fatalo
+* **Spanish:** hado / destino (palabra del inglés antiguo que designa el devenir y el destino, origen del inglés «weird»)
+* **French:** destin / devenir (terme vieil-anglais signifiant le cours des choses et la destinée, ancêtre de « weird »)
+* **German:** Schicksal / Werden (altenglisches Wort für das Gewordene und das Geschick, verwandt mit «werden»)
+* **Italian:** fato / divenire (voce dell'inglese antico per il corso degli eventi e il destino, radice di «weird»)
+* **Portuguese:** destino / devir (termo do inglês antigo para o curso da fortuna e do destino)
+* **Dutch:** lot / wording (Oudengels woord voor het lot en het wordende, verwant aan «worden»)
+* **Russian:** судьба / вирд (древнеанглийское слово, означающее ход событий и судьбу, предок слова «weird») (sud'ba / vird)
+* **Japanese:** 運命／ウィルド（古英語で「成りゆくもの・宿命」を意味し、現代英語 weird の語源となった語） (unmei / wirudo)
+* **Mandarin Chinese:** 命运 / 宿命流转（古英语核心概念，意为“正在生成之物”，即现代英语 weird 的词源） (mìngyùn)
+* **Korean:** 운명 / 위르드（고대 영어로 '되어가는 것·운명'을 뜻하며 현대 영어 weird의 어원이 된 낱말） (unmyeong)
+* **Arabic:** القَدَر / الصيرورة (لفظ إنجليزي قديم يعني مجرى الأحداث والمصير، وهو أصل كلمة weird الحديثة) (al-qadar)
+* **Hindi:** नियति / प्रारब्ध (प्राचीन अंग्रेज़ी शब्द जिसका अर्थ 'घटित होने वाला क्रम या भाग्य' है, जिससे आधुनिक 'weird' बना) (niyati)
+* **Swedish:** öde / varda (fornengelskt ord för det som blir och ödets väv, besläktat med ”varda”)
+* **Norwegian:** skjebne / lagnad (gammelengelsk ord for det som blir og skjebnens vev)
+* **Danish:** skæbne / vorden (oldengelsk ord for det der bliver og skæbnens væv)
+* **Polish:** los / przeznaczenie (staroangielskie słowo oznaczające bieg rzeczy i przeznaczenie, przodek słowa «weird»)
+* **Turkish:** yazgı / oluş (Eski İngilizcede «olan ve olacak olan» kaderi anlatan, modern weird sözcüğünün atası)
+* **Greek:** μοίρα / γίγνεσθαι (moíra)
+* **Hebrew:** גורל / התהוות (מילה באנגלית עתיקה שפירושה מהלך הדברים והגורל, המקור למילה weird) (goral)
+* **Latin:** fātum / sors / quod fit
+* **Esperanto:** sorto / fariĝo (malnovangla vorto por la turniĝo de okazaĵoj kaj destino)
 </details>
 
 ### lexomasticon continuum
-(1) [[arbitrary-unconnected-coin-toss-chance]]
-(2) [[everyday-human-volition-and-choice]]
-(4) [[beowulf-gaeth-a-wyrd-swa-hio-scel]]
-(5) [[wanderer-elegy-wyrd-bith-ful-araed]]
-(7) **wyrd**
-(8) [[norse-norns-urdr-watering-yggdrasil]]
-(10) [[king-alfred-boethius-providence-synthesis]]
-(11) [[shakespeare-macbeth-three-weird-sisters]]
-(13) [[woven-tapestry-of-interconnected-events]]
-(15) [[transcendent-cosmic-destiny]]
+
+* (1) [[frumsceaft]]
+* (2) [[courage]]
+* (4) wyrd
+* (5) [[sceadugenga]]
+* (6) [[peripeteia]]
+* (8) [[philology]]
+* (7) [[resilience]]
+* (8) [[agency]]
+* (9) [[fortitude]]
+* (15) [[destiny]]
 
 ### discovery value
-High Historical & Word-Game Precision — Forms a vowelless four-letter `Y`-isogram (`w-y-r-d`, 11 points), proves that **weird** comes directly from Anglo-Saxon **wyrd** ("fate") via Shakespeare's *Macbeth*, and launches your 15-word Old English suite!
+
+4-Letter Isogram From PIE *wert-* ("To Turn/Become") — Evolved into Shakespeare's *Weird Sisters* and proves Anglo-Saxon fate rewarded courage.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** W-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: W-Series (Continuum Expansion: Frumsceaft & Sceadugenga)
+Revision State: Dense Obsidian Unified Format

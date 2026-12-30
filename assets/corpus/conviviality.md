@@ -1,61 +1,73 @@
 ## conviviality
 
-*noun* · (social philosophy, gastronomy & Latin *convivium* "feast, living together") · /kənˌvɪv.iˈæl.ə.ti/ · 12 letters · Social Philosophy, Gastronomy & Latin Philology / The Quality of Being Friendly, Lively, and Enjoyable; Festive Sociability · Continuum Seed
+*noun* · /kənˌvɪv.iˈæl.ɪ.ti/ · 12 letters · Social Philosophy / Culture · Continuum Seed
 
 ### etymology
-Derived from **convivial** (attested **1660s** in English) from **Latin *convivialis*** = **"pertaining to a feast or banquet"** (derived from **Latin *convivium*** = *"a meal in company, feast, social gathering, living together"*, from **convivere** = *"to live together, dine together, associate with"*, compounded from **com-** = *"together, with"* + **vivere** = *"to live"*, from Proto-Indo-European **\*gʷeyh₃-** = *"to live"*, exact Indo-European cousin to **vivid**, **vital**, **vivacious**, **revive**, **survive**, and **biology**!). Literally meaning **"the art of coming alive together around a shared table"**, **conviviality** captures the exact spirit of Dutch *gezelligheid* inside a **woonkamer**!
+
+From Latin convivialis ("pertaining to a feast or banquet"), from convivium ("a feast, banquet, living together"), combining con- ("together") + vivere ("to live", from Proto-Indo-European *gwei-, "to live") + English abstract noun suffix -ity. Recorded in English since the 17th century to denote warm, festive fellowship at table, and later expanded by philosopher Ivan Illich in Tools for Conviviality (1973) to describe autonomous, joyful human interdependence within creative communities.
 
 ### definitions
-* **Elementary Definition:** (Friendship, Celebrations & Word Roots) A **12-letter togetherness word (from Latin *com-* "together" + *vivere* "to live", cousin to *vivid*, *vital*, and *revive*) meaning the warm, cheerful, welcoming joy of sharing food, stories, and laughter with good company**!
-* **Standard Definition:** (Noun) The quality of being friendly, lively, and enjoyable; sociability and festive companionship.
-* **Advanced Definition:** **Social-philosophical, anthropological, and gastronomic noun (*conviviality*, attested 17th c. < Latin *convivialis* < *convivium* "shared feast, living together" < *com-* + *vivere* "to live") denoting the life-affirming sociability, mutual warmth, and egalitarian fellowship generated when people gather around shared conversation and table—the closest English equivalent to Dutch *gezelligheid*** (*social philosophy, cultural anthropology & hospitality studies*).
-* **Lexomasticon Definition:** A candlelit oak dining table laden with crusty bread, ceramic pitchers, and handwritten place cards inside a warm Dutch *woonkamer*—celebrating shared vitality in twelve Latin-rooted letters.
+
+Elementary Definition: The warm, joyful, friendly spirit of sharing good company, laughter, food, and conversation together.
+Standard Definition: The quality of being friendly, lively, and enjoyable; festive companionship and warm social fellowship around a shared table or gathering.
+Advanced Definition: Both a sympotic social virtue (warmth, generous hospitality, and shared festive presence) and an Ivan Illichian sociological principle denoting autonomous, creative interpersonal interaction uncorrupted by rigid bureaucratic or industrial control.
+Lexomasticon Definition: The hearth-glow of human company—that effortless warmth when strangers soften into friends over shared bread, unhurried laughter, and genuine attention.
 
 ### usage examples
-* **Historical Usage:** Roman philosophers such as Cicero praised the *convivium* ("living together") over Greek symposia because it celebrated shared conversation at table rather than mere drinking.
-* **Commercial Usage:** Urban placemakers and neighbourhood café founders design layouts around *conviviality* to counteract digital isolation.
-* **Academic Usage:** Philosopher Ivan Illich (*Tools for Conviviality*, 1973) elevated *conviviality* into a cornerstone concept for human-scale, autonomous community life.
-* **Lexomasticon Usage:** Within the continuum of your domestic architecture and convivial spaces suite, conviviality sits at central fulcrum `(7)` between **woonkamer and hearth** and **hospitality and fellowship**!
+
+Historical Usage: Across seventeenth- and eighteenth-century coffeehouses and dining clubs, conviviality became celebrated as a civic virtue that tempered partisan bitterness through shared table fellowship.
+Commercial Usage: Hospitality architects, neighbourhood café founders, and community-event designers build layouts around long communal tables to spark natural conviviality.
+Academic Usage: In his 1973 treatise Tools for Conviviality, social critic Ivan Illich redefined conviviality as the freedom of people to shape their own lives in joyful mutual interdependence.
+Lexomasticon Usage: Anchoring position 5 on its convivial-discourse continuum, conviviality bridges basic hospitality and elevated deipnosophistic symposium dialogue.
 
 ### pronunciation
-* **Phonetic:** kuhn-viv-ee-AL-ih-tee
-* **IPA:** /kənˌvɪv.iˈæl.ə.ti/
-* **Syllables:** con-viv-i-al-i-ty (6 syllables)
-* **Primary Stress:** Fourth syllable (AL)
+
+Phonetic: kuhn-viv-ee-AL-ih-tee
+IPA: /kənˌvɪv.iˈæl.ɪ.ti/
+Syllables: con-viv-i-al-i-ty (6 syllables)
+Primary Stress: Fourth syllable (AL), secondary on second (VIV)
 
 ### lexical family
-* **Root:** PIE *\*gʷeyh₃-* (to live) → Latin *vivere* (to live) → *convivere* → *convivium* (shared feast) → *convivial* + *-ity* → *conviviality* (cf. *vivid*, *vital*, *revive*)
-* **Family Group:** [[woonkamer]], [[parlour]], [[chamber]], [[hearth]], [[hospitality]]
-* **Related Entries:** [[fellowship]], [[vivacious]], [[companion]], [[symposium]], [[sociability]]
-* **Family Theme:** Coming alive together through warm conversation, shared table, and *gezelligheid* (*conviviality*).
+
+Root: Latin con- (together) + vivere (to live)
+Family Group: [[convivial]], [[convivially]], [[convive]], [[vivacious]], [[vitality]]
+Related Entries: [[deipnosophistic]], [[symposium]], [[hospitality]], [[fellowship]], [[table-talk]], [[commensality]]
+Family Theme: Living together joyfully, festive table fellowship, and warm human presence.
 
 ### rhyming words
-* **Exact Rhymes:** (in -iality) geniality, cordiality, joviality, spatiality, partiality, impartiality, materiality
-* **Near Rhymes:** hospitality, vitality, reality, quality, locality
+
+Exact Rhymes: geniality, cordiality, hospitality, vitality, reality, locality
+Near Rhymes: personality, spirituality, liberality
 
 ### synonyms
-sociability, warmth, geniality, cordiality, joviality, fellowship, camaraderie, cheerfulness, gezelligheid
+
+geniality, camaraderie, fellowship, joviality, warmth, sociability, commensality
 
 ### antonyms
-aloofness, hostility, gloom, coldness, misanthropy, austerity, isolation
+
+aloofness, austerity, hostility, misanthropy, coldness, isolation
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Warm & Inclusive Sociability, Generous Spirit at Table & Hearth, Life-Affirming Presence (*Convivere*), Bridge-Building Humour
-* **Associated Archetypes:** Philosopher Ivan Illich Championing Human-Scale *Conviviality*, Host Cultivating *Gezelligheid* in a Sunlit *Woonkamer*, Classical Essayist Celebrating the Roman *Convivium*
+
+Associated Traits: Warmth, Generosity, Joyfulness, Openness, Fellowship
+Associated Archetypes: The Host, The Companion, The Table-Builder
 
 ### search matches
-conviviality, conviviality etymology Latin convivium convivere vivere gezelligheid woonkamer
+
+conviviality definition etymology, Latin convivium living together, Ivan Illich Tools for Conviviality 1973, conviviality vs commensality
 
 ### word-game metadata
-* **Scrabble Score:** 20 points (C-O-N-V-I-V-I-A-L-I-T-Y)
-* **Letter Count:** 12
-* **Unique Letters:** 9 (a, c, i, l, n, o, t, v, y)
-* **Letter Breakdown:** C(1), O(1), N(1), V(2), I(3), A(1), L(1), T(1), Y(1)
-* **Anagrams:** None (exact 12-letter Latinate noun)
+
+Scrabble Score: 20 points (letters only: C-O-N-V-I-V-I-A-L-I-T-Y)
+Letter Count: 12
+Unique Letters: 9 (a, c, i, l, n, o, t, v, y)
+Letter Breakdown: C(1), O(1), N(1), V(2), I(3), A(1), L(1), T(1), Y(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,46 +78,49 @@ conviviality, conviviality etymology Latin convivium convivere vivere gezellighe
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** convivialidad / cordialidad / jovialidad
-* **French:** convivialité / chaleur humaine
-* **German:** Geselligkeit / Gastlichkeit / Herzlichkeit
-* **Italian:** convivialità / cordialità / giovialità
-* **Portuguese:** convivialidade / jovialidade / cordialidade
-* **Dutch:** gezelligheid / convivialiteit / hartelijkheid
-* **Russian:** радушие (radushiye) / общительность / застолье
-* **Japanese:** 団らんの楽しさ (danran no tanoshisa) / 和気あいあい
-* **Mandarin Chinese:** 欢聚 (huānjù) / 融洽 (róngqià) / 亲切友善
-* **Korean:** 화기애애함 (hwagiaeaeham) / 사교성
-* **Arabic:** أنس (uns) / بهجة المعاشرة / مودة
-* **Hindi:** मिलनसारिता (milanasāritā) / आत्मीयता (ātmīyatā)
-* **Swedish:** gemytlighet / sällskaplighet
-* **Norwegian:** hygge / selskapelighet / gemytlighet
-* **Danish:** hygge / selskabelighed / gemytlighed
-* **Polish:** biesiadność / serdeczność / towarzyskość
-* **Turkish:** samimiyet / neşeli sohbet ortamı
-* **Greek:** εγκαρδιότητα (egkardiótita) / συντροφικότητα
-* **Hebrew:** חברותיות (ḥevrutiyut) / אווירה חמימה
-* **Latin:** convivium / comitas / hilaritas
-* **Esperanto:** kunvivemo / afableco / gastameco
+* **Spanish:** convivialidad (calidez, alegría y compañerismo compartido en la mesa o en sociedad)
+* **French:** convivialité (chaleur humaine, esprit de partage et art de vivre ensemble)
+* **German:** Geselligkeit / Konvivialität (herzliche, lebensfrohe Gemeinschaft und Gastlichkeit)
+* **Italian:** convivialità (piacere dello stare insieme a tavola in cordiale compagnia)
+* **Portuguese:** convivialidade (alegria e calor humano no convívio fraterno e à mesa)
+* **Dutch:** gezelligheid / convivialiteit (warme, hartelijke verbondenheid in goed gezelschap)
+* **Russian:** застольное радушие / конвивиальность (тёплая, жизнерадостная общительность и товарищество) (konvivial'nost')
+* **Japanese:** 懇親性／コンヴィヴィアリティ（食卓や場を共にし温かく語り合う喜びと共生感） (konshinsei / konviviariti)
+* **Mandarin Chinese:** 欢聚融洽 / 共生之乐（席间温暖愉悦的陪伴与自在共处的社交精神） (huānjù róngqià)
+* **Korean:** 환대와 어울림 / 공생적 유쾌함（함께 먹고 대화하며 나누는 따뜻하고 즐거운 유대감） (hwandaewa eoullim)
+* **Arabic:** الألفة والمؤانسة (روح الود والبهجة والمشاركة الدافئة حول المائدة وفي المجتمع) (al-ulfa wa-l-muʾānasa)
+* **Hindi:** सहभोज-आनंद / आत्मीयता (साथ बैठकर हँसने, खाने और संवाद करने की गर्मजोशी भरी भावना) (ātmīyatā)
+* **Swedish:** gemytlighet / konvivialitet (varm, livsbejakande samvaro och gästfrihet)
+* **Norwegian:** selskapelighet / konvivialitet (varm, livsglad omgjengelighet og fellesskap)
+* **Danish:** selskabelighed / konvivialitet (varm, livsglad samværskultur og gæstfrihed)
+* **Polish:** biesiadna serdeczność / konwiwialność (ciepła, radosna wspólnota przy stole i w życiu)
+* **Turkish:** şenlikli dostluk / konviviyalite (sofra başında ve toplumda paylaşılan sıcak samimiyet)
+* **Greek:** ευθυμία συντροφικότητας / συμποσιακότητα (symposiakótita)
+* **Hebrew:** חברותיות לבבית / קונביביאליות (חמימות ושמחת יחד סביב השולחן ובקהילה) (khevrutiyut levavit)
+* **Latin:** convivialitas / iucunda consuetudo mensae
+* **Esperanto:** kunvivemo (varma, gaja kunuleco ĉe tablo kaj en komunumo)
 </details>
 
 ### lexomasticon continuum
-* (1) [[sociability]]
-* (2) [[fellowship]]
-* (4) [[hospitality]]
-* (5) [[hearth]]
-* (7) **conviviality**
-* (8) [[woonkamer]]
-* (10) [[parlour]]
-* (11) [[companion]]
-* (13) [[vitality]]
-* (15) [[misanthropy]]
+
+* (1) [[welcome]]
+* (2) [[hospitality]]
+* (4) [[commensality]]
+* (5) conviviality
+* (6) [[deipnosophistic]]
+* (8) [[symposium]]
+* (7) [[camaraderie]]
+* (8) [[fellowship]]
+* (9) [[solidarity]]
+* (15) [[eudaimonia]]
 
 ### discovery value
-High Social-Philosophical, Gastronomic & Latin-Philological Precision — Unpacks **conviviality** (from Latin *convivium* "living/feasting together" < *com-* + *vivere* "to live", cousin to *vivid* and *vital*), capturing the exact spirit of Dutch *gezelligheid* around **woonkamer** in your corpus, locked strictly at **central fulcrum `(7)`**!
+
+Literally "Living Together" — Bridges the classical Roman banquet (convivium) with Ivan Illich's modern philosophy of joyful, autonomous human community.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** C-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: C-Series (Continuum Expansion: Deipnosophistic)
+Revision State: Dense Obsidian Unified Format

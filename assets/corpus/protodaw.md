@@ -1,61 +1,64 @@
 ## protodaw
 
-noun · /ˈprəʊ.tə.dɔː/ · 8 letters · Archaic / Dialectal · Continuum Seed
+*noun* · (rare 16th-century Greco-English blend, first-rate fool, Greek *prôtos* + *daw* "jackdaw") · /ˈprəʊ.tə.dɔː/ · 8 letters · Early Modern Lexicography, Greco-English Blending & Ornithological Idiom / An Utter Fool; a Complete Idiot — Literal "First-Rank Jackdaw" · Primary Seed (1 of 30)
 
 ### etymology
-Formed in early modern English from Ancient Greek *prôtos* ("first, foremost, original") + English *daw* ("jackdaw", a crow-like bird proverbial in Tudor and Stuart literature for foolish chatter and vanity, hence "simpleton, fool"). Coined as a playful, mock-learned compound meaning "chief fool" or "archetypal idiot".
+Coined in **16th-century Early Modern English** (attested **1560s**, recorded in the *Oxford English Dictionary* as a witty Renaissance hybrid!) by fusing two vivid elements:
+1. **proto-**: combining form from **Ancient Greek *prôtos*** (πρῶτος) = *"first, foremost, chief, original"* (rooted in **Proto-Indo-European *per-** = *"forward, first"*, exact root sibling of **prototype**, **protocol**, **proton**, **first**, **prime**, and **prince**!).
+2. **daw**: native English bird-noun (attested **15th century**, root of **jackdaw**) = *"jackdaw"*—a lively, chattering member of the crow family (*Corvus monedula*) that Tudor proverb-makers nicknamed a *daw* for a noisy, scatterbrained chatterer!
+Giving English a hilariously grand, scholarly-sounding eight-letter compound meaning **"arch-jackdaw / chief simpleton"**, **protodaw** launches your 30-word seed batch!
 
 ### definitions
-* **Elementary Definition:** A complete fool or utter idiot.
-* **Standard Definition:** (Archaic/Dialectal) An utter fool; a chief simpleton or complete idiot.
-* **Advanced Definition:** A mock-classical designation for an archetypal buffoon or paragon of folly, uniting learned Greek prefixation with vernacular avian insult.
-* **Lexomasticon Definition:** The crown of comic folly—where learned prefixation elevates simple foolishness into an archetype of blunder.
+* **Elementary Definition:** (Funny Old Words, Birds & Greek) An **8-letter arch-silly-bird word (from Greek *protos* "first or chief" and old English *daw* "jackdaw", cousin to *prototype*, *proton*, and *jackdaw*!)** used in the 1500s as a playful, fancy-sounding nickname for someone acting like a total goofball or scatterbrained jackdaw**!**
+* **Standard Definition:** (Noun, Rare / Obsolete) An utter fool; a complete idiot or simpleton (literally a "first-rate jackdaw").
+* **Advanced Definition:** **Early Modern Greco-Germanic macaronic compound noun (*protodaw*, attested 1560s < Ancient Greek *prôtos* "first/chief" < PIE *per-* + Late Middle English *daw* "jackdaw", *Corvus monedula*)** exemplifying sixteenth-century humanist comic word-formation (*mock-learned classical prefixation applied to native colloquial ornithonyms*) (*Early Modern English lexicography, macaronic compounding & bird-name semantics*).
+* **Lexomasticon Definition:** A nineteenth-century-style Oxford English Dictionary slip quoting a 1560s Tudor pamphlet beside a woodcut of a chattering Eurasian jackdaw (*daw*) wearing a scholar's mortarboard—celebrating Renaissance linguistic humour in eight letters.
 
 ### usage examples
-* **Historical Usage:** Seventeenth-century satirical pamphlets delighted in branding pompous civic officials as protodaws in mock-heroic verse.
-* **Commercial Usage:** Historical comedy writers occasionally revive colourful archaisms like protodaw to give period dialogue authentic tavern wit.
-* **Academic Usage:** Lexical historians cite protodaw as an example of Renaissance inkhorn humour combining Greek roots with native animal insults.
-* **Lexomasticon Usage:** Within the continuum of folly, protodaw occupies a humorous, theatrical register distinct from clinical or malicious abuse.
+* **Historical Usage:** Sixteenth-century Tudor writers delighted in pairing lofty Greek prefixes like *proto-* ("first, chief") with humble barnyard words like *daw* ("jackdaw")—creating *protodaw* for a first-rank fool.
+* **Commercial Usage:** Trivia hosts, historical novelists, and word-of-the-day curators spotlight *protodaw* as a colourful, harmless Elizabethan insult far wittier than ordinary slang.
+* **Academic Usage:** Historical linguists cite *protodaw* alongside *proto-rebel* and *arch-knave* as classic examples of Early Modern English *mock-classical hybrid compounding*.
+* **Lexomasticon Usage:** Primary Seed **1 of 30** in your current multi-image corpus at central fulcrum `(7)` between **jackdaw** and **raiker**!
 
 ### pronunciation
 * **Phonetic:** PROH-tuh-daw
-* **IPA:** /ˈprəʊ.tə.dɔː/
+* **IPA:** /ˈprəʊ.tə.dɔː/ (Australian / British; US /ˈproʊ.t̬ə.dɑː/)
 * **Syllables:** pro-to-daw (3 syllables)
 * **Primary Stress:** First syllable (PROH)
 
 ### lexical family
-* **Root:** Ancient Greek *prôtos* (first) + Old English *dawe* (jackdaw, simpleton)
-* **Family Group:** [[daw]], [[jackdaw]], [[prototype]], [[protocol]], [[protoplasm]]
-* **Related Entries:** [[nincompoop]], [[simpleton]], [[dunce]], [[buffoon]], [[zany]]
-* **Family Theme:** Comic folly, mock-classical insults, and archaic wit.
+* **Root:** PIE *per-* (forward, first) → Greek *prôtos* (first, chief; cognates: *prototype*, *proton*, *protocol*) + Middle English *daw* (jackdaw) → *protodaw* (1560s)
+* **Family Group:** [[daw]], [[jackdaw]], [[prototype]], [[proton]], [[raiker]]
+* **Related Entries:** [[simpleton]], [[hybrid]], [[Tudor]], [[etymology]], [[Greek]]
+* **Family Theme:** Chief jackdaw (*protodaw*), Tudor macaronic humour, and Greek *prôtos* + native *daw* (*protodaw*).
 
 ### rhyming words
-* **Exact Rhymes:** jackdaw, guffaw, outlaw, seesaw, coleslaw, macaw
-* **Near Rhymes:** flaw, claw, draw, straw, law
+* **Exact Rhymes:** (in -aw) awe, claw, caw, draw, flaw, gnaw, jackdaw, jaw, law, maw, paw, raw, saw, straw, thaw
+* **Near Rhymes:** door, floor, more, tore (non-rhotic AU/UK)
 
 ### synonyms
-simpleton, nincompoop, buffoon, dunce, blockhead, dolt, fool, ninny
+utter fool, *jackdaw* (figurative), nincompoop, simpleton, blockhead, *losel*
 
 ### antonyms
-sage, polymath, savant, genius, mastermind, pundit, philosopher
+sage, polymath, mastermind, wiseacre (ironic contrast)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Folly, Gullibility, Buffoonery, Naivety, Comic Blundering
-* **Associated Archetypes:** The Village Fool, The Jester, The Comic Simpleton
+* **Associated Traits:** Laughing Good-Naturedly at Our Own Silly Moments Rather Than Taking Ourselves Too Seriously; Playful Linguistic Wit
+* **Associated Archetypes:** Elizabethan Pamphleteer Minting *Protodaw* in 1565 London, Ornithologist Watching a Clever Eurasian Jackdaw (*Daw*) Collect Shiny Trinkets
 
 ### search matches
-protodaw, utter fool archaic word, Greek protos plus jackdaw, Renaissance comic insult, complete idiot synonym
+protodaw daw jackdaw Tudor macaronic compound etymology Greek protos
 
 ### word-game metadata
-* **Scrabble Score:** 14 points
+* **Scrabble Score:** 14 points (P-R-O-T-O-D-A-W)
 * **Letter Count:** 8
 * **Unique Letters:** 7 (a, d, o, p, r, t, w)
 * **Letter Breakdown:** O(2), P(1), R(1), T(1), D(1), A(1), W(1)
-* **Anagrams:** None (exact 8-letter)
+* **Anagrams:** None (14-point 8-letter double-O + P + W Greco-English compound noun!)
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +69,46 @@ protodaw, utter fool archaic word, Greek protos plus jackdaw, Renaissance comic 
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** tonto de remate
-* **French:** parfait imbécile
-* **German:** Erznarr
-* **Italian:** perfetto sciocco
-* **Portuguese:** perfeito idiota
-* **Dutch:** aartsdomkop
-* **Russian:** круглый дурак (kruglyy durak)
-* **Japanese:** 大馬鹿者 (ōbakamono)
+* **Spanish:** tonto de remate / grandísimo bobo (*protodaw*)
+* **French:** sot fieffé / parfait imbécile (*protodaw*)
+* **German:** Erznarr / Vollidiot (*protodaw*)
+* **Italian:** sciocco matricolato / perfetto idiota
+* **Portuguese:** tolo chapado / perfeito idiota
+* **Dutch:** aartsdomkop / volslagen dwaas
+* **Russian:** круглый дурак (kruglyy durak — архиглупец)
+* **Japanese:** 大ばか者 (ōbakamono — プロトドー)
 * **Mandarin Chinese:** 十足的傻瓜 (shízú de shǎguā)
-* **Korean:** 천하의 바보 (cheonhaui babo)
+* **Korean:** 천하의 바보 (cheonha-ui babo)
 * **Arabic:** أحمق مطبق (aḥmaq muṭbaq)
 * **Hindi:** महामूर्ख (mahāmūrkha)
-* **Swedish:** ärkenöt
-* **Norwegian:** erkekløne
-* **Danish:** ærketosse
-* **Polish:** skończony głupiec
-* **Turkish:** zırdeli
-* **Greek:** αρχιηλίθιος (archiilíthios)
+* **Swedish:** ärkenarr / komplett dåre
+* **Norwegian:** erkekløne / komplett tosk
+* **Danish:** ærkenar / komplet tåbe
+* **Polish:** arcybłazen / skończony głupiec
+* **Turkish:** katıksız aptal / başahmak
+* **Greek:** αρχιβλάκας (archivlákas)
 * **Hebrew:** טיפש גמור (tipesh gamur)
-* **Latin:** stultissimus
+* **Latin:** stultissimus / prōtostultus
 * **Esperanto:** ĉefstultulo
 </details>
 
 ### lexomasticon continuum
-(1) [[polymath]]
-(2) [[sage]]
-(4) [[shrewd]]
-(7) **protodaw**
-(9) [[dolt]]
-(11) [[nincompoop]]
-(12) [[buffoon]]
-(15) [[imbecile]]
+* (1) [[proton]]
+* (2) [[prototype]]
+* (4) [[jackdaw]]
+* (5) [[daw]]
+* (7) **protodaw**
+* (8) [[raiker]]
+* (10) [[losel]]
+* (11) [[Tudor]]
+* (13) [[etymology]]
+* (15) [[Greek]]
 
 ### discovery value
-High Historical & Lexical Precision — Captures a witty Renaissance hybrid that fuses classical Greek *prôtos* ("first") with the English jackdaw (*daw*), turning an everyday bird metaphor into mock-learned satire.
+Fourteen-Point Tudor Greco-English Hybrid (< Greek *Prôtos* "Chief" + Native *Daw* "Jackdaw") Naming a First-Rate Fool — Unpacks **protodaw** (**14 Scrabble points** with **P** and **W**, attested **1560s**), standing as Primary Seed **1 of 30** at central fulcrum `(7)`!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: P-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Primary Seed Operational
+* **Corpus Location:** P-Series
+* **Revision State:** Dense Obsidian Unified Format

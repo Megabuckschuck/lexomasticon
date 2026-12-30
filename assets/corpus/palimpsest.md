@@ -1,73 +1,61 @@
 ## palimpsest
 
-*noun* · /ˈpæl.ɪmp.sest/ · 10 letters · Palaeography / Literature · Continuum Seed
+*noun* · (palaeography, multispectral imaging, archaeology, architecture & Greek *palímpsēstos*) · /ˈpæl.ɪmp.sɛst/ · 10 letters · Palaeography, Multispectral Science & Classical Greek / A Parchment or Vellum Manuscript From Which Earlier Writing Has Been Scraped or Washed Off to Make Room for New Text — or Anything Bearing Visible Traces of Earlier Layers · Continuum Seed (2/4 for `vellum`)
 
 ### etymology
-
-Entered Early Modern English (17th century) via Latin palimpsēstus, from Ancient Greek παλίμψηστος (*palímpsēstos*, "scraped clean and used again"), compounded from πάλιν (*pálin*, "again") + ψηστός (*psēstós*, "scraped, rubbed smooth", from ψάω, *psáō*, "to scrape"). Originally named expensive vellum or parchment manuscripts whose earlier writing was scraped or washed off so new text could be inscribed—though faint ghosts of the original script often bled back through over the centuries.
+Borrowed into English (**attested 1661** in Thomas Blount's *Glossographia* and **1845** in Thomas De Quincey's famous essay *"The Palimpsest of the Human Brain"*) via **Latin *palimpsēstus*** from **Ancient Greek *palímpsēstos* (παλίμψηστος)** = **"scraped again, rubbed smooth a second time"**, compounded from **Ancient Greek *pálin* (πάλιν)** = **"again, back, anew"** (exact root sibling of **palindrome** and **palingenesis**) + **Ancient Greek *psēstós* (ψηστός)** = **"scraped, rubbed"** (verbal adjective from ***psáō* (ψάω)** = *"to rub, scrape, crumble"*, **Proto-Indo-European *bʰes-*** = *"to rub, grind"*, exact sibling of **sand**, **psammite**, and **psoriasis**!). Because calfskin **vellum** was precious and nearly indestructible, medieval scribes washed or scraped off older texts to reuse the leaves—preserving priceless lost works like the **Archimedes Palimpsest** beneath later prayers!
 
 ### definitions
-
-Elementary Definition: An ancient piece of parchment that had its old writing scraped off so it could be written on again, with faint traces of the original words still showing underneath.
-Standard Definition: (Noun) A manuscript or piece of writing material on which later writing has been superimposed on effaced earlier writing; something reused or altered but still bearing visible traces of its earlier form.
-Advanced Definition: Stratified textual or spatial materiality—encompassing medieval overwritten codices recovered via multispectral imaging as well as cities, landscapes, and memories layered over partially erased histories.
-Lexomasticon Definition: Memory's ghostly parchment—where yesterday's scraped-away ink bleeds stubbornly back up through today's fresh calligraphy.
+* **Elementary Definition:** (History, Books & Science) A **10-letter history-and-science word (from Greek *palin* "again" + *psestos* "scraped") for an expensive piece of ancient parchment or vellum whose old writing was scraped or washed off so someone could write a new book on top—leaving faint ghost-traces of the hidden first story underneath**!
+* **Standard Definition:** (Noun) A manuscript or piece of writing material on which the original writing has been effaced to make room for later writing but of which traces remain; (Figurative) something reused or altered but still bearing visible traces of its earlier form.
+* **Advanced Definition:** **Palaeographical, multispectral-imaging, and cultural-geographical loanword (*palimpsest*, English 1661 < Latin *palimpsēstus* < Greek *palímpsēstos* "scraped again" < *pálin* "again" + *psáō* "to rub/scrape" < PIE *bʰes-*) denoting a recycled *parchment* or *vellum* folio whose primary *scriptio inferior* was abraded with pumice or washed with milk/oatmeal to receive a secondary *scriptio superior*—whose iron-gall ink residues remain recoverable centuries later via ultraviolet fluorescence, X-ray fluorescence (XRF) elemental mapping, and narrow-band multispectral imaging (famously recovering Archimedes's *Method of Mechanical Theorems* and Cicero's *De Re Publica*), and extended metaphorically in urban geography and cognitive theory for stratified historical landscapes and memory** (*codicology, archaeological imaging physics & cultural geography*).
+* **Lexomasticon Definition:** A medieval *vellum* prayer-book leaf glowing under ultraviolet light to reveal faint horizontal Greek geometric diagrams of Archimedes beneath vertical monastic calligraphy—capturing layered memory in ten Greek letters.
 
 ### usage examples
-
-Historical Usage: The famous 10th-century Archimedes Palimpsest concealed lost mathematical treatises beneath a 13th-century Christian prayer book until multispectral imaging revealed the underlying Greek text.
-Commercial Usage: Architectural conservationists and heritage urban planners treat historic city quarters as living palimpsests when integrating modern structures into colonial streetscapes.
-Academic Usage: Literary theorists and archaeologists deploy palimpsest as a core metaphor for layered cultural memory and cumulative landscape stratigraphy.
-Lexomasticon Usage: Anchoring position 7 on its erasure-and-memory continuum, palimpsest bridges pristine blank parchment and total historical obliteration.
+* **Historical Usage:** In 1820, Vatican librarian Angelo Mai used chemical reagents to reveal Cicero's long-lost *De Re Publica* hidden as the *scriptio inferior* of a seventh-century *palimpsest* of St Augustine.
+* **Commercial Usage:** Conservation scientists and museum imaging labs deploy non-invasive multispectral cameras to read faded *palimpsests* without damaging fragile *vellum*.
+* **Academic Usage:** Urban historians describe ancient cities like Rome, Istanbul, and Athens as architectural *palimpsests* where successive civilisations built directly atop earlier street grids and foundations.
+* **Lexomasticon Usage:** Occupies position `(5)` on your `vellum` continuum directly between **parchment** and **vellum**!
 
 ### pronunciation
-
-Phonetic: PAL-imp-sest
-IPA: /ˈpæl.ɪmp.sest/
-Syllables: pal-imp-sest (3 syllables)
-Primary Stress: First syllable (PAL)
+* **Phonetic:** PAL-imp-sest
+* **IPA:** /ˈpæl.ɪmp.sɛst/ (Australian / British)
+* **Syllables:** pal-imp-sest (3 syllables)
+* **Primary Stress:** First syllable (PAL)
 
 ### lexical family
-
-Root: Greek pálin (again) + psēstós (scraped) > palímpsēstos
-Family Group: [[palimpsestic]], [[palindrome]], [[palingenesis]]
-Related Entries: [[parchment]], [[vellum]], [[manuscript]], [[stratigraphy]], [[erasure]], [[trace]]
-Family Theme: Overwritten manuscripts, layered history, and Greek *pálin* ("again") roots.
+* **Root:** Greek *pálin* (πάλιν, again) + PIE *bʰes-* (to rub) → Greek *psáō* → *psēstós* (scraped) → *palímpsēstos* → Latin *palimpsēstus* → English *palimpsest* (1661)
+* **Family Group:** [[vellum]], [[parchment]], [[papyrus]], [[folio]], [[codex]]
+* **Related Entries:** [[palindrome]], [[palaeography]], [[underwriting]], [[stratum]], [[archive]]
+* **Family Theme:** Layered writing surfaces, recovered history, and scraped-again *vellum* (*palimpsest*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 3-syllable Greek-derived noun)
-Near Rhymes: tempest, bequest, manifest
+* **Exact Rhymes:** (none in standard English)
+* **Near Rhymes:** obsessed, possessed, impressed, tempest
 
 ### synonyms
-
-overwritten-manuscript, layered-record, parchment-ghost, stratagem-of-layers
+rescript, overwritten manuscript, layered text, stratified artefact
 
 ### antonyms
-
-tabula-rasa, blank-slate, clean-page, pristine-record
+virgin vellum, *tabula rasa* (clean slate), single-layer manuscript
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Depth, Resilience, Memory, Complexity, Continuity
-Associated Archetypes: The Archivist, The Archaeologist, The Historian
+* **Associated Traits:** Deep Historical Curiosity, Seeing Beneath Surface Layers, Respect for Enduring Substrates
+* **Associated Archetypes:** Multispectral Imaging Physicist Recovering Archimedes's Lost Proofs From a Thirteenth-Century *Palimpsest*, Thomas De Quincey Contemplating the Human Mind as a Living *Palimpsest*, Urban Archaeologist Mapping Stratified City Layers
 
 ### search matches
-
-palimpsest etymology Greek palin psestos scraped again, Archimedes Palimpsest multispectral imaging, palimpsest metaphor architecture literature, palimpsest pronunciation
+palimpsest etymology Greek palimpsestos Archimedes Palimpsest Cicero De Quincey vellum
 
 ### word-game metadata
-
-Scrabble Score: 16 points (letters only: P-A-L-I-M-P-S-E-S-T)
-Letter Count: 10
-Unique Letters: 8 (a, e, i, l, m, p, s, t)
-Letter Breakdown: P(2), A(1), L(1), I(1), M(1), S(2), E(1), T(1)
-Anagrams: None
+* **Scrabble Score:** 16 points (P-A-L-I-M-P-S-E-S-T)
+* **Letter Count:** 10
+* **Unique Letters:** 8 (a, e, i, l, m, p, s, t — with P x2, S x2)
+* **Letter Breakdown:** P(2), A(1), L(1), I(1), M(1), S(2), E(1), T(1)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: None
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** palimpsesto (manuscrito antiguo raspado para volver a escribir sobre él, conservando huellas del texto anterior)
-* **French:** palimpseste (manuscrit sur parchemin gratté pour recevoir un nouveau texte tout en laissant deviner l'ancien)
-* **German:** Palimpsest (wiederbeschriebenes Pergament, auf dem die ursprüngliche Schrift noch durchscheint)
-* **Italian:** palinsesto (manoscritto su pergamena raschiata e riscritta che lascia intravedere il testo precedente)
-* **Portuguese:** palimpsesto (pergaminho raspado para ser reescrito, mantendo vestígios da escrita original)
-* **Dutch:** palimpsest (opnieuw beschreven perkament waarop de oorspronkelijke tekst nog vaag zichtbaar is)
-* **Russian:** палимпсест (рукопись на пергаменте поверх смытого или соскобленного прежнего текста) (palimpsest)
-* **Japanese:** パリンプセスト / 重ね書き羊皮紙（元の文字を削り取って再び書かれた羊皮紙文書） (parinpusesto)
-* **Mandarin Chinese:** 重写羊皮纸 / 刮去重写本（刮掉旧字重新书写但仍留有隐约痕迹的古手稿） (chóngxiě yángpízhǐ)
-* **Korean:** 팔림프세스트 / 개서 양피지（원래 글씨를 긁어내고 다시 쓴 양피지 사본） (pallimpeuseseuteu)
-* **Arabic:** طرس / مخطوطة ممحوة معادة الكتابة (رقّ كُشطت كتابته القديمة ليُكتب عليه مجدداً مع بقاء آثار النص الأول) (ṭirs)
-* **Hindi:** पालिम्प्सेस्ट / पुनःलिखित चर्मपत्र (पुरानी लिखावट खुरचकर दोबारा लिखा गया प्राचीन चर्मपत्र) (pālimpsēsṭ)
-* **Swedish:** palimpsest (pergament där äldre skrift skrapats bort för ny text)
-* **Norwegian:** palimpsest (pergament som er skrapt rent og skrevet på på nytt)
-* **Danish:** palimpsest (pergament hvor gammel skrift er skrabet væk og overskrevet)
-* **Polish:** palimpsest (rękopis spisany na użytym powtórnie pergaminie po usunięciu pierwotnego tekstu)
-* **Turkish:** palimpsest / kazınmış parşömen (eski yazısı kazınıp üzerine yeniden yazı yazılmış parşömen)
-* **Greek:** παλίμψηστο (χειρόγραφο σε περγαμηνή που ξύστηκε για να ξαναγραφτεί) (palímpsisto)
-* **Hebrew:** פלימפססט / מגילה מחוקה (קלף שגורד ונכתב מחדש אך עקבות הכתב הקודם ניכרים בו) (palimpsest)
+* **Spanish:** palimpsesto
+* **French:** palimpseste
+* **German:** Palimpsest
+* **Italian:** palinsesto
+* **Portuguese:** palimpsesto
+* **Dutch:** palimpsest
+* **Russian:** палимпсест (palimpsest)
+* **Japanese:** パリンプセスト (parinpusesto) / 重ね書き羊皮紙
+* **Mandarin Chinese:** 重写羊皮纸 (chóngxiě yángpízhǐ) / 叠写本
+* **Korean:** 팰림프세스트 (paellimpeuseseuteu) / 중복 사본
+* **Arabic:** طرس (ṭirs) / رق ممسوح ومكتوب عليه ثانية
+* **Hindi:** पैलिम्प्सेस्ट (pailimpsesṭa) / पुनरलिखित चर्मपत्र
+* **Swedish:** palimpsest
+* **Norwegian:** palimpsest
+* **Danish:** palimpsest
+* **Polish:** palimpsest
+* **Turkish:** palimpsest / kazınmış parşömen
+* **Greek:** παλίμψηστο (palímpsisto)
+* **Hebrew:** פלימפססט (palimpsest) / קלף מחוק
 * **Latin:** palimpsēstus
-* **Esperanto:** palimpsesto (pergameno skrapita kaj denove skribita sur malnova teksto)
+* **Esperanto:** palimpsesto
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[tabula-rasa]]
-* (2) [[parchment]]
-* (4) [[inscription]]
-* (5) [[annotation]]
-* (6) [[revision]]
-* (8) [[stratigraphy]]
-* (7) palimpsest
-* (8) [[patina]]
-* (9) [[relic]]
-* (15) [[obliteration]]
+* (1) [[papyrus]]
+* (3) [[parchment]]
+* (5) **palimpsest**
+* (7) [[vellum]]
+* (9) [[folio]]
+* (11) [[codex]]
+* (13) [[illumination]]
+* (15) [[codicology]]
 
 ### discovery value
-
-Literally "Scraped Clean Again" — From Greek *pálin* ("again") + *psēstós* ("scraped"), naming recycled medieval parchments whose erased ink ghosts back through centuries later.
+16-Point Double-P, Double-S Layered-Manuscript Pillar (`Greek palímpsēstos` "scraped again", Blount 1661) — Unpacks **palimpsest** (the recycled *vellum* leaf preserving hidden antiquity), locking **continuum position `(5)`** as Seed 2/4 of the `vellum` suite!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: P-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed (2/4 for `vellum`)
+* **Corpus Location:** P-Series
+* **Revision State:** Dense Obsidian Unified Format

@@ -1,61 +1,61 @@
 ## integrity
 
-noun · /ɪnˈteɡ.rə.ti/ · 9 letters · Ethics, Engineering & Computer Science / Undivided Moral Wholeness and Structural Soundness · Continuum Seed
+*noun* · (ethics, engineering & classical Latin) · /ɪnˈtɛɡ.rə.ti/ · 9 letters · Virtue Ethics, Structural Engineering & Classical Latin / The Quality of Being Honest and Having Strong Moral Principles; The State of Being Whole, Undivided, and Structurally Sound · Continuum Seed
 
 ### etymology
-Entered Middle English via Old French *integrité*, from Latin *integritās* ("wholeness, completeness, soundness, purity, blamelessness"), derived from *integer* ("untouched, whole, intact, complete," formed from *in-* "not" + *tangere* "to touch," tracing to Proto-Indo-European *\*teh₂g-* "to touch, handle"—cognate with *tact*, *tangent*, and *entire*). Whether describing an uncorrupted character, an unbreached bridge girder, or uncorrupted cryptographic data, *integrity* always signifies that nothing essential has been broken, fractured, or compromised.
+Borrowed in the **15th century** via Old French **integrité** from Classical Latin **integritās** = **"wholeness, completeness, soundness, purity, uprightness"** (derived from Classical Latin **integer** = **"untouched, whole, intact, uncorrupted"**, uniting **in-** = **"not"** + **tangere** = **"to touch"**, from Proto-Indo-European root ***teh₂g-*** = "to touch, handle"—making **integrity** a direct etymological sibling of *integer*, *integral*, *entire*, *tact*, *tangent*, and *contagion*!). Literally **"unbroken wholeness where actions match core values"**—and in engineering, **"structural soundness free from hidden fractures"**—**integrity** crowns your entire ethics-and-truth suite alongside **genuine**, **provenance**, **veracity**, **humility**, and **reverence**!
 
 ### definitions
-* **Elementary Definition:** Being honest and doing the right thing consistently, even when no one is watching; also the state of being whole and unbroken.
-* **Standard Definition:** The quality of being honest and having strong moral principles; or the state of being whole, undivided, and structurally sound.
-* **Advanced Definition:** Across domains: (1) in moral philosophy, unified congruence among a person's principles, speech, and actions under pressure; (2) in structural engineering, the load-bearing soundness of a material or assembly free from critical fracture; and (3) in information security, the assurance that data has not been altered or corrupted in transit or storage.
-* **Lexomasticon Definition:** An unfractured stone arch—whether in character, steel, or data, every joint holds its load without hidden cracks or double standards.
+* **Elementary Definition:** (Character, Science & Leadership) A **shining 9-letter word (from Latin *integer* "whole, unbroken") with two deep meanings: a person who is completely honest and does the right thing even when nobody is watching, and a bridge, ship, or file that is solid, complete, and undamaged**!
+* **Standard Definition:** (Noun) The quality of being honest and having strong moral principles; the state of being whole and undivided; internal consistency or lack of corruption in electronic data.
+* **Advanced Definition:** **Moral congruence between articulated principles and lived conduct (*wholeness of character*); in structural and information engineering, freedom from mechanical fracture, adulteration, or unauthorised data alteration** (*virtue ethics, structural mechanics & cryptography*).
+* **Lexomasticon Definition:** A seamless, uncracked Roman stone arch beside a cryptographic SHA-256 checksum seal and a handwritten oath of candour—celebrating unbroken moral and structural wholeness in nine Latin-rooted letters.
 
 ### usage examples
-* **Historical Usage:** Roman moralists invoked *integritas vitae* to praise magistrates whose private conduct remained as uncorrupted as their public decrees.
-* **Commercial Usage:** Cloud storage systems compute cryptographic SHA-256 checksums to verify end-to-end file integrity during distributed replication.
-* **Academic Usage:** Structural engineers conduct ultrasonic non-destructive testing to monitor weld integrity across offshore wind-turbine foundations.
-* **Lexomasticon Usage:** Within the ethical and structural continuum, **integrity** serves as the load-bearing keystone uniting **honour**, **veracity**, and **trust**.
+* **Historical Usage:** In Roman civic philosophy, Cicero praised *integritās* as the indivisible soundness of character that keeps public trust intact under pressure.
+* **Commercial Usage:** Cybersecurity engineers verify cryptographic hashes to guarantee data *integrity*, while aerospace inspectors perform ultrasonic testing to ensure airframe structural *integrity*.
+* **Academic Usage:** Moral philosophers distinguish *integrity* from mere rule-following by emphasising reflective self-integration—standing behind one's considered commitments across changing circumstances.
+* **Lexomasticon Usage:** Within the continuum of your ethics and authenticity suite, integrity sits at central fulcrum `(7)` between **genuine and veracity** and **probity and wisdom**!
 
 ### pronunciation
-* **Phonetic:** in-TEG-ri-tee
-* **IPA:** /ɪnˈteɡ.rə.ti/
+* **Phonetic:** in-TEG-ruh-tee
+* **IPA:** /ɪnˈtɛɡ.rə.ti/
 * **Syllables:** in-teg-ri-ty (4 syllables)
 * **Primary Stress:** Second syllable (TEG)
 
 ### lexical family
-* **Root:** Latin *integer* (untouched, whole) + *in-* (not) + *tangere* (to touch) + PIE *\*teh₂g-* (to touch)
-* **Family Group:** [[integral]], [[integrate]], [[integration]], [[integer]], [[entire]], [[disintegrate]]
-* **Related Entries:** [[honour]], [[veracity]], [[trust]], [[genuine]], [[virtue]]
-* **Family Theme:** Undivided wholeness, moral incorruptibility, and structural soundness (*integrity*).
+* **Root:** Proto-Indo-European *teh₂g-* (to touch) → Classical Latin *in-* (not) + *tangere* (to touch) → *integer* (whole, untouched) → *integritās*
+* **Family Group:** [[integer]], [[integral]], [[integrate]], [[entire]], [[tact]]
+* **Related Entries:** [[genuine]], [[provenance]], [[veracity]], [[humility]], [[reverence]]
+* **Family Theme:** Unbroken moral, structural, and informational wholeness (*integrity*).
 
 ### rhyming words
-* **Exact Rhymes:** celerity, dexterity, posterity, prosperity, severity, sincerity, temerity, verity
-* **Near Rhymes:** clarity, charity, parity, rarity, disparity
+* **Exact Rhymes:** (in -egrity) none exact in standard English
+* **Near Rhymes:** alacrity, celebrity, sincerity, prosperity, austerity
 
 ### synonyms
-honesty, probity, rectitude, wholeness, soundness, uprightness, incorruptibility, coherence, trustworthiness, unity
+honesty, probity, rectitude, uprightness, wholeness, soundness, unity, incorruptibility, coherence
 
 ### antonyms
-corruption, duplicity, deceit, fragmentation, compromise, dishonesty, fracture, hypocrisy
+corruption, duplicity, deceit, fragmentation, dishonesty, hypocrisy, compromise (structural)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Moral Wholeness, Uncorrupted Consistency, Structural Soundness, Principled Coherence
-* **Associated Archetypes:** The Incorruptible Magistrate, The Structural Inspector, The Cryptographic Verifier
+* **Associated Traits:** Indivisible Moral Congruence, Unwatched-Hour Honesty, Structural & Data Soundness, Principled Consistency
+* **Associated Archetypes:** Cicero Defending Civic *Integritās* in the Roman Republic, Structural Engineer Certifying Bridge-Arch *Integrity* Under Load, Cryptographer Verifying End-to-End Message *Integrity*
 
 ### search matches
-integrity etymology Latin integer untouched, data integrity cryptographic hash, structural integrity engineering
+integrity, Latin integer integritas wholeness honesty structural data integrity etymology
 
 ### word-game metadata
 * **Scrabble Score:** 13 points (I-N-T-E-G-R-I-T-Y)
 * **Letter Count:** 9
 * **Unique Letters:** 7 (e, g, i, n, r, t, y)
-* **Letter Breakdown:** I(2), T(2), N(1), E(1), G(1), R(1), Y(1)
-* **Anagrams:** None (exact 9-letter)
+* **Letter Breakdown:** I(2), N(1), T(2), E(1), G(1), R(1), Y(1)
+* **Anagrams:** None (exact 9-letter Latinate noun)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,44 @@ integrity etymology Latin integer untouched, data integrity cryptographic hash, 
 
 * **Spanish:** integridad
 * **French:** intégrité
-* **German:** Integrität, Unversehrtheit, Rechtschaffenheit
+* **German:** Integrität / Unversehrtheit
 * **Italian:** integrità
 * **Portuguese:** integridade
-* **Dutch:** integriteit, onkreukbaarheid
-* **Russian:** честность, целостность (chestnost', tselostnost')
-* **Japanese:** 誠実さ、高潔、完全性 (seijitsusa, kōketsu, kanzensei)
-* **Mandarin Chinese:** 正直、完整性 (zhèngzhí, wánzhěngxìng)
-* **Korean:** 성실, 청렴, 무결성 (seongsil, cheongnyeom, mugyeolseong)
-* **Arabic:** نزاهة، استقامة، سلامة (nazāhah, istiqāmah, salāmah)
-* **Hindi:** सत्यनिष्ठा, अखंडता (satyaniṣṭhā, akhaṇḍatā)
-* **Swedish:** integritet, redbarhet, helhet
-* **Norwegian:** integritet, redelighet, helhet
-* **Danish:** integritet, retskaffenhed, helhed
-* **Polish:** uczciwość, prawość, integralność
-* **Turkish:** dürüstlük, bütünlük
+* **Dutch:** integriteit / ongeschondenheid
+* **Russian:** целостность (tselostnost') / неподкупность (nepodkupnost')
+* **Japanese:** 誠実さ (seijitsusa) / 完全性 (kanzensei)
+* **Mandarin Chinese:** 正直 (zhèngzhí) / 完整性 (wánzhěngxìng)
+* **Korean:** 진실성 (jinsilseong) / 무결성 (mugyeolseong)
+* **Arabic:** نزاهة (nazāha) / سلامة (salāma)
+* **Hindi:** सत्यनिष्ठा (satyaniṣṭhā) / अखंडता (akhaṇḍatā)
+* **Swedish:** integritet / oförvitlighet
+* **Norwegian:** integritet / helhet
+* **Danish:** integritet / ubeskadigethed
+* **Polish:** uczciwość / integralność
+* **Turkish:** dürüstlük / bütünlük
 * **Greek:** ακεραιότητα (akeraiótita)
-* **Hebrew:** יושרה, שלמות (yosherah, shlemut)
-* **Latin:** integritas, probitas
-* **Esperanto:** integreco, honesteco
+* **Hebrew:** יושרה (yosherah) / שלמות (shlemut)
+* **Latin:** integritas
+* **Esperanto:** integreco / sendifekteco
 </details>
 
 ### lexomasticon continuum
-(1) [[corrupt-fragmentation]]
-(2) [[duplicity]]
-(4) [[compartmentalised-ethics]]
-(5) [[situational-honesty]]
-(7) **integrity**
-(8) [[principled-consistency]]
-(10) [[unbreached-soundness]]
-(11) [[incorruptible-probity]]
-(13) [[monolithic-coherence]]
-(15) [[transcendent-wholeness]]
+* (1) [[candour]]
+* (2) [[genuine]]
+* (4) [[provenance]]
+* (5) [[veracity]]
+* (7) **integrity**
+* (8) [[humility]]
+* (10) [[reverence]]
+* (11) [[probity]]
+* (13) [[rectitude]]
+* (15) [[wisdom]]
 
 ### discovery value
-High Cross-Domain Keystone — Connects ethics, civil engineering, mathematics (*integer*), and cybersecurity through the single Latin ideal of remaining *untouched* by fracture.
+High Ethical, Engineering & Etymological Precision — Unpacks **integrity** from Proto-Indo-European *teh₂g-* ("to touch") and Classical Latin *integer* ("whole, untouched", sibling to *integer* and *entire*), serving as the grand capstone for your entire ethics, epistemology, and mathematics corpus (*genuine* – *provenance* – *veracity* – *humility* – *reverence* – *integrity*), locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: I–J Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** I-Series
+* **Revision State:** Dense Obsidian Unified Format

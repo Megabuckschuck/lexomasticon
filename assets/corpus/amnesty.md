@@ -1,73 +1,61 @@
 ## amnesty
 
-*noun* · /ˈæm.nə.sti/ · 7 letters · Law / Governance & Ethics · Continuum Seed
+noun & verb (constitutional law, ancient Athenian history, peacebuilding & Greek *amnēstía*) · /ˈæm.nə.sti/ · 7 letters · Constitutional Law, Peacebuilding & Classical Greek / An Official Pardon or Oblivion Granted to a Group of People — Deliberately Laying Down Old Grievances to End a *Vendetta* or Civil Strife · Continuum Seed (4/4 for `vendetta`)
 
 ### etymology
-
-From Greek amnēstia ("forgetfulness, oblivion, intentional overlooking of past offences"), combining a- ("not, without") + mnēstis ("remembrance, memory", from mnasthai, "to remember", from Proto-Indo-European *men-, "to think, remember"). Recorded in classical Athens in 403 BCE—when restored Athenian democracy swore a solemn oath mē mnēsikakein ("not to remember past wrongs") after civil war—and adopted into English in the late 16th century to denote an official act of sovereign pardon and civic reset.
+Borrowed into English (**attested 1579** in Tudor diplomatic and classical histories) via **Latin *amnēstia*** from **Ancient Greek *amnēstía* (ἀμνηστία)** = **"forgetfulness of past wrongs, oblivion, general pardon"** (formed from privative prefix ***a- / an-*** = *"not, without"* + **Ancient Greek *mnēstis* (μνῆστις)** = *"remembrance, memory"*, derived from **Ancient Greek *mimnḗskein* (μιμνήσκειν)** = *"to remind, remember"*, rooted in **Proto-Indo-European *men-*** = *"to think, remember, mind"*, exact root sibling of **amnesia**, **mnemonic**, **memory**, **mind**, **mental**, and **mentor**!). Famous from the **Athenian Amnesty of 403 BCE** (*mḕ mnēsikakeîn* = *"not to recall past wrongs"*)—which healed Athens after bitter civil war without a single **vendetta**—**amnesty** crowns your continuum at position `(15)`!
 
 ### definitions
-
-Elementary Definition: An official act of forgiveness by a government or authority that wipes clean past offences or debts so people and communities can make a fresh start.
-Standard Definition: (Law & Politics) An official pardon or general act of grace granted by a government to a group or class of persons for political or legal offences, erasing past liability to restore civic peace.
-Advanced Definition: A sovereign restorative instrument (etymologically "civic forgetting", Greek amnēstia) used in transitional justice, post-conflict reconciliation, and fiscal/library administration to break cycles of retaliatory escalation—standing alongside the economic debt-reset of the jubilee.
-Lexomasticon Definition: Chosen forgetfulness in service of peace—the sovereign courage to close a bitter ledger so tomorrow is no longer held hostage by yesterday's score.
+* **Elementary Definition:** (History, Law & Peace) A **7-letter peace-and-history word (from Greek *amnestia* "choosing to forget past wrongs", cousin to *amnesia* and *memory*) for an official decision to forgive past offences and wipe the slate clean so rivals can stop fighting and rebuild peace together**!
+* **Standard Definition:** (Noun) An official pardon for people who have been convicted of political offences; an undertaking by the authorities to take no action against specified offences or offenders during a fixed period; (Verb) to grant an official pardon to.
+* **Advanced Definition:** **Constitutional-legal, transitional-justice, and classical-historical loanword (*amnesty*, English 1579 < Latin *amnēstia* < Greek *amnēstía* "oblivion of past wrongs" < *a-* "not" + *mnēstis* "memory" < PIE *men-* "to think/remember") denoting a sovereign legislative or treaty act extinguishing criminal or civil liability for past political offences—canonised in Western constitutional history by Thrasybulus's 403 BCE Athenian oath (*mḕ mnēsikakeîn*, "not to remember injuries") following the overthrow of the Thirty Tyrants, and utilised globally in post-conflict truth-and-reconciliation settlements as well as civic *library-fine* or *weapons-surrender amnesties* to break endless cycles of *feud* and *vendetta*** (*transitional justice, Athenian constitutional history & peace studies*).
+* **Lexomasticon Definition:** A fourth-century BCE Athenian marble stele inscribed with the civic reconciliation oath *mḕ mnēsikakeîn* ("not to remember past wrongs") beside an olive branch resting on a clean parchment scroll—crowning your *vendetta*-to-peace continuum in seven PIE *men-* letters.
 
 ### usage examples
-
-Historical Usage: Following the fall of the Thirty Tyrants in 403 BCE, Athens enacted the famous Amnesty of Thrasybulus, prohibiting citizens from prosecuting past political grievances in order to heal the city.
-Commercial Usage: Municipal tax authorities, public libraries, and software-licensing bodies periodically declare fine-free amnesty weeks to bring delinquent accounts back into active participation.
-Academic Usage: Scholars of transitional justice debate the moral balance between political amnesty and truth-commission accountability in post-conflict societies.
-Lexomasticon Usage: Anchoring position 8 on its debt-and-mercy continuum, amnesty bridges ancient jubilee debt remission and civic restoration.
+* **Historical Usage:** After overthrowing the Thirty Tyrants in 403 BCE, the restored Athenian democracy proclaimed history's most celebrated *amnesty*, forbidding citizens from prosecuting or avenging past civil-war grievances.
+* **Commercial Usage:** Public libraries, tax authorities, and municipal councils periodically declare *amnesty* weeks so citizens can return overdue books or regularise records without penalty.
+* **Academic Usage:** Transitional-justice scholars debate how conditional *amnesties* paired with full public truth-telling helped avert protracted *vendettas* during democratic transitions.
+* **Lexomasticon Usage:** Completes your `vendetta` continuum at position `(15)` beyond **vindicate and truce**!
 
 ### pronunciation
-
-Phonetic: AM-nuh-stee
-IPA: /ˈæm.nə.sti/
-Syllables: am-nes-ty (3 syllables)
-Primary Stress: First syllable (AM)
+* **Phonetic:** AM-nuh-stee
+* **IPA:** /ˈæm.nə.sti/ (Australian / British)
+* **Syllables:** am-nes-ty (3 syllables)
+* **Primary Stress:** First syllable (AM)
 
 ### lexical family
-
-Root: Greek a- (not) + mnasthai (to remember)
-Family Group: [[amnesties]], [[amnestied]], [[amnesia]], [[mnemonic]], [[mnemosyne]]
-Related Entries: [[jubilee]], [[usufruct]], [[pardon]], [[mercy]], [[reconciliation]], [[restoration]]
-Family Theme: Intentional civic forgetting, sovereign pardon, and collective fresh starts.
+* **Root:** PIE *men-* (to think, remember) → Greek *mimnḗskein* → *mnēstis* (memory) + *a-* (not) → *amnēstía* (oblivion of wrongs) → Latin *amnēstia* → English *amnesty* (1579)
+* **Family Group:** [[vendetta]], [[rancour]], [[feud]], [[reprisal]], [[vindicate]]
+* **Related Entries:** [[amnesia]], [[pardon]], [[truce]], [[reconciliation]], [[clemency]]
+* **Family Theme:** Intentional civic forgetting of injuries, healing division, and ending *vendettas* (*amnesty*).
 
 ### rhyming words
-
-Exact Rhymes: none (exact 3-syllable noun)
-Near Rhymes: majesty, honesty, modesty, travesty
+* **Exact Rhymes:** (in -esty) honesty, immodesty, majesty, modesty, travesty
+* **Near Rhymes:** dynasty, tapestry, destiny
 
 ### synonyms
-
-general-pardon, act-of-grace, absolution, remission, indemnity, clemency
+pardon, general pardon, forgiveness, clemency, reprieve, absolution, oblivion (historical)
 
 ### antonyms
-
-retribution, prosecution, vendetta, perpetual-liability, punishment
+*vendetta*, *reprisal*, retribution, prosecution, punishment, condemnation
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Mercy, Pragmatism, Forgiveness, Peace-Making, Magnanimity
-Associated Archetypes: The Peacemaker, The Sovereign, The Healer of Strife
+* **Associated Traits:** Wisdom to Release Past Grievances for Future Peace, Civic Generosity, Breaking Cycles of Revenge
+* **Associated Archetypes:** Athenian Statesman Archinus Drafting the 403 BCE *Amnesty* Oath to Heal Civil War, Transitional-Justice Mediator Guiding Former Adversaries From *Vendetta* to Reconciliation, Librarian Welcoming Returned Books During a Community *Amnesty*
 
 ### search matches
-
-amnesty Greek amnestia Athens 403 BCE etymology, amnesty vs pardon legal difference, transitional justice amnesty truth commissions, jubilee amnesty fresh start
+amnesty etymology Greek amnestia amnesia 403 BCE Athens Thrasybulus reconciliation vendetta
 
 ### word-game metadata
-
-Scrabble Score: 12 points (letters only: A-M-N-E-S-T-Y)
-Letter Count: 7
-Unique Letters: 7 (a, e, m, n, s, t, y)
-Letter Breakdown: A(1), M(1), N(1), E(1), S(1), T(1), Y(1)
-Anagrams: maynets (rare) — exact 7-letter isogram!
+* **Scrabble Score:** 12 points (A-M-N-E-S-T-Y)
+* **Letter Count:** 7
+* **Unique Letters:** 7 (a, e, m, n, s, t, y — 7-letter Y-bearing isogram!)
+* **Letter Breakdown:** A(1), M(1), N(1), E(1), S(1), T(1), Y(1)
+* **Anagrams:** None (single-word)
 
 <details>
 <summary>Morse Code</summary>
@@ -78,49 +66,44 @@ Anagrams: maynets (rare) — exact 7-letter isogram!
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** amnistía (perdón general otorgado por el Estado que extingue la responsabilidad de delitos pasados)
-* **French:** amnistie (acte du pouvoir législatif effaçant légalement certaines infractions passées)
-* **German:** Amnestie (allgemeiner Straferlass durch staatlichen Gnadenakt)
-* **Italian:** amnistia (provvedimento generale di clemenza che estingue il reato)
-* **Portuguese:** anistia (perdão geral concedido pelo Estado por atos passados)
-* **Dutch:** amnestie (algemene kwijtschelding van straf door de overheid)
-* **Russian:** амнистия (полное или частичное освобождение от наказания актом верховной власти) (amnistiya)
-* **Japanese:** 大赦／アムネスティ（国家が過去の罪や罰則を免除する恩赦措置） (taisha / amunesuti)
-* **Mandarin Chinese:** 大赦（国家对特定群体过去罪行或责任予以赦免的法律措施） (dàshè)
-* **Korean:** 사면 / 대사면（국가가 과거의 죄나 책임을 면제해 주는 공식 조치） (samyeon)
-* **Arabic:** عفو عام (قرار سيادي بإسقاط الملاحقة والعقوبة عن جرائم أو مخالفات سابقة) (ʿafw ʿāmm)
-* **Hindi:** सर्वक्षमा / आम माफ़ी (सरकार द्वारा पिछले अपराधों या दंड को समाप्त करने की आधिकारिक घोषणा) (sarvakṣamā)
-* **Swedish:** amnesti (allmän nåd och straffbefrielse utfärdad av staten)
-* **Norwegian:** amnesti (allmenn benådning og straffefritak gitt av myndighetene)
-* **Danish:** amnesti (almindelig benådning og straffritagelse udstedt af staten)
-* **Polish:** amnestia (akt łaski darujący lub łagodzący kary za określone przestępstwa)
-* **Turkish:** genel af (devlet tarafından geçmiş suç ve cezaların kaldırılması)
+* **Spanish:** amnistía
+* **French:** amnistie
+* **German:** Amnestie / Straferlass
+* **Italian:** amnistia
+* **Portuguese:** anistia / amnistia
+* **Dutch:** amnestie / kwijtschelding
+* **Russian:** амнистия (amnistiya)
+* **Japanese:** 恩赦 (onsha) / 大赦 (taisha)
+* **Mandarin Chinese:** 大赦 (dàshè) / 特赦 (tèshè)
+* **Korean:** 사면 (samyeon) / 대사면 (daesamyeon)
+* **Arabic:** عفو عام (ʿafw ʿāmm)
+* **Hindi:** आम माफ़ी (āma māphī) / सर्वक्षमा (sarvakṣamā)
+* **Swedish:** amnesti
+* **Norwegian:** amnesti
+* **Danish:** amnesti
+* **Polish:** amnestia
+* **Turkish:** genel af / af
 * **Greek:** αμνηστία (amnistía)
-* **Hebrew:** חנינה כללית / אמנסטיה (מחילה רשמית המוחקת עבירות או חובות עבר) (khaninah klalit)
-* **Latin:** amnestia / lex oblivionis
-* **Esperanto:** amnestio (ĝenerala ŝtata pardono de pasintaj kulpoj)
+* **Hebrew:** חנינה כללית (chaninah klalit) / אמנסטיה
+* **Latin:** amnēstia / oblīviō iniūriārum
+* **Esperanto:** amnestio
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[grievance]]
-* (2) [[debt]]
-* (4) [[jubilee]]
-* (5) [[mercy]]
-* (6) amnesty
-* (8) [[pardon]]
-* (7) [[reconciliation]]
-* (8) [[restoration]]
-* (9) [[peace]]
-* (15) [[eunomia]]
+* (1) [[grudge]]
+* (3) [[rancour]]
+* (5) [[feud]]
+* (7) [[vendetta]]
+* (9) [[reprisal]]
+* (11) [[vindicate]]
+* (13) [[truce]]
+* (15) **amnesty**
 
 ### discovery value
-
-7-Letter Isogram of Chosen Forgetting — Shares its Greek root mnasthai ("to remember") with amnesia and Mnemosyne, showing how deliberate civic forgetting enables social peace alongside economic jubilee.
+12-Point 7-Letter Y-Bearing Civic-Peace Isogram (`A-M-N-E-S-T-Y`, Greek `amnēstía < PIE *men-`, 1579) — Unpacks **amnesty** (all 7 letters unique, intentional oblivion of past wrongs crowning your *vendetta* suite), locking **continuum position `(15)`** as Seed 4/4 and completing the `vendetta` suite!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: A-Series (Continuum Expansion: Jubilee)
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Continuum Seed (4/4 for `vendetta`)
+* **Corpus Location:** A-Series
+* **Revision State:** Dense Obsidian Unified Format

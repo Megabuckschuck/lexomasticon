@@ -1,73 +1,61 @@
 ## natter
 
-*verb / noun* · /ˈnæt.ər/ · 6 letters · British & Australian / Expressive · Continuum Seed
+verb & noun (British/Australian colloquial, dialect & echoic origin) · /ˈnæt.ər/ · 6 letters · Conversational Pragmatics, Dialect & Phonaesthetics / To Chat Leisurely, Continuously, or Trivially; Easygoing Friendly Conversation · Continuum Seed
 
 ### etymology
-
-Entered English in the late 18th century (originally Northern English and Scottish dialect, possibly an imitative variation of chatter or derived from Old Norse gnaddr, "grumbling, muttering"). Evolved in British, Australian, and New Zealand English into an affectionate, cozy term for unhurried, friendly, rambling conversation over tea or across a garden fence—sitting at step 5 right before yabba on the vocal-chatter continuum.
+Formed in **18th- and 19th-century northern English and Scottish dialect** (recorded in Yorkshire and Lancashire glossaries by the **1820s**) as an **imitative / frequentative verb** combining echoic **nat-** (mimicking soft, continuous speech or gentle grumbling—compare Old Norse *gnadda* = "to mutter, grumble" and English *gnat* = "buzzing insect") with the frequentative suffix **-ter** (denoting repeated small actions, as in *yatter*, *chatter*, and *patter*). While **yatter** carries a slightly brisker, more relentless clatter, **natter** evokes warm, unhurried, friendly fireside or over-the-fence conversation!
 
 ### definitions
-
-Elementary Definition: To chat casually and continuously about everyday things in a friendly, relaxed way; a friendly, unhurried chat.
-Standard Definition: (Informal, chiefly British & Commonwealth) Talk casually, especially on unimportant matters; a casual, leisurely chat.
-Advanced Definition: Characterised by warm, low-stakes domestic sociability—unhurried conversational meandering that nurtures everyday neighbourly rapport without agenda.
-Lexomasticon Definition: The unhurried warmth of the teapot—where friendly voices meander comfortably across everyday news without watching the clock.
+* **Elementary Definition:** (Speaking, Friendship & Everyday Words) A **warm 6-letter British and Australian everyday word (built from sound-imitation + *-ter*, sibling to *yatter* and *chatter*) meaning to have a long, relaxed, friendly chat with someone about everyday things**!
+* **Standard Definition:** (Verb, informal, chiefly British & Australian) Talk casually, especially on unimportant matters; chat. (Noun) A casual, leisurely conversation or chat.
+* **Advanced Definition:** **Frequentative phonaesthetic lexeme of northern British provenance denoting sustained, low-stakes, socially affiliative phatic conversation** (*British & Australian dialectology, pragmatics & sociolinguistics*).
+* **Lexomasticon Definition:** Two steaming mugs of tea beside an open garden gate at dusk—celebrating unhurried, companionable human conversation in six echoic letters.
 
 ### usage examples
-
-Historical Usage: Nineteenth-century Yorkshire and Lancashire village glossaries recorded natter for cozy fireside gossip between neighbours.
-Commercial Usage: Community cafes and neighbourhood social clubs advertise weekly "tea and natter" mornings to combat senior isolation.
-Academic Usage: British dialectologists trace the southward spread of natter from Northern English folk speech into standard Commonwealth English.
-Lexomasticon Usage: Positioned at step 5 right before yabba, natter captures cozy, leisurely domestic chat before conversation accelerates into rapid-fire chatter.
+* **Historical Usage:** Nineteenth-century northern English dialect dictionaries recorded *natter* for both quiet fireside murmuring and friendly neighbourly gossip.
+* **Commercial Usage:** Community cafés, radio talk shows, and social-connection charities frequently use *natter* in campaigns encouraging neighbours to share a cuppa and combat loneliness.
+* **Academic Usage:** Sociolinguists contrast *natter* (affiliative, unhurried social bonding) with task-oriented transactional dialogue in workplace and community interaction studies.
+* **Lexomasticon Usage:** Within the continuum of your speech and pragmatics suite, natter sits at central fulcrum `(7)` between **murmur and chatter** and **yatter and dialogue**!
 
 ### pronunciation
-
-Phonetic: NAT-uh
-IPA: /ˈnæt.ər/
-Syllables: nat-ter (2 syllables)
-Primary Stress: First syllable (NAT)
+* **Phonetic:** NAT-uh
+* **IPA:** /ˈnæt.ər/
+* **Syllables:** nat-ter (2 syllables)
+* **Primary Stress:** First syllable (NAT)
 
 ### lexical family
-
-Root: Northern English dialect / Old Norse gnaddr (muttering, chatter)
-Family Group: [[nattered]], [[nattering]], [[natterer]]
-Related Entries: [[yabba]], [[yabber]], [[chatter]], [[banter]], [[chinwag]], [[prattle]]
-Family Theme: Cozy, unhurried chat, neighbourly warmth, and friendly rambling talk.
+* **Root:** Echoic northern English *nat-* (to mutter/chat; cf. Old Norse *gnadda*) + frequentative *-ter* (cf. *yatter*, *chatter*)
+* **Family Group:** [[yatter]], [[chatter]], [[patter]], [[blather]], [[prattle]]
+* **Related Entries:** [[banter]], [[conversation]], [[dialogue]], [[gossip]], [[speech]]
+* **Family Theme:** Warm, unhurried, socially bonding everyday conversation (*natter*).
 
 ### rhyming words
-
-Exact Rhymes: batter, chatter, clatter, flatter, matter, patter, platter, scatter, shatter, splatter
-Near Rhymes: water, daughter, quarter
+* **Exact Rhymes:** chatter, clatter, flatter, matter, patter, scatter, shatter, yatter
+* **Near Rhymes:** water, daughter, quarter
 
 ### synonyms
-
-chat, chinwag, yabba, gossip, chatter, prattle, chew-the-fat, banter, converse
+chat, gossip, chinwag, yatter, chatter, converse, chew the fat
 
 ### antonyms
-
-silence, taciturnity, reticence, hush, lecture, monologue
+silence, taciturnity, reticence, hush, monologue
 
 ### homophones / homonyms
-
-Homophones: None
-Homonyms: None
+* **Homophones:** None
+* **Homonyms:** None
 
 ### human quality mapping
-
-Associated Traits: Warmth, Sociability, Friendliness, Ease, Leisure
-Associated Archetypes: The Fireside Neighbour, The Teapot Companion, The Cozy Storyteller
+* **Associated Traits:** Companionable Phatic Warmth, Unhurried Listening Presence, Neighbourly Social Bonding, Conversational Ease
+* **Associated Archetypes:** Two Neighbours Having a Relaxed *Natter* Over the Garden Fence, Community Café Host Welcoming Locals for a Cuppa and a *Natter*, Dialect Lexicographer Tracing Northern English *-ter* Frequentatives
 
 ### search matches
-
-friendly casual chat British Australian, tea and natter, yabba continuum step 5, Northern English dialect
+natter, chat British Australian slang frequentative etymology yatter
 
 ### word-game metadata
-
-Scrabble Score: 6 points (letters only: N-A-T-T-E-R)
-Letter Count: 6
-Unique Letters: 5 (a, e, n, r, t)
-Letter Breakdown: N(1), A(1), T(2), E(1), R(1)
-Anagrams: ratten (rare) — exact: none
+* **Scrabble Score:** 6 points (N-A-T-T-E-R)
+* **Letter Count:** 6
+* **Unique Letters:** 5 (a, e, n, r, t)
+* **Letter Breakdown:** N(1), A(1), T(2), E(1), R(1)
+* **Anagrams:** ratten (historical dialect), tantre (archaic)
 
 <details>
 <summary>Morse Code</summary>
@@ -80,47 +68,44 @@ Anagrams: ratten (rare) — exact: none
 
 * **Spanish:** charlar / cotorrear
 * **French:** papoter / bavarder
-* **German:** plaudern / tratschen
+* **German:** plaudern / schwatzen
 * **Italian:** chiacchierare
-* **Portuguese:** bater papo / conversar
+* **Portuguese:** bater papo / tagarelar
 * **Dutch:** kletsen / babbelen
-* **Russian:** болтать / судачить (boltat' / sudachit')
-* **Japanese:** おしゃべりする / 雑談する (oshaberi suru / zatsudan suru)
-* **Mandarin Chinese:** 闲聊 / 唠嗑 (xiánliáo / làokē)
-* **Korean:** 수다 떨다 / 잡담하다 (suda tteolda / japdamhada)
-* **Arabic:** يدردش / يتسامر (yudardish / yatasāmar)
-* **Hindi:** गपशप करना / बतियाना (gapaśapa karanā / batiyānā)
-* **Swedish:** småprata / tjata
+* **Russian:** болтать (boltat') / судачить (sudachit')
+* **Japanese:** おしゃべりする (oshaberi suru) / 雑談する (zatsudan suru)
+* **Mandarin Chinese:** 闲聊 (xiánliáo) / 聊天 (liáotiān)
+* **Korean:** 수다를 떨다 (sudareul tteolda) / 잡담하다 (japdamhada)
+* **Arabic:** يدردش (yudardish) / دردشة (dardasha)
+* **Hindi:** गपशप करना (gapśap karnā) / गपशप (gapśap)
+* **Swedish:** småprata / pladdra
 * **Norwegian:** skravle / småprate
-* **Danish:** sludre / småsnakke
+* **Danish:** sludre / snakke
 * **Polish:** gawędzić / paplać
-* **Turkish:** sohbet etmek / çene çalmak
-* **Greek:** κουβεντιάζω / φλυαρώ (kouventiázo / flyaró)
-* **Hebrew:** לפטפט / לקשקש בנחת (lefatpet / lekashkesh benachat)
+* **Turkish:** gevezelik etmek / sohbet etmek
+* **Greek:** κουβεντιάζω (kouventiázo)
+* **Hebrew:** לפטפט (lefatpet) / לקשקש (lekashkesh)
 * **Latin:** confabulari / garrire
-* **Esperanto:** babili / babiladi
+* **Esperanto:** babili
 </details>
 
 ### lexomasticon continuum
-
-* (1) [[taciturnity]]
+* (1) [[silence]]
 * (2) [[murmur]]
-* (4) natter
-* (5) [[chat]]
-* (7) [[yabba]]
-* (8) [[yabber]]
-* (10) [[chatter]]
-* (11) [[gossip]]
-* (13) [[prattle]]
-* (15) [[garrulity]]
+* (4) [[whisper]]
+* (5) [[chatter]]
+* (7) **natter**
+* (8) [[yatter]]
+* (10) [[banter]]
+* (11) [[conversation]]
+* (13) [[dialogue]]
+* (15) [[discourse]]
 
 ### discovery value
-
-Warm Commonwealth Vernacular Gem — Distinguishes cozy, unhurried neighbourly chat from rapid-fire yabba and yabber.
+High Phonaesthetic & Dialectological Precision — Unpacks **natter** as a classic British/Australian frequentative verb (*nat-* + *-ter*, warm sibling to *yatter*), illuminating the social psychology of everyday phatic conversation and anchoring your *yatter* continuum, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
-
-Lexomasticon Edition: 1.4 (Streamlined Architecture)
-Entry Status: Unified Blueprint Seed Operational
-Corpus Location: N-Series
-Revision State: Dense Obsidian Unified Format
+* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
+* **Entry Status:** Unified Blueprint Seed Operational
+* **Corpus Location:** N-Series
+* **Revision State:** Dense Obsidian Unified Format

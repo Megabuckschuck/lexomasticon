@@ -1,61 +1,61 @@
 ## acedia
 
-noun · /əˈsiː.di.ə/ · 6 letters · Philosophical / Theological-Psychological · Continuum Seed
+*noun* · (medieval philosophy, psychology, theology & Greek *akēdía*) · /əˈsiː.di.ə/ · 6 letters · Medieval Psychology, Philosophy of Mind, Literary History & Greek Philology / Spiritual or Mental Sloth; Listless Torpor, Apathy, and Inability to Care or Engage — Literally "Without Care" (Close Twin to *Tristitia*) · Continuum Seed (2/4 for `tristitia`)
 
 ### etymology
-Borrowed in the early 17th century via Late Latin *acēdia* from Ancient Greek *akēdía* ("heedlessness, indifference, listlessness, torpor, lack of care"), formed from privative *a-* ("without") + *kêdos* ("care, concern, grief, solicitude", cognate with *acedious* and *accidie*). Elevated in fourth-century Desert Father monasticism (notably Evagrius Ponticus and John Cassian) as *the noonday demon* (*daemon meridianus*)—the profound spiritual and existential listlessness, apathy, and restless inability to care that afflicts the soul at midday.
+Borrowed into English (**1600s**, via **Late Latin *acēdia***) from **Ancient Greek *akēdía* (ἀκηδία)** = **"indifference, heedlessness, torpor, listlessness, lack of care"** (combining **Ancient Greek *a-* (ἀ-)** = *"without, not"* + **Ancient Greek *kêdos* (κῆδος)** = *"care, concern, trouble, grief, attention"* < **Proto-Indo-European *ḱeh₂d-*** = *"sorrow, care, concern"*, exact root sibling of **hate** [via Proto-Germanic **hataz* "hostile concern/hatred"!] and **accidie** [Chaucer's Middle English spelling in *The Parson's Tale*!]). Paired inseparably with ***tristitia* in early monastic psychology**, **acedia** diagnoses modern burnout and apathy in six Greek letters!
 
 ### definitions
-* **Elementary Definition:** A deep state of spiritual or emotional listlessness, apathy, boredom, and weariness where nothing feels worth caring about or doing.
-* **Standard Definition:** (Theology & Psychology) Spiritual or mental sloth; apathy, listlessness, and indifference toward one's duties, existence, or spiritual life (traditionally counted among the seven deadly sins as *sloth* / *accidie*).
-* **Advanced Definition:** Existential and affective torpor (*taedium vitae* / *daemon meridianus*) characterised by paradoxical restless dissatisfaction coupled with paralysis of care—distinguished in classical psychology from simple physical fatigue or acute grief.
-* **Lexomasticon Definition:** The heavy, airless stillness of midday desert heat—where care evaporates and the soul drifts in numb, restless indifference.
+* **Elementary Definition:** (Feelings, History & Mind) A **6-letter listless-boredom word (from Greek *a-* "without" and *kedos* "care/interest", cousin to *accidie*) for a heavy, restless feeling of "no-energy-to-care"—when nothing feels interesting or worthwhile, famously called "the noonday demon" by ancient desert thinkers**!
+* **Standard Definition:** (Noun, Formal / Theology) Spiritual or mental sloth; apathy; listlessness; a state of torpor and indifference toward one's duties or life.
+* **Advanced Definition:** **Patristic-psychological, philosophical-anthropological, and literary-historical noun (*acedia*, attested 1600s; Middle English *accidie* in Chaucer < Late Latin *acēdia* < Greek *akēdía* "without care" < *a-* + *kêdos* < PIE *ḱeh₂d-*) denoting cognitive-affective disengagement, restless anhedonia, and existential numbness—mapped in 4th-century Egyptian desert psychology by Evagrius Ponticus (*Praktikos*, calling *acedia* *daimōn mesēmbrinos* "the noonday demon"), merged by Pope Gregory the Great into the seven capital vices (*sloth* / *tristitia*), and revisited in modern philosophy (Josef Pieper, Giorgio Agamben) as a precursor to modern alienation and burnout** (*history of psychology, medieval ethics & philosophy of emotion*).
+* **Lexomasticon Definition:** A sunlit desert-cell limestone sundial casting a vertical noon shadow beside a closed parchment scroll and an untended hourglass—capturing the "noonday demon" of listless disengagement in six Greek letters.
 
 ### usage examples
-* **Historical Usage:** Fourth-century monastic psychologist Evagrius Ponticus described acedia as the "noonday demon" that makes the sun seem to stand still and tempts the solitary monk to abandon his cell.
-* **Commercial Usage:** Contemporary workplace burnout researchers occasionally distinguish acute physical exhaustion from existential acedia—a deeper erosion of meaning and care.
-* **Academic Usage:** Literary scholars trace acedia from Dante's *Purgatorio* (where the slothful run endlessly to redeem their earthly apathy) to modern existentialist *ennui*.
-* **Lexomasticon Usage:** Within the continuum of care and vitality, acedia represents numb paralysis of concern opposite *vigour*, *love*, and *agape*.
+* **History-of-Psychology Usage:** Fourth-century thinkers called *acedia* ("lack of care") the "noonday demon" because it struck hardest in the quiet heat of midday when focus and enthusiasm stalled.
+* **Literary Usage:** In *The Canterbury Tales*, Geoffrey Chaucer used the older English spelling *accidie* to describe a state of joyless lethargy that drains energy from good work.
+* **Modern-Culture Usage:** Contemporary essayists frequently revive *acedia* to name the restless, unfocused apathy caused by digital overload and burnout.
+* **Lexomasticon Usage:** Anchors the monastic-psychological twin station of your `tristitia` suite at position `(3)` ahead of **[[melancholy]]** and **[[tristitia]]**!
 
 ### pronunciation
 * **Phonetic:** uh-SEE-dee-uh
-* **IPA:** /əˈsiː.di.ə/
+* **IPA:** /əˈsiː.di.ə/ (Australian / British)
 * **Syllables:** a-ce-di-a (4 syllables)
-* **Primary Stress:** Second syllable (CE)
+* **Primary Stress:** Second syllable (SEE)
 
 ### lexical family
-* **Root:** Ancient Greek *a-* (without) + *kêdos* (care, concern) + *-ia*
-* **Family Group:** [[accidie]], [[acedious]]
-* **Related Entries:** [[sloth]], [[apathy]], [[ennui]], [[listlessness]], [[torpor]], [[melancholia]]
-* **Family Theme:** Spiritual apathy, the noonday demon, and absence of care.
+* **Root:** Greek *a-* (without) + PIE *ḱeh₂d-* (care/sorrow) → Greek *kêdos* (care/concern) → *akēdía* → Late Latin *acēdia* → *acedia* (1600s; ME *accidie*)
+* **Family Group:** [[tristitia]], [[doleful]], [[melancholy]], [[compunction]], [[ennui]]
+* **Related Entries:** [[accidie]], [[apathy]], [[sloth]], [[torpor]], [[burnout]]
+* **Family Theme:** Classical sorrow, medieval affective psychology, and contemplative gravity (*acedia*).
 
 ### rhyming words
-* **Exact Rhymes:** media, encyclopedia, Wikipedia (in vowel-matched dialects)
-* **Near Rhymes:** idea, criteria, comedia, sepia
+* **Exact Rhymes:** (in -edia) encyclopaedia, media, multimedia, wikipedia
+* **Near Rhymes:** macadamia, anaemia, ischaemia
 
 ### synonyms
-accidie, spiritual sloth, apathy, listlessness, ennui, torpor, taedium vitae, lethargy
+accidie, apathy, torpor, listlessness, sloth, ennui, languor, indifference
 
 ### antonyms
-zeal, diligence, care, solicitude, ardour, vitality, engagement, devotion
+zeal, diligence, care, engagement, enthusiasm, vitality
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Listlessness, Spiritual Torpor, Restless Apathy, Numbness of Care
-* **Associated Archetypes:** The Desert Anchorite at Noon, The Existential Drifter, The Burned-Out Scholar
+* **Associated Traits:** Honest Self-Diagnosis, Antidote to Numbness, Need for Renewal, Quiet Endurance
+* **Associated Archetypes:** Evagrius Ponticus Analysing *Acedia* in the Fourth-Century Nitrian Desert, Geoffrey Chaucer Describing *Accidie* in *The Parson's Tale*, Modern Philosopher Diagnosing Digital Burnout Through *Acedia*
 
 ### search matches
-acedia, spiritual mental sloth apathy listlessness, Evagrius Ponticus noonday demon, Greek a- kedos without care etymology
+acedia accidie etymology Greek akedia kedos Evagrius Ponticus noonday demon tristitia
 
 ### word-game metadata
-* **Scrabble Score:** 9 points
+* **Scrabble Score:** 9 points (A-C-E-D-I-A)
 * **Letter Count:** 6
 * **Unique Letters:** 5 (a, c, d, e, i)
 * **Letter Breakdown:** A(2), C(1), E(1), D(1), I(1)
-* **Anagrams:** None (exact 6-letter)
+* **Anagrams:** None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +66,45 @@ acedia, spiritual mental sloth apathy listlessness, Evagrius Ponticus noonday de
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** acedia
+* **Spanish:** acedia / acidia
 * **French:** acédie
-* **German:** Acedia (Trägheit des Herzens)
+* **German:** Acedia / Trägheit des Herzens
 * **Italian:** accidia
-* **Portuguese:** acédia
-* **Dutch:** acedia (geestelijke traagheid)
-* **Russian:** уныние / акедия (unyniye / akediya)
-* **Japanese:** アケディア（霊的怠惰・無気力） (akedia)
-* **Mandarin Chinese:** 怠惰 / 心灵倦怠（精神冷漠） (dàiduò / xīnlíng juàndài)
-* **Korean:** 아케디아（영적 나태・무기력） (akedia)
-* **Arabic:** الفتور الروحي واللامبالاة (al-futūr ar-rūḥī)
-* **Hindi:** आध्यात्मिक उदासीनता / आलस्य (ādhyātmika udāsīnatā)
-* **Swedish:** acedia (andlig leda)
-* **Norwegian:** acedia (åndelig sløvhet)
-* **Danish:** acedia (åndelig sløvhed)
-* **Polish:** acedia (duchowe zniechęcenie)
-* **Turkish:** ruhsal bıkkınlık / atalet (acedia)
+* **Portuguese:** acédia / acidia
+* **Dutch:** acedia / geestelijke traagheid
+* **Russian:** уныние (unyniye) / акедия
+* **Japanese:** 怠惰 (taida) / アケディア (無気力)
+* **Mandarin Chinese:** 怠惰 (dàiduò) / 心灵倦怠
+* **Korean:** 나태 (natae) / 영적 무기력
+* **Arabic:** فُتور الرُّوح (futūr ar-rūḥ) / تَراخٍ
+* **Hindi:** आलस्य (ālasya) / उदासीनता
+* **Swedish:** acedia / håglöshet
+* **Norwegian:** acedia / sløvsinn
+* **Danish:** acedia / sløvsind
+* **Polish:** acedia / znużenie duchowe
+* **Turkish:** bıkkınlık / ruhsal tembellik
 * **Greek:** ακηδία (akidía)
-* **Hebrew:** אצדיה (אדישות נפשית) (atzedyah)
-* **Latin:** acedia
-* **Esperanto:** acedio
+* **Hebrew:** אדישות רוחנית / אקדיה
+* **Latin:** acēdia
+* **Esperanto:** acedio / spirita pigreco
 </details>
 
 ### lexomasticon continuum
-(1) [[catatonic-nihilism]]
-(2) **acedia**
-(4) [[listless-ennui]]
-(7) [[sober-equanimity]]
-(9) [[attentive-solicitude]]
-(11) [[ardent-diligence]]
-(12) [[passionate-devotion]]
-(15) [[incandescent-zeal]]
+* (1) [[doleful]]
+* (3) **acedia**
+* (5) [[melancholy]]
+* (7) **[[tristitia]]**
+* (9) [[compunction]]
+* (11) [[dolour]]
+* (13) [[wehmut]]
+* (14) [[elegy]]
+* (15) [[pathos]]
 
 ### discovery value
-High Philosophical & Psychological Precision — Preserves Greek *a-kêdos* ("without care"), illuminating why ancient thinkers saw apathy not as mere laziness, but as a dangerous numbness of the capacity to care.
+Six-Letter History-of-Psychology Noun (`Continuum Seed 2/4 for tristitia`, attested **1600s**, < Greek *akēdía* "without care") — Unpacks **acedia** (the "noonday demon" paired with *tristitia* in ancient psychology), locking **position `(3)`** on your sorrow-and-gravity continuum!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
+* **Entry Status:** Continuum Seed Operational (2/4 for `tristitia`)
 * **Corpus Location:** A-Series
 * **Revision State:** Dense Obsidian Unified Format

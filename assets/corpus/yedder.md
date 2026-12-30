@@ -1,61 +1,73 @@
 ## yedder
 
-noun (and verb) · /ˈjɛd.ər/ · 6 letters · Archaic / English Rural-Hedgelaying Craft · Continuum Seed
+*noun* · /ˈjed.ər/ · 6 letters · Medieval / Forensic · Primary Seed
 
 ### etymology
-Derived directly from Old English *eodor* / *edor* ("enclosure, hedge, fence, boundary, dwelling", from Proto-Germanic *eduraz* "fence, enclosure, wattled hedge", cognate with Old Norse *jaðarr* "edge, border, selvedge", German *Etter* "fence, boundary", and English *eddish*). Preserved across traditional English rural craft and hedgelaying terminology (also spelt *ether* / *heather* in regional dialects) as the long, pliable hazel, willow, or ash rod woven horizontally around upright wooden stakes along the top of a newly laid hedge to lock the living brushwood securely together.
+
+Derived in Middle and early modern English (documented in northern English and Scots dialects, related to Old English gedd / giedd or dialectal yed, "to strike, rebuke, mark", or linked to yether / yerd, "rod, switch, lash", from Old English gierd, "rod, twig, measuring stick", from Proto-Germanic *gazdijo, source also of yard). Originally denoted both a flexible hazel switch used for weaving hurdles and the raised red welt or bruise left upon the skin by a blow.
 
 ### definitions
-* **Elementary Definition:** A traditional English countryside word for a long, flexible hazel or willow rod woven along the top of a newly laid hedge to bind the upright stakes firmly together.
-* **Standard Definition:** (English Rural Craft & Dialect) A flexible rod or twig (especially of hazel or willow) used to weave and bind together the upright stakes at the top of a laid hedge; (verb) to bind or weave a hedge with yedders.
-* **Advanced Definition:** An Anglo-Saxon agrarian craft noun preserving Old English *eodor* ("wattled boundary fence"), denoting the horizontal top-binding binder (*pleacher-binder*) that imparts tensile structural unity to traditional British hedge-laying.
-* **Lexomasticon Definition:** The supple green hazel rod woven neatly around upright ash stakes—binding living hedgerow branches into a resilient, windproof living wall.
+
+Elementary Definition: The raised red mark, welt, or bruise left on the skin after being hit.
+Standard Definition: (Archaic / Dialectal) The mark, welt, or bruise left by a blow; also a slender rod or switch used in wattling.
+Advanced Definition: A historical northern English and Scots forensic term designating cutaneous contusion or linear erythema inflicted by blunt or whip-like impact.
+Lexomasticon Definition: A purple-crimson signature written on skin by an ash switch—lingering days after the blow has fallen.
 
 ### usage examples
-* **Historical Usage:** Centuries of English parish hedgelayers wove freshly cut hazel *yedders* along the crest of laid boundary hedges to keep livestock from pushing through winter gaps.
-* **Commercial Usage:** Traditional countryside craft guilds and ecological conservation trusts teach *yeddering* during annual National Hedgelaying Championships across Britain.
-* **Academic Usage:** Historical linguists and rural archaeologists trace *yedder* directly back to Old English *eodor* ("enclosure"), demonstrating unbroken continuity in woodland management since Anglo-Saxon times.
-* **Lexomasticon Usage:** Within the continuum of joinery and binding, yedder represents living, flexible botanical binding alongside *kanawa-tsugi* and *limit*.
+
+Historical Usage: Medieval manor court rolls recorded visible yedders and bruises as physical evidence when adjudicating village brawls and assault fines.
+Commercial Usage: Historical crime novelists and medieval reenactors use authentic dialect terms like yedder to ground gritty period scenes.
+Academic Usage: English dialectologists trace yedder across Yorkshire, Lancashire, and Lowland Scots glossaries to map Norse-Anglian lexical survivals.
+Lexomasticon Usage: Anchoring position 5 on its physical-impact continuum, yedder sits between a transient red flush and deep subcutaneous haematoma.
 
 ### pronunciation
-* **Phonetic:** YED-uh
-* **IPA:** /ˈjɛd.ər/
-* **Syllables:** yed-der (2 syllables)
-* **Primary Stress:** First syllable (YED)
+
+Phonetic: YED-uh
+IPA: /ˈjed.ər/
+Syllables: yed-der (2 syllables)
+Primary Stress: First syllable (YED)
 
 ### lexical family
-* **Root:** Old English *eodor* / *edor* (enclosure, wattled hedge, fence, cognate with Old Norse *jaðarr*)
-* **Family Group:** [[yedders]], [[yeddered]], [[yeddering]], [[eddish]]
-* **Related Entries:** [[hedgelaying]], [[wattle]], [[withy]], [[hazel]], [[osier]], [[kanawa-tsugi]]
-* **Family Theme:** Flexible hedge-binding rods, traditional hedgelaying craft, and Old English *eodor*.
+
+Root: Old English gierd (rod, switch) / dialectal yed (strike, welt)
+Family Group: [[yedder]], [[yether]], [[yard]]
+Related Entries: [[bruise]], [[welt]], [[weal]], [[contusion]], [[laceration]], [[scar]]
+Family Theme: Mark of a blow, raised welt, and medieval physical evidence.
 
 ### rhyming words
-* **Exact Rhymes:** cheddar, spreader, shredder, treader, header, redder
-* **Near Rhymes:** feather, heather, leather, weather, together
+
+Exact Rhymes: cheddar, bedder, shedder, shredder, wedder, spreader
+Near Rhymes: header, feather, weather, leather, tether
 
 ### synonyms
-hedge-binder, hazel binder, wattle-rod, withy, osier, ether (dialect), edder
+
+bruise, welt, weal, contusion, mark, stripe, blemish
 
 ### antonyms
-unwoven brushwood, broken gap, barbed wire, concrete wall
+
+unblemished-skin, salve, healing, balm, wholeness
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** yedder (verb: to bind the top of a hedge with flexible rods)
+
+Homophones: None
+Homonyms: None
 
 ### human quality mapping
-* **Associated Traits:** Supple Binding, Living Stewardship, Rural Craftsmanship, Structural Cohesion
-* **Associated Archetypes:** The Master Hedgelayer, The Woodland Coppicer, The Boundary Keeper
+
+Associated Traits: Endurance, Hardship, Vulnerability, Grit, Evidence
+Associated Archetypes: The Battered Squire, The Manor Witness, The Wattle Weaver
 
 ### search matches
-yedder, flexible rod twig bind hedge stakes together hedgelaying, Old English eodor fence etymology, hazel binder
+
+yedder definition mark bruise blow, forgotten medieval English words yedder, Yorkshire Scots dialect yedder yether, synonyms for welt bruise
 
 ### word-game metadata
-* **Scrabble Score:** 10 points
-* **Letter Count:** 6
-* **Unique Letters:** 4 (d, e, r, y)
-* **Letter Breakdown:** E(2), D(2), Y(1), R(1)
-* **Anagrams:** None (exact 6-letter)
+
+Scrabble Score: 11 points (letters only: Y-E-D-D-E-R)
+Letter Count: 6
+Unique Letters: 5 (d, e, r, y)
+Letter Breakdown: D(2), E(2), Y(1), R(1)
+Anagrams: None
 
 <details>
 <summary>Morse Code</summary>
@@ -66,44 +78,49 @@ yedder, flexible rod twig bind hedge stakes together hedgelaying, Old English eo
 <details>
 <summary>Global Translations (21 Languages)</summary>
 
-* **Spanish:** vara flexible para atar setos
-* **French:** hart / baguette souple de plessage
-* **German:** Flechtrute / Zaunband
-* **Italian:** verga flessibile per legare siepi
-* **Portuguese:** vara flexível para entrelaçar sebes
-* **Dutch:** vlechtroede / tuinband
-* **Russian:** гибкий прут для переплетения изгороди (gibkiy prut)
-* **Japanese:** 生垣を編むしなやかな枝（イギリスの伝統生垣作り） (ikegaki o amu eda)
-* **Mandarin Chinese:** 编扎树篱的柔韧枝条 (biānzhā shùlí de róurèn zhītiáo)
-* **Korean:** 산울타리를 엮는 유연한 나뭇가지 (sanultarireul yeongneun namutgaji)
-* **Arabic:** غصن مرن لربط الأسيجة (ghuṣn marin li-rabṭ al-asyijah)
-* **Hindi:** बाड़ बाँधने की लचीली टहनी (bāṛa bāṃdhane kī lacīlī ṭahanī)
-* **Swedish:** flätvidja / gärdsgårdsband
-* **Norwegian:** flettevidje / gjerdeband
-* **Danish:** flettevidje / hegnsbånd
-* **Polish:** giętka witka do plecenia żywopłotu
-* **Turkish:** çit örmek için esnek dal
-* **Greek:** ευλύγιστη βέργα φράχτη (evlýgisti vérga fráchti)
-* **Hebrew:** זמורה גמישה לקשירת גדר חיה (zmorah gmishah)
-* **Latin:** vimen saepis
-* **Esperanto:** fleksebla heĝvergo
+* **Spanish:** cardenal / verdugón / moretón
+* **French:** marque de coup / ecchymose / zébrure
+* **German:** Striemen / Bluterguss / blauer Fleck
+* **Italian:** livido / segni di percosse
+* **Portuguese:** vergão / hematoma / marca de golpe
+* **Dutch:** striem / blauwe plek
+* **Russian:** рубец от удара / синяк (rubets ot udara)
+* **Japanese:** 打ち傷 / 蚯蚓脹れ (uchikizu)
+* **Mandarin Chinese:** 鞭痕 / 淤伤 (biānhén)
+* **Korean:** 매 맞은 자국 / 멍 (mae majeun jaguk)
+* **Arabic:** أثر الضربة / كدمة (athar aḍ-ḍarbah)
+* **Hindi:** चोट का निशान / नील (cōṭ kā niśān)
+* **Swedish:** strimma / blåmärke
+* **Norwegian:** stripe etter slag / blåmerke
+* **Danish:** stribe efter slag / blåt mærke
+* **Polish:** pręga / siniec
+* **Turkish:** darbe izi / morluk
+* **Greek:** μώλωπας / σημάδι χτυπήματος (mólopas)
+* **Hebrew:** חבורה / סימן מכה (chaburah)
+* **Latin:** vibex / livor
+* **Esperanto:** batmarko / kontuzo
 </details>
 
 ### lexomasticon continuum
-(1) [[scattered-fallen-twigs]]
-(2) [[loose-brush-pile]]
-(4) [[unwoven-stake-line]]
-(7) **yedder**
-(9) [[woven-wattle-hurdle]]
-(11) [[living-pleached-hedgerow]]
-(12) [[interlocked-timber-frame]]
-(15) [[unbreakable-living-bastion]]
+
+* (1) [[unblemished]]
+* (2) [[graze]]
+* (3) [[flush]]
+* (4) [[weal]]
+* (5) yedder
+* (6) [[contusion]]
+* (7) [[haematoma]]
+* (8) [[laceration]]
+* (9) [[fracture]]
+* (15) [[scar]]
 
 ### discovery value
-High Craft & Etymological Precision — Preserves an unbroken thread of Anglo-Saxon woodland wisdom (*eodor* = "enclosure"), naming the supple hazel rod that weaves living branches into an enduring boundary.
+
+Cousin to the Measuring "Yard" — Linked to Old English gierd ("hazel switch or measuring rod"), naming both the whip-thin branch used to weave medieval fences and the raised welt it left behind.
 
 ### versioning
-* **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
-* **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** Y-Series
-* **Revision State:** Dense Obsidian Unified Format
+
+Lexomasticon Edition: 1.4 (Streamlined Architecture)
+Entry Status: Unified Blueprint Seed Operational
+Corpus Location: Y-Series
+Revision State: Dense Obsidian Unified Format

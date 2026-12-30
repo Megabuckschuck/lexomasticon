@@ -1,61 +1,73 @@
 ## irony
 
-noun · /ˈaɪə.rə.ni/ · 5 letters · Rhetoric, Literature & Dramaturgy / Contrast Between Expectation, Appearance, and Reality · Continuum Seed
+*noun* · /ˈaɪ.rə.ni/ · 5 letters · Rhetorical / Dramatic · Primary Seed
 
 ### etymology
-Entered English in the early sixteenth century via Latin *īrōnia*, borrowed from Ancient Greek *eirōneía* ("dissimulation, feigned ignorance, purposeful understatement"), derived from *eírōn* ("dissembler, one who says less than they think"), tracing to *eírein* ("to speak, say," Proto-Indo-European *\*werh₁-* "to speak"). In classical Attic comedy, the *eírōn* was the clever underdog who feigned ignorance to unmask the boastful *alazṓn*—a method immortalised by **Socrates** in Platonic dialogues before expanding into situational, dramatic, and cosmic irony.
+
+Borrowed in the early sixteenth century via Latin ironia from Ancient Greek εἰρωνεία (eironeia, "dissimulation, feigned ignorance, purposeful understatement"), derived from εἴρων (eiron, "dissembler, one who says less than they think", originally the underdog stock character in Greek comedy who outwitted the boastful alazon, probably from eirein, "to speak, say", from Proto-Indo-European *were-, "to speak", source also of word and verb). Names the expressive contrast between appearance and reality—whether verbal irony (saying the opposite of what is meant), situational irony (outcomes reversing expectations), or dramatic irony (the audience knowing a crucial truth hidden from characters on stage).
 
 ### definitions
-* **Elementary Definition:** Saying the opposite of what you really mean for humorous or pointed effect, or a surprising situation where the outcome is the exact opposite of what was expected.
-* **Standard Definition:** The expression of one's meaning by using language that normally signifies the opposite, typically for humorous or emphatic effect; or a state of affairs or event that seems deliberately contrary to what one expects and is often wryly amusing as a result.
-* **Advanced Definition:** A multi-layered rhetorical and structural trope operating across verbal irony (intentional divergence between literal utterance and pragmatic intent), dramatic irony (asymmetric knowledge between audience and character), and situational/cosmic irony (inversion between human intention and historical or causal consequence).
-* **Lexomasticon Definition:** A mirror held at a wry angle—where words say one thing while reality winks the exact opposite across the room.
+
+Elementary Definition: A contrast between what is said or expected and what is actually true—such as a fire station catching fire, or saying "What lovely weather!" during a hailstorm.
+Standard Definition: (Rhetoric / Literature) The expression of one's meaning by using language that normally signifies the opposite, typically for humorous or emphatic effect; a state of affairs or an event that seems deliberately contrary to what one expects.
+Advanced Definition: A multi-tiered rhetorical, dramatic, and situational trope structured around semantic or epistemic incongruity between surface appearance and underlying reality.
+Lexomasticon Definition: A double-sided mirror held up to human certainty—showing the literal mask on one face while winking at the hidden truth behind it.
 
 ### usage examples
-* **Historical Usage:** In Sophocles's tragedy *Oedipus Rex*, dramatic irony saturates every scene as Oedipus vows to curse the unknown killer of Laius—unaware he is condemning himself.
-* **Commercial Usage:** Contemporary advertising campaigns often deploy self-aware verbal irony to disarm consumer scepticism toward traditional hard-sell slogans.
-* **Academic Usage:** Literary theorists distinguish Socratic irony (feigned ignorance used as a pedagogical scalpel) from Romantic irony (an author's self-conscious exposure of artistic artifice).
-* **Lexomasticon Usage:** Within the rhetorical continuum, **irony** relies on shared **wit** and **pragmatics** to bridge literal statement and unspoken truth, bordering **satire** and **paradox**.
+
+Historical Usage: Socrates made Socratic irony famous in fifth-century BC Athens by feigning humble ignorance to expose the logical contradictions of self-proclaimed experts.
+Commercial Usage: Brand storytellers and screenwriters weave dramatic irony into narratives so audiences feel suspense as characters walk unknowingly toward a twist.
+Academic Usage: Literary theorists distinguish verbal irony, dramatic irony (exemplified by Sophocles's Oedipus Rex), and cosmic or situational irony.
+Lexomasticon Usage: Standalone rhetorical-literary seed anchoring incongruity between surface statement and deeper reality.
 
 ### pronunciation
-* **Phonetic:** EYE-ruh-nee
-* **IPA:** /ˈaɪə.rə.ni/
-* **Syllables:** i-ro-ny (3 syllables)
-* **Primary Stress:** First syllable (EYE)
+
+Phonetic: EYE-ruh-nee
+IPA: /ˈaɪ.rə.ni/
+Syllables: i-ro-ny (3 syllables)
+Primary Stress: First syllable (EYE)
 
 ### lexical family
-* **Root:** Ancient Greek *eirōneía* (feigned ignorance, dissimulation) + *eírōn* (dissembler) + PIE *\*werh₁-* (to speak)
-* **Family Group:** [[ironic]], [[ironical]], [[ironically]], [[ironist]], [[socratic-irony]], [[dramatic-irony]]
-* **Related Entries:** [[satire]], [[paradox]], [[wit]], [[innuendo]], [[rhetoric]]
-* **Family Theme:** Semantic inversion, dramatic knowledge asymmetry, and wry contrast (*irony*).
+
+Root: Greek eiron (dissembler) + eironeia (feigned ignorance)
+Family Group: [[ironic]], [[ironical]], [[ironically]], [[ironise]], [[ironist]]
+Related Entries: [[sarcasm]], [[satire]], [[paradox]], [[litotes]], [[understatement]], [[literalism]]
+Family Theme: Feigned ignorance, appearance versus reality, and witty incongruity.
 
 ### rhyming words
-* **Exact Rhymes:** bryony, iony
-* **Near Rhymes:** tyranny, harmony, ceremony, company, symphony
+
+Exact Rhymes: none (exact 3-syllable noun stressed on first syllable)
+Near Rhymes: tyranny, harmony, agony, balcony, symphony (slant on final cadence)
 
 ### synonyms
-sarcasm, satire, wryness, paradox, incongruity, cynicism, mockery, double-edgedness, twist
+
+sarcasm (cutting subtype), satire, paradox, incongruity, dissimulation, dry-wit
 
 ### antonyms
-sincerity, literalness, earnestness, straightforwardness, candour, predictability
+
+literalism, earnestness, straightforwardness, candour, sincerity
 
 ### homophones / homonyms
-* **Homophones:** None
-* **Homonyms:** None
+
+Homophones: None
+Homonyms: irony (adjective: /ˈaɪ.ə.ni/, tasting of or resembling iron, as in mineral spring water)
 
 ### human quality mapping
-* **Associated Traits:** Wry Detachment, Linguistic Double-Vision, Socratic Subversion, Structural Awareness
-* **Associated Archetypes:** Socrates (*The Eirōn*), Sophocles (Dramatic Ironist), Jonathan Swift
+
+Associated Traits: Wit, Detachment, Insight, Subversion, Poise
+Associated Archetypes: The Socratic Questioner, The Dry Observer, The Tragic Ironist
 
 ### search matches
-irony etymology Greek eiron dissembler, verbal dramatic situational irony difference, Socratic irony Plato
+
+irony definition types verbal dramatic situational, Socratic irony Greek eiron etymology, irony vs sarcasm vs coincidence, 100 linguistic terms irony
 
 ### word-game metadata
-* **Scrabble Score:** 8 points (I-R-O-N-Y)
-* **Letter Count:** 5
-* **Unique Letters:** 5 (i, n, o, r, y)
-* **Letter Breakdown:** I(1), R(1), O(1), N(1), Y(1)
-* **Anagrams:** None (exact 5-letter)
+
+Scrabble Score: 8 points (letters only: I-R-O-N-Y)
+Letter Count: 5
+Unique Letters: 5 (i, n, o, r, y)
+Letter Breakdown: I(1), R(1), O(1), N(1), Y(1)
+Anagrams: None (exact 5-letter isogram!)
 
 <details>
 <summary>Morse Code</summary>
@@ -73,39 +85,42 @@ irony etymology Greek eiron dissembler, verbal dramatic situational irony differ
 * **Portuguese:** ironia
 * **Dutch:** ironie
 * **Russian:** ирония (ironiya)
-* **Japanese:** 皮肉、アイロニー (hiniku, aironī)
-* **Mandarin Chinese:** 反讽、讽刺 (fǎnfěng, fěngcì)
-* **Korean:** 아이러니, 반어법 (aireoni, baneobeop)
-* **Arabic:** سخرية، مفارقة (sukhriyah, mufāraqah)
-* **Hindi:** विडंबना, व्यंग्य (viḍambanā, vyaṅgya)
+* **Japanese:** 皮肉 / アイロニー (hiniku)
+* **Mandarin Chinese:** 反语 / 讽刺 (fǎnyǔ)
+* **Korean:** 반어법 / 아이러니 (baneobeop)
+* **Arabic:** سخرية / مفارقة (sukhriyah)
+* **Hindi:** विडंबना / व्यंग्य (viḍambanā)
 * **Swedish:** ironi
 * **Norwegian:** ironi
 * **Danish:** ironi
 * **Polish:** ironia
-* **Turkish:** ironi, kinaye
+* **Turkish:** ironi / kinaye
 * **Greek:** ειρωνεία (eironeía)
 * **Hebrew:** אירוניה (ironyah)
-* **Latin:** ironia, dissimulatio
+* **Latin:** ironia / dissimulatio
 * **Esperanto:** ironio
 </details>
 
 ### lexomasticon continuum
-(1) [[flat-literalism]]
-(2) [[earnest-directness]]
-(4) [[playful-understatement]]
-(5) [[dry-wit]]
-(7) **irony**
-(8) [[dramatic-asymmetry]]
-(10) [[biting-sarcasm]]
-(11) [[juvenalian-satire]]
-(13) [[tragic-peripeteia]]
-(15) [[cosmic-absurdity]]
+
+* (1) [[literalism]]
+* (2) [[candour]]
+* (3) [[understatement]]
+* (4) [[litotes]]
+* (5) Irony
+* (6) [[socratic-irony]]
+* (7) [[dramatic-irony]]
+* (8) [[sarcasm]]
+* (9) [[satire]]
+* (15) [[absurdism]]
 
 ### discovery value
-High Literary & Pragmatic Core — Illuminates how human intelligence navigates contradiction across speech, theatre, and historical fate.
+
+5-Letter Isogram Born on the Athenian Stage — Every letter in `I-R-O-N-Y` is unique, named after the clever Greek comic character (*eiron*) who pretended to know nothing so the braggart would trip over his own boasts.
 
 ### versioning
+
 Lexomasticon Edition: 1.4 (Streamlined Architecture)
 Entry Status: Unified Blueprint Seed Operational
-Corpus Location: I–J Series
+Corpus Location: I-Series
 Revision State: Dense Obsidian Unified Format

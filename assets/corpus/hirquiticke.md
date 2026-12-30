@@ -15,6 +15,7 @@ noun (archaic / 17th-century inkhorn & physiological) · /ˈhɜː.kwɪ.tɪk/ (or
 * **Historical Usage:** Introduced in Henry Cockeram's 1623 *English Dictionarie* (*"Hirquiticke: one that is past fourteene yeares of age, and beginneth to be moved with fleshly desire, or to have a bigge voice like a goate"*), *hirquiticke* became a favourite curiosity among collectors of bizarre historical English words.
 * **Commercial Usage:** Rare-word compilers, trivia authors, and historical-linguistics podcasters spotlight *hirquiticke* as proof that English once had a dedicated single word for a teenager's cracking voice!
 * **Academic Usage:** Physiological phoneticians explain that the **pubertal voice break** (*hirquiticke*) occurs when surging testosterone lengthens and thickens the vocal folds by up to 60%, dropping fundamental frequency by roughly an octave while neuromuscular control recalibrates.
+* **Trivia Usage:** `#trivia` **Hirquiticke** (11 letters, `H-I-R-Q-U-I-T-I-C-K-E`) is a famous **1623 Henry Cockeram "inkhorn" dictionary curiosity** combining both **`Q` and `K`** for a **27-point Scrabble value** alongside three **`I`**s—and carrying the wonderfully absurd Latin-derived definition (*hircus* = *"he-goat"*) of **"a teenager past fourteen whose voice and scent turn goatish at puberty"**!
 * **Lexomasticon Usage:** Within the continuum of voice and sound, hirquiticke sits playfully between high **pule**, **yelp**, and deep **brontide**, right beside **shaver** ("young lad")!
 
 ### pronunciation

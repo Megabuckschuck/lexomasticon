@@ -1,61 +1,61 @@
 ## yautia
 
-*noun* · (tropical botany, Caribbean ethnobotany & Taíno language) · /jaʊˈtiː.ə/ · 6 letters · Ethnobotany, Neotropical Agriculture & Taíno Lexicon / A Starchy Tropical Root Vegetable (*Xanthosoma sagittifolium*) Cultivated Across the Caribbean and Neotropics, Related to Taro · Continuum Seed
+*noun* · (ethnobotany, tropical agronomy, Caribbean cuisine & Taíno *yahutia*) · /jaʊˈtiː.ə/ · 6 letters · Ethnobotany, Tropical Agronomy & Taíno Philology / A Tropical American Aroid Plant (*Xanthosoma sagittifolium*) and Its Nutritious Starchy Corm/Tuber; Malanga, Tannia, or Cocoyam · Continuum Seed
 
 ### etymology
-Borrowed into English in the **19th century** via Caribbean Spanish **yautía** from **Taíno** (the Arawakan language of the Greater Antilles) **yautía** = **"edible starchy corm/tuber (*Xanthosoma sagittifolium*)"** (joining **cassava**, **maize**, **potato**, **sweet potato**, **guava**, and **papaya** as enduring Taíno gifts to global foodways!). Distinct from Old World **taro** (*Colocasia esculenta*) by its **arrow-shaped (sagittate) leaves** whose basal sinus opens cleanly to the petiole rather than joining in a peltate shield, **yautia** (also known as *malanga*, *tannia*, or *cocoyam*) anchors your tropical botany and ethnobotany suite!
+Borrowed into English around **1900** via Latin American Spanish **yautía** from **Taíno *yahutia*** — the Indigenous Arawakan name of the Caribbean islands for the starchy edible root crop ***Xanthosoma sagittifolium*** (also widely known as **malanga**, **tannia**, and **new cocoyam**, distinct from Old World taro *Colocasia esculenta*) [1.4.1, 1.4.4, 1.4.5]. Cultivated across the Amazon basin and Antilles for millennia before European contact, **yautia** preserves the living voice of the **Taíno** language alongside *hammock*, *canoe*, *hurricane*, *maize*, and *iguana*!
 
 ### definitions
-* **Elementary Definition:** (Plants, World Foods & Taíno Language) A **6-letter Caribbean plant word (from the Indigenous Taíno language *yautía*) naming a tropical plant (*Xanthosoma sagittifolium*) with giant arrow-shaped leaves and a nutritious, nutty-flavoured root tuber cooked across Puerto Rico, Cuba, and the Caribbean**!
-* **Standard Definition:** (Noun) A tropical American plant (*Xanthosoma sagittifolium*) of the arum family, cultivated for its edible starchy corms; also the corm itself, used like taro or potatoes.
-* **Advanced Definition:** **Neotropical herbaceous perennial (*Xanthosoma sagittifolium*, family Araceae) indigenous to tropical America and domesticated by Taíno and Arawakan peoples for its carbohydrate-rich underground corms and cormels, distinguished morphologically from *Colocasia* (taro) by sagittate non-peltate leaves** (*ethnobotany, tropical agronomy & Taíno lexicography*).
-* **Lexomasticon Definition:** Broad emerald arrow-shaped *Xanthosoma* leaves unfurling above a basket of brown, ring-scarred *yautía* corms—honouring Taíno agricultural heritage and Caribbean culinary craft in six letters.
+* **Elementary Definition:** (Plants, Food & Indigenous Words) A **6-letter Caribbean plant-and-food word (from the Indigenous Taíno language *yahutia*) naming a tropical "elephant-ear" plant (*Xanthosoma*) with big heart-shaped leaves and a bumpy brown underground root that tastes delicious and nutty when boiled, mashed, or roasted like potatoes!**
+* **Standard Definition:** (Noun) Any of several tropical American aroid plants (genus *Xanthosoma*, especially *X. sagittifolium*) cultivated for their starchy edible underground tubers/corms; the edible tuber itself [1.4.1, 1.4.4, 1.4.5].
+* **Advanced Definition:** **Ethnobotanical and tropical-agronomic noun (*yautia*, attested c. 1900 < Spanish *yautía* < Taíno *yahutia*) designating *Xanthosoma sagittifolium* (family *Araceae*) and its lateral cormels—a shade-tolerant, high-starch Neotropical root crop distinguished morphologically from *Colocasia esculenta* (taro) by sagittate (arrow-shaped) leaves with marginal veins and basal sinus petiole attachment** (*ethnobotany, Neotropical agronomy & Indigenous Caribbean linguistics*).
+* **Lexomasticon Definition:** A broad sagittate *Xanthosoma* elephant-ear leaf arching above a shaggy brown starchy cormel and a carved Taíno stone *duho*—celebrating Indigenous Neotropical agriculture and living Taíno vocabulary in six vowel-rich letters.
 
 ### usage examples
-* **Historical Usage:** Long before European contact, Taíno farmers in Borikén (Puerto Rico) and Quisqueya (Hispaniola) cultivated *yautía* alongside *yuca* (cassava) in fertile *conuco* mounds.
-* **Commercial Usage:** Caribbean and Latin American grocers market *yautía* (white, yellow, and purple *lila* varieties) as a staple ingredient for *sancocho*, *pasteles*, and mashed *mofongo*-style dishes.
-* **Academic Usage:** Ethnobotanists contrast New World *Xanthosoma* (*yautía*) with Indo-Pacific *Colocasia* (*taro*) to trace parallel tuber domestication across tropical humid forests.
-* **Lexomasticon Usage:** Within the continuum of your botany and ethnobotany suite, yautia sits at central fulcrum `(7)` between **taro and tuber** and **cassava and agronomy**!
+* **Historical Usage:** Taíno farmers in Hispaniola and Puerto Rico cultivated *yahutia* in mounded *conucos* alongside cassava and sweet potato long before 1492.
+* **Commercial Usage:** Across Caribbean, Latin American, and tropical markets worldwide, *yautía* (sold as *malanga* or *tannia*) is prized for hypoallergenic starch, *pasteles*, *sancocho* stews, and crisp fritters.
+* **Academic Usage:** Ethnobotanists distinguish Neotropical *Xanthosoma* (*yautia*) from Paleotropical *Colocasia* (*taro*) by leaf-blade petiole insertion and cormel growth habit.
+* **Lexomasticon Usage:** Within the continuum of your ethnobotany, agronomy, and Indigenous linguistics suite, yautia sits at central fulcrum `(7)` between **taro and cassava** and **malanga and tannia**!
 
 ### pronunciation
 * **Phonetic:** yow-TEE-uh
-* **IPA:** /jaʊˈtiː.ə/ (Spanish /ʝauˈti.a/)
+* **IPA:** /jaʊˈtiː.ə/
 * **Syllables:** yau-ti-a (3 syllables)
 * **Primary Stress:** Second syllable (TEE)
 
 ### lexical family
-* **Root:** Taíno (Greater Antilles) *yautía* (*Xanthosoma sagittifolium*) → Caribbean Spanish *yautía* → English (19th c.)
-* **Family Group:** [[taro]], [[cassava]], [[tuber]], [[corm]], [[yam]]
-* **Related Entries:** [[araceae]], [[cultivar]], [[starch]], [[ethnobotany]], [[agronomy]]
-* **Family Theme:** Neotropical Taíno root-crop domestication and Caribbean culinary heritage (*yautía*).
+* **Root:** Taíno (Arawakan) *yahutia* → Caribbean Spanish *yautía* → English *yautia* (c. 1900) [1.4.1, 1.4.4]
+* **Family Group:** [[malanga]], [[tannia]], [[taro]], [[cocoyam]], [[cassava]]
+* **Related Entries:** [[corm]], [[tuber]], [[aroid]], [[ethnobotany]], [[agronomy]]
+* **Family Theme:** Resilient Indigenous Neotropical root crops nourishing communities across the tropics (*yautia*).
 
 ### rhyming words
-* **Exact Rhymes:** (in -ia) Maria, tortilla, sangria, pizzeria
-* **Near Rhymes:** idea, acacia, dahlia
+* **Exact Rhymes:** (in -ia) Maria, sangria, tortilla (near)
+* **Near Rhymes:** idea, onomatopoeia, panacea, spirea
 
 ### synonyms
-malanga, tannia, new cocoyam, Xanthosoma sagittifolium, ocumo
+malanga, tannia, new cocoyam, ocumo, macabo, *Xanthosoma sagittifolium* [1.4.2, 1.4.4]
 
 ### antonyms
-(No direct lexical antonym; botanical contrast: taro [*Colocasia esculenta*, Old World peltate-leaved cousin])
+None (botanical/culinary noun)
 
 ### homophones / homonyms
 * **Homophones:** None
 * **Homonyms:** None
 
 ### human quality mapping
-* **Associated Traits:** Taíno Agricultural Stewardship, Neotropical Botanical Precision, Root-Crop Culinary Craft, Biodiversity Appreciation
-* **Associated Archetypes:** Taíno *Conuco* Farmer Cultivating *Yautía* and *Yuca* in Borikén, Puerto Rican Cook Simmering *Yautía Lila* in Traditional *Sancocho*, Ethnobotanist Distinguishing Sagittate *Xanthosoma* from Peltate *Colocasia*
+* **Associated Traits:** Honouring Indigenous Ecological Knowledge & Food Heritage, Botanical Curiosity (Noticing Leaf-Vein & Corm Differences), Appreciating Diverse Global Staples
+* **Associated Archetypes:** Taíno *Conuco* Agronomist Cultivating Sustainable Root Gardens, Ethnobotanist Documenting Neotropical *Xanthosoma* Landraces, Caribbean Chef Preparing Traditional *Sancocho* and *Pasteles* with *Yautía*
 
 ### search matches
-yautia, Xanthosoma sagittifolium Taino malanga tannia taro Caribbean tuber etymology
+yautia, Taino yahutia Xanthosoma sagittifolium malanga tannia ethnobotany etymology
 
 ### word-game metadata
 * **Scrabble Score:** 9 points (Y-A-U-T-I-A)
 * **Letter Count:** 6
-* **Unique Letters:** 5 (a, i, t, u, y)
+* **Unique Letters:** 5 (a, i, t, u, y) — 4 vowels (`A, U, I, A`)!
 * **Letter Breakdown:** Y(1), A(2), U(1), T(1), I(1)
-* **Anagrams:** None (exact 6-letter Taíno-derived noun)
+* **Anagrams:** None (exact 6-letter Taíno loanword)
 
 <details>
 <summary>Morse Code</summary>
@@ -68,44 +68,44 @@ yautia, Xanthosoma sagittifolium Taino malanga tannia taro Caribbean tuber etymo
 
 * **Spanish:** yautía / malanga / ocumo
 * **French:** chou caraïbe / malanga / tayove
-* **German:** Tannia / Yautia (Goldnarbe)
-* **Italian:** yautia / malanga
+* **German:** Tannia / Yautia / Goldnarbe
+* **Italian:** yautia / malanga / tannia
 * **Portuguese:** taioba / mangarito / yautia
-* **Dutch:** tayer / yautia
-* **Russian:** яутия (yautiya / ксантосома)
-* **Japanese:** ヤウティア (yautia / アメリカサトイモ)
-* **Mandarin Chinese:** 千年芋 (qiānniányù / 矢叶芋)
-* **Korean:** 야우티아 (yautia / 말랑가)
-* **Arabic:** يوتيا (yūtiyā / قلقاس أمريكي)
-* **Hindi:** यौटिया (yauṭiyā / कैरेबियाई कंद)
-* **Swedish:** yautia / tannia
-* **Norwegian:** yautia / tannia
-* **Danish:** yautia / tannia
-* **Polish:** jautia / żółtosocza
-* **Turkish:** yautia (Karayip gölevez kökü)
-* **Greek:** γιαουτία (giaoutía)
-* **Hebrew:** יאוטיאה (yautia)
+* **Dutch:** tayer / tajer / yautia
+* **Russian:** ксантосома (ksantosoma) / яутия (yautiya)
+* **Japanese:** ヤウティア (yautia) / アメリカサトイモ (Amerika-satoimo)
+* **Mandarin Chinese:** 千年芋 (qiānniányù) / 箭叶黄体芋
+* **Korean:** 야우티아 (yautia) / 탄니아 (tannia)
+* **Arabic:** يوتيا (yūtiyā) / قلقاس أمريكي
+* **Hindi:** यौटिया (yauṭiyā) / अरबी कंद
+* **Swedish:** yautia / tannia / malanga
+* **Norwegian:** yautia / tannia / malanga
+* **Danish:** yautia / tannia / malanga
+* **Polish:** żółtosocza / malanga / jautia
+* **Turkish:** yautia / malanga / tropik gölevez
+* **Greek:** γιαούτια (giaoútia) / ξανθόσωμα
+* **Hebrew:** יאוטיאה (yautia) / מלנגה
 * **Latin:** Xanthosoma sagittifolium
-* **Esperanto:** jaŭtio (kariba tubero)
+* **Esperanto:** jaŭtio / ksanthosomo
 </details>
 
 ### lexomasticon continuum
-* (1) [[starch]]
-* (2) [[corm]]
-* (4) [[tuber]]
-* (5) [[taro]]
+* (1) [[ethnobotany]]
+* (2) [[agronomy]]
+* (4) [[taro]]
+* (5) [[cassava]]
 * (7) **yautia**
-* (8) [[cassava]]
-* (10) [[yam]]
-* (11) [[cultivar]]
-* (13) [[ethnobotany]]
-* (15) [[agronomy]]
+* (8) [[malanga]]
+* (10) [[tannia]]
+* (11) [[corm]]
+* (13) [[aroid]]
+* (15) [[botany]]
 
 ### discovery value
-High Ethnobotanical, Morphological & Etymological Precision — Unpacks **yautia** from Taíno *yautía* (*Xanthosoma sagittifolium*), contrasting its sagittate non-peltate leaves against Old World *taro* (*Colocasia*) while celebrating Indigenous Caribbean *conuco* agriculture in your corpus, locked strictly at **central fulcrum `(7)`**!
+High Ethnobotanical, Taíno-Linguistic & Vowel-Rich Precision — Unpacks **yautia** (attested c. **1900** from Indigenous Taíno *yahutia* for *Xanthosoma sagittifolium*, 4 vowels in 6 letters), connecting Caribbean Indigenous agricultural wisdom to global tropical botany, locked strictly at **central fulcrum `(7)`**!
 
 ### versioning
 * **Lexomasticon Edition:** 1.4 (Streamlined Architecture)
 * **Entry Status:** Unified Blueprint Seed Operational
-* **Corpus Location:** Y-Series
+* **Corpus Location:** Y-Series (Master Continuum Expansion)
 * **Revision State:** Dense Obsidian Unified Format
