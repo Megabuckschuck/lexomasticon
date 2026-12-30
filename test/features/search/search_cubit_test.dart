@@ -124,7 +124,7 @@ void main() {
     SearchCubit make(Future<CorpusIndex?> Function() corpus) => SearchCubit(
       corpus: corpus,
       suggestionLimit: () => 5,
-      predict: () => (from: 4, count: 20, before: 3, meanings: 12),
+      predict: () => (from: 4, meanings: 12),
       isEverydayWord: <String>{'planet'}.contains,
       onSearch: searched.add,
     );
@@ -191,7 +191,7 @@ void main() {
       final real = SearchCubit(
         corpus: () async => kTestCorpus,
         suggestionLimit: () => 5,
-        predict: () => (from: 4, count: 20, before: 3, meanings: 12),
+        predict: () => (from: 4, meanings: 12),
         isEverydayWord: kTestEverydayWords.containsForm,
         onSearch: searched.add,
       );
@@ -232,7 +232,7 @@ void main() {
             Entry(id: t, title: t, type: 'x'),
         ]),
         suggestionLimit: () => 5,
-        predict: () => (from: 6, count: 20, before: 3, meanings: 12),
+        predict: () => (from: 6, meanings: 12),
       );
       addTearDown(late6.close);
       await late6.search('acbe');

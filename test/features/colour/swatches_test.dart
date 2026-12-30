@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lexomasticon/features/colour/colour_cubit.dart';
@@ -5,6 +7,9 @@ import 'package:lexomasticon/features/colour/domain/colour_names.dart';
 import 'package:lexomasticon/features/colour/domain/swatches.dart';
 
 int _sum(Rgb c) => c.r + c.g + c.b;
+int _spread(Rgb c) =>
+    <int>[c.r, c.g, c.b].reduce(math.max) -
+    <int>[c.r, c.g, c.b].reduce(math.min);
 
 void _expectRow(SwatchRow row, String why) {
   expect(row.swatches, hasLength(kSwatchesPerRow), reason: why);
@@ -74,7 +79,7 @@ void main() {
           for (final int pick in <int>[0, 5, 11]) {
             SwatchRow row = SwatchRow.first((colour: c, family: family));
             _expectRow(row, '$c level 1');
-            for (int level = 2; level <= kSwatchLevels; level++) {
+            for (int level = 2; level <= 2; level++) {
               row = row.narrow(pick);
               _expectRow(row, '$c family $family pick $pick level $level');
             }
@@ -102,7 +107,7 @@ void main() {
     ]) {
       SwatchRow row = SwatchRow.first((colour: Rgb.value(v), family: false));
       Rgb? seed;
-      for (int level = 2; level <= kSwatchLevels; level++) {
+      for (int level = 2; level <= 2; level++) {
         final SwatchRow next = row.narrow(5);
         final int lightest = _sum(row.swatches[4]);
         // Under level 1, the row's own seed sits between swatches 5 and 6.
@@ -122,17 +127,94 @@ void main() {
     }
   });
 
-  test('the five results match his worked example', () {
-    expect(teal.reverse.hex, '#eb4759');
-    void near(Rgb a, Rgb b) {
-      expect(a.r, closeTo(b.r, 3));
-      expect(a.g, closeTo(b.g, 3));
-      expect(a.b, closeTo(b.b, 3));
+  test('fine rows: 4 swatches the eye can tell apart, around the choice', () {
+    for (final int v in <int>[
+      0xffffff,
+      0x000000,
+      0xfefefe,
+      0x010101,
+      ...kColourFamilies.values,
+      ...kNamedColours.values,
+    ]) {
+      final Rgb seed = Rgb.value(v);
+      for (final double gap in kFineGaps.values) {
+        final List<Rgb> row = SwatchRow.fine(seed, gap).swatches;
+        expect(row, hasLength(kFineSwatches));
+        for (int i = 1; i < row.length; i++) {
+          expect(_sum(row[i]), lessThan(_sum(row[i - 1])), reason: '$seed');
+          expect(
+            row[i].distance(row[i - 1]),
+            greaterThan(gap * 0.6),
+            reason: '$seed gap $gap: $row',
+          );
+        }
+        expect(seed.distance(row.first), lessThan(gap * 3 + 1));
+        expect(seed.distance(row.last), lessThan(gap * 3 + 1));
+      }
     }
+  });
 
-    near(teal.darkHue, const Rgb.value(0x062824));
-    near(teal.lightHue, const Rgb.value(0xe6faf7));
-    expect(teal.code, 'rgb(20, 184, 166)');
+  group('names', () {
+    test('every name can be typed, with or without its spaces', () {
+      for (final MapEntry<String, int> e in kNamedColours.entries) {
+        for (final String typed in <String>[e.key, e.key.replaceAll(' ', '')]) {
+          expect(parseColour(typed)?.colour, Rgb.value(e.value), reason: typed);
+        }
+      }
+    });
+
+    test('a colour goes by the closest one, in the right hue', () {
+      expect(teal.name, 'arctic blue');
+      expect(const Rgb.value(0xfad130).name, 'golden yellow'); // his screenshot
+      expect(const Rgb.value(0x000081).name, 'navy');
+      expect(const Rgb.value(0x494904).name, 'dark olive');
+      expect(const Rgb.value(0x262626).name, 'onyx');
+      for (final String name in <String>['crimson', 'light sea green']) {
+        expect(Rgb.value(kNamedColours[name]!).name, name);
+      }
+    });
+  });
+
+  group('results', () {
+    final List<Rgb> all = <Rgb>[
+      for (final int v in <int>[
+        ...kColourFamilies.values,
+        ...kNamedColours.values,
+      ])
+        ...SwatchRow.first((colour: Rgb.value(v), family: false)).swatches,
+    ];
+
+    test('reverse matches his worked example', () {
+      expect(teal.reverse.hex, '#eb4759');
+      expect(teal.code, 'rgb(20, 184, 166)');
+    });
+
+    test('a colour never gives near white, near black or grey', () {
+      for (final Rgb c in all.where((Rgb c) => _spread(c) >= 8)) {
+        for (final Rgb r in <Rgb>[c.reverse, c.darkHue, c.lightHue]) {
+          expect(_spread(r), greaterThan(30), reason: '$c gives $r');
+        }
+      }
+    });
+
+    test('the hue is the opposite one', () {
+      // Teal: red is its weakest channel, so the strongest of the results.
+      for (final Rgb r in <Rgb>[teal.reverse, teal.darkHue, teal.lightHue]) {
+        expect(r.r, greaterThan(math.max(r.g, r.b)), reason: '$r');
+      }
+    });
+
+    test('sample text is readable on every result', () {
+      for (final Rgb c in <Rgb>[...all, Rgb.white, Rgb.black]) {
+        for (final Rgb r in <Rgb>[c, c.reverse, c.darkHue, c.lightHue]) {
+          expect(
+            r.contrast(c.inkOn(r)),
+            greaterThan(3),
+            reason: '$c: text on $r',
+          );
+        }
+      }
+    });
   });
 
   group('ColourCubit', () {
@@ -140,10 +222,14 @@ void main() {
     setUp(() => cubit = ColourCubit());
     tearDown(() => cubit.close());
 
-    test('narrows to five levels, then stops', () {
+    test('rows of 12, 12, 4 and 4, then no more', () {
       cubit.search('arctic blue');
       for (int level = 0; level < kSwatchLevels; level++) {
         expect(cubit.state.rows, hasLength(level + 1));
+        expect(
+          cubit.state.rows.last.swatches,
+          hasLength(level < 2 ? kSwatchesPerRow : kFineSwatches),
+        );
         cubit.pick(level, 3);
       }
       expect(cubit.state.rows, hasLength(kSwatchLevels));

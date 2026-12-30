@@ -61,7 +61,20 @@ void main() {
       ]) {
         expect(find.text(label), findsOneWidget);
         expect(block(UiKeys.resultSwatch(label)), small * 2);
+        expect(
+          find.descendant(
+            of: find.byKey(UiKeys.resultSwatch(label)),
+            matching: find.text(copy.sample),
+          ),
+          findsOneWidget,
+        );
       }
+
+      // Selection and gloss are the same colour, under one name.
+      expect(find.text('arctic blue'), findsAtLeastNWidgets(2));
+      double fontSize(String text) =>
+          tester.widget<Text>(find.text(text).first).style!.fontSize!;
+      expect(fontSize('#14b8a6'), lessThan(fontSize(copy.reverse)));
 
       await tapKey(tester, UiKeys.colourReuse);
       expect(find.byKey(UiKeys.colourResult), findsNothing);
@@ -88,7 +101,7 @@ void main() {
     expect(find.byKey(UiKeys.colourUnknown), findsOneWidget);
   });
 
-  testWidgets('five levels, copy, and typing survives a pick', (tester) async {
+  testWidgets('four levels, copy, and typing survives a pick', (tester) async {
     String? copied;
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
       SystemChannels.platform,
@@ -102,11 +115,11 @@ void main() {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await tapKey(tester, UiKeys.colourButton);
     await searchColour(tester, 'arctic blue');
-    for (int level = 0; level < 5; level++) {
-      await tapKey(tester, UiKeys.swatch(level, 5));
+    for (int level = 0; level < 4; level++) {
+      await tapKey(tester, UiKeys.swatch(level, 3));
     }
-    expect(find.byKey(UiKeys.colourRow(4)), findsOneWidget);
-    expect(find.byKey(UiKeys.colourRow(5)), findsNothing);
+    expect(find.byKey(UiKeys.colourRow(3)), findsOneWidget);
+    expect(find.byKey(UiKeys.colourRow(4)), findsNothing);
     // Back to the seed itself, then copy it.
     await tapKey(tester, UiKeys.swatch(0, 5));
     await tapKey(tester, UiKeys.colourCopy);

@@ -18,6 +18,7 @@ class ColourCopy {
     this.dark = 'dark cohesive hue',
     this.light = 'light cohesive hue',
     this.glossy = 'glossy version',
+    this.sample = 'Lexomasticon',
     this.reuse = 'Search from this colour',
     this.copyCode = 'Copy code',
     this.copied = 'Copied {code}',
@@ -38,6 +39,7 @@ class ColourCopy {
       dark: readString(json, 'dark', fallback.dark),
       light: readString(json, 'light', fallback.light),
       glossy: readString(json, 'glossy', fallback.glossy),
+      sample: readString(json, 'sample', fallback.sample),
       reuse: readString(json, 'reuse', fallback.reuse),
       copyCode: readString(json, 'copyCode', fallback.copyCode),
       copied: readString(json, 'copied', fallback.copied),
@@ -65,6 +67,9 @@ class ColourCopy {
   final String dark;
   final String light;
   final String glossy;
+
+  /// Sample text on each of them, to judge it as a font colour.
+  final String sample;
 
   /// Puts the chosen colour back in the first bubble.
   final String reuse;

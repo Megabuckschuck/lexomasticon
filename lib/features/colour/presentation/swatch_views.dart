@@ -80,6 +80,7 @@ class ResultStrip extends StatelessWidget {
               width: width,
               height: height,
               label: label,
+              sample: selection.inkOn(colour),
               glossy: glossy,
             ),
         ],
@@ -96,6 +97,7 @@ class SwatchBlock extends StatelessWidget {
     required this.width,
     required this.height,
     this.label,
+    this.sample,
     this.picked = false,
     this.glossy = false,
   });
@@ -106,6 +108,9 @@ class SwatchBlock extends StatelessWidget {
   final double width;
   final double height;
   final String? label;
+
+  /// Colour of the sample letters on the block.
+  final Rgb? sample;
   final bool picked;
   final bool glossy;
 
@@ -114,6 +119,7 @@ class SwatchBlock extends StatelessWidget {
     final design = context.design;
     final styles = context.styles;
     final String? name = label;
+    final Rgb? letters = sample;
     final double hairline = design.sizes.familyBoxBorderWidth;
     final double outline = design.sizes.extrasCardEdgeWidth;
     final BorderRadius corners = BorderRadius.circular(
@@ -140,28 +146,48 @@ class SwatchBlock extends StatelessWidget {
                   width: picked ? outline + outline : hairline,
                 ),
               ),
-              foregroundDecoration: glossy || picked
+              foregroundDecoration: picked
                   ? BoxDecoration(
-                      gradient: glossy ? design.colors.glossGradient : null,
-                      border: picked
-                          ? Border.all(
-                              color: design.colors.textPrimary,
-                              width: outline,
-                            )
-                          : null,
+                      border: Border.all(
+                        color: design.colors.textPrimary,
+                        width: outline,
+                      ),
                       borderRadius: corners,
                     )
                   : null,
+              // The gloss lies under the letters, so they stay readable.
+              child: letters == null
+                  ? null
+                  : Container(
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        gradient: glossy ? design.colors.glossGradient : null,
+                        borderRadius: corners,
+                      ),
+                      child: ExcludeSemantics(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Text(
+                            design.copy.colour.sample,
+                            style: styles.sectionHeading.copyWith(
+                              color: design.colors.swatch(letters.argb),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
             ),
-            if (name != null)
+            if (name != null) ...<Widget>[
               Text(
                 name,
                 style: styles.notice.copyWith(color: design.colors.textPrimary),
               ),
+              Text(colour.name, style: styles.sectionHeading),
+            ],
             for (final String code in <String>[colour.hex, colour.code])
               FittedBox(
                 fit: BoxFit.scaleDown,
-                child: Text(code, style: styles.notice, maxLines: 1),
+                child: Text(code, style: styles.swatchCode, maxLines: 1),
               ),
           ],
         ),

@@ -183,8 +183,7 @@ spacing 1.5 = 54 points.
 | How many suggestions a miss offers | `layout.suggestionLimit` | `5` (`0` = none) |
 | Gap between suggested words | `spacing.suggestionGap` | `4` |
 | Drop-down: letters before it opens | `layout.predictiveFrom` | `4` (Design Panel: 2–6) |
-| Drop-down: words listed in all, the closest included | `layout.predictiveCount` | `21` (Design Panel: 5–40) |
-| Drop-down: how many come before the closest | `layout.predictiveBefore` | `5` (Design Panel: 0–20) |
+| Drop-down: words above the closest when it opens | `layout.predictiveBefore` | `5` (Design Panel: 0–20) |
 | Drop-down: words found by meaning | `layout.predictiveMeanings` | `12` (Design Panel: 0–40, `0` = none) |
 | Drop-down: row height / greatest height | `sizes.predictionRowHeight`, `sizes.predictionsMaxHeight` | `40`, `420` (Design Panel) |
 | Drop-down: its two headings | `copy.closestWords`, `copy.meaningMatches` | `Closest words`, `In the meaning` |
@@ -192,8 +191,8 @@ spacing 1.5 = 54 points.
 | Message if the library can't be loaded | `copy.searchLibraryUnavailable` | `The library couldn't be loaded.` |
 | Message text size / gap below the bubble | `typography.noticeFontSize`, `spacing.searchToNoticeGap` | `15`, `16` |
 
-The drop-down lists only words that have their own page, A to Z, with the
-closest in crimson. Beside it, "In the meaning" lists words whose definitions,
+The drop-down lists every word that has its own page, A to Z. It opens at the
+closest word, in crimson, and scrolls both ways through the whole library. Beside it, "In the meaning" lists words whose definitions,
 lexical family or synonyms contain what was typed (`brim` finds
 `adimpleate`). A slip that fits one word opens that word (one letter off
 in a word of six letters or more, with the first letter right); anything less certain is offered
@@ -428,6 +427,8 @@ page sits under `copy.colour`.
 | Message for an unknown name | `copy.colour.unknown` | as set |
 | The five result labels | `copy.colour.reverse`, `selection`, `dark`, `light`, `glossy` | from the colour matrix file |
 | The two buttons / copied note | `copy.colour.reuse`, `copyCode`, `copied` | `Search from this colour`, `Copy code`, `Copied {code}` |
+| Sample text on the five results | `copy.colour.sample` | `Lexomasticon` |
+| Hexcode and RGB text size | `typography.swatchCodeFontSize` (Design Panel) | `11` |
 | Swatch width / height (results are twice this) | `sizes.swatchWidth`, `sizes.swatchHeight` (Design Panel) | `128`, `64` |
 
 ## 5. Settings outside this configuration, and why

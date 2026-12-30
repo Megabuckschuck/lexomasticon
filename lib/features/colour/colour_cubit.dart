@@ -52,11 +52,18 @@ class ColourCubit extends Cubit<ColourState> {
         query: state.query,
         rows: <SwatchRow>[
           ...kept,
-          if (kept.length < kSwatchLevels) kept.last.narrow(index),
+          if (kept.length < kSwatchLevels) _next(kept, index),
         ],
         picks: <int>[...state.picks.take(level), index],
       ),
     );
+  }
+
+  static SwatchRow _next(List<SwatchRow> kept, int index) {
+    final double? gap = kFineGaps[kept.length + 1];
+    return gap == null
+        ? kept.last.narrow(index)
+        : SwatchRow.fine(kept.last.swatches[index], gap);
   }
 
   /// His "endless cycle": the chosen colour becomes the first bubble's.

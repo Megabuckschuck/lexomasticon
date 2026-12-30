@@ -417,7 +417,6 @@ class LayoutTokens {
     required this.imageTitleMaxLines,
     required this.recentWordsMax,
     required this.predictiveFrom,
-    required this.predictiveCount,
     required this.predictiveBefore,
     required this.predictiveMeanings,
     required this.predictiveTitleMinHeight,
@@ -501,12 +500,6 @@ class LayoutTokens {
         fallback.predictiveFrom,
         min: 1,
       ),
-      predictiveCount: readInt(
-        json,
-        'predictiveCount',
-        fallback.predictiveCount,
-        min: 1,
-      ),
       predictiveBefore: readInt(
         json,
         'predictiveBefore',
@@ -568,10 +561,7 @@ class LayoutTokens {
   /// Letters typed before the search drop-down opens.
   final int predictiveFrom;
 
-  /// Words the drop-down lists in all, the closest one included.
-  final int predictiveCount;
-
-  /// How many of those come before the closest word.
+  /// Words above the closest one when the drop-down opens.
   final int predictiveBefore;
 
   /// Words listed under "In the meaning".
@@ -598,7 +588,6 @@ class LayoutTokens {
     int? imageTitleMaxLines,
     int? recentWordsMax,
     int? predictiveFrom,
-    int? predictiveCount,
     int? predictiveBefore,
     int? predictiveMeanings,
     double? predictiveTitleMinHeight,
@@ -621,7 +610,6 @@ class LayoutTokens {
       imageTitleMaxLines: imageTitleMaxLines ?? this.imageTitleMaxLines,
       recentWordsMax: recentWordsMax ?? this.recentWordsMax,
       predictiveFrom: predictiveFrom ?? this.predictiveFrom,
-      predictiveCount: predictiveCount ?? this.predictiveCount,
       predictiveBefore: predictiveBefore ?? this.predictiveBefore,
       predictiveMeanings: predictiveMeanings ?? this.predictiveMeanings,
       predictiveTitleMinHeight:

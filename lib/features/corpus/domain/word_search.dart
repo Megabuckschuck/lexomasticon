@@ -6,9 +6,6 @@ import 'dart:math' as math;
 import 'package:lexomasticon/core/markdown/section_aliases.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 
-/// The titles around a typed word, alphabetical.
-typedef ClosestWords = ({List<Entry> words, int closest});
-
 const String _accented =
     'àáâãäåāăąçćčďèéêëēėęěğìíîïīłñńňòóôõöøōőřśšşťùúûüūůűýÿžźż';
 const String _plain =
@@ -112,24 +109,20 @@ class WordSearch {
     return WordSearch._(sorted);
   }
 
-  const WordSearch._(this._words);
+  WordSearch._(this._words)
+    : entries = List<Entry>.unmodifiable(_words.map((_Word w) => w.entry));
 
   final List<_Word> _words;
+
+  /// Every title, A to Z.
+  final List<Entry> entries;
 
   /// How many letters of [query] count towards the 4-letter start.
   static int typedLength(String query) => wordsOnly(query).length;
 
-  /// Up to [count] titles in a row: [before] ones, the closest (the first
-  /// that starts with [query], else the next in the alphabet), then the rest.
-  /// Near either end of the alphabet the row shifts so it stays full.
-  ClosestWords closest(
-    String query, {
-    required int before,
-    required int count,
-  }) {
-    if (_words.isEmpty || count <= 0) {
-      return (words: const <Entry>[], closest: 0);
-    }
+  /// Index in [entries] of the closest title: the first that starts with
+  /// [query], else the next in the alphabet, else the last.
+  int closest(String query) {
     final String q = wordsOnly(query);
     int low = 0;
     int high = _words.length;
@@ -141,32 +134,21 @@ class WordSearch {
         high = mid;
       }
     }
-    final int at = math.min(low, _words.length - 1);
-    final int first = math.max(0, at - math.min(before, count - 1));
-    final int end = math.min(first + count, _words.length);
-    final int start = math.max(0, end - count);
-    return (
-      words: <Entry>[for (int i = start; i < end; i++) _words[i].entry],
-      closest: at - start,
-    );
+    return math.max(0, math.min(low, _words.length - 1));
   }
 
   /// Entries whose [meaningText] has a word starting with [query]: whole-word
-  /// matches first, then the rest, each A to Z, without [except].
-  List<Entry> mentioning(
-    String query, {
-    required int limit,
-    Iterable<Entry> except = const <Entry>[],
-  }) {
+  /// matches first, then the rest, each A to Z. Titles starting with [query] are
+  /// left out: they stand beside the closest one already.
+  List<Entry> mentioning(String query, {required int limit}) {
     final String q = wordsOnly(query);
     if (q.isEmpty || limit <= 0) {
       return const <Entry>[];
     }
-    final Set<String> skip = <String>{for (final Entry e in except) e.id};
     final List<Entry> whole = <Entry>[];
     final List<Entry> starts = <Entry>[];
     for (final _Word w in _words) {
-      if (skip.contains(w.entry.id) || !w.meaning.contains(' $q')) {
+      if (w.key.startsWith(q) || !w.meaning.contains(' $q')) {
         continue;
       }
       if (w.meaning.contains(' $q ')) {

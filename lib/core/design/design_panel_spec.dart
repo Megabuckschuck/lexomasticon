@@ -748,14 +748,6 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       read: (c) => c.layout.predictiveFrom.toDouble(),
     ),
     PanelSlider(
-      'Search drop-down: number of words',
-      const <String>['layout', 'predictiveCount'],
-      min: 5,
-      max: 40,
-      whole: true,
-      read: (c) => c.layout.predictiveCount.toDouble(),
-    ),
-    PanelSlider(
       'Search drop-down: words before the closest',
       const <String>['layout', 'predictiveBefore'],
       min: 0,
@@ -802,6 +794,14 @@ final List<PanelSection> kDesignPanelSections = <PanelSection>[
       32,
       160,
       (c) => c.sizes.swatchHeight,
+    ),
+    _size(
+      'Colour Search: hexcode and RGB text',
+      'typography',
+      'swatchCodeFontSize',
+      8,
+      18,
+      (c) => c.typography.swatchCodeFontSize,
     ),
     PanelChoice(
       'Home position',

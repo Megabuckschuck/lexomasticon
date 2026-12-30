@@ -83,6 +83,9 @@ class DesignTextStyles {
     );
   }
 
+  TextStyle get swatchCode =>
+      notice.copyWith(fontSize: config.typography.swatchCodeFontSize);
+
   TextStyle get homeLabel {
     final t = config.typography;
     return TextStyle(
