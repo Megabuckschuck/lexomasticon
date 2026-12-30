@@ -325,7 +325,12 @@ void main() {
   });
 
   test('a stray heading mark never reaches the definition', () {
-    for (final String body in <String>['A range.\n###', '###\nA range.']) {
+    for (final String body in <String>[
+      'A range.\n###',
+      '###\nA range.',
+      '### \nA range.',
+      '###\t \nA range.',
+    ]) {
       final e = parseEntry(
         '## gamut\n### definitions\n$body\n### synonyms\nscope\n',
         fileName: 'gamut.md',

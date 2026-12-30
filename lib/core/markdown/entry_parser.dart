@@ -14,7 +14,8 @@ const Set<String> _knownKeys = <String>{
   'word_core',
 };
 
-final RegExp _heading = RegExp(r'^(#{1,6})[ \t]+(.*?)[ \t#]*$');
+/// A heading with words; a stray `###` on its own is not one.
+final RegExp _heading = RegExp(r'^(#{1,6})[ \t]+(?=.*[^ \t#])(.*?)[ \t#]*$');
 final RegExp _listItem = RegExp(r'^[ \t]*(?:[*+-]|\d+[.)])[ \t]+');
 final RegExp _rule = RegExp(r'^[ \t]*(?:-{3,}|\*{3,}|_{3,})[ \t]*$');
 final RegExp _caution = RegExp(
