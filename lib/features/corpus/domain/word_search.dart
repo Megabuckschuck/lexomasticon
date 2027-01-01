@@ -121,7 +121,8 @@ class WordSearch {
   static int typedLength(String query) => wordsOnly(query).length;
 
   /// Index in [entries] of the closest title: the first that starts with
-  /// [query], else the next in the alphabet, else the last.
+  /// [query], else whichever of its two neighbours in the alphabet shares more
+  /// opening letters with it (the next one when both share as many).
   int closest(String query) {
     final String q = wordsOnly(query);
     int low = 0;
@@ -134,7 +135,23 @@ class WordSearch {
         high = mid;
       }
     }
-    return math.max(0, math.min(low, _words.length - 1));
+    if (low == _words.length) {
+      return math.max(0, low - 1);
+    }
+    return low > 0 &&
+            _sharedStart(q, _words[low - 1].key) >
+                _sharedStart(q, _words[low].key)
+        ? low - 1
+        : low;
+  }
+
+  /// How many opening letters [a] and [b] have in common.
+  static int _sharedStart(String a, String b) {
+    int i = 0;
+    while (i < a.length && i < b.length && a[i] == b[i]) {
+      i++;
+    }
+    return i;
   }
 
   /// Entries whose [meaningText] has a word starting with [query]: whole-word

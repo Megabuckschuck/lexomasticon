@@ -27,9 +27,27 @@ void main() {
       expect(at(letters, 'ak'), 'ak');
     });
 
-    test('a word that is not there lands between its neighbours', () {
-      expect(at(letters, 'akx'), 'al');
-    });
+    test(
+      'a word that is not there gives the neighbour sharing more letters',
+      () {
+        // His example (1 Jan): "laxa" stopped at leadership.
+        final WordSearch w = WordSearch(<Entry>[
+          _e('labyrinth'),
+          _e('lacklustre'),
+          _e('law-french'),
+          _e('leadership'),
+        ]);
+        for (final String typed in <String>['laxa', 'laxadaisical']) {
+          expect(at(w, typed), 'law-french');
+        }
+        for (final String typed in <String>['lack', 'lackadaisical']) {
+          expect(at(w, typed), 'lacklustre');
+        }
+        // As many on both sides: the next one.
+        expect(at(w, 'laga'), 'law-french');
+        expect(at(letters, 'akx'), 'ak');
+      },
+    );
 
     test('both ends of the alphabet, and no words at all', () {
       expect(letters.closest('a'), 0);
