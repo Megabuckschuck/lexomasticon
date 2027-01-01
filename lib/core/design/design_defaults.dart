@@ -60,6 +60,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     flavourItalic: true,
     searchFontSize: 18.0,
     noticeFontSize: 15.0,
+    swatchCodeFontSize: 11.0,
     homeLabelFontSize: 14.0,
     homeLabelFontWeight: FontWeight.w500,
     counterFontSize: 13.0,
@@ -140,8 +141,7 @@ const DesignConfig kDefaultDesignConfig = DesignConfig(
     imageTitleMaxLines: 2,
     recentWordsMax: 10,
     predictiveFrom: 4,
-    predictiveCount: 21, // 5 before + the closest + 15 after (client, 27 Dec)
-    predictiveBefore: 5,
+    predictiveBefore: 5, // the rest by scrolling (client, 30 Dec)
     predictiveMeanings: 12,
     predictiveTitleMinHeight: 640.0,
   ),

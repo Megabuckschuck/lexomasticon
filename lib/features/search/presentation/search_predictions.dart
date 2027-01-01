@@ -8,7 +8,8 @@ import 'package:lexomasticon/core/design/design_context.dart';
 import 'package:lexomasticon/features/corpus/domain/entry.dart';
 import 'package:lexomasticon/features/search/search_cubit.dart';
 
-/// The search drop-down (M8): the closest words, and beside them the entries
+/// The search drop-down (M8): the whole library, opened at the closest word
+/// and scrolling both ways, and beside them the entries
 /// whose meaning mentions the typed text.
 class SearchPredictions extends StatelessWidget {
   const SearchPredictions({
@@ -47,7 +48,7 @@ class SearchPredictions extends StatelessWidget {
           children: <Widget>[
             Expanded(
               child: _Words(
-                key: ObjectKey(state.closestWords),
+                key: ObjectKey(state),
                 heading: design.copy.closestWords,
                 words: state.closestWords,
                 closest: state.closest,
@@ -71,8 +72,8 @@ class SearchPredictions extends StatelessWidget {
   }
 }
 
-/// One column: its heading stays put while the words scroll. Keyed by its
-/// words, so every new list opens with the closest one in view.
+/// One column: its heading stays put while the words scroll. Keyed so
+/// that every search opens with the closest one in view.
 class _Words extends StatefulWidget {
   const _Words({
     super.key,
@@ -104,24 +105,51 @@ class _WordsState extends State<_Words> {
   }
 
   double? _height;
+  double? _rowHeight;
 
-  /// Just far enough down to show the closest word (near Z it is the last),
-  /// again when the keyboard or a rotation makes the list shorter.
+  /// Opens with `predictiveBefore` words above the closest one, or fewer when
+  /// the list is too short to show it then. It comes back into view when the
+  /// keyboard, a rotation or a new text size moves it out, unless the reader
+  /// has scrolled away.
   ScrollController _controllerFor(double height, double rowHeight) {
-    final double needed = math.max(
-      0,
-      ((widget.closest ?? 0) + 1) * rowHeight - height,
-    );
+    final int closest = widget.closest ?? 0;
+    final double top = closest * rowHeight;
+    final double bottom = top + rowHeight;
+    final double end = math.max(0, widget.words.length * rowHeight - height);
+    final double needed = math.max(0, bottom - height);
+    final int before = context.design.layout.predictiveBefore;
     final ScrollController scroll = _scroll ??= ScrollController(
-      initialScrollOffset: needed,
+      initialScrollOffset: math.min(
+        end,
+        math.max(needed, math.max(0, closest - before) * rowHeight),
+      ),
     );
-    if (_height != null && height < _height!) {
+    final double? oldHeight = _height;
+    final double? oldRow = _rowHeight;
+    if (oldHeight != null &&
+        oldRow != null &&
+        scroll.hasClients &&
+        (height < oldHeight || rowHeight != oldRow)) {
+      // Read now: the coming layout may already cut the offset short.
+      final double first = scroll.offset / oldRow;
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted && scroll.hasClients && scroll.offset < needed) {
-          scroll.jumpTo(math.min(needed, scroll.position.maxScrollExtent));
+        if (!mounted || !scroll.hasClients) {
+          return;
+        }
+        // The same word stays on top when the rows change height.
+        final bool inView =
+            first <= closest && closest + 1 <= first + oldHeight / oldRow;
+        final double same = first * rowHeight;
+        final double to = math.min(
+          inView ? math.max(same, needed) : same,
+          scroll.position.maxScrollExtent,
+        );
+        if (to != scroll.offset) {
+          scroll.jumpTo(to);
         }
       });
     }
+    _rowHeight = rowHeight;
     _height = height;
     return scroll;
   }

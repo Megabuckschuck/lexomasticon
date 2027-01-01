@@ -19,33 +19,22 @@ void main() {
   ]);
 
   group('closest', () {
-    test('3 before, the closest, then the rest: 20 in a row', () {
-      final ClosestWords r = letters.closest('ak', before: 3, count: 20);
-      expect(r.words, hasLength(20));
-      expect(_titles(r.words).take(5), <String>['ah', 'ai', 'aj', 'ak', 'al']);
-      expect(r.words[r.closest].title, 'ak');
+    String at(WordSearch w, String query) => w.entries[w.closest(query)].title;
+
+    test('every title stands A to Z, the closest among them', () {
+      expect(letters.entries, hasLength(52));
+      expect(letters.closest('ak'), 10);
+      expect(at(letters, 'ak'), 'ak');
     });
 
     test('a word that is not there lands between its neighbours', () {
-      final ClosestWords r = letters.closest('akx', before: 3, count: 20);
-      expect(r.words[r.closest].title, 'al');
-      expect(r.words[r.closest - 1].title, 'ak');
+      expect(at(letters, 'akx'), 'al');
     });
 
-    test('stays full at both ends of the alphabet', () {
-      final ClosestWords first = letters.closest('a', before: 3, count: 20);
-      expect(first.words, hasLength(20));
-      expect(first.closest, 0);
-      final ClosestWords last = letters.closest('zzzz', before: 3, count: 20);
-      expect(last.words, hasLength(20));
-      expect(last.words[last.closest].title, 'bz');
-    });
-
-    test('fewer words than asked for: all of them; none: empty', () {
-      final WordSearch two = WordSearch(<Entry>[_e('one'), _e('two')]);
-      expect(two.closest('one', before: 3, count: 20).words, hasLength(2));
-      final WordSearch none = WordSearch(const <Entry>[]);
-      expect(none.closest('one', before: 3, count: 20).words, isEmpty);
+    test('both ends of the alphabet, and no words at all', () {
+      expect(letters.closest('a'), 0);
+      expect(at(letters, 'zzzz'), 'bz');
+      expect(WordSearch(const <Entry>[]).closest('one'), 0);
     });
 
     test('accents and capitals do not change the order', () {
@@ -55,9 +44,8 @@ void main() {
         _e('Fable'),
         _e('fact'),
       ]);
-      final ClosestWords r = w.closest('facade', before: 1, count: 3);
-      expect(_titles(r.words), <String>['Fable', 'façade', 'fact']);
-      expect(r.closest, 1);
+      expect(_titles(w.entries), <String>['Fable', 'façade', 'fact', 'Zebra']);
+      expect(w.closest('facade'), 1);
     });
   });
 
@@ -76,14 +64,13 @@ void main() {
       ]);
     });
 
-    test('respects the limit and what is already listed', () {
+    test('respects the limit; titles starting with the query stay out', () {
       expect(_titles(w.mentioning('brim', limit: 1)), <String>['adimpleate']);
-      expect(
-        _titles(
-          w.mentioning('brim', limit: 9, except: <Entry>[_e('adimpleate')]),
-        ),
-        <String>['flood'],
-      );
+      final WordSearch both = WordSearch(<Entry>[
+        _e('brimstone', means: 'Brim fire.'),
+        _e('flood', means: 'Over the brim.'),
+      ]);
+      expect(_titles(both.mentioning('brim', limit: 9)), <String>['flood']);
     });
 
     test('his real files: "brim" and "fill" bring up adimpleate', () {

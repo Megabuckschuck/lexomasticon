@@ -18,9 +18,12 @@ class ColourCopy {
     this.dark = 'dark cohesive hue',
     this.light = 'light cohesive hue',
     this.glossy = 'glossy version',
+    this.sample = 'Lexomasticon',
     this.reuse = 'Search from this colour',
     this.copyCode = 'Copy code',
     this.copied = 'Copied {code}',
+    this.credit =
+        'Colour names adapted from "Name that Color" by Chirag Mehta (chir.ag/projects/ntc), CC BY 2.5 (creativecommons.org/licenses/by/2.5).',
   });
 
   factory ColourCopy.fromJson(
@@ -38,9 +41,11 @@ class ColourCopy {
       dark: readString(json, 'dark', fallback.dark),
       light: readString(json, 'light', fallback.light),
       glossy: readString(json, 'glossy', fallback.glossy),
+      sample: readString(json, 'sample', fallback.sample),
       reuse: readString(json, 'reuse', fallback.reuse),
       copyCode: readString(json, 'copyCode', fallback.copyCode),
       copied: readString(json, 'copied', fallback.copied),
+      credit: readString(json, 'credit', fallback.credit),
     );
   }
 
@@ -66,12 +71,18 @@ class ColourCopy {
   final String light;
   final String glossy;
 
+  /// Sample text on each of them, to judge it as a font colour.
+  final String sample;
+
   /// Puts the chosen colour back in the first bubble.
   final String reuse;
   final String copyCode;
 
   /// `{code}` is the hexcode.
   final String copied;
+
+  /// Under the results: the licence of the names needs it.
+  final String credit;
 
   String copiedLine(String code) => copied.replaceAll('{code}', code);
 }

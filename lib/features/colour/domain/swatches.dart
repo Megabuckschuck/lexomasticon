@@ -4,11 +4,18 @@
 import 'dart:math' as math;
 
 import 'package:lexomasticon/features/colour/domain/colour_names.dart';
+import 'package:lexomasticon/features/colour/domain/ntc_colour_names.dart';
 import 'package:lexomasticon/features/corpus/domain/word_search.dart';
 
 /// Swatches in every row, and rows from the first to the finest.
 const int kSwatchesPerRow = 12;
-const int kSwatchLevels = 5;
+const int kSwatchLevels = 4;
+
+/// The two finest rows (client, 30 Dec): 4 swatches, each this far from the
+/// next ([Rgb.distance]), so the eye can tell them apart. They pass the chosen swatch's
+/// neighbours on purpose: between those, 4 shades look the same.
+const int kFineSwatches = 4;
+const Map<int, double> kFineGaps = <int, double>{3: 9, 4: 6};
 
 /// An opaque colour, 0–255 per channel.
 class Rgb {
@@ -42,13 +49,117 @@ class Rgb {
     (b + (other.b - b) * t).round(),
   );
 
-  /// "reverse colour": 255 minus each channel.
-  Rgb get reverse => Rgb(255 - r, 255 - g, 255 - b);
+  /// How different two colours look: channels weighted as the eye does,
+  /// 255 from black to white.
+  double distance(Rgb other) => math.sqrt(
+    0.30 * math.pow(r - other.r, 2) +
+        0.59 * math.pow(g - other.g, 2) +
+        0.11 * math.pow(b - other.b, 2),
+  );
 
-  /// The two "cohesive hues", fitted to his worked example (#14b8a6 →
-  /// #062824 and #e6faf7).
-  Rgb get darkHue => towards(black, 0.78);
-  Rgb get lightHue => towards(white, 0.9);
+  /// "reverse colour": opposite on the colour wheel and in lightness, as in
+  /// his worked example (#14b8a6 → #eb4759), but never near white or black.
+  Rgb get reverse {
+    final double l = _lightness;
+    return _isGrey
+        ? _opposite(l < 0.5 ? 0.85 : 0.15)
+        : _opposite((1 - l).clamp(0.3, 0.7));
+  }
+
+  /// The two "cohesive hues": the same opposite hue, deep and pale.
+  Rgb get darkHue => _opposite(0.15);
+  Rgb get lightHue => _opposite(0.85);
+
+  /// The text colour for [block], one of this colour's results: whichever of
+  /// this colour, its deep and pale opposites and its own deep and pale
+  /// shades reads best there.
+  Rgb inkOn(Rgb block) => <Rgb>[
+    this,
+    darkHue,
+    lightHue,
+    reverse.darkHue,
+    reverse.lightHue,
+  ].reduce((Rgb a, Rgb b) => block.contrast(b) > block.contrast(a) ? b : a);
+
+  /// The WCAG contrast ratio, 1 to 21.
+  double contrast(Rgb other) {
+    final double a = _luminance + 0.05;
+    final double b = other._luminance + 0.05;
+    return a > b ? a / b : b / a;
+  }
+
+  static double _linear(int c) {
+    final double v = c / 255;
+    return v <= 0.04045
+        ? v / 12.92
+        : math.pow((v + 0.055) / 1.055, 2.4).toDouble();
+  }
+
+  double get _luminance =>
+      0.2126 * _linear(r) + 0.7152 * _linear(g) + 0.0722 * _linear(b);
+
+  /// The closest colour name, as in "Bright Sun". Hue counts double, so a dark olive is never
+  /// called by a brown's name just because both are dark.
+  String get name {
+    final _Lab at = _lab;
+    double off((String, _Lab) n) {
+      final _Lab to = n.$2;
+      return math.pow(to.l - at.l, 2) +
+          4 * (math.pow(to.a - at.a, 2) + math.pow(to.b - at.b, 2)).toDouble();
+    }
+
+    return _namePlaces
+        .reduce(((String, _Lab) a, (String, _Lab) b) => off(b) < off(a) ? b : a)
+        .$1
+        .replaceAllMapped(_wordStart, (Match m) => m[0]!.toUpperCase());
+  }
+
+  /// OKLab (Björn Ottosson), where equal steps look equal.
+  _Lab get _lab {
+    final double lr = _linear(r);
+    final double lg = _linear(g);
+    final double lb = _linear(b);
+    double root(double v) => math.pow(v, 1 / 3).toDouble();
+    final double l = root(
+      0.4122214708 * lr + 0.5363325363 * lg + 0.0514459929 * lb,
+    );
+    final double m = root(
+      0.2119034982 * lr + 0.6806995451 * lg + 0.1073969566 * lb,
+    );
+    final double s = root(
+      0.0883024619 * lr + 0.2817188376 * lg + 0.6299787005 * lb,
+    );
+    return (
+      l: 0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s,
+      a: 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,
+      b: 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s,
+    );
+  }
+
+  int get _max => math.max(r, math.max(g, b));
+  int get _min => math.min(r, math.min(g, b));
+  double get _lightness => (_max + _min) / 510;
+
+  /// Too little colour to have an opposite.
+  bool get _isGrey => _max - _min < 8;
+
+  /// The opposite hue at [lightness]. Dull colours get enough saturation to
+  /// show it; greys stay grey.
+  Rgb _opposite(double lightness) {
+    final int spread = _max - _min;
+    final double own = _isGrey
+        ? 0
+        : spread / (255 * (1 - (2 * _lightness - 1).abs()));
+    final double saturation = _isGrey ? 0 : own.clamp(0.5, 1);
+    final double chroma = (1 - (2 * lightness - 1).abs()) * saturation;
+    // Turning the hue by half swaps each channel's place between the extremes.
+    int turned(int c) {
+      final double place = _isGrey ? 0 : (_max - c) / spread;
+      return ((lightness + chroma * (place - 0.5)) * 255).round();
+    }
+
+    return Rgb(turned(r), turned(g), turned(b));
+  }
 
   @override
   bool operator ==(Object other) =>
@@ -70,17 +181,42 @@ final RegExp _rgb = RegExp(
 );
 
 final int _longestName = <String>[
-  ...kColourFamilies.keys,
-  ...kNamedColours.keys,
+  ..._families.keys,
+  ..._named.keys,
 ].map((String n) => n.length).reduce(math.max);
+
+final RegExp _wordStart = RegExp('(?<= |^)[a-z]');
+
+/// Typed names are compared without case, spaces and apostrophes.
+Map<String, int> _joined(Map<String, int> names) => <String, int>{
+  for (final MapEntry<String, int> e in names.entries)
+    wordsOnly(e.key.toLowerCase()).replaceAll(' ', ''): e.value,
+};
+final Map<String, int> _families = _joined(kColourFamilies);
+final Map<String, int> _named = _joined(<String, int>{
+  ...kNtcColours,
+  ...kNamedColours,
+});
+
+/// Every name with its place in OKLab, for [Rgb.name].
+final List<(String, _Lab)> _namePlaces = <(String, _Lab)>[
+  for (final MapEntry<String, int> e in <MapEntry<String, int>>[
+    ...kNamedColours.entries,
+    ...kColourFamilies.entries,
+    ...kNtcColours.entries,
+  ])
+    (e.key, Rgb.value(e.value)._lab),
+];
+
+typedef _Lab = ({double l, double a, double b});
 
 /// A colour name, hexcode or RGB code; null when it is none of them. An
 /// unlisted nuance falls back to its last words: `dusty blue` → `blue`.
 ColourSeed? parseColour(String typed) {
   final String text = typed.trim().toLowerCase();
-  // Before names: no colour name is made of hex digits alone.
+  // Before names, except one that is all hex digits: "Ebb" is not #ebb.
   final String? hex = _hex.firstMatch(text)?.group(1);
-  if (hex != null) {
+  if (hex != null && !_named.containsKey(text)) {
     final String six = hex.length == 6
         ? hex
         : hex.split('').map((String c) => '$c$c').join();
@@ -105,8 +241,8 @@ ColourSeed? parseColour(String typed) {
     if (name.length > _longestName) {
       break;
     }
-    final int? family = kColourFamilies[name];
-    final int? value = family ?? kNamedColours[name];
+    final int? family = _families[name];
+    final int? value = family ?? _named[name];
     if (value != null) {
       seed = (colour: Rgb.value(value), family: family != null);
     }
@@ -114,7 +250,8 @@ ColourSeed? parseColour(String typed) {
   return seed;
 }
 
-/// One row, lightest to darkest, always [kSwatchesPerRow] different colours.
+/// One row, lightest to darkest, all different: [kSwatchesPerRow] colours,
+/// or [kFineSwatches] in a [SwatchRow.fine] one.
 class SwatchRow {
   const SwatchRow._(this.swatches, this._ladder);
 
@@ -157,6 +294,27 @@ class SwatchRow {
       <Rgb>[_ladder[at - 1], ...lighter, seed, ...darker, _ladder[at + 1]],
     );
   }
+
+  /// The "narrow colour" row under [seed] on the finest levels: evenly spaced
+  /// [gap] apart around it, moved down or up where white or black is close.
+  factory SwatchRow.fine(Rgb seed, double gap) {
+    final double reach = gap * (kFineSwatches - 1) / 2;
+    final double up = seed.distance(Rgb.white);
+    final double down = seed.distance(Rgb.black);
+    final double middle = up < reach ? up - reach : math.max(0, reach - down);
+    final List<Rgb> row = <Rgb>[
+      for (int i = 0; i < kFineSwatches; i++)
+        _moved(seed, middle + reach - i * gap, up, down),
+    ];
+    return SwatchRow._(row, <Rgb>[Rgb.white, ...row, Rgb.black]);
+  }
+
+  /// [seed] moved [by] towards white, or towards black when negative.
+  static Rgb _moved(Rgb seed, double by, double up, double down) => by > 0
+      ? seed.towards(Rgb.white, by / up)
+      : by < 0
+      ? seed.towards(Rgb.black, -by / down)
+      : seed;
 
   final List<Rgb> swatches;
 

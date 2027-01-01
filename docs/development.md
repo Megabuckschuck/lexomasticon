@@ -275,7 +275,8 @@ CanopyNav.exitOnly)`: one crimson X, no `<` `>`, so the word trail can't move.
 
 `SearchCubit.changed` fills `closestWords` and `meaningMatches` from
 `CorpusIndex.words` (`WordSearch`, `lib/features/corpus/domain/word_search.dart`,
-built with the index off the main thread) once `layout.predictiveFrom` letters
+built with the index off the main thread; `closestWords` is its whole A to Z
+list, `closest` the row it opens at) once `layout.predictiveFrom` letters
 are in; `SearchPredictions` draws them. Later typing always wins over a slow
 library. While the list is open the centre block sits at the top and, on a
 page shorter than `layout.predictiveTitleMinHeight`, the title leaves; the
@@ -290,10 +291,15 @@ look up the British title).
 
 `lib/features/colour/`, from `docs/colour-matrix-&-dynamic-swatch-narrowing.md`.
 `parseColour` reads a name (`colour_names.dart`), hexcode or RGB code;
-`SwatchRow.first` / `.narrow` make the rows; `ColourCubit` holds the rows and
-picks. From level 3 there are often fewer than 12 whole RGB values between
+`SwatchRow.first` / `.narrow` make rows 1 and 2, `.fine` rows 3 and 4
+(4 swatches, `kFineGaps` apart, so they can pass their neighbours); `ColourCubit` holds the rows and
+picks. At level 2 there can be fewer than 12 whole RGB values between
 two neighbours, so those rows step one channel at a time. Only when the gap holds
-fewer colours than needed does a row run past its fence, by what it is short.
+fewer colours than needed does that row run past its fence, by what it is short.
+The result swatches use the opposite hue (`Rgb.reverse`, `darkHue`, `lightHue`)
+with the closest name (`Rgb.name`, from `colour_names.dart` and the 1,564 in
+`ntc_colour_names.dart`, CC BY 2.5: keep the credit line `copy.colour.credit`) and
+`copy.colour.sample` as text, in whichever of them reads best.
 
 ### Extras (his offline pages)
 

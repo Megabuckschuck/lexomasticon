@@ -11,9 +11,9 @@ import 'package:lexomasticon/features/search/launch_page.dart';
 /// query named a page (e.g. "Poetry Corner"), not a word.
 enum SearchStatus { idle, searching, found, notFound, launch }
 
-/// Search-as-you-type settings (M8): letters before it starts, words listed
-/// in all, how many of those come before the closest, and meaning matches.
-typedef PredictLimits = ({int from, int count, int before, int meanings});
+/// Search-as-you-type settings (M8): letters before it starts, and how many
+/// meaning matches.
+typedef PredictLimits = ({int from, int meanings});
 
 @immutable
 class SearchState {
@@ -42,7 +42,7 @@ class SearchState {
   /// The page to open (status `launch`).
   final LaunchPage? launch;
 
-  /// The drop-down (M8): titles around the typed word, A to Z.
+  /// The drop-down (M8): every title, A to Z; empty while it is closed.
   final List<Entry> closestWords;
 
   /// Index in [closestWords] of the closest one.
@@ -72,7 +72,7 @@ class SearchState {
     entry,
     launch,
     Object.hashAll(suggestions),
-    Object.hashAll(closestWords),
+    closestWords.length,
     closest,
     Object.hashAll(meaningMatches),
   );
@@ -140,22 +140,13 @@ class SearchCubit extends Cubit<SearchState> {
     PredictLimits limits, {
     List<Entry> suggestions = const <Entry>[],
   }) {
-    final ClosestWords near = index.words.closest(
-      query,
-      before: limits.before,
-      count: limits.count,
-    );
     return SearchState(
       query: query,
       status: status,
       suggestions: suggestions,
-      closestWords: near.words,
-      closest: near.closest,
-      meaningMatches: index.words.mentioning(
-        query,
-        limit: limits.meanings,
-        except: near.words,
-      ),
+      closestWords: index.words.entries,
+      closest: index.words.closest(query),
+      meaningMatches: index.words.mentioning(query, limit: limits.meanings),
     );
   }
 

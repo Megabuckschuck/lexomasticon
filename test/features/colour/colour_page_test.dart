@@ -61,7 +61,21 @@ void main() {
       ]) {
         expect(find.text(label), findsOneWidget);
         expect(block(UiKeys.resultSwatch(label)), small * 2);
+        expect(
+          find.descendant(
+            of: find.byKey(UiKeys.resultSwatch(label)),
+            matching: find.text(copy.sample),
+          ),
+          findsOneWidget,
+        );
       }
+
+      // Selection and gloss are the same colour, under one name.
+      expect(find.text('Arctic Blue'), findsNWidgets(2));
+      expect(find.text(copy.credit), findsOneWidget);
+      double fontSize(String text) =>
+          tester.widget<Text>(find.text(text).first).style!.fontSize!;
+      expect(fontSize('#14b8a6'), lessThan(fontSize(copy.reverse)));
 
       await tapKey(tester, UiKeys.colourReuse);
       expect(find.byKey(UiKeys.colourResult), findsNothing);
@@ -76,6 +90,47 @@ void main() {
     });
   }
 
+  testWidgets('the gloss never touches the sample text, even on the smallest '
+      'swatch with large text', (tester) async {
+    final LinearGradient gloss = kDefaultDesignConfig.colors.glossGradient;
+    expect(gloss.colors.first.a, greaterThan(0.5));
+    expect(gloss.colors.last.a, greaterThan(0.3));
+    expect(gloss.colors[2].a, 0);
+    expect(gloss.colors[3].a, 0);
+
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    await pumpLexomasticon(
+      tester,
+      size: kIpadPortrait,
+      config: kDefaultDesignConfig.copyWith(
+        sizes: kDefaultDesignConfig.sizes.copyWith(
+          swatchWidth: 96,
+          swatchHeight: 32,
+        ),
+      ),
+    );
+    await tapKey(tester, UiKeys.colourButton);
+    await searchColour(tester, '#707070');
+    await tapKey(tester, UiKeys.swatch(0, 5));
+    final Finder glossy = find.byKey(UiKeys.resultSwatch(copy.glossy));
+    final Rect block = tester.getRect(
+      find.descendant(of: glossy, matching: find.byKey(UiKeys.swatchColour)),
+    );
+    final Rect text = tester.getRect(
+      find.descendant(of: glossy, matching: find.text(copy.sample)),
+    );
+    // How far along the corner-to-corner gradient a point lies, 0 to 1.
+    double along(Offset p) {
+      final Offset d = block.bottomRight - block.topLeft;
+      final Offset v = p - block.topLeft;
+      return (v.dx * d.dx + v.dy * d.dy) / d.distanceSquared;
+    }
+
+    expect(along(text.topLeft), greaterThanOrEqualTo(gloss.stops![2]));
+    expect(along(text.bottomRight), lessThanOrEqualTo(gloss.stops![3]));
+  });
+
   testWidgets('typing "Colour search" opens it; an unknown name says so', (
     tester,
   ) async {
@@ -88,7 +143,7 @@ void main() {
     expect(find.byKey(UiKeys.colourUnknown), findsOneWidget);
   });
 
-  testWidgets('five levels, copy, and typing survives a pick', (tester) async {
+  testWidgets('four levels, copy, and typing survives a pick', (tester) async {
     String? copied;
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
       SystemChannels.platform,
@@ -102,11 +157,11 @@ void main() {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await tapKey(tester, UiKeys.colourButton);
     await searchColour(tester, 'arctic blue');
-    for (int level = 0; level < 5; level++) {
-      await tapKey(tester, UiKeys.swatch(level, 5));
+    for (int level = 0; level < 4; level++) {
+      await tapKey(tester, UiKeys.swatch(level, 3));
     }
-    expect(find.byKey(UiKeys.colourRow(4)), findsOneWidget);
-    expect(find.byKey(UiKeys.colourRow(5)), findsNothing);
+    expect(find.byKey(UiKeys.colourRow(3)), findsOneWidget);
+    expect(find.byKey(UiKeys.colourRow(4)), findsNothing);
     // Back to the seed itself, then copy it.
     await tapKey(tester, UiKeys.swatch(0, 5));
     await tapKey(tester, UiKeys.colourCopy);

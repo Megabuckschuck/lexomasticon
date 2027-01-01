@@ -111,8 +111,6 @@ class LexomasticonApp extends StatelessWidget {
               final layout = context.read<DesignConfigCubit>().state.layout;
               return (
                 from: layout.predictiveFrom,
-                count: layout.predictiveCount,
-                before: layout.predictiveBefore,
                 meanings: layout.predictiveMeanings,
               );
             },

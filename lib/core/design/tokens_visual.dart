@@ -99,12 +99,25 @@ class ColorTokens {
   /// A Colour Search swatch, from its ARGB value.
   Color swatch(int argb) => Color(argb);
 
-  /// His "glossy version": linear-gradient(135deg, rgba(255,255,255,0.4) 0%,
-  /// rgba(0,0,0,0.2) 100%).
+  /// Share of a result swatch's width the sample text may fill, which keeps it
+  /// on the plain middle of [glossGradient].
+  static const double sampleWidth = 0.5;
+
+  /// His "glossy version", at his 135 degrees but stronger than his file's
+  /// 0.4 white to 0.2 black, which didn't read as gloss (client, 30 Dec).
   LinearGradient get glossGradient => const LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: <Color>[Color(0x66FFFFFF), Color(0x33000000)],
+    // A bright sheen with a clear edge, the plain colour where the sample text
+    // stands (so it stays readable), then shade.
+    colors: <Color>[
+      Color(0xB3FFFFFF),
+      Color(0x59FFFFFF),
+      Color(0x00FFFFFF),
+      Color(0x00000000),
+      Color(0x73000000),
+    ],
+    stops: <double>[0, 0.25, 0.26, 0.74, 1],
   );
 
   ColorTokens copyWith({
@@ -172,6 +185,7 @@ class TypographyTokens {
     required this.flavourItalic,
     required this.searchFontSize,
     required this.noticeFontSize,
+    required this.swatchCodeFontSize,
     required this.homeLabelFontSize,
     required this.homeLabelFontWeight,
     required this.counterFontSize,
@@ -269,6 +283,11 @@ class TypographyTokens {
         'noticeFontSize',
         fallback.noticeFontSize,
       ),
+      swatchCodeFontSize: readDouble(
+        json,
+        'swatchCodeFontSize',
+        fallback.swatchCodeFontSize,
+      ),
       homeLabelFontSize: readDouble(
         json,
         'homeLabelFontSize',
@@ -348,6 +367,9 @@ class TypographyTokens {
   final bool flavourItalic;
   final double searchFontSize;
   final double noticeFontSize;
+
+  /// Hexcode and RGB code under a Colour Search swatch.
+  final double swatchCodeFontSize;
   final double homeLabelFontSize;
   final FontWeight homeLabelFontWeight;
   final double counterFontSize;
@@ -392,6 +414,7 @@ class TypographyTokens {
     bool? flavourItalic,
     double? searchFontSize,
     double? noticeFontSize,
+    double? swatchCodeFontSize,
     double? homeLabelFontSize,
     FontWeight? homeLabelFontWeight,
     double? counterFontSize,
@@ -425,6 +448,7 @@ class TypographyTokens {
       flavourItalic: flavourItalic ?? this.flavourItalic,
       searchFontSize: searchFontSize ?? this.searchFontSize,
       noticeFontSize: noticeFontSize ?? this.noticeFontSize,
+      swatchCodeFontSize: swatchCodeFontSize ?? this.swatchCodeFontSize,
       homeLabelFontSize: homeLabelFontSize ?? this.homeLabelFontSize,
       homeLabelFontWeight: homeLabelFontWeight ?? this.homeLabelFontWeight,
       counterFontSize: counterFontSize ?? this.counterFontSize,

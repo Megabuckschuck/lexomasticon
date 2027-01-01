@@ -137,16 +137,90 @@ void main() {
     expect(row.bottom, lessThanOrEqualTo(list.bottom + 1));
   });
 
-  testWidgets('by default: 5 before, the closest, 15 after', (tester) async {
+  testWidgets('opens 5 above the closest and scrolls to both ends', (
+    tester,
+  ) async {
     await pumpLexomasticon(tester, size: kIpadPortrait);
+    await tester.enterText(find.byKey(UiKeys.searchField), 'dece');
+    await tester.pumpAndSettle();
+    SearchState state() => tester
+        .element(find.byKey(UiKeys.predictions))
+        .read<SearchCubit>()
+        .state;
+    final List<Entry> words = state().closestWords;
+    final int closest = state().closest;
+    Finder row(int i) => find.byKey(UiKeys.prediction(words[i].id));
+    expect(words.length, greaterThan(4000));
+    expect(row(closest - 5).hitTestable(), findsOneWidget);
+    expect(row(closest).hitTestable(), findsOneWidget);
+    expect(row(closest - 6).hitTestable(), findsNothing);
+
+    final ScrollableState list = Scrollable.of(tester.element(row(closest)));
+    await tester.drag(row(closest), const Offset(0, 200));
+    await tester.pumpAndSettle();
+    expect(row(closest - 8).hitTestable(), findsOneWidget);
+    list.position.jumpTo(0);
+    await tester.pumpAndSettle();
+    expect(row(0).hitTestable(), findsOneWidget);
+    list.position.jumpTo(list.position.maxScrollExtent);
+    await tester.pumpAndSettle();
+    expect(row(words.length - 1).hitTestable(), findsOneWidget);
+
+    // More letters: back to the closest one.
+    await tester.enterText(find.byKey(UiKeys.searchField), 'decep');
+    await tester.pumpAndSettle();
+    expect(row(state().closest).hitTestable(), findsOneWidget);
+  });
+
+  for (final String typed in <String>['dece', 'zzzz']) {
+    testWidgets('a new iPad text size keeps the closest word in view: $typed', (
+      tester,
+    ) async {
+      // Short rows (Design Panel), which larger text makes taller.
+      final DesignConfig short = kDefaultDesignConfig.copyWith(
+        sizes: kDefaultDesignConfig.sizes.copyWith(predictionRowHeight: 28),
+      );
+      await pumpLexomasticon(tester, size: kIpadPortrait, config: short);
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      await tester.enterText(find.byKey(UiKeys.searchField), typed);
+      await tester.pumpAndSettle();
+      final SearchState state = tester
+          .element(find.byKey(UiKeys.predictions))
+          .read<SearchCubit>()
+          .state;
+      final Finder row = find.byKey(
+        UiKeys.prediction(state.closestWords[state.closest].id),
+      );
+      for (final double scale in <double>[2, 1]) {
+        final double before = tester.getSize(row).height;
+        tester.platformDispatcher.textScaleFactorTestValue = scale;
+        await tester.pumpAndSettle();
+        expect(row.hitTestable(), findsOneWidget, reason: 'scale $scale');
+        expect(tester.getSize(row).height, isNot(before));
+      }
+    });
+  }
+
+  testWidgets('the keyboard leaves a list scrolled elsewhere alone', (
+    tester,
+  ) async {
+    await pumpLexomasticon(tester, size: kIpadLandscape);
     await tester.enterText(find.byKey(UiKeys.searchField), 'dece');
     await tester.pumpAndSettle();
     final SearchState state = tester
         .element(find.byKey(UiKeys.predictions))
         .read<SearchCubit>()
         .state;
-    expect(state.closest, 5);
-    expect(state.closestWords, hasLength(21));
+    final ScrollPosition list = Scrollable.of(
+      tester.element(
+        find.byKey(UiKeys.prediction(state.closestWords[state.closest].id)),
+      ),
+    ).position;
+    list.jumpTo(0);
+    await tester.pumpAndSettle();
+    tester.view.viewInsets = const FakeViewPadding(bottom: 398 * 2);
+    await tester.pumpAndSettle();
+    expect(list.pixels, 0);
   });
 
   testWidgets('five long near misses stay reachable in a small window', (
