@@ -1,6 +1,6 @@
 // The colour words Colour Search knows (M8). Pure data: the 140 or so web
-// colour names plus common nuances. Keys are lower case, "grey"; the
-// large swatches show the closest one as the name.
+// colour names plus common nuances. Keys are lower case, "grey".
+// `ntc_colour_names.dart` has the long list; on a clash these win.
 
 /// Broad families: level 1 runs from the lightest to the darkest of these.
 const Map<String, int> kColourFamilies = <String, int>{
@@ -230,41 +230,4 @@ const Map<String, int> kNamedColours = <String, int>{
   'vermilion': 0xe34234,
   'viridian': 0x40826d,
   'wine': 0x722f37,
-  // Deep, pale and in-between tones, so every result has a fitting name.
-  'coral red': 0xe64e5f,
-  'watermelon': 0xf05c70,
-  'oxblood': 0x4a0404,
-  'dark chocolate': 0x3b1f0e,
-  'dark bronze': 0x4d3a05,
-  'dark olive': 0x494904,
-  'deep moss': 0x2f4a0a,
-  'pine green': 0x0a4a22,
-  'deep teal': 0x064a45,
-  'deep ocean blue': 0x063a52,
-  'deep plum': 0x4a0a45,
-  'deep violet': 0x2c0a57,
-  'pastel yellow': 0xf9f7a8,
-  'pastel lime': 0xd9f7a8,
-  'pastel green': 0xb4f5bf,
-  'pastel turquoise': 0xb0f5ea,
-  'pastel blue': 0xb5d5fb,
-  'pastel lavender': 0xc6bdfa,
-  'pastel purple': 0xe2bdfa,
-  'pastel magenta': 0xf9bdf0,
-  'pastel peach': 0xfbd0b8,
-  'lemon yellow': 0xf7f05a,
-  'cornflower': 0x6b8ff0,
-  'azure blue': 0x2f80ed,
-  'brick red': 0xa8322a,
-  'deep magenta': 0x9e1080,
-  'light olive': 0xb5b547,
-  'sky violet': 0xa78bfa,
-  'kelly green': 0x3fae1f,
-  'golden yellow': 0xf9d130,
-  'onyx': 0x262626,
-  'graphite': 0x4f4f4f,
-  'tea green': 0xd0f0c0,
-  'light cornflower': 0x9ab7f6,
-  'periwinkle blue': 0x8080c0,
-  'soft teal': 0x80c0c0,
 };

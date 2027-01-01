@@ -22,6 +22,8 @@ class ColourCopy {
     this.reuse = 'Search from this colour',
     this.copyCode = 'Copy code',
     this.copied = 'Copied {code}',
+    this.credit =
+        'Colour names adapted from "Name that Color" by Chirag Mehta (chir.ag/projects/ntc), CC BY 2.5 (creativecommons.org/licenses/by/2.5).',
   });
 
   factory ColourCopy.fromJson(
@@ -43,6 +45,7 @@ class ColourCopy {
       reuse: readString(json, 'reuse', fallback.reuse),
       copyCode: readString(json, 'copyCode', fallback.copyCode),
       copied: readString(json, 'copied', fallback.copied),
+      credit: readString(json, 'credit', fallback.credit),
     );
   }
 
@@ -77,6 +80,9 @@ class ColourCopy {
 
   /// `{code}` is the hexcode.
   final String copied;
+
+  /// Under the results: the licence of the names needs it.
+  final String credit;
 
   String copiedLine(String code) => copied.replaceAll('{code}', code);
 }

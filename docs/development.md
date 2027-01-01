@@ -297,7 +297,8 @@ picks. At level 2 there can be fewer than 12 whole RGB values between
 two neighbours, so those rows step one channel at a time. Only when the gap holds
 fewer colours than needed does that row run past its fence, by what it is short.
 The result swatches use the opposite hue (`Rgb.reverse`, `darkHue`, `lightHue`)
-with the closest name from `colour_names.dart` (`Rgb.name`) and
+with the closest name (`Rgb.name`, from `colour_names.dart` and the 1,564 in
+`ntc_colour_names.dart`, CC BY 2.5: keep the credit line `copy.colour.credit`) and
 `copy.colour.sample` as text, in whichever of them reads best.
 
 ### Extras (his offline pages)

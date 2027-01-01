@@ -428,6 +428,7 @@ page sits under `copy.colour`.
 | The five result labels | `copy.colour.reverse`, `selection`, `dark`, `light`, `glossy` | from the colour matrix file |
 | The two buttons / copied note | `copy.colour.reuse`, `copyCode`, `copied` | `Search from this colour`, `Copy code`, `Copied {code}` |
 | Sample text on the five results | `copy.colour.sample` | `Lexomasticon` |
+| Credit for the colour names (their licence needs it; keep it) | `copy.colour.credit` | names the author, his page and the licence |
 | Hexcode and RGB text size | `typography.swatchCodeFontSize` (Design Panel) | `11` |
 | Swatch width / height (results are twice this) | `sizes.swatchWidth`, `sizes.swatchHeight` (Design Panel) | `128`, `64` |
 

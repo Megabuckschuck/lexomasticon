@@ -73,6 +73,7 @@ class _ColourBody extends StatelessWidget {
             SizedBox(height: design.spacing.entryBlockGap),
             ResultStrip(selection: selection),
             const _ResultActions(),
+            Text(copy.credit, style: context.styles.swatchCode),
           ],
           SizedBox(height: design.spacing.entryBlockGap),
         ],

@@ -71,7 +71,8 @@ void main() {
       }
 
       // Selection and gloss are the same colour, under one name.
-      expect(find.text('arctic blue'), findsAtLeastNWidgets(2));
+      expect(find.text('Arctic Blue'), findsNWidgets(2));
+      expect(find.text(copy.credit), findsOneWidget);
       double fontSize(String text) =>
           tester.widget<Text>(find.text(text).first).style!.fontSize!;
       expect(fontSize('#14b8a6'), lessThan(fontSize(copy.reverse)));

@@ -4,6 +4,7 @@
 import 'dart:math' as math;
 
 import 'package:lexomasticon/features/colour/domain/colour_names.dart';
+import 'package:lexomasticon/features/colour/domain/ntc_colour_names.dart';
 import 'package:lexomasticon/features/corpus/domain/word_search.dart';
 
 /// Swatches in every row, and rows from the first to the finest.
@@ -97,7 +98,7 @@ class Rgb {
   double get _luminance =>
       0.2126 * _linear(r) + 0.7152 * _linear(g) + 0.0722 * _linear(b);
 
-  /// The closest colour name. Hue counts double, so a dark olive is never
+  /// The closest colour name, as in "Bright Sun". Hue counts double, so a dark olive is never
   /// called by a brown's name just because both are dark.
   String get name {
     final _Lab at = _lab;
@@ -109,7 +110,8 @@ class Rgb {
 
     return _namePlaces
         .reduce(((String, _Lab) a, (String, _Lab) b) => off(b) < off(a) ? b : a)
-        .$1;
+        .$1
+        .replaceAllMapped(_wordStart, (Match m) => m[0]!.toUpperCase());
   }
 
   /// OKLab (Björn Ottosson), where equal steps look equal.
@@ -183,19 +185,25 @@ final int _longestName = <String>[
   ..._named.keys,
 ].map((String n) => n.length).reduce(math.max);
 
-/// Typed names are compared without their spaces.
+final RegExp _wordStart = RegExp('(?<= |^)[a-z]');
+
+/// Typed names are compared without case, spaces and apostrophes.
 Map<String, int> _joined(Map<String, int> names) => <String, int>{
   for (final MapEntry<String, int> e in names.entries)
-    e.key.replaceAll(' ', ''): e.value,
+    wordsOnly(e.key.toLowerCase()).replaceAll(' ', ''): e.value,
 };
 final Map<String, int> _families = _joined(kColourFamilies);
-final Map<String, int> _named = _joined(kNamedColours);
+final Map<String, int> _named = _joined(<String, int>{
+  ...kNtcColours,
+  ...kNamedColours,
+});
 
 /// Every name with its place in OKLab, for [Rgb.name].
 final List<(String, _Lab)> _namePlaces = <(String, _Lab)>[
   for (final MapEntry<String, int> e in <MapEntry<String, int>>[
     ...kNamedColours.entries,
     ...kColourFamilies.entries,
+    ...kNtcColours.entries,
   ])
     (e.key, Rgb.value(e.value)._lab),
 ];
@@ -206,9 +214,9 @@ typedef _Lab = ({double l, double a, double b});
 /// unlisted nuance falls back to its last words: `dusty blue` → `blue`.
 ColourSeed? parseColour(String typed) {
   final String text = typed.trim().toLowerCase();
-  // Before names: no colour name is made of hex digits alone.
+  // Before names, except one that is all hex digits: "Ebb" is not #ebb.
   final String? hex = _hex.firstMatch(text)?.group(1);
-  if (hex != null) {
+  if (hex != null && !_named.containsKey(text)) {
     final String six = hex.length == 6
         ? hex
         : hex.split('').map((String c) => '$c$c').join();

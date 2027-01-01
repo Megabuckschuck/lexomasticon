@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:lexomasticon/features/colour/colour_cubit.dart';
 import 'package:lexomasticon/features/colour/domain/colour_names.dart';
+import 'package:lexomasticon/features/colour/domain/ntc_colour_names.dart';
 import 'package:lexomasticon/features/colour/domain/swatches.dart';
 
 int _sum(Rgb c) => c.r + c.g + c.b;
@@ -22,6 +23,14 @@ void _expectRow(SwatchRow row, String why) {
     );
   }
 }
+
+final Set<String> _known = <String>{
+  for (final String n in <String>[
+    ...kColourFamilies.keys,
+    ...kNamedColours.keys,
+  ])
+    n.replaceAll(' ', ''),
+};
 
 void main() {
   const Rgb teal = Rgb(20, 184, 166);
@@ -156,7 +165,13 @@ void main() {
 
   group('names', () {
     test('every name can be typed, with or without its spaces', () {
-      for (final MapEntry<String, int> e in kNamedColours.entries) {
+      for (final MapEntry<String, int> e in <String, int>{
+        for (final MapEntry<String, int> n in kNtcColours.entries)
+          // Ours win on a clash.
+          if (!_known.contains(n.key.toLowerCase().replaceAll(' ', '')))
+            n.key: n.value,
+        ...kNamedColours,
+      }.entries) {
         for (final String typed in <String>[e.key, e.key.replaceAll(' ', '')]) {
           expect(parseColour(typed)?.colour, Rgb.value(e.value), reason: typed);
         }
@@ -164,14 +179,14 @@ void main() {
     });
 
     test('a colour goes by the closest one, in the right hue', () {
-      expect(teal.name, 'arctic blue');
-      expect(const Rgb.value(0xfad130).name, 'golden yellow'); // his screenshot
-      expect(const Rgb.value(0x000081).name, 'navy');
-      expect(const Rgb.value(0x494904).name, 'dark olive');
-      expect(const Rgb.value(0x262626).name, 'onyx');
-      for (final String name in <String>['crimson', 'light sea green']) {
-        expect(Rgb.value(kNamedColours[name]!).name, name);
-      }
+      expect(parseColour('#ebb')?.colour.hex, '#eebbbb'); // not "Ebb"
+      expect(teal.name, 'Arctic Blue');
+      // His two screenshots of a colour name website (1 Jan).
+      expect(const Rgb.value(0xfcd432).name, 'Bright Sun');
+      expect(const Rgb.value(0x032bcd).name, contains('Blue'));
+      expect(const Rgb.value(0x000081).name, 'Navy');
+      expect(const Rgb.value(0xdc143c).name, 'Crimson');
+      expect(const Rgb.value(0x20b2aa).name, 'Light Sea Green');
     });
   });
 
