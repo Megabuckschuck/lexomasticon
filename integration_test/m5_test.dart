@@ -133,14 +133,15 @@ void main() {
     tester,
   ) async {
     const String asset = '${extrasAssetDir}corpus-trawl-workbench-app-16.html';
-    final String html = await rootBundle.loadString(asset);
-    Future<WebViewController> open() => _openExtra(tester, asset, html);
+    // Its own storage names, so a run never touches a real vault.
+    final String html = (await rootBundle.loadString(
+      asset,
+    )).replaceAll('lexo_corpus_vault', 'lexo_test_vault');
     const String words = "VAULT.map(v => v.word).join(',')";
     const String progress = "document.getElementById('progTxt').textContent";
 
-    // Runs [code], then waits until the page has finished changing its vault.
-    Future<void> act(WebViewController c, String code) async {
-      await c.runJavaScript(code);
+    // Waits until the page has finished changing its vault.
+    Future<void> settle(WebViewController c) async {
       for (int i = 0; i < 60; i++) {
         await tester.runAsync(
           () => Future<void>.delayed(const Duration(milliseconds: 250)),
@@ -148,6 +149,17 @@ void main() {
         if (await _js(c, 'vaultBusy') == 'false') return;
       }
       fail('The page is still busy');
+    }
+
+    Future<void> act(WebViewController c, String code) async {
+      await c.runJavaScript(code);
+      await settle(c);
+    }
+
+    Future<WebViewController> open() async {
+      final WebViewController c = await _openExtra(tester, asset, html);
+      await settle(c);
+      return c;
     }
 
     String import(String name, String text) =>
@@ -162,16 +174,19 @@ void main() {
     const String clear = "document.getElementById('clearCacheBtn').click();";
     const String trawl = "document.getElementById('trawlRepoBtn').click();";
 
-    // GitHub, answered from [tree]: path to (sha, text). The app is offline.
-    String github(String tree) =>
+    // GitHub, answered from [files] (path to text); [stale] holds old copies it
+    // still serves for a path. The app is offline.
+    String github(String files, {String stale = '{}'}) =>
         '''
         window.downloads = 0;
         window.fetch = async u => {
-          const t = $tree;
+          const t = $files, old = $stale, bytes = s => new TextEncoder().encode(s).buffer;
           if (u.includes('api.github.com')) return { ok: true, json: async () => ({ tree:
-            Object.keys(t).map(p => ({ type: 'blob', path: p, sha: t[p][0] })) }) };
+            await Promise.all(Object.keys(t).map(async p =>
+              ({ type: 'blob', path: p, sha: await gitSha(bytes(t[p])) }))) }) };
           window.downloads++;
-          return { ok: true, text: async () => t[u.split('/').pop()][1] };
+          const p = u.split('/').pop();
+          return { ok: true, arrayBuffer: async () => bytes(old[p] || t[p]) };
         };''';
 
     WebViewController c = await open();
@@ -195,23 +210,31 @@ void main() {
     expect(await _js(c, words), 'mine,old');
     expect(await _js(c, 'localStorage.getItem(LEGACY_KEY)'), 'null');
 
+    // Git's own fingerprint: `printf 'hello' | git hash-object --stdin`.
+    await c.runJavaScript(
+      "gitSha(new TextEncoder().encode('hello').buffer).then(h => window.sha = h)",
+    );
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 500)),
+    );
+    expect(
+      await _js(c, 'window.sha'),
+      'b6fc4c620b67d95f953a5c1c1230aaab5db5a1b0',
+    );
+
     // Only new and changed files are fetched; a renamed or removed word goes,
     // your own files stay.
-    await act(
-      c,
-      github("{'a.md': ['1', '## aa'], 'b.md': ['1', '## bb']}") + trawl,
-    );
+    await act(c, github("{'a.md': '## aa', 'b.md': '## bb'}") + trawl);
     expect(await _js(c, words), 'aa,bb,mine,old');
-    await act(
-      c,
-      github("{'a.md': ['2', '## az'], 'c.md': ['1', '## cc']}") + trawl,
-    );
-    expect(await _js(c, words), 'az,cc,mine,old');
+    // GitHub still serves the old a.md, so the next trawl fetches it again.
+    const String edited = "{'a.md': '## az', 'c.md': '## cc'}";
+    await act(c, github(edited, stale: "{'a.md': '## aa'}") + trawl);
+    expect(await _js(c, words), 'aa,cc,mine,old');
     expect(await _js(c, 'window.downloads'), '2');
-    await act(
-      c,
-      github("{'a.md': ['2', '## az'], 'c.md': ['1', '## cc']}") + trawl,
-    );
+    await act(c, github(edited) + trawl);
+    expect(await _js(c, words), 'az,cc,mine,old');
+    expect(await _js(c, 'window.downloads'), '1');
+    await act(c, github(edited) + trawl);
     expect(await _js(c, 'window.downloads'), '0');
 
     // A failed save or clear is reported, never passed off as done.

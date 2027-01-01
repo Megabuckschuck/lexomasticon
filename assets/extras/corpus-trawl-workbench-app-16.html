@@ -324,6 +324,16 @@ async function changeVault(work) {
   }
 }
 
+// GitHub's own fingerprint of a file, worked out from the text that really arrived: GitHub can
+// serve an old copy for a few minutes after an edit, and the next trawl must then fetch it again.
+async function gitSha(buf) {
+  const head = new TextEncoder().encode(`blob ${buf.byteLength}\0`);
+  const all = new Uint8Array(head.length + buf.byteLength);
+  all.set(head); all.set(new Uint8Array(buf), head.length);
+  const hash = new Uint8Array(await crypto.subtle.digest("SHA-1", all));
+  return Array.from(hash, b => b.toString(16).padStart(2, "0")).join("");
+}
+
 async function trawlGitHubRepo() {
   const prog = document.getElementById("progTxt");
   prog.innerHTML = "Opening momentary GitHub tree trawl for <strong>megabuckschuck/lexomasticon</strong>...";
@@ -345,12 +355,13 @@ async function trawlGitHubRepo() {
     let missed = 0;
     for (let i = 0; i < files.length; i += 25) {
       const slice = files.slice(i, i + 25);
-      await Promise.all(slice.map(async ({ path, sha }) => {
+      await Promise.all(slice.map(async ({ path }) => {
         try {
           const r = await fetch(`https://raw.githubusercontent.com/megabuckschuck/lexomasticon/main/${path}`);
           if (!r.ok) throw new Error(r.status);
-          const p = parseSeedMd(path, await r.text());
-          p.sha = sha;
+          const buf = await r.arrayBuffer();
+          const p = parseSeedMd(path, new TextDecoder().decode(buf));
+          p.sha = await gitSha(buf);
           map.forEach((v, word) => { if (v.sha && v.file === path) map.delete(word); }); // its heading may have changed
           map.set(p.word, p);
         } catch (e) { missed++; }
