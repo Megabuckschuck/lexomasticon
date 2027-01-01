@@ -288,15 +288,40 @@ function vaultStore(mode, work) {
     };
   });
 }
-// True when the vault was really saved.
+let vaultUnread = false;
+// True when the vault was really saved. Never writes over a saved vault that could not be read.
 async function saveVault() {
   document.getElementById("vaultBadge").textContent = `${VAULT.length} SEEDS INDEXED`;
+  if (vaultUnread) return false;
   const seeds = VAULT.map(v => ({ file: v.file, sha: v.sha, raw: v.sections.__all__ }));
   try { await vaultStore("readwrite", s => s.put(seeds, "seeds")); return true; } catch (e) { return false; }
 }
 async function loadVault() {
   const seeds = await vaultStore("readonly", s => s.get("seeds")) || [];
   return seeds.map(s => ({ ...parseSeedMd(s.file, s.raw), sha: s.sha }));
+}
+const LEGACY_KEY = "lexo_corpus_vault_v1";
+// The saved vault, plus seeds still in the old localStorage one; that is removed only once they are saved.
+async function restoreVault() {
+  try { VAULT = await loadVault(); } catch (e) { vaultUnread = true; }
+  let old = [];
+  try { old = JSON.parse(localStorage.getItem(LEGACY_KEY)) || []; } catch (e) {}
+  old = old.filter(v => v && v.sections && typeof v.sections.__all__ === "string");
+  if (!old.length) return;
+  VAULT = Array.from(new Map([...old, ...VAULT].map(v => [v.word, v])).values()).sort((a, b) => a.word.localeCompare(b.word));
+  if (await saveVault()) localStorage.removeItem(LEGACY_KEY);
+}
+// One vault change at a time: loading, trawling, importing and clearing wait for each other.
+let vaultBusy = false;
+async function changeVault(work) {
+  if (vaultBusy) return;
+  const controls = ["trawlRepoBtn", "filePick", "clearCacheBtn"].map(id => document.getElementById(id));
+  vaultBusy = true;
+  controls.forEach(c => c.disabled = true);
+  try { await work(); } finally {
+    vaultBusy = false;
+    controls.forEach(c => c.disabled = false);
+  }
 }
 
 async function trawlGitHubRepo() {
@@ -308,12 +333,15 @@ async function trawlGitHubRepo() {
     const treeData = await treeRes.json();
     const skip = new Set(["readme.md", "index.md", "license.md", "summary.md"]);
     const have = new Map(VAULT.map(item => [item.file, item.sha]));
-    const files = (treeData.tree || [])
-      .filter(n => n.type === "blob" && /^[a-z0-9-]+\.md$/.test(n.path) && !skip.has(n.path))
-      // Only new and changed files; the rest are in the vault already.
-      .filter(n => have.get(n.path) !== n.sha);
+    const all = (treeData.tree || [])
+      .filter(n => n.type === "blob" && /^[a-z0-9-]+\.md$/.test(n.path) && !skip.has(n.path));
+    // Only new and changed files; the rest are in the vault already.
+    const files = all.filter(n => have.get(n.path) !== n.sha);
     prog.innerHTML = `Found <strong>${files.length}</strong> new or changed seed files · Fetching in batches...`;
-    const map = new Map(VAULT.map(item => [item.word, item]));
+    // Seeds with a sha came from GitHub: drop those no longer there. Your own loaded files stay.
+    const there = new Set(all.map(n => n.path));
+    const kept = treeData.truncated || !all.length ? VAULT : VAULT.filter(v => !v.sha || there.has(v.file));
+    const map = new Map(kept.map(item => [item.word, item]));
     let missed = 0;
     for (let i = 0; i < files.length; i += 25) {
       const slice = files.slice(i, i + 25);
@@ -323,6 +351,7 @@ async function trawlGitHubRepo() {
           if (!r.ok) throw new Error(r.status);
           const p = parseSeedMd(path, await r.text());
           p.sha = sha;
+          map.forEach((v, word) => { if (v.sha && v.file === path) map.delete(word); }); // its heading may have changed
           map.set(p.word, p);
         } catch (e) { missed++; }
       }));
@@ -459,21 +488,27 @@ let LAST_RAW_EXPORT = "";
         box.textContent = LAST_RAW_EXPORT;
       }
     }
-    document.getElementById("filePick").addEventListener("change", async e => {
+    document.getElementById("filePick").addEventListener("change", e => changeVault(async () => {
       const files = Array.from(e.target.files || []);
       const map = new Map(VAULT.map(item => [item.word, item]));
       for (const f of files) { const p = parseSeedMd(f.name, await f.text()); map.set(p.word, p); }
       VAULT = Array.from(map.values()).sort((a, b) => a.word.localeCompare(b.word));
-      saveVault(); renderSecPills(); runSearch();
-    });
-    document.getElementById("trawlRepoBtn").onclick = trawlGitHubRepo;
-    document.getElementById("clearCacheBtn").onclick = () => {
-      vaultStore("readwrite", s => s.clear()).catch(() => {});
+      const saved = await saveVault();
+      document.getElementById("progTxt").textContent = `Loaded ${files.length} files` + (saved ? " · cached offline" : " · could not be saved on this device");
+      e.target.value = "";
+      renderSecPills(); runSearch();
+    }));
+    document.getElementById("trawlRepoBtn").onclick = () => changeVault(trawlGitHubRepo);
+    document.getElementById("clearCacheBtn").onclick = () => changeVault(async () => {
+      const prog = document.getElementById("progTxt");
+      try { await vaultStore("readwrite", s => s.clear()); localStorage.removeItem(LEGACY_KEY); }
+      catch (e) { prog.textContent = "The cache could not be cleared"; return; }
+      vaultUnread = false;
       VAULT = [];
       document.getElementById("vaultBadge").textContent = "0 SEEDS INDEXED";
-      document.getElementById("progTxt").textContent = "Cache cleared";
+      prog.textContent = "Cache cleared";
       runSearch();
-    };
+    });
     document.getElementById("secAllBtn").onclick = () => { ACTIVE_SECS = new Set(SEC_LIST.map(s => s.id)); renderSecPills(); runSearch(); };
     document.getElementById("secHeadBtn").onclick = () => { ACTIVE_SECS = new Set(["__headword__"]); renderSecPills(); runSearch(); };
     ["qInput", "modeSel"].forEach(id => document.getElementById(id).addEventListener("input", runSearch));
@@ -482,19 +517,18 @@ let LAST_RAW_EXPORT = "";
     document.getElementById("expJsonBtn").onclick = () => { EXP_MODE = "json"; renderResults(); };
     document.getElementById("copyBtn").onclick = () => { navigator.clipboard.writeText(LAST_RAW_EXPORT); };
     document.getElementById("backToTrawlBtn").onclick = () => { document.getElementById("entryModal").classList.remove("open"); };
-    (async () => {
-      restoreTrawlState();
-      renderSecPills();
-      try { VAULT = await loadVault(); } catch (e) {}
-      try { localStorage.removeItem("lexo_corpus_vault_v1"); } catch (e) {} // the old, too small store
+    restoreTrawlState();
+    renderSecPills();
+    changeVault(async () => {
+      await restoreVault();
       if (VAULT.length) {
         document.getElementById("vaultBadge").textContent = `${VAULT.length} SEEDS INDEXED`;
         document.getElementById("progTxt").textContent = `Loaded ${VAULT.length} cached seeds`;
         runSearch();
       } else {
-        trawlGitHubRepo();
+        await trawlGitHubRepo();
       }
-    })();
+    });
   </script>
 </body>
 </html>

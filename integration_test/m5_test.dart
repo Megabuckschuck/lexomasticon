@@ -21,6 +21,37 @@ import 'package:lexomasticon/features/poetry/data/apple_poem_writer.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
+// Opens a page the way the app does and returns a fresh controller.
+Future<WebViewController> _openExtra(
+  WidgetTester tester,
+  String asset,
+  String html,
+) async {
+  final Completer<void> loaded = Completer<void>();
+  final WebViewController c = WebViewController();
+  await c.setJavaScriptMode(JavaScriptMode.unrestricted);
+  await c.setNavigationDelegate(
+    NavigationDelegate(
+      onPageFinished: (_) {
+        if (!loaded.isCompleted) loaded.complete();
+      },
+    ),
+  );
+  await tester.pumpWidget(
+    Directionality(
+      textDirection: TextDirection.ltr,
+      child: WebViewWidget(key: UniqueKey(), controller: c),
+    ),
+  );
+  await loadExtra(c, asset, html);
+  await loaded.future.timeout(const Duration(seconds: 20));
+  await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 1)));
+  return c;
+}
+
+Future<String> _js(WebViewController c, String code) async =>
+    (await c.runJavaScriptReturningResult('String($code)')).toString();
+
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
@@ -69,38 +100,9 @@ void main() {
     const String asset = '${extrasAssetDir}lexomasticon-sudoku-app-9.html';
     final String html = await rootBundle.loadString(asset);
 
-    // Opens the page the way the app does and returns a fresh controller.
-    Future<WebViewController> open() async {
-      final Completer<void> loaded = Completer<void>();
-      final WebViewController c = WebViewController();
-      await c.setJavaScriptMode(JavaScriptMode.unrestricted);
-      await c.setNavigationDelegate(
-        NavigationDelegate(
-          onPageFinished: (_) {
-            if (!loaded.isCompleted) loaded.complete();
-          },
-        ),
-      );
-      await tester.pumpWidget(
-        Directionality(
-          textDirection: TextDirection.ltr,
-          child: WebViewWidget(key: UniqueKey(), controller: c),
-        ),
-      );
-      await loadExtra(c, asset, html);
-      await loaded.future.timeout(const Duration(seconds: 20));
-      await tester.runAsync(
-        () => Future<void>.delayed(const Duration(seconds: 1)),
-      );
-      return c;
-    }
-
-    Future<String> js(WebViewController c, String code) async =>
-        (await c.runJavaScriptReturningResult('String($code)')).toString();
-
-    final WebViewController first = await open();
+    final WebViewController first = await _openExtra(tester, asset, html);
     final num before = num.parse(
-      await js(first, 'Object.keys(localStorage).length'),
+      await _js(first, 'Object.keys(localStorage).length'),
     );
     await first.runJavaScript("document.getElementById('startBtn').click()");
     await tester.runAsync(
@@ -108,23 +110,124 @@ void main() {
     );
     // The veil lifts and the clock runs: Start got past saving its stats.
     expect(
-      await js(
+      await _js(
         first,
         "document.getElementById('boardVeil').classList.contains('show')",
       ),
       'false',
     );
     expect(
-      await js(first, "document.getElementById('timerDisplay').textContent"),
+      await _js(first, "document.getElementById('timerDisplay').textContent"),
       isNot('00:00'),
     );
 
     // Reopened, the page still finds what it saved.
-    final WebViewController again = await open();
+    final WebViewController again = await _openExtra(tester, asset, html);
     expect(
-      num.parse(await js(again, 'Object.keys(localStorage).length')),
+      num.parse(await _js(again, 'Object.keys(localStorage).length')),
       greaterThanOrEqualTo(before > 0 ? before : 1),
     );
+  });
+
+  testWidgets('Extras: the trawl page keeps its words between visits', (
+    tester,
+  ) async {
+    const String asset = '${extrasAssetDir}corpus-trawl-workbench-app-16.html';
+    final String html = await rootBundle.loadString(asset);
+    Future<WebViewController> open() => _openExtra(tester, asset, html);
+    const String words = "VAULT.map(v => v.word).join(',')";
+    const String progress = "document.getElementById('progTxt').textContent";
+
+    // Runs [code], then waits until the page has finished changing its vault.
+    Future<void> act(WebViewController c, String code) async {
+      await c.runJavaScript(code);
+      for (int i = 0; i < 60; i++) {
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 250)),
+        );
+        if (await _js(c, 'vaultBusy') == 'false') return;
+      }
+      fail('The page is still busy');
+    }
+
+    String import(String name, String text) =>
+        '''
+        (() => {
+          const d = new DataTransfer();
+          d.items.add(new File([$text], '$name'));
+          const f = document.getElementById('filePick');
+          f.files = d.files;
+          f.dispatchEvent(new Event('change'));
+        })();''';
+    const String clear = "document.getElementById('clearCacheBtn').click();";
+    const String trawl = "document.getElementById('trawlRepoBtn').click();";
+
+    // GitHub, answered from [tree]: path to (sha, text). The app is offline.
+    String github(String tree) =>
+        '''
+        window.downloads = 0;
+        window.fetch = async u => {
+          const t = $tree;
+          if (u.includes('api.github.com')) return { ok: true, json: async () => ({ tree:
+            Object.keys(t).map(p => ({ type: 'blob', path: p, sha: t[p][0] })) }) };
+          window.downloads++;
+          return { ok: true, text: async () => t[u.split('/').pop()][1] };
+        };''';
+
+    WebViewController c = await open();
+    await act(c, clear);
+
+    // Bigger than the 5 MB localStorage allows, and still there on reopening.
+    await act(c, import('mine.md', "'## mine\\n' + 'x'.repeat(8000000)"));
+    expect(await _js(c, progress), contains('cached offline'));
+    c = await open();
+    expect(await _js(c, words), 'mine');
+    expect(
+      await _js(c, 'VAULT[0].sections.__all__.length'),
+      (8000000 + '## mine\n'.length).toString(),
+    );
+
+    // Words saved by the old version of the page move over.
+    await c.runJavaScript(
+      "localStorage.setItem(LEGACY_KEY, JSON.stringify([parseSeedMd('old.md', '## old')]))",
+    );
+    c = await open();
+    expect(await _js(c, words), 'mine,old');
+    expect(await _js(c, 'localStorage.getItem(LEGACY_KEY)'), 'null');
+
+    // Only new and changed files are fetched; a renamed or removed word goes,
+    // your own files stay.
+    await act(
+      c,
+      github("{'a.md': ['1', '## aa'], 'b.md': ['1', '## bb']}") + trawl,
+    );
+    expect(await _js(c, words), 'aa,bb,mine,old');
+    await act(
+      c,
+      github("{'a.md': ['2', '## az'], 'c.md': ['1', '## cc']}") + trawl,
+    );
+    expect(await _js(c, words), 'az,cc,mine,old');
+    expect(await _js(c, 'window.downloads'), '2');
+    await act(
+      c,
+      github("{'a.md': ['2', '## az'], 'c.md': ['1', '## cc']}") + trawl,
+    );
+    expect(await _js(c, 'window.downloads'), '0');
+
+    // A failed save or clear is reported, never passed off as done.
+    await act(
+      c,
+      'window.realStore = vaultStore;'
+      'vaultStore = () => Promise.reject(new Error());$clear',
+    );
+    expect(await _js(c, progress), contains('could not be cleared'));
+    expect(await _js(c, words), 'az,cc,mine,old');
+    await act(c, import('two.md', "'## two'"));
+    expect(await _js(c, progress), contains('could not be saved'));
+
+    await act(c, 'vaultStore = window.realStore;$clear');
+    c = await open();
+    expect(await _js(c, 'VAULT.length'), '0');
   });
 
   testWidgets('Poetry Corner details come from the real Swift side', (
