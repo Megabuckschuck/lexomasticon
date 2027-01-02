@@ -132,13 +132,14 @@ Steps, in the project folder on the Mac:
    reports a problem.
 5. Save the new number and the copied words to GitHub. Run `git status` first:
    the list should show only `pubspec.yaml` and files in `assets/corpus` and
-   `assets/extras`. Then, with your own build number:
+   `assets/extras`. `analysis_options.yaml` may be there too: Flutter changes it
+   by itself, so leave it out. Then, with your own build number:
    - `git add pubspec.yaml assets/corpus assets/extras`
    - `git commit -m "Build 33"`
    - `git push`
 
    If GitHub refuses the push, something new arrived meanwhile. Run
-   `git pull --rebase`, then steps 3 and 4 again. If step 3 changed any files,
+   `git pull --rebase --autostash`, then steps 3 and 4 again. If step 3 changed any files,
    save them with `git add` and `git commit` as above. Then `git push` again.
    Go on only once the push works.
 6. Prepare the build: `flutter build ios --release --config-only`
