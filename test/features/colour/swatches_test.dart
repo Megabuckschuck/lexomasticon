@@ -136,7 +136,8 @@ void main() {
     }
   });
 
-  test('fine rows: 4 swatches the eye can tell apart, around the choice', () {
+  test('last row: 4 swatches the eye can tell apart, around the choice', () {
+    expect(kFineGap, 9);
     for (final int v in <int>[
       0xffffff,
       0x000000,
@@ -146,20 +147,19 @@ void main() {
       ...kNamedColours.values,
     ]) {
       final Rgb seed = Rgb.value(v);
-      for (final double gap in kFineGaps.values) {
-        final List<Rgb> row = SwatchRow.fine(seed, gap).swatches;
-        expect(row, hasLength(kFineSwatches));
-        for (int i = 1; i < row.length; i++) {
-          expect(_sum(row[i]), lessThan(_sum(row[i - 1])), reason: '$seed');
-          expect(
-            row[i].distance(row[i - 1]),
-            greaterThan(gap * 0.6),
-            reason: '$seed gap $gap: $row',
-          );
-        }
-        expect(seed.distance(row.first), lessThan(gap * 3 + 1));
-        expect(seed.distance(row.last), lessThan(gap * 3 + 1));
+      const double gap = kFineGap;
+      final List<Rgb> row = SwatchRow.fine(seed).swatches;
+      expect(row, hasLength(kFineSwatches));
+      for (int i = 1; i < row.length; i++) {
+        expect(_sum(row[i]), lessThan(_sum(row[i - 1])), reason: '$seed');
+        expect(
+          row[i].distance(row[i - 1]),
+          greaterThan(gap * 0.6),
+          reason: '$seed gap $gap: $row',
+        );
       }
+      expect(seed.distance(row.first), lessThan(gap * 3 + 1));
+      expect(seed.distance(row.last), lessThan(gap * 3 + 1));
     }
   });
 
@@ -237,17 +237,14 @@ void main() {
     setUp(() => cubit = ColourCubit());
     tearDown(() => cubit.close());
 
-    test('rows of 12, 12, 4 and 4, then no more', () {
+    test('rows of 12, 12 and 4, then no more', () {
       cubit.search('arctic blue');
-      for (int level = 0; level < kSwatchLevels; level++) {
+      for (final (int level, int swatches) in <int>[12, 12, 4].indexed) {
         expect(cubit.state.rows, hasLength(level + 1));
-        expect(
-          cubit.state.rows.last.swatches,
-          hasLength(level < 2 ? kSwatchesPerRow : kFineSwatches),
-        );
+        expect(cubit.state.rows.last.swatches, hasLength(swatches));
         cubit.pick(level, 3);
       }
-      expect(cubit.state.rows, hasLength(kSwatchLevels));
+      expect(cubit.state.rows, hasLength(3));
       expect(cubit.state.selection, cubit.state.rows.last.swatches[3]);
     });
 

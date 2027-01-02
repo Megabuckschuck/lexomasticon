@@ -143,7 +143,7 @@ void main() {
     expect(find.byKey(UiKeys.colourUnknown), findsOneWidget);
   });
 
-  testWidgets('four levels, copy, and typing survives a pick', (tester) async {
+  testWidgets('three levels, copy, and typing survives a pick', (tester) async {
     String? copied;
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
       SystemChannels.platform,
@@ -157,11 +157,11 @@ void main() {
     await pumpLexomasticon(tester, size: kIpadPortrait);
     await tapKey(tester, UiKeys.colourButton);
     await searchColour(tester, 'arctic blue');
-    for (int level = 0; level < 4; level++) {
+    for (int level = 0; level < 3; level++) {
       await tapKey(tester, UiKeys.swatch(level, 3));
     }
-    expect(find.byKey(UiKeys.colourRow(3)), findsOneWidget);
-    expect(find.byKey(UiKeys.colourRow(4)), findsNothing);
+    expect(find.byKey(UiKeys.colourRow(2)), findsOneWidget);
+    expect(find.byKey(UiKeys.colourRow(3)), findsNothing);
     // Back to the seed itself, then copy it.
     await tapKey(tester, UiKeys.swatch(0, 5));
     await tapKey(tester, UiKeys.colourCopy);
