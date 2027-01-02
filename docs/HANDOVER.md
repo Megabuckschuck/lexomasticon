@@ -130,17 +130,21 @@ Steps, in the project folder on the Mac:
 3. Copy in your newest words and pages: `dart run tool/sync_corpus.dart`
 4. Check everything: `flutter analyze`, then `flutter test`. Stop if either
    reports a problem.
-5. Prepare the build: `flutter build ios --release --config-only`
-6. Open `ios/Runner.xcworkspace` in Xcode, choose **Any iOS Device**, then
-   **Product → Archive**.
-7. In the window that opens, choose **Distribute App**.
-8. Save the new number and the copied words to GitHub, so the next build starts
-   from them. Run `git status` first: the list should show only `pubspec.yaml`
-   and files in `assets/corpus` and `assets/extras`. Then, with your own build
-   number:
+5. Save the new number and the copied words to GitHub. Run `git status` first:
+   the list should show only `pubspec.yaml` and files in `assets/corpus` and
+   `assets/extras`. Then, with your own build number:
    - `git add pubspec.yaml assets/corpus assets/extras`
    - `git commit -m "Build 33"`
-   - `git pull --rebase`, then `git push`
+   - `git push`
+
+   If GitHub refuses the push, something new arrived meanwhile. Run
+   `git pull --rebase`, then steps 3 and 4 again. If step 3 changed any files,
+   save them with `git add` and `git commit` as above. Then `git push` again.
+   Go on only once the push works.
+6. Prepare the build: `flutter build ios --release --config-only`
+7. Open `ios/Runner.xcworkspace` in Xcode, choose **Any iOS Device**, then
+   **Product → Archive**.
+8. In the window that opens, choose **Distribute App**.
 
 Test builds currently go out through the developer's Apple account. Publishing
 under your own Apple account needs a one-time change of signing team, and
