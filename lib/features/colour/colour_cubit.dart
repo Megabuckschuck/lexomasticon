@@ -59,12 +59,10 @@ class ColourCubit extends Cubit<ColourState> {
     );
   }
 
-  static SwatchRow _next(List<SwatchRow> kept, int index) {
-    final double? gap = kFineGaps[kept.length + 1];
-    return gap == null
-        ? kept.last.narrow(index)
-        : SwatchRow.fine(kept.last.swatches[index], gap);
-  }
+  static SwatchRow _next(List<SwatchRow> kept, int index) =>
+      kept.length + 1 < kSwatchLevels
+      ? kept.last.narrow(index)
+      : SwatchRow.fine(kept.last.swatches[index]);
 
   /// His "endless cycle": the chosen colour becomes the first bubble's.
   void reuse() {

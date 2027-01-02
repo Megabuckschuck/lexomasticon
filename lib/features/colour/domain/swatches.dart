@@ -9,13 +9,13 @@ import 'package:lexomasticon/features/corpus/domain/word_search.dart';
 
 /// Swatches in every row, and rows from the first to the finest.
 const int kSwatchesPerRow = 12;
-const int kSwatchLevels = 4;
+const int kSwatchLevels = 3;
 
-/// The two finest rows (client, 30 Dec): 4 swatches, each this far from the
+/// The last row (client, 30 Dec and 2 Jan): 4 swatches, each this far from the
 /// next ([Rgb.distance]), so the eye can tell them apart. They pass the chosen swatch's
 /// neighbours on purpose: between those, 4 shades look the same.
 const int kFineSwatches = 4;
-const Map<int, double> kFineGaps = <int, double>{3: 9, 4: 6};
+const double kFineGap = 9;
 
 /// An opaque colour, 0–255 per channel.
 class Rgb {
@@ -295,16 +295,16 @@ class SwatchRow {
     );
   }
 
-  /// The "narrow colour" row under [seed] on the finest levels: evenly spaced
-  /// [gap] apart around it, moved down or up where white or black is close.
-  factory SwatchRow.fine(Rgb seed, double gap) {
-    final double reach = gap * (kFineSwatches - 1) / 2;
+  /// The last "narrow colour" row, under [seed]: evenly spaced [kFineGap]
+  /// apart around it, moved down or up where white or black is close.
+  factory SwatchRow.fine(Rgb seed) {
+    const double reach = kFineGap * (kFineSwatches - 1) / 2;
     final double up = seed.distance(Rgb.white);
     final double down = seed.distance(Rgb.black);
     final double middle = up < reach ? up - reach : math.max(0, reach - down);
     final List<Rgb> row = <Rgb>[
       for (int i = 0; i < kFineSwatches; i++)
-        _moved(seed, middle + reach - i * gap, up, down),
+        _moved(seed, middle + reach - i * kFineGap, up, down),
     ];
     return SwatchRow._(row, <Rgb>[Rgb.white, ...row, Rgb.black]);
   }

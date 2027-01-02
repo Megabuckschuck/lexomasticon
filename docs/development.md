@@ -1,7 +1,9 @@
 # Lexomasticon: Development Guide
 
 Developer-only notes for building, testing and shipping the iPad app. The
-client-facing settings map is `docs/SETTINGS_GUIDE.md`.
+client-facing settings map is `docs/SETTINGS_GUIDE.md`. The client's
+plain-English handover guide is `docs/HANDOVER.md`; keep its paths and build
+steps true when files move or the toolchain changes.
 
 The client's files (`README.md`, `test-file-01.md` … `test-file-21.md`,
 `text-file-22.md`) stay at the repo root, unmodified.
@@ -291,8 +293,8 @@ look up the British title).
 
 `lib/features/colour/`, from `docs/colour-matrix-&-dynamic-swatch-narrowing.md`.
 `parseColour` reads a name (`colour_names.dart`), hexcode or RGB code;
-`SwatchRow.first` / `.narrow` make rows 1 and 2, `.fine` rows 3 and 4
-(4 swatches, `kFineGaps` apart, so they can pass their neighbours); `ColourCubit` holds the rows and
+`SwatchRow.first` / `.narrow` make rows 1 and 2, `.fine` the last one
+(4 swatches, `kFineGap` apart, so they can pass their neighbours); `ColourCubit` holds the rows and
 picks. At level 2 there can be fewer than 12 whole RGB values between
 two neighbours, so those rows step one channel at a time. Only when the gap holds
 fewer colours than needed does that row run past its fence, by what it is short.

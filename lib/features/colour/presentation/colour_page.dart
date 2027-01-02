@@ -12,7 +12,7 @@ import 'package:lexomasticon/features/colour/presentation/swatch_views.dart';
 import 'package:lexomasticon/features/trail/open_entry.dart';
 
 /// Colour Search (M8), from docs/colour-matrix-&-dynamic-swatch-narrowing.md:
-/// a colour, 12 swatches, up to four "narrow colour" rows, and the chosen
+/// a colour, 12 swatches, up to two "narrow colour" rows, and the chosen
 /// colour in five double-size swatches. The crimson X goes Home.
 class ColourPage extends StatelessWidget {
   const ColourPage({super.key});
