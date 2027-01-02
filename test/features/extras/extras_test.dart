@@ -61,6 +61,19 @@ void main() {
       expect(out, endsWith('<title>t</title></head></html>'));
     });
 
+    test('text pasted above the page is dropped, or the policy is ignored', () {
+      const String page = '<!DOCTYPE html><html><head></head></html>';
+      for (final String pasted in <String>['Here is <b>it</b>. html\n', ' ']) {
+        expect(offlineHtml('$pasted$page'), offlineHtml(page));
+      }
+      // His pages that start at <html> or <head> keep that start.
+      expect(
+        offlineHtml('html\n<html><head>'),
+        startsWith('<html><head><meta '),
+      );
+      expect(offlineHtml('html\n<head>'), startsWith('<head><meta '));
+    });
+
     test('a page without a head still gets it, in front', () {
       expect(
         offlineHtml('<p>x</p>'),

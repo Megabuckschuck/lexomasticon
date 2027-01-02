@@ -181,12 +181,20 @@ const String extraTapOutside =
     "el.addEventListener('click',none);});});"
     '})();</script>';
 
+final RegExp _documentStart = RegExp(
+  r'<(!doctype|html|head)\b',
+  caseSensitive: false,
+);
 final RegExp _headTag = RegExp(r'<head\b[^>]*>', caseSensitive: false);
 
-/// [html] with [extraContentPolicy] as the first thing in its head, so the
+/// [source] with [extraContentPolicy] as the first thing in its head, so the
 /// page stays offline whatever it links to, then [extraTapOutside]. A page
-/// with no `<head>` gets both in front.
-String offlineHtml(String html) {
+/// with no `<head>` gets both in front. Text pasted above the page (an AI
+/// reply, a stray "html") is dropped: it pushes the policy out of the head,
+/// where browsers ignore it.
+String offlineHtml(String source) {
+  final int start = source.indexOf(_documentStart);
+  final String html = start > 0 ? source.substring(start) : source;
   const String meta =
       '<meta http-equiv="Content-Security-Policy" '
       'content="$extraContentPolicy">$extraTapOutside';
