@@ -181,27 +181,27 @@ const String extraTapOutside =
     "el.addEventListener('click',none);});});"
     '})();</script>';
 
+// At the start of a line: pasted text can mention a tag in a sentence.
 final RegExp _documentStart = RegExp(
-  r'<(!doctype|html|head)\b',
+  r'^[ \t]*<(!doctype|html|head)\b',
   caseSensitive: false,
+  multiLine: true,
 );
-final RegExp _headTag = RegExp(r'<head\b[^>]*>', caseSensitive: false);
+final RegExp _doctype = RegExp(r'^\s*<!doctype[^>]*>', caseSensitive: false);
 
-/// [source] with [extraContentPolicy] as the first thing in its head, so the
-/// page stays offline whatever it links to, then [extraTapOutside]. A page
-/// with no `<head>` gets both in front. Text pasted above the page (an AI
-/// reply, a stray "html") is dropped: it pushes the policy out of the head,
-/// where browsers ignore it.
+/// [source] with [extraContentPolicy] before everything but its doctype, so
+/// the page stays offline whatever it holds, then [extraTapOutside]. Browsers
+/// ignore a policy that comes after any page text, and put one that comes
+/// first in the head. Text pasted above the page (an AI reply, a stray
+/// "html") is dropped.
 String offlineHtml(String source) {
-  final int start = source.indexOf(_documentStart);
-  final String html = start > 0 ? source.substring(start) : source;
   const String meta =
       '<meta http-equiv="Content-Security-Policy" '
       'content="$extraContentPolicy">$extraTapOutside';
-  final Match? head = _headTag.firstMatch(html);
-  return head == null
-      ? '$meta$html'
-      : html.replaceRange(head.end, head.end, meta);
+  final int start = source.indexOf(_documentStart);
+  final String html = start > 0 ? source.substring(start) : source;
+  final int end = _doctype.firstMatch(html)?.end ?? 0;
+  return html.replaceRange(end, end, meta);
 }
 
 /// Every bundled page: the ones on his menu page first, in his order, then
