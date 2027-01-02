@@ -46,19 +46,37 @@ void main() {
   });
 
   group('offlineHtml', () {
-    test('puts the no-network policy first in the head', () {
-      final String out = offlineHtml(
-        '<!DOCTYPE html><html><HEAD lang="en"><title>t</title></head></html>',
-      );
+    test('puts the no-network policy right after the doctype', () {
+      const String rest =
+          '<html><HEAD lang="en"><title>t</title></head></html>';
+      final String out = offlineHtml('<!DOCTYPE html>$rest');
       expect(
         out,
-        startsWith(
-          '<!DOCTYPE html><html><HEAD lang="en"><meta '
-          'http-equiv="Content-Security-Policy"',
-        ),
+        startsWith('<!DOCTYPE html><meta http-equiv="Content-Security-Policy"'),
       );
       expect(out, contains("default-src 'none'"));
-      expect(out, endsWith('<title>t</title></head></html>'));
+      expect(out, endsWith(rest));
+    });
+
+    test('text pasted above the page is dropped', () {
+      const String page = '<!DOCTYPE html><html><head></head></html>';
+      for (final String pasted in <String>[
+        'Here is <b>it</b>.\nhtml\n',
+        'Save this <html> file, <head> and all.\n',
+        '\n',
+      ]) {
+        expect(offlineHtml('$pasted$page'), offlineHtml(page));
+      }
+      // His pages that start at <html> or <head> keep that start.
+      expect(offlineHtml('html\n<html><head>'), endsWith('<html><head>'));
+      expect(offlineHtml('html\n<head>'), startsWith('<meta '));
+    });
+
+    test('text that stays above the page still comes after the policy', () {
+      expect(
+        offlineHtml('Save this <html> file: <!DOCTYPE html><html><head>'),
+        startsWith('<meta http-equiv="Content-Security-Policy"'),
+      );
     });
 
     test('a page without a head still gets it, in front', () {
