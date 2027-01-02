@@ -37,6 +37,10 @@ section 5.
 | Change how the funnel behaves | `funnel/settings.md` |
 | Add a word to one iPad without a build | Design Panel → Words → **Add words from Files…** |
 
+`funnel/library-words.md` is rewritten only when the funnel runs. After you
+correct or remove a word by hand, refresh it: on GitHub open **Actions**, choose
+**funnel**, then **Run workflow**.
+
 Leave the folder `assets/corpus` alone. It is an automatic copy of your words,
 and anything you change there is overwritten.
 
@@ -120,8 +124,9 @@ You need:
 Steps, in the project folder on the Mac:
 
 1. Get the newest files: `git pull`
-2. In `pubspec.yaml`, raise the number after the `+` in `version:` by one. Apple
-   refuses a build number it has seen before.
+2. Look up the last build number in App Store Connect, under **TestFlight**. In
+   `pubspec.yaml`, set the number after the `+` in `version:` to one higher.
+   Apple refuses a build number it has seen before.
 3. Copy in your newest words and pages: `dart run tool/sync_corpus.dart`
 4. Check everything: `flutter analyze`, then `flutter test`. Stop if either
    reports a problem.
@@ -129,6 +134,13 @@ Steps, in the project folder on the Mac:
 6. Open `ios/Runner.xcworkspace` in Xcode, choose **Any iOS Device**, then
    **Product → Archive**.
 7. In the window that opens, choose **Distribute App**.
+8. Save the new number and the copied words to GitHub, so the next build starts
+   from them. Run `git status` first: the list should show only `pubspec.yaml`
+   and files in `assets/corpus` and `assets/extras`. Then, with your own build
+   number:
+   - `git add pubspec.yaml assets/corpus assets/extras`
+   - `git commit -m "Build 33"`
+   - `git pull --rebase`, then `git push`
 
 Test builds currently go out through the developer's Apple account. Publishing
 under your own Apple account needs a one-time change of signing team, and

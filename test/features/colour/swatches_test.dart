@@ -137,6 +137,7 @@ void main() {
   });
 
   test('last row: 4 swatches the eye can tell apart, around the choice', () {
+    expect(kFineGap, 9);
     for (final int v in <int>[
       0xffffff,
       0x000000,
